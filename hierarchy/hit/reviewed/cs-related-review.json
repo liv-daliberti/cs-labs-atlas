@@ -7,8 +7,8 @@
   "HOME"
  ],
  "counts": {
-  "accepted": 1284,
-  "excluded_unresolved": 1120,
+  "accepted": 1302,
+  "excluded_unresolved": 1102,
   "faculty_no_pi_evidence": 3,
   "excluded_scope": 6
  },
@@ -7511,76 +7511,151 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://dblp.org/pid/17/1169-3 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "曹斌",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://dblp.org/pid/17/1169-3",
-     "source_kind": "dblp_affiliation",
-     "affiliations": [
-      "Harbin Institute of Technology, Shenzhen Graduate School, Communication Engineering Research Center (CERC), China",
-      "University of Waterloo, Department of Electrical and Computer Engineering, ON, Canada"
-     ],
-     "dblp_window": 44
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "3cc5b47d25814c0e8efd4ff74419fa55",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=3cc5b47d25814c0e8efd4ff74419fa55&versionId=onlineVersion",
-        "sha256": "99402c47064be2e155c3009b9fa6d362372405e4fa858893f08a3ff24ec4b335",
-        "observed": "2026-11-28T15:53:08"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "3cc5b47d25814c0e8efd4ff74419fa55",
-       "canonical_person": "曹斌",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=3cc5b47d25814c0e8efd4ff74419fa55&versionId=onlineVersion",
-        "sha256": "99402c47064be2e155c3009b9fa6d362372405e4fa858893f08a3ff24ec4b335",
-        "observed": "2026-11-28T15:53:08"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=3cc5b47d25814c0e8efd4ff74419fa55&versionId=onlineVersion",
+     "sha256": "99402c47064be2e155c3009b9fa6d362372405e4fa858893f08a3ff24ec4b335",
+     "observed": "2026-11-28",
+     "quote": "2016-present Associate Professor, Harbin Institute of Technology (Shenzhen) 2014-2016 PostDoc, Harbin Institute of Technology (Shenzhen) 2010-2012 Visiting",
+     "unit": "HOME",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "曹斌",
+      "json_pointer": "/rows/4737/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/caobin"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=3cc5b47d25814c0e8efd4ff74419fa55&versionId=onlineVersion",
+    "sha256": "99402c47064be2e155c3009b9fa6d362372405e4fa858893f08a3ff24ec4b335",
+    "observed": "2026-11-28",
+    "quote": "招收信息与通信工程学科的博士后、博士、硕士，同时招收哈工大-鹏城实验室联培博士，欢迎email与我联系！ Persional Profile 名称 If you are interested in research on wireless communications and networking, sign",
+    "kind": "own_group",
+    "role": "招收信息与通信工程学科的博士后、博士、硕士，同时招收哈工大-鹏城实验室联培博士，欢迎email与我联系！ Persional Profile 名称 If you are interested in research on wireless communications and networking, sign",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "曹斌",
+     "json_pointer": "/rows/4737/userName"
+    },
+    "home_unit": "信息学部/信息科学与技术学院（深圳）"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/caobin",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "3cc5b47d25814c0e8efd4ff74419fa55",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=3cc5b47d25814c0e8efd4ff74419fa55&versionId=onlineVersion",
+     "sha256": "99402c47064be2e155c3009b9fa6d362372405e4fa858893f08a3ff24ec4b335",
+     "observed": "2026-11-28T15:53:08"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://dblp.org/pid/17/1169-3",
+     "profile_id": "3cc5b47d25814c0e8efd4ff74419fa55",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "CSMA/CA-based medium access control for indoor millimeter wave networks.",
+      "key": "journals/wicomm/QiaoSMCSZ16",
+      "year": 2016,
+      "doi": [
+       "10.1002/wcm.2492"
+      ],
+      "quote": "munications, 8(4), 537–545, 2014. [6]. J. Qiao, X. Shen, J. W. Mark, B. Cao, Z. Shi, and K. Zhang, “CSMA/CA-based medium access control for indoor millimeter wave networks,” Wireless Communications and Mobile Computing, to appear. [7]. B. Cao, J. Yu, Y. Wang, and Q. Zhan",
+      "authors": [
+       [
+        "Jian Qiao",
+        null
+       ],
+       [
+        "Xuemin (Sherman) Shen",
+        "0000-0002-4140-287X"
+       ],
+       [
+        "Jon W. Mark",
+        null
+       ],
+       [
+        "Bin Cao 0003",
+        null
+       ],
+       [
+        "Zhiguo Shi 0001",
+        null
+       ],
+       [
+        "Kuan Zhang 0001",
+        "0000-0002-4262-153X"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=3cc5b47d25814c0e8efd4ff74419fa55&versionId=onlineVersion",
+       "sha256": "99402c47064be2e155c3009b9fa6d362372405e4fa858893f08a3ff24ec4b335",
+       "observed": "2026-11-28T15:53:08"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "CSMA/CA-based medium access control for indoor millimeter wave networks.",
+      "key": "journals/wicomm/QiaoSMCSZ16",
+      "year": 2016,
+      "doi": [
+       "10.1002/wcm.2492"
+      ],
+      "quote": "munications, 8(4), 537–545, 2014. [6]. J. Qiao, X. Shen, J. W. Mark, B. Cao, Z. Shi, and K. Zhang, “CSMA/CA-based medium access control for indoor millimeter wave networks,” Wireless Communications and Mobile Computing, to appear. [7]. B. Cao, J. Yu, Y. Wang, and Q. Zhan",
+      "authors": [
+       [
+        "Jian Qiao",
+        null
+       ],
+       [
+        "Xuemin (Sherman) Shen",
+        "0000-0002-4140-287X"
+       ],
+       [
+        "Jon W. Mark",
+        null
+       ],
+       [
+        "Bin Cao 0003",
+        null
+       ],
+       [
+        "Zhiguo Shi 0001",
+        null
+       ],
+       [
+        "Kuan Zhang 0001",
+        "0000-0002-4262-153X"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=3cc5b47d25814c0e8efd4ff74419fa55&versionId=onlineVersion",
+       "sha256": "99402c47064be2e155c3009b9fa6d362372405e4fa858893f08a3ff24ec4b335",
+       "observed": "2026-11-28T15:53:08"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Bin Chen",
@@ -23752,88 +23827,127 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://dblp.org/pid/37/4096-10 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "张刚（航天学院）",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://dblp.org/pid/37/4096-10",
-     "source_kind": "dblp_affiliation",
-     "affiliations": [
-      "Harbin Institute of Technology, School of Astronautics, China"
-     ],
-     "dblp_window": 10
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "1189",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1189&versionId=onlineVersion",
-        "sha256": "0bd7948adf9b25d04a469bbbc12f8237fdbe3b49dda9719f15409d3b79c479d7",
-        "observed": "2026-11-28T13:53:17"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      },
-      {
-       "profile_id": "1969",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1969&versionId=onlineVersion",
-        "sha256": "d2c9fc1db09f3af4db565403e828f544066aba0ea932c1a84bbb18de665559de",
-        "observed": "2026-11-28T13:53:23"
-       },
-       "owned_work_matches": 0,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": false,
-       "direct_homepage": [],
-       "worker_disposition": "unresolved_source_subject_or_scope"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "1189",
-       "canonical_person": "张刚（航天学院）",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1189&versionId=onlineVersion",
-        "sha256": "0bd7948adf9b25d04a469bbbc12f8237fdbe3b49dda9719f15409d3b79c479d7",
-        "observed": "2026-11-28T13:53:17"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1189&versionId=onlineVersion",
+     "sha256": "0bd7948adf9b25d04a469bbbc12f8237fdbe3b49dda9719f15409d3b79c479d7",
+     "observed": "2026-11-28",
+     "quote": "基本信息 教育教学 English 新建主栏目 基本信息 名称 张刚，哈工大长聘教授/博导，国家级高层次青年人才， “应急空间飞行器技术” 工业和信息化部重点实验室副主任， 哈工大青年科学家工作室学术负责人。近年来一直从事航天器轨道动力学与控制的研究工作，以第一/通讯作者发表SCI论",
+     "unit": "HOME",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "张刚",
+      "json_pointer": "/rows/1459/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/zhanggang"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1189&versionId=onlineVersion",
+    "sha256": "0bd7948adf9b25d04a469bbbc12f8237fdbe3b49dda9719f15409d3b79c479d7",
+    "observed": "2026-11-28",
+    "quote": "基本信息 教育教学 English 新建主栏目 基本信息 名称 张刚，哈工大长聘教授/博导，国家级高层次青年人才， “应急空间飞行器技术” 工业和信息化部重点实验室副主任， 哈工大青年科学家工作室学术负责人。近年来一直从事航天器轨道动力学与控制的研究工作，以第一/通讯作者发表SCI论文60",
+    "kind": "advises_phd",
+    "role": "基本信息 教育教学 English 新建主栏目 基本信息 名称 张刚，哈工大长聘教授/博导，国家级高层次青年人才， “应急空间飞行器技术” 工业和信息化部重点实验室副主任， 哈工大青年科学家工作室学术负责人。近年来一直从事航天器轨道动力学与控制的研究工作，以第一/通讯作者发表SCI论文60",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "张刚",
+     "json_pointer": "/rows/1459/userName"
+    },
+    "home_unit": "航天学院"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/zhanggang",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "1189",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1189&versionId=onlineVersion",
+     "sha256": "0bd7948adf9b25d04a469bbbc12f8237fdbe3b49dda9719f15409d3b79c479d7",
+     "observed": "2026-11-28T13:53:17"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://dblp.org/pid/37/4096-10",
+     "profile_id": "1189",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "Optimal Impulsive Rendezvous Under Target Flyby Constraint Based on Primer Vector Theory.",
+      "key": "journals/taes/LiaoZL26",
+      "year": 2026,
+      "doi": [
+       "10.1109/taes.2026.3664360"
+      ],
+      "quote": "l of Guidance, Control, and Dynamics , 2026, 49(3): 709-725. [3] Tian Liao, Gang Zhang , Shunli Li. Optimal Impulsive Rendezvous Under Target Flyby Constraint Based on Primer Vector Theory . IEEE Transactions on Aerospace and Electronic Systems , 2026, publish online, doi: 10.1109/TAES.2",
+      "authors": [
+       [
+        "Tian Liao",
+        null
+       ],
+       [
+        "Gang Zhang 0010",
+        "0000-0001-5353-0476"
+       ],
+       [
+        "Shunli Li",
+        "0000-0002-3009-4509"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1189&versionId=onlineVersion",
+       "sha256": "0bd7948adf9b25d04a469bbbc12f8237fdbe3b49dda9719f15409d3b79c479d7",
+       "observed": "2026-11-28T13:53:17"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "Optimal Impulsive Rendezvous Under Target Flyby Constraint Based on Primer Vector Theory.",
+      "key": "journals/taes/LiaoZL26",
+      "year": 2026,
+      "doi": [
+       "10.1109/taes.2026.3664360"
+      ],
+      "quote": "l of Guidance, Control, and Dynamics , 2026, 49(3): 709-725. [3] Tian Liao, Gang Zhang , Shunli Li. Optimal Impulsive Rendezvous Under Target Flyby Constraint Based on Primer Vector Theory . IEEE Transactions on Aerospace and Electronic Systems , 2026, publish online, doi: 10.1109/TAES.2",
+      "authors": [
+       [
+        "Tian Liao",
+        null
+       ],
+       [
+        "Gang Zhang 0010",
+        "0000-0001-5353-0476"
+       ],
+       [
+        "Shunli Li",
+        "0000-0002-3009-4509"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1189&versionId=onlineVersion",
+       "sha256": "0bd7948adf9b25d04a469bbbc12f8237fdbe3b49dda9719f15409d3b79c479d7",
+       "observed": "2026-11-28T13:53:17"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Gefei Zhang",
@@ -24212,76 +24326,127 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://dblp.org/pid/72/6714-1 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "段广仁",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://dblp.org/pid/72/6714-1",
-     "source_kind": "dblp_affiliation",
-     "affiliations": [
-      "Harbin Institute of Technology, Center for Control Theory and Guidance Technology, China",
-      "Queen's University Belfast, UK"
-     ],
-     "dblp_window": 202
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "245",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=245&versionId=onlineVersion",
-        "sha256": "7af769b48435f44748f591f57bf982429a815e2bbaf43a97d7183e8d9d30ea22",
-        "observed": "2026-11-28T12:57:04"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "245",
-       "canonical_person": "段广仁",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=245&versionId=onlineVersion",
-        "sha256": "7af769b48435f44748f591f57bf982429a815e2bbaf43a97d7183e8d9d30ea22",
-        "observed": "2026-11-28T12:57:04"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=245&versionId=onlineVersion",
+     "sha256": "7af769b48435f44748f591f57bf982429a815e2bbaf43a97d7183e8d9d30ea22",
+     "observed": "2026-11-28",
+     "quote": "本信息 任职情况 获奖情况 学术论著 科研课题 学术活动 人才培养 教学工作 个人爱好 新建主栏目 基本信息 名称 段广仁，中国科学院院士，IEEE Fellow，IET Fellow，国家杰出青年基金获得者，教育部国家级高层次人才特聘教授。1991年破格晋升哈尔滨工业大学教授，现为哈尔滨工业大学控制理论与制导技术研究中心名誉主任。是教育部长江学者创新团队项目",
+     "unit": "HOME",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "段广仁",
+      "json_pointer": "/rows/687/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/duanguangren"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=245&versionId=onlineVersion",
+    "sha256": "7af769b48435f44748f591f57bf982429a815e2bbaf43a97d7183e8d9d30ea22",
+    "observed": "2026-11-28",
+    "quote": "在主要研究方向上招收 博士生2-3名/年 硕士生2-4名/年 欢迎有意者提前联系",
+    "kind": "own_group",
+    "role": "在主要研究方向上招收 博士生2-3名/年 硕士生2-4名/年 欢迎有意者提前联系",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "段广仁",
+     "json_pointer": "/rows/687/userName"
+    },
+    "home_unit": "航天学院"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/duanguangren",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "245",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=245&versionId=onlineVersion",
+     "sha256": "7af769b48435f44748f591f57bf982429a815e2bbaf43a97d7183e8d9d30ea22",
+     "observed": "2026-11-28T12:57:04"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://dblp.org/pid/72/6714-1",
+     "profile_id": "245",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "Finite-time stabilization of linear time-varying systems by piecewise constant feedback.",
+      "key": "journals/automatica/TanZD16",
+      "year": 2016,
+      "doi": [
+       "10.1016/j.automatica.2016.01.003"
+      ],
+      "quote": "5篇） 四、IEEE Conference on Decision and Control 论文（22篇） 一、代表性论文（10篇）. [1]Tan F., Zhou B. and Duan GR, Finite-time stabilization of linear time-varying systems by piecewise constant feedback, Automatica, vol.68 (2016), pp.277-268. [2]Duan GR, Simple algorithm for robust pole assignment in ",
+      "authors": [
+       [
+        "Feng Tan",
+        null
+       ],
+       [
+        "Bin Zhou 0001",
+        null
+       ],
+       [
+        "Guang-Ren Duan 0001",
+        "0000-0002-8169-2218"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=245&versionId=onlineVersion",
+       "sha256": "7af769b48435f44748f591f57bf982429a815e2bbaf43a97d7183e8d9d30ea22",
+       "observed": "2026-11-28T12:57:04"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "Finite-time stabilization of linear time-varying systems by piecewise constant feedback.",
+      "key": "journals/automatica/TanZD16",
+      "year": 2016,
+      "doi": [
+       "10.1016/j.automatica.2016.01.003"
+      ],
+      "quote": "5篇） 四、IEEE Conference on Decision and Control 论文（22篇） 一、代表性论文（10篇）. [1]Tan F., Zhou B. and Duan GR, Finite-time stabilization of linear time-varying systems by piecewise constant feedback, Automatica, vol.68 (2016), pp.277-268. [2]Duan GR, Simple algorithm for robust pole assignment in ",
+      "authors": [
+       [
+        "Feng Tan",
+        null
+       ],
+       [
+        "Bin Zhou 0001",
+        null
+       ],
+       [
+        "Guang-Ren Duan 0001",
+        "0000-0002-8169-2218"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=245&versionId=onlineVersion",
+       "sha256": "7af769b48435f44748f591f57bf982429a815e2bbaf43a97d7183e8d9d30ea22",
+       "observed": "2026-11-28T12:57:04"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Guangzeng Chen",
@@ -33740,75 +33905,151 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://dblp.org/pid/63/8017-4 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "宋蕙慧",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://dblp.org/pid/63/8017-4",
-     "source_kind": "dblp_affiliation",
-     "affiliations": [
-      "Harbin Institute of Technology, School of New Energy, Weihai, China"
-     ],
-     "dblp_window": 5
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "2118",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=2118&versionId=onlineVersion",
-        "sha256": "a6482b6bfa021ff8770a0e3646e4fe3b2669368e7168c5b32b2a897937e87399",
-        "observed": "2026-11-28T14:05:55"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "2118",
-       "canonical_person": "宋蕙慧",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=2118&versionId=onlineVersion",
-        "sha256": "a6482b6bfa021ff8770a0e3646e4fe3b2669368e7168c5b32b2a897937e87399",
-        "observed": "2026-11-28T14:05:55"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=2118&versionId=onlineVersion",
+     "sha256": "a6482b6bfa021ff8770a0e3646e4fe3b2669368e7168c5b32b2a897937e87399",
+     "observed": "2026-11-28",
+     "quote": "哈尔滨工业大学（威海）新能源学院副院长，教授，博士生导师",
+     "unit": "HOME",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "宋蕙慧",
+      "json_pointer": "/rows/1122/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/HuihuiSong"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=2118&versionId=onlineVersion",
+    "sha256": "a6482b6bfa021ff8770a0e3646e4fe3b2669368e7168c5b32b2a897937e87399",
+    "observed": "2026-11-28",
+    "quote": "哈尔滨工业大学（威海）新能源学院副院长，教授，博士生导师",
+    "kind": "advises_phd",
+    "role": "哈尔滨工业大学（威海）新能源学院副院长，教授，博士生导师",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "宋蕙慧",
+     "json_pointer": "/rows/1122/userName"
+    },
+    "home_unit": "新能源学院（威海）"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/HuihuiSong",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "2118",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=2118&versionId=onlineVersion",
+     "sha256": "a6482b6bfa021ff8770a0e3646e4fe3b2669368e7168c5b32b2a897937e87399",
+     "observed": "2026-11-28T14:05:55"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://dblp.org/pid/63/8017-4",
+     "profile_id": "2118",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "Decentralized Secondary Frequency Control of Autonomous Microgrids via Adaptive Robust -Gain Performance.",
+      "key": "journals/tsg/LiuSCGLQ24",
+      "year": 2024,
+      "doi": [
+       "10.1109/tsg.2023.3274235"
+      ],
+      "quote": "ing Li, Zhe Chen 发表时间 2023 期刊名称 IEEE Transactions on Sustainable Energy 期卷 14(4) 简单介绍 中科院一区Top 论文标题 Decentralized Secondary Frequency Control of Autonomous Microgrids via Adaptive Robust -Gain Performance 索引号 链接地址 作者 Jiayi Liu, Huihui Song, Chenyue Chen, Josep M. Guerrero, Meng Liu, Yanbin Qu 发表时间 2024 ",
+      "authors": [
+       [
+        "Jiayi Liu",
+        null
+       ],
+       [
+        "Huihui Song 0004",
+        "0000-0002-6102-874X"
+       ],
+       [
+        "Chenyue Chen",
+        null
+       ],
+       [
+        "Josep M. Guerrero",
+        "0000-0001-5236-4592"
+       ],
+       [
+        "Meng Liu",
+        "0000-0003-1350-9319"
+       ],
+       [
+        "Yanbin Qu",
+        "0000-0002-3514-5651"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=2118&versionId=onlineVersion",
+       "sha256": "a6482b6bfa021ff8770a0e3646e4fe3b2669368e7168c5b32b2a897937e87399",
+       "observed": "2026-11-28T14:05:55"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "Decentralized Secondary Frequency Control of Autonomous Microgrids via Adaptive Robust -Gain Performance.",
+      "key": "journals/tsg/LiuSCGLQ24",
+      "year": 2024,
+      "doi": [
+       "10.1109/tsg.2023.3274235"
+      ],
+      "quote": "ing Li, Zhe Chen 发表时间 2023 期刊名称 IEEE Transactions on Sustainable Energy 期卷 14(4) 简单介绍 中科院一区Top 论文标题 Decentralized Secondary Frequency Control of Autonomous Microgrids via Adaptive Robust -Gain Performance 索引号 链接地址 作者 Jiayi Liu, Huihui Song, Chenyue Chen, Josep M. Guerrero, Meng Liu, Yanbin Qu 发表时间 2024 ",
+      "authors": [
+       [
+        "Jiayi Liu",
+        null
+       ],
+       [
+        "Huihui Song 0004",
+        "0000-0002-6102-874X"
+       ],
+       [
+        "Chenyue Chen",
+        null
+       ],
+       [
+        "Josep M. Guerrero",
+        "0000-0001-5236-4592"
+       ],
+       [
+        "Meng Liu",
+        "0000-0003-1350-9319"
+       ],
+       [
+        "Yanbin Qu",
+        "0000-0002-3514-5651"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=2118&versionId=onlineVersion",
+       "sha256": "a6482b6bfa021ff8770a0e3646e4fe3b2669368e7168c5b32b2a897937e87399",
+       "observed": "2026-11-28T14:05:55"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Huilin Mu",
@@ -45308,112 +45549,128 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://dblp.org/pid/55/957-4 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "张凯（航天学院）",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://dblp.org/pid/55/957-4",
-     "source_kind": "dblp_affiliation",
-     "affiliations": [
-      "Sichuan University, Chengdu, China",
-      "Southwest Jiaotong University, Sichuan, China",
-      "Harbin Institute of Technology, Department of Electrical Engineering, China"
-     ],
-     "dblp_window": 18
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "24ef7ce40fb741369e99d18642f7d405",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=24ef7ce40fb741369e99d18642f7d405&versionId=onlineVersion",
-        "sha256": "4e4b7e33a0fa2555b7fcc5493e36232a43130ba7d366cfbe3081a03172838b7b",
-        "observed": "2026-11-28T12:58:53"
-       },
-       "owned_work_matches": 0,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": false,
-       "direct_homepage": [],
-       "worker_disposition": "unresolved_source_subject_or_scope"
-      },
-      {
-       "profile_id": "6af421ea9c3b4ff99e4ef552fe100699",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=6af421ea9c3b4ff99e4ef552fe100699&versionId=onlineVersion",
-        "sha256": "70f077426552ce87d57dfbbd907d0c2530ba6920d55743eda2603a87428a43b7",
-        "observed": "2026-11-28T12:59:00"
-       },
-       "owned_work_matches": 0,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": false,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      },
-      {
-       "profile_id": "77cf562626864842b59993001c6921bb",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=77cf562626864842b59993001c6921bb&versionId=onlineVersion",
-        "sha256": "34e30b3267af2caecf43a0665b5eddd52f6535c2c40ab0be3239a569a8806625",
-        "observed": "2026-11-28T12:59:06"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "6af421ea9c3b4ff99e4ef552fe100699",
-       "canonical_person": "张凯（仪器科学与工程学院）",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=6af421ea9c3b4ff99e4ef552fe100699&versionId=onlineVersion",
-        "sha256": "70f077426552ce87d57dfbbd907d0c2530ba6920d55743eda2603a87428a43b7",
-        "observed": "2026-11-28T12:59:00"
-       }
-      },
-      {
-       "profile_id": "77cf562626864842b59993001c6921bb",
-       "canonical_person": "张凯（航天学院）",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=77cf562626864842b59993001c6921bb&versionId=onlineVersion",
-        "sha256": "34e30b3267af2caecf43a0665b5eddd52f6535c2c40ab0be3239a569a8806625",
-        "observed": "2026-11-28T12:59:06"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=77cf562626864842b59993001c6921bb&versionId=onlineVersion",
+     "sha256": "34e30b3267af2caecf43a0665b5eddd52f6535c2c40ab0be3239a569a8806625",
+     "observed": "2026-11-28",
+     "quote": "基本信息 科研信息 招生信息 About Me 新建主栏目 基本信息 名称 张凯， 哈尔滨工业大学副研究员、硕士生导师， 复杂系统控制与智能协同全国重点实验室成员。主要研究方向为全驱系统控制理论、时变时滞系统控制理论、多智能体系统的安全协同控制及其在自主无人系统的应用。目前，在Automatica、IEE",
+     "unit": "HOME",
+     "ladder": false,
+     "appointment_rank": "research",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "张凯",
+      "json_pointer": "/rows/1261/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/zhangkai20230267"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=77cf562626864842b59993001c6921bb&versionId=onlineVersion",
+    "sha256": "34e30b3267af2caecf43a0665b5eddd52f6535c2c40ab0be3239a569a8806625",
+    "observed": "2026-11-28",
+    "quote": "基本信息 科研信息 招生信息 About Me 新建主栏目 基本信息 名称 张凯， 哈尔滨工业大学副研究员、硕士生导师， 复杂系统控制与智能协同全国重点实验室成员。主要研究方向为全驱系统控制理论、时变时滞系统控制理论、多智能体系统的安全协同控制及其在自主无人系统的应用。目前，在Automatica、IEEE Trans. Automat",
+    "kind": "own_group",
+    "role": "基本信息 科研信息 招生信息 About Me 新建主栏目 基本信息 名称 张凯， 哈尔滨工业大学副研究员、硕士生导师， 复杂系统控制与智能协同全国重点实验室成员。主要研究方向为全驱系统控制理论、时变时滞系统控制理论、多智能体系统的安全协同控制及其在自主无人系统的应用。目前，在Automatica、IEEE Trans. Automat",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "张凯",
+     "json_pointer": "/rows/1261/userName"
+    },
+    "home_unit": "航天学院",
+    "independent_responsibility_review": "Own research appointment and own masters advising coexist with a stated postdoc appointment. Preserve both; do not claim formal PhD supervision."
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/zhangkai20230267",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "77cf562626864842b59993001c6921bb",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=77cf562626864842b59993001c6921bb&versionId=onlineVersion",
+     "sha256": "34e30b3267af2caecf43a0665b5eddd52f6535c2c40ab0be3239a569a8806625",
+     "observed": "2026-11-28T12:59:06"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://dblp.org/pid/55/957-4",
+     "profile_id": "77cf562626864842b59993001c6921bb",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "Global Leader-Following Consensus of Double-Integrator Multiagent Systems by Fully Distributed Bounded Linear Protocols.",
+      "key": "journals/tac/ZhangZW22",
+      "year": 2022,
+      "doi": [
+       "10.1109/tac.2022.3164990"
+      ],
+      "quote": "vol. 69, no. 9, pp. 6269-6276, Sept. 2024. ( 控制领域国际公认的两大顶级期刊 ) [7]. K. Zhang , B. Zhou and G. Wen, \"Global leader-following consensus of double-integrator multiagent systems by fully distributed bounded linear protocols,\" IEEE Transactions on Automatic Control, vol. 67, no. 9, pp. 4846-4853, Sept. 2022. ( 控制领域国际公认的两大顶",
+      "authors": [
+       [
+        "Kai Zhang 0004",
+        "0000-0001-7027-4531"
+       ],
+       [
+        "Bin Zhou 0001",
+        "0000-0003-1272-2652"
+       ],
+       [
+        "Guanghui Wen",
+        "0000-0003-0070-8597"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=77cf562626864842b59993001c6921bb&versionId=onlineVersion",
+       "sha256": "34e30b3267af2caecf43a0665b5eddd52f6535c2c40ab0be3239a569a8806625",
+       "observed": "2026-11-28T12:59:06"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "Global Leader-Following Consensus of Double-Integrator Multiagent Systems by Fully Distributed Bounded Linear Protocols.",
+      "key": "journals/tac/ZhangZW22",
+      "year": 2022,
+      "doi": [
+       "10.1109/tac.2022.3164990"
+      ],
+      "quote": "vol. 69, no. 9, pp. 6269-6276, Sept. 2024. ( 控制领域国际公认的两大顶级期刊 ) [7]. K. Zhang , B. Zhou and G. Wen, \"Global leader-following consensus of double-integrator multiagent systems by fully distributed bounded linear protocols,\" IEEE Transactions on Automatic Control, vol. 67, no. 9, pp. 4846-4853, Sept. 2022. ( 控制领域国际公认的两大顶",
+      "authors": [
+       [
+        "Kai Zhang 0004",
+        "0000-0001-7027-4531"
+       ],
+       [
+        "Bin Zhou 0001",
+        "0000-0003-1272-2652"
+       ],
+       [
+        "Guanghui Wen",
+        "0000-0003-0070-8597"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=77cf562626864842b59993001c6921bb&versionId=onlineVersion",
+       "sha256": "34e30b3267af2caecf43a0665b5eddd52f6535c2c40ab0be3239a569a8806625",
+       "observed": "2026-11-28T12:59:06"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Kai Zhang",
@@ -47666,75 +47923,143 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://dblp.org/pid/17/2654-1 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "林磊",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://dblp.org/pid/17/2654-1",
-     "source_kind": "dblp_affiliation",
-     "affiliations": [
-      "Harbin Institute of Technology, School of Computer Science, China"
-     ],
-     "dblp_window": 18
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "de56e5e35706475d80fdf84ab2f17f2a",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=de56e5e35706475d80fdf84ab2f17f2a&versionId=onlineVersion",
-        "sha256": "0c14a2ae9ab2f67508eb44aa54e0dd59d6791ddb83ef49d385fcd9724a819897",
-        "observed": "2026-11-28T13:41:43"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "de56e5e35706475d80fdf84ab2f17f2a",
-       "canonical_person": "林磊",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=de56e5e35706475d80fdf84ab2f17f2a&versionId=onlineVersion",
-        "sha256": "0c14a2ae9ab2f67508eb44aa54e0dd59d6791ddb83ef49d385fcd9724a819897",
-        "observed": "2026-11-28T13:41:43"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=de56e5e35706475d80fdf84ab2f17f2a&versionId=onlineVersion",
+     "sha256": "0c14a2ae9ab2f67508eb44aa54e0dd59d6791ddb83ef49d385fcd9724a819897",
+     "observed": "2026-11-28",
+     "quote": "哈尔滨工业大学计算学部计算机科学与技术学院副教授，硕士生导师。主要研究方向：自然语言处理、信息抽取、知识图谱和推荐系统。近年来，主持或参加国家自然科学基金项目2项、科技部重点研发计划项目4项和多项校企合作项目。在国内外重要期刊和",
+     "unit": "HOME",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "林磊",
+      "json_pointer": "/rows/4024/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/linlei"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=de56e5e35706475d80fdf84ab2f17f2a&versionId=onlineVersion",
+    "sha256": "0c14a2ae9ab2f67508eb44aa54e0dd59d6791ddb83ef49d385fcd9724a819897",
+    "observed": "2026-11-28",
+    "quote": "哈尔滨工业大学计算学部计算机科学与技术学院副教授，硕士生导师。主要研究方向：自然语言处理、信息抽取、知识图谱和推荐系统。近年来，主持或参加国家自然科学基金项目2项、科技部重点研发计划项目4项和多项校企合作项目。在国内外重要期刊和",
+    "kind": "own_group",
+    "role": "哈尔滨工业大学计算学部计算机科学与技术学院副教授，硕士生导师。主要研究方向：自然语言处理、信息抽取、知识图谱和推荐系统。近年来，主持或参加国家自然科学基金项目2项、科技部重点研发计划项目4项和多项校企合作项目。在国内外重要期刊和",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "林磊",
+     "json_pointer": "/rows/4024/userName"
+    },
+    "home_unit": "计算学部"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/linlei",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "de56e5e35706475d80fdf84ab2f17f2a",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=de56e5e35706475d80fdf84ab2f17f2a&versionId=onlineVersion",
+     "sha256": "0c14a2ae9ab2f67508eb44aa54e0dd59d6791ddb83ef49d385fcd9724a819897",
+     "observed": "2026-11-28T13:41:43"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://dblp.org/pid/17/2654-1",
+     "profile_id": "de56e5e35706475d80fdf84ab2f17f2a",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "Rotate3D: Representing Relations as Rotations in Three-Dimensional Space for Knowledge Graph Embedding.",
+      "key": "conf/cikm/GaoSS0W20",
+      "year": 2020,
+      "doi": [
+       "10.1145/3340531.3411889"
+      ],
+      "quote": "版 , 2024, 59(7): 53-63 (期期刊刊论论文文) (5) Chang Gao; Chengjie Sun; Lili Shan; Lei Lin; Mingjiang Wang ; Rotate3D: Representing Relations as Rotations in Three-Dimensional Space for Knowledge Graph Embedding, CIKM '20: The 29th ACM International Conference on Information and Knowledge Management , 线上, 2020",
+      "authors": [
+       [
+        "Chang Gao",
+        null
+       ],
+       [
+        "Chengjie Sun",
+        null
+       ],
+       [
+        "Lili Shan",
+        null
+       ],
+       [
+        "Lei Lin 0001",
+        null
+       ],
+       [
+        "Mingjiang Wang",
+        "0000-0002-4706-009X"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=de56e5e35706475d80fdf84ab2f17f2a&versionId=onlineVersion",
+       "sha256": "0c14a2ae9ab2f67508eb44aa54e0dd59d6791ddb83ef49d385fcd9724a819897",
+       "observed": "2026-11-28T13:41:43"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "Rotate3D: Representing Relations as Rotations in Three-Dimensional Space for Knowledge Graph Embedding.",
+      "key": "conf/cikm/GaoSS0W20",
+      "year": 2020,
+      "doi": [
+       "10.1145/3340531.3411889"
+      ],
+      "quote": "版 , 2024, 59(7): 53-63 (期期刊刊论论文文) (5) Chang Gao; Chengjie Sun; Lili Shan; Lei Lin; Mingjiang Wang ; Rotate3D: Representing Relations as Rotations in Three-Dimensional Space for Knowledge Graph Embedding, CIKM '20: The 29th ACM International Conference on Information and Knowledge Management , 线上, 2020",
+      "authors": [
+       [
+        "Chang Gao",
+        null
+       ],
+       [
+        "Chengjie Sun",
+        null
+       ],
+       [
+        "Lili Shan",
+        null
+       ],
+       [
+        "Lei Lin 0001",
+        null
+       ],
+       [
+        "Mingjiang Wang",
+        "0000-0002-4706-009X"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=de56e5e35706475d80fdf84ab2f17f2a&versionId=onlineVersion",
+       "sha256": "0c14a2ae9ab2f67508eb44aa54e0dd59d6791ddb83ef49d385fcd9724a819897",
+       "observed": "2026-11-28T13:41:43"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Lei Liu",
@@ -52619,7 +52944,7 @@
    "reviewed_on": "2026-11-28",
    "decision": "excluded_unresolved",
    "reason_code": "identity_collision",
-   "reason": "Exact candidate https://dblp.org/pid/00/3361-14 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
+   "reason": "The official 林琳 faculty profile owns a matching 2024 dual-attention remaining-life citation, but the retained displayed citation omits its author byline. The exact provider biography conflicts with the own education history: native PhD1995 at HUST versus own HIT masters1998–2000 and doctorate2000–2003. Physical faculty admission is independent. This evidence does not uniquely bind the whole provider cluster or its ORCID; retain unresolved identity, not faculty absence.",
    "sources_tried": [
     {
      "source": "local_candidate_record",
@@ -52685,8 +53010,83 @@
       }
      ],
      "completed": true
+    },
+    {
+     "source": "independent_fourth_sample_partial_conflict_followup",
+     "native_person_fragment_sha256": "e90e27661ac50b8b3badb881216b412c6d65b98a07314a7dae84a423c311cfa0",
+     "primary_source": {
+      "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=926&versionId=onlineVersion",
+      "sha256": "6cb4f94331c2d15c3c1951b1393daab66cae3c1d6aa50d917061ab6c1780473a",
+      "observed": "2026-11-28T13:17:59",
+      "raw_observed": "2026-11-28T13:17:59",
+      "source_database": "/n/fs/resemble/homogenizing-science/schools/hit/raw/school-captures.sqlite"
+     },
+     "worker_followup": "Explicitly reviewed conflicting education metadata and citation without displayed author byline; no cluster selection."
     }
-   ]
+   ],
+   "identity_review": {
+    "kind": "owned_citation_and_conflicting_provider_education_hold",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=926&versionId=onlineVersion",
+     "sha256": "6cb4f94331c2d15c3c1951b1393daab66cae3c1d6aa50d917061ab6c1780473a",
+     "observed": "2026-11-28T13:17:59",
+     "raw_observed": "2026-11-28T13:17:59",
+     "source_database": "/n/fs/resemble/homogenizing-science/schools/hit/raw/school-captures.sqlite"
+    },
+    "own_education": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=926&versionId=onlineVersion",
+     "sha256": "6cb4f94331c2d15c3c1951b1393daab66cae3c1d6aa50d917061ab6c1780473a",
+     "observed": "2026-11-28T13:17:59",
+     "raw_observed": "2026-11-28T13:17:59",
+     "source_database": "/n/fs/resemble/homogenizing-science/schools/hit/raw/school-captures.sqlite",
+     "quote": "1998.9－2000.7 硕士/哈尔滨工业大学 机械设计/机械设计 2000.9－2003.9 博士/哈尔滨工业大学 机械设计/机械设计 2004.1－2005.11 博士后/哈尔滨工业大学 控制科学与工程/机械设计 荣誉称号 名称 2024年交通运输协会科技进步二等奖 2011 年黑龙江省科技进步二等奖 2007年中国民航总局科技进步二等奖 东北地区高等学校机械原理课程讲课大赛一等奖 哈尔滨工业大学第三届青年教师"
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "Channel attention & temporal attention based temporal convolutional network: A dual attention framework for remaining useful life prediction of the aircraft engines.",
+      "key": "journals/aei/LinWFZTZ24",
+      "year": 2024,
+      "doi": [
+       "10.1016/j.aei.2024.102372"
+      ],
+      "quote": " ENGINEERING INFORMATICS,2025, 65: 103208.( 中科院 1 区 Top/JCR1 区， IF=9.9 ，被引 53 次，至今保持为 ESI 高被引论文 ) ； Channel attention & temporal attention based temporal convolutional network: A dual attention framework for remaining useful life prediction of the aircraft engines[J]. Advanced Engineering Informatics, Volume 60, 2024, 102372. （中科院 1 区 Top/JCR1 区， IF=8.0 ，被引 25 次",
+      "authors": [
+       [
+        "Lin Lin 0014",
+        null
+       ],
+       [
+        "Jinlei Wu",
+        "0009-0000-0415-5796"
+       ],
+       [
+        "Song Fu",
+        "0000-0002-6007-1818"
+       ],
+       [
+        "Sihao Zhang",
+        null
+       ],
+       [
+        "Changsheng Tong",
+        null
+       ],
+       [
+        "Lizheng Zu",
+        "0000-0001-9465-5064"
+       ]
+      ]
+     }
+    ],
+    "native_person_fragment": {
+     "key": "homepages/00/3361-14",
+     "body": "\n<author>Lin Lin 0014</author>\n<title>Home Page</title>\n<note type=\"affiliation\">Harbin Institute of Technology, School of Mechatronics Engineering, China</note>\n<note type=\"affiliation\" label=\"PhD 1995\">Huazhong University of Science and Technology, Department of mechanical engineering, Wuhan, China</note>\n<url>https://orcid.org/0000-0001-9525-1168</url>\n",
+     "body_sha256": "e90e27661ac50b8b3badb881216b412c6d65b98a07314a7dae84a423c311cfa0"
+    },
+    "decision": "unresolved_provider_identity; physical_PI_admission_preserved",
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Lin Ma",
@@ -62168,88 +62568,135 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://dblp.org/pid/90/4693-7 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "王鹏飞（机电工程学院）",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://dblp.org/pid/90/4693-7",
-     "source_kind": "dblp_affiliation",
-     "affiliations": [
-      "Harbin Institute of Technology, Department of Mathematics, Weihai, China"
-     ],
-     "dblp_window": 39
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "1208",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1208&versionId=onlineVersion",
-        "sha256": "ddbbbee6b93a964ab8852b12b5101dcaf36775984c86a5d1a5669b75f591e272",
-        "observed": "2026-11-28T13:20:41"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      },
-      {
-       "profile_id": "cab5f282d57741568e5bfdedaa57dee0",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=cab5f282d57741568e5bfdedaa57dee0&versionId=onlineVersion",
-        "sha256": "ac6a8f906f717e7296bd0a75fdd6e3f529ab3f3f3cd5b124d72888b801c0df3e",
-        "observed": "2026-11-28T13:21:07"
-       },
-       "owned_work_matches": 0,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": false,
-       "direct_homepage": [],
-       "worker_disposition": "unresolved_source_subject_or_scope"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "1208",
-       "canonical_person": "王鹏飞（机电工程学院）",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1208&versionId=onlineVersion",
-        "sha256": "ddbbbee6b93a964ab8852b12b5101dcaf36775984c86a5d1a5669b75f591e272",
-        "observed": "2026-11-28T13:20:41"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1208&versionId=onlineVersion",
+     "sha256": "ddbbbee6b93a964ab8852b12b5101dcaf36775984c86a5d1a5669b75f591e272",
+     "observed": "2026-11-28",
+     "quote": "副教授，博士生导师",
+     "unit": "HOME",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "王鹏飞",
+      "json_pointer": "/rows/463/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/wangpengfei"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1208&versionId=onlineVersion",
+    "sha256": "ddbbbee6b93a964ab8852b12b5101dcaf36775984c86a5d1a5669b75f591e272",
+    "observed": "2026-11-28",
+    "quote": "副教授，博士生导师",
+    "kind": "advises_phd",
+    "role": "副教授，博士生导师",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "王鹏飞",
+     "json_pointer": "/rows/463/userName"
+    },
+    "home_unit": "机电工程学院"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/wangpengfei",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "1208",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1208&versionId=onlineVersion",
+     "sha256": "ddbbbee6b93a964ab8852b12b5101dcaf36775984c86a5d1a5669b75f591e272",
+     "observed": "2026-11-28T13:20:41"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://dblp.org/pid/90/4693-7",
+     "profile_id": "1208",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "Research on Passive Stride Assist Based on the Metabolism of Hip Muscles.",
+      "key": "conf/isr2/WangLSZ18",
+      "year": 2018,
+      "doi": [
+       "10.1109/iisr.2018.8535841"
+      ],
+      "quote": "子 5.719 ，检索号： 000311129300032 ) （ 19 ） Wang, Pengfei ; Liu, Guangjun; Sheng, Wentao ; Zha, Fusheng*.Research on Passive Stride Assist Based on the Metabolism of Hip Muscles.IEEE.2018 IEEE INTERNATIONAL CONFERENCE ON INTELLIGENCE AND SAFETY FOR ROBOTICS (ISR) 页 297-302.( 检",
+      "authors": [
+       [
+        "Pengfei Wang 0007",
+        null
+       ],
+       [
+        "Guangjun Liu",
+        null
+       ],
+       [
+        "Wentao Sheng",
+        null
+       ],
+       [
+        "Fusheng Zha",
+        null
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1208&versionId=onlineVersion",
+       "sha256": "ddbbbee6b93a964ab8852b12b5101dcaf36775984c86a5d1a5669b75f591e272",
+       "observed": "2026-11-28T13:20:41"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "Research on Passive Stride Assist Based on the Metabolism of Hip Muscles.",
+      "key": "conf/isr2/WangLSZ18",
+      "year": 2018,
+      "doi": [
+       "10.1109/iisr.2018.8535841"
+      ],
+      "quote": "子 5.719 ，检索号： 000311129300032 ) （ 19 ） Wang, Pengfei ; Liu, Guangjun; Sheng, Wentao ; Zha, Fusheng*.Research on Passive Stride Assist Based on the Metabolism of Hip Muscles.IEEE.2018 IEEE INTERNATIONAL CONFERENCE ON INTELLIGENCE AND SAFETY FOR ROBOTICS (ISR) 页 297-302.( 检",
+      "authors": [
+       [
+        "Pengfei Wang 0007",
+        null
+       ],
+       [
+        "Guangjun Liu",
+        null
+       ],
+       [
+        "Wentao Sheng",
+        null
+       ],
+       [
+        "Fusheng Zha",
+        null
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1208&versionId=onlineVersion",
+       "sha256": "ddbbbee6b93a964ab8852b12b5101dcaf36775984c86a5d1a5669b75f591e272",
+       "observed": "2026-11-28T13:20:41"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Pengfei Xu",
@@ -62380,75 +62827,135 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://dblp.org/pid/14/3832-12 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "王鹏宇",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://dblp.org/pid/14/3832-12",
-     "source_kind": "dblp_affiliation",
-     "affiliations": [
-      "Harbin Institute of Technology, Harbin, China"
-     ],
-     "dblp_window": 10
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "b9a2cb2eb41c4a6a973055e64c435e61",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=b9a2cb2eb41c4a6a973055e64c435e61&versionId=onlineVersion",
-        "sha256": "870fae4f5d8e990e9f6eb609f7d27bf39b9a0259bbb8b9c9cef2924622347450",
-        "observed": "2026-11-28T13:54:21"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "b9a2cb2eb41c4a6a973055e64c435e61",
-       "canonical_person": "王鹏宇",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=b9a2cb2eb41c4a6a973055e64c435e61&versionId=onlineVersion",
-        "sha256": "870fae4f5d8e990e9f6eb609f7d27bf39b9a0259bbb8b9c9cef2924622347450",
-        "observed": "2026-11-28T13:54:21"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=b9a2cb2eb41c4a6a973055e64c435e61&versionId=onlineVersion",
+     "sha256": "870fae4f5d8e990e9f6eb609f7d27bf39b9a0259bbb8b9c9cef2924622347450",
+     "observed": "2026-11-28",
+     "quote": "王鹏宇，1992年10月生，教授、博士生导师",
+     "unit": "HOME",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "王鹏宇",
+      "json_pointer": "/rows/2545/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/wangpengyu"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=b9a2cb2eb41c4a6a973055e64c435e61&versionId=onlineVersion",
+    "sha256": "870fae4f5d8e990e9f6eb609f7d27bf39b9a0259bbb8b9c9cef2924622347450",
+    "observed": "2026-11-28",
+    "quote": "王鹏宇，1992年10月生，教授、博士生导师",
+    "kind": "advises_phd",
+    "role": "王鹏宇，1992年10月生，教授、博士生导师",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "王鹏宇",
+     "json_pointer": "/rows/2545/userName"
+    },
+    "home_unit": "航天学院"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/wangpengyu",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "b9a2cb2eb41c4a6a973055e64c435e61",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=b9a2cb2eb41c4a6a973055e64c435e61&versionId=onlineVersion",
+     "sha256": "870fae4f5d8e990e9f6eb609f7d27bf39b9a0259bbb8b9c9cef2924622347450",
+     "observed": "2026-11-28T13:54:21"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://dblp.org/pid/14/3832-12",
+     "profile_id": "b9a2cb2eb41c4a6a973055e64c435e61",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "Nonlinear Three-Dimensional Guidance for Impact Time and Angle Control With Field-of-View Constraint.",
+      "key": "journals/taes/WangLLT24",
+      "year": 2024,
+      "doi": [
+       "10.1109/taes.2023.3322123"
+      ],
+      "quote": "2019, 42(9): 1982-1992 (Full Paper). [5] Pengyu Wang(#), Chang-Hun Lee(*), Yuhan Liu, Min-Jea Tahk. Nonlinear three-dimensional guidance for impact time and angle control with field-of-view constraint. IEEE Transactions on Aerospace and Electronic Systems , 2025, 60(1): 264-279. Overview title Pengy",
+      "authors": [
+       [
+        "Pengyu Wang 0012",
+        "0000-0002-4792-5997"
+       ],
+       [
+        "Chang-Hun Lee",
+        "0000-0002-0758-1974"
+       ],
+       [
+        "Yuhan Liu 0008",
+        "0000-0003-1785-8567"
+       ],
+       [
+        "Min-Jea Tahk",
+        "0000-0002-0266-069X"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=b9a2cb2eb41c4a6a973055e64c435e61&versionId=onlineVersion",
+       "sha256": "870fae4f5d8e990e9f6eb609f7d27bf39b9a0259bbb8b9c9cef2924622347450",
+       "observed": "2026-11-28T13:54:21"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "Nonlinear Three-Dimensional Guidance for Impact Time and Angle Control With Field-of-View Constraint.",
+      "key": "journals/taes/WangLLT24",
+      "year": 2024,
+      "doi": [
+       "10.1109/taes.2023.3322123"
+      ],
+      "quote": "2019, 42(9): 1982-1992 (Full Paper). [5] Pengyu Wang(#), Chang-Hun Lee(*), Yuhan Liu, Min-Jea Tahk. Nonlinear three-dimensional guidance for impact time and angle control with field-of-view constraint. IEEE Transactions on Aerospace and Electronic Systems , 2025, 60(1): 264-279. Overview title Pengy",
+      "authors": [
+       [
+        "Pengyu Wang 0012",
+        "0000-0002-4792-5997"
+       ],
+       [
+        "Chang-Hun Lee",
+        "0000-0002-0758-1974"
+       ],
+       [
+        "Yuhan Liu 0008",
+        "0000-0003-1785-8567"
+       ],
+       [
+        "Min-Jea Tahk",
+        "0000-0002-0266-069X"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=b9a2cb2eb41c4a6a973055e64c435e61&versionId=onlineVersion",
+       "sha256": "870fae4f5d8e990e9f6eb609f7d27bf39b9a0259bbb8b9c9cef2924622347450",
+       "observed": "2026-11-28T13:54:21"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Philippe Fournier-Viger",
@@ -66637,89 +67144,111 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://dblp.org/pid/06/2293-92 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "王睿",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://dblp.org/pid/06/2293-92",
-     "source_kind": "dblp_affiliation",
-     "affiliations": [
-      "Harbin Institute of Technology (Shenzhen), School of Computer Science and Technology, Joint Lab of HITSZ and China Merchants Securities, Shenzhen, China",
-      "Guangdong Provincial Key Laboratory of Novel Security Intelligence Technologies, Shenzhen, China"
-     ],
-     "dblp_window": 47
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "045d6e3def8c4e71a3ca973f789765ad",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=045d6e3def8c4e71a3ca973f789765ad&versionId=onlineVersion",
-        "sha256": "8158a684ab85554f1ab44677b7c7a4a275eb07ed68f8ff241fa02d09198f95a9",
-        "observed": "2026-11-28T13:17:40"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      },
-      {
-       "profile_id": "19f096b52a034ce8ad08ec0938382407",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=19f096b52a034ce8ad08ec0938382407&versionId=onlineVersion",
-        "sha256": "c10d07aacaebc9215e1ad9b55a681fe6e20416bde50664ce978f0a9729dccb35",
-        "observed": "2026-11-28T13:17:46"
-       },
-       "owned_work_matches": 0,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": false,
-       "direct_homepage": [],
-       "worker_disposition": "unresolved_source_subject_or_scope"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "045d6e3def8c4e71a3ca973f789765ad",
-       "canonical_person": "王睿",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=045d6e3def8c4e71a3ca973f789765ad&versionId=onlineVersion",
-        "sha256": "8158a684ab85554f1ab44677b7c7a4a275eb07ed68f8ff241fa02d09198f95a9",
-        "observed": "2026-11-28T13:17:40"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=045d6e3def8c4e71a3ca973f789765ad&versionId=onlineVersion",
+     "sha256": "8158a684ab85554f1ab44677b7c7a4a275eb07ed68f8ff241fa02d09198f95a9",
+     "observed": "2026-11-28",
+     "quote": "个人简介 研究方向 论文发表 研究与工作经历 科研项目 Curriculum Vitae 新建主栏目 个人简介 名称 王睿，副教授，新加坡国立大学博士。 主要研究领域为半导体生产过程中的数据分析与质量控制，先后解决了故障检测与诊断、晶圆缺陷识别、库存风险管控等半导体制造领域的实际问题。对于工业和互联网背景下的数据挖掘、统计建模、",
+     "unit": "HOME",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "王睿",
+      "json_pointer": "/rows/4419/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/wangrui"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=045d6e3def8c4e71a3ca973f789765ad&versionId=onlineVersion",
+    "sha256": "8158a684ab85554f1ab44677b7c7a4a275eb07ed68f8ff241fa02d09198f95a9",
+    "observed": "2026-11-28",
+    "quote": "个人简介 研究方向 论文发表 研究与工作经历 科研项目 Curriculum Vitae 新建主栏目 个人简介 名称 王睿，副教授，新加坡国立大学博士。 主要研究领域为半导体生产过程中的数据分析与质量控制，先后解决了故障检测与诊断、晶圆缺陷识别、库存风险管控等半导体制造领域的实际问题。对于工业和互联网背景下的数据挖掘、统计建模、",
+    "kind": "ladder_faculty",
+    "role": "个人简介 研究方向 论文发表 研究与工作经历 科研项目 Curriculum Vitae 新建主栏目 个人简介 名称 王睿，副教授，新加坡国立大学博士。 主要研究领域为半导体生产过程中的数据分析与质量控制，先后解决了故障检测与诊断、晶圆缺陷识别、库存风险管控等半导体制造领域的实际问题。对于工业和互联网背景下的数据挖掘、统计建模、",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "王睿",
+     "json_pointer": "/rows/4419/userName"
+    },
+    "home_unit": "智能学部/机器人与先进制造学院（深圳）"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/wangrui",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "045d6e3def8c4e71a3ca973f789765ad",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=045d6e3def8c4e71a3ca973f789765ad&versionId=onlineVersion",
+     "sha256": "8158a684ab85554f1ab44677b7c7a4a275eb07ed68f8ff241fa02d09198f95a9",
+     "observed": "2026-11-28T13:17:40"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://dblp.org/pid/06/2293-92",
+     "profile_id": "045d6e3def8c4e71a3ca973f789765ad",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "A Feature Ensemble Model for Material Rate Prediction in Chemical Mechanical Planarization.",
+      "key": "conf/ieem/Wang21",
+      "year": 2021,
+      "doi": [
+       "10.1109/ieem50564.2021.9672985"
+      ],
+      "quote": "uring\", 2022 5th International Conference on Data Science and Information (DSIT) , 2022. R. Wang , “A Feature Ensemble Model for Material Rate Prediction in Chemical Mechanical Planarization”. In Industrial Engineering and Engineering Management (IEEM), 2021 IEEE International Conference ,",
+      "authors": [
+       [
+        "Rui Wang 0092",
+        "0000-0001-8915-4169"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=045d6e3def8c4e71a3ca973f789765ad&versionId=onlineVersion",
+       "sha256": "8158a684ab85554f1ab44677b7c7a4a275eb07ed68f8ff241fa02d09198f95a9",
+       "observed": "2026-11-28T13:17:40"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "A Feature Ensemble Model for Material Rate Prediction in Chemical Mechanical Planarization.",
+      "key": "conf/ieem/Wang21",
+      "year": 2021,
+      "doi": [
+       "10.1109/ieem50564.2021.9672985"
+      ],
+      "quote": "uring\", 2022 5th International Conference on Data Science and Information (DSIT) , 2022. R. Wang , “A Feature Ensemble Model for Material Rate Prediction in Chemical Mechanical Planarization”. In Industrial Engineering and Engineering Management (IEEM), 2021 IEEE International Conference ,",
+      "authors": [
+       [
+        "Rui Wang 0092",
+        "0000-0001-8915-4169"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=045d6e3def8c4e71a3ca973f789765ad&versionId=onlineVersion",
+       "sha256": "8158a684ab85554f1ab44677b7c7a4a275eb07ed68f8ff241fa02d09198f95a9",
+       "observed": "2026-11-28T13:17:40"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Rui Wang",
@@ -93762,75 +94291,143 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://dblp.org/pid/145/6239-4 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "陈雪芹",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://dblp.org/pid/145/6239-4",
-     "source_kind": "dblp_affiliation",
-     "affiliations": [
-      "Harbin Institute of Technology, School of Astronautics, Research Center of the Satellite Technology, China"
-     ],
-     "dblp_window": 11
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "269969ac3d7c45afb9ee3ab1b8d2576c",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=269969ac3d7c45afb9ee3ab1b8d2576c&versionId=onlineVersion",
-        "sha256": "f2829770698e0cb7548d70661cb797b2419ef154fb77eccc522eee6ba2d93eb2",
-        "observed": "2026-11-28T12:49:14"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "269969ac3d7c45afb9ee3ab1b8d2576c",
-       "canonical_person": "陈雪芹",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=269969ac3d7c45afb9ee3ab1b8d2576c&versionId=onlineVersion",
-        "sha256": "f2829770698e0cb7548d70661cb797b2419ef154fb77eccc522eee6ba2d93eb2",
-        "observed": "2026-11-28T12:49:14"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=269969ac3d7c45afb9ee3ab1b8d2576c&versionId=onlineVersion",
+     "sha256": "f2829770698e0cb7548d70661cb797b2419ef154fb77eccc522eee6ba2d93eb2",
+     "observed": "2026-11-28",
+     "quote": "基本信息 学术成果 新建主栏目 基本信息 名称 航天学院 卫星技术研究所 研究员/博士生导师。 长期招收 飞行器设计专业 硕士、博士研究生。 长期从事卫星研制(快舟一号、快舟二号、新技术试验E星、珠海一号星座等)，参与了国家863计划、民用航天重点项目、科技部重点研发计划、国家自",
+     "unit": "HOME",
+     "ladder": false,
+     "appointment_rank": "research",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "陈雪芹",
+      "json_pointer": "/rows/2716/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/cxqhit"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=269969ac3d7c45afb9ee3ab1b8d2576c&versionId=onlineVersion",
+    "sha256": "f2829770698e0cb7548d70661cb797b2419ef154fb77eccc522eee6ba2d93eb2",
+    "observed": "2026-11-28",
+    "quote": "基本信息 学术成果 新建主栏目 基本信息 名称 航天学院 卫星技术研究所 研究员/博士生导师。 长期招收 飞行器设计专业 硕士、博士研究生。 长期从事卫星研制(快舟一号、快舟二号、新技术试验E星、珠海一号星座等)，参与了国家863计划、民用航天重点项目、科技部重点研发计划、国家自然科学基金重",
+    "kind": "advises_phd",
+    "role": "基本信息 学术成果 新建主栏目 基本信息 名称 航天学院 卫星技术研究所 研究员/博士生导师。 长期招收 飞行器设计专业 硕士、博士研究生。 长期从事卫星研制(快舟一号、快舟二号、新技术试验E星、珠海一号星座等)，参与了国家863计划、民用航天重点项目、科技部重点研发计划、国家自然科学基金重",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "陈雪芹",
+     "json_pointer": "/rows/2716/userName"
+    },
+    "home_unit": "航天学院"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/cxqhit",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "269969ac3d7c45afb9ee3ab1b8d2576c",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=269969ac3d7c45afb9ee3ab1b8d2576c&versionId=onlineVersion",
+     "sha256": "f2829770698e0cb7548d70661cb797b2419ef154fb77eccc522eee6ba2d93eb2",
+     "observed": "2026-11-28T12:49:14"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://dblp.org/pid/145/6239-4",
+     "profile_id": "269969ac3d7c45afb9ee3ab1b8d2576c",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "Asynchronous Adaptive Fault-Tolerant Sliding-Mode Control for T-S Fuzzy Singular Markovian Jump Systems With Uncertain Transition Rates.",
+      "key": "journals/tcyb/LiCLZZ22",
+      "year": 2022,
+      "doi": [
+       "10.1109/tcyb.2020.2981158"
+      ],
+      "quote": "23 期刊名称 Acta Astronautica 期卷 209 简单介绍 《Acta Astronautica》期刊创刊于1974年，是航空宇航学科公认的权威期刊之一，SCI中科院一区。 论文标题 Asynchronous Adaptive Fault-Tolerant Sliding-Mode Control for TS Fuzzy Singular Markovian Jump Systems With Uncertain Transition Rates 作者 Li Min, Chen Xueqin, Liu Ming 发表时间 2022 期刊名称 IEEE Transactions on Cybernetics 期卷 52(1) 简单介绍 《IEE",
+      "authors": [
+       [
+        "Min Li",
+        null
+       ],
+       [
+        "Xueqin Chen 0004",
+        "0000-0001-9837-0402"
+       ],
+       [
+        "Ming Liu 0014",
+        null
+       ],
+       [
+        "Yingchun Zhang",
+        null
+       ],
+       [
+        "Huiyan Zhang 0001",
+        "0000-0003-3406-8954"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=269969ac3d7c45afb9ee3ab1b8d2576c&versionId=onlineVersion",
+       "sha256": "f2829770698e0cb7548d70661cb797b2419ef154fb77eccc522eee6ba2d93eb2",
+       "observed": "2026-11-28T12:49:14"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "Asynchronous Adaptive Fault-Tolerant Sliding-Mode Control for T-S Fuzzy Singular Markovian Jump Systems With Uncertain Transition Rates.",
+      "key": "journals/tcyb/LiCLZZ22",
+      "year": 2022,
+      "doi": [
+       "10.1109/tcyb.2020.2981158"
+      ],
+      "quote": "23 期刊名称 Acta Astronautica 期卷 209 简单介绍 《Acta Astronautica》期刊创刊于1974年，是航空宇航学科公认的权威期刊之一，SCI中科院一区。 论文标题 Asynchronous Adaptive Fault-Tolerant Sliding-Mode Control for TS Fuzzy Singular Markovian Jump Systems With Uncertain Transition Rates 作者 Li Min, Chen Xueqin, Liu Ming 发表时间 2022 期刊名称 IEEE Transactions on Cybernetics 期卷 52(1) 简单介绍 《IEE",
+      "authors": [
+       [
+        "Min Li",
+        null
+       ],
+       [
+        "Xueqin Chen 0004",
+        "0000-0001-9837-0402"
+       ],
+       [
+        "Ming Liu 0014",
+        null
+       ],
+       [
+        "Yingchun Zhang",
+        null
+       ],
+       [
+        "Huiyan Zhang 0001",
+        "0000-0003-3406-8954"
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=269969ac3d7c45afb9ee3ab1b8d2576c&versionId=onlineVersion",
+       "sha256": "f2829770698e0cb7548d70661cb797b2419ef154fb77eccc522eee6ba2d93eb2",
+       "observed": "2026-11-28T12:49:14"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Xun Zhou",
@@ -104118,117 +104715,151 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://dblp.org/pid/94/3104-25 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "王迎（智能学部/智能土木与海洋工程学院（深圳））",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://dblp.org/pid/94/3104-25",
-     "source_kind": "dblp_affiliation",
-     "affiliations": [
-      "Harbin Institute of Technology, School of Civil and Environmental Engineering, Shenzhen, China",
-      "University of Surrey, Department of Civil and Environmental Engineering, Guildford, UK",
-      "Deakin University, School of Engineering, Geelong, VIC, Australia",
-      "University of Western Australia, School of Civil and Environmental Engineering, Crawley, WA, Australia"
-     ],
-     "dblp_window": 7
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "3f02115961164f93932c809b4df1ede0",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=3f02115961164f93932c809b4df1ede0&versionId=onlineVersion",
-        "sha256": "37ea47ab6b826215810b68e280d6ffeaecdd43006eae68fa587bf011f10ade9e",
-        "observed": "2026-11-28T13:38:24"
-       },
-       "owned_work_matches": 0,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": false,
-       "direct_homepage": [],
-       "worker_disposition": "unresolved_source_subject_or_scope"
-      },
-      {
-       "profile_id": "7ba921370b6b4ca2acfa06797d93d024",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=7ba921370b6b4ca2acfa06797d93d024&versionId=onlineVersion",
-        "sha256": "c06969f6b1fc6bbccd70a8d4522d2db9e072a4ff671ceeacbd6b1ebef08c7a1f",
-        "observed": "2026-11-28T13:38:44"
-       },
-       "owned_work_matches": 0,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": false,
-       "direct_homepage": [],
-       "worker_disposition": "unresolved_source_subject_or_scope"
-      },
-      {
-       "profile_id": "a26246274e4f42949203f273b537fc0d",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=a26246274e4f42949203f273b537fc0d&versionId=onlineVersion",
-        "sha256": "bf04b6f1a2973a3bd8623efd8abfdffb281dbf97b75def0a6bb19c108c800b5a",
-        "observed": "2026-11-28T13:39:09"
-       },
-       "owned_work_matches": 0,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": false,
-       "direct_homepage": [],
-       "worker_disposition": "unresolved_source_subject_or_scope"
-      },
-      {
-       "profile_id": "cebe733a477d48f2b290d62e707fb1b6",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=cebe733a477d48f2b290d62e707fb1b6&versionId=onlineVersion",
-        "sha256": "3ccf16c30a3f89c8f7ee35e98ec67b7b1d2d3575be6be892a39f91f24b4e13f8",
-        "observed": "2026-11-28T13:39:28"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "cebe733a477d48f2b290d62e707fb1b6",
-       "canonical_person": "王迎（智能学部/智能土木与海洋工程学院（深圳））",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=cebe733a477d48f2b290d62e707fb1b6&versionId=onlineVersion",
-        "sha256": "3ccf16c30a3f89c8f7ee35e98ec67b7b1d2d3575be6be892a39f91f24b4e13f8",
-        "observed": "2026-11-28T13:39:28"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=cebe733a477d48f2b290d62e707fb1b6&versionId=onlineVersion",
+     "sha256": "3ccf16c30a3f89c8f7ee35e98ec67b7b1d2d3575be6be892a39f91f24b4e13f8",
+     "observed": "2026-11-28",
+     "quote": "个人信息 CV 研究 教学 论文 学生培养 会议 加入我们 新建主栏目 基本信息 名称 王迎, 哈尔滨工业大学（深圳） 教授。主要研究方向为结构健康监测和数字孪生，致力于实现土木工程的数字化， 自动化，和 智能化。 教育经历 标题 博士 起讫时间 2005.03 - 2010.09 所学专业 结构工程 学习机构 哈尔滨工业",
+     "unit": "HOME",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "王迎",
+      "json_pointer": "/rows/915/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/wangying1"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=cebe733a477d48f2b290d62e707fb1b6&versionId=onlineVersion",
+    "sha256": "3ccf16c30a3f89c8f7ee35e98ec67b7b1d2d3575be6be892a39f91f24b4e13f8",
+    "observed": "2026-11-28",
+    "quote": "个人信息 CV 研究 教学 论文 学生培养 会议 加入我们 新建主栏目 基本信息 名称 王迎, 哈尔滨工业大学（深圳） 教授。主要研究方向为结构健康监测和数字孪生，致力于实现土木工程的数字化， 自动化，和 智能化。 教育经历 标题 博士 起讫时间 2005.03 - 2010.09 所学专业 结构工程 学习机构 哈尔滨工业",
+    "kind": "ladder_faculty",
+    "role": "个人信息 CV 研究 教学 论文 学生培养 会议 加入我们 新建主栏目 基本信息 名称 王迎, 哈尔滨工业大学（深圳） 教授。主要研究方向为结构健康监测和数字孪生，致力于实现土木工程的数字化， 自动化，和 智能化。 教育经历 标题 博士 起讫时间 2005.03 - 2010.09 所学专业 结构工程 学习机构 哈尔滨工业",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "王迎",
+     "json_pointer": "/rows/915/userName"
+    },
+    "home_unit": "智能学部/智能土木与海洋工程学院（深圳）"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/wangying1",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "cebe733a477d48f2b290d62e707fb1b6",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=cebe733a477d48f2b290d62e707fb1b6&versionId=onlineVersion",
+     "sha256": "3ccf16c30a3f89c8f7ee35e98ec67b7b1d2d3575be6be892a39f91f24b4e13f8",
+     "observed": "2026-11-28T13:39:28"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://dblp.org/pid/94/3104-25",
+     "profile_id": "cebe733a477d48f2b290d62e707fb1b6",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "A deep transfer learning network for structural condition identification with limited real-world training data.",
+      "key": "journals/corr/abs-2307-15249",
+      "year": 2023,
+      "doi": [
+       "10.48550/arxiv.2307.15249"
+      ],
+      "quote": "toring, 19(4), pp.1188-1201. Bao, N., Zhang, T., Huang, R., Biswal, S., Su, J., & Wang, Y.* (2023). A deep transfer learning network for structural condition identification with limited real-world training data. Structural Control and Health Monitoring, Biswal S., Chryssanthopoulos M.K. and Wang Y.* (2022). C",
+      "authors": [
+       [
+        "Nengxin Bao",
+        null
+       ],
+       [
+        "Tong Zhang 0017",
+        null
+       ],
+       [
+        "Ruizhi Huang",
+        null
+       ],
+       [
+        "Suryakanta Biswal",
+        null
+       ],
+       [
+        "Jingyong Su",
+        null
+       ],
+       [
+        "Ying Wang 0025",
+        null
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=cebe733a477d48f2b290d62e707fb1b6&versionId=onlineVersion",
+       "sha256": "3ccf16c30a3f89c8f7ee35e98ec67b7b1d2d3575be6be892a39f91f24b4e13f8",
+       "observed": "2026-11-28T13:39:28"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "A deep transfer learning network for structural condition identification with limited real-world training data.",
+      "key": "journals/corr/abs-2307-15249",
+      "year": 2023,
+      "doi": [
+       "10.48550/arxiv.2307.15249"
+      ],
+      "quote": "toring, 19(4), pp.1188-1201. Bao, N., Zhang, T., Huang, R., Biswal, S., Su, J., & Wang, Y.* (2023). A deep transfer learning network for structural condition identification with limited real-world training data. Structural Control and Health Monitoring, Biswal S., Chryssanthopoulos M.K. and Wang Y.* (2022). C",
+      "authors": [
+       [
+        "Nengxin Bao",
+        null
+       ],
+       [
+        "Tong Zhang 0017",
+        null
+       ],
+       [
+        "Ruizhi Huang",
+        null
+       ],
+       [
+        "Suryakanta Biswal",
+        null
+       ],
+       [
+        "Jingyong Su",
+        null
+       ],
+       [
+        "Ying Wang 0025",
+        null
+       ]
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=cebe733a477d48f2b290d62e707fb1b6&versionId=onlineVersion",
+       "sha256": "3ccf16c30a3f89c8f7ee35e98ec67b7b1d2d3575be6be892a39f91f24b4e13f8",
+       "observed": "2026-11-28T13:39:28"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Ying Wang",
@@ -137581,73 +138212,109 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://openalex.org/A5062219425 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "齐乃明",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://openalex.org/A5062219425",
-     "source_kind": "openalex_rule",
-     "affiliations": [],
-     "dblp_window": null
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "391",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=391&versionId=onlineVersion",
-        "sha256": "1f0ffc47a59c1caf5ac5bba46316897dbe84ddb45c7e1c8d96aaaa025ab7230d",
-        "observed": "2026-11-28T14:20:23"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "391",
-       "canonical_person": "齐乃明",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=391&versionId=onlineVersion",
-        "sha256": "1f0ffc47a59c1caf5ac5bba46316897dbe84ddb45c7e1c8d96aaaa025ab7230d",
-        "observed": "2026-11-28T14:20:23"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=391&versionId=onlineVersion",
+     "sha256": "1f0ffc47a59c1caf5ac5bba46316897dbe84ddb45c7e1c8d96aaaa025ab7230d",
+     "observed": "2026-11-28",
+     "quote": "教授，博士生导师",
+     "unit": "HOME",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "齐乃明",
+      "json_pointer": "/rows/4672/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/qinaiming"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=391&versionId=onlineVersion",
+    "sha256": "1f0ffc47a59c1caf5ac5bba46316897dbe84ddb45c7e1c8d96aaaa025ab7230d",
+    "observed": "2026-11-28",
+    "quote": "教授，博士生导师",
+    "kind": "advises_phd",
+    "role": "教授，博士生导师",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "齐乃明",
+     "json_pointer": "/rows/4672/userName"
+    },
+    "home_unit": "航天学院"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/qinaiming",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "391",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=391&versionId=onlineVersion",
+     "sha256": "1f0ffc47a59c1caf5ac5bba46316897dbe84ddb45c7e1c8d96aaaa025ab7230d",
+     "observed": "2026-11-28T14:20:23"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://openalex.org/A5062219425",
+     "profile_id": "391",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "Pose measurement model of space cooperative target capture based on zoom vision system",
+      "key": "https://openalex.org/W2460901444",
+      "year": 2016,
+      "doi": "https://doi.org/10.1177/1687814016655954",
+      "quote": "rks and Learning Systems 27(6): 1368-1378, 2016 Hou, Jian; Gao, Huijun; Xia, Qi; Qi Naiming (SCI) 2 Pose measurement model of spacecooperative target capture based on zoom vision system Advances In Mechanical Engineering 8(7): 1-8, 2016 Qi, Naiming; Xia, Qi; Guo, Yubo; Chen, Junren; M",
+      "authors": [
+       "Naiming Qi",
+       "Qi Xia",
+       "Yubo Guo",
+       "Junren Chen",
+       "Ziran Ma"
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=391&versionId=onlineVersion",
+       "sha256": "1f0ffc47a59c1caf5ac5bba46316897dbe84ddb45c7e1c8d96aaaa025ab7230d",
+       "observed": "2026-11-28T14:20:23"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "Pose measurement model of space cooperative target capture based on zoom vision system",
+      "key": "https://openalex.org/W2460901444",
+      "year": 2016,
+      "doi": "https://doi.org/10.1177/1687814016655954",
+      "quote": "rks and Learning Systems 27(6): 1368-1378, 2016 Hou, Jian; Gao, Huijun; Xia, Qi; Qi Naiming (SCI) 2 Pose measurement model of spacecooperative target capture based on zoom vision system Advances In Mechanical Engineering 8(7): 1-8, 2016 Qi, Naiming; Xia, Qi; Guo, Yubo; Chen, Junren; M",
+      "authors": [
+       "Naiming Qi",
+       "Qi Xia",
+       "Yubo Guo",
+       "Junren Chen",
+       "Ziran Ma"
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=391&versionId=onlineVersion",
+       "sha256": "1f0ffc47a59c1caf5ac5bba46316897dbe84ddb45c7e1c8d96aaaa025ab7230d",
+       "observed": "2026-11-28T14:20:23"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Changjun Yu",
@@ -140098,73 +140765,107 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://openalex.org/A5041395139 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "孙金玮",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://openalex.org/A5041395139",
-     "source_kind": "openalex_rule",
-     "affiliations": [],
-     "dblp_window": null
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "351",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=351&versionId=onlineVersion",
-        "sha256": "a7e3f9b2baca8813877a66d78747bc6d7de8b9af877d4ea540824f0ef91a180b",
-        "observed": "2026-11-28T14:19:44"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "351",
-       "canonical_person": "孙金玮",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=351&versionId=onlineVersion",
-        "sha256": "a7e3f9b2baca8813877a66d78747bc6d7de8b9af877d4ea540824f0ef91a180b",
-        "observed": "2026-11-28T14:19:44"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=351&versionId=onlineVersion",
+     "sha256": "a7e3f9b2baca8813877a66d78747bc6d7de8b9af877d4ea540824f0ef91a180b",
+     "observed": "2026-11-28",
+     "quote": "教授，博士生导师",
+     "unit": "HOME",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "孙金玮",
+      "json_pointer": "/rows/3867/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/sunjinwei"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=351&versionId=onlineVersion",
+    "sha256": "a7e3f9b2baca8813877a66d78747bc6d7de8b9af877d4ea540824f0ef91a180b",
+    "observed": "2026-11-28",
+    "quote": "教授，博士生导师",
+    "kind": "advises_phd",
+    "role": "教授，博士生导师",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "孙金玮",
+     "json_pointer": "/rows/3867/userName"
+    },
+    "home_unit": "仪器科学与工程学院"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/sunjinwei",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "351",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=351&versionId=onlineVersion",
+     "sha256": "a7e3f9b2baca8813877a66d78747bc6d7de8b9af877d4ea540824f0ef91a180b",
+     "observed": "2026-11-28T14:19:44"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://openalex.org/A5041395139",
+     "profile_id": "351",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "Sleep staging from the EEG signal using multi-domain feature extraction",
+      "key": "https://openalex.org/W2471228762",
+      "year": 2016,
+      "doi": "https://doi.org/10.1016/j.bspc.2016.06.006",
+      "quote": "号眼电伪迹去除的睡眠分期方法, 专利申请号: CN201510194149.2 期刊与会议文章 名称 Zhiyong Liu, Jinwei Sun, Yan Zhang, Peter Rolfe. Sleep staging from the EEG signal using multi-domain feature extraction. Biomedical Signal Processing and Control, 2016, 30(9): 86-97 于天慧, 孙金玮. 面向复杂场景的未标定两视图三维重构方法. 计算机辅助设",
+      "authors": [
+       "Zhiyong Liu",
+       "Jinwei Sun",
+       "Yan Zhang",
+       "Peter Rolfe"
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=351&versionId=onlineVersion",
+       "sha256": "a7e3f9b2baca8813877a66d78747bc6d7de8b9af877d4ea540824f0ef91a180b",
+       "observed": "2026-11-28T14:19:44"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "Sleep staging from the EEG signal using multi-domain feature extraction",
+      "key": "https://openalex.org/W2471228762",
+      "year": 2016,
+      "doi": "https://doi.org/10.1016/j.bspc.2016.06.006",
+      "quote": "号眼电伪迹去除的睡眠分期方法, 专利申请号: CN201510194149.2 期刊与会议文章 名称 Zhiyong Liu, Jinwei Sun, Yan Zhang, Peter Rolfe. Sleep staging from the EEG signal using multi-domain feature extraction. Biomedical Signal Processing and Control, 2016, 30(9): 86-97 于天慧, 孙金玮. 面向复杂场景的未标定两视图三维重构方法. 计算机辅助设",
+      "authors": [
+       "Zhiyong Liu",
+       "Jinwei Sun",
+       "Yan Zhang",
+       "Peter Rolfe"
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=351&versionId=onlineVersion",
+       "sha256": "a7e3f9b2baca8813877a66d78747bc6d7de8b9af877d4ea540824f0ef91a180b",
+       "observed": "2026-11-28T14:19:44"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Han Yuan",
@@ -145256,73 +145957,107 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://openalex.org/A5101551094 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "杨炽夫",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://openalex.org/A5101551094",
-     "source_kind": "openalex_rule",
-     "affiliations": [],
-     "dblp_window": null
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "1909",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1909&versionId=onlineVersion",
-        "sha256": "83c393c4167151a7b3921e1f1075d2f141acd4c7024f6061439c6fe982a7f032",
-        "observed": "2026-11-28T14:14:06"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "1909",
-       "canonical_person": "杨炽夫",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1909&versionId=onlineVersion",
-        "sha256": "83c393c4167151a7b3921e1f1075d2f141acd4c7024f6061439c6fe982a7f032",
-        "observed": "2026-11-28T14:14:06"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1909&versionId=onlineVersion",
+     "sha256": "83c393c4167151a7b3921e1f1075d2f141acd4c7024f6061439c6fe982a7f032",
+     "observed": "2026-11-28",
+     "quote": "哈尔滨工业大学副教授/博士生导师",
+     "unit": "HOME",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "杨炽夫",
+      "json_pointer": "/rows/1848/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/yangchifu"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1909&versionId=onlineVersion",
+    "sha256": "83c393c4167151a7b3921e1f1075d2f141acd4c7024f6061439c6fe982a7f032",
+    "observed": "2026-11-28",
+    "quote": "哈尔滨工业大学副教授/博士生导师",
+    "kind": "advises_phd",
+    "role": "哈尔滨工业大学副教授/博士生导师",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "杨炽夫",
+     "json_pointer": "/rows/1848/userName"
+    },
+    "home_unit": "机电工程学院"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/yangchifu",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "1909",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1909&versionId=onlineVersion",
+     "sha256": "83c393c4167151a7b3921e1f1075d2f141acd4c7024f6061439c6fe982a7f032",
+     "observed": "2026-11-28T14:14:06"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://openalex.org/A5101551094",
+     "profile_id": "1909",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "Design and implementation of a novel modal space active force control concept for spatial multi-DOF parallel robotic manipulators actuated by electrical actuators",
+      "key": "https://openalex.org/W2766039550",
+      "year": 2017,
+      "doi": "https://doi.org/10.1016/j.isatra.2017.10.006",
+      "quote": "nsactions on Industrial Electronics, IEEE, 2013, 61(7): 3427–3438. [4] Yang C, Zhao J, Li L, et al. Design and implementation of a novel modal space active force control concept for spatial multi-DOF parallel robotic manipulators actuated by electrical actuators[J]. ISA transactions, Elsevier, 2018, 72: 273–286. [5] Yang C, Han J. Dynamic coupling analysis of ",
+      "authors": [
+       "Chifu Yang",
+       "Jinsong Zhao",
+       "Liyi Li",
+       "Sunil K. Agrawal"
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1909&versionId=onlineVersion",
+       "sha256": "83c393c4167151a7b3921e1f1075d2f141acd4c7024f6061439c6fe982a7f032",
+       "observed": "2026-11-28T14:14:06"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "Design and implementation of a novel modal space active force control concept for spatial multi-DOF parallel robotic manipulators actuated by electrical actuators",
+      "key": "https://openalex.org/W2766039550",
+      "year": 2017,
+      "doi": "https://doi.org/10.1016/j.isatra.2017.10.006",
+      "quote": "nsactions on Industrial Electronics, IEEE, 2013, 61(7): 3427–3438. [4] Yang C, Zhao J, Li L, et al. Design and implementation of a novel modal space active force control concept for spatial multi-DOF parallel robotic manipulators actuated by electrical actuators[J]. ISA transactions, Elsevier, 2018, 72: 273–286. [5] Yang C, Han J. Dynamic coupling analysis of ",
+      "authors": [
+       "Chifu Yang",
+       "Jinsong Zhao",
+       "Liyi Li",
+       "Sunil K. Agrawal"
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1909&versionId=onlineVersion",
+       "sha256": "83c393c4167151a7b3921e1f1075d2f141acd4c7024f6061439c6fe982a7f032",
+       "observed": "2026-11-28T14:14:06"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Aijun Liu",
@@ -152511,73 +153246,107 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://openalex.org/A5101595654 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "霍炬",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://openalex.org/A5101595654",
-     "source_kind": "openalex_rule",
-     "affiliations": [],
-     "dblp_window": null
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "1619",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1619&versionId=onlineVersion",
-        "sha256": "cdd174246ca3bc25fc806b54ef5d2cf1d6233e6013ea365229471a187cb9f929",
-        "observed": "2026-11-28T12:50:12"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "1619",
-       "canonical_person": "霍炬",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1619&versionId=onlineVersion",
-        "sha256": "cdd174246ca3bc25fc806b54ef5d2cf1d6233e6013ea365229471a187cb9f929",
-        "observed": "2026-11-28T12:50:12"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1619&versionId=onlineVersion",
+     "sha256": "cdd174246ca3bc25fc806b54ef5d2cf1d6233e6013ea365229471a187cb9f929",
+     "observed": "2026-11-28",
+     "quote": "教授，博士生导师",
+     "unit": "HOME",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "霍炬",
+      "json_pointer": "/rows/2681/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/huoju"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1619&versionId=onlineVersion",
+    "sha256": "cdd174246ca3bc25fc806b54ef5d2cf1d6233e6013ea365229471a187cb9f929",
+    "observed": "2026-11-28",
+    "quote": "教授，博士生导师",
+    "kind": "advises_phd",
+    "role": "教授，博士生导师",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "霍炬",
+     "json_pointer": "/rows/2681/userName"
+    },
+    "home_unit": "电气工程及自动化学院"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/huoju",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "1619",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1619&versionId=onlineVersion",
+     "sha256": "cdd174246ca3bc25fc806b54ef5d2cf1d6233e6013ea365229471a187cb9f929",
+     "observed": "2026-11-28T12:50:12"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://openalex.org/A5101595654",
+     "profile_id": "1619",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "A novel algorithm for pose estimation based on generalized orthogonal iteration with uncertainty-weighted measuring error of feature points",
+      "key": "https://openalex.org/W2766859466",
+      "year": 2017,
+      "doi": "https://doi.org/10.1080/09500340.2017.1397218",
+      "quote": " 教授/博士生导师 工作单位 哈尔滨工业大学电气工程系 简单介绍 研究领域 名称 精密运动控制 基于嵌入式系统的光电信息转换与处理 计算机视觉 科研项目 团队成员 名称 暂无填写 论文期刊 论文标题 A novel algorithm for pose estimation based on generalized orthogonal iteration with uncertainty-weighted measuring error of feature points 作者 Huo Ju, Zhang Guiyang, Cui Jiashan, Yang Ming. 发表时间 期刊名称 Journal of Modern Optics 期卷 2018, vol 6",
+      "authors": [
+       "Ju Huo",
+       "Guiyang Zhang",
+       "Jiashan Cui",
+       "Ming Yang"
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1619&versionId=onlineVersion",
+       "sha256": "cdd174246ca3bc25fc806b54ef5d2cf1d6233e6013ea365229471a187cb9f929",
+       "observed": "2026-11-28T12:50:12"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "A novel algorithm for pose estimation based on generalized orthogonal iteration with uncertainty-weighted measuring error of feature points",
+      "key": "https://openalex.org/W2766859466",
+      "year": 2017,
+      "doi": "https://doi.org/10.1080/09500340.2017.1397218",
+      "quote": " 教授/博士生导师 工作单位 哈尔滨工业大学电气工程系 简单介绍 研究领域 名称 精密运动控制 基于嵌入式系统的光电信息转换与处理 计算机视觉 科研项目 团队成员 名称 暂无填写 论文期刊 论文标题 A novel algorithm for pose estimation based on generalized orthogonal iteration with uncertainty-weighted measuring error of feature points 作者 Huo Ju, Zhang Guiyang, Cui Jiashan, Yang Ming. 发表时间 期刊名称 Journal of Modern Optics 期卷 2018, vol 6",
+      "authors": [
+       "Ju Huo",
+       "Guiyang Zhang",
+       "Jiashan Cui",
+       "Ming Yang"
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1619&versionId=onlineVersion",
+       "sha256": "cdd174246ca3bc25fc806b54ef5d2cf1d6233e6013ea365229471a187cb9f929",
+       "observed": "2026-11-28T12:50:12"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Baoshi Cao",
@@ -161312,73 +162081,109 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://openalex.org/A5088120426 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "宋法质",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://openalex.org/A5088120426",
-     "source_kind": "openalex_rule",
-     "affiliations": [],
-     "dblp_window": null
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "ab4ea27bc50a42249063ae0cf388b410",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=ab4ea27bc50a42249063ae0cf388b410&versionId=onlineVersion",
-        "sha256": "163a1491075b442ce73a329b88215cba2f2a0da41a2d2d59db83522e76f3f473",
-        "observed": "2026-11-28T14:34:57"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "ab4ea27bc50a42249063ae0cf388b410",
-       "canonical_person": "宋法质",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=ab4ea27bc50a42249063ae0cf388b410&versionId=onlineVersion",
-        "sha256": "163a1491075b442ce73a329b88215cba2f2a0da41a2d2d59db83522e76f3f473",
-        "observed": "2026-11-28T14:34:57"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=ab4ea27bc50a42249063ae0cf388b410&versionId=onlineVersion",
+     "sha256": "163a1491075b442ce73a329b88215cba2f2a0da41a2d2d59db83522e76f3f473",
+     "observed": "2026-11-28",
+     "quote": "基本信息 Basic Information新页签 新建主栏目 简介 名称 基本情况 宋法质，工学博士，教授，博士生导师，哈尔滨工业大学仪器科学与工程学院，谭久彬院士团队超精密控制技术课题组。 主要研究兴趣为面向先进制造 / 检测装备全生命周期的运动生成、性能调控与精度保持关键技术，致力于解决专用高端装备的",
+     "unit": "HOME",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "宋法质",
+      "json_pointer": "/rows/1907/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/songfazhi"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=ab4ea27bc50a42249063ae0cf388b410&versionId=onlineVersion",
+    "sha256": "163a1491075b442ce73a329b88215cba2f2a0da41a2d2d59db83522e76f3f473",
+    "observed": "2026-11-28",
+    "quote": "基本信息 Basic Information新页签 新建主栏目 简介 名称 基本情况 宋法质，工学博士，教授，博士生导师，哈尔滨工业大学仪器科学与工程学院，谭久彬院士团队超精密控制技术课题组。 主要研究兴趣为面向先进制造 / 检测装备全生命周期的运动生成、性能调控与精度保持关键技术，致力于解决专用高端装备的性能稳定性、",
+    "kind": "advises_phd",
+    "role": "基本信息 Basic Information新页签 新建主栏目 简介 名称 基本情况 宋法质，工学博士，教授，博士生导师，哈尔滨工业大学仪器科学与工程学院，谭久彬院士团队超精密控制技术课题组。 主要研究兴趣为面向先进制造 / 检测装备全生命周期的运动生成、性能调控与精度保持关键技术，致力于解决专用高端装备的性能稳定性、",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "宋法质",
+     "json_pointer": "/rows/1907/userName"
+    },
+    "home_unit": "仪器科学与工程学院"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/songfazhi",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "ab4ea27bc50a42249063ae0cf388b410",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=ab4ea27bc50a42249063ae0cf388b410&versionId=onlineVersion",
+     "sha256": "163a1491075b442ce73a329b88215cba2f2a0da41a2d2d59db83522e76f3f473",
+     "observed": "2026-11-28T14:34:57"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://openalex.org/A5088120426",
+     "profile_id": "ab4ea27bc50a42249063ae0cf388b410",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "Motion Control of Wafer Scanners in Lithography Systems: From Setpoint Generation to Multistage Coordination",
+      "key": "https://openalex.org/W4399728409",
+      "year": 2024,
+      "doi": "https://doi.org/10.1109/tim.2024.3413202",
+      "quote": "。 主要研究兴趣为面向先进制造 / 检测装备全生命周期的运动生成、性能调控与精度保持关键技术，致力于解决专用高端装备的性能稳定性、一致性和可保持性问题，为高端装备国产化提供关键技术支撑。 详情参见： Motion Control of Wafer Scanners in Lithography Systems: From Setpoint Generation to Multistage Coordination . IEEE Transactions on Instrumentation and Measurement, 2024, 73: 7508040. 研究方向受国家重大工程专项、国家自然科学基金、黑",
+      "authors": [
+       "Fazhi Song",
+       "Yang Liu",
+       "Yue Dong",
+       "Xinkai Chen",
+       "Jiubin Tan"
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=ab4ea27bc50a42249063ae0cf388b410&versionId=onlineVersion",
+       "sha256": "163a1491075b442ce73a329b88215cba2f2a0da41a2d2d59db83522e76f3f473",
+       "observed": "2026-11-28T14:34:57"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "Motion Control of Wafer Scanners in Lithography Systems: From Setpoint Generation to Multistage Coordination",
+      "key": "https://openalex.org/W4399728409",
+      "year": 2024,
+      "doi": "https://doi.org/10.1109/tim.2024.3413202",
+      "quote": "。 主要研究兴趣为面向先进制造 / 检测装备全生命周期的运动生成、性能调控与精度保持关键技术，致力于解决专用高端装备的性能稳定性、一致性和可保持性问题，为高端装备国产化提供关键技术支撑。 详情参见： Motion Control of Wafer Scanners in Lithography Systems: From Setpoint Generation to Multistage Coordination . IEEE Transactions on Instrumentation and Measurement, 2024, 73: 7508040. 研究方向受国家重大工程专项、国家自然科学基金、黑",
+      "authors": [
+       "Fazhi Song",
+       "Yang Liu",
+       "Yue Dong",
+       "Xinkai Chen",
+       "Jiubin Tan"
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=ab4ea27bc50a42249063ae0cf388b410&versionId=onlineVersion",
+       "sha256": "163a1491075b442ce73a329b88215cba2f2a0da41a2d2d59db83522e76f3f473",
+       "observed": "2026-11-28T14:34:57"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Jifan Ren",
@@ -167033,73 +167838,103 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://openalex.org/A5039643316 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "严质彬",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://openalex.org/A5039643316",
-     "source_kind": "openalex_rule",
-     "affiliations": [],
-     "dblp_window": null
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "0c310eea25ff45b4ac85397c306784c7",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=0c310eea25ff45b4ac85397c306784c7&versionId=onlineVersion",
-        "sha256": "2385c7fbaf01fd48b7b10254d7e8bdd3c7a7316d0435af425ba35a72db8fc35e",
-        "observed": "2026-11-28T15:53:33"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "0c310eea25ff45b4ac85397c306784c7",
-       "canonical_person": "严质彬",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=0c310eea25ff45b4ac85397c306784c7&versionId=onlineVersion",
-        "sha256": "2385c7fbaf01fd48b7b10254d7e8bdd3c7a7316d0435af425ba35a72db8fc35e",
-        "observed": "2026-11-28T15:53:33"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=0c310eea25ff45b4ac85397c306784c7&versionId=onlineVersion",
+     "sha256": "2385c7fbaf01fd48b7b10254d7e8bdd3c7a7316d0435af425ba35a72db8fc35e",
+     "observed": "2026-11-28",
+     "quote": "招收博士生学科: 1. 控制科学与工程; 2. 数学. 研究方向: 1. 马尔科夫过程与随机分析; 2. 有限域上群表示; 3. 描述系统脉冲能控性与能观性; 4. 通信约束下的控制律; 5. 平方和方法应用于多项式非线性系统; 6. 系统辨识参数估计收敛性; 7. Monte-Carlo方法非线性滤波. 目",
+     "unit": "HOME",
+     "ladder": false,
+     "appointment_rank": "other",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "严质彬",
+      "json_pointer": "/rows/4815/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/yanzhibin"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=0c310eea25ff45b4ac85397c306784c7&versionId=onlineVersion",
+    "sha256": "2385c7fbaf01fd48b7b10254d7e8bdd3c7a7316d0435af425ba35a72db8fc35e",
+    "observed": "2026-11-28",
+    "quote": "招收博士生学科: 1. 控制科学与工程; 2. 数学. 研究方向: 1. 马尔科夫过程与随机分析; 2. 有限域上群表示; 3. 描述系统脉冲能控性与能观性; 4. 通信约束下的控制律; 5. 平方和方法应用于多项式非线性系统; 6. 系统辨识参数估计收敛性; 7. Monte-Carlo方法非线性滤波. 目",
+    "kind": "own_group",
+    "role": "招收博士生学科: 1. 控制科学与工程; 2. 数学. 研究方向: 1. 马尔科夫过程与随机分析; 2. 有限域上群表示; 3. 描述系统脉冲能控性与能观性; 4. 通信约束下的控制律; 5. 平方和方法应用于多项式非线性系统; 6. 系统辨识参数估计收敛性; 7. Monte-Carlo方法非线性滤波. 目",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "严质彬",
+     "json_pointer": "/rows/4815/userName"
+    },
+    "home_unit": "前沿学部/理学院（深圳）"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/yanzhibin",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "0c310eea25ff45b4ac85397c306784c7",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=0c310eea25ff45b4ac85397c306784c7&versionId=onlineVersion",
+     "sha256": "2385c7fbaf01fd48b7b10254d7e8bdd3c7a7316d0435af425ba35a72db8fc35e",
+     "observed": "2026-11-28T15:53:33"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://openalex.org/A5039643316",
+     "profile_id": "0c310eea25ff45b4ac85397c306784c7",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "Particle filter based on one‐step smoothing with adaptive iteration",
+      "key": "https://openalex.org/W2589517842",
+      "year": 2017,
+      "doi": "https://doi.org/10.1049/iet-spr.2016.0194",
+      "quote": "Technology Prize, Class One 发明专利 名称 无 Patent 名称 None 论文及著作 名称 十篇代表性论文: [1] Zhibin Yan, Yanhua Yuan, Particle filter based on one-step smoothing with adaptive iteration, IET Signal Processing, 2017, Vol. 11, No. 5, pp. 596-603. (英国工程与技术学会信号处理会刊) [2] Zhibin Yan, Caiyun",
+      "authors": [
+       "Zhibin Yan",
+       "Yanhua Yuan"
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=0c310eea25ff45b4ac85397c306784c7&versionId=onlineVersion",
+       "sha256": "2385c7fbaf01fd48b7b10254d7e8bdd3c7a7316d0435af425ba35a72db8fc35e",
+       "observed": "2026-11-28T15:53:33"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "Particle filter based on one‐step smoothing with adaptive iteration",
+      "key": "https://openalex.org/W2589517842",
+      "year": 2017,
+      "doi": "https://doi.org/10.1049/iet-spr.2016.0194",
+      "quote": "Technology Prize, Class One 发明专利 名称 无 Patent 名称 None 论文及著作 名称 十篇代表性论文: [1] Zhibin Yan, Yanhua Yuan, Particle filter based on one-step smoothing with adaptive iteration, IET Signal Processing, 2017, Vol. 11, No. 5, pp. 596-603. (英国工程与技术学会信号处理会刊) [2] Zhibin Yan, Caiyun",
+      "authors": [
+       "Zhibin Yan",
+       "Yanhua Yuan"
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=0c310eea25ff45b4ac85397c306784c7&versionId=onlineVersion",
+       "sha256": "2385c7fbaf01fd48b7b10254d7e8bdd3c7a7316d0435af425ba35a72db8fc35e",
+       "observed": "2026-11-28T15:53:33"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Rongjun Mu",
@@ -171689,73 +172524,103 @@
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "identity_collision",
-   "reason": "Exact candidate https://openalex.org/A5008821608 remains unresolved as a specific computing PI for HIT in 2016–2026. A matching-name physical faculty member is already source-admitted independently; that admission does not identify this provider cluster. The matching-name primary profiles do not yet establish an uncontested candidate identity together with own faculty rank, own PI status, and computing scope in the window. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Apply the already individually reviewed single-citation census correspondence to its exact nested provider identifier. The unique owned citation identifies this candidate among all1384 captured primary accounts; independent source evidence already admits the physical PI. The earlier private reconciler looked up the provider ID at the wrong proof-object level, so this approved identity was not applied. No new physical PI, appointment year or paper/author anchor is created.",
+   "canonical_person": "李龙",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://openalex.org/A5008821608",
-     "source_kind": "openalex_rule",
-     "affiliations": [],
-     "dblp_window": null
-    },
-    {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
-    },
-    {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
-    },
-    {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [
-      {
-       "profile_id": "6f2709813b3342d7a89f47c4da101ba0",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=6f2709813b3342d7a89f47c4da101ba0&versionId=onlineVersion",
-        "sha256": "d63fe67879bc543b8325508bb7c1b7ba6e32d18030b9dc2165e0e1a683cd099a",
-        "observed": "2026-11-28T14:26:36"
-       },
-       "owned_work_matches": 1,
-       "hard_owned_identity_links": [],
-       "manual_single_citation_approved": true,
-       "direct_homepage": [],
-       "worker_disposition": "accepted_profile"
-      }
-     ],
-     "independently_admitted_physical_matches": [
-      {
-       "profile_id": "6f2709813b3342d7a89f47c4da101ba0",
-       "canonical_person": "李龙",
-       "source": {
-        "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=6f2709813b3342d7a89f47c4da101ba0&versionId=onlineVersion",
-        "sha256": "d63fe67879bc543b8325508bb7c1b7ba6e32d18030b9dc2165e0e1a683cd099a",
-        "observed": "2026-11-28T14:26:36"
-       }
-      }
-     ],
-     "completed": true
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=6f2709813b3342d7a89f47c4da101ba0&versionId=onlineVersion",
+     "sha256": "d63fe67879bc543b8325508bb7c1b7ba6e32d18030b9dc2165e0e1a683cd099a",
+     "observed": "2026-11-28",
+     "quote": "副教授，硕士生导师 2020年4月，毕业于哈尔滨工业大学，获理学博士学位。 2017年9月-2019年8月，在法国格勒诺布尔大学进行博士生联合培养（合作导师：Arthur Vidard ",
+     "unit": "HOME",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "subject_evidence": {
+      "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+      "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+      "observed": "2026-11-28",
+      "quote": "李龙",
+      "json_pointer": "/rows/1194/userName"
+     },
+     "profile_url": "https://homepage.hit.edu.cn/lilong"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=6f2709813b3342d7a89f47c4da101ba0&versionId=onlineVersion",
+    "sha256": "d63fe67879bc543b8325508bb7c1b7ba6e32d18030b9dc2165e0e1a683cd099a",
+    "observed": "2026-11-28",
+    "quote": "副教授，硕士生导师 2020年4月，毕业于哈尔滨工业大学，获理学博士学位。 2017年9月-2019年8月，在法国格勒诺布尔大学进行博士生联合培养（合作导师：Arthur Vidard ",
+    "kind": "own_group",
+    "role": "副教授，硕士生导师 2020年4月，毕业于哈尔滨工业大学，获理学博士学位。 2017年9月-2019年8月，在法国格勒诺布尔大学进行博士生联合培养（合作导师：Arthur Vidard ",
+    "subject_evidence": {
+     "url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
+     "sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
+     "observed": "2026-11-28",
+     "quote": "李龙",
+     "json_pointer": "/rows/1194/userName"
+    },
+    "home_unit": "数学学院"
+   },
+   "years_listed": [
+    2026
+   ],
+   "profile_url": "https://homepage.hit.edu.cn/lilong",
+   "identity_review": {
+    "kind": "reviewed_single_citation_class_consistency_repair",
+    "primary_profile_id": "6f2709813b3342d7a89f47c4da101ba0",
+    "source": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=6f2709813b3342d7a89f47c4da101ba0&versionId=onlineVersion",
+     "sha256": "d63fe67879bc543b8325508bb7c1b7ba6e32d18030b9dc2165e0e1a683cd099a",
+     "observed": "2026-11-28T14:26:36"
+    },
+    "manual_single_citation_review": {
+     "source_id": "https://openalex.org/A5008821608",
+     "profile_id": "6f2709813b3342d7a89f47c4da101ba0",
+     "reviewed_by": "codex-hit-stage2-20261128",
+     "reviewed_on": "2026-11-28",
+     "decision": "accept_census_identity_only",
+     "why": "Root read this unique exact own-profile citation with target author byline/name initials and matching coauthor/title/year or DOI metadata. No other primary account in the completed1228-profile comparison owns this exact work for this candidate. Own faculty, computing and PI responsibility independently reviewed. Publication-version year differences do not add a paper anchor.",
+     "witness": {
+      "title": "APFOS-Net: Asymptotic preserving scheme for anisotropic elliptic equations with deep neural network",
+      "key": "https://openalex.org/W4206512537",
+      "year": 2022,
+      "doi": "https://doi.org/10.1016/j.jcp.2022.110958",
+      "quote": ". Li, J. Ma, F. Le Dimet and A. Vidard 发表时间 2022 期刊名称 IEEE Trans. Geosci. Remote Sens. 期卷 简单介绍 论文标题 APFOS-Net: Asymptotic Preserving Scheme for Anisotropic Elliptic Equations with Deep Neural Network 作者 L. Li and C. Yang 发表时间 2022 期刊名称 J. Comput. Phys. 期卷 简单介绍 论文标题 ISANet: Deep Neural Network Appro",
+      "authors": [
+       "Long Li",
+       "Chang Yang"
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=6f2709813b3342d7a89f47c4da101ba0&versionId=onlineVersion",
+       "sha256": "d63fe67879bc543b8325508bb7c1b7ba6e32d18030b9dc2165e0e1a683cd099a",
+       "observed": "2026-11-28T14:26:36"
+      }
+     }
+    },
+    "owned_work_witnesses": [
+     {
+      "title": "APFOS-Net: Asymptotic preserving scheme for anisotropic elliptic equations with deep neural network",
+      "key": "https://openalex.org/W4206512537",
+      "year": 2022,
+      "doi": "https://doi.org/10.1016/j.jcp.2022.110958",
+      "quote": ". Li, J. Ma, F. Le Dimet and A. Vidard 发表时间 2022 期刊名称 IEEE Trans. Geosci. Remote Sens. 期卷 简单介绍 论文标题 APFOS-Net: Asymptotic Preserving Scheme for Anisotropic Elliptic Equations with Deep Neural Network 作者 L. Li and C. Yang 发表时间 2022 期刊名称 J. Comput. Phys. 期卷 简单介绍 论文标题 ISANet: Deep Neural Network Appro",
+      "authors": [
+       "Long Li",
+       "Chang Yang"
+      ],
+      "source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=6f2709813b3342d7a89f47c4da101ba0&versionId=onlineVersion",
+       "sha256": "d63fe67879bc543b8325508bb7c1b7ba6e32d18030b9dc2165e0e1a683cd099a",
+       "observed": "2026-11-28T14:26:36"
+      }
+     }
+    ],
+    "complete_primary_accounts_compared": 1384,
+    "physical_PI_already_admitted": true,
+    "paper_anchor_admitted": false,
+    "new_author_anchor_admitted": false
+   }
   },
   {
    "name": "Yanhong Song",
@@ -278058,7 +278923,7 @@
    "expected_profiles": 1384,
    "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
    "exact_candidate_upgrades": 7,
-   "remaining_candidate_exclusions": 1120,
+   "remaining_candidate_exclusions": 1102,
    "current_profile_PI_additions": 611,
    "historical_PI_additions": 4,
    "class_rework": "1384 completed primary profiles including all400 official computing-department directory entries across399 unique accounts. Independently qualifying physical faculty and existing-native profile reuse are separated from provider identity. Exact owned citations, explicit personal links, historical faculty rows and exact native cross-provider bibliography are retained. Three prior audits are preserved (11,9,2 failures); final fresh independent seeded n50 review required.",
@@ -278075,18 +278940,21 @@
     "WangJinghua is not XinWang",
     "LiangZhiyu is not ZhengLiang"
    ],
-   "final_independent_audit": "required after final sealed class inputs",
+   "final_independent_audit": "fresh fifth draw required after complete singleton-class consistency repair",
    "final_new_source_records": 615,
    "final_prospective_distinct_PI_groups": 793,
    "source_specific_native_PI_merges": 2,
    "final_exact_candidate_counts": {
-    "accepted": 587,
-    "excluded_unresolved": 1120,
+    "accepted": 605,
+    "excluded_unresolved": 1102,
     "faculty_no_pi_evidence": 1,
     "excluded_scope": 6
    },
    "native_built_PIs": 180,
-   "stage3_materialization_required": true
+   "stage3_materialization_required": true,
+   "singleton_approved_total": 20,
+   "singleton_consistency_repairs": 18,
+   "fourth_audit": "early_stop_after_third_confirmed_failure; original partial verdicts preserved"
   },
   "prior_decisions_superseded_with_new_evidence": 4
  },
