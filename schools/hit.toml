@@ -373,3 +373,33 @@ host = "weiwang-hitsz.weebly.com"
 use = "none"
 purpose = "Discovered official profile link returned HTTP404; retained as an unsuccessful source attempt and supplies no faculty or identity fact."
 probe = "https://weiwang-hitsz.weebly.com/"
+
+[[hosts]]
+host = "aanwar.netlify.app"
+use = "live"
+purpose = "Independent exclusion-audit identity followup; original HTTP200 and robots receipts retained. A personal page does not establish a HIT faculty appointment by itself."
+probe = "https://aanwar.netlify.app/"
+
+[[hosts]]
+host = "csguomy.github.io"
+use = "live"
+purpose = "Independent exclusion-audit identity followup; original HTTP200 and robots receipts retained. A personal page does not establish a HIT faculty appointment by itself."
+probe = "https://csguomy.github.io/"
+
+[[hosts]]
+host = "ymcui.com"
+use = "live"
+purpose = "Independent exclusion-audit identity followup; original HTTP200 and robots receipts retained. A personal page does not establish a HIT faculty appointment by itself."
+probe = "https://ymcui.com/"
+
+[[hosts]]
+host = "researchers.mq.edu.au"
+use = "none"
+purpose = "Independent identity-followup request returned HTTP301. Destination not used or claimed; retained only as an unsuccessful source attempt."
+probe = "https://researchers.mq.edu.au/en/persons/yan-wang-2"
+
+[[hosts]]
+host = "xiucheng.org"
+use = "live"
+purpose = "Exact owned homepage linked by an official HIT computing profile whose body contains only this link; inspect own faculty appointment and actual years, respecting robots and refusal policy."
+probe = "https://xiucheng.org/"

@@ -3821,5 +3821,91 @@
   "changed_source_observations": 42,
   "checked_source_observations": 178,
   "rule": "Resolve relative profile links against each archived original URL, matching native listing_rows and census_build. Preserve profile_as_listed, source name, SHA and quote. This URL normalization supplies no candidate bibliographic binding, new appointment or person merge."
- }
+ },
+ "native_pi_merges": [
+  {
+   "canonical": "高岩",
+   "aliases": [
+    "高岩（计算学部）"
+   ],
+   "reviewed_by": "codex-hit-stage2-20261128",
+   "reviewed_on": "2026-11-28",
+   "why": "The existing native row is a2026-only CS faculty-list and doctoral-supervisor-list identity, not an older teacher. The same-year full official directory has exactly one Computing account with this written name, whose own current profile supplies the matching Computing faculty/doctoral role. Other departments namesakes remain distinct. This source-specific roster-to-profile correspondence reuses the existing PI and does not merge names globally or add appointment years. The current own profile explicitly prints the exact ORCID already present in the native reviewed DBLP identity46/3479-31, independently confirming the bioinformatics person. ORCID is observed for census correspondence only; no new author anchor is created.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20260410090109id_/https://cs.hit.edu.cn/jsml/list.htm",
+     "sha256": "1ba5810b494a0d41e7847659b8d9555aa20b4690906e9de04cc1226a89d9b79d",
+     "quote": "高岩",
+     "kind": "dept_listing:CS",
+     "observed": "20260410090109",
+     "rank_as_listed": "教师",
+     "rank": "other",
+     "slot": "CS current faculty"
+    },
+    {
+     "kind": "advises_phd",
+     "url": "https://cs.hit.edu.cn/22195/list.htm",
+     "sha256": "e398eab8e05c043d2556c29ed61ddbdc6b9d0897640f1991f3e5b0909d3f746d",
+     "quote": "姜京池 高岩",
+     "observed": "2026-11-18",
+     "role": "doctoral supervisor (博士生导师), 计算机科学与技术学科"
+    },
+    {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=9ebd92e545d64fe2ba2200f4600a9bf8&versionId=onlineVersion",
+     "sha256": "31499d244142946cda3de4ed842063ba3c697fc0d991abb18c378a29159ee15a",
+     "observed": "2026-11-28T17:08:13",
+     "quote": "高岩，博士，哈尔滨工业大学计算学部教授、博士生导师"
+    },
+    {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=9ebd92e545d64fe2ba2200f4600a9bf8&versionId=onlineVersion",
+     "sha256": "31499d244142946cda3de4ed842063ba3c697fc0d991abb18c378a29159ee15a",
+     "observed": "2026-11-28T17:08:13",
+     "quote": "https://orcid.org/0000-0003-3814-5750"
+    }
+   ],
+   "person_ids": [
+    "hit_fac_name-490a2394efe800ec85ab3abc",
+    "hit_fac_profile_9ebd92e545d64fe2ba2200f4600a9bf8"
+   ]
+  },
+  {
+   "canonical": "王岩",
+   "aliases": [
+    "王岩（计算学部）"
+   ],
+   "reviewed_by": "codex-hit-stage2-20261128",
+   "reviewed_on": "2026-11-28",
+   "why": "The existing native row is a2026-only CS faculty-list and doctoral-supervisor-list identity, not an older teacher. The same-year full official directory has exactly one Computing account with this written name, whose own current profile supplies the matching Computing faculty/doctoral role. Other departments namesakes remain distinct. This source-specific roster-to-profile correspondence reuses the existing PI and does not merge names globally or add appointment years.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20260410090109id_/https://cs.hit.edu.cn/jsml/list.htm",
+     "sha256": "1ba5810b494a0d41e7847659b8d9555aa20b4690906e9de04cc1226a89d9b79d",
+     "quote": "王岩",
+     "kind": "dept_listing:CS",
+     "observed": "20260410090109",
+     "rank_as_listed": "教师",
+     "rank": "other",
+     "slot": "CS current faculty"
+    },
+    {
+     "kind": "advises_phd",
+     "url": "https://cs.hit.edu.cn/22195/list.htm",
+     "sha256": "e398eab8e05c043d2556c29ed61ddbdc6b9d0897640f1991f3e5b0909d3f746d",
+     "quote": "李宁 王岩",
+     "observed": "2026-11-18",
+     "role": "doctoral supervisor (博士生导师), 计算机科学与技术学科"
+    },
+    {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=adf2e2c650624bf4bd44a64b070fa25b&versionId=onlineVersion",
+     "sha256": "34f07827f5ff84acd17bbc5882ef202b0fbb5b1b70a11f7ebea431729d488898",
+     "observed": "2026-11-28T12:56:12",
+     "quote": "研究员，博士生导师。"
+    }
+   ],
+   "person_ids": [
+    "hit_fac_name-cce07af0c5bf0f474ad3a5d5",
+    "hit_fac_profile_adf2e2c650624bf4bd44a64b070fa25b"
+   ]
+  }
+ ]
 }
