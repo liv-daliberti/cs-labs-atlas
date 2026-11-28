@@ -97,3 +97,34 @@ def test_qualified_primary_identity_keeps_source_forms_without_native_name_merge
     grouped, _ = merge_census_rows(native, {}, Counter())
     assert len(grouped) == 2
     assert grouped['Yi Li [SPMS]'][0]['dblp'] == []
+
+
+@pytest.mark.parametrize('names', [
+    ('张宇（计算机科学与技术学院）', '张宇（网络空间安全学院）'),
+    ('张宇 / Computing Shenzhen', '张宇 / Security Shenzhen'),
+])
+def test_qualified_cjk_faculty_do_not_merge_by_stripped_name_or_nickname(names):
+    from collections import Counter
+    from pihier.census import merge_census_rows
+
+    rows = [dict(name=name, actual_name='张宇', aliases=['张宇', 'Yu Zhang'], is_pi=True,
+                 collection_person_id=person, profile_url=profile, dblp=[])
+            for name, person, profile in zip(names, ['first', 'second'],
+                                             ['https://faculty.example/yzhang', 'https://faculty.example/zhangyu'])]
+    grouped, nicknames = merge_census_rows(rows, {}, Counter())
+    assert len(grouped) == 2
+    assert {r['collection_person_id'] for group in grouped.values() for r in group} == {'first', 'second'}
+    assert nicknames == []
+
+
+def test_qualified_cjk_source_name_still_joins_same_primary_profile():
+    from collections import Counter
+    from pihier.census import merge_census_rows
+
+    rows = [dict(name='张宇', is_pi=True, profile_url='https://faculty.example/yzhang', dblp=[]),
+            dict(name='张宇（计算机科学与技术学院）', actual_name='张宇', is_pi=True,
+                 profile_url='https://faculty.example/yzhang', dblp=[])]
+    grouped, nicknames = merge_census_rows(rows, {}, Counter())
+    assert len(grouped) == 1
+    assert sum(map(len, grouped.values())) == 2
+    assert nicknames == []

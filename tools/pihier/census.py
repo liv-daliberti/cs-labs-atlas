@@ -125,14 +125,16 @@ def merge_census_rows(census, ov, n, reviewed_merges=()):
         personal = nosuffix(t)
         suffix = tuple(t[len(personal):])
         nk = 'name:' + ' '.join(t) if t else None  # an empty token set never identifies a person
-        if literal_cjk_name(x['name']):
+        source_cjk_name = literal_cjk_name(x.get('actual_name')) or literal_cjk_name(x['name'])
+        if source_cjk_name:
             # Same written CJK names can be different faculty. Only the same profile or an explicit person/PID joins rows.
+            # A qualified display name is not a new Roman name: toks() drops parenthetical unit labels.
             profile = (x.get('profile_url') or '').rstrip('/')
-            nk = nk + ':profile:' + profile if profile else None
+            nk = 'name:' + source_cjk_name + ':profile:' + profile if profile else None
         reviewed_key = ('reviewed_person:' + canonical_for[x['name']]) if x['name'] in canonical_for else None
         anchors = [reviewed_key, *dblp_of(x), x.get('collection_person_id'), nk]
         k = next((first[q] for q in anchors if q and q in first), None)
-        if not k and len(personal) >= 2:  # A generational suffix is not a family name; conflicting explicit generations stay separate.
+        if not k and not source_cjk_name and len(personal) >= 2:  # A generational suffix is not a family name; conflicting explicit generations stay separate.
             k = next((k_ for g_, k_, suffix_ in by_family[personal[-1]]
                       if (g_ == personal[0] or nick_ok(g_, personal[0]))
                       and not (suffix and suffix_ and suffix != suffix_)), None)
@@ -145,7 +147,7 @@ def merge_census_rows(census, ov, n, reviewed_merges=()):
         for q in anchors:
             if q:
                 first.setdefault(q, k)
-        if len(personal) >= 2:
+        if not source_cjk_name and len(personal) >= 2:
             by_family[personal[-1]].append((personal[0], k, suffix))
         merged[k].append(x)
     for group in merged.values():
