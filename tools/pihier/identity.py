@@ -341,7 +341,8 @@ def apply_dump(pis, dump, dblp_doi, dblp_title, n, school=None, excluded_pids=No
                 p.pop('dblpSignal', None)
                 dblp_doi[p['pi']].clear(); dblp_title[p['pi']].clear()  # the namesake's cached records anchored nothing of the PI's
                 n['dblp_name_only_held'] += 1
-                policy_held.add(p['pi'])
+                if propose_only:
+                    policy_held.add(p['pi'])
     for p in pis:
         if not p['dblp'] and p['pi'] not in policy_held:
             c_ = {q for n_ in p['names'] for q in DN.get(' '.join(toks(n_)), [])
