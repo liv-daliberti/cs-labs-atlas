@@ -291,6 +291,12 @@ def apply_dump(pis, dump, dblp_doi, dblp_title, n, school=None, excluded_pids=No
     drop an id, a PI still without one takes the unique person of exactly that name (no disambiguation record), every
     record anchors by DOI and title, and the person's ORCIDs join the PI's."""
     pis = [p for p in pis if not p.get('identityHold')]
+    import school_config as SC
+    try:
+        propose_only = bool(school and (SC.get(school).get('identity') or {}).get('name_only') == 'propose')
+    except KeyError:
+        propose_only = False
+    policy_held = set()
     excluded_pids = excluded_pids or {}
     excluded_orcids = excluded_orcids or {}
     for p in pis:
@@ -322,23 +328,30 @@ def apply_dump(pis, dump, dblp_doi, dblp_title, n, school=None, excluded_pids=No
         if p.get('dblpBasis') == CACHED and p['dblp'] and school:
             q = p['dblp'][0]
             sig = school_signal(DP[q], school) if q in DP else None
-            if sig:
+            if sig and not propose_only:
                 p['dblpSignal'] = dict(kind=sig[0], quote=sig[1])
-            elif q in DP and (k_ := colleague_records(DP[q], colleagues)) >= NAME_ONLY_MIN_COLLEAGUE_RECORDS:
+            elif not propose_only and q in DP and (k_ := colleague_records(DP[q], colleagues)) >= NAME_ONLY_MIN_COLLEAGUE_RECORDS:
                 p['dblpSignal'] = dict(kind='colleague_records', quote=f"{k_} 2016-2026 records co-written with the school's other PIs")
             else:
-                p['dblpHeld'] = [dict(pid=q, why='name only: the record carries no school affiliation or homepage and fewer than '
+                p['dblpHeld'] = [dict(pid=q, why='charter identity policy: name-only DBLP inference is a proposal, not an identifier binding'
+                                      if propose_only else 'name only: the record carries no school affiliation or homepage and fewer than '
                                       f'{NAME_ONLY_MIN_COLLEAGUE_RECORDS} records with the school\'s other PIs'
                                       + ('' if q in DP else ' (the person is not in the DBLP dump)'))]
                 p['dblp'] = []; p.pop('dblpBasis')
+                p.pop('dblpSignal', None)
                 dblp_doi[p['pi']].clear(); dblp_title[p['pi']].clear()  # the namesake's cached records anchored nothing of the PI's
                 n['dblp_name_only_held'] += 1
+                policy_held.add(p['pi'])
     for p in pis:
-        if not p['dblp']:
+        if not p['dblp'] and p['pi'] not in policy_held:
             c_ = {q for n_ in p['names'] for q in DN.get(' '.join(toks(n_)), [])
                   if q.rstrip('/') not in excluded_pids.get(p['pi'], set())}
             if len(c_) == 1 and not any(DP[q].get('disambiguation') for q in c_):
                 q = next(iter(c_))
+                if propose_only:
+                    p['dblpHeld'] = [dict(pid=q, why='charter identity policy: name-only DBLP inference is a proposal, not an identifier binding')]
+                    n['dblp_name_only_held'] += 1
+                    continue
                 sig = school_signal(DP[q], school) if school else ('unchecked', None)
                 if sig:
                     signal = None if sig[0] == 'unchecked' else dict(kind=sig[0], quote=sig[1])
