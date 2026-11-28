@@ -2,6 +2,8 @@
 
 Measured 2026-11-28T11:38:04.999216+00:00 through 2026-11-28T07:32:30.521670-05:00. Code: `7e2946411f56126053cfd73c8fb85b6495b83903`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261127T035227Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json.
 
+UIUC stage 2 refreshed on 2026-11-28: **pass, 0 open** after a fixed 50-row independent audit (49 pass; one omission repaired). Other measurements retain their recorded dates. The native PI count awaits the stage-3 rebuild for the newly admitted historical PI.
+
 | # | School | Score | PIs | PIs w/ students | PIs w/ papers | Lab homes & websites (PIs done) | Copies | Live | Gates passed | Gates failing (open items) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | EPFL | 91.4 | 174 | 100.0% | 98.9% | 100% (180/180) | 76% | ✅ | 0–5, 8 | 6 (1), 7 (1), 9 (5) |
@@ -26,8 +28,8 @@ Measured 2026-11-28T11:38:04.999216+00:00 through 2026-11-28T07:32:30.521670-05:
 | 20 | Virginia Tech | 64.6 | 141 | 55.3% | 95.7% | 66% (93/141) | 56% | ✅ | 0–2, 4, 8 | 3 (51), 5 (1), 6 (3), 7 (2), 9 (3) |
 | 21 | Cornell | 57.2 | 239 | 46.9% | 65.3% | 66% (157/239) | 70% | ✅ | 0–2, 4, 8 | 3 (89), 5 (121), 6 (7), 7 (3), 9 (4) |
 | 22 | UMD | 57.2 | 99 | 14.1% | 97.0% | 100% (99/99) | 16% | ✅ | 0–1, 3–5, 8 | 2 (432), 6 (7), 7 (3), 9 (1) |
-| 23 | WashU | 56.9 | 70 | 48.6% | 94.3% | 47% (33/70) | 60% | ✅ | 0–1, 4, 8 | 2 (94), 3 (40), 5 (8), 6 (3), 7 (3), 9 (6) |
-| 24 | UIUC | 55.0 | 370 | 34.1% | 72.4% | 94% (349/370) | 55% | ✅ | 0–1, 8 | 2 (614), 3 (22), 4 (102), 5 (198), 6 (6), 7 (3), 9 (1) |
+| 23 | UIUC | 57.0 | 370 | 34.1% | 72.4% | 94% (349/370) | 55% | ✅ | 0–2, 8 | 3 (22), 4 (102), 5 (198), 6 (6), 7 (3), 9 (1) |
+| 24 | WashU | 56.9 | 70 | 48.6% | 94.3% | 47% (33/70) | 60% | ✅ | 0–1, 4, 8 | 2 (94), 3 (40), 5 (8), 6 (3), 7 (3), 9 (6) |
 | 25 | NUS | 54.8 | 140 | 7.9% | 98.6% | 81% (114/140) | 65% | ✅ | 0–1, 4–5, 8 | 2 (34), 3 (27), 6 (7), 7 (2), 9 (1) |
 | 26 | ETH Zurich | 53.3 | 210 | 3.3% | 97.1% | 100% (210/210) | 9% | ✅ | 0–4, 8 | 5 (5), 6 (7), 7 (3), 9 (4) |
 | 27 | CUHK | 51.0 | 127 | 0.0% | 99.2% | 87% (110/127) | 58% | ✅ | 0–2, 8 | 3 (18), 4 (56), 5 (1), 6 (7), 7 (1), 9 (1) |
