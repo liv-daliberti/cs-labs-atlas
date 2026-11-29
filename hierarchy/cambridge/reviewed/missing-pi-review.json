@@ -1,0 +1,76 @@
+{
+ "reviewed": "2026-11-28",
+ "rule": "Source-proven non-person fragments in the native listed-not-in-census output; preserve actual people and PI decisions separately.",
+ "captures": "Native retained listings-captures.sqlite originals, with literal whitespace-collapsed quotes and rehashed raw bytes.",
+ "decisions": [
+  {
+   "name": "Industrial Departmental Visitor",
+   "decision": "not_a_person",
+   "reason": "This is the preceding Andrew Rice role label, followed by the separate Martin Richards (emeritus) person row. It is not a person name. Martin Richards is separately present in the native census with is_pi false; this correction changes no actual person’s PI status.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20250403041239id_/https://www.cst.cam.ac.uk/people/directory",
+     "sha256": "847b2df11340ef3e0e8af759503f2f4a9a81e53e5ee1f905911bfe910002b7ac",
+     "quote": "Industrial Departmental Visitor Martin Richards (emeritus)",
+     "observed": "2025-04-03",
+     "source_status": 200
+    }
+   ],
+   "reviewed_by": "codex-cam-umd-mich-stage2-20261128",
+   "reviewed_on": "2026-11-28"
+  },
+  {
+   "name": "MPhil ACS",
+   "decision": "not_a_person",
+   "reason": "This is the navigation label for the MPhil in Advanced Computer Science course. The separate Lecturer index navigation item was concatenated into a false person/title pair. It identifies no individual.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20200926223913id_/https://www.cl.cam.ac.uk/people/academic.html",
+     "sha256": "b91ab424a8721b8fac3e9eb2ea662c4e115113e0d45bd745761d16927fa07ef0",
+     "quote": "MPhil ACS Overview Modules PhD applications",
+     "observed": "2020-09-26",
+     "source_status": 200
+    }
+   ],
+   "reviewed_by": "codex-cam-umd-mich-stage2-20261128",
+   "reviewed_on": "2026-11-28"
+  },
+  {
+   "name": "essional Services Staff",
+   "decision": "not_a_person",
+   "reason": "This is Professional Services Staff after the legacy scanner strips Prof as a name honorific. The scanner then borrows Dean Dodds or Ken Moody from the next row as a title. The retained original distinguishes the category and actual person rows; Ken Moody already exists separately in the census with is_pi false.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20230924071405id_/https://www.cst.cam.ac.uk/people/directory",
+     "sha256": "0ad13bd9c34fa9282be85b2308dc7c16072221c547bfb3bdb2281b4e5c7bc924",
+     "quote": "Professional Services Staff Dean Dodds",
+     "observed": "2023-09-24",
+     "source_status": 200
+    },
+    {
+     "url": "https://web.archive.org/web/20240420223507id_/https://www.cst.cam.ac.uk/people/directory",
+     "sha256": "ea46a107c791ebd7dd6b4e55c8f6ea2839ce71e887a38e824dcfb967fe2afdb2",
+     "quote": "Professional Services Staff Dean Dodds",
+     "observed": "2024-04-20",
+     "source_status": 200
+    },
+    {
+     "url": "https://web.archive.org/web/20251007114557id_/https://www.cst.cam.ac.uk/people/directory",
+     "sha256": "5f76c1ca869e4ab2e77b5f31888d9a45357e7eb0cae4d444312f7d89b88831a4",
+     "quote": "Professional Services Staff Ken Moody (emeritus)",
+     "observed": "2025-10-07",
+     "source_status": 200
+    },
+    {
+     "url": "https://web.archive.org/web/20260401071810id_/https://www.cst.cam.ac.uk/people/directory",
+     "sha256": "41679ca5e1942ac0096cb28af03dc0c67c11e5b9326ed68800dbe77697b73746",
+     "quote": "Professional Services Staff Ken Moody (emeritus)",
+     "observed": "2026-04-01",
+     "source_status": 200
+    }
+   ],
+   "reviewed_by": "codex-cam-umd-mich-stage2-20261128",
+   "reviewed_on": "2026-11-28"
+  }
+ ]
+}
