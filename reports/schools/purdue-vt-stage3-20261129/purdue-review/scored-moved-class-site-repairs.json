@@ -1,0 +1,102 @@
+{
+  "school": "purdue",
+  "sites": [
+    {
+      "pi": "Petros S. Drineas",
+      "url": "https://www.cs.purdue.edu/homes/pdrineas/",
+      "sha256": "21040d4077383337750524befe63d57f4d0bc064ab3891fd4af0e5349e2b780c",
+      "name_quote": "Petros Drineas",
+      "tie_quote": "Professor and Head, Department of Computer Science , Purdue University",
+      "kind": "pi_homepage",
+      "why": "Exact original captured complete owned Purdue homepage names the PI and present Purdue appointment. It supersedes the stale or expired external destination; no appointment end is inferred from a redirect."
+    },
+    {
+      "pi": "Jeremiah M. Blocki",
+      "url": "https://www.cs.purdue.edu/homes/jblocki/",
+      "sha256": "35f50c7481670a71d15c47e55cfa01612a76de454873d2b7694d545b2b55bb2b",
+      "name_quote": "Jeremiah Blocki",
+      "tie_quote": "Associate Professor Department of Computer Science Purdue University",
+      "kind": "pi_homepage",
+      "why": "Exact original captured complete owned Purdue homepage names the PI and present Purdue appointment. It supersedes the stale or expired external destination; no appointment end is inferred from a redirect."
+    }
+  ],
+  "bounded_outcomes": [
+    {
+      "pi": "Mathias Payer",
+      "reason_code": "site_at_other_institution",
+      "sources": [
+        {
+          "url": "https://nebelwelt.net/",
+          "sha256": "37d1f877f5927779a76c417bc4be3d0af4f4a49043fd03a9d0c4bb949dddaef2",
+          "quote": "Mathias joined EPFL in 2018, received tenure in 2021, and was promoted to full in 2026."
+        },
+        {
+          "url": "https://www.cs.purdue.edu/people/faculty/mpayer",
+          "sha256": "fe575796db75533a480f80156e3d5a9f431ffb697426c9c62dbd8a337f77ed47",
+          "quote": "Mathias Payer is a security researcher and an assistant professor at the EPFL school of computer and communication sciences (IC) , and adjunct associate professor at Purdue, leading the HexHive group"
+        }
+      ],
+      "why": "The current owned biography identifies his EPFL professorship and EPFL lab. The separately captured Purdue CS profile also states a Purdue adjunct associate professorship; preserve that source-dated appointment without converting it to an asserted2026current appointment or an end date. The held current lab is at EPFL. A redirect is not proof that every Purdue appointment ended, and no global absence is claimed."
+    },
+    {
+      "pi": "David Whittinghill",
+      "reason_code": "no_web_presence_found",
+      "sources": [
+        {
+          "url": "http://www.gamesinnovation.org/robots.txt",
+          "sha256": "bcafe3f6990dcddb5ed3c9526546d2d2361b8198fdd4a52bc092c28905878d2e",
+          "quote": "Lele189 | Koleksi Fantasy Games Paling Seru, Pengalaman Tak Terlupakan"
+        },
+        {
+          "url": "https://polytechnic.purdue.edu/profile/davewhit",
+          "sha256": "de1de278df35207a659794d797ac1ea3d84bda4ffe38b68d78844c6e44cc71e9",
+          "quote": "Games Innovation Laboratory"
+        },
+        {
+          "url": "https://polytechnic.purdue.edu/academic-areas/acc/directory",
+          "sha256": "0aefeed7fbbb0310eca76c6e860b575a062d2291557b165198afb6ba6c2a98af",
+          "quote": "David Whittinghill Associate Professor (West Lafayette)"
+        }
+      ],
+      "why": "The named official Purdue profile links Games Innovation Laboratory, but its captured target now serves unrelated Lele189 commercial-game content without PI or Purdue ownership. The current named ACC faculty roster still lists David Whittinghill in West Lafayette. No eligible owned home was established from these recorded sources; the HTTP/www normalization is not another institution or evidence that he left Purdue. No global website or archive-absence claim is made."
+    },
+    {
+      "pi": "Lu Su",
+      "reason_code": "host_access_blocked",
+      "sources": [
+        {
+          "sha256": "6d06d045bb2568fd0e12cac1a2724075cd6eb972afd6673e20c1ce9be5d3278b",
+          "quote": "Lu Su Associate Professor of Electrical and Computer Engineering",
+          "url": "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=246660"
+        },
+        {
+          "sha256": "2b996eaa42c4b8e2295d86c41c8e01dd8193a8fa668683f8762bda3f2223299b",
+          "quote": "I have moved to Purdue University, please visit my new home page here",
+          "url": "https://cse.buffalo.edu/~lusu/"
+        }
+      ],
+      "access_urls": [
+        "https://engineering.purdue.edu/~lusu/"
+      ],
+      "why": "The complete Buffalo-hosted source explicitly says Lu Su moved TO Purdue and links a new home; the official named Purdue ECE profile independently lists his Purdue appointment and exact homepage target. The collection guard did not read that target because of a recorded prior host refusal. This is a bounded access outcome, not evidence of departure, lack of website, or archive absence. Guard receipt 2026-11-29T19:01:24+00:00: previous-host-refusal-no-retry."
+    },
+    {
+      "pi": "J. George Shanthikumar",
+      "reason_code": "host_access_blocked",
+      "sources": [
+        {
+          "sha256": "94ebaa7a476ab0e5ca612bc4adaad5402834f5b26d0c52431dfbce3aef5770d5",
+          "quote": "J.George Shanthikumar Richard E. Dauch Distinguished Chair in Manufacturing and Operations Mgmt Supply Chain and Operations Management",
+          "url": "https://business.purdue.edu/directory/view.php?FacAreaList=58&search=FacArea"
+        }
+      ],
+      "access_urls": [
+        "http://web.ics.purdue.edu/~jshanthi"
+      ],
+      "why": "The complete named Purdue Business faculty card literally links this owned-homepage target. The collection guard returned robots-disallowed and did not read it. The separately retained Berkeley emeritus profile is not evidence that he left Purdue or that a Purdue homepage does not exist. This is the exact bounded access outcome only; no archive absence is asserted. Guard receipt 2026-11-29T19:01:24+00:00: robots-disallowed."
+    }
+  ],
+  "remaining_exact_target_queue": "scored-class-exact-target-queue.jsonl",
+  "fetched": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/site-fetch/fetched-purdue.jsonl",
+  "precondition": "Original firstscored receipts preserved52361b4b+c0675f5a; parent authors source decisions; reviewer does not edit register."
+}
