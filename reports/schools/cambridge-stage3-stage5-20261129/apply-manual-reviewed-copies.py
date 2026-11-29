@@ -97,7 +97,9 @@ def named_byline_guard(item, approval):
         for original in originals:
             path = bound_file(original['retained_original_path'], original['source_sha256'])
             assert original['http_status'] == 200
-            assert '/people/zy317' in path.read_text()
+            original_bytes = path.read_bytes()
+            decoded_original = gzip.decompress(original_bytes) if original_bytes.startswith(b'\x1f\x8b') else original_bytes
+            assert b'/people/zy317' in decoded_original
         used.append(variant)
     assert len(used) == len(variants), 'Unused byline approval is not permitted'
     return actual
