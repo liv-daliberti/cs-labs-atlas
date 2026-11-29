@@ -6,11 +6,21 @@ from pathlib import Path
 
 import atlas_paths as P
 import atlas_pipeline as AP
+import overlay_root as O
 
 p = argparse.ArgumentParser(description=__doc__)
 p.add_argument('phase', choices=['identity', 'native'])
 p.add_argument('--test-only', action='store_true')
 a = p.parse_args()
+# Large mutable raw files can remain symlinks even under --private. Refuse a
+# producer until every mutable slot and every output actually resolves privately.
+assert P.overlay_main() is not None
+for name in list(O.MUTABLE_RAW) + ['pis.json', 'students.json', 'lab_papers.jsonl.gz',
+        'student_papers.jsonl.gz', 'report.json', 'copies.json', 'census-faculty.json',
+        'collection.json.gz', 'listings.json', 'dblp-ids.json', 'dblp-dump-persons-school.json.gz',
+        'dblp-dump-pages-school.json.gz']:
+    candidate = P.data(name, 'cambridge')
+    assert not candidate.exists() or candidate.resolve().is_relative_to(P.CODE.resolve()), name
 repo = Path.cwd()
 commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip()
 if a.phase == 'identity':
