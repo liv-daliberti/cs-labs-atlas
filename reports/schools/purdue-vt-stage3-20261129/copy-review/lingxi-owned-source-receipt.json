@@ -1,0 +1,120 @@
+{
+  "kind": "read_only_source_receipt_search_and_job_diagnosis_not_audit",
+  "reviewer": "codex-purdue-campus-second-look-1129",
+  "checked_utc": "2026-11-29T17:30:09.923605+00:00",
+  "school": "purdue",
+  "name": "Lingxi Li",
+  "requested_url": "https://web.ics.purdue.edu/~li2317/",
+  "served_byte_receipt_obtained": false,
+  "original_sha256": null,
+  "limitation": "No original body was found in registered/current/previous Purdue capture stores. The sole owned-page capture row records robots-disallowed. Parsed/indexed web evidence cannot be represented as an original served-byte SHA. No direct request or policy bypass was attempted.",
+  "store_inventory": [
+    {
+      "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+      "exists": true,
+      "matches": 1
+    },
+    {
+      "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/pi-works.sqlite",
+      "exists": true,
+      "matches": 0
+    },
+    {
+      "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/openalex-sweep.sqlite",
+      "exists": true,
+      "matches": 0
+    },
+    {
+      "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/cs-related-captures.sqlite",
+      "exists": true,
+      "matches": 0
+    },
+    {
+      "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/school-captures.sqlite",
+      "exists": true,
+      "matches": 0
+    },
+    {
+      "store": "/n/fs/resemble/homogenizing-science/scratch/top25-goal-1107/purdue-s2-1116/overlay/hierarchy/purdue/raw/school-captures.sqlite",
+      "exists": true,
+      "matches": 0
+    },
+    {
+      "store": "/n/fs/resemble/homogenizing-science/archive/research-history/shared/websites-c/purdue.sqlite",
+      "exists": true,
+      "matches": 0
+    },
+    {
+      "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/site-fetch/captures-purdue.sqlite",
+      "exists": true,
+      "matches": 0
+    },
+    {
+      "store": "/n/fs/resemble/homogenizing-science/scratch/websites-b/captures-purdue.sqlite",
+      "exists": false,
+      "matches": 0
+    },
+    {
+      "store": "/n/fs/resemble/homogenizing-science/scratch/own-pages/wayback-captures-purdue-websites.sqlite",
+      "exists": false,
+      "matches": 0
+    }
+  ],
+  "owned_page_matches": [
+    {
+      "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+      "table": "captures",
+      "record": {
+        "id": 1249,
+        "url": "https://web.ics.purdue.edu/~li2317/",
+        "final_url": null,
+        "capture_url": null,
+        "fetched_at": "2026-11-18T01:14:48+00:00",
+        "status": null,
+        "sha256": null,
+        "content_type": null,
+        "error": "robots-disallowed",
+        "copied_from": null
+      },
+      "body_present": false
+    }
+  ],
+  "positive_owned_page_observation": {
+    "source_url": "https://web.ics.purdue.edu/~li2317/",
+    "source_type": "prior independent parsed primary-page read on 2026-11-29; original bytes unavailable",
+    "original_sha256": null,
+    "short_literal_labels": [
+      "Lingxi Li",
+      "Professor",
+      "Mailing address (West Lafayette campus):",
+      "Mailing address (Indianapolis campus):",
+      "Current Students:"
+    ],
+    "finding": "The individual professor header gives an MSEE mailing address in West Lafayette and SL-164J in Indianapolis; these belong to the named header rather than generic site navigation. The page lists current PhD students Zhitong He, Shokouh Shalil Ahmadi and Sheetal Prasanna, plus explicit co-advising of Siwen Yang and Guanxiao Li.",
+    "inference_limit": "Positive dual-campus mailing and own-advising observations; not proof that the campus tenure home is exclusively West Lafayette. Preserve the concurrent-campus ambiguity."
+  },
+  "alternative_positive_primary_source": {
+    "url": "https://engineering.purdue.edu/Engr/People/Awards/external-award-winners/external-award-winners-2025?action=view_person&block_id=people_list_2025-12-01-13-50-05-166&group_id=328783&profile_id=profile_setting_000&resource_id=296655",
+    "original_sha256": null,
+    "observation": "Independent primary indexed text attaches Campus West Lafayette to Lingxi Li’s named professor record, email and photo; this is person-specific metadata. Direct opening is unavailable. Existing engineering-host restrictions must still be respected.",
+    "next_action": "Obtain a durable receipt only through the existing policy-aware source queue or an already stored original; do not use unrestricted direct fetching."
+  },
+  "source_job_failure": {
+    "job_id": "32641248",
+    "job_name": "purdue-vt-site-sources",
+    "state": "FAILED",
+    "exit_code": "1:0",
+    "elapsed": "00:00:03",
+    "snapshot_commit": "7bad87899d9083584370479254900a731c593a3a",
+    "script": "reports/schools/purdue-vt-stage3-20261129/prepare-sites.slurm",
+    "log": "hierarchy/logs/purdue-vt-site-sources-32641248.out",
+    "log_sha256": "7f79c4c898caac52bd73ef5ad5ad0b427002f8c29007a0096bb3350a62a8cd8b",
+    "exact_failure": "/var/spool/slurmd/job32641248/slurm_script: line 14: CS_WEBSITES_DIR: set private source queue directory",
+    "cause": "The required private queue-directory environment variable CS_WEBSITES_DIR was unset. Shell parameter validation failed before person_fetch.py started.",
+    "impact": "No source URL fetch or stage test was attempted by this job.",
+    "parent_repair": "Root should export SCHOOL=purdue and CS_WEBSITES_DIR to the intended private queue directory, preserve all intentional private data-root slots, preflight and resubmit the existing script. The reviewed person_fetch.py enforces robots, pacing, host refusals and charter policy.",
+    "intended_task_queue": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/site-fetch",
+    "queue_exists": true
+  },
+  "writes": "This report only. No capture store, queue, source decision, catalog, audit draw, test or gate changed."
+}

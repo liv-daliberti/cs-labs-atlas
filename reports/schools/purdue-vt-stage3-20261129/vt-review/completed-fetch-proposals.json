@@ -1,0 +1,1176 @@
+{
+  "school": "vt",
+  "reviewer": "codex-vt-stage3-independent-1129",
+  "mode": "independent preparation proposals only; no audit draw, scored verdict, or Stage 3 gate",
+  "counts": {
+    "fetches": 46,
+    "successful_fetch_records": 26,
+    "verified_successful_sources_in_original_batch": 23,
+    "reviewed_cases": 23,
+    "actions": {
+      "accept_vt_personal_homepage": 5,
+      "accept_named_redirect_target": 1,
+      "pi_left_school_site_moved": 9,
+      "accept_existing_named_shortvita": 1,
+      "replace_unnamed_initiative_with_personal_homepage": 1,
+      "accept_vt_emeritus_personal_homepage": 1,
+      "replace_visit_page_with_owned_homepage": 1,
+      "bounded_profile_only_outcome": 2,
+      "follow_literal_named_lab": 1,
+      "accept_named_vt_lab": 1
+    },
+    "recorded_unsuccessful_fetches": 20,
+    "remaining_literal_source_leads": 1
+  },
+  "cases": [
+    {
+      "pi": "Ing-Ray Chen",
+      "proposed_action": "accept_vt_personal_homepage",
+      "source": {
+        "url": "https://people.cs.vt.edu/~irchen/",
+        "sha256": "eac9c8cc3b90faf3e3145eface1231f436edd70a69ac68d2418f2b1c28a83ea9",
+        "fetched_at": "2026-11-29T17:03:45+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/eac9c8cc3b90faf3e3145eface1231f436edd70a69ac68d2418f2b1c28a83ea9.txt",
+        "title": "Home Page of Ing-Ray Chen"
+      },
+      "literal_quotes": [
+        "Ing-Ray Chen Department of Computer Science Virginia Tech (Virginia Polytechnic Institute and State University)"
+      ],
+      "explanation": ""
+    },
+    {
+      "pi": "Dennis Kafura",
+      "proposed_action": "accept_vt_personal_homepage",
+      "source": {
+        "url": "https://people.cs.vt.edu/kafura/",
+        "sha256": "0117b2cf41bcfd61a2fa3edebe0f8c0e0f760594e5ad32377187340304034e87",
+        "fetched_at": "2026-11-29T17:03:47+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/0117b2cf41bcfd61a2fa3edebe0f8c0e0f760594e5ad32377187340304034e87.txt",
+        "title": "Dennis Kafura"
+      },
+      "literal_quotes": [
+        "Dennis Kafura Professor Emeritus (540)231-9195 (CS Office) kafura@cs.vt.edu"
+      ],
+      "explanation": "Own named people.cs.vt.edu academic account and current CS-office institutional contact bind the page to VT. Purdue occurs under Education, not appointment."
+    },
+    {
+      "pi": "Deborah Tatar",
+      "proposed_action": "accept_named_redirect_target",
+      "source": {
+        "url": "http://thirdlab.cs.vt.edu/people/deborah-tatar/",
+        "sha256": "128c4ee66601be59f014f00e1c001a21a910fad4d95e3be2ec0d4ed8c4577630",
+        "fetched_at": "2026-11-10T17:03:24",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+        "table": "live",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/128c4ee66601be59f014f00e1c001a21a910fad4d95e3be2ec0d4ed8c4577630.txt",
+        "title": "Deborah Tatar |"
+      },
+      "literal_quotes": [
+        "Deborah Tatar is pursuing a “research active” retirement, enjoying the title of Emerita Professor of Computer Science and, by courtesy, Psychology at Virginia Tech"
+      ],
+      "explanation": "Fetched /dtatar/ is only a redirect stub. Select this already cached substantive named target.",
+      "redirect_source": {
+        "url": "https://people.cs.vt.edu/dtatar/",
+        "sha256": "6459e1b278b431feb6f657e67d0ff2ad7b7346657d0187e3eb73abb9bd0be822",
+        "fetched_at": "2026-11-29T17:03:51+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/6459e1b278b431feb6f657e67d0ff2ad7b7346657d0187e3eb73abb9bd0be822.txt",
+        "title": "Page Redirection"
+      },
+      "redirect_literal_href": "http://thirdlab.cs.vt.edu/people/deborah-tatar/",
+      "home_followup": {
+        "ordered_departments": [
+          "Computer Science",
+          "Psychology"
+        ],
+        "basis": "first_listed_site",
+        "primary_stated": false,
+        "note": "Add evidenced courtesy Psychology; source says emerita and research-active retirement. Do not infer new appointment dates."
+      }
+    },
+    {
+      "pi": "Bert Huang",
+      "proposed_action": "pi_left_school_site_moved",
+      "source": {
+        "url": "https://people.cs.vt.edu/~bhuang/",
+        "sha256": "4c3a05eabaac295218964b907a9ba47b5149eecf1c368e2eec72447685bddf19",
+        "fetched_at": "2026-11-29T17:03:54+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/4c3a05eabaac295218964b907a9ba47b5149eecf1c368e2eec72447685bddf19.txt",
+        "title": "Bert Huang"
+      },
+      "literal_quotes": [
+        "Since I've moved institutions, I'm no longer keeping my homepage on Virginia Tech servers.",
+        "Bert Huang Assistant Professor of Computer Science bert@cs.tufts.edu",
+        "I will soon be an assistant professor in the Tufts University Department of Computer Science and the Data Intensive Studies Center."
+      ],
+      "explanation": ""
+    },
+    {
+      "pi": "Changhee Jung",
+      "proposed_action": "pi_left_school_site_moved",
+      "source": {
+        "url": "https://people.cs.vt.edu/~chjung/",
+        "sha256": "b96d4a0ccabce74eb3e37c03f5fbfdc494e357d42a1327163dfb068844b8f28b",
+        "fetched_at": "2026-11-29T17:03:57+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/b96d4a0ccabce74eb3e37c03f5fbfdc494e357d42a1327163dfb068844b8f28b.txt",
+        "title": "Changhee Jung"
+      },
+      "literal_quotes": [
+        "I moved to Purdue Univeristy.",
+        "I will be joining the Department of Computer Science at Purdue University as an Associate Professor."
+      ],
+      "explanation": "Explicit move overrides the stale VT heading; preserve the source spelling in the quote."
+    },
+    {
+      "pi": "Dongyoon Lee",
+      "proposed_action": "pi_left_school_site_moved",
+      "source": {
+        "url": "https://people.cs.vt.edu/~dongyoon/",
+        "sha256": "75d0e4d5c60a1783c3e580e2d58fd9c703112e58a15543b4dca793ec5c307eb0",
+        "fetched_at": "2026-11-29T17:04:18+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/75d0e4d5c60a1783c3e580e2d58fd9c703112e58a15543b4dca793ec5c307eb0.txt",
+        "title": "Dongyoon Lee"
+      },
+      "literal_quotes": [
+        "Dongyoon Lee Assistant Professor Department of Computer Science Stony Brook University",
+        "I moved to Stony Brook Univeristy."
+      ],
+      "explanation": ""
+    },
+    {
+      "pi": "Gang Wang",
+      "proposed_action": "pi_left_school_site_moved",
+      "source": {
+        "url": "https://gangw.cs.illinois.edu",
+        "sha256": "ec2597f2c5103a4a80614cd488528fe4394a6128e81f04b996eb003881023edc",
+        "fetched_at": "2026-11-10T17:42:47",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+        "table": "live",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/ec2597f2c5103a4a80614cd488528fe4394a6128e81f04b996eb003881023edc.txt",
+        "title": "Gang Wang"
+      },
+      "literal_quotes": [
+        "I am an Associate Professor of Computer Science in the Siebel School of Computing and Data Science at University of Illinois Urbana-Champaign (UIUC)",
+        "Before joining UIUC, I worked as an Assistant Professor at Virginia Tech from 2016 to 2019."
+      ],
+      "explanation": "The fetched VT page is a title-only meta-refresh; its already cached exact target supplies explicit current and former institutions.",
+      "redirect_source": {
+        "url": "https://people.cs.vt.edu/~gangwang/",
+        "sha256": "a1d899691d0377929c13d3c419c58ddf63d3c23af3172052c6cc56f33d38ffe9",
+        "fetched_at": "2026-11-29T17:04:24+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/a1d899691d0377929c13d3c419c58ddf63d3c23af3172052c6cc56f33d38ffe9.txt",
+        "title": "Gang Wang"
+      },
+      "redirect_literal_href": "https://gangw.cs.illinois.edu"
+    },
+    {
+      "pi": "Aisling Kelliher",
+      "proposed_action": "accept_vt_personal_homepage",
+      "source": {
+        "url": "https://people.cs.vt.edu/~aislingk/",
+        "sha256": "c75706b3293a57c91761be458cd49b905578dbcaa8b16ec1e968411d0254595e",
+        "fetched_at": "2026-11-29T17:04:27+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/c75706b3293a57c91761be458cd49b905578dbcaa8b16ec1e968411d0254595e.txt",
+        "title": "Aisling Kelliher Website"
+      },
+      "literal_quotes": [
+        "Aisling Kelliher is an Associate Professor in the Computer Science Department at Virginia Tech, where she also has a joint appointment in the Institute for Creativity, Arts, and Technology and the School of Visual Art.",
+        "For the academic 2021/2022 year, she is also a visiting associate professor at the School of Cinematic Arts at the University of Southern California."
+      ],
+      "explanation": "VT-era owned page. A visiting USC appointment in 2021/22 does not prove a permanent VT departure.",
+      "home_followup": {
+        "ordered_departments": [
+          "Computer Science",
+          "School of Visual Arts"
+        ],
+        "basis": "first_listed_site",
+        "primary_stated": false,
+        "other_affiliation": "Institute for Creativity, Arts, and Technology",
+        "note": "Exact captured proof now closes the pending owned-site proposal; source spells School of Visual Art singular."
+      }
+    },
+    {
+      "pi": "Layne Watson",
+      "proposed_action": "accept_existing_named_shortvita",
+      "source": {
+        "url": "https://people.cs.vt.edu/ltw/shortvita.html",
+        "sha256": "5163a440387cfa5659298e2918b62a33484cd238b2a40aab6823a487d970acb1",
+        "fetched_at": "2026-11-11T02:29:59+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/5163a440387cfa5659298e2918b62a33484cd238b2a40aab6823a487d970acb1.txt",
+        "title": "Layne T. Watson"
+      },
+      "literal_quotes": [
+        "Layne T. Watson Professor of Computer Science, Mathematics, and Aerospace and Ocean Engineering; Faculty of Health Sciences"
+      ],
+      "explanation": "Fetched /~ltw/ is an Apache directory index; select the existing original-verified named shortvita instead. VT binding is the owned VT academic account plus official profile chain, not the Michigan education line.",
+      "rejected_index_source": {
+        "url": "https://people.cs.vt.edu/~ltw/",
+        "sha256": "5f166f56604f92d171e4f0c5ce88a492f029ea0e319da2158e09a0fbf6b8df2b",
+        "fetched_at": "2026-11-29T17:04:30+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/5f166f56604f92d171e4f0c5ce88a492f029ea0e319da2158e09a0fbf6b8df2b.txt",
+        "title": "Index of /~ltw"
+      }
+    },
+    {
+      "pi": "Scott McCrickard",
+      "proposed_action": "replace_unnamed_initiative_with_personal_homepage",
+      "source": {
+        "url": "https://people.cs.vt.edu/mccricks/",
+        "sha256": "f7a0fe3e42c597b18f7a865621bc4803bc69bab6e5d0a34388a4961469642152",
+        "fetched_at": "2026-11-29T17:04:33+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/f7a0fe3e42c597b18f7a865621bc4803bc69bab6e5d0a34388a4961469642152.txt",
+        "title": "Scott McCrickard"
+      },
+      "literal_quotes": [
+        "Scott McCrickard D. SCOTT MCCRICKARD Associate Professor Department of Computer Science Gilbert Place 3204 Virginia Tech"
+      ],
+      "explanation": "This named owned page supplies the PI identity absent from the Technology on the Trail initiative root."
+    },
+    {
+      "pi": "Edward Fox",
+      "proposed_action": "accept_vt_emeritus_personal_homepage",
+      "source": {
+        "url": "https://fox.cs.vt.edu/",
+        "sha256": "8ad49007f3076c3f5a5460801558df7219ab787fc200e823a3752d8302203527",
+        "fetched_at": "2026-11-29T17:03:44+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/8ad49007f3076c3f5a5460801558df7219ab787fc200e823a3752d8302203527.txt",
+        "title": "Professional-Homepage Fox, Edward"
+      },
+      "literal_quotes": [
+        "Virginia Tech Homepage: Edward A. Fox, fox at vt.edu",
+        "Note that I retired from Virginia Tech at the end of 2024, and now serve as Professor Emeritus of Computer Science."
+      ],
+      "explanation": ""
+    },
+    {
+      "pi": "Alla Rozovskaya",
+      "proposed_action": "pi_left_school_site_moved",
+      "source": {
+        "url": "https://sites.google.com/site/allamrozovskaya/",
+        "sha256": "35ce4391df26a5d684ef66c60845c68a6b78c78a4e3171d6ec5ddaec00c24a0e",
+        "fetched_at": "2026-11-29T17:03:45+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/35ce4391df26a5d684ef66c60845c68a6b78c78a4e3171d6ec5ddaec00c24a0e.txt",
+        "title": "Alla Rozovskaya"
+      },
+      "literal_quotes": [
+        "I am an Ass ociate Professor in the Department of Computer Science at Queens College (CUNY)",
+        "Previously, I was a faculty member in the Computer Science Department at Virginia Tech ."
+      ],
+      "explanation": ""
+    },
+    {
+      "pi": "Francisco Servant",
+      "proposed_action": "pi_left_school_site_moved",
+      "source": {
+        "url": "https://fservant.github.io/",
+        "sha256": "e8b5586d7576753638ee137e92d966ef2f058a964c4e5db56b245e3967974420",
+        "fetched_at": "2026-11-29T17:03:45+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/e8b5586d7576753638ee137e92d966ef2f058a964c4e5db56b245e3967974420.txt",
+        "title": "Francisco Servant"
+      },
+      "literal_quotes": [
+        "Francisco Servant is Assistant Professor at the Institute for Software Engineering and Software Technology (ITIS) of the University of Málaga .",
+        "Francisco was Assistant Professor at Virginia Tech"
+      ],
+      "explanation": ""
+    },
+    {
+      "pi": "Lifu Huang",
+      "proposed_action": "pi_left_school_site_moved",
+      "source": {
+        "url": "https://wilburone.github.io/index.html",
+        "sha256": "1ec5eaeb4be7f91c11e556955379f69b20613279e0f651815ac8020a7add291b",
+        "fetched_at": "2026-11-29T17:03:48+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/1ec5eaeb4be7f91c11e556955379f69b20613279e0f651815ac8020a7add291b.txt",
+        "title": "Lifu Huang"
+      },
+      "literal_quotes": [
+        "Lifu Huang Computer Science Department, UC Davis Email: lfuhuang@ucdavis.edu",
+        "I am an Associate Professor of the Computer Science Department at UC Davis . Prior to joining UC Davis, I was an Assistant Professor in the Computer Science Department at Virginia Tech"
+      ],
+      "explanation": ""
+    },
+    {
+      "pi": "Ismini Lourentzou",
+      "proposed_action": "pi_left_school_site_moved",
+      "source": {
+        "url": "https://ece.illinois.edu/about/directory/faculty/lourent2",
+        "sha256": "aadf9a579c121337b414598e436eef8411dc2d6680bb672c91d58223ab7ac4e3",
+        "fetched_at": "2026-11-29T17:03:49+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/aadf9a579c121337b414598e436eef8411dc2d6680bb672c91d58223ab7ac4e3.txt",
+        "title": "Ismini Lourentzou | Electrical & Computer Engineering | Illinois"
+      },
+      "literal_quotes": [
+        "Ismini Lourentzou she/her/hers Assistant Professor -Info Sci lourent2@illinois.edu",
+        "2024-present, Assistant Professor, School of Information Sciences, University of Illinois Urbana-Champaign",
+        "2021-2023, Assistant Professor, Department of Computer Science, Virginia Tech"
+      ],
+      "explanation": "This official Illinois profile establishes the move; fetching its personal/lab links is unnecessary to resolve VT ownership."
+    },
+    {
+      "pi": "Shengwei An",
+      "proposed_action": "replace_visit_page_with_owned_homepage",
+      "source": {
+        "url": "https://answ.in/",
+        "sha256": "a7d9703220c451d3a1212d1031fd2ee2bac635fc6a83be497de126f76ad68fa6",
+        "fetched_at": "2026-11-29T17:03:48+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/a7d9703220c451d3a1212d1031fd2ee2bac635fc6a83be497de126f76ad68fa6.txt",
+        "title": "Shengwei's Homepage"
+      },
+      "literal_quotes": [
+        "Shengwei's Homepage Shengwei An swan AT vt.edu",
+        "I am an Assistant Professor in the Department of Computer Science at Virginia Tech ."
+      ],
+      "explanation": ""
+    },
+    {
+      "pi": "Ella Atkins",
+      "proposed_action": "bounded_profile_only_outcome",
+      "source": {
+        "url": "https://www.aoe.vt.edu/people/faculty/ella-atkins.html",
+        "sha256": "fa46ca10a660dfee93b61a872bce4c80a47b09ea78536313b0dc98e34d71a1a9",
+        "fetched_at": "2026-11-29T17:03:57+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/fa46ca10a660dfee93b61a872bce4c80a47b09ea78536313b0dc98e34d71a1a9.txt",
+        "title": "Ella Atkins  | Kevin T. Crofton Department of Aerospace and Ocean Engineering | Virginia Tech"
+      },
+      "literal_quotes": [
+        "Ella Atkins Fred D. Durham Chair in Engineering and Department Head",
+        "Fred D. Durham Chair in Engineering, Virginia Tech, 2022 - present"
+      ],
+      "explanation": "Read the exact CS and linked AOE profiles. AOE main/contact content has no personal/home/lab link. Former Michigan generic department links are not personal leads. This establishes only bounded profile coverage, never global absence."
+    },
+    {
+      "pi": "Joseph L. Gabbard",
+      "proposed_action": "bounded_profile_only_outcome",
+      "source": {
+        "url": "https://www.ise.vt.edu/people/faculty/gabbard.html",
+        "sha256": "50e266abfebeedf966640b9f03889664816fdf5eb40a18483f4c704b013ebb04",
+        "fetched_at": "2026-11-29T17:03:58+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/50e266abfebeedf966640b9f03889664816fdf5eb40a18483f4c704b013ebb04.txt",
+        "title": "Joseph L. Gabbard  | Grado Department of Industrial and Systems Engineering | Virginia Tech"
+      },
+      "literal_quotes": [
+        "Joseph L. Gabbard Professor",
+        "Contact: jgabbard@vt.edu"
+      ],
+      "explanation": "Read the exact CS and linked ISE profiles. ISE main/contact content has no personal/home/lab link; ResearchGate, Scholar and news articles are not homepage leads. This is bounded coverage, never global absence."
+    },
+    {
+      "pi": "Benjamin Jantzen",
+      "proposed_action": "accept_vt_personal_homepage",
+      "source": {
+        "url": "https://www.ratiocination.org/",
+        "sha256": "5af5b7abb2e95cb169f801a342a36d0f9f9ed59eac7a635251eb7e97c95fe909",
+        "fetched_at": "2026-11-29T17:03:54+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/5af5b7abb2e95cb169f801a342a36d0f9f9ed59eac7a635251eb7e97c95fe909.txt",
+        "title": "Ratiocination | The personal homepage of Benjamin C. Jantzen"
+      },
+      "literal_quotes": [
+        "Ratiocination | The personal homepage of Benjamin C. Jantzen",
+        "Benjamin C. Jantzen I am an Associate Professor at Virginia Tech."
+      ],
+      "explanation": "CS courtesy profile labels this Philosophy faculty page, but the literal target is demonstrably his owned personal homepage."
+    },
+    {
+      "pi": "Simon Stepputtis",
+      "proposed_action": "follow_literal_named_lab",
+      "source": {
+        "url": "https://me.vt.edu/people/faculty/stepputtis-simon.html",
+        "sha256": "dc2a31a8e7f0942c21d0e79be7fa201d14899f2595efc2380e112736880cc326",
+        "fetched_at": "2026-11-29T17:04:10+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/dc2a31a8e7f0942c21d0e79be7fa201d14899f2595efc2380e112736880cc326.txt",
+        "title": "Simon Stepputtis  | Department of Mechanical Engineering | Virginia Tech"
+      },
+      "literal_quotes": [
+        "Simon Stepputtis Assistant Professor",
+        "2025-present: Assistant Professor, Department of Mechanical Engineering, Virginia Tech"
+      ],
+      "explanation": "",
+      "recorded_http_redirect": {
+        "url": "https://me.vt.edu/redirects/stepputtis-lab.html",
+        "person": "Simon Stepputtis",
+        "role": null,
+        "kind": "literal_named_unit_profile_home_link",
+        "lab": null,
+        "at": "2026-11-29T17:20:23+00:00",
+        "status": 301,
+        "error": "redirect-to-other-site",
+        "sha256": null,
+        "final_url": "https://me.vt.edu/redirects/stepputtis-lab.html",
+        "redirect_hops": null,
+        "redirect_to": "https://tealab.ai/",
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      }
+    },
+    {
+      "pi": "Tanushree Mitra",
+      "proposed_action": "pi_left_school_site_moved",
+      "source": {
+        "url": "https://people.cs.vt.edu/tmitra/",
+        "sha256": "df4d4c9db3bad41c9552605584e695e85ecafd7678bc9648a80279de58a5a925",
+        "fetched_at": "2026-11-29T17:20:23+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/df4d4c9db3bad41c9552605584e695e85ecafd7678bc9648a80279de58a5a925.txt",
+        "title": "Tanushree Mitra · Social Computing Researcher"
+      },
+      "literal_quotes": [
+        "Tanushree Mitra Assistant Professor Computer Science Virginia Tech",
+        "I am now at University of Washington. This site is outdated!",
+        "I am an assistant professor in the Information School at University of Washington . Previously I was an assistant professor in the Department of Computer Science at Virginia Tech ."
+      ],
+      "explanation": "Resolved the original unit-profile/subpage follow-up using this exact captured target. Current appointment evidence overrides stale headings where explicitly stated.",
+      "recognized_homepage_chain": {
+        "person": "Tanushree Mitra",
+        "url": "https://people.cs.vt.edu/tmitra/",
+        "kind": "exact_owned_home_or_lab_link",
+        "source_url": "https://people.cs.vt.edu/tmitra/prospective/",
+        "source_sha256": "979dba90f0f94236bc0de6b025128f7d1134c8ac31881c945e1505b68900b060",
+        "literal_href": "/tmitra/",
+        "anchor": "Tanushree Mitra",
+        "pi_context": "Tanushree Mitra Assistant Professor Computer Science Virginia Tech",
+        "source_proof": {
+          "url": "https://people.cs.vt.edu/tmitra/prospective/",
+          "sha256": "979dba90f0f94236bc0de6b025128f7d1134c8ac31881c945e1505b68900b060",
+          "fetched_at": "2026-11-29T17:04:21+00:00",
+          "capture_url": null,
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "original_hash_verified": true,
+          "status": 200,
+          "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/979dba90f0f94236bc0de6b025128f7d1134c8ac31881c945e1505b68900b060.txt",
+          "title": "Prospective Students · Tanushree Mitra"
+        },
+        "chain": []
+      },
+      "prior_source": {
+        "url": "https://people.cs.vt.edu/tmitra/prospective/",
+        "sha256": "979dba90f0f94236bc0de6b025128f7d1134c8ac31881c945e1505b68900b060",
+        "fetched_at": "2026-11-29T17:04:21+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/979dba90f0f94236bc0de6b025128f7d1134c8ac31881c945e1505b68900b060.txt",
+        "title": "Prospective Students · Tanushree Mitra"
+      }
+    },
+    {
+      "pi": "Mingi Jeong",
+      "proposed_action": "accept_vt_personal_homepage",
+      "source": {
+        "url": "https://mingijeong.github.io/",
+        "sha256": "4cbdd0bffc0021c85cd830cd6dc1fc70ea3d361c41c571514d7108a7e93b5935",
+        "fetched_at": "2026-11-29T17:20:26+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/4cbdd0bffc0021c85cd830cd6dc1fc70ea3d361c41c571514d7108a7e93b5935.txt",
+        "title": "Mingi Jeong"
+      },
+      "literal_quotes": [
+        "Mingi Jeong Affiliations . Assistant Professor, Department of Aerospace and Ocean Engineering, Virginia Tech, USA",
+        "I am an Assistant Professor at Kevin T. Crofton Department of Aerospace and Ocean Engineering at Virginia Tech , USA."
+      ],
+      "explanation": "Resolved the original unit-profile/subpage follow-up using this exact captured target. Current appointment evidence overrides stale headings where explicitly stated.",
+      "recognized_homepage_chain": {
+        "person": "Mingi Jeong",
+        "url": "https://mingijeong.github.io/",
+        "kind": "exact_owned_home_or_lab_link",
+        "source_url": "https://www.aoe.vt.edu/people/faculty/mingi-jeong.html",
+        "source_sha256": "ba1a05ec71a5113bd2b1a4b4c9a311e7da28d302bc93f9d180af339df714f702",
+        "literal_href": "https://mingijeong.github.io/",
+        "anchor": "More about Mingi Jeong",
+        "pi_context": "Mingi Jeong Assistant Professor",
+        "source_proof": {
+          "url": "https://www.aoe.vt.edu/people/faculty/mingi-jeong.html",
+          "sha256": "ba1a05ec71a5113bd2b1a4b4c9a311e7da28d302bc93f9d180af339df714f702",
+          "fetched_at": "2026-11-29T17:04:00+00:00",
+          "capture_url": null,
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "original_hash_verified": true,
+          "status": 200,
+          "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/ba1a05ec71a5113bd2b1a4b4c9a311e7da28d302bc93f9d180af339df714f702.txt",
+          "title": "Mingi Jeong  | Kevin T. Crofton Department of Aerospace and Ocean Engineering | Virginia Tech"
+        },
+        "chain": [
+          {
+            "person": "Mingi Jeong",
+            "url": "https://www.aoe.vt.edu/people/faculty/mingi-jeong.html",
+            "kind": "exact_profile_or_roster_link",
+            "source_url": "https://website.cs.vt.edu/people/faculty/courtesy-appointment-faculty/mingi-jeong.html",
+            "source_sha256": "b3b04d79dc3ca0b4d499e7179965abc779a0d26f21d1f093d053f5ce8e988ad4",
+            "literal_href": "https://www.aoe.vt.edu/people/faculty/mingi-jeong.html",
+            "anchor": "AOE faculty page",
+            "pi_context": "Mingi Jeong | Computer Science | Virginia Tech Skip to main content Skip to search Virginia Tech® home Universal Access Toggle Universal Access Close Universal Access dialog Universal Access Options Report a barrier Accessibility portal Pause all background videos Underline all links Apply Visit Give Shop Hokie Sports Shop Apparel, clothing, gear and merchandise Hokie Shop University Bookstore, merchand",
+            "source_proof": {
+              "url": "https://website.cs.vt.edu/people/faculty/courtesy-appointment-faculty/mingi-jeong.html",
+              "sha256": "b3b04d79dc3ca0b4d499e7179965abc779a0d26f21d1f093d053f5ce8e988ad4",
+              "fetched_at": "2026-11-29T16:36:01+00:00",
+              "capture_url": null,
+              "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+              "table": "captures",
+              "original_hash_verified": true,
+              "status": 200,
+              "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/b3b04d79dc3ca0b4d499e7179965abc779a0d26f21d1f093d053f5ce8e988ad4.txt",
+              "title": "Mingi Jeong  | Computer Science | Virginia Tech"
+            },
+            "chain": []
+          }
+        ]
+      },
+      "prior_source": {
+        "url": "https://www.aoe.vt.edu/people/faculty/mingi-jeong.html",
+        "sha256": "ba1a05ec71a5113bd2b1a4b4c9a311e7da28d302bc93f9d180af339df714f702",
+        "fetched_at": "2026-11-29T17:04:00+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/ba1a05ec71a5113bd2b1a4b4c9a311e7da28d302bc93f9d180af339df714f702.txt",
+        "title": "Mingi Jeong  | Kevin T. Crofton Department of Aerospace and Ocean Engineering | Virginia Tech"
+      }
+    },
+    {
+      "pi": "Myounghoon \"Philart\" Jeon",
+      "proposed_action": "accept_named_vt_lab",
+      "source": {
+        "url": "https://trim.ise.vt.edu/",
+        "sha256": "95ab2fc81802c58b78020e6fc83b66675965f30df22cba1975a889e1154f7b20",
+        "fetched_at": "2026-11-29T17:20:32+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/95ab2fc81802c58b78020e6fc83b66675965f30df22cba1975a889e1154f7b20.txt",
+        "title": "Mind Music Machine (tri-M) Lab  | trim.ise | Virginia Tech"
+      },
+      "literal_quotes": [
+        "Department of Industrial and Systems Engineering Virginia Tech",
+        "Lab Director: Myounghoon \"Philart\" Jeon Industrial and Systems Engineering"
+      ],
+      "explanation": "Resolved the original unit-profile/subpage follow-up using this exact captured target. Current appointment evidence overrides stale headings where explicitly stated.",
+      "recognized_homepage_chain": {
+        "person": "Myounghoon \"Philart\" Jeon",
+        "url": "https://trim.ise.vt.edu/",
+        "kind": "exact_owned_home_or_lab_link",
+        "source_url": "https://www.ise.vt.edu/people/faculty/jeon.html",
+        "source_sha256": "a9b1914de5f04e7aac7c9a72c5f3fef61b4917009147ea7d3fc881da8a441563",
+        "literal_href": "https://trim.ise.vt.edu/",
+        "anchor": "Personal website",
+        "pi_context": "Myounghoon \"Philart\" Jeon Professor",
+        "source_proof": {
+          "url": "https://www.ise.vt.edu/people/faculty/jeon.html",
+          "sha256": "a9b1914de5f04e7aac7c9a72c5f3fef61b4917009147ea7d3fc881da8a441563",
+          "fetched_at": "2026-11-29T17:04:01+00:00",
+          "capture_url": null,
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "original_hash_verified": true,
+          "status": 200,
+          "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/a9b1914de5f04e7aac7c9a72c5f3fef61b4917009147ea7d3fc881da8a441563.txt",
+          "title": "Myounghoon \"Philart\" Jeon  | Grado Department of Industrial and Systems Engineering | Virginia Tech"
+        },
+        "chain": [
+          {
+            "person": "Myounghoon \"Philart\" Jeon",
+            "url": "https://www.ise.vt.edu/people/faculty/jeon.html",
+            "kind": "exact_profile_or_roster_link",
+            "source_url": "https://website.cs.vt.edu/people/faculty/courtesy-appointment-faculty/myounghoon-philart-jeon.html",
+            "source_sha256": "25fbe9086c60182295c81824e4263eba843df87320bdc3a867e576d436ffba72",
+            "literal_href": "https://www.ise.vt.edu/people/faculty/jeon.html",
+            "anchor": "ISE faculty page",
+            "pi_context": "Myounghoon \"Philart\" Jeon | Computer Science | Virginia Tech Skip to main content Skip to search Virginia Tech® home Universal Access Toggle Universal Access Close Universal Access dialog Universal Access Options Report a barrier Accessibility portal Pause all background videos Underline all links Apply Visit Give Shop Hokie Sports Shop Apparel, clothing, gear and merchandise Hokie Shop University Bookstore, merchandi",
+            "source_proof": {
+              "url": "https://website.cs.vt.edu/people/faculty/courtesy-appointment-faculty/myounghoon-philart-jeon.html",
+              "sha256": "25fbe9086c60182295c81824e4263eba843df87320bdc3a867e576d436ffba72",
+              "fetched_at": "2026-11-29T16:35:50+00:00",
+              "capture_url": null,
+              "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+              "table": "captures",
+              "original_hash_verified": true,
+              "status": 200,
+              "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/25fbe9086c60182295c81824e4263eba843df87320bdc3a867e576d436ffba72.txt",
+              "title": "Myounghoon \"Philart\" Jeon  | Computer Science | Virginia Tech"
+            },
+            "chain": []
+          }
+        ]
+      },
+      "prior_source": {
+        "url": "https://www.ise.vt.edu/people/faculty/jeon.html",
+        "sha256": "a9b1914de5f04e7aac7c9a72c5f3fef61b4917009147ea7d3fc881da8a441563",
+        "fetched_at": "2026-11-29T17:04:01+00:00",
+        "capture_url": null,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "original_hash_verified": true,
+        "status": 200,
+        "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/a9b1914de5f04e7aac7c9a72c5f3fef61b4917009147ea7d3fc881da8a441563.txt",
+        "title": "Myounghoon \"Philart\" Jeon  | Grado Department of Industrial and Systems Engineering | Virginia Tech"
+      }
+    }
+  ],
+  "unsuccessful_fetch_observations": [
+    {
+      "fetch": {
+        "url": "https://www.cc.gatech.edu/~badityap/",
+        "person": "B. Aditya Prakash",
+        "role": null,
+        "kind": "independent_primary_source_preparation_lead",
+        "lab": null,
+        "at": "2026-11-29T17:03:41+00:00",
+        "status": 403,
+        "error": "previous-host-refusal-no-retry",
+        "sha256": null,
+        "final_url": "https://www.cc.gatech.edu/~badityap/",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "https://biocomplexity.virginia.edu/our-team/madhav-marathe",
+        "person": "Madhav Marathe",
+        "role": null,
+        "kind": "independent_primary_source_preparation_lead",
+        "lab": null,
+        "at": "2026-11-29T17:03:41+00:00",
+        "status": null,
+        "error": "robots-disallowed",
+        "sha256": null,
+        "final_url": "https://biocomplexity.virginia.edu/our-team/madhav-marathe",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "https://biocomplexity.virginia.edu/person/christopher-l-barrett",
+        "person": "Christopher L. Barrett",
+        "role": null,
+        "kind": "independent_primary_source_preparation_lead",
+        "lab": null,
+        "at": "2026-11-29T17:03:42+00:00",
+        "status": 403,
+        "error": "previous-host-refusal-no-retry",
+        "sha256": null,
+        "final_url": "https://biocomplexity.virginia.edu/person/christopher-l-barrett",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "http://www.lingjialiu.ece.vt.edu/",
+        "person": "Lingjia Liu",
+        "role": null,
+        "kind": "exact_profile_or_roster_link",
+        "lab": null,
+        "at": "2026-11-29T17:03:54+00:00",
+        "status": null,
+        "error": "robots-disallowed",
+        "sha256": null,
+        "final_url": "http://www.lingjialiu.ece.vt.edu/",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "https://www.faculty.ece.vt.edu/tlmartin/",
+        "person": "Thomas L. Martin",
+        "role": null,
+        "kind": "exact_profile_or_roster_link",
+        "lab": null,
+        "at": "2026-11-29T17:04:01+00:00",
+        "status": null,
+        "error": "robots-unknown",
+        "sha256": null,
+        "final_url": "https://www.faculty.ece.vt.edu/tlmartin/",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "http://www.faculty.ece.vt.edu/zeng/",
+        "person": "Haibo Zeng",
+        "role": null,
+        "kind": "exact_profile_or_roster_link",
+        "lab": null,
+        "at": "2026-11-29T17:05:01+00:00",
+        "status": null,
+        "error": "robots-unknown",
+        "sha256": null,
+        "final_url": "http://www.faculty.ece.vt.edu/zeng/",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "http://www.netsciwis.com",
+        "person": "Walid Saad",
+        "role": null,
+        "kind": "exact_profile_or_roster_link",
+        "lab": null,
+        "at": "2026-11-29T17:04:01+00:00",
+        "status": null,
+        "error": "robots-disallowed",
+        "sha256": null,
+        "final_url": "http://www.netsciwis.com",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "http://www.ssrg.ece.vt.edu",
+        "person": "Binoy Ravindran",
+        "role": null,
+        "kind": "exact_profile_or_roster_link",
+        "lab": null,
+        "at": "2026-11-29T17:04:08+00:00",
+        "status": 301,
+        "error": "redirect-without-location",
+        "sha256": null,
+        "final_url": "http://www.ssrg.ece.vt.edu/",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "http://reed.wireless.vt.edu/",
+        "person": "Jeffrey H. Reed",
+        "role": null,
+        "kind": "exact_profile_or_roster_link",
+        "lab": null,
+        "at": "2026-11-29T17:04:11+00:00",
+        "status": null,
+        "error": "robots-unknown",
+        "sha256": null,
+        "final_url": "http://reed.wireless.vt.edu/",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "https://jinming99.github.io/",
+        "person": "Ming Jin",
+        "role": null,
+        "kind": "exact_profile_or_roster_link",
+        "lab": null,
+        "at": "2026-11-29T17:04:18+00:00",
+        "status": null,
+        "error": "robots-disallowed",
+        "sha256": null,
+        "final_url": "https://jinming99.github.io/",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "http://caslab.ece.vt.edu",
+        "person": "Ryan K. Williams",
+        "role": null,
+        "kind": "exact_profile_or_roster_link",
+        "lab": null,
+        "at": "2026-11-29T17:04:21+00:00",
+        "status": null,
+        "error": "robots-unknown",
+        "sha256": null,
+        "final_url": "http://caslab.ece.vt.edu",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "http://www.cbil.ece.vt.edu/index.htm",
+        "person": "Yue Joseph Wang",
+        "role": null,
+        "kind": "exact_profile_or_roster_link",
+        "lab": null,
+        "at": "2026-11-29T17:04:33+00:00",
+        "status": null,
+        "error": "robots-unknown",
+        "sha256": null,
+        "final_url": "http://www.cbil.ece.vt.edu/index.htm",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "http://buehrer.ece.vt.edu/",
+        "person": "R. Michael Buehrer",
+        "role": null,
+        "kind": "exact_profile_or_roster_link",
+        "lab": null,
+        "at": "2026-11-29T17:05:34+00:00",
+        "status": null,
+        "error": "robots-disallowed",
+        "sha256": null,
+        "final_url": "http://buehrer.ece.vt.edu/",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "https://www.math.vt.edu/people/Retired-Faculty/burns-john.html",
+        "person": "John A. Burns",
+        "role": null,
+        "kind": "exact_profile_or_roster_link",
+        "lab": null,
+        "at": "2026-11-29T17:05:41+00:00",
+        "status": null,
+        "error": "robots-disallowed",
+        "sha256": null,
+        "final_url": "https://www.math.vt.edu/people/Retired-Faculty/burns-john.html",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "https://www.math.vt.edu/people/faculty/matthews-gretchen.html",
+        "person": "Gretchen L. Matthews",
+        "role": null,
+        "kind": "exact_profile_or_roster_link",
+        "lab": null,
+        "at": "2026-11-29T17:05:48+00:00",
+        "status": null,
+        "error": "robots-disallowed",
+        "sha256": null,
+        "final_url": "https://www.math.vt.edu/people/faculty/matthews-gretchen.html",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "https://ise.vt.edu/people/courtesy-appointment-faculty/yili-hong.html",
+        "person": "Yili Hong",
+        "role": null,
+        "kind": "exact_profile_or_roster_link",
+        "lab": null,
+        "at": "2026-11-29T17:05:48+00:00",
+        "status": null,
+        "error": "robots-disallowed",
+        "sha256": null,
+        "final_url": "https://ise.vt.edu/people/courtesy-appointment-faculty/yili-hong.html",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "https://ise.vt.edu/people/faculty/kong.html",
+        "person": "Zhenyu James Kong",
+        "role": null,
+        "kind": "exact_profile_or_roster_link",
+        "lab": null,
+        "at": "2026-11-29T17:05:55+00:00",
+        "status": null,
+        "error": "robots-disallowed",
+        "sha256": null,
+        "final_url": "https://ise.vt.edu/people/faculty/kong.html",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "https://ise.vt.edu/people/faculty/hildebrand.html",
+        "person": "Robert Hildebrand",
+        "role": null,
+        "kind": "exact_profile_or_roster_link",
+        "lab": null,
+        "at": "2026-11-29T17:05:56+00:00",
+        "status": null,
+        "error": "robots-disallowed",
+        "sha256": null,
+        "final_url": "https://ise.vt.edu/people/faculty/hildebrand.html",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "https://stat.vt.edu/people/stat-faculty/hong-yili.html",
+        "person": "Yili Hong",
+        "role": null,
+        "kind": "exact_profile_or_roster_link",
+        "lab": null,
+        "at": "2026-11-29T17:05:52+00:00",
+        "status": null,
+        "error": "robots-disallowed",
+        "sha256": null,
+        "final_url": "https://stat.vt.edu/people/stat-faculty/hong-yili.html",
+        "redirect_hops": null,
+        "redirect_to": null,
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    },
+    {
+      "fetch": {
+        "url": "https://me.vt.edu/redirects/stepputtis-lab.html",
+        "person": "Simon Stepputtis",
+        "role": null,
+        "kind": "literal_named_unit_profile_home_link",
+        "lab": null,
+        "at": "2026-11-29T17:20:23+00:00",
+        "status": 301,
+        "error": "redirect-to-other-site",
+        "sha256": null,
+        "final_url": "https://me.vt.edu/redirects/stepputtis-lab.html",
+        "redirect_hops": null,
+        "redirect_to": "https://tealab.ai/",
+        "names_person": false,
+        "last_name_on_page": false,
+        "quote": null
+      },
+      "interpretation": "Recorded fetch/access outcome only; no body, global absence, or current institution inferred."
+    }
+  ],
+  "supplemental_verified_target_sources": [
+    {
+      "url": "https://people.cs.vt.edu/tmitra/",
+      "sha256": "df4d4c9db3bad41c9552605584e695e85ecafd7678bc9648a80279de58a5a925",
+      "fetched_at": "2026-11-29T17:20:23+00:00",
+      "capture_url": null,
+      "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+      "table": "captures",
+      "original_hash_verified": true,
+      "status": 200,
+      "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/df4d4c9db3bad41c9552605584e695e85ecafd7678bc9648a80279de58a5a925.txt",
+      "title": "Tanushree Mitra · Social Computing Researcher"
+    },
+    {
+      "url": "https://mingijeong.github.io/",
+      "sha256": "4cbdd0bffc0021c85cd830cd6dc1fc70ea3d361c41c571514d7108a7e93b5935",
+      "fetched_at": "2026-11-29T17:20:26+00:00",
+      "capture_url": null,
+      "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+      "table": "captures",
+      "original_hash_verified": true,
+      "status": 200,
+      "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/4cbdd0bffc0021c85cd830cd6dc1fc70ea3d361c41c571514d7108a7e93b5935.txt",
+      "title": "Mingi Jeong"
+    },
+    {
+      "url": "https://trim.ise.vt.edu/",
+      "sha256": "95ab2fc81802c58b78020e6fc83b66675965f30df22cba1975a889e1154f7b20",
+      "fetched_at": "2026-11-29T17:20:32+00:00",
+      "capture_url": null,
+      "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+      "table": "captures",
+      "original_hash_verified": true,
+      "status": 200,
+      "text_file": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-review-sources/missing48/95ab2fc81802c58b78020e6fc83b66675965f30df22cba1975a889e1154f7b20.txt",
+      "title": "Mind Music Machine (tri-M) Lab  | trim.ise | Virginia Tech"
+    }
+  ],
+  "remaining_source_queue": "completed-fetch-source-queue.jsonl"
+}

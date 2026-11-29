@@ -1,0 +1,324 @@
+{
+  "kind": "independent_preparation_second_look_not_scored_audit",
+  "reviewer": "codex-purdue-campus-second-look-1129",
+  "checked_utc": "2026-11-29T17:25:12.126953+00:00",
+  "school": "purdue",
+  "reviewed_proposals": "reports/schools/purdue-vt-stage3-20261129/purdue-review/four-campus-scope-recommendations.json",
+  "writes": "This report only; no source decisions, caches, catalogs, audit draw, or gates changed.",
+  "scope": {
+    "campus": "West Lafayette only; post-2024 Indianapolis lineage excluded from school appointment inference",
+    "window": "2016–2026",
+    "charter": "schools/purdue.toml",
+    "charter_sha256": "c41c29a853e43ae282225703b483c36f07d02690923db58a215025bedd8e13d9",
+    "full_coverage_departments": [
+      "CS"
+    ],
+    "affiliated_units": [
+      "ECE",
+      "CIT/ACC",
+      "POLYOTHER"
+    ]
+  },
+  "method": {
+    "original_bytes": "Read stores with SQLite mode=ro; zlib-decompress stored body; verify SHA256 of original served bytes; gunzip an HTTP gzip body only for readable HTML; strip script/style/noscript then normalize whitespace.",
+    "source_receipts": "All four person profiles and all four exact old-native basis bodies were independently hashed and read. Modern directory alternatives were also independently hashed/read. Web-index/parsed reads are explicitly distinguished by sha256:null.",
+    "review_boundary": "Preparation only. No formal sample, verdict, test attempt, stage gate, or source-input edit."
+  },
+  "policy": {
+    "full_coverage_courtesy": "docs/SCHOOL-PROCESS.md Stage 2 and tools/census_build.py: courtesy + professor home rank shortcut applies in a full-coverage department; ACC is affiliated.",
+    "own_group_route": "Research/other non-ladder PI basis requires reviewed own_group or advises_phd evidence. A campus address or affiliation by itself is insufficient to prove that basis.",
+    "unresolved": "excluded_unresolved preserves reason, sources_tried and uncertainty; it never proves not_faculty_listed. Positive specific appointment evidence cannot be discarded solely for lack of another preferred source."
+  },
+  "summary": {
+    "retain_acceptance_with_campus_conflict": [
+      "Lingxi Li"
+    ],
+    "bounded_unresolved_wl_admission": [
+      "Corinne C. Renguette",
+      "Yaobin Chen"
+    ],
+    "genuine_courtesy_but_qualifying_wl_pi_basis_unresolved": [
+      "Mustafa Abdallah"
+    ]
+  },
+  "rows": [
+    {
+      "name": "Corinne C. Renguette",
+      "old_native_basis": {
+        "kind": "ladder_faculty",
+        "url": "https://web.archive.org/web/20250730084041id_/https://polytechnic.purdue.edu/academic-areas/tli/directory",
+        "sha256": "86ae56eec5d40f17ba7fa423d7d7053755733a40cb851a2f12b02edacf74dd18",
+        "quote": "Corinne Renguette Associate Professor",
+        "observed": "20250730084041",
+        "role": "professor title on the unit faculty listing",
+        "cs_related": {
+          "dblp": [
+            "https://dblp.org/pid/368/8061"
+          ],
+          "dblp_window": 6,
+          "openalex": [
+            "https://openalex.org/A5086304203"
+          ],
+          "share": 1.0
+        }
+      },
+      "old_native_original": {
+        "store": "/n/fs/resemble/homogenizing-science/scratch/top25-goal-1107/purdue-s2-1116/overlay/hierarchy/purdue/raw/school-captures.sqlite",
+        "table": "captures",
+        "sha256": "86ae56eec5d40f17ba7fa423d7d7053755733a40cb851a2f12b02edacf74dd18",
+        "independently_hash_verified": true
+      },
+      "verified_profile": {
+        "url": "https://polytechnic.purdue.edu/profile/crenguet",
+        "sha256": "f78ef7dc6ecfca62ab3976118d5e6718a0521eaa5c9ba37a1226dfb8520253c3",
+        "at": "2026-11-18T01:13:14+00:00",
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "independently_hash_verified": true
+      },
+      "sources_tried": [
+        "https://polytechnic.purdue.edu/profile/crenguet",
+        "https://old.polytechnic.purdue.edu/profile/crenguet",
+        "https://www.purdue.edu/newsroom/purduetoday/2024/Q2/tenure-recognition-for-purdue-university-in-indianapolis-faculty/",
+        "Bounded official-domain searches for Corinne Renguette + West Lafayette and full academic profile history"
+      ],
+      "recommended_decision": "excluded_unresolved",
+      "recommended_action": "Apply a bounded unresolved West Lafayette admission decision; retain the positive Indianapolis professor appointment and archived faculty-listing observations.",
+      "reason_code": "no_source_covers_qualifying_wl_appointment",
+      "old_native_context_quotes": [
+        "Corinne Renguette Associate Professor, Site Director (Indianapolis)"
+      ],
+      "verified_profile_quote": "STT 306 Indianapolis",
+      "conflict_resolution": "The same-year archived listing proves a faculty appointment, but its own named row explicitly locates it in Indianapolis. The original truncated basis omitted that location. The current named profile agrees; the dated tenure article supplies positive history rather than an inference from address alone.",
+      "uncertainty": "No covering evidence proves she never held a concurrent West Lafayette appointment in 2016–2026. This decision is unresolved admission, never not_faculty_listed or proven absence.",
+      "additional_verified_source": {
+        "url": "https://www.purdue.edu/newsroom/purduetoday/2024/Q2/tenure-recognition-for-purdue-university-in-indianapolis-faculty/",
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/school-captures.sqlite",
+        "table": "live",
+        "sha256": "730b66134e5443ac6063b1d0807b24ba583b7bde222a1e2bc2938f6b30b93049",
+        "independently_hash_verified": true,
+        "quotes": [
+          "April 5, 2024",
+          "will have “university tenure in Indianapolis”",
+          "Corinne Renguette"
+        ],
+        "finding": "Renguette is named in the associate-professor group covered by the article’s Indianapolis tenure-home statement, joining Purdue July 1, 2024."
+      }
+    },
+    {
+      "name": "Mustafa Abdallah",
+      "old_native_basis": {
+        "kind": "ladder_faculty",
+        "url": "https://web.archive.org/web/20260107035638id_/https://polytechnic.purdue.edu/academic-areas/acc/directory",
+        "sha256": "9f098889dd3d7e7f639c2d161494fe64c2afeea44bef321269a48eb2e07cb87b",
+        "quote": "Mustafa Abdallah Assistant Professor",
+        "observed": "20260107035638",
+        "role": "professor title on the unit faculty listing",
+        "cs_related": {
+          "dblp": [],
+          "dblp_window": 0,
+          "openalex": [
+            "https://openalex.org/A5007992878"
+          ],
+          "share": 0.581
+        }
+      },
+      "old_native_original": {
+        "store": "/n/fs/resemble/homogenizing-science/scratch/top25-goal-1107/purdue-s2-1116/overlay/hierarchy/purdue/raw/school-captures.sqlite",
+        "table": "captures",
+        "sha256": "9f098889dd3d7e7f639c2d161494fe64c2afeea44bef321269a48eb2e07cb87b",
+        "independently_hash_verified": true
+      },
+      "verified_profile": {
+        "url": "https://polytechnic.purdue.edu/profile/abdalla0",
+        "sha256": "5c46d9a25bddc8943abdbf8329a41e47f7d5bc40712a8df70472cf749778d4c0",
+        "at": "2026-11-18T01:16:39+00:00",
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "independently_hash_verified": true
+      },
+      "sources_tried": [
+        "https://polytechnic.purdue.edu/profile/abdalla0",
+        "https://old.polytechnic.purdue.edu/profile/abdalla0",
+        "https://web.ics.purdue.edu/~abdalla0/",
+        "https://engineering.purdue.edu/dcsl/alumni/",
+        "https://polytechnic.purdue.edu/integrated-cybersecurity-center/people",
+        "https://old.polytechnic.purdue.edu/sites/default/files/files/FacultyResearchDayPoster/PPI-ResearchDay-Poster-Mustafa%20Abdallah.pdf",
+        "https://www.cerias.purdue.edu/news_and_events/events/security_seminar/details/index/4m8tmcd6c8kht0d9s4n1gmp474"
+      ],
+      "recommended_decision": "excluded_unresolved",
+      "recommended_action": "Correct the admitted ladder basis and record genuine Polytechnic courtesy separately; classify qualifying West Lafayette PI basis unresolved unless reviewed own-group/PhD-advising evidence supports that campus appointment.",
+      "reason_code": "qualifying_wl_pi_basis_unresolved",
+      "old_native_context_quotes": [
+        "Mustafa Abdallah Assistant Professor (Indianapolis)"
+      ],
+      "verified_profile_quotes": [
+        "ET 201J Indianapolis",
+        "He also has a courtesy appointment at the School of Applied and Creative Computing at Purdue Polytechnic Institute."
+      ],
+      "conflict_resolution": "The archived ACC listing proves a professor appointment in the window and explicitly locates the named row in Indianapolis. The original bytes of his named current profile distinguish Indy tenure-track employment from a genuine Polytechnic courtesy appointment. Neither observation may be erased. Purdue CS alone has full coverage; ACC/CIT is affiliated, so the full-coverage courtesy cross-listing shortcut does not itself admit him. No independently verified own West Lafayette group or PhD-advising PI basis was located in this bounded review.",
+      "uncertainty": "The missing PI basis does not prove absence of a West Lafayette courtesy appointment. His Purdue PhD and graduate DCSL role are student history, not faculty PI evidence. An own lab in Indianapolis does not prove a separate WL lab absent.",
+      "additional_web_evidence": [
+        {
+          "url": "https://old.polytechnic.purdue.edu/profile/abdalla0",
+          "sha256": null,
+          "provenance": "independently read primary-domain indexed text; original bytes not captured by this reviewer",
+          "quote": "Courtesy Appointment as an Assistant Professor",
+          "finding": "The old individual profile labels the appointment courtesy explicitly and provides an Indianapolis office."
+        },
+        {
+          "url": "https://www.purdue.edu/newsroom/2026/Q4/purdues-online-cybersecurity-degree-ai-graduate-certificate-prepare-professionals-for-emerging-digital-threats/",
+          "sha256": null,
+          "provenance": "independently read primary-domain indexed text; original bytes not captured by this reviewer",
+          "finding": "The article explicitly groups Mustafa with Indianapolis ACC faculty and separately identifies the West Lafayette faculty involved. This supports home location but does not negate courtesy."
+        }
+      ]
+    },
+    {
+      "name": "Lingxi Li",
+      "old_native_basis": {
+        "kind": "ladder_faculty",
+        "url": "https://web.archive.org/web/20250107205853id_/https://engineering.purdue.edu/ECE/People/Faculty",
+        "sha256": "d109ec418e11b040fe068ed88443a5e228ec202988724d4507a59e88f64a71cd",
+        "quote": "Lingxi Li Professor of Electrical and Computer Engineering ",
+        "observed": "20250107205853",
+        "role": "professor title on the unit faculty listing",
+        "cs_related": {
+          "dblp": [
+            "https://dblp.org/pid/52/3202-1"
+          ],
+          "dblp_window": 128,
+          "openalex": [
+            "https://openalex.org/A5101586017"
+          ],
+          "share": 0.469
+        }
+      },
+      "old_native_original": {
+        "store": "/n/fs/resemble/homogenizing-science/scratch/top25-goal-1107/purdue-s2-1116/overlay/hierarchy/purdue/raw/school-captures.sqlite",
+        "table": "captures",
+        "sha256": "d109ec418e11b040fe068ed88443a5e228ec202988724d4507a59e88f64a71cd",
+        "independently_hash_verified": true
+      },
+      "verified_profile": {
+        "url": "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=296655",
+        "sha256": "4b629baa5936b38459dcce90d9b6e7b38d77826fdf5b7522c24e6263e4ecfcba",
+        "at": "2026-11-18T01:14:48+00:00",
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "independently_hash_verified": true
+      },
+      "sources_tried": [
+        "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=296655",
+        "https://engineering.purdue.edu/ECE/News/2024/purdue-trustees-approve-faculty-promotions-and-transfers",
+        "https://engineering.purdue.edu/Engr/AboutUs/News/Features/2025/2025-0317-snapshot-purdue-in-indianapolis-faculty-lingxi-li",
+        "https://engineering.purdue.edu/ECE/People/Faculty/Indianapolis",
+        "https://web.ics.purdue.edu/~li2317/",
+        "https://engineering.purdue.edu/Engr/People/Awards/external-award-winners/external-award-winners-2025?action=view_person&block_id=people_list_2025-12-01-13-50-05-166&group_id=328783&profile_id=profile_setting_000&resource_id=296655"
+      ],
+      "recommended_decision": "retain_existing_accepted_pending_source_receipt",
+      "recommended_action": "Do not apply the proposed exclusion. Preserve existing acceptance and obtain a durable original-byte capture of the named awards card before making the source basis final.",
+      "reason_code": null,
+      "old_native_context_quotes": [
+        "Lingxi Li Professor of Electrical and Computer Engineering",
+        "SL 164-J Indianapolis"
+      ],
+      "verified_profile_quote": "Lingxi Li Professor Campus: Indianapolis",
+      "conflict_resolution": "The old native directory and main ECE profile are positive in-window professor evidence for Indianapolis. However, the official awards URL independently returns a person-specific record: return-to-people-list control, Lingxi Li heading, professor rank, campus field, matching email/photo. Its West Lafayette value is attached to the named record and cannot reasonably be dismissed as global navigation or a footer. The personal faculty page independently places both campus addresses under his own professor header and lists current PhD students. Indianapolis evidence does not disprove a concurrent WL appointment; absence of another preferred statement is insufficient to exclude in the face of this positive official field.",
+      "uncertainty": "The awards card may still contain a CMS data error, but that is an unproved hypothesis. No source establishes that its campus field is erroneous. Search-indexed text is independently visible; exact web open is unavailable (cache miss), and no original-byte SHA is claimed. Preserve this conflict explicitly rather than resolving it by assumed template error.",
+      "additional_web_evidence": [
+        {
+          "url": "https://engineering.purdue.edu/Engr/People/Awards/external-award-winners/external-award-winners-2025?action=view_person&block_id=people_list_2025-12-01-13-50-05-166&group_id=328783&profile_id=profile_setting_000&resource_id=296655",
+          "sha256": null,
+          "provenance": "independently retrieved indexed primary-page text on 2026-11-29; exact open cache miss; not a raw-byte receipt",
+          "quote": "Lingxi Li Professor of Electrical and Computer Engineering Campus: | West Lafayette",
+          "finding": "The label is individual professor-record metadata, not generic site navigation. The matching email/photo identify the same faculty member."
+        },
+        {
+          "url": "https://web.ics.purdue.edu/~li2317/",
+          "sha256": null,
+          "provenance": "independently opened owned primary faculty page on 2026-11-29; original bytes not cached by this reviewer",
+          "quotes": [
+            "Mailing address (West Lafayette campus):",
+            "Mailing address (Indianapolis campus):"
+          ],
+          "finding": "Both addresses appear in his individual professor header; MSEE in WL and SL-164J in Indianapolis. Current students and two explicitly co-advised PhD students are listed. Mailing location alone does not settle faculty tenure home, but this is meaningful positive WL evidence and own-advising evidence."
+        },
+        {
+          "url": "https://engineering.purdue.edu/ECE/News/2024/purdue-trustees-approve-faculty-promotions-and-transfers",
+          "sha256": null,
+          "provenance": "independently retrieved indexed primary-page text on 2026-11-29; direct open 429, no bypass",
+          "quote": "Lingxi Li, new Purdue ECE full professor in Indianapolis",
+          "finding": "Dated April 10, 2024; identifies the Indy professorship, not absence of a concurrent WL appointment."
+        }
+      ]
+    },
+    {
+      "name": "Yaobin Chen",
+      "old_native_basis": {
+        "kind": "ladder_faculty",
+        "url": "https://web.archive.org/web/20250107205853id_/https://engineering.purdue.edu/ECE/People/Faculty",
+        "sha256": "d109ec418e11b040fe068ed88443a5e228ec202988724d4507a59e88f64a71cd",
+        "quote": "Yaobin Chen Professor of Electrical and Computer Engineering and Director of Transportation & Autonomous S",
+        "observed": "20250107205853",
+        "role": "professor title on the unit faculty listing",
+        "cs_related": {
+          "dblp": [],
+          "dblp_window": 0,
+          "openalex": [
+            "https://openalex.org/A5061279239"
+          ],
+          "share": 0.485
+        }
+      },
+      "old_native_original": {
+        "store": "/n/fs/resemble/homogenizing-science/scratch/top25-goal-1107/purdue-s2-1116/overlay/hierarchy/purdue/raw/school-captures.sqlite",
+        "table": "captures",
+        "sha256": "d109ec418e11b040fe068ed88443a5e228ec202988724d4507a59e88f64a71cd",
+        "independently_hash_verified": true
+      },
+      "verified_profile": {
+        "url": "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=296665",
+        "sha256": "e8df0fc0b26e36ed207693edc4f4ea685ab4e739cb908718b68f4afdc799ce37",
+        "at": "2026-11-18T01:08:29+00:00",
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "independently_hash_verified": true
+      },
+      "sources_tried": [
+        "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=296665",
+        "https://engineering.purdue.edu/ECE/News/2024/purdue-trustees-approve-faculty-promotions-and-transfers",
+        "https://engineering.purdue.edu/ECE/People/Faculty/Indianapolis",
+        "https://engineering.purdue.edu/TASI/people",
+        "https://engineering.purdue.edu/TASI/people/contact",
+        "https://engineering.purdue.edu/JTRP/index_html",
+        "Bounded official-domain searches for Yaobin Chen + West Lafayette + appointment/courtesy"
+      ],
+      "recommended_decision": "excluded_unresolved",
+      "recommended_action": "Apply a bounded unresolved West Lafayette admission decision, preserving the positively established Indianapolis professorship and TASI leadership.",
+      "reason_code": "no_source_covers_qualifying_wl_appointment",
+      "old_native_context_quotes": [
+        "Yaobin Chen Professor of Electrical and Computer Engineering",
+        "SL 174B Indianapolis"
+      ],
+      "verified_profile_quote": "Campus: Indianapolis Office: SL 174B",
+      "conflict_resolution": "The original native directory gives positive same-year professor evidence, but also explicitly identifies his individual row as Indianapolis. The current named ECE profile agrees. The dated transfer story independently supports the Indy appointment. TASI leadership and JTRP committee membership demonstrate academic roles and collaboration; the TASI contact page WL address is its standard institutional footer, not a named office or appointment field for Chen. Unlike Lingxi, no person-specific official West Lafayette campus field or own dual-campus professor header was located in this bounded review.",
+      "uncertainty": "This does not prove lifetime or concurrent WL appointment absence. Preserve any later specific positive WL appointment evidence; do not infer absence of an own group solely from lack of a retrieved source.",
+      "additional_web_evidence": [
+        {
+          "url": "https://engineering.purdue.edu/ECE/News/2024/purdue-trustees-approve-faculty-promotions-and-transfers",
+          "sha256": null,
+          "provenance": "independently retrieved indexed primary-page text on 2026-11-29; direct open 429, no bypass",
+          "quote": "Yaobin Chen, new Purdue ECE full professor in Indianapolis",
+          "finding": "The dated individual entry, rather than the headline’s mixed-campus transfer wording, locates this professor appointment."
+        },
+        {
+          "url": "https://engineering.purdue.edu/TASI/people/contact",
+          "sha256": null,
+          "provenance": "independently read primary-domain indexed page text on 2026-11-29",
+          "finding": "The named Chen contact gives ECE title, phone and email. The 610 Purdue Mall WL address appears in the institutional footer, alongside copyright/navigation; it does not individually locate his office or appointment."
+        }
+      ]
+    }
+  ]
+}

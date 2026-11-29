@@ -806,9 +806,9 @@
   },
   {
    "pi": "Elias Bareinboim",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://www.cs.purdue.edu/homes/eb/ (wayback-only-host, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-17T21:05:46+00:00",
    "checks": [
     {
@@ -851,6 +851,13 @@
      "url": null,
      "at": "2026-11-17T21:05:46+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://www.cs.purdue.edu/homes/eb/",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "wayback-only-host",
+     "status": null
     }
    ],
    "places_checked": [
@@ -861,10 +868,8 @@
    "checked_at": "2026-11-17T21:05:46+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://www.cs.purdue.edu/homes/eb/",
@@ -941,10 +946,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://www.cs.purdue.edu/homes/eb/"
+   ]
   },
   {
    "pi": "Saugata Basu",
@@ -1505,9 +1524,9 @@
   },
   {
    "pi": "Buster Dunsmore",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://www.cs.purdue.edu/homes/bxd/ (wayback-only-host, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-17T21:29:46+00:00",
    "checks": [
     {
@@ -1561,6 +1580,13 @@
      "capture_url": "https://web.archive.org/web/20191106223724id_/https://www.purdue.edu/visit/index.html",
      "sha256": "d1e4ecf14570a45d1e4d50c7c28a0402e41844b3d224f3b1fd6fe9236f3f960f",
      "final_url": "https://web.archive.org/web/20191106223724id_/https://www.purdue.edu/visit/index.html"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://www.cs.purdue.edu/homes/bxd/",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "wayback-only-host",
+     "status": null
     }
    ],
    "places_checked": [
@@ -1572,10 +1598,8 @@
    "checked_at": "2026-11-17T21:29:46+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://www.cs.purdue.edu/homes/bxd/",
@@ -1664,10 +1688,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://www.cs.purdue.edu/homes/bxd/"
+   ]
   },
   {
    "pi": "Ahmed K. Elmagarmid",
@@ -5510,9 +5548,9 @@
   },
   {
    "pi": "Yuan (Alan) Qi",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://www.cs.purdue.edu/homes/alanqi/ (wayback-only-host, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-17T23:42:47+00:00",
    "checks": [
     {
@@ -5566,6 +5604,13 @@
      "capture_url": "https://web.archive.org/web/20191106223724id_/https://www.purdue.edu/visit/index.html",
      "sha256": "d1e4ecf14570a45d1e4d50c7c28a0402e41844b3d224f3b1fd6fe9236f3f960f",
      "final_url": "https://web.archive.org/web/20191106223724id_/https://www.purdue.edu/visit/index.html"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://www.cs.purdue.edu/homes/alanqi/",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "wayback-only-host",
+     "status": null
     }
    ],
    "places_checked": [
@@ -5577,10 +5622,8 @@
    "checked_at": "2026-11-17T23:42:47+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://www.cs.purdue.edu/homes/alanqi/",
@@ -5669,10 +5712,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://www.cs.purdue.edu/homes/alanqi/"
+   ]
   },
   {
    "pi": "Vernon J. Rego",
@@ -6443,8 +6500,8 @@
   {
    "pi": "Luo Si",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name Luo Si (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: http://www.cs.purdue.edu/homes/lsi/ (wayback-only-host, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T00:40:32+00:00",
    "checks": [
     {
@@ -6498,6 +6555,13 @@
      "capture_url": "https://web.archive.org/web/20191106223724id_/https://www.purdue.edu/visit/index.html",
      "sha256": "d1e4ecf14570a45d1e4d50c7c28a0402e41844b3d224f3b1fd6fe9236f3f960f",
      "final_url": "https://web.archive.org/web/20191106223724id_/https://www.purdue.edu/visit/index.html"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "http://www.cs.purdue.edu/homes/lsi/",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "wayback-only-host",
+     "status": null
     }
    ],
    "places_checked": [
@@ -6510,13 +6574,38 @@
    "checked_at": "2026-11-18T00:40:32+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "evidence_gaps": [],
+   "official_profile_candidates": [
+    {
+     "url": "https://www.cs.purdue.edu/homes/lsi/",
+     "literal_href": "https://www.cs.purdue.edu/homes/lsi/",
+     "anchor": "My Homepage",
+     "profile_url": "https://www.cs.purdue.edu/people/faculty/lsi/",
+     "profile_sha256": "0dd7183cf21b93ed9a7d57de0ec62cf91e2a69630fb6b2fdd3b1a2579e4b4c53",
+     "profile_fetched_at": "2026-11-18T00:40:32+00:00"
+    }
    ],
-   "rejected_url": "http://www.purdue.edu/visit/index.html",
-   "rejected_reason": "stored page does not name Luo Si (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "stored page does not name Luo Si (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "website_rejected_page_does_not_name_pi"
+    ]
+   },
+   "retained_review": {
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://www.cs.purdue.edu/homes/lsi/"
+   ]
   },
   {
    "pi": "Robert D. Skeel",
@@ -7722,9 +7811,9 @@
   },
   {
    "pi": "Jan Allebach",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/~allebach/ (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:02:47+00:00",
    "checks": [
     {
@@ -7800,6 +7889,13 @@
      "at": "2026-11-18T01:02:47+00:00",
      "result": "no_urls",
      "sha256": "2b9c0266abe40178121674b91126da46f5536cadf1dbdf372cec4c1655e155cc"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/~allebach/",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -7814,10 +7910,8 @@
    "checked_at": "2026-11-18T01:02:47+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/~allebach/",
@@ -7935,10 +8029,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/~allebach/"
+   ]
   },
   {
    "pi": "Saurabh Bagchi",
@@ -8108,9 +8216,9 @@
   },
   {
    "pi": "William Cleveland",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The captured named faculty profile links the old Statistics personal address. Reading that exact address now returns the Statistics department front page rather than a personal home. The recorded sources establish no eligible current PI/lab home; this does not claim that no other site or archive exists.",
    "audited_at": "2026-11-18T00:57:06+00:00",
    "checks": [
     {
@@ -8181,6 +8289,14 @@
      "via": "school_profile_link",
      "sha256": "b6b9965c8649cf3db07da352c79a41d9949e97e4ee0f92bfb88903b451d212cc",
      "final_url": "https://www.stat.purdue.edu/"
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://www.cs.purdue.edu/people/faculty/wsc/",
+     "at": "2026-11-18T00:57:02+00:00",
+     "sha256": "14e31b841ce77ab8bb64af72159ce34e2d6997e679f1f5966f2fc97569aa45c3",
+     "result": "profile_only_no_homepage",
+     "quote": null
     }
    ],
    "places_checked": [
@@ -8192,10 +8308,8 @@
    "checked_at": "2026-11-18T00:57:06+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "http://www.stat.purdue.edu/~wsc/",
@@ -8305,10 +8419,29 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The captured named faculty profile links the old Statistics personal address. Reading that exact address now returns the Statistics department front page rather than a personal home. The recorded sources establish no eligible current PI/lab home; this does not claim that no other site or archive exists."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded source/access outcome only; no global absence or archive-availability claim.",
+   "reviewed_outcome_sources": [
+    {
+     "url": "https://www.cs.purdue.edu/people/faculty/wsc/",
+     "sha256": "14e31b841ce77ab8bb64af72159ce34e2d6997e679f1f5966f2fc97569aa45c3"
+    }
+   ],
+   "linked_site_candidates": []
   },
   {
    "pi": "Melissa Dark",
@@ -8510,9 +8643,9 @@
   },
   {
    "pi": "Michael Gribskov",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: http://www.biology.purdue.edu/people/faculty/gribskov/ (robots-disallowed, 2026-11-29T16:44:02+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T00:57:48+00:00",
    "checks": [
     {
@@ -8574,6 +8707,13 @@
      "capture_url": "https://web.archive.org/web/20191106223724id_/https://www.purdue.edu/visit/index.html",
      "sha256": "d1e4ecf14570a45d1e4d50c7c28a0402e41844b3d224f3b1fd6fe9236f3f960f",
      "final_url": "https://web.archive.org/web/20191106223724id_/https://www.purdue.edu/visit/index.html"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "http://www.biology.purdue.edu/people/faculty/gribskov/",
+     "at": "2026-11-29T16:44:02+00:00",
+     "result": "robots-disallowed",
+     "status": null
     }
    ],
    "places_checked": [
@@ -8586,10 +8726,8 @@
    "checked_at": "2026-11-18T00:57:48+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "http://www.biology.purdue.edu/people/faculty/gribskov/",
@@ -8687,10 +8825,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "http://www.biology.purdue.edu/people/faculty/gribskov/"
+   ]
   },
   {
    "pi": "Y. Charlie Hu",
@@ -8963,9 +9115,9 @@
   },
   {
    "pi": "Victor Raskin",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: http://web.ics.purdue.edu/~vraskin/Raskin.html (robots-disallowed, 2026-11-29T16:44:02+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T00:06:01+00:00",
    "checks": [
     {
@@ -9034,6 +9186,13 @@
      "at": "2026-11-18T00:06:01+00:00",
      "result": "robots_disallowed",
      "via": "school_profile_link"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "http://web.ics.purdue.edu/~vraskin/Raskin.html",
+     "at": "2026-11-29T16:44:02+00:00",
+     "result": "robots-disallowed",
+     "status": null
     }
    ],
    "places_checked": [
@@ -9047,10 +9206,8 @@
    "checked_at": "2026-11-18T00:06:01+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "http://web.ics.purdue.edu/~vraskin/Raskin.html",
@@ -9156,10 +9313,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "http://web.ics.purdue.edu/~vraskin/Raskin.html"
+   ]
   },
   {
    "pi": "Jeffrey Siskind",
@@ -17518,9 +17689,9 @@
   },
   {
    "pi": "Vaneet Aggarwal",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The selected CERIAS faculty entry is an institutional profile card; a personal or group site still needs review.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The prior CERIAS selection is an institutional faculty profile. A separately researched owned-page candidate at web.ics.purdue.edu and the CLAN Labs candidate could not be read under their documented robots/host restrictions. This is an access outcome, not a claim that no lab website or archive exists.",
    "audited_at": "2026-11-18T01:12:28+00:00",
    "checks": [
     {
@@ -17606,6 +17777,28 @@
      "result": "ok",
      "on": "https://www.cerias.purdue.edu/site/people/faculty/view/1872",
      "sha256": "c88d2b7952d2f5f6b3760ebd1db420c41cb05b184228f09b8e8752207bd6a17a"
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://web.archive.org/web/20241003014552id_/https://www.cs.purdue.edu/people/faculty/index.html",
+     "at": "2026-11-11T16:35:18",
+     "sha256": "4e5cfc3128fc5e9bbc8dfd8204d5980bd979a82f4ae10934c5058fc2b3be252b",
+     "result": "host_access_blocked",
+     "quote": "Vaneet Aggarwal Professor (Industrial Engineering)"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://web.ics.purdue.edu/~vaneet/homep.html",
+     "at": "2026-11-29T16:44:02+00:00",
+     "result": "robots-disallowed",
+     "status": null
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/CLANLabs/",
+     "at": "2026-11-29T16:44:03+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -17626,13 +17819,10 @@
    "pubs_page": null,
    "found_via": "dblp_person_url",
    "listed_on": null,
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [
-    "selected_page_type_requires_homepage_source_review"
-   ],
+   "evidence_gaps": [],
    "verification_quote": "vaneet aggarwal cerias purdue university the center for education and research in infor",
-   "rejected_url": "https://www.cerias.purdue.edu/site/people/faculty/view/1872",
    "prior_website_outcome": {
     "pi": "Vaneet Aggarwal",
     "status": "found",
@@ -17760,9 +17950,9 @@
     "verification_quote": "vaneet aggarwal cerias purdue university the center for education and research in infor"
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-wave2-1127",
-    "reviewed_on": "2026-11-27",
-    "why": "The selected CERIAS faculty entry is an institutional profile card; a personal or group site still needs review."
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The prior CERIAS selection is an institutional faculty profile. A separately researched owned-page candidate at web.ics.purdue.edu and the CLAN Labs candidate could not be read under their documented robots/host restrictions. This is an access outcome, not a claim that no lab website or archive exists."
    },
    "review_sources": [
     {
@@ -17770,6 +17960,29 @@
      "sha256": "f0385961159eb8b55e151351c0c9e1ae1d917d5666fde3c928722759ee8b5a38",
      "quote": "Vaneet Aggarwal - CERIAS - Purdue University The Center for Education and Research in Information Assurance and Security (CERIAS) The Center for Education and Research in Information Assurance and Security (CERIAS) Menu Search CERIAS Go HOME (current) ABOUT About CERIAS Public Relations Materials & "
     }
+   ],
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The selected CERIAS faculty entry is an institutional profile card; a personal or group site still needs review.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "selected_page_type_requires_homepage_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded source/access outcome only; no global absence or archive-availability claim.",
+   "reviewed_outcome_sources": [
+    {
+     "url": "https://web.archive.org/web/20241003014552id_/https://www.cs.purdue.edu/people/faculty/index.html",
+     "sha256": "4e5cfc3128fc5e9bbc8dfd8204d5980bd979a82f4ae10934c5058fc2b3be252b",
+     "quote": "Vaneet Aggarwal Professor (Industrial Engineering)"
+    }
+   ],
+   "linked_site_candidates": [
+    "https://web.ics.purdue.edu/~vaneet/homep.html",
+    "https://engineering.purdue.edu/CLANLabs/"
    ]
   },
   {
@@ -20229,9 +20442,9 @@
   },
   {
    "pi": "Amy R. Reibman",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/~reibman/ (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:07:57+00:00",
    "checks": [
     {
@@ -20266,6 +20479,13 @@
      "at": "2026-11-18T01:07:57+00:00",
      "result": "no_urls",
      "sha256": "cddf7ce1f56f443ac159daa0934e11d93dbb3fd5c65c62919997ccba41254a6c"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/~reibman/",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -20277,10 +20497,8 @@
    "checked_at": "2026-11-18T01:07:57+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/~reibman/",
@@ -20350,16 +20568,30 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/~reibman/"
+   ]
   },
   {
    "pi": "Anand Raghunathan",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/~araghu (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:04:06+00:00",
    "checks": [
     {
@@ -20394,6 +20626,13 @@
      "at": "2026-11-18T01:04:06+00:00",
      "result": "no_urls",
      "sha256": "0c0333d12a35e2c245ce09c20a979eb2ee5222d132e1eb9e03dad05009870f4a"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/~araghu",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -20405,10 +20644,8 @@
    "checked_at": "2026-11-18T01:04:06+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/~araghu",
@@ -20478,16 +20715,30 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/~araghu"
+   ]
   },
   {
    "pi": "Andrew L. Liu",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/Intel2Grid (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:13:06+00:00",
    "checks": [
     {
@@ -20529,6 +20780,13 @@
      "at": "2026-11-18T01:13:06+00:00",
      "result": "no_urls",
      "sha256": "190888ab063fc23a46802ec95c1add5fdfaeb175e4e5ad51d0d73227a0756627"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/Intel2Grid",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -20540,10 +20798,8 @@
    "checked_at": "2026-11-18T01:13:06+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/Intel2Grid",
@@ -20620,10 +20876,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/Intel2Grid"
+   ]
   },
   {
    "pi": "Andrew M. Weiner",
@@ -21171,9 +21441,9 @@
   },
   {
    "pi": "Bin Yao",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/ME/Research (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00); http://engineering.purdue.edu/~byao/ (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:09:35+00:00",
    "checks": [
     {
@@ -21252,6 +21522,20 @@
      "at": "2026-11-18T01:09:35+00:00",
      "result": "no_urls",
      "sha256": "e7728f62074296047a557aa39fd1de80965ac347db2306b75b7f375b4dff166d"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/ME/Research",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "http://engineering.purdue.edu/~byao/",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -21266,10 +21550,8 @@
    "checked_at": "2026-11-18T01:09:35+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/ME/Research",
@@ -21400,10 +21682,25 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/ME/Research",
+    "http://engineering.purdue.edu/~byao/"
+   ]
   },
   {
    "pi": "Byunghoo Jung",
@@ -22050,9 +22347,9 @@
   },
   {
    "pi": "Chih-Chun Wang",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/~chihw/ (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:04:15+00:00",
    "checks": [
     {
@@ -22087,6 +22384,13 @@
      "at": "2026-11-18T01:04:15+00:00",
      "result": "no_urls",
      "sha256": "2b2883f0757bf26acc2731c75fcc77f5c9651e776768952c1095587fe342173c"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/~chihw/",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -22098,10 +22402,8 @@
    "checked_at": "2026-11-18T01:04:15+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/~chihw/",
@@ -22171,10 +22473,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/~chihw/"
+   ]
   },
   {
    "pi": "Christopher G. Brinton",
@@ -22599,9 +22915,9 @@
   },
   {
    "pi": "Daniel DeLaurentis",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/people/daniel.a.delaurentis.1/ (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:10:51+00:00",
    "checks": [
     {
@@ -22643,6 +22959,13 @@
      "at": "2026-11-18T01:10:51+00:00",
      "result": "no_urls",
      "sha256": "f544cb38510f1668911ba9051eaa546fd4383ddbb3490038b75c564c75628f7a"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/people/daniel.a.delaurentis.1/",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -22654,10 +22977,8 @@
    "checked_at": "2026-11-18T01:10:51+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/people/daniel.a.delaurentis.1/",
@@ -22734,10 +23055,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/people/daniel.a.delaurentis.1/"
+   ]
   },
   {
    "pi": "Daniele Perissin",
@@ -22857,9 +23192,9 @@
   },
   {
    "pi": "David E. Bernal",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The selected response is a redirect stub to a separate site; destination ownership and school tie remain to be checked.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group page.",
    "audited_at": "2026-11-18T01:11:42+00:00",
    "checks": [
     {
@@ -22899,6 +23234,16 @@
      "result": "ok",
      "via": "orcid_researcher_url",
      "sha256": "da88360ea703a36725a9522426c2496b42988e3929c398641012fceff1d9eeb7"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://secquoia.github.io/1-bernalde",
+     "at": "2026-11-29T16:52:01+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "c6ca823315736393d4a319f44e59ff01377fd7a1523420d225a8d54b532707ca",
+     "name_quote": "David E. Bernal Neira",
+     "tie_quote": "Assistant Professor of Chemical Engineering at Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
     }
    ],
    "places_checked": [
@@ -22913,15 +23258,11 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "orcid_researcher_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "selected_page_type_requires_homepage_source_review"
-   ],
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)",
-   "rejected_url": "https://bernalde.github.io/",
+   "evidence_gaps": [],
    "prior_website_outcome": {
     "pi": "David E. Bernal",
     "status": "none_found",
@@ -22999,9 +23340,9 @@
     "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-wave2-1127",
-    "reviewed_on": "2026-11-27",
-    "why": "The selected response is a redirect stub to a separate site; destination ownership and school tie remain to be checked."
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The captured redirect stub identifies this exact SECQUOIA destination. The destination names the PI, Purdue appointment, and his leadership of this group."
    },
    "review_sources": [
     {
@@ -23009,7 +23350,45 @@
      "sha256": "da88360ea703a36725a9522426c2496b42988e3929c398641012fceff1d9eeb7",
      "quote": "Redirecting to https://secquoia.github.io/1-bernalde"
     }
-   ]
+   ],
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The selected response is a redirect stub to a separate site; destination ownership and school tie remain to be checked.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "selected_page_type_requires_homepage_source_review"
+    ]
+   },
+   "url": "https://secquoia.github.io/1-bernalde",
+   "sha256": "c6ca823315736393d4a319f44e59ff01377fd7a1523420d225a8d54b532707ca",
+   "kind": "lab_site",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://secquoia.github.io/1-bernalde",
+     "at": "2026-11-29T16:52:01+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "c6ca823315736393d4a319f44e59ff01377fd7a1523420d225a8d54b532707ca",
+     "name_quote": "David E. Bernal Neira",
+     "tie_quote": "Assistant Professor of Chemical Engineering at Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
+    }
+   ],
+   "verified": true,
+   "evidence": {
+    "url": "https://secquoia.github.io/1-bernalde",
+    "sha256": "c6ca823315736393d4a319f44e59ff01377fd7a1523420d225a8d54b532707ca",
+    "quote": "David E. Bernal Neira | Assistant Professor of Chemical Engineering at Purdue University"
+   },
+   "source_verification": {
+    "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+    "table": "captures",
+    "url": "https://secquoia.github.io/1-bernalde",
+    "sha256": "c6ca823315736393d4a319f44e59ff01377fd7a1523420d225a8d54b532707ca"
+   }
   },
   {
    "pi": "David I. Inouye",
@@ -23534,9 +23913,9 @@
   },
   {
    "pi": "George Chiu",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/ME/Research (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00); https://engineering.purdue.edu/~gchiu (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:05:29+00:00",
    "checks": [
     {
@@ -23604,6 +23983,20 @@
      "at": "2026-11-18T01:05:29+00:00",
      "result": "no_urls",
      "sha256": "1fd8ca04fbcd8724f5e7f4d4075dcaaeb1e444b3d0eaeef8e89e557c9521d95e"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/ME/Research",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/~gchiu",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -23618,10 +24011,8 @@
    "checked_at": "2026-11-18T01:05:29+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/ME/Research",
@@ -23741,10 +24132,25 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/ME/Research",
+    "https://engineering.purdue.edu/~gchiu"
+   ]
   },
   {
    "pi": "Gerhard Klimeck",
@@ -25072,9 +25478,9 @@
   },
   {
    "pi": "James V. Krogmeier",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/~jvk/ (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00); https://engineering.purdue.edu/~jvk/ (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:05:36+00:00",
    "checks": [
     {
@@ -25123,6 +25529,20 @@
      "at": "2026-11-18T01:05:36+00:00",
      "result": "no_urls",
      "sha256": "6dc325048a0c3217a1fcf2217f5b7750e1858a20dae2a3c93eaed02a12789f69"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/~jvk/",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/~jvk/",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -25134,10 +25554,8 @@
    "checked_at": "2026-11-18T01:05:36+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/~jvk/",
@@ -25231,10 +25649,25 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/~jvk/",
+    "https://engineering.purdue.edu/~jvk/"
+   ]
   },
   {
    "pi": "Jason B. Reed",
@@ -26124,9 +26557,9 @@
   },
   {
    "pi": "Joyce B. Main",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/SPHERE (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:12:39+00:00",
    "checks": [
     {
@@ -26168,6 +26601,13 @@
      "at": "2026-11-18T01:12:39+00:00",
      "result": "no_urls",
      "sha256": "6f17c54e24cae21b1b3c6971c4d0514ad6e21176094b3ef2bc90a939b449978d"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/SPHERE",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -26179,10 +26619,8 @@
    "checked_at": "2026-11-18T01:12:39+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/SPHERE",
@@ -26259,10 +26697,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/SPHERE"
+   ]
   },
   {
    "pi": "Juan P. Wachs",
@@ -26588,7 +27040,7 @@
    "pi": "Kaushik Roy",
    "status": "found",
    "reason_code": "lab_site",
-   "reason": "stored page does not name Kaushik Roy (no surname on the page, none in the address) and the URL is not linked from an official page; a new search is needed",
+   "reason": "Captured lab/group page.",
    "audited_at": "2026-11-18T01:10:08+00:00",
    "checks": [
     {
@@ -26665,6 +27117,16 @@
      "url": "https://engineering.purdue.edu/NRL/Group/Alumni",
      "at": "2026-11-18T01:10:08+00:00",
      "result": "1 of 1 alumni sub-pages fetched"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://engineering.purdue.edu/NRL/Group",
+     "at": "2026-11-18T01:09:59+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "7ca17cc8ffac4ea6a57767125e2fdc631125f49a62e0444a1c169cb414fae4d7",
+     "name_quote": "Kaushik Roy",
+     "tie_quote": "Distinguished Professor of Electrical and Computer Engineering at Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
     }
    ],
    "places_checked": [
@@ -26680,13 +27142,53 @@
    "checked_at": "2026-11-18T01:10:08+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "evidence_gaps": [],
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": "lab_site",
+    "reason": "stored page does not name Kaushik Roy (no surname on the page, none in the address) and the URL is not linked from an official page; a new search is needed",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "website_rejected_page_does_not_name_pi"
+    ]
+   },
+   "retained_review": {
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The already-captured NRL Group page explicitly names Kaushik Roy under Leadership with his Purdue professorship. This names the owner omitted from the group landing page."
+   },
+   "url": "https://engineering.purdue.edu/NRL/Group",
+   "sha256": "7ca17cc8ffac4ea6a57767125e2fdc631125f49a62e0444a1c169cb414fae4d7",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://engineering.purdue.edu/NRL/Group",
+     "at": "2026-11-18T01:09:59+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "7ca17cc8ffac4ea6a57767125e2fdc631125f49a62e0444a1c169cb414fae4d7",
+     "name_quote": "Kaushik Roy",
+     "tie_quote": "Distinguished Professor of Electrical and Computer Engineering at Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
+    }
    ],
-   "rejected_url": "https://engineering.purdue.edu/NRL/Biography/index.html",
-   "rejected_reason": "stored page does not name Kaushik Roy (no surname on the page, none in the address) and the URL is not linked from an official page"
+   "verified": true,
+   "evidence": {
+    "url": "https://engineering.purdue.edu/NRL/Group",
+    "sha256": "7ca17cc8ffac4ea6a57767125e2fdc631125f49a62e0444a1c169cb414fae4d7",
+    "quote": "Kaushik Roy | Distinguished Professor of Electrical and Computer Engineering at Purdue University"
+   },
+   "source_verification": {
+    "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+    "table": "captures",
+    "url": "https://engineering.purdue.edu/NRL/Group",
+    "sha256": "7ca17cc8ffac4ea6a57767125e2fdc631125f49a62e0444a1c169cb414fae4d7"
+   }
   },
   {
    "pi": "Keith A. Cherkauer",
@@ -27492,9 +27994,9 @@
   },
   {
    "pi": "Mark R. Bell",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/~mrb/ (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:11:18+00:00",
    "checks": [
     {
@@ -27529,6 +28031,13 @@
      "at": "2026-11-18T01:11:18+00:00",
      "result": "no_urls",
      "sha256": "fc95a909dae583784499403ddc3a78c762ec26e63c73590758ea482594386a4b"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/~mrb/",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -27540,10 +28049,8 @@
    "checked_at": "2026-11-18T01:11:18+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/~mrb/",
@@ -27613,10 +28120,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/~mrb/"
+   ]
   },
   {
    "pi": "Martin J. Corless",
@@ -27683,9 +28204,9 @@
   },
   {
    "pi": "Mary L. Comer",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The selected response is an Apache directory index, not a captured PI or group homepage.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The former address was an Apache directory index rather than a PI home. A specific named MASSI lab-members destination was found, but its host has a recorded access refusal and was not retried. The captured named faculty profile and actual refusal are retained; no website/archival absence is inferred.",
    "audited_at": "2026-11-18T01:09:14+00:00",
    "checks": [
     {
@@ -27732,6 +28253,21 @@
      "at": "2026-11-18T01:09:14+00:00",
      "result": "no_urls",
      "sha256": "81b1b870a78b3f3b212c725940762eb3fcd8b2ce3773cfc6297a743156c22d54"
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=8864",
+     "at": "2026-11-18T01:09:14+00:00",
+     "sha256": "adfde3dc76647a8ccde5291c9cc5d2718323e231274a269e7147b961555355b5",
+     "result": "host_access_blocked",
+     "quote": null
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/MASSI/labmembers.html",
+     "at": "2026-11-29T16:51:58+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -27749,13 +28285,9 @@
    "pubs_page": null,
    "found_via": "dblp_person_url",
    "listed_on": null,
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "selected_page_type_requires_homepage_source_review"
-   ],
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)",
-   "rejected_url": "http://cobweb.ecn.purdue.edu/~comerm/",
+   "evidence_gaps": [],
    "prior_website_outcome": {
     "pi": "Mary L. Comer",
     "status": "none_found",
@@ -27841,9 +28373,9 @@
     "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-wave2-1127",
-    "reviewed_on": "2026-11-27",
-    "why": "The selected response is an Apache directory index, not a captured PI or group homepage."
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The former address was an Apache directory index rather than a PI home. A specific named MASSI lab-members destination was found, but its host has a recorded access refusal and was not retried. The captured named faculty profile and actual refusal are retained; no website/archival absence is inferred."
    },
    "review_sources": [
     {
@@ -27851,13 +28383,34 @@
      "sha256": "72e0c801d5085c942d9d61cbccc13e009edde638450da98fd6897cb890e5c4b1",
      "quote": "Index of /~comerm Index of /~comerm Name Last modified Size Description Parent Directory - 302/ 2023-04-10 20:15 - 600/ 2022-09-06 21:41 - 634/ 2013-02-26 12:09 - PurdueFinalReport.zip 2011-05-09 11:41 28M segm/ 2010-10-15 10:51 - Apache/2.4.52 (Ubuntu) Server at engineering.purdue.edu Port 80"
     }
+   ],
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The selected response is an Apache directory index, not a captured PI or group homepage.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "selected_page_type_requires_homepage_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded source/access outcome only; no global absence or archive-availability claim.",
+   "reviewed_outcome_sources": [
+    {
+     "url": "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=8864",
+     "sha256": "adfde3dc76647a8ccde5291c9cc5d2718323e231274a269e7147b961555355b5"
+    }
+   ],
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/MASSI/labmembers.html"
    ]
   },
   {
    "pi": "Matthew W. Ohland",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The exact named Engineering Education profiles label a mentoring-philosophy PDF as Personal Page. That document is not a PI or lab webpage. The reviewed profile/check set establishes no separate eligible homepage; no global absence or archive claim is made.",
    "audited_at": "2026-11-18T01:14:27+00:00",
    "checks": [
     {
@@ -27926,6 +28479,14 @@
      "at": "2026-11-18T01:14:27+00:00",
      "result": "no_urls",
      "sha256": "3d7fd8ee4de32798ae02af01cf3295febbeccbad4982c137ed2e01b3740b037f"
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://engineering.purdue.edu/ENE/People/ptProfile?resource_id=22358",
+     "at": "2026-11-18T01:14:12+00:00",
+     "sha256": "5822e19f49b212f918dece17f1b3160d52fea0a6c3f080ae947e916f9aafba70",
+     "result": "profile_only_no_homepage",
+     "quote": null
     }
    ],
    "places_checked": [
@@ -27938,10 +28499,8 @@
    "checked_at": "2026-11-18T01:14:27+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "http://purdue.edu/ENE/Images/Ohland_Mentoring_Philosophy_Statement.pdf",
@@ -28056,10 +28615,29 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The exact named Engineering Education profiles label a mentoring-philosophy PDF as Personal Page. That document is not a PI or lab webpage. The reviewed profile/check set establishes no separate eligible homepage; no global absence or archive claim is made."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded source/access outcome only; no global absence or archive-availability claim.",
+   "reviewed_outcome_sources": [
+    {
+     "url": "https://engineering.purdue.edu/ENE/People/ptProfile?resource_id=22358",
+     "sha256": "5822e19f49b212f918dece17f1b3160d52fea0a6c3f080ae947e916f9aafba70"
+    }
+   ],
+   "linked_site_candidates": []
   },
   {
    "pi": "Melba M. Crawford",
@@ -28792,9 +29370,9 @@
   },
   {
    "pi": "Okan K. Ersoy",
-   "status": "found",
-   "reason_code": "lab_site",
-   "reason": "stored page does not name Okan K. Ersoy (no surname on the page, none in the address) and the URL is not linked from an official page; a new search is needed",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The recovered official ECE faculty source names Okan K. Ersoy. The former selected ECE department/root response was not an owned home. Reading the exact named Engineering faculty profile is blocked by a recorded host access refusal and was not retried; therefore no eligible personal/lab homepage can be established from this source route. This is a bounded access outcome and makes no claim about all websites or archives.",
    "audited_at": "2026-11-18T01:33:18+00:00",
    "checks": [
     {
@@ -28872,6 +29450,21 @@
      "url": "https://engineering.purdue.edu/ECE/Alums",
      "at": "2026-11-18T01:33:18+00:00",
      "result": "5 of 8 alumni sub-pages fetched"
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://web.archive.org/web/20230122173713id_/https://engineering.purdue.edu/ECE/People/Faculty",
+     "at": "2026-11-18T11:53:35",
+     "sha256": "475173f4294bca3e01031959d52c570920bbac6fc5a8d0299d84835693aaea6f",
+     "result": "host_access_blocked",
+     "quote": "Okan K. Ersoy Professor of ECE "
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/Engr/People/ptProfile?resource_id=3180",
+     "at": "2026-11-29T17:13:05+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -28886,13 +29479,38 @@
    "checked_at": "2026-11-18T01:33:18+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "evidence_gaps": [],
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": "lab_site",
+    "reason": "stored page does not name Okan K. Ersoy (no surname on the page, none in the address) and the URL is not linked from an official page; a new search is needed",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "website_rejected_page_does_not_name_pi"
+    ]
+   },
+   "retained_review": {
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The recovered official ECE faculty source names Okan K. Ersoy. The former selected ECE department/root response was not an owned home. Reading the exact named Engineering faculty profile is blocked by a recorded host access refusal and was not retried; therefore no eligible personal/lab homepage can be established from this source route. This is a bounded access outcome and makes no claim about all websites or archives."
+   },
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded source/access outcome only; no global absence or archive-availability claim.",
+   "reviewed_outcome_sources": [
+    {
+     "url": "https://web.archive.org/web/20230122173713id_/https://engineering.purdue.edu/ECE/People/Faculty",
+     "sha256": "475173f4294bca3e01031959d52c570920bbac6fc5a8d0299d84835693aaea6f",
+     "quote": "Okan K. Ersoy Professor of ECE ",
+     "kind": "unit_listing:ECE",
+     "observed": "20230122173713"
+    }
    ],
-   "rejected_url": "https://engineering.purdue.edu/ECE/People?resource_id=3180&group_id=2571",
-   "rejected_reason": "stored page does not name Okan K. Ersoy (no surname on the page, none in the address) and the URL is not linked from an official page"
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/Engr/People/ptProfile?resource_id=3180"
+   ]
   },
   {
    "pi": "Peide D. Ye",
@@ -29489,9 +30107,9 @@
   },
   {
    "pi": "Robin S. Adams",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The selection is a dated September 2008 third-party blog biography, not an owned PI/group home in the 2016–2026 source window.",
+   "status": "none_found",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Both captured named Engineering Education profiles were reviewed. They state the faculty biography but provide no personal/lab home link. The rejected 2008 third-party biography is outside the school window and is not an owned home. This is a bounded outcome for the recorded sources.",
    "audited_at": "2026-11-18T01:07:38+00:00",
    "checks": [
     {
@@ -29568,6 +30186,14 @@
      "result": "ok",
      "on": "http://xdisciplinary-thinking-practice.blogspot.de/2008/09/robin-adams.html",
      "sha256": "b280b537cd70cefab7aa2bb64f93815a4406ca5a02eb20328b7155ef0b226fde"
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://engineering.purdue.edu/ENE/People/ptProfile?resource_id=8783",
+     "at": "2026-11-18T01:07:25+00:00",
+     "sha256": "aa035354f368a12e90a80a6db61556110407227361cd205fd14cd8d05e4312b7",
+     "result": "profile_only_no_homepage",
+     "quote": null
     }
    ],
    "places_checked": [
@@ -29586,13 +30212,10 @@
    "pubs_page": "http://xdisciplinary-thinking-practice.blogspot.com/2008/09/publications.html",
    "found_via": "dblp_person_url",
    "listed_on": null,
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "selected_page_type_requires_homepage_source_review"
-   ],
+   "evidence_gaps": [],
    "verification_quote": "cross disciplinary thinking and practice robin adams skip to main skip to sidebar cross disciplinary thinking and practice 13 s",
-   "rejected_url": "http://xdisciplinary-thinking-practice.blogspot.de/2008/09/robin-adams.html",
    "prior_website_outcome": {
     "pi": "Robin S. Adams",
     "status": "none_found",
@@ -29709,9 +30332,9 @@
     "verification_quote": "cross disciplinary thinking and practice robin adams skip to main skip to sidebar cross disciplinary thinking and practice 13 s"
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-wave2-1127",
-    "reviewed_on": "2026-11-27",
-    "why": "The selection is a dated September 2008 third-party blog biography, not an owned PI/group home in the 2016–2026 source window."
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "Both captured named Engineering Education profiles were reviewed. They state the faculty biography but provide no personal/lab home link. The rejected 2008 third-party biography is outside the school window and is not an owned home. This is a bounded outcome for the recorded sources."
    },
    "review_sources": [
     {
@@ -29719,13 +30342,32 @@
      "sha256": "5a31d569e0977b1dbd944946926eb4a0184a8fe9965124cb60835c6d8808abfa",
      "quote": "Cross-Disciplinary Thinking and Practice: Robin Adams skip to main | skip to sidebar Cross-Disciplinary Thinking and Practice 13 September 2008 Robin Adams Robin S. Adams is an Assistant Professor in the Department of Engineering Education at Purdue University. She also led the Institute for Scholar"
     }
-   ]
+   ],
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The selection is a dated September 2008 third-party blog biography, not an owned PI/group home in the 2016–2026 source window.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "selected_page_type_requires_homepage_source_review"
+    ]
+   },
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded source/access outcome only; no global absence or archive-availability claim.",
+   "reviewed_outcome_sources": [
+    {
+     "url": "https://engineering.purdue.edu/ENE/People/ptProfile?resource_id=8783",
+     "sha256": "aa035354f368a12e90a80a6db61556110407227361cd205fd14cd8d05e4312b7"
+    }
+   ],
+   "linked_site_candidates": []
   },
   {
    "pi": "Rua M. Williams",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name Rua M. Williams (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group page.",
    "audited_at": "2026-11-18T01:11:26+00:00",
    "checks": [
     {
@@ -29855,6 +30497,16 @@
      "url": "https://www.coliberationlab.io/category/students/former-students/",
      "at": "2026-11-18T01:11:26+00:00",
      "result": "0 of 0 alumni sub-pages fetched"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.coliberationlab.io/",
+     "at": "2026-11-29T17:01:46+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "6a7c6601643c4b3c8e46c3dff065c829859b803597079daa8eed06642959ced8",
+     "name_quote": "Rua M. Williams",
+     "tie_quote": "research lab at Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
     }
    ],
    "places_checked": [
@@ -29872,11 +30524,9 @@
    "checked_at": "2026-11-18T01:11:26+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
+   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://coliberationlab.io",
     "replaced_sha256": "e4c745f803830879dfc450609657f4c021542e76f575d7fa11236c7a53944c03",
@@ -29887,8 +30537,50 @@
     "alumni_page": "https://www.coliberationlab.io/category/students/former-students/",
     "pubs_page": null
    },
-   "rejected_url": "https://www.purdue.edu/visit",
-   "rejected_reason": "stored page does not name Rua M. Williams (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "stored page does not name Rua M. Williams (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "website_rejected_page_does_not_name_pi"
+    ]
+   },
+   "retained_review": {
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The exact CoLiberation Lab home, reached by its recorded same-domain redirect, explicitly names Rua M. Williams as its PI and states Purdue University. It replaces the unrelated university Visit page."
+   },
+   "url": "https://www.coliberationlab.io/",
+   "sha256": "6a7c6601643c4b3c8e46c3dff065c829859b803597079daa8eed06642959ced8",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.coliberationlab.io/",
+     "at": "2026-11-29T17:01:46+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "6a7c6601643c4b3c8e46c3dff065c829859b803597079daa8eed06642959ced8",
+     "name_quote": "Rua M. Williams",
+     "tie_quote": "research lab at Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
+    }
+   ],
+   "verified": true,
+   "evidence": {
+    "url": "https://www.coliberationlab.io/",
+    "sha256": "6a7c6601643c4b3c8e46c3dff065c829859b803597079daa8eed06642959ced8",
+    "quote": "Rua M. Williams | research lab at Purdue University"
+   },
+   "source_verification": {
+    "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+    "table": "captures",
+    "url": "https://www.coliberationlab.io/",
+    "sha256": "6a7c6601643c4b3c8e46c3dff065c829859b803597079daa8eed06642959ced8"
+   }
   },
   {
    "pi": "Rudolf Eigenmann",
@@ -32318,9 +33010,9 @@
   },
   {
    "pi": "Vincent G. Duffy",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The two exact named official profiles link ResearchGate and Google Scholar in their website fields. Both are identity/publication indexes, not owned PI or lab homepages. No eligible separate home was established from these recorded checks; this makes no global absence claim.",
    "audited_at": "2026-11-18T01:15:36+00:00",
    "checks": [
     {
@@ -32368,6 +33060,14 @@
      "url": null,
      "at": "2026-11-18T01:15:36+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://engineering.purdue.edu/IE/people/ptProfile?resource_id=9261",
+     "at": "2026-11-18T01:15:24+00:00",
+     "sha256": "4477b10ff5792c0e67f06c7a825fab53289e6f83cbe7791f9ae7220ac2bcdf3c",
+     "result": "profile_only_no_homepage",
+     "quote": null
     }
    ],
    "places_checked": [
@@ -32378,10 +33078,8 @@
    "checked_at": "2026-11-18T01:15:36+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://www.researchgate.net/profile/Vincent_Duffy",
@@ -32473,10 +33171,29 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The two exact named official profiles link ResearchGate and Google Scholar in their website fields. Both are identity/publication indexes, not owned PI or lab homepages. No eligible separate home was established from these recorded checks; this makes no global absence claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded source/access outcome only; no global absence or archive-availability claim.",
+   "reviewed_outcome_sources": [
+    {
+     "url": "https://engineering.purdue.edu/IE/people/ptProfile?resource_id=9261",
+     "sha256": "4477b10ff5792c0e67f06c7a825fab53289e6f83cbe7791f9ae7220ac2bcdf3c"
+    }
+   ],
+   "linked_site_candidates": []
   },
   {
    "pi": "Shreyas Sen",
@@ -32655,9 +33372,9 @@
   },
   {
    "pi": "Shreyas Sundaram",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/~sundara2 (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:13:15+00:00",
    "checks": [
     {
@@ -32698,6 +33415,13 @@
      "url": null,
      "at": "2026-11-18T01:13:15+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/~sundara2",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -32707,10 +33431,8 @@
    "checked_at": "2026-11-18T01:13:15+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/~sundara2",
@@ -32784,10 +33506,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/~sundara2"
+   ]
   },
   {
    "pi": "Shaoshuai Mou",
@@ -33051,9 +33787,9 @@
   },
   {
    "pi": "Stanley H. Chan",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/ChanGroup/ (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:40:00+00:00",
    "checks": [
     {
@@ -33119,6 +33855,13 @@
      "capture_url": "https://web.archive.org/web/20261115012416id_/https://www.purdue.edu/visit/",
      "sha256": "7f93f8d9d86fb35cabe8b868f439227e1b30678a6d10de1d15e4dd1edb600253",
      "final_url": "https://web.archive.org/web/20261115012416id_/https://www.purdue.edu/visit/"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/ChanGroup/",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -33130,10 +33873,8 @@
    "checked_at": "2026-11-18T01:40:00+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/ChanGroup/",
@@ -33238,10 +33979,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/ChanGroup/"
+   ]
   },
   {
    "pi": "Gesualdo Scutari",
@@ -33846,9 +34601,9 @@
   },
   {
    "pi": "Jitesh H. Panchal",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/ME/Research (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:13:00+00:00",
    "checks": [
     {
@@ -33898,6 +34653,13 @@
      "result": "does_not_name_pi_kept_strong_source",
      "via": "school_profile_link",
      "sha256": "edb22e6904d8b64bfb9a1288c003c624fabb17f98c411d1c348c8e6af4b18f4b"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/ME/Research",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -33910,10 +34672,8 @@
    "checked_at": "2026-11-18T01:13:00+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/ME/Research",
@@ -33999,10 +34759,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/ME/Research"
+   ]
   },
   {
    "pi": "Nicolo Michelusi",
@@ -34473,9 +35247,9 @@
   },
   {
    "pi": "Kerrie Douglas",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/SEEDLab (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:08:05+00:00",
    "checks": [
     {
@@ -34517,6 +35291,13 @@
      "at": "2026-11-18T01:08:05+00:00",
      "result": "no_urls",
      "sha256": "bdae5193177fb4eb969db1fb60089c59c74346da04787f22132e803f81a4d456"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/SEEDLab",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -34528,10 +35309,8 @@
    "checked_at": "2026-11-18T01:08:05+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/SEEDLab",
@@ -34608,16 +35387,30 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/SEEDLab"
+   ]
   },
   {
    "pi": "Timothy G. Rogers",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/tgrogers/ (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:16:18+00:00",
    "checks": [
     {
@@ -34651,6 +35444,13 @@
      "url": null,
      "at": "2026-11-18T01:16:18+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/tgrogers/",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -34660,10 +35460,8 @@
    "checked_at": "2026-11-18T01:16:18+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/tgrogers/",
@@ -34730,10 +35528,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/tgrogers/"
+   ]
   },
   {
    "pi": "Leifur Leifsson",
@@ -35062,9 +35874,9 @@
   },
   {
    "pi": "Tonglin Zhang",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-18T01:16:32+00:00",
    "checks": [
     {
@@ -35116,6 +35928,16 @@
      "capture_url": "https://web.archive.org/web/20261115012416id_/https://www.purdue.edu/visit/",
      "sha256": "7f93f8d9d86fb35cabe8b868f439227e1b30678a6d10de1d15e4dd1edb600253",
      "final_url": "https://web.archive.org/web/20261115012416id_/https://www.purdue.edu/visit/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.purdue.edu/~tlzhang/",
+     "at": "2026-11-29T16:41:37+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "b6928d4a354dc4150d2c415be8dda4ddb275120e5337c2965b30f640a7ed67f5",
+     "name_quote": "Tonglin Zhang",
+     "tie_quote": "Department of Statistics, Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
     }
    ],
    "places_checked": [
@@ -35128,10 +35950,8 @@
    "checked_at": "2026-11-18T01:16:32+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "website",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://www.stat.purdue.edu/~tlzhang",
@@ -35237,9 +36057,48 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "Exact captured personal-homepage bytes name the PI and state the Purdue appointment or institutional contact. This replaces the unresolved destination or unrelated Visit-page selection."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "url": "https://www.stat.purdue.edu/~tlzhang/",
+   "sha256": "b6928d4a354dc4150d2c415be8dda4ddb275120e5337c2965b30f640a7ed67f5",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.purdue.edu/~tlzhang/",
+     "at": "2026-11-29T16:41:37+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "b6928d4a354dc4150d2c415be8dda4ddb275120e5337c2965b30f640a7ed67f5",
+     "name_quote": "Tonglin Zhang",
+     "tie_quote": "Department of Statistics, Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
+    }
+   ],
+   "verified": true,
+   "evidence": {
+    "url": "https://www.stat.purdue.edu/~tlzhang/",
+    "sha256": "b6928d4a354dc4150d2c415be8dda4ddb275120e5337c2965b30f640a7ed67f5",
+    "quote": "Tonglin Zhang | Department of Statistics, Purdue University"
+   },
+   "source_verification": {
+    "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+    "table": "captures",
+    "url": "https://www.stat.purdue.edu/~tlzhang/",
+    "sha256": "b6928d4a354dc4150d2c415be8dda4ddb275120e5337c2965b30f640a7ed67f5"
    }
   },
   {
@@ -36152,9 +37011,9 @@
   },
   {
    "pi": "Raghu Pasupathy",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://web.ics.purdue.edu/~pasupath (robots-disallowed, 2026-11-29T16:44:02+00:00); https://web.ics.purdue.edu/~pasupath (robots-disallowed, 2026-11-29T16:44:02+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:37:24+00:00",
    "checks": [
     {
@@ -36229,6 +37088,20 @@
      "at": "2026-11-18T01:37:24+00:00",
      "result": "robots_disallowed",
      "via": "school_profile_link"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://web.ics.purdue.edu/~pasupath",
+     "at": "2026-11-29T16:44:02+00:00",
+     "result": "robots-disallowed",
+     "status": null
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://web.ics.purdue.edu/~pasupath",
+     "at": "2026-11-29T16:44:02+00:00",
+     "result": "robots-disallowed",
+     "status": null
     }
    ],
    "places_checked": [
@@ -36242,10 +37115,8 @@
    "checked_at": "2026-11-18T01:37:24+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://web.ics.purdue.edu/~pasupath",
@@ -36367,16 +37238,31 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://web.ics.purdue.edu/~pasupath",
+    "https://web.ics.purdue.edu/~pasupath"
+   ]
   },
   {
    "pi": "Seokcheon Lee",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/DClab/ (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:13:12+00:00",
    "checks": [
     {
@@ -36417,6 +37303,13 @@
      "url": null,
      "at": "2026-11-18T01:13:12+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/DClab/",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -36427,10 +37320,8 @@
    "checked_at": "2026-11-18T01:13:12+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/DClab/",
@@ -36505,10 +37396,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/DClab/"
+   ]
   },
   {
    "pi": "Abolfazl Hashemi",
@@ -37338,9 +38243,9 @@
   },
   {
    "pi": "Faming Liang",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-18T01:13:37+00:00",
    "checks": [
     {
@@ -37392,6 +38297,16 @@
      "capture_url": "https://web.archive.org/web/20261115012416id_/https://www.purdue.edu/visit/",
      "sha256": "7f93f8d9d86fb35cabe8b868f439227e1b30678a6d10de1d15e4dd1edb600253",
      "final_url": "https://web.archive.org/web/20261115012416id_/https://www.purdue.edu/visit/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.purdue.edu/~fmliang/",
+     "at": "2026-11-29T16:41:43+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "ba9b0ae36c3bc66bcfc980659996cb65cfc31a87d9c1a13843003a42ebc40b05",
+     "name_quote": "Faming Liang",
+     "tie_quote": "Distinguished Professor, Department of Statistics, Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
     }
    ],
    "places_checked": [
@@ -37404,10 +38319,8 @@
    "checked_at": "2026-11-18T01:13:37+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "website",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://www.stat.purdue.edu/~fmliang",
@@ -37513,9 +38426,48 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "Exact captured personal-homepage bytes name the PI and state the Purdue appointment or institutional contact. This replaces the unresolved destination or unrelated Visit-page selection."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "url": "https://www.stat.purdue.edu/~fmliang/",
+   "sha256": "ba9b0ae36c3bc66bcfc980659996cb65cfc31a87d9c1a13843003a42ebc40b05",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.purdue.edu/~fmliang/",
+     "at": "2026-11-29T16:41:43+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "ba9b0ae36c3bc66bcfc980659996cb65cfc31a87d9c1a13843003a42ebc40b05",
+     "name_quote": "Faming Liang",
+     "tie_quote": "Distinguished Professor, Department of Statistics, Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
+    }
+   ],
+   "verified": true,
+   "evidence": {
+    "url": "https://www.stat.purdue.edu/~fmliang/",
+    "sha256": "ba9b0ae36c3bc66bcfc980659996cb65cfc31a87d9c1a13843003a42ebc40b05",
+    "quote": "Faming Liang | Distinguished Professor, Department of Statistics, Purdue University"
+   },
+   "source_verification": {
+    "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+    "table": "captures",
+    "url": "https://www.stat.purdue.edu/~fmliang/",
+    "sha256": "ba9b0ae36c3bc66bcfc980659996cb65cfc31a87d9c1a13843003a42ebc40b05"
    }
   },
   {
@@ -37929,9 +38881,9 @@
   },
   {
    "pi": "Brandon J. Pitts",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/NHanCE (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:14:36+00:00",
    "checks": [
     {
@@ -37966,6 +38918,13 @@
      "at": "2026-11-18T01:14:36+00:00",
      "result": "no_urls",
      "sha256": "e39e839b7deca072b3a5867c139156af776463d6b179715407da55a936897c25"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/NHanCE",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -37977,10 +38936,8 @@
    "checked_at": "2026-11-18T01:14:36+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/NHanCE",
@@ -38050,16 +39007,30 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/NHanCE"
+   ]
   },
   {
    "pi": "Jian Jin",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/ABEPlantSensorLab (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:40:32+00:00",
    "checks": [
     {
@@ -38093,6 +39064,13 @@
      "url": null,
      "at": "2026-11-18T01:40:32+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/ABEPlantSensorLab",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -38102,10 +39080,8 @@
    "checked_at": "2026-11-18T01:40:32+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/ABEPlantSensorLab",
@@ -38172,10 +39148,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/ABEPlantSensorLab"
+   ]
   },
   {
    "pi": "Dongming Gan",
@@ -38547,9 +39537,9 @@
   },
   {
    "pi": "Qifan Song",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-18T01:35:34+00:00",
    "checks": [
     {
@@ -38601,6 +39591,16 @@
      "capture_url": "https://web.archive.org/web/20261115012416id_/https://www.purdue.edu/visit/",
      "sha256": "7f93f8d9d86fb35cabe8b868f439227e1b30678a6d10de1d15e4dd1edb600253",
      "final_url": "https://web.archive.org/web/20261115012416id_/https://www.purdue.edu/visit/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.purdue.edu/~qfsong/",
+     "at": "2026-11-29T16:44:14+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "2358078d1e7e343b1b42acb493224039772f7a545f32c134c9603325533df93b",
+     "name_quote": "Qifan Song",
+     "tie_quote": "I joined the Department of Statistics of Purdue University in 2014.",
+     "reviewer": "codex-purdue-vt-stage3-1129"
     }
    ],
    "places_checked": [
@@ -38613,10 +39613,8 @@
    "checked_at": "2026-11-18T01:35:34+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "website",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://www.stat.purdue.edu/~qfsong",
@@ -38722,9 +39720,48 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "Exact captured personal-homepage bytes name the PI and state the Purdue appointment or institutional contact. This replaces the unresolved destination or unrelated Visit-page selection."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "url": "https://www.stat.purdue.edu/~qfsong/",
+   "sha256": "2358078d1e7e343b1b42acb493224039772f7a545f32c134c9603325533df93b",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.purdue.edu/~qfsong/",
+     "at": "2026-11-29T16:44:14+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "2358078d1e7e343b1b42acb493224039772f7a545f32c134c9603325533df93b",
+     "name_quote": "Qifan Song",
+     "tie_quote": "I joined the Department of Statistics of Purdue University in 2014.",
+     "reviewer": "codex-purdue-vt-stage3-1129"
+    }
+   ],
+   "verified": true,
+   "evidence": {
+    "url": "https://www.stat.purdue.edu/~qfsong/",
+    "sha256": "2358078d1e7e343b1b42acb493224039772f7a545f32c134c9603325533df93b",
+    "quote": "Qifan Song | I joined the Department of Statistics of Purdue University in 2014."
+   },
+   "source_verification": {
+    "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+    "table": "captures",
+    "url": "https://www.stat.purdue.edu/~qfsong/",
+    "sha256": "2358078d1e7e343b1b42acb493224039772f7a545f32c134c9603325533df93b"
    }
   },
   {
@@ -39250,9 +40287,9 @@
   },
   {
    "pi": "Yaobin Chen",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/TASI (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:08:29+00:00",
    "checks": [
     {
@@ -39286,6 +40323,13 @@
      "url": null,
      "at": "2026-11-18T01:08:29+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/TASI",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -39296,10 +40340,8 @@
    "checked_at": "2026-11-18T01:08:29+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/TASI",
@@ -39367,10 +40409,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/TASI"
+   ]
   },
   {
    "pi": "Upinder Kaur",
@@ -39481,8 +40537,8 @@
   {
    "pi": "Thomas Hacker",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name Thomas Hacker (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The complete captured official Polytechnic profile was read. Its CyberBridges links describe workshop reports, including the rejected 2015 workshop, rather than a personal/lab home. The reviewed profile/check set establishes no eligible separate homepage; no global absence claim is made.",
    "audited_at": "2026-11-18T01:53:48+00:00",
    "checks": [
     {
@@ -39614,6 +40670,14 @@
      "capture_url": "https://web.archive.org/web/20260710080913id_/https://cyberbridges.org/2012/",
      "sha256": "2c86d5a72457b5624920c054b9518bf1747a3af5036c517621b8d3156ca72b33",
      "final_url": "https://web.archive.org/web/20260710080913id_/https://cyberbridges.org/2012/"
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://polytechnic.purdue.edu/profile/tjhacker",
+     "at": "2026-11-18T01:37:52+00:00",
+     "sha256": "446a2689358aa783cfbf106fa5d5930432b2645f0db32034764db8cd2d76db56",
+     "result": "profile_only_no_homepage",
+     "quote": null
     }
    ],
    "places_checked": [
@@ -39626,7 +40690,7 @@
    "checked_at": "2026-11-18T01:53:48+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "website_note": {
     "replaced_url": "http://cyberbridges.org/2016/",
@@ -39638,17 +40702,37 @@
     "alumni_page": null,
     "pubs_page": null
    },
-   "rejected_url": "http://cyberbridges.org/2015/",
-   "rejected_reason": "stored page does not name Thomas Hacker (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "evidence_gaps": [],
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "stored page does not name Thomas Hacker (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "website_rejected_page_does_not_name_pi"
+    ]
+   },
+   "retained_review": {
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete captured official Polytechnic profile was read. Its CyberBridges links describe workshop reports, including the rejected 2015 workshop, rather than a personal/lab home. The reviewed profile/check set establishes no eligible separate homepage; no global absence claim is made."
+   },
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded source/access outcome only; no global absence or archive-availability claim.",
+   "reviewed_outcome_sources": [
+    {
+     "url": "https://polytechnic.purdue.edu/profile/tjhacker",
+     "sha256": "446a2689358aa783cfbf106fa5d5930432b2645f0db32034764db8cd2d76db56"
+    }
+   ],
+   "linked_site_candidates": []
   },
   {
    "pi": "Ran Dai",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/AOL (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:53:50+00:00",
    "checks": [
     {
@@ -39689,6 +40773,13 @@
      "url": null,
      "at": "2026-11-18T01:53:50+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/AOL",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -39699,10 +40790,8 @@
    "checked_at": "2026-11-18T01:53:50+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/AOL",
@@ -39777,10 +40866,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/AOL"
+   ]
   },
   {
    "pi": "Smriti Bhatt",
@@ -40252,9 +41355,9 @@
   },
   {
    "pi": "Bowei Xi",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-18T01:14:05+00:00",
    "checks": [
     {
@@ -40306,6 +41409,16 @@
      "capture_url": "https://web.archive.org/web/20261115012416id_/https://www.purdue.edu/visit/",
      "sha256": "7f93f8d9d86fb35cabe8b868f439227e1b30678a6d10de1d15e4dd1edb600253",
      "final_url": "https://web.archive.org/web/20261115012416id_/https://www.purdue.edu/visit/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.purdue.edu/~xbw/",
+     "at": "2026-11-29T16:44:20+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "b6ad43ffbf342d6da47d59b43eeda801f973af739871319e12baf89db4e9ad04",
+     "name_quote": "Bowei Xi",
+     "tie_quote": "xbw@purdue.edu",
+     "reviewer": "codex-purdue-vt-stage3-1129"
     }
    ],
    "places_checked": [
@@ -40318,10 +41431,8 @@
    "checked_at": "2026-11-18T01:14:05+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "website",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://www.stat.purdue.edu/~xbw",
@@ -40427,9 +41538,48 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "Exact captured personal-homepage bytes name the PI and state the Purdue appointment or institutional contact. This replaces the unresolved destination or unrelated Visit-page selection."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "url": "https://www.stat.purdue.edu/~xbw/",
+   "sha256": "b6ad43ffbf342d6da47d59b43eeda801f973af739871319e12baf89db4e9ad04",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.purdue.edu/~xbw/",
+     "at": "2026-11-29T16:44:20+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "b6ad43ffbf342d6da47d59b43eeda801f973af739871319e12baf89db4e9ad04",
+     "name_quote": "Bowei Xi",
+     "tie_quote": "xbw@purdue.edu",
+     "reviewer": "codex-purdue-vt-stage3-1129"
+    }
+   ],
+   "verified": true,
+   "evidence": {
+    "url": "https://www.stat.purdue.edu/~xbw/",
+    "sha256": "b6ad43ffbf342d6da47d59b43eeda801f973af739871319e12baf89db4e9ad04",
+    "quote": "Bowei Xi | xbw@purdue.edu"
+   },
+   "source_verification": {
+    "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+    "table": "captures",
+    "url": "https://www.stat.purdue.edu/~xbw/",
+    "sha256": "b6ad43ffbf342d6da47d59b43eeda801f973af739871319e12baf89db4e9ad04"
    }
   },
   {
@@ -40503,7 +41653,7 @@
    "pi": "Dennis K. J. Lin",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name Dennis K. J. Lin (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-18T01:08:36+00:00",
    "checks": [
     {
@@ -40555,6 +41705,16 @@
      "capture_url": "https://web.archive.org/web/20261115012416id_/https://www.purdue.edu/visit/",
      "sha256": "7f93f8d9d86fb35cabe8b868f439227e1b30678a6d10de1d15e4dd1edb600253",
      "final_url": "https://web.archive.org/web/20261115012416id_/https://www.purdue.edu/visit/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.purdue.edu/~dkjlin/",
+     "at": "2026-11-29T16:44:23+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "3925746e8243982b2ed5e997cb3dfc18ce80b5df81c14b19df5e4e42e4bf7539",
+     "name_quote": "Dennis K.J. Lin",
+     "tie_quote": "Department of Statistics Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
     }
    ],
    "places_checked": [
@@ -40567,13 +41727,53 @@
    "checked_at": "2026-11-18T01:08:35+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "evidence_gaps": [],
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "stored page does not name Dennis K. J. Lin (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "website_rejected_page_does_not_name_pi"
+    ]
+   },
+   "retained_review": {
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "Exact captured personal-homepage bytes name the PI and state the Purdue appointment or institutional contact. This replaces the unresolved destination or unrelated Visit-page selection."
+   },
+   "url": "https://www.stat.purdue.edu/~dkjlin/",
+   "sha256": "3925746e8243982b2ed5e997cb3dfc18ce80b5df81c14b19df5e4e42e4bf7539",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.purdue.edu/~dkjlin/",
+     "at": "2026-11-29T16:44:23+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "3925746e8243982b2ed5e997cb3dfc18ce80b5df81c14b19df5e4e42e4bf7539",
+     "name_quote": "Dennis K.J. Lin",
+     "tie_quote": "Department of Statistics Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
+    }
    ],
-   "rejected_url": "https://www.purdue.edu/visit/",
-   "rejected_reason": "stored page does not name Dennis K. J. Lin (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "verified": true,
+   "evidence": {
+    "url": "https://www.stat.purdue.edu/~dkjlin/",
+    "sha256": "3925746e8243982b2ed5e997cb3dfc18ce80b5df81c14b19df5e4e42e4bf7539",
+    "quote": "Dennis K.J. Lin | Department of Statistics Purdue University"
+   },
+   "source_verification": {
+    "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+    "table": "captures",
+    "url": "https://www.stat.purdue.edu/~dkjlin/",
+    "sha256": "3925746e8243982b2ed5e997cb3dfc18ce80b5df81c14b19df5e4e42e4bf7539"
+   }
   },
   {
    "pi": "Yu She",
@@ -41034,7 +42234,7 @@
    "pi": "Daniel S. Schiff",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name Daniel S. Schiff (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-18T01:54:08+00:00",
    "checks": [
     {
@@ -41118,6 +42318,16 @@
      "result": "ok",
      "on": "https://danielschiff.com/",
      "sha256": "a734d047b3b3ad7e0a0e40fa1f435522fc0e197d324914b85a43174ae3822243"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://danielschiff.com/",
+     "at": "2026-11-18T01:54:03+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "d5c5adac8d49c3f91abe371620034f3ea8dfdd48e02f54910880cc3eb4ebf517",
+     "name_quote": "Daniel S. Schiff",
+     "tie_quote": "Associate Professor of Technology Policy at Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
     }
    ],
    "places_checked": [
@@ -41133,11 +42343,9 @@
    "checked_at": "2026-11-18T01:54:08+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
+   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "https://danielschiff.com/",
     "replaced_sha256": "d5c5adac8d49c3f91abe371620034f3ea8dfdd48e02f54910880cc3eb4ebf517",
@@ -41148,8 +42356,50 @@
     "alumni_page": null,
     "pubs_page": "https://danielschiff.com/publications/"
    },
-   "rejected_url": "https://www.purdue.edu/visit",
-   "rejected_reason": "stored page does not name Daniel S. Schiff (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "stored page does not name Daniel S. Schiff (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "website_rejected_page_does_not_name_pi"
+    ]
+   },
+   "retained_review": {
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "Exact captured personal-homepage bytes name the PI and state the Purdue appointment or institutional contact. This replaces the unresolved destination or unrelated Visit-page selection."
+   },
+   "url": "https://danielschiff.com/",
+   "sha256": "d5c5adac8d49c3f91abe371620034f3ea8dfdd48e02f54910880cc3eb4ebf517",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://danielschiff.com/",
+     "at": "2026-11-18T01:54:03+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "d5c5adac8d49c3f91abe371620034f3ea8dfdd48e02f54910880cc3eb4ebf517",
+     "name_quote": "Daniel S. Schiff",
+     "tie_quote": "Associate Professor of Technology Policy at Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
+    }
+   ],
+   "verified": true,
+   "evidence": {
+    "url": "https://danielschiff.com/",
+    "sha256": "d5c5adac8d49c3f91abe371620034f3ea8dfdd48e02f54910880cc3eb4ebf517",
+    "quote": "Daniel S. Schiff | Associate Professor of Technology Policy at Purdue University"
+   },
+   "source_verification": {
+    "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+    "table": "captures",
+    "url": "https://danielschiff.com/",
+    "sha256": "d5c5adac8d49c3f91abe371620034f3ea8dfdd48e02f54910880cc3eb4ebf517"
+   }
   },
   {
    "pi": "Takashi Tanaka",
@@ -41323,9 +42573,9 @@
   },
   {
    "pi": "Barrett S. Caldwell",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/GrouperLab (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:35:38+00:00",
    "checks": [
     {
@@ -41366,6 +42616,13 @@
      "url": null,
      "at": "2026-11-18T01:35:38+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/GrouperLab",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -41376,10 +42633,8 @@
    "checked_at": "2026-11-18T01:35:38+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/GrouperLab",
@@ -41454,10 +42709,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/GrouperLab"
+   ]
   },
   {
    "pi": "Zaiyan Wei",
@@ -42764,9 +44033,9 @@
   },
   {
    "pi": "Hazar Nicholas Dib",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The prior selection is an original journal article, not a PI or lab home. A homepage requires further evidence.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The named official Polytechnic profile identifies IVM as the research lab. Its exact IVM home/collaboration destinations have recorded host refusals and were not retried. The former journal-article selection was not a homepage. This records the access limit without claiming no website or archive exists.",
    "audited_at": "2026-11-18T01:53:27+00:00",
    "checks": [
     {
@@ -42927,6 +44196,28 @@
       "https://scholar.google.com/citations?user=-_-S4MQAAAAJ&hl=en&oi=ao&_ga=2.159448573.1915565252.1709181730-898154894.1709181730",
       "https://www.scopus.com/authid/detail.uri?authorId=56305009900"
      ]
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://polytechnic.purdue.edu/profile/hdib",
+     "at": "2026-11-18T01:35:41+00:00",
+     "sha256": "22495c009fa3f940970162534f48c3af0cd6397eb70a9888869d5cc4c6fefc29",
+     "result": "host_access_blocked",
+     "quote": "H. Nicholas Dib, PhD"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/IVM/",
+     "at": "2026-11-29T16:44:03+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/IVM/collaborate/",
+     "at": "2026-11-29T16:44:03+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -42947,13 +44238,10 @@
    "alumni_page": null,
    "pubs_page": null,
    "listed_on": "https://polytechnic.purdue.edu/profile/hdib",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "selected_research_article_requires_homepage_search"
-   ],
+   "evidence_gaps": [],
    "verification_quote": "tang and nicoletta adamo and nicholas j villani and hazar n dib title rendering style and viewer s perception of historic virtual architectu",
-   "rejected_url": "http://eudl.eu/doi/10.4108/eai.7-3-2019.156772",
    "prior_website_outcome": {
     "pi": "Hazar Nicholas Dib",
     "status": "none_found",
@@ -43167,16 +44455,39 @@
     "verification_quote": "tang and nicoletta adamo and nicholas j villani and hazar n dib title rendering style and viewer s perception of historic virtual architectu"
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Original selected body identifies a research article and DOI, not an owned home."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The named official Polytechnic profile identifies IVM as the research lab. Its exact IVM home/collaboration destinations have recorded host refusals and were not retried. The former journal-article selection was not a homepage. This records the access limit without claiming no website or archive exists."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The prior selection is an original journal article, not a PI or lab home. A homepage requires further evidence.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "selected_research_article_requires_homepage_search"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded source/access outcome only; no global absence or archive-availability claim.",
+   "reviewed_outcome_sources": [
+    {
+     "url": "https://polytechnic.purdue.edu/profile/hdib",
+     "sha256": "22495c009fa3f940970162534f48c3af0cd6397eb70a9888869d5cc4c6fefc29",
+     "quote": "H. Nicholas Dib, PhD"
+    }
+   ],
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/IVM/",
+    "https://engineering.purdue.edu/IVM/collaborate/"
+   ]
   },
   {
    "pi": "Arun Prakash",
-   "status": "pending",
-   "reason_code": null,
-   "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/~aprakas (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
    "audited_at": "2026-11-18T01:08:50+00:00",
    "checks": [
     {
@@ -43217,6 +44528,13 @@
      "url": null,
      "at": "2026-11-18T01:08:50+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/~aprakas",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -43226,10 +44544,8 @@
    "checked_at": "2026-11-18T01:08:50+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "officially_linked_destination_requires_source_review"
-   ],
+   "coverage": "reason",
+   "evidence_gaps": [],
    "official_profile_candidates": [
     {
      "url": "https://engineering.purdue.edu/~aprakas",
@@ -43303,10 +44619,24 @@
     "evidence_gaps": []
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "Whole-class repair of profile-link omissions against exact original profile bytes. Unread destinations remain pending; no absence or move is inferred from an omitted link."
-   }
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+   },
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
+    "coverage": "pending",
+    "evidence_gaps": [
+     "officially_linked_destination_requires_source_review"
+    ]
+   },
+   "reason_type": "access_blocked",
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/~aprakas"
+   ]
   },
   {
    "pi": "Jung Joo Sohn",
@@ -43702,5 +45032,6 @@
     "why": "Original captured personal/group page read for PI identity and a specific Purdue affiliation; primary name and school quotations retained. "
    }
   }
- ]
+ ],
+ "stage3_source_repaired_at": "2026-11-29T17:17:08.717153+00:00"
 }
