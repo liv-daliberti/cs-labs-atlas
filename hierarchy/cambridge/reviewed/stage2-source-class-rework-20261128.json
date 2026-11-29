@@ -1,0 +1,1143 @@
+{
+ "school": "cambridge",
+ "reviewed_by": "codex-cam-umd-mich-stage2-20261128",
+ "reviewed_on": "2026-11-28",
+ "original_audit": {
+  "seed": "915a55576637",
+  "population": 306,
+  "sample": 50,
+  "pass_count": 46,
+  "fail_count": 4,
+  "original_failures_fixed": false,
+  "archive": "audit-excluded-rework0-20261128.json"
+ },
+ "rework_classes": [
+  "Full dated Officers-table entries, independent of distance to Professor/Reader headings, preserving layout/columns and given-name identities.",
+  "Explicit own graduate/named scientific-group responsibility, including joint University appointments and masters/graduate group supervision."
+ ],
+ "new_admissions": [
+  {
+   "name": "Cuong Do",
+   "source_id": "https://dblp.org/pid/27/10702",
+   "rank": "research",
+   "years": [
+    2016,
+    2017
+   ],
+   "kind": "own_group",
+   "reason": "The exact native person links the official VinUniversity biography. Its Cambridge Engineering research-associate paragraph explicitly dates employment2013–2017 and states that he led a group of graduate students on MEMS, energy-harvesting and wireless-sensor projects. This is independent graduate research-group responsibility, not a research title alone. Admit the source-covered overlap2016–2017 only, at year precision; no current Cambridge appointment or doctoral-only claim is invented.",
+   "identity": "Direct native-person official profile URL plus matching full-name career/research context and owned bibliography; used for census disposition only, not a new paper-author anchor.",
+   "sources": [
+    {
+     "url": "https://vinuni.edu.vn/people/do-danh-cuong/",
+     "sha256": "32d6ca70941041c4684aa548dd741ead9a00b221de75f1c651829a1c93152891",
+     "observed": "2026-11-15T23:45:55",
+     "quote": "From 2013 to 2017, Dr. Cuong was a research associate in the Engineering Department, University of Cambridge.",
+     "unit": "ENG",
+     "years_supported": [
+      2016,
+      2017
+     ]
+    },
+    {
+     "url": "https://vinuni.edu.vn/people/do-danh-cuong/",
+     "sha256": "32d6ca70941041c4684aa548dd741ead9a00b221de75f1c651829a1c93152891",
+     "observed": "2026-11-15T23:45:55",
+     "quote": "He also led a group of graduate students in their work on projects such as energy harvester systems, MEMS nonlinearity, and wireless sensor networks.",
+     "unit": "ENG",
+     "years_supported": [
+      2016,
+      2017
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kirstie J. Whitaker",
+   "source_id": "https://dblp.org/pid/117/0896",
+   "rank": "research",
+   "years": [
+    2021
+   ],
+   "kind": "own_group",
+   "reason": "The exact native record links the owned Whitaker Lab. Its home page explicitly describes Kirstie’s research group and joint Turing/Cambridge Psychiatry work; the about page explicitly dated18May2021 states her continuing Cambridge senior-research-associate role. The source attributes the named lab to her, rather than Bullmore. Joint institutional scope does not erase that University appointment or own-group responsibility. Admit2021 only, without treating the page as a2026 appointment or extending its historical window.",
+   "identity": "Direct native-person owned-lab URL, full name, exact Cambridge Psychiatry/Turing affiliation context and explicit graph-theoretic research method. No provider author anchor added.",
+   "sources": [
+    {
+     "url": "https://whitaker-lab.netlify.app/",
+     "sha256": "a63350d424fbc9971320ff6441b396718f88b058890676408d8f28381c5b7542",
+     "observed": "2026-11-15T23:57:28",
+     "quote": "Whitaker Lab Updates from Kirstie's research group",
+     "unit": "Psychiatry",
+     "years_supported": [
+      2021
+     ]
+    },
+    {
+     "url": "https://whitaker-lab.netlify.app/",
+     "sha256": "a63350d424fbc9971320ff6441b396718f88b058890676408d8f28381c5b7542",
+     "observed": "2026-11-15T23:57:28",
+     "quote": "Kirstie Whitaker and her collaborators are conducting as members of the Alan Turing Institute - the national institute for data science and artificial intelligence - and the Department of Psychiatry at the University of Cambridge.",
+     "unit": "Psychiatry",
+     "years_supported": [
+      2021
+     ]
+    },
+    {
+     "url": "https://whitaker-lab.netlify.app/about/",
+     "sha256": "72d70ab6284384dc1d21f04f3a8cfc2b5609d36aad335a2b86c1efc9b9531dbb",
+     "observed": "2026-11-16T20:44:55",
+     "quote": "Posted on 2021, May 18",
+     "unit": "Psychiatry",
+     "years_supported": [
+      2021
+     ],
+     "source_document_date": "2021-05-18"
+    },
+    {
+     "url": "https://whitaker-lab.netlify.app/about/",
+     "sha256": "72d70ab6284384dc1d21f04f3a8cfc2b5609d36aad335a2b86c1efc9b9531dbb",
+     "observed": "2026-11-16T20:44:55",
+     "quote": "She remains a member of the department as a senior research associate.",
+     "unit": "Psychiatry",
+     "years_supported": [
+      2021
+     ],
+     "source_document_date": "2021-05-18"
+    }
+   ]
+  },
+  {
+   "name": "Michael I. Barrett",
+   "source_id": "https://dblp.org/pid/82/1946",
+   "rank": "ladder",
+   "years": [
+    2018,
+    2019
+   ],
+   "kind": "ladder_faculty",
+   "reason": "Both original Officers PROFESSORS tables explicitly name Michael Ian Barrett in Information Systems and Innovation Studies. The full given name, compatible middle initial, exact Judge unit and native computing record bind Michael I. Barrett at census-person level. The18native window DBLP works pass the ordinary bar; no primary evidence establishes an individual R-HIER-05 exception in this review. Admit only the two dated roster years, without a blanket Business exclusion or new paper-author identifier.",
+   "identity": "Michael I. Barrett matches full institutional Michael Ian Barrett (same middle initial) and Judge Business School source context; this resolves the census actor without anchoring new paper-author identifiers.",
+   "sources": [
+    {
+     "url": "https://www.admin.cam.ac.uk/reporter/2017-18/special/04/04_UniversityOfficers_PartI_2017-18.pdf",
+     "sha256": "bce8983e68fceaf6de1319e37d7114f1be0c586b5adbb20829b6ce2f2c79fca1",
+     "observed": "2026-11-16T02:31:07",
+     "quote": "Information Systems and Innovation Studies 2011 Michael Ian Barrett, HH",
+     "unit": "Judge Business School",
+     "years_supported": [
+      2018
+     ],
+     "source_document_date": "2018-01-12",
+     "dated_listing": {
+      "date": "2018-01-12",
+      "heading": "PROFESSORS",
+      "entry_name": "Michael Ian Barrett",
+      "appointment_year": "2011",
+      "PDF_page_1based": 10,
+      "printed_page": 9
+     },
+     "source_kind": "dated_officers_roster"
+    },
+    {
+     "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+     "sha256": "6c5e5c53e9848e23736ab619b1ba9e2e4d0c4743cbaf7f6e404a9984952d3f59",
+     "observed": "2026-11-16T03:18:13",
+     "quote": "Information Systems and Innovation Studies 2011 Michael Ian Barrett, HH",
+     "unit": "Judge Business School",
+     "years_supported": [
+      2019
+     ],
+     "source_document_date": "2019-02-15",
+     "dated_listing": {
+      "date": "2019-02-15",
+      "heading": "PROFESSORS",
+      "entry_name": "Michael Ian Barrett",
+      "appointment_year": "2011",
+      "PDF_page_1based": 11,
+      "printed_page": 10
+     },
+     "source_kind": "dated_officers_roster"
+    }
+   ]
+  },
+  {
+   "name": "Stefan Scholtes",
+   "source_id": "https://openalex.org/A5014548151",
+   "rank": "ladder",
+   "years": [
+    2018,
+    2019
+   ],
+   "kind": "ladder_faculty",
+   "reason": "The full-name Officers PROFESSORS entries independently establish Stefan Scholtes as Dennis Gillings Professor of Health Management in both2018 and2019. Native27school works/15indexed/55.6% passes. The health/operations bibliography is coherent with the source role, and no specific primary R-HIER-05 exception is established. The prior initials-only uncertainty is resolved by these full-name rows; no additional historical years are inferred.",
+   "identity": "Exact full name in both University professor lists, native operations/health-management research context, and no same-name candidate cohort. No new author anchor.",
+   "sources": [
+    {
+     "url": "https://www.admin.cam.ac.uk/reporter/2017-18/special/04/04_UniversityOfficers_PartI_2017-18.pdf",
+     "sha256": "bce8983e68fceaf6de1319e37d7114f1be0c586b5adbb20829b6ce2f2c79fca1",
+     "observed": "2026-11-16T02:31:07",
+     "quote": "Health Management, Dennis Gillings 2010 Stefan Scholtes",
+     "unit": "Judge Business School",
+     "years_supported": [
+      2018
+     ],
+     "source_document_date": "2018-01-12",
+     "dated_listing": {
+      "date": "2018-01-12",
+      "heading": "PROFESSORS",
+      "entry_name": "Stefan Scholtes",
+      "appointment_year": "2010",
+      "PDF_page_1based": 9,
+      "printed_page": 8
+     },
+     "source_kind": "dated_officers_roster"
+    },
+    {
+     "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+     "sha256": "6c5e5c53e9848e23736ab619b1ba9e2e4d0c4743cbaf7f6e404a9984952d3f59",
+     "observed": "2026-11-16T03:18:13",
+     "quote": "Health Management, Dennis Gillings 2010 Stefan Scholtes",
+     "unit": "Judge Business School",
+     "years_supported": [
+      2019
+     ],
+     "source_document_date": "2019-02-15",
+     "dated_listing": {
+      "date": "2019-02-15",
+      "heading": "PROFESSORS",
+      "entry_name": "Stefan Scholtes",
+      "appointment_year": "2010",
+      "PDF_page_1based": 10,
+      "printed_page": 9
+     },
+     "source_kind": "dated_officers_roster"
+    }
+   ]
+  },
+  {
+   "name": "Sara Hennessy",
+   "source_id": "https://openalex.org/A5010838381",
+   "rank": "ladder",
+   "years": [
+    2018,
+    2019
+   ],
+   "kind": "ladder_faculty",
+   "reason": "Both original Officers READERS tables explicitly name Sara Hennessy in Teacher Development and Pedagogical Innovation. Native51school works/11indexed/21.6% passes the ordinary quantitative rule. Reader is a source-proven ladder-equivalent appointment under the existing dated-roster basis. No inspected primary source establishes the specific R-HIER-05 exception; Education alone is not an exclusion. Admit2018 and2019 only.",
+   "identity": "Exact full institutional name, matching native educational-technology bibliography, dated Reader section independently inspected in the original PDF; no adjacent-column professor rank or new author anchor.",
+   "sources": [
+    {
+     "url": "https://www.admin.cam.ac.uk/reporter/2017-18/special/04/04_UniversityOfficers_PartI_2017-18.pdf",
+     "sha256": "bce8983e68fceaf6de1319e37d7114f1be0c586b5adbb20829b6ce2f2c79fca1",
+     "observed": "2026-11-16T02:31:07",
+     "quote": "Teacher Development and Pedagogical Innovation 2015 Sara Hennessy, HH",
+     "unit": "Education",
+     "years_supported": [
+      2018
+     ],
+     "source_document_date": "2018-01-12",
+     "dated_listing": {
+      "date": "2018-01-12",
+      "heading": "READERS",
+      "entry_name": "Sara Hennessy",
+      "appointment_year": "2015",
+      "PDF_page_1based": 21,
+      "printed_page": 20
+     },
+     "source_kind": "dated_officers_roster"
+    },
+    {
+     "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+     "sha256": "6c5e5c53e9848e23736ab619b1ba9e2e4d0c4743cbaf7f6e404a9984952d3f59",
+     "observed": "2026-11-16T03:18:13",
+     "quote": "Teacher Development and Pedagogical Innovation 2015 Sara Hennessy, HH",
+     "unit": "Education",
+     "years_supported": [
+      2019
+     ],
+     "source_document_date": "2019-02-15",
+     "dated_listing": {
+      "date": "2019-02-15",
+      "heading": "READERS",
+      "entry_name": "Sara Hennessy",
+      "appointment_year": "2015",
+      "PDF_page_1based": 23,
+      "printed_page": 22
+     },
+     "source_kind": "dated_officers_roster"
+    }
+   ]
+  },
+  {
+   "name": "Stylianos Kavadias",
+   "source_id": "https://openalex.org/A5033422560",
+   "rank": "ladder",
+   "years": [
+    2018,
+    2019
+   ],
+   "kind": "ladder_faculty",
+   "reason": "Both original Officers PROFESSORS tables explicitly name Stylianos Kavadias in the Margaret Thatcher Enterprise Studies chair. Native32school works/11indexed/34.4% passes. Full name, institution and innovation/project-selection research context identify the census actor without an arbitrary number of title matches. No specific primary R-HIER-05 exception is established; Business alone is not exclusion. Admit the two dated roster years only.",
+   "identity": "Exact full name and matching native innovation/project-selection research context, corroborated by two original University professor lists. No new author anchor.",
+   "sources": [
+    {
+     "url": "https://www.admin.cam.ac.uk/reporter/2017-18/special/04/04_UniversityOfficers_PartI_2017-18.pdf",
+     "sha256": "bce8983e68fceaf6de1319e37d7114f1be0c586b5adbb20829b6ce2f2c79fca1",
+     "observed": "2026-11-16T02:31:07",
+     "quote": "Enterprise Studies, Margaret Thatcher 2013 Stylianos Kavadias",
+     "unit": "Judge Business School",
+     "years_supported": [
+      2018
+     ],
+     "source_document_date": "2018-01-12",
+     "dated_listing": {
+      "date": "2018-01-12",
+      "heading": "PROFESSORS",
+      "entry_name": "Stylianos Kavadias",
+      "appointment_year": "2013",
+      "PDF_page_1based": 8,
+      "printed_page": 7
+     },
+     "source_kind": "dated_officers_roster"
+    },
+    {
+     "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+     "sha256": "6c5e5c53e9848e23736ab619b1ba9e2e4d0c4743cbaf7f6e404a9984952d3f59",
+     "observed": "2026-11-16T03:18:13",
+     "quote": "Enterprise Studies, Margaret Thatcher 2013 Stylianos Kavadias",
+     "unit": "Judge Business School",
+     "years_supported": [
+      2019
+     ],
+     "source_document_date": "2019-02-15",
+     "dated_listing": {
+      "date": "2019-02-15",
+      "heading": "PROFESSORS",
+      "entry_name": "Stylianos Kavadias",
+      "appointment_year": "2013",
+      "PDF_page_1based": 8,
+      "printed_page": 7
+     },
+     "source_kind": "dated_officers_roster"
+    }
+   ]
+  },
+  {
+   "name": "Nicholas H. Brown",
+   "source_id": "https://openalex.org/A5084203406",
+   "rank": "ladder",
+   "years": [
+    2018,
+    2019
+   ],
+   "kind": "ladder_faculty",
+   "reason": "Both original Officers PROFESSORS tables explicitly name Nicholas Brown in Cell Biology. Nicholas Brown is an existing raw native alias of Nicholas H. Brown; the candidate’s Cell Science/FlyBase/gene-curation bibliography and5of25indexed school works meet the20% bar and fit the named Cell Biology chair. The full chair entry is used, not the unrelated N. Brown Associate Lecturer entry in Pathology. Admit only2018/2019; no provider author cluster is newly anchored.",
+   "identity": "Exact native raw alias Nicholas Brown plus Cambridge Cell Biology chair and coherent native cell-biology/gene-curation works; source name is a census-actor tie, not a downstream paper-author anchor. Keep the Pathology associate-lecturer namesake separate.",
+   "sources": [
+    {
+     "url": "https://www.admin.cam.ac.uk/reporter/2017-18/special/04/04_UniversityOfficers_PartI_2017-18.pdf",
+     "sha256": "bce8983e68fceaf6de1319e37d7114f1be0c586b5adbb20829b6ce2f2c79fca1",
+     "observed": "2026-11-16T02:31:07",
+     "quote": "Cell Biology (2014) 2014 Nicholas Brown",
+     "unit": "Physiology, Development and Neuroscience",
+     "years_supported": [
+      2018
+     ],
+     "source_document_date": "2018-01-12",
+     "dated_listing": {
+      "date": "2018-01-12",
+      "heading": "PROFESSORS",
+      "entry_name": "Nicholas Brown",
+      "appointment_year": "2014",
+      "PDF_page_1based": 5,
+      "printed_page": 4
+     },
+     "source_kind": "dated_officers_roster"
+    },
+    {
+     "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+     "sha256": "6c5e5c53e9848e23736ab619b1ba9e2e4d0c4743cbaf7f6e404a9984952d3f59",
+     "observed": "2026-11-16T03:18:13",
+     "quote": "Cell Biology (2014) 2014 Nicholas Brown",
+     "unit": "Physiology, Development and Neuroscience",
+     "years_supported": [
+      2019
+     ],
+     "source_document_date": "2019-02-15",
+     "dated_listing": {
+      "date": "2019-02-15",
+      "heading": "PROFESSORS",
+      "entry_name": "Nicholas Brown",
+      "appointment_year": "2014",
+      "PDF_page_1based": 5,
+      "printed_page": 4
+     },
+     "source_kind": "dated_officers_roster"
+    }
+   ]
+  }
+ ],
+ "whole_class_review": [
+  {
+   "candidate_index": 0,
+   "name": "A. Philip Dawid",
+   "source_id": "https://dblp.org/pid/65/5584",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 2,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 2,
+   "name": "Agnieszka Slowik",
+   "source_id": "https://dblp.org/pid/230/4571",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 10,
+   "name": "Alexander G. de G. Matthews",
+   "source_id": "https://dblp.org/pid/162/2215",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 19,
+   "name": "Andrew Gordon Wilson",
+   "source_id": "https://dblp.org/pid/65/10453",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 2
+  },
+  {
+   "candidate_index": 25,
+   "name": "Arieh Iserles",
+   "source_id": "https://dblp.org/pid/46/2335",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 2,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 27,
+   "name": "Arno Pauly",
+   "source_id": "https://dblp.org/pid/97/6798",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 34,
+   "name": "Béla Bollobás",
+   "source_id": "https://dblp.org/pid/66/6039",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 2,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 38,
+   "name": "Catalina Cangea",
+   "source_id": "https://dblp.org/pid/206/6796",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 42,
+   "name": "Chloë Siegele-Brown",
+   "source_id": "https://dblp.org/pid/76/11519",
+   "decision": "excluded_unresolved",
+   "note": "The G. C. Brown faculty entry is not Chloë Siegele-Brown; an unrelated surname/initial fragment cannot bind this source actor.",
+   "full_table_hits": 0,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 48,
+   "name": "Cristiana Diaconu",
+   "source_id": "https://dblp.org/pid/380/4379",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 49,
+   "name": "Cuong Do",
+   "source_id": "https://dblp.org/pid/27/10702",
+   "decision": "accepted",
+   "note": "The exact native person links the official VinUniversity biography. Its Cambridge Engineering research-associate paragraph explicitly dates employment2013–2017 and states that he led a group of graduate students on MEMS, energy-harvesting and wireless-sensor projects. This is independent graduate research-group responsibility, not a research title alone. Admit the source-covered overlap2016–2017 only, at year precision; no current Cambridge appointment or doctoral-only claim is invented.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 50,
+   "name": "Daniel M. Roy",
+   "source_id": "https://dblp.org/pid/04/2068",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 51,
+   "name": "Daniel Williams",
+   "source_id": "https://dblp.org/pid/60/3109-3",
+   "decision": "excluded_unresolved",
+   "note": "The R. and D. Williams American Prints label and B. D. Williams entries do not establish Daniel Williams’s identity or PI role.",
+   "full_table_hits": 0,
+   "initials_table_hits": 4,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 62,
+   "name": "Didem Gürdür Broo",
+   "source_id": "https://dblp.org/pid/183/3598",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 2
+  },
+  {
+   "candidate_index": 80,
+   "name": "Gareth Rees",
+   "source_id": "https://dblp.org/pid/155/0486-1",
+   "decision": "excluded_unresolved",
+   "note": "The original Geography department layout explicitly puts W. G. Rees under University Senior Lecturers, not the adjacent Professors column. The native Scott Polar affiliation supports a plausible locator, but an own-group/formal research-advising basis remains unestablished for the lecturer rank.",
+   "full_table_hits": 0,
+   "initials_table_hits": 4,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 97,
+   "name": "Hong Jiang",
+   "source_id": "https://dblp.org/pid/16/3631-5",
+   "decision": "excluded_unresolved",
+   "note": "The full Professor of Management Science entry is Houyuan Jiang, not native Hong Jiang of Jilin Management/Cambridge Engineering. Do not merge these East Asian given names or borrow Judge faculty rank.",
+   "full_table_hits": 0,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 99,
+   "name": "Hongwei Wang",
+   "source_id": "https://dblp.org/pid/13/5641-1",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 103,
+   "name": "Isabel Valera",
+   "source_id": "https://dblp.org/pid/126/1768",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 3
+  },
+  {
+   "candidate_index": 104,
+   "name": "J. Michael T. Thompson",
+   "source_id": "https://dblp.org/pid/32/9589",
+   "decision": "excluded_unresolved",
+   "note": "The full table match is David Michael Thompson, Modern Church History, not native J. Michael T. Thompson. No admitted in-window role follows from this name substring.",
+   "full_table_hits": 2,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 106,
+   "name": "James Davies",
+   "source_id": "https://dblp.org/pid/29/4329-1",
+   "decision": "excluded_unresolved",
+   "note": "R. J. Davies in the source is not a binding of native James Davies; the independent own career supports a Trinity Hall college fellowship, not a University faculty appointment.",
+   "full_table_hits": 0,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 107,
+   "name": "James K. Murphy",
+   "source_id": "https://dblp.org/pid/43/1492",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 109,
+   "name": "Jan M. Maciejowski",
+   "source_id": "https://dblp.org/pid/21/6592",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 113,
+   "name": "Jessica Clarke",
+   "source_id": "https://dblp.org/pid/211/0885",
+   "decision": "excluded_unresolved",
+   "note": "C. J. Clarke in Astronomy is not an identity proof for native Jessica Clarke; the first initial and department differ.",
+   "full_table_hits": 0,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 119,
+   "name": "Jie Zhang",
+   "source_id": "https://dblp.org/pid/84/6889-125",
+   "decision": "excluded_unresolved",
+   "note": "The Judge School J. Zhang entry does not independently identify native Jie Zhang PID84/6889-125; retain separate exact identity uncertainty.",
+   "full_table_hits": 0,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 120,
+   "name": "Jiexin Zhang",
+   "source_id": "https://dblp.org/pid/86/3523-1",
+   "decision": "excluded_unresolved",
+   "note": "The Judge School J. Zhang entry does not independently identify native Jiexin Zhang PID86/3523-1; its CST native profile link is a separate actor locator.",
+   "full_table_hits": 0,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 123,
+   "name": "Jing Yang",
+   "source_id": "https://dblp.org/pid/62/5839-38",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 126,
+   "name": "John Harrison",
+   "source_id": "https://dblp.org/pid/72/960-1",
+   "decision": "excluded_unresolved",
+   "note": "The full professor entry is Richard John Harrison in Earth and Planetary Materials, not native John Harrison’s computing record. Full-person identity is not a matching middle-name substring.",
+   "full_table_hits": 2,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 127,
+   "name": "John J. Dudley",
+   "source_id": "https://dblp.org/pid/211/7174",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 135,
+   "name": "Juan Pino",
+   "source_id": "https://dblp.org/pid/238/0326",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 139,
+   "name": "Kathleen Richardson",
+   "source_id": "https://dblp.org/pid/43/10913",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 2
+  },
+  {
+   "candidate_index": 140,
+   "name": "Katie Collins",
+   "source_id": "https://dblp.org/pid/284/4959",
+   "decision": "excluded_unresolved",
+   "note": "The Legal Services S. E. K. Collins entry does not identify Katie Collins or a Cambridge University PI role.",
+   "full_table_hits": 0,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 144,
+   "name": "Kirstie J. Whitaker",
+   "source_id": "https://dblp.org/pid/117/0896",
+   "decision": "accepted",
+   "note": "The exact native record links the owned Whitaker Lab. Its home page explicitly describes Kirstie’s research group and joint Turing/Cambridge Psychiatry work; the about page explicitly dated18May2021 states her continuing Cambridge senior-research-associate role. The source attributes the named lab to her, rather than Bullmore. Joint institutional scope does not erase that University appointment or own-group responsibility. Admit2021 only, without treating the page as a2026 appointment or extending its historical window.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 154,
+   "name": "Luke Church",
+   "source_id": "https://dblp.org/pid/25/4335",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 155,
+   "name": "Luning Sun",
+   "source_id": "https://dblp.org/pid/284/2269-1",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 166,
+   "name": "Matt Allen",
+   "source_id": "https://dblp.org/pid/336/5336",
+   "decision": "excluded_unresolved",
+   "note": "The Veterinary Medicine M. J. Allen entry is not independently tied to native Matt/Matthew J. Allen of Cambridge Geography. Compatible initials without field/person binding remain unresolved.",
+   "full_table_hits": 0,
+   "initials_table_hits": 4,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 168,
+   "name": "Matthew Johnson",
+   "source_id": "https://dblp.org/pid/j/MatthewJohnson3",
+   "decision": "excluded_unresolved",
+   "note": "The M. A. Johnson department entry cannot identify native Matthew Johnson merely by surname/initials; resolve the full person and unit before faculty admission.",
+   "full_table_hits": 0,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 170,
+   "name": "Matthias Bauer",
+   "source_id": "https://dblp.org/pid/90/3588-1",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 176,
+   "name": "Michael I. Barrett",
+   "source_id": "https://dblp.org/pid/82/1946",
+   "decision": "accepted",
+   "note": "Both original Officers PROFESSORS tables explicitly name Michael Ian Barrett in Information Systems and Innovation Studies. The full given name, compatible middle initial, exact Judge unit and native computing record bind Michael I. Barrett at census-person level. The18native window DBLP works pass the ordinary bar; no primary evidence establishes an individual R-HIER-05 exception in this review. Admit only the two dated roster years, without a blanket Business exclusion or new paper-author identifier.",
+   "full_table_hits": 0,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 177,
+   "name": "Michael S. Albergo",
+   "source_id": "https://dblp.org/pid/258/1134",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 184,
+   "name": "Nanyang Ye",
+   "source_id": "https://dblp.org/pid/175/2581-1",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 197,
+   "name": "Pan Hui",
+   "source_id": "https://dblp.org/pid/62/1272-1",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 221,
+   "name": "Richard R. Weber",
+   "source_id": "https://dblp.org/pid/62/4782",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 2
+  },
+  {
+   "candidate_index": 226,
+   "name": "Rosemary A. Renaut",
+   "source_id": "https://dblp.org/pid/04/3676",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 234,
+   "name": "Shahzad Khan",
+   "source_id": "https://dblp.org/pid/15/2052-2",
+   "decision": "excluded_unresolved",
+   "note": "The W. S. Khan institutional entry cannot be bound to native Shahzad Khan by a middle-initial/surname fragment; own in-window PI evidence remains unresolved.",
+   "full_table_hits": 0,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 243,
+   "name": "Stephen Green",
+   "source_id": "https://dblp.org/pid/01/4109-1",
+   "decision": "excluded_unresolved",
+   "note": "D. S. Green is not an exact first-name identity tie to native Stephen Green. Preserve the extra first initial and unresolved unit/role.",
+   "full_table_hits": 0,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 249,
+   "name": "Subhayan Roy Moulik",
+   "source_id": "https://dblp.org/pid/249/0555",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 253,
+   "name": "Thomas Chaffey",
+   "source_id": "https://dblp.org/pid/281/8085",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 256,
+   "name": "Tim Harris",
+   "source_id": "https://dblp.org/pid/61/3834",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 261,
+   "name": "Tomas Petricek",
+   "source_id": "https://dblp.org/pid/50/8166",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 2
+  },
+  {
+   "candidate_index": 266,
+   "name": "Wei Song",
+   "source_id": "https://dblp.org/pid/62/1539-2",
+   "decision": "excluded_unresolved",
+   "note": "The Genetics W. Song entry is not tied to native Wei Song’s Computer Laboratory/Manchester/cyberspace-security identity. Do not borrow a biological-unit role by initials.",
+   "full_table_hits": 0,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 271,
+   "name": "Wenda Li",
+   "source_id": "https://dblp.org/pid/132/9868-1",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 273,
+   "name": "Wole Soboyejo",
+   "source_id": "https://dblp.org/pid/277/1460",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 275,
+   "name": "Xiang Li",
+   "source_id": "https://dblp.org/pid/40/1491-42",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 276,
+   "name": "Xiang Li",
+   "source_id": "https://dblp.org/pid/40/1491-81",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 284,
+   "name": "Yan Huang",
+   "source_id": "https://dblp.org/pid/75/6434-14",
+   "decision": "excluded_unresolved",
+   "note": "The Engineering Y. Huang entry does not settle native Yan Huang of the Language Technology Lab; the unit and exact person remain unbound.",
+   "full_table_hits": 0,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 288,
+   "name": "Yi Zhang",
+   "source_id": "https://dblp.org/pid/64/6544-121",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 293,
+   "name": "Yu Wang",
+   "source_id": "https://dblp.org/pid/02/5889-27",
+   "decision": "research_or_other_rank",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 2
+  },
+  {
+   "candidate_index": 294,
+   "name": "Yu Wang",
+   "source_id": "https://dblp.org/pid/02/5889-60",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 2
+  },
+  {
+   "candidate_index": 296,
+   "name": "Yuan Huang",
+   "source_id": "https://dblp.org/pid/15/8391-9",
+   "decision": "excluded_unresolved",
+   "note": "The Engineering Y. Huang entry does not settle native Yuan Huang of clinical imaging; the current DAMTP profile still supplies no own PI basis.",
+   "full_table_hits": 0,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 304,
+   "name": "Zhiping Lin",
+   "source_id": "https://dblp.org/pid/41/479-1",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 305,
+   "name": "Zixing Wang",
+   "source_id": "https://dblp.org/pid/135/5930-2",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 338,
+   "name": "Tiago Pimentel",
+   "source_id": "https://openalex.org/A5102825308",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 347,
+   "name": "Marek Rei",
+   "source_id": "https://openalex.org/A5062209641",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 360,
+   "name": "Qiang Yang",
+   "source_id": "https://openalex.org/A5023276909",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 375,
+   "name": "Stefan Scholtes",
+   "source_id": "https://openalex.org/A5014548151",
+   "decision": "accepted",
+   "note": "The full-name Officers PROFESSORS entries independently establish Stefan Scholtes as Dennis Gillings Professor of Health Management in both2018 and2019. Native27school works/15indexed/55.6% passes. The health/operations bibliography is coherent with the source role, and no specific primary R-HIER-05 exception is established. The prior initials-only uncertainty is resolved by these full-name rows; no additional historical years are inferred.",
+   "full_table_hits": 2,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 385,
+   "name": "Sara Hennessy",
+   "source_id": "https://openalex.org/A5010838381",
+   "decision": "accepted",
+   "note": "Both original Officers READERS tables explicitly name Sara Hennessy in Teacher Development and Pedagogical Innovation. Native51school works/11indexed/21.6% passes the ordinary quantitative rule. Reader is a source-proven ladder-equivalent appointment under the existing dated-roster basis. No inspected primary source establishes the specific R-HIER-05 exception; Education alone is not an exclusion. Admit2018 and2019 only.",
+   "full_table_hits": 2,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 387,
+   "name": "Alan Thorne",
+   "source_id": "https://openalex.org/A5027206451",
+   "decision": "excluded_unresolved",
+   "note": "Alan Thorne’s own Engineering profile says Divisional Laboratory Manager. The Officers J. A. Thorne mathematics entry is a different source actor, not his professorial rank.",
+   "full_table_hits": 2,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 388,
+   "name": "Stylianos Kavadias",
+   "source_id": "https://openalex.org/A5033422560",
+   "decision": "accepted",
+   "note": "Both original Officers PROFESSORS tables explicitly name Stylianos Kavadias in the Margaret Thatcher Enterprise Studies chair. Native32school works/11indexed/34.4% passes. Full name, institution and innovation/project-selection research context identify the census actor without an arbitrary number of title matches. No specific primary R-HIER-05 exception is established; Business alone is not exclusion. Admit the two dated roster years only.",
+   "full_table_hits": 2,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 392,
+   "name": "Vassilios S. Vassiliadis",
+   "source_id": "https://openalex.org/A5090195152",
+   "decision": "excluded_unresolved",
+   "note": "The Chemical Engineering V. S. Vassiliadis entries are University Senior Lecturer, not Professor; exact full-name candidate binding and own research-advising/group evidence remain followups.",
+   "full_table_hits": 2,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 395,
+   "name": "Florian Urmetzer",
+   "source_id": "https://openalex.org/A5075273646",
+   "decision": "excluded_unresolved",
+   "note": "Rechecked complete appointment-table/name contexts and owned-page PI cues where present. A source-proven exact in-window independent University PI conjunction remains unresolved; researcher/student/emeritus/visitor and another institution’s own group are not silently promoted.",
+   "full_table_hits": 0,
+   "initials_table_hits": 0,
+   "owned_page_cue_sources": 2
+  },
+  {
+   "candidate_index": 406,
+   "name": "Michael Roberts",
+   "source_id": "https://openalex.org/A5018385899",
+   "decision": "excluded_unresolved",
+   "note": "The Veterinary Medicine J. M. Roberts entries are not the MRI researcher Michael/Mike Roberts with a Cambridge research professorship from2023. His consortium/project leadership remains separate from an unverified own PI group.",
+   "full_table_hits": 2,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 1
+  },
+  {
+   "candidate_index": 409,
+   "name": "Calbert Graham",
+   "source_id": "https://openalex.org/A5068567791",
+   "decision": "excluded_unresolved",
+   "note": "The Pathology S. C. Graham entry is not independently bound to native Calbert/Calbert R. Graham of speech research; incompatible initials/unit are not PI evidence.",
+   "full_table_hits": 0,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 422,
+   "name": "Roy D. Patterson",
+   "source_id": "https://openalex.org/A5083943802",
+   "decision": "excluded_unresolved",
+   "note": "The Archaeology J. R. Patterson entry is not native auditory researcher Roy D. Patterson. Preserve the different initials and field.",
+   "full_table_hits": 0,
+   "initials_table_hits": 2,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 423,
+   "name": "Nicholas H. Brown",
+   "source_id": "https://openalex.org/A5084203406",
+   "decision": "accepted",
+   "note": "Both original Officers PROFESSORS tables explicitly name Nicholas Brown in Cell Biology. Nicholas Brown is an existing raw native alias of Nicholas H. Brown; the candidate’s Cell Science/FlyBase/gene-curation bibliography and5of25indexed school works meet the20% bar and fit the named Cell Biology chair. The full chair entry is used, not the unrelated N. Brown Associate Lecturer entry in Pathology. Admit only2018/2019; no provider author cluster is newly anchored.",
+   "full_table_hits": 2,
+   "initials_table_hits": 4,
+   "owned_page_cue_sources": 0
+  },
+  {
+   "candidate_index": 426,
+   "name": "Arran Fernandez",
+   "source_id": "https://openalex.org/A5025303261",
+   "decision": "excluded_unresolved",
+   "note": "The entries name E. A. Fernandez-Egea and A. Fernandez Trujillo, not Arran Fernandez; the partial surname/initial locator supplies no identity tie.",
+   "full_table_hits": 2,
+   "initials_table_hits": 4,
+   "owned_page_cue_sources": 0
+  }
+ ],
+ "counts": {
+  "excluded_unresolved": 299,
+  "accepted": 111,
+  "research_or_other_rank": 19,
+  "excluded_scope": 4
+ },
+ "census_additions": 111,
+ "new_source_people_since_baseline": 13,
+ "author_anchors_added": 0,
+ "review_limits": "This bounded source-class rework is not proof of faculty absence. Initials and shortened given-name hits are locators, not person merges. Source-supported appointment years stay narrow; a fresh independent native50-row audit is still required."
+}
