@@ -68,7 +68,9 @@ with sqlite3.connect((P.store('cambridge') / 'catalog.sqlite').resolve().as_uri(
             rule='reviewed_exact_native_title_byline_and_complete_edition', placed=placed,
             pages=pages, identity=identity, bytes=size, file_path=relative,
             detail=dict(proposal=str(a.proposal), proposal_sha256=a.sha256, native=native,
-                        first_author_rule=decision, legacy_local_importer_error=legacy_error, physical_review=item['physical_review'])))
+                        first_author_rule=decision, legacy_local_importer_error=legacy_error,
+                        physical_review=item['physical_review'], observed_edition=item.get('edition_metadata_required'),
+                        source_version_as_listed=(item.get('source') or {}).get('version'))))
 stamp = 'cambridge-' + datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S')
 count = reuse['write_school']('cambridge', accepted, stamp, False)
 output.write_text(json.dumps(dict(imported=count, already_local=skipped, proposal_sha256=a.sha256,

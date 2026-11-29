@@ -1,0 +1,174 @@
+{
+  "status": "PASS",
+  "scope": "Independent C4 generated two-home repair and complete formal home population fingerprint verification; no audit recording/mark-fixed by reviewer",
+  "reviewer": "codex-cambridge-copy-helper-home-1129",
+  "at": "2026-11-29T23:18:25.299822+00:00",
+  "job": "32645848",
+  "source_commit": "de5fe0bbed945d4df2d1240522148fe3145c4a35",
+  "generated_path": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/cambridge-overlay/school-data/cambridge/derived/home-departments.json",
+  "generated_sha256": "8ba725b96213991f95624481c300870f4add873e3e669be3add9af81048096a8",
+  "C3_path": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/candidate-03-before-allocation-and-document-repair/home-departments-school.json",
+  "C3_sha256": "9dd89866a235d9b24c357f34aabd7c31bed64f2104b34e875f969f3f377ba8fd",
+  "original_C3_audit_path": "reports/schools/cambridge-stage3-stage5-20261129/audit-history/candidate-03/audit-homes-before-repair.json",
+  "original_C3_audit_sha256": "eb89194f0903e9d3857aebaa7a555e55570d5ddc313b29555d4f4a837471ce39",
+  "proposal_sha256": "9e3eb002fc9a6055bdea0444451fd1b81c7e4f5b3face55ebed476b7ca6080e7",
+  "prior_independent_source_review_sha256": "8cb7be92b75a9e296312905f17a019a544309581e47a02fb86a9bda8df50acf5",
+  "population": 182,
+  "accepted_generated": 182,
+  "changed_fingerprints": [
+    "Gos Micklem",
+    "Guy Emerson"
+  ],
+  "unchanged_fingerprints": 180,
+  "current_population_matches_SA_pop_homes": true,
+  "original_C3_audit_population_reproduced": true,
+  "cases": [
+    {
+      "pi": "Guy Emerson",
+      "verdict": "PASS",
+      "generated_row": {
+        "school": "cambridge",
+        "name": "Guy Emerson",
+        "home_department": "Computer Science and Technology",
+        "also": [
+          "Modern and Medieval Languages and Linguistics"
+        ],
+        "no_academic_department": false,
+        "status": "accepted",
+        "evidence": {
+          "url": "https://www.languagesciences.cam.ac.uk/people/guy-emerson",
+          "sha256": "f910c97109a7dead6e85485f0f9f1d648738790b5b614267b77f6507c1f6f999",
+          "quote": "I pursue research as an Assistant Research Professor at the Department of Computer Science & Technology, I pursue teaching both as an Assistant Professor at the Department of Theoretical and Applied Linguistics and as a College Lecturer at Gonville & Caius College",
+          "observed": "2026-11-29T21:21:07+00:00",
+          "kind": "faculty_owned_site",
+          "subject_name": "Guy Emerson",
+          "ordered_departments": [
+            "Computer Science and Technology",
+            "Modern and Medieval Languages and Linguistics"
+          ],
+          "source_order_scope": "Named subject’s own professor/appointment description; order inside that statement, not global directory/navigation order."
+        },
+        "note": "Named first-person official profile explicitly lists the CST research appointment first and the Theoretical and Applied Linguistics teaching appointment second, with no stated primary. R-HOME-02 permits CST as first-listed-site reporting home and R-HOME-01 retains MMLL as the other departmental appointment. Neither a research/teaching role distinction nor a college or Cambridge Language Sciences centre role establishes a formal primary. This does not change eligibility or appointment periods.",
+        "reviewed_home_evidence": [
+          {
+            "url": "https://www.languagesciences.cam.ac.uk/people/guy-emerson",
+            "sha256": "f910c97109a7dead6e85485f0f9f1d648738790b5b614267b77f6507c1f6f999",
+            "quote": "I pursue research as an Assistant Research Professor at the Department of Computer Science & Technology, I pursue teaching both as an Assistant Professor at the Department of Theoretical and Applied Linguistics and as a College Lecturer at Gonville & Caius College",
+            "observed": "2026-11-29T21:21:07+00:00",
+            "kind": "faculty_owned_site",
+            "subject_name": "Guy Emerson",
+            "ordered_departments": [
+              "Computer Science and Technology",
+              "Modern and Medieval Languages and Linguistics"
+            ],
+            "source_order_scope": "Named subject’s own professor/appointment description; order inside that statement, not global directory/navigation order."
+          },
+          {
+            "url": "https://www.cst.cam.ac.uk/people/gete2",
+            "sha256": "3e62048f4f9cf711480b732e395e63344efa005f64502fb94b9b891df2c947fa",
+            "quote": "Guy Emerson Assistant Research Professor Assistant Professor in NLP (Dept. Theoretical & Applied Linguistics)",
+            "observed": "2026-11-15T21:54:12"
+          }
+        ],
+        "home_basis": "first_listed_site",
+        "home_selection_basis": "first_listed_site"
+      },
+      "old_fingerprint": "42cbe0006a6d9e6a",
+      "new_fingerprint": "a74d80aa127928ab",
+      "exact_applied_patch_match": true,
+      "source_proofs": [
+        {
+          "url": "https://www.languagesciences.cam.ac.uk/people/guy-emerson",
+          "sha256": "f910c97109a7dead6e85485f0f9f1d648738790b5b614267b77f6507c1f6f999",
+          "literal_quote": "I pursue research as an Assistant Research Professor at the Department of Computer Science & Technology, I pursue teaching both as an Assistant Professor at the Department of Theoretical and Applied Linguistics and as a College Lecturer at Gonville & Caius College",
+          "original_rehashed": true
+        },
+        {
+          "url": "https://www.cst.cam.ac.uk/people/gete2",
+          "sha256": "3e62048f4f9cf711480b732e395e63344efa005f64502fb94b9b891df2c947fa",
+          "literal_quote": "Guy Emerson Assistant Research Professor Assistant Professor in NLP (Dept. Theoretical & Applied Linguistics)",
+          "original_rehashed": true
+        }
+      ],
+      "interpretation": "Named subject own ordered appointment/professor statement supplies first-listed reporting home. All actual Cambridge academic departments retained; college, centre/collective and external visiting affiliation excluded. No formal primary claimed.",
+      "original_C3_failure_preserved": true
+    },
+    {
+      "pi": "Gos Micklem",
+      "verdict": "PASS",
+      "generated_row": {
+        "school": "cambridge",
+        "name": "Gos Micklem",
+        "home_department": "Genetics",
+        "also": [
+          "Applied Mathematics and Theoretical Physics"
+        ],
+        "no_academic_department": false,
+        "status": "accepted",
+        "evidence": {
+          "url": "https://www.micklemlab.org/",
+          "sha256": "8ff6f96fe92548ce7ac9d573bca9236d47653cd71b517eb96b3c997aa294dec9",
+          "quote": "University of Cambridge (Professor of Computational & Molecular Biology) Department of Genetics Department of Applied Mathematics & Theoretical Physics (DAMTP)",
+          "observed": "2026-11-23T21:26:22",
+          "kind": "faculty_owned_site",
+          "subject_name": "Gos Micklem",
+          "ordered_departments": [
+            "Genetics",
+            "Applied Mathematics and Theoretical Physics"
+          ],
+          "source_order_scope": "Named subject’s own professor/appointment description; order inside that statement, not global directory/navigation order."
+        },
+        "note": "Named owned lab/professor heading explicitly lists Cambridge Genetics then DAMTP under his professorship; the official named Genetics faculty profile confirms subject identity and appointment. R-HOME-02 retains Genetics as the first-listed-site reporting home and R-HOME-01 preserves DAMTP as an additional academic affiliation. The following Cambridge Centre for Data-Driven Discovery is a collective and the visiting DBCLS Japan role is external; neither becomes a Cambridge home. This is a reporting allocation, not an exclusive formal-primary claim.",
+        "reviewed_home_evidence": [
+          {
+            "url": "https://www.micklemlab.org/",
+            "sha256": "8ff6f96fe92548ce7ac9d573bca9236d47653cd71b517eb96b3c997aa294dec9",
+            "quote": "University of Cambridge (Professor of Computational & Molecular Biology) Department of Genetics Department of Applied Mathematics & Theoretical Physics (DAMTP)",
+            "observed": "2026-11-23T21:26:22",
+            "kind": "faculty_owned_site",
+            "subject_name": "Gos Micklem",
+            "ordered_departments": [
+              "Genetics",
+              "Applied Mathematics and Theoretical Physics"
+            ],
+            "source_order_scope": "Named subject’s own professor/appointment description; order inside that statement, not global directory/navigation order."
+          },
+          {
+            "url": "https://www.gen.cam.ac.uk/people/gos-micklem",
+            "sha256": "05d44eb3efac7b5597c117c4119a8d0cc3a2a18d026342849c82e6716254e4bd",
+            "quote": "Professor Gos Micklem Professor of Computational and Molecular Biology",
+            "observed": "2026-11-15T23:10:53"
+          }
+        ],
+        "home_basis": "first_listed_site",
+        "home_selection_basis": "first_listed_site"
+      },
+      "old_fingerprint": "0789dde4f5c3afdb",
+      "new_fingerprint": "c87679c9abe62eb8",
+      "exact_applied_patch_match": true,
+      "source_proofs": [
+        {
+          "url": "https://www.micklemlab.org/",
+          "sha256": "8ff6f96fe92548ce7ac9d573bca9236d47653cd71b517eb96b3c997aa294dec9",
+          "literal_quote": "University of Cambridge (Professor of Computational & Molecular Biology) Department of Genetics Department of Applied Mathematics & Theoretical Physics (DAMTP)",
+          "original_rehashed": true
+        },
+        {
+          "url": "https://www.gen.cam.ac.uk/people/gos-micklem",
+          "sha256": "05d44eb3efac7b5597c117c4119a8d0cc3a2a18d026342849c82e6716254e4bd",
+          "literal_quote": "Professor Gos Micklem Professor of Computational and Molecular Biology",
+          "original_rehashed": true
+        }
+      ],
+      "interpretation": "Named subject own ordered appointment/professor statement supplies first-listed reporting home. All actual Cambridge academic departments retained; college, centre/collective and external visiting affiliation excluded. No formal primary claimed.",
+      "original_C3_failure_preserved": true
+    }
+  ],
+  "scientific_edits": 0,
+  "SA_record_or_mark_fixed_actions": 0,
+  "known_home_units_verified_all182": true,
+  "original_C3_failures_exactly": [
+    "Guy Emerson",
+    "Gos Micklem"
+  ]
+}
