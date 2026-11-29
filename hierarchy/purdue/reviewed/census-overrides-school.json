@@ -4392,6 +4392,11 @@
   "home_department": "Computer Science",
   "home_department_evidence": [
    {
+    "url": "https://www.bio.purdue.edu/People/profile/annec.html",
+    "sha256": "0043043170605fde7f99a125f88f75cefe505299876e1057ae9f6b8bdca82c66",
+    "quote": "60% Biological Sciences, 40% Computer Science Courtesy Appointment, Electrical and Computer Engineering"
+   },
+   {
     "url": "https://web.archive.org/web/20261008103440id_/https://www.cs.purdue.edu/people/faculty/index.html",
     "sha256": "b2b232d4f9c25e74889494d8995aab019ecbbc93aa022bbab6499ec3da442282",
     "quote": "Anne Carpenter Irwin Tessman Named Term Professor of Biology and Professor of Computer Science"
@@ -4411,9 +4416,23 @@
    "Biological Sciences",
    "Computer Science"
   ],
-  "why_home_department": "The original official listing names multiple appointment units without specifying primary. Retain every named unit under R-HOME-01; selected home is a reporting unit, not a claimed primary.",
+  "why_home_department": "Full original-byte-verified source names these regular appointment units without saying primary. Preserve selected reporting home and all explicit regular units; Carpenter ECE is courtesy and Kais CS remains the independently established CS courtesy secondary. Ma source is explicitly about his former Purdue faculty appointment, within the admitted window, not present Tsinghua home.",
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "prior_home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20261008103440id_/https://www.cs.purdue.edu/people/faculty/index.html",
+    "sha256": "b2b232d4f9c25e74889494d8995aab019ecbbc93aa022bbab6499ec3da442282",
+    "quote": "Anne Carpenter Irwin Tessman Named Term Professor of Biology and Professor of Computer Science"
+   },
+   {
+    "url": "https://www.bio.purdue.edu/People/profile/annec.html",
+    "sha256": "0043043170605fde7f99a125f88f75cefe505299876e1057ae9f6b8bdca82c66",
+    "quote": "Professor 60% Biological Sciences, 40% Computer Science Courtesy Appointment, Electrical and Computer Engineering",
+    "kind": "courtesy_affiliation"
+   }
+  ],
+  "primary_stated": false
  },
  "Buster Dunsmore": {
   "no_identity": true,
@@ -4850,17 +4869,36 @@
   "home_department": "Chemistry",
   "home_department_evidence": [
    {
+    "url": "https://web.archive.org/web/20240203194021id_/https://engineering.purdue.edu/ECE/People/Faculty",
+    "sha256": "05bad359481d39c5b1002a12a71badac73d111054a918e40a7a154c8ab69be94",
+    "quote": "Sabre Kais Distinguished Professor of Chemistry and Electrical and Computer Engineering",
+    "observed": "20240203194021"
+   },
+   {
     "url": "https://web.archive.org/web/20241003014552id_/https://www.cs.purdue.edu/people/faculty/index.html",
     "sha256": "4e5cfc3128fc5e9bbc8dfd8204d5980bd979a82f4ae10934c5058fc2b3be252b",
     "quote": "Sabre Kais Distinguished Professor (Chemistry)"
    }
   ],
   "also_home_departments": [
+   "Electrical and Computer Engineering",
    "Computer Science"
   ],
-  "why_home_department": "The original CS listing explicitly names the professor appointment in the other unit; the page hosting that listing does not make CS the primary home.",
+  "why_home_department": "Full original-byte-verified source names these regular appointment units without saying primary. Preserve selected reporting home and all explicit regular units; Carpenter ECE is courtesy and Kais CS remains the independently established CS courtesy secondary. Ma source is explicitly about his former Purdue faculty appointment, within the admitted window, not present Tsinghua home.",
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "prior_home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20241003014552id_/https://www.cs.purdue.edu/people/faculty/index.html",
+    "sha256": "4e5cfc3128fc5e9bbc8dfd8204d5980bd979a82f4ae10934c5058fc2b3be252b",
+    "quote": "Sabre Kais Distinguished Professor (Chemistry)"
+   }
+  ],
+  "primary_unresolved": [
+   "Chemistry",
+   "Electrical and Computer Engineering"
+  ],
+  "primary_stated": false
  },
  "Jianlin Xia": {
   "home_department": "Mathematics",
@@ -6832,5 +6870,27 @@
    ],
    "why": "The old native directory and main ECE profile are positive in-window professor evidence for Indianapolis. However, the official awards URL independently returns a person-specific record: return-to-people-list control, Lingxi Li heading, professor rank, campus field, matching email/photo. Its West Lafayette value is attached to the named record and cannot reasonably be dismissed as global navigation or a footer. The personal faculty page independently places both campus addresses under his own professor header and lists current PhD students. Indianapolis evidence does not disprove a concurrent WL appointment; absence of another preferred statement is insufficient to exclude in the face of this positive official field."
   }
+ },
+ "Jianzhu Ma": {
+  "prior_home_department_evidence": [],
+  "home_department": "Computer Science",
+  "home_department_evidence": [
+   {
+    "url": "https://majianzhu.com/",
+    "sha256": "d5c31c9db60361c868558cfb682ff67fd7ac4d06e4994e6b38798e12d052014a",
+    "quote": "Before joining Tsinghua University, I was a tenure track Walther Assistant Professor of Department of Computer Science and Department of Biochemistry at Purdue University"
+   }
+  ],
+  "primary_unresolved": [
+   "Computer Science",
+   "Biochemistry"
+  ],
+  "primary_stated": false,
+  "also_home_departments": [
+   "Biochemistry"
+  ],
+  "why_home_department": "Full original-byte-verified source names these regular appointment units without saying primary. Preserve selected reporting home and all explicit regular units; Carpenter ECE is courtesy and Kais CS remains the independently established CS courtesy secondary. Ma source is explicitly about his former Purdue faculty appointment, within the admitted window, not present Tsinghua home.",
+  "home_reviewed_by": "codex-purdue-vt-stage3-1129",
+  "home_reviewed_on": "2026-11-29"
  }
 }

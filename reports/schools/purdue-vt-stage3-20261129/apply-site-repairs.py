@@ -27,6 +27,19 @@ def source(school, sha):
         con.row_factory = sqlite3.Row
         try:
             tables = {r[0] for r in con.execute("select name from sqlite_master where type='table'")}
+            if 'js_render' in tables:
+                row = con.execute('select * from js_render where dom_sha256=? and raw_http=200 limit 1', (sha,)).fetchone()
+                if row is not None:
+                    row = dict(row)
+                    body = zlib.decompress(row['dom_zlib'])
+                    assert hashlib.sha256(body).hexdigest() == sha
+                    assert hashlib.sha256(zlib.decompress(row['raw_zlib'])).hexdigest() == row['raw_sha256']
+                    soup = BeautifulSoup(body, 'html.parser')
+                    for tag in soup(['script', 'style', 'noscript']):
+                        tag.decompose()
+                    return dict(body=body, text=' '.join(soup.get_text(' ', strip=True).split()),
+                                fetched_at=row['fetched_at'], sha256=sha, raw_source_sha256=row['raw_sha256'],
+                                store=str(path), table='js_render', url=row['url'], capture_type='rendered_dom')
             for table in ('captures', 'live'):
                 if table not in tables:
                     continue
@@ -104,12 +117,36 @@ def main():
                                  quote=fix['name_quote'] + ' | ' + fix['tie_quote']),
                    source_verification={k: page[k] for k in ('store', 'table', 'url', 'sha256')})
         row.pop('reason_type', None)
+    for fix in spec.get('linked_sites', []):
+        row = rows[fix['pi']]
+        page = source(args.school, fix['sha256'])
+        profile = source(args.school, fix['profile_sha256'])
+        assert fix['name_quote'] in page['text'], fix['pi']
+        assert any(W.normalized_link(u) == W.normalized_link(fix['url'])
+                   for u, _label, _href in W.literal_links(profile['body'], fix['profile_url'])), fix['pi']
+        check = dict(source='school_profile_link', url=fix['url'], on=fix['profile_url'],
+                     at=profile['fetched_at'], sha256=fix['profile_sha256'], result='listed')
+        assert W.official_check(check, fix['url'])
+        remember(row, fix['why'])
+        row.update(url=fix['url'], sha256=fix['sha256'], status='none_found', kind='pi_homepage',
+                   coverage='website', reason_code='pi_homepage_only_no_lab_site',
+                   reason='Named owned homepage linked by the captured official faculty profile.',
+                   found_via='school_profile_link', listed_on=fix['profile_url'],
+                   official_link_status='recorded', official_link_evidence=[check],
+                   checks=list(row.get('checks') or []) + [check], verified=True,
+                   evidence=dict(url=fix['url'], sha256=fix['sha256'], quote=fix['name_quote']),
+                   source_verification=dict(owned={k: page[k] for k in ('store', 'table', 'url', 'sha256')},
+                                            profile={k: profile[k] for k in ('store', 'table', 'url', 'sha256')}))
+        if fix.get('reading_limit'):
+            row['reading_limit'] = fix['reading_limit']
+            row['stage6_reading_status'] = 'page_not_captured_or_unparseable'
+        row.pop('reason_type', None)
     fetched = {}
     if spec.get('fetched'):
         for line in Path(spec['fetched']).read_text().splitlines():
             record = json.loads(line)
             fetched[W.normalized_link(record['url'])] = record
-    refused = {'previous-host-refusal-no-retry', 'robots-disallowed', 'wayback-only-host'}
+    refused = {'previous-host-refusal-no-retry', 'robots-disallowed', 'robots-unknown', 'wayback-only-host'}
     for name in spec.get('access_outcomes', []):
         row = rows[name]
         candidates = [c for c in row.get('official_profile_candidates', [])
@@ -148,7 +185,7 @@ def main():
         assert fix['sources']
         for url in fix.get('access_urls', []):
             record = fetched[W.normalized_link(url)]
-            assert record.get('error') in refused, (fix['pi'], url)
+            assert record.get('error') in refused or record.get('status') == 403, (fix['pi'], url)
             checks.append(dict(source='candidate_site_review', url=url, at=record['at'],
                                result=record['error'], status=record.get('status')))
         remember(row, fix['why'])

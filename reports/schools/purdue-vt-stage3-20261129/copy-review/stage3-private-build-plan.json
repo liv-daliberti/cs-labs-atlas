@@ -1,0 +1,116 @@
+{
+  "kind": "read_only_private_stage3_build_plan_no_build_gate_or_draw_executed",
+  "schools": [
+    "purdue",
+    "vt"
+  ],
+  "recommendation": "Use the existing Stage3 producer definitions and atlas_pipeline.submit for exactly census-refresh -> homes -> build, one chain per existing private overlay.",
+  "ready_boundary": [
+    "Finish and commit census overrides, home decisions, campus dispositions AND website repairs/source captures before production. Native readiness requires the whole reviewed-input freeze, including lab-websites.json.",
+    "Freeze shared reviewed inputs too. school_closeout.input_specs includes school/shared reviewed files, raw store stats plus WAL/journal companions, homes, charter and upstream census/listing/collection files.",
+    "Pin the final parent-owned commit and confirm overlay reviewed symlinks resolve to its final branch files. Both current .overlay.json markers name layout=school and the intended parent worktree.",
+    "Preserve old generated products and prior audit/failure receipts byte-for-byte with SHA manifests before census-refresh; never restamp earlier results."
+  ],
+  "existing_workflow": {
+    "registry": "tools/stage_gate.py:STEPS['3']",
+    "submission": "tools/atlas_pipeline.py:submit; existing pipeline lock/active-chain reuse, afterok dependencies and preemption guard",
+    "slurm": "hierarchy/pipeline-stage.slurm",
+    "snapshot": "tools/job_code_snapshot.sh: exact git archive commit; data slots stay private",
+    "native": "tools/pi_hierarchy.py -> incremental_build.main/run_school -> pihier.build.build",
+    "avoid_now": [
+      "atlas stage-gate --run evaluates and records gates.",
+      "atlas closeout seal/plan/worker evaluate source and/or native gates automatically.",
+      "atlas parallel rebuild/default rebuild includes wider audits/tests/release tasks."
+    ]
+  },
+  "commands": {
+    "environment": "cd /n/fs/resemble/homogenizing-science/worktrees/purdue-vt-stage3-1129\nexport ATLAS_NATIVE_SCHOOL=purdue  # repeat separately with vt\nexport ATLAS_NATIVE_COMMIT=REPLACE_WITH_FINAL_REVIEWED_COMMIT\nexport SNAPSHOT_REPO=\"$PWD\"\nexport CS_ATLAS_CODE=\"/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/${ATLAS_NATIVE_SCHOOL}-overlay\"\nexport CS_ATLAS_WORK=\"$CS_ATLAS_CODE\"\nexport CS_ATLAS_HIERARCHY=\"$CS_ATLAS_CODE/hierarchy\"\nexport CS_ATLAS_SCHOOLS_TREE=\"$CS_ATLAS_CODE/school-data\"\nexport CS_ATLAS_CENSUS=\"$CS_ATLAS_CODE/census\"\nexport CS_ATLAS_LISTINGS=\"$CS_ATLAS_CODE/listings\"\nexport CS_ATLAS_PERIODS=\"$CS_ATLAS_CODE/periods\"\nexport CS_ATLAS_DATA_LAYOUT=school\nexport CS_ATLAS_SCHOOL_CONFIGS=\"$PWD/schools\"\nexport CS_ATLAS_TOOLS=\"$PWD/tools\"\nexport PYTHONPATH=\"$PWD/tools\"\nexport SBATCH_PARTITION=all SBATCH_ACCOUNT=mltheory\nexport SBATCH_EXCLUDE=node302,node014,node805,node808\nexport SBATCH_TIMELIMIT=00:59:00\nunset PI_HIERARCHY_OUT\n. ./paths.sh",
+    "submission_program": "import json, os, shlex\nfrom pathlib import Path\nimport atlas_pipeline as AP\nimport stage_gate as SG\nschool = os.environ['ATLAS_NATIVE_SCHOOL']\ncommit = os.environ['ATLAS_NATIVE_COMMIT']\nrepo = Path(os.environ['SNAPSHOT_REPO'])\nrequested = os.environ.get('ATLAS_NATIVE_PHASES', 'census-refresh homes build').split()\nassert requested and set(requested) <= {'census-refresh', 'homes', 'build'}\nstages = []\nfor name in requested:\n    source = next(s for s in SG.STEPS['3'] if s['name'] == name)\n    if source['kind'] == 'local':\n        script = source['script'].removeprefix('tools/')\n        args = [SG.expand(a, school) for a in source['args']]\n        command = 'PY $TOOLS/' + script + ' ' + shlex.join(args)\n        stages.append((name, 'school', command, source['py'], 2, '16G', '00:59:00'))\n    else:\n        stages.append((name, 'school', source['cmd'], source['py'], source['cpus'], source['mem'], '00:59:00'))\nname = 'stage3-private-' + school\nif os.environ.get('ATLAS_NATIVE_PREFLIGHT') == '1':\n    for stage in stages:\n        AP.submit(name, [school], stages=[stage], commit=commit, repo=repo, test_only=True)\nelse:\n    jobs = AP.submit(name, [school], stages=stages, commit=commit, repo=repo, guard_preempt=True)\n    print(json.dumps(dict(school=school, code_commit=commit, data_root=str(AP.P.CODE), jobs=jobs), indent=2))\n",
+    "instructions": [
+      "Execute environment for one school after selecting its final commit. Preserve old artifacts and pre-producer reviewed input manifest in a new immutable run directory.",
+      "Run the program through \"$CS_ATLAS_PY\" and a quoted Python heredoc with ATLAS_NATIVE_PREFLIGHT=1. This scheduler-preflights each of the three phases with sbatch --test-only. It runs no producer or scientific gate.",
+      "After successful preflights without preemption, run the identical program with ATLAS_NATIVE_PREFLIGHT unset/0. Save stdout job-ID JSON durably. AP.submit additionally guards first-stage preemption and submits the exact three afterok phases.",
+      "Repeat for vt using its own overlay. No shared two-school array may use one school's overlay for both schools.",
+      "Native command is exactly PY $TOOLS/pi_hierarchy.py {school}; no homes-shared, discover, labpage-audit, gate, draw, test or release step enters this chain."
+    ]
+  },
+  "outputs": {
+    "census_refresh": [
+      "census-faculty.json",
+      "listings.json",
+      "collection.json.gz",
+      "census-report.md"
+    ],
+    "homes": [
+      "home-departments-school.json (helper resolves to actual basename home-departments.json)"
+    ],
+    "native": [
+      "pis.json",
+      "students.json",
+      "lab_papers.jsonl.gz",
+      "student_papers.jsonl.gz",
+      "report.json",
+      ".incremental-build.json"
+    ]
+  },
+  "input_integrity": {
+    "references": [
+      "tools/incremental_build.py:inputs/run_school",
+      "tools/school_closeout.py:input_specs/fingerprint"
+    ],
+    "receipt": "Native compares complete producer input/code fingerprints before and after. Any change raises and removes reusable receipt. All first five package outputs must exist; the receipt is atomically written under an output-directory lock.",
+    "websites": "DATA_FILES marks lab-websites.json reviewed. Finish VT website repairs before native starts; changing this file during production invalidates receipt. A later register refresh also changes sealed inputs and must be accounted for before reusing producer proof.",
+    "raw": "Large raw stores use size+mtime_ns with WAL/journal companion stats, rather than complete content hashes. Retain explicit source-body SHA receipts separately. Catalog downloads can continue: collector catalog.sqlite is not a native input.",
+    "homes_caveat": "The optional sixth incremental output lookup uses literal home-departments-school.json, but school layout writes home-departments.json. The real homes path is correctly included as an input. Record its actual P.data-resolved hash separately.",
+    "code": "All tool Python and schema JSON dependency bytes, paths.sh and rules/whitelist join the input digest. Snapshot paths are normalized so fresh /tmp extraction locations do not themselves invalidate it."
+  },
+  "restart": {
+    "scope": "Phase-level restart; no within-native-build checkpoint.",
+    "rules": [
+      "Reuse exact live chains via AP.submit; do not launch another writer for the same private school.",
+      "After diagnosed infrastructure failure, inspect exact Slurm state/log, retain its original receipt, and rerun only failed/downstream phases via ATLAS_NATIVE_PHASES (for example build). Preserve scientific inputs/code for a true resume.",
+      "Census-refresh/homes always rewrite their outputs; after a build timeout retain successful upstream products and retry build alone.",
+      "Incremental native reuses only unchanged input/code/output hashes. Timeout/partial package is not successful producer proof.",
+      "New scientific inputs/code require a new candidate/input manifest, not restamping an earlier failed run."
+    ]
+  },
+  "audit_freshness": {
+    "reference": "tools/stage_audit.py; inspected only",
+    "homes": "Accepted rows with a home, keyed by name. Fingerprint fields: home_department, also, home_basis, evidence.sha256. Sorted ensure_ascii=False JSON -> SHA256 first16 hex.",
+    "websites": "Rows with URL or reason_code, keyed by pi. Fingerprint fields: url, reason_code, sha256, reason, status. Same hash convention.",
+    "sample": "Default min(50,population). Deterministic sorted sample seeded by school:class:seed; sample_hash hashes [[sample_key,stored_population_fp],...] JSON, first16 hex.",
+    "stale": "Population addition/removal/fingerprint change invalidates the class, except a row already recorded FAIL may change/leave as its fix. Exact repeated population/seed/n returns the old draw. Timestamps alone do not alter these selected fingerprints.",
+    "pass": "Independent reviewer differs from worker; verdicts cover exact seeded sample; at most2 failures and every failed row must change fingerprint or leave. More failures require class rework and redraw. No Purdue/VT waiver applies.",
+    "limits": "Home quote/URL changes without changed evidence SHA, and website check/provenance fields outside listed keys, do not alter these population fingerprints. Preserve whole input/source receipts too; unchanged fingerprint alone is not new scientific approval.",
+    "timing": "Only after all preparation and coherent candidate production should root schedule fixed independent homes/websites audits. Preserve prior seed/sample/verdict/failed originals before any new draw.",
+    "current_receipts_read_only": {
+      "purdue_homes": "No audit-homes.json in current private overlay.",
+      "purdue_websites": {
+        "sha256": "bdc79368fd39ab6495fdede1a3a891f998cb2ab03cfd8c5986dc5a000e7eb0a8",
+        "seed": "easywins-wave2-purdue-websites-20261127",
+        "sample_hash": "ae059de0e3c63a51",
+        "population": 320,
+        "sample": 50,
+        "recorded_failures": 0
+      },
+      "purdue_excluded": {
+        "sha256": "9289e8187d11e8db0884ddd0cadab95a8e1ceea5b438b11e1165b434f759a15d",
+        "seed": "r2-20261117",
+        "population": 309,
+        "sample": 50,
+        "recorded_failures": 1
+      },
+      "vt": "Current private audit-homes/audit-websites/excluded-unresolved-audit files absent.",
+      "qualification": "These are existing receipt metadata, not new scored evaluations or freshness verdicts."
+    }
+  },
+  "promotion": [
+    "Retain immutable candidate, exact code pin, source/input manifest, incremental receipt, scheduler/log receipts and original failed/new review artifacts. Use KEEP in the top-level scratch directory or durable retained evidence storage before housekeeping; /tmp snapshots disappear.",
+    "overlay_root.py --verify checks canonical derived/listings drift against original main-derived.sha256.json. Reconcile any drift before promotion. It is not a generic promotion command.",
+    "Promote one coherent helper-resolved generated set per school: four census-refresh products, actual homes file and five native outputs. Preserve source-to-destination hashes; do not guess school-layout basenames.",
+    "Root owns tracked decision/audit integration and serialized promotion. Generated school data remain durable artifacts, separate from committed reviewed decisions. Never overwrite collector catalogs/assets or unrelated schools.",
+    "Do not copy the private incremental receipt into canonical as proof of canonical input identity: it binds absolute overlay data paths. Preserve it as candidate provenance and keep native report/code provenance unchanged.",
+    "Refresh later affected copy/ledger products through ordinary workflows when required. Promotion/final gates remain root's separately scheduled work; none are executed by this plan."
+  ],
+  "report_scope": "Only this JSON written. No producer, scheduler preflight, build, gate, draw or source change was executed."
+}

@@ -1,0 +1,111 @@
+{
+  "kind": "bounded_guarded_primary_js_source_capture_not_scored_audit",
+  "reviewer": "codex-purdue-campus-second-look-1129",
+  "checked_utc": "2026-11-29T17:40:53.162868+00:00",
+  "school": "vt",
+  "person": "David H. Smith IV",
+  "url": "https://hamiltonfour.tech/",
+  "slurm": {
+    "job_id": "32641541",
+    "exact_task": "32641541_0",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "elapsed": "00:00:18",
+    "code_commit": "0eac833308dae1c0153fc56b5dccecfed9bc6671",
+    "log": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/hierarchy/logs/pipeline-vt-smith-js-source-render-32641541_0.out",
+    "log_sha256": "622957472e779f3ca08f4b3febd8d3252f489ce289df01fb39ce9c579b207652",
+    "submission_spec": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/smith-js/submission-spec.json",
+    "submission_spec_sha256": "ae722eb23184baf2c734d24312d75696cd988d376ad382734a9ad79e4015d6f5"
+  },
+  "capture": {
+    "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+    "table": "js_render",
+    "fetched_at": "2026-11-29T12:39:38",
+    "status": "ok",
+    "raw_http": 200,
+    "raw_sha256": "b72fa254b5481ade618f578d720cad0a76d7680d3e62ed53b6a8f4066bfcee35",
+    "raw_bytes": 1394,
+    "dom_sha256": "2226f666f43829c3b58b210a9c7173790f446c486692e376a163a74672d4b787",
+    "dom_bytes": 27513,
+    "both_original_and_dom_hashes_independently_verified": true,
+    "tool": "js_render_capture/1",
+    "browser": "firefox 140.17.0",
+    "driver": "geckodriver 0.37.1",
+    "requested_resources": [
+      "https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js",
+      "https://hamiltonfour.tech/static/js/main.d847a88f.js",
+      "https://fonts.googleapis.com/css?family=Lexend+Deca:300,400,500,600,700&display=swap",
+      "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css",
+      "https://hamiltonfour.tech/static/css/main.0a788dda.css",
+      "https://hamiltonfour.tech/4.png",
+      "https://hamiltonfour.tech/assets/llama-impact-2025.png",
+      "https://hamiltonfour.tech/assets/india-trip-2026.jpg",
+      "https://hamiltonfour.tech/assets/parsons2.png",
+      "https://icer2025.acm.org/getProfileImage/davidsmith1/4e127824-9ff7-451d-95ff-3dcd849abebc/small.jpg?1740526855000",
+      "https://hamiltonfour.tech/assets/cbtf.png",
+      "https://hamiltonfour.tech/assets/eipllogo.png",
+      "https://fonts.gstatic.com/s/lexenddeca/v25/K2FifZFYk-dHSE0UPPuwQ7CrD94i-NCKm-U4F8pwqxnG.ttf",
+      "https://fonts.gstatic.com/s/lexenddeca/v25/K2FifZFYk-dHSE0UPPuwQ7CrD94i-NCKm-U4rs1wqxnG.ttf",
+      "https://fonts.gstatic.com/s/lexenddeca/v25/K2FifZFYk-dHSE0UPPuwQ7CrD94i-NCKm-U4LspwqxnG.ttf",
+      "https://fonts.gstatic.com/s/lexenddeca/v25/K2FifZFYk-dHSE0UPPuwQ7CrD94i-NCKm-U48M1wqxnG.ttf"
+    ],
+    "bounded_parameters": {
+      "url_cap": 1,
+      "gap_seconds": 3,
+      "render_wait_seconds": 10,
+      "click_pages": 0
+    },
+    "raw_finding": "Static original is a JavaScript application shell with a person-specific title and no readable professor bio. The rendered DOM supplies the primary content."
+  },
+  "policy": {
+    "renderer": "Existing tools/js_render_capture.py, unchanged; docs/JS-RENDER.md rules.",
+    "bootstrap": "Venv python -I retained. Existing school_web module loaded by explicit importlib spec; its trusted sibling bootstrap supplies flat imports. No new sys.path edits and no login-node browser attempt.",
+    "robots": {
+      "stored_at": "2026-11-10T01:43:57",
+      "http_status": 404,
+      "decision": "Allowed by existing renderer robots check; no host block/challenge/login outcome."
+    },
+    "navigation": "Only the literal given top-level URL was rendered. No Lab/Research/CV navigation was followed. Subresources requested by this page are recorded by the existing renderer.",
+    "dependencies": "Installed requests2.34.2 and charset_normalizer3.5.3 in the existing authorized scratch/jsrender-venv, retaining selenium4.52.0. Geckodriver original SHA verified before rendering. Private TMPDIR/XDG cache used; HOME untouched."
+  },
+  "independent_read": {
+    "title": "David H Smith IV | Home",
+    "name_quote": "David H Smith IV",
+    "appointment_quote": "I am an Assistant Professor at Virginia Tech in the Department of Computer Science",
+    "affiliations": "The same named biography distinguishes CS professorship from affiliate membership in CHCI and Engineering Education.",
+    "date_evidence": "News says he accepted a tenure-track CS assistant professorship beginning Fall2025 and has started the position; biography says his UIUC PhD completed May2025.",
+    "visible_navigation": [
+      [
+        "Home",
+        "#/"
+      ],
+      [
+        "Research",
+        "#/research"
+      ],
+      [
+        "Lab",
+        "#/lab"
+      ],
+      [
+        "Teaching",
+        "#/teaching"
+      ],
+      [
+        "CV",
+        "#/cv"
+      ],
+      [
+        "CV",
+        "/#/cv"
+      ]
+    ],
+    "paraphrased_scope": "Own named faculty homepage and computing-education research content are readable. This is positive source evidence for a valid PI homepage, not evidence that every linked lab/student claim is independently established."
+  },
+  "recommendation": "Root may replace the old JS-shell/no-readable-content website outcome with a hashed rendered primary-homepage receipt through the existing reviewed website path. Preserve raw shell SHA separately; do not attach its hash to the rendered bio quote. A downstream verifier must read js_render/stored for the DOM, not assert the quote exists in the raw shell.",
+  "limits": [
+    "No lab subpage or students/advisee roster was opened; this one homepage capture proves only its own visible content.",
+    "No website decision, census override, audit verdict, stage draw, scored test or gate was changed.",
+    "Original HTML and rendered DOM remain separate hash-bound bodies in the existing private VT source capture container. Preserve/promote this row with the source evidence when integrating the reviewed website correction."
+  ]
+}
