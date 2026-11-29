@@ -1,0 +1,12 @@
+{
+  "kind": "source_URL_ambiguity_corrected_without_claim_or_byte_change",
+  "pi": "David Whittinghill",
+  "old_proof_URL": "http://www.gamesinnovation.org/robots.txt",
+  "correct_proof_URL": "http://www.gamesinnovation.org/",
+  "sha256": "bcafe3f6990dcddb5ed3c9526546d2d2361b8198fdd4a52bc092c28905878d2e",
+  "exact_target_http_status": 200,
+  "exact_target_fetched_at": "2026-11-18T01:08:42+00:00",
+  "why": "The robots endpoint and actual homepage returned byte-identical commercial content. The SHA-only reader selected the first matching database row, so the proposed proof URL defaulted to robots.txt. The actual homepage has its own exactURL+SHA HTTP200response. Rebind only the URL metadata and retain the same literalquote/hash/sourcefinding; do not infer faculty departure.",
+  "first_report_history_preserved_in_commit": "181554f8",
+  "original_failed_audit_preserved": true
+}
