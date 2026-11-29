@@ -242,3 +242,29 @@ purpose = "OpenAlex (local snapshot first; the shared 10k/day key needs coordina
 host = "api.ror.org"
 use = "none"
 purpose = "ROR lookup held: robots.txt returned 403 to the project client on 2026-11-11; local OpenAlex snapshot supplies the recorded ROR ID"
+
+# Stage 2 (2026-11-28, SEU-STAGE2-1128): official university sources for the computing-related candidate review.
+# gsas/yzb were already read by the 2026-11-23 lab hunt (doctoral catalogues) and ic by its unit-directory pass before they were
+# registered here; this entry records them. Their robots and probe verdicts are in hierarchy/seu/hosts.json.
+[[hosts]]
+host = "gsas.seu.edu.cn"
+use = "none"
+purpose = "Graduate school admissions catalogues: doctoral bsmlcx<year>/pages/js/data.js (names every 指导教师, 2023-2027), master's ssmlcx<year> (no supervisor names). Held 2026-11-28: robots.txt answers 302 to /logon (the applicant system's front page, no Disallow); the 11-23 lab hunt read it under D-0034, but /logon is not literally the home page, so no further requests until the owner confirms. The stored catalogue bytes (sha256 in the review) stay the evidence."
+
+[[hosts]]
+host = "yzb.seu.edu.cn"
+use = "live"
+purpose = "Graduate admissions office: links to the yearly doctoral and master's catalogues"
+probe = "https://yzb.seu.edu.cn/6668/list.htm"
+
+[[hosts]]
+host = "ic.seu.edu.cn"
+use = "live"
+purpose = "School of Integrated Circuits faculty directory and profiles"
+probe = "https://ic.seu.edu.cn/47772/list.htm"
+
+[[hosts]]
+host = "www.seu.edu.cn"
+use = "live"
+purpose = "University home: index of schools (院系设置) for the non-computing units named in candidates' DBLP affiliation notes"
+probe = "https://www.seu.edu.cn/"
