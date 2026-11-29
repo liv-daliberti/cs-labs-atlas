@@ -35,8 +35,9 @@ directory (protocol stage 6) program PhD directories ([students].directories) li
          a student's page that names the school, says PhD and puts an adviser phrase directly before a PI's full name
          ties the student to that PI (directory(); -> directory-evidence.json, merged by extract)
 undated  (R-STU-14) undated members of a lab page's PhD heading, set aside by the lab-page audit, count in the year of the capture showing them
+current-roster  (D-0092(3), with R-STU-14) also: held undated student rows of a member list whose capture carries its own alumni section count in the capture year
 surname  (R-STU-15) surname-only adviser lists ('PhD Research Advisor: Brei') resolve to the one faculty member of that department listed that year
-usage: labpage_students_school.py links|defenses|directory|undated|surname|extract <key>
+usage: labpage_students_school.py links|defenses|directory|undated|current-roster|surname|extract <key>
 """
 import collections, json, re, sys, urllib.parse, zlib
 from pathlib import Path
@@ -825,7 +826,76 @@ def undated_capture_rows(records, page_head=None):
     return rows
 
 
-def undated_capture(key):
+CURRENT_ROSTER_ROLES = ('phd', 'masters', 'undergraduate', 'visiting')
+SECTION_RX = re.compile(r'section:\s*(.+)$', re.I)
+# an alumni SECTION of the page (a heading word, not prose such as 'past research' or 'former director')
+ALUMNI_SECTION_RX = re.compile(r'\b(?:alumni|alumnae|alumnus|(?:former|past|previous|graduated)\s+(?:ph\.?\s?d\.?\s+)?(?:students|members|group\s+members|lab\s+members|researchers))\b', re.I)
+
+
+def current_roster_rows(rows, page, fallback_year=None):
+    """D-0092(3) (owner delegation 2026-11-29), an extension of R-STU-14: an undated member of a lab member list counts in the capture year when the SAME
+    capture also carries its own alumni / former section, so the list beside it is that capture's current list. Applied only to held rows (no window year:
+    labpage-additions.json / labpage-evidence.json entries the builder holds as researched_students_without_window_year_held), never to an accepted file.
+    `rows` [(pi, row)]; `page(sha256)` -> (full page text, capture year or None). Kept only when: a student role (CURRENT_ROSTER_ROLES), not alumni, a
+    verbatim quote + sha256 + url, R-STU-14's member-list quote shape (member_list_quote_ok), a row section that is not an alumni heading, the PI's family
+    name within the page's first 400 characters (not a centre page), an alumni / former heading on the page OUTSIDE the row's own section, and a capture
+    year in 2016-2026. -> [{pi, student, years: [y, y], years_basis: 'capture_date_current_roster', ...}] (the same shape as undated_capture_rows)."""
+    by = {}
+    for pi, x in rows:
+        if len(pi.split()[-1].strip('.')) < 2 or x.get('alumni') or x.get('role') not in CURRENT_ROSTER_ROLES:
+            continue
+        if x.get('years') and any(y for y in x['years'] if y):
+            continue
+        quote, sha, name = x.get('quote') or '', x.get('sha256'), x.get('name') or ''
+        if not (quote and sha and x.get('url') and name) or not member_list_quote_ok(quote, name):
+            continue
+        m = SECTION_RX.search(x.get('note') or '')
+        section = (m.group(1) if m else x.get('section') or '').strip()
+        if ALUM.search(section) or ALUM.search(quote[:quote.find(name)] if quote.find(name) > 0 else quote[:200]):
+            continue
+        text, y = page(sha) if page else (None, None)
+        if not text:
+            continue
+        y = capture_year(x.get('capture_url') or x.get('url'), y or fallback_year)
+        if not y or not 2016 <= y <= 2026:
+            continue
+        if pi.split()[-1].lower() not in text[:400].lower():
+            continue
+        rest = text.replace(section, ' ', 1) if section else text
+        if not ALUMNI_SECTION_RX.search(rest):
+            continue
+        k = (pi, ' '.join(toks(name)))
+        e = by.setdefault(k, dict(pi=pi, student=name, years=set(), first=None))
+        e['years'].add(y)
+        if not e['first'] or y < e['first'][0]:
+            e['first'] = (y, x, section)
+    out = []
+    for (pi, _), e in sorted(by.items()):
+        y, x, section = e['first']
+        out.append(dict(pi=pi, student=e['student'], years=[min(e['years']), max(e['years'])], years_basis='capture_date_current_roster', rule='D-0092(3)',
+                        role=x.get('role'), section=section or None, url=re.sub(r'^https?://web\.archive\.org/web/\d+(?:id_)?/', '', x['url']),
+                        capture_url=x.get('capture_url') or (x['url'] if 'web.archive.org' in x['url'] else None), sha256=x['sha256'], quote=x['quote'], auto=True))
+    return out
+
+
+def held_member_rows(key):
+    """The lab-page rows the builder holds for want of a window year (labpage-additions.json, labpage-evidence.json), as [(pi, row)]; read-only."""
+    from pihier.common import as_years
+    out = []
+    for fn in ('labpage-additions.json', 'labpage-evidence.json'):
+        p = P.data(fn, key)
+        if not p.exists():
+            continue
+        d = json.loads(p.read_text())
+        recs = [(a.get('pi'), a) for a in d.get('students', [])] if isinstance(d, dict) else [(r.get('pi'), s) for r in d for s in (r.get('students') or [])]
+        for pi, s in recs:
+            ys = as_years(s.get('years'), collections.Counter())
+            if pi and not (ys and max(ys) >= 2016 and min(ys) <= 2026) and s.get('relationship') != 'membership':
+                out.append((pi, s))
+    return out
+
+
+def undated_capture(key, current_roster=False):
     """R-STU-14 for a school: `labpage_students_school.py undated <key>` -> hierarchy/<key>/reviewed/undated-capture-evidence.json (a RESEARCHED_FILES file)."""
     import gzip
     recs = [json.loads(line) for line in gzip.open(P.data('labpage-audit.jsonl.gz', key), 'rt')]
@@ -848,6 +918,25 @@ def undated_capture(key):
                 return ' '.join(H.unescape(re.sub(r'<[^>]+>', ' ', t)).split())[:400]
         return None
     rows = undated_capture_rows(recs, head)
+    if current_roster:   # D-0092(3): `current-roster <key>` also dates undated members of lists that sit beside their own alumni section
+        def page(sha):
+            for c_ in dbs:
+                cols = {r_[1] for r_ in c_.execute('pragma table_info(captures)')}
+                r_ = c_.execute(f"select content, {'capture_url' if 'capture_url' in cols else 'NULL'}, {'fetched_at' if 'fetched_at' in cols else 'NULL'} "
+                                'from captures where sha256=? and content is not null limit 1', (sha,)).fetchone()
+                if r_:
+                    b = r_[0]
+                    try:
+                        b = zlib.decompress(b)
+                    except Exception:  # noqa: BLE001 (stored uncompressed)
+                        pass
+                    t = b.decode('utf-8', 'replace') if isinstance(b, bytes) else b
+                    t = re.sub(r'<(script|style)\b.*?</\1>', ' ', t, flags=re.S | re.I)
+                    t = ' '.join(H.unescape(re.sub(r'<[^>]+>', ' ', t)).split())
+                    return t, capture_year(r_[1] or '', int(str(r_[2] or '0')[:4]) or None)
+            return None, None
+        have = {(r['pi'], ' '.join(toks(r['student']))) for r in rows}
+        rows += [r for r in current_roster_rows(held_member_rows(key), page) if (r['pi'], ' '.join(toks(r['student']))) not in have]
     by = collections.OrderedDict()
     for r in rows:
         by.setdefault(r['pi'], []).append({k: v for k, v in r.items() if k not in ('pi', 'student')} | dict(name=r['student'], alumni=False))
@@ -1137,4 +1226,5 @@ if __name__ == '__main__':
         import student_source_discovery
         student_source_discovery.main(sys.argv[2], sys.argv[3:])
     else:
-        {'links': links, 'defenses': defenses, 'directory': directory, 'extract': extract, 'undated': undated_capture, 'surname': surname_advisers}[sys.argv[1]](sys.argv[2])
+        {'links': links, 'defenses': defenses, 'directory': directory, 'extract': extract, 'undated': undated_capture, 'surname': surname_advisers,
+         'current-roster': lambda k: undated_capture(k, current_roster=True)}[sys.argv[1]](sys.argv[2])
