@@ -35,6 +35,8 @@ import datetime
 import json
 import os
 import runpy
+import sqlite3
+from collections import Counter
 from pathlib import Path
 
 module = runpy.run_path(str(Path(os.environ['CS_ATLAS_FULLTEXT_PUSH']) / 'local-reuse' / 'reuse_import.py'))
@@ -52,6 +54,48 @@ def save_review(school, accepted, stamp, dry):
 # dry=True independently prevents object placement or proposal status changes.
 module['do_import'].__globals__['write_school'] = save_review
 module['do_import'](dry=True)
+
+# A second read-only pass asks the same current physical validator about each
+# already-present asset whose catalog identity kept it out of the copy count.
+paths = module['F'].P
+for school in ('purdue', 'vt'):
+    measured = json.loads(paths.data('copies.json', school).read_text())
+    held = [(key, r) for key, r in measured['papers'].items() if r.get('status') == 'identity_unconfirmed']
+    con = sqlite3.connect((paths.store(school) / 'catalog.sqlite').resolve().as_uri() + '?mode=ro', uri=True)
+    con.row_factory = sqlite3.Row
+    reviewed = []
+    for key, paper in held:
+        wid = paper.get('catalog')
+        work = con.execute('select * from works where id=?', (wid,)).fetchone()
+        if not work:
+            reviewed.append(dict(key=key, work_id=wid, outcome='catalog_work_missing'))
+            continue
+        work = dict(work)
+        candidates = [dict(a) for a in con.execute("select * from assets where work_id=? and kind='pdf'", (wid,))]
+        if work.get('file_path') and work.get('sha256'):
+            candidates.append(dict(path=work['file_path'], sha256=work['sha256'], identity_check=work.get('identity_check')))
+        seen, results = set(), []
+        for asset in candidates:
+            sig = (asset.get('path'), asset.get('sha256'))
+            if sig in seen or not all(sig):
+                continue
+            seen.add(sig)
+            src = paths.store(school) / asset['path']
+            result = dict(source_path=str(src), sha256=asset['sha256'], old_identity=asset.get('identity_check'))
+            try:
+                pages, ident, size = module['check'](school, work, src, asset['sha256'])
+                result.update(outcome='positive_physical_identity', identity=ident, pages=pages, bytes=size)
+            except Exception as exc:
+                result.update(outcome='held', reason=str(exc))
+            results.append(result)
+        reviewed.append(dict(key=key, work_id=wid, title=work['title'], doi=work.get('doi'),
+                             catalog_status=work['status'], results=results,
+                             outcome='positive_physical_identity' if any(r['outcome'] == 'positive_physical_identity' for r in results)
+                             else 'held' if results else 'no_pdf_asset'))
+    con.close()
+    summary = dict(Counter(r['outcome'] for r in reviewed))
+    (out / f'own-identity-{school}.json').write_text(json.dumps(dict(school=school, imports_performed=0, summary=summary, rows=reviewed), ensure_ascii=False, indent=2) + '\n')
+    print(json.dumps(dict(school=school, own_identity_review=summary)), flush=True)
 PY
     child=$!
     wait "$child"
