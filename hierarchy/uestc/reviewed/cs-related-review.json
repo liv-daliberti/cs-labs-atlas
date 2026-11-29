@@ -21,13 +21,13 @@
   "SZIAS"
  ],
  "counts": {
-  "excluded_unresolved": 1475,
-  "census_alias": 61,
-  "accepted": 167,
-  "faculty_no_pi_evidence": 316,
-  "not_faculty_listed": 42,
-  "research_or_other_rank": 225,
-  "faculty_not_computing": 223
+  "excluded_unresolved": 1433,
+  "faculty_not_computing": 229,
+  "research_or_other_rank": 244,
+  "census_alias": 78,
+  "accepted": 182,
+  "faculty_no_pi_evidence": 333,
+  "not_faculty_listed": 44
  },
  "decisions": [
   {
@@ -82,11 +82,11 @@
     }
    ],
    "lead": null,
-   "reviewed_by": "codex-ucsd-papers60-20261127",
-   "reviewed_on": "2026-11-27",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
    "added": "audit_rework_20261126",
-   "decision": "pending_identity_collision",
-   "reason": "Exact graduate profile21067 describes POSTECH chemical engineering PhD and POSTECH/Northwestern chemistry postdocs, UESTC materials/semiconductor faculty since2023.11, with materials/electronic-material doctoral directions. Its inherited computing basis refers to an unbridged Tokyo DBLP person182/7579-8. Keep this source candidate pending identity/computing reconciliation; no claim that the materials faculty member cannot have computing work. This person was absent from all271 baselinePI names and contributes no accepted paper credit.",
+   "decision": "faculty_not_computing",
+   "reason": "Graduate-school profile 21067: materials faculty (POSTECH chemical engineering PhD) with only materials-science doctoral directions (080500 电子功能材料及器件, 电子薄膜与集成器件, 低维电子材料): computing is not the object or method. The DBLP record Ao Liu 182/7579-8 (Tokyo Tech + UESTC) is not bridged to this person and is decided separately.",
    "pi_basis": {
     "kind": "advises_phd",
     "quote": "080500材料科学与工程 01电子功能材料及器件，03电子薄膜与集成器件，04低维电子材料 博士学术学位",
@@ -99,7 +99,14 @@
     "reason": "official profile: rank and PhD-advising row; computing; pinyin name form matches exactly one supervisor in the UESTC graduate-school directory (2837 entries, no homophone at UESTC); computing from the unit or DBLP record",
     "reviewed_by": "claude-agentC-draws-1126",
     "reviewed_on": "2026-11-26"
-   }
+   },
+   "prior_pending": {
+    "decision": "pending_identity_collision",
+    "reason": "Exact graduate profile21067 describes POSTECH chemical engineering PhD and POSTECH/Northwestern chemistry postdocs, UESTC materials/semiconductor faculty since2023.11, with materials/electronic-material doctoral directions. Its inherited computing basis refers to an unbridged Tokyo DBLP person182/7579-8. Keep this source candidate pending identity/computing reconciliation; no claim that the materials faculty member cannot have computing work. This person was absent from all271 baselinePI names and contributes no accepted paper credit.",
+    "reviewed_by": "codex-ucsd-papers60-20261127",
+    "reviewed_on": "2026-11-27"
+   },
+   "reason_code": "scope_not_computing"
   },
   {
    "name": "Asif Khan",
@@ -8616,8 +8623,8 @@
    "name": "Kai Chen",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "decision": "faculty_not_computing",
+   "reason": "陈凯: UESTC professor and doctoral supervisor (identity resolved by the independent audit, seed c8ceaac780b1); instrument science (electronic testing, automatic test and fault diagnosis, intelligent sensing and precision/quantum measurement): computing is not the object or method (scope rule 2026-10-28).",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/c/KaiChen18"
@@ -8634,15 +8641,40 @@
      }
     ]
    },
-   "faculty_evidence": [],
+   "faculty_evidence": [
+    {
+     "kind": "official_academic_role",
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/12340?yxsh=06",
+     "sha256": "f6eda55382eec5ec331ae1d847dad48e9b50b8dfefa750075783e4b4100e617d",
+     "observed": "2026-11-23T19:36:23",
+     "quote": "导师姓名： 陈凯 性 别： 男 特 称： 职 称： 教授",
+     "store": "scratch/lab-hunt-1123/uestc/store-prof.sqlite"
+    },
+    {
+     "kind": "research_directions",
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/12340?yxsh=06",
+     "sha256": "f6eda55382eec5ec331ae1d847dad48e9b50b8dfefa750075783e4b4100e617d",
+     "observed": "2026-11-23T19:36:23",
+     "quote": "080400仪器科学与技术 01电子测试技术及仪器，02自动测试系统与故障诊断，05智能感知技术与精密测量，06量子精密测量 博士学术学位",
+     "store": "scratch/lab-hunt-1123/uestc/store-prof.sqlite"
+    }
+   ],
    "years_listed": [],
    "units_searched": [],
    "converted_from": "pending_source_coverage",
    "converted_on": "2026-11-18",
-   "reason_code": "no_source_covers_window",
+   "reason_code": "scope_not_computing",
    "sources_tried": [
     "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
-   ]
+   ],
+   "prior_excluded": {
+    "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+    "reason_code": "no_source_covers_window"
+   },
+   "han_name": "陈凯",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "audit_fix": "independent audit seed c8ceaac780b1 failed row: no longer excluded_unresolved"
   },
   {
    "name": "Kai Da Xu",
@@ -26498,8 +26530,8 @@
    "name": "Zhongyu Li",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "decision": "faculty_not_computing",
+   "reason": "李中余: UESTC professor and doctoral supervisor (identity resolved by the independent audit, seed c8ceaac780b1); radar imaging, moving-target detection and signal processing in the School of Information and Communication Engineering: communications/signal processing is not computing (owner D-0049).",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/121/1698-1"
@@ -26516,15 +26548,40 @@
      }
     ]
    },
-   "faculty_evidence": [],
+   "faculty_evidence": [
+    {
+     "kind": "official_academic_role",
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/20119?yxsh=01",
+     "sha256": "6d8b55dd7255fad88fb3054ef1562fdabb323ca36cf5baeb22ba1101079ee171",
+     "observed": "2026-11-23T19:26:16",
+     "quote": "导师姓名： 李中余 性 别： 男 特 称： 职 称： 教授",
+     "store": "scratch/lab-hunt-1123/uestc/store-prof.sqlite"
+    },
+    {
+     "kind": "research_directions",
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/20119?yxsh=01",
+     "sha256": "6d8b55dd7255fad88fb3054ef1562fdabb323ca36cf5baeb22ba1101079ee171",
+     "observed": "2026-11-23T19:26:16",
+     "quote": "研究方向为新体制雷达成像技术、运动目标检测技术、智能信号处理技术等",
+     "store": "scratch/lab-hunt-1123/uestc/store-prof.sqlite"
+    }
+   ],
    "years_listed": [],
    "units_searched": [],
    "converted_from": "pending_source_coverage",
    "converted_on": "2026-11-18",
-   "reason_code": "no_source_covers_window",
+   "reason_code": "owner_scope_comms_control_20261123",
    "sources_tried": [
     "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
-   ]
+   ],
+   "prior_excluded": {
+    "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+    "reason_code": "no_source_covers_window"
+   },
+   "han_name": "李中余",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "audit_fix": "independent audit seed c8ceaac780b1 failed row: no longer excluded_unresolved"
   },
   {
    "name": "Zhou Zhou",
@@ -30270,11 +30327,11 @@
     }
    ],
    "lead": null,
-   "reviewed_by": "codex-ucsd-papers60-20261127",
-   "reviewed_on": "2026-11-27",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
    "added": "audit_rework_20261126",
-   "decision": "pending_identity_collision",
-   "reason": "The graduate supervisor11413 is current academic faculty, but its source-person identity has not been decisively bridged to the separately established faculty-portal PI of the same written name. Retain every source and the existing portal PI/ID/history. Pending source-person reconciliation is not a faculty exclusion or a no-paper finding. Fail downloads closed for this name until resolved.",
+   "decision": "census_alias",
+   "reason": "The graduate-school supervisor profile 11413 (SCSE, 081200 doctoral rows) and the census PI 叶娅兰 (SCSE) are the same written name in the same school, and 叶娅兰 is the only person of that name in the 2,837-entry graduate supervisor directory: one person, already a PI.",
    "pi_basis": {
     "kind": "advises_phd",
     "quote": "081200计算机科学与技术 02机器智能与模式识别，06云计算与大数据处理，07嵌入式系统 博士学术学位",
@@ -30288,7 +30345,14 @@
     "reviewed_by": "claude-agentC-draws-1126",
     "reviewed_on": "2026-11-26"
    },
-   "independent_plan_sha256": "e366a1bab4395cd8ae445cc4a7d16ebb2550ac66331271137f1fcb58340e742f"
+   "independent_plan_sha256": "e366a1bab4395cd8ae445cc4a7d16ebb2550ac66331271137f1fcb58340e742f",
+   "prior_pending": {
+    "decision": "pending_identity_collision",
+    "reason": "The graduate supervisor11413 is current academic faculty, but its source-person identity has not been decisively bridged to the separately established faculty-portal PI of the same written name. Retain every source and the existing portal PI/ID/history. Pending source-person reconciliation is not a faculty exclusion or a no-paper finding. Fail downloads closed for this name until resolved.",
+    "reviewed_by": "codex-ucsd-papers60-20261127",
+    "reviewed_on": "2026-11-27"
+   },
+   "census_name": "叶娅兰"
   },
   {
    "name": "Xiaoning Zhang",
@@ -72176,6 +72240,659 @@
     "original_profile_sha256": "fd8c9406e3b5aa2f43e6acac04e112e8338c97b019beb7bbbd27f5a00d713190",
     "retained_Han_decision_sha256": "8955173cac864f8dd452c242e43b18c0c8550816da7812bdefb6b6d8aba236f3"
    }
+  },
+  {
+   "name": "Ao Liu",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "source_id": "https://dblp.org/pid/182/7579-8",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/182/7579-8"
+    ],
+    "dblp_window": 20
+   },
+   "corresponds_to": "刘奥",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "excluded_unresolved",
+   "reason_code": "identity_collision",
+   "reason": "Exact candidate https://dblp.org/pid/182/7579-8 (Tokyo Institute of Technology; UESTC) is not bridged to the only UESTC supervisor of this name, 刘奥 (materials faculty since 2023.11, POSTECH/Northwestern career): no UESTC source places this DBLP person. Unresolved; never a finding that the person is not faculty.",
+   "sources_tried": [
+    {
+     "source": "uestc_graduate_supervisor_directory",
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc",
+     "result": "one 刘奥 (profile 21067), materials"
+    },
+    {
+     "source": "local_candidate_record",
+     "source_id": "https://dblp.org/pid/182/7579-8",
+     "affiliations": [
+      "Tokyo Institute of Technology, Japan",
+      "University of Electronic Science and Technology of China, Chengdu, China"
+     ],
+     "dblp_window": 20
+    }
+   ]
+  },
+  {
+   "name": "Chuang Li",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "source_id": "https://dblp.org/pid/10/4825-8",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/10/4825-8"
+    ],
+    "dblp_window": 5
+   },
+   "corresponds_to": "李创",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "research_or_other_rank",
+   "reason": "same UESTC person as the reviewed decision for 李创: official profile title 副研究员, not ladder"
+  },
+  {
+   "name": "Hongwei Li",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "source_id": "https://dblp.org/pid/39/5544-1",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/39/5544-1"
+    ],
+    "dblp_window": 304
+   },
+   "corresponds_to": "李洪伟",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "census_alias",
+   "census_name": "李洪伟",
+   "reason": "the reviewed UESTC person 李洪伟 (decided accepted; this candidate name is that row's alias): not a new addition"
+  },
+  {
+   "name": "Jie Shen",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "source_id": "https://dblp.org/pid/32/1203-13",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/32/1203-13"
+    ],
+    "dblp_window": 17
+   },
+   "corresponds_to": "申杰",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "faculty_no_pi_evidence",
+   "reason": "same UESTC person as the reviewed decision for 申杰: official profile gives a ladder(-equivalent) rank but no PhD-advising or own-lab statement (D-0009: held until found)"
+  },
+  {
+   "name": "Jun Zhang",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "source_id": "https://dblp.org/pid/29/4190-20",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/29/4190-20"
+    ],
+    "dblp_window": 12
+   },
+   "corresponds_to": "张骏",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "research_or_other_rank",
+   "reason": "same UESTC person as the reviewed decision for 张骏: official profile gives a research, engineering or lecturer title without a doctoral-supervisor statement"
+  },
+  {
+   "name": "Ke Yan",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "source_id": "https://dblp.org/pid/28/7692-2",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/28/7692-2"
+    ],
+    "dblp_window": 29
+   },
+   "corresponds_to": "闫科",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "research_or_other_rank",
+   "reason": "same UESTC person as the reviewed decision for 闫科: official profile gives a research, engineering or lecturer title without a doctoral-supervisor statement"
+  },
+  {
+   "name": "Lisi Chen",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "source_id": "https://dblp.org/pid/37/10606",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/37/10606"
+    ],
+    "dblp_window": 101
+   },
+   "corresponds_to": "陈力思",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "census_alias",
+   "census_name": "陈力思",
+   "reason": "the reviewed UESTC person 陈力思 (decided accepted; this candidate name is that row's alias): not a new addition"
+  },
+  {
+   "name": "Ping Hu",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "source_id": "https://dblp.org/pid/53/5490-1",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/53/5490-1"
+    ],
+    "dblp_window": 84
+   },
+   "corresponds_to": "胡平",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "census_alias",
+   "census_name": "胡平",
+   "reason": "the reviewed UESTC person 胡平 (decided accepted; this candidate name is that row's alias): not a new addition"
+  },
+  {
+   "name": "Xin Cao",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "source_id": "https://dblp.org/pid/77/2970-5",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/77/2970-5"
+    ],
+    "dblp_window": 6
+   },
+   "corresponds_to": "曹欣",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "census_alias",
+   "census_name": "曹欣",
+   "reason": "the reviewed UESTC person 曹欣 (decided accepted; this candidate name is that row's alias): not a new addition"
+  },
+  {
+   "name": "Xin Tong",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "source_id": "https://dblp.org/pid/86/2176-10",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/86/2176-10"
+    ],
+    "dblp_window": 11
+   },
+   "corresponds_to": "童鑫",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "research_or_other_rank",
+   "reason": "same UESTC person as the reviewed decision for 童鑫: official profile title 研究员, not ladder"
+  },
+  {
+   "name": "Yong Tang",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "source_id": "https://dblp.org/pid/01/2880-2",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/01/2880-2"
+    ],
+    "dblp_window": 13
+   },
+   "corresponds_to": "唐勇",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "faculty_no_pi_evidence",
+   "reason": "same UESTC person as the reviewed decision for 唐勇: official profile gives a ladder(-equivalent) rank but no PhD-advising or own-lab statement (D-0009: held until found)"
+  },
+  {
+   "name": "Malu Zhang",
+   "aliases": [
+    "Zhang, Malu",
+    "Ma-Lu Zhang"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5031886937",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5031886937"
+    ]
+   },
+   "corresponds_to": "张马路",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "census_alias",
+   "census_name": "张马路",
+   "reason": "the reviewed UESTC person 张马路 (decided accepted; this candidate name is that row's alias): not a new addition"
+  },
+  {
+   "name": "Guowen Xu",
+   "aliases": [
+    "Xu, Guowen"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5046950426",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5046950426"
+    ]
+   },
+   "corresponds_to": "徐国文",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "census_alias",
+   "census_name": "徐国文",
+   "reason": "the reviewed UESTC person 徐国文 (decided accepted; this candidate name is that row's alias): not a new addition"
+  },
+  {
+   "name": "Weina Niu",
+   "aliases": [
+    "Weina NIU",
+    "Niu Weina",
+    "Wei-Na Niu"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5029715489",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5029715489"
+    ]
+   },
+   "corresponds_to": "牛伟纳",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "census_alias",
+   "census_name": "牛伟纳",
+   "reason": "the reviewed UESTC person 牛伟纳 (decided accepted; this candidate name is that row's alias): not a new addition"
+  },
+  {
+   "name": "Mengshu Hou",
+   "aliases": [
+    "MengShu Hou",
+    "Hou, Mengshu",
+    "Mengsu Hou"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5102008799",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5102008799"
+    ]
+   },
+   "corresponds_to": "侯孟书",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "census_alias",
+   "census_name": "侯孟书",
+   "reason": "the reviewed UESTC person 侯孟书 (decided accepted; this candidate name is that row's alias): not a new addition"
+  },
+  {
+   "name": "Haomiao Yang",
+   "aliases": [
+    "HaoMiao Yang",
+    "Hao-Miao Yang",
+    "Yang, Haomiao"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5048390686",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5048390686"
+    ]
+   },
+   "corresponds_to": "杨浩淼",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "census_alias",
+   "census_name": "杨浩淼",
+   "reason": "the reviewed UESTC person 杨浩淼 (decided accepted; this candidate name is that row's alias): not a new addition"
+  },
+  {
+   "name": "Jiwei Wei",
+   "aliases": [
+    "Wei, Jiwei"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5060342584",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5060342584"
+    ]
+   },
+   "corresponds_to": "位纪伟",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "census_alias",
+   "census_name": "位纪伟",
+   "reason": "the reviewed UESTC person 位纪伟 (decided accepted; this candidate name is that row's alias): not a new addition"
+  },
+  {
+   "name": "Xiaoshuang Shi",
+   "aliases": [
+    "Shi, Xiaoshuang"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5069008709",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5069008709"
+    ]
+   },
+   "corresponds_to": "石小爽",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "census_alias",
+   "census_name": "石小爽",
+   "reason": "the reviewed UESTC person 石小爽 (decided accepted; this candidate name is that row's alias): not a new addition"
+  },
+  {
+   "name": "Yalan Ye",
+   "aliases": [],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5062262445",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5062262445"
+    ]
+   },
+   "corresponds_to": "叶娅兰",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "census_alias",
+   "census_name": "叶娅兰",
+   "reason": "the reviewed UESTC person 叶娅兰 (decided census_alias; this candidate name is that row's alias): not a new addition"
+  },
+  {
+   "name": "Tao Zhou",
+   "aliases": [
+    "Zhou, Tao",
+    "Zhou Tao"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5090925242",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5090925242"
+    ]
+   },
+   "corresponds_to": "周涛",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "census_alias",
+   "census_name": "周涛",
+   "reason": "the reviewed UESTC person 周涛 (decided accepted; this candidate name is that row's alias): not a new addition"
+  },
+  {
+   "name": "Jiansu Pu",
+   "aliases": [
+    "Pu Jiansu"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5102942783",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5102942783"
+    ]
+   },
+   "corresponds_to": "蒲剑苏",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "census_alias",
+   "census_name": "蒲剑苏",
+   "reason": "the reviewed UESTC person 蒲剑苏 (decided accepted; this candidate name is that row's alias): not a new addition"
+  },
+  {
+   "name": "Nianbo Liu",
+   "aliases": [
+    "Liu, Nianbo"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5049512581",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5049512581"
+    ]
+   },
+   "corresponds_to": "刘念伯",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "research_or_other_rank",
+   "reason": "same UESTC person as the reviewed decision for 刘念伯: official profile title 副研究员, not ladder"
+  },
+  {
+   "name": "Duanbing Chen",
+   "aliases": [
+    "Duan-Bing Chen",
+    "Duan-bing Chen",
+    "Chen, Duanbing"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5029425733",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5029425733"
+    ]
+   },
+   "corresponds_to": "陈端兵",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "faculty_no_pi_evidence",
+   "reason": "same UESTC person as the reviewed decision for 陈端兵: official profile gives a ladder(-equivalent) rank but no PhD-advising or own-lab statement (D-0009: held until found)"
+  },
+  {
+   "name": "Hui Gao",
+   "aliases": [],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5101603187",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5101603187"
+    ]
+   },
+   "corresponds_to": "高辉",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "census_alias",
+   "census_name": "高辉",
+   "reason": "the reviewed UESTC person 高辉 (decided accepted; this candidate name is that row's alias): not a new addition"
+  },
+  {
+   "name": "Haigang Gong",
+   "aliases": [
+    "HaiGang Gong"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5102740182",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5102740182"
+    ]
+   },
+   "corresponds_to": "龚海刚",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "faculty_no_pi_evidence",
+   "reason": "same UESTC person as the reviewed decision for 龚海刚: official profile gives a ladder(-equivalent) rank but no PhD-advising or own-lab statement (D-0009: held until found)"
+  },
+  {
+   "name": "Heping Wen",
+   "aliases": [],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5060280108",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5060280108"
+    ]
+   },
+   "corresponds_to": "温贺平",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "not_faculty_listed",
+   "reason": "same UESTC person as the reviewed decision for 温贺平: official profile gives a staff/postdoc title"
+  },
+  {
+   "name": "Guanyu Zhou",
+   "aliases": [
+    "GUANYU ZHOU",
+    "Guan-Yu Zhou"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5069422685",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5069422685"
+    ]
+   },
+   "corresponds_to": "周冠宇",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "faculty_not_computing",
+   "reason": "same UESTC person as the reviewed decision for 周冠宇: ladder rank on the official profile; doctoral directions are not computing (no computing program, no DBLP record naming UESTC with >= 5 records)"
+  },
+  {
+   "name": "Kun Zou",
+   "aliases": [
+    "Zou Kun"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5035833596",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5035833596"
+    ]
+   },
+   "corresponds_to": "邹昆",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "not_faculty_listed",
+   "reason": "same UESTC person as the reviewed decision for 邹昆: official profile gives a staff/postdoc title"
+  },
+  {
+   "name": "Ximei Luo",
+   "aliases": [],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5080400345",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5080400345"
+    ]
+   },
+   "corresponds_to": "罗锡梅",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "research_or_other_rank",
+   "reason": "same UESTC person as the reviewed decision for 罗锡梅: official profile title 副研究员, not ladder"
+  },
+  {
+   "name": "Quan Wen",
+   "aliases": [
+    "Wen Quan",
+    "Quan WEN"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5100683600",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5100683600"
+    ]
+   },
+   "corresponds_to": "文泉",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "faculty_no_pi_evidence",
+   "reason": "same UESTC person as the reviewed decision for 文泉: official profile gives a ladder(-equivalent) rank but no PhD-advising or own-lab statement (D-0009: held until found)"
+  },
+  {
+   "name": "Yansu Wang",
+   "aliases": [
+    "Wang, Yansu"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5038146039",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5038146039"
+    ]
+   },
+   "corresponds_to": "王彦苏",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "research_or_other_rank",
+   "reason": "same UESTC person as the reviewed decision for 王彦苏: official profile title 副研究员, not ladder"
+  },
+  {
+   "name": "Shaoshuai Zhang",
+   "aliases": [
+    "Zhang, Shaoshuai"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5091290657",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5091290657"
+    ]
+   },
+   "corresponds_to": "张少帅",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "census_alias",
+   "census_name": "张少帅",
+   "reason": "the reviewed UESTC person 张少帅 (decided accepted; this candidate name is that row's alias): not a new addition"
+  },
+  {
+   "name": "Shenglin Gui",
+   "aliases": [
+    "Gui, Shenglin"
+   ],
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5028871582",
+   "cs_basis": {
+    "openalex": [
+     "https://openalex.org/A5028871582"
+    ]
+   },
+   "corresponds_to": "桂盛霖",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "stage2": "UESTC-STAGE2-CLOSE-1129",
+   "decision": "faculty_no_pi_evidence",
+   "reason": "same UESTC person as the reviewed decision for 桂盛霖: official profile gives a ladder(-equivalent) rank but no PhD-advising or own-lab statement (D-0009: held until found)"
   }
  ]
 }
