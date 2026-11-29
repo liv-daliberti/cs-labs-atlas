@@ -1,0 +1,63 @@
+{
+  "at": "2026-11-29T23:41:30.617907+00:00",
+  "reviewer": "codex-cambridge-copy-helper-home-1129",
+  "scope": "Independent read-only adapter code audit; no adapter import/execution, no catalog or scientific writes; separate source reviewers/root own physical source adjudications",
+  "verdict": "PASS_NO_BLOCKING_CODE_DEFECT_FOUND",
+  "adapter_path": "/n/fs/resemble/homogenizing-science/worktrees/cambridge-stage3-stage5-1129/reports/schools/cambridge-stage3-stage5-20261129/apply-manual-reviewed-copies.py",
+  "adapter_sha256": "3fc0dcec42edb911ffd2dac68c7ad7b636d1c2dada65efd050b4fb86a8f41c72",
+  "approved_manifest_path": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/root-manual-copy-approval/approved-six-manifest.json",
+  "approved_manifest_sha256": "5eabcf7a9d2053287c5e4554061d73d8173c33a383a6ce53f6d68cb32f0b3d92",
+  "exact_ids": [
+    "cambridge_oa_W4389064431",
+    "cambridge_oa_W4400481177",
+    "cambridge_oa_W4403365587",
+    "cambridge_oa_W4403998647",
+    "cambridge_oa_W4415024002",
+    "cambridge_oa_W4401044150"
+  ],
+  "named_variant_scope": {
+    "work_id": "cambridge_oa_W4401044150",
+    "position_1based": 3,
+    "native": "Moy Yuan",
+    "printed": "Zhangdie Yuan",
+    "crsid": "zy317",
+    "approved_bridge_receipt_sha256": "b36a13eadc5294810abd0b6248c4d5bd3b1bac0fbe478978dc0d4848f5f997dd"
+  },
+  "checks": {
+    "syntax_ast_compile_only": true,
+    "approved_manifest_SHA_and_exact_unique_ID_set_bound": true,
+    "five_original_proposals_and_DIALIGHT_schema_compatible": true,
+    "all_bound_source_packet_and_PDF_SHAs_readonly_rehashed": true,
+    "native_frozen_exact_record_line_and_current_title_DOI_year_byline_guards": true,
+    "catalog_scientific_metadata_preimage_preservation": true,
+    "PDF_hash_bytes_pages_and_quality_guards_before_writes": true,
+    "named_printed_complete_ordered_byline_and_titlepage_image_guards": true,
+    "exact_DIALIGHT_variant_requires_approved_official_CRSiD_bridge_no_global_alias": true,
+    "unchanged_undecided_automatic_rule_preserved_not_reclassified": true,
+    "ordinary_reuse_writer_stages_as_RI_PENDING_with_backup_collectorlock_cataloglock": true,
+    "source_detail_preserves_original_provenance_even_when_ordinary_writer_uses_file_URI": true,
+    "second_backup_then_cataloglock_for_exact_scoped_RI_cmd_apply_confirmations": true,
+    "RI_confirmation_SQL_requires_matching_ID_SHA_pending_status": true,
+    "postchecks_works_and_assets_exact_ID_SHA_identity_and_native_unchanged": true,
+    "backup_not_nested_inside_nonreentrant_cataloglock": true,
+    "existing_confirmed_matching_rows_idempotently_skipped": true
+  },
+  "source_files_read": [
+    "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/new-identity-review/apply-manual-reviewed-copies.py",
+    "/n/fs/resemble/homogenizing-science/code/fulltext-push/local-reuse/reuse_import.py",
+    "/n/fs/resemble/homogenizing-science/code/fulltext-push/review_identity.py",
+    "/n/fs/resemble/homogenizing-science/code/fulltext-push/catalog_lock.py",
+    "/n/fs/resemble/homogenizing-science/code/fulltext-push/identity_rule.py"
+  ],
+  "limits": [
+    "Code audit is bound to the listed adapter and manifest SHAs; execution and resulting transaction receipts remain root responsibilities.",
+    "No claim of end-to-end execution validation; only AST/compile and source/schema review were performed."
+  ],
+  "adapter_executions": 0,
+  "catalog_or_scientific_writes": 0,
+  "committed_source": "ecf102c1",
+  "prior_scratch_audit_path": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/new-identity-review/copy-helper-home/manual-copy-adapter-code-audit.json",
+  "prior_scratch_audit_sha256": "377cbbb9b40d1663ad42bf7d7f9b0e759567940434dbf4a5e3f4bfe85861f0e0",
+  "committed_diff_review": "Only two stricter checks: approved byline-variant PDF page1 must contain zy317 and cam.ac.uk; compact recorded last-page literal proof must exceed80letters. Both consistent with actual approved six-case source schema; all other code identical to reviewed scratch adapter.",
+  "actual_committed_differences_reviewed": true
+}
