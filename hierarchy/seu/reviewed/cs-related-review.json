@@ -13,10 +13,10 @@
  "counts": {
   "accepted": 106,
   "census_alias": 153,
-  "faculty_not_computing": 421,
+  "faculty_not_computing": 422,
   "not_faculty_listed": 32,
   "research_or_other_rank": 19,
-  "excluded_unresolved": 769,
+  "excluded_unresolved": 768,
   "faculty_no_pi_evidence": 19
  },
  "decisions": [
@@ -9292,7 +9292,7 @@
     "dblp_window": 74
    },
    "decision": "excluded_unresolved",
-   "reason": "Exact candidate https://dblp.org/pid/91/1482-5 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (child). Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
+   "reason": "Exact candidate https://dblp.org/pid/91/1482-5 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (011). Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
    "reviewed_by": "claude-seu-stage2-20261128",
    "reviewed_on": "2026-11-28",
    "stage2": "SEU-STAGE2-1128",
@@ -9313,7 +9313,7 @@
      ],
      "dblp_window": 74,
      "seu_units_named": [
-      "child"
+      "011"
      ]
     }
    ]
@@ -30847,7 +30847,7 @@
     "dblp_window": 13
    },
    "decision": "excluded_unresolved",
-   "reason": "Exact candidate https://dblp.org/pid/72/872-44 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (child); same-pinyin SEU people are in other units: 李强. Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
+   "reason": "Exact candidate https://dblp.org/pid/72/872-44 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (011); same-pinyin SEU people are in other units: 李强. Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
    "reviewed_by": "claude-seu-stage2-20261128",
    "reviewed_on": "2026-11-28",
    "stage2": "SEU-STAGE2-1128",
@@ -30869,7 +30869,7 @@
      ],
      "dblp_window": 13,
      "seu_units_named": [
-      "child"
+      "011"
      ]
     }
    ],
@@ -31244,35 +31244,213 @@
     ],
     "dblp_window": 11
    },
-   "decision": "excluded_unresolved",
-   "reason": "Exact candidate https://dblp.org/pid/62/4337-5 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (child); same-pinyin SEU people are in other units: 卢青. Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
+   "decision": "faculty_not_computing",
+   "reason": "卢青: SEU doctoral supervisor (unit_and_name) with no computing doctoral major; own directions: 医学人工智能; 特殊教育学; 神经信息工程; 脑机接口; computing appears only in shared programme directions, not as the person's own object or method (borderline: listed for the owner) (computing is not the object or method: scope rule 2026-10-28)",
    "reviewed_by": "claude-seu-stage2-20261128",
    "reviewed_on": "2026-11-28",
    "stage2": "SEU-STAGE2-1128",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
+   "han_name": "卢青",
+   "identity_basis": "unit_and_name",
+   "faculty_evidence": [
     {
-     "source": "stage2_sources",
-     "sha256": "d7e02ca820680a138ed1315127fd3e095f8f4f98bc193e8117f1fb73a740176c",
-     "note": "every source in this file's stage2_sources list was searched for this exact candidate (catalogues 2023-2027, unit directories, CS census, PI bindings)"
+     "kind": "doctoral_catalogue",
+     "year": 2026,
+     "unit": "011 生物科学与医学工程学院",
+     "zydm": "083100",
+     "direction": "（全日制）40 神经信息工程",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2026/pages/js/data.js",
+     "sha256": "3edfdc3990f442eeb4fa5d1335da7860ed6fc30269dd75532fe1204b67487e12",
+     "observed": "2026-11-23T18:45:31",
+     "quote": "卢青，郑文明"
     },
     {
-     "source": "local_candidate_record",
-     "source_id": "https://dblp.org/pid/62/4337-5",
-     "source_kind": "dblp_affiliation",
-     "dump": "dblp-2026-09-01.xml.gz",
-     "affiliations": [
-      "Southeast University, School of Biological Sciences & Medical Engineering, Key Laboratory of Child Development and Learning Science, Nanjing, China",
-      "University of Sheffield, Department of Automatic Control and Systems Engineering, Sheffield, UK"
-     ],
-     "dblp_window": 11,
-     "seu_units_named": [
-      "child"
-     ]
+     "kind": "doctoral_catalogue",
+     "year": 2026,
+     "unit": "011 生物科学与医学工程学院",
+     "zydm": "085409",
+     "direction": "（全日制）01 生物医学工程",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2026/pages/js/data.js",
+     "sha256": "3edfdc3990f442eeb4fa5d1335da7860ed6fc30269dd75532fe1204b67487e12",
+     "observed": "2026-11-23T18:45:31",
+     "quote": "包雷，蔡彦，陈强，陈怡，陈早早，崔兴然，杜鑫，付德刚，郜晓翔，葛丽芹，葛芹玉，葛盛，顾宁，顾忠泽，郝青，何泓良，黄昊，黄俊铭，黄炎，姜晖，李艳，梁高林，林凤鸣，刘宏，刘宏德，刘力娟，刘全俊，刘小将，刘云，卢青，卢晓林，陆祖宏，罗守华，马明，彭仲康，戚震辉，盛静逸，孙剑飞，孙清江，孙先宝，涂景，汪大洋，王海贤，王进科，王睿，王婷，王潇，王雪梅，王莹，蔚鹏飞，吴富根，吴晓峰，武昊安，夏强，谢芃，谢卓颖，熊非，徐华，杨芳，杨羲，杨翼淩，尹峰，占文俊，张含悦，张泰铭，张天翼，张天柱，张英，张宇，赵超，赵祥伟，折鑫，郑文明，周光泉，宗源"
+    },
+    {
+     "kind": "doctoral_catalogue",
+     "year": 2026,
+     "unit": "011 生物科学与医学工程学院",
+     "zydm": "085409",
+     "direction": "（非全日制）F1 生物医学工程",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2026/pages/js/data.js",
+     "sha256": "3edfdc3990f442eeb4fa5d1335da7860ed6fc30269dd75532fe1204b67487e12",
+     "observed": "2026-11-23T18:45:31",
+     "quote": "包雷，蔡彦，陈强，陈怡，陈早早，崔兴然，杜鑫，付德刚，郜晓翔，葛丽芹，葛芹玉，葛盛，顾宁，顾忠泽，郝青，何泓良，黄昊，黄俊铭，黄炎，姜晖，李艳，梁高林，林凤鸣，刘宏，刘宏德，刘力娟，刘全俊，刘小将，刘云，卢青，卢晓林，陆祖宏，罗守华，马明，彭仲康，戚震辉，盛静逸，孙剑飞，孙清江，孙先宝，涂景，汪大洋，王海贤，王进科，王睿，王婷，王潇，王雪梅，王莹，蔚鹏飞，吴富根，吴晓峰，武昊安，夏强，谢芃，谢卓颖，熊非，徐华，杨芳，杨羲，杨翼淩，尹峰，占文俊，张含悦，张泰铭，张天翼，张天柱，张英，张宇，赵超，赵祥伟，折鑫，郑文明，周光泉，宗源"
+    },
+    {
+     "kind": "doctoral_catalogue",
+     "year": 2026,
+     "unit": "011 生物科学与医学工程学院",
+     "zydm": "086000",
+     "direction": "（全日制）01 生物医学材料与组织工程<br>（全日制）02 生物医学纳米技术<br>（全日制）03 生物检测与传感",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2026/pages/js/data.js",
+     "sha256": "3edfdc3990f442eeb4fa5d1335da7860ed6fc30269dd75532fe1204b67487e12",
+     "observed": "2026-11-23T18:45:31",
+     "quote": "蔡彦，陈强，陈怡，陈早早，杜鑫，付德刚，郜晓翔，葛丽芹，葛芹玉，顾宁，顾忠泽，何泓良，黄昊，黄俊铭，黄炎，姜晖，李艳，梁高林，林凤鸣，刘宏，刘宏德，刘全俊，刘小将，刘云，卢青，卢晓林，陆祖宏，罗守华，马明，戚震辉，盛静逸，孙剑飞，孙清江，孙先宝，涂景，王进科，王睿，王婷，王潇，王雪梅，王莹，蔚鹏飞，吴富根，吴晓峰，武昊安，夏强，谢芃，谢卓颖，熊非，徐华，杨芳，杨羲，杨翼淩，占文俊，张含悦，张泰铭，张天柱，张英，张宇，赵超，赵祥伟"
+    },
+    {
+     "kind": "doctoral_catalogue",
+     "year": 2026,
+     "unit": "011 生物科学与医学工程学院",
+     "zydm": "086000",
+     "direction": "（非全日制）F1 生物医学材料与组织工程<br>（非全日制）F2 生物医学纳米技术<br>（非全日制）F3 生物检测与传感",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2026/pages/js/data.js",
+     "sha256": "3edfdc3990f442eeb4fa5d1335da7860ed6fc30269dd75532fe1204b67487e12",
+     "observed": "2026-11-23T18:45:31",
+     "quote": "蔡彦，陈强，陈怡，陈早早，杜鑫，付德刚，郜晓翔，葛丽芹，葛芹玉，顾宁，顾忠泽，何泓良，黄昊，黄俊铭，黄炎，姜晖，李艳，梁高林，林凤鸣，刘宏，刘宏德，刘全俊，刘小将，刘云，卢青，卢晓林，陆祖宏，罗守华，马明，戚震辉，盛静逸，孙剑飞，孙清江，孙先宝，涂景，王进科，王睿，王婷，王潇，王雪梅，王莹，蔚鹏飞，吴富根，吴晓峰，武昊安，夏强，谢芃，谢卓颖，熊非，徐华，杨芳，杨羲，杨翼淩，占文俊，张含悦，张泰铭，张天柱，张英，张宇，赵超，赵祥伟"
+    },
+    {
+     "kind": "doctoral_catalogue",
+     "year": 2026,
+     "unit": "111 高等教育研究所",
+     "zydm": "040100",
+     "direction": "（全日制）03 特殊教育学",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2026/pages/js/data.js",
+     "sha256": "3edfdc3990f442eeb4fa5d1335da7860ed6fc30269dd75532fe1204b67487e12",
+     "observed": "2026-11-23T18:45:31",
+     "quote": "崔兴然，卢青，袁勇贵，宗源"
+    },
+    {
+     "kind": "doctoral_catalogue",
+     "year": 2025,
+     "unit": "011 生物科学与医学工程学院",
+     "zydm": "083100",
+     "direction": "（全日制）40 神经信息工程",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2025/pages/js/data.js",
+     "sha256": "e8773b23dc3df3dbd33c64164bc85a550161f9bc10b4f5c3a46378154bb52dee",
+     "observed": "2026-11-23T18:45:37",
+     "quote": "卢青，王海贤，禹东川，郑文明"
+    },
+    {
+     "kind": "doctoral_catalogue",
+     "year": 2025,
+     "unit": "011 生物科学与医学工程学院",
+     "zydm": "085409",
+     "direction": "（全日制）01 生物医学工程",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2025/pages/js/data.js",
+     "sha256": "e8773b23dc3df3dbd33c64164bc85a550161f9bc10b4f5c3a46378154bb52dee",
+     "observed": "2026-11-23T18:45:37",
+     "quote": "白云飞，蔡彦，陈强，陈早早，陈怡，崔兴然，邓慧华，杜鑫，付德刚，葛丽芹，葛芹玉，葛盛，顾宁，顾忠泽，郝青，何思渊，何泓良，黄俊铭，黄宁平，黄炎，黄昊，姜晖，康学军，梁高林，林凤鸣，刘宏，刘宏德，刘全俊，刘小将，刘云，卢青，卢晓林，陆祖宏，罗守华，马明，彭汉川，彭仲康，钱卫平，孙剑飞，孙清江，涂景，汪大洋，王海贤，王进科，王雪梅，王潇，王婷，王睿，吴富根，吴晓峰，武昊安，夏强，肖忠党，谢芃，谢卓颖，熊非，徐华，杨芳，尹峰，禹东川，张含悦，张泰铭，张天柱，张宇，赵超，赵祥伟，郑文明，周光泉，宗源，郜晓翔"
+    },
+    {
+     "kind": "doctoral_catalogue",
+     "year": 2025,
+     "unit": "011 生物科学与医学工程学院",
+     "zydm": "085409",
+     "direction": "（非全日制）F1 生物医学工程",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2025/pages/js/data.js",
+     "sha256": "e8773b23dc3df3dbd33c64164bc85a550161f9bc10b4f5c3a46378154bb52dee",
+     "observed": "2026-11-23T18:45:37",
+     "quote": "白云飞，蔡彦，陈强，陈早早，陈怡，崔兴然，邓慧华，杜鑫，付德刚，葛丽芹，葛芹玉，葛盛，顾宁，顾忠泽，郝青，何思渊，何泓良，黄俊铭，黄宁平，黄炎，黄昊，姜晖，康学军，梁高林，林凤鸣，刘宏，刘宏德，刘全俊，刘小将，刘云，卢青，卢晓林，陆祖宏，罗守华，马明，彭汉川，彭仲康，钱卫平，孙剑飞，孙清江，涂景，汪大洋，王海贤，王进科，王雪梅，王潇，王婷，王睿，吴富根，吴晓峰，武昊安，夏强，肖忠党，谢芃，谢卓颖，熊非，徐华，杨芳，尹峰，禹东川，张含悦，张泰铭，张天柱，张宇，赵超，赵祥伟，郑文明，周光泉，宗源，郜晓翔"
+    },
+    {
+     "kind": "doctoral_catalogue",
+     "year": 2024,
+     "unit": "011 生物科学与医学工程学院",
+     "zydm": "083100",
+     "direction": "（全日制）40 神经信息工程",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2024/pages/js/data.js",
+     "sha256": "80d76c815c18e818b6d06f10a5dafd5e23a7fd956e64a7406c4d0d415e943e3a",
+     "observed": "2026-11-23T18:45:43",
+     "quote": "卢青，王海贤，禹东川，郑文明"
+    },
+    {
+     "kind": "doctoral_catalogue",
+     "year": 2023,
+     "unit": "011 生物科学与医学工程学院",
+     "zydm": "083100",
+     "direction": "（全日制）40 神经信息工程",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2023/pages/js/data.js",
+     "sha256": "20304ed669b29ce1c50a337015f2e63fd3e1999fc23e215db862ce37c7ac3790",
+     "observed": "2026-11-23T18:45:49",
+     "quote": "卢青，王海贤，禹东川，郑文明"
+    },
+    {
+     "kind": "doctoral_catalogue",
+     "year": 2027,
+     "unit": "011 生物科学与医学工程学院",
+     "zydm": "083100",
+     "direction": "（全日制）40 神经信息工程<br>（全日制）59 医学人工智能<br>（全日制）60 脑机接口",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2027/pages/js/data.js",
+     "sha256": "2381fdda33858876081568e0ff09cfaf117b638f57bd903d3b9e4f589376913f",
+     "observed": "2026-11-28T23:54:14",
+     "quote": "刘力娟，卢青，蔚鹏飞"
+    },
+    {
+     "kind": "doctoral_catalogue",
+     "year": 2027,
+     "unit": "011 生物科学与医学工程学院",
+     "zydm": "085409",
+     "direction": "（全日制）01 生物医学工程",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2027/pages/js/data.js",
+     "sha256": "2381fdda33858876081568e0ff09cfaf117b638f57bd903d3b9e4f589376913f",
+     "observed": "2026-11-28T23:54:14",
+     "quote": "白云飞，蔡彦，陈川，陈强，陈怡，陈早早，崔兴然，杜鑫，郜晓翔，葛丽芹，葛芹玉，葛盛，顾宁，顾忠泽，韩晓锋，郝青，何泓良，黄昊，黄俊铭，黄炎，姜晖，雷周玥，李艳，梁高林，蔺相，刘宏，刘宏德，刘力娟，刘全俊，刘小将，刘云，卢青，卢晓林，陆祖宏，罗守华，罗兆杰，马明，彭仲康，戚震辉，盛静逸，孙剑飞，孙清江，孙先宝，孙钰，涂景，汪大洋，王海贤，王进科，王梁，王睿，王婷，王潇，王雪梅，王莹，蔚鹏飞，吴富根，吴晓峰，武昊安，夏强，谢芃，谢卓颖，熊非，徐华，杨芳，杨羲，杨翼淩，尹峰，占文俊，张含悦，张天翼，张英，张宇，赵超，赵祥伟，折鑫，郑文明，周光泉，周平，宗源"
+    },
+    {
+     "kind": "doctoral_catalogue",
+     "year": 2027,
+     "unit": "011 生物科学与医学工程学院",
+     "zydm": "085409",
+     "direction": "（非全日制）F1 生物医学工程",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2027/pages/js/data.js",
+     "sha256": "2381fdda33858876081568e0ff09cfaf117b638f57bd903d3b9e4f589376913f",
+     "observed": "2026-11-28T23:54:14",
+     "quote": "白云飞，蔡彦，陈川，陈强，陈怡，陈早早，崔兴然，杜鑫，郜晓翔，葛丽芹，葛芹玉，葛盛，顾宁，顾忠泽，韩晓锋，郝青，何泓良，黄昊，黄俊铭，黄炎，姜晖，雷周玥，李艳，梁高林，蔺相，刘宏，刘宏德，刘力娟，刘全俊，刘小将，刘云，卢青，卢晓林，陆祖宏，罗守华，罗兆杰，马明，彭仲康，戚震辉，盛静逸，孙剑飞，孙清江，孙先宝，孙钰，涂景，汪大洋，王海贤，王进科，王梁，王睿，王婷，王潇，王雪梅，王莹，蔚鹏飞，吴富根，吴晓峰，武昊安，夏强，谢芃，谢卓颖，熊非，徐华，杨芳，杨羲，杨翼淩，尹峰，占文俊，张含悦，张天翼，张英，张宇，赵超，赵祥伟，折鑫，郑文明，周光泉，周平，宗源"
+    },
+    {
+     "kind": "doctoral_catalogue",
+     "year": 2027,
+     "unit": "011 生物科学与医学工程学院",
+     "zydm": "086000",
+     "direction": "（全日制）01 生物医学材料与组织工程<br>（全日制）02 生物医学纳米技术<br>（全日制）03 生物检测与传感",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2027/pages/js/data.js",
+     "sha256": "2381fdda33858876081568e0ff09cfaf117b638f57bd903d3b9e4f589376913f",
+     "observed": "2026-11-28T23:54:14",
+     "quote": "白云飞，陈川，陈强，陈怡，陈早早，杜鑫，郜晓翔，葛丽芹，葛芹玉，顾宁，顾忠泽，韩晓锋，郝青，何泓良，黄昊，黄俊铭，黄炎，姜晖，雷周玥，李艳，梁高林，蔺相，刘宏，刘宏德，刘力娟，刘小将，刘云，卢青，卢晓林，陆祖宏，罗兆杰，马明，彭仲康，戚震辉，盛静逸，孙剑飞，孙清江，孙先宝，涂景，王进科，王梁，王睿，王婷，王潇，王雪梅，王莹，蔚鹏飞，吴富根，吴晓峰，武昊安，夏强，肖忠党，谢芃，谢卓颖，熊非，徐华，杨芳，杨羲，杨翼淩，尹峰，占文俊，张含悦，张天翼，张英，张宇，赵超，赵祥伟，折鑫"
+    },
+    {
+     "kind": "doctoral_catalogue",
+     "year": 2027,
+     "unit": "011 生物科学与医学工程学院",
+     "zydm": "086000",
+     "direction": "（非全日制）F1 生物医学材料与组织工程<br>（非全日制）F2 生物医学纳米技术<br>（非全日制）F3 生物检测与传感",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2027/pages/js/data.js",
+     "sha256": "2381fdda33858876081568e0ff09cfaf117b638f57bd903d3b9e4f589376913f",
+     "observed": "2026-11-28T23:54:14",
+     "quote": "白云飞，陈川，陈强，陈怡，陈早早，杜鑫，郜晓翔，葛丽芹，葛芹玉，顾宁，顾忠泽，韩晓锋，郝青，何泓良，黄昊，黄俊铭，黄炎，姜晖，雷周玥，李艳，梁高林，蔺相，刘宏，刘宏德，刘力娟，刘小将，刘云，卢青，卢晓林，陆祖宏，罗兆杰，马明，彭仲康，戚震辉，盛静逸，孙剑飞，孙清江，孙先宝，涂景，王进科，王梁，王睿，王婷，王潇，王雪梅，王莹，蔚鹏飞，吴富根，吴晓峰，武昊安，夏强，肖忠党，谢芃，谢卓颖，熊非，徐华，杨芳，杨羲，杨翼淩，尹峰，占文俊，张含悦，张天翼，张英，张宇，赵超，赵祥伟，折鑫"
+    },
+    {
+     "kind": "doctoral_catalogue",
+     "year": 2027,
+     "unit": "111 高等教育研究所",
+     "zydm": "040100",
+     "direction": "（全日制）03 特殊教育学",
+     "url": "https://gsas.seu.edu.cn/bsmlcx2027/pages/js/data.js",
+     "sha256": "2381fdda33858876081568e0ff09cfaf117b638f57bd903d3b9e4f589376913f",
+     "observed": "2026-11-28T23:54:14",
+     "quote": "卢青，袁勇贵"
     }
    ],
-   "other_unit_homophones": [
-    "卢青"
+   "reason_code": "borderline_group_direction",
+   "catalogue_years": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "borderline_computing_directions": [
+    "医学人工智能",
+    "脑机接口"
    ]
   },
   {
@@ -35294,7 +35472,7 @@
     "dblp_window": 95
    },
    "decision": "excluded_unresolved",
-   "reason": "Exact candidate https://dblp.org/pid/07/4227-21 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (004, child); same-pinyin SEU people are in other units: 张彤. Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
+   "reason": "Exact candidate https://dblp.org/pid/07/4227-21 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (004, 011); same-pinyin SEU people are in other units: 张彤. Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
    "reviewed_by": "claude-seu-stage2-20261128",
    "reviewed_on": "2026-11-28",
    "stage2": "SEU-STAGE2-1128",
@@ -35317,7 +35495,7 @@
      "dblp_window": 95,
      "seu_units_named": [
       "004",
-      "child"
+      "011"
      ]
     }
    ],
@@ -45655,7 +45833,7 @@
     "dblp_window": 43
    },
    "decision": "excluded_unresolved",
-   "reason": "Exact candidate https://dblp.org/pid/37/4190-19 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (004, child); same-pinyin SEU people are in other units: 杨莉. Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
+   "reason": "Exact candidate https://dblp.org/pid/37/4190-19 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (004, 011); same-pinyin SEU people are in other units: 杨莉. Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
    "reviewed_by": "claude-seu-stage2-20261128",
    "reviewed_on": "2026-11-28",
    "stage2": "SEU-STAGE2-1128",
@@ -45677,7 +45855,7 @@
      "dblp_window": 43,
      "seu_units_named": [
       "004",
-      "child"
+      "011"
      ]
     }
    ],
@@ -65623,7 +65801,7 @@
     ]
    },
    "decision": "faculty_not_computing",
-   "reason": "葛盛: SEU doctoral supervisor (unit_and_name) with no computing doctoral major; own directions: 神经信息工程; 科学与技术教育; 脑机接口 (computing is not the object or method: scope rule 2026-10-28)",
+   "reason": "葛盛: SEU doctoral supervisor (unit_and_name) with no computing doctoral major; own directions: 神经信息工程; 科学与技术教育; 脑机接口; computing appears only in shared programme directions, not as the person's own object or method (borderline: listed for the owner) (computing is not the object or method: scope rule 2026-10-28)",
    "reviewed_by": "claude-seu-stage2-20261128",
    "reviewed_on": "2026-11-28",
    "stage2": "SEU-STAGE2-1128",
@@ -65774,12 +65952,15 @@
      "quote": "葛盛"
     }
    ],
-   "reason_code": "scope_not_computing",
+   "reason_code": "borderline_group_direction",
    "catalogue_years": [
     2024,
     2025,
     2026,
     2027
+   ],
+   "borderline_computing_directions": [
+    "脑机接口"
    ]
   },
   {
@@ -65862,7 +66043,7 @@
     ]
    },
    "decision": "excluded_unresolved",
-   "reason": "Exact candidate https://openalex.org/A5038686056 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (004, 011, child). Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
+   "reason": "Exact candidate https://openalex.org/A5038686056 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (004, 011). Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
    "reviewed_by": "claude-seu-stage2-20261128",
    "reviewed_on": "2026-11-28",
    "stage2": "SEU-STAGE2-1128",
@@ -65891,8 +66072,7 @@
      ],
      "seu_units_named": [
       "004",
-      "011",
-      "child"
+      "011"
      ]
     }
    ]
@@ -69230,7 +69410,7 @@
     ]
    },
    "decision": "excluded_unresolved",
-   "reason": "Exact candidate https://openalex.org/A5103116257 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (011, child); same-pinyin SEU people are in other units: 冷玥. Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
+   "reason": "Exact candidate https://openalex.org/A5103116257 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (011); same-pinyin SEU people are in other units: 冷玥. Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
    "reviewed_by": "claude-seu-stage2-20261128",
    "reviewed_on": "2026-11-28",
    "stage2": "SEU-STAGE2-1128",
@@ -69258,8 +69438,7 @@
       "Research Center for Learning Science, Southeast University, Nanjing, China"
      ],
      "seu_units_named": [
-      "011",
-      "child"
+      "011"
      ]
     }
    ],
@@ -73819,7 +73998,7 @@
     ]
    },
    "decision": "excluded_unresolved",
-   "reason": "Exact candidate https://openalex.org/A5075297564 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (011, child). Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
+   "reason": "Exact candidate https://openalex.org/A5075297564 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (011). Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
    "reviewed_by": "claude-seu-stage2-20261128",
    "reviewed_on": "2026-11-28",
    "stage2": "SEU-STAGE2-1128",
@@ -73847,8 +74026,7 @@
       "Southeast University"
      ],
      "seu_units_named": [
-      "011",
-      "child"
+      "011"
      ]
     }
    ]
@@ -79746,7 +79924,7 @@
     ]
    },
    "decision": "excluded_unresolved",
-   "reason": "Exact candidate https://openalex.org/A5102781094 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (009, 011, 044, child). Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
+   "reason": "Exact candidate https://openalex.org/A5102781094 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (009, 011, 044). Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
    "reviewed_by": "claude-seu-stage2-20261128",
    "reviewed_on": "2026-11-28",
    "stage2": "SEU-STAGE2-1128",
@@ -79776,8 +79954,7 @@
      "seu_units_named": [
       "009",
       "011",
-      "044",
-      "child"
+      "044"
      ]
     }
    ]
@@ -79953,7 +80130,7 @@
     ]
    },
    "decision": "excluded_unresolved",
-   "reason": "Exact candidate https://openalex.org/A5102930554 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (011, child). Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
+   "reason": "Exact candidate https://openalex.org/A5102930554 remains unresolved as an SEU computing PI in 2016-2026: no 2023-2027 doctoral catalogue, current unit directory or CS listing names a person of this name in its unit (011). Earlier doctoral catalogues (2016-2022) are not available (archived pages are query forms) and non-CS unit directories before 2023 were not captured. This is unresolved evidence, never a proven absence.",
    "reviewed_by": "claude-seu-stage2-20261128",
    "reviewed_on": "2026-11-28",
    "stage2": "SEU-STAGE2-1128",
@@ -79981,8 +80158,7 @@
       "Research Center for Learning Science, Southeast University, Nanjing, China"
      ],
      "seu_units_named": [
-      "011",
-      "child"
+      "011"
      ]
     }
    ]
