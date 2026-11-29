@@ -479,8 +479,31 @@
   }
  },
  "Sibo Wang": {
-  "no_identity": true,
-  "why_no_identity": "Held 2026-11-19 (coordinator ruling): no advising/lab evidence beyond a recruiting line (D-0009). The archived 2020 homepage has only a PhD hiring call; the group page is not archived and its live host disallows robots. Released when a robots-clean student list or group page is stored."
+  "released_hold": {
+   "released_on": "2026-11-29",
+   "released_by": "claude-decisions-1129",
+   "decided_by": "claude-decisions-1129 on the owner's delegation (2026-11-29: 'make best decision ... for the longevity of the project'), Q-0365",
+   "hold": {
+    "no_identity": true,
+    "why_no_identity": "Held 2026-11-19 (coordinator ruling): no advising/lab evidence beyond a recruiting line (D-0009). The archived 2020 homepage has only a PhD hiring call; the group page is not archived and its live host disallows robots. Released when a robots-clean student list or group page is stored."
+   },
+   "why": "The hold's own release condition is met: the lab-page audit stored his group page live on 2026-11-25 (www1.se.cuhk.edu.hk serves robots.txt 404, so no robots restriction) and it lists current PhD students and graduated PhD/MPhil students, the D-0009 advising evidence. The stage-5 identity audit (1502a42f) also failed the hold because his identity is bound (DBLP 131/6529-1, OpenAlex A5100736050, CUHK-affiliated works from 2019).",
+   "evidence": [
+    {
+     "url": "https://www1.se.cuhk.edu.hk/~swang/group.html",
+     "sha256": "f70b2b2eaa0b28a43ef9b88a23152e4e80c3e6c1a32acfcddb656b9cdbab68db",
+     "quote": "Current students: ... Jinchao Huang (PhD ... Xingguang Chen (PhD awarded in Aug 2023)",
+     "observed": "2026-11-25",
+     "kind": "pi_group_page_live_capture"
+    },
+    {
+     "url": "https://www1.se.cuhk.edu.hk/robots.txt",
+     "status": 404,
+     "observed": "2026-11-25",
+     "kind": "robots_txt_absent"
+    }
+   ]
+  }
  },
  "Ping Guo": {
   "periods": [
