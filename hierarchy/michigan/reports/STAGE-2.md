@@ -1,33 +1,39 @@
 # Michigan, stage 2: faculty census
 
-Date: 2026-10-29, updated 2026-10-30. Gate: **passed (2026-10-30)**. See the update at the end: the sweep's 2022
-anomaly, the OpenAlex candidates, the computing-share test, and 30 decisions.
+Date: 2026-10-29, updated 2026-11-29. Gate: **not passed**. The current source repair and required fresh independent audit remain open. Historical October results are retained below.
 
 
 ## Current repair, 2026-11-29
 
-The historical October gate result below is superseded. The latest independent audit has 46 passes and four false exclusions; gate 2 remains unapproved. The four findings are Erika Benavides, Jinseok Kim, Yixin Wang and Yongqun He. Its original judgments remain `fixed:false` in `reviewed/audit-excluded-rework2-20261129.json`. The entire class must be reworked and validated before a fresh draw and a fresh independent reviewer; fixing four cases cannot approve this draw.
+The historical October gate result below is superseded. The latest independent audit has 46 passes and four false exclusions; gate 2 remains unapproved. Its original judgments remain `fixed:false` in `reviewed/audit-excluded-rework2-20261129.json`. Yixin Wang, Yongqun He and Jinseok Kim now have source-backed admissions. Erika Benavides's original research-supervision source remains on hold. No further sample has been drawn and no further independent review has started, following the owner's request to fix all known issues first. The failed 50 cannot be approved by repairing its four cases.
 
 | Decision | Exact source records |
 | --- | ---: |
-| accepted | 201 |
+| accepted | 216 |
 | faculty_not_computing | 43 |
 | too_few_school_works | 5 |
-| census_alias | 5 |
-| excluded_unresolved | 457 |
+| census_alias | 6 |
+| excluded_scope | 1 |
+| excluded_unresolved | 440 |
 | total | 711 |
 
 The original independent audit found three failures in 50 rows. Its original verdicts and `fixed:false` flags are preserved in `reviewed/audit-excluded-rework1-20261129.json`; the earlier store history is also retained. Heather A. Carlson now has original formal doctoral-chair evidence, Jeffrey Regier has an actual archived Statistics assistant-professor profile, and Peng Huang is reconciled to the existing physical PI Ryan Huang. These repairs were followed by a rework of the entire original 518-row class before drawing again.
 
 The rework checked exact source identities, existing PI identifiers, candidate-owned profile locators, nearby role contexts, actual doctoral-chair pages in the 2016, 2024 and 2025 original commencement programs, Regents current-title records, and original professional CVs and profiles. Compatible name variants recovered additional cases; conflicting full middle names were rejected. Brian Copley Weeks and Jon Matthew Miller do not supply roles for Brian E. Weeks or John H. Miller. A separately retained author biography establishes Brian E. Weeks's own communication/media role. A bare Jun Zhang chair entry does not bind the Shanghai candidate to the admitted Psychology faculty member.
 
+The second class repair checked all 457 remaining source identities against 2,613 retained primary pages, compatible middle-name omissions, and the original November 1, 2024 official appointment record. That record supplied 53,452 appointment rows and matched 96 candidate identities across all campuses; only an exact supported Ann Arbor identity can supply an appointment. Financial fields were not retained in reviewed evidence. Fifteen additional PI admissions and one existing-PI reconciliation have verified original HTTP-200 bytes, literal own-role quotations and hashes, including three of the latest four findings. Original historical role records were independently recovered through Wayback for Vijay Nair and Carl Lagoze. The original `Long Nguyen` profile explicitly bridges the publication name `XuanLong Nguyen`; that candidate is reconciled to the existing built Long Nguyen PI and existing collection id, with no new person or lab.
+
+The Nursing `Yun Jiang [Nursing]` addition binds OA A5048281848 and its native nursing/mobile-health identity. The same-named Radiology appointment and MRI co-advising are not evidence for that identity. Unrelated Cheng Li, Hao Wang, Jie Li and Yu Wang professor rows do not supply roles for conflicting native source identities. Clinical and research titles without an independent group or research-supervision basis remain unresolved. Irene Pasquetto's own research description supports an explicit exclusion under the existing R-HIER-05 rule; native source, identity and quotation replay passed. Her current Maryland position does not become a current Michigan appointment.
+
 Only actual source-supported role years are retained. A doctoral-chair entry establishes formal own doctoral research supervision without inventing a professor rank or home department. A recommended additional title does not replace the source's actual current rank. Original document dates are kept separate from later fetch receipts. Native computing thresholds are unchanged. Unresolved cases remain source-limited unknowns, never proven faculty absences; campus boundaries and access refusals remain explicit.
 
-The reviewed additions now support a prospective native census of 366 PIs (212 retained core PIs plus 154 additions). All 297 existing native PI names are preserved; 69 additional PIs are prepared relative to the currently built package. The original NERS census row `Y Z` (native PI Yang Zhang, PID06/6785-65) is unchanged. The distinct DCMB faculty member uses `Yang Zhang [DCMB]`, a separate collection id and source identity PID06/6785-40; the native merge check keeps both people separate.
+The reviewed additions now support a prospective native census of 381 PIs: 212 retained core PIs plus 169 distinct additions. The 170 addition records include one same-person supplement for the existing Long Nguyen core PI; both native gate enumeration and the full native census merge produce 381 physical PI groups. All 297 existing built physical PI identities are preserved; 84 additional PIs are prepared relative to the currently built package. The original NERS census row `Y Z` (built PI display Yang Zhang, PID06/6785-65) is unchanged. The distinct DCMB faculty member uses `Yang Zhang [DCMB]`, a separate collection id and source identity PID06/6785-40; the native merge check keeps both people separate.
 
 The built package still contains 297 PIs. The new role evidence creates no paper-author anchor, paper admission or student membership. Homes, identities, appointments and a later package rebuild remain downstream work. Missing legacy listing-planner artifacts were not replaced with an empty census: the retained core and existing roster evidence remain intact, and the native listed-not-in-census/chain coverage preflight must have zero unexplained items.
 
-Repair and source receipts: `/n/fs/resemble/homogenizing-science/scratch/michigan-stage2-1129/`. The latest review preserved all 43 sealed input hashes, all 457 population fingerprints, the exact seeded 50 and five canonical layer renderings before and after. Three newly found cases have genuine retained original evidence. Erika’s named 2017 research supervision is identified in the primary Dentistry publication, but original-byte retention remains incomplete after challenges; challenge hashes are not publication hashes. All known findings must be repaired before another review.
+Repair and source receipts: `/n/fs/resemble/homogenizing-science/scratch/michigan-stage2-1129/rework2/`. The latest completed review preserved all 43 sealed input hashes, all 457 population fingerprints, the exact seeded 50 and five canonical layer renderings before and after. Erika's actual 2024 Clinical Professor appointment is retained. The independently read 2017 Dentistry publication names DDS students Anna Holden and Jacob Fischer, project “Second Look for Oral Radiology,” and faculty mentors Erika Benavides and Michael Hortsch. The article collectively describes four-year mentored research projects; this was the Healthcare Delivery pathway, not a PhD or the separately named Research pathway. Its original bytes remain unretained after origin challenges and empty exact archive lookups. Challenge hashes are not publication hashes. This known issue remains open before any fresh draw or reviewer.
+
+While validating the census, confirmed local paper copies increased from 7,666 to 7,670 of 12,776 unique works: two verified PDF imports, one existing PDF identity confirmation and one concurrent collector XML gain. The rounded share remains 60%. Those copies create no new faculty, paper-authorship or student-membership claim, and no public hosting was performed.
 
 ## Historical October work
 
