@@ -55,7 +55,7 @@ def main():
     for school in ('purdue', 'vt'):
         overlay = base / f'{school}-overlay'
         initial = json.loads((overlay / O.RECEIPT).read_text())
-        current = O.main_hashes(P.CODE, school, layout=P.data_layout(), tree=P.SCHOOLS_TREE)
+        current = O.main_hashes(P.CODE, school, layout=P.data_layout())
         # Only copies changed intentionally through our canonical fixed-inventory
         # recount. Every other original native product must still be unchanged.
         drift = {k: (v, current.get(k)) for k, v in initial.items()
