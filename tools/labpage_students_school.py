@@ -35,7 +35,7 @@ directory (protocol stage 6) program PhD directories ([students].directories) li
          a student's page that names the school, says PhD and puts an adviser phrase directly before a PI's full name
          ties the student to that PI (directory(); -> directory-evidence.json, merged by extract)
 undated  (R-STU-14) undated members of a lab page's PhD heading, set aside by the lab-page audit, count in the year of the capture showing them
-current-roster  (D-0092(3), with R-STU-14) also: held undated student rows of a member list whose capture carries its own alumni section count in the capture year
+current-roster  (D-0092(3), NOT ADOPTED: failed two MIT hand rounds 2026-11-29; output must not be kept) R-STU-14 plus undated rows beside an alumni section
 surname  (R-STU-15) surname-only adviser lists ('PhD Research Advisor: Brei') resolve to the one faculty member of that department listed that year
 usage: labpage_students_school.py links|defenses|directory|undated|current-roster|surname|extract <key>
 """
@@ -830,16 +830,30 @@ CURRENT_ROSTER_ROLES = ('phd', 'masters', 'undergraduate', 'visiting')
 SECTION_RX = re.compile(r'section:\s*(.+)$', re.I)
 # an alumni SECTION of the page (a heading word, not prose such as 'past research' or 'former director')
 ALUMNI_SECTION_RX = re.compile(r'\b(?:alumni|alumnae|alumnus|(?:former|past|previous|graduated)\s+(?:ph\.?\s?d\.?\s+)?(?:students|members|group\s+members|lab\s+members|researchers))\b', re.I)
+# the heading must NAME the role (hand round 2026-11-29: 'Graduate Students' mixed PhD, SM and MEng at MIT)
+ROLE_HEAD_RX = dict(phd=re.compile(r'\bph\.?\s?d\b|\bdoctoral\b|\bdoctorate\b', re.I), masters=re.compile(r'\bmaster|\bm\.?\s?s\.?\b|\bmeng\b|\bm\.?\s?eng\b|\bmphil\b|\bsm\b', re.I),
+                    undergraduate=re.compile(r'\bundergrad|\burop\b|\bbachelor', re.I), visiting=re.compile(r'\bvisit', re.I))
+CO_ADVISED_RX = re.compile(r'\bco-?\s?(?:supervis|advis)', re.I)
 
 
-def current_roster_rows(rows, page, fallback_year=None):
-    """D-0092(3) (owner delegation 2026-11-29), an extension of R-STU-14: an undated member of a lab member list counts in the capture year when the SAME
+def alumni_section(text):
+    """An alumni / former-members heading word on the page that is not an inline tag ('Jane Doe (Alumni)' marks one person, not a section)."""
+    return any(not (text[max(0, m.start() - 1):m.start()] == '(' or text[m.end():m.end() + 1] == ')') for m in ALUMNI_SECTION_RX.finditer(text))
+
+
+def current_roster_rows(rows, page, fallback_year=None, other_pis=None):
+    """NOT ADOPTED (2026-11-29): two independent hand rounds at MIT failed the lab-page bar (membership errors 8/30, then 6/30, against <= 1.5:
+    shared group pages, inline alumni tags, an alumni page read as a roster); Stanford 5/5 and HKUST 7/7 passed but yield too few rows to matter.
+    No row of this rule is kept in any reviewed file; a third round needs the owner. Rounds: scratch/tier1-gates-1129/current-roster-dryrun/.
+    D-0092(3) (owner delegation 2026-11-29), an extension of R-STU-14: an undated member of a lab member list counts in the capture year when the SAME
     capture also carries its own alumni / former section, so the list beside it is that capture's current list. Applied only to held rows (no window year:
     labpage-additions.json / labpage-evidence.json entries the builder holds as researched_students_without_window_year_held), never to an accepted file.
     `rows` [(pi, row)]; `page(sha256)` -> (full page text, capture year or None). Kept only when: a student role (CURRENT_ROSTER_ROLES), not alumni, a
     verbatim quote + sha256 + url, R-STU-14's member-list quote shape (member_list_quote_ok), a row section that is not an alumni heading, the PI's family
-    name within the page's first 400 characters (not a centre page), an alumni / former heading on the page OUTSIDE the row's own section, and a capture
-    year in 2016-2026. -> [{pi, student, years: [y, y], years_basis: 'capture_date_current_roster', ...}] (the same shape as undated_capture_rows)."""
+    name within the page's first 400 characters, an alumni / former heading on the page OUTSIDE the row's own section (an inline '(Alumni)' tag is not
+    one), a heading that names the row's role (PhD / doctoral, master's, undergraduate, visiting), no co-supervision cue in the quote, no other faculty
+    PI of the school named on the page (`other_pis`: a group or centre page lists several PIs' students), and a capture year in 2016-2026
+    (hand round 2026-11-29 found shared group pages, inline alumni tags and 'Graduate Students' role guesses at MIT). -> [{pi, student, years: [y, y], years_basis: 'capture_date_current_roster', ...}] (the same shape as undated_capture_rows)."""
     by = {}
     for pi, x in rows:
         if len(pi.split()[-1].strip('.')) < 2 or x.get('alumni') or x.get('role') not in CURRENT_ROSTER_ROLES:
@@ -849,10 +863,17 @@ def current_roster_rows(rows, page, fallback_year=None):
         quote, sha, name = x.get('quote') or '', x.get('sha256'), x.get('name') or ''
         if not (quote and sha and x.get('url') and name) or not member_list_quote_ok(quote, name):
             continue
+        if ALUM.search(urllib.parse.urlsplit(x.get('capture_url') or x.get('url') or '').path):
+            continue   # an alumni page ('.../alumni.html'): its 'PhD Students' heading sits under Alumni (hand round 2, 2026-11-29)
         m = SECTION_RX.search(x.get('note') or '')
         section = (m.group(1) if m else x.get('section') or '').strip()
         if ALUM.search(section) or ALUM.search(quote[:quote.find(name)] if quote.find(name) > 0 else quote[:200]):
             continue
+        role_rx = ROLE_HEAD_RX.get(x.get('role'))
+        if not role_rx or not role_rx.search(section or quote[:max(quote.find(name), 0)]):
+            continue   # the heading does not name the role
+        if CO_ADVISED_RX.search(quote):
+            continue   # a co-supervision cue: whose student is not settled by the list
         text, y = page(sha) if page else (None, None)
         if not text:
             continue
@@ -861,9 +882,14 @@ def current_roster_rows(rows, page, fallback_year=None):
             continue
         if pi.split()[-1].lower() not in text[:400].lower():
             continue
+        at = text.find(name)
+        if at >= 0 and CO_ADVISED_RX.search(text[at:at + len(name) + 40]):
+            continue   # 'Jane Doe (co-supervisor) PhD Student': the cue follows the name on the page, outside the quote
         rest = text.replace(section, ' ', 1) if section else text
-        if not ALUMNI_SECTION_RX.search(rest):
+        if not alumni_section(rest):
             continue
+        if other_pis and any(o != pi and o.lower() in text.lower() for o in (other_pis.get(pi) or ())):
+            continue   # a group or centre page that names another faculty PI of the school: the list is not this PI's
         k = (pi, ' '.join(toks(name)))
         e = by.setdefault(k, dict(pi=pi, student=name, years=set(), first=None))
         e['years'].add(y)
@@ -936,7 +962,9 @@ def undated_capture(key, current_roster=False):
                     return t, capture_year(r_[1] or '', int(str(r_[2] or '0')[:4]) or None)
             return None, None
         have = {(r['pi'], ' '.join(toks(r['student']))) for r in rows}
-        rows += [r for r in current_roster_rows(held_member_rows(key), page) if (r['pi'], ' '.join(toks(r['student']))) not in have]
+        names = [p_['pi'] for p_ in json.loads(P.data('pis.json', key).read_text())]
+        others = {pi_: [n_ for n_ in names if n_ != pi_ and len(n_.split()) >= 2] for pi_ in names}   # full names of the school's other PIs
+        rows += [r for r in current_roster_rows(held_member_rows(key), page, other_pis=others) if (r['pi'], ' '.join(toks(r['student']))) not in have]
     by = collections.OrderedDict()
     for r in rows:
         by.setdefault(r['pi'], []).append({k: v for k, v in r.items() if k not in ('pi', 'student')} | dict(name=r['student'], alumni=False))

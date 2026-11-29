@@ -40,3 +40,22 @@ def test_guards_alumni_rows_roles_dated_rows_centre_pages_and_quote_shape():
     bad = row(quote='Publications: Ana Lopez and B. Kim, Traffic flow, ICML')
     assert L.current_roster_rows([('Cathy Wu', bad)], pages(PAGE)) == []
     assert L.current_roster_rows([('Cathy Wu', row())], pages(PAGE, 2014)) == []   # outside the window
+
+
+def test_hand_round_guards_group_pages_inline_alumni_tags_role_heading_and_co_supervision():
+    others = {'Cathy Wu': ['Sam Madden']}
+    group = 'Wu Lab | Cathy Wu and Sam Madden group PhD Students: Ana Lopez Ben Kim Alumni: Carl Old'
+    assert L.current_roster_rows([('Cathy Wu', row())], pages(group), other_pis=others) == []          # another PI on the page
+    assert len(L.current_roster_rows([('Cathy Wu', row())], pages(PAGE), other_pis=others)) == 1
+    inline = 'Wu Lab | Cathy Wu group PhD Students: Ana Lopez Ben Kim Undergraduates: Dan Fox (Alumni)'
+    assert L.current_roster_rows([('Cathy Wu', row())], pages(inline)) == []                           # an inline tag is no section
+    grad = row(note='section: Graduate Students:', quote='Graduate Students: Ana Lopez')
+    assert L.current_roster_rows([('Cathy Wu', grad)], pages(PAGE)) == []                               # the heading does not name PhD
+    co = row(quote='PhD Students: Ana Lopez (co-supervisor)')
+    assert L.current_roster_rows([('Cathy Wu', co)], pages(PAGE)) == []
+
+
+def test_a_co_supervision_cue_right_after_the_name_on_the_page_is_skipped():
+    page = 'Wu Lab | Cathy Wu group PhD Students: Ana Lopez (co-supervisor) PhD Student Ben Kim Alumni: Carl Old'
+    assert L.current_roster_rows([('Cathy Wu', row())], pages(page)) == []
+    assert len(L.current_roster_rows([('Cathy Wu', row(name='Ben Kim'))], pages(page))) == 1
