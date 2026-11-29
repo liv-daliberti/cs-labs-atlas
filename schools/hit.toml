@@ -403,3 +403,117 @@ host = "xiucheng.org"
 use = "live"
 purpose = "Exact owned homepage linked by an official HIT computing profile whose body contains only this link; inspect own faculty appointment and actual years, respecting robots and refusal policy."
 probe = "https://xiucheng.org/"
+
+[[hosts]]
+host = "mitlab.hit.edu.cn"
+use = "live"
+purpose = "Independent census audit: official historical adjunct-professor appointment; exact appointment dates and rank must be read separately from republication date. Robots and refusal checks required."
+probe = "https://mitlab.hit.edu.cn/2017/1214/c9188a196939/page.htm"
+
+[[hosts]]
+host = "hitgs.hit.edu.cn"
+use = "live"
+purpose = "Independent census audit: official 2016 doctoral-supervisor renewal roster; distinguish part-time supervision from a full-time faculty appointment. Robots and refusal checks required."
+probe = "https://hitgs.hit.edu.cn/2016/0427/c17343a317505/page.htm"
+
+[[hosts]]
+host = "ehealth.hit.edu.cn"
+use = "live"
+purpose = "Independent census audit: official faculty biography and owned bibliography; source-specific appointment and computing-scope evidence only. Robots and refusal checks required."
+probe = "https://ehealth.hit.edu.cn/2018/0227/c9176a306497/page.htm"
+
+[[hosts]]
+host = "sme.hit.edu.cn"
+use = "live"
+purpose = "Independent census audit: official 2025 undergraduate research-supervisor notice; a student-project mention alone does not establish independent graduate advising or faculty rank. Robots and refusal checks required."
+probe = "https://sme.hit.edu.cn/2025/0610/c18014a371956/page.htm"
+
+[[hosts]]
+host = "www.cambridge.org"
+use = "live"
+purpose = "Independent census audit: exact Robotica publisher byline and corresponding contact bind Fujun Peng's candidate identity to his official HIT account. Census correspondence only; robots and refusal checks required."
+probe = "https://www.cambridge.org/core/journals/robotica/article/effect-of-tail-configuration-and-parameters-on-the-aerodynamic-performance-of-flappingwing-flying-robots-design-and-experiment/9FF1538776E5BC2A69A8A459410FC302"
+
+[[hosts]]
+host = "computing.hit.edu.cn"
+use = "live"
+purpose = "Independent census audit: official doctoral-supervision and thesis-award report; separate student and appointment years from the later news publication date. Robots and refusal checks required."
+probe = "https://computing.hit.edu.cn/2020/0917/c11270a245440/page.htm"
+
+[[hosts]]
+host = "qmhuang-ucas.github.io"
+use = "live"
+purpose = "Independent census audit: own research bibliography explicitly linked from the exact native Qingming Huang DBLP person fragment. Identity correspondence only, not a new author anchor. Robots and refusal checks required."
+probe = "https://qmhuang-ucas.github.io/publications/"
+
+[[hosts]]
+host = "cmsweb.com.sg"
+use = "live"
+purpose = "Independent census audit: exact CCDC2026 conference byline and corresponding contact for Hongwei Xia; census correspondence only. Robots and refusal checks required."
+probe = "https://cmsweb.com.sg/rps2prod/ccdc2026/epro/html/SunB07-6.html"
+
+[[hosts]]
+host = "v3alab.github.io"
+use = "live"
+purpose = "Independent census audit: the named doctoral graduate's own dated HIT degree supports the bounded supervision window; it does not establish a current faculty appointment. Robots and refusal checks required."
+probe = "https://v3alab.github.io/author/yuankai-qi/"
+
+[[hosts]]
+host = "pmc.ncbi.nlm.nih.gov"
+use = "none"
+purpose = "Independent census audit: exact retained Sensors article byline, affiliation and corresponding contact identify Hongjian Yu. Census correspondence only; robots and refusal checks required."
+probe = "https://pmc.ncbi.nlm.nih.gov/articles/PMC5191003/"
+
+[[hosts]]
+host = "ir.hit.edu.cn"
+use = "live"
+purpose = "Official HIT research-team roster with current 2026 cohorts and explicitly named external doctoral advisers; census advising role only, no individual student relationships inferred from the collective roster."
+probe = "https://ir.hit.edu.cn/19590/list.htm"
+
+[[hosts]]
+host = "csen.hitsz.edu.cn"
+use = "live"
+purpose = "Historical census rework: dated official HIT Shenzhen computing faculty rank. A defence committee role creates no student relationship. Robots and refusal checks required."
+probe = "https://csen.hitsz.edu.cn/info/1032/1752.htm"
+
+[[hosts]]
+host = "carc.hitsz.edu.cn"
+use = "live"
+purpose = "Historical census rework: official 2016 computer-science assistant-professor biography and computing research fields. Robots and refusal checks required."
+probe = "https://carc.hitsz.edu.cn/info/1034/1062.htm"
+
+[[hosts]]
+host = "sites.google.com"
+use = "live"
+purpose = "Exact author-owned Chien-Ming Chen biography and outgoing identity links; distinguish former HIT appointments from current NUIST role. Robots and refusal checks required."
+probe = "https://sites.google.com/view/chienmingchen/home"
+
+[[hosts]]
+host = "journal.hep.com.cn"
+use = "live"
+purpose = "Historical census rework: original 2016 publisher author biography for the acoustics Jian Kang. Original response and source date must be retained. Robots and refusal checks required."
+probe = "https://journal.hep.com.cn/laf/EN/1159632979909730669"
+
+[[hosts]]
+host = "discovery.ucl.ac.uk"
+use = "none"
+purpose = "Institutional manuscript lead held: robots explicitly disallows ClaudeBot. No manuscript page was fetched; indexed text is an unchecked lead rather than a retained original source."
+probe = "https://discovery.ucl.ac.uk/id/eprint/10074133/1/Yumeng%20Jin2018_EPB_Whiterose.pdf"
+
+[[hosts]]
+host = "www.ucl.ac.uk"
+use = "none"
+purpose = "Exact old faculty URL linked from native Jian Kang person metadata returned HTTP404. Retained as an unsuccessful source attempt; supplies no live faculty fact."
+probe = "https://www.ucl.ac.uk/bartlett/environmental-design/people/professor-jian-kang"
+
+[[hosts]]
+host = "jf2.hep.com.cn"
+use = "live"
+purpose = "Original publisher PDF of the separate 2016 Landscape Architecture Frontiers article, linked by the permitted publisher page; dated author biography only. Robots and refusal checks required."
+probe = "https://jf2.hep.com.cn/10f2bb51e10f4dfe81d81ee7d3522e02.pdf?response-content-disposition=attachment%3B+filename%3D%22Soundscape+Perception+of+Urban+Recreational+Green+Space.pdf%22"
+
+[[hosts]]
+host = "www.ncbi.nlm.nih.gov"
+use = "none"
+purpose = "Old NIH identifier-conversion endpoint returned HTTP301 to its exact official pmc.ncbi.nlm.nih.gov/tools/idconv/api/v1/articles/ successor. Original response retained; destination separately policy-checked."
+probe = "https://www.ncbi.nlm.nih.gov/pmc/utils/idconv/v1.0/?ids=10.3390%2Fs18072081%2C10.3390%2Fs18113896%2C10.3390%2Fs24030835&format=json"
