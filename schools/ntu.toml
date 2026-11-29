@@ -150,8 +150,8 @@ note = "Actual 2026-11-16 source check: /faculty currently serves Administrative
 code = "MSE"
 name = "School of Materials Science and Engineering"
 url = "https://www.ntu.edu.sg/mse"
-listings = ["www.ntu.edu.sg/mse/about-us/faculty", "www.ntu.edu.sg/mse/about-us/faculty-staff", "www.ntu.edu.sg/mse/about-us/our-people"]
-note = "live read 2026-11-10 (robots allowed; proves 2026 only; no Wayback history); individual computing relevance still required (owner scope rule: computing-related faculty in any unit)"
+listings = ["www.ntu.edu.sg/mse/about-us/our-people/faculty-staff", "www.ntu.edu.sg/mse/about-us/faculty", "www.ntu.edu.sg/mse/about-us/faculty-staff", "www.ntu.edu.sg/mse/about-us/our-people"]
+note = "Actual 2026-11-28 source check: /mse/about-us/our-people/faculty-staff contains 56 owned faculty/staff cards. Read each Appointments field and its qualifiers; Prof headlines and short biographies can be stale. Earlier 2026-11-10 endpoints were landing carousels, not covering faculty lists. Current-source evidence only; individual computing relevance and conditional-rank PI basis still require review, with no historical absence/completeness claim."
 
 [[affiliated_units]]
 code = "SBS"
@@ -196,6 +196,14 @@ listings = ["www.ntu.edu.sg/medicine/our-people/faculty"]
 note = "found 2026-11-10 by following the 301 of /medicine/about-us/our-people/faculty (robots allowed); a school-wide table of 271 faculty and joint faculty: only people with computing evidence (DBLP/OpenAlex) can enter; administrators and centres are not PIs (R-HIER-05)"
 # Alvin Chan and Jie Xiong sources name this unit. Computing-related labs may be sought; all medicine staff/lineage are not automatically PIs.
 
+# Verified current division source; this does not assert whole-NBS coverage.
+[[affiliated_units]]
+code = "NBS_ITOM"
+name = "Information Technology and Operations Management, College of Business (Nanyang Business School)"
+url = "https://www.ntu.edu.sg/business/research/academic-divisions/itom"
+listings = ["www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty"]
+note = "Verified 2026-11-28: 37 individually owned profile-row records across Faculty and Affiliated/Adjunct tabs. This is a current ITOM division roster, not the whole NBS faculty or historical-window coverage. Each actual designation controls ordinary versus Practice, Lecturer or Adjunct rank; a separate ordinary SPMS appointment is retained for the affiliated SPMS member. Computing scope and special-rank NTU PI basis are reviewed per person; no absence, author-ID or bibliographic-alias inference follows from this source."
+
 # Unit directories probed 2026-11-10 (www.ntu.edu.sg only, robots allowed, scratch/ntu-admit-1110/stage2/probe3.json) and NOT used:
 #   NIE (/nie/faculty) and SSS (/sss/about-us/our-people): education and policy units; recommended exclusion under R-HIER-05 (computing is not the method), held for the owner.
 #   NBS/business, CCEB, CBE: no directory found under any of 10 path patterns (all 404): unresolved scope, not closed.
@@ -229,6 +237,20 @@ pattern = '(?!)' # Documented never-match placeholder, not an invented repositor
 
 [store]
 path = "ntu"
+
+[[affiliated_units]]
+code = "ASE"
+name = "The Asian School of the Environment"
+url = "https://www.ntu.edu.sg/ase"
+listings = ["www.ntu.edu.sg/ase/aboutus/staff-directory/faculty"]
+note = "Verified 2026-11-28 original contains 38 owned faculty rows. Preserve actual home-unit/courtesy, practice, lecturer, adjunct and emeritus qualifiers. Current partial source coverage only; individual computing scope and conditional-rank group/advising evidence remain required. No historical or university-wide closure."
+
+[[affiliated_units]]
+code = "NBS_LMO"
+name = "Leadership, Management and Organisation"
+url = "https://www.ntu.edu.sg/business/academic-divisions/lmo"
+listings = ["www.ntu.edu.sg/business/academic-divisions/lmo/our-faculty"]
+note = "Verified 2026-11-28 original contains 37 owned profile rows. Exact individual designations control practice, lecturer, adjunct and PhD-scholar cases. Partial current division coverage only, not whole NBS or historical closure. Ordinary scope criteria and actual computing methods remain unchanged; no blanket business/psychology exclusion."
 
 [[hosts]]
 host = "agents-lab.org"
