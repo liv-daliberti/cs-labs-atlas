@@ -4,6 +4,7 @@ import datetime
 import gzip
 import hashlib
 import json
+import time
 from pathlib import Path
 
 import atlas_paths as P
@@ -36,6 +37,7 @@ def main():
         school = row['school']
         if school not in ('purdue', 'vt'):
             continue
+        started = time.monotonic()
         names = ('pis.json', 'students.json', 'report.json', 'copies.json', 'lab_papers.jsonl.gz',
                  'home-departments-school.json', 'lab-websites.json', 'census-faculty.json', 'gap-year-evidence.json')
         paths = {n: P.data(n, school) for n in names}
@@ -64,6 +66,7 @@ def main():
                    unique_papers=unique, pi_paper_rows=len(papers), gates=gates,
                    sources={n: str(p) for n, p in paths.items()}, source_signatures=signatures, source_sha256=before,
                    inputs_changed_during_read=[], measured_at_utc=now,
+                   seconds=round(time.monotonic()-started, 2),
                    refresh_scope='Purdue/VT only; stages 0–3 completed. Later gates are read-only status observations; no new later-stage audit or release. Original ranks retained.')
         comp = dict(students=ns/total, papers=np/total, homes_websites=1.,
                     gates=sum(g['gate'] in ('pass', 'waived') for g in gates.values())/10,

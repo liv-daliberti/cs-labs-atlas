@@ -20,9 +20,9 @@ Partial update 2026-11-29T14:01:56.634678-05:00. Newly measured: Michigan. Other
 | 14 | Georgia Tech | 81.7 | 456 | 88.8% | 97.6% | 91% (418/459) | 53% | ✅ | 0–2, 4–5, 8 | 3 (47), 6 (4), 7 (2), 9 (3) |
 | 15 | Tsinghua | 81.0 | 371 | 93.0% | 97.3% | 96% (357/371) | 44% | ✅ | 0–2, 4, 8 | 3 (17), 5 (23), 6 (5), 7 (2), 9 (7) |
 | 16 | Harvard | 75.9 | 214 | 93.9% | 98.6% | 55% (134/244) | 70% | ✅ | 0–1, 4–5, 8 | 2 (136), 3 (144), 6 (2), 7 (1), 9 (9) |
-| 17 | Purdue | 75.9 | 361 | 88.9% | 98.3% | 75% (272/361) | 45% | ✅ | 0–2, 4, 8 | 3 (90), 5 (8), 6 (5), 7 (2), 9 (1) |
+| 17 | Purdue | 83.0 | 358 | 89.4% | 98.3% | 100% (358/358) | 45% | ✅ | 0–4, 8 | 5 (8), 6 (6), 7 (2), 9 (1) |
 | 18 | Michigan | 73.9 | 297 | 94.3% | 98.7% | 59% (226/381) | 60% | ✅ | 0–1, 4, 8 | 2 (1), 3 (253), 5 (84), 6 (2), 7 (1), 9 (7) |
-| 19 | Virginia Tech | 66.7 | 141 | 55.3% | 96.5% | 66% (93/141) | 56% | ✅ | 0–2, 4–5, 8 | 3 (51), 6 (3), 7 (1), 9 (7) |
+| 19 | Virginia Tech | 75.5 | 141 | 55.3% | 96.5% | 100% (141/141) | 57% | ✅ | 0–5, 8 | 6 (3), 7 (1), 9 (5) |
 | 20 | NTU | 64.8 | 195 | 81.5% | 97.9% | 40% (177/441) | 47% | ✅ | 0–2, 8 | 3 (515), 4 (30), 5 (38), 6 (5), 7 (2), 9 (3) |
 | 21 | Cornell | 57.2 | 239 | 46.9% | 65.3% | 66% (157/239) | 70% | ✅ | 0–2, 4, 8 | 3 (89), 5 (121), 6 (7), 7 (3), 9 (4) |
 | 22 | UMD | 57.2 | 99 | 14.1% | 97.0% | 100% (99/99) | 16% | ✅ | 0–1, 3–5, 8 | 2 (432), 6 (7), 7 (3), 9 (1) |
@@ -52,3 +52,5 @@ Student coverage counts explicit student-role memberships under R-STU-34. Lab ho
 Copy counts retain their individual measurement times; newly measured rows use a fresh native recount of the current unique-paper inventory. Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.
 
 An asterisk marks a provisional score with an unreadable component; no completion credit is inferred from an unavailable measurement.
+
+Targeted Purdue/Virginia Tech refresh: 2026-11-29T20:13:31.624827+00:00. These two rows use the completed native packages, independent Stage 3 audits and fresh strict copy counts. Later gates are current read-only status observations. Original rank positions and every other school are retained; this is not a new all-school ranking.
