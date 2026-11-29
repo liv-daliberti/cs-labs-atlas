@@ -80,3 +80,10 @@ The AAG guide's correct College Park columns were independently checked. Researc
 Only the two originally failed rows were removed from the excluded class; **all other 306 excluded decisions remain identical** to their native draw fingerprints. The same 50-row sample, 308-row original population and seed are retained. Independent verification of the concrete two repairs is pending before active fixed flags and approval; no favorable redraw replaces the original findings.
 
 The current prepared census has **118 accepted, 306 unresolved exclusions, five scope exclusions and two census aliases** among 431 candidate records. There are **217 physical PI groups** (100 core PIs plus 117 additions), with every one of the **99 built PI identities** preserved. No paper-author anchor, paper-work admission or student membership is added. The local-copy result remains **798 of 4,432 unique papers (+109)**. Stage 3 and later work remains downstream.
+
+
+## Independent approval of both concrete repairs (2026-11-29)
+
+The independent reviewer verified both corrected actors, ranks and supported years against original bytes, then passed the unchanged 70-input end seal. All other 306 exclusion preimages are identical, the original 308-row population/50-row sample/seed remain, and all 99 built PIs survive the 217-group physical merge. The active audit now retains **48 pass, two independently verified fixes**, with `fixed:true` only on those two originally failed rows. All five historical original failed-audit snapshots keep their failures `fixed:false`.
+
+Native private gates **0, 1 and 2 pass with zero open items**; chain coverage has zero unexplained cases. Canonical source/census integration follows the required tested local source landing. The declared charter stage will advance only after canonical validation. Existing built papers/students remain intact; 798 local copies and the +109 gain are unchanged.
