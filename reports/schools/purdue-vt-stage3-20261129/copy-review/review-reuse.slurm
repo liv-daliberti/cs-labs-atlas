@@ -19,6 +19,7 @@ export COPY_QUALITY_CACHE_DIR="$CS_ATLAS_FT_LOCAL_REUSE/quality-cache"
 mkdir -p "$COPY_QUALITY_CACHE_DIR" || exit 1
 cd "$CS_ATLAS_FULLTEXT_PUSH/local-reuse" || exit 1
 RESTART_LOG="$CS_ATLAS_FT_LOCAL_REUSE/restarts.jsonl"
+export REUSE_REVIEW_SCRIPT="${REUSE_REVIEW_SCRIPT:-$SLURM_SUBMIT_DIR/reports/schools/purdue-vt-stage3-20261129/copy-review/review-reuse.slurm}"
 review_pass() {
     trap 'kill -TERM "$child" 2>/dev/null; wait "$child"; exit 143' TERM INT
     exec 7>"$CS_ATLAS_FT_LOCAL_REUSE/.run.lock"
@@ -56,4 +57,4 @@ PY
     wait "$child"
 }
 export -f review_pass
-run_restartable reports/schools/purdue-vt-stage3-20261129/copy-review/review-reuse.slurm -- bash -c review_pass
+run_restartable "$REUSE_REVIEW_SCRIPT" -- bash -c review_pass
