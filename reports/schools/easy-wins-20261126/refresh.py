@@ -13,6 +13,10 @@ D.mkdir(parents=True, exist_ok=True)
 baseline=json.loads((RECIPE/'baseline.json').read_text())
 KEYS=baseline['school_order']
 labels=dict(zip(KEYS,['EPFL','Stanford','CMU','Berkeley','Princeton','MIT','UChicago','JHU','Harvard','Oxford','Toronto','Michigan','U Washington','Tsinghua','Georgia Tech','HKUST','NTU','Cornell','WashU','Cambridge','Virginia Tech','SJTU','Purdue','CUHK','PKU','WHU','ZJU','ETH Zurich','USTC','UMD','UT Austin','UIUC','HIT','NYU','NUS','SEU','KAIST','UESTC','UCSD','Northeastern']))
+shard_count=int(os.environ.get('ATLAS_PROGRESS_SHARD_COUNT','1'))
+shard_index=int(os.environ.get('ATLAS_PROGRESS_SHARD_INDEX','0'))
+assert 1<=shard_count<=len(KEYS) and 0<=shard_index<shard_count
+KEYS=KEYS[shard_index::shard_count]
 start=dt.datetime.now(dt.timezone.utc).isoformat()
 commit=os.environ.get('CS_ATLAS_SNAPSHOT_COMMIT') or subprocess.check_output(['git','rev-parse','main'],text=True,cwd=P.CODE).strip()
 release=T.frozen_release(P.RELEASES)
@@ -110,7 +114,7 @@ for key in [k for k in KEYS if k!='michigan']+['michigan']:
  else:row=measure(key)
  rows.append(row);write(rows)
  print(key,row['pis'],f"students={row['pis_with_students']} ({row['student_percent']:.1f}%)",f"papers={row['pis_with_papers']}",f"homes={row['stage3_done']}/{row['stage3_total']}",f"seconds={row['seconds']}",flush=True)
-assert len(rows)==40
+assert len(rows)==len(KEYS)
 assert not any(r['inputs_changed_during_read'] for r in rows), 'Concurrent source change; retry the affected row before publishing'
 # Re-read package counters for any completed native builds which changed after their row was measured.
 changed=[]
@@ -120,4 +124,5 @@ for i,row in enumerate(rows):
 write(rows)
 assert not any(r['inputs_changed_during_read'] for r in rows)
 import runpy
-runpy.run_path(str(RECIPE/'render.py'),run_name='__main__')
+if shard_count==1:
+ runpy.run_path(str(RECIPE/'render.py'),run_name='__main__')
