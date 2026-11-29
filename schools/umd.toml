@@ -432,3 +432,22 @@ host = "geog.umd.edu"
 use = "live"
 purpose = "Affiliated Geographical Sciences faculty directory and source-linked own profiles; native computing candidates, source-class audit repair"
 probe = "https://geog.umd.edu/people/professors"
+
+[[hosts]]
+host = "philosophy.umd.edu"
+use = "live"
+purpose = "First probe of exact publicly discovered Eric Pacuit profile and dated promotion/logic pages for sampled Stage2 case; robots and refusals remain authoritative."
+probe = "https://philosophy.umd.edu/directory/eric-pacuit"
+
+
+[[hosts]]
+host = "idonibrasco.github.io"
+use = "live"
+purpose = "Independent first probe of candidate-owned site linked by both native DBLP and exact institutional profile, to resolve computing-methods scope from full research body."
+probe = "https://idonibrasco.github.io/"
+
+[[affiliated_units]]
+code = "PHIL"
+name = "Philosophy (formal logic and artificial intelligence candidates)"
+url = "https://philosophy.umd.edu/people/faculty"
+listings = ["philosophy.umd.edu/people/faculty"]
