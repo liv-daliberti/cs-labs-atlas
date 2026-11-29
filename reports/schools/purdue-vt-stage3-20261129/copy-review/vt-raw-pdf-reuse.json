@@ -1,0 +1,1458 @@
+{
+  "kind": "read_only_vt_raw_pdf_full_asset_inventory_and_source_url_recommendations",
+  "reviewer": "codex-purdue-campus-second-look-1129",
+  "checked_utc": "2026-11-29T18:27:21.237953+00:00",
+  "catalog_or_source_input_writes": 0,
+  "imports_performed": 0,
+  "formal_scientific_gates_or_audit_draws": 0,
+  "denominator_correction": {
+    "private_native": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/derived/lab_papers.jsonl.gz",
+      "resolved": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/derived/lab_papers.jsonl.gz",
+      "sha256": "b3fed34ecbeb711c821cf5bfe9e9bcd7a04e02064f8bf0371b1f97096039d962",
+      "raw_rows": 5385,
+      "unique_keys": 4878
+    },
+    "canonical_native": {
+      "path": "/n/fs/resemble/homogenizing-science/schools/vt/derived/lab_papers.jsonl.gz",
+      "resolved": "/n/fs/resemble/homogenizing-science/schools/vt/derived/lab_papers.jsonl.gz",
+      "sha256": "b3fed34ecbeb711c821cf5bfe9e9bcd7a04e02064f8bf0371b1f97096039d962"
+    },
+    "byte_identical": true,
+    "raw_pi_paper_rows": 5385,
+    "unique_paper_keys": 4878,
+    "new_unique_keys": 0,
+    "explanation": "The apparent507-paper expansion was repeated PI-paper rows versus unique paper keys. Both physical files have the same original SHA. My earlier5385canonical statement counted raw rows, not unique papers; no canonical mutation or denominator drop was found."
+  },
+  "source_job": {
+    "job_id": "32642229",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "elapsed": "00:00:56",
+    "code_commit": "18a5ec9ef07c0f5dcfca89e79a0f9bee6b57cd90",
+    "slurm_scheduler_preflight_passed": true
+  },
+  "summary": {
+    "registered_locations_considered": 9,
+    "existing_read_only_stores": 7,
+    "pdf_body_records": 47,
+    "unique_verified_full_pdf_bodies": 24,
+    "original_sha_errors": 0,
+    "copy_quality_ok": 24,
+    "positive_physical_native_pdf_matches": 1,
+    "already_identical_eligible_catalog_pdf": 1,
+    "new_eligible_full_pdf_imports": 0,
+    "accepted_recovery_pdf_url_rows": 22,
+    "accepted_recovery_url_rows_already_local": 21,
+    "accepted_recovery_url_rows_queued": 1,
+    "primary_publication_pages_original_bytes_verified": 5,
+    "missing_literal_pdf_urls_original_href_verified": 9,
+    "guarded_source_fetch_leads": 5,
+    "document_type_review_first_urls": 3,
+    "known404_do_not_repeat_urls": 1
+  },
+  "store_inventory": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+      "resolved": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+      "exists": true,
+      "pdf_rows": 20
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+      "resolved": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+      "exists": true,
+      "pdf_rows": 3
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/work/student-recall-captures.sqlite",
+      "resolved": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/work/student-recall-captures.sqlite",
+      "exists": false,
+      "pdf_rows": 0
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+      "resolved": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+      "exists": true,
+      "pdf_rows": 20
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/schools/vt/raw/labpage-audit-captures.sqlite",
+      "resolved": "/n/fs/resemble/homogenizing-science/schools/vt/raw/labpage-audit-captures.sqlite",
+      "exists": true,
+      "pdf_rows": 2
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/schools/vt/work/student-recall-captures.sqlite",
+      "resolved": "/n/fs/resemble/homogenizing-science/schools/vt/work/student-recall-captures.sqlite",
+      "exists": true,
+      "pdf_rows": 2
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/archive/research-history/shared/websites-c/vt.sqlite",
+      "resolved": "/n/fs/resemble/homogenizing-science/archive/research-history/shared/websites-c/vt.sqlite",
+      "exists": true,
+      "pdf_rows": 0
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/site-fetch/captures-vt.sqlite",
+      "resolved": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/site-fetch/captures-vt.sqlite",
+      "exists": true,
+      "pdf_rows": 0
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/websites-b/captures-vt.sqlite",
+      "resolved": "/n/fs/resemble/homogenizing-science/archive/research-history/shared/websites-b/captures-vt.sqlite",
+      "exists": false,
+      "pdf_rows": 0
+    }
+  ],
+  "existing_local_exact_physical_proof": {
+    "work_id": "vt_oa_W2529373704",
+    "status": "downloaded",
+    "identity_check": "title_in_first_three_pages",
+    "source_sha256": "af4a79ec3c877a9fba146a03f0d464432f0eec3079202aad5c83369a85dec8ab",
+    "existing_sha256": "af4a79ec3c877a9fba146a03f0d464432f0eec3079202aad5c83369a85dec8ab",
+    "existing_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/store/objects/af4a79ec3c877a9fba146a03f0d464432f0eec3079202aad5c83369a85dec8ab.pdf",
+    "quality": {
+      "ok": true,
+      "reason": null,
+      "actual_sha256": "af4a79ec3c877a9fba146a03f0d464432f0eec3079202aad5c83369a85dec8ab",
+      "actual_bytes": 800631
+    },
+    "same_hash": true,
+    "existing_resolved_path": "/n/fs/resemble/homogenizing-science/schools/vt/store/objects/af4a79ec3c877a9fba146a03f0d464432f0eec3079202aad5c83369a85dec8ab.pdf"
+  },
+  "full_pdf_bodies": [
+    {
+      "pdf_sha256": "49b7b6c7b3b0202500706e845c182120be25b752fa52b80fb41d381226627abc",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/49b7b6c7b3b0202500706e845c182120be25b752fa52b80fb41d381226627abc.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "captures",
+          "rowid": 89,
+          "url": "https://undergradcatalog.registrar.vt.edu/2016-17%20Undergraduate%20Catalog.pdf",
+          "capture_url": "https://web.archive.org/web/20180508052203id_/http://www.undergradcatalog.registrar.vt.edu:80/2016-17%20Undergraduate%20Catalog.pdf",
+          "original_served_sha256": "49b7b6c7b3b0202500706e845c182120be25b752fa52b80fb41d381226627abc",
+          "pdf_sha256": "49b7b6c7b3b0202500706e845c182120be25b752fa52b80fb41d381226627abc",
+          "bytes": 4122379,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "captures",
+          "rowid": 89,
+          "url": "https://undergradcatalog.registrar.vt.edu/2016-17%20Undergraduate%20Catalog.pdf",
+          "capture_url": "https://web.archive.org/web/20180508052203id_/http://www.undergradcatalog.registrar.vt.edu:80/2016-17%20Undergraduate%20Catalog.pdf",
+          "original_served_sha256": "49b7b6c7b3b0202500706e845c182120be25b752fa52b80fb41d381226627abc",
+          "pdf_sha256": "49b7b6c7b3b0202500706e845c182120be25b752fa52b80fb41d381226627abc",
+          "bytes": 4122379,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "49b7b6c7b3b0202500706e845c182120be25b752fa52b80fb41d381226627abc",
+        "actual_bytes": 4122379
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "bcae78b80be8b8792cd51321a779d8b6137f7cebbf7aaab75ad55e294b7723ee",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/bcae78b80be8b8792cd51321a779d8b6137f7cebbf7aaab75ad55e294b7723ee.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 573,
+          "url": "https://people.cs.vt.edu/yongcao/publication/pdf/cav1512.pdf",
+          "capture_url": null,
+          "original_served_sha256": "bcae78b80be8b8792cd51321a779d8b6137f7cebbf7aaab75ad55e294b7723ee",
+          "pdf_sha256": "bcae78b80be8b8792cd51321a779d8b6137f7cebbf7aaab75ad55e294b7723ee",
+          "bytes": 952248,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 573,
+          "url": "https://people.cs.vt.edu/yongcao/publication/pdf/cav1512.pdf",
+          "capture_url": null,
+          "original_served_sha256": "bcae78b80be8b8792cd51321a779d8b6137f7cebbf7aaab75ad55e294b7723ee",
+          "pdf_sha256": "bcae78b80be8b8792cd51321a779d8b6137f7cebbf7aaab75ad55e294b7723ee",
+          "bytes": 952248,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "bcae78b80be8b8792cd51321a779d8b6137f7cebbf7aaab75ad55e294b7723ee",
+        "actual_bytes": 952248
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "e7c4c2d6366f04721d6d63e8ffcfa02e2ecd671299fbcc18fc18d5ca667d71a0",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/e7c4c2d6366f04721d6d63e8ffcfa02e2ecd671299fbcc18fc18d5ca667d71a0.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 581,
+          "url": "https://zephyr06.github.io/uploads/Resume_SenWang_academic.pdf",
+          "capture_url": null,
+          "original_served_sha256": "e7c4c2d6366f04721d6d63e8ffcfa02e2ecd671299fbcc18fc18d5ca667d71a0",
+          "pdf_sha256": "e7c4c2d6366f04721d6d63e8ffcfa02e2ecd671299fbcc18fc18d5ca667d71a0",
+          "bytes": 223074,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 581,
+          "url": "https://zephyr06.github.io/uploads/Resume_SenWang_academic.pdf",
+          "capture_url": null,
+          "original_served_sha256": "e7c4c2d6366f04721d6d63e8ffcfa02e2ecd671299fbcc18fc18d5ca667d71a0",
+          "pdf_sha256": "e7c4c2d6366f04721d6d63e8ffcfa02e2ecd671299fbcc18fc18d5ca667d71a0",
+          "bytes": 223074,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "e7c4c2d6366f04721d6d63e8ffcfa02e2ecd671299fbcc18fc18d5ca667d71a0",
+        "actual_bytes": 223074
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 3
+    },
+    {
+      "pdf_sha256": "e247a0fe519a6c0066478ef827316da7f8c9eceb90d1524c6e83e385c185cc06",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/e247a0fe519a6c0066478ef827316da7f8c9eceb90d1524c6e83e385c185cc06.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 588,
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/4d3284d7-c908-47c9-9d25-54d9dc5479d7/content",
+          "capture_url": null,
+          "original_served_sha256": "e247a0fe519a6c0066478ef827316da7f8c9eceb90d1524c6e83e385c185cc06",
+          "pdf_sha256": "e247a0fe519a6c0066478ef827316da7f8c9eceb90d1524c6e83e385c185cc06",
+          "bytes": 24788,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 588,
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/4d3284d7-c908-47c9-9d25-54d9dc5479d7/content",
+          "capture_url": null,
+          "original_served_sha256": "e247a0fe519a6c0066478ef827316da7f8c9eceb90d1524c6e83e385c185cc06",
+          "pdf_sha256": "e247a0fe519a6c0066478ef827316da7f8c9eceb90d1524c6e83e385c185cc06",
+          "bytes": 24788,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "e247a0fe519a6c0066478ef827316da7f8c9eceb90d1524c6e83e385c185cc06",
+        "actual_bytes": 24788
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "3ae293258f1fc6225b0b2ab9841332d9e142d4b0f846cb0ec9ac537020deb87f",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/3ae293258f1fc6225b0b2ab9841332d9e142d4b0f846cb0ec9ac537020deb87f.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 590,
+          "url": "https://tpea.cpss.org.cn/uploads/soft/161229/1_1401078661.pdf",
+          "capture_url": null,
+          "original_served_sha256": "3ae293258f1fc6225b0b2ab9841332d9e142d4b0f846cb0ec9ac537020deb87f",
+          "pdf_sha256": "3ae293258f1fc6225b0b2ab9841332d9e142d4b0f846cb0ec9ac537020deb87f",
+          "bytes": 8012918,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 590,
+          "url": "https://tpea.cpss.org.cn/uploads/soft/161229/1_1401078661.pdf",
+          "capture_url": null,
+          "original_served_sha256": "3ae293258f1fc6225b0b2ab9841332d9e142d4b0f846cb0ec9ac537020deb87f",
+          "pdf_sha256": "3ae293258f1fc6225b0b2ab9841332d9e142d4b0f846cb0ec9ac537020deb87f",
+          "bytes": 8012918,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "3ae293258f1fc6225b0b2ab9841332d9e142d4b0f846cb0ec9ac537020deb87f",
+        "actual_bytes": 8012918
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "9040f66e5a0a2e037ca33325f712470df5a88c440b8ef0e53bbd6c48b45287f1",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/9040f66e5a0a2e037ca33325f712470df5a88c440b8ef0e53bbd6c48b45287f1.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 591,
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5ae7baf5-c0ea-47d8-9f41-e0d98634c052/content",
+          "capture_url": null,
+          "original_served_sha256": "9040f66e5a0a2e037ca33325f712470df5a88c440b8ef0e53bbd6c48b45287f1",
+          "pdf_sha256": "9040f66e5a0a2e037ca33325f712470df5a88c440b8ef0e53bbd6c48b45287f1",
+          "bytes": 7369373,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 591,
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5ae7baf5-c0ea-47d8-9f41-e0d98634c052/content",
+          "capture_url": null,
+          "original_served_sha256": "9040f66e5a0a2e037ca33325f712470df5a88c440b8ef0e53bbd6c48b45287f1",
+          "pdf_sha256": "9040f66e5a0a2e037ca33325f712470df5a88c440b8ef0e53bbd6c48b45287f1",
+          "bytes": 7369373,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "9040f66e5a0a2e037ca33325f712470df5a88c440b8ef0e53bbd6c48b45287f1",
+        "actual_bytes": 7369373
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "52010ccb02e44375b8a765a0927b8377aa3447c5b55e7ee486397fc434382fed",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/52010ccb02e44375b8a765a0927b8377aa3447c5b55e7ee486397fc434382fed.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 593,
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/717beb2e-92be-4879-8b3f-976da35a3f35/content",
+          "capture_url": null,
+          "original_served_sha256": "52010ccb02e44375b8a765a0927b8377aa3447c5b55e7ee486397fc434382fed",
+          "pdf_sha256": "52010ccb02e44375b8a765a0927b8377aa3447c5b55e7ee486397fc434382fed",
+          "bytes": 1432395,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 593,
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/717beb2e-92be-4879-8b3f-976da35a3f35/content",
+          "capture_url": null,
+          "original_served_sha256": "52010ccb02e44375b8a765a0927b8377aa3447c5b55e7ee486397fc434382fed",
+          "pdf_sha256": "52010ccb02e44375b8a765a0927b8377aa3447c5b55e7ee486397fc434382fed",
+          "bytes": 1432395,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "52010ccb02e44375b8a765a0927b8377aa3447c5b55e7ee486397fc434382fed",
+        "actual_bytes": 1432395
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "88470c1b607e3a7cbf33d4ff4452d329f9c5542e3225d25702ff0b6a23c419d6",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/88470c1b607e3a7cbf33d4ff4452d329f9c5542e3225d25702ff0b6a23c419d6.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 594,
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/55400c5a-b408-42fa-a0ee-20652dbc02b8/content",
+          "capture_url": null,
+          "original_served_sha256": "88470c1b607e3a7cbf33d4ff4452d329f9c5542e3225d25702ff0b6a23c419d6",
+          "pdf_sha256": "88470c1b607e3a7cbf33d4ff4452d329f9c5542e3225d25702ff0b6a23c419d6",
+          "bytes": 628391,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 594,
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/55400c5a-b408-42fa-a0ee-20652dbc02b8/content",
+          "capture_url": null,
+          "original_served_sha256": "88470c1b607e3a7cbf33d4ff4452d329f9c5542e3225d25702ff0b6a23c419d6",
+          "pdf_sha256": "88470c1b607e3a7cbf33d4ff4452d329f9c5542e3225d25702ff0b6a23c419d6",
+          "bytes": 628391,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "88470c1b607e3a7cbf33d4ff4452d329f9c5542e3225d25702ff0b6a23c419d6",
+        "actual_bytes": 628391
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "98d063e6cf910787a76b1866f729b284f73293823ea23f4cd51885b815c3011b",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/98d063e6cf910787a76b1866f729b284f73293823ea23f4cd51885b815c3011b.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 596,
+          "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/pdf/2009_AR.pdf",
+          "capture_url": null,
+          "original_served_sha256": "98d063e6cf910787a76b1866f729b284f73293823ea23f4cd51885b815c3011b",
+          "pdf_sha256": "98d063e6cf910787a76b1866f729b284f73293823ea23f4cd51885b815c3011b",
+          "bytes": 2015714,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 596,
+          "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/pdf/2009_AR.pdf",
+          "capture_url": null,
+          "original_served_sha256": "98d063e6cf910787a76b1866f729b284f73293823ea23f4cd51885b815c3011b",
+          "pdf_sha256": "98d063e6cf910787a76b1866f729b284f73293823ea23f4cd51885b815c3011b",
+          "bytes": 2015714,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "98d063e6cf910787a76b1866f729b284f73293823ea23f4cd51885b815c3011b",
+        "actual_bytes": 2015714
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 614,
+          "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+          "capture_url": null,
+          "original_served_sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+          "pdf_sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+          "bytes": 8832696,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 614,
+          "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+          "capture_url": null,
+          "original_served_sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+          "pdf_sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+          "bytes": 8832696,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+        "actual_bytes": 8832696
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "7e9ba449e0be87eb32a47e2d5c59c985d868ef2cb1debf9679286a7fd7c97ac5",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/7e9ba449e0be87eb32a47e2d5c59c985d868ef2cb1debf9679286a7fd7c97ac5.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 654,
+          "url": "https://par.nsf.gov/servlets/purl/10205112",
+          "capture_url": null,
+          "original_served_sha256": "7e9ba449e0be87eb32a47e2d5c59c985d868ef2cb1debf9679286a7fd7c97ac5",
+          "pdf_sha256": "7e9ba449e0be87eb32a47e2d5c59c985d868ef2cb1debf9679286a7fd7c97ac5",
+          "bytes": 1057298,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 654,
+          "url": "https://par.nsf.gov/servlets/purl/10205112",
+          "capture_url": null,
+          "original_served_sha256": "7e9ba449e0be87eb32a47e2d5c59c985d868ef2cb1debf9679286a7fd7c97ac5",
+          "pdf_sha256": "7e9ba449e0be87eb32a47e2d5c59c985d868ef2cb1debf9679286a7fd7c97ac5",
+          "bytes": 1057298,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "7e9ba449e0be87eb32a47e2d5c59c985d868ef2cb1debf9679286a7fd7c97ac5",
+        "actual_bytes": 1057298
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "9af886bcc7e16351bc9af7aafe268ddf2006fcd07c860349f4975388ee0c8c45",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/9af886bcc7e16351bc9af7aafe268ddf2006fcd07c860349f4975388ee0c8c45.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 669,
+          "url": "https://people.cs.vt.edu/~bhuang/BertHuangCV.pdf",
+          "capture_url": null,
+          "original_served_sha256": "9af886bcc7e16351bc9af7aafe268ddf2006fcd07c860349f4975388ee0c8c45",
+          "pdf_sha256": "9af886bcc7e16351bc9af7aafe268ddf2006fcd07c860349f4975388ee0c8c45",
+          "bytes": 97233,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 669,
+          "url": "https://people.cs.vt.edu/~bhuang/BertHuangCV.pdf",
+          "capture_url": null,
+          "original_served_sha256": "9af886bcc7e16351bc9af7aafe268ddf2006fcd07c860349f4975388ee0c8c45",
+          "pdf_sha256": "9af886bcc7e16351bc9af7aafe268ddf2006fcd07c860349f4975388ee0c8c45",
+          "bytes": 97233,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "9af886bcc7e16351bc9af7aafe268ddf2006fcd07c860349f4975388ee0c8c45",
+        "actual_bytes": 97233
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 8
+    },
+    {
+      "pdf_sha256": "7e7d09db864020f930faf102f61f3283799883ef786098b43830e071cbc6727a",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/7e7d09db864020f930faf102f61f3283799883ef786098b43830e071cbc6727a.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 690,
+          "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/pdf/2013_AR.pdf",
+          "capture_url": null,
+          "original_served_sha256": "7e7d09db864020f930faf102f61f3283799883ef786098b43830e071cbc6727a",
+          "pdf_sha256": "7e7d09db864020f930faf102f61f3283799883ef786098b43830e071cbc6727a",
+          "bytes": 9636240,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 690,
+          "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/pdf/2013_AR.pdf",
+          "capture_url": null,
+          "original_served_sha256": "7e7d09db864020f930faf102f61f3283799883ef786098b43830e071cbc6727a",
+          "pdf_sha256": "7e7d09db864020f930faf102f61f3283799883ef786098b43830e071cbc6727a",
+          "bytes": 9636240,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "7e7d09db864020f930faf102f61f3283799883ef786098b43830e071cbc6727a",
+        "actual_bytes": 9636240
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "2ec1e2d10a5cee2cf5929e4ce05eb656fdd3196e2369391e79ba6b32358ff0a1",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/2ec1e2d10a5cee2cf5929e4ce05eb656fdd3196e2369391e79ba6b32358ff0a1.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 745,
+          "url": "https://leicuhk.github.io/files/cv_leili.pdf",
+          "capture_url": null,
+          "original_served_sha256": "2ec1e2d10a5cee2cf5929e4ce05eb656fdd3196e2369391e79ba6b32358ff0a1",
+          "pdf_sha256": "2ec1e2d10a5cee2cf5929e4ce05eb656fdd3196e2369391e79ba6b32358ff0a1",
+          "bytes": 199505,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 745,
+          "url": "https://leicuhk.github.io/files/cv_leili.pdf",
+          "capture_url": null,
+          "original_served_sha256": "2ec1e2d10a5cee2cf5929e4ce05eb656fdd3196e2369391e79ba6b32358ff0a1",
+          "pdf_sha256": "2ec1e2d10a5cee2cf5929e4ce05eb656fdd3196e2369391e79ba6b32358ff0a1",
+          "bytes": 199505,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "2ec1e2d10a5cee2cf5929e4ce05eb656fdd3196e2369391e79ba6b32358ff0a1",
+        "actual_bytes": 199505
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "af4a79ec3c877a9fba146a03f0d464432f0eec3079202aad5c83369a85dec8ab",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/af4a79ec3c877a9fba146a03f0d464432f0eec3079202aad5c83369a85dec8ab.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 749,
+          "url": "https://www.cnsr.ictas.vt.edu/publication/t7.pdf",
+          "capture_url": null,
+          "original_served_sha256": "af4a79ec3c877a9fba146a03f0d464432f0eec3079202aad5c83369a85dec8ab",
+          "pdf_sha256": "af4a79ec3c877a9fba146a03f0d464432f0eec3079202aad5c83369a85dec8ab",
+          "bytes": 800631,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 749,
+          "url": "https://www.cnsr.ictas.vt.edu/publication/t7.pdf",
+          "capture_url": null,
+          "original_served_sha256": "af4a79ec3c877a9fba146a03f0d464432f0eec3079202aad5c83369a85dec8ab",
+          "pdf_sha256": "af4a79ec3c877a9fba146a03f0d464432f0eec3079202aad5c83369a85dec8ab",
+          "bytes": 800631,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "af4a79ec3c877a9fba146a03f0d464432f0eec3079202aad5c83369a85dec8ab",
+        "actual_bytes": 800631
+      },
+      "positive_physical_native_matches": [
+        {
+          "native_key": "https://openalex.org/W2529373704",
+          "title": "An Online Admission Control Algorithm for Dynamic Traffic in Underlay Coexistence Paradigm",
+          "doi": "10.1109/tccn.2016.2615943",
+          "year": 2016,
+          "first_five_authors": [
+            "Xu Yuan",
+            "Xiaoqi Qin",
+            "Feng Tian",
+            "Brian Jalaian",
+            "Yi Shi"
+          ],
+          "catalog_work_id": "vt_oa_W2529373704",
+          "catalog_status": "downloaded",
+          "catalog_identity": "title_in_first_three_pages",
+          "rule_default": [
+            "pass_title",
+            {
+              "title_words_found": 1.0,
+              "first_author": "yuan",
+              "author_on_page1": true,
+              "doi_on_page1": false
+            }
+          ],
+          "rule_layout": [
+            "pass_title",
+            {
+              "title_words_found": 1.0,
+              "first_author": "yuan",
+              "author_on_page1": true,
+              "doi_on_page1": false
+            }
+          ],
+          "native_title_exact": true,
+          "doi_found": false,
+          "outcome": "already_catalog_local_no_gain"
+        }
+      ],
+      "hint_matches": 1
+    },
+    {
+      "pdf_sha256": "e624c88b77f84690e83fa0f4ec92f82707289525bf58b62b36c5625dd072413d",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/e624c88b77f84690e83fa0f4ec92f82707289525bf58b62b36c5625dd072413d.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 750,
+          "url": "https://virtualhumans.mpi-inf.mpg.de/papers/YuPAMI2019/YuPAMI2019.pdf",
+          "capture_url": null,
+          "original_served_sha256": "e624c88b77f84690e83fa0f4ec92f82707289525bf58b62b36c5625dd072413d",
+          "pdf_sha256": "e624c88b77f84690e83fa0f4ec92f82707289525bf58b62b36c5625dd072413d",
+          "bytes": 16668628,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 750,
+          "url": "https://virtualhumans.mpi-inf.mpg.de/papers/YuPAMI2019/YuPAMI2019.pdf",
+          "capture_url": null,
+          "original_served_sha256": "e624c88b77f84690e83fa0f4ec92f82707289525bf58b62b36c5625dd072413d",
+          "pdf_sha256": "e624c88b77f84690e83fa0f4ec92f82707289525bf58b62b36c5625dd072413d",
+          "bytes": 16668628,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "e624c88b77f84690e83fa0f4ec92f82707289525bf58b62b36c5625dd072413d",
+        "actual_bytes": 16668628
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "630d62d5a3380f2580f43ec2e6ecfeedb0b4bffcbe26e3cc8352866b12c73e12",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/630d62d5a3380f2580f43ec2e6ecfeedb0b4bffcbe26e3cc8352866b12c73e12.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 751,
+          "url": "https://www.jsoftware.us/vol8/jsw0809-27.pdf",
+          "capture_url": null,
+          "original_served_sha256": "630d62d5a3380f2580f43ec2e6ecfeedb0b4bffcbe26e3cc8352866b12c73e12",
+          "pdf_sha256": "630d62d5a3380f2580f43ec2e6ecfeedb0b4bffcbe26e3cc8352866b12c73e12",
+          "bytes": 899746,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 751,
+          "url": "https://www.jsoftware.us/vol8/jsw0809-27.pdf",
+          "capture_url": null,
+          "original_served_sha256": "630d62d5a3380f2580f43ec2e6ecfeedb0b4bffcbe26e3cc8352866b12c73e12",
+          "pdf_sha256": "630d62d5a3380f2580f43ec2e6ecfeedb0b4bffcbe26e3cc8352866b12c73e12",
+          "bytes": 899746,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "630d62d5a3380f2580f43ec2e6ecfeedb0b4bffcbe26e3cc8352866b12c73e12",
+        "actual_bytes": 899746
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "d1402d650db13ddac92dcb417fc8e22e98a0953aec6260541563226e9bd5a8a4",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/d1402d650db13ddac92dcb417fc8e22e98a0953aec6260541563226e9bd5a8a4.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 760,
+          "url": "https://fservant.github.io/cv/FranciscoServant_CV.pdf",
+          "capture_url": null,
+          "original_served_sha256": "d1402d650db13ddac92dcb417fc8e22e98a0953aec6260541563226e9bd5a8a4",
+          "pdf_sha256": "d1402d650db13ddac92dcb417fc8e22e98a0953aec6260541563226e9bd5a8a4",
+          "bytes": 231924,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 760,
+          "url": "https://fservant.github.io/cv/FranciscoServant_CV.pdf",
+          "capture_url": null,
+          "original_served_sha256": "d1402d650db13ddac92dcb417fc8e22e98a0953aec6260541563226e9bd5a8a4",
+          "pdf_sha256": "d1402d650db13ddac92dcb417fc8e22e98a0953aec6260541563226e9bd5a8a4",
+          "bytes": 231924,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/work/student-recall-captures.sqlite",
+          "table": "live",
+          "rowid": 47,
+          "url": "https://fservant.github.io/cv/FranciscoServant_CV.pdf",
+          "capture_url": null,
+          "original_served_sha256": "d1402d650db13ddac92dcb417fc8e22e98a0953aec6260541563226e9bd5a8a4",
+          "pdf_sha256": "d1402d650db13ddac92dcb417fc8e22e98a0953aec6260541563226e9bd5a8a4",
+          "bytes": 231924,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "d1402d650db13ddac92dcb417fc8e22e98a0953aec6260541563226e9bd5a8a4",
+        "actual_bytes": 231924
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "162f9e77d0792761bb2a3c32649c36f715830f02450dfa4437903e01c51ee9e2",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/162f9e77d0792761bb2a3c32649c36f715830f02450dfa4437903e01c51ee9e2.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 766,
+          "url": "https://mingyu272.github.io/Ben-Mingyu-Kim.github.io/files/CV.pdf",
+          "capture_url": null,
+          "original_served_sha256": "162f9e77d0792761bb2a3c32649c36f715830f02450dfa4437903e01c51ee9e2",
+          "pdf_sha256": "162f9e77d0792761bb2a3c32649c36f715830f02450dfa4437903e01c51ee9e2",
+          "bytes": 769709,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 766,
+          "url": "https://mingyu272.github.io/Ben-Mingyu-Kim.github.io/files/CV.pdf",
+          "capture_url": null,
+          "original_served_sha256": "162f9e77d0792761bb2a3c32649c36f715830f02450dfa4437903e01c51ee9e2",
+          "pdf_sha256": "162f9e77d0792761bb2a3c32649c36f715830f02450dfa4437903e01c51ee9e2",
+          "bytes": 769709,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "162f9e77d0792761bb2a3c32649c36f715830f02450dfa4437903e01c51ee9e2",
+        "actual_bytes": 769709
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "482dd6cd2b83420bb83a5c33bdcb3998f5d6222c6fa7c85d49eb1e07526bda5a",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/482dd6cd2b83420bb83a5c33bdcb3998f5d6222c6fa7c85d49eb1e07526bda5a.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 774,
+          "url": "https://chbrown13.github.io/files/cv.pdf",
+          "capture_url": null,
+          "original_served_sha256": "482dd6cd2b83420bb83a5c33bdcb3998f5d6222c6fa7c85d49eb1e07526bda5a",
+          "pdf_sha256": "482dd6cd2b83420bb83a5c33bdcb3998f5d6222c6fa7c85d49eb1e07526bda5a",
+          "bytes": 125544,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+          "table": "live",
+          "rowid": 774,
+          "url": "https://chbrown13.github.io/files/cv.pdf",
+          "capture_url": null,
+          "original_served_sha256": "482dd6cd2b83420bb83a5c33bdcb3998f5d6222c6fa7c85d49eb1e07526bda5a",
+          "pdf_sha256": "482dd6cd2b83420bb83a5c33bdcb3998f5d6222c6fa7c85d49eb1e07526bda5a",
+          "bytes": 125544,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "482dd6cd2b83420bb83a5c33bdcb3998f5d6222c6fa7c85d49eb1e07526bda5a",
+        "actual_bytes": 125544
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 26
+    },
+    {
+      "pdf_sha256": "7cb4005807c7305e4665d51badf4de0a74904b4dd13ddf3d5ac65bce8ae63dee",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/7cb4005807c7305e4665d51badf4de0a74904b4dd13ddf3d5ac65bce8ae63dee.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "rowid": 4,
+          "url": "https://www.registrar.vt.edu/content/dam/registrar_vt_edu/archived-catalogs/catalog-2023-2024.pdf",
+          "capture_url": null,
+          "original_served_sha256": "7cb4005807c7305e4665d51badf4de0a74904b4dd13ddf3d5ac65bce8ae63dee",
+          "pdf_sha256": "7cb4005807c7305e4665d51badf4de0a74904b4dd13ddf3d5ac65bce8ae63dee",
+          "bytes": 3346500,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "rowid": 4,
+          "url": "https://www.registrar.vt.edu/content/dam/registrar_vt_edu/archived-catalogs/catalog-2023-2024.pdf",
+          "capture_url": null,
+          "original_served_sha256": "7cb4005807c7305e4665d51badf4de0a74904b4dd13ddf3d5ac65bce8ae63dee",
+          "pdf_sha256": "7cb4005807c7305e4665d51badf4de0a74904b4dd13ddf3d5ac65bce8ae63dee",
+          "bytes": 3346500,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "7cb4005807c7305e4665d51badf4de0a74904b4dd13ddf3d5ac65bce8ae63dee",
+        "actual_bytes": 3346500
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "80cba63faf6223af1cadd0d33c734968fb75c9c2110dc422572b8d147f940a19",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/80cba63faf6223af1cadd0d33c734968fb75c9c2110dc422572b8d147f940a19.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "rowid": 133,
+          "url": "https://www.registrar.vt.edu/content/dam/registrar_vt_edu/archived-catalogs/catalog-2022-2023.pdf",
+          "capture_url": null,
+          "original_served_sha256": "80cba63faf6223af1cadd0d33c734968fb75c9c2110dc422572b8d147f940a19",
+          "pdf_sha256": "80cba63faf6223af1cadd0d33c734968fb75c9c2110dc422572b8d147f940a19",
+          "bytes": 3245385,
+          "source_sha_verified": true
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "rowid": 133,
+          "url": "https://www.registrar.vt.edu/content/dam/registrar_vt_edu/archived-catalogs/catalog-2022-2023.pdf",
+          "capture_url": null,
+          "original_served_sha256": "80cba63faf6223af1cadd0d33c734968fb75c9c2110dc422572b8d147f940a19",
+          "pdf_sha256": "80cba63faf6223af1cadd0d33c734968fb75c9c2110dc422572b8d147f940a19",
+          "bytes": 3245385,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "80cba63faf6223af1cadd0d33c734968fb75c9c2110dc422572b8d147f940a19",
+        "actual_bytes": 3245385
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "ee4d8ee9fb8663af0b586be51158f6044c182833055a5ae50309221a87cde3bb",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/ee4d8ee9fb8663af0b586be51158f6044c182833055a5ae50309221a87cde3bb.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "rowid": 709,
+          "url": "https://bov.vt.edu/assets/Attachment%20OO_Approval%20of%202018-19%20Faculty%20Salary%20Program_June%202019.pdf",
+          "capture_url": null,
+          "original_served_sha256": "ee4d8ee9fb8663af0b586be51158f6044c182833055a5ae50309221a87cde3bb",
+          "pdf_sha256": "ee4d8ee9fb8663af0b586be51158f6044c182833055a5ae50309221a87cde3bb",
+          "bytes": 2062391,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "ee4d8ee9fb8663af0b586be51158f6044c182833055a5ae50309221a87cde3bb",
+        "actual_bytes": 2062391
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    },
+    {
+      "pdf_sha256": "3955e42b363b9f260d5e2ac633b0abe8e84ad801257398ee59a05acda75972e3",
+      "candidate_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/objects/3955e42b363b9f260d5e2ac633b0abe8e84ad801257398ee59a05acda75972e3.pdf",
+      "original_sources": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/work/student-recall-captures.sqlite",
+          "table": "live",
+          "rowid": 97,
+          "url": "https://people.cs.vt.edu/npolys/Nicholas_Polys_2021.pdf",
+          "capture_url": null,
+          "original_served_sha256": "3955e42b363b9f260d5e2ac633b0abe8e84ad801257398ee59a05acda75972e3",
+          "pdf_sha256": "3955e42b363b9f260d5e2ac633b0abe8e84ad801257398ee59a05acda75972e3",
+          "bytes": 563398,
+          "source_sha_verified": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "3955e42b363b9f260d5e2ac633b0abe8e84ad801257398ee59a05acda75972e3",
+        "actual_bytes": 563398
+      },
+      "positive_physical_native_matches": [],
+      "hint_matches": 0
+    }
+  ],
+  "safe_full_pdf_import_proposals": [],
+  "guarded_source_fetch_leads": [
+    {
+      "native_key": "https://openalex.org/W3080492206",
+      "title": "Incorporating Practical Computing Skills Into a Supplemental CS2 Problem Solving Course",
+      "doi": "10.33423/jhetp.v20i11.3771",
+      "first_five_authors": [
+        "Margaret Ellis",
+        "Stephen H. Edwards",
+        "Clifford A. Shaffer",
+        "Catherine T. Amelink"
+      ],
+      "catalog_work_id": "vt_oa_W3080492206",
+      "catalog_status": "needs_access_review",
+      "catalog_identity": null,
+      "literal_source_link": "https://people.cs.vt.edu/~shaffer/Papers/Ellis20.pdf",
+      "proposed_pdf_url": "https://people.cs.vt.edu/~shaffer/Papers/Ellis20.pdf",
+      "transformation": "existing dblp_recover.pdf_url",
+      "source_page": {
+        "url": "https://people.cs.vt.edu/~shaffer/papers.html",
+        "capture_url": null,
+        "sha256": "4d38040e875afc5a16639d23741d99245a9a9fe67650aa899bff8c19e181c536"
+      },
+      "recovery_store": "/n/fs/resemble/homogenizing-science/schools/vt/work/labpage-audit-recover/hierarchy/vt/labpage-recover.sqlite",
+      "recovery_pi": "Cliff Shaffer",
+      "recovery_key": "labpage:112af398cdf22771172992a6e049d4c4c0f1c142",
+      "accepted_record_sha256": "c85b7866e2c77b809171c71a82efe1e6a8a241f969fe3fc1870dd38402d5d3f0",
+      "source_record_sha256": "6dc5cde5ff1d6114e8e282ac29663d16bc2f27ba4cfb5954eef8ec30c1f07eef",
+      "candidate_already_recorded": false,
+      "latest_attempt": null,
+      "full_pdf_bytes_verified": false,
+      "primary_link_proof": {
+        "native_key": "https://openalex.org/W3080492206",
+        "literal_source_link": "https://people.cs.vt.edu/~shaffer/Papers/Ellis20.pdf",
+        "source_sha256": "4d38040e875afc5a16639d23741d99245a9a9fe67650aa899bff8c19e181c536",
+        "original_body_hash_verified": true,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "literal_href_verified": true
+      },
+      "identity_or_full_copy_confirmed": false,
+      "recommendation": "Exact stored primary publication-page link for a currently nonlocal native target, not yet recorded as candidate or attempted. Seed/fetch only through existing guarded fulltext workflow, then unchanged identity/quality and edition review; no identity approval from link alone."
+    },
+    {
+      "native_key": "https://openalex.org/W3196322064",
+      "title": "From Theory to Code: Identifying Logical Flaws in Cryptographic Implementations in C/C++",
+      "doi": "10.1109/tdsc.2021.3108031",
+      "first_five_authors": [
+        "Sazzadur Rahaman",
+        "Haipeng Cai",
+        "Omar Chowdhury",
+        "Danfeng Yao"
+      ],
+      "catalog_work_id": "vt_oa_W3196322064",
+      "catalog_status": "queued",
+      "catalog_identity": null,
+      "literal_source_link": "https://yaogroup.cs.vt.edu/papers/Sazzadur_TDSC.pdf",
+      "proposed_pdf_url": "https://yaogroup.cs.vt.edu/papers/Sazzadur_TDSC.pdf",
+      "transformation": "existing dblp_recover.pdf_url",
+      "source_page": {
+        "url": "https://yaogroup.cs.vt.edu/publication.html",
+        "capture_url": null,
+        "sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53"
+      },
+      "recovery_store": "/n/fs/resemble/homogenizing-science/schools/vt/work/labpage-audit-recover/hierarchy/vt/labpage-recover.sqlite",
+      "recovery_pi": "Daphne Yao",
+      "recovery_key": "labpage:ae1fbed8c9d3ba29a52cdeac90810681f5a308cf",
+      "accepted_record_sha256": "165ef73602f1c9fdfd92934d4fd0403c475ceaf3d062ca228c5836bb73495a2e",
+      "source_record_sha256": "127f50478a7273567478f703b56d92d1b4ae28db0b8d36b119fef2d9f061a6af",
+      "candidate_already_recorded": false,
+      "latest_attempt": null,
+      "full_pdf_bytes_verified": false,
+      "primary_link_proof": {
+        "native_key": "https://openalex.org/W3196322064",
+        "literal_source_link": "https://yaogroup.cs.vt.edu/papers/Sazzadur_TDSC.pdf",
+        "source_sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53",
+        "original_body_hash_verified": true,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "literal_href_verified": true
+      },
+      "identity_or_full_copy_confirmed": false,
+      "recommendation": "Exact stored primary publication-page link for a currently nonlocal native target, not yet recorded as candidate or attempted. Seed/fetch only through existing guarded fulltext workflow, then unchanged identity/quality and edition review; no identity approval from link alone."
+    },
+    {
+      "native_key": "https://openalex.org/W2765164728",
+      "title": "ReDroid",
+      "doi": "10.1145/3141235.3141239",
+      "first_five_authors": [
+        "Ke Tian",
+        "Gang Tan",
+        "Danfeng Daphne Yao",
+        "Barbara G. Ryder"
+      ],
+      "catalog_work_id": "vt_oa_W2765164728",
+      "catalog_status": "queued",
+      "catalog_identity": null,
+      "literal_source_link": "https://yaogroup.cs.vt.edu/papers/Android-Rewriting-FEAST-2017.pdf",
+      "proposed_pdf_url": "https://yaogroup.cs.vt.edu/papers/Android-Rewriting-FEAST-2017.pdf",
+      "transformation": "existing dblp_recover.pdf_url",
+      "source_page": {
+        "url": "https://yaogroup.cs.vt.edu/publication.html",
+        "capture_url": null,
+        "sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53"
+      },
+      "recovery_store": "/n/fs/resemble/homogenizing-science/schools/vt/work/labpage-audit-recover/hierarchy/vt/labpage-recover.sqlite",
+      "recovery_pi": "Daphne Yao",
+      "recovery_key": "labpage:cf56ef447ed3da513c18d2319bb3d4f92c503778",
+      "accepted_record_sha256": "6ac458bec2d6f5e4656d0768c1279b9b47b588138a8e1e0f4f4ed3888af2abc0",
+      "source_record_sha256": "fd9ce5b48669ecfd6aa519fc250494c842be0a3f6ef8472de233e55edc35f435",
+      "candidate_already_recorded": false,
+      "latest_attempt": null,
+      "full_pdf_bytes_verified": false,
+      "primary_link_proof": {
+        "native_key": "https://openalex.org/W2765164728",
+        "literal_source_link": "https://yaogroup.cs.vt.edu/papers/Android-Rewriting-FEAST-2017.pdf",
+        "source_sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53",
+        "original_body_hash_verified": true,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "literal_href_verified": true
+      },
+      "identity_or_full_copy_confirmed": false,
+      "recommendation": "Exact stored primary publication-page link for a currently nonlocal native target, not yet recorded as candidate or attempted. Seed/fetch only through existing guarded fulltext workflow, then unchanged identity/quality and edition review; no identity approval from link alone."
+    },
+    {
+      "native_key": "https://openalex.org/W2765751359",
+      "title": "A First Look",
+      "doi": "10.1145/3140368.3140371",
+      "first_five_authors": [
+        "Alexander Kedrowitsch",
+        "Danfeng (Daphne) Yao",
+        "Gang Wang",
+        "Kirk Cameron"
+      ],
+      "catalog_work_id": "vt_oa_W2765751359",
+      "catalog_status": "needs_access_review",
+      "catalog_identity": null,
+      "literal_source_link": "https://yaogroup.cs.vt.edu/papers/CCS-SafeConfig-2017.pdf",
+      "proposed_pdf_url": "https://yaogroup.cs.vt.edu/papers/CCS-SafeConfig-2017.pdf",
+      "transformation": "existing dblp_recover.pdf_url",
+      "source_page": {
+        "url": "https://yaogroup.cs.vt.edu/publication.html",
+        "capture_url": null,
+        "sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53"
+      },
+      "recovery_store": "/n/fs/resemble/homogenizing-science/schools/vt/work/labpage-audit-recover/hierarchy/vt/labpage-recover.sqlite",
+      "recovery_pi": "Daphne Yao",
+      "recovery_key": "labpage:99bace2cdcbef2ef4f6b4bf19e3bcce042886230",
+      "accepted_record_sha256": "619606dc109bb94662bfd46d3cd32721ffcaf19bcdfbbf320f612c4d3f92ef75",
+      "source_record_sha256": "3eaadf6778960d72be1afc6829108b2f27b265f340f5c0591350f4e47398b3e2",
+      "candidate_already_recorded": false,
+      "latest_attempt": null,
+      "full_pdf_bytes_verified": false,
+      "primary_link_proof": {
+        "native_key": "https://openalex.org/W2765751359",
+        "literal_source_link": "https://yaogroup.cs.vt.edu/papers/CCS-SafeConfig-2017.pdf",
+        "source_sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53",
+        "original_body_hash_verified": true,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "literal_href_verified": true
+      },
+      "identity_or_full_copy_confirmed": false,
+      "recommendation": "Exact stored primary publication-page link for a currently nonlocal native target, not yet recorded as candidate or attempted. Seed/fetch only through existing guarded fulltext workflow, then unchanged identity/quality and edition review; no identity approval from link alone."
+    },
+    {
+      "native_key": "labpage:b053d439147a365c795168d9c34109806e6dc1b4",
+      "title": "Motion in the Clear: Reconstructing VR User Behavior from Network Traffic",
+      "doi": null,
+      "first_five_authors": [],
+      "catalog_work_id": "vt_oa_labpage:b053d439147a365c795168d9c34109806e6dc1b4",
+      "catalog_status": "queued",
+      "catalog_identity": null,
+      "literal_source_link": "https://www.usenix.org/conference/usenixsecurity26/presentation/lee-jiho",
+      "proposed_pdf_url": "https://www.usenix.org/system/files/usenixsecurity26-lee-jiho.pdf",
+      "transformation": "existing dblp_recover.pdf_url",
+      "source_page": {
+        "url": "https://people.cs.vt.edu/boji/publications.html",
+        "capture_url": null,
+        "sha256": "0b67b6697a174cc7e7c217f5b12fe61626765202caac24f9aa7089e46a61c5e0"
+      },
+      "recovery_store": "/n/fs/resemble/homogenizing-science/schools/vt/work/labpage-audit-recover/hierarchy/vt/labpage-recover.sqlite",
+      "recovery_pi": "Bo Ji",
+      "recovery_key": "labpage:b053d439147a365c795168d9c34109806e6dc1b4",
+      "accepted_record_sha256": "a0bf0d27751f29d1c10c2945ce492d480af767c838b104422921ecf41cd4c6af",
+      "source_record_sha256": "ba7e96643877bf47c3fdeb067aaf89071b11ff1d94da5c8e252d35be26eb5756",
+      "candidate_already_recorded": false,
+      "latest_attempt": null,
+      "full_pdf_bytes_verified": false,
+      "primary_link_proof": {
+        "native_key": "labpage:b053d439147a365c795168d9c34109806e6dc1b4",
+        "literal_source_link": "https://www.usenix.org/conference/usenixsecurity26/presentation/lee-jiho",
+        "source_sha256": "0b67b6697a174cc7e7c217f5b12fe61626765202caac24f9aa7089e46a61c5e0",
+        "original_body_hash_verified": true,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "literal_href_verified": true
+      },
+      "identity_or_full_copy_confirmed": false,
+      "recommendation": "Exact stored primary publication-page link for a currently nonlocal native target, not yet recorded as candidate or attempted. Seed/fetch only through existing guarded fulltext workflow, then unchanged identity/quality and edition review; no identity approval from link alone."
+    }
+  ],
+  "document_type_or_edition_review_first": [
+    {
+      "native_key": "https://openalex.org/W2600948643",
+      "title": "Cloud Data Analytics for Security",
+      "doi": "10.1145/3055259.3055266",
+      "first_five_authors": [
+        "Danfeng (Daphne) Yao"
+      ],
+      "catalog_work_id": "vt_oa_W2600948643",
+      "catalog_status": "queued",
+      "catalog_identity": null,
+      "literal_source_link": "https://yaogroup.cs.vt.edu/papers/Yao-Keynote-ASIACCS-SCC-2017.pdf",
+      "proposed_pdf_url": "https://yaogroup.cs.vt.edu/papers/Yao-Keynote-ASIACCS-SCC-2017.pdf",
+      "transformation": "existing dblp_recover.pdf_url",
+      "source_page": {
+        "url": "https://yaogroup.cs.vt.edu/publication.html",
+        "capture_url": null,
+        "sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53"
+      },
+      "recovery_store": "/n/fs/resemble/homogenizing-science/schools/vt/work/labpage-audit-recover/hierarchy/vt/labpage-recover.sqlite",
+      "recovery_pi": "Daphne Yao",
+      "recovery_key": "labpage:5f345a9a664be33206c737cb41f019b88db09ca0",
+      "accepted_record_sha256": "e0a8e9635ea8c62e86991cc5bb7a190035d0ebf7494d94828ea720c1a017f913",
+      "source_record_sha256": "90a343b70e34f19629d5ca1398fb744991b484c2584e9223aa8f4d5b21335f1e",
+      "candidate_already_recorded": false,
+      "latest_attempt": null,
+      "full_pdf_bytes_verified": false,
+      "primary_link_proof": {
+        "native_key": "https://openalex.org/W2600948643",
+        "literal_source_link": "https://yaogroup.cs.vt.edu/papers/Yao-Keynote-ASIACCS-SCC-2017.pdf",
+        "source_sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53",
+        "original_body_hash_verified": true,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "literal_href_verified": true
+      },
+      "identity_or_full_copy_confirmed": false,
+      "recommendation": "Source filename explicitly labels keynote/poster. Review actual document type and exact target edition before counting any complete paper; no absence/nonpaper decision is made here."
+    },
+    {
+      "native_key": "https://openalex.org/W2600948643",
+      "title": "Cloud Data Analytics for Security",
+      "doi": "10.1145/3055259.3055266",
+      "first_five_authors": [
+        "Danfeng (Daphne) Yao"
+      ],
+      "catalog_work_id": "vt_oa_W2600948643",
+      "catalog_status": "queued",
+      "catalog_identity": null,
+      "literal_source_link": "https://yaogroup.cs.vt.edu/papers/Yao-SCC-ASIACCS-Keynote-2017.pdf",
+      "proposed_pdf_url": "https://yaogroup.cs.vt.edu/papers/Yao-SCC-ASIACCS-Keynote-2017.pdf",
+      "transformation": "existing dblp_recover.pdf_url",
+      "source_page": {
+        "url": "https://yaogroup.cs.vt.edu/publication.html",
+        "capture_url": null,
+        "sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53"
+      },
+      "recovery_store": "/n/fs/resemble/homogenizing-science/schools/vt/work/labpage-audit-recover/hierarchy/vt/labpage-recover.sqlite",
+      "recovery_pi": "Daphne Yao",
+      "recovery_key": "labpage:5f345a9a664be33206c737cb41f019b88db09ca0",
+      "accepted_record_sha256": "e0a8e9635ea8c62e86991cc5bb7a190035d0ebf7494d94828ea720c1a017f913",
+      "source_record_sha256": "90a343b70e34f19629d5ca1398fb744991b484c2584e9223aa8f4d5b21335f1e",
+      "candidate_already_recorded": false,
+      "latest_attempt": null,
+      "full_pdf_bytes_verified": false,
+      "primary_link_proof": {
+        "native_key": "https://openalex.org/W2600948643",
+        "literal_source_link": "https://yaogroup.cs.vt.edu/papers/Yao-SCC-ASIACCS-Keynote-2017.pdf",
+        "source_sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53",
+        "original_body_hash_verified": true,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "literal_href_verified": true
+      },
+      "identity_or_full_copy_confirmed": false,
+      "recommendation": "Source filename explicitly labels keynote/poster. Review actual document type and exact target edition before counting any complete paper; no absence/nonpaper decision is made here."
+    },
+    {
+      "native_key": "https://openalex.org/W4312323218",
+      "title": "Comprehensive comparisons of embedding approaches for cryptographic API completion",
+      "doi": "10.1145/3510454.3528645",
+      "first_five_authors": [
+        "Ya Xiao",
+        "Salman Ahmed",
+        "Xinyang Ge",
+        "Bimal Viswanath",
+        "Na Meng"
+      ],
+      "catalog_work_id": "vt_oa_W4312323218",
+      "catalog_status": "queued",
+      "catalog_identity": null,
+      "literal_source_link": "https://people.cs.vt.edu/nm8247/publications/Ya-ICSE-Poster-2022.pdf",
+      "proposed_pdf_url": "https://people.cs.vt.edu/nm8247/publications/Ya-ICSE-Poster-2022.pdf",
+      "transformation": "existing dblp_recover.pdf_url",
+      "source_page": {
+        "url": "https://people.cs.vt.edu/nm8247/publications.html",
+        "capture_url": null,
+        "sha256": "bb4de5de0435f6326a7e3783ea81d44f8e1ea98a73ea2a53805845b3882e76f3"
+      },
+      "recovery_store": "/n/fs/resemble/homogenizing-science/schools/vt/work/labpage-audit-recover/hierarchy/vt/labpage-recover.sqlite",
+      "recovery_pi": "Na Meng",
+      "recovery_key": "labpage:508a87e43bb4f918c01d6f136f410ca7b2b08b73",
+      "accepted_record_sha256": "1b30aeb0998390f67c0b4dacb124167f9a3197fae3f92edc36a34a8f07de3fd5",
+      "source_record_sha256": "c85adb11a29da1a0d50856baac48b5b91d587d0eab5015dd86c6e4fef24b47c7",
+      "candidate_already_recorded": false,
+      "latest_attempt": null,
+      "full_pdf_bytes_verified": false,
+      "primary_link_proof": {
+        "native_key": "https://openalex.org/W4312323218",
+        "literal_source_link": "https://people.cs.vt.edu/nm8247/publications/Ya-ICSE-Poster-2022.pdf",
+        "source_sha256": "bb4de5de0435f6326a7e3783ea81d44f8e1ea98a73ea2a53805845b3882e76f3",
+        "original_body_hash_verified": true,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "literal_href_verified": true
+      },
+      "identity_or_full_copy_confirmed": false,
+      "recommendation": "Source filename explicitly labels keynote/poster. Review actual document type and exact target edition before counting any complete paper; no absence/nonpaper decision is made here."
+    }
+  ],
+  "known_unavailable_urls": [
+    {
+      "native_key": "https://openalex.org/W2735839733",
+      "title": "Extemporaneous Micro-Mobile Service Execution Without Code Sharing",
+      "doi": "10.1109/icdcsw.2017.70",
+      "first_five_authors": [
+        "Zheng Song",
+        "Minh Le",
+        "Young-Woo Kwon",
+        "Eli Tilevich"
+      ],
+      "catalog_work_id": "vt_oa_W2735839733",
+      "catalog_status": "needs_access_review",
+      "catalog_identity": null,
+      "literal_source_link": "https://people.cs.vt.edu/~tilevich/papers/hotpost2017.pdf",
+      "proposed_pdf_url": "https://people.cs.vt.edu/~tilevich/papers/hotpost2017.pdf",
+      "transformation": "existing dblp_recover.pdf_url",
+      "source_page": {
+        "url": "https://people.cs.vt.edu/~tilevich/publications.htm",
+        "capture_url": null,
+        "sha256": "60a8fefa632a8338aacb5f6f167fa349feda3c14f57c8dc4964e55a723379fb5"
+      },
+      "recovery_store": "/n/fs/resemble/homogenizing-science/schools/vt/work/labpage-audit-recover/hierarchy/vt/labpage-recover.sqlite",
+      "recovery_pi": "Eli Tilevich",
+      "recovery_key": "labpage:895ee6ac5d334e2e445eb7217908346acaacb72f",
+      "accepted_record_sha256": "9e1bea8f91f1364abaafe1f7d2f9cf57a338d1c62b88f548e78984f91a5c56f5",
+      "source_record_sha256": "82c5c834c61291cf1f839dec864ee98753571d2e486f37cac6128cd5ea7d89e6",
+      "candidate_already_recorded": true,
+      "latest_attempt": {
+        "observed_at": "2026-11-13T17:48:43.257092+00:00",
+        "status": "unavailable",
+        "detail": "404 Client Error: Not Found for url: https://people.cs.vt.edu/~tilevich/papers/hotpost2017.pdf"
+      },
+      "full_pdf_bytes_verified": false,
+      "primary_link_proof": {
+        "native_key": "https://openalex.org/W2735839733",
+        "literal_source_link": "https://people.cs.vt.edu/~tilevich/papers/hotpost2017.pdf",
+        "source_sha256": "60a8fefa632a8338aacb5f6f167fa349feda3c14f57c8dc4964e55a723379fb5",
+        "original_body_hash_verified": true,
+        "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "literal_href_verified": true
+      },
+      "identity_or_full_copy_confirmed": false,
+      "recommendation": "Preserve recorded404; no blind repeated fetch without a new source/change."
+    }
+  ],
+  "queued_page1_backed_lead": [
+    {
+      "native_key": "labpage:b053d439147a365c795168d9c34109806e6dc1b4",
+      "title": "Motion in the Clear: Reconstructing VR User Behavior from Network Traffic",
+      "doi": null,
+      "catalog_work_id": "vt_oa_labpage:b053d439147a365c795168d9c34109806e6dc1b4",
+      "catalog_status": "queued",
+      "catalog_identity": null,
+      "accepted_pi": "Bo Ji",
+      "recovery_key": "labpage:b053d439147a365c795168d9c34109806e6dc1b4",
+      "pdf_url": "https://www.usenix.org/system/files/usenixsecurity26-lee-jiho.pdf",
+      "pdf_sha256": "062846f61f6a4a026fb20e04efb15f8b330ba5629713975affde0d43a9154426",
+      "step": "proceedings:page1_open",
+      "source_status": "ok",
+      "full_pdf_blob_stored": false,
+      "original_row_sha256": "a0bf0d27751f29d1c10c2945ce492d480af767c838b104422921ecf41cd4c6af",
+      "recovery_store": "/n/fs/resemble/homogenizing-science/schools/vt/work/labpage-audit-recover/hierarchy/vt/labpage-recover.sqlite"
+    }
+  ],
+  "page1_only_recovery_storage": {
+    "path": "/n/fs/resemble/homogenizing-science/schools/vt/work/labpage-audit-recover/hierarchy/vt/labpage-recover.sqlite",
+    "accepted_rows": 506,
+    "pdfs_rows": 47,
+    "tries_rows": 1016,
+    "implementation": "tools/labpage_recover.py:Fetcher.pdf/_get explicitly retains pdf_sha256+zlib page1 TEXT only; temporary full PDF is deleted. dblp-recover tries likewise stores only page1. These BLOBs are not full PDF assets and were never extracted/imported as PDFs.",
+    "native_scope": "Exact current private native keys/DOIs/full titles and ordered bylines; no guessed507newpaper set."
+  },
+  "provenance_conventions": {
+    "full_pdf": "zlib-decompress store body, verify SHA of original served bytes against capture sha256; gunzip an HTTP gzip envelope only after original hash verification. Extract only actual %PDF payloads. Preserve served/raw SHA separately when different from PDF payload SHA.",
+    "native": "Compressed native JSONL whole-file SHA, exact physical path/resolved path, raw rows and unique work-or-oa keys are recorded.",
+    "sqlite_metadata": "accepted_record/source_record SHA hashes exact SQLite TEXT encoded UTF8, without appending a newline. These bind discovery metadata, not a claim of full physical PDF identity.",
+    "primary_links": "All9literalURLs independently found in original hash-verified cached source HTML from5primary publication pages."
+  },
+  "limitations": [
+    "CV/publication-list citations can mention exact native titles and DOIs. No such document was promoted; actual first-page title/native-author evidence was required before any full-paper proposal.",
+    "All24full PDFs passed structural copy quality, which by itself does not turn CVs, catalogs, theses or other documents into target papers. Only one actual target-paper title/byline passed, and that exact PDF is already eligible in the canonical catalog.",
+    "Five guarded-fetch leads are discovery opportunities only. No URL was fetched here, no work was relabeled, and document type/edition/first-author/complete-file quality must be verified after ordinary guarded collection."
+  ],
+  "parent_next_action": "No raw-BLOB import should be applied from this inventory. Highest-yield concrete next step is to seed the5verified, unseen primary PDF links through the existing guarded collector candidate workflow for their exact recorded current work IDs. Preserve the existing404 and inspect keynote/poster editions separately; do not count metadata or page1evidence as locally held fulltext.",
+  "receipts": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/inventory.json",
+      "sha256": "44acb1932e0011c405bfcce2590b5d47828d4134261925381f238f34446f9433"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/accepted-pdf-url-leads.json",
+      "sha256": "0f50bc0fc720cf1ddd38204b0bb94b4296713ade2d1bd6f61a073603ecb8b070"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/literal-missing-pdf-url-leads.json",
+      "sha256": "f5b147ba9d946957fc6508df76288ff03f81ff2ba571eb179a34c833fc9cfc97"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/literal-link-original-proofs.json",
+      "sha256": "8db8443bd5582c4a47e077f0482a4147f6a6c3af6d0d9365f4e062dd6b81602c"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/existing-local-physical-proof.json",
+      "sha256": "3f53486184c203b27f2c2ba7208c52a8aa619f6492319050c397857decbb5e09"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/submission-spec.json",
+      "sha256": "c3ce029fb4c57a24944cfa3e1806376d17578d74ed9d7a8738464ed8aeff1456"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-raw-reuse/submitted-jobs.json",
+      "sha256": "6b41bd74682091931741c8edc3491e53490037194964bc6eefb47aa4fb3a9f2f"
+    }
+  ]
+}

@@ -1,0 +1,1063 @@
+{
+  "result": "Two standard exact-work importer proposals, one separately manual reviewed ReDroid proposal, two explicit holds. No catalogs or frozen school inputs modified.",
+  "reviewer": "codex-purdue-campus-second-look-1129",
+  "job": {
+    "id": "32642369",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "elapsed": "00:00:15",
+    "snapshot_commit": "68e54f715142175abfff3a8191ae91bf85ce835c"
+  },
+  "numbers": {
+    "exact_urls_in_scope": 5,
+    "network_pdf_requests": 4,
+    "full_pdf_captures": 4,
+    "copy_quality_positive": 4,
+    "standard_safe_proposals": 2,
+    "manual_safe_proposals": 1,
+    "held_access_refusal": 1,
+    "held_edition_chronology": 1,
+    "imports_performed": 0,
+    "scored_tests_attempted": 0
+  },
+  "source_receipts": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/fetched.json",
+      "sha256": "42a61e885ef786aaa71ec0f8eb7d23c14345561f5b089a8987d4ce571379ed29"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/existing-edition-source-context.json",
+      "sha256": "9fad6e7d9720c46580679d8019729363cf875368a861faf7f7a6ed17d3f57e43"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/motion-primary-author-rule.json",
+      "sha256": "16b2947400eaa2595cabd0ee8df524c2a169e968ca6931f18d9fd9499d3e8b16"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/captures.sqlite",
+      "sha256": "6c560983bd3ae81057a0454ba4e5e452ee8c7f6f7abc5774351fdb3f086d06d0"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/submission-spec.json",
+      "sha256": "121951fbd1ee1ed65bd096050c764f3c53afe11079813fb1206b738ae0d59791"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/submitted-jobs.json",
+      "sha256": "edf7f446eb04f247008f74a1f099a82c002d04113969a5cea8e0415ee6f5c57b"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/derived/lab_papers.jsonl.gz",
+      "sha256": "b3fed34ecbeb711c821cf5bfe9e9bcd7a04e02064f8bf0371b1f97096039d962"
+    }
+  ],
+  "native_record_line_hash_bytes": "Exact decompressed original JSONL row bytes INCLUDING terminal LF; splitlines(keepends=True). Original HTML hashes cover served body bytes.",
+  "local_reuse_inventory": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/local-reuse/inventory.sqlite",
+  "standard_proposal_work_ids": [
+    "vt_oa_W2765751359",
+    "vt_oa_labpage:b053d439147a365c795168d9c34109806e6dc1b4"
+  ],
+  "manual_proposal_work_ids": [
+    "vt_oa_W2765164728"
+  ],
+  "manual_registration_note": "reuse_import.check rejects ReDroid unchanged; ordinary do_import therefore cannot import it as a checked proposal. Existing lower-level reuse_import.place + write_school can register an explicitly reviewed accepted row with truthful manual identity and original source provenance, after independent root visual approval and fresh SHA/quality/native/current-state checks, using existing collector lock+catalog lock+backup. This is a manual attestation route, not an automatic check pass; never monkeypatch check. Alternatively hold if root does not authorize that reviewed low-level registration.",
+  "rows": [
+    {
+      "lead": {
+        "native_key": "https://openalex.org/W3080492206",
+        "title": "Incorporating Practical Computing Skills Into a Supplemental CS2 Problem Solving Course",
+        "doi": "10.33423/jhetp.v20i11.3771",
+        "first_five_authors": [
+          "Margaret Ellis",
+          "Stephen H. Edwards",
+          "Clifford A. Shaffer",
+          "Catherine T. Amelink"
+        ],
+        "catalog_work_id": "vt_oa_W3080492206",
+        "catalog_status": "needs_access_review",
+        "catalog_identity": null,
+        "literal_source_link": "https://people.cs.vt.edu/~shaffer/Papers/Ellis20.pdf",
+        "proposed_pdf_url": "https://people.cs.vt.edu/~shaffer/Papers/Ellis20.pdf",
+        "transformation": "existing dblp_recover.pdf_url",
+        "source_page": {
+          "url": "https://people.cs.vt.edu/~shaffer/papers.html",
+          "capture_url": null,
+          "sha256": "4d38040e875afc5a16639d23741d99245a9a9fe67650aa899bff8c19e181c536"
+        },
+        "recovery_store": "/n/fs/resemble/homogenizing-science/schools/vt/work/labpage-audit-recover/hierarchy/vt/labpage-recover.sqlite",
+        "recovery_pi": "Cliff Shaffer",
+        "recovery_key": "labpage:112af398cdf22771172992a6e049d4c4c0f1c142",
+        "accepted_record_sha256": "c85b7866e2c77b809171c71a82efe1e6a8a241f969fe3fc1870dd38402d5d3f0",
+        "source_record_sha256": "6dc5cde5ff1d6114e8e282ac29663d16bc2f27ba4cfb5954eef8ec30c1f07eef",
+        "candidate_already_recorded": false,
+        "latest_attempt": null,
+        "full_pdf_bytes_verified": false
+      },
+      "native": {
+        "title": "Incorporating Practical Computing Skills Into a Supplemental CS2 Problem Solving Course",
+        "doi": "10.33423/jhetp.v20i11.3771",
+        "year": 2020,
+        "ordered_authors": [
+          "Margaret Ellis",
+          "Stephen H. Edwards",
+          "Clifford A. Shaffer",
+          "Catherine T. Amelink"
+        ],
+        "record_line_sha256": "39c1c64ae2eb4d977f4311f0eae70c850342185087ff97a2b5e9b83490f87154"
+      },
+      "catalog_before": {
+        "id": "vt_oa_W3080492206",
+        "title": "Incorporating Practical Computing Skills Into a Supplemental CS2 Problem Solving Course",
+        "doi": "10.33423/jhetp.v20i11.3771",
+        "year": 2020,
+        "graph_json": "{\"id\": \"vt_oa_W3080492206\", \"type\": \"paper\", \"name\": \"Incorporating Practical Computing Skills Into a Supplemental CS2 Problem Solving Course\", \"year\": 2020, \"doi\": \"10.33423/jhetp.v20i11.3771\", \"openalex\": \"https://openalex.org/W3080492206\", \"venue\": \"Journal of Higher Education Theory and Practice\", \"pis\": [\"Cliff Shaffer\"], \"byline_school\": [\"Margaret Ellis\", \"Stephen H. Edwards\", \"Clifford A. Shaffer\", \"Catherine T. Amelink\"], \"status\": \"vt_cs_lab_paper_added_20261022\", \"source\": \"claude-schools-20261021/hierarchy/vt/lab_papers.jsonl.gz\"}",
+        "oa_json": null,
+        "metadata_source": "/n/fs/resemble/homogenizing-science/stores/vt/discovery/claude-vt-labpapers/evidence/added-works-202611131701-0010.json",
+        "status": "needs_access_review",
+        "file_path": null,
+        "sha256": null,
+        "byte_count": null,
+        "pages": null,
+        "download_url": null,
+        "downloaded_at": null,
+        "identity_check": null
+      },
+      "requested_url": "https://people.cs.vt.edu/~shaffer/Papers/Ellis20.pdf",
+      "outcome": "held_previous_access_refusal",
+      "network_request_attempted": false,
+      "native_complete": {
+        "record": {
+          "pi": "Cliff Shaffer",
+          "work": null,
+          "oa": "https://openalex.org/W3080492206",
+          "doi": "10.33423/jhetp.v20i11.3771",
+          "title": "Incorporating Practical Computing Skills Into a Supplemental CS2 Problem Solving Course",
+          "year": 2020,
+          "date": "2020-12-06",
+          "type": "article",
+          "venue": "Journal of Higher Education Theory and Practice",
+          "landing": "https://doi.org/10.33423/jhetp.v20i11.3771",
+          "byline": [
+            "Margaret Ellis",
+            "Stephen H. Edwards",
+            "Clifford A. Shaffer",
+            "Catherine T. Amelink"
+          ],
+          "byline_school": [
+            "Margaret Ellis",
+            "Stephen H. Edwards",
+            "Clifford A. Shaffer",
+            "Catherine T. Amelink"
+          ],
+          "authorship": {
+            "position": "middle",
+            "raw_name": "Clifford A. Shaffer",
+            "author_id": "https://openalex.org/A5012542741",
+            "institutions": [
+              "Virginia Tech"
+            ],
+            "raw_affiliations": [
+              "Virginia Tech"
+            ],
+            "school_via": [
+              "Virginia Tech",
+              "text: Virginia Tech"
+            ],
+            "page1": null
+          },
+          "identity": "pi_orcid",
+          "appointment": {
+            "periodId": "override_period_gaps_vt_cliff_shaffer"
+          },
+          "editions": [
+            {
+              "oa": "https://openalex.org/W4229696247",
+              "work": null,
+              "doi": "10.18260/1-2--34810",
+              "year": 2020,
+              "venue": "ASEE Annual Conference & Exposition"
+            }
+          ]
+        },
+        "record_line_sha256": "39c1c64ae2eb4d977f4311f0eae70c850342185087ff97a2b5e9b83490f87154"
+      },
+      "physical_review": {
+        "recommendation": "held_access_refusal",
+        "basis": "Existing source stores record a people.cs.vt.edu HTTP403 host refusal. Exact Ellis20 URL was not requested, and no new copy is proposed."
+      },
+      "catalog_recheck": {
+        "id": "vt_oa_W3080492206",
+        "title": "Incorporating Practical Computing Skills Into a Supplemental CS2 Problem Solving Course",
+        "doi": "10.33423/jhetp.v20i11.3771",
+        "year": 2020,
+        "status": "needs_access_review",
+        "identity_check": null,
+        "sha256": null,
+        "file_path": null
+      },
+      "still_missing_copy": true
+    },
+    {
+      "lead": {
+        "native_key": "https://openalex.org/W3196322064",
+        "title": "From Theory to Code: Identifying Logical Flaws in Cryptographic Implementations in C/C++",
+        "doi": "10.1109/tdsc.2021.3108031",
+        "first_five_authors": [
+          "Sazzadur Rahaman",
+          "Haipeng Cai",
+          "Omar Chowdhury",
+          "Danfeng Yao"
+        ],
+        "catalog_work_id": "vt_oa_W3196322064",
+        "catalog_status": "queued",
+        "catalog_identity": null,
+        "literal_source_link": "https://yaogroup.cs.vt.edu/papers/Sazzadur_TDSC.pdf",
+        "proposed_pdf_url": "https://yaogroup.cs.vt.edu/papers/Sazzadur_TDSC.pdf",
+        "transformation": "existing dblp_recover.pdf_url",
+        "source_page": {
+          "url": "https://yaogroup.cs.vt.edu/publication.html",
+          "capture_url": null,
+          "sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53"
+        },
+        "recovery_store": "/n/fs/resemble/homogenizing-science/schools/vt/work/labpage-audit-recover/hierarchy/vt/labpage-recover.sqlite",
+        "recovery_pi": "Daphne Yao",
+        "recovery_key": "labpage:ae1fbed8c9d3ba29a52cdeac90810681f5a308cf",
+        "accepted_record_sha256": "165ef73602f1c9fdfd92934d4fd0403c475ceaf3d062ca228c5836bb73495a2e",
+        "source_record_sha256": "127f50478a7273567478f703b56d92d1b4ae28db0b8d36b119fef2d9f061a6af",
+        "candidate_already_recorded": false,
+        "latest_attempt": null,
+        "full_pdf_bytes_verified": false
+      },
+      "native": {
+        "title": "From Theory to Code: Identifying Logical Flaws in Cryptographic Implementations in C/C++",
+        "doi": "10.1109/tdsc.2021.3108031",
+        "year": 2021,
+        "ordered_authors": [
+          "Sazzadur Rahaman",
+          "Haipeng Cai",
+          "Omar Chowdhury",
+          "Danfeng Yao"
+        ],
+        "record_line_sha256": "920d87df9e74ebe4f7f59a2eb74f01a1dcb0d55294bb5b57acb05621b5389c08"
+      },
+      "catalog_before": {
+        "id": "vt_oa_W3196322064",
+        "title": "From Theory to Code: Identifying Logical Flaws in Cryptographic Implementations in C/C++",
+        "doi": "10.1109/tdsc.2021.3108031",
+        "year": 2021,
+        "graph_json": "{\"id\": \"vt_oa_W3196322064\", \"type\": \"paper\", \"name\": \"From Theory to Code: Identifying Logical Flaws in Cryptographic Implementations in C/C++\", \"year\": 2021, \"doi\": \"10.1109/tdsc.2021.3108031\", \"openalex\": \"https://openalex.org/W3196322064\", \"venue\": \"IEEE Transactions on Dependable and Secure Computing\", \"pis\": [\"Daphne Yao\"], \"byline_school\": [\"Sazzadur Rahaman\", \"Danfeng Yao\"], \"status\": \"vt_cs_lab_paper_added_20261022\", \"source\": \"claude-schools-20261021/hierarchy/vt/lab_papers.jsonl.gz\"}",
+        "oa_json": null,
+        "metadata_source": "/n/fs/resemble/homogenizing-science/stores/vt/discovery/claude-vt-labpapers/evidence/added-works-202611131701-0012.json",
+        "status": "queued",
+        "file_path": null,
+        "sha256": null,
+        "byte_count": null,
+        "pages": null,
+        "download_url": null,
+        "downloaded_at": null,
+        "identity_check": null
+      },
+      "requested_url": "https://yaogroup.cs.vt.edu/papers/Sazzadur_TDSC.pdf",
+      "network_request_attempted": true,
+      "guarded_result": {
+        "status": 200,
+        "sha256": "a4d5f7e07a690af16fbf2562fc6f989bed40ac8190db8419734853cdab89ac12"
+      },
+      "sha256": "a4d5f7e07a690af16fbf2562fc6f989bed40ac8190db8419734853cdab89ac12",
+      "bytes": 553141,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-11-29T13:35:00",
+      "source_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/a4d5f7e07a690af16fbf2562fc6f989bed40ac8190db8419734853cdab89ac12.pdf",
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "a4d5f7e07a690af16fbf2562fc6f989bed40ac8190db8419734853cdab89ac12",
+        "actual_bytes": 553141
+      },
+      "identity_rule": [
+        "pass_title",
+        {
+          "title_words_found": 1.0,
+          "first_author": "rahaman",
+          "author_on_page1": true,
+          "doi_on_page1": false
+        }
+      ],
+      "mapped_arxiv": null,
+      "pages": 14,
+      "importer_identity": "title_in_first_three_pages",
+      "outcome": "importer_positive_needs_physical_review",
+      "page1_image": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/a4d5f7e07a690af16fbf2562fc6f989bed40ac8190db8419734853cdab89ac12-page1.png",
+      "last_image": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/a4d5f7e07a690af16fbf2562fc6f989bed40ac8190db8419734853cdab89ac12-last.png",
+      "native_complete": {
+        "record": {
+          "pi": "Daphne Yao",
+          "work": null,
+          "oa": "https://openalex.org/W3196322064",
+          "doi": "10.1109/tdsc.2021.3108031",
+          "title": "From Theory to Code: Identifying Logical Flaws in Cryptographic Implementations in C/C++",
+          "year": 2021,
+          "date": "2021-08-27",
+          "type": "article",
+          "venue": "IEEE Transactions on Dependable and Secure Computing",
+          "landing": "https://doi.org/10.1109/tdsc.2021.3108031",
+          "byline": [
+            "Sazzadur Rahaman",
+            "Haipeng Cai",
+            "Omar Chowdhury",
+            "Danfeng Yao"
+          ],
+          "byline_school": [
+            "Sazzadur Rahaman",
+            "Danfeng Yao"
+          ],
+          "authorship": {
+            "position": "last",
+            "raw_name": "Danfeng Yao",
+            "author_id": "https://openalex.org/A5034366344",
+            "institutions": [
+              "Virginia Tech"
+            ],
+            "raw_affiliations": [
+              "Department of Computer Science, Virginia Tech, Blacksburg, VA, USA"
+            ],
+            "school_via": [
+              "Virginia Tech",
+              "text: Department of Computer Science, Virginia Tech, Blacksburg, VA, USA"
+            ],
+            "page1": null
+          },
+          "identity": "pi_orcid",
+          "appointment": {
+            "periodId": "override_period_gaps_vt_daphne_yao"
+          },
+          "editions": []
+        },
+        "record_line_sha256": "920d87df9e74ebe4f7f59a2eb74f01a1dcb0d55294bb5b57acb05621b5389c08"
+      },
+      "physical_review": {
+        "recommendation": "held_edition_chronology_unresolved",
+        "physical_title": "From Theory to Code: Identifying Logical Flaws in Cryptographic Implementations in C/C++",
+        "physical_ordered_authors": [
+          "Sazzadur Rahaman",
+          "Haipeng Cai",
+          "Omar Chowdhury",
+          "Danfeng (Daphne) Yao"
+        ],
+        "physical_doi": null,
+        "physical_first_article_page": 1,
+        "physical_last_page": 14,
+        "cover_pages": 0,
+        "edition": "Complete 14-page author journal manuscript, header TRANSACTIONS ON DEPENDABLE AND SECURE COMPUTING, OCTOBER 2019. Explicit footnote distinguishes a preliminary IEEE Secure Development Conference 2017 paper. The actual journal manuscript year is not the native publication year.",
+        "basis": "Exact full title and complete four-author order agree. However original owned publication page labels TDSC2020, PDF header says2019, native DOI/date is10.1109/tdsc.2021.3108031 /2021-08-27. No own DOI is printed in the PDF or corresponding original owned-page entry. Existing evidence does not establish why the years differ or prove this exact manuscript is the final native DOI edition. Hold despite automatic importer/title-author positives; no metadata/year correction inferred."
+      },
+      "catalog_recheck": {
+        "id": "vt_oa_W3196322064",
+        "title": "From Theory to Code: Identifying Logical Flaws in Cryptographic Implementations in C/C++",
+        "doi": "10.1109/tdsc.2021.3108031",
+        "year": 2021,
+        "status": "queued",
+        "identity_check": null,
+        "sha256": null,
+        "file_path": null
+      },
+      "still_missing_copy": true,
+      "rendered_receipts": [
+        {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/a4d5f7e07a690af16fbf2562fc6f989bed40ac8190db8419734853cdab89ac12-last.png",
+          "sha256": "76fca5311755fa11742cc8bc71b13f3fb4c67e177c2f214a37d16c4b1768fdff"
+        },
+        {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/a4d5f7e07a690af16fbf2562fc6f989bed40ac8190db8419734853cdab89ac12-page1.png",
+          "sha256": "40c14d4059dde61c4983e554cf89ae45feb323c3ae78841e155e4d525e7fc82a"
+        }
+      ],
+      "first_three_extractable_chars": 19053,
+      "primary_contexts": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "rowid": 123,
+          "url": "https://yaogroup.cs.vt.edu/publication.html",
+          "sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53",
+          "snippets": [
+            "CCS'20). November 9–13, 2020. Prioritizing Data Flows and Sinks for App Security Transformation. Ke Tian, Gang Tan, Barbara G. Ryder, and Danfeng (Daphne) Yao. Computers & Security. Feb. 2020. Identifying Mobile Inter-App Communication Risks. Karim O. Elish, Haipeng Cai, Daniel Barton, Danfeng (Daphne) Yao, and Barbara G. Ryder. IEEE Transactions on Mobile Computing, Vol. 19, No. 1, January 2020. From Theory to Code: Identifying Logical Flaws in Cryptographic Implementations. Sazzadur Rahaman, Haipeng Cai, Omar Chowdhury and Danfeng (Daphne) Yao. IEEE Transactions on Dependable and Secure Computing (TDSC), 2020 GPU-Based Static Data-Flow Analysis for Fast and Scalable Android App Vetting Xiaodong Yu, Fengguo Wei, Xinming Ou, Michela Becchi, Tekin Bicer, and Danfeng (Daphne) Yao. The 34th IEEE International Parallel and Distributed Processing Symposium (IPDPS). New Orleans, LA. May 2020 Context-rich Privacy Leakage Analysis through Inferring Apps in Smart Home IoT. Yuan Luo, Long Cheng, Hongxin Hu, Guojun Peng, and Danfeng Yao. IEEE Internet of Things Journal . Aug. 2020. Investigating The Reproducibility of NPM Packages. Pronnoy Goswami, Saksham Gupta, Zhiyuan Li, Na Meng, and Danfeng (Daphne) Yao. In Proceedings of the International Conference on Software Maintenance and Evolution (ICSME) . Oct. 2020. Detection of Repackaged Android Malware with Code-Heterogeneity Features. Ke Tian, Danfeng Yao, Barbara Ryder, Gang Tan, and Guojun Peng. IEEE Transactions on Dependable and Secure Computing (TDSC) . Jan. 2020. 2019 Security Certification in Payment Card Industry: Testbeds, M",
+            "g, and Gustavo Argoty. International Conference on Software Engineering (ICSE) . Gothenburg, Sweden. May, 2018. (Acceptance rate: 20.9%) Multiple high-profile media reports. DroidCat: Effective Android Malware Detection and Categorization via App-Level Profiling. Haipeng Cai, Na Meng, Barbara Ryder, and Danfeng Yao. IEEE Transactions on Information Forensics &amp; Security (TIFS). Oct. 2018. 2017 ReDroid: Prioritizing Data Flows and Sinks for App Security Transformation. Ke Tian, Gang Tan, Danfeng Yao, and Barbara Ryder. In Proceedings of workshop on Forming an Ecosystem Around Software Transformation (FEAST) . Collocated with the ACM Conference on Computer and Communications Security (CCS). Dallas, TX. Nov. 2017 A First Look: Using Linux Containers for Deceptive Honeypots. Alexander Kedrowitsch, Danfeng (Daphne) Yao, Gang Wang, and Kirk Cameron. In Proceedings of ACM Workshop on Assurable &amp; Usable Security Configuration (SafeConfig). Collocated with the ACM Conference on Computer and Communications Security (CCS). Dallas, TX. Nov. 2017. Enforcing Cyber-Physical Execution Semantics to Defend Against Data-Oriented Attacks. Long Cheng, Ke Tian, and Danfeng Yao. In Proceedings of Annual Computer Security Applications Conference (ACSAC). Puerto Rico, US. Dec. 2017. (Acceptance rate: 19.7%) Program Analysis of Cryptography Implementations for Security. Sazzadur Rahaman and Danfeng (Daphne) Yao. In Proceedings of IEEE Secure Development Conference (SecDev) Cambridge, MA. Sep., 2017. Measuring the Insecurity of Mobile Deep Links of Android. Fang Liu, Chun Wang, Andres Pico, Da"
+          ]
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "rowid": 123,
+          "url": "https://yaogroup.cs.vt.edu/publication.html",
+          "sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53",
+          "snippets": [
+            "CCS'20). November 9–13, 2020. Prioritizing Data Flows and Sinks for App Security Transformation. Ke Tian, Gang Tan, Barbara G. Ryder, and Danfeng (Daphne) Yao. Computers & Security. Feb. 2020. Identifying Mobile Inter-App Communication Risks. Karim O. Elish, Haipeng Cai, Daniel Barton, Danfeng (Daphne) Yao, and Barbara G. Ryder. IEEE Transactions on Mobile Computing, Vol. 19, No. 1, January 2020. From Theory to Code: Identifying Logical Flaws in Cryptographic Implementations. Sazzadur Rahaman, Haipeng Cai, Omar Chowdhury and Danfeng (Daphne) Yao. IEEE Transactions on Dependable and Secure Computing (TDSC), 2020 GPU-Based Static Data-Flow Analysis for Fast and Scalable Android App Vetting Xiaodong Yu, Fengguo Wei, Xinming Ou, Michela Becchi, Tekin Bicer, and Danfeng (Daphne) Yao. The 34th IEEE International Parallel and Distributed Processing Symposium (IPDPS). New Orleans, LA. May 2020 Context-rich Privacy Leakage Analysis through Inferring Apps in Smart Home IoT. Yuan Luo, Long Cheng, Hongxin Hu, Guojun Peng, and Danfeng Yao. IEEE Internet of Things Journal . Aug. 2020. Investigating The Reproducibility of NPM Packages. Pronnoy Goswami, Saksham Gupta, Zhiyuan Li, Na Meng, and Danfeng (Daphne) Yao. In Proceedings of the International Conference on Software Maintenance and Evolution (ICSME) . Oct. 2020. Detection of Repackaged Android Malware with Code-Heterogeneity Features. Ke Tian, Danfeng Yao, Barbara Ryder, Gang Tan, and Guojun Peng. IEEE Transactions on Dependable and Secure Computing (TDSC) . Jan. 2020. 2019 Security Certification in Payment Card Industry: Testbeds, M",
+            "g, and Gustavo Argoty. International Conference on Software Engineering (ICSE) . Gothenburg, Sweden. May, 2018. (Acceptance rate: 20.9%) Multiple high-profile media reports. DroidCat: Effective Android Malware Detection and Categorization via App-Level Profiling. Haipeng Cai, Na Meng, Barbara Ryder, and Danfeng Yao. IEEE Transactions on Information Forensics &amp; Security (TIFS). Oct. 2018. 2017 ReDroid: Prioritizing Data Flows and Sinks for App Security Transformation. Ke Tian, Gang Tan, Danfeng Yao, and Barbara Ryder. In Proceedings of workshop on Forming an Ecosystem Around Software Transformation (FEAST) . Collocated with the ACM Conference on Computer and Communications Security (CCS). Dallas, TX. Nov. 2017 A First Look: Using Linux Containers for Deceptive Honeypots. Alexander Kedrowitsch, Danfeng (Daphne) Yao, Gang Wang, and Kirk Cameron. In Proceedings of ACM Workshop on Assurable &amp; Usable Security Configuration (SafeConfig). Collocated with the ACM Conference on Computer and Communications Security (CCS). Dallas, TX. Nov. 2017. Enforcing Cyber-Physical Execution Semantics to Defend Against Data-Oriented Attacks. Long Cheng, Ke Tian, and Danfeng Yao. In Proceedings of Annual Computer Security Applications Conference (ACSAC). Puerto Rico, US. Dec. 2017. (Acceptance rate: 19.7%) Program Analysis of Cryptography Implementations for Security. Sazzadur Rahaman and Danfeng (Daphne) Yao. In Proceedings of IEEE Secure Development Conference (SecDev) Cambridge, MA. Sep., 2017. Measuring the Insecurity of Mobile Deep Links of Android. Fang Liu, Chun Wang, Andres Pico, Da"
+          ]
+        }
+      ]
+    },
+    {
+      "lead": {
+        "native_key": "https://openalex.org/W2765164728",
+        "title": "ReDroid",
+        "doi": "10.1145/3141235.3141239",
+        "first_five_authors": [
+          "Ke Tian",
+          "Gang Tan",
+          "Danfeng Daphne Yao",
+          "Barbara G. Ryder"
+        ],
+        "catalog_work_id": "vt_oa_W2765164728",
+        "catalog_status": "queued",
+        "catalog_identity": null,
+        "literal_source_link": "https://yaogroup.cs.vt.edu/papers/Android-Rewriting-FEAST-2017.pdf",
+        "proposed_pdf_url": "https://yaogroup.cs.vt.edu/papers/Android-Rewriting-FEAST-2017.pdf",
+        "transformation": "existing dblp_recover.pdf_url",
+        "source_page": {
+          "url": "https://yaogroup.cs.vt.edu/publication.html",
+          "capture_url": null,
+          "sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53"
+        },
+        "recovery_store": "/n/fs/resemble/homogenizing-science/schools/vt/work/labpage-audit-recover/hierarchy/vt/labpage-recover.sqlite",
+        "recovery_pi": "Daphne Yao",
+        "recovery_key": "labpage:cf56ef447ed3da513c18d2319bb3d4f92c503778",
+        "accepted_record_sha256": "6ac458bec2d6f5e4656d0768c1279b9b47b588138a8e1e0f4f4ed3888af2abc0",
+        "source_record_sha256": "fd9ce5b48669ecfd6aa519fc250494c842be0a3f6ef8472de233e55edc35f435",
+        "candidate_already_recorded": false,
+        "latest_attempt": null,
+        "full_pdf_bytes_verified": false
+      },
+      "native": {
+        "title": "ReDroid",
+        "doi": "10.1145/3141235.3141239",
+        "year": 2017,
+        "ordered_authors": [
+          "Ke Tian",
+          "Gang Tan",
+          "Danfeng Daphne Yao",
+          "Barbara G. Ryder"
+        ],
+        "record_line_sha256": "7ba7fd0a06117bb836fcd93cd1c02a6d8113dd8cebff7bfb9739655dd3f8ec11"
+      },
+      "catalog_before": {
+        "id": "vt_oa_W2765164728",
+        "title": "ReDroid",
+        "doi": "10.1145/3141235.3141239",
+        "year": 2017,
+        "graph_json": "{\"id\": \"vt_oa_W2765164728\", \"type\": \"paper\", \"name\": \"ReDroid\", \"year\": 2017, \"doi\": \"10.1145/3141235.3141239\", \"openalex\": \"https://openalex.org/W2765164728\", \"venue\": null, \"pis\": [\"Daphne Yao\"], \"byline_school\": [\"Ke Tian\", \"Danfeng Daphne Yao\", \"Barbara G. Ryder\"], \"status\": \"vt_cs_lab_paper_added_20261022\", \"source\": \"claude-schools-20261021/hierarchy/vt/lab_papers.jsonl.gz\"}",
+        "oa_json": null,
+        "metadata_source": "/n/fs/resemble/homogenizing-science/stores/vt/discovery/claude-vt-labpapers/evidence/added-works-202611131701-0003.json",
+        "status": "queued",
+        "file_path": null,
+        "sha256": null,
+        "byte_count": null,
+        "pages": null,
+        "download_url": null,
+        "downloaded_at": null,
+        "identity_check": null
+      },
+      "requested_url": "https://yaogroup.cs.vt.edu/papers/Android-Rewriting-FEAST-2017.pdf",
+      "network_request_attempted": true,
+      "guarded_result": {
+        "status": 200,
+        "sha256": "759766dafb878991c5fb9b874c03fae3d849c4cdffbb89d911accd2155113246"
+      },
+      "sha256": "759766dafb878991c5fb9b874c03fae3d849c4cdffbb89d911accd2155113246",
+      "bytes": 512176,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-11-29T13:35:03",
+      "source_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/759766dafb878991c5fb9b874c03fae3d849c4cdffbb89d911accd2155113246.pdf",
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "759766dafb878991c5fb9b874c03fae3d849c4cdffbb89d911accd2155113246",
+        "actual_bytes": 512176
+      },
+      "identity_rule": [
+        "pass_title",
+        {
+          "title_words_found": 1.0,
+          "first_author": "tian",
+          "author_on_page1": true,
+          "doi_on_page1": false
+        }
+      ],
+      "mapped_arxiv": null,
+      "outcome": "held_importer_check",
+      "importer_error": "Embedded first-page article title differs from catalog title",
+      "native_complete": {
+        "record": {
+          "pi": "Daphne Yao",
+          "work": null,
+          "oa": "https://openalex.org/W2765164728",
+          "doi": "10.1145/3141235.3141239",
+          "title": "ReDroid",
+          "year": 2017,
+          "date": "2017-10-31",
+          "type": "conference-paper",
+          "venue": null,
+          "landing": "https://doi.org/10.1145/3141235.3141239",
+          "byline": [
+            "Ke Tian",
+            "Gang Tan",
+            "Danfeng Daphne Yao",
+            "Barbara G. Ryder"
+          ],
+          "byline_school": [
+            "Ke Tian",
+            "Danfeng Daphne Yao",
+            "Barbara G. Ryder"
+          ],
+          "authorship": {
+            "position": "middle",
+            "raw_name": "Danfeng Daphne Yao",
+            "author_id": "https://openalex.org/A5034366344",
+            "institutions": [
+              "Virginia Tech"
+            ],
+            "raw_affiliations": [
+              "Virginia Tech, blacksburg, VA, USA"
+            ],
+            "school_via": [
+              "Virginia Tech",
+              "text: Virginia Tech, blacksburg, VA, USA"
+            ],
+            "page1": null
+          },
+          "identity": "pi_orcid",
+          "appointment": {
+            "periodId": "override_period_gaps_vt_daphne_yao"
+          },
+          "editions": []
+        },
+        "record_line_sha256": "7ba7fd0a06117bb836fcd93cd1c02a6d8113dd8cebff7bfb9739655dd3f8ec11"
+      },
+      "physical_review": {
+        "recommendation": "manual_exact_work_reuse_proposal",
+        "physical_title": "ReDroid: Prioritizing Data Flows and Sinks for App Security Transformation",
+        "physical_ordered_authors": [
+          "Ke Tian",
+          "Gang Tan",
+          "Danfeng (Daphne) Yao",
+          "Barbara G. Ryder"
+        ],
+        "physical_doi": "10.1145/3141235.3141239",
+        "physical_first_article_page": 1,
+        "physical_last_page": 7,
+        "cover_pages": 0,
+        "edition": "Complete7-page FEAST2017 proceedings paper; first-page copyright block FEAST17 November3,2017 Dallas, ACMISBN978-1-4503-5395-3, own DOI. This is NOT the later2020 Computers & Security article whose first/last author order differs.",
+        "basis": "Original owned publication page explicitly lists full ReDroid title plus Tian,Tan,Yao,Ryder in FEAST2017; native abbreviated title ReDroid, DOI and complete ordered authors match the physical work. Printed DOI is separated by PDF text-extraction spaces but visually exact. Unchanged identity_rule passes title+nativefirstauthor, while unchanged reuse_import.check raises Embedded first-page article title differs from catalog title because the catalog title is abbreviated. No check was changed or monkeypatched; propose only a separately tagged manual registration after root visual review.",
+        "suggested_manual_identity": "reviewed_exact_work_title_author_edition_20261129"
+      },
+      "catalog_recheck": {
+        "id": "vt_oa_W2765164728",
+        "title": "ReDroid",
+        "doi": "10.1145/3141235.3141239",
+        "year": 2017,
+        "status": "queued",
+        "identity_check": null,
+        "sha256": null,
+        "file_path": null
+      },
+      "still_missing_copy": true,
+      "rendered_receipts": [
+        {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/759766dafb878991c5fb9b874c03fae3d849c4cdffbb89d911accd2155113246-physical1.png",
+          "sha256": "58103e2ee23046bdff482cff28e2b44db9992b5ccdaed1738e3ea4b7c3a8ceec"
+        },
+        {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/759766dafb878991c5fb9b874c03fae3d849c4cdffbb89d911accd2155113246-physical7.png",
+          "sha256": "2c414a48739601008478e3c6b8626541b900187aa6c9a6c9a905f48633d58425"
+        }
+      ],
+      "first_three_extractable_chars": 18416,
+      "primary_contexts": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "rowid": 123,
+          "url": "https://yaogroup.cs.vt.edu/publication.html",
+          "sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53",
+          "snippets": [
+            "CCS'20). November 9–13, 2020. Prioritizing Data Flows and Sinks for App Security Transformation. Ke Tian, Gang Tan, Barbara G. Ryder, and Danfeng (Daphne) Yao. Computers & Security. Feb. 2020. Identifying Mobile Inter-App Communication Risks. Karim O. Elish, Haipeng Cai, Daniel Barton, Danfeng (Daphne) Yao, and Barbara G. Ryder. IEEE Transactions on Mobile Computing, Vol. 19, No. 1, January 2020. From Theory to Code: Identifying Logical Flaws in Cryptographic Implementations. Sazzadur Rahaman, Haipeng Cai, Omar Chowdhury and Danfeng (Daphne) Yao. IEEE Transactions on Dependable and Secure Computing (TDSC), 2020 GPU-Based Static Data-Flow Analysis for Fast and Scalable Android App Vetting Xiaodong Yu, Fengguo Wei, Xinming Ou, Michela Becchi, Tekin Bicer, and Danfeng (Daphne) Yao. The 34th IEEE International Parallel and Distributed Processing Symposium (IPDPS). New Orleans, LA. May 2020 Context-rich Privacy Leakage Analysis through Inferring Apps in Smart Home IoT. Yuan Luo, Long Cheng, Hongxin Hu, Guojun Peng, and Danfeng Yao. IEEE Internet of Things Journal . Aug. 2020. Investigating The Reproducibility of NPM Packages. Pronnoy Goswami, Saksham Gupta, Zhiyuan Li, Na Meng, and Danfeng (Daphne) Yao. In Proceedings of the International Conference on Software Maintenance and Evolution (ICSME) . Oct. 2020. Detection of Repackaged Android Malware with Code-Heterogeneity Features. Ke Tian, Danfeng Yao, Barbara Ryder, Gang Tan, and Guojun Peng. IEEE Transactions on Dependable and Secure Computing (TDSC) . Jan. 2020. 2019 Security Certification in Payment Card Industry: Testbeds, M",
+            "g, and Gustavo Argoty. International Conference on Software Engineering (ICSE) . Gothenburg, Sweden. May, 2018. (Acceptance rate: 20.9%) Multiple high-profile media reports. DroidCat: Effective Android Malware Detection and Categorization via App-Level Profiling. Haipeng Cai, Na Meng, Barbara Ryder, and Danfeng Yao. IEEE Transactions on Information Forensics &amp; Security (TIFS). Oct. 2018. 2017 ReDroid: Prioritizing Data Flows and Sinks for App Security Transformation. Ke Tian, Gang Tan, Danfeng Yao, and Barbara Ryder. In Proceedings of workshop on Forming an Ecosystem Around Software Transformation (FEAST) . Collocated with the ACM Conference on Computer and Communications Security (CCS). Dallas, TX. Nov. 2017 A First Look: Using Linux Containers for Deceptive Honeypots. Alexander Kedrowitsch, Danfeng (Daphne) Yao, Gang Wang, and Kirk Cameron. In Proceedings of ACM Workshop on Assurable &amp; Usable Security Configuration (SafeConfig). Collocated with the ACM Conference on Computer and Communications Security (CCS). Dallas, TX. Nov. 2017. Enforcing Cyber-Physical Execution Semantics to Defend Against Data-Oriented Attacks. Long Cheng, Ke Tian, and Danfeng Yao. In Proceedings of Annual Computer Security Applications Conference (ACSAC). Puerto Rico, US. Dec. 2017. (Acceptance rate: 19.7%) Program Analysis of Cryptography Implementations for Security. Sazzadur Rahaman and Danfeng (Daphne) Yao. In Proceedings of IEEE Secure Development Conference (SecDev) Cambridge, MA. Sep., 2017. Measuring the Insecurity of Mobile Deep Links of Android. Fang Liu, Chun Wang, Andres Pico, Da"
+          ]
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "rowid": 123,
+          "url": "https://yaogroup.cs.vt.edu/publication.html",
+          "sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53",
+          "snippets": [
+            "CCS'20). November 9–13, 2020. Prioritizing Data Flows and Sinks for App Security Transformation. Ke Tian, Gang Tan, Barbara G. Ryder, and Danfeng (Daphne) Yao. Computers & Security. Feb. 2020. Identifying Mobile Inter-App Communication Risks. Karim O. Elish, Haipeng Cai, Daniel Barton, Danfeng (Daphne) Yao, and Barbara G. Ryder. IEEE Transactions on Mobile Computing, Vol. 19, No. 1, January 2020. From Theory to Code: Identifying Logical Flaws in Cryptographic Implementations. Sazzadur Rahaman, Haipeng Cai, Omar Chowdhury and Danfeng (Daphne) Yao. IEEE Transactions on Dependable and Secure Computing (TDSC), 2020 GPU-Based Static Data-Flow Analysis for Fast and Scalable Android App Vetting Xiaodong Yu, Fengguo Wei, Xinming Ou, Michela Becchi, Tekin Bicer, and Danfeng (Daphne) Yao. The 34th IEEE International Parallel and Distributed Processing Symposium (IPDPS). New Orleans, LA. May 2020 Context-rich Privacy Leakage Analysis through Inferring Apps in Smart Home IoT. Yuan Luo, Long Cheng, Hongxin Hu, Guojun Peng, and Danfeng Yao. IEEE Internet of Things Journal . Aug. 2020. Investigating The Reproducibility of NPM Packages. Pronnoy Goswami, Saksham Gupta, Zhiyuan Li, Na Meng, and Danfeng (Daphne) Yao. In Proceedings of the International Conference on Software Maintenance and Evolution (ICSME) . Oct. 2020. Detection of Repackaged Android Malware with Code-Heterogeneity Features. Ke Tian, Danfeng Yao, Barbara Ryder, Gang Tan, and Guojun Peng. IEEE Transactions on Dependable and Secure Computing (TDSC) . Jan. 2020. 2019 Security Certification in Payment Card Industry: Testbeds, M",
+            "g, and Gustavo Argoty. International Conference on Software Engineering (ICSE) . Gothenburg, Sweden. May, 2018. (Acceptance rate: 20.9%) Multiple high-profile media reports. DroidCat: Effective Android Malware Detection and Categorization via App-Level Profiling. Haipeng Cai, Na Meng, Barbara Ryder, and Danfeng Yao. IEEE Transactions on Information Forensics &amp; Security (TIFS). Oct. 2018. 2017 ReDroid: Prioritizing Data Flows and Sinks for App Security Transformation. Ke Tian, Gang Tan, Danfeng Yao, and Barbara Ryder. In Proceedings of workshop on Forming an Ecosystem Around Software Transformation (FEAST) . Collocated with the ACM Conference on Computer and Communications Security (CCS). Dallas, TX. Nov. 2017 A First Look: Using Linux Containers for Deceptive Honeypots. Alexander Kedrowitsch, Danfeng (Daphne) Yao, Gang Wang, and Kirk Cameron. In Proceedings of ACM Workshop on Assurable &amp; Usable Security Configuration (SafeConfig). Collocated with the ACM Conference on Computer and Communications Security (CCS). Dallas, TX. Nov. 2017. Enforcing Cyber-Physical Execution Semantics to Defend Against Data-Oriented Attacks. Long Cheng, Ke Tian, and Danfeng Yao. In Proceedings of Annual Computer Security Applications Conference (ACSAC). Puerto Rico, US. Dec. 2017. (Acceptance rate: 19.7%) Program Analysis of Cryptography Implementations for Security. Sazzadur Rahaman and Danfeng (Daphne) Yao. In Proceedings of IEEE Secure Development Conference (SecDev) Cambridge, MA. Sep., 2017. Measuring the Insecurity of Mobile Deep Links of Android. Fang Liu, Chun Wang, Andres Pico, Da"
+          ]
+        }
+      ]
+    },
+    {
+      "lead": {
+        "native_key": "https://openalex.org/W2765751359",
+        "title": "A First Look",
+        "doi": "10.1145/3140368.3140371",
+        "first_five_authors": [
+          "Alexander Kedrowitsch",
+          "Danfeng (Daphne) Yao",
+          "Gang Wang",
+          "Kirk Cameron"
+        ],
+        "catalog_work_id": "vt_oa_W2765751359",
+        "catalog_status": "needs_access_review",
+        "catalog_identity": null,
+        "literal_source_link": "https://yaogroup.cs.vt.edu/papers/CCS-SafeConfig-2017.pdf",
+        "proposed_pdf_url": "https://yaogroup.cs.vt.edu/papers/CCS-SafeConfig-2017.pdf",
+        "transformation": "existing dblp_recover.pdf_url",
+        "source_page": {
+          "url": "https://yaogroup.cs.vt.edu/publication.html",
+          "capture_url": null,
+          "sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53"
+        },
+        "recovery_store": "/n/fs/resemble/homogenizing-science/schools/vt/work/labpage-audit-recover/hierarchy/vt/labpage-recover.sqlite",
+        "recovery_pi": "Daphne Yao",
+        "recovery_key": "labpage:99bace2cdcbef2ef4f6b4bf19e3bcce042886230",
+        "accepted_record_sha256": "619606dc109bb94662bfd46d3cd32721ffcaf19bcdfbbf320f612c4d3f92ef75",
+        "source_record_sha256": "3eaadf6778960d72be1afc6829108b2f27b265f340f5c0591350f4e47398b3e2",
+        "candidate_already_recorded": false,
+        "latest_attempt": null,
+        "full_pdf_bytes_verified": false
+      },
+      "native": {
+        "title": "A First Look",
+        "doi": "10.1145/3140368.3140371",
+        "year": 2017,
+        "ordered_authors": [
+          "Alexander Kedrowitsch",
+          "Danfeng (Daphne) Yao",
+          "Gang Wang",
+          "Kirk Cameron"
+        ],
+        "record_line_sha256": "908eee9e9e2fdc23f7252ce0c3e7b3cc802c2cbb19fcf0e6a8be06b16e8ba331"
+      },
+      "catalog_before": {
+        "id": "vt_oa_W2765751359",
+        "title": "A First Look",
+        "doi": "10.1145/3140368.3140371",
+        "year": 2017,
+        "graph_json": "{\"id\": \"vt_oa_W2765751359\", \"type\": \"paper\", \"name\": \"A First Look\", \"year\": 2017, \"doi\": \"10.1145/3140368.3140371\", \"openalex\": \"https://openalex.org/W2765751359\", \"venue\": null, \"pis\": [\"Daphne Yao\", \"Kirk Cameron\"], \"byline_school\": [\"Danfeng (Daphne) Yao\", \"Gang Wang\", \"Kirk Cameron\"], \"status\": \"vt_cs_lab_paper_added_20261022\", \"source\": \"claude-schools-20261021/hierarchy/vt/lab_papers.jsonl.gz\"}",
+        "oa_json": null,
+        "metadata_source": "/n/fs/resemble/homogenizing-science/stores/vt/discovery/claude-vt-labpapers/evidence/added-works-202611131701-0003.json",
+        "status": "needs_access_review",
+        "file_path": null,
+        "sha256": null,
+        "byte_count": null,
+        "pages": null,
+        "download_url": null,
+        "downloaded_at": null,
+        "identity_check": null
+      },
+      "requested_url": "https://yaogroup.cs.vt.edu/papers/CCS-SafeConfig-2017.pdf",
+      "network_request_attempted": true,
+      "guarded_result": {
+        "status": 200,
+        "sha256": "aaba3131fdfb36f3666e90a6e2a692df407d2397b37e38ef024f162b8d611304"
+      },
+      "sha256": "aaba3131fdfb36f3666e90a6e2a692df407d2397b37e38ef024f162b8d611304",
+      "bytes": 1616076,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-11-29T13:35:06",
+      "source_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/aaba3131fdfb36f3666e90a6e2a692df407d2397b37e38ef024f162b8d611304.pdf",
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "aaba3131fdfb36f3666e90a6e2a692df407d2397b37e38ef024f162b8d611304",
+        "actual_bytes": 1616076
+      },
+      "identity_rule": [
+        "pass_title",
+        {
+          "title_words_found": 1.0,
+          "first_author": "kedrowitsch",
+          "author_on_page1": true,
+          "doi_on_page1": true
+        }
+      ],
+      "mapped_arxiv": null,
+      "pages": 8,
+      "importer_identity": "doi_in_first_three_pages",
+      "outcome": "importer_positive_needs_physical_review",
+      "page1_image": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/aaba3131fdfb36f3666e90a6e2a692df407d2397b37e38ef024f162b8d611304-page1.png",
+      "last_image": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/aaba3131fdfb36f3666e90a6e2a692df407d2397b37e38ef024f162b8d611304-last.png",
+      "native_complete": {
+        "record": {
+          "pi": "Daphne Yao",
+          "work": null,
+          "oa": "https://openalex.org/W2765751359",
+          "doi": "10.1145/3140368.3140371",
+          "title": "A First Look",
+          "year": 2017,
+          "date": "2017-10-31",
+          "type": "conference-paper",
+          "venue": null,
+          "landing": "https://doi.org/10.1145/3140368.3140371",
+          "byline": [
+            "Alexander Kedrowitsch",
+            "Danfeng (Daphne) Yao",
+            "Gang Wang",
+            "Kirk Cameron"
+          ],
+          "byline_school": [
+            "Danfeng (Daphne) Yao",
+            "Gang Wang",
+            "Kirk Cameron"
+          ],
+          "authorship": {
+            "position": "middle",
+            "raw_name": "Danfeng (Daphne) Yao",
+            "author_id": "https://openalex.org/A5034366344",
+            "institutions": [
+              "Virginia Tech"
+            ],
+            "raw_affiliations": [
+              "Virginia Polytechnic Institute and State University, Blacksburg, VA, USA"
+            ],
+            "school_via": [
+              "Virginia Tech",
+              "text: Virginia Polytechnic Institute and State University, Blacksburg, VA, USA"
+            ],
+            "page1": null
+          },
+          "identity": "pi_orcid",
+          "appointment": {
+            "periodId": "override_period_gaps_vt_daphne_yao"
+          },
+          "editions": []
+        },
+        "record_line_sha256": "908eee9e9e2fdc23f7252ce0c3e7b3cc802c2cbb19fcf0e6a8be06b16e8ba331"
+      },
+      "physical_review": {
+        "recommendation": "standard_reuse_import_proposal",
+        "physical_title": "A First Look: Using Linux Containers for Deceptive Honeypots",
+        "physical_ordered_authors": [
+          "Alexander Kedrowitsch",
+          "Danfeng Yao",
+          "Gang Wang",
+          "Kirk Cameron"
+        ],
+        "physical_doi": "10.1145/3140368.3140371",
+        "physical_first_article_page": 1,
+        "physical_last_page": 8,
+        "cover_pages": 0,
+        "edition": "Complete8-page SafeConfig2017 proceedings paper, first-page copyright block November3,2017 Dallas, ACMISBN978-1-4503-5203-1; own DOI agrees exactly.",
+        "basis": "Native abbreviated title A First Look resolves positively through its exact printed own DOI, complete ordered native authors, venue/year, and original owned primary publication page full-title record. First/last renders and full extraction show research body, evaluation, conclusion and references."
+      },
+      "catalog_recheck": {
+        "id": "vt_oa_W2765751359",
+        "title": "A First Look",
+        "doi": "10.1145/3140368.3140371",
+        "year": 2017,
+        "status": "needs_access_review",
+        "identity_check": null,
+        "sha256": null,
+        "file_path": null
+      },
+      "still_missing_copy": true,
+      "rendered_receipts": [
+        {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/aaba3131fdfb36f3666e90a6e2a692df407d2397b37e38ef024f162b8d611304-last.png",
+          "sha256": "e882adb7989bae21040e4671d1df193f975ee5161ffcf5a73d3d6f14b2ea1fe7"
+        },
+        {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/aaba3131fdfb36f3666e90a6e2a692df407d2397b37e38ef024f162b8d611304-page1.png",
+          "sha256": "5135b583a85daf0763a1bb95eae470e46ea51367aa7e8d4b8d704816c0aab554"
+        }
+      ],
+      "first_three_extractable_chars": 18229,
+      "primary_contexts": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "rowid": 123,
+          "url": "https://yaogroup.cs.vt.edu/publication.html",
+          "sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53",
+          "snippets": [
+            "CCS'20). November 9–13, 2020. Prioritizing Data Flows and Sinks for App Security Transformation. Ke Tian, Gang Tan, Barbara G. Ryder, and Danfeng (Daphne) Yao. Computers & Security. Feb. 2020. Identifying Mobile Inter-App Communication Risks. Karim O. Elish, Haipeng Cai, Daniel Barton, Danfeng (Daphne) Yao, and Barbara G. Ryder. IEEE Transactions on Mobile Computing, Vol. 19, No. 1, January 2020. From Theory to Code: Identifying Logical Flaws in Cryptographic Implementations. Sazzadur Rahaman, Haipeng Cai, Omar Chowdhury and Danfeng (Daphne) Yao. IEEE Transactions on Dependable and Secure Computing (TDSC), 2020 GPU-Based Static Data-Flow Analysis for Fast and Scalable Android App Vetting Xiaodong Yu, Fengguo Wei, Xinming Ou, Michela Becchi, Tekin Bicer, and Danfeng (Daphne) Yao. The 34th IEEE International Parallel and Distributed Processing Symposium (IPDPS). New Orleans, LA. May 2020 Context-rich Privacy Leakage Analysis through Inferring Apps in Smart Home IoT. Yuan Luo, Long Cheng, Hongxin Hu, Guojun Peng, and Danfeng Yao. IEEE Internet of Things Journal . Aug. 2020. Investigating The Reproducibility of NPM Packages. Pronnoy Goswami, Saksham Gupta, Zhiyuan Li, Na Meng, and Danfeng (Daphne) Yao. In Proceedings of the International Conference on Software Maintenance and Evolution (ICSME) . Oct. 2020. Detection of Repackaged Android Malware with Code-Heterogeneity Features. Ke Tian, Danfeng Yao, Barbara Ryder, Gang Tan, and Guojun Peng. IEEE Transactions on Dependable and Secure Computing (TDSC) . Jan. 2020. 2019 Security Certification in Payment Card Industry: Testbeds, M",
+            "g, and Gustavo Argoty. International Conference on Software Engineering (ICSE) . Gothenburg, Sweden. May, 2018. (Acceptance rate: 20.9%) Multiple high-profile media reports. DroidCat: Effective Android Malware Detection and Categorization via App-Level Profiling. Haipeng Cai, Na Meng, Barbara Ryder, and Danfeng Yao. IEEE Transactions on Information Forensics &amp; Security (TIFS). Oct. 2018. 2017 ReDroid: Prioritizing Data Flows and Sinks for App Security Transformation. Ke Tian, Gang Tan, Danfeng Yao, and Barbara Ryder. In Proceedings of workshop on Forming an Ecosystem Around Software Transformation (FEAST) . Collocated with the ACM Conference on Computer and Communications Security (CCS). Dallas, TX. Nov. 2017 A First Look: Using Linux Containers for Deceptive Honeypots. Alexander Kedrowitsch, Danfeng (Daphne) Yao, Gang Wang, and Kirk Cameron. In Proceedings of ACM Workshop on Assurable &amp; Usable Security Configuration (SafeConfig). Collocated with the ACM Conference on Computer and Communications Security (CCS). Dallas, TX. Nov. 2017. Enforcing Cyber-Physical Execution Semantics to Defend Against Data-Oriented Attacks. Long Cheng, Ke Tian, and Danfeng Yao. In Proceedings of Annual Computer Security Applications Conference (ACSAC). Puerto Rico, US. Dec. 2017. (Acceptance rate: 19.7%) Program Analysis of Cryptography Implementations for Security. Sazzadur Rahaman and Danfeng (Daphne) Yao. In Proceedings of IEEE Secure Development Conference (SecDev) Cambridge, MA. Sep., 2017. Measuring the Insecurity of Mobile Deep Links of Android. Fang Liu, Chun Wang, Andres Pico, Da"
+          ]
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "rowid": 123,
+          "url": "https://yaogroup.cs.vt.edu/publication.html",
+          "sha256": "366b954717c4c44bd236b45d86785c198874758411333da3127dc27703bf9e53",
+          "snippets": [
+            "CCS'20). November 9–13, 2020. Prioritizing Data Flows and Sinks for App Security Transformation. Ke Tian, Gang Tan, Barbara G. Ryder, and Danfeng (Daphne) Yao. Computers & Security. Feb. 2020. Identifying Mobile Inter-App Communication Risks. Karim O. Elish, Haipeng Cai, Daniel Barton, Danfeng (Daphne) Yao, and Barbara G. Ryder. IEEE Transactions on Mobile Computing, Vol. 19, No. 1, January 2020. From Theory to Code: Identifying Logical Flaws in Cryptographic Implementations. Sazzadur Rahaman, Haipeng Cai, Omar Chowdhury and Danfeng (Daphne) Yao. IEEE Transactions on Dependable and Secure Computing (TDSC), 2020 GPU-Based Static Data-Flow Analysis for Fast and Scalable Android App Vetting Xiaodong Yu, Fengguo Wei, Xinming Ou, Michela Becchi, Tekin Bicer, and Danfeng (Daphne) Yao. The 34th IEEE International Parallel and Distributed Processing Symposium (IPDPS). New Orleans, LA. May 2020 Context-rich Privacy Leakage Analysis through Inferring Apps in Smart Home IoT. Yuan Luo, Long Cheng, Hongxin Hu, Guojun Peng, and Danfeng Yao. IEEE Internet of Things Journal . Aug. 2020. Investigating The Reproducibility of NPM Packages. Pronnoy Goswami, Saksham Gupta, Zhiyuan Li, Na Meng, and Danfeng (Daphne) Yao. In Proceedings of the International Conference on Software Maintenance and Evolution (ICSME) . Oct. 2020. Detection of Repackaged Android Malware with Code-Heterogeneity Features. Ke Tian, Danfeng Yao, Barbara Ryder, Gang Tan, and Guojun Peng. IEEE Transactions on Dependable and Secure Computing (TDSC) . Jan. 2020. 2019 Security Certification in Payment Card Industry: Testbeds, M",
+            "g, and Gustavo Argoty. International Conference on Software Engineering (ICSE) . Gothenburg, Sweden. May, 2018. (Acceptance rate: 20.9%) Multiple high-profile media reports. DroidCat: Effective Android Malware Detection and Categorization via App-Level Profiling. Haipeng Cai, Na Meng, Barbara Ryder, and Danfeng Yao. IEEE Transactions on Information Forensics &amp; Security (TIFS). Oct. 2018. 2017 ReDroid: Prioritizing Data Flows and Sinks for App Security Transformation. Ke Tian, Gang Tan, Danfeng Yao, and Barbara Ryder. In Proceedings of workshop on Forming an Ecosystem Around Software Transformation (FEAST) . Collocated with the ACM Conference on Computer and Communications Security (CCS). Dallas, TX. Nov. 2017 A First Look: Using Linux Containers for Deceptive Honeypots. Alexander Kedrowitsch, Danfeng (Daphne) Yao, Gang Wang, and Kirk Cameron. In Proceedings of ACM Workshop on Assurable &amp; Usable Security Configuration (SafeConfig). Collocated with the ACM Conference on Computer and Communications Security (CCS). Dallas, TX. Nov. 2017. Enforcing Cyber-Physical Execution Semantics to Defend Against Data-Oriented Attacks. Long Cheng, Ke Tian, and Danfeng Yao. In Proceedings of Annual Computer Security Applications Conference (ACSAC). Puerto Rico, US. Dec. 2017. (Acceptance rate: 19.7%) Program Analysis of Cryptography Implementations for Security. Sazzadur Rahaman and Danfeng (Daphne) Yao. In Proceedings of IEEE Secure Development Conference (SecDev) Cambridge, MA. Sep., 2017. Measuring the Insecurity of Mobile Deep Links of Android. Fang Liu, Chun Wang, Andres Pico, Da"
+          ]
+        }
+      ]
+    },
+    {
+      "lead": {
+        "native_key": "labpage:b053d439147a365c795168d9c34109806e6dc1b4",
+        "title": "Motion in the Clear: Reconstructing VR User Behavior from Network Traffic",
+        "doi": null,
+        "first_five_authors": [],
+        "catalog_work_id": "vt_oa_labpage:b053d439147a365c795168d9c34109806e6dc1b4",
+        "catalog_status": "queued",
+        "catalog_identity": null,
+        "literal_source_link": "https://www.usenix.org/conference/usenixsecurity26/presentation/lee-jiho",
+        "proposed_pdf_url": "https://www.usenix.org/system/files/usenixsecurity26-lee-jiho.pdf",
+        "transformation": "existing dblp_recover.pdf_url",
+        "source_page": {
+          "url": "https://people.cs.vt.edu/boji/publications.html",
+          "capture_url": null,
+          "sha256": "0b67b6697a174cc7e7c217f5b12fe61626765202caac24f9aa7089e46a61c5e0"
+        },
+        "recovery_store": "/n/fs/resemble/homogenizing-science/schools/vt/work/labpage-audit-recover/hierarchy/vt/labpage-recover.sqlite",
+        "recovery_pi": "Bo Ji",
+        "recovery_key": "labpage:b053d439147a365c795168d9c34109806e6dc1b4",
+        "accepted_record_sha256": "a0bf0d27751f29d1c10c2945ce492d480af767c838b104422921ecf41cd4c6af",
+        "source_record_sha256": "ba7e96643877bf47c3fdeb067aaf89071b11ff1d94da5c8e252d35be26eb5756",
+        "candidate_already_recorded": false,
+        "latest_attempt": null,
+        "full_pdf_bytes_verified": false
+      },
+      "native": {
+        "title": "Motion in the Clear: Reconstructing VR User Behavior from Network Traffic",
+        "doi": null,
+        "year": 2026,
+        "ordered_authors": [],
+        "record_line_sha256": "48fa3e49ab926fd9d3f46f5f160517bf94d80f7a7ffb97e8ed7d501c13294466"
+      },
+      "catalog_before": {
+        "id": "vt_oa_labpage:b053d439147a365c795168d9c34109806e6dc1b4",
+        "title": "Motion in the Clear: Reconstructing VR User Behavior from Network Traffic",
+        "doi": null,
+        "year": 2026,
+        "graph_json": "{\"id\": \"vt_oa_labpage:b053d439147a365c795168d9c34109806e6dc1b4\", \"type\": \"paper\", \"name\": \"Motion in the Clear: Reconstructing VR User Behavior from Network Traffic\", \"year\": 2026, \"doi\": null, \"openalex\": \"labpage:b053d439147a365c795168d9c34109806e6dc1b4\", \"venue\": \"” in Proceedings of USENIX Security 2026 , Baltimore, MD, August 2026\", \"pis\": [\"Bo Ji\"], \"byline_school\": [], \"status\": \"vt_cs_lab_paper_added_20261022\", \"source\": \"claude-schools-20261021/hierarchy/vt/lab_papers.jsonl.gz\"}",
+        "oa_json": null,
+        "metadata_source": "/n/fs/resemble/homogenizing-science/stores/vt/discovery/claude-vt-labpapers/evidence/added-works-202611131701-0032.json",
+        "status": "queued",
+        "file_path": null,
+        "sha256": null,
+        "byte_count": null,
+        "pages": null,
+        "download_url": null,
+        "downloaded_at": null,
+        "identity_check": null
+      },
+      "requested_url": "https://www.usenix.org/system/files/usenixsecurity26-lee-jiho.pdf",
+      "network_request_attempted": true,
+      "guarded_result": {
+        "status": 200,
+        "sha256": "062846f61f6a4a026fb20e04efb15f8b330ba5629713975affde0d43a9154426"
+      },
+      "sha256": "062846f61f6a4a026fb20e04efb15f8b330ba5629713975affde0d43a9154426",
+      "bytes": 908440,
+      "content_type": "application/pdf",
+      "fetched_at": "2026-11-29T13:35:09",
+      "source_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/062846f61f6a4a026fb20e04efb15f8b330ba5629713975affde0d43a9154426.pdf",
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "062846f61f6a4a026fb20e04efb15f8b330ba5629713975affde0d43a9154426",
+        "actual_bytes": 908440
+      },
+      "identity_rule": [
+        "undecided",
+        {
+          "title_words_found": 1.0,
+          "first_author": null,
+          "author_on_page1": false,
+          "doi_on_page1": false,
+          "arxiv_stamp": null,
+          "arxiv_mapped": null,
+          "why": "not confirmed and not contradicted: title partly matched or no author / DOI to confirm it"
+        }
+      ],
+      "mapped_arxiv": null,
+      "pages": 20,
+      "importer_identity": "title_in_first_three_pages",
+      "outcome": "importer_positive_needs_physical_review",
+      "page1_image": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/062846f61f6a4a026fb20e04efb15f8b330ba5629713975affde0d43a9154426-page1.png",
+      "last_image": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/062846f61f6a4a026fb20e04efb15f8b330ba5629713975affde0d43a9154426-last.png",
+      "native_complete": {
+        "record": {
+          "pi": "Bo Ji",
+          "work": null,
+          "oa": "labpage:b053d439147a365c795168d9c34109806e6dc1b4",
+          "doi": null,
+          "title": "Motion in the Clear: Reconstructing VR User Behavior from Network Traffic",
+          "year": 2026,
+          "date": "2026",
+          "type": "article",
+          "venue": "” in Proceedings of USENIX Security 2026 , Baltimore, MD, August 2026",
+          "landing": "https://www.usenix.org/system/files/usenixsecurity26-lee-jiho.pdf",
+          "byline": [],
+          "byline_school": [],
+          "authorship": {
+            "position": null,
+            "raw_name": null,
+            "author_id": null,
+            "institutions": [],
+            "raw_affiliations": [],
+            "school_via": [
+              "page 1 (near): Bo Ji, Virginia Tech"
+            ],
+            "page1": {
+              "url": "https://www.usenix.org/system/files/usenixsecurity26-lee-jiho.pdf",
+              "pdf_sha256": "062846f61f6a4a026fb20e04efb15f8b330ba5629713975affde0d43a9154426",
+              "how": "near",
+              "quotes": [
+                "Bo Ji, Virginia Tech"
+              ]
+            }
+          },
+          "identity": "labpage_listing",
+          "appointment": {
+            "listing": {
+              "url": "https://cs.vt.edu/people/faculty.html",
+              "sha256": "e3f508169f1ce818a27c3351d14a67a6b652c574feb4a62751510d3ec747203e",
+              "quote": "Bo Ji , bio Professor",
+              "kind": "dept_listing:CS",
+              "year": 2026,
+              "rank": "ladder"
+            }
+          },
+          "source": "labpage_addition:LP-PAP-01:page1_open",
+          "editions": []
+        },
+        "record_line_sha256": "48fa3e49ab926fd9d3f46f5f160517bf94d80f7a7ffb97e8ed7d501c13294466"
+      },
+      "physical_review": {
+        "recommendation": "standard_reuse_import_proposal",
+        "physical_title": "Motion in the Clear: Reconstructing VR User Behavior from Network Traffic",
+        "physical_ordered_authors": [
+          "JiHo Lee",
+          "JinYi Yoon",
+          "Taejoong Chung",
+          "Brendan David-John",
+          "Bo Ji"
+        ],
+        "physical_doi": null,
+        "physical_first_article_page": 2,
+        "physical_last_page": 20,
+        "cover_pages": 1,
+        "edition": "Publisher35thUSENIXSecuritySymposium2026 proceedings PDF:20physicalpages=1original publisher cover+19articlepages7035–7053. August12–14,2026 Baltimore, ISBN978-1-939133-58-8 on cover. Exact native accepted-work source URL and original source PDFSHA match this full file.",
+        "basis": "Native byline is empty and remains empty. Independent original owned BoJi publication HTML gives ordered J.Lee,J.Yoon,T.Chung,B.David-John,B.Ji, full exact title, USENIXSecurity2026 and literal primary USENIX landing link. The publisher cover and articlepage1 supply the same complete ordered full names. Original native authorship.page1 already binds exact PDFSHA and BoJi VirginiaTech. Native-only identity_rule remains undecided; separate unchanged rule with explicitly external first-author family lee passes. Existing reuse_import.check independently passes exact long title.",
+        "external_author_authority": {
+          "native_first_author_absent": true,
+          "authority_url": "https://people.cs.vt.edu/boji/publications.html",
+          "authority_sha256": "0b67b6697a174cc7e7c217f5b12fe61626765202caac24f9aa7089e46a61c5e0",
+          "authority_ordered_names": [
+            "J. Lee",
+            "J. Yoon",
+            "T. Chung",
+            "B. David-John",
+            "B. Ji"
+          ],
+          "physical_ordered_names": [
+            "JiHo Lee",
+            "JinYi Yoon",
+            "Taejoong Chung",
+            "Brendan David-John",
+            "Bo Ji"
+          ],
+          "first_family": "lee",
+          "mapped_arxiv": null,
+          "verdict": "pass_title",
+          "evidence": {
+            "title_words_found": 1.0,
+            "first_author": "lee",
+            "author_on_page1": true,
+            "doi_on_page1": false
+          },
+          "physical_pdf_sha256": "062846f61f6a4a026fb20e04efb15f8b330ba5629713975affde0d43a9154426"
+        }
+      },
+      "catalog_recheck": {
+        "id": "vt_oa_labpage:b053d439147a365c795168d9c34109806e6dc1b4",
+        "title": "Motion in the Clear: Reconstructing VR User Behavior from Network Traffic",
+        "doi": null,
+        "year": 2026,
+        "status": "queued",
+        "identity_check": null,
+        "sha256": null,
+        "file_path": null
+      },
+      "still_missing_copy": true,
+      "rendered_receipts": [
+        {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/062846f61f6a4a026fb20e04efb15f8b330ba5629713975affde0d43a9154426-last.png",
+          "sha256": "504dca4468a31fcab1c7d67e5bbff3ccb9ddd2a92ee274ae9d5088a01f6e816c"
+        },
+        {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/062846f61f6a4a026fb20e04efb15f8b330ba5629713975affde0d43a9154426-page1.png",
+          "sha256": "ae0c5a37d4177b2b08dd98e1abf9d1278110ffa27ce3e098e80cc4025c690320"
+        },
+        {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/vt-five-pdf-fetch/062846f61f6a4a026fb20e04efb15f8b330ba5629713975affde0d43a9154426-physical2.png",
+          "sha256": "70e795e8655e2f6d7a589f9c49d522875909c390a3ab2d204172d1a6e518777d"
+        }
+      ],
+      "first_three_extractable_chars": 10425,
+      "primary_contexts": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "rowid": 183,
+          "url": "https://people.cs.vt.edu/boji/publications.html",
+          "sha256": "0b67b6697a174cc7e7c217f5b12fe61626765202caac24f9aa7089e46a61c5e0",
+          "snippets": [
+            "2026, Thessaloniki, Greece, November 2026. [ Technical Report (arXiv) ] Y. Li, A. Kumar, V. PS, D. John, D. Nikolopoulos, B. Ji , and H. Vandierendonck, &ldquo;ZTA-Q: an Open-source RISC-V Platform for Accurate Quantized CNN Inference,&rdquo; in Proceedings of ICECS 2026, Thessaloniki, Greece, November 2026. [ Technical Report (arXiv) ] J. Lee, J. Yoon, T. Chung, B. David-John, and B. Ji , &ldquo;Motion in the Clear: Reconstructing VR User Behavior from Network Traffic,&rdquo; in Proceedings of USENIX Security 2026 , Baltimore, MD, August 2026. [ Link ] [ Code ] L. Zhang, J. Yoon, M. Corbett, A. Sarkar, and B. Ji , &ldquo;EyeCue: Driver Cognitive Distraction Detection via Gaze-Empowered Egocentric Video Understanding,&rdquo; in Proceedings of IJCAI-ECAI 2026 , Bremen, Germany, August 2026. [ Technical Report (arXiv) ] [ Project (including code and dataset) ] S. Bukhari, M. Corbett, B. Ji , and B. David-John, &ldquo;EvaluatAR: A Cross-Device Evaluation Framework for Rapid Prototyping of Bystander PETs in AR,&rdquo; in Proceedings of PETS 2026 , Calgary, Canada, July 2026. [ Link ] [ Code ] [ Presentation Video ] D. Cheng, X. Zhou, and B. Ji , &ldquo;Hybrid Reinforcement Learning in Adversarial Markov Decision Processes,&rdquo; in Proceedings of ICML 2026 , Seoul, South Korea, July 2026. [ Link ] X. Li, J. Fan, Q. Wang, D. Spatharakis, S. Ghafouri, H. Vandierendonck, D. John, B. Ji , A. Butt, and D. Nikolopoulos, &ldquo;WISP: Waste- and Interference-Suppressed Distributed Speculative LLM Serving at the Edge via Dynamic Drafting and SLO-Aware Batching,&rdquo; in Proceedings of"
+          ]
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/vt/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "rowid": 183,
+          "url": "https://people.cs.vt.edu/boji/publications.html",
+          "sha256": "0b67b6697a174cc7e7c217f5b12fe61626765202caac24f9aa7089e46a61c5e0",
+          "snippets": [
+            "2026, Thessaloniki, Greece, November 2026. [ Technical Report (arXiv) ] Y. Li, A. Kumar, V. PS, D. John, D. Nikolopoulos, B. Ji , and H. Vandierendonck, &ldquo;ZTA-Q: an Open-source RISC-V Platform for Accurate Quantized CNN Inference,&rdquo; in Proceedings of ICECS 2026, Thessaloniki, Greece, November 2026. [ Technical Report (arXiv) ] J. Lee, J. Yoon, T. Chung, B. David-John, and B. Ji , &ldquo;Motion in the Clear: Reconstructing VR User Behavior from Network Traffic,&rdquo; in Proceedings of USENIX Security 2026 , Baltimore, MD, August 2026. [ Link ] [ Code ] L. Zhang, J. Yoon, M. Corbett, A. Sarkar, and B. Ji , &ldquo;EyeCue: Driver Cognitive Distraction Detection via Gaze-Empowered Egocentric Video Understanding,&rdquo; in Proceedings of IJCAI-ECAI 2026 , Bremen, Germany, August 2026. [ Technical Report (arXiv) ] [ Project (including code and dataset) ] S. Bukhari, M. Corbett, B. Ji , and B. David-John, &ldquo;EvaluatAR: A Cross-Device Evaluation Framework for Rapid Prototyping of Bystander PETs in AR,&rdquo; in Proceedings of PETS 2026 , Calgary, Canada, July 2026. [ Link ] [ Code ] [ Presentation Video ] D. Cheng, X. Zhou, and B. Ji , &ldquo;Hybrid Reinforcement Learning in Adversarial Markov Decision Processes,&rdquo; in Proceedings of ICML 2026 , Seoul, South Korea, July 2026. [ Link ] X. Li, J. Fan, Q. Wang, D. Spatharakis, S. Ghafouri, H. Vandierendonck, D. John, B. Ji , A. Butt, and D. Nikolopoulos, &ldquo;WISP: Waste- and Interference-Suppressed Distributed Speculative LLM Serving at the Edge via Dynamic Drafting and SLO-Aware Batching,&rdquo; in Proceedings of"
+          ]
+        }
+      ]
+    }
+  ],
+  "prior_policy_receipts": [
+    {
+      "source": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+      "host": "people.cs.vt.edu",
+      "reason": "HTTP 403 access refusal at https://people.cs.vt.edu/danfeng/Brown-EMCS-Keynote-Oct-2019.pdf"
+    },
+    {
+      "source": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/raw/school-captures.sqlite",
+      "url": "https://people.cs.vt.edu/danfeng/Brown-EMCS-Keynote-Oct-2019.pdf",
+      "host": "people.cs.vt.edu",
+      "status": 403,
+      "source_sha256": "e4d4d30b9daa6bd67be4c388edc1879c99f605f189d76a14ba39cc3822241f30"
+    },
+    {
+      "source": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+      "host": "people.cs.vt.edu",
+      "reason": "HTTP 403 access refusal at https://people.cs.vt.edu/danfeng/Brown-EMCS-Keynote-Oct-2019.pdf"
+    },
+    {
+      "source": "/n/fs/resemble/homogenizing-science/schools/vt/raw/school-captures.sqlite",
+      "url": "https://people.cs.vt.edu/danfeng/Brown-EMCS-Keynote-Oct-2019.pdf",
+      "host": "people.cs.vt.edu",
+      "status": 403,
+      "source_sha256": "e4d4d30b9daa6bd67be4c388edc1879c99f605f189d76a14ba39cc3822241f30"
+    }
+  ],
+  "guarded_policy": "Existing unchanged school_web.live; robots+AI-agent rules/challenges/403 history; min_delay3; no redirects followed; no extra URL search or challenge/login workarounds.",
+  "limits": [
+    "TDSC manuscript is deliberately excluded from import inventory although original importer is positive.",
+    "Motion native first-author authority is absent; external original owned-page ordered byline and actual publisher cover are separately disclosed.",
+    "ReDroid manual approval is separate from existing importer rejection; native/catalog metadata unchanged."
+  ]
+}
