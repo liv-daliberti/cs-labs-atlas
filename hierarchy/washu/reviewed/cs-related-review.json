@@ -21,11 +21,11 @@
     "SDS"
   ],
   "counts": {
-    "faculty_not_computing": 117,
-    "accepted": 28,
+    "faculty_not_computing": 119,
+    "accepted": 29,
     "too_few_school_works": 34,
     "not_faculty_listed": 25,
-    "excluded_unresolved": 40,
+    "excluded_unresolved": 37,
     "out_of_window": 3,
     "census_alias": 2,
     "research_or_other_rank": 4,
@@ -15254,8 +15254,8 @@
       "name": "Xiaowei Wang",
       "aliases": [],
       "source": "dblp_affiliation",
-      "decision": "excluded_unresolved",
-      "reason": "UIC pharmacology record; WashU radiation-oncology R01 news (2017) mentions Xiaowei Wang but no rank/lab page was read.",
+      "decision": "faculty_not_computing",
+      "reason": "Associate Professor of Radiation Oncology leading an RNAi/miRNA research lab; its bioinformatics tools (miRDB, WU-CRISPR) serve biological questions, so computing is incidental (owner best-judgement call 2026-11-29, as Gary Stormo); fix of an independent audit failure.",
       "cs_basis": {
         "dblp": [
           "https://dblp.org/pid/27/5665-6"
@@ -15274,7 +15274,24 @@
           }
         ]
       },
-      "faculty_evidence": [],
+      "faculty_evidence": [
+        {
+          "url": "https://web.archive.org/web/20190207122720id_/https://radonc.wustl.edu/people/xiaowei-wang-phd/",
+          "sha256": "80eb5599dd165d944be99e2887ad72d5f700fa012ac959f03306a12eb88c5549",
+          "observed": "20190207122720",
+          "quote": "Xiaowei Wang, PhD, is an associate professor of radiation oncology",
+          "kind": "official_academic_role",
+          "store": "scratch/seu-stage2-1128/washu/store.sqlite"
+        },
+        {
+          "url": "https://web.archive.org/web/20190207122720id_/https://radonc.wustl.edu/people/xiaowei-wang-phd/",
+          "sha256": "80eb5599dd165d944be99e2887ad72d5f700fa012ac959f03306a12eb88c5549",
+          "observed": "20190207122720",
+          "quote": " Wang joined Washington University to set up an RNAi research lab",
+          "kind": "research_directions",
+          "store": "scratch/seu-stage2-1128/washu/store.sqlite"
+        }
+      ],
       "years_listed": [],
       "prior_pending": {
         "reason": "no faculty evidence in the collected pages of BROWN, ECON, GEN, I2DB, MATH, OLIN, PBS, PHYS, SDS; directory coverage and pagination require review before exclusion",
@@ -15291,15 +15308,15 @@
         ]
       },
       "source_id": "https://dblp.org/pid/27/5665-6",
-      "reviewed_by": "claude-washu-stage2-worker-20261129 (applied by claude-seu-stage2-20261128)",
+      "reviewed_by": "claude-seu-stage2-20261128",
       "reviewed_on": "2026-11-29",
       "stage2": "WASHU-STAGE2-CLOSE-1129",
-      "reason_code": "identity_collision",
-      "sources_tried": [
-        "local census-faculty.json / pis.json / census-additions.json (no row)",
-        "local students.json",
-        "web search"
-      ]
+      "reason_code": "borderline_computing_incidental",
+      "prior_excluded": {
+        "reason": "UIC pharmacology record; WashU radiation-oncology R01 news (2017) mentions Xiaowei Wang but no rank/lab page was read.",
+        "reason_code": "identity_collision"
+      },
+      "audit_fix": "independent audit washu-close-20261129-59a8db58 failed row: decided from a stored capture"
     },
     {
       "name": "Yan Huang",
@@ -17644,14 +17661,31 @@
         "Xiaowei Wang"
       ],
       "source": "coverage_audit",
-      "decision": "excluded_unresolved",
-      "reason": "NOT decided absent: no stored source covers a WashU appointment of this person in the window. DBLP 27/5665-6 notes WashU School of Medicine (older records) and now University of Illinois Chicago (Pharmacology & Regenerative Medicine, Professor); the School of Medicine departments are not captured as dated listings for 2016-2026; needs a dated WashU School of Medicine faculty source",
+      "decision": "faculty_not_computing",
+      "reason": "Associate Professor of Radiation Oncology leading an RNAi/miRNA research lab; its bioinformatics tools (miRDB, WU-CRISPR) serve biological questions, so computing is incidental (owner best-judgement call 2026-11-29, as Gary Stormo); fix of an independent audit failure.",
       "cs_basis": {
         "openalex": [
           "https://openalex.org/A5100460487"
         ]
       },
-      "faculty_evidence": [],
+      "faculty_evidence": [
+        {
+          "url": "https://web.archive.org/web/20190207122720id_/https://radonc.wustl.edu/people/xiaowei-wang-phd/",
+          "sha256": "80eb5599dd165d944be99e2887ad72d5f700fa012ac959f03306a12eb88c5549",
+          "observed": "20190207122720",
+          "quote": "Xiaowei Wang, PhD, is an associate professor of radiation oncology",
+          "kind": "official_academic_role",
+          "store": "scratch/seu-stage2-1128/washu/store.sqlite"
+        },
+        {
+          "url": "https://web.archive.org/web/20190207122720id_/https://radonc.wustl.edu/people/xiaowei-wang-phd/",
+          "sha256": "80eb5599dd165d944be99e2887ad72d5f700fa012ac959f03306a12eb88c5549",
+          "observed": "20190207122720",
+          "quote": " Wang joined Washington University to set up an RNAi research lab",
+          "kind": "research_directions",
+          "store": "scratch/seu-stage2-1128/washu/store.sqlite"
+        }
+      ],
       "years_listed": [],
       "units_searched": [
         "CSE",
@@ -17660,13 +17694,14 @@
         "I2DB",
         "Pathology & Immunology (SOM profiles)"
       ],
-      "reason_code": "no_source_covers_window",
-      "sources_tried": [
-        "DBLP dump dblp-2026-09-01.xml.gz",
-        "OpenAlex sweep A5100460487",
-        "chicago.medicine.uic.edu pharmacology profile (web search 2026-11-18)",
-        "washu CSE/ESE/BME listings 2016-2026"
-      ]
+      "reason_code": "borderline_computing_incidental",
+      "prior_excluded": {
+        "reason": "NOT decided absent: no stored source covers a WashU appointment of this person in the window. DBLP 27/5665-6 notes WashU School of Medicine (older records) and now University of Illinois Chicago (Pharmacology & Regenerative Medicine, Professor); the School of Medicine departments are not captured as dated listings for 2016-2026; needs a dated WashU School of Medicine faculty source",
+        "reason_code": "no_source_covers_window"
+      },
+      "reviewed_by": "claude-seu-stage2-20261128",
+      "reviewed_on": "2026-11-29",
+      "audit_fix": "independent audit washu-close-20261129-59a8db58 failed row: decided from a stored capture"
     },
     {
       "name": "Jiaming Liu 0001",
@@ -17768,8 +17803,8 @@
       "name": "Aris Sotiras",
       "aliases": [],
       "source": "openalex_rule",
-      "decision": "excluded_unresolved",
-      "reason": "NOT decided absent: courtesy listing 'Affiliate, Radiology' (ESE/BME directory); computing test passes (OpenAlex 36 of 155 school works DBLP-indexed, share 0.232) but no stored source states his home-unit professor rank (Mallinckrodt Institute of Radiology profile paths tried 404 on 2026-11-18); under the courtesy-with-home-rank rule he counts once a dated Radiology profile gives the rank",
+      "decision": "accepted",
+      "reason": "Assistant Professor of Radiology (Mallinckrodt Institute) leading his own lab that develops computational/ML methods for imaging data; fix of an independent audit failure.",
       "cs_basis": {
         "openalex": [
           "https://openalex.org/A5002543602"
@@ -17777,7 +17812,32 @@
         "dblp_window": 36,
         "school_works": 155
       },
-      "faculty_evidence": [],
+      "faculty_evidence": [
+        {
+          "url": "https://web.archive.org/web/20250319215839id_/https://www.mir.wustl.edu/employees/aristeidis-sotiras/",
+          "sha256": "1e9d7c7b5ec0d5d7c7f57bdb7bbfaac5ac752bf4be1aa541eabaccdbefe93bcd",
+          "observed": "20250319215839",
+          "quote": "Aristeidis Sotiras, PhD Assistant Professor of Radiology Assistant Professor, Institute for Informatics Research Centers: Computational ",
+          "kind": "official_academic_role",
+          "store": "scratch/seu-stage2-1128/washu/store.sqlite"
+        },
+        {
+          "url": "https://web.archive.org/web/20250319215839id_/https://www.mir.wustl.edu/employees/aristeidis-sotiras/",
+          "sha256": "1e9d7c7b5ec0d5d7c7f57bdb7bbfaac5ac752bf4be1aa541eabaccdbefe93bcd",
+          "observed": "20250319215839",
+          "quote": "Lab: Sotiras Lab",
+          "kind": "official_academic_PI_role",
+          "store": "scratch/seu-stage2-1128/washu/store.sqlite"
+        },
+        {
+          "url": "https://web.archive.org/web/20250319215839id_/https://www.mir.wustl.edu/employees/aristeidis-sotiras/",
+          "sha256": "1e9d7c7b5ec0d5d7c7f57bdb7bbfaac5ac752bf4be1aa541eabaccdbefe93bcd",
+          "observed": "20250319215839",
+          "quote": " The lab develops novel computational methods to extract information from imaging data and delineate patterns in large heterogeneous data sets",
+          "kind": "computing_object_or_method",
+          "store": "scratch/seu-stage2-1128/washu/store.sqlite"
+        }
+      ],
       "years_listed": [
         2026
       ],
@@ -17788,12 +17848,14 @@
         "I2DB",
         "Pathology & Immunology (SOM profiles)"
       ],
-      "reason_code": "no_source_covers_window",
-      "sources_tried": [
-        "ESE/BME directory listing",
-        "mir.wustl.edu/employees/aristeidis-sotiras (404)",
-        "mir.wustl.edu/employees/aris-sotiras (404)"
-      ]
+      "prior_excluded": {
+        "reason": "NOT decided absent: courtesy listing 'Affiliate, Radiology' (ESE/BME directory); computing test passes (OpenAlex 36 of 155 school works DBLP-indexed, share 0.232) but no stored source states his home-unit professor rank (Mallinckrodt Institute of Radiology profile paths tried 404 on 2026-11-18); under the courtesy-with-home-rank rule he counts once a dated Radiology profile gives the rank",
+        "reason_code": "no_source_covers_window"
+      },
+      "unit": "Radiology",
+      "reviewed_by": "claude-seu-stage2-20261128",
+      "reviewed_on": "2026-11-29",
+      "audit_fix": "independent audit washu-close-20261129-59a8db58 failed row: accepted from a stored capture"
     },
     {
       "name": "Yuan-Chuan Tai",
