@@ -45,7 +45,10 @@ def main():
         lines = gzip.decompress(Path(native['source']['path']).read_bytes()).splitlines(keepends=True)
         line = next(x for x in lines if hashlib.sha256(x).hexdigest() == native['record_line_sha256'])
         record = json.loads(line)
-        assert F.ndoi(record['doi']) == F.ndoi(fix['catalog_doi'])
+        assert record['oa'].rsplit('/', 1)[-1] == work_id.rsplit('_oa_', 1)[-1]
+        # The exact native OpenAlex record can omit its DOI. Never borrow a
+        # byline from a DOI sibling, and reject any positive native DOI conflict.
+        assert not F.ndoi(record.get('doi')) or F.ndoi(record['doi']) == F.ndoi(fix['catalog_doi'])
         con = sqlite3.connect((store / 'catalog.sqlite').resolve().as_uri() + '?mode=ro', uri=True)
         con.row_factory = sqlite3.Row
         current = dict(con.execute('select * from works where id=?', (work_id,)).fetchone())
