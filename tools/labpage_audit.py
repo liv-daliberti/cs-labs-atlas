@@ -10,7 +10,7 @@ steps (each school; `all` runs discover -> recover -> audit)
   discover  network, run on Slurm (hierarchy/labpage-audit.slurm). For every PI lab without a lab-page record (never
             searched), with none found, or whose page was never captured: the department listing -> the PI's school
             profile -> its website/lab links; the DBLP person's homepage URLs (local dump extract); the PI's ORCID
-            researcher URLs (pub.orcid.org); earlier homepage finds and the PI's own evidence URLs; then the candidate
+            researcher URLs (orcid.org: recorded as never_contact_host while R-HOST-01 lists it, never fetched); earlier homepage finds and the PI's own evidence URLs; then the candidate
             site, its people / alumni / publications links, and up to three Wayback id_ captures (2016-2026) of each
             people or alumni page. For labs already recorded: the ORCID check, and alumni / publications links on the
             stored lab and people pages that were never captured. Every place checked is recorded with its date and
@@ -1616,7 +1616,14 @@ def discover_lab(kit, school, p, ctx, full=True, history=False, first_stop=True)
     orcid_mark, orcid_deferred = 0, False
 
     def orcid_step():
-        # the live ORCID record's researcher URLs (a cached fetch when the record was read before)
+        # the live ORCID record's researcher URLs (a cached fetch when the record was read before). orcid.org is a never-contact host
+        # (R-HOST-01, school_hosts.NEVER_CONTACT): while it is, the step records the check and fetches nothing (2026-11-29)
+        if not orcid_fetch_allowed():
+            for o in (p.get('orcid') or [])[:2]:
+                add('orcid_researcher_urls', f'https://orcid.org/{o}/person.json', 'never_contact_host')
+            if not p.get('orcid'):
+                add('orcid_researcher_urls', None, 'no_orcid')
+            return
         for o in (p.get('orcid') or [])[:2]:
             u = f'https://orcid.org/{o}/person.json'
             r = kit.fetch(u, headers={'Accept': 'application/json'})
@@ -2067,6 +2074,13 @@ def without_wired_additions(students, school, wired=None):
             keep.append(r)
         out[pi] = keep
     return out
+
+
+def orcid_fetch_allowed():
+    """False while orcid.org is on the R-HOST-01 never-contact list (school_hosts.NEVER_CONTACT): discover then records the ORCID step as
+    'never_contact_host' instead of requesting https://orcid.org/<id>/person.json."""
+    from school_hosts import NEVER_CONTACT   # imported here: school_hosts pulls in the network helpers
+    return not ({'orcid.org', 'pub.orcid.org'} & set(NEVER_CONTACT))
 
 
 def load_ctx(school, kit=None, plan=True):
