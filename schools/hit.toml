@@ -517,3 +517,11 @@ host = "www.ncbi.nlm.nih.gov"
 use = "none"
 purpose = "Old NIH identifier-conversion endpoint returned HTTP301 to its exact official pmc.ncbi.nlm.nih.gov/tools/idconv/api/v1/articles/ successor. Original response retained; destination separately policy-checked."
 probe = "https://www.ncbi.nlm.nih.gov/pmc/utils/idconv/v1.0/?ids=10.3390%2Fs18072081%2C10.3390%2Fs18113896%2C10.3390%2Fs24030835&format=json"
+
+[[hosts]]
+host = "iiirc.hitsz.edu.cn"
+use = "none"
+purpose = "Independent census exclusion audit: exact native Chao-Ho Chen faculty URL. HTTP-origin robots check timed out through bounded retries on 2026-11-29 UTC; policy unknown, no faculty page or redirect fetched. Retained unresolved source lead, never absence evidence."
+probe = "http://iiirc.hitsz.edu.cn/en/Faculty/Chen%20Zhaohe.htm"
+http_origin = true
+min_delay = 3.2

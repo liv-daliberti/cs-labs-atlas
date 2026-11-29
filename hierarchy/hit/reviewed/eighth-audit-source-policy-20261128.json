@@ -1,0 +1,54 @@
+{
+ "initial_precontact_registration": {
+  "registered_at": "2026-11-29T01:47:36.561110+00:00",
+  "host": "iiirc.hitsz.edu.cn",
+  "charter_path": "/n/fs/resemble/homogenizing-science/scratch/hit-stage2-1128/eighth-audit-policy/hit.toml",
+  "charter_sha256": "5979e1cdf7112615242c915595a8138b0317dcdd493373cf8ae78fb386f65bf1",
+  "frozen_worker_charter_unchanged": true,
+  "purpose": "Exact native school-owned faculty source, primary role and in-window appointment only. Separate audit policy copy preserves frozen worker data; final host disposition will be merged after endseal.",
+  "redirect_policy": "No unregistered destination contact; no challenge/robots bypass. DNS/refusal is an unresolved lead, not absence."
+ },
+ "network_result": {
+  "url": "http://iiirc.hitsz.edu.cn/en/Faculty/Chen%20Zhaohe.htm",
+  "started_utc": "2026-11-29T01:48:25Z",
+  "completed_utc": "2026-11-29T01:51:26Z",
+  "returned": null,
+  "policy_file": "/n/fs/resemble/homogenizing-science/scratch/hit-stage2-1128/eighth-audit-policy/hit.toml",
+  "policy_sha256": "5979e1cdf7112615242c915595a8138b0317dcdd493373cf8ae78fb386f65bf1",
+  "robots": [
+   {
+    "host": "http://iiirc.hitsz.edu.cn",
+    "fetched_at": "2026-11-28T20:51:26",
+    "status": -1,
+    "body": "ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='iiirc.hitsz.edu.cn', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPConnection(host='iiirc.hitsz.edu.cn', port=80) at 0x7f0618451340>, 'Connection to iiirc.hitsz.edu.cn timed out. (connect timeout=30)'))"
+   }
+  ],
+  "blocked": []
+ },
+ "final_use": "none",
+ "final_disposition_recorded_at": "2026-11-29T01:56:46.226454+00:00",
+ "final_worker_charter_sha256": "b587ae249654081fecfb6cfb666e3069a5276eb8dca7e525c736b34c69833bf3",
+ "actual_robot_cache_row_imported": {
+  "host": "http://iiirc.hitsz.edu.cn",
+  "fetched_at": "2026-11-28T20:51:26",
+  "status": -1,
+  "body": "ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='iiirc.hitsz.edu.cn', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPConnection(host='iiirc.hitsz.edu.cn', port=80) at 0x7f0618451340>, 'Connection to iiirc.hitsz.edu.cn timed out. (connect timeout=30)'))"
+ },
+ "ordinary_faculty_fetches": 0,
+ "candidate_scope": "Chao-Ho Chen remains unresolved; failed policy lookup is not evidence of absence.",
+ "ordinary_native_host_recheck": {
+  "host": "iiirc.hitsz.edu.cn",
+  "use": "none",
+  "purpose": "Independent census exclusion audit: exact native Chao-Ho Chen faculty URL. HTTP-origin robots check timed out through bounded retries on 2026-11-29 UTC; policy unknown, no faculty page or redirect fetched. Retained unresolved source lead, never absence evidence.",
+  "robots": "unreachable",
+  "robots_status": -1,
+  "crawl_delay": 2.0,
+  "probe": "http://iiirc.hitsz.edu.cn/en/Faculty/Chen%20Zhaohe.htm",
+  "probe_result": "disallowed",
+  "blocked": null,
+  "consistent": true,
+  "problems": [],
+  "checked_at": "2026-11-28T21:00:11"
+ },
+ "negative_cache_behavior": "Native school_web deliberately retries status -1; the ordinary native host check therefore made a second bounded exact HTTP-origin robots attempt. Policy remains unknown and use=none; no faculty page or redirect fetched. No status was synthesized."
+}

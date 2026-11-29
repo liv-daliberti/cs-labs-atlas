@@ -7,8 +7,8 @@
   "HOME"
  ],
  "counts": {
-  "accepted": 1419,
-  "excluded_unresolved": 968,
+  "accepted": 1420,
+  "excluded_unresolved": 967,
   "faculty_no_pi_evidence": 17,
   "excluded_scope": 10
  },
@@ -172229,78 +172229,206 @@
    "cs_basis": {
     "openalex": [
      "https://openalex.org/A5056043882"
-    ]
+    ],
+    "oa_works": 64,
+    "oa_dblp_works": 38,
+    "oa_cs_share": 0.594,
+    "scope_evidence": {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=290&versionId=onlineVersion",
+     "sha256": "2567bfe67355472fed620b594383e97908e7a233381c0d323a2b1151589e60ad",
+     "observed": "2026-11-28T12:55:21",
+     "quote": "郑天骄： 副教授 ，硕导。 研究方向：外骨骼机器人。",
+     "primary_owner": "赵杰",
+     "primary_owner_profile_id": "290"
+    }
    },
    "reviewed_by": "codex-hit-stage2-20261128",
    "reviewed_on": "2026-11-28",
-   "decision": "excluded_unresolved",
-   "reason_code": "no_source_covers_window",
-   "reason": "Exact candidate https://openalex.org/A5056043882 remains unresolved as a specific computing PI for HIT in 2016–2026. The completed literal-name public-directory comparison found no primary profile binding for this exact provider identity. Coverage of historical and cross-campus appointments remains incomplete. This is unresolved evidence, never proven absence or a finding that the person is not faculty.",
-   "sources_tried": [
+   "decision": "accepted",
+   "reason": "Three current primary HIT Robotics team rosters explicitly name this person as associate professor and own masters supervisor. Distinctive exoskeleton research and retained native full-name/team bibliography establish census identity. Admit2026only; no personal-profile or paper-author anchor is inferred.",
+   "canonical_person": "郑天骄",
+   "faculty_evidence": [
     {
-     "source": "local_candidate_record",
-     "source_id": "https://openalex.org/A5056043882",
-     "source_kind": "openalex_rule",
-     "affiliations": [],
-     "dblp_window": null
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1277&versionId=onlineVersion",
+     "sha256": "69941fc36377cddcfb2b3d4267aaca0b7cdc62e63b9dea41c9d9d2316750bb29",
+     "observed": "2026-11-28T13:36:10",
+     "quote": "郑天骄，副教授，硕士生导师",
+     "primary_owner": "金弘哲",
+     "primary_owner_profile_id": "1277",
+     "kind": "official_team_roster:HOME",
+     "rank": "ladder",
+     "rank_as_listed": "郑天骄，副教授，硕士生导师"
     },
     {
-     "source": "dated_faculty_census_and_reviewed_additions",
-     "paths": [
-      "/n/fs/resemble/homogenizing-science/schools/hit/derived/census-faculty.json",
-      "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/census-additions.json"
-     ],
-     "result": "No exact reviewed candidate-ID to admitted-person link"
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=290&versionId=onlineVersion",
+     "sha256": "2567bfe67355472fed620b594383e97908e7a233381c0d323a2b1151589e60ad",
+     "observed": "2026-11-28T12:55:21",
+     "quote": "郑天骄： 副教授 ，硕导。 研究方向：外骨骼机器人。",
+     "primary_owner": "赵杰",
+     "primary_owner_profile_id": "290"
     },
     {
-     "source": "existing_pi_identity_bindings",
-     "path": "/n/fs/resemble/homogenizing-science/schools/hit/reviewed/identity-bindings-school.json",
-     "result": "No unique admitted PI anchor for this source ID",
-     "same_name_pis": []
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1277&versionId=onlineVersion",
+     "sha256": "69941fc36377cddcfb2b3d4267aaca0b7cdc62e63b9dea41c9d9d2316750bb29",
+     "observed": "2026-11-28T13:36:10",
+     "quote": "郑天骄，副教授，硕士生导师",
+     "primary_owner": "金弘哲",
+     "primary_owner_profile_id": "1277"
     },
     {
-     "source": "stored_official_profiles_and_rosters",
-     "page_count": 251,
-     "manifest_sha256": "6a9b8fdf1cc418473f719018c17a8e3afd056cc4a61a16d738d6fad6fb039409",
-     "result": "Cached source pool searched; rank/PI identity for this particular source ID not established; incomplete source coverage remains"
-    },
-    {
-     "source": "completed_public_HIT_directory_and_primary_profile_comparison",
-     "directory_url": "https://homepage.hit.edu.cn/hompage/findTeachersByName.do?userChina=&deptId=&userTitle=&userName=&orderByCause=u.modify_time+desc",
-     "directory_sha256": "20d4bb4af67e9ae8b00d990e0a60101a550e712ac1c9ab169004fa10bae1a3a3",
-     "directory_rows": 4891,
-     "profile_queue_sha256": "8f6939ceffa76fe0f09423e3955ea2e301c983854d16272743fd92620897b63c",
-     "profile_manifest_sha256": "b78f62a2d92c500ff3c77203746df0af5488ecd0520d572a452204bbfb90582e",
-     "matched_profiles": [],
-     "independently_admitted_physical_matches": [],
-     "completed": true
-    },
-    {
-     "source": "complete_primary_header_and_native_lifetime_class_rework_20261128",
-     "profile_identity_lead_accounts": [],
-     "supplemental_headers": [],
-     "header_manifest_sha256": "d01a60b16a1b15521fc5a59c9000cbd9ef6e7782e62ec84e51c6162fcdad3315",
-     "native_all_lifetime_inventory_sha256": "e64be051ed4b6ce814ee08b52a1d02dbc490e21e084010d5c341dffa0526a034",
-     "interpretation": "Completed source-class comparison preserves this exact unresolved identity unless retained specific primary evidence establishes admission. Missing or ambiguous author binding is not faculty absence."
-    },
-    {
-     "source": "completed_contextual_primary_census_class_rework7",
-     "role_lead_accounts": 557,
-     "ownname_eligible_pairs": 81,
-     "primary_profile_bodies": 1384,
-     "native_title_patterns": 4422,
-     "primary_citation_index_sha256": "c19cbb42caa40f73c258326782dcfa9ef6982e7a4f8841cf3d564697f0d80a41",
-     "root_source_judgments_sha256": "86e56e9a3275802925f954dac80c55d505ee6835f709a8ed6ae077a4b9f62552",
-     "orthographic_queue_sha256": "9335f95c4d327316a0bfb3d4d0e8f627d3c6d774d16dd19d775dcd10443af2d9",
-     "interpretation": "Reviewed faculty role, named team/advisees, own journal-year signatures, specific units/career and full primary colleague bibliography; no arbitrary owned-title minimum. Exact unresolved records remain held, never faculty absences."
-    },
-    {
-     "source": "corrected_display_suffix_diagnostic8",
-     "interpretation": "Full bounded name/citation diagnostic; individual root review of117cases prioritized by source-role/unit, career, named collaborator and primary contexts. Other228 exact IDs remain explicitly unresolved with followup, not manually adjudicated absences. No title-count threshold for PI admission.",
-     "new_followup": "Continue exact primary identity, faculty rank, unit and window research; unresolved remains a hold, never absence.",
-     "diagnostic_sha256": "9fe2e68d7083b1e9ff8e97fb636f5825eb0ac0dfa770e73f8d5ede8d5668c675"
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1206&versionId=onlineVersion",
+     "sha256": "c3f8b0c397fd78a02bd85f0dd3224f783b87127db2d9f22ca950cc2436cbb4a6",
+     "observed": "2026-11-28T14:09:59",
+     "quote": "郑天骄 ： 副教授，硕导。研究方向：外肢体机器人技术。",
+     "primary_owner": "樊继壮",
+     "primary_owner_profile_id": "1206"
     }
-   ]
+   ],
+   "pi_basis": {
+    "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1277&versionId=onlineVersion",
+    "sha256": "69941fc36377cddcfb2b3d4267aaca0b7cdc62e63b9dea41c9d9d2316750bb29",
+    "observed": "2026-11-28T13:36:10",
+    "quote": "郑天骄，副教授，硕士生导师",
+    "primary_owner": "金弘哲",
+    "primary_owner_profile_id": "1277",
+    "kind": "own_group",
+    "role": "郑天骄，副教授，硕士生导师",
+    "home_unit": "机电工程学院机器人研究所",
+    "why": "Named own formal masters supervision; no doctoral supervision inferred."
+   },
+   "years_listed": [
+    2026
+   ],
+   "identity_review": {
+    "kind": "independently_confirmed_named_team_roster_census_repair",
+    "candidate_source_id": "https://openalex.org/A5056043882",
+    "actual_name": "郑天骄",
+    "primary_own_role_evidence": [
+     {
+      "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=290&versionId=onlineVersion",
+      "sha256": "2567bfe67355472fed620b594383e97908e7a233381c0d323a2b1151589e60ad",
+      "observed": "2026-11-28T12:55:21",
+      "quote": "郑天骄： 副教授 ，硕导。 研究方向：外骨骼机器人。",
+      "primary_owner": "赵杰",
+      "primary_owner_profile_id": "290"
+     },
+     {
+      "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1277&versionId=onlineVersion",
+      "sha256": "69941fc36377cddcfb2b3d4267aaca0b7cdc62e63b9dea41c9d9d2316750bb29",
+      "observed": "2026-11-28T13:36:10",
+      "quote": "郑天骄，副教授，硕士生导师",
+      "primary_owner": "金弘哲",
+      "primary_owner_profile_id": "1277"
+     },
+     {
+      "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1206&versionId=onlineVersion",
+      "sha256": "c3f8b0c397fd78a02bd85f0dd3224f783b87127db2d9f22ca950cc2436cbb4a6",
+      "observed": "2026-11-28T14:09:59",
+      "quote": "郑天骄 ： 副教授，硕导。研究方向：外肢体机器人技术。",
+      "primary_owner": "樊继壮",
+      "primary_owner_profile_id": "1206"
+     }
+    ],
+    "computing_rule": {
+     "exact_id": "https://openalex.org/A5056043882",
+     "school_works": 64,
+     "DBLP_indexed_school_works": 38,
+     "share": 0.594,
+     "window": [
+      2018,
+      2026
+     ],
+     "method_scope": "Exoskeleton and wearable/supernumerary-limb robot control, design and coordination; computing methods, not digital-society research object."
+    },
+    "bibliographic_identity_witnesses": [
+     {
+      "primary_source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=885&versionId=onlineVersion",
+       "sha256": "f2d39c719a39434f97535c292c8a6fc5a0d6835ae76299b57609ed69a634cc48",
+       "observed": "2026-11-28T14:30:47",
+       "quote": "ADF/GASF-HOG:feature extraction methods for hand movement classification from surface electromyography. J Neural Eng. 2020;17. Wang TS, Zhu YH , Zheng TJ, Sui DB, Zhao SK, Zhao J. PALExo: A Parallel Actuated Lower Limb Exoskeleton for High-Load Carrying. Ieee Access. 2020;8:67250-62. Liu YB, Wei RP, Dong HJ, Zhu YH , Zhao J. A Designation of Modular Mobile Reconfigurable Platform System. J Mech Med Biol. 2020;20. Fan JZ, Xu T, Fang QQ, Zhao J, Zhu YH . A Novel Style De"
+      },
+      "native_work": {
+       "id": "https://openalex.org/W3015411601",
+       "doi": "https://doi.org/10.1109/access.2020.2986357",
+       "title": "PALExo: A Parallel Actuated Lower Limb Exoskeleton for High-Load Carrying",
+       "year": 2020,
+       "byline": [
+        "Tianshuo Wang",
+        "Yanhe Zhu",
+        "Tianjiao Zheng",
+        "Dongbao Sui",
+        "Sikai Zhao",
+        "Jie Zhao"
+       ],
+       "target_raw_affiliations": [
+        "State Key Laboratory of Robotics and System, Harbin Institute of Technology, Harbin, China"
+       ]
+      },
+      "interpretation": "Census identity context only. Abbreviated primary byline is not a new paper attribution or provider anchor; exact native dates and primary citation year are retained separately."
+     },
+     {
+      "primary_source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=885&versionId=onlineVersion",
+       "sha256": "f2d39c719a39434f97535c292c8a6fc5a0d6835ae76299b57609ed69a634cc48",
+       "observed": "2026-11-28T14:30:47",
+       "quote": " Zheng TJ, Zhao CW, Zhu YH . Modular Robotic Limbs for Astronaut Activities Assistance. Sensors-Basel. 2021;21. Zhang ZW, Fan JZ, Jin HZ, Zheng TJ, Zhao SK, Ma S, Zhao J, Zhu YH . Active knee joint exoskeleton for stair ascent augmentation. Sci China Inform Sci. 2021;64. Xiao FY, Gu L, Ma WZ, Zhu YH , Zhang Z, Wang Y. Real time motion intention recognition method with limited number of surface electromyography sensors for A 7-DOF hand/wrist rehabilitation"
+      },
+      "native_work": {
+       "id": "https://openalex.org/W3081652897",
+       "doi": "https://doi.org/10.1007/s11432-018-9767-6",
+       "title": "Active knee joint exoskeleton for stair ascent augmentation",
+       "year": 2020,
+       "byline": [
+        "Zongwei Zhang",
+        "Jizhuang Fan",
+        "Hongzhe Jin",
+        "Tianjiao Zheng",
+        "Sikai Zhao",
+        "Shun Ma",
+        "Jie Zhao",
+        "Yanhe Zhu"
+       ],
+       "target_raw_affiliations": [
+        "State Key Laboratory of Robotics and Systems, Harbin, 150080, China"
+       ]
+      },
+      "interpretation": "Census identity context only. Abbreviated primary byline is not a new paper attribution or provider anchor; exact native dates and primary citation year are retained separately."
+     },
+     {
+      "primary_source": {
+       "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=885&versionId=onlineVersion",
+       "sha256": "f2d39c719a39434f97535c292c8a6fc5a0d6835ae76299b57609ed69a634cc48",
+       "observed": "2026-11-28T14:30:47",
+       "quote": "ion and Deformation of a Magnetic Soft Robot: Modeling, Control, and Experiments. Ieee T Ind Electron. 2021;68:5078-87. Zhang ZW, Li CL, Zheng TJ, Li HW, Zhao SK, Zhao J, Zhu YH . Tripping Avoidance Lower Extremity Exoskeleton Based on Virtual Potential Field for Elderly People. Sensors-Basel. 2020;20. Zhang H, Jin HZ, Ge MD, Zhu YH , Zhao J. Real-Time Joint Angular-Acceleration Planning for Vision-Based Kinematically Redundant Manipulator in Dynamic Environment. Ieee Access. 2020;8:110796-809"
+      },
+      "native_work": {
+       "id": "https://openalex.org/W3093197436",
+       "doi": "https://doi.org/10.3390/s20205844",
+       "title": "Tripping Avoidance Lower Extremity Exoskeleton Based on Virtual Potential Field for Elderly People",
+       "year": 2020,
+       "byline": [
+        "Zongwei Zhang",
+        "Changle Li",
+        "Tianjiao Zheng",
+        "Hongwu Li",
+        "Sikai Zhao",
+        "Jie Zhao",
+        "Yanhe Zhu"
+       ],
+       "target_raw_affiliations": [
+        "State Key Laboratory of Robotics and Systems, Harbin Institute of Technology, Harbin 150001, China"
+       ]
+      },
+      "interpretation": "Census identity context only. Abbreviated primary byline is not a new paper attribution or provider anchor; exact native dates and primary citation year are retained separately."
+     }
+    ],
+    "identity_judgment": "The exact full name in three named Robotics Institute team rosters, specific exoskeleton research, and 63 of 64 original works coauthored with Yanhe Zhu / 58 with Jie Zhao; twelve exact titles on Zhu Yanhe’s retained primary bibliography and further Zhao Jie/Xu Tian citations. The named supervision is THIS person’s role; no team quota is attributed.",
+    "scope_and_window_limit": "2026 current named associate professor and own master-supervisor responsibility; no inferred earlier years. No personal profile URL, DBLP anchor, ORCID anchor or student linkage is assigned by this review.",
+    "new_author_anchor_admitted": false,
+    "original_draw_sha256": "5cd0d4be209120dfac1dfc33b7e07a825957351d5b086837b5a4805fbc5e1126",
+    "original_worker_commit": "ee488e14022e8f325ddff38f3ce9bee1da1a8f70"
+   }
   },
   {
    "name": "Guopu Zhu",
