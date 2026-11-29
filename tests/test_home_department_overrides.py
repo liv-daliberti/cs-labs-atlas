@@ -181,6 +181,41 @@ def test_sourced_correction_does_not_turn_a_disproved_home_into_an_appointment()
     assert apply_reviewed_homes(result, {'A Person': decision}, lambda h: h) == once
 
 
+def test_reviewed_secondary_category_correction_keeps_actual_joint_units_and_history():
+    label = 'Registrar faculty directory'
+    rows = [dict(name='A Person', home_department='Computer Science', also=[label, 'Physics'])]
+    removal = dict(home_department=label, why='This is the source document category, not an academic appointment.',
+                   evidence=_ev('A Person, Professor of Computer Science and Mathematics'))
+    decision = dict(home_department='Computer Science', home_department_evidence=_ev('A Person, Professor'),
+                    primary_unresolved=['Computer Science', 'Mathematics'], also_home_departments=['Physics'],
+                    superseded_also_home_departments=[removal])
+    result = apply_reviewed_homes(rows, {'A Person': decision}, lambda h: h)
+    assert result[0]['also'] == ['Mathematics', 'Physics']
+    assert result[0]['primary_unresolved'] == ['Computer Science', 'Mathematics']
+    assert result[0]['superseded_also_home_departments'] == [removal]
+    once = copy.deepcopy(result)
+    assert apply_reviewed_homes(result, {'A Person': decision}, lambda h: h) == once
+
+
+@pytest.mark.parametrize('proof', [None, [], [dict(url='https://example.edu/faculty', quote='A Person')]])
+def test_secondary_removal_requires_source_bound_evidence(proof):
+    decision = dict(home_department='Computer Science', home_department_evidence=_ev('A Person, Professor'),
+                    superseded_also_home_departments=[dict(home_department='Registrar directory',
+                        why='Document category, not appointment.', evidence=proof)])
+    with pytest.raises(SystemExit, match='sourced evidence'):
+        apply_reviewed_homes([dict(name='A Person')], {'A Person': decision}, lambda h: h)
+
+
+@pytest.mark.parametrize('unit', ['Computer Science', 'Mathematics', 'Physics'])
+def test_secondary_correction_cannot_hide_a_retained_home_joint_or_courtesy_appointment(unit):
+    decision = dict(home_department='Computer Science', home_department_evidence=_ev('A Person, Professor'),
+                    primary_unresolved=['Computer Science', 'Mathematics'], also_home_departments=['Physics'],
+                    superseded_also_home_departments=[dict(home_department=unit, why='Claimed inference correction.',
+                        evidence=_ev('A Person, Professor'))])
+    with pytest.raises(SystemExit, match='retained appointment'):
+        apply_reviewed_homes([dict(name='A Person')], {'A Person': decision}, lambda h: h)
+
+
 @pytest.mark.parametrize('change, message', [
     ({'why_superseded_home_department': ''}, 'researched reason'),
     ({'superseded_home_department': True}, 'requires a unit'),

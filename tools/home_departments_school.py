@@ -244,6 +244,29 @@ def apply_reviewed_homes(rows, overrides, normalize):
             else:
                 row.pop('home_selection_basis', None)
             row.pop('primary_unresolved', None)
+        # A document/category label can have been retained by the old inference
+        # as an affiliation. Correct only explicit, sourced reviewed removals;
+        # never silently discard an unknown unit or a declared appointment.
+        removals = decision.get('superseded_also_home_departments', [])
+        if not isinstance(removals, list):
+            raise SystemExit(f"{row['name']}: superseded_also_home_departments requires a list")
+        protected = {normalize(u) for u in [home] + list(decision.get('also_home_departments') or [])
+                     + list(row.get('primary_unresolved') or [])}
+        for removal in removals:
+            if not isinstance(removal, dict):
+                raise SystemExit(f"{row['name']}: secondary correction requires a unit, researched reason and sourced evidence")
+            unit, why, proof = removal.get('home_department'), removal.get('why'), removal.get('evidence')
+            if (not isinstance(unit, str) or not unit.strip() or not isinstance(why, str) or not why.strip()
+                    or not isinstance(proof, list) or not proof or any(
+                        not isinstance(e, dict) or not e.get('url') or not str(e.get('quote') or '').strip()
+                        or not re.fullmatch(r'[0-9a-f]{64}', str(e.get('sha256') or '')) for e in proof)):
+                raise SystemExit(f"{row['name']}: secondary correction requires a unit, researched reason and sourced evidence")
+            if normalize(unit) in protected:
+                raise SystemExit(f"{row['name']}: secondary correction conflicts with a retained appointment")
+            row['also'] = [u for u in row.get('also') or [] if normalize(u) != normalize(unit)]
+            history = row.setdefault('superseded_also_home_departments', [])
+            if removal not in history:
+                history.append(dict(removal))
     return rows
 
 

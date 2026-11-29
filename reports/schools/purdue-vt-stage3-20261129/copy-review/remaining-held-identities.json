@@ -1,0 +1,2119 @@
+{
+  "kind": "independent_remaining_held_pdf_identity_recommendations_only",
+  "reviewer": "codex-purdue-campus-second-look-1129",
+  "checked_utc": "2026-11-29T17:57:34.725450+00:00",
+  "imports_or_catalog_writes": 0,
+  "prior_approved_excluded": 27,
+  "current_remaining_reviewed": 83,
+  "scope": {
+    "purdue": 61,
+    "vt": 22
+  },
+  "recommendations": {
+    "new_same_work_confirmations": 9,
+    "by_school": {
+      "purdue": 8,
+      "vt": 1
+    },
+    "unique_pdf_sha256": 9,
+    "native_paper_keys": 9,
+    "remaining_held": 74,
+    "rule_positive": 8,
+    "manual_candidate": 1,
+    "automatic_native_page1_extraction_pass": 3
+  },
+  "source_jobs": [
+    {
+      "job_id": "32641702",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:01:50",
+      "purpose": "Current83 SHA/quality/native-author extraction and bounded OCR"
+    },
+    {
+      "job_id": "32641763",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:00:13",
+      "purpose": "Rehash9candidatePDFs, full/tail text and page images for title/completeness review"
+    },
+    {
+      "job_id": "32641867",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:00:14",
+      "purpose": "Unchanged R.judge on actual OCR pages including physicalPDFpage3 after private-cell covers; no supplied arXiv mappings."
+    }
+  ],
+  "source_receipts": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/physical-review.json",
+      "sha256": "e8ac526c47e3ba26d0bb4f56557730354051293589b913dc0c12bea85d9ab7fd"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/tail-review.json",
+      "sha256": "ee4bf6c49b39beb807699d2fa55ae74da84f7ab698c4a6e384e528b9f4aed8d5"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/submission-spec.json",
+      "sha256": "d359417c00d801e19e9e22a871dd47b8d2a56a66e8700af50206674a0f17869b"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/tail-submission-spec.json",
+      "sha256": "a47521856f82e1ad6660135338e32180eba2946893ef27803b9d33cf4d65ccab"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/ocr-rule-review.json",
+      "sha256": "c663c5d8f15adb7735b1cc141e06c00b5171b3f03423a455c98c66166f4e8344"
+    }
+  ],
+  "method": "All83 current held sources rehashed, quality checked, first3pages/layout extracted. All9recommended sources received manual actual title-page/byline and last-page visual review, matched against exact native ordered first-author records. OCR aids reading; rendered original PDF pages and PDF hashes are the physical proof. No rules/thresholds changed.",
+  "native_record_line_hash_convention": "Original decompressed native JSONL row bytes INCLUDING line ending (splitlines keepends=True).",
+  "parent_apply_conditions": [
+    "Parent owns any apply. Recheck current work+matchingasset still pending, exact original PDFSHA/bytes and report receipt before changing identity. Use existing collector/catalog locking and catalog backup; update work and exact matching asset consistently.",
+    "Use existing reviewed manual identity confirmation path for OCR/coverpage/TeX cases; do not fabricate an automatic page1 verdict or make broad all-pending changes. The unchanged layout-rule pass cases still require these manual edition checks.",
+    "Preserve physical edition labels(accepted manuscript/preprint/publisher copy), license, source URL and metadata; confirming same-work identity does not claim a final typeset publisher version.",
+    "Remeasure copies through normal workflow after apply;9is a current identity-confirmation opportunity, not an already-applied coverage gain. No catalog/assets were written here.",
+    "Rule_positive means the unchanged judge passed the explicitly named actual extraction/OCR page, not that normal raw-page1 automation passed. Only3passed native physical-page1 layout extraction;5morepassed OCR (one on physicalpage3). ASMA remains manual_candidate/undecided. No rejected CQ quality was overridden."
+  ],
+  "positives": [
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W2315527922",
+      "decision": "recommend_confirm_same_work_identity",
+      "catalog_title": "Private Cell Retrieval From Data Warehouses",
+      "catalog_doi": "10.1109/tifs.2016.2527620",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/c7988cc5a524408fcf92dc53c2ac469bb21f146060cdf4938e237ba8e00f5658.pdf",
+      "source_sha256": "c7988cc5a524408fcf92dc53c2ac469bb21f146060cdf4938e237ba8e00f5658",
+      "bytes": 3996943,
+      "pages": 27,
+      "native_first_author": {
+        "source": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/purdue/derived/lab_papers.jsonl.gz",
+          "sha256": "a61a7a99076d82954f12e024c68d1df84492b5a15b1c9c93b81e91082bb4f745"
+        },
+        "record_line_sha256": "a9c8f2981b2562fd98d619ec50e0dff20da6d4ae40434166966cdc8167a46a64",
+        "first_author": "Xun Yi",
+        "first_five_authors": [
+          "Xun Yi",
+          "Russell Paulet",
+          "Elisa Bertino",
+          "Guandong Xu"
+        ],
+        "identity": {
+          "oa": "https://openalex.org/W2315527922",
+          "doi": "10.1109/tifs.2016.2527620"
+        }
+      },
+      "first_author_authoritative": true,
+      "physical_review": {
+        "physical_title": "Private Cell Retrieval from Data Warehouse",
+        "physical_first_author": "Xun Yi",
+        "edition": "Full 25-page T-IFS manuscript plus copyright wrapper and journal submission cover (27 PDF pages); submitted July2015, copyright wrapper2016. Author manuscript, not final typeset edition.",
+        "basis": "Title differs only Warehouse/Warehouses singular/plural; named article page3 and cover page2 match native ordered Yi/Paulet/Bertino/Xu authors and journal. First copyright-only page hid the title; the article itself is physically present. Final page27 explicitly completes manuscript page25/25, references and appendix.",
+        "title_pages": [
+          2,
+          3
+        ],
+        "printed_own_doi": null,
+        "closing": "Final physical page27 is manuscript page25of25 and appendix/references, not a metadata-only or truncated file."
+      },
+      "rendered_receipts": [
+        {
+          "page": 2,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/c7988cc5a524408fcf92dc53c2ac469bb21f146060cdf4938e237ba8e00f5658-page2.png",
+          "sha256": "f7b3640403586d43a6ab1443099acc6ea65ec955a1bbb7cb24e169eebc80d5b8",
+          "manually_viewed": true
+        },
+        {
+          "page": 3,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/c7988cc5a524408fcf92dc53c2ac469bb21f146060cdf4938e237ba8e00f5658-page3.png",
+          "sha256": "7f86485e75d0d4d1801622078952d8b96c265225d23a1cd2888cfc6061f286f9",
+          "manually_viewed": true
+        },
+        {
+          "page": 27,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/c7988cc5a524408fcf92dc53c2ac469bb21f146060cdf4938e237ba8e00f5658-page27.png",
+          "sha256": "90acc203348b689fac071e3e8bfe1984aedb36f8a59436c8aa7abc53a5c110b1",
+          "manually_viewed": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "c7988cc5a524408fcf92dc53c2ac469bb21f146060cdf4938e237ba8e00f5658",
+        "actual_bytes": 3996943,
+        "extractable_characters_first_three": 1317
+      },
+      "current_catalog": {
+        "work": {
+          "id": "purdue_oa_W2315527922",
+          "status": "downloaded",
+          "identity_check": "provider_link_only_review_pending",
+          "sha256": "c7988cc5a524408fcf92dc53c2ac469bb21f146060cdf4938e237ba8e00f5658",
+          "file_path": "objects/c7988cc5a524408fcf92dc53c2ac469bb21f146060cdf4938e237ba8e00f5658.pdf",
+          "title": "Private Cell Retrieval From Data Warehouses",
+          "doi": "10.1109/tifs.2016.2527620"
+        },
+        "assets": [
+          {
+            "kind": "pdf",
+            "path": "objects/c7988cc5a524408fcf92dc53c2ac469bb21f146060cdf4938e237ba8e00f5658.pdf",
+            "sha256": "c7988cc5a524408fcf92dc53c2ac469bb21f146060cdf4938e237ba8e00f5658",
+            "identity_check": "provider_link_only_review_pending",
+            "bytes": 3996943
+          }
+        ]
+      },
+      "native_paper_keys": [
+        "https://openalex.org/W2315527922"
+      ],
+      "preparation_rule_page1": [
+        "undecided",
+        {
+          "title_words_found": 0.0,
+          "first_author": "yi",
+          "author_on_page1": false,
+          "doi_on_page1": false,
+          "arxiv_stamp": null,
+          "arxiv_mapped": null,
+          "why": "not confirmed and not contradicted: title partly matched or no author / DOI to confirm it"
+        }
+      ],
+      "preparation_rule_layout": [
+        "undecided",
+        {
+          "title_words_found": 0.0,
+          "first_author": "yi",
+          "author_on_page1": false,
+          "doi_on_page1": false,
+          "arxiv_stamp": null,
+          "arxiv_mapped": null,
+          "why": "not confirmed and not contradicted: title partly matched or no author / DOI to confirm it"
+        }
+      ],
+      "currently_counted_local": false,
+      "unchanged_rule_on_ocr": {
+        "work_id": "purdue_oa_W2315527922",
+        "physical_pdf_page": 3,
+        "text_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/c7988cc5a524408fcf92dc53c2ac469bb21f146060cdf4938e237ba8e00f5658-ocr-page3.txt",
+        "verdict": "pass_title",
+        "evidence": {
+          "title_words_found": 0.8,
+          "first_author": "yi",
+          "author_on_page1": true,
+          "doi_on_page1": false
+        },
+        "mapped_arxiv": null,
+        "text_sha256": "129196d4849de5ff5e25929294eb854af6cadb9ff4b7c60a1f2a34c48c39dc0b"
+      },
+      "rule_classification": "rule_positive",
+      "positive_unchanged_rule_evidence": [
+        {
+          "extraction": "OCR_of_actual_rendered_PDF_page",
+          "physical_pdf_page": 3,
+          "verdict": "pass_title",
+          "evidence": {
+            "title_words_found": 0.8,
+            "first_author": "yi",
+            "author_on_page1": true,
+            "doi_on_page1": false
+          }
+        }
+      ],
+      "automatic_native_page1_extraction_pass": false,
+      "arxiv_mapping_supplied_to_all_new_rule_calls": null,
+      "physical_page_numbering": {
+        "article_first_pdf_page": 3,
+        "frontmatter_pdf_pages": [
+          1,
+          2
+        ],
+        "final_pdf_page": 27
+      },
+      "manual_attestation_required": "The unchanged rule passes the actual article first page, which is physicalPDFpage3 after two wrapper/cover pages. Any apply must retain this exact page number and truthful cover-fronted/OCR provenance, not claim rawPDFpage1 passed."
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W2468039943",
+      "decision": "recommend_confirm_same_work_identity",
+      "catalog_title": "The misbelief in delay scheduling",
+      "catalog_doi": "10.1145/2955193.2955203",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/7672f32bf5500c4da6d8d9787749d8a82725a9f860c12bfe8c22395f36335b83.pdf",
+      "source_sha256": "7672f32bf5500c4da6d8d9787749d8a82725a9f860c12bfe8c22395f36335b83",
+      "bytes": 863391,
+      "pages": 6,
+      "native_first_author": {
+        "source": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/purdue/derived/lab_papers.jsonl.gz",
+          "sha256": "a61a7a99076d82954f12e024c68d1df84492b5a15b1c9c93b81e91082bb4f745"
+        },
+        "record_line_sha256": "ee14a1352cae2d3a4eaac0b94bd32fce7a08e41814fe617f193d936d263b961a",
+        "first_author": "Derek Schatzlein",
+        "first_five_authors": [
+          "Derek Schatzlein",
+          "Srivatsan Ravi",
+          "Youngtae Noh",
+          "Masoud Saeida Ardekani",
+          "Patrick Eugster"
+        ],
+        "identity": {
+          "oa": "https://openalex.org/W2468039943",
+          "doi": "10.1145/2955193.2955203"
+        }
+      },
+      "first_author_authoritative": true,
+      "physical_review": {
+        "physical_title": "The Misbelief in Delay Scheduling",
+        "physical_first_author": "Derek Schatzlein",
+        "edition": "DCC2016 conference article,6pages.",
+        "basis": "Rendered first page has exact full title and native ordered author byline. Bottom prints the work own DOI10.1145/2955193.2955203 and DCC2016; first page lacks text extraction, not paper content.",
+        "title_pages": [
+          1
+        ],
+        "printed_own_doi": "10.1145/2955193.2955203",
+        "closing": "Page6 contains concluding remarks and final reference list."
+      },
+      "rendered_receipts": [
+        {
+          "page": 1,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/7672f32bf5500c4da6d8d9787749d8a82725a9f860c12bfe8c22395f36335b83-page1.png",
+          "sha256": "831805afbd67bb72d5f21b3f46dd0ca85f483ac8f8ca47b41110862388634c15",
+          "manually_viewed": true
+        },
+        {
+          "page": 6,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/7672f32bf5500c4da6d8d9787749d8a82725a9f860c12bfe8c22395f36335b83-page6.png",
+          "sha256": "5e73b615826cd286b57693c494b9a9a88bb55754582916579eef6bbf07910dd4",
+          "manually_viewed": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "7672f32bf5500c4da6d8d9787749d8a82725a9f860c12bfe8c22395f36335b83",
+        "actual_bytes": 863391,
+        "extractable_characters_first_three": 13812
+      },
+      "current_catalog": {
+        "work": {
+          "id": "purdue_oa_W2468039943",
+          "status": "downloaded",
+          "identity_check": "provider_link_only_review_pending",
+          "sha256": "7672f32bf5500c4da6d8d9787749d8a82725a9f860c12bfe8c22395f36335b83",
+          "file_path": "objects/7672f32bf5500c4da6d8d9787749d8a82725a9f860c12bfe8c22395f36335b83.pdf",
+          "title": "The misbelief in delay scheduling",
+          "doi": "10.1145/2955193.2955203"
+        },
+        "assets": [
+          {
+            "kind": "pdf",
+            "path": "objects/7672f32bf5500c4da6d8d9787749d8a82725a9f860c12bfe8c22395f36335b83.pdf",
+            "sha256": "7672f32bf5500c4da6d8d9787749d8a82725a9f860c12bfe8c22395f36335b83",
+            "identity_check": "provider_link_only_review_pending",
+            "bytes": 863391
+          }
+        ]
+      },
+      "native_paper_keys": [
+        "https://openalex.org/W2468039943"
+      ],
+      "preparation_rule_page1": [
+        "undecided",
+        {
+          "why": "no text layer on page 1"
+        }
+      ],
+      "preparation_rule_layout": [
+        "undecided",
+        {
+          "why": "no text layer on page 1"
+        }
+      ],
+      "currently_counted_local": false,
+      "unchanged_rule_on_ocr": {
+        "work_id": "purdue_oa_W2468039943",
+        "physical_pdf_page": 1,
+        "text_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/7672f32bf5500c4da6d8d9787749d8a82725a9f860c12bfe8c22395f36335b83-ocr-page1.txt",
+        "verdict": "pass_title",
+        "evidence": {
+          "title_words_found": 1.0,
+          "first_author": "schatzlein",
+          "author_on_page1": true,
+          "doi_on_page1": true
+        },
+        "mapped_arxiv": null,
+        "text_sha256": "ab5ea262d726dc0ad6c1130d3462839c06da21d23ee6a0bc935c4f7ab2f7b14c"
+      },
+      "rule_classification": "rule_positive",
+      "positive_unchanged_rule_evidence": [
+        {
+          "extraction": "OCR_of_actual_rendered_PDF_page",
+          "physical_pdf_page": 1,
+          "verdict": "pass_title",
+          "evidence": {
+            "title_words_found": 1.0,
+            "first_author": "schatzlein",
+            "author_on_page1": true,
+            "doi_on_page1": true
+          }
+        }
+      ],
+      "automatic_native_page1_extraction_pass": false,
+      "arxiv_mapping_supplied_to_all_new_rule_calls": null,
+      "physical_page_numbering": {
+        "article_first_pdf_page": 1,
+        "frontmatter_pdf_pages": [],
+        "final_pdf_page": 6
+      },
+      "manual_attestation_required": "Rule passes OCR from the actual physical first page; native raw/layout extraction did not pass. Retain OCR/raster/source hashes and truthful attestation; do not claim the ordinary raw extraction produced this pass."
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W2937108468",
+      "decision": "recommend_confirm_same_work_identity",
+      "catalog_title": "Low-Power Computer Vision: Status, Challenges, and Opportunities",
+      "catalog_doi": "10.1109/jetcas.2019.2911899",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/aa1fb81017045ef618610cd359ae71da29d737b31bcfe19e4a936241bab85fd0.pdf",
+      "source_sha256": "aa1fb81017045ef618610cd359ae71da29d737b31bcfe19e4a936241bab85fd0",
+      "bytes": 2061950,
+      "pages": 12,
+      "native_first_author": {
+        "source": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/purdue/derived/lab_papers.jsonl.gz",
+          "sha256": "a61a7a99076d82954f12e024c68d1df84492b5a15b1c9c93b81e91082bb4f745"
+        },
+        "record_line_sha256": "2cac0c263bbb8ad3d155ddefce4fc775b6e4dbc90ad377cf464a9afffae8233f",
+        "first_author": "Sergei Alyamkin",
+        "first_five_authors": [
+          "Sergei Alyamkin",
+          "Matthew Ardi",
+          "Alexander C. Berg",
+          "Achille Brighton",
+          "Bo Chen"
+        ],
+        "identity": {
+          "oa": "https://openalex.org/W2937108468",
+          "doi": "10.1109/jetcas.2019.2911899"
+        }
+      },
+      "first_author_authoritative": true,
+      "physical_review": {
+        "physical_title": "Low-Power Computer Vision: Status, Challenges, Opportunities",
+        "physical_first_author": "Sergei Alyamkin",
+        "edition": "IEEE JETCAS accepted author preprint,arXiv1904.07714v1,April2019,12pages.",
+        "basis": "Rendered full title matches all significant catalog title words; only conjunction/punctuation differ. Native first author and next authors match physical byline. Journal header and accepted-publication watermark identify the journal manuscript. Default text order fragments the title; layout extraction passes the unchanged title/author rule.",
+        "title_pages": [
+          1
+        ],
+        "printed_own_doi": null,
+        "closing": "Page12 completes references and full authors-affiliations list under the same JETCAS header."
+      },
+      "rendered_receipts": [
+        {
+          "page": 1,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/aa1fb81017045ef618610cd359ae71da29d737b31bcfe19e4a936241bab85fd0-page1.png",
+          "sha256": "7f30879437c70ac684cd770d6cb3ab16739fd523143818a231f88ff5db6cd9c0",
+          "manually_viewed": true
+        },
+        {
+          "page": 12,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/aa1fb81017045ef618610cd359ae71da29d737b31bcfe19e4a936241bab85fd0-page12.png",
+          "sha256": "83deb6abd58b9481e56386dfda357a9c9140cdbf7648144439161c208fbef10c",
+          "manually_viewed": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "aa1fb81017045ef618610cd359ae71da29d737b31bcfe19e4a936241bab85fd0",
+        "actual_bytes": 2061950,
+        "extractable_characters_first_three": 15894
+      },
+      "current_catalog": {
+        "work": {
+          "id": "purdue_oa_W2937108468",
+          "status": "downloaded",
+          "identity_check": "provider_link_only_review_pending",
+          "sha256": "aa1fb81017045ef618610cd359ae71da29d737b31bcfe19e4a936241bab85fd0",
+          "file_path": "objects/aa1fb81017045ef618610cd359ae71da29d737b31bcfe19e4a936241bab85fd0.pdf",
+          "title": "Low-Power Computer Vision: Status, Challenges, and Opportunities",
+          "doi": "10.1109/jetcas.2019.2911899"
+        },
+        "assets": [
+          {
+            "kind": "pdf",
+            "path": "objects/aa1fb81017045ef618610cd359ae71da29d737b31bcfe19e4a936241bab85fd0.pdf",
+            "sha256": "aa1fb81017045ef618610cd359ae71da29d737b31bcfe19e4a936241bab85fd0",
+            "identity_check": "provider_link_only_review_pending",
+            "bytes": 2061950
+          }
+        ]
+      },
+      "native_paper_keys": [
+        "https://openalex.org/W2937108468"
+      ],
+      "preparation_rule_page1": [
+        "undecided",
+        {
+          "title_words_found": 0.0,
+          "first_author": "alyamkin",
+          "author_on_page1": true,
+          "doi_on_page1": false,
+          "arxiv_stamp": "1904.07714",
+          "arxiv_mapped": null,
+          "why": "not confirmed and not contradicted: title partly matched or no author / DOI to confirm it"
+        }
+      ],
+      "preparation_rule_layout": [
+        "pass_title",
+        {
+          "title_words_found": 1.0,
+          "first_author": "alyamkin",
+          "author_on_page1": true,
+          "doi_on_page1": false
+        }
+      ],
+      "currently_counted_local": false,
+      "unchanged_rule_on_ocr": {
+        "work_id": "purdue_oa_W2937108468",
+        "physical_pdf_page": 1,
+        "text_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/aa1fb81017045ef618610cd359ae71da29d737b31bcfe19e4a936241bab85fd0-ocr-page1.txt",
+        "verdict": "pass_title",
+        "evidence": {
+          "title_words_found": 1.0,
+          "first_author": "alyamkin",
+          "author_on_page1": true,
+          "doi_on_page1": false
+        },
+        "mapped_arxiv": null,
+        "text_sha256": "0acfe5a50963925cd87e96f5e3f8f22f29120112c8ef6e99f15c031d89f3f13d"
+      },
+      "rule_classification": "rule_positive",
+      "positive_unchanged_rule_evidence": [
+        {
+          "extraction": "layout_page1",
+          "physical_pdf_page": 1,
+          "verdict": "pass_title",
+          "evidence": {
+            "title_words_found": 1.0,
+            "first_author": "alyamkin",
+            "author_on_page1": true,
+            "doi_on_page1": false
+          }
+        },
+        {
+          "extraction": "OCR_of_actual_rendered_PDF_page",
+          "physical_pdf_page": 1,
+          "verdict": "pass_title",
+          "evidence": {
+            "title_words_found": 1.0,
+            "first_author": "alyamkin",
+            "author_on_page1": true,
+            "doi_on_page1": false
+          }
+        }
+      ],
+      "automatic_native_page1_extraction_pass": true,
+      "arxiv_mapping_supplied_to_all_new_rule_calls": null,
+      "physical_page_numbering": {
+        "article_first_pdf_page": 1,
+        "frontmatter_pdf_pages": [],
+        "final_pdf_page": 12
+      }
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3035479291",
+      "decision": "recommend_confirm_same_work_identity",
+      "catalog_title": "Adversarial Sparsity Attacks on Deep Neural Networks.",
+      "catalog_doi": "10.48550/arxiv.2006.08020",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/4370b2740f262a74c4b6b512f5fc2d977562cb0e4c5c1e8b18e57132314513a2.pdf",
+      "source_sha256": "4370b2740f262a74c4b6b512f5fc2d977562cb0e4c5c1e8b18e57132314513a2",
+      "bytes": 2213970,
+      "pages": 12,
+      "native_first_author": {
+        "source": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/purdue/derived/lab_papers.jsonl.gz",
+          "sha256": "a61a7a99076d82954f12e024c68d1df84492b5a15b1c9c93b81e91082bb4f745"
+        },
+        "record_line_sha256": "815175415acf09a048646277e338de3cd8ee2d640885d51d7553c8035c22a68a",
+        "first_author": "Sarada Krithivasan",
+        "first_five_authors": [
+          "Sarada Krithivasan",
+          "Sanchari Sen",
+          "Anand Raghunathan"
+        ],
+        "identity": {
+          "oa": "https://openalex.org/W3035479291",
+          "doi": ""
+        }
+      },
+      "first_author_authoritative": true,
+      "physical_review": {
+        "physical_title": "Sparsity Turns Adversarial: Energy and Latency Attacks on Deep Neural Networks",
+        "physical_first_author": "Sarada Krithivasan",
+        "edition": "Same native arXiv DOI2006.08020,physical v3September2020,12pages; manuscript also describes accepted ESWEEK/TCAD publication.",
+        "basis": "The native target DOI is itself10.48550/arxiv.2006.08020 and the physical page stamps exactly arXiv2006.08020v3. The byline Krithivasan/Sen/Raghunathan matches the exact native ordered byline. The title change is bound by the target own arXiv identifier, not an external OAI DOI claim. Layout extraction also passes the unchanged rule.",
+        "title_pages": [
+          1
+        ],
+        "printed_own_doi": "arXiv:2006.08020v3",
+        "closing": "Page12 completes the paper discussion and references1–42."
+      },
+      "rendered_receipts": [
+        {
+          "page": 1,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/4370b2740f262a74c4b6b512f5fc2d977562cb0e4c5c1e8b18e57132314513a2-page1.png",
+          "sha256": "eb8d63afcbf33c3c709ec8b7f154bb7e69032d640aa1fcf52496ac3c6c26d16f",
+          "manually_viewed": true
+        },
+        {
+          "page": 12,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/4370b2740f262a74c4b6b512f5fc2d977562cb0e4c5c1e8b18e57132314513a2-page12.png",
+          "sha256": "7cf374f44a98d4efea4647268eca6bb68bb01ab6c568407567c3eb6d0a424177",
+          "manually_viewed": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "4370b2740f262a74c4b6b512f5fc2d977562cb0e4c5c1e8b18e57132314513a2",
+        "actual_bytes": 2213970,
+        "extractable_characters_first_three": 16957
+      },
+      "current_catalog": {
+        "work": {
+          "id": "purdue_oa_W3035479291",
+          "status": "downloaded",
+          "identity_check": "provider_link_only_review_pending",
+          "sha256": "4370b2740f262a74c4b6b512f5fc2d977562cb0e4c5c1e8b18e57132314513a2",
+          "file_path": "objects/4370b2740f262a74c4b6b512f5fc2d977562cb0e4c5c1e8b18e57132314513a2.pdf",
+          "title": "Adversarial Sparsity Attacks on Deep Neural Networks.",
+          "doi": "10.48550/arxiv.2006.08020"
+        },
+        "assets": [
+          {
+            "kind": "pdf",
+            "path": "objects/4370b2740f262a74c4b6b512f5fc2d977562cb0e4c5c1e8b18e57132314513a2.pdf",
+            "sha256": "4370b2740f262a74c4b6b512f5fc2d977562cb0e4c5c1e8b18e57132314513a2",
+            "identity_check": "provider_link_only_review_pending",
+            "bytes": 2213970
+          }
+        ]
+      },
+      "native_paper_keys": [
+        "https://openalex.org/W3035479291"
+      ],
+      "preparation_rule_page1": [
+        "undecided",
+        {
+          "title_words_found": 1.0,
+          "first_author": "krithivasan",
+          "author_on_page1": false,
+          "doi_on_page1": false,
+          "arxiv_stamp": "2006.08020",
+          "arxiv_mapped": null,
+          "why": "not confirmed and not contradicted: title partly matched or no author / DOI to confirm it"
+        }
+      ],
+      "preparation_rule_layout": [
+        "pass_title",
+        {
+          "title_words_found": 1.0,
+          "first_author": "krithivasan",
+          "author_on_page1": true,
+          "doi_on_page1": false
+        }
+      ],
+      "currently_counted_local": false,
+      "rule_classification": "rule_positive",
+      "positive_unchanged_rule_evidence": [
+        {
+          "extraction": "layout_page1",
+          "physical_pdf_page": 1,
+          "verdict": "pass_title",
+          "evidence": {
+            "title_words_found": 1.0,
+            "first_author": "krithivasan",
+            "author_on_page1": true,
+            "doi_on_page1": false
+          }
+        }
+      ],
+      "automatic_native_page1_extraction_pass": true,
+      "arxiv_mapping_supplied_to_all_new_rule_calls": null,
+      "physical_page_numbering": {
+        "article_first_pdf_page": 1,
+        "frontmatter_pdf_pages": [],
+        "final_pdf_page": 12
+      }
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3112520120",
+      "decision": "recommend_confirm_same_work_identity",
+      "catalog_title": "The future is big graphs",
+      "catalog_doi": "10.1145/3434642",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/25dd0e9baaaf67179857d264353401cbda22fe98520d80386d0283788e3450f9.pdf",
+      "source_sha256": "25dd0e9baaaf67179857d264353401cbda22fe98520d80386d0283788e3450f9",
+      "bytes": 5273922,
+      "pages": 10,
+      "native_first_author": {
+        "source": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/purdue/derived/lab_papers.jsonl.gz",
+          "sha256": "a61a7a99076d82954f12e024c68d1df84492b5a15b1c9c93b81e91082bb4f745"
+        },
+        "record_line_sha256": "9bd925f41b810c2c0bc192ae0d5696343ad6c19c3de9600cd17749c7b77496c8",
+        "first_author": "Sherif Sakr",
+        "first_five_authors": [
+          "Sherif Sakr",
+          "Angela Bonifati",
+          "Hannes Voigt",
+          "Alexandru Iosup",
+          "Khaled Ammar"
+        ],
+        "identity": {
+          "oa": "https://openalex.org/W3112520120",
+          "doi": "10.1145/3434642"
+        }
+      },
+      "first_author_authoritative": true,
+      "physical_review": {
+        "physical_title": "The Future Is Big Graphs: A Community View on Graph Processing Systems",
+        "physical_first_author": "Sherif Sakr",
+        "edition": "Communications of the ACM64(9),September2021,printed pages62–71,10PDFpages.",
+        "basis": "Rendered first page carries the exact target own DOI10.1145/3434642 and principal byline Sakr/Bonifati/Voigt/Iosup. Catalog title is the short main-title form. Large display typography and contributor sidebar disrupted default extraction; layout matches.",
+        "title_pages": [
+          1
+        ],
+        "printed_own_doi": "10.1145/3434642",
+        "closing": "Final printed page71 contains conclusion, references, author biographies and license."
+      },
+      "rendered_receipts": [
+        {
+          "page": 1,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/25dd0e9baaaf67179857d264353401cbda22fe98520d80386d0283788e3450f9-page1.png",
+          "sha256": "1ae6e5d9ee3420e01da5ab6c3339010c1910e78d7c2484bb28550caa91abf9c0",
+          "manually_viewed": true
+        },
+        {
+          "page": 10,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/25dd0e9baaaf67179857d264353401cbda22fe98520d80386d0283788e3450f9-page10.png",
+          "sha256": "39498e58e9a25c203eb4fd3b44d098dbf8d7a48bfc410e7f299acb1536aa5f65",
+          "manually_viewed": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "25dd0e9baaaf67179857d264353401cbda22fe98520d80386d0283788e3450f9",
+        "actual_bytes": 5273922,
+        "extractable_characters_first_three": 6439
+      },
+      "current_catalog": {
+        "work": {
+          "id": "purdue_oa_W3112520120",
+          "status": "downloaded",
+          "identity_check": "provider_link_only_review_pending",
+          "sha256": "25dd0e9baaaf67179857d264353401cbda22fe98520d80386d0283788e3450f9",
+          "file_path": "objects/25dd0e9baaaf67179857d264353401cbda22fe98520d80386d0283788e3450f9.pdf",
+          "title": "The future is big graphs",
+          "doi": "10.1145/3434642"
+        },
+        "assets": [
+          {
+            "kind": "pdf",
+            "path": "objects/25dd0e9baaaf67179857d264353401cbda22fe98520d80386d0283788e3450f9.pdf",
+            "sha256": "25dd0e9baaaf67179857d264353401cbda22fe98520d80386d0283788e3450f9",
+            "identity_check": "provider_link_only_review_pending",
+            "bytes": 5273922
+          }
+        ]
+      },
+      "native_paper_keys": [
+        "https://openalex.org/W3112520120"
+      ],
+      "preparation_rule_page1": [
+        "undecided",
+        {
+          "title_words_found": 0.33,
+          "first_author": "sakr",
+          "author_on_page1": true,
+          "doi_on_page1": false,
+          "arxiv_stamp": null,
+          "arxiv_mapped": null,
+          "why": "not confirmed and not contradicted: title partly matched or no author / DOI to confirm it"
+        }
+      ],
+      "preparation_rule_layout": [
+        "pass_title",
+        {
+          "title_words_found": 1.0,
+          "first_author": "sakr",
+          "author_on_page1": true,
+          "doi_on_page1": false
+        }
+      ],
+      "currently_counted_local": false,
+      "unchanged_rule_on_ocr": {
+        "work_id": "purdue_oa_W3112520120",
+        "physical_pdf_page": 1,
+        "text_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/25dd0e9baaaf67179857d264353401cbda22fe98520d80386d0283788e3450f9-ocr-page1.txt",
+        "verdict": "undecided",
+        "evidence": {
+          "title_words_found": 0.33,
+          "first_author": "sakr",
+          "author_on_page1": true,
+          "doi_on_page1": true,
+          "arxiv_stamp": null,
+          "arxiv_mapped": null,
+          "why": "not confirmed and not contradicted: title partly matched or no author / DOI to confirm it"
+        },
+        "mapped_arxiv": null,
+        "text_sha256": "3e92040da922aa7b259b26b37a70514b6e0acf51da1f1e8afe5709e4d7fe5be8"
+      },
+      "rule_classification": "rule_positive",
+      "positive_unchanged_rule_evidence": [
+        {
+          "extraction": "layout_page1",
+          "physical_pdf_page": 1,
+          "verdict": "pass_title",
+          "evidence": {
+            "title_words_found": 1.0,
+            "first_author": "sakr",
+            "author_on_page1": true,
+            "doi_on_page1": false
+          }
+        }
+      ],
+      "automatic_native_page1_extraction_pass": true,
+      "arxiv_mapping_supplied_to_all_new_rule_calls": null,
+      "physical_page_numbering": {
+        "article_first_pdf_page": 1,
+        "frontmatter_pdf_pages": [],
+        "final_pdf_page": 10
+      }
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4306643346",
+      "decision": "recommend_confirm_same_work_identity",
+      "catalog_title": "Essential amino acids in the Plant-Conserved and Class-Specific Regions of cellulose synthases",
+      "catalog_doi": "10.1093/plphys/kiac479",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/60b223777134e7c58491524a206d4f787e047b39269ed7304603908bb3c56e18.pdf",
+      "source_sha256": "60b223777134e7c58491524a206d4f787e047b39269ed7304603908bb3c56e18",
+      "bytes": 2688730,
+      "pages": 19,
+      "native_first_author": {
+        "source": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/purdue/derived/lab_papers.jsonl.gz",
+          "sha256": "a61a7a99076d82954f12e024c68d1df84492b5a15b1c9c93b81e91082bb4f745"
+        },
+        "record_line_sha256": "49ad4993d6319e6f7596417a0b766b9ea55f7ab319f8391916fe6e7dc5115808",
+        "first_author": "Anna T Olek",
+        "first_five_authors": [
+          "Anna T Olek",
+          "Phillip S Rushton",
+          "Daisuke Kihara",
+          "Peter Ciesielski",
+          "Uma K Aryal"
+        ],
+        "identity": {
+          "oa": "https://openalex.org/W4306643346",
+          "doi": "10.1093/plphys/kiac479"
+        }
+      },
+      "first_author_authoritative": true,
+      "physical_review": {
+        "physical_title": "Essential amino acids in the Plant-Conserved and Class-Specific Regions of cellulose synthases",
+        "physical_first_author": "Anna T. Olek",
+        "edition": "Plant Physiology2022 peer-reviewed accepted manuscript,19pages.",
+        "basis": "Rendered title and Olek-first byline exactly match native work; first-page header visibly prints native own DOI10.1093/plphys/kiac479. Text layer has broken glyph mapping. First/last pages explicitly label the DOE copy as authors peer-reviewed accepted manuscript.",
+        "title_pages": [
+          1
+        ],
+        "printed_own_doi": "10.1093/plphys/kiac479",
+        "closing": "Last header explicitly says Page19of19 and completes references; accepted-manuscript notice retained."
+      },
+      "rendered_receipts": [
+        {
+          "page": 1,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/60b223777134e7c58491524a206d4f787e047b39269ed7304603908bb3c56e18-page1.png",
+          "sha256": "31ad19ac57e762d8ceb1a144ff7832c62ad23655cfe180801e335fb9f7f536e7",
+          "manually_viewed": true
+        },
+        {
+          "page": 19,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/60b223777134e7c58491524a206d4f787e047b39269ed7304603908bb3c56e18-page19.png",
+          "sha256": "1e12d3feca799876b6c4e18749ab67a5428fb98be4b5d53896090d9a372947aa",
+          "manually_viewed": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "60b223777134e7c58491524a206d4f787e047b39269ed7304603908bb3c56e18",
+        "actual_bytes": 2688730,
+        "extractable_characters_first_three": 13599
+      },
+      "current_catalog": {
+        "work": {
+          "id": "purdue_oa_W4306643346",
+          "status": "downloaded",
+          "identity_check": "provider_link_only_review_pending",
+          "sha256": "60b223777134e7c58491524a206d4f787e047b39269ed7304603908bb3c56e18",
+          "file_path": "objects/60b223777134e7c58491524a206d4f787e047b39269ed7304603908bb3c56e18.pdf",
+          "title": "Essential amino acids in the Plant-Conserved and Class-Specific Regions of cellulose synthases",
+          "doi": "10.1093/plphys/kiac479"
+        },
+        "assets": [
+          {
+            "kind": "pdf",
+            "path": "objects/60b223777134e7c58491524a206d4f787e047b39269ed7304603908bb3c56e18.pdf",
+            "sha256": "60b223777134e7c58491524a206d4f787e047b39269ed7304603908bb3c56e18",
+            "identity_check": "provider_link_only_review_pending",
+            "bytes": 2688730
+          }
+        ]
+      },
+      "native_paper_keys": [
+        "https://openalex.org/W4306643346"
+      ],
+      "preparation_rule_page1": [
+        "undecided",
+        {
+          "title_words_found": 0.0,
+          "first_author": "olek",
+          "author_on_page1": false,
+          "doi_on_page1": false,
+          "arxiv_stamp": null,
+          "arxiv_mapped": null,
+          "why": "not confirmed and not contradicted: title partly matched or no author / DOI to confirm it"
+        }
+      ],
+      "preparation_rule_layout": [
+        "undecided",
+        {
+          "title_words_found": 0.0,
+          "first_author": "olek",
+          "author_on_page1": false,
+          "doi_on_page1": false,
+          "arxiv_stamp": null,
+          "arxiv_mapped": null,
+          "why": "not confirmed and not contradicted: title partly matched or no author / DOI to confirm it"
+        }
+      ],
+      "currently_counted_local": false,
+      "unchanged_rule_on_ocr": {
+        "work_id": "purdue_oa_W4306643346",
+        "physical_pdf_page": 1,
+        "text_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/60b223777134e7c58491524a206d4f787e047b39269ed7304603908bb3c56e18-ocr-page1.txt",
+        "verdict": "pass_title",
+        "evidence": {
+          "title_words_found": 1.0,
+          "first_author": "olek",
+          "author_on_page1": true,
+          "doi_on_page1": false
+        },
+        "mapped_arxiv": null,
+        "text_sha256": "f57756aeb2cfb9bbad9a2ac5895dccb8ac168779adc2a70bc4fe1ae73f440955"
+      },
+      "rule_classification": "rule_positive",
+      "positive_unchanged_rule_evidence": [
+        {
+          "extraction": "OCR_of_actual_rendered_PDF_page",
+          "physical_pdf_page": 1,
+          "verdict": "pass_title",
+          "evidence": {
+            "title_words_found": 1.0,
+            "first_author": "olek",
+            "author_on_page1": true,
+            "doi_on_page1": false
+          }
+        }
+      ],
+      "automatic_native_page1_extraction_pass": false,
+      "arxiv_mapping_supplied_to_all_new_rule_calls": null,
+      "physical_page_numbering": {
+        "article_first_pdf_page": 1,
+        "frontmatter_pdf_pages": [],
+        "final_pdf_page": 19
+      },
+      "manual_attestation_required": "Rule passes OCR from the actual physical first page; native raw/layout extraction did not pass. Retain OCR/raster/source hashes and truthful attestation; do not claim the ordinary raw extraction produced this pass."
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4389400606",
+      "decision": "recommend_confirm_same_work_identity",
+      "catalog_title": "A Universally Composable Key Exchange Framework for Operational Technology Communication Protocols",
+      "catalog_doi": "10.1109/smartgridcomm57358.2023.10333944",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/8fabf595758daeb6b11fc229f3369ad2b4b37bc82da8f0eaabc3d639e71d2880.pdf",
+      "source_sha256": "8fabf595758daeb6b11fc229f3369ad2b4b37bc82da8f0eaabc3d639e71d2880",
+      "bytes": 530342,
+      "pages": 6,
+      "native_first_author": {
+        "source": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/purdue/derived/lab_papers.jsonl.gz",
+          "sha256": "a61a7a99076d82954f12e024c68d1df84492b5a15b1c9c93b81e91082bb4f745"
+        },
+        "record_line_sha256": "ce14b51ab6a1672b6e1d8325c06cd9a5554ab958205c54172ff0f862db6b7342",
+        "first_author": "Abubakar Sadiq Sani",
+        "first_five_authors": [
+          "Abubakar Sadiq Sani",
+          "Elisa Bertino",
+          "Dong Yuan",
+          "Zhao Yang Dong"
+        ],
+        "identity": {
+          "oa": "https://openalex.org/W4389400606",
+          "doi": "10.1109/smartgridcomm57358.2023.10333944"
+        }
+      },
+      "first_author_authoritative": true,
+      "physical_review": {
+        "physical_title": "A Universally Composable Key Exchange Framework for Operational Technology Communication Protocols",
+        "physical_first_author": "Abubakar Sadiq Sani",
+        "edition": "Six-page full SmartGridComm2023 work author manuscript; retain existing catalog license/version metadata.",
+        "basis": "The visible first-page full distinctive title and ordered Sani/Bertino/Yuan/Dong byline exactly match the native paper. Native authoritative first-author family sani matches the visible first author. The underlying text glyph map is unusable; this confirmation rests on actual rendered content, not PDF metadata.",
+        "title_pages": [
+          1
+        ],
+        "printed_own_doi": null,
+        "closing": "Page6 contains the theorem discussion, conclusion/future-work section and references through23."
+      },
+      "rendered_receipts": [
+        {
+          "page": 1,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/8fabf595758daeb6b11fc229f3369ad2b4b37bc82da8f0eaabc3d639e71d2880-page1.png",
+          "sha256": "004239964f35a1fb4a7e8fe0d0602ccb62ed0ce1f3a50dbd8d05c6a5ec25bcee",
+          "manually_viewed": true
+        },
+        {
+          "page": 6,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/8fabf595758daeb6b11fc229f3369ad2b4b37bc82da8f0eaabc3d639e71d2880-page6.png",
+          "sha256": "904c503cb75ce80458bd6917c42d1dd66b10a3c260fc0be282656aafcfa568cf",
+          "manually_viewed": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "8fabf595758daeb6b11fc229f3369ad2b4b37bc82da8f0eaabc3d639e71d2880",
+        "actual_bytes": 530342,
+        "extractable_characters_first_three": 14675
+      },
+      "current_catalog": {
+        "work": {
+          "id": "purdue_oa_W4389400606",
+          "status": "downloaded",
+          "identity_check": "provider_link_only_review_pending",
+          "sha256": "8fabf595758daeb6b11fc229f3369ad2b4b37bc82da8f0eaabc3d639e71d2880",
+          "file_path": "objects/8fabf595758daeb6b11fc229f3369ad2b4b37bc82da8f0eaabc3d639e71d2880.pdf",
+          "title": "A Universally Composable Key Exchange Framework for Operational Technology Communication Protocols",
+          "doi": "10.1109/smartgridcomm57358.2023.10333944"
+        },
+        "assets": [
+          {
+            "kind": "pdf",
+            "path": "objects/8fabf595758daeb6b11fc229f3369ad2b4b37bc82da8f0eaabc3d639e71d2880.pdf",
+            "sha256": "8fabf595758daeb6b11fc229f3369ad2b4b37bc82da8f0eaabc3d639e71d2880",
+            "identity_check": "provider_link_only_review_pending",
+            "bytes": 530342
+          }
+        ]
+      },
+      "native_paper_keys": [
+        "https://openalex.org/W4389400606"
+      ],
+      "preparation_rule_page1": [
+        "undecided",
+        {
+          "title_words_found": 0.0,
+          "first_author": "sani",
+          "author_on_page1": false,
+          "doi_on_page1": false,
+          "arxiv_stamp": null,
+          "arxiv_mapped": null,
+          "why": "not confirmed and not contradicted: title partly matched or no author / DOI to confirm it"
+        }
+      ],
+      "preparation_rule_layout": [
+        "undecided",
+        {
+          "title_words_found": 0.0,
+          "first_author": "sani",
+          "author_on_page1": false,
+          "doi_on_page1": false,
+          "arxiv_stamp": null,
+          "arxiv_mapped": null,
+          "why": "not confirmed and not contradicted: title partly matched or no author / DOI to confirm it"
+        }
+      ],
+      "currently_counted_local": false,
+      "unchanged_rule_on_ocr": {
+        "work_id": "purdue_oa_W4389400606",
+        "physical_pdf_page": 1,
+        "text_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/8fabf595758daeb6b11fc229f3369ad2b4b37bc82da8f0eaabc3d639e71d2880-ocr-page1.txt",
+        "verdict": "pass_title",
+        "evidence": {
+          "title_words_found": 1.0,
+          "first_author": "sani",
+          "author_on_page1": true,
+          "doi_on_page1": false
+        },
+        "mapped_arxiv": null,
+        "text_sha256": "71fb1da61b3518c40893ab098da798a99df0b88fb9b2309a3fa346929f9a6a78"
+      },
+      "rule_classification": "rule_positive",
+      "positive_unchanged_rule_evidence": [
+        {
+          "extraction": "OCR_of_actual_rendered_PDF_page",
+          "physical_pdf_page": 1,
+          "verdict": "pass_title",
+          "evidence": {
+            "title_words_found": 1.0,
+            "first_author": "sani",
+            "author_on_page1": true,
+            "doi_on_page1": false
+          }
+        }
+      ],
+      "automatic_native_page1_extraction_pass": false,
+      "arxiv_mapping_supplied_to_all_new_rule_calls": null,
+      "physical_page_numbering": {
+        "article_first_pdf_page": 1,
+        "frontmatter_pdf_pages": [],
+        "final_pdf_page": 6
+      },
+      "manual_attestation_required": "Rule passes OCR from the actual physical first page; native raw/layout extraction did not pass. Retain OCR/raster/source hashes and truthful attestation; do not claim the ordinary raw extraction produced this pass."
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4412610830",
+      "decision": "recommend_confirm_same_work_identity",
+      "catalog_title": "ASMA: An $\\underline{\\text{A}}$daptive $\\underline{\\text{S}}$afety $\\underline{\\text{M}}$argin $\\underline{\\text{A}}$lgorithm for Vision-Language Drone Navigation via Scene-Aware Control Barrier Functions",
+      "catalog_doi": "10.1109/lra.2025.3592138",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/15681795ac243a369c4a65fb9200b9cda2ab4d84e9ffe43bd772f21a61ca6b8f.pdf",
+      "source_sha256": "15681795ac243a369c4a65fb9200b9cda2ab4d84e9ffe43bd772f21a61ca6b8f",
+      "bytes": 10316989,
+      "pages": 8,
+      "native_first_author": {
+        "source": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/purdue/derived/lab_papers.jsonl.gz",
+          "sha256": "a61a7a99076d82954f12e024c68d1df84492b5a15b1c9c93b81e91082bb4f745"
+        },
+        "record_line_sha256": "e4dd30c49ecc8cde3b5d72b02b0e77449ffbb7388dccbcc620cf9be8f9a2b961",
+        "first_author": "Sourav Sanyal",
+        "first_five_authors": [
+          "Sourav Sanyal",
+          "Kaushik Roy"
+        ],
+        "identity": {
+          "oa": "https://openalex.org/W4412610830",
+          "doi": "10.1109/lra.2025.3592138"
+        }
+      },
+      "first_author_authoritative": true,
+      "physical_review": {
+        "physical_title": "ASMA: An Adaptive Safety Margin Algorithm for Vision-Language Drone Navigation via Scene-Aware Control Barrier Functions",
+        "physical_first_author": "Sourav Sanyal",
+        "edition": "IEEE Robotics and Automation Letters accepted July2025 preprint,arXiv2409.10283v4,8pages.",
+        "basis": "Full visible title matches catalog after removing only literal LaTeX underline/text markup; Sanyal/Roy byline matches native ordered authors. Journal header explicitly identifies accepted July2025 edition, matching native2025 journal work. Not a related abbreviated paper.",
+        "title_pages": [
+          1
+        ],
+        "printed_own_doi": null,
+        "closing": "Page8 carries the same accepted-journal header and ends summary/references."
+      },
+      "rendered_receipts": [
+        {
+          "page": 1,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/15681795ac243a369c4a65fb9200b9cda2ab4d84e9ffe43bd772f21a61ca6b8f-page1.png",
+          "sha256": "97cd17f0487033154c6ebdd689cfb4b64407252a090e0606ee43781aa3a47e1c",
+          "manually_viewed": true
+        },
+        {
+          "page": 8,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/15681795ac243a369c4a65fb9200b9cda2ab4d84e9ffe43bd772f21a61ca6b8f-page8.png",
+          "sha256": "8d544449872a4ea052214cfae6346ccb8d7819aa2cbf083b53d561f0c8433b13",
+          "manually_viewed": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "15681795ac243a369c4a65fb9200b9cda2ab4d84e9ffe43bd772f21a61ca6b8f",
+        "actual_bytes": 10316989,
+        "extractable_characters_first_three": 15262
+      },
+      "current_catalog": {
+        "work": {
+          "id": "purdue_oa_W4412610830",
+          "status": "downloaded",
+          "identity_check": "provider_link_only_review_pending",
+          "sha256": "15681795ac243a369c4a65fb9200b9cda2ab4d84e9ffe43bd772f21a61ca6b8f",
+          "file_path": "objects/15681795ac243a369c4a65fb9200b9cda2ab4d84e9ffe43bd772f21a61ca6b8f.pdf",
+          "title": "ASMA: An $\\underline{\\text{A}}$daptive $\\underline{\\text{S}}$afety $\\underline{\\text{M}}$argin $\\underline{\\text{A}}$lgorithm for Vision-Language Drone Navigation via Scene-Aware Control Barrier Functions",
+          "doi": "10.1109/lra.2025.3592138"
+        },
+        "assets": [
+          {
+            "kind": "pdf",
+            "path": "objects/15681795ac243a369c4a65fb9200b9cda2ab4d84e9ffe43bd772f21a61ca6b8f.pdf",
+            "sha256": "15681795ac243a369c4a65fb9200b9cda2ab4d84e9ffe43bd772f21a61ca6b8f",
+            "identity_check": "provider_link_only_review_pending",
+            "bytes": 10316989
+          }
+        ]
+      },
+      "native_paper_keys": [
+        "https://openalex.org/W4412610830"
+      ],
+      "preparation_rule_page1": [
+        "undecided",
+        {
+          "title_words_found": 0.64,
+          "first_author": "sanyal",
+          "author_on_page1": true,
+          "doi_on_page1": false,
+          "arxiv_stamp": "2409.10283",
+          "arxiv_mapped": null,
+          "why": "not confirmed and not contradicted: title partly matched or no author / DOI to confirm it"
+        }
+      ],
+      "preparation_rule_layout": [
+        "undecided",
+        {
+          "title_words_found": 0.64,
+          "first_author": "sanyal",
+          "author_on_page1": true,
+          "doi_on_page1": false,
+          "arxiv_stamp": "2409.10283",
+          "arxiv_mapped": null,
+          "why": "not confirmed and not contradicted: title partly matched or no author / DOI to confirm it"
+        }
+      ],
+      "currently_counted_local": false,
+      "unchanged_rule_on_ocr": {
+        "work_id": "purdue_oa_W4412610830",
+        "physical_pdf_page": 1,
+        "text_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/15681795ac243a369c4a65fb9200b9cda2ab4d84e9ffe43bd772f21a61ca6b8f-ocr-page1.txt",
+        "verdict": "undecided",
+        "evidence": {
+          "title_words_found": 0.64,
+          "first_author": "sanyal",
+          "author_on_page1": true,
+          "doi_on_page1": false,
+          "arxiv_stamp": "2409.10283",
+          "arxiv_mapped": null,
+          "why": "not confirmed and not contradicted: title partly matched or no author / DOI to confirm it"
+        },
+        "mapped_arxiv": null,
+        "text_sha256": "38e71f63f464edac260d71a12fb9829ed337e9dae0f17ee628c802de82c2a8db"
+      },
+      "rule_classification": "manual_candidate",
+      "positive_unchanged_rule_evidence": [],
+      "automatic_native_page1_extraction_pass": false,
+      "arxiv_mapping_supplied_to_all_new_rule_calls": null,
+      "physical_page_numbering": {
+        "article_first_pdf_page": 1,
+        "frontmatter_pdf_pages": [],
+        "final_pdf_page": 8
+      },
+      "manual_attestation_required": "ASMA full visible title equals native title after literal LaTeX formatting removal, and Sanyal/Roy+acceptedIEEEJuly2025 edition physically match. Unchanged rule remains undecided because markup inflates title tokens; do not call this an automatic pass. Root may use separately sourced manual confirmation only."
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W3200936534",
+      "decision": "recommend_confirm_same_work_identity",
+      "catalog_title": "MedFuseNet: An attention-based multimodal deep learning model for visual question answering in the medical domain",
+      "catalog_doi": "10.1038/s41598-021-98390-1",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/vt/store/objects/d3ef48de54a4a943bd9d8b98ecf7998e4b90ef48eaeaa607eaa7158a315a524e.pdf",
+      "source_sha256": "d3ef48de54a4a943bd9d8b98ecf7998e4b90ef48eaeaa607eaa7158a315a524e",
+      "bytes": 1270208,
+      "pages": 18,
+      "native_first_author": {
+        "source": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/vt/derived/lab_papers.jsonl.gz",
+          "sha256": "b3fed34ecbeb711c821cf5bfe9e9bcd7a04e02064f8bf0371b1f97096039d962"
+        },
+        "record_line_sha256": "2ad6f99f00c7ab21f148aef1a5b6dd0a1e26134b3ba0c97e7b7e5ba0cd352516",
+        "first_author": "Dhruv Sharma",
+        "first_five_authors": [
+          "Dhruv Sharma",
+          "Sanjay Purushotham",
+          "Chandan K. Reddy"
+        ],
+        "identity": {
+          "oa": "https://openalex.org/W3200936534",
+          "doi": "10.1038/s41598-021-98390-1"
+        }
+      },
+      "first_author_authoritative": true,
+      "physical_review": {
+        "physical_title": "MedFuseNet: An attention-based multimodal deep learning model for visual question answering in the medical domain",
+        "physical_first_author": "Dhruv Sharma",
+        "edition": "Scientific Reports2021,11:19826,publisher fulltext,18pages.",
+        "basis": "Rendered first page has exact title, Sharma/Purushotham/Reddy ordered byline, and own target DOI10.1038/s41598-021-98390-1 in the footer. Garbled text encoding prevented automatic identity confirmation; readable actual page resolves it.",
+        "title_pages": [
+          1
+        ],
+        "printed_own_doi": "10.1038/s41598-021-98390-1",
+        "closing": "Tail contains final references/publication material; page18 is publisher license page with same article number/DOI."
+      },
+      "rendered_receipts": [
+        {
+          "page": 1,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/d3ef48de54a4a943bd9d8b98ecf7998e4b90ef48eaeaa607eaa7158a315a524e-page1.png",
+          "sha256": "bcf09b8977d3186b5542c761a52c4c553345878aa969cfded41f571de57b9935",
+          "manually_viewed": true
+        },
+        {
+          "page": 18,
+          "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/d3ef48de54a4a943bd9d8b98ecf7998e4b90ef48eaeaa607eaa7158a315a524e-page18.png",
+          "sha256": "42366ac83f002e2c02b2ab29da1c05c4082c1f263539a1d21fb0b1834e20161e",
+          "manually_viewed": true
+        }
+      ],
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "d3ef48de54a4a943bd9d8b98ecf7998e4b90ef48eaeaa607eaa7158a315a524e",
+        "actual_bytes": 1270208,
+        "extractable_characters_first_three": 13980
+      },
+      "current_catalog": {
+        "work": {
+          "id": "vt_oa_W3200936534",
+          "status": "downloaded",
+          "identity_check": "provider_link_only_review_pending",
+          "sha256": "d3ef48de54a4a943bd9d8b98ecf7998e4b90ef48eaeaa607eaa7158a315a524e",
+          "file_path": "objects/d3ef48de54a4a943bd9d8b98ecf7998e4b90ef48eaeaa607eaa7158a315a524e.pdf",
+          "title": "MedFuseNet: An attention-based multimodal deep learning model for visual question answering in the medical domain",
+          "doi": "10.1038/s41598-021-98390-1"
+        },
+        "assets": [
+          {
+            "kind": "pdf",
+            "path": "objects/d3ef48de54a4a943bd9d8b98ecf7998e4b90ef48eaeaa607eaa7158a315a524e.pdf",
+            "sha256": "d3ef48de54a4a943bd9d8b98ecf7998e4b90ef48eaeaa607eaa7158a315a524e",
+            "identity_check": "provider_link_only_review_pending",
+            "bytes": 1270208
+          }
+        ]
+      },
+      "native_paper_keys": [
+        "https://openalex.org/W3200936534"
+      ],
+      "preparation_rule_page1": [
+        "undecided",
+        {
+          "title_words_found": 0.0,
+          "first_author": "sharma",
+          "author_on_page1": false,
+          "doi_on_page1": false,
+          "arxiv_stamp": null,
+          "arxiv_mapped": null,
+          "why": "not confirmed and not contradicted: title partly matched or no author / DOI to confirm it"
+        }
+      ],
+      "preparation_rule_layout": [
+        "undecided",
+        {
+          "title_words_found": 0.0,
+          "first_author": "sharma",
+          "author_on_page1": false,
+          "doi_on_page1": false,
+          "arxiv_stamp": null,
+          "arxiv_mapped": null,
+          "why": "not confirmed and not contradicted: title partly matched or no author / DOI to confirm it"
+        }
+      ],
+      "currently_counted_local": false,
+      "unchanged_rule_on_ocr": {
+        "work_id": "vt_oa_W3200936534",
+        "physical_pdf_page": 1,
+        "text_path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/remaining-held/d3ef48de54a4a943bd9d8b98ecf7998e4b90ef48eaeaa607eaa7158a315a524e-ocr-page1.txt",
+        "verdict": "pass_title",
+        "evidence": {
+          "title_words_found": 1.0,
+          "first_author": "sharma",
+          "author_on_page1": true,
+          "doi_on_page1": true
+        },
+        "mapped_arxiv": null,
+        "text_sha256": "f0f13e20033276a7557e259120216833f417a4c6c333da5b57c3744e4ae2fc54"
+      },
+      "rule_classification": "rule_positive",
+      "positive_unchanged_rule_evidence": [
+        {
+          "extraction": "OCR_of_actual_rendered_PDF_page",
+          "physical_pdf_page": 1,
+          "verdict": "pass_title",
+          "evidence": {
+            "title_words_found": 1.0,
+            "first_author": "sharma",
+            "author_on_page1": true,
+            "doi_on_page1": true
+          }
+        }
+      ],
+      "automatic_native_page1_extraction_pass": false,
+      "arxiv_mapping_supplied_to_all_new_rule_calls": null,
+      "physical_page_numbering": {
+        "article_first_pdf_page": 1,
+        "frontmatter_pdf_pages": [],
+        "final_pdf_page": 18
+      },
+      "manual_attestation_required": "Rule passes OCR from the actual physical first page; native raw/layout extraction did not pass. Retain OCR/raster/source hashes and truthful attestation; do not claim the ordinary raw extraction produced this pass."
+    }
+  ],
+  "held": [
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W2295566694",
+      "title": "Parallel and Distributed Methods for Constrained Nonconvex Optimization—Part I: Theory",
+      "doi": "10.1109/tsp.2016.2637317",
+      "source_sha256": "1ea7d01600eba3e071e98b54072a4e8798109b7f8e23d519f0bcf1391c1badcb",
+      "decision": "hold",
+      "reason": "Physical PartII Applications is not target PartI Theory; conflicting OAI DOI cannot override physical edition.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W2550930360",
+      "title": "Optimal Cognitive Access and Packet Selection Under a Primary ARQ Process via Chain Decoding",
+      "doi": "10.1109/tit.2016.2615182",
+      "source_sha256": "092b45097d8c5e51ff494aba53033005e0238083e73d617cbeb39db2d39b8d86",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W2623948956",
+      "title": "Kinetic energy density for orbital‐free density functional calculations by axiomatic approach",
+      "doi": "10.1002/qua.25373",
+      "source_sha256": "2787ec784206c07492015c96f1417e23b447486e5a68d5ed2567f2869c51ae41",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W2783823153",
+      "title": "Support vector classification with ℓ-diversity",
+      "doi": "10.1016/j.cose.2017.12.010",
+      "source_sha256": "1c3d7f252e82281ab02a176713b1fcaff4bdca5cefc54ec3b421ff6961c5db89",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W2790605306",
+      "title": "Dramatic Impact of Dimensionality on the Electrostatics of P-N Junctions and Its Sensing and Switching Applications",
+      "doi": "10.1109/tnano.2018.2799960",
+      "source_sha256": "b873b9bd7408a9a039baa17e53daf26acf32f240430d10bfd0b3350a6d5198a0",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W2967636876",
+      "title": "Negative Refraction in Time-Varying Strongly Coupled Plasmonic-Antenna–Epsilon-Near-Zero Systems",
+      "doi": "10.1103/physrevlett.124.043902",
+      "source_sha256": "dadfbd73bfb94389649418657c4a5a4cb06772375d56bb22677adc367492a67e",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W2969132493",
+      "title": "Understanding consumers’ behavior to adopt self-service parcel services for last-mile delivery",
+      "doi": "10.1016/j.jretconser.2019.101911",
+      "source_sha256": "79fa87a349e2e39d342945f9b672039d5e333bf501c73f97583e14f748483a3b",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W2974432172",
+      "title": "Fixed-Parameter Algorithms for Longest Heapable Subsequence and Maximum Binary Tree",
+      "doi": "10.4230/lipics.esa.2020.30",
+      "source_sha256": "97f693e7955b32e5d5d5ac0aac1c37e683d977bf79904055bf2ecadb389dbf84",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3015760674",
+      "title": "Retracted on December 2, 2020 : On the Value of Look-Ahead in Competitive Online Convex Optimization",
+      "doi": "10.1145/3341617.3326136",
+      "source_sha256": "44a69b626cc6855c8e5c1597591fc2cf20809c8bba11891452cff2b09f6480ab",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3047289271",
+      "title": "On a SAV-MAC scheme for the Cahn–Hilliard–Navier–Stokes phase-field model and its error analysis for the corresponding Cahn–Hilliard–Stokes case",
+      "doi": "10.1142/s0218202520500438",
+      "source_sha256": "39c261aa31445f931211f7e0a006e009a7d0b9a568fdf477bb0f89cebf1bc5f9",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3099055803",
+      "title": "Local Defect Detection and Print Quality Assessment",
+      "doi": "10.2352/issn.2470-1173.2016.13.iqsp-207",
+      "source_sha256": "5c43ed6fbacce050a451276f01223891f08d1762aed94cefd4e5a7d4d9e45244",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3099438951",
+      "title": "Highly tunable exchange in donor qubits in silicon",
+      "doi": "10.1038/npjqi.2016.8",
+      "source_sha256": "fbc809edf139292ea560b44d7c26e443c9ee2a6849bc2c92465989731e2aa4c9",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3102510044",
+      "title": "Accel-Sim: An Extensible Simulation Framework for Validated GPU Modeling",
+      "doi": "10.1109/isca45697.2020.00047",
+      "source_sha256": "e5ee7b7c6982b51bd1e893bae6a78c4f47eb5377d731ce173b1842fa33c43cf7",
+      "decision": "hold",
+      "reason": "Physical2018 Exploring Modern GPU Memory System Design Challenges is not target2020 Accel-Sim article.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3103944441",
+      "title": "Band-tail Formation and Band-gap Narrowing Driven by Polar Optical Phonons and Charged Impurities in Atomically Resolved III-V Semiconductors and Nanodevices",
+      "doi": "10.1103/physrevapplied.12.044045",
+      "source_sha256": "606357acf81ae6b1cecb2b4ff9dd77a314f0c21c6de3a4b1d789a321f54446b9",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3105984696",
+      "title": "Dispersion engineering and frequency comb generation in thin silicon nitride concentric microresonators",
+      "doi": "10.1038/s41467-017-00491-x",
+      "source_sha256": "0c75030fb09836fbb5c4c57e4772665b0c5aa190a505a5b87f2713aec909345f",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3133873398",
+      "title": "Nonparametric Testing Under Randomized Sketching",
+      "doi": "10.1109/tpami.2021.3063223",
+      "source_sha256": "4d1706a6611aa5ef2d5c97ecbd1b047ff9a554ccf5d2e20b9c8c69181db494e9",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3149547758",
+      "title": "Operations (Management) Warp Speed: Parsimonious Design for Rapid Deployment of Hospital Prediction and Decision Support Framework during a Pandemic",
+      "doi": "10.2139/ssrn.3815418",
+      "source_sha256": "5865dc40a746c640b38e3fe36069784f8722a508c58abc03f037cb9b04a6aafd",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3162291683",
+      "title": "Collective Problem-Solving of Groups Across Tasks of Varying Complexity",
+      "doi": "10.31234/osf.io/ra9qy",
+      "source_sha256": "c653ac7a89cd06833be903622a0a5b24fb44c1e2a867d9632c007f2b415310ef",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3170682469",
+      "title": "High‐dimensional robust inference for Cox regression models using desparsified Lasso",
+      "doi": "10.1111/sjos.12543",
+      "source_sha256": "efa1afa84f30e68ffc1f4d021ad8768adb7b7b072272de3bf13c8ff2e304f846",
+      "decision": "hold",
+      "reason": "Layout rule returns pass_title, but actual visible full title is High Dimensional Robust Inference for Cox Regression Models; native adds using desparsified Lasso. No exact own-DOI/edition bridge was established; do not promote from abstract word overlap.",
+      "automated_layout_verdict": "pass_title"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3187606650",
+      "title": "Full quantum state tomography of high-dimensional on-chip biphoton frequency combs with randomized measurements",
+      "doi": "10.21203/rs.3.rs-799129/v1",
+      "source_sha256": "33dc39ccbb2049791181411d09a5ada5d0bd8725db2df201344111898dc46ef0",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3190023583",
+      "title": "Optimal Repair Policies for Systems Deteriorating After Disruptions",
+      "doi": "10.1109/tac.2021.3103902",
+      "source_sha256": "72d91101a062027dbfdd67866ac252d1309de12f61e6245755d0086360a48d49",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3209931269",
+      "title": "OC_Finder: A deep learning-based software for osteoclast segmentation, counting, and classification",
+      "doi": "10.1101/2021.10.25.465786",
+      "source_sha256": "aeaa66691a0026ca97c4647bd74eb6716c7091fe57b9fce67f9a095adf4a72ad",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4200432419",
+      "title": "Virtual Thermocouple: A Non-Invasive Multipoint Product Temperature Measurement for Lyophilization",
+      "doi": "10.21203/rs.3.rs-1093493/v1",
+      "source_sha256": "8802238b85c8d4bed287c77c3efe509404f14836c5c54cef59149f98ad7f77a9",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4283454255",
+      "title": "High Performance Equilibrium Solvers for Integrated Magnetic Fusion Simulations",
+      "doi": "10.2172/1856740",
+      "source_sha256": "401e420de456aa9b29211b7f23c2a3a1a73529c8cf8cd47852e567d90c1e473b",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4285285390",
+      "title": "Comparisons of Auction Designs Through Multiagent Learning in Peer-to-Peer Energy Trading",
+      "doi": "10.1109/tsg.2022.3190814",
+      "source_sha256": "0e9f4a858daa998a0d552aafe6e0b41168e57dce85526b97df882b4ed66caaa9",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4285503982",
+      "title": "Booster: An Accelerator for Gradient Boosting Decision Trees Training and Inference",
+      "doi": "10.1109/ipdps53621.2022.00106",
+      "source_sha256": "a2cd5fdd0afc3cf2f16eb3022afe632e89e5f372279ab7929e3ead21b76829f3",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4293773796",
+      "title": "Early precision of radial patterning of the mouse cochlea is achieved by a linear BMP signaling gradient and is further refined by SOX2",
+      "doi": "10.1101/2022.08.30.505910",
+      "source_sha256": "003cb482058bf62cc7458429146b21c473eb27fe4368e029871e8c65964ca65e",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4309072534",
+      "title": "AQuA: A New Image Quality Metric for Optimizing Video Analytics Systems",
+      "doi": "10.1145/3568423",
+      "source_sha256": "2d7b70b4332036a0d15dc9020a03b4346a2c67530e400a5ccbba488e37c78980",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4319067465",
+      "title": "A latent survival model integrated computer simulation-based evaluation for nursing home staffing",
+      "doi": "10.1016/j.cie.2023.109074",
+      "source_sha256": "e88726dcd50b8ee64261088abea7962e55522fe44f5d5e4d02da9b32e2152952",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4360770925",
+      "title": "A 334 μW 0.158 mm2 ASIC for Post-Quantum Key-Encapsulation Mechanism Saber With Low-Latency Striding Toom–Cook Multiplication",
+      "doi": "10.1109/jssc.2023.3253425",
+      "source_sha256": "e34f0c9cbce9e0e58ebca099294317b4f0d4a3bf2fd72f886bf2e219ea3f4584",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4362508277",
+      "title": "Analysis of Failures and Risks in Deep Learning Model Converters: A Case Study in the ONNX Ecosystem",
+      "doi": "10.48550/arxiv.2303.17708",
+      "source_sha256": "4b43fb4990795a2a105a89d4cd97a03660d89c322ea4337793c1889c2973983d",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4379536306",
+      "title": "Covering All the Bases: Type-Based Verification of Test Input Generators",
+      "doi": "10.1145/3591271",
+      "source_sha256": "a3c526538cf53b87468ee70acebc256438b0fd51573c3f52b48bb4669d59506e",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4387544186",
+      "title": "Oracle Agreement: From an Honest Super Majority to Simple Majority",
+      "doi": "10.1109/icdcs57875.2023.00025",
+      "source_sha256": "861614ddf7721ef383bdfbc0e886ddfe627eb29b19fbe8db750c0c006a9e2c91",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4388417112",
+      "title": "Authoring Terrains with Spatialised Style",
+      "doi": "10.1111/cgf.14936",
+      "source_sha256": "3d9b8dfb6445b21c1468f4ef3f0e872a2a561a0f4224ad4af25caee7a496e770",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4388430508",
+      "title": "REDFormer: Radar Enlightens the Darkness of Camera Perception With Transformers",
+      "doi": "10.1109/tiv.2023.3329708",
+      "source_sha256": "cfc96aeb036ee37b1ae43716640e58de4a72bc98d5ec65de452ac0e54c3319ae",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4390436855",
+      "title": "Brief Announcement: Towards Optimal Communication Byzantine Reliable Broadcast Under a Message Adversary",
+      "doi": "10.4230/lipics.disc.2024.41",
+      "source_sha256": "5f877fdd77bf79ce2e37e1e1b3cb8d9f5a19593b4d80e6ca32ff4a4a5eb6aa36",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4391335107",
+      "title": "Quantum emitters in aluminum nitride induced by heavy ion irradiation",
+      "doi": "10.1063/5.0199647",
+      "source_sha256": "de62bf5aad97468baf1e50752ddde556ba424126fac5839ed9bbf4ea8bb8a7a8",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4402156439",
+      "title": "Submodel Partitioning in Hierarchical Federated Learning: Algorithm Design and Convergence Analysis",
+      "doi": "10.1109/icc51166.2024.10622512",
+      "source_sha256": "999f1322fb3c462faf9f588ee4486f234872be6555f148df90258db3d6206306",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4406636378",
+      "title": "NuFold: end-to-end approach for RNA tertiary structure prediction with flexible nucleobase center representation",
+      "doi": "10.1038/s41467-025-56261-7",
+      "source_sha256": "8d3bb6abb55dbf11e82fc3e228320f5719491ca7a8476e606c94214c84892b6f",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4408164128",
+      "title": "Advanced Sensor Configurations for High-Speed Autonomous Racing Vehicles",
+      "doi": "10.1109/jsas.2025.3547283",
+      "source_sha256": "c25c129308895db50cd7c1dabdc48cdf84b76d9eeb3482fe53054a9769fe8c6e",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4408982488",
+      "title": "A Spatial Hypergraph Model Where Epidemic Spread Demonstrates Clear Higher-Order Effects",
+      "doi": "10.1007/978-3-031-82431-9_4",
+      "source_sha256": "1a99102c8f80ec8da5cf314ad9c05aa2b126a0a65707f20ac305d907b5e98209",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4409368335",
+      "title": "LATTE: Improving Latex Recognition for Tables and Formulae with Iterative Refinement",
+      "doi": "10.1609/aaai.v39i4.32422",
+      "source_sha256": "82714f2e7f9d634d57f02701680bf121804fb1a076e97fdf9ec214dd72367b0b",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4415480994",
+      "title": "Local-Cloud Inference Offloading for LLMs in Multi-Modal, Multi-Task, Multi-Dialogue Settings",
+      "doi": "10.1145/3704413.3764429",
+      "source_sha256": "1a05304ef27c322fb9579b208434d34b22747ad84d2413af7083dec69ab13524",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4416582988",
+      "title": "Circuit Implications of TaS 2 -Augmented Interconnects: A Temperature-Dependent Analysis",
+      "doi": "10.1109/ted.2025.3632825",
+      "source_sha256": "68c26b8b2ca69651de00c6ee60ee2989b0a23069b410136e6332be0ba6423faf",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W6931352118",
+      "title": "Classification of Periodicity in Subtraction Game Sequences",
+      "doi": "10.5281/zenodo.7133316",
+      "source_sha256": "8649246bc933e09d393231db2e8db78dd5b9491a86d5f8b50c7de64fae91efb7",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W6931653985",
+      "title": "PLDI2023 Artifact: Covering All the Bases: Type-Based Verification of Test Input Generators",
+      "doi": "10.5281/zenodo.7703045",
+      "source_sha256": "3151e2caae4123b5d15b6c41b08ac93447c2911b0cbfd44da604c14a9364a339",
+      "decision": "hold",
+      "reason": "Target is PLDI2023 artifact record; physical source starts within an article around page23. Article/appendix content does not confirm artifact-record edition.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W7047154058",
+      "title": "ENIGMA-TS: a worldwide platform for collaboration on the study of Tourette Syndrome genetics and neuroimaging",
+      "doi": null,
+      "source_sha256": "9bf87d007af71aaf615842d554693eb3f945b6eb5381f49fb76e2b1d5d758c05",
+      "decision": "hold",
+      "reason": "Layout rule returns pass_title, but visible full paper is Enhancing neuroimaging genetics through meta-analysis for Tourette syndrome(ENIGMA-TS):A worldwide platform for collaboration. Target has a different longer title and no DOI. Same first author/topic alone does not establish exact edition.",
+      "automated_layout_verdict": "pass_title"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W7140123953",
+      "title": "Federated Aggregation of Polyhedral Demand Flexibility Sets",
+      "doi": "10.1109/tsg.2026.3676867",
+      "source_sha256": "a73225f023152700f4ffedb92380a136e5e1fc65e914306e365bf4452b53ea08",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W7155021021",
+      "title": "TalkToAgent: A multi-agent LLM Framework for natural language explanation of reinforcement learning policies",
+      "doi": "10.1016/j.compchemeng.2026.109672",
+      "source_sha256": "6813f4f23cd9e54ab14b2517d14eb30d27eed4395d6c4e01d65d03145b926a61",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W7160236396",
+      "title": "Learning Unified Spatio-temporal Representations for Efficient Compressed Video Understanding",
+      "doi": "10.1109/wacv61042.2026.00462",
+      "source_sha256": "441631b385fed9dcab41f0d0f368beeba2051dc6d8d28f3a5472e8e6c34369a6",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W7165402462",
+      "title": "Distributed Machine Learning for Low-Latency Localization in Cell-Free Massive MIMO Systems",
+      "doi": "10.1109/twc.2026.3703014",
+      "source_sha256": "82cf0532325c3c97b8b2b0facace1e265586efec73ee971bee40290b6dec9a4a",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W7202071169",
+      "title": "Scalable balanced k -d tree construction for distributed data",
+      "doi": "10.1080/10618600.2026.2714131",
+      "source_sha256": "d3e02c033ccd84dda8f2b96e5a84a9ca9280352ee9e5f2dd90094bfc41e44736",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W7213183652",
+      "title": "iPDB: SQL with ML and LLM Predicates (Towards a Database Engine for AI)",
+      "doi": "10.14778/3827998.3828121",
+      "source_sha256": "597c6cdfefefcf1644d7d6f22bd6690571f88ce0ad1f4d3b7f742aa51e41fda7",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_BaiEM25",
+      "title": "Quantum Security Analysis of the Key-Alternating Ciphers",
+      "doi": null,
+      "source_sha256": "a4eb8cadb01f2987e67a415a33c82e081ecb07cf184091c7b366841b05e0799c",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W2317330621",
+      "title": "A PMU Placement Scheme Considering Realistic Costs and Modern Trends in Relaying",
+      "doi": "10.1109/tpwrs.2016.2551320",
+      "source_sha256": "ea54724dd18797603f1ea568f3eb75fa02b695b2051b29fb13493742f7e3ac33",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W2504928607",
+      "title": "Approximate Joint MAP Detection of Co-Channel Signals in Non-Gaussian Noise",
+      "doi": "10.1109/tcomm.2016.2598337",
+      "source_sha256": "616b799b4233831564cd11a9447bdc7c13b6d26ac24d1810538f6a30b49a07d7",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W2949942281",
+      "title": "SIGNet: Scalable Embeddings for Signed Networks",
+      "doi": "10.1007/978-3-319-93037-4_13",
+      "source_sha256": "e13bcfdc39c7cfc4614b7a43f9c4705ed5ef08c64f5aa770eeaf52e7dcf7a679",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W2999318011",
+      "title": "A Novel Tensor-Based Temporal Multi-Task Survival Analysis Model",
+      "doi": "10.1109/tkde.2020.2967700",
+      "source_sha256": "bb0b8607b85884f904ef58ba6a0825eae31ac5e5a5b28d9af91b3d7ebecd0628",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W3128877136",
+      "title": "How to count your bugs?",
+      "doi": "10.1101/2021.02.08.430281",
+      "source_sha256": "3b3ff123ee6e10ac52392ecf4442a16ad286bed226d618d4950c8411a7962d45",
+      "decision": "hold",
+      "reason": "Target bioRxivpreprint title/DOI; file is differently titled publisher article. No additional exact edition proof completed.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W3135268720",
+      "title": "Identifying the Early Signs of a Preterm Birth: A Large Cohort Study",
+      "doi": "10.21203/rs.3.rs-265488/v1",
+      "source_sha256": "4597d2ee05a5d44fa64327f257212238c6570617c6619e21190f099453903080",
+      "decision": "hold",
+      "reason": "Target ResearchSquarepreprint; file is differently titled MDPIInformation article. No additional exact edition proof completed.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W3143232236",
+      "title": "PEAK Predicts Gene Regulatory Network Linkages during Sea Urchin Development with High Sensitivity from Gene Expression Data Alone",
+      "doi": "10.21203/rs.3.rs-142579/v1",
+      "source_sha256": "251f018f1a070a6370a7a46e3565168f0f42410bde379ec4896e6a4daa67d162",
+      "decision": "hold",
+      "reason": "Target PEAK ResearchSquarepreprint; file is differently titled PLOS ONEarticle. Keep exact edition held.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W3200928143",
+      "title": "Effects of Native and Secondary Language Processing on Emotional Drivers’ Situation Awareness, Driving Performance, and Subjective Perception",
+      "doi": "10.1145/3409118.3475148",
+      "source_sha256": "fefd1b0e399a5b8b2310dfef8efe7388fd1bc307b8af763af3995ab4602eb2a7",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W4206430212",
+      "title": "An in-depth spatiotemporal analysis of ride-hailing travel: The Chicago case study",
+      "doi": "10.1016/j.cstp.2021.11.010",
+      "source_sha256": "fb40c296e8fe02ab8d68a835215f2a2b216380ccf5cddb5d4c81616997289be9",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W4285115932",
+      "title": "UAV Swarm-Enabled Aerial Reconfigurable Intelligent Surface: Modeling, Analysis, and Optimization",
+      "doi": "10.1109/tcomm.2022.3173369",
+      "source_sha256": "954f3a7c3a699148465b5a0a953ef367fcbaa1d8f6d52eec7504ca80ee98e41e",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W4296031101",
+      "title": "Exploring the Evolution of Sensemaking Strategies in Immersive Space to Think",
+      "doi": "10.1109/tvcg.2022.3207357",
+      "source_sha256": "4b629b4588f41029f82019d39fec061dac1bc2883f3adc6a9ebfd8378e54d805",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W4321482600",
+      "title": "A machine learning approach to estimating the geographical origin of timber",
+      "doi": "10.32942/x28304",
+      "source_sha256": "283c27890da3168e39a3a4fbdb49886c768d66acf761895145485b54bad3674d",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W4389050149",
+      "title": "Feeling Your Way with Navibar : A Navigation System using Vibrotactile Feedback for Personal Mobility Vehicle Users",
+      "doi": "10.1177/21695067231194994",
+      "source_sha256": "09c0a01e0a064a7893f00b33257a80d5ccdd47b4278bac3b268c32a74dbb0c75",
+      "decision": "hold",
+      "reason": "Visible full title matches, but the physical anonymous manuscript has no byline proving native first author Choe. Keep held absent direct author/edition proof.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W4399243615",
+      "title": "Can Wastewater-based Surveillance Relate Antimicrobial Use to Resistance Patterns? Metagenomic Analysis of Two Neighboring Treatment Plants",
+      "doi": "10.21203/rs.3.rs-4420801/v1",
+      "source_sha256": "6f3a8b9a05dbe7f4dc9a8022117ce4a636e0fc81d86c84faad31177cab99ba0f",
+      "decision": "hold",
+      "reason": "Target ResearchSquarepreprint; physical npj2025paper carries distinct publisher DOI/title. No identity promotion from related-content metadata.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W4409870624",
+      "title": "SPHERE: Supporting Personalized Feedback at Scale in Programming Classrooms with Structured Review of Generative AI Outputs",
+      "doi": "10.1145/3706599.3720203",
+      "source_sha256": "b0427dc00dd7ca0ab959c0ce1d6947d5afa2a938b9f397ec699804e2a0755cc3",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W7123361954",
+      "title": "Rethinking Data Value: Asymmetric Data Shapley for Structure-Aware Valuation in Data Markets and Machine Learning Pipelines",
+      "doi": "10.2139/ssrn.5917642",
+      "source_sha256": "21ab6109b2b6613e5efe15291d583a9c69bd72d5f8d856822c4f5506b38fc536",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W7134307541",
+      "title": "Journal of Optimization Theory and Applications",
+      "doi": null,
+      "source_sha256": "b0be5cf2548ecd0066a368be0bb41f57f9a1e254140fdfe056925da9a5bce77b",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "fail"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W7139237026",
+      "title": "Advances in Neural Information Processing Systems",
+      "doi": null,
+      "source_sha256": "f13ac27537ed77889fda52c04fa46e9e7da0ba9cec570bf46dd63559c08ce477",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W7139548423",
+      "title": "Multibody System Dynamics",
+      "doi": null,
+      "source_sha256": "f46e1c570f304e548148abe65478e4e133488f3e4700b3f9ba479945909db574",
+      "decision": "hold",
+      "reason": "No new positive full-title/author/exact-edition proof was completed in this bounded pass; retain pending identity. This is not a finding that related versions are different scientific work.",
+      "automated_layout_verdict": "undecided"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W7139588458",
+      "title": "ACM TOMS",
+      "doi": null,
+      "source_sha256": "e88a06471a99fe124d85f58880bc0907213d47c93e90a852eed05b62bd556811",
+      "decision": "hold",
+      "reason": "Target is generic ACM TOMS record; physical document is MATLODE draft with placeholder DOI and incomplete abstract. No exact target edition confirmation.",
+      "automated_layout_verdict": "undecided"
+    }
+  ],
+  "additional_explicit_hold": {
+    "work_id": "purdue_oa_W2766706819",
+    "reason": "Previously held short H2conference item remains held; the long journal PDF belongs to a distinct journal target already reviewed. It was not among the83own-source rows and is not reopened/promoted here."
+  },
+  "formal_stage3_tests_or_audit_draws": 0
+}

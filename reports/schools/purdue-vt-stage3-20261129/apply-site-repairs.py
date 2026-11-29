@@ -5,6 +5,7 @@ import gzip
 import hashlib
 import json
 import sqlite3
+import subprocess
 import zlib
 from pathlib import Path
 
@@ -61,6 +62,11 @@ def source(school, sha):
                 if hashlib.sha256(original).hexdigest() != sha:
                     raise ValueError(f'original source hash mismatch: {path} {sha}')
                 view = gzip.decompress(original) if original.startswith(b'\x1f\x8b') else original
+                if view.startswith(b'%PDF'):
+                    parsed = subprocess.run(['pdftotext', '-layout', '-', '-'], input=view, capture_output=True, check=True)
+                    return dict(body=view, text=' '.join(parsed.stdout.decode('utf-8', 'replace').split()),
+                                fetched_at=row.get('fetched_at'), sha256=sha, store=str(path), table=table,
+                                url=row.get('url') or row.get('page_url') or row.get('capture_url'), capture_type='original_pdf')
                 soup = BeautifulSoup(view, 'html.parser')
                 for tag in soup(['script', 'style', 'noscript']):
                     tag.decompose()
