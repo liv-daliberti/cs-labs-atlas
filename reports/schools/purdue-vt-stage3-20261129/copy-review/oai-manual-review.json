@@ -1,0 +1,1730 @@
+{
+  "reviewed_by": "codex-purdue-vt-copy-review-1129",
+  "reviewed_at": "2026-11-29T17:10:38.470276+00:00",
+  "source_report": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/copy-review/oai-identities/identity-review.json",
+  "source_report_sha256": "8fa881ac5010d5dfe89807c08619b29f0d6f8def6067dd6da2fcb72828912c9c",
+  "record_line_sha256_convention": "Original decompressed JSONL record bytes INCLUDING terminal line ending (splitlines keepends=True).",
+  "imports_performed": 0,
+  "verdicts": {
+    "hold": 2,
+    "approve": 27
+  },
+  "rows": [
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W2295566694",
+      "decision": "hold",
+      "reason": "The PDF explicitly identifies Part II: Applications, whereas the target is Part I: Theory. The author-supplied OAI DOI itself is inconsistent with the document; exact identifier mapping cannot override this primary-content contradiction.",
+      "source_sha256": "1ea7d01600eba3e071e98b54072a4e8798109b7f8e23d519f0bcf1391c1badcb",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/1ea7d01600eba3e071e98b54072a4e8798109b7f8e23d519f0bcf1391c1badcb.pdf",
+      "arxiv": "1601.04059",
+      "doi": "10.1109/tsp.2016.2637317",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "1601.04059",
+            "title": "Parallel and Distributed Methods for Nonconvex Optimization--Part II: Applications",
+            "families": [
+              "Scutari",
+              "Facchinei",
+              "Lampariello",
+              "Song",
+              "Sardellitti"
+            ],
+            "doi": "10.1109/TSP.2016.2637317",
+            "categories": "cs.IT cs.DC math.IT",
+            "created": "2016-01-15"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00037.jsonl.gz",
+          "compressed_source_sha256": "d866049a7e8774965724e85aa3fd88e8ced6a368fe7d739d88e7d109d0d0d76d",
+          "record_line_sha256": "306254de514d91fa70ef2a416f61985bd7da9e67146586e4dd185c3118142f56",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        },
+        {
+          "record": {
+            "id": "1601.04059",
+            "title": "Parallel and Distributed Methods for Nonconvex Optimization--Part II: Applications",
+            "families": [
+              "Scutari",
+              "Facchinei",
+              "Lampariello",
+              "Song",
+              "Sardellitti"
+            ],
+            "doi": "10.1109/TSP.2016.2637317",
+            "categories": "cs.IT cs.DC math.IT",
+            "created": "2016-01-15"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/math_00066.jsonl.gz",
+          "compressed_source_sha256": "c636220d32b4f7fd6bbea6fc5acf36833bf8ee54438478cb63a992cf1b1920c6",
+          "record_line_sha256": "306254de514d91fa70ef2a416f61985bd7da9e67146586e4dd185c3118142f56",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.71,
+        "first_author": "scutari",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "1601.04059",
+        "arxiv_mapped": "1601.04059"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "1ea7d01600eba3e071e98b54072a4e8798109b7f8e23d519f0bcf1391c1badcb",
+        "actual_bytes": 511829
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W2746683429",
+      "decision": "approve",
+      "reason": "The full preprint title, Ma/Jiao byline and arXiv stamp match the original journal OAI record; the target is the journal DOI, not the distinct short conference item.",
+      "source_sha256": "b478ae7c05375c3d5133cb2e5794e13d236a362e9b5e51b0e1b161e5abbb60d8",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/b478ae7c05375c3d5133cb2e5794e13d236a362e9b5e51b0e1b161e5abbb60d8.pdf",
+      "arxiv": "1703.06155",
+      "doi": "10.1109/tmtt.2017.2734090",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "1703.06155",
+            "title": "Accuracy Directly Controlled Fast Direct Solutions of General ${\\cal H}^2$-Matrices and Its Application to Electrically Large Integral-Equation-Based Electromagnetic Analysis",
+            "families": [
+              "Ma",
+              "Jiao"
+            ],
+            "doi": "10.1109/TMTT.2017.2734090",
+            "categories": "math.NA cs.NA",
+            "created": "2017-03-17"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00658.jsonl.gz",
+          "compressed_source_sha256": "8896eb817ba458891ae5247b313438d5cc939951ad5a4d51bb3ca14536c95c2b",
+          "record_line_sha256": "1868dac95730f3a4f39cf59efa7cac639026574806ab0ca5e564ab0003054ccc",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        },
+        {
+          "record": {
+            "id": "1703.06155",
+            "title": "Accuracy Directly Controlled Fast Direct Solutions of General ${\\cal H}^2$-Matrices and Its Application to Electrically Large Integral-Equation-Based Electromagnetic Analysis",
+            "families": [
+              "Ma",
+              "Jiao"
+            ],
+            "doi": "10.1109/TMTT.2017.2734090",
+            "categories": "math.NA cs.NA",
+            "created": "2017-03-17"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/math_00422.jsonl.gz",
+          "compressed_source_sha256": "e9c2fc2b5ba4485d8f3d6363dfb6d0f506965a2ffe19dce454f609eb53be86a7",
+          "record_line_sha256": "1868dac95730f3a4f39cf59efa7cac639026574806ab0ca5e564ab0003054ccc",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.73,
+        "first_author": "ma",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "1703.06155",
+        "arxiv_mapped": "1703.06155"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "b478ae7c05375c3d5133cb2e5794e13d236a362e9b5e51b0e1b161e5abbb60d8",
+        "actual_bytes": 493597
+      },
+      "current_identity": "auto_arxiv_id_doi_mapping_20261031"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W2948288168",
+      "decision": "approve",
+      "reason": "The preprint and final journal titles differ, but the source record and current arXiv journal reference identify the same Optica5,1455 publication DOI; physical Lu/colleague byline and frequency-bin quantum interference topic agree.",
+      "source_sha256": "cf9d70d3c5a3de9e252d59950eaec259f2cd88ec179d0c71200a1d2e720e4288",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/cf9d70d3c5a3de9e252d59950eaec259f2cd88ec179d0c71200a1d2e720e4288.pdf",
+      "arxiv": "1803.10712",
+      "doi": "10.1364/optica.5.001455",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "1803.10712",
+            "title": "Controllable two-photon interference with versatile quantum frequency processor",
+            "families": [
+              "Lu",
+              "Lukens",
+              "Peters",
+              "Williams",
+              "Weiner",
+              "Lougovski"
+            ],
+            "doi": "10.1364/OPTICA.5.001455",
+            "categories": "quant-ph physics.optics",
+            "created": "2018-03-28"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/physics_quant-ph_00027.jsonl.gz",
+          "compressed_source_sha256": "b8ad4c984286d804d59d16680971ff51ab5221440113b803d38e529f7f40a35c",
+          "record_line_sha256": "df90ed168775005fd068070b8199c5ee99d03cb23e7845646359cd2db38eb64e",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.57,
+        "first_author": "lu",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "1803.10712",
+        "arxiv_mapped": "1803.10712"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "cf9d70d3c5a3de9e252d59950eaec259f2cd88ec179d0c71200a1d2e720e4288",
+        "actual_bytes": 3689146
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W2982152715",
+      "decision": "approve",
+      "reason": "The primary arXiv journal reference explicitly records the final title rename to the target framework title; Lai/Li authors and multiple-elastic-scattering content agree.",
+      "source_sha256": "55ed1be90f72e34f7cc19eddf1665de5fb5ed55191a219a6cde964bcc9495e2d",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/55ed1be90f72e34f7cc19eddf1665de5fb5ed55191a219a6cde964bcc9495e2d.pdf",
+      "arxiv": "1812.05232",
+      "doi": "10.1137/18m1232814",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "1812.05232",
+            "title": "A Fast Solver for the Elastic Scattering of Multiple Particles",
+            "families": [
+              "Lai",
+              "Li"
+            ],
+            "doi": "10.1137/18M1232814",
+            "categories": "math.NA cs.NA",
+            "created": "2018-12-13"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00663.jsonl.gz",
+          "compressed_source_sha256": "b51cd8fda9c0d739496b26d4b631d352012fa3c9d6c1ecc1a79fd1cffdc67a5c",
+          "record_line_sha256": "514204aea3c0b7aa5ec853b1e852d3ca29a98aa36f103596e5ac4121fec9df64",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        },
+        {
+          "record": {
+            "id": "1812.05232",
+            "title": "A Fast Solver for the Elastic Scattering of Multiple Particles",
+            "families": [
+              "Lai",
+              "Li"
+            ],
+            "doi": "10.1137/18M1232814",
+            "categories": "math.NA cs.NA",
+            "created": "2018-12-13"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/math_00426.jsonl.gz",
+          "compressed_source_sha256": "0c01851e88010c98144179156260ea7b68efb645b8ebdbb59b12d27ecc97fa2e",
+          "record_line_sha256": "514204aea3c0b7aa5ec853b1e852d3ca29a98aa36f103596e5ac4121fec9df64",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.71,
+        "first_author": "lai",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "1812.05232",
+        "arxiv_mapped": "1812.05232"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "55ed1be90f72e34f7cc19eddf1665de5fb5ed55191a219a6cde964bcc9495e2d",
+        "actual_bytes": 1935397
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W2999778662",
+      "decision": "approve",
+      "reason": "The body identifies the long MRI plug-and-play manuscript by the same authors; the primary record maps it to the exact published Signal Processing Magazine DOI, with the final subtitle added.",
+      "source_sha256": "e1c04d39a861711ea9d905a430562ceba3c55e0d5d4207036517bfc042adacd2",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/e1c04d39a861711ea9d905a430562ceba3c55e0d5d4207036517bfc042adacd2.pdf",
+      "arxiv": "1903.08616",
+      "doi": "10.1109/msp.2019.2949470",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "1903.08616",
+            "title": "Plug and play methods for magnetic resonance imaging (long version)",
+            "families": [
+              "Ahmad",
+              "Bouman",
+              "Buzzard",
+              "Chan",
+              "Liu",
+              "Reehorst",
+              "Schniter"
+            ],
+            "doi": "10.1109/MSP.2019.2949470",
+            "categories": "cs.CV",
+            "created": "2019-12-10"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00122.jsonl.gz",
+          "compressed_source_sha256": "335ce54626095e097e5cb718eda4e06dfb81acc3eea5d23131f325cbbc5b12f0",
+          "record_line_sha256": "764d16a3260fe0e434f486e2db66af14e2d5f299b8cd5c4f2ef3fc97c3425899",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.67,
+        "first_author": "ahmad",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "1903.08616",
+        "arxiv_mapped": "1903.08616"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "e1c04d39a861711ea9d905a430562ceba3c55e0d5d4207036517bfc042adacd2",
+        "actual_bytes": 1647680
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3006188266",
+      "decision": "approve",
+      "reason": "The native target is this exact arXiv identifier; physical title, Norris/Celik and other authors match. Extended-paper suffix varies by record version.",
+      "source_sha256": "702029fc6c80fd33b3618a2f19eda1954aafe334ca06fa5ad8bf7aaca7d9ac98",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/702029fc6c80fd33b3618a2f19eda1954aafe334ca06fa5ad8bf7aaca7d9ac98.pdf",
+      "arxiv": "2002.07641",
+      "doi": "10.48550/arxiv.2002.07641",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2002.07641",
+            "title": "IoTRepair: Systematically Addressing Device Faults in Commodity IoT (Extended Paper)",
+            "families": [
+              "Norris",
+              "Celik",
+              "McDaniel",
+              "Tan",
+              "Venkatesh",
+              "Zhao",
+              "Sivasubramaniam"
+            ],
+            "doi": null,
+            "categories": "cs.SE cs.PF",
+            "created": "2020-02-17"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00122.jsonl.gz",
+          "compressed_source_sha256": "335ce54626095e097e5cb718eda4e06dfb81acc3eea5d23131f325cbbc5b12f0",
+          "record_line_sha256": "fc393cd59da45ffd70fbba266f25c473a8b5b79a48af24482bbb88201bc022cd",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.78,
+        "first_author": "norris",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2002.07641",
+        "arxiv_mapped": "2002.07641"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "702029fc6c80fd33b3618a2f19eda1954aafe334ca06fa5ad8bf7aaca7d9ac98",
+        "actual_bytes": 697024
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3021942898",
+      "decision": "approve",
+      "reason": "The physical preprint describes training/classification with D-Wave2000Q RBMs, matching the final shortened title and exact Frontiers DOI supplied by its primary record; Dixit and coauthor names agree.",
+      "source_sha256": "8d5ed936d310c01a8161ba500519670d5647e5235e8ab2bec3886d48f6472402",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/8d5ed936d310c01a8161ba500519670d5647e5235e8ab2bec3886d48f6472402.pdf",
+      "arxiv": "2005.03247",
+      "doi": "10.3389/fphy.2021.589626",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2005.03247",
+            "title": "Training and Classification using a Restricted Boltzmann Machine on the D-Wave 2000Q",
+            "families": [
+              "Dixit",
+              "Selvarajan",
+              "Alam",
+              "Humble",
+              "Kais"
+            ],
+            "doi": "10.3389/fphy.2021.589626",
+            "categories": "cs.LG stat.ML",
+            "created": "2020-05-07"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00195.jsonl.gz",
+          "compressed_source_sha256": "5472908b49a89ee52619f0b0888d9dc828e97aec6c0f05af9bea6a686649292f",
+          "record_line_sha256": "8fcc717c1e5b627a08f75c9afb1782b3c4a6c9ad706127a1058438487fcc8889",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        },
+        {
+          "record": {
+            "id": "2005.03247",
+            "title": "Training and Classification using a Restricted Boltzmann Machine on the D-Wave 2000Q",
+            "families": [
+              "Dixit",
+              "Selvarajan",
+              "Alam",
+              "Humble",
+              "Kais"
+            ],
+            "doi": "10.3389/fphy.2021.589626",
+            "categories": "cs.LG stat.ML",
+            "created": "2020-05-07"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/stat_00048.jsonl.gz",
+          "compressed_source_sha256": "9a96c6670b69d5893649c38b02a01bedfca92db7c3f7443fb28e7206e816fda6",
+          "record_line_sha256": "8fcc717c1e5b627a08f75c9afb1782b3c4a6c9ad706127a1058438487fcc8889",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.71,
+        "first_author": "dixit",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2005.03247",
+        "arxiv_mapped": "2005.03247"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "8d5ed936d310c01a8161ba500519670d5647e5235e8ab2bec3886d48f6472402",
+        "actual_bytes": 2407949
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3096487860",
+      "decision": "approve",
+      "reason": "The native target is the exact arXiv identifier; the later source version is the renamed Labeling Trick paper by Zhang/Li and colleagues, not a separately inferred journal item.",
+      "source_sha256": "594313ffbf0df07356985be84049f0994632147747741f9d48bbf489c880122d",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/594313ffbf0df07356985be84049f0994632147747741f9d48bbf489c880122d.pdf",
+      "arxiv": "2010.16103",
+      "doi": "10.48550/arxiv.2010.16103",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2010.16103",
+            "title": "Labeling Trick: A Theory of Using Graph Neural Networks for Multi-Node Representation Learning",
+            "families": [
+              "Zhang",
+              "Li",
+              "Xia",
+              "Wang",
+              "Jin"
+            ],
+            "doi": null,
+            "categories": "cs.LG",
+            "created": "2022-01-15"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00226.jsonl.gz",
+          "compressed_source_sha256": "110c0f06cc0696bd9a97610b1a153695fc793a5c5516f0a3a85dd69f74452835",
+          "record_line_sha256": "d1735f4425d913d9355ef7a3da4876a17953aaada6fe1078b84f3a501c4d76d7",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.67,
+        "first_author": "zhang",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2010.16103",
+        "arxiv_mapped": "2010.16103"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "594313ffbf0df07356985be84049f0994632147747741f9d48bbf489c880122d",
+        "actual_bytes": 516642
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3099228603",
+      "decision": "approve",
+      "reason": "The primary arXiv entry identifies the exact SIAM Control DOI and final journal despite the old draft using a generic Wiley template. The physical Chakrabarty/Buzzard/Zak/Zhu/Rundell byline and state/unknown-input SMO study agree.",
+      "source_sha256": "01d410a22ed73b55277987cac61e56f9f9ba124fee5b59bdc433f302b263fc7c",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/01d410a22ed73b55277987cac61e56f9f9ba124fee5b59bdc433f302b263fc7c.pdf",
+      "arxiv": "1507.03924",
+      "doi": "10.1137/16m1078793",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "1507.03924",
+            "title": "Simultaneous state and exogenous input estimation for nonlinear systems using boundary-layer sliding mode observers",
+            "families": [
+              "Chakrabarty",
+              "Buzzard",
+              "Zak",
+              "Zhu",
+              "Rundell"
+            ],
+            "doi": "10.1137/16M1078793",
+            "categories": "eess.SY cs.SY",
+            "created": "2015-12-17"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00654.jsonl.gz",
+          "compressed_source_sha256": "615036015ee61bd34e90304d10ca75381077ad9e612f297e62ba31a05204824b",
+          "record_line_sha256": "977ee5ad5f8fe0593873f67a059ce956df70ebaf8816795b5f9f68234adf2881",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        },
+        {
+          "record": {
+            "id": "1507.03924",
+            "title": "Simultaneous state and exogenous input estimation for nonlinear systems using boundary-layer sliding mode observers",
+            "families": [
+              "Chakrabarty",
+              "Buzzard",
+              "Zak",
+              "Zhu",
+              "Rundell"
+            ],
+            "doi": "10.1137/16M1078793",
+            "categories": "eess.SY cs.SY",
+            "created": "2015-12-17"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/eess_00096.jsonl.gz",
+          "compressed_source_sha256": "9a105b26e22d4a67c80479ce2ea8b003361e62fb60af97e06df5a02db9f38ecf",
+          "record_line_sha256": "977ee5ad5f8fe0593873f67a059ce956df70ebaf8816795b5f9f68234adf2881",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.64,
+        "first_author": "chakrabarty",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "1507.03924",
+        "arxiv_mapped": "1507.03924"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "01d410a22ed73b55277987cac61e56f9f9ba124fee5b59bdc433f302b263fc7c",
+        "actual_bytes": 483025
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3102510044",
+      "decision": "hold",
+      "reason": "The 2018 source is the separately listed GPU-memory-system technical report, with Akshay Jain as second author. The 2020 Accel-Sim target has Jason/Zhesheng Shen as second author; the author homepage lists both as separate works. Hold despite the incorrect author-supplied related DOI.",
+      "source_sha256": "e5ee7b7c6982b51bd1e893bae6a78c4f47eb5377d731ce173b1842fa33c43cf7",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/e5ee7b7c6982b51bd1e893bae6a78c4f47eb5377d731ce173b1842fa33c43cf7.pdf",
+      "arxiv": "1810.07269",
+      "doi": "10.1109/isca45697.2020.00047",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "1810.07269",
+            "title": "Exploring Modern GPU Memory System Design Challenges through Accurate Modeling",
+            "families": [
+              "Khairy",
+              "Akshay",
+              "Aamodt",
+              "Rogers"
+            ],
+            "doi": "10.1109/ISCA45697.2020.00047",
+            "categories": "cs.AR",
+            "created": "2018-10-16"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00135.jsonl.gz",
+          "compressed_source_sha256": "7afc05b2a8133a1dc5b2b3b3e9b1f2dc2ff83e6529d30eb6f3b4b52825b074bb",
+          "record_line_sha256": "2e09522e75fa4c162b5c84ba0bb9790ed2d50f40f886f3a17c373c7e4048814d",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.25,
+        "first_author": "khairy",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "1810.07269",
+        "arxiv_mapped": "1810.07269"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "e5ee7b7c6982b51bd1e893bae6a78c4f47eb5377d731ce173b1842fa33c43cf7",
+        "actual_bytes": 2166945
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3129069243",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2102.01812 binds the renamed version; physical Ozmen and colleagues and IoT physical-channel study agree.",
+      "source_sha256": "877094a22608893c21afe7b6b59fc5ed3b5b637499b1374af6cfd794e8c48c9e",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/877094a22608893c21afe7b6b59fc5ed3b5b637499b1374af6cfd794e8c48c9e.pdf",
+      "arxiv": "2102.01812",
+      "doi": "10.48550/arxiv.2102.01812",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2102.01812",
+            "title": "Discovering IoT Physical Channel Vulnerabilities",
+            "families": [
+              "Ozmen",
+              "Li",
+              "Chu",
+              "Celik",
+              "Hoxha",
+              "Zhang"
+            ],
+            "doi": "10.1145/3548606.3560644",
+            "categories": "cs.CR cs.FL",
+            "created": "2022-09-08"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00266.jsonl.gz",
+          "compressed_source_sha256": "6831064c581fb72de1648f6beb928419f1ed3cb950f936e45c4d0126eceaf479",
+          "record_line_sha256": "d82544c56f1561e5fa47cb5092e7dbb0df0f8c9b95691b5fe8e1d9379a657181",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.67,
+        "first_author": "ozmen",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2102.01812",
+        "arxiv_mapped": "2102.01812"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "877094a22608893c21afe7b6b59fc5ed3b5b637499b1374af6cfd794e8c48c9e",
+        "actual_bytes": 20345788
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3164310701",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2105.11620 binds the Comparative Synthesis retitle; physical Wang/Li/Jiang/Qiu/Rao byline and network-design synthesis topic agree.",
+      "source_sha256": "bcbd8acbeb3aee24f3a350801b50c9093c7987fd259e84f69db2c8f49fa33609",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/bcbd8acbeb3aee24f3a350801b50c9093c7987fd259e84f69db2c8f49fa33609.pdf",
+      "arxiv": "2105.11620",
+      "doi": "10.48550/arxiv.2105.11620",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2105.11620",
+            "title": "Comparative Synthesis: Learning Near-Optimal Network Designs by Query",
+            "families": [
+              "Wang",
+              "Li",
+              "Jiang",
+              "Qiu",
+              "Rao"
+            ],
+            "doi": null,
+            "categories": "cs.PL cs.HC cs.NI",
+            "created": "2022-07-02"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00255.jsonl.gz",
+          "compressed_source_sha256": "f9b8332caeb9c1a711827a9ed703413c5524819012eaae3c3d58488e30acca93",
+          "record_line_sha256": "af5c29cc4857f571cc71b3c5e6a8bf77e511e82e1c28d9b12b74e6b2fb7b2089",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.57,
+        "first_author": "wang",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2105.11620",
+        "arxiv_mapped": "2105.11620"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "bcbd8acbeb3aee24f3a350801b50c9093c7987fd259e84f69db2c8f49fa33609",
+        "actual_bytes": 1625265
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3169427567",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2102.05209 binds the revised learning-quantum-operators title; physical Heidari/Szpankowski byline agrees.",
+      "source_sha256": "e39d1db352e8dc8ab8588d7bf282d38102eaad9597aca32ed1d8eaeb6deb6b97",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/e39d1db352e8dc8ab8588d7bf282d38102eaad9597aca32ed1d8eaeb6deb6b97.pdf",
+      "arxiv": "2102.05209",
+      "doi": "10.48550/arxiv.2102.05209",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2102.05209",
+            "title": "Learning k-qubit Quantum Operators via Pauli Decomposition",
+            "families": [
+              "Heidari",
+              "Szpankowski"
+            ],
+            "doi": null,
+            "categories": "quant-ph cs.DS",
+            "created": "2023-04-24"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00306.jsonl.gz",
+          "compressed_source_sha256": "6d7377a3d542bc7f9565f34436488b331eaeed1b26a3db01ead92a095a21b0b2",
+          "record_line_sha256": "7bce3fa3e38e6a94675bfdc300004188cd00369acaac3904d89ea27bd4065eb1",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        },
+        {
+          "record": {
+            "id": "2102.05209",
+            "title": "Learning k-qubit Quantum Operators via Pauli Decomposition",
+            "families": [
+              "Heidari",
+              "Szpankowski"
+            ],
+            "doi": null,
+            "categories": "quant-ph cs.DS",
+            "created": "2023-04-24"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/physics_quant-ph_00058.jsonl.gz",
+          "compressed_source_sha256": "a3d9f82b44754bf29a04be7fcc1e9c6a25cfb244c35e63b9a19c2edf0863907a",
+          "record_line_sha256": "7bce3fa3e38e6a94675bfdc300004188cd00369acaac3904d89ea27bd4065eb1",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.4,
+        "first_author": "heidari",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2102.05209",
+        "arxiv_mapped": "2102.05209"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "e39d1db352e8dc8ab8588d7bf282d38102eaad9597aca32ed1d8eaeb6deb6b97",
+        "actual_bytes": 450881
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3180108069",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2107.05681 binds the DARM/CFM retitle; physical Saumya/Sundararajah/Kulkarni byline and SIMT control-flow melding content agree.",
+      "source_sha256": "c1abfd79547fa299b7cf9e27ea10f84e5a2d4c60f2195d605d702b5fdea8817a",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/c1abfd79547fa299b7cf9e27ea10f84e5a2d4c60f2195d605d702b5fdea8817a.pdf",
+      "arxiv": "2107.05681",
+      "doi": "10.48550/arxiv.2107.05681",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2107.05681",
+            "title": "DARM: Control-Flow Melding for SIMT Thread Divergence Reduction -- Extended Version",
+            "families": [
+              "Saumya",
+              "Sundararajah",
+              "Kulkarni"
+            ],
+            "doi": null,
+            "categories": "cs.PL cs.PF",
+            "created": "2022-01-14"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00226.jsonl.gz",
+          "compressed_source_sha256": "110c0f06cc0696bd9a97610b1a153695fc793a5c5516f0a3a85dd69f74452835",
+          "record_line_sha256": "c607d03de829819354bcaca080f0e853ef1a13928052011c17c6b31aa13a0352",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.67,
+        "first_author": "saumya",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2107.05681",
+        "arxiv_mapped": "2107.05681"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "c1abfd79547fa299b7cf9e27ea10f84e5a2d4c60f2195d605d702b5fdea8817a",
+        "actual_bytes": 1161793
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3196351123",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2109.01002 binds the DocTer retitle; physical Xie and colleagues and documentation-guided DL API testing content agree.",
+      "source_sha256": "3510daa4fab4f0fef0d4c4014ca7abdf69c43cdf973bfeb3039a1798598d0ee8",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/3510daa4fab4f0fef0d4c4014ca7abdf69c43cdf973bfeb3039a1798598d0ee8.pdf",
+      "arxiv": "2109.01002",
+      "doi": "10.48550/arxiv.2109.01002",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2109.01002",
+            "title": "DocTer: Documentation Guided Fuzzing for Testing Deep Learning API Functions",
+            "families": [
+              "Xie",
+              "Li",
+              "Kim",
+              "Pham",
+              "Tan",
+              "Zhang",
+              "Godfrey"
+            ],
+            "doi": "10.1145/3533767.3534220",
+            "categories": "cs.SE",
+            "created": "2024-03-06"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00374.jsonl.gz",
+          "compressed_source_sha256": "a1a6eb1ef724355e943cb816580568b665d6b9f7dd1651af45e89019e8f2bb69",
+          "record_line_sha256": "b295ab091beb63d5ffcda87612a3778c84744b6fcb8feca1707f880b398fa4b0",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.71,
+        "first_author": "xie",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2109.01002",
+        "arxiv_mapped": "2109.01002"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "3510daa4fab4f0fef0d4c4014ca7abdf69c43cdf973bfeb3039a1798598d0ee8",
+        "actual_bytes": 1254593
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3196594285",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2109.00161 binds the smooth-functions/Sobolev title revision; physical Hon/Yang byline and Sobolev approximation body agree.",
+      "source_sha256": "641d07442c8adeebc94dfbcfe6b140992c3911ad12b3a238a0e96acf5a76a393",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/641d07442c8adeebc94dfbcfe6b140992c3911ad12b3a238a0e96acf5a76a393.pdf",
+      "arxiv": "2109.00161",
+      "doi": "10.48550/arxiv.2109.00161",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2109.00161",
+            "title": "Simultaneous Neural Network Approximation for Smooth Functions",
+            "families": [
+              "Hon",
+              "Yang"
+            ],
+            "doi": null,
+            "categories": "math.NA cs.NA",
+            "created": "2022-07-22"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00258.jsonl.gz",
+          "compressed_source_sha256": "89af3529c0e502ceb473d1df8dd38bf16d89c01c6e6692799dae2795fe6d3493",
+          "record_line_sha256": "f2da480ece8a779fc75a951aed7bb2a3af8f370dafe2879b89f299209948b3de",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        },
+        {
+          "record": {
+            "id": "2109.00161",
+            "title": "Simultaneous Neural Network Approximation for Smooth Functions",
+            "families": [
+              "Hon",
+              "Yang"
+            ],
+            "doi": null,
+            "categories": "math.NA cs.NA",
+            "created": "2022-07-22"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/math_00235.jsonl.gz",
+          "compressed_source_sha256": "78671dd3924c10a592eb50cea21181beccbc111e243335b7fbd6deb6f1b5230e",
+          "record_line_sha256": "f2da480ece8a779fc75a951aed7bb2a3af8f370dafe2879b89f299209948b3de",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.67,
+        "first_author": "hon",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2109.00161",
+        "arxiv_mapped": "2109.00161"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "641d07442c8adeebc94dfbcfe6b140992c3911ad12b3a238a0e96acf5a76a393",
+        "actual_bytes": 638503
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W3209106405",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2111.00851 binds the chemistry/physics quantum ML retitle; physical Sajjan and coauthor byline agrees.",
+      "source_sha256": "e409545fcb9eb0f34405a8990ea177a7a55ab9210a31a372931719286f83f0c3",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/e409545fcb9eb0f34405a8990ea177a7a55ab9210a31a372931719286f83f0c3.pdf",
+      "arxiv": "2111.00851",
+      "doi": "10.48550/arxiv.2111.00851",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2111.00851",
+            "title": "Quantum Machine Learning for Chemistry and Physics",
+            "families": [
+              "Sajjan",
+              "Li",
+              "Selvarajan",
+              "Sureshbabu",
+              "Kale",
+              "Gupta",
+              "Singh",
+              "Kais"
+            ],
+            "doi": "10.1039/D2CS00203E",
+            "categories": "physics.chem-ph cond-mat.mtrl-sci quant-ph",
+            "created": "2022-07-19"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/physics_quant-ph_00052.jsonl.gz",
+          "compressed_source_sha256": "9a3228aa3af21da7490922d6c0a66444e29bea504b14622f232ccb0d8742a282",
+          "record_line_sha256": "a3b5247758c194563e00639f542a63bc083826281e8359987161259414b180b3",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.38,
+        "first_author": "sajjan",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2111.00851",
+        "arxiv_mapped": "2111.00851"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "e409545fcb9eb0f34405a8990ea177a7a55ab9210a31a372931719286f83f0c3",
+        "actual_bytes": 51606354
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4226479275",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2201.08507 and Maros/Scutari/Sun/Cheng byline match; physical shortened title omits the statistical-guarantees subtitle.",
+      "source_sha256": "3ae6b9831db734caf803b881a398fcf31e98f2a7e5888474b836e809ddfe15bb",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/3ae6b9831db734caf803b881a398fcf31e98f2a7e5888474b836e809ddfe15bb.pdf",
+      "arxiv": "2201.08507",
+      "doi": "10.48550/arxiv.2201.08507",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2201.08507",
+            "title": "Decentralized Sparse Linear Regression via Gradient-Tracking: Linear Convergence and Statistical Guarantees",
+            "families": [
+              "Maros",
+              "Scutari",
+              "Sun",
+              "Cheng"
+            ],
+            "doi": null,
+            "categories": "cs.LG math.OC math.ST stat.TH",
+            "created": "2024-12-26"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00453.jsonl.gz",
+          "compressed_source_sha256": "378535996f49d92d35bad5f0d01c4c20da016ee7437f4c0f6bb1af37283f4e36",
+          "record_line_sha256": "5c8d2b91898b5e5ba59aab1c36f7dd159ef6c6aef236ffa9618971b1d6d7f7b9",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        },
+        {
+          "record": {
+            "id": "2201.08507",
+            "title": "Decentralized Sparse Linear Regression via Gradient-Tracking: Linear Convergence and Statistical Guarantees",
+            "families": [
+              "Maros",
+              "Scutari",
+              "Sun",
+              "Cheng"
+            ],
+            "doi": null,
+            "categories": "cs.LG math.OC math.ST stat.TH",
+            "created": "2024-12-26"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/math_00331.jsonl.gz",
+          "compressed_source_sha256": "2d43ecc06f4859159953fd8136c66b1a7cbb537d23a7ae94949689344b4af822",
+          "record_line_sha256": "5c8d2b91898b5e5ba59aab1c36f7dd159ef6c6aef236ffa9618971b1d6d7f7b9",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        },
+        {
+          "record": {
+            "id": "2201.08507",
+            "title": "Decentralized Sparse Linear Regression via Gradient-Tracking: Linear Convergence and Statistical Guarantees",
+            "families": [
+              "Maros",
+              "Scutari",
+              "Sun",
+              "Cheng"
+            ],
+            "doi": null,
+            "categories": "cs.LG math.OC math.ST stat.TH",
+            "created": "2024-12-26"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/stat_00079.jsonl.gz",
+          "compressed_source_sha256": "a5f286c9941d98ae9015cc5aad77851db0e27f473107bd12e19f04d58e5c6bcd",
+          "record_line_sha256": "5c8d2b91898b5e5ba59aab1c36f7dd159ef6c6aef236ffa9618971b1d6d7f7b9",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.7,
+        "first_author": "maros",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2201.08507",
+        "arxiv_mapped": "2201.08507"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "3ae6b9831db734caf803b881a398fcf31e98f2a7e5888474b836e809ddfe15bb",
+        "actual_bytes": 962467
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4283208760",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2206.08520, physical COLT2022 title, Kargin/Lale and colleagues match; the text extractor splits the displayed mathematical regret bound.",
+      "source_sha256": "94e499351a591d0db3b20ac5414acab45f7565874a9684d9dbf72a365d353c4e",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/94e499351a591d0db3b20ac5414acab45f7565874a9684d9dbf72a365d353c4e.pdf",
+      "arxiv": "2206.08520",
+      "doi": "10.48550/arxiv.2206.08520",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2206.08520",
+            "title": "Thompson Sampling Achieves $\\tilde O(\\sqrt{T})$ Regret in Linear Quadratic Control",
+            "families": [
+              "Kargin",
+              "Lale",
+              "Azizzadenesheli",
+              "Anandkumar",
+              "Hassibi"
+            ],
+            "doi": null,
+            "categories": "cs.LG cs.SY eess.SY math.OC stat.ML",
+            "created": "2022-06-17"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00252.jsonl.gz",
+          "compressed_source_sha256": "612feb54a4f13ee765ad1cb7f778a54f4f83dbce9dfacae1733e551c0241fd09",
+          "record_line_sha256": "dee2997ab59835fd4d34564ed98c4d2957a458b4cc2d3eda80ea960e41a0bd68",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        },
+        {
+          "record": {
+            "id": "2206.08520",
+            "title": "Thompson Sampling Achieves $\\tilde O(\\sqrt{T})$ Regret in Linear Quadratic Control",
+            "families": [
+              "Kargin",
+              "Lale",
+              "Azizzadenesheli",
+              "Anandkumar",
+              "Hassibi"
+            ],
+            "doi": null,
+            "categories": "cs.LG cs.SY eess.SY math.OC stat.ML",
+            "created": "2022-06-17"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/eess_00034.jsonl.gz",
+          "compressed_source_sha256": "5986220296d6d1ce62fbef91dab5bdbe3a5d8761bddb3a68197cc9f840d53898",
+          "record_line_sha256": "dee2997ab59835fd4d34564ed98c4d2957a458b4cc2d3eda80ea960e41a0bd68",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        },
+        {
+          "record": {
+            "id": "2206.08520",
+            "title": "Thompson Sampling Achieves $\\tilde O(\\sqrt{T})$ Regret in Linear Quadratic Control",
+            "families": [
+              "Kargin",
+              "Lale",
+              "Azizzadenesheli",
+              "Anandkumar",
+              "Hassibi"
+            ],
+            "doi": null,
+            "categories": "cs.LG cs.SY eess.SY math.OC stat.ML",
+            "created": "2022-06-17"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/math_00231.jsonl.gz",
+          "compressed_source_sha256": "c7928618548ff46ae8a30b20ab1f362bb9efbc70230df2a0337c62b6d1d18499",
+          "record_line_sha256": "dee2997ab59835fd4d34564ed98c4d2957a458b4cc2d3eda80ea960e41a0bd68",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        },
+        {
+          "record": {
+            "id": "2206.08520",
+            "title": "Thompson Sampling Achieves $\\tilde O(\\sqrt{T})$ Regret in Linear Quadratic Control",
+            "families": [
+              "Kargin",
+              "Lale",
+              "Azizzadenesheli",
+              "Anandkumar",
+              "Hassibi"
+            ],
+            "doi": null,
+            "categories": "cs.LG cs.SY eess.SY math.OC stat.ML",
+            "created": "2022-06-17"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/stat_00057.jsonl.gz",
+          "compressed_source_sha256": "13cab11ffe72babc37dd1d1da344f1ea4fd1ef962914cfb637bb0d3a68549cb9",
+          "record_line_sha256": "dee2997ab59835fd4d34564ed98c4d2957a458b4cc2d3eda80ea960e41a0bd68",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.78,
+        "first_author": "kargin",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2206.08520",
+        "arxiv_mapped": "2206.08520"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "94e499351a591d0db3b20ac5414acab45f7565874a9684d9dbf72a365d353c4e",
+        "actual_bytes": 587282
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4292753452",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2208.09449 binds the revised robustness optimization title; physical Maurya/Barik/Honorio byline agrees despite column extraction order.",
+      "source_sha256": "95f3c2ebe4554a76ea496dcc06bee818a4f1f5e6ed5acfb5b5a1431bfce52748",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/95f3c2ebe4554a76ea496dcc06bee818a4f1f5e6ed5acfb5b5a1431bfce52748.pdf",
+      "arxiv": "2208.09449",
+      "doi": "10.48550/arxiv.2208.09449",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2208.09449",
+            "title": "A Novel Plug-and-Play Approach for Adversarially Robust Generalization",
+            "families": [
+              "Maurya",
+              "Barik",
+              "Honorio"
+            ],
+            "doi": null,
+            "categories": "cs.LG",
+            "created": "2024-11-23"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00444.jsonl.gz",
+          "compressed_source_sha256": "6a274a0a9d682698ab7eb7e6df3c9d4d4d7654ff573b5fe9f0fdb3d9a698a9cd",
+          "record_line_sha256": "74227f25ceba47cff1f21b9d6b07e5a626fed87fa35b0cfb7858f0c3904e94e5",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.29,
+        "first_author": "maurya",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2208.09449",
+        "arxiv_mapped": "2208.09449"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "95f3c2ebe4554a76ea496dcc06bee818a4f1f5e6ed5acfb5b5a1431bfce52748",
+        "actual_bytes": 395051
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4379539647",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2306.02546 binds the renamed generative-model binary-variable paper; Xu and full coauthor byline agree.",
+      "source_sha256": "fbd78c009aece0e5de04c73a6d0c34b1d4ab48d549df1ce443a79bf1bd8a8e38",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/fbd78c009aece0e5de04c73a6d0c34b1d4ab48d549df1ce443a79bf1bd8a8e38.pdf",
+      "arxiv": "2306.02546",
+      "doi": "10.48550/arxiv.2306.02546",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2306.02546",
+            "title": "Symbol Preference Aware Generative Models for Recovering Variable Names from Stripped Binary",
+            "families": [
+              "Xu",
+              "Zhang",
+              "Su",
+              "Huang",
+              "Feng",
+              "Ye",
+              "Jiang",
+              "Xie",
+              "Cheng",
+              "Tan",
+              "Zhang"
+            ],
+            "doi": null,
+            "categories": "cs.SE",
+            "created": "2024-12-09"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00448.jsonl.gz",
+          "compressed_source_sha256": "57efae6bda064c2fd340fbcdb01802e711cbd1e946d7466418b4a7bc87f46ae8",
+          "record_line_sha256": "7dd9bffa3aaf513199fb75d4515efe0c2a3eb68b4f95978cc1f864bc2fb9b908",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.6,
+        "first_author": "xu",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2306.02546",
+        "arxiv_mapped": "2306.02546"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "fbd78c009aece0e5de04c73a6d0c34b1d4ab48d549df1ce443a79bf1bd8a8e38",
+        "actual_bytes": 2849544
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4384263461",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2307.05717 binds the revised mobility-data-science title; physical Mokbel and long coauthor list agree.",
+      "source_sha256": "8a100c3d0387f138421db7d1f8ef1874c61c81f80ec98d0db42bece400419081",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/8a100c3d0387f138421db7d1f8ef1874c61c81f80ec98d0db42bece400419081.pdf",
+      "arxiv": "2307.05717",
+      "doi": "10.48550/arxiv.2307.05717",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2307.05717",
+            "title": "Towards Mobility Data Science (Vision Paper)",
+            "families": [
+              "Mokbel",
+              "Sakr",
+              "Xiong",
+              "Züfle",
+              "Almeida",
+              "Anderson",
+              "Aref",
+              "Andrienko",
+              "Andrienko",
+              "Cao",
+              "Chawla",
+              "Cheng",
+              "Chrysanthis",
+              "Fei",
+              "Ghinita",
+              "Graser",
+              "Gunopulos",
+              "Jensen",
+              "Kim",
+              "Kim",
+              "Kröger",
+              "Krumm",
+              "Lauer",
+              "Magdy",
+              "Nascimento",
+              "Ravada",
+              "Renz",
+              "Sacharidis",
+              "Shahabi",
+              "Salim",
+              "Sarwat",
+              "Schoemans",
+              "Speckmann",
+              "Tanin",
+              "Teng",
+              "Theodoridis",
+              "Torp",
+              "Trajcevski",
+              "van Kreveld",
+              "Wenk",
+              "Werner",
+              "Wong",
+              "Wu",
+              "Xu",
+              "Youssef",
+              "Zeinalipour",
+              "Zhang",
+              "Zimányi"
+            ],
+            "doi": null,
+            "categories": "cs.OH",
+            "created": "2024-03-07"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00374.jsonl.gz",
+          "compressed_source_sha256": "a1a6eb1ef724355e943cb816580568b665d6b9f7dd1651af45e89019e8f2bb69",
+          "record_line_sha256": "8d17c09995a4f24c6f81210a16d2a403ad247d25e9e5767859717d7beb2ab247",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.6,
+        "first_author": "mokbel",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2307.05717",
+        "arxiv_mapped": "2307.05717"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "8a100c3d0387f138421db7d1f8ef1874c61c81f80ec98d0db42bece400419081",
+        "actual_bytes": 840682
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4403345579",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2410.06921 binds the title correction from as-a-consequence/of to due-to and spelling correction; physical Haldar/Xing byline agrees.",
+      "source_sha256": "f126b06f5022e9aed71bfb5bfec7c88b8a839406b11346916c8ac010122c107c",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/f126b06f5022e9aed71bfb5bfec7c88b8a839406b11346916c8ac010122c107c.pdf",
+      "arxiv": "2410.06921",
+      "doi": "10.48550/arxiv.2410.06921",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2410.06921",
+            "title": "Adversarial Vulnerability as a Consequence of On-Manifold Inseparibility",
+            "families": [
+              "Haldar",
+              "Xing",
+              "Song",
+              "Lin"
+            ],
+            "doi": null,
+            "categories": "stat.ML cs.LG",
+            "created": "2024-10-09"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00430.jsonl.gz",
+          "compressed_source_sha256": "f61b8a8db37e06ae40ea1328543486523967bbc75799c212fbfb5d69a61e8c89",
+          "record_line_sha256": "d7654a2f091387f9a0cd15ebacf60254203d8a53f0c4342ad4e8a344f81a5a71",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        },
+        {
+          "record": {
+            "id": "2410.06921",
+            "title": "Adversarial Vulnerability as a Consequence of On-Manifold Inseparibility",
+            "families": [
+              "Haldar",
+              "Xing",
+              "Song",
+              "Lin"
+            ],
+            "doi": null,
+            "categories": "stat.ML cs.LG",
+            "created": "2024-10-09"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/stat_00077.jsonl.gz",
+          "compressed_source_sha256": "079e76738ca85e9edff045fc6a0340a8b68c26f1e171d5d7fd9f6ecc9e88a798",
+          "record_line_sha256": "d7654a2f091387f9a0cd15ebacf60254203d8a53f0c4342ad4e8a344f81a5a71",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.6,
+        "first_author": "haldar",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2410.06921",
+        "arxiv_mapped": "2410.06921"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "f126b06f5022e9aed71bfb5bfec7c88b8a839406b11346916c8ac010122c107c",
+        "actual_bytes": 5090066
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4404088099",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2410.14835 binds the revised LLM-assisted C synthesis title; physical Mukherjee/Lu/Delaware byline includes the new coauthor. This confirms the arXiv work separately from the same-file published target.",
+      "source_sha256": "34b0c1e8ab9b537ca913ce6b2ecdb529b4b565ebc3d6e7469aa082cbc681ef1b",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/34b0c1e8ab9b537ca913ce6b2ecdb529b4b565ebc3d6e7469aa082cbc681ef1b.pdf",
+      "arxiv": "2410.14835",
+      "doi": "10.48550/arxiv.2410.14835",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2410.14835",
+            "title": "Towards Automated Verification of LLM-Synthesized C Programs",
+            "families": [
+              "Mukherjee",
+              "Delaware"
+            ],
+            "doi": null,
+            "categories": "cs.PL",
+            "created": "2025-10-20"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00548.jsonl.gz",
+          "compressed_source_sha256": "f5731cec816996f77b87e654249bf1a6aa036385e293360d4e017640752ea0d6",
+          "record_line_sha256": "f9f9c8293e6a86ad57f5a5ba59449d559b6782ff0b820385bc0cebe64a4e21d1",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.4,
+        "first_author": "mukherjee",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2410.14835",
+        "arxiv_mapped": "2410.14835"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "34b0c1e8ab9b537ca913ce6b2ecdb529b4b565ebc3d6e7469aa082cbc681ef1b",
+        "actual_bytes": 631984
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4404355689",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2411.02318 binds the GPT-4o/LLM title revision; physical Fan and full coauthor byline and VeriFast specification study agree.",
+      "source_sha256": "b644ba80c704d8e1b62291270758e97e3a2b2c5651138ba86b1c99468c25c551",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/b644ba80c704d8e1b62291270758e97e3a2b2c5651138ba86b1c99468c25c551.pdf",
+      "arxiv": "2411.02318",
+      "doi": "10.48550/arxiv.2411.02318",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2411.02318",
+            "title": "Evaluating the Ability of Large Language Models to Generate Verifiable Specifications in VeriFast",
+            "families": [
+              "Fan",
+              "Rego",
+              "Hu",
+              "Dod",
+              "Ni",
+              "Xie",
+              "DiVincenzo",
+              "Tan"
+            ],
+            "doi": null,
+            "categories": "cs.SE cs.AI cs.LO cs.PL",
+            "created": "2025-01-03"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00454.jsonl.gz",
+          "compressed_source_sha256": "f118de401fd047552ac6674ca676549daab1118705bbf25872f8e2ae59ecf6f1",
+          "record_line_sha256": "cb65700fc97adae13636313efa8a49e56bccdc9212b7b432d39cbba3f21d2835",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.67,
+        "first_author": "fan",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2411.02318",
+        "arxiv_mapped": "2411.02318"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "b644ba80c704d8e1b62291270758e97e3a2b2c5651138ba86b1c99468c25c551",
+        "actual_bytes": 141581
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4412730465",
+      "decision": "approve",
+      "reason": "Primary DOI maps the physical Gao/Yip paper to the exact Cambridge journal target. Title difference is UK/US spelling homogenisation/homogenization.",
+      "source_sha256": "5dfa0c9aeada230a99ad101712e49e7b2125bfa878c77f09f4b7fb26df62e69f",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/5dfa0c9aeada230a99ad101712e49e7b2125bfa878c77f09f4b7fb26df62e69f.pdf",
+      "arxiv": "2312.01584",
+      "doi": "10.1017/s0956792525100077",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2312.01584",
+            "title": "Homogenization of Wasserstein gradient flows",
+            "families": [
+              "Gao",
+              "Yip"
+            ],
+            "doi": "10.1017/S0956792525100077",
+            "categories": "math.AP",
+            "created": "2025-08-18"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/math_00361.jsonl.gz",
+          "compressed_source_sha256": "9f870492cc08639953b1418acd99da5a5e97d5922c8a23fc6afe98541d617d04",
+          "record_line_sha256": "5210b99e5e198897b729a6cf797d8c77b5349f987d1da82eff97660ad12afb40",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.75,
+        "first_author": "gao",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2312.01584",
+        "arxiv_mapped": "2312.01584"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "5dfa0c9aeada230a99ad101712e49e7b2125bfa878c77f09f4b7fb26df62e69f",
+        "actual_bytes": 570038
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W4415271897",
+      "decision": "approve",
+      "reason": "Primary DOI and physical Kumaran/Sajjan and colleagues match the same Heisenberg quantum-processor study; two-dimensional and2D are equivalent wording.",
+      "source_sha256": "21c87058e4862234c9af7a6626f2ad17a085df911e9e684d28d838674fdb0678",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/21c87058e4862234c9af7a6626f2ad17a085df911e9e684d28d838674fdb0678.pdf",
+      "arxiv": "2503.14371",
+      "doi": "10.1103/j971-h796",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2503.14371",
+            "title": "Superdiffusion resilience in Heisenberg Chains with 2D interactions on a quantum processor",
+            "families": [
+              "Kumaran",
+              "Sajjan",
+              "Pokharel",
+              "Wang",
+              "Gibbs",
+              "Cohn",
+              "Jones",
+              "Mostame",
+              "Kais",
+              "Banerjee"
+            ],
+            "doi": "10.1103/j971-h796",
+            "categories": "quant-ph",
+            "created": "2025-10-22"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/physics_quant-ph_00095.jsonl.gz",
+          "compressed_source_sha256": "881e45286894653760a6deac46469170ac61e67df6c32816b4d9a5de4e162407",
+          "record_line_sha256": "59e865b7c11bdfcd2f3d1ffdd5281204912a11d7c70c8c24cfc5b13cfd6637ec",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.78,
+        "first_author": "kumaran",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2503.14371",
+        "arxiv_mapped": "2503.14371"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "21c87058e4862234c9af7a6626f2ad17a085df911e9e684d28d838674fdb0678",
+        "actual_bytes": 3452817
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "purdue",
+      "work_id": "purdue_oa_W7147189355",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2603.27977 binds the updated SARL title; physical Wang/Li/Cho/Zhang/Sui/Grama byline and reasoning-topology reinforcement-learning study agree.",
+      "source_sha256": "633f7a28e82e9827c23e98a4d4b5db9718a39fdbee46e7690f2b504b6819c8a7",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/633f7a28e82e9827c23e98a4d4b5db9718a39fdbee46e7690f2b504b6819c8a7.pdf",
+      "arxiv": "2603.27977",
+      "doi": "10.48550/arxiv.2603.27977",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2603.27977",
+            "title": "SARL: Label-Free Reinforcement Learning by Rewarding Reasoning Topology",
+            "families": [
+              "Wang",
+              "Li",
+              "Cho",
+              "Zhang",
+              "Sui",
+              "Grama"
+            ],
+            "doi": null,
+            "categories": "cs.AI",
+            "created": "2026-05-10"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00629.jsonl.gz",
+          "compressed_source_sha256": "f2c1aa079a3923334508fed3f1762450b415af8369612535a09b0d1a569fa910",
+          "record_line_sha256": "2a557901611e5ec85452859741e20f90f27431cdc8cff0379412c9251ece892d",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.5,
+        "first_author": "wang",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2603.27977",
+        "arxiv_mapped": "2603.27977"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "633f7a28e82e9827c23e98a4d4b5db9718a39fdbee46e7690f2b504b6819c8a7",
+        "actual_bytes": 902574
+      },
+      "current_identity": "provider_link_only_review_pending"
+    },
+    {
+      "school": "vt",
+      "work_id": "vt_oa_W3092633571",
+      "decision": "approve",
+      "reason": "Exact native arXiv identifier2010.04092 binds the model-inversion title revision; physical Chen/Kahla/Jia/Qi byline agrees.",
+      "source_sha256": "a779abebdef0ceff6ad9fa9f04cd45660cf0f8212f51b918c7d5da3b42ae27e0",
+      "source_path": "/n/fs/resemble/homogenizing-science/schools/vt/store/objects/a779abebdef0ceff6ad9fa9f04cd45660cf0f8212f51b918c7d5da3b42ae27e0.pdf",
+      "arxiv": "2010.04092",
+      "doi": "10.48550/arxiv.2010.04092",
+      "primary_mapping_records": [
+        {
+          "record": {
+            "id": "2010.04092",
+            "title": "Knowledge-Enriched Distributional Model Inversion Attacks",
+            "families": [
+              "Chen",
+              "Kahla",
+              "Jia",
+              "Qi"
+            ],
+            "doi": null,
+            "categories": "cs.LG",
+            "created": "2021-08-19"
+          },
+          "path": "/n/fs/resemble/homogenizing-science/archive/sweeps/claude-cmu-20261017/raw/arxiv_oai/cs_00203.jsonl.gz",
+          "compressed_source_sha256": "64ff564689030f37f7325edde6388e2108f9bdd032306549bec2aac929c69040",
+          "record_line_sha256": "2ca174ac7449d8b0bb768ca4bc37a7dff5a2ef3f8c730a0981b8e380ea785aad",
+          "original_endpoint": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "first_author_authoritative": true,
+      "rule_verdict": "pass_arxiv",
+      "rule_evidence": {
+        "title_words_found": 0.6,
+        "first_author": "chen",
+        "author_on_page1": true,
+        "doi_on_page1": false,
+        "arxiv_stamp": "2010.04092",
+        "arxiv_mapped": "2010.04092"
+      },
+      "quality": {
+        "ok": true,
+        "reason": null,
+        "actual_sha256": "a779abebdef0ceff6ad9fa9f04cd45660cf0f8212f51b918c7d5da3b42ae27e0",
+        "actual_bytes": 1539616
+      },
+      "current_identity": "provider_link_only_review_pending"
+    }
+  ],
+  "additional_primary_sources": [
+    "https://arxiv.org/abs/1812.05232",
+    "https://arxiv.org/abs/1507.03924",
+    "https://arxiv.org/abs/1803.10712",
+    "https://arxiv.org/abs/1703.06155",
+    "https://mkhairy.github.io/"
+  ]
+}
