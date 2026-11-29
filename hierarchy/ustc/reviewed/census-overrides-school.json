@@ -164,5 +164,34 @@
  "瞿昆": {
   "no_identity": true,
   "why_no_identity": "Searched 2026-11-25: DBLP dump: 'Kun Qu' (homepages/83/11189, 15 records) and four other near-name records carry no USTC note or school URL, so D-0010 and D-0016 do not bind; USTC SAIDS profile links no DBLP or ORCID (homepage-links job 32563643 found none); OpenAlex local sweep: one author 'Kun Qu' (A5040945443, ORCID 0000-0002-5555-8437) with 84 USTC works but 6 computing (genomics, dermatology, Nature Communications, Cell Reports), far below the D-0011 70% share. No anchor is bindable under the owner rules."
+ },
+ "陈 雪": {
+  "no_papers": true,
+  "why_no_papers": "Reviewed 2026-11-29 (claude-tier1-1129): USTC CS lists him (特任教授) from September 2021. His bound DBLP person 48/761-1 ('Xue Chen 0001', dump dblp-2026-09-01) has no record after 2021; its only 2021 record (COLT 2021, 'Adversarially Robust Low Dimensional Representations') carries no USTC affiliation. The USTC OpenAlex sweep has no author record under 'Xue Chen'/'陈雪' with theory venues (the name matches there are other people: Xun Chen, Xuesi Chen, initial-only X. Chen). No work is attributable to his USTC appointment, so no papers are attributed.",
+  "no_papers_reviewed_by": "claude-tier1-1129",
+  "no_papers_reviewed_on": "2026-11-29"
+ },
+ "Li Li": {
+  "periods": [
+   {
+    "id": "override_period_t1_ustc_li_li_20250704",
+    "start": "2025-07-04",
+    "end": null,
+    "asof": "2026-11-17",
+    "datePrecision": "day",
+    "evidence": [
+     {
+      "url": "https://eeis.ustc.edu.cn/2025/0704/c2648a690178/page.htm",
+      "sha256": "4bccbea4b0aaa6cee2ae84c15d69107a48c0fbbdfb40f33cf77ac336953ef16a",
+      "quote": "教授 李礼 王百宗 2025-07-04 1339 个人简介 李礼，男，生于 1990 年 9 月，湖南省益阳市人。中国科学技术大学信号与信息处理专业博士，现任中国科学技术大学信息学院特任教授、博士生导师。",
+      "observed": "2026-11-17",
+      "kind": "official_dated_unit_faculty_profile"
+     }
+    ],
+    "note": "The EEIS faculty profile (posted 2025-07-04 on the official school site, read live 2026-11-17) states his current 特任教授 and doctoral-supervisor appointment. The period starts at the posting date, the earliest dated proof; earlier years remain unproven and their papers stay outside.",
+    "reviewed": "claude-tier1-1129_2026-11-29"
+   }
+  ],
+  "why_periods": "The census quotes for this PI are role text without his name, so the builder saw no dated listing and placed every work outside an appointment; this reviewed period binds the dated official profile that names him."
  }
 }
