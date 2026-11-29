@@ -1090,9 +1090,9 @@ def verify_websites(school, doc, near=None):
     for r in rows:
         def live_dest(c):   # the destination of a LIVE fetch (an archived capture's final URL is its Wayback address: never a move)
             f = c.get('final_url') or ''
-            return None if (c.get('capture_url') or 'web.archive.org' in f) else (urlsplit(f).hostname or None)
+            return None if (c.get('capture_url') or 'web.archive.org' in f) else (normalized_link(f)[0] or None)
         moved = next((c for c in r.get('checks') or [] if c.get('source') == 'candidate_site' and normalized_link(c.get('url')) == normalized_link(r.get('url'))
-                      and live_dest(c) and live_dest(c) != urlsplit(r['url']).hostname
+                      and live_dest(c) and live_dest(c) != normalized_link(r['url'])[0]
                       and not re.search(r'(?:^|\.)(?:' + '|'.join(re.escape(d_) for d_ in school_domains(school)) + r')$', live_dest(c))), None) if school_domains(school) else None
         if moved:   # a live redirect to another host moved only when the page it lands on no longer names the school (Witten's UW page forwards to her own
             # danielawitten.com, which names UW: not moved)
@@ -1105,12 +1105,13 @@ def verify_websites(school, doc, near=None):
                 school_rx = None
             if not page_ or (school_rx and school_rx.search(page_)):
                 moved = None
-        if moved:   # the school-era address now redirects to another institution (UW Guestrin: homes.cs.washington.edu/~guestrin/ -> guestrin.su.domains)
-            r['rejected_url'], r['rejected_reason'] = r.pop('url'), f"the address now redirects to {moved['final_url']} (another institution); the stored page is not the school-era site"
-            for k in ('sha256', 'evidence', 'people_page', 'alumni_page', 'pubs_page', 'found_via', 'listed_on', 'official_link_status', 'official_link_evidence', 'verified', 'kind'):
-                r.pop(k, None)
-            r.update(coverage='reason', reason_code='pi_left_school_site_moved', reason_type='other_institution',
-                     reason=r['rejected_reason'] + '; the PI left the school')
+        if moved:
+            # A different host without a school tie can be an expired domain,
+            # a personal host, or another institution. It cannot establish that
+            # the PI left. Preserve the source and require a researched outcome.
+            r.update(coverage='pending', verified=False, reason_type='pending_redirect_review',
+                     unverified_reason=f"redirect destination {moved['final_url']} has no verified school tie; source review required")
+            r['evidence_gaps'] = list(r.get('evidence_gaps') or []) + ['redirect_destination_needs_source_review']
     reviewed_pis = {rv['person'] for rv in found}
     doms, dhosts = school_domains(school), dept_hosts(school)
     for r in doc['labs']:   # discovery-coded rows follow the same rule as hand-reviewed ones

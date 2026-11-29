@@ -1,8 +1,59 @@
 """Coverage must not silently turn unsearched PIs or moved sites into successes."""
 import gzip
 import json
+import pytest
 
 import lab_websites as W
+
+
+@pytest.mark.parametrize('destination', ['https://expired.example/', 'https://other-university.edu/ada'])
+def test_redirect_without_school_tie_cannot_assert_pi_departure(tmp_path, monkeypatch, destination):
+    import hashlib
+    import sqlite3
+    import zlib
+    db = tmp_path / 'captures.sqlite'
+    body = b'<h1>Ada Example</h1><p>Research retrospective</p>'
+    digest = hashlib.sha256(body).hexdigest()
+    with sqlite3.connect(db) as con:
+        con.execute('create table captures(url text, sha256 text, fetched_at text, status int, content blob)')
+        con.execute('insert into captures values (?,?,?,?,?)', ('https://school.edu/ada', digest, '2026-11-29', 200, zlib.compress(body)))
+    monkeypatch.setattr(W, 'capture_stores', lambda school: [db])
+    monkeypatch.setattr(W, 'wayback_captures', lambda school: {})
+    monkeypatch.setattr(W, 'website_review', lambda school, near=None: {})
+    monkeypatch.setattr(W, 'school_domains', lambda school: ['school.edu'])
+    monkeypatch.setattr(W.P, 'data', lambda name, school=None: tmp_path / name)
+    row = dict(pi='Ada Example', coverage='website', url='https://school.edu/ada', sha256=digest,
+               reason_code='pi_homepage_only_no_lab_site', checks=[dict(source='candidate_site',
+               url='https://school.edu/ada', final_url=destination, result='ok', sha256=digest)])
+    out = W.verify_websites('unknown-fixture', {'labs': [row]})['labs'][0]
+    assert out['coverage'] == 'pending'
+    assert out['reason_code'] != 'pi_left_school_site_moved'
+    assert out['url'] == 'https://school.edu/ada' and out['sha256'] == digest
+    assert 'redirect_destination_needs_source_review' in out['evidence_gaps']
+
+
+def test_www_https_redirect_does_not_infer_another_institution(tmp_path, monkeypatch):
+    import hashlib
+    import sqlite3
+    import zlib
+    url = 'http://www.lab.example/'
+    body = b'<h1>Ada Example Research Laboratory</h1>'
+    digest = hashlib.sha256(body).hexdigest()
+    db = tmp_path / 'captures.sqlite'
+    with sqlite3.connect(db) as con:
+        con.execute('create table captures(url text, sha256 text, fetched_at text, status int, content blob)')
+        con.execute('insert into captures values (?,?,?,?,?)', (url, digest, '2026-11-29', 200, zlib.compress(body)))
+    monkeypatch.setattr(W, 'capture_stores', lambda school: [db])
+    monkeypatch.setattr(W, 'wayback_captures', lambda school: {})
+    monkeypatch.setattr(W, 'website_review', lambda school, near=None: {})
+    monkeypatch.setattr(W, 'school_domains', lambda school: ['school.edu'])
+    monkeypatch.setattr(W.P, 'data', lambda name, school=None: tmp_path / name)
+    row = dict(pi='Ada Example', coverage='website', url=url, sha256=digest,
+               reason_code='pi_homepage_only_no_lab_site', checks=[dict(source='candidate_site',
+               url=url, final_url='https://lab.example/', result='ok', sha256=digest)])
+    out = W.verify_websites('unknown-fixture', {'labs': [row]})['labs'][0]
+    assert out['coverage'] == 'website' and out['verified']
+    assert out['url'] == url and out['sha256'] == digest
 
 
 def record(code='lab_site', url='https://school.edu/lab/'):
