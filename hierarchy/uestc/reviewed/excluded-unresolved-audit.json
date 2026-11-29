@@ -1491,6 +1491,608 @@
   "Zhihai Rong",
   "Zhongfeng Kang"
  ],
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-uestc-stage2-auditor-20261129",
+ "verdicts": [
+  {
+   "name": "Bin Sun",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc-entries 孙彬 (11364, 航空航天学院); live fetch yjsjy dsgrjj/11364?yxsh=10; web not needed beyond page",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "孙彬 is 副教授, master's rows only (082500, 089901 硕士学术学位), research information fusion/tracking/guidance in Aeronautics; identity matches candidate (HUST control PhD 2010, Aeronautics school). No PhD basis, not ladder-PI, domain aerospace. Exclusion stands."
+   }
+  },
+  {
+   "name": "Bo Long",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc-entries 龙波 (11747, 机械与电气工程学院); live fetch dsgrjj/11747?yxsh=04",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "龙波 is 教授/博导 (2025-) in power electronics (new-energy grid, superconducting electric propulsion, MPC); AI is incidental to power electronics. Not computing, so exclusion stands. OpenAlex cs share 0.20 agrees."
+   }
+  },
+  {
+   "name": "Bo Yang [https://dblp.org/pid/46/999-22]",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 杨波 11736 (自动化工程学院) and 10885 (SCSE); live fetch of both pages; pis.json shows 杨波 SCSE professor already present",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "Candidate (Automation, SJTU) matches 11736: PhD SJTU 2004-2008, 副教授, only 硕士 rows, 081100 control/ 085406. Not PhD/lab PI and control school. The SCSE 杨波 (10885, NUS PhD) is a different person and is already a census PI, so no hidden PI."
+   }
+  },
+  {
+   "name": "Brighter Agyemang",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "pypinyin all-reading match of 'Brighter Agyemang' (both name orders) against 2,837 dsfc-entries.json names: no hit; census pis.json/census-additions.json Latin+Han name scan: no hit; web searches for the Han/pinyin name + 电子科技大学",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "African-named researcher; no UESTC supervisor listing or faculty evidence; OpenAlex 15 works 2016-2021 consistent with a graduate student. No evidence of a PI. Exclusion stands."
+   }
+  },
+  {
+   "name": "Chao Shang",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "pypinyin all-reading match of 'Chao Shang' (both name orders) against 2,837 dsfc-entries.json names: no hit; census pis.json/census-additions.json Latin+Han name scan: no hit; web searches for the Han/pinyin name + 电子科技大学; considered 尚超/商超/尚朝",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "No dsfc listing; DBLP affiliation only (ICE, 8 works). No source shows faculty rank. Exclusion stands."
+   }
+  },
+  {
+   "name": "Chukwuebuka Joseph Ejiyi",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "pypinyin all-reading match of 'Chukwuebuka Joseph Ejiyi' (both name orders) against 2,837 dsfc-entries.json names: no hit; census pis.json/census-additions.json Latin+Han name scan: no hit; web searches for the Han/pinyin name + 电子科技大学",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "International (Nigeria-named) UESTC-affiliated author; no supervisor-page or faculty evidence, pattern of international PhD student/postdoc. Exclusion stands."
+   }
+  },
+  {
+   "name": "Dakun Lai",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 赖大坤 (11275, 电子科学与工程学院); live fetch dsgrjj/11275?yxsh=02",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "赖大坤 is 教授 leading the BMI-EP lab, but his research is bioelectromagnetics, ECG/EEG imaging and biomedical instrumentation with AI as an analysis tool; OA cs share 0.25. Computing incidental to biomedical engineering, so not admissible."
+   }
+  },
+  {
+   "name": "Dan Jiang",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 蒋丹 (11555, 机械与电气工程学院); live fetch dsgrjj/11555?yxsh=04",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "蒋丹 副教授, fluid-power/hydraulics, master's only. Not computing."
+   }
+  },
+  {
+   "name": "Fen Miao",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 苗芬 (21130, 深圳高等研究院); live fetch; pis.json has 苗芬 SZIAS 研究员 period from 2024-01; OA A5061690608 works 2024-2026",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "already a census PI: 苗芬. Identity inferred (not hard-linked by OpenAlex id): OA years 2024-2026 coincide with her 2024-01 UESTC (Shenzhen) start, cs share .54, wearable computing."
+   }
+  },
+  {
+   "name": "Haonan Zhang",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "web search Haonan Zhang UESTC Future Media Center (found zchoi.github.io homepage); dsfc has no 张浩楠/张皓楠 etc",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "The matching Haonan Zhang is a UESTC PhD student advised by Lianli Gao and Jingkuan Song (own homepage). Student, not PI."
+   }
+  },
+  {
+   "name": "Hengchang Liu",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "pypinyin all-reading match of 'Hengchang Liu' (both name orders) against 2,837 dsfc-entries.json names: no hit; census pis.json/census-additions.json Latin+Han name scan: no hit; web searches for the Han/pinyin name + 电子科技大学 (刘恒昌 etc)",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "No UESTC listing or faculty page found for the name; OpenAlex 2019-2026 only. No evidence."
+   }
+  },
+  {
+   "name": "Hongshu LIAO",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 廖红舒 (11539, 信息与通信工程学院); live fetch dsgrjj/11539?yxsh=01",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "廖红舒 副教授, only master's rows, research is communication signal blind recognition/channel-code identification. Not PI, communications (D-0049)."
+   }
+  },
+  {
+   "name": "Hui Li [https://dblp.org/pid/66/3387-67]",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 李辉 (11823, 集成电路学院) and 李皓 (21300, 物理); candidate says ICE; fetched 11823",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "Candidate Hui Li is in ICE; no ICE 李辉/李慧/李惠 supervisor entry matched. 李辉 in the IC school is 副教授, master's rows only (FPGA/AI hardware); not a PI either. No evidence."
+   }
+  },
+  {
+   "name": "Hui Li [https://dblp.org/pid/66/3387-80]",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "same as the other Hui Li row: dsfc 李辉 11823 (fetched), 李皓 21300; DBLP candidate affiliation ICE",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "No admissible UESTC PI identified: ICE record has no supervisor page; 李辉 (IC) is 副教授 with master's only."
+   }
+  },
+  {
+   "name": "Huilan Yang",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "pypinyin all-reading match of 'Huilan Yang' (both name orders) against 2,837 dsfc-entries.json names: no hit; census pis.json/census-additions.json Latin+Han name scan: no hit; web searches for the Han/pinyin name + 电子科技大学 (杨慧兰 etc)",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "OpenAlex 2016-2020, 15 works; no UESTC supervisor evidence."
+   }
+  },
+  {
+   "name": "Jia Wu",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 吴佳 (11955, 信息与软件工程学院); live fetch dsgrjj/11955?yxsh=09",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "吴佳 副教授, UTBM (Belfort) PhD matches candidate; only 硕士 rows (083500/085405). No PhD basis or lab evidence found. Exclusion stands."
+   }
+  },
+  {
+   "name": "Kuo-Chen Chou",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "web search Kuo-Chen Chou UESTC Center for Informational Biology; dsfc no 周国*/邱国*",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "Search found him at Gordon Life Science Institute (died 2021); no UESTC primary appointment page located. No evidence."
+   }
+  },
+  {
+   "name": "Lei Luo [https://dblp.org/pid/82/3419-3]",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 罗蕾 (10322, SISE; fetched); pis.json already has 罗蕾 SISE 教授 (no DBLP)",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "already a census PI: 罗蕾 (教授/博导, embedded OS). Identity only plausible: candidate DBLP lists School of Computer Science and Engineering (pid -4 in candidate record), so a different Lei Luo cannot be fully excluded; no other Lei Luo (罗磊/罗雷/骆磊) is in dsfc."
+   }
+  },
+  {
+   "name": "Liang Liang",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "pypinyin all-reading match of 'Liang Liang' (both name orders) against 2,837 dsfc-entries.json names: no hit; census pis.json/census-additions.json Latin+Han name scan: no hit; web searches for the Han/pinyin name + 电子科技大学 (梁亮/梁良/梁靓)",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "DBLP notes Chongqing University communication engineering plus UESTC; no supervisor evidence, and communications is excluded anyway."
+   }
+  },
+  {
+   "name": "Linfeng Xu",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 许林峰 (11982, ICE; fetched); candidate DBLP ICE + Buffalo visit matches",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "许林峰 is 教授 (visual attention, image/video analysis, ML), but graduate page lists only 081000 硕士 rows; no doctoral row and no own-lab evidence found. PI basis not shown. Unsure (see report)."
+   }
+  },
+  {
+   "name": "Lixia Xiao",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "pypinyin all-reading match of 'Lixia Xiao' (both name orders) against 2,837 dsfc-entries.json names: no hit; census pis.json/census-additions.json Latin+Han name scan: no hit; web searches for the Han/pinyin name + 电子科技大学 (肖丽霞 etc)",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "DBLP only; research is wireless communications (MIMO/IRS); no supervisor evidence."
+   }
+  },
+  {
+   "name": "Minfeng Xing",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 行敏锋 (12302, 资源与环境学院); live fetch",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "副教授, 硕导, quantitative remote sensing/SAR. Not PhD, not computing."
+   }
+  },
+  {
+   "name": "Ning Wang",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "pypinyin all-reading match of 'Ning Wang' (both name orders) against 2,837 dsfc-entries.json names: no hit; census pis.json/census-additions.json Latin+Han name scan: no hit; web searches for the Han/pinyin name + 电子科技大学",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "DBLP affiliation note only (6 works); no evidence of rank. "
+   }
+  },
+  {
+   "name": "Qian Yin",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "pypinyin all-reading match of 'Qian Yin' (both name orders) against 2,837 dsfc-entries.json names: no hit; census pis.json/census-additions.json Latin+Han name scan: no hit; web searches for the Han/pinyin name + 电子科技大学 (尹茜/殷倩)",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "Candidate lists PKU CS + UESTC ICE; no UESTC supervisor entry. No evidence."
+   }
+  },
+  {
+   "name": "Rongping Lin",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 林蓉平 (11687, ICE); live fetch",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "副教授, only master's, optical network design. Not PI."
+   }
+  },
+  {
+   "name": "Shijie Zhou",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 周世杰 (10365, SISE); pis.json 周世杰 with DBLP 06/3625-2",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "already a census PI: 周世杰; identity confirmed by identical DBLP pid and SISE affiliation."
+   }
+  },
+  {
+   "name": "Shui Yu",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 俞水 (21190, 深圳高研院; fetched)",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "俞水 is 副研究员 with only 硕士 recruitment (mechanical-engineering PhD from UESTC, SWJTU 2021-24); candidate DBLP lists Dongguan Univ. of Technology, so likely a different Shui Yu. Neither admissible."
+   }
+  },
+  {
+   "name": "Shuncheng Liu",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "pypinyin all-reading match of 'Shuncheng Liu' (both name orders) against 2,837 dsfc-entries.json names: no hit; census pis.json/census-additions.json Latin+Han name scan: no hit; web searches for the Han/pinyin name + 电子科技大学",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "DBLP only; a UESTC CS PhD-student profile, no faculty evidence."
+   }
+  },
+  {
+   "name": "Shuo He",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "web search dblp 186/3430-1 listing + alphaxiv profile; dsfc 何硕 no hit",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "Search result: PhD UESTC 2024 then postdoc at NTU. Not faculty."
+   }
+  },
+  {
+   "name": "Su Hu",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 胡苏 (11590, NKLCAJ); pis.json 胡苏 with OA A5027215045 (same id as candidate)",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "already a census PI: 胡苏; identity confirmed by identical OpenAlex id."
+   }
+  },
+  {
+   "name": "Tao Jiang",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 姜涛 (21773, 医学院 only match; fetched, 副教授 internal medicine); candidate is Mechanical & Electrical Eng reliability centre",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "No matching MEE 姜涛 supervisor entry; the only dsfc 姜涛 is a clinician. Reliability engineering is not computing. No evidence."
+   }
+  },
+  {
+   "name": "Tao Yang [https://dblp.org/pid/67/1120-36]",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 杨涛 10095 and 11766 (电子科学与工程学院); fetched both",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "Candidate (UCSD, Qualcomm, Rennes, UCLA, Nanhu Lab) = 11766, 教授 with doctoral rows, but microwave/mm-wave circuits, filters, terahertz. Not computing."
+   }
+  },
+  {
+   "name": "Wanting Lyu",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "pypinyin all-reading match of 'Wanting Lyu' (both name orders) against 2,837 dsfc-entries.json names: no hit; census pis.json/census-additions.json Latin+Han name scan: no hit; web searches for the Han/pinyin name + 电子科技大学",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "OpenAlex 2021-2026; consistent with student/postdoc. No evidence."
+   }
+  },
+  {
+   "name": "Wei Jiang [https://dblp.org/pid/21/3839-16]",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 江维 (11395, SISE; fetched), 蒋伟 (12455, electronics, fetched); pis.json has 江维; candidate DBLP -20 is NKLCAJ communications",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "Candidate record is communications (anti-jamming key lab), not 江维; if the key pid is 江维 he is already a census PI (江维 SISE 教授/博导). 蒋伟 is vacuum electronics. No unlisted admissible PI."
+   }
+  },
+  {
+   "name": "Weilai Peng",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "pypinyin all-reading match of 'Weilai Peng' (both name orders) against 2,837 dsfc-entries.json names: no hit; census pis.json/census-additions.json Latin+Han name scan: no hit; web searches for the Han/pinyin name + 电子科技大学",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "OpenAlex 2017-2022 only."
+   }
+  },
+  {
+   "name": "Wen Wang",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "pypinyin all-reading match of 'Wen Wang' (both name orders) against 2,837 dsfc-entries.json names: no hit; census pis.json/census-additions.json Latin+Han name scan: no hit; web searches for the Han/pinyin name + 电子科技大学",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "DBLP ICE note; no supervisor evidence, and pid -12 is one of many Wen Wang."
+   }
+  },
+  {
+   "name": "Xiantao Cheng",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 成先涛 (10981, NKLCAJ); pis.json 成先涛 with OA A5013913632 (same id)",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "already a census PI: 成先涛; identity confirmed by identical OpenAlex id."
+   }
+  },
+  {
+   "name": "Xiaolei Liu",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "pypinyin all-reading match of 'Xiaolei Liu' (both name orders) against 2,837 dsfc-entries.json names: no hit; census pis.json/census-additions.json Latin+Han name scan: no hit; web searches for the Han/pinyin name + 电子科技大学 (刘晓磊/刘小磊); faculty.uestc.edu.cn/xiaoleiliu not published",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "DBLP lists UESTC and China Academy of Engineering Physics; no UESTC appointment evidence found."
+   }
+  },
+  {
+   "name": "Xu Chen [https://dblp.org/pid/83/6331-23]",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 徐琛 (21572, 深圳高研院, 副研究员 兼职; fetched), 陈旭 (10513, 经管); candidate SCSE",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "徐琛 is 副研究员 兼职 (Huzhou) with no doctoral row; 陈旭 is Management school. No admissible match."
+   }
+  },
+  {
+   "name": "Xuan Liu",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 刘宣 (12383, 公共管理学院) is the only match",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "Public Administration; OA cs share 0.20; not computing."
+   }
+  },
+  {
+   "name": "Yanan Zhao",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "pypinyin all-reading match of 'Yanan Zhao' (both name orders) against 2,837 dsfc-entries.json names: no hit; census pis.json/census-additions.json Latin+Han name scan: no hit; web searches for the Han/pinyin name + 电子科技大学",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "Candidate is Beihang transportation + UESTC; no UESTC supervisor evidence."
+   }
+  },
+  {
+   "name": "Yiqun Zhang",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "web search Yiqun Zhang; dsfc no hit",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "Prominent clustering Yiqun Zhang is at GDUT (a different DBLP pid); UESTC pid -8 has no faculty evidence."
+   }
+  },
+  {
+   "name": "Yong Chen [https://dblp.org/pid/67/6351-10]",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 陈勇 10887 (自动化, fetched) and 20699 (生科, fetched); candidate is Math Sciences image/vision computing",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "Candidate (math school) has no dsfc entry; 陈勇 10887 is Automation fault-tolerant control (not computing), 20699 is a 副研究员 兼职. No evidence for the candidate."
+   }
+  },
+  {
+   "name": "Yu He",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 于贺 (12125, 光电) and 何宇 (21606, 医学院) only",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "Neither is in a computing unit; no evidence for the candidate."
+   }
+  },
+  {
+   "name": "Yuming Mao",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "live fetch faculty.uestc.edu.cn/maoyuming/zh_CN/index.htm (+en, zhym, zzcg subpages); dsfc has no 毛玉明; web searches",
+    "url": "https://faculty.uestc.edu.cn/maoyuming/zh_CN/index.htm",
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "Page: 毛玉明 教授 博士生导师, wireless ad hoc/mobile internet/protocols (course 计算机通信网). No unit, dates or employment period shown, page last-updated blank, no dsfc listing, OpenAlex record has no affiliation tie, and the subject is communication networks. Cannot prove identity, period or computing. UNSURE."
+   }
+  },
+  {
+   "name": "Yun Li [https://dblp.org/pid/87/6284-2]",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 李耘 (11946, 深圳高研院; fetched), 李允 (10828, SISE 研究员 硕士); pis.json 李耘",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "already a census PI: 李耘; identity confirmed: candidate Glasgow + Dongguan Univ. of Technology + UESTC matches page text (Glasgow 1991-2018, Dongguan lab)."
+   }
+  },
+  {
+   "name": "Yunping Chen",
+   "verdict": "fail",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 陈云坪 (11107, 自动化工程学院; live fetch dsgrjj/11107?yxsh=06)",
+    "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11107?yxsh=06",
+    "quote": "导师姓名： 陈云坪 | 职 称： 教授 | 081100控制科学与工程 01复杂系统与智能信息处理，03模式识别与智能系统 博士学术学位 | （2）人工智能，深度学习，智能算法、空间统计与空间数据挖掘，GIS开发与应用",
+    "observed": "2026-11-29",
+    "why": "FAIL: 教授 with doctoral rows, research includes pattern recognition, deep learning, spatial data mining. Identity: name matches the page's own Pattern Recognition 2016 paper; OA cs share .77. Borderline because Automation school and remote sensing application. Quote from raw page bytes via curl, tags stripped, whitespace normalized."
+   }
+  },
+  {
+   "name": "Zhao-Yue Zhang",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "dsfc 张诏月 (21600, 医学院; fetched)",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "张诏月 is 副教授/讲师, master's, bioinformatics; candidate unit is Life Sciences, Tsukuba; not a PI."
+   }
+  },
+  {
+   "name": "Zhihai Rong",
+   "verdict": "fail",
+   "fixed": false,
+   "evidence": {
+    "checked": "web search 荣智海 (found DHU page); fetched siis.dhu.edu.cn raw bytes with curl; dsfc has no 荣智海 (left UESTC 2022-02); faculty.uestc.edu.cn/zhihairong 404",
+    "url": "https://siis.dhu.edu.cn/2022/0318/c24720a366526/page.htm",
+    "quote": "2014.12~2022.02 电子科技大学 计算机科学与工程学院 / 大数据研究中心 教授 / 博士生导师",
+    "observed": "2026-11-29",
+    "why": "FAIL: Donghua page states 教授/博士生导师 at UESTC SCSE / 大数据研究中心 2014.12-2022.02, overlapping 2016-2022 (OA years 2016-2022 match). Research: evolutionary games, swarm intelligence, machine behavior and RL. Borderline on computing (network science). Quote from raw page bytes via curl, tags stripped, whitespace normalized."
+   }
+  },
+  {
+   "name": "Zhongfeng Kang",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": {
+    "checked": "web search Zhongfeng Kang (Lanzhou page)",
+    "url": null,
+    "quote": null,
+    "observed": "2026-11-29",
+    "why": "UESTC PhD 2017-2022, now associate professor at Lanzhou University since 2023. Not UESTC faculty."
+   }
+  }
+ ],
+ "reviewed_at": "2026-11-29T15:37:06Z"
 }

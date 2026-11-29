@@ -21,11 +21,11 @@
   "SZIAS"
  ],
  "counts": {
-  "excluded_unresolved": 1433,
+  "excluded_unresolved": 1431,
   "faculty_not_computing": 229,
   "research_or_other_rank": 244,
   "census_alias": 78,
-  "accepted": 182,
+  "accepted": 184,
   "faculty_no_pi_evidence": 333,
   "not_faculty_listed": 44
  },
@@ -28944,23 +28944,63 @@
    "name": "Yunping Chen",
    "aliases": [],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "陈云坪: UESTC professor and doctoral supervisor (years 2026-2026); Own doctoral directions are pattern recognition and intelligent information processing, and the stated research is AI, deep learning and spatial data mining: computing is the method (not control-only, D-0049). Fix of independent audit uestc-close-20261129-bba03cc1 failed row.",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
     "evidence": []
    },
-   "faculty_evidence": [],
+   "faculty_evidence": [
+    {
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11107?yxsh=06",
+     "sha256": "dad13f2fcdc841f1aea45b5a1bb8f6edf93141869ae739fac5fde28f2b12e5df",
+     "observed": "2026-11-29T10:37:19",
+     "observedAt": "2026-11-29T10:37:19",
+     "quote": "导师姓名： 陈云坪 性 别： 男 特 称： 职 称： 教授",
+     "kind": "official_academic_role",
+     "store": "scratch/seu-stage2-1128/uestc/store.sqlite"
+    },
+    {
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11107?yxsh=06",
+     "sha256": "dad13f2fcdc841f1aea45b5a1bb8f6edf93141869ae739fac5fde28f2b12e5df",
+     "observed": "2026-11-29T10:37:19",
+     "observedAt": "2026-11-29T10:37:19",
+     "quote": "081100控制科学与工程 01复杂系统与智能信息处理，03模式识别与智能系统 博士学术学位",
+     "kind": "official_academic_PI_role",
+     "store": "scratch/seu-stage2-1128/uestc/store.sqlite"
+    },
+    {
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11107?yxsh=06",
+     "sha256": "dad13f2fcdc841f1aea45b5a1bb8f6edf93141869ae739fac5fde28f2b12e5df",
+     "observed": "2026-11-29T10:37:19",
+     "observedAt": "2026-11-29T10:37:19",
+     "quote": "人工智能，深度学习，智能算法、空间统计与空间数据挖掘，GIS开发与应用",
+     "kind": "computing_object_or_method",
+     "store": "scratch/seu-stage2-1128/uestc/store.sqlite"
+    }
+   ],
    "years_listed": [],
    "units_searched": [],
    "converted_from": "pending_source_coverage",
    "converted_on": "2026-11-18",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
-   ]
+   "prior_excluded": {
+    "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+    "reason_code": "no_source_covers_window"
+   },
+   "han_name": "陈云坪",
+   "unit": "AUTO",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "pi_basis": {
+    "kind": "advises_phd",
+    "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11107?yxsh=06",
+    "sha256": "dad13f2fcdc841f1aea45b5a1bb8f6edf93141869ae739fac5fde28f2b12e5df",
+    "observed": "2026-11-29T10:37:19",
+    "quote": "081100控制科学与工程 01复杂系统与智能信息处理，03模式识别与智能系统 博士学术学位"
+   },
+   "audit_fix": "independent audit uestc-close-20261129-bba03cc1 failed row: accepted from stored primary evidence"
   },
   {
    "name": "Dajiang Chen",
@@ -34979,23 +35019,63 @@
     "ZhiHai RONG"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "荣智海: UESTC professor and doctoral supervisor (years 2016-2022); School of Computer Science and Engineering (whole-unit computing); research is network science, swarm intelligence and reinforcement learning. Fix of independent audit uestc-close-20261129-bba03cc1 failed row.",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
     "evidence": []
    },
-   "faculty_evidence": [],
+   "faculty_evidence": [
+    {
+     "url": "https://siis.dhu.edu.cn/2022/0318/c24720a366526/page.htm",
+     "sha256": "40e0556cdd1cf4bbb7169384a530204c59f12271d0ecd8f98914284cbb6ab6ca",
+     "observed": "2026-11-29T10:42:32",
+     "observedAt": "2026-11-29T10:42:32",
+     "quote": "2014.12~2022.02 电子科技大学 计算机科学与工程学院 / 大数据研究中心 教授 / 博士生导师",
+     "kind": "official_academic_role",
+     "store": "scratch/seu-stage2-1128/uestc/store.sqlite"
+    },
+    {
+     "url": "https://siis.dhu.edu.cn/2022/0318/c24720a366526/page.htm",
+     "sha256": "40e0556cdd1cf4bbb7169384a530204c59f12271d0ecd8f98914284cbb6ab6ca",
+     "observed": "2026-11-29T10:42:32",
+     "observedAt": "2026-11-29T10:42:32",
+     "quote": "2014.12~2022.02 电子科技大学 计算机科学与工程学院 / 大数据研究中心 教授 / 博士生导师",
+     "kind": "official_academic_PI_role",
+     "store": "scratch/seu-stage2-1128/uestc/store.sqlite"
+    },
+    {
+     "url": "https://siis.dhu.edu.cn/2022/0318/c24720a366526/page.htm",
+     "sha256": "40e0556cdd1cf4bbb7169384a530204c59f12271d0ecd8f98914284cbb6ab6ca",
+     "observed": "2026-11-29T10:42:32",
+     "observedAt": "2026-11-29T10:42:32",
+     "quote": "复杂网络实证和分析、演化博弈和群体智能、机器行为和强化学习",
+     "kind": "computing_object_or_method",
+     "store": "scratch/seu-stage2-1128/uestc/store.sqlite"
+    }
+   ],
    "years_listed": [],
    "units_searched": [],
    "converted_from": "pending_source_coverage",
    "converted_on": "2026-11-18",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
-   ]
+   "prior_excluded": {
+    "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+    "reason_code": "no_source_covers_window"
+   },
+   "han_name": "荣智海",
+   "unit": "SCSE",
+   "reviewed_by": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "pi_basis": {
+    "kind": "advises_phd",
+    "url": "https://siis.dhu.edu.cn/2022/0318/c24720a366526/page.htm",
+    "sha256": "40e0556cdd1cf4bbb7169384a530204c59f12271d0ecd8f98914284cbb6ab6ca",
+    "observed": "2026-11-29T10:42:32",
+    "quote": "2014.12~2022.02 电子科技大学 计算机科学与工程学院 / 大数据研究中心 教授 / 博士生导师"
+   },
+   "audit_fix": "independent audit uestc-close-20261129-bba03cc1 failed row: accepted from stored primary evidence"
   },
   {
    "name": "Bin Fu",
