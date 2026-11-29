@@ -1,0 +1,29 @@
+{
+ "school": "cuhk",
+ "cls": "identity",
+ "stage": "5",
+ "drawn_at": "2026-11-29T04:55:03Z",
+ "seed": "abbc7f6cc40b",
+ "n": 50,
+ "worker": "claude-tier1-1129",
+ "population": {
+  "Sibo Wang": "d9d3c826ee87c060"
+ },
+ "sample": [
+  "Sibo Wang"
+ ],
+ "sample_hash": "c2228bb6829b557f",
+ "reviewer": "claude-tier1-reviewer-1129-sonnet",
+ "verdicts": [
+  {
+   "name": "Sibo Wang",
+   "verdict": "fail",
+   "evidence": "schools/cuhk/derived/oa-author-stats.json.gz: A5100736050 'Sibo Wang' n=75, cs=67, venues PACMMOD/VLDB/ICDE/TKDE, years 2019-2026; raw/openalex-sweep.sqlite shows 2019-2020+ works (PRSim, Time-Dependent Hop Labeling, Personalized PageRank to a Target Node) affiliated 'Chinese University of Hong Kong'; 2018 work is Queensland. pis.json period starts 2018-12 (his homepage: 'joined CUHK as an Assistant Professor in Dec 2018'). An identity with in-window CUHK papers exists, which contradicts no_identity. Caveat: the hold reason is lab-evidence (D-0009 coordinator ruling), not identity existence, so the coordinator may treat this as a policy hold rather than an evidence error.",
+   "fixed": false,
+   "reviewed_by": "claude-tier1-reviewer-1129-sonnet",
+   "seed": "abbc7f6cc40b",
+   "sample_hash": "c2228bb6829b557f"
+  }
+ ],
+ "reviewed_at": "2026-11-29T05:25:52Z"
+}

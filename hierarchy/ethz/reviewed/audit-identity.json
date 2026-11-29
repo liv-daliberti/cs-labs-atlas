@@ -2,19 +2,50 @@
  "school": "ethz",
  "cls": "identity",
  "stage": "5",
- "drawn_at": "2026-11-25T18:39:50Z",
+ "drawn_at": "2026-11-29T05:16:39Z",
  "seed": "44136fa355b3",
  "n": 50,
- "worker": "claude-ethz-1124",
+ "worker": "claude-tier1-1129",
  "population": {
+  "Theodoros Rekatsinas": "59fab60b99f33f67",
   "Komei Fukuda": "9207082c1002f219",
   "Celestine Mendler-Dünner": "92f91e95afc2aa48"
  },
  "sample": [
   "Celestine Mendler-Dünner",
-  "Komei Fukuda"
+  "Komei Fukuda",
+  "Theodoros Rekatsinas"
  ],
- "sample_hash": "bc64e8133fa2c1f1",
- "reviewer": null,
- "verdicts": []
+ "sample_hash": "5d609fa8424a9fc6",
+ "reviewer": "claude-tier1-reviewer-1129-sonnet",
+ "verdicts": [
+  {
+   "name": "Celestine Mendler-Dünner",
+   "verdict": "pass",
+   "evidence": "pis.json: period start 2025-12-04 (ethrat.ch appointments-dec-25); OA A5013807314 funnel shows 1 school-affiliated work (2018, outside). Name scan of schools/ethz/raw/openalex-sweep.sqlite for 'mendler' finds no ETH-credited work for her (only Alexander Mendler, TUM; Nora Mendler-Drienyovszki). No in-window paper.",
+   "fixed": false,
+   "reviewed_by": "claude-tier1-reviewer-1129-sonnet",
+   "seed": "44136fa355b3",
+   "sample_hash": "5d609fa8424a9fc6"
+  },
+  {
+   "name": "Komei Fukuda",
+   "verdict": "pass",
+   "evidence": "pis.json: periods [], listings only on D-INFK emeriti pages 2025/2026, bound OA A5105530217. Sweep scan finds ETH-affiliated works W1776614738 (2016-12-07) and W4393838004 'Polytope files' (2020-11-27), so the hold's statement 'no ETH-affiliated work under any author id' is imprecise; but no appointment window is evidenced, so neither counts. Pass; recommend a reviewer confirm his active-service dates before 2020.",
+   "fixed": false,
+   "reviewed_by": "claude-tier1-reviewer-1129-sonnet",
+   "seed": "44136fa355b3",
+   "sample_hash": "5d609fa8424a9fc6"
+  },
+  {
+   "name": "Theodoros Rekatsinas",
+   "verdict": "pass",
+   "evidence": "Sweep scan of schools/ethz/raw/openalex-sweep.sqlite for A5002060759: 2019 work is Wisconsin; ETH-affiliated works are dated 2023-05-05 (MariusGNN) onward, after the stated Jan 2023 departure (ethrat.ch); 2023-07/10 works are Apple. pis.json funnel: all outside_appointment 2023-2025. Matches recorded reason.",
+   "fixed": false,
+   "reviewed_by": "claude-tier1-reviewer-1129-sonnet",
+   "seed": "44136fa355b3",
+   "sample_hash": "5d609fa8424a9fc6"
+  }
+ ],
+ "reviewed_at": "2026-11-29T05:25:52Z"
 }

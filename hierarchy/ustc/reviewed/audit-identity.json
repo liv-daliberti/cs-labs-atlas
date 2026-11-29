@@ -2,39 +2,50 @@
  "school": "ustc",
  "cls": "identity",
  "stage": "5",
- "drawn_at": "2026-11-25T18:39:28Z",
+ "drawn_at": "2026-11-29T05:16:41Z",
  "seed": "04632b8a00f4",
  "n": 50,
- "worker": "claude-ustc-s5-1125",
+ "worker": "claude-tier1-1129",
  "population": {
   "曾晋哲": "e0faa037704408f5",
-  "瞿昆": "f543326461831e32"
+  "瞿昆": "f543326461831e32",
+  "陈 雪": "3d566ed82ef6d78e"
  },
  "sample": [
   "曾晋哲",
-  "瞿昆"
+  "瞿昆",
+  "陈 雪"
  ],
- "sample_hash": "da57f32d3356b0c6",
- "reviewer": "claude-ustc-s5audit-reviewer-1125",
+ "sample_hash": "7abd740167b6660c",
+ "reviewer": "claude-tier1-reviewer-1129-sonnet",
  "verdicts": [
   {
    "name": "曾晋哲",
    "verdict": "pass",
+   "evidence": "schools/ustc raw/openalex-sweep.sqlite: OA A5042165620 has 11 works 2025-26 at USTC (stats: cs 2/11 by venue, JCTC/JCIM/J Phys Chem) under the D-0011 70% venue share rule; DBLP dump has no bindable record (no USTC note/url). Hold applies an owner rule, recorded numbers reproduce. Caveat: titles (DeePMD-kit v3, dpdata, DPDispatcher) are software-flavoured, so the share rule may under-count computing.",
    "fixed": false,
-   "evidence": "Read local DBLP dump dblp-2026-09-01.xml.gz: person homepages/254/2765 'Jinzhe Zeng' exists (3 records: DeePMD, DeePMD-GNN JCIM 2025, 2019 combustion NN), but it has no <note> and no <url>, so no USTC note or ORCID link; no pinyin-key variant carries a USTC note. NB the recorded why_no_identity says 'no record under Jinzhe Zeng', which is inaccurate (record exists), but it is not an anchor and the conclusion stands. USTC profile links no DBLP/ORCID (recorded job 32563643, not re-fetched). OpenAlex 2/11 computing (<70%, owner-ruled not an anchor). No allowed anchor found.",
-   "reviewed_by": "claude-ustc-s5audit-reviewer-1125",
+   "reviewed_by": "claude-tier1-reviewer-1129-sonnet",
    "seed": "04632b8a00f4",
-   "sample_hash": "da57f32d3356b0c6"
+   "sample_hash": "7abd740167b6660c"
   },
   {
    "name": "瞿昆",
    "verdict": "pass",
+   "evidence": "oa-author-stats.json.gz: A5040945443 'Kun Qu' n=84, cs=6, venues J Investigative Dermatology, Nature Communications, Cell Reports, Genome Medicine (biomedical), below 70% share; DBLP homepages/83/11189 has no USTC note. Matches the recorded reason.",
    "fixed": false,
-   "evidence": "Read local DBLP dump: homepages/83/11189 'Kun Qu' has no note/url; its records are conflated across namesakes (optics, neural nets, multimedia, and 2020 Genom Proteom Bioinform / 2026 Nat Comput Sci epigenomics which looks like the USTC Kun Qu) so it is unusable and carries no USTC note. Also homepages/412/6519 'Qu Kun' and 409/9565 'Kun Quan': no note. No DBLP note naming USTC, no ORCID/DBLP link from USTC page (recorded job 32563643), OpenAlex 6/84 computing (owner-ruled not an anchor). No allowed anchor found.",
-   "reviewed_by": "claude-ustc-s5audit-reviewer-1125",
+   "reviewed_by": "claude-tier1-reviewer-1129-sonnet",
    "seed": "04632b8a00f4",
-   "sample_hash": "da57f32d3356b0c6"
+   "sample_hash": "7abd740167b6660c"
+  },
+  {
+   "name": "陈 雪",
+   "verdict": "pass",
+   "evidence": "DBLP dump pid 48/761-1 'Xue Chen 0001' (affiliations Northwestern/UT Austin/Tsinghua, homepage sites.google.com/view/xuechencs): last record 2021 'Adversarially Robust Low Dimensional Representations'; oa-author-stats has no author with raw name Xue Chen / Chen Xue at USTC. No in-window attributable paper found locally (dump may be incomplete after 2021).",
+   "fixed": false,
+   "reviewed_by": "claude-tier1-reviewer-1129-sonnet",
+   "seed": "04632b8a00f4",
+   "sample_hash": "7abd740167b6660c"
   }
  ],
- "reviewed_at": "2026-11-25T18:39:28Z"
+ "reviewed_at": "2026-11-29T05:25:52Z"
 }
