@@ -42,3 +42,28 @@ Three source-backed admissions resolve every sampled finding. Ali Mosleh retains
 The repaired census has 107 accepted, 317 unresolved exclusions, five scope exclusions and two census aliases among 431 exact candidate records. There are 106 additions plus 100 core PIs: **206 prepared physical PI groups**, with all 99 built PI identities preserved. No new author anchor, paper admission or student membership is inferred. The built package remains 99 PIs pending downstream work. Gate 2 remains pending a fresh independent deterministic audit of this fully repaired class.
 
 Paper acquisition is complete for this pass: **798 of 4,432 unique papers local**, up from 689 (**+109**). Three gains are verified local reuse; 106 further gains came from one bounded native acquisition pass over 150 queued lab works. Native locks, a before-write backup, identity/quality checks and access policies were retained. Five identity-unconfirmed candidates are held outside the eligible-copy count; no local copies were lost, no persistent loop was left running and no public hosting or push occurred. Receipts are in `scratch/umd-papers-1129/total-copy-gain-receipt.json` and `bounded-acquisition-receipt.json`.
+
+
+## Full research-supervision repair before the next independent draw (2026-11-29)
+
+The fourth independent original 50-row audit returned 48 pass and two failures, Inbal Becker-Reshef and James A. Yorke, with all 88 sealed inputs unchanged. Its original failures remain `fixed:false` in `audit-excluded-rework3-20261129.json`. A separate provenance correction removes the unbound Smith Wei Chen lecturer attribution from exact mechanical-design candidate Wei Wayne Chen. Known positive supervision cases outside the sample prevent approval of this draw after only narrow sampled fixes.
+
+The entire exposed research-supervision class was therefore reworked before another audit: all 53 original-linked current GEOG graduate profiles, the complete modern Physics faculty roster, original University theses and doctoral metadata, actual-year faculty announcements and original own CVs. The current graduate-profile scan establishes Inbal's formal doctoral advising; it is not turned into a student membership batch. The modern Physics roster supplies exact candidate matches for Spielman, Taylor and Yorke, with their own actual ranks retained. Nonpositive original dissertation-download outcomes remain unavailable, never replaced by a fabricated original or absence assertion.
+
+| Recovered PI | Supported role and years |
+| --- | --- |
+| Inbal Becker-Reshef | Research Professor, 2026; own original doctoral-advisor profile |
+| James A. Yorke | Distinguished University Research Professor, 2016/2017/2018; explicitly named University PhD co-advising |
+| Chengquan Huang | Research Professor, 2022; actual dated University rank and Weishu Gong's original doctoral direction |
+| Shunlin Liang | Professor, 2022; actual dated University announcement and own explicit tenure-track history through 2022; current emeritus and foreign chair ranks are not transferred |
+| Nail A. Gumerov | Senior Research Scientist, 2021; actual May 3, 2021 University statement of doctoral advising and active scientific computing; the 2023 dissertation graduation does not create a later appointment or date the advising |
+| Diganta Das | Associate Research Scientist, 2021; actual printed conference-year role and same-year Suraj Ravimanalan Masters research-thesis direction; no PhD claim |
+| Jacob M. Taylor | Adjunct Professor, 2025; actual archived University role and explicit Jonathan Kunjummen doctoral direction, distinct from a committee chair |
+| Ian B. Spielman | Adjunct Professor, 2026; permitted own Department of Physics publication names the scientific research-group leadership; original University doctoral deposits corroborate formal supervision |
+| Jean-Claude Roger | Research Professor, 2018/2019; own CV explicitly printed January 2021 gives the University appointment and named doctoral co-advising, distinct from foreign teaching and committee-only work |
+
+Actual source dates are separated from retrieval. K. J. Ray Liu's three active source records now use their genuine 2016/2017/2018 archive observations, with retrieval times retained separately. Dated announcements and CVs preserve actual document dates instead of treating retrieval as an appointment. Historical failed audit artifacts remain unchanged.
+
+The repaired 431-record census now has **116 accepted, 308 unresolved exclusions, five scope exclusions and two census aliases**. It prepares **215 physical PI groups** (100 core PIs and 115 additions), while preserving the built 99-PI package. No author anchor, paper-work admission or student membership is created by these decisions. Unknown role, identity or independent research basis remains unresolved; current research activity, an undated past advisee count, a foreign appointment, committee membership, center administration or generic internship training does not alone invent the missing in-window scientific PI basis.
+
+The next native draw must use this completed class and an independent reviewer. Paper acquisition remains **798 of 4,432 unique papers local (+109)**, with the previously documented native identity/quality/access guards and no persistent loop, public hosting or push.
