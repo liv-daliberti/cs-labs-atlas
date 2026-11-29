@@ -1,0 +1,53 @@
+{
+  "school": "umd",
+  "reviewer": "root/umd_independent_audit",
+  "worker_commit": "5f7ea7dbe95586b25ba96833c9e974588214661b",
+  "primary": {
+    "population": 331,
+    "sample_n": 50,
+    "seed": "3c69c7cb553e",
+    "reviewed": 50,
+    "passes": 46,
+    "failures": 4,
+    "fixed": 0,
+    "failed_exact_keys": [
+      "Jin-Oh Hahn",
+      "K. J. Ray Liu",
+      "Eric Pacuit",
+      "Elizabeth M. Bonsignore"
+    ]
+  },
+  "verdict": "FAIL: four false exclusions exceed two; rework entire affected classes and draw a fresh independent sample. Preserve every original failure fixed:false.",
+  "supplemental": {
+    "new_admissions_role_checked": 21,
+    "scope_cases": 3,
+    "retained_nonladder_source_replays": 2,
+    "additional_missed_admissions": 3,
+    "additional_names": [
+      "Bruce L. Golden",
+      "Michael G. Pecht",
+      "Peter Sandborn"
+    ],
+    "research_holds_not_absences": 2
+  },
+  "sources": {
+    "corpus_pages": 580,
+    "all_raw_hashes_verified": true,
+    "distinct_original_hashes": 571,
+    "errors": []
+  },
+  "source_policy": {
+    "private_policy": "policy/umd.toml",
+    "new_hosts_preregistered": [
+      "philosophy.umd.edu",
+      "idonibrasco.github.io"
+    ],
+    "existing27hostpolicies_preserved": true,
+    "redirects_only_exact_after_policy_review": true,
+    "original_cache": "network-captures.sqlite",
+    "known_duplicate_notice": "Root and reviewer Bonsignore exact-profile requests crossed at tool boundary; both genuine originals retained, no worker cache changes.",
+    "new_followup_URLs_added_to_separate_cache": 13
+  },
+  "endseal_pending": false,
+  "sealed_HEAD_all51inputs_all331fingerprints_exact50_unchanged": true
+}
