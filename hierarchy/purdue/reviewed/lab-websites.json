@@ -66,7 +66,6 @@
   "Chunwei Liu",
   "Chunyi Peng",
   "Clarence Maybee",
-  "Corinne C. Renguette",
   "Daisuke Kihara",
   "Dan Goldwasser",
   "Dan Jiao",
@@ -223,7 +222,6 @@
   "Muhammad Shahbaz",
   "Mung Chiang",
   "Murat Kocaoglu",
-  "Mustafa Abdallah",
   "Nan Kong",
   "Neera Jain",
   "Nicoletta Adamo",
@@ -344,7 +342,6 @@
   "Xupeng Miao",
   "Y. Charlie Hu",
   "Yan Gu",
-  "Yaobin Chen",
   "Yexiang Xue",
   "Yi Ding",
   "Yiheng Feng",
@@ -6688,8 +6685,8 @@
   {
    "pi": "Robert D. Skeel",
    "status": "none_found",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.cs.purdue.edu/people/faculty/index.html: ok_wayback; school_profile https://www.cs.purdue.edu/people/faculty/rskeel/: wayback_only_host; dblp_person_url https://dblp.org/pid/55/3977: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-4807-8988/person.json: no_urls.",
+   "reason_code": "host_access_blocked",
+   "reason": "The fresh official CSE group directory names Robert Skeel and literally links this personal address. No owned target bytes were held across the recovered stores, and the exact observed personal destination is unavailable under collection policy. The exact dated destination/policy receipts are retained. This is a bounded source/access outcome and makes no claim of global website absence or archive availability.",
    "audited_at": "2026-11-18T00:00:47+00:00",
    "checks": [
     {
@@ -6724,6 +6721,21 @@
      "at": "2026-11-18T00:00:47+00:00",
      "result": "no_urls",
      "sha256": "998409948ac2edce7f5f82698f404756ab7a9b3e6390280734ba297484650afe"
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://cse.cs.purdue.edu/people.html",
+     "at": "2026-11-29T17:31:33+00:00",
+     "sha256": "247e14f1b7fd61caac3c26d0ccb7889cc485f452598fc826a9fd9ee998fe655a",
+     "result": "host_access_blocked",
+     "quote": "Robert Skeel Professor Emeritus"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "http://www.cs.purdue.edu/homes/skeel/",
+     "at": "2026-11-29T17:45:09+00:00",
+     "result": "wayback-only-host",
+     "status": null
     }
    ],
    "places_checked": [
@@ -6737,9 +6749,32 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "pending_archive",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded source/access outcome only; no global absence or archive-availability claim.",
+   "evidence_gaps": [],
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": "emeritus_or_admin_no_lab",
+    "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.cs.purdue.edu/people/faculty/index.html: ok_wayback; school_profile https://www.cs.purdue.edu/people/faculty/rskeel/: wayback_only_host; dblp_person_url https://dblp.org/pid/55/3977: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-4807-8988/person.json: no_urls.",
+    "coverage": "reason",
+    "evidence_gaps": []
+   },
+   "retained_review": {
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The fresh official CSE group directory names Robert Skeel and literally links this personal address. No owned target bytes were held across the recovered stores, and the exact observed personal destination is unavailable under collection policy. The exact dated destination/policy receipts are retained. This is a bounded source/access outcome and makes no claim of global website absence or archive availability."
+   },
+   "reviewed_outcome_sources": [
+    {
+     "url": "https://cse.cs.purdue.edu/people.html",
+     "sha256": "247e14f1b7fd61caac3c26d0ccb7889cc485f452598fc826a9fd9ee998fe655a",
+     "quote": "Robert Skeel Professor Emeritus"
+    }
+   ],
+   "linked_site_candidates": [
+    "http://www.cs.purdue.edu/homes/skeel/"
+   ]
   },
   {
    "pi": "Eugene H. Spafford",
@@ -23186,7 +23221,7 @@
    "pi": "Bin Yao",
    "status": "none_found",
    "reason_code": "host_access_blocked",
-   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/ME/Research (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00); http://engineering.purdue.edu/~byao/ (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
+   "reason": "The captured named faculty profile links this exact personal homepage, whose recorded actual host refusal prevents reading it. The generic ME/Research link is department navigation, not this PI’s owned candidate, and is excluded from the eligible candidate set. This is bounded access coverage only, with no global absence or archive claim.",
    "audited_at": "2026-11-18T01:09:35+00:00",
    "checks": [
     {
@@ -23272,6 +23307,21 @@
      "at": "2026-11-29T16:41:16+00:00",
      "result": "previous-host-refusal-no-retry",
      "status": 403
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "http://engineering.purdue.edu/~byao/",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://engineering.purdue.edu/ME/People/ptProfile?resource_id=11271",
+     "at": "2026-11-18T01:08:40+00:00",
+     "sha256": "b5516f6244d1bfdadab1e73f34199c9292611fe74b618bef117d4803f976bfbb",
+     "result": "host_access_blocked",
+     "quote": "Bin Yao"
     },
     {
      "source": "candidate_site_review",
@@ -23427,7 +23477,7 @@
    "retained_review": {
     "reviewer": "codex-purdue-vt-stage3-1129",
     "reviewed_on": "2026-11-29",
-    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+    "why": "The captured named faculty profile links this exact personal homepage, whose recorded actual host refusal prevents reading it. The generic ME/Research link is department navigation, not this PI’s owned candidate, and is excluded from the eligible candidate set. This is bounded access coverage only, with no global absence or archive claim."
    },
    "stage3_previous_outcome": {
     "url": null,
@@ -23441,8 +23491,15 @@
    },
    "reason_type": "access_blocked",
    "linked_site_candidates": [
-    "https://engineering.purdue.edu/ME/Research",
     "http://engineering.purdue.edu/~byao/"
+   ],
+   "reason_scope": "Recorded source/access outcome only; no global absence or archive-availability claim.",
+   "reviewed_outcome_sources": [
+    {
+     "url": "https://engineering.purdue.edu/ME/People/ptProfile?resource_id=11271",
+     "sha256": "b5516f6244d1bfdadab1e73f34199c9292611fe74b618bef117d4803f976bfbb",
+     "quote": "Bin Yao"
+    }
    ]
   },
   {
@@ -24546,97 +24603,6 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
-  },
-  {
-   "pi": "Corinne C. Renguette",
-   "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://polytechnic.purdue.edu/academic-areas/tli/directory: ok; school_profile https://polytechnic.purdue.edu/profile/crenguet: ok; school_profile_link http://www.tandfonline.com/eprint/J4qkT6c7unNzxuCRdfk6/full: listed; school_profile_link https://www.learntechlib.org/primary/p/181277/: listed; 4 further dated checks retained.",
-   "audited_at": "2026-11-18T01:13:24+00:00",
-   "checks": [
-    {
-     "source": "department_listing",
-     "url": "https://polytechnic.purdue.edu/academic-areas/tli/directory",
-     "at": "2026-11-18T01:13:09+00:00",
-     "result": "ok",
-     "sha256": "c3f3905f39de58c901f174844263c7d786f82f5c0d676b4778cf4d3e27820f14"
-    },
-    {
-     "source": "school_profile",
-     "url": "https://polytechnic.purdue.edu/profile/crenguet",
-     "at": "2026-11-18T01:13:14+00:00",
-     "result": "ok",
-     "sha256": "f78ef7dc6ecfca62ab3976118d5e6718a0521eaa5c9ba37a1226dfb8520253c3"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://www.tandfonline.com/eprint/J4qkT6c7unNzxuCRdfk6/full",
-     "at": "2026-11-18T01:13:15+00:00",
-     "result": "listed",
-     "anchor": "http://www.tandfonline.com/eprint/J4qkT6c7unNzxuCRdfk6/full",
-     "on": "https://polytechnic.purdue.edu/profile/crenguet"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://www.learntechlib.org/primary/p/181277/",
-     "at": "2026-11-18T01:13:15+00:00",
-     "result": "listed",
-     "anchor": "https://www.learntechlib.org/primary/p/181277/",
-     "on": "https://polytechnic.purdue.edu/profile/crenguet"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": "https://dblp.org/pid/368/8061",
-     "at": "2026-11-18T01:13:15+00:00",
-     "result": "no_homepage_url"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-11-18T01:13:15+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "candidate_site",
-     "url": "http://www.tandfonline.com/eprint/J4qkT6c7unNzxuCRdfk6/full",
-     "at": "2026-11-18T01:13:22+00:00",
-     "result": "bot_challenge",
-     "via": "school_profile_link",
-     "sha256": "5f3627fbfb29d5b2624ca23610655ff2f98bc13e4098d9577242d9edf3a1fc78",
-     "final_url": "https://www.tandfonline.com/eprint/J4qkT6c7unNzxuCRdfk6/full"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://www.learntechlib.org/primary/p/181277/",
-     "at": "2026-11-18T01:13:22+00:00",
-     "result": "robots_disallowed",
-     "via": "school_profile_link"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": "https://orcid.org/0000-0002-8639-8835/person.json",
-     "at": "2026-11-18T01:13:24+00:00",
-     "result": "no_urls",
-     "sha256": "5a131f249994ff730fa9c959e3108eec833244c2e15a8c64c57981ea8701195d"
-    }
-   ],
-   "places_checked": [
-    "candidate_site:bot_challenge",
-    "candidate_site:robots_disallowed",
-    "dblp_person_url:no_homepage_url",
-    "department_listing:ok",
-    "orcid_researcher_urls:no_urls",
-    "school_profile:ok",
-    "school_profile_link:listed"
-   ],
-   "checked_at": "2026-11-18T01:13:24+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
-   "coverage": "reason",
-   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -25780,7 +25746,7 @@
    "pi": "George Chiu",
    "status": "none_found",
    "reason_code": "host_access_blocked",
-   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/ME/Research (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00); https://engineering.purdue.edu/~gchiu (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
+   "reason": "The captured named faculty profile links this exact personal homepage, whose recorded actual host refusal prevents reading it. The generic ME/Research link is department navigation, not this PI’s owned candidate, and is excluded from the eligible candidate set. This is bounded access coverage only, with no global absence or archive claim.",
    "audited_at": "2026-11-18T01:05:29+00:00",
    "checks": [
     {
@@ -25855,6 +25821,21 @@
      "at": "2026-11-29T16:41:16+00:00",
      "result": "previous-host-refusal-no-retry",
      "status": 403
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/~gchiu",
+     "at": "2026-11-29T16:41:16+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://engineering.purdue.edu/ME/People/ptProfile?resource_id=12482",
+     "at": "2026-11-18T01:04:46+00:00",
+     "sha256": "8877ed777aec0c851e33f0ea55901548600e5dbbd234523aa5aa1aba575d568a",
+     "result": "host_access_blocked",
+     "quote": "George T. C. Chiu - Our People - Mechanical Engineering - Purdue University"
     },
     {
      "source": "candidate_site_review",
@@ -25999,7 +25980,7 @@
    "retained_review": {
     "reviewer": "codex-purdue-vt-stage3-1129",
     "reviewed_on": "2026-11-29",
-    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+    "why": "The captured named faculty profile links this exact personal homepage, whose recorded actual host refusal prevents reading it. The generic ME/Research link is department navigation, not this PI’s owned candidate, and is excluded from the eligible candidate set. This is bounded access coverage only, with no global absence or archive claim."
    },
    "stage3_previous_outcome": {
     "url": null,
@@ -26013,8 +25994,15 @@
    },
    "reason_type": "access_blocked",
    "linked_site_candidates": [
-    "https://engineering.purdue.edu/ME/Research",
     "https://engineering.purdue.edu/~gchiu"
+   ],
+   "reason_scope": "Recorded source/access outcome only; no global absence or archive-availability claim.",
+   "reviewed_outcome_sources": [
+    {
+     "url": "https://engineering.purdue.edu/ME/People/ptProfile?resource_id=12482",
+     "sha256": "8877ed777aec0c851e33f0ea55901548600e5dbbd234523aa5aa1aba575d568a",
+     "quote": "George T. C. Chiu - Our People - Mechanical Engineering - Purdue University"
+    }
    ]
   },
   {
@@ -30812,6 +30800,16 @@
      "via": "orcid_researcher_url",
      "sha256": "bf208e5a837e3303eace9bbc4452b32187fd70e23d05d549c08689a7f376fdb2",
      "final_url": "https://research.tue.nl/p/en/persons/mireille-mimi-boutin"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://profmimi.github.io",
+     "at": "2026-11-27T16:50:09+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "0c2d873fdc863559ef5247a499b6181a13f4d83b735f79c2bed6d2d7332eeeda",
+     "name_quote": "Mireille (Mimi) Boutin",
+     "tie_quote": "Purdue Webpage",
+     "reviewer": "codex-purdue-vt-stage3-1129"
     }
    ],
    "places_checked": [
@@ -30823,26 +30821,56 @@
    "checked_at": "2026-11-18T01:14:40+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "url": "http://www.mireilleboutin.com",
+   "url": "https://profmimi.github.io",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "orcid_researcher_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "981da53dc9cdc1008428ee49f454891516df6acc813a90174601c68c0e744ea2",
+   "sha256": "0c2d873fdc863559ef5247a499b6181a13f4d83b735f79c2bed6d2d7332eeeda",
    "evidence": {
-    "url": "http://www.mireilleboutin.com",
-    "sha256": "981da53dc9cdc1008428ee49f454891516df6acc813a90174601c68c0e744ea2",
-    "quote": "Hubpage for Prof. Dr. Mireille Boutin"
+    "url": "https://profmimi.github.io",
+    "sha256": "0c2d873fdc863559ef5247a499b6181a13f4d83b735f79c2bed6d2d7332eeeda",
+    "quote": "Mireille (Mimi) Boutin | Purdue Webpage"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://profmimi.github.io",
+     "at": "2026-11-27T16:50:09+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "0c2d873fdc863559ef5247a499b6181a13f4d83b735f79c2bed6d2d7332eeeda",
+     "name_quote": "Mireille (Mimi) Boutin",
+     "tie_quote": "Purdue Webpage",
+     "reviewer": "codex-purdue-vt-stage3-1129"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "hubpage for prof dr mireille boutin"
+   "verification_quote": "hubpage for prof dr mireille boutin",
+   "stage3_previous_outcome": {
+    "url": "http://www.mireilleboutin.com",
+    "sha256": "981da53dc9cdc1008428ee49f454891516df6acc813a90174601c68c0e744ea2",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "Captured PI homepage used as the lab-page fallback.",
+    "coverage": "website",
+    "evidence_gaps": []
+   },
+   "retained_review": {
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "This is the actual named professional hub displayed by the registered personal domain frame. It explicitly identifies her Purdue Webpage as well as TU/e. A fresh official Purdue Math adjunct profile independently proves a current Purdue adjunct appointment, so this is not merely a historical Purdue mention or an exclusive move-away. The complete Math profile has no outgoing personal homepage link: use independent primary-page verification or absent_reviewed official-link status; do not invent an official direct link to the hub."
+   },
+   "source_verification": {
+    "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+    "table": "captures",
+    "url": "https://profmimi.github.io",
+    "sha256": "0c2d873fdc863559ef5247a499b6181a13f4d83b735f79c2bed6d2d7332eeeda"
+   }
   },
   {
    "pi": "Mithuna Thottethodi",
@@ -36658,9 +36686,9 @@
   },
   {
    "pi": "Jitesh H. Panchal",
-   "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/ME/Research (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group page.",
    "audited_at": "2026-11-18T01:13:00+00:00",
    "checks": [
     {
@@ -36717,6 +36745,16 @@
      "at": "2026-11-29T16:41:16+00:00",
      "result": "previous-host-refusal-no-retry",
      "status": 403
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://engineering.purdue.edu/DELP/people",
+     "at": "2026-11-21T15:17:09",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "5a007226bb73d206a421d106a672f953d36e520859dcfa801eddafbc9ad2bd89",
+     "name_quote": "Jitesh H. Panchal",
+     "tie_quote": "Design Engineering Lab at Purdue (DELP)",
+     "reviewer": "codex-purdue-vt-stage3-1129"
     }
    ],
    "places_checked": [
@@ -36729,7 +36767,7 @@
    "checked_at": "2026-11-18T01:13:00+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "evidence_gaps": [],
    "official_profile_candidates": [
     {
@@ -36818,7 +36856,7 @@
    "retained_review": {
     "reviewer": "codex-purdue-vt-stage3-1129",
     "reviewed_on": "2026-11-29",
-    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
+    "why": "The complete captured named ME profile Websites heading explicitly links DELP. The lab landing page and linked people page have original verified bytes; the people page names Jitesh as faculty and the Purdue laboratory. Generic ME/Research navigation was not his personal candidate and cannot justify the former access-blocked outcome."
    },
    "stage3_previous_outcome": {
     "url": null,
@@ -36830,10 +36868,38 @@
      "officially_linked_destination_requires_source_review"
     ]
    },
-   "reason_type": "access_blocked",
    "linked_site_candidates": [
     "https://engineering.purdue.edu/ME/Research"
-   ]
+   ],
+   "url": "https://engineering.purdue.edu/DELP/people",
+   "sha256": "5a007226bb73d206a421d106a672f953d36e520859dcfa801eddafbc9ad2bd89",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://engineering.purdue.edu/DELP/people",
+     "at": "2026-11-21T15:17:09",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "5a007226bb73d206a421d106a672f953d36e520859dcfa801eddafbc9ad2bd89",
+     "name_quote": "Jitesh H. Panchal",
+     "tie_quote": "Design Engineering Lab at Purdue (DELP)",
+     "reviewer": "codex-purdue-vt-stage3-1129"
+    }
+   ],
+   "verified": true,
+   "evidence": {
+    "url": "https://engineering.purdue.edu/DELP/people",
+    "sha256": "5a007226bb73d206a421d106a672f953d36e520859dcfa801eddafbc9ad2bd89",
+    "quote": "Jitesh H. Panchal | Design Engineering Lab at Purdue (DELP)"
+   },
+   "source_verification": {
+    "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/school-captures.sqlite",
+    "table": "captures",
+    "url": "https://engineering.purdue.edu/DELP/people",
+    "sha256": "5a007226bb73d206a421d106a672f953d36e520859dcfa801eddafbc9ad2bd89"
+   }
   },
   {
    "pi": "Nicolo Michelusi",
@@ -38736,7 +38802,7 @@
    "pi": "Jinha Jung",
    "status": "found",
    "reason_code": "lab_site",
-   "reason": "The named Purdue profile links this group site and the independently read original people page names the PI as faculty/director. A host redirect alone does not establish a move.",
+   "reason": "Captured lab/group page.",
    "audited_at": "2026-11-18T01:15:10+00:00",
    "checks": [
     {
@@ -38810,6 +38876,16 @@
      "result": "ok",
      "on": "https://gdslab.org/",
      "sha256": "406222a4204f9c84f449f176bd53b2f2cd3cd8af0e09a75698d54bb532c080a9"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://gdsl.org/team/jinha-jung/",
+     "at": "2026-11-29T17:45:10+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "eb3cb4ab873fda1ab2026b677dc47443ba71b541f617eab904eb60ef8b6e2c7d",
+     "name_quote": "Jinha Jung",
+     "tie_quote": "Current Position: Associate Professor, Lyles School of Civil Engineering, Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
     }
    ],
    "places_checked": [
@@ -38825,26 +38901,28 @@
    "papers_page_status": "pending_review",
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "url": "https://gdslab.org/",
+   "url": "https://gdsl.org/team/jinha-jung/",
    "kind": "lab_site",
-   "sha256": "874d79e90782a1da0bc66244c81d3c2100a803c45c4cadcbf6fc1f6a5eb145d0",
-   "found_via": "school_profile_link",
+   "sha256": "eb3cb4ab873fda1ab2026b677dc47443ba71b541f617eab904eb60ef8b6e2c7d",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://engineering.purdue.edu/CCE/People/ptProfile?resource_id=222078",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://gdslab.org/",
-     "at": "2026-11-18T01:15:00+00:00",
-     "result": "listed",
-     "anchor": "Geospatial Data Science Lab",
-     "on": "https://engineering.purdue.edu/CCE/People/ptProfile?resource_id=222078"
+     "source": "web_search_reviewed",
+     "url": "https://gdsl.org/team/jinha-jung/",
+     "at": "2026-11-29T17:45:10+00:00",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "eb3cb4ab873fda1ab2026b677dc47443ba71b541f617eab904eb60ef8b6e2c7d",
+     "name_quote": "Jinha Jung",
+     "tie_quote": "Current Position: Associate Professor, Lyles School of Civil Engineering, Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
     }
    ],
    "evidence": {
-    "url": "https://gdslab.org/",
-    "sha256": "874d79e90782a1da0bc66244c81d3c2100a803c45c4cadcbf6fc1f6a5eb145d0",
-    "quote": "Geospatial Data Science Lab Navigation About Our Team Research Papers Contact About Our Team Research Papers Contact 2026 iDiF Mini Symposium GDSL members were very well represente"
+    "url": "https://gdsl.org/team/jinha-jung/",
+    "sha256": "eb3cb4ab873fda1ab2026b677dc47443ba71b541f617eab904eb60ef8b6e2c7d",
+    "quote": "Jinha Jung | Current Position: Associate Professor, Lyles School of Civil Engineering, Purdue University"
    },
    "verified": true,
    "verified_by": "independent_source_review",
@@ -38954,9 +39032,24 @@
     "reason_type": "other_institution"
    },
    "retained_review": {
-    "reviewer": "codex-easy-wins-1to10-1126",
-    "reviewed_on": "2026-11-27",
-    "why": "The independent redraw source check reads the original group and people pages; the prior rejection reason is contradicted by the named faculty/director entry."
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The lab landing page links its team and the team names Jinha Jung as Director and literally links this director page. The page explicitly names his current Purdue Civil appointment. This replaces the unsupported landing-page identity inference."
+   },
+   "stage3_previous_outcome": {
+    "url": "https://gdslab.org/",
+    "sha256": "874d79e90782a1da0bc66244c81d3c2100a803c45c4cadcbf6fc1f6a5eb145d0",
+    "reason_code": "lab_site",
+    "reason": "The named Purdue profile links this group site and the independently read original people page names the PI as faculty/director. A host redirect alone does not establish a move.",
+    "coverage": "website",
+    "evidence_gaps": null
+   },
+   "evidence_gaps": [],
+   "source_verification": {
+    "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+    "table": "captures",
+    "url": "https://gdsl.org/team/jinha-jung/",
+    "sha256": "eb3cb4ab873fda1ab2026b677dc47443ba71b541f617eab904eb60ef8b6e2c7d"
    }
   },
   {
@@ -39813,62 +39906,6 @@
     "sha256": "2ac90cedf1054aa23a24617ea09623e98ff2f3041e62f73cc25b0221b6a556f2"
    },
    "verification_quote": "y people publications blog courses cv contact people harsha honnappa principal investigator email lastname at purdue edu phone 765 496 0403 "
-  },
-  {
-   "pi": "Mustafa Abdallah",
-   "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://polytechnic.purdue.edu/academic-areas/acc/directory: ok; school_profile https://polytechnic.purdue.edu/profile/abdalla0: ok; dblp_person_url https://dblp.org/pid/184/3248: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-9554-9260/person.json: no_urls.",
-   "audited_at": "2026-11-18T01:16:40+00:00",
-   "checks": [
-    {
-     "source": "department_listing",
-     "url": "https://polytechnic.purdue.edu/academic-areas/acc/directory",
-     "at": "2026-11-18T01:16:38+00:00",
-     "result": "ok",
-     "sha256": "9244fe4ecfff479271284dda3bf3560fbc5c85a09dfa0c17b5ef37c78f483915"
-    },
-    {
-     "source": "school_profile",
-     "url": "https://polytechnic.purdue.edu/profile/abdalla0",
-     "at": "2026-11-18T01:16:39+00:00",
-     "result": "ok",
-     "sha256": "5c46d9a25bddc8943abdbf8329a41e47f7d5bc40712a8df70472cf749778d4c0"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": "https://dblp.org/pid/184/3248",
-     "at": "2026-11-18T01:16:39+00:00",
-     "result": "no_homepage_url"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-11-18T01:16:39+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": "https://orcid.org/0000-0002-9554-9260/person.json",
-     "at": "2026-11-18T01:16:40+00:00",
-     "result": "no_urls",
-     "sha256": "419a8f1a657821c372aa88f13c1e2c9f6560e7bb0101e8495a48246b2a0929db"
-    }
-   ],
-   "places_checked": [
-    "dblp_person_url:no_homepage_url",
-    "department_listing:ok",
-    "orcid_researcher_urls:no_urls",
-    "school_profile:ok"
-   ],
-   "checked_at": "2026-11-18T01:16:40+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
-   "coverage": "reason",
-   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
   },
   {
    "pi": "Walter D. Leon-Salas",
@@ -42371,149 +42408,6 @@
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
-  },
-  {
-   "pi": "Yaobin Chen",
-   "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "The captured official profile links these candidate destinations, but their recorded access/policy outcomes prevent reading them: https://engineering.purdue.edu/TASI (previous-host-refusal-no-retry, 2026-11-29T16:41:16+00:00). No claim is made that a website does not exist or that an archive has no capture.",
-   "audited_at": "2026-11-18T01:08:29+00:00",
-   "checks": [
-    {
-     "source": "department_listing",
-     "url": "https://engineering.purdue.edu/ECE/People/Faculty",
-     "at": "2026-11-18T01:08:28+00:00",
-     "result": "ok",
-     "sha256": "db7a4cf4e466e787d130a9d534c09d1de351984be968e770fe7f3b859d908e3b"
-    },
-    {
-     "source": "school_profile",
-     "url": "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=296665",
-     "at": "2026-11-18T01:08:29+00:00",
-     "result": "ok",
-     "sha256": "e8df0fc0b26e36ed207693edc4f4ea685ab4e739cb908718b68f4afdc799ce37"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": "https://dblp.org/pid/20/3673",
-     "at": "2026-11-18T01:08:29+00:00",
-     "result": "no_homepage_url"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-11-18T01:08:29+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-11-18T01:08:29+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "candidate_site_review",
-     "url": "https://engineering.purdue.edu/TASI",
-     "at": "2026-11-29T16:41:16+00:00",
-     "result": "previous-host-refusal-no-retry",
-     "status": 403
-    }
-   ],
-   "places_checked": [
-    "dblp_person_url:no_homepage_url",
-    "department_listing:ok",
-    "school_profile:ok"
-   ],
-   "checked_at": "2026-11-18T01:08:29+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
-   "coverage": "reason",
-   "evidence_gaps": [],
-   "official_profile_candidates": [
-    {
-     "url": "https://engineering.purdue.edu/TASI",
-     "literal_href": "https://engineering.purdue.edu/TASI",
-     "anchor": "https://engineering.purdue.edu/TASI",
-     "field_context": "Campus: Indianapolis Office: SL 174B Office Phone: +1 765-495-7816 E-mail: chen62@purdue.edu Webpage: https://engineering.purdue.edu/TASI",
-     "profile_url": "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=296665",
-     "profile_sha256": "e8df0fc0b26e36ed207693edc4f4ea685ab4e739cb908718b68f4afdc799ce37",
-     "profile_fetched_at": "2026-11-18T01:08:29+00:00",
-     "profile_name_context": "Yaobin Chen - Elmore Family School of Electrical and Computer Engineering - Purdue University Yaobin Chen - Elmore Family School of Electrical and Computer Engineering - Purdue University Skip to main"
-    }
-   ],
-   "prior_website_outcome": {
-    "pi": "Yaobin Chen",
-    "status": "none_found",
-    "reason_code": "profile_only_no_homepage",
-    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://engineering.purdue.edu/ECE/People/Faculty: ok; school_profile https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=296665: ok; dblp_person_url https://dblp.org/pid/20/3673: no_homepage_url.",
-    "audited_at": "2026-11-18T01:08:29+00:00",
-    "checks": [
-     {
-      "source": "department_listing",
-      "url": "https://engineering.purdue.edu/ECE/People/Faculty",
-      "at": "2026-11-18T01:08:28+00:00",
-      "result": "ok",
-      "sha256": "db7a4cf4e466e787d130a9d534c09d1de351984be968e770fe7f3b859d908e3b"
-     },
-     {
-      "source": "school_profile",
-      "url": "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=296665",
-      "at": "2026-11-18T01:08:29+00:00",
-      "result": "ok",
-      "sha256": "e8df0fc0b26e36ed207693edc4f4ea685ab4e739cb908718b68f4afdc799ce37"
-     },
-     {
-      "source": "dblp_person_url",
-      "url": "https://dblp.org/pid/20/3673",
-      "at": "2026-11-18T01:08:29+00:00",
-      "result": "no_homepage_url"
-     },
-     {
-      "source": "orcid_researcher_urls",
-      "url": null,
-      "at": "2026-11-18T01:08:29+00:00",
-      "result": "no_orcid"
-     },
-     {
-      "source": "openalex_author",
-      "url": null,
-      "at": "2026-11-18T01:08:29+00:00",
-      "result": "no_homepage_field_in_schema"
-     }
-    ],
-    "places_checked": [
-     "dblp_person_url:no_homepage_url",
-     "department_listing:ok",
-     "school_profile:ok"
-    ],
-    "checked_at": "2026-11-18T01:08:29+00:00",
-    "students_page_status": "pending_review",
-    "papers_page_status": "pending_review",
-    "coverage": "reason",
-    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-    "reason_type": "search_no_eligible_site",
-    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-    "evidence_gaps": []
-   },
-   "retained_review": {
-    "reviewer": "codex-purdue-vt-stage3-1129",
-    "reviewed_on": "2026-11-29",
-    "why": "The complete recorded profile-linked candidate set has a documented access or collection-policy restriction. This is a bounded access outcome, with the actual destinations retained, and makes no absence or archive-availability claim."
-   },
-   "stage3_previous_outcome": {
-    "url": null,
-    "sha256": null,
-    "reason_code": null,
-    "reason": "The named official profile supplies an outbound page candidate. Its eligibility as a PI or lab home still needs source review; the earlier profile-only claim is withdrawn.",
-    "coverage": "pending",
-    "evidence_gaps": [
-     "officially_linked_destination_requires_source_review"
-    ]
-   },
-   "reason_type": "access_blocked",
-   "linked_site_candidates": [
-    "https://engineering.purdue.edu/TASI"
-   ]
   },
   {
    "pi": "Upinder Kaur",
@@ -47145,5 +47039,10 @@
    }
   }
  ],
- "stage3_source_repaired_at": "2026-11-29T17:45:03.505459+00:00"
+ "stage3_source_repaired_at": "2026-11-29T17:51:07.518559+00:00",
+ "scope_removed_from_register": [
+  "Corinne C. Renguette",
+  "Mustafa Abdallah",
+  "Yaobin Chen"
+ ]
 }
