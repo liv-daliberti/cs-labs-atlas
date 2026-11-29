@@ -216,6 +216,17 @@ def test_secondary_correction_cannot_hide_a_retained_home_joint_or_courtesy_appo
         apply_reviewed_homes([dict(name='A Person')], {'A Person': decision}, lambda h: h)
 
 
+def test_source_label_correction_does_not_remove_a_real_unit_mentioned_in_that_label():
+    label = 'College directory: Mathematics, Physics and other units'
+    rows = [dict(name='A Person', home_department='Computer Science', also=[label, 'Mathematics'])]
+    decision = dict(home_department='Computer Science', home_department_evidence=_ev('A Person, Professor'),
+                    also_home_departments=['Mathematics'], superseded_also_home_departments=[dict(
+                        home_department=label, why='A source collection title, not an appointment.', evidence=_ev('A Person, Professor'))])
+    normalize = lambda unit: 'Mathematics' if 'Mathematics' in unit else unit
+    result = apply_reviewed_homes(rows, {'A Person': decision}, normalize)
+    assert result[0]['also'] == ['Mathematics']
+
+
 @pytest.mark.parametrize('change, message', [
     ({'why_superseded_home_department': ''}, 'researched reason'),
     ({'superseded_home_department': True}, 'requires a unit'),

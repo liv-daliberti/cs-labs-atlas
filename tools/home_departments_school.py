@@ -250,8 +250,8 @@ def apply_reviewed_homes(rows, overrides, normalize):
         removals = decision.get('superseded_also_home_departments', [])
         if not isinstance(removals, list):
             raise SystemExit(f"{row['name']}: superseded_also_home_departments requires a list")
-        protected = {normalize(u) for u in [home] + list(decision.get('also_home_departments') or [])
-                     + list(row.get('primary_unresolved') or [])}
+        protected = set([home] + list(decision.get('also_home_departments') or [])
+                        + list(row.get('primary_unresolved') or []))
         for removal in removals:
             if not isinstance(removal, dict):
                 raise SystemExit(f"{row['name']}: secondary correction requires a unit, researched reason and sourced evidence")
@@ -261,9 +261,9 @@ def apply_reviewed_homes(rows, overrides, normalize):
                         not isinstance(e, dict) or not e.get('url') or not str(e.get('quote') or '').strip()
                         or not re.fullmatch(r'[0-9a-f]{64}', str(e.get('sha256') or '')) for e in proof)):
                 raise SystemExit(f"{row['name']}: secondary correction requires a unit, researched reason and sourced evidence")
-            if normalize(unit) in protected:
+            if unit in protected:
                 raise SystemExit(f"{row['name']}: secondary correction conflicts with a retained appointment")
-            row['also'] = [u for u in row.get('also') or [] if normalize(u) != normalize(unit)]
+            row['also'] = [u for u in row.get('also') or [] if u != unit]
             history = row.setdefault('superseded_also_home_departments', [])
             if removal not in history:
                 history.append(dict(removal))

@@ -1,0 +1,1732 @@
+{
+  "kind": "independent_preparation_whole_population_semantic_cleanup_no_audit",
+  "school": "purdue",
+  "population": 367,
+  "audit_drawn": false,
+  "scope": {
+    "home_source_anchors": 367,
+    "named_person_profile_sources": 243,
+    "accepted_addition_alternate_roster_populations": 220,
+    "original_sources_in_full_inventory": 654,
+    "missing_original_sources": 0,
+    "all_courtesy_joint_primary_and_affiliate_contexts_reviewed": true,
+    "owned_page_appointment_contexts_included": true
+  },
+  "required_charter_primary_units": [
+    "Psychological Sciences",
+    "Quantitative Methods",
+    "Supply Chain and Operations Management"
+  ],
+  "additional_secondary_unit_labels": [
+    "Philosophy",
+    "Public Health",
+    "Ecological Sciences and Engineering"
+  ],
+  "cases": [
+    {
+      "pi": "Saugata Basu",
+      "previous_home": "Computer Science",
+      "previous_also": [
+        "Mathematics"
+      ],
+      "root_apply": {
+        "home_department": "Mathematics",
+        "home_department_evidence": [
+          {
+            "url": "https://www.cs.purdue.edu/people/faculty/sbasu.html",
+            "sha256": "c4653db2e5ef1a531cf8fb8d6ee768528c318bcc4fc898718a947b42c14eb942",
+            "quote": "Saugata Basu has a joint appointment as a Professor of Mathematics and Computer Science with Mathematics as his home department."
+          },
+          {
+            "url": "https://web.archive.org/web/20261008103440id_/https://www.cs.purdue.edu/people/faculty/index.html",
+            "sha256": "b2b232d4f9c25e74889494d8995aab019ecbbc93aa022bbab6499ec3da442282",
+            "quote": "Saugata Basu Professor of Mathematics and Computer Science"
+          }
+        ],
+        "also_home_departments": [
+          "Computer Science"
+        ],
+        "why_home_department": "The complete named official CS profile explicitly states Mathematics as his home department. CS remains the stated joint appointment. This resolves the earlier primary_unresolved reporting choice using the literal primary statement.",
+        "primary_unresolved": null,
+        "primary_stated": true,
+        "home_selection_basis": null
+      },
+      "evidence": [
+        {
+          "url": "https://www.cs.purdue.edu/people/faculty/sbasu.html",
+          "sha256": "c4653db2e5ef1a531cf8fb8d6ee768528c318bcc4fc898718a947b42c14eb942",
+          "quote": "Saugata Basu has a joint appointment as a Professor of Mathematics and Computer Science with Mathematics as his home department."
+        }
+      ],
+      "roles": []
+    },
+    {
+      "pi": "Robert W. Proctor",
+      "previous_home": "Industrial Engineering",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Psychological Sciences",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20160526002502id_/https://engineering.purdue.edu/IE/People",
+            "sha256": "5186d54380e3b991873bfa5c0b5de345961eed0cd9e4620d4fa1380069042d42",
+            "quote": "Robert Proctor Distinguished Professor Psych Sciences - Courtesy appointment in the School of Industrial Engineering"
+          },
+          {
+            "url": "https://web.archive.org/web/20160526002502id_/https://engineering.purdue.edu/IE/People",
+            "sha256": "5186d54380e3b991873bfa5c0b5de345961eed0cd9e4620d4fa1380069042d42",
+            "quote": "Robert Proctor Distinguished Professor"
+          }
+        ],
+        "also_home_departments": [
+          "Industrial Engineering"
+        ],
+        "why_home_department": "The original named IE faculty row explicitly distinguishes his Psychological Sciences distinguished professorship from IE courtesy. The hosting IE roster does not establish IE as primary.",
+        "primary_unresolved": null,
+        "primary_stated": false,
+        "home_selection_basis": null
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20160526002502id_/https://engineering.purdue.edu/IE/People",
+          "sha256": "5186d54380e3b991873bfa5c0b5de345961eed0cd9e4620d4fa1380069042d42",
+          "quote": "Robert Proctor Distinguished Professor Psych Sciences - Courtesy appointment in the School of Industrial Engineering"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Psychological Sciences",
+          "role": "regular_professorship"
+        },
+        {
+          "unit": "Industrial Engineering",
+          "role": "courtesy"
+        }
+      ]
+    },
+    {
+      "pi": "Will Wei Sun",
+      "previous_home": "Statistics",
+      "previous_also": [
+        "Mitch Daniels School of Business (formerly Krannert)"
+      ],
+      "root_apply": {
+        "home_department": "Quantitative Methods",
+        "home_department_evidence": [
+          {
+            "url": "https://www.stat.purdue.edu/people/faculty/",
+            "sha256": "bc0eb3a6a2b87600834e5b28e17ca27b4fa25ee07d091e2b77f7c54ddda62093",
+            "quote": "Wei Sun Professor of Statistics (Courtesy), Professor of Quantitative Methods"
+          },
+          {
+            "url": "https://www.stat.purdue.edu/people/faculty/",
+            "sha256": "bc0eb3a6a2b87600834e5b28e17ca27b4fa25ee07d091e2b77f7c54ddda62093",
+            "quote": "Wei Sun Professor of Statistics ",
+            "kind": "unit_listing:STAT",
+            "observed": "20261107"
+          }
+        ],
+        "also_home_departments": [
+          "Statistics"
+        ],
+        "why_home_department": "The complete named Statistics row explicitly makes Statistics courtesy and names the Quantitative Methods professorship without that qualifier. Quantitative Methods is the regular academic unit; School of Business is its parent school, not a second appointment.",
+        "primary_unresolved": null,
+        "primary_stated": false,
+        "home_selection_basis": null,
+        "superseded_also_home_departments": [
+          {
+            "home_department": "Mitch Daniels School of Business (formerly Krannert)",
+            "why": "The old school-level label is the parent of the sourced Quantitative Methods department; it is not an independently stated second appointment.",
+            "evidence": [
+              {
+                "url": "https://www.stat.purdue.edu/people/faculty/",
+                "sha256": "bc0eb3a6a2b87600834e5b28e17ca27b4fa25ee07d091e2b77f7c54ddda62093",
+                "quote": "Wei Sun Professor of Statistics (Courtesy), Professor of Quantitative Methods"
+              }
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://www.stat.purdue.edu/people/faculty/",
+          "sha256": "bc0eb3a6a2b87600834e5b28e17ca27b4fa25ee07d091e2b77f7c54ddda62093",
+          "quote": "Wei Sun Professor of Statistics (Courtesy), Professor of Quantitative Methods"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Statistics",
+          "role": "courtesy"
+        },
+        {
+          "unit": "Quantitative Methods",
+          "role": "regular_professorship"
+        }
+      ]
+    },
+    {
+      "pi": "J. George Shanthikumar",
+      "previous_home": "Industrial Engineering",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Supply Chain and Operations Management",
+        "home_department_evidence": [
+          {
+            "url": "https://business.purdue.edu/directory/view.php?FacAreaList=58&search=FacArea",
+            "sha256": "94ebaa7a476ab0e5ca612bc4adaad5402834f5b26d0c52431dfbce3aef5770d5",
+            "quote": "J.George Shanthikumar Richard E. Dauch Distinguished Chair in Manufacturing and Operations Mgmt Supply Chain and Operations Management"
+          },
+          {
+            "url": "https://apps.it.purdue.edu/sites/Home/DirectoryApi/Files/7cac6159-9058-46cf-9437-f57efdc809dc/Download",
+            "sha256": "0c1053a39cdd3cbabb4aa8d6d35743870cd789dc66efe4cb66a58e94670eaf8f",
+            "quote": "2009-present: Professor, Department of Management, Krannert School of Management, Purdue University, West Lafayette, IN."
+          },
+          {
+            "url": "https://engineering.purdue.edu/IE/people/ptProfile?resource_id=77767",
+            "sha256": "e54e9558b1fe49c11597704a6b1c65911296b68f9b298178a5bac46706366d43",
+            "quote": "J Shanthikumar Richard E. Dauch Chair in Manufacturing and Operations Management, Courtesy Appointment in Edwardson School of Industrial Engineering"
+          },
+          {
+            "url": "https://web.archive.org/web/20160526002502id_/https://engineering.purdue.edu/IE/People",
+            "sha256": "5186d54380e3b991873bfa5c0b5de345961eed0cd9e4620d4fa1380069042d42",
+            "quote": "J Shanthikumar Richard E. Dauch Chair/Professor Of Mg - Courtesy Appointment in Industrial Engineering "
+          }
+        ],
+        "also_home_departments": [
+          "Industrial Engineering"
+        ],
+        "why_home_department": "The actual named Business academic roster places him in Supply Chain and Operations Management; his authored2020CV proves the regular Purdue Management/Krannert professorship from2009 onward. The full named IE profile explicitly marks IE courtesy. Berkeley emeritus history and the generic unreadable Business bio wrapper are not used as Purdue primary evidence.",
+        "primary_unresolved": null,
+        "primary_stated": false,
+        "home_selection_basis": null
+      },
+      "evidence": [
+        {
+          "url": "https://business.purdue.edu/directory/view.php?FacAreaList=58&search=FacArea",
+          "sha256": "94ebaa7a476ab0e5ca612bc4adaad5402834f5b26d0c52431dfbce3aef5770d5",
+          "quote": "J.George Shanthikumar Richard E. Dauch Distinguished Chair in Manufacturing and Operations Mgmt Supply Chain and Operations Management"
+        },
+        {
+          "url": "https://apps.it.purdue.edu/sites/Home/DirectoryApi/Files/7cac6159-9058-46cf-9437-f57efdc809dc/Download",
+          "sha256": "0c1053a39cdd3cbabb4aa8d6d35743870cd789dc66efe4cb66a58e94670eaf8f",
+          "quote": "2009-present: Professor, Department of Management, Krannert School of Management, Purdue University, West Lafayette, IN."
+        },
+        {
+          "url": "https://engineering.purdue.edu/IE/people/ptProfile?resource_id=77767",
+          "sha256": "e54e9558b1fe49c11597704a6b1c65911296b68f9b298178a5bac46706366d43",
+          "quote": "J Shanthikumar Richard E. Dauch Chair in Manufacturing and Operations Management, Courtesy Appointment in Edwardson School of Industrial Engineering"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Supply Chain and Operations Management",
+          "role": "regular_business_faculty"
+        },
+        {
+          "unit": "Industrial Engineering",
+          "role": "courtesy"
+        }
+      ]
+    },
+    {
+      "pi": "William B. Haskell",
+      "previous_home": "Mitch Daniels School of Business (formerly Krannert)",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Supply Chain and Operations Management",
+        "home_department_evidence": [
+          {
+            "url": "https://www.wbhaskell.com/",
+            "sha256": "9d7ac1eafed90f0897eb2427aaaebbb88e876e2beeb23aceec7ef99a43c8b03e",
+            "quote": "He is currently an Associate Professor in the Supply Chain and Operations Management Department in the Mitchell E. Daniels, Jr. School of Business at Purdue University."
+          },
+          {
+            "url": "https://web.archive.org/web/20200312214612id_/https://www.krannert.purdue.edu/faculty/",
+            "sha256": "09d020011693dfff5d2fa0a8538339166b54e210b53ff83995073b92b7d4a94c",
+            "quote": "Haskell, William Assistant Professor of Management Supply Chain and Operations Management "
+          }
+        ],
+        "also_home_departments": [],
+        "why_home_department": "The complete owned biography explicitly names the Supply Chain and Operations Management Department at Purdue. Refine the old parent-school reporting label to that named academic department; preserve the school as context, not a second appointment.",
+        "primary_unresolved": null,
+        "primary_stated": false,
+        "home_selection_basis": null,
+        "superseded_also_home_departments": [
+          {
+            "home_department": "Mitch Daniels School of Business (formerly Krannert)",
+            "why": "The parent Business school names the hierarchy containing the selected Supply Chain and Operations Management department, not a separate second appointment.",
+            "evidence": [
+              {
+                "url": "https://www.wbhaskell.com/",
+                "sha256": "9d7ac1eafed90f0897eb2427aaaebbb88e876e2beeb23aceec7ef99a43c8b03e",
+                "quote": "He is currently an Associate Professor in the Supply Chain and Operations Management Department in the Mitchell E. Daniels, Jr. School of Business at Purdue University."
+              }
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://www.wbhaskell.com/",
+          "sha256": "9d7ac1eafed90f0897eb2427aaaebbb88e876e2beeb23aceec7ef99a43c8b03e",
+          "quote": "He is currently an Associate Professor in the Supply Chain and Operations Management Department in the Mitchell E. Daniels, Jr. School of Business at Purdue University."
+        }
+      ],
+      "roles": []
+    },
+    {
+      "pi": "Bharat Bhargava",
+      "previous_home": "Computer Science",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Computer Science",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20261008103440id_/https://www.cs.purdue.edu/people/faculty/index.html",
+            "sha256": "b2b232d4f9c25e74889494d8995aab019ecbbc93aa022bbab6499ec3da442282",
+            "quote": "Bharat Bhargava Professor"
+          },
+          {
+            "url": "https://www.cs.purdue.edu/people/faculty/bbshail.html",
+            "sha256": "428b4e6f4caccf4d33de87c686532731c7ae55d76f1c80cbfe7d3378b0c8f19c",
+            "quote": "Professor of Computer Science Professor of Electrical and Computer Engineering (courtesy)"
+          }
+        ],
+        "also_home_departments": [
+          "Electrical and Computer Engineering"
+        ],
+        "why_home_department": "The complete named official faculty body explicitly identifies these additional Purdue courtesy appointments. Retain the established regular home and every existing independently supported secondary unit; a truncated roster quote omitted these qualifiers."
+      },
+      "evidence": [
+        {
+          "url": "https://www.cs.purdue.edu/people/faculty/bbshail.html",
+          "sha256": "428b4e6f4caccf4d33de87c686532731c7ae55d76f1c80cbfe7d3378b0c8f19c",
+          "quote": "Professor of Computer Science Professor of Electrical and Computer Engineering (courtesy)"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Electrical and Computer Engineering",
+          "role": "courtesy"
+        }
+      ]
+    },
+    {
+      "pi": "Suresh Jagannathan",
+      "previous_home": "Computer Science",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Computer Science",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20261008103440id_/https://www.cs.purdue.edu/people/faculty/index.html",
+            "sha256": "b2b232d4f9c25e74889494d8995aab019ecbbc93aa022bbab6499ec3da442282",
+            "quote": "Suresh Jagannathan Samuel D. Conte Professor of Computer Science"
+          },
+          {
+            "url": "https://www.cs.purdue.edu/people/faculty/sjaganna.html",
+            "sha256": "9d7ee5e51f4b75eda50d8c3d31ccd1c5331c3d1960993673878c4cf9ddf03de5",
+            "quote": "Samuel D. Conte Professor of Computer Science Professor of Electrical and Computer Engineering (courtesy)"
+          }
+        ],
+        "also_home_departments": [
+          "Electrical and Computer Engineering"
+        ],
+        "why_home_department": "The complete named official faculty body explicitly identifies these additional Purdue courtesy appointments. Retain the established regular home and every existing independently supported secondary unit; a truncated roster quote omitted these qualifiers."
+      },
+      "evidence": [
+        {
+          "url": "https://www.cs.purdue.edu/people/faculty/sjaganna.html",
+          "sha256": "9d7ee5e51f4b75eda50d8c3d31ccd1c5331c3d1960993673878c4cf9ddf03de5",
+          "quote": "Samuel D. Conte Professor of Computer Science Professor of Electrical and Computer Engineering (courtesy)"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Electrical and Computer Engineering",
+          "role": "courtesy"
+        }
+      ]
+    },
+    {
+      "pi": "Zhiyuan Li",
+      "previous_home": "Computer Science",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Computer Science",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20261008103440id_/https://www.cs.purdue.edu/people/faculty/index.html",
+            "sha256": "b2b232d4f9c25e74889494d8995aab019ecbbc93aa022bbab6499ec3da442282",
+            "quote": "Zhiyuan Li Professor"
+          },
+          {
+            "url": "https://www.cs.purdue.edu/people/faculty/ci.html",
+            "sha256": "c3ab668917e432c365c0a567a7dafc527b3967e654ad0e4cfc65745619d3fb57",
+            "quote": "Professor of Computer Science Professor of Electrical and Computer Engineering (courtesy)"
+          }
+        ],
+        "also_home_departments": [
+          "Electrical and Computer Engineering"
+        ],
+        "why_home_department": "The complete named official faculty body explicitly identifies these additional Purdue courtesy appointments. Retain the established regular home and every existing independently supported secondary unit; a truncated roster quote omitted these qualifiers."
+      },
+      "evidence": [
+        {
+          "url": "https://www.cs.purdue.edu/people/faculty/ci.html",
+          "sha256": "c3ab668917e432c365c0a567a7dafc527b3967e654ad0e4cfc65745619d3fb57",
+          "quote": "Professor of Computer Science Professor of Electrical and Computer Engineering (courtesy)"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Electrical and Computer Engineering",
+          "role": "courtesy"
+        }
+      ]
+    },
+    {
+      "pi": "Wojciech Szpankowski",
+      "previous_home": "Computer Science",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Computer Science",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20261008103440id_/https://www.cs.purdue.edu/people/faculty/index.html",
+            "sha256": "b2b232d4f9c25e74889494d8995aab019ecbbc93aa022bbab6499ec3da442282",
+            "quote": "Wojciech Szpankowski Saul Rosen Distinguished Professor of Computer Science"
+          },
+          {
+            "url": "https://www.cs.purdue.edu/people/faculty/szpan.html",
+            "sha256": "d8e33ac7ce1c1aea531b1ce7ef92198ebb4db067900da1fad8154b4c888412cc",
+            "quote": "Saul Rosen Distinguished Professor of Computer Science Professor of Electrical and Computer Engineering (courtesy)"
+          }
+        ],
+        "also_home_departments": [
+          "Electrical and Computer Engineering"
+        ],
+        "why_home_department": "The complete named official faculty body explicitly identifies these additional Purdue courtesy appointments. Retain the established regular home and every existing independently supported secondary unit; a truncated roster quote omitted these qualifiers."
+      },
+      "evidence": [
+        {
+          "url": "https://www.cs.purdue.edu/people/faculty/szpan.html",
+          "sha256": "d8e33ac7ce1c1aea531b1ce7ef92198ebb4db067900da1fad8154b4c888412cc",
+          "quote": "Saul Rosen Distinguished Professor of Computer Science Professor of Electrical and Computer Engineering (courtesy)"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Electrical and Computer Engineering",
+          "role": "courtesy"
+        }
+      ]
+    },
+    {
+      "pi": "George Chiu",
+      "previous_home": "Mechanical Engineering",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Mechanical Engineering",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20260124091019id_/https://engineering.purdue.edu/ME/People",
+            "sha256": "8256db78e0810649c3bf59fac536da896653f49a3619fc9d29c458f55c08ec52",
+            "quote": "George T. C. Chiu Professor of Mechanical Engineering",
+            "kind": "unit_listing:ME",
+            "observed": "20260124091019"
+          },
+          {
+            "url": "https://engineering.purdue.edu/ME/People/ptProfile?resource_id=12482",
+            "sha256": "8877ed777aec0c851e33f0ea55901548600e5dbbd234523aa5aa1aba575d568a",
+            "quote": "Professor of Mechanical Engineering; Courtesy appointments in Electrical and Computer Engineering and Psychological Sciences"
+          }
+        ],
+        "also_home_departments": [
+          "Electrical and Computer Engineering",
+          "Psychological Sciences"
+        ],
+        "why_home_department": "The complete named official faculty body explicitly identifies these additional Purdue courtesy appointments. Retain the established regular home and every existing independently supported secondary unit; a truncated roster quote omitted these qualifiers."
+      },
+      "evidence": [
+        {
+          "url": "https://engineering.purdue.edu/ME/People/ptProfile?resource_id=12482",
+          "sha256": "8877ed777aec0c851e33f0ea55901548600e5dbbd234523aa5aa1aba575d568a",
+          "quote": "Professor of Mechanical Engineering; Courtesy appointments in Electrical and Computer Engineering and Psychological Sciences"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Electrical and Computer Engineering",
+          "role": "courtesy"
+        },
+        {
+          "unit": "Psychological Sciences",
+          "role": "courtesy"
+        }
+      ]
+    },
+    {
+      "pi": "Neera Jain",
+      "previous_home": "Mechanical Engineering",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Mechanical Engineering",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20260124091019id_/https://engineering.purdue.edu/ME/People",
+            "sha256": "8256db78e0810649c3bf59fac536da896653f49a3619fc9d29c458f55c08ec52",
+            "quote": "Neera Jain Associate Professor of Mechanical Engineering ",
+            "kind": "unit_listing:ME",
+            "observed": "20260124091019"
+          },
+          {
+            "url": "https://engineering.purdue.edu/ME/People/ptProfile?resource_id=119137",
+            "sha256": "03932e1cd3133036ee189df2fa0d81ef849b6dc00a660513c3700bd8d021d472",
+            "quote": "Associate Professor of Mechanical Engineering (by courtesy in Aeronautics & Astronautics)"
+          }
+        ],
+        "also_home_departments": [
+          "Aeronautics and Astronautics"
+        ],
+        "why_home_department": "The complete named official faculty body explicitly identifies these additional Purdue courtesy appointments. Retain the established regular home and every existing independently supported secondary unit; a truncated roster quote omitted these qualifiers."
+      },
+      "evidence": [
+        {
+          "url": "https://engineering.purdue.edu/ME/People/ptProfile?resource_id=119137",
+          "sha256": "03932e1cd3133036ee189df2fa0d81ef849b6dc00a660513c3700bd8d021d472",
+          "quote": "Associate Professor of Mechanical Engineering (by courtesy in Aeronautics & Astronautics)"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Aeronautics and Astronautics",
+          "role": "courtesy"
+        }
+      ]
+    },
+    {
+      "pi": "Yu She",
+      "previous_home": "Industrial Engineering",
+      "previous_also": [
+        "Mechanical Engineering"
+      ],
+      "root_apply": {
+        "home_department": "Industrial Engineering",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20260124091019id_/https://engineering.purdue.edu/ME/People",
+            "sha256": "8256db78e0810649c3bf59fac536da896653f49a3619fc9d29c458f55c08ec52",
+            "quote": "Yu She Assistant Professor of Industrial Engineering",
+            "kind": "unit_listing:ME",
+            "observed": "20260124091019"
+          },
+          {
+            "url": "https://engineering.purdue.edu/IE/people/ptProfile?resource_id=256650",
+            "sha256": "1d8e820cf3178349f9a17e8181e3000c8f0f406f5ed5c08a49754e97b8463a1d",
+            "quote": "Assistant Professor Edwardson School of Industrial Engineering; Courtesy appointment in Elmore Family School of Electrical and Computer Engineering; Courtesy appointment in School of Mechanical Engineering"
+          }
+        ],
+        "also_home_departments": [
+          "Mechanical Engineering",
+          "Electrical and Computer Engineering"
+        ],
+        "why_home_department": "The complete named official faculty body explicitly identifies these additional Purdue courtesy appointments. Retain the established regular home and every existing independently supported secondary unit; a truncated roster quote omitted these qualifiers."
+      },
+      "evidence": [
+        {
+          "url": "https://engineering.purdue.edu/IE/people/ptProfile?resource_id=256650",
+          "sha256": "1d8e820cf3178349f9a17e8181e3000c8f0f406f5ed5c08a49754e97b8463a1d",
+          "quote": "Assistant Professor Edwardson School of Industrial Engineering; Courtesy appointment in Elmore Family School of Electrical and Computer Engineering; Courtesy appointment in School of Mechanical Engineering"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Electrical and Computer Engineering",
+          "role": "courtesy"
+        }
+      ]
+    },
+    {
+      "pi": "Christopher W. Clifton",
+      "previous_home": "Computer Science",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Computer Science",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20261008103440id_/https://www.cs.purdue.edu/people/faculty/index.html",
+            "sha256": "b2b232d4f9c25e74889494d8995aab019ecbbc93aa022bbab6499ec3da442282",
+            "quote": "Christopher W. Clifton Professor Emeritus"
+          },
+          {
+            "url": "https://www.cs.purdue.edu/homes/clifton/",
+            "sha256": "3adfa46f9a76b0debe92dfeff2fab77cdad7c25106d3aacdfddd8b9d9f5ec196",
+            "quote": "Professor Emeritus of Computer Science Professor Emeritus of Statistics (by courtesy)"
+          }
+        ],
+        "also_home_departments": [
+          "Statistics"
+        ],
+        "why_home_department": "The complete named owned page explicitly carries this additional Purdue appointment and its qualifier. Preserve the established home; employment elsewhere does not erase an expressly retained Purdue adjunct/emeritus appointment."
+      },
+      "evidence": [
+        {
+          "url": "https://www.cs.purdue.edu/homes/clifton/",
+          "sha256": "3adfa46f9a76b0debe92dfeff2fab77cdad7c25106d3aacdfddd8b9d9f5ec196",
+          "quote": "Professor Emeritus of Computer Science Professor Emeritus of Statistics (by courtesy)"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Statistics",
+          "role": "courtesy_emeritus"
+        }
+      ]
+    },
+    {
+      "pi": "David Gleich",
+      "previous_home": "Computer Science",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Computer Science",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20261008103440id_/https://www.cs.purdue.edu/people/faculty/index.html",
+            "sha256": "b2b232d4f9c25e74889494d8995aab019ecbbc93aa022bbab6499ec3da442282",
+            "quote": "David Gleich Professor"
+          },
+          {
+            "url": "https://www.cs.purdue.edu/homes/dgleich/",
+            "sha256": "9ba3670f42795ea2df349996503217220a614a14a83a11d552b79081cfcc4eef",
+            "quote": "Professor and University Faculty Scholar Computer Science Mathematics (Courtesy) Purdue University"
+          }
+        ],
+        "also_home_departments": [
+          "Mathematics"
+        ],
+        "why_home_department": "The complete named owned page explicitly carries this additional Purdue appointment and its qualifier. Preserve the established home; employment elsewhere does not erase an expressly retained Purdue adjunct/emeritus appointment."
+      },
+      "evidence": [
+        {
+          "url": "https://www.cs.purdue.edu/homes/dgleich/",
+          "sha256": "9ba3670f42795ea2df349996503217220a614a14a83a11d552b79081cfcc4eef",
+          "quote": "Professor and University Faculty Scholar Computer Science Mathematics (Courtesy) Purdue University"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Mathematics",
+          "role": "courtesy"
+        }
+      ]
+    },
+    {
+      "pi": "Jean Honorio",
+      "previous_home": "Computer Science",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Computer Science",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20230320084130id_/https://www.cs.purdue.edu/people/faculty/index.html",
+            "sha256": "ae13b265474bba320a7a274cbc00941fbd021f824f21579269148d4f2ca40903",
+            "quote": "Jean Honorio Assistant Professor"
+          },
+          {
+            "url": "https://www.cs.purdue.edu/homes/jhonorio/",
+            "sha256": "90607a1506b2faea8598be3b21b931eb9b3ef86fa61d9eba32a345954dfa8c62",
+            "quote": "Adjunct Professor in the Computer Science Department, and Statistics Department at Purdue"
+          }
+        ],
+        "also_home_departments": [
+          "Statistics"
+        ],
+        "why_home_department": "The complete named owned page explicitly carries this additional Purdue appointment and its qualifier. Preserve the established home; employment elsewhere does not erase an expressly retained Purdue adjunct/emeritus appointment."
+      },
+      "evidence": [
+        {
+          "url": "https://www.cs.purdue.edu/homes/jhonorio/",
+          "sha256": "90607a1506b2faea8598be3b21b931eb9b3ef86fa61d9eba32a345954dfa8c62",
+          "quote": "Adjunct Professor in the Computer Science Department, and Statistics Department at Purdue"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Statistics",
+          "role": "adjunct"
+        }
+      ]
+    },
+    {
+      "pi": "Xiaoqian Wang",
+      "previous_home": "Electrical and Computer Engineering",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Electrical and Computer Engineering",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20200511034832id_/https://engineering.purdue.edu/ECE/People/Faculty",
+            "sha256": "2b31df3da98cd064b123135ca8a4bb72427e99f5db6ef80e1f1665b0c70b9d14",
+            "quote": "Xiaoqian Joy Wang Assistant Professor of ECE "
+          },
+          {
+            "url": "https://engineering.purdue.edu/~joywang/",
+            "sha256": "fed2ab1da0f62209d4877d6df3a3e8e00ae61312f907cf881c3addcbade546be",
+            "quote": "Associate Professor of Electrical and Computer Engineering Biomedical Engineering (by courtesy) Purdue University"
+          }
+        ],
+        "also_home_departments": [
+          "Biomedical Engineering"
+        ],
+        "why_home_department": "The complete named owned page explicitly carries this additional Purdue appointment and its qualifier. Preserve the established home; employment elsewhere does not erase an expressly retained Purdue adjunct/emeritus appointment."
+      },
+      "evidence": [
+        {
+          "url": "https://engineering.purdue.edu/~joywang/",
+          "sha256": "fed2ab1da0f62209d4877d6df3a3e8e00ae61312f907cf881c3addcbade546be",
+          "quote": "Associate Professor of Electrical and Computer Engineering Biomedical Engineering (by courtesy) Purdue University"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Biomedical Engineering",
+          "role": "courtesy"
+        }
+      ]
+    },
+    {
+      "pi": "Jennifer Neville",
+      "previous_home": "Computer Science",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Computer Science",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20261008103440id_/https://www.cs.purdue.edu/people/faculty/index.html",
+            "sha256": "b2b232d4f9c25e74889494d8995aab019ecbbc93aa022bbab6499ec3da442282",
+            "quote": "Jennifer Neville Samuel D. Conte Professor of Computer Science"
+          },
+          {
+            "url": "https://www.cs.purdue.edu/people/faculty/neville.html",
+            "sha256": "191fef38384099fb5aa0d27dbc78f50181400916a1f6b19f468b3f21cfa0188c",
+            "quote": "Professor of Computer Science Professor of Statistics"
+          }
+        ],
+        "also_home_departments": [
+          "Statistics"
+        ],
+        "why_home_department": "The complete named person source expressly names appointments in both Purdue units and states no primary. Retain the selected reporting home, show the additional unit, and mark primary_unresolved rather than implying a primary from source order.",
+        "primary_unresolved": [
+          "Computer Science",
+          "Statistics"
+        ],
+        "primary_stated": false,
+        "home_selection_basis": null
+      },
+      "evidence": [
+        {
+          "url": "https://www.cs.purdue.edu/people/faculty/neville.html",
+          "sha256": "191fef38384099fb5aa0d27dbc78f50181400916a1f6b19f468b3f21cfa0188c",
+          "quote": "Professor of Computer Science Professor of Statistics"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Computer Science",
+          "role": "named_joint_units_primary_unresolved"
+        },
+        {
+          "unit": "Statistics",
+          "role": "named_joint_units_primary_unresolved"
+        }
+      ]
+    },
+    {
+      "pi": "Yuan (Alan) Qi",
+      "previous_home": "Computer Science",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Computer Science",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20160701151637id_/https://www.cs.purdue.edu//people/faculty/index.html",
+            "sha256": "49dd906687cb97483036280313a96e54cc79e06286a624da67b5c86dab8e0cf0",
+            "quote": "Yuan (Alan) Qi Associate Professor"
+          },
+          {
+            "url": "https://www.cs.purdue.edu/people/faculty/alanqi/",
+            "sha256": "c44d785314b07ba0f67b6a40bf21f6ab8b6389e0b5b539061926567a62956d0f",
+            "quote": "Dr. Alan Qi has a joint position in Departments of Computer Science and Statistics."
+          }
+        ],
+        "also_home_departments": [
+          "Statistics"
+        ],
+        "why_home_department": "The complete named person source expressly names appointments in both Purdue units and states no primary. Retain the selected reporting home, show the additional unit, and mark primary_unresolved rather than implying a primary from source order.",
+        "primary_unresolved": [
+          "Computer Science",
+          "Statistics"
+        ],
+        "primary_stated": false,
+        "home_selection_basis": null
+      },
+      "evidence": [
+        {
+          "url": "https://www.cs.purdue.edu/people/faculty/alanqi/",
+          "sha256": "c44d785314b07ba0f67b6a40bf21f6ab8b6389e0b5b539061926567a62956d0f",
+          "quote": "Dr. Alan Qi has a joint position in Departments of Computer Science and Statistics."
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Computer Science",
+          "role": "named_joint_units_primary_unresolved"
+        },
+        {
+          "unit": "Statistics",
+          "role": "named_joint_units_primary_unresolved"
+        }
+      ]
+    },
+    {
+      "pi": "Bradley J. Lucier",
+      "previous_home": "Computer Science",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Computer Science",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20170308200048id_/https://www.cs.purdue.edu/people/faculty/index.html",
+            "sha256": "8afd177e125876813a3bb515b73aa1f0d5bc8131c8514941d44cfdc794b025b8",
+            "quote": "Bradley Lucier Professor"
+          },
+          {
+            "url": "https://www.cs.purdue.edu/people/faculty/lucier.html",
+            "sha256": "9c70918fc47608b60b8e98268fcf5f2d8538dcda95aafb89052467497c7c3431",
+            "quote": "Professor Emeritus of Mathematics Professor Emeritus of Computer Science"
+          }
+        ],
+        "also_home_departments": [
+          "Mathematics"
+        ],
+        "why_home_department": "The complete named person source expressly names appointments in both Purdue units and states no primary. Retain the selected reporting home, show the additional unit, and mark primary_unresolved rather than implying a primary from source order.",
+        "primary_unresolved": [
+          "Computer Science",
+          "Mathematics"
+        ],
+        "primary_stated": false,
+        "home_selection_basis": null
+      },
+      "evidence": [
+        {
+          "url": "https://www.cs.purdue.edu/people/faculty/lucier.html",
+          "sha256": "9c70918fc47608b60b8e98268fcf5f2d8538dcda95aafb89052467497c7c3431",
+          "quote": "Professor Emeritus of Mathematics Professor Emeritus of Computer Science"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Computer Science",
+          "role": "named_joint_units_primary_unresolved"
+        },
+        {
+          "unit": "Mathematics",
+          "role": "named_joint_units_primary_unresolved"
+        }
+      ]
+    },
+    {
+      "pi": "Mireille Boutin",
+      "previous_home": "Mathematics",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Mathematics",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20210821095049id_/https://www.math.purdue.edu/people/faculty.html",
+            "sha256": "f17b05ded81d8e1fd0fb8b5703bd5faa323d5ebed19c7c7e7c08f0d9fdc26b0f",
+            "quote": "Mireille Boutin Associate Professor of Electrical and Computer Engineering, and Mathematics MSEE 342 1 765 49-43538 "
+          },
+          {
+            "url": "https://web.archive.org/web/20260102045000id_/https://www.math.purdue.edu/people/faculty.html",
+            "sha256": "0d583293717087ace26557bba61575b429441335d6d9fc5fe3a5610c1d449fbe",
+            "quote": "Mireille Boutin Associate Professor of Mathematics and Electrical and Computer Engineering"
+          }
+        ],
+        "also_home_departments": [
+          "Electrical and Computer Engineering"
+        ],
+        "why_home_department": "The complete named person source expressly names appointments in both Purdue units and states no primary. Retain the selected reporting home, show the additional unit, and mark primary_unresolved rather than implying a primary from source order.",
+        "primary_unresolved": [
+          "Mathematics",
+          "Electrical and Computer Engineering"
+        ],
+        "primary_stated": false,
+        "home_selection_basis": null
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260102045000id_/https://www.math.purdue.edu/people/faculty.html",
+          "sha256": "0d583293717087ace26557bba61575b429441335d6d9fc5fe3a5610c1d449fbe",
+          "quote": "Mireille Boutin Associate Professor of Mathematics and Electrical and Computer Engineering"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Mathematics",
+          "role": "named_joint_units_primary_unresolved"
+        },
+        {
+          "unit": "Electrical and Computer Engineering",
+          "role": "named_joint_units_primary_unresolved"
+        }
+      ]
+    },
+    {
+      "pi": "Husheng Li",
+      "previous_home": "Electrical and Computer Engineering",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Electrical and Computer Engineering",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20230122173713id_/https://engineering.purdue.edu/ECE/People/Faculty",
+            "sha256": "475173f4294bca3e01031959d52c570920bbac6fc5a8d0299d84835693aaea6f",
+            "quote": "Husheng Li Professor of Aeronautics and Astronautics and Electrical and Computer Engineering "
+          },
+          {
+            "url": "https://web.archive.org/web/20230122173713id_/https://engineering.purdue.edu/ECE/People/Faculty",
+            "sha256": "475173f4294bca3e01031959d52c570920bbac6fc5a8d0299d84835693aaea6f",
+            "quote": "Husheng Li Professor of Aeronautics and Astronautics and Electrical and Computer Engineering"
+          }
+        ],
+        "also_home_departments": [
+          "Aeronautics and Astronautics"
+        ],
+        "why_home_department": "The complete named person source expressly names appointments in both Purdue units and states no primary. Retain the selected reporting home, show the additional unit, and mark primary_unresolved rather than implying a primary from source order.",
+        "primary_unresolved": [
+          "Electrical and Computer Engineering",
+          "Aeronautics and Astronautics"
+        ],
+        "primary_stated": false,
+        "home_selection_basis": null
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20230122173713id_/https://engineering.purdue.edu/ECE/People/Faculty",
+          "sha256": "475173f4294bca3e01031959d52c570920bbac6fc5a8d0299d84835693aaea6f",
+          "quote": "Husheng Li Professor of Aeronautics and Astronautics and Electrical and Computer Engineering"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Electrical and Computer Engineering",
+          "role": "named_joint_units_primary_unresolved"
+        },
+        {
+          "unit": "Aeronautics and Astronautics",
+          "role": "named_joint_units_primary_unresolved"
+        }
+      ]
+    },
+    {
+      "pi": "Eugene H. Spafford",
+      "previous_home": "Computer Science",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Computer Science",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20261008103440id_/https://www.cs.purdue.edu/people/faculty/index.html",
+            "sha256": "b2b232d4f9c25e74889494d8995aab019ecbbc93aa022bbab6499ec3da442282",
+            "quote": "Eugene H. Spafford Distinguished Professor"
+          },
+          {
+            "url": "https://www.cs.purdue.edu/people/faculty/spaf.html",
+            "sha256": "511881d30cda960e6847ea0d64e2cbd94ebc7e7039e88e7f5d4b2d33b2f09073",
+            "quote": "Professor of Electrical and Computer Engineering (courtesy) Professor of Communication (courtesy) Professor of Nuclear Engineering (courtesy) Professor of Philosophy (courtesy) Professor of Political Science (courtesy)"
+          }
+        ],
+        "also_home_departments": [
+          "Electrical and Computer Engineering",
+          "Communication",
+          "Nuclear Engineering",
+          "Philosophy",
+          "Political Science"
+        ],
+        "why_home_department": "The full official CS profile expressly lists all five Purdue courtesy professorships. The first CS-only quote lost them; they do not displace the regular CS home."
+      },
+      "evidence": [
+        {
+          "url": "https://www.cs.purdue.edu/people/faculty/spaf.html",
+          "sha256": "511881d30cda960e6847ea0d64e2cbd94ebc7e7039e88e7f5d4b2d33b2f09073",
+          "quote": "Professor of Electrical and Computer Engineering (courtesy) Professor of Communication (courtesy) Professor of Nuclear Engineering (courtesy) Professor of Philosophy (courtesy) Professor of Political Science (courtesy)"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Electrical and Computer Engineering",
+          "role": "courtesy"
+        },
+        {
+          "unit": "Communication",
+          "role": "courtesy"
+        },
+        {
+          "unit": "Nuclear Engineering",
+          "role": "courtesy"
+        },
+        {
+          "unit": "Philosophy",
+          "role": "courtesy"
+        },
+        {
+          "unit": "Political Science",
+          "role": "courtesy"
+        }
+      ]
+    },
+    {
+      "pi": "Mark Ward",
+      "previous_home": "Statistics",
+      "previous_also": [
+        "Computer Science"
+      ],
+      "root_apply": {
+        "home_department": "Statistics",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20241003014552id_/https://www.cs.purdue.edu/people/faculty/index.html",
+            "sha256": "4e5cfc3128fc5e9bbc8dfd8204d5980bd979a82f4ae10934c5058fc2b3be252b",
+            "quote": "Mark Ward Professor (Statistics)"
+          },
+          {
+            "url": "https://the-examples-book.com/personal/mdw/cv",
+            "sha256": "700aa51fb4d0fe71ccd786a9e143b1c055b4ceb80a1dc8429f96aa650ff83329",
+            "quote": "Professor of Statistics and (by courtesy) of Agricultural & Biological Engineering, Computer Science, Mathematics, and Public Health at Purdue University."
+          }
+        ],
+        "also_home_departments": [
+          "Computer Science",
+          "Agricultural and Biological Engineering",
+          "Mathematics",
+          "Public Health"
+        ],
+        "why_home_department": "The current-position paragraph of the authored personal CV explicitly names these Purdue courtesy appointments in addition to the already retained CS courtesy. Historical visiting positions elsewhere are excluded."
+      },
+      "evidence": [
+        {
+          "url": "https://the-examples-book.com/personal/mdw/cv",
+          "sha256": "700aa51fb4d0fe71ccd786a9e143b1c055b4ceb80a1dc8429f96aa650ff83329",
+          "quote": "Professor of Statistics and (by courtesy) of Agricultural & Biological Engineering, Computer Science, Mathematics, and Public Health at Purdue University."
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Agricultural and Biological Engineering",
+          "role": "courtesy"
+        },
+        {
+          "unit": "Mathematics",
+          "role": "courtesy"
+        },
+        {
+          "unit": "Public Health",
+          "role": "courtesy"
+        }
+      ]
+    },
+    {
+      "pi": "Edward J. Delp",
+      "previous_home": "Electrical and Computer Engineering",
+      "previous_also": [
+        "Biomedical Engineering",
+        "Computer Science"
+      ],
+      "root_apply": {
+        "home_department": "Electrical and Computer Engineering",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20241003014552id_/https://www.cs.purdue.edu/people/faculty/index.html",
+            "sha256": "4e5cfc3128fc5e9bbc8dfd8204d5980bd979a82f4ae10934c5058fc2b3be252b",
+            "quote": "Edward Delp Professor (Electrical and Computer Engineering, Biomedical Engineering)"
+          },
+          {
+            "url": "https://engineering.purdue.edu/~ace/",
+            "sha256": "28e09e18eb52b1198e7e83935f08266b10e4e34919d651dbd9b08fbc03feb6e2",
+            "quote": "Professor of Psychological Sciences (Courtesy)"
+          }
+        ],
+        "also_home_departments": [
+          "Biomedical Engineering",
+          "Computer Science",
+          "Psychological Sciences"
+        ],
+        "why_home_department": "The complete named owned Purdue page expressly lists the Psychological Sciences courtesy professorship. Keep the existing regular ECE/BME unresolved pair; this courtesy unit is not another candidate primary.",
+        "primary_unresolved": [
+          "Electrical and Computer Engineering",
+          "Biomedical Engineering"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://engineering.purdue.edu/~ace/",
+          "sha256": "28e09e18eb52b1198e7e83935f08266b10e4e34919d651dbd9b08fbc03feb6e2",
+          "quote": "Professor of Psychological Sciences (Courtesy)"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Psychological Sciences",
+          "role": "courtesy"
+        }
+      ]
+    },
+    {
+      "pi": "Eugenio Culurciello",
+      "previous_home": "Biomedical Engineering",
+      "previous_also": [
+        "Mechanical Engineering"
+      ],
+      "root_apply": {
+        "home_department": "Biomedical Engineering",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20180202070645id_/https://engineering.purdue.edu/BME/People",
+            "sha256": "79354d5d1d27c1229762a18ae8eb33f5cb5e953075a0c75e672cf8ac7aa368b2",
+            "quote": "Eugenio Culurciello Associate Professor of Biomedical Engineering ",
+            "kind": "unit_listing:BME",
+            "observed": "20180202070645"
+          },
+          {
+            "url": "https://web.archive.org/web/20190820013415id_/https://engineering.purdue.edu/ME/People",
+            "sha256": "4fa43463811e866ef01c1b09e43a9b2fa234813448818c2d2591ae2d6158a4a7",
+            "quote": "Eugenio Culurciello Associate Professor of Mechanical Engineering (by Courtesy), Associate Professor of Biomedical Engineering, Associate Professor of Psychological Sciences"
+          },
+          {
+            "url": "https://engineering.purdue.edu/ECE/People",
+            "sha256": "572bbdbda51fb1add24923705ed5fb1b4d02899dc677772110b99c8f73804d13",
+            "quote": "Eugenio Culurciello Courtesy Faculty - BME"
+          }
+        ],
+        "also_home_departments": [
+          "Mechanical Engineering",
+          "Psychological Sciences",
+          "Electrical and Computer Engineering"
+        ],
+        "why_home_department": "The exact2019ME faculty row distinguishes ME courtesy from the named BME and Psychological Sciences professorships. The current named ECE faculty directory separately lists him as Courtesy Faculty with BME home. Retain BME reporting, both named regular units unresolved, and ME/ECE courtesy.",
+        "primary_unresolved": [
+          "Biomedical Engineering",
+          "Psychological Sciences"
+        ],
+        "primary_stated": false,
+        "home_selection_basis": null
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20190820013415id_/https://engineering.purdue.edu/ME/People",
+          "sha256": "4fa43463811e866ef01c1b09e43a9b2fa234813448818c2d2591ae2d6158a4a7",
+          "quote": "Eugenio Culurciello Associate Professor of Mechanical Engineering (by Courtesy), Associate Professor of Biomedical Engineering, Associate Professor of Psychological Sciences"
+        },
+        {
+          "url": "https://engineering.purdue.edu/ECE/People",
+          "sha256": "572bbdbda51fb1add24923705ed5fb1b4d02899dc677772110b99c8f73804d13",
+          "quote": "Eugenio Culurciello Courtesy Faculty - BME"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Mechanical Engineering",
+          "role": "courtesy"
+        },
+        {
+          "unit": "Electrical and Computer Engineering",
+          "role": "courtesy_faculty_listing_home_BME"
+        },
+        {
+          "unit": "Psychological Sciences",
+          "role": "named_regular_professorship_2019"
+        }
+      ]
+    },
+    {
+      "pi": "Alexandra Boltasseva",
+      "previous_home": "Electrical and Computer Engineering",
+      "previous_also": [
+        "Birck Nanotechnology Center (centre)"
+      ],
+      "root_apply": {
+        "home_department": "Electrical and Computer Engineering",
+        "home_department_evidence": [
+          {
+            "url": "https://birck.research.purdue.edu/directory/alexandra-boltasseva/",
+            "sha256": "ddd9948dd297f53f49d694f3137869ed0c86d4577f9800f2314f79f7d08fefc2",
+            "quote": "Alexandra Boltasseva Ron and Dotty Garvin Tonjes Distinguished Professor of Electrical and Computer Engineering",
+            "kind": "official_profile",
+            "observed": "2026-11-18T01:10:31+00:00"
+          },
+          {
+            "url": "https://engineering.purdue.edu/MSE/people",
+            "sha256": "3e102c57277387204e8aecfeabed433382099beaab30f759f9599a156a5dc4d5",
+            "quote": "Alexandra Boltasseva Ron And Dotty Garvin Tonjes Professor of Electrical and Computer Engineering/Courtesy Appointment in Materials Engineering"
+          }
+        ],
+        "also_home_departments": [
+          "Birck Nanotechnology Center (centre)",
+          "Materials Engineering"
+        ],
+        "why_home_department": "The full named MSE faculty row explicitly identifies ECE as the professorship and Materials Engineering as courtesy. Correcting its former primary inference must preserve the real Materials courtesy affiliation.",
+        "superseded_home_department": null,
+        "why_superseded_home_department": null
+      },
+      "evidence": [
+        {
+          "url": "https://engineering.purdue.edu/MSE/people",
+          "sha256": "3e102c57277387204e8aecfeabed433382099beaab30f759f9599a156a5dc4d5",
+          "quote": "Alexandra Boltasseva Ron And Dotty Garvin Tonjes Professor of Electrical and Computer Engineering/Courtesy Appointment in Materials Engineering"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Materials Engineering",
+          "role": "courtesy"
+        }
+      ]
+    },
+    {
+      "pi": "Tamal Krishna Dey",
+      "previous_home": "Computer Science",
+      "previous_also": [],
+      "root_apply": {
+        "home_department": "Computer Science",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20261008103440id_/https://www.cs.purdue.edu/people/faculty/index.html",
+            "sha256": "b2b232d4f9c25e74889494d8995aab019ecbbc93aa022bbab6499ec3da442282",
+            "quote": "Tamal Krishna Dey Professor"
+          },
+          {
+            "url": "https://web.archive.org/web/20260214222601id_/https://cs.purdue.edu/homes/tamaldey/",
+            "sha256": "4c36d061f5e9ee16249dc3ba241bf0431ac96260361d91409cab9c31295fd9b2",
+            "quote": "Courtesy Appointment: Department of Mathemtics Purdue University"
+          }
+        ],
+        "also_home_departments": [
+          "Mathematics"
+        ],
+        "why_home_department": "The named owned Purdue page explicitly gives a Mathematics courtesy appointment. Its literal source misspells Mathemtics; retain that spelling in evidence while normalizing the academic unit to Mathematics."
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260214222601id_/https://cs.purdue.edu/homes/tamaldey/",
+          "sha256": "4c36d061f5e9ee16249dc3ba241bf0431ac96260361d91409cab9c31295fd9b2",
+          "quote": "Courtesy Appointment: Department of Mathemtics Purdue University"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Mathematics",
+          "role": "courtesy_source_spells_Mathemtics"
+        }
+      ]
+    },
+    {
+      "pi": "James L. Garrison",
+      "previous_home": "Aeronautics and Astronautics",
+      "previous_also": [
+        "Electrical and Computer Engineering"
+      ],
+      "root_apply": {
+        "home_department": "Aeronautics and Astronautics",
+        "home_department_evidence": [
+          {
+            "url": "https://engineering.purdue.edu/AAE/people/ptProfile?resource_id=1422",
+            "sha256": "5cec44cd41379d4cb082ad177ed40ebc63d6c0489993119350d5d55135235ae1",
+            "quote": "James L. Garrison (he/him/his) 2000 - Professor of Aeronautics and Astronautics Professor of Electrical and Computer Engineering (by courtesy)",
+            "kind": "official_profile",
+            "observed": "2026-11-18T01:14:09+00:00"
+          },
+          {
+            "url": "https://engineering.purdue.edu/AAE/people/ptProfile?resource_id=1422",
+            "sha256": "5cec44cd41379d4cb082ad177ed40ebc63d6c0489993119350d5d55135235ae1",
+            "quote": "a faculty affiliate of the Ecological Sciences and Engineering (ESE) program"
+          }
+        ],
+        "also_home_departments": [
+          "Electrical and Computer Engineering",
+          "Ecological Sciences and Engineering"
+        ],
+        "why_home_department": "The complete official AAE profile explicitly identifies faculty affiliation in the ESE graduate program in addition to the retained ECE courtesy. ESE is a graduate program, not the similarly named Environmental and Ecological Engineering department."
+      },
+      "evidence": [
+        {
+          "url": "https://engineering.purdue.edu/AAE/people/ptProfile?resource_id=1422",
+          "sha256": "5cec44cd41379d4cb082ad177ed40ebc63d6c0489993119350d5d55135235ae1",
+          "quote": "a faculty affiliate of the Ecological Sciences and Engineering (ESE) program"
+        }
+      ],
+      "roles": [
+        {
+          "unit": "Ecological Sciences and Engineering",
+          "role": "graduate_program_faculty_affiliate"
+        }
+      ]
+    },
+    {
+      "pi": "Cheryl Z. Qian",
+      "previous_home": "Art and Design",
+      "previous_also": [
+        "College of Liberal Arts directory (Political Science, Psychological Sciences, Communication, Sociology and others; linked from the college and department sites)"
+      ],
+      "root_apply": {
+        "home_department": "Art and Design",
+        "home_department_evidence": [
+          {
+            "url": "https://www.cla.purdue.edu/directory/profiles/cheryl-zhenyu-qian.html",
+            "sha256": "12960327b857f55bc8a2dfafe887bbbde4326d291e16bd344cc73da5bd2d3b7e",
+            "quote": "Cheryl Zhenyu Qian Interim School Head // Rueff School of Design, Art, and Performance Professor // Art and Design // Rueff School",
+            "kind": "official_profile",
+            "observed": "2026-11-18T01:08:18+00:00"
+          }
+        ],
+        "also_home_departments": [],
+        "why_home_department": "The complete named academic source resolves the actual home and any explicit joint units. The retained directory label is a document/discovery category, not another faculty appointment. Preserve the original source observation while removing that false also.",
+        "superseded_also_home_departments": [
+          {
+            "home_department": "College of Liberal Arts directory (Political Science, Psychological Sciences, Communication, Sociology and others; linked from the college and department sites)",
+            "why": "This text names a multi-department/college directory used to discover the person, not an independently stated appointment in that directory umbrella.",
+            "evidence": [
+              {
+                "url": "https://www.cla.purdue.edu/directory/profiles/cheryl-zhenyu-qian.html",
+                "sha256": "12960327b857f55bc8a2dfafe887bbbde4326d291e16bd344cc73da5bd2d3b7e",
+                "quote": "Cheryl Zhenyu Qian Interim School Head // Rueff School of Design, Art, and Performance Professor // Art and Design // Rueff School",
+                "kind": "official_profile",
+                "observed": "2026-11-18T01:08:18+00:00"
+              }
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://www.cla.purdue.edu/directory/profiles/cheryl-zhenyu-qian.html",
+          "sha256": "12960327b857f55bc8a2dfafe887bbbde4326d291e16bd344cc73da5bd2d3b7e",
+          "quote": "Cheryl Zhenyu Qian Interim School Head // Rueff School of Design, Art, and Performance Professor // Art and Design // Rueff School",
+          "kind": "official_profile",
+          "observed": "2026-11-18T01:08:18+00:00"
+        }
+      ],
+      "roles": []
+    },
+    {
+      "pi": "Sabine Brunswicker",
+      "previous_home": "Technology Leadership and Innovation",
+      "previous_also": [
+        "Communication",
+        "College of Liberal Arts directory (Political Science, Psychological Sciences, Communication, Sociology and others; linked from the college and department sites)"
+      ],
+      "root_apply": {
+        "home_department": "Technology Leadership and Innovation",
+        "home_department_evidence": [
+          {
+            "url": "https://polytechnic.purdue.edu/academic-areas/tli/directory",
+            "sha256": "e96520ef856db5cc1027253db1d20bade9ee7ce887663e73f6880e16129ee38b",
+            "quote": "Sabine Brunswicker Professor",
+            "kind": "unit_listing:POLYOTHER",
+            "observed": "20261115"
+          },
+          {
+            "url": "https://web.archive.org/web/20260102113721id_/https://www.cla.purdue.edu/directory/index.html",
+            "sha256": "8560b01c7d05a2644bff3b7607dcb0ad62021dc7f2d8a62157fd1001680b6f52",
+            "quote": "Sabine Brunswicker Professor",
+            "kind": "unit_listing:CLA",
+            "observed": "20260102113721"
+          }
+        ],
+        "also_home_departments": [
+          "Communication"
+        ],
+        "why_home_department": "The complete named academic source resolves the actual home and any explicit joint units. The retained directory label is a document/discovery category, not another faculty appointment. Preserve the original source observation while removing that false also.",
+        "primary_unresolved": [
+          "Technology Leadership and Innovation",
+          "Communication"
+        ],
+        "superseded_also_home_departments": [
+          {
+            "home_department": "College of Liberal Arts directory (Political Science, Psychological Sciences, Communication, Sociology and others; linked from the college and department sites)",
+            "why": "This text names a multi-department/college directory used to discover the person, not an independently stated appointment in that directory umbrella.",
+            "evidence": [
+              {
+                "url": "https://polytechnic.purdue.edu/academic-areas/tli/directory",
+                "sha256": "e96520ef856db5cc1027253db1d20bade9ee7ce887663e73f6880e16129ee38b",
+                "quote": "Sabine Brunswicker Professor",
+                "kind": "unit_listing:POLYOTHER",
+                "observed": "20261115"
+              },
+              {
+                "url": "https://web.archive.org/web/20260102113721id_/https://www.cla.purdue.edu/directory/index.html",
+                "sha256": "8560b01c7d05a2644bff3b7607dcb0ad62021dc7f2d8a62157fd1001680b6f52",
+                "quote": "Sabine Brunswicker Professor",
+                "kind": "unit_listing:CLA",
+                "observed": "20260102113721"
+              }
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://polytechnic.purdue.edu/academic-areas/tli/directory",
+          "sha256": "e96520ef856db5cc1027253db1d20bade9ee7ce887663e73f6880e16129ee38b",
+          "quote": "Sabine Brunswicker Professor",
+          "kind": "unit_listing:POLYOTHER",
+          "observed": "20261115"
+        },
+        {
+          "url": "https://web.archive.org/web/20260102113721id_/https://www.cla.purdue.edu/directory/index.html",
+          "sha256": "8560b01c7d05a2644bff3b7607dcb0ad62021dc7f2d8a62157fd1001680b6f52",
+          "quote": "Sabine Brunswicker Professor",
+          "kind": "unit_listing:CLA",
+          "observed": "20260102113721"
+        }
+      ],
+      "roles": []
+    },
+    {
+      "pi": "Sorin Adam Matei",
+      "previous_home": "Communication",
+      "previous_also": [
+        "College of Liberal Arts directory (Political Science, Psychological Sciences, Communication, Sociology and others; linked from the college and department sites)"
+      ],
+      "root_apply": {
+        "home_department": "Communication",
+        "home_department_evidence": [
+          {
+            "url": "https://www.cla.purdue.edu/directory/profiles/sorin-adam-matei.html",
+            "sha256": "b7413275242bf3883ad6a52cb8991a5bc549e301cf1438c1f4e2f54d7a8ce043",
+            "quote": "Sorin Adam Matei is Professor of Communication in the Brian Lamb School of Communication at Purdue University",
+            "kind": "official_profile",
+            "observed": "2026-11-18T01:12:46+00:00"
+          }
+        ],
+        "also_home_departments": [],
+        "why_home_department": "The complete named academic source resolves the actual home and any explicit joint units. The retained directory label is a document/discovery category, not another faculty appointment. Preserve the original source observation while removing that false also.",
+        "superseded_also_home_departments": [
+          {
+            "home_department": "College of Liberal Arts directory (Political Science, Psychological Sciences, Communication, Sociology and others; linked from the college and department sites)",
+            "why": "This text names a multi-department/college directory used to discover the person, not an independently stated appointment in that directory umbrella.",
+            "evidence": [
+              {
+                "url": "https://www.cla.purdue.edu/directory/profiles/sorin-adam-matei.html",
+                "sha256": "b7413275242bf3883ad6a52cb8991a5bc549e301cf1438c1f4e2f54d7a8ce043",
+                "quote": "Sorin Adam Matei is Professor of Communication in the Brian Lamb School of Communication at Purdue University",
+                "kind": "official_profile",
+                "observed": "2026-11-18T01:12:46+00:00"
+              }
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://www.cla.purdue.edu/directory/profiles/sorin-adam-matei.html",
+          "sha256": "b7413275242bf3883ad6a52cb8991a5bc549e301cf1438c1f4e2f54d7a8ce043",
+          "quote": "Sorin Adam Matei is Professor of Communication in the Brian Lamb School of Communication at Purdue University",
+          "kind": "official_profile",
+          "observed": "2026-11-18T01:12:46+00:00"
+        }
+      ],
+      "roles": []
+    },
+    {
+      "pi": "Daniel S. Schiff",
+      "previous_home": "Political Science",
+      "previous_also": [
+        "College of Liberal Arts directory (Political Science, Psychological Sciences, Communication, Sociology and others; linked from the college and department sites)"
+      ],
+      "root_apply": {
+        "home_department": "Political Science",
+        "home_department_evidence": [
+          {
+            "url": "https://www.cla.purdue.edu/directory/profiles/daniel-schiff.html",
+            "sha256": "ed5d7cc05bfd67ad548b78014f3644ab99e3af94424231e2e1cdc1421451ef44",
+            "quote": "Dr. Schiff is an Assistant Professor of Technology Policy at Purdue University’s Department of Political Science",
+            "kind": "official_profile",
+            "observed": "2026-11-18T01:54:00+00:00"
+          }
+        ],
+        "also_home_departments": [],
+        "why_home_department": "The complete named academic source resolves the actual home and any explicit joint units. The retained directory label is a document/discovery category, not another faculty appointment. Preserve the original source observation while removing that false also.",
+        "superseded_also_home_departments": [
+          {
+            "home_department": "College of Liberal Arts directory (Political Science, Psychological Sciences, Communication, Sociology and others; linked from the college and department sites)",
+            "why": "This text names a multi-department/college directory used to discover the person, not an independently stated appointment in that directory umbrella.",
+            "evidence": [
+              {
+                "url": "https://www.cla.purdue.edu/directory/profiles/daniel-schiff.html",
+                "sha256": "ed5d7cc05bfd67ad548b78014f3644ab99e3af94424231e2e1cdc1421451ef44",
+                "quote": "Dr. Schiff is an Assistant Professor of Technology Policy at Purdue University’s Department of Political Science",
+                "kind": "official_profile",
+                "observed": "2026-11-18T01:54:00+00:00"
+              }
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://www.cla.purdue.edu/directory/profiles/daniel-schiff.html",
+          "sha256": "ed5d7cc05bfd67ad548b78014f3644ab99e3af94424231e2e1cdc1421451ef44",
+          "quote": "Dr. Schiff is an Assistant Professor of Technology Policy at Purdue University’s Department of Political Science",
+          "kind": "official_profile",
+          "observed": "2026-11-18T01:54:00+00:00"
+        }
+      ],
+      "roles": []
+    },
+    {
+      "pi": "Jung Joo Sohn",
+      "previous_home": "Art and Design",
+      "previous_also": [
+        "College of Liberal Arts directory (Political Science, Psychological Sciences, Communication, Sociology and others; linked from the college and department sites)"
+      ],
+      "root_apply": {
+        "home_department": "Art and Design",
+        "home_department_evidence": [
+          {
+            "url": "https://www.cla.purdue.edu/directory/profiles/jung-joo-sohn.html",
+            "sha256": "e9c85a6976957bb8e8997f4249c96749f806b1d4d0da5afc161643498ae4941f",
+            "quote": "Jung Joo Sohn Associate Professor / Art & Design / Industrial Design, Interaction Design // Rueff School of Design, Art, and Performance",
+            "kind": "official_profile",
+            "observed": "2026-11-18T01:37:38+00:00"
+          }
+        ],
+        "also_home_departments": [],
+        "why_home_department": "The complete named academic source resolves the actual home and any explicit joint units. The retained directory label is a document/discovery category, not another faculty appointment. Preserve the original source observation while removing that false also.",
+        "superseded_also_home_departments": [
+          {
+            "home_department": "College of Liberal Arts directory (Political Science, Psychological Sciences, Communication, Sociology and others; linked from the college and department sites)",
+            "why": "This text names a multi-department/college directory used to discover the person, not an independently stated appointment in that directory umbrella.",
+            "evidence": [
+              {
+                "url": "https://www.cla.purdue.edu/directory/profiles/jung-joo-sohn.html",
+                "sha256": "e9c85a6976957bb8e8997f4249c96749f806b1d4d0da5afc161643498ae4941f",
+                "quote": "Jung Joo Sohn Associate Professor / Art & Design / Industrial Design, Interaction Design // Rueff School of Design, Art, and Performance",
+                "kind": "official_profile",
+                "observed": "2026-11-18T01:37:38+00:00"
+              }
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://www.cla.purdue.edu/directory/profiles/jung-joo-sohn.html",
+          "sha256": "e9c85a6976957bb8e8997f4249c96749f806b1d4d0da5afc161643498ae4941f",
+          "quote": "Jung Joo Sohn Associate Professor / Art & Design / Industrial Design, Interaction Design // Rueff School of Design, Art, and Performance",
+          "kind": "official_profile",
+          "observed": "2026-11-18T01:37:38+00:00"
+        }
+      ],
+      "roles": []
+    },
+    {
+      "pi": "Jason B. Reed",
+      "previous_home": "Libraries and School of Information Studies",
+      "previous_also": [
+        "College of Pharmacy directory"
+      ],
+      "root_apply": {
+        "home_department": "Libraries and School of Information Studies",
+        "home_department_evidence": [
+          {
+            "url": "https://web.archive.org/web/20260211215253id_/https://lib.purdue.edu/directory/",
+            "sha256": "29799387450f22885d2a78066ccc8d81ad244fc4cb8029be2f8a948f85795c8f",
+            "quote": "Jason Reed Associate Professor",
+            "kind": "unit_listing:LIB",
+            "observed": "20260211215253"
+          }
+        ],
+        "also_home_departments": [],
+        "why_home_department": "The complete named academic source resolves the actual home and any explicit joint units. The retained directory label is a document/discovery category, not another faculty appointment. Preserve the original source observation while removing that false also.",
+        "superseded_also_home_departments": [
+          {
+            "home_department": "College of Pharmacy directory",
+            "why": "This text names a multi-department/college directory used to discover the person, not an independently stated appointment in that directory umbrella.",
+            "evidence": [
+              {
+                "url": "https://web.archive.org/web/20260211215253id_/https://lib.purdue.edu/directory/",
+                "sha256": "29799387450f22885d2a78066ccc8d81ad244fc4cb8029be2f8a948f85795c8f",
+                "quote": "Jason Reed Associate Professor",
+                "kind": "unit_listing:LIB",
+                "observed": "20260211215253"
+              }
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260211215253id_/https://lib.purdue.edu/directory/",
+          "sha256": "29799387450f22885d2a78066ccc8d81ad244fc4cb8029be2f8a948f85795c8f",
+          "quote": "Jason Reed Associate Professor",
+          "kind": "unit_listing:LIB",
+          "observed": "20260211215253"
+        }
+      ],
+      "roles": []
+    },
+    {
+      "pi": "Marcus K. Rogers",
+      "previous_home": "Applied and Creative Computing",
+      "previous_also": [
+        "Computer and Information Technology"
+      ],
+      "root_apply": {
+        "home_department": "Applied and Creative Computing",
+        "home_department_evidence": [
+          {
+            "url": "https://polytechnic.purdue.edu/academic-areas/acc/directory",
+            "sha256": "0aefeed7fbbb0310eca76c6e860b575a062d2291557b165198afb6ba6c2a98af",
+            "quote": "Marcus Rogers Associate Dean for Faculty, Professor",
+            "kind": "unit_listing:CIT",
+            "observed": "20261111"
+          },
+          {
+            "url": "https://polytechnic.purdue.edu/academic-areas/tli/directory",
+            "sha256": "e96520ef856db5cc1027253db1d20bade9ee7ce887663e73f6880e16129ee38b",
+            "quote": "Marcus Rogers Associate Dean for Faculty, Professor",
+            "kind": "unit_listing:POLYOTHER",
+            "observed": "20261115"
+          }
+        ],
+        "also_home_departments": [],
+        "why_home_department": "The CIT code was shared by the historical CIT and merged ACC discovery rosters. The precise current faculty source identifies ACC; it does not create a separate concurrent CIT appointment.",
+        "superseded_also_home_departments": [
+          {
+            "home_department": "Computer and Information Technology",
+            "why": "The generic CIT source-code inference is superseded by the exact named current ACC appointment; it is not an independently stated current second appointment.",
+            "evidence": [
+              {
+                "url": "https://polytechnic.purdue.edu/academic-areas/acc/directory",
+                "sha256": "0aefeed7fbbb0310eca76c6e860b575a062d2291557b165198afb6ba6c2a98af",
+                "quote": "Marcus Rogers Associate Dean for Faculty, Professor",
+                "kind": "unit_listing:CIT",
+                "observed": "20261111"
+              },
+              {
+                "url": "https://polytechnic.purdue.edu/academic-areas/tli/directory",
+                "sha256": "e96520ef856db5cc1027253db1d20bade9ee7ce887663e73f6880e16129ee38b",
+                "quote": "Marcus Rogers Associate Dean for Faculty, Professor",
+                "kind": "unit_listing:POLYOTHER",
+                "observed": "20261115"
+              }
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://polytechnic.purdue.edu/academic-areas/acc/directory",
+          "sha256": "0aefeed7fbbb0310eca76c6e860b575a062d2291557b165198afb6ba6c2a98af",
+          "quote": "Marcus Rogers Associate Dean for Faculty, Professor",
+          "kind": "unit_listing:CIT",
+          "observed": "20261111"
+        },
+        {
+          "url": "https://polytechnic.purdue.edu/academic-areas/tli/directory",
+          "sha256": "e96520ef856db5cc1027253db1d20bade9ee7ce887663e73f6880e16129ee38b",
+          "quote": "Marcus Rogers Associate Dean for Faculty, Professor",
+          "kind": "unit_listing:POLYOTHER",
+          "observed": "20261115"
+        }
+      ],
+      "roles": []
+    },
+    {
+      "pi": "Jorge D. Camba",
+      "previous_home": "Polytechnic: School of Engineering Technology",
+      "previous_also": [
+        "Computer and Information Technology",
+        "Applied and Creative Computing"
+      ],
+      "root_apply": {
+        "home_department": "Polytechnic: School of Engineering Technology",
+        "home_department_evidence": [
+          {
+            "url": "https://polytechnic.purdue.edu/profile/jdorribo",
+            "sha256": "df867d4f430edcbb345b7d3707848b17a39759ade6c5ffbdc1e75f0b24939f58",
+            "quote": "2022-Present. Associate Professor. School of Engineering Technology. Purdue University. West Lafayette, IN. 2022-Present. Associate Professor (by courtesy). School of Applied and Creative Computing. Purdue University. West Lafayette, IN.",
+            "kind": "official_profile",
+            "observed": "2026-11-18T01:08:14+00:00"
+          },
+          {
+            "url": "https://polytechnic.purdue.edu/profile/jdorribo",
+            "sha256": "df867d4f430edcbb345b7d3707848b17a39759ade6c5ffbdc1e75f0b24939f58",
+            "quote": "2022-Present. Associate Professor. School of Engineering Technology. Purdue University. West Lafayette, IN. 2022-Present. Associate Professor (by courtesy). School of Applied and Creative Computing. Purdue University. West Lafayette, IN."
+          }
+        ],
+        "also_home_departments": [
+          "Applied and Creative Computing"
+        ],
+        "why_home_department": "The complete academic appointment history explicitly gives current SOET regular and ACC courtesy; its former2018–2022CGT appointment is retained as historical evidence, not misreported as current CIT.",
+        "superseded_also_home_departments": [
+          {
+            "home_department": "Computer and Information Technology",
+            "why": "The generic CIT source-code inference is superseded by the exact named current ACC appointment; it is not an independently stated current second appointment.",
+            "evidence": [
+              {
+                "url": "https://polytechnic.purdue.edu/profile/jdorribo",
+                "sha256": "df867d4f430edcbb345b7d3707848b17a39759ade6c5ffbdc1e75f0b24939f58",
+                "quote": "2022-Present. Associate Professor. School of Engineering Technology. Purdue University. West Lafayette, IN. 2022-Present. Associate Professor (by courtesy). School of Applied and Creative Computing. Purdue University. West Lafayette, IN."
+              },
+              {
+                "url": "https://polytechnic.purdue.edu/profile/jdorribo",
+                "sha256": "df867d4f430edcbb345b7d3707848b17a39759ade6c5ffbdc1e75f0b24939f58",
+                "quote": "2022-Present. Associate Professor. School of Engineering Technology. Purdue University. West Lafayette, IN. 2022-Present. Associate Professor (by courtesy). School of Applied and Creative Computing. Purdue University. West Lafayette, IN.",
+                "kind": "official_profile",
+                "observed": "2026-11-18T01:08:14+00:00"
+              }
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://polytechnic.purdue.edu/profile/jdorribo",
+          "sha256": "df867d4f430edcbb345b7d3707848b17a39759ade6c5ffbdc1e75f0b24939f58",
+          "quote": "2022-Present. Associate Professor. School of Engineering Technology. Purdue University. West Lafayette, IN. 2022-Present. Associate Professor (by courtesy). School of Applied and Creative Computing. Purdue University. West Lafayette, IN."
+        },
+        {
+          "url": "https://polytechnic.purdue.edu/profile/jdorribo",
+          "sha256": "df867d4f430edcbb345b7d3707848b17a39759ade6c5ffbdc1e75f0b24939f58",
+          "quote": "2022-Present. Associate Professor. School of Engineering Technology. Purdue University. West Lafayette, IN. 2022-Present. Associate Professor (by courtesy). School of Applied and Creative Computing. Purdue University. West Lafayette, IN.",
+          "kind": "official_profile",
+          "observed": "2026-11-18T01:08:14+00:00"
+        }
+      ],
+      "roles": []
+    }
+  ],
+  "retained_justified_inferences": [
+    {
+      "pi": "James V. Krogmeier",
+      "unit": "Agricultural and Biological Engineering",
+      "why": "The current ABE faculty directory adds courtesy explicitly after his ECE/associate-dean title; Civil profile omission is not absence.",
+      "evidence": [
+        {
+          "url": "https://engineering.purdue.edu/ABE/people",
+          "sha256": "f1c420492c27c6ce19cb005110e1b15d48cc8d6120fb11cefea741093ac02834",
+          "quote": "James Krogmeier Professor of ECE and Associate Dean of Facilities and Planning, College of Engineering (courtesy)"
+        }
+      ]
+    }
+  ],
+  "bounded_nonappointment_contexts": {
+    "ignored": "Degrees, research topics, publication venues/bylines of other people, global navigation, foreign appointments, advisory-committee roles and historical visiting positions are not inferred as Purdue academic departments.",
+    "historical_awards_only": "Mikhail Atallah/Elisa Bertino ECE Courtesy[2004] and Samuel Wagstaff Mathematics Courtesy[2006] are pre-window award/history entries, not explicit2016–2026 appointment statements; no current secondary was invented from them. Exact source contexts retained in inventory.",
+    "Camba": "Former CGT2018–2022 and foreign Naples research courtesy are historical/other-institution contexts, not current Purdue CIT or IE appointments."
+  }
+}
