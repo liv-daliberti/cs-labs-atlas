@@ -6,7 +6,7 @@ anomaly, the OpenAlex candidates, the computing-share test, and 30 decisions.
 
 ## Current repair, 2026-11-29
 
-The historical October gate result below is superseded. The known source and identity repairs are complete; a fresh independent 50-row exclusion audit is pending. Gate 2 must remain unapproved until that audit is recorded and the native gate passes.
+The historical October gate result below is superseded. The latest independent audit has 46 passes and four false exclusions; gate 2 remains unapproved. The four findings are Erika Benavides, Jinseok Kim, Yixin Wang and Yongqun He. Its original judgments remain `fixed:false` in `reviewed/audit-excluded-rework2-20261129.json`. The entire class must be reworked and validated before a fresh draw and a fresh independent reviewer; fixing four cases cannot approve this draw.
 
 | Decision | Exact source records |
 | --- | ---: |
@@ -27,7 +27,7 @@ The reviewed additions now support a prospective native census of 366 PIs (212 r
 
 The built package still contains 297 PIs. The new role evidence creates no paper-author anchor, paper admission or student membership. Homes, identities, appointments and a later package rebuild remain downstream work. Missing legacy listing-planner artifacts were not replaced with an empty census: the retained core and existing roster evidence remain intact, and the native listed-not-in-census/chain coverage preflight must have zero unexplained items.
 
-Repair and source receipts: `/n/fs/resemble/homogenizing-science/scratch/michigan-stage2-1129/`. Independent review must use the sealed branch inputs and native seeded draw; it must not reuse the original failed sample as approval.
+Repair and source receipts: `/n/fs/resemble/homogenizing-science/scratch/michigan-stage2-1129/`. The latest review preserved all 43 sealed input hashes, all 457 population fingerprints, the exact seeded 50 and five canonical layer renderings before and after. Three newly found cases have genuine retained original evidence. Erika’s named 2017 research supervision is identified in the primary Dentistry publication, but original-byte retention remains incomplete after challenges; challenge hashes are not publication hashes. All known findings must be repaired before another review.
 
 ## Historical October work
 
