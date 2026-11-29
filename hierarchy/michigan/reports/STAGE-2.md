@@ -3,6 +3,34 @@
 Date: 2026-10-29, updated 2026-10-30. Gate: **passed (2026-10-30)**. See the update at the end: the sweep's 2022
 anomaly, the OpenAlex candidates, the computing-share test, and 30 decisions.
 
+
+## Current repair, 2026-11-29
+
+The historical October gate result below is superseded. The known source and identity repairs are complete; a fresh independent 50-row exclusion audit is pending. Gate 2 must remain unapproved until that audit is recorded and the native gate passes.
+
+| Decision | Exact source records |
+| --- | ---: |
+| accepted | 201 |
+| faculty_not_computing | 43 |
+| too_few_school_works | 5 |
+| census_alias | 5 |
+| excluded_unresolved | 457 |
+| total | 711 |
+
+The original independent audit found three failures in 50 rows. Its original verdicts and `fixed:false` flags are preserved in `reviewed/audit-excluded-rework1-20261129.json`; the earlier store history is also retained. Heather A. Carlson now has original formal doctoral-chair evidence, Jeffrey Regier has an actual archived Statistics assistant-professor profile, and Peng Huang is reconciled to the existing physical PI Ryan Huang. These repairs were followed by a rework of the entire original 518-row class before drawing again.
+
+The rework checked exact source identities, existing PI identifiers, candidate-owned profile locators, nearby role contexts, actual doctoral-chair pages in the 2016, 2024 and 2025 original commencement programs, Regents current-title records, and original professional CVs and profiles. Compatible name variants recovered additional cases; conflicting full middle names were rejected. Brian Copley Weeks and Jon Matthew Miller do not supply roles for Brian E. Weeks or John H. Miller. A separately retained author biography establishes Brian E. Weeks's own communication/media role. A bare Jun Zhang chair entry does not bind the Shanghai candidate to the admitted Psychology faculty member.
+
+Only actual source-supported role years are retained. A doctoral-chair entry establishes formal own doctoral research supervision without inventing a professor rank or home department. A recommended additional title does not replace the source's actual current rank. Original document dates are kept separate from later fetch receipts. Native computing thresholds are unchanged. Unresolved cases remain source-limited unknowns, never proven faculty absences; campus boundaries and access refusals remain explicit.
+
+The reviewed additions now support a prospective native census of 366 PIs (212 retained core PIs plus 154 additions). All 297 existing native PI names are preserved; 69 additional PIs are prepared relative to the currently built package. The original NERS census row `Y Z` (native PI Yang Zhang, PID06/6785-65) is unchanged. The distinct DCMB faculty member uses `Yang Zhang [DCMB]`, a separate collection id and source identity PID06/6785-40; the native merge check keeps both people separate.
+
+The built package still contains 297 PIs. The new role evidence creates no paper-author anchor, paper admission or student membership. Homes, identities, appointments and a later package rebuild remain downstream work. Missing legacy listing-planner artifacts were not replaced with an empty census: the retained core and existing roster evidence remain intact, and the native listed-not-in-census/chain coverage preflight must have zero unexplained items.
+
+Repair and source receipts: `/n/fs/resemble/homogenizing-science/scratch/michigan-stage2-1129/`. Independent review must use the sealed branch inputs and native seeded draw; it must not reuse the original failed sample as approval.
+
+## Historical October work
+
 ## What was done
 - **Census.** `tools/census_build.py michigan` built the census from the 5,804 listing rows of stage 1.
   - Rows were merged within the school when the family name matches and the given names are compatible: nicknames, 3+
