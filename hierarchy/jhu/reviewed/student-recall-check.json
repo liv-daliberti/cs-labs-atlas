@@ -2,18 +2,18 @@
  "schema": 1,
  "scope_hold_schema": 1,
  "school": "jhu",
- "drawn_at": "2026-11-24T15:30:18Z",
- "drawn_by": "codex-jhu-parent-drawer-1124",
- "seed": 3426616716,
+ "drawn_at": "2026-11-29T14:53:22Z",
+ "drawn_by": "claude-tier2-1129",
+ "seed": 4245130022,
  "binds": {
-  "students.json": "52c74745412f42c73ae768c044bd959a67d6456a006fb2f27b854bd39e6dd76a",
-  "pis.json": "cb4ec840a19d45d61286cc02c7bcde9d4f2b55d54f39554c1beb9121bb4ae3c5"
+  "students.json": "00dba651ac92b1874c5803c9295a6bb61d513753e326f3503eb88bd77faa2a95",
+  "pis.json": "f398b905ccec7fb7764aacf12ed3859fcaa9be53527ba5fe44c2ab762297edf8"
  },
  "current_from_year": 2025,
  "sizes": {
-  "0": 68,
-  "1-2": 39,
-  "3+": 99
+  "0": 13,
+  "1-2": 79,
+  "3+": 114
  },
  "picked": {
   "0": 10,
@@ -23,29 +23,51 @@
  "how": "tools/student_recall.py draw: seeded stratified sample by recorded student rows (0 / 1-2 / 3+); the checker fills `verdict`, `page` and `listed`",
  "sample": [
   {
-   "pi": "Benjamin F. Hobbs",
+   "pi": "Ahmed Ezzat Ghazi",
    "stratum": "0",
    "candidate_urls": [],
    "verdict": "unverifiable",
-   "unverifiable_reason": "page_unreachable",
+   "unverifiable_reason": "no_member_list_page",
    "page": null,
    "listed": [],
-   "notes": "Read complete owned group home: JHU graduate training discussed but no individual roster. Actual Members/Alumni links remain unread under retained robots-permission HTTP403 control metadata; no Disallow or target-body failure inferred. This is not a no-students claim.",
-   "extra_pages": [],
-   "source_checks": [
-    {
-     "url": "https://web.archive.org/web/20260430045429id_/https://hobbsgroup.johnshopkins.edu/home.html",
-     "sha256": "43bf22002306b2aa500c84c36f47e0e9e2e763b7a97f942793ce2f55bfd701ab",
-     "original_bytes_rehashed": true
-    }
-   ]
+   "notes": "The sampled PI has no candidate URL in the record (no lab url, no student row source). Searched the ten stored snapshots (2019-2026) of the JHU CS PhD Students directory for an adviser line naming this PI: none. No member-list page found."
   },
   {
-   "pi": "Haoyang Cao",
+   "pi": "Alain Labrique",
    "stratum": "0",
    "candidate_urls": [
     {
-     "url": "https://engineering.jhu.edu/ams/faculty/haoyang-cao/",
+     "url": "https://www.bme.jhu.edu/faculty_staff/alain-labrique-phd/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "robots_disallowed",
+   "page": null,
+   "listed": [],
+   "notes": "Only candidate is the bme.jhu.edu faculty page; capture refused it (robots disallows or host blocked). No other own page is linked from any readable page."
+  },
+  {
+   "pi": "Alden Green",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://engineering.jhu.edu/ams/faculty/alden-green/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "robots_disallowed",
+   "page": null,
+   "listed": [],
+   "notes": "Only candidate is the engineering.jhu.edu AMS faculty page; capture refused it (robots disallows / blocked host)."
+  },
+  {
+   "pi": "Alex Marder",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://www.cs.jhu.edu/faculty/alex-marder/",
      "source": "pis.json lab.url"
     }
    ],
@@ -53,104 +75,59 @@
    "unverifiable_reason": "no_member_list_page",
    "page": null,
    "listed": [],
-   "notes": "Reread complete actual owned homepage: JHU appointment Jan2024, research/career, and CV/research routes, no individual current advisee list in that body. A CV or additional trainee sources can still contain evidence; no exhaustion or zero-student claim.",
-   "extra_pages": [],
-   "source_checks": [
-    {
-     "url": "https://haoyang-cao.github.io/",
-     "sha256": "3fc9d3381f1151fca80c83013a229678a70a36ba1ed0ab731d9f96bf6c271308",
-     "original_bytes_rehashed": true
-    }
-   ]
+   "notes": "Read the cs.jhu.edu faculty page and his own homepage alexmarder.github.io in full (background, current research efforts, papers): no group/members/students section. The only named students are Summer PURA undergraduates on a CS news page where Marder is only the \"CS Advisor\" (academic adviser), not research supervisor, so not members. CS PhD directory (10 snapshots 2019-2026): no adviser line naming him."
   },
   {
-   "pi": "Lauren Gardner",
-   "stratum": "0",
-   "candidate_urls": [],
-   "verdict": "unverifiable",
-   "unverifiable_reason": "page_unreachable",
-   "page": null,
-   "listed": [],
-   "notes": "Individual profile and APL project oral-history locators identify graduate training but no individually identified lab roster. Actual systems.jhu.edu/lauren_gardner target remains unread under retained robots-permission403 metadata; staff/project collaborators are not inferred students.",
-   "extra_pages": [],
-   "source_checks": [
-    {
-     "url": "https://web.archive.org/web/20260214100302id_/https://engineering.jhu.edu/faculty/lauren-gardner/",
-     "sha256": "aab7af6067f319c6bb60244d07a7a01b2b04ffa81a79fb88e5dafe5fe724b906",
-     "original_bytes_rehashed": true
-    }
-   ]
-  },
-  {
-   "pi": "Michael I. Miller",
+   "pi": "Amir Manbachi",
    "stratum": "0",
    "candidate_urls": [
     {
-     "url": "https://engineering.jhu.edu/ece/faculty/michael-miller/",
+     "url": "https://www.bme.jhu.edu/faculty_staff/amir-manbachi-phd/",
      "source": "pis.json lab.url"
     }
    ],
    "verdict": "unverifiable",
-   "unverifiable_reason": "page_unreachable",
+   "unverifiable_reason": "robots_disallowed",
    "page": null,
    "listed": [],
-   "notes": "Complete individual ECE biography reread; it identifies his JHU lab research and career, no named student roster. Actual owned CIS routes remain unread under retained robots-permission403 metadata, distinct from an observed target absence.",
-   "extra_pages": [],
-   "source_checks": [
-    {
-     "url": "https://web.archive.org/web/20260331110025id_/https://engineering.jhu.edu/ece/faculty/michael-miller/",
-     "sha256": "630290b7c1e7a04aa2d8492e8f9ac941415876dd2b93a43efc803fda9ac64cd7",
-     "original_bytes_rehashed": true
-    }
-   ]
+   "notes": "Only candidate is the bme.jhu.edu faculty page; capture refused it (robots disallows / blocked host)."
   },
   {
-   "pi": "Raimond Winslow",
+   "pi": "Pedro M. Julián",
    "stratum": "0",
    "candidate_urls": [
     {
-     "url": "https://www.bme.jhu.edu/people/faculty/raimond-l-winslow/",
+     "url": "https://engineering.jhu.edu/ece/faculty/pedro-m-julian/",
      "source": "pis.json lab.url"
     }
    ],
    "verdict": "unverifiable",
-   "unverifiable_reason": "list_not_current",
+   "unverifiable_reason": "robots_disallowed",
    "page": null,
    "listed": [],
-   "notes": "Complete Northeastern individual biography reread; current Northeastern leadership and earlier JHU research are not a dated JHU member list. No individual student assignments inferred from the institutional team.",
-   "extra_pages": [],
-   "source_checks": [
-    {
-     "url": "https://web.archive.org/web/20260713180704id_/https://ai.northeastern.edu/our-people/raimond-l-winslow",
-     "sha256": "7f45059a7f6de4db605a44e359b3166f784e9e6cf435ce0f502591923efbdf8a",
-     "original_bytes_rehashed": true
-    }
-   ]
+   "notes": "Only candidate is the engineering.jhu.edu ECE faculty page; capture refused it (blocked host)."
   },
   {
-   "pi": "Rajat Mittal",
-   "stratum": "0",
-   "candidate_urls": [],
-   "verdict": "unverifiable",
-   "unverifiable_reason": "page_unreachable",
-   "page": null,
-   "listed": [],
-   "notes": "The Malone member directory names this faculty member, not his advisees. Exact owned FlowPhysics/engineering faculty-group routes are unread under retained robots-permission403 metadata; no target-body absence or zero students inferred.",
-   "extra_pages": [],
-   "source_checks": [
-    {
-     "url": "https://malonecenter.jhu.edu/people/",
-     "sha256": "31185946eceb3b7a4e9962eecda9a5ae81721dafae74396a87bea0b311824210",
-     "original_bytes_rehashed": true
-    }
-   ]
-  },
-  {
-   "pi": "Roy Adams",
+   "pi": "Peter Gehlbach",
    "stratum": "0",
    "candidate_urls": [
     {
-     "url": "https://royadams.github.io/",
+     "url": "https://engineering.jhu.edu/ece/faculty/gehlbach-peter/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "robots_disallowed",
+   "page": null,
+   "listed": [],
+   "notes": "Only candidate is the engineering.jhu.edu ECE faculty page; capture refused it (blocked host)."
+  },
+  {
+   "pi": "S. Rao Kosaraju",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://www.cs.jhu.edu/faculty/s-rao-kosaraju/",
      "source": "pis.json lab.url"
     }
    ],
@@ -158,56 +135,22 @@
    "unverifiable_reason": "no_member_list_page",
    "page": null,
    "listed": [],
-   "notes": "Reread entire owned homepage: projects, publication coauthors and prospective-PhD/postdoc recruitment, no named members. Project coauthors are not classified as students; no wider source exhaustion claim.",
-   "extra_pages": [],
-   "source_checks": [
-    {
-     "url": "https://royadams.github.io/",
-     "sha256": "a04531ea4915961970eadbbcc1fbe47eee8c113de95543bb618d1228e4c2d866",
-     "original_bytes_rehashed": true
-    }
-   ]
+   "notes": "Emeritus. Read the cs.jhu.edu faculty page and his homepage www.cs.jhu.edu/~kosaraju/ in full: research, honors, service, no students or members listed. CS PhD directory snapshots 2019-2026: no adviser line naming him."
   },
   {
-   "pi": "Shameema Sikder",
-   "stratum": "0",
-   "candidate_urls": [],
-   "verdict": "unverifiable",
-   "unverifiable_reason": "no_member_list_page",
-   "page": null,
-   "listed": [],
-   "notes": "Complete archived individual Medicine biography and Malone faculty-card context read. The body describes deep-learning surgical assessment research but identifies no current/dated individual student roster; professional collaborators and physician affiliations are not student memberships.",
-   "extra_pages": [],
-   "source_checks": [
-    {
-     "url": "https://web.archive.org/web/20240418193843id_/https://www.hopkinsmedicine.org/profiles/details/shameema-sikder",
-     "sha256": "45574144ae15578dafbda5ce3af7fa89630e96a260bc231add4069f330aaf422",
-     "original_bytes_rehashed": true
-    }
-   ]
-  },
-  {
-   "pi": "Soufiane Hayou",
+   "pi": "Yana Safonova",
    "stratum": "0",
    "candidate_urls": [
     {
-     "url": "https://engineering.jhu.edu/ams/faculty/soufiane-hayou/",
+     "url": "https://www.cs.jhu.edu/faculty/yana-safonova/",
      "source": "pis.json lab.url"
     }
    ],
    "verdict": "unverifiable",
-   "unverifiable_reason": "no_member_list_page",
+   "unverifiable_reason": "page_unreachable",
    "page": null,
    "listed": [],
-   "notes": "Reread whole owned homepage including research/publications, prospective-student recruitment and career. Named coauthors and collaborators are not labeled an individual student roster. The linked resume remains a lead; no no-students or source-exhaustion claim.",
-   "extra_pages": [],
-   "source_checks": [
-    {
-     "url": "https://www.soufianehayou.com/",
-     "sha256": "caad1311c5de3896dfda928492aef20d786d6d5a9da79f25b6252de9a2d0cd02",
-     "original_bytes_rehashed": true
-    }
-   ]
+   "notes": "The only candidate https://www.cs.jhu.edu/faculty/yana-safonova/ returns 404 (also tried /faculty/iana-safonova/, 404). CS PhD directory snapshots 2019-2026: no adviser line naming her."
   },
   {
    "pi": "Zih-Yun “Sarah” Chiu",
@@ -222,102 +165,236 @@
    "unverifiable_reason": "no_member_list_page",
    "page": null,
    "listed": [],
-   "notes": "Whole owned homepage reread: August2025 JHU arrival, recruitment at all levels, research/news. No named group roster in the body. Drive CV viewer is a retained HTML wrapper, not a PDF; its potential evidence remains unread.",
-   "extra_pages": [],
-   "source_checks": [
+   "notes": "Read cs.jhu.edu faculty page and homepage sarahchiu.github.io (about, news, recruiting statement for students at all levels): no named members; she joined JHU Aug 2025. CS PhD directory 2025-2026 snapshots: no adviser line naming her."
+  },
+  {
+   "pi": "Amy Foster",
+   "stratum": "1-2",
+   "candidate_urls": [
     {
-     "url": "https://sarahchiu.github.io/",
-     "sha256": "33eb765d4497e6de335f2f7e68fd576fe6250c3fc225bff4eb3bacb409d2f7c7",
-     "original_bytes_rehashed": true
+     "url": "https://sites.google.com/view/kangmei/resume",
+     "source": "student row source"
+    },
+    {
+     "url": "https://engineering.jhu.edu/ece/faculty/amy-foster/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "robots_disallowed",
+   "page": null,
+   "listed": [],
+   "notes": "Her engineering.jhu.edu ECE page is refused by capture (blocked host). The other candidate is a former student's personal resume (Kangmei Li, PhD candidate advised by Amy Foster, 2012-2018 expected, Integrated Photonics Lab): it is one student's CV, not a member list, so the lab roster was not readable."
+  },
+  {
+   "pi": "Benjamin F. Hobbs",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://qzhang41.github.io/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ningkunzheng.github.io/",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "robots_disallowed",
+   "page": null,
+   "listed": [],
+   "notes": "His group site hobbsgroup.johnshopkins.edu (linked from a student page) is refused by capture (robots/blocked host). The two candidates are former members' personal pages (Ningkun Zheng: MS 2019 supervised by Hobbs; Qiwei Zhang: postdoc Apr 2023-May 2024 advisor Hobbs), not member lists."
+  },
+  {
+   "pi": "Craig Jones",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://www.cs.jhu.edu/people/phd-students/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20250104180818id_/https://www.cs.jhu.edu/people/phd-students/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260101063915id_/https://www.cs.jhu.edu/people/phd-students/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://rail.jhu.edu/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.cs.jhu.edu/people/phd-students/",
+    "sha256": "18a13650717b4a908fad5d500640f4f3a0e796152f7ec09612f431cb74c051e3",
+    "quote": "Current PhD Students"
+   },
+   "listed": [
+    {
+     "name": "Yicheng Hu",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2025,
+      2026
+     ],
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Ali Uneri, Craig Jones. Years are capture years of the snapshots naming this person."
+    },
+    {
+     "name": "Yukun Yan",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2025,
+      2026
+     ],
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Craig Jones. Years are capture years of the snapshots naming this person."
+    }
+   ],
+   "notes": "Read the CS PhD Students directory (live and Wayback 2025/2026 snapshots; adviser lines): Yicheng Hu (co-adv. Ali Uneri) and Yukun Yan name Craig Jones. rail.jhu.edu (his lab site) is refused by capture, so the lab roster itself was not read; only CS-enrolled PhD students are visible.",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20250104180818id_/https://www.cs.jhu.edu/people/phd-students/",
+     "sha256": "d8b4b60895d664add81c2b6639b5faed935b9ffe53afdb52ee24305036286a31"
+    },
+    {
+     "url": "https://web.archive.org/web/20260101063915id_/https://www.cs.jhu.edu/people/phd-students/",
+     "sha256": "b261b1b7c738d9371fb5f16568580d2b7ec0d44082acd2f59b46e4b85ee5e792"
     }
    ]
   },
   {
-   "pi": "Deliang Fan",
+   "pi": "Jacob Khurgin",
    "stratum": "1-2",
    "candidate_urls": [
     {
-     "url": "https://nfyfamr.github.io/",
+     "url": "https://web.archive.org/web/20251119042617id_/https://engineering.jhu.edu/doctor-of-engineering/grads-and-theses/",
      "source": "student row source"
     },
     {
-     "url": "https://engineering.jhu.edu/ece/faculty/deliang-fan/",
+     "url": "https://engineering.jhu.edu/ece/faculty/jacob-khurgin/",
      "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "robots_disallowed",
+   "page": null,
+   "listed": [],
+   "notes": "His engineering.jhu.edu ECE page is refused by capture (blocked host). The other candidate (Wayback 2025-11-19 copy of the Doctor of Engineering grads-and-theses page) names one D.Eng graduate with him as Advisor (Lorna Alvarez Martir, 2024) - a program thesis list, not his group roster."
+  },
+  {
+   "pi": "Jeremy D. Brown",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://www.cs.jhu.edu/~cmhuang/documents/cv_huang.pdf",
+     "source": "student row source"
     }
    ],
    "verdict": "unverifiable",
    "unverifiable_reason": "no_member_list_page",
    "page": null,
    "listed": [],
-   "notes": "The individual Yongjae Lee page names him as a current ECE PhD student in ESIC Laboratory at JHU, but does not itself name Fan as adviser or furnish Fan’s complete group roster. Faculty/lab routes remain source-permission limited. This measurement does not erase the separately researched native membership.",
-   "extra_pages": [],
-   "source_checks": [
-    {
-     "url": "https://nfyfamr.github.io/",
-     "sha256": "743804b2fabe7f3ad72499cc4ad3ced7697902520891a4f5e392e349a9402ed0",
-     "original_bytes_rehashed": true
-    }
-   ]
+   "notes": "Only candidate is a third-party CV (Chien-Ming Huang) listing thesis committees: Lorena I. Velasquez (ME, JHU, advised by Jeremy Brown, 2026), Mohit Singhala (2022). Not a member list; no own page of his is a candidate and CS PhD directory snapshots 2019-2026 have no adviser line naming him."
   },
   {
-   "pi": "Dennice F. Gayme",
+   "pi": "Nicholas J. Durr",
    "stratum": "1-2",
    "candidate_urls": [
     {
-     "url": "https://web.archive.org/web/20260211114309id_/https://mallada.ece.jhu.edu/people/",
+     "url": "https://hyunseolee43.github.io/",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "robots_disallowed",
+   "page": null,
+   "listed": [],
+   "notes": "His lab site durr.jhu.edu (linked from a student page) is refused by capture (robots/blocked host). The only candidate is a student homepage (Hyun Seo Lee, BME PhD student advised by Durr, Computational Biophotonics Lab, 2026) - one student, not a roster."
+  },
+  {
+   "pi": "Noah Cowan",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://www.cs.jhu.edu/news/five-cs-students-receive-summer-provosts-undergraduate-research-awards/",
      "source": "student row source"
     },
     {
-     "url": "https://engineering.jhu.edu/ece/faculty/gayme-dennice/",
+     "url": "https://engineering.jhu.edu/ece/faculty/cowan-noah/",
      "source": "pis.json lab.url"
     }
    ],
-   "verdict": "readable",
-   "unverifiable_reason": null,
-   "page": {
-    "url": "https://web.archive.org/web/20260211114309id_/https://mallada.ece.jhu.edu/people/",
-    "sha256": "83c3b07054ece995c70ee5d352abcdf6fb2b758a3da7af369075419009a9e10d",
-    "quote": "Rajni K. Bansal"
-   },
-   "listed": [
-    {
-     "name": "Rajni K. Bansal",
-     "role": "phd",
-     "section": "alumni",
-     "years": [
-      2023
-     ],
-     "note": "Explicit Co-advisor:DenniceF.Gayme;PhDME2023."
-    },
-    {
-     "name": "Chengda Ji",
-     "role": "phd",
-     "section": "alumni",
-     "years": [
-      2023
-     ],
-     "note": "Explicit primaryadvisor:DenniceF.Gayme;PhDME2023."
-    },
-    {
-     "name": "Pengcheng You",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [
-      2018,
-      2021
-     ],
-     "note": "Explicit co-advisor:DenniceF.Gayme;postdoctoral fellow2018–2021, retained as nonstudent membership."
-    }
-   ],
-   "notes": "Read full Mallada current/alumni body. Only these three individual co-adviser annotations identify Gayme; collaborators heading alone proves no advising, and other Mallada students remain outside this PI scope.",
-   "extra_pages": []
+   "verdict": "unverifiable",
+   "unverifiable_reason": "robots_disallowed",
+   "page": null,
+   "listed": [],
+   "notes": "His engineering.jhu.edu ECE page is refused by capture (blocked host). The other candidate is a CS news item (2026-07-16) naming one Summer PURA undergraduate with Cowan as PURA Mentor (Rohan Jay, class of 2028) - not a roster."
   },
   {
-   "pi": "Eric Nalisnick",
+   "pi": "Sridevi Sarma",
    "stratum": "1-2",
    "candidate_urls": [
     {
-     "url": "https://web.archive.org/web/20250104180818id_/https://www.cs.jhu.edu/people/phd-students/",
+     "url": "https://vjysd.github.io/resume/Sadashivaiah_CV_Academic.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://jcostacurta11.github.io/files/costacurta_cv_9524.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.bme.jhu.edu/people/faculty/sridevi-v-sarma/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "robots_disallowed",
+   "page": null,
+   "listed": [],
+   "notes": "Her bme.jhu.edu faculty page is refused by capture (blocked host). The other candidates are two former students' CVs (Sadashivaiah, Costacurta) - individual advisees, not a roster."
+  },
+  {
+   "pi": "Trac-Duy Tran",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://www.cs.jhu.edu/seminar-archive-spring-2018/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20240808160816id_/https://engineering.jhu.edu/doctor-of-engineering/grads-and-theses/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20251119042617id_/https://engineering.jhu.edu/doctor-of-engineering/grads-and-theses/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20200929181849id_/https://www.cs.jhu.edu/~vova/students.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://engineering.jhu.edu/ece/faculty/trac-duy-tran/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "robots_disallowed",
+   "page": null,
+   "listed": [],
+   "notes": "His engineering.jhu.edu ECE page and lab site thanglong.ece.jhu.edu are refused by capture (blocked host). Other candidates: D.Eng grads-and-theses page (Edward (Brent) Laird, 2022, Advisor Tran), a 2018 CS seminar archive (no Tran students) and a Braverman group page (Brent Laird co-advised with Trac Tran) - none is his roster."
+  },
+  {
+   "pi": "Zongwei Zhou",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://www.cs.jhu.edu/phd-students/",
      "source": "student row source"
     },
     {
@@ -325,19 +402,7 @@
      "source": "student row source"
     },
     {
-     "url": "https://web.archive.org/web/20260101063915id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://anqiliu-ai.github.io/students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://www.cs.jhu.edu/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://www.cs.jhu.edu/faculty/eric-nalisnick/",
+     "url": "https://www.cs.jhu.edu/faculty/zongwei-zhou/",
      "source": "pis.json lab.url"
     }
    ],
@@ -350,451 +415,395 @@
    },
    "listed": [
     {
-     "name": "Andrea Wynn",
+     "name": "Wenxuan Li",
      "role": "phd",
-     "section": "other",
+     "section": "current",
      "years": [
-      2025,
       2026
      ],
-     "note": "Exact own bounded adviser entry on official JHU CS Current PhD Students directory; capture years are separate observations, no interval interpolation."
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Alan Yuille , Zongwei Zhou. Years are capture years of the snapshots naming this person."
     },
     {
-     "name": "Chi Zhang",
+     "name": "Xinze Zhou",
      "role": "phd",
-     "section": "other",
+     "section": "current",
      "years": [
       2026
      ],
-     "note": "Exact own bounded adviser entry on official JHU CS Current PhD Students directory; capture years are separate observations, no interval interpolation."
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Alan Yuille , Zongwei Zhou. Years are capture years of the snapshots naming this person."
     }
    ],
-   "notes": "Whole current and historical departmental bodies reread and all explicit adviser-scoped entries retained. Unrelated departmental students are not members of this PI. Dates mark capture-year observations; disappearance does not infer graduation or a closed appointment. Additional owned routes can remain unread, so this is scoped retained-source recall, not exhaustive whole-lab proof.",
+   "notes": "Read the live CS PhD Students directory: Wenxuan Li and Xinze Zhou list Zongwei Zhou as co-adviser (with Alan Yuille). Also read his faculty page and homepage zongweiz.com (profile, awards, news): no student roster there (research/opportunity tabs not opened). Not present in the 2019-2026 Wayback snapshots (he became faculty 2026).",
+   "extra_pages": []
+  },
+  {
+   "pi": "Anand Bhattad",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://anandbhattad.github.io/3PVision.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cs.jhu.edu/faculty/anand-bhattad/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://anandbhattad.github.io/3PVision.html",
+    "sha256": "e8c159856bcb77332714966a63d5791922693695b92a7f1f85a48b605971be59",
+    "quote": "PhD Students"
+   },
+   "listed": [
+    {
+     "name": "Jamila Taaki",
+     "role": "postdoc",
+     "section": "other",
+     "years": [],
+     "note": "\"Postdoctoral Researchers\"; states primary advisor: Laurent Pueyo. Primary advisor is Laurent Pueyo (STScI).",
+     "exclude": "co_advised_elsewhere"
+    },
+    {
+     "name": "Deming (Remus) Li",
+     "role": "phd",
+     "section": "other",
+     "years": [],
+     "note": "3P Vision Group page: PhD Students; co-advised with Rama Chellappa (JHU); no year or \"current\" label printed."
+    },
+    {
+     "name": "Jiahan Zhang",
+     "role": "phd",
+     "section": "other",
+     "years": [],
+     "note": "3P Vision Group page: PhD Students; no year or \"current\" label printed."
+    },
+    {
+     "name": "Trong-Tung Nguyen",
+     "role": "phd",
+     "section": "other",
+     "years": [],
+     "note": "3P Vision Group page: PhD Students; no year or \"current\" label printed."
+    },
+    {
+     "name": "Chaohao Yang",
+     "role": "ms",
+     "section": "other",
+     "years": [],
+     "note": "3P Vision Group page: MS/BS Students (MS); no year or \"current\" label printed."
+    },
+    {
+     "name": "Jiafeng Gu",
+     "role": "ms",
+     "section": "other",
+     "years": [],
+     "note": "3P Vision Group page: MS/BS Students (MS); no year or \"current\" label printed."
+    },
+    {
+     "name": "Joanna Cheng",
+     "role": "ms",
+     "section": "other",
+     "years": [],
+     "note": "3P Vision Group page: MS/BS Students (MS, co-advised with Homanga Bharadhwaj); no year or \"current\" label printed."
+    },
+    {
+     "name": "Jiuzhou (Anthony) Cheng",
+     "role": "undergrad",
+     "section": "other",
+     "years": [],
+     "note": "3P Vision Group page: MS/BS Students (BS); no year or \"current\" label printed."
+    },
+    {
+     "name": "Jin Hong (Jayden) Moon",
+     "role": "undergrad",
+     "section": "other",
+     "years": [],
+     "note": "3P Vision Group page: MS/BS Students (BS); no year or \"current\" label printed."
+    },
+    {
+     "name": "Rayhaneh Behravesh",
+     "role": "ms",
+     "section": "other",
+     "years": [],
+     "note": "3P Vision Group page: MS/BS Students (MS); no year or \"current\" label printed."
+    }
+   ],
+   "notes": "Read the 3P Vision Group page in full (linked from his homepage). Undated, no current label, so all names are undated. Not listed: the 13 \"Student Collaborators\" (mostly external) are collaborators, not group members. Homepage and faculty page list no members. Year convention applied to both undated roster pages (Sorrell, Bhattad): no years, section \"other\"; capture years are used only where a page carries a \"Current ...\" section heading or a dated snapshot of a dated list (CS PhD directory, Xin Li, Ziang Xiao, Krieger), per the strict rule.",
    "extra_pages": [
     {
-     "url": "https://www.cs.jhu.edu/phd-students/",
-     "sha256": "6e9dec44d1de7019f9245448afc16bfcd3fe94897018e65bde268aad9eccb284"
-    },
-    {
-     "url": "https://web.archive.org/web/20190203010534id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "2fa48690517ad9eb47c9a42c079ef1ea53d253578b999f70a63478ec3b3bd3a9"
-    },
-    {
-     "url": "https://web.archive.org/web/20200511071258id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "ed6425feccd18f3f16d205d6ff3d64414fd83aaa1cf4723c29bc3399fb3c17c7"
-    },
-    {
-     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "92cc542c738f9eba00837bc3d3b873bbba8b9fdec069033c7788cf5dab28bb25"
-    },
-    {
-     "url": "https://web.archive.org/web/20211130053031id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "caf7df4ce3c0780cec654c7bbdbe973f3c2477765ac7844d03a630a04074ae7e"
-    },
-    {
-     "url": "https://web.archive.org/web/20220112054058id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "7f7f80e831816b9c73ae7826f196dd00aa88937f435d206a3d5328a26f1feefe"
-    },
-    {
-     "url": "https://web.archive.org/web/20230327095309id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "5b4423a01b6c79cb051019fc04d954c40d0607b5913fe0fdea7398313fff82a8"
-    },
-    {
-     "url": "https://web.archive.org/web/20240226165601id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "6bb7f4111d398bfd1569f8426824e38fe656d61786b06bbf6b5066dd8b8eceeb"
-    },
-    {
-     "url": "https://web.archive.org/web/20250104180818id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "d8b4b60895d664add81c2b6639b5faed935b9ffe53afdb52ee24305036286a31"
-    },
-    {
-     "url": "https://web.archive.org/web/20260101063915id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "b261b1b7c738d9371fb5f16568580d2b7ec0d44082acd2f59b46e4b85ee5e792"
+     "url": "https://anandbhattad.github.io/",
+     "sha256": "ba3208d1f732e5d075766dbec1daaf6143ba6cc59a401b92439a7cd9845accbf"
     }
    ]
   },
   {
-   "pi": "Jeffrey Siewerdsen",
-   "stratum": "1-2",
+   "pi": "Axel Krieger",
+   "stratum": "3+",
    "candidate_urls": [
     {
-     "url": "https://web.archive.org/web/20250104180818id_/https://www.cs.jhu.edu/people/phd-students/",
+     "url": "https://www.cs.jhu.edu/~cmhuang/documents/cv_huang.pdf",
      "source": "student row source"
     },
     {
-     "url": "https://web.archive.org/web/20200511071258id_/https://www.cs.jhu.edu/phd-students/",
+     "url": "https://web.archive.org/web/20260214043420id_/https://imerse.lcsr.jhu.edu/",
      "source": "student row source"
     },
     {
-     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20211130053031id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20220112054058id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20230327095309id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20240226165601id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20260101063915id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    }
-   ],
-   "verdict": "readable",
-   "unverifiable_reason": null,
-   "page": {
-    "url": "https://www.cs.jhu.edu/people/phd-students/",
-    "sha256": "18a13650717b4a908fad5d500640f4f3a0e796152f7ec09612f431cb74c051e3",
-    "quote": "Current PhD Students"
-   },
-   "listed": [
-    {
-     "name": "Prasad Vagdargi",
-     "role": "phd",
-     "section": "other",
-     "years": [
-      2020,
-      2021,
-      2022,
-      2023,
-      2024,
-      2025,
-      2026
-     ],
-     "note": "Exact own bounded adviser entry on official JHU CS Current PhD Students directory; capture years are separate observations, no interval interpolation."
-    }
-   ],
-   "notes": "Whole current and historical departmental bodies reread and all explicit adviser-scoped entries retained. Unrelated departmental students are not members of this PI. Dates mark capture-year observations; disappearance does not infer graduation or a closed appointment. Additional owned routes can remain unread, so this is scoped retained-source recall, not exhaustive whole-lab proof.",
-   "extra_pages": [
-    {
-     "url": "https://www.cs.jhu.edu/phd-students/",
-     "sha256": "6e9dec44d1de7019f9245448afc16bfcd3fe94897018e65bde268aad9eccb284"
-    },
-    {
-     "url": "https://web.archive.org/web/20190203010534id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "2fa48690517ad9eb47c9a42c079ef1ea53d253578b999f70a63478ec3b3bd3a9"
-    },
-    {
-     "url": "https://web.archive.org/web/20200511071258id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "ed6425feccd18f3f16d205d6ff3d64414fd83aaa1cf4723c29bc3399fb3c17c7"
-    },
-    {
-     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "92cc542c738f9eba00837bc3d3b873bbba8b9fdec069033c7788cf5dab28bb25"
-    },
-    {
-     "url": "https://web.archive.org/web/20211130053031id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "caf7df4ce3c0780cec654c7bbdbe973f3c2477765ac7844d03a630a04074ae7e"
-    },
-    {
-     "url": "https://web.archive.org/web/20220112054058id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "7f7f80e831816b9c73ae7826f196dd00aa88937f435d206a3d5328a26f1feefe"
-    },
-    {
-     "url": "https://web.archive.org/web/20230327095309id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "5b4423a01b6c79cb051019fc04d954c40d0607b5913fe0fdea7398313fff82a8"
-    },
-    {
-     "url": "https://web.archive.org/web/20240226165601id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "6bb7f4111d398bfd1569f8426824e38fe656d61786b06bbf6b5066dd8b8eceeb"
-    },
-    {
-     "url": "https://web.archive.org/web/20250104180818id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "d8b4b60895d664add81c2b6639b5faed935b9ffe53afdb52ee24305036286a31"
-    },
-    {
-     "url": "https://web.archive.org/web/20260101063915id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "b261b1b7c738d9371fb5f16568580d2b7ec0d44082acd2f59b46e4b85ee5e792"
-    }
-   ]
-  },
-  {
-   "pi": "Laurent Younes",
-   "stratum": "1-2",
-   "candidate_urls": [
-    {
-     "url": "https://chitra-lab.github.io/static/cv/cv_website.pdf",
-     "source": "student row source"
-    },
-    {
-     "url": "https://www.math.uh.edu/~ncharon/cv.pdf",
-     "source": "student row source"
-    },
-    {
-     "url": "https://engineering.jhu.edu/ams/faculty/laurent-younes/",
+     "url": "https://me.jhu.edu/faculty/axel-krieger/",
      "source": "pis.json lab.url"
     }
    ],
    "verdict": "readable",
    "unverifiable_reason": null,
    "page": {
-    "url": "https://chitra-lab.github.io/static/cv/cv_website.pdf",
-    "sha256": "52052427281f8c2e740e5e53f2b3d08fc8c48e95562125ea04a550f95a196303",
-    "quote": "An Wang, JHU AMS (advisors: Laurent Younes, Donald Geman)"
+    "url": "https://web.archive.org/web/20260214043420id_/https://imerse.lcsr.jhu.edu/",
+    "sha256": "046d42bc8ae2311a6e36cd6319b621e3f49a41047c3f0c83514e71bbda148ad4",
+    "quote": "Lab Members"
    },
    "listed": [
     {
-     "name": "An Wang",
-     "role": "phd",
-     "section": "current",
-     "years": [
-      2025
-     ],
-     "note": "Chitra CV Co-mentored PhD students: An Wang,JHUAMS(advisors LaurentYounes,DonaldGeman)2025-present."
-    }
-   ],
-   "notes": "Read complete shared CV advising and co-mentored PhD sections; only AnWang explicitly names Younes. This is one source-scoped adviser population, not an assertion of complete Younes lab coverage. Charon CV’s separately dated Dai-NiHsieh episode was read but is a different host and is not combined into this instrument’s one-host page set.",
-   "extra_pages": []
-  },
-  {
-   "pi": "Luhao Zhang",
-   "stratum": "1-2",
-   "candidate_urls": [
-    {
-     "url": "https://luhao-zhang.github.io/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://engineering.jhu.edu/ams/faculty/luhao-zhang/",
-     "source": "pis.json lab.url"
-    }
-   ],
-   "verdict": "readable",
-   "unverifiable_reason": null,
-   "page": {
-    "url": "https://luhao-zhang.github.io/",
-    "sha256": "4f87aa7eaf2deedf39541a6a95d8bf424f709656847f8c466ebb8dbdb0463d62",
-    "quote": "Haotian Zong, JHU AMS (2024 - )"
-   },
-   "listed": [
-    {
-     "name": "Haotian Zong",
-     "role": "phd",
-     "section": "current",
-     "years": [
-      2024
-     ],
-     "note": "Own Ph.D. Students subsection explicitly JHUAMS and open2024–;page authoredLastupdatedSep2026. GBO committees and pre-JHU directedreading mentees not advisees."
-    }
-   ],
-   "notes": "Read complete Teaching & Mentoring block and news. Exactly one own PhD student; committee members are not advisees; past directedreading sessions occurred before JHU appointment and are not this current own-lab roster.",
-   "extra_pages": []
-  },
-  {
-   "pi": "Lydia Zakynthinou",
-   "stratum": "1-2",
-   "candidate_urls": [
-    {
-     "url": "https://lydiazakynthinou.com/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://www.cs.jhu.edu/faculty/lydia-zakynthinou/",
-     "source": "pis.json lab.url"
-    }
-   ],
-   "verdict": "readable",
-   "unverifiable_reason": null,
-   "page": {
-    "url": "https://lydiazakynthinou.com/",
-    "sha256": "5fbe1fd32de47dc0673f9d30baf44fab3c208a78e37aa97c3e0d3003d8b8226f",
-    "quote": "Current Group"
-   },
-   "listed": [
-    {
-     "name": "Michael Xie",
-     "role": "phd",
+     "name": "Chunwoo Kim",
+     "role": "visiting",
      "section": "current",
      "years": [
       2026
      ],
-     "note": ""
+     "note": "IMERSE \"Lab Members\" (Wayback 2026-02-14 copy): Visiting Scholar."
     },
     {
-     "name": "Chengyuan Deng",
+     "name": "Anuruddha Bhattacharjee",
      "role": "postdoc",
      "section": "current",
      "years": [
       2026
      ],
-     "note": "Explicit DSAIPostdocfellow,cohosted by MikeDinitz/JessSorrell; not labeled PhD."
+     "note": "IMERSE \"Lab Members\" (Wayback 2026-02-14 copy): Postdoctoral Fellow."
     },
     {
-     "name": "Renaud Gaucher",
+     "name": "Nural Yilmaz",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "IMERSE \"Lab Members\" (Wayback 2026-02-14 copy): Postdoctoral Fellow."
+    },
+    {
+     "name": "Jiawei Ge",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "IMERSE \"Lab Members\" (Wayback 2026-02-14 copy): Postdoctoral Fellow."
+    },
+    {
+     "name": "Michael Kam",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "IMERSE \"Lab Members\" (Wayback 2026-02-14 copy): Postdoctoral Fellow."
+    },
+    {
+     "name": "Justin Opfermann",
      "role": "phd",
-     "section": "alumni",
-     "years": [],
-     "note": "Source card explicitly says PhD intern at UC Berkeley, but name and role occupy separate retained text lines. Outside-school exclusion still counts fully toward X; no same-line exemption claimed.",
-     "exclude": "outside_school"
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "IMERSE \"Lab Members\" (Wayback 2026-02-14 copy): PhD Candidate."
+    },
+    {
+     "name": "Idris Sunmola",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "IMERSE \"Lab Members\" (Wayback 2026-02-14 copy): CS PhD Student."
+    },
+    {
+     "name": "Noah Barnes",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "IMERSE \"Lab Members\" (Wayback 2026-02-14 copy): PhD Candidate."
+    },
+    {
+     "name": "Jesse Haworth",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "IMERSE \"Lab Members\" (Wayback 2026-02-14 copy): PhD Candidate."
+    },
+    {
+     "name": "Mariana Smith",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "IMERSE \"Lab Members\" (Wayback 2026-02-14 copy): PhD Candidate."
+    },
+    {
+     "name": "Samuel Schmidgall",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "IMERSE \"Lab Members\" (Wayback 2026-02-14 copy): PhD Candidate."
+    },
+    {
+     "name": "Xinhao Chen",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "IMERSE \"Lab Members\" (Wayback 2026-02-14 copy): PhD Candidate."
+    },
+    {
+     "name": "Michelle Song",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "IMERSE \"Lab Members\" (Wayback 2026-02-14 copy): PhD Candidate."
+    },
+    {
+     "name": "Ethan Kilmer",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "IMERSE \"Lab Members\" (Wayback 2026-02-14 copy): CS PhD Student."
+    },
+    {
+     "name": "Juo-Tung Chen",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "IMERSE \"Lab Members\" (Wayback 2026-02-14 copy): PhD Student."
     }
    ],
-   "notes": "Read complete Current Group and Alumni blocks. Sole-JHU current own group admits MichaelXie and cohosted postdocChengyuanDeng. Berkeley internship is retained as an explicit source-proven outside-school exclusion; no current PhD inferred from postdoc role.",
+   "notes": "Read the IMERSE lab front page (Wayback 2026-02-14) in full: \"Lab Members\" block of 15; its \"Alumni\" heading renders empty in the capture (list not built in the static page). His me.jhu.edu faculty page is refused by capture. The Huang CV candidate only names Byeol Star Kim (ME, JHU, thesis committee, 2021, advised by Krieger) - not used. CS PhD directory snapshots: no adviser line naming him (his students are in ME/BME).",
    "extra_pages": []
   },
   {
-   "pi": "Marin Kobilarov",
-   "stratum": "1-2",
+   "pi": "Daniel Povey",
+   "stratum": "3+",
    "candidate_urls": [
     {
      "url": "https://web.archive.org/web/20190203010534id_/https://www.cs.jhu.edu/phd-students/",
      "source": "student row source"
     },
     {
-     "url": "https://web.archive.org/web/20200511071258id_/https://www.cs.jhu.edu/phd-students/",
+     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
      "source": "student row source"
     },
     {
-     "url": "https://engineering.jhu.edu/ece/faculty/kobilarov-marin/",
-     "source": "pis.json lab.url"
+     "url": "https://web.archive.org/web/20211130053031id_/https://www.cs.jhu.edu/people/phd-students/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20220112054058id_/https://www.cs.jhu.edu/people/phd-students/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20230327095309id_/https://www.cs.jhu.edu/people/phd-students/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20240226165601id_/https://www.cs.jhu.edu/people/phd-students/",
+     "source": "student row source"
     }
    ],
    "verdict": "readable",
    "unverifiable_reason": null,
    "page": {
-    "url": "https://www.cs.jhu.edu/people/phd-students/",
-    "sha256": "18a13650717b4a908fad5d500640f4f3a0e796152f7ec09612f431cb74c051e3",
+    "url": "https://web.archive.org/web/20240226165601id_/https://www.cs.jhu.edu/people/phd-students/",
+    "sha256": "6bb7f4111d398bfd1569f8426824e38fe656d61786b06bbf6b5066dd8b8eceeb",
     "quote": "Current PhD Students"
    },
    "listed": [
     {
-     "name": "Matthew Sheckells",
+     "name": "Ruizhe Huang",
      "role": "phd",
-     "section": "other",
+     "section": "current",
+     "years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+     ],
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Sanjeev Khudanpur, Daniel Povey. Years are capture years of the snapshots naming this person."
+    },
+    {
+     "name": "Desh Raj",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+     ],
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Daniel Povey, Sanjeev Khudanpur. Years are capture years of the snapshots naming this person."
+    },
+    {
+     "name": "David Snyder",
+     "role": "phd",
+     "section": "current",
      "years": [
       2019,
       2020
      ],
-     "note": "Exact own bounded adviser entry on official JHU CS Current PhD Students directory; capture years are separate observations, no interval interpolation."
-    }
-   ],
-   "notes": "Whole current and historical departmental bodies reread and all explicit adviser-scoped entries retained. Unrelated departmental students are not members of this PI. Dates mark capture-year observations; disappearance does not infer graduation or a closed appointment. Additional owned routes can remain unread, so this is scoped retained-source recall, not exhaustive whole-lab proof.",
-   "extra_pages": [
-    {
-     "url": "https://www.cs.jhu.edu/phd-students/",
-     "sha256": "6e9dec44d1de7019f9245448afc16bfcd3fe94897018e65bde268aad9eccb284"
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Daniel Povey, Sanjeev Khudanpur. Years are capture years of the snapshots naming this person."
     },
     {
-     "url": "https://web.archive.org/web/20190203010534id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "2fa48690517ad9eb47c9a42c079ef1ea53d253578b999f70a63478ec3b3bd3a9"
-    },
-    {
-     "url": "https://web.archive.org/web/20200511071258id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "ed6425feccd18f3f16d205d6ff3d64414fd83aaa1cf4723c29bc3399fb3c17c7"
-    },
-    {
-     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "92cc542c738f9eba00837bc3d3b873bbba8b9fdec069033c7788cf5dab28bb25"
-    },
-    {
-     "url": "https://web.archive.org/web/20211130053031id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "caf7df4ce3c0780cec654c7bbdbe973f3c2477765ac7844d03a630a04074ae7e"
-    },
-    {
-     "url": "https://web.archive.org/web/20220112054058id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "7f7f80e831816b9c73ae7826f196dd00aa88937f435d206a3d5328a26f1feefe"
-    },
-    {
-     "url": "https://web.archive.org/web/20230327095309id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "5b4423a01b6c79cb051019fc04d954c40d0607b5913fe0fdea7398313fff82a8"
-    },
-    {
-     "url": "https://web.archive.org/web/20240226165601id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "6bb7f4111d398bfd1569f8426824e38fe656d61786b06bbf6b5066dd8b8eceeb"
-    },
-    {
-     "url": "https://web.archive.org/web/20250104180818id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "d8b4b60895d664add81c2b6639b5faed935b9ffe53afdb52ee24305036286a31"
-    },
-    {
-     "url": "https://web.archive.org/web/20260101063915id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "b261b1b7c738d9371fb5f16568580d2b7ec0d44082acd2f59b46e4b85ee5e792"
-    }
-   ]
-  },
-  {
-   "pi": "Nassir Navab",
-   "stratum": "1-2",
-   "candidate_urls": [
-    {
-     "url": "https://web.archive.org/web/20190203010534id_/https://www.cs.jhu.edu/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20200511071258id_/https://www.cs.jhu.edu/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20211130053031id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20220112054058id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20230327095309id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20240226165601id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    }
-   ],
-   "verdict": "readable",
-   "unverifiable_reason": null,
-   "page": {
-    "url": "https://www.cs.jhu.edu/people/phd-students/",
-    "sha256": "18a13650717b4a908fad5d500640f4f3a0e796152f7ec09612f431cb74c051e3",
-    "quote": "Current PhD Students"
-   },
-   "listed": [
-    {
-     "name": "Javad Fotouhi",
+     "name": "Yiming Wang",
      "role": "phd",
-     "section": "other",
-     "years": [
-      2019,
-      2020,
-      2021,
-      2022
-     ],
-     "note": "Exact own bounded adviser entry on official JHU CS Current PhD Students directory; capture years are separate observations, no interval interpolation."
-    },
-    {
-     "name": "Sing Chun Lee",
-     "role": "phd",
-     "section": "other",
+     "section": "current",
      "years": [
       2019,
       2020,
       2021,
       2022,
-      2023,
-      2024
+      2023
      ],
-     "note": "Exact own bounded adviser entry on official JHU CS Current PhD Students directory; capture years are separate observations, no interval interpolation."
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Sanjeev Khudanpur, Daniel Povey. Years are capture years of the snapshots naming this person."
+    },
+    {
+     "name": "Hainan Xu",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2019,
+      2020,
+      2021,
+      2022
+     ],
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Dan Povey, Sanjeev Khudanpur. Years are capture years of the snapshots naming this person."
     }
    ],
-   "notes": "Whole current and historical departmental bodies reread and all explicit adviser-scoped entries retained. Unrelated departmental students are not members of this PI. Dates mark capture-year observations; disappearance does not infer graduation or a closed appointment. Additional owned routes can remain unread, so this is scoped retained-source recall, not exhaustive whole-lab proof.",
+   "notes": "Read the ten CS PhD directory snapshots (2019-2026); adviser lines naming Daniel/Dan Povey (all co-advised with Sanjeev Khudanpur): Ruizhe Huang, Desh Raj, David Snyder, Yiming Wang, Hainan Xu. No own-page roster among the candidates; only CS PhD students are visible.",
    "extra_pages": [
-    {
-     "url": "https://www.cs.jhu.edu/phd-students/",
-     "sha256": "6e9dec44d1de7019f9245448afc16bfcd3fe94897018e65bde268aad9eccb284"
-    },
     {
      "url": "https://web.archive.org/web/20190203010534id_/https://www.cs.jhu.edu/phd-students/",
      "sha256": "2fa48690517ad9eb47c9a42c079ef1ea53d253578b999f70a63478ec3b3bd3a9"
@@ -804,12 +813,12 @@
      "sha256": "ed6425feccd18f3f16d205d6ff3d64414fd83aaa1cf4723c29bc3399fb3c17c7"
     },
     {
-     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "92cc542c738f9eba00837bc3d3b873bbba8b9fdec069033c7788cf5dab28bb25"
-    },
-    {
      "url": "https://web.archive.org/web/20211130053031id_/https://www.cs.jhu.edu/people/phd-students/",
      "sha256": "caf7df4ce3c0780cec654c7bbdbe973f3c2477765ac7844d03a630a04074ae7e"
+    },
+    {
+     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
+     "sha256": "92cc542c738f9eba00837bc3d3b873bbba8b9fdec069033c7788cf5dab28bb25"
     },
     {
      "url": "https://web.archive.org/web/20220112054058id_/https://www.cs.jhu.edu/people/phd-students/",
@@ -819,101 +828,34 @@
      "url": "https://web.archive.org/web/20230327095309id_/https://www.cs.jhu.edu/people/phd-students/",
      "sha256": "5b4423a01b6c79cb051019fc04d954c40d0607b5913fe0fdea7398313fff82a8"
     },
-    {
-     "url": "https://web.archive.org/web/20240226165601id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "6bb7f4111d398bfd1569f8426824e38fe656d61786b06bbf6b5066dd8b8eceeb"
-    },
-    {
-     "url": "https://web.archive.org/web/20250104180818id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "d8b4b60895d664add81c2b6639b5faed935b9ffe53afdb52ee24305036286a31"
-    },
-    {
-     "url": "https://web.archive.org/web/20260101063915id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "b261b1b7c738d9371fb5f16568580d2b7ec0d44082acd2f59b46e4b85ee5e792"
-    }
-   ]
-  },
-  {
-   "pi": "Tom Lippincott",
-   "stratum": "1-2",
-   "candidate_urls": [
     {
      "url": "https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://www.cs.jhu.edu/faculty/thomas-lippincott/",
-     "source": "pis.json lab.url"
-    }
-   ],
-   "verdict": "readable",
-   "unverifiable_reason": null,
-   "page": {
-    "url": "https://www.cs.jhu.edu/people/phd-students/",
-    "sha256": "18a13650717b4a908fad5d500640f4f3a0e796152f7ec09612f431cb74c051e3",
-    "quote": "Current PhD Students"
-   },
-   "listed": [
-    {
-     "name": "Elisabeth Fittschen",
-     "role": "phd",
-     "section": "other",
-     "years": [
-      2026
-     ],
-     "note": "Exact own bounded adviser entry on official JHU CS Current PhD Students directory; capture years are separate observations, no interval interpolation."
-    }
-   ],
-   "notes": "Whole current and historical departmental bodies reread and all explicit adviser-scoped entries retained. Unrelated departmental students are not members of this PI. Dates mark capture-year observations; disappearance does not infer graduation or a closed appointment. Additional owned routes can remain unread, so this is scoped retained-source recall, not exhaustive whole-lab proof.",
-   "extra_pages": [
-    {
-     "url": "https://www.cs.jhu.edu/phd-students/",
-     "sha256": "6e9dec44d1de7019f9245448afc16bfcd3fe94897018e65bde268aad9eccb284"
-    },
-    {
-     "url": "https://web.archive.org/web/20190203010534id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "2fa48690517ad9eb47c9a42c079ef1ea53d253578b999f70a63478ec3b3bd3a9"
-    },
-    {
-     "url": "https://web.archive.org/web/20200511071258id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "ed6425feccd18f3f16d205d6ff3d64414fd83aaa1cf4723c29bc3399fb3c17c7"
-    },
-    {
-     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "92cc542c738f9eba00837bc3d3b873bbba8b9fdec069033c7788cf5dab28bb25"
-    },
-    {
-     "url": "https://web.archive.org/web/20211130053031id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "caf7df4ce3c0780cec654c7bbdbe973f3c2477765ac7844d03a630a04074ae7e"
-    },
-    {
-     "url": "https://web.archive.org/web/20220112054058id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "7f7f80e831816b9c73ae7826f196dd00aa88937f435d206a3d5328a26f1feefe"
-    },
-    {
-     "url": "https://web.archive.org/web/20230327095309id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "5b4423a01b6c79cb051019fc04d954c40d0607b5913fe0fdea7398313fff82a8"
-    },
-    {
-     "url": "https://web.archive.org/web/20240226165601id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "6bb7f4111d398bfd1569f8426824e38fe656d61786b06bbf6b5066dd8b8eceeb"
-    },
-    {
-     "url": "https://web.archive.org/web/20250104180818id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "d8b4b60895d664add81c2b6639b5faed935b9ffe53afdb52ee24305036286a31"
-    },
-    {
-     "url": "https://web.archive.org/web/20260101063915id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "b261b1b7c738d9371fb5f16568580d2b7ec0d44082acd2f59b46e4b85ee5e792"
+     "sha256": "18a13650717b4a908fad5d500640f4f3a0e796152f7ec09612f431cb74c051e3"
     }
    ]
   },
   {
-   "pi": "Abhishek Jain",
+   "pi": "Jeremias Sulam",
    "stratum": "3+",
    "candidate_urls": [
     {
-     "url": "https://www.cs.jhu.edu/phd-students/",
+     "url": "https://jsulam.github.io/team",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20200511071258id_/https://www.cs.jhu.edu/phd-students/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20211130053031id_/https://www.cs.jhu.edu/people/phd-students/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20220112054058id_/https://www.cs.jhu.edu/people/phd-students/",
      "source": "student row source"
     },
     {
@@ -927,188 +869,155 @@
     {
      "url": "https://web.archive.org/web/20250104180818id_/https://www.cs.jhu.edu/people/phd-students/",
      "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20260101063915id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20190203010534id_/https://www.cs.jhu.edu/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20200511071258id_/https://www.cs.jhu.edu/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
-     "source": "student row source"
     }
    ],
    "verdict": "readable",
    "unverifiable_reason": null,
    "page": {
-    "url": "https://www.cs.jhu.edu/people/phd-students/",
-    "sha256": "18a13650717b4a908fad5d500640f4f3a0e796152f7ec09612f431cb74c051e3",
-    "quote": "Current PhD Students"
+    "url": "https://jsulam.github.io/team",
+    "sha256": "ea0ed9dc5051fee6c8e26b352ccfa48dd1ab0073d99ffc9b61437bc909ee958d",
+    "quote": "Our Team"
    },
    "listed": [
     {
-     "name": "Harry Eldridge",
+     "name": "Beepul Bharti",
      "role": "phd",
-     "section": "other",
+     "section": "current",
      "years": [
+      2026
+     ],
+     "note": "Team page, \"Our Team\": PhD Student (BME); page states \"Last updated: Nov 2026\"."
+    },
+    {
+     "name": "Emeline Haroldsen",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "Team page, \"Our Team\": PhD Student (CS); page states \"Last updated: Nov 2026\"."
+    },
+    {
+     "name": "Jacopo Teneggi",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024,
       2025,
       2026
      ],
-     "note": "Exact own bounded adviser entry on official JHU CS Current PhD Students directory; capture years are separate observations, no interval interpolation."
+     "note": "Team page, \"Our Team\": PhD Student (CS); page states \"Last updated: Nov 2026\". Also in the CS PhD directory (years 2024,2025,2026)."
     },
     {
-     "name": "Aditya Hegde",
+     "name": "Nathan Dayie",
      "role": "phd",
-     "section": "other",
+     "section": "current",
      "years": [
+      2026
+     ],
+     "note": "Team page, \"Our Team\": PhD Student (CS); page states \"Last updated: Nov 2026\"."
+    },
+    {
+     "name": "Taher Haitami",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "Team page, \"Our Team\": PhD Student (CS); page states \"Last updated: Nov 2026\"."
+    },
+    {
+     "name": "Zhenghan Fang",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "Team page, \"Our Team\": PhD Student (BME); page states \"Last updated: Nov 2026\"."
+    },
+    {
+     "name": "Tommaso Calviello",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "Team page, \"Our Team\": PhD Rotation Student (BME); \"Last updated: Nov 2026\". Rotation student, not yet a member.",
+     "exclude": "rotation_or_highschool"
+    },
+    {
+     "name": "Wei-Po Wang",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "Team page, \"Our Team\": PhD Rotation Student (Physics of Learning); \"Last updated: Nov 2026\". Rotation student, not yet a member.",
+     "exclude": "rotation_or_highschool"
+    },
+    {
+     "name": "Yuqing He",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "note": "Team page, \"Our Team\": PhD Rotation Student (BME); \"Last updated: Nov 2026\". Rotation student, not yet a member.",
+     "exclude": "rotation_or_highschool"
+    },
+    {
+     "name": "Zhenzhen Wang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ],
+     "note": "Team page, \"Alumni\": PhD Student (BME) 2026."
+    },
+    {
+     "name": "Tiger (Yu Kang) Xu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ],
+     "note": "Team page, \"Alumni\": PhD Student (Neuroscience) 2025."
+    },
+    {
+     "name": "Ramchandran Muthukumar",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2020,
+      2021,
+      2022,
       2023,
       2024,
       2025,
       2026
      ],
-     "note": "Exact own bounded adviser entry on official JHU CS Current PhD Students directory; capture years are separate observations, no interval interpolation."
+     "note": "Team page, \"Alumni\": PhD Student (CS) 2025. Also in the CS PhD directory (years 2020,2021,2022,2023,2024,2025,2026)."
     },
     {
-     "name": "Aarushi Goel",
+     "name": "Ambar Pal",
      "role": "phd",
-     "section": "other",
-     "years": [
-      2019,
-      2020,
-      2021,
-      2022
-     ],
-     "note": "Exact own bounded adviser entry on official JHU CS Current PhD Students directory; capture years are separate observations, no interval interpolation."
-    },
-    {
-     "name": "Arka Rai Choudhuri",
-     "role": "phd",
-     "section": "other",
-     "years": [
-      2019,
-      2020,
-      2021,
-      2022
-     ],
-     "note": "Exact own bounded adviser entry on official JHU CS Current PhD Students directory; capture years are separate observations, no interval interpolation."
-    }
-   ],
-   "notes": "Whole current and historical departmental bodies reread and all explicit adviser-scoped entries retained. Unrelated departmental students are not members of this PI. Dates mark capture-year observations; disappearance does not infer graduation or a closed appointment. Additional owned routes can remain unread, so this is scoped retained-source recall, not exhaustive whole-lab proof.",
-   "extra_pages": [
-    {
-     "url": "https://www.cs.jhu.edu/phd-students/",
-     "sha256": "6e9dec44d1de7019f9245448afc16bfcd3fe94897018e65bde268aad9eccb284"
-    },
-    {
-     "url": "https://web.archive.org/web/20190203010534id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "2fa48690517ad9eb47c9a42c079ef1ea53d253578b999f70a63478ec3b3bd3a9"
-    },
-    {
-     "url": "https://web.archive.org/web/20200511071258id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "ed6425feccd18f3f16d205d6ff3d64414fd83aaa1cf4723c29bc3399fb3c17c7"
-    },
-    {
-     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "92cc542c738f9eba00837bc3d3b873bbba8b9fdec069033c7788cf5dab28bb25"
-    },
-    {
-     "url": "https://web.archive.org/web/20211130053031id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "caf7df4ce3c0780cec654c7bbdbe973f3c2477765ac7844d03a630a04074ae7e"
-    },
-    {
-     "url": "https://web.archive.org/web/20220112054058id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "7f7f80e831816b9c73ae7826f196dd00aa88937f435d206a3d5328a26f1feefe"
-    },
-    {
-     "url": "https://web.archive.org/web/20230327095309id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "5b4423a01b6c79cb051019fc04d954c40d0607b5913fe0fdea7398313fff82a8"
-    },
-    {
-     "url": "https://web.archive.org/web/20240226165601id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "6bb7f4111d398bfd1569f8426824e38fe656d61786b06bbf6b5066dd8b8eceeb"
-    },
-    {
-     "url": "https://web.archive.org/web/20250104180818id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "d8b4b60895d664add81c2b6639b5faed935b9ffe53afdb52ee24305036286a31"
-    },
-    {
-     "url": "https://web.archive.org/web/20260101063915id_/https://www.cs.jhu.edu/people/phd-students/",
-     "sha256": "b261b1b7c738d9371fb5f16568580d2b7ec0d44082acd2f59b46e4b85ee5e792"
-    }
-   ]
-  },
-  {
-   "pi": "Fei Lu",
-   "stratum": "3+",
-   "candidate_urls": [
-    {
-     "url": "https://web.archive.org/web/20250210132759id_/https://math.jhu.edu/~feilu/",
-     "source": "student row source"
-    }
-   ],
-   "verdict": "readable",
-   "unverifiable_reason": null,
-   "page": {
-    "url": "https://web.archive.org/web/20250210132759id_/https://math.jhu.edu/~feilu/",
-    "sha256": "129f2bc6f4da494a87184450e1bb56d98a213b87a14ac45aaf37577cdcc45206",
-    "quote": "Graduate students:"
-   },
-   "listed": [
-    {
-     "name": "Sichong Zhang",
-     "role": "phd",
-     "section": "current",
+     "section": "alumni",
      "years": [
       2024
      ],
-     "note": "Explicit PhDcandidateJHU2024-- open episode; capture2025. Page footer also says lastupdatedJuly2023, inconsistent with the2024 row; no claimed authored2025 date."
+     "note": "Team page, \"Alumni\": PhD Student (CS) 2024. Also in the CS PhD directory (years 2024)."
     },
     {
-     "name": "Qingci An",
-     "role": "phd",
-     "section": "other",
+     "name": "Kuo-Wei Lai",
+     "role": "ms",
+     "section": "alumni",
      "years": [
-      2023
+      2020
      ],
-     "note": ""
-    },
-    {
-     "name": "Quanjun Lang",
-     "role": "phd",
-     "section": "other",
-     "years": [
-      2023
-     ],
-     "note": ""
-    },
-    {
-     "name": "Zehong Zhang",
-     "role": "phd",
-     "section": "other",
-     "years": [
-      2023
-     ],
-     "note": ""
-    },
-    {
-     "name": "Esther Xu",
-     "role": "student",
-     "section": "other",
-     "years": [
-      2021,
-      2023
-     ],
-     "note": "Source says Master of AMS and PhDcandidateEnvironmentalHealth&Engineering,JHU2021–2023; degree/student episode kept as stated, no currentPhD inflation."
+     "note": "Team page, \"Alumni\": Masters Student (BME) 2020."
     }
    ],
-   "notes": "Complete graduate-student block read. Four individually dated2023 entries kept, candidateSichong has explicit open2024 role in retained2025capture. FooterJul2023 conflicts with newer entry, so capture observation and stated episode are distinguished; no interval interpolation or fabricated as-of date.",
+   "notes": "Read his Team page in full (current members, rotation students, alumni) and all CS PhD directory snapshots 2019-2026 for adviser lines naming Sulam. Years: team page states Nov 2026 update, alumni carry the year printed beside them.",
    "extra_pages": []
   },
   {
@@ -1132,866 +1041,434 @@
      "source": "student row source"
     },
     {
+     "url": "https://www.cs.jhu.edu/~rht/RHT%20Papers/Russell%20H%20Taylor%20-%20CV.pdf",
+     "source": "student row source"
+    },
+    {
      "url": "https://iacl.ece.jhu.edu/~prince/vita/JerryPrinceCV-2024-06-12.pdf",
      "source": "student row source"
     },
     {
-     "url": "https://iacl.ece.jhu.edu/index.php?title=Prince/Students",
+     "url": "https://web.archive.org/web/20240808160816id_/https://engineering.jhu.edu/doctor-of-engineering/grads-and-theses/",
      "source": "student row source"
     },
     {
-     "url": "https://engineering.jhu.edu/ece/faculty/jerry-prince/",
-     "source": "pis.json lab.url"
+     "url": "https://web.archive.org/web/20251119042617id_/https://engineering.jhu.edu/doctor-of-engineering/grads-and-theses/",
+     "source": "student row source"
     }
    ],
    "verdict": "readable",
    "unverifiable_reason": null,
    "page": {
-    "url": "https://iacl.ece.jhu.edu/index.php?title=Prince/Students",
-    "sha256": "f10409b408a52ae3ff887a503b781947091fc41fb4aee4abf09f293e85b6151b",
-    "quote": "Jerry L. Prince: Students and Postdocs"
+    "url": "https://iacl.ece.jhu.edu/~prince/vita/JerryPrinceCV-2024-06-12.pdf",
+    "sha256": "aaea9bb5577b1130b37c42b285514b90af95e00a9999d0c7463f0f532d593960",
+    "quote": "STUDENTS ADVISED"
    },
    "listed": [
     {
-     "name": "Blake Dewey",
+     "name": "Bhavna Antony",
      "role": "postdoc",
-     "section": "other",
+     "section": "alumni",
      "years": [
-      2024
+      2015,
+      2016
      ],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Yihao Liu",
-     "role": "postdoc",
-     "section": "other",
-     "years": [
-      2024
-     ],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Shuwen Wei",
-     "role": "postdoc",
-     "section": "other",
-     "years": [
-      2024
-     ],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Jinwei Zhang",
-     "role": "postdoc",
-     "section": "other",
-     "years": [
-      2024
-     ],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Zhangxing Bian",
-     "role": "student",
-     "section": "other",
-     "years": [
-      2024
-     ],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Anqi \"Amy\" Feng",
-     "role": "student",
-     "section": "other",
-     "years": [
-      2024
-     ],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Savannah Hays",
-     "role": "student",
-     "section": "other",
-     "years": [
-      2024
-     ],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Junyi Liu",
-     "role": "student",
-     "section": "other",
-     "years": [
-      2024
-     ],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Samuel W. Remedios",
-     "role": "student",
-     "section": "other",
-     "years": [
-      2024
-     ],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Shimeng Wang",
-     "role": "student",
-     "section": "other",
-     "years": [
-      2024
-     ],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Chenyang Xu",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Nael Osman",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Xiao Han",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Duygu Tosun",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Christian Labat",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Vijay Parthasarathy",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Khaled Abd-Elmoniem",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Lotta M. Ellingsen",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Junghoon Lee",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Ehsan Dehghan",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Jonghye Woo",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Snehashis Roy",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Nathanael Kuo",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Min Chen",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Postdoctoral Fellows #16, 1/1/2015-12/31/2016."
     },
     {
      "name": "Amod Jog",
      "role": "postdoc",
      "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "years": [
+      2016,
+      2017
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Postdoctoral Fellows #17, 2/1/2016-3/1/2017."
     },
     {
-     "name": "Bhavna J. Antony",
+     "name": "David Gomez",
      "role": "postdoc",
      "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "A. David Gomez",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "years": [
+      2015,
+      2018
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Postdoctoral Fellows #18, 6/1/2015-8/31/2018."
     },
     {
      "name": "Ahmed Alshareef",
      "role": "postdoc",
      "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "years": [
+      2019,
+      2022
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Postdoctoral Fellows #19, 7/1/2019-3/31/2022."
     },
     {
-     "name": "Shuo Han",
+     "name": "Yuan Xue",
      "role": "postdoc",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "section": "current",
+     "years": [
+      2021,
+      2024
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Postdoctoral Fellows #20, 9/1/2021-present (CV dated 2024-06-12)."
     },
     {
      "name": "Jihee Kim",
      "role": "postdoc",
      "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "years": [
+      2021,
+      2023
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Postdoctoral Fellows #21, 11/1/2021-3/15/2023."
     },
     {
-     "name": "Mike Guttman",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "name": "Shuwen Wei",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2022,
+      2024
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Postdoctoral Fellows #22, 9/1/2022-present."
     },
     {
-     "name": "Christos Davatzikos",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Tom Denney",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "David Hsu",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Neil Lofgren",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Qing Tan",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Tony Stratakos",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Eugene Lin",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Wendy Chiu",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Edo Waks",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Michael Lopez",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Stephanos Androutsellis-Theotokis",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Sandeep Gupta",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Chenyang Xu",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Dzung Pham",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Bill Kerwin",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Mark Hachey",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Daphne Yu",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Nael Osman",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Maryam Rettmann",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Kirsten Behnke",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Xiao Han",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Xiaodong Tao",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Smita Sampath",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Duygu Tosun",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Prasanna Anbazhagan",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Vijay Parthasarathy",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Krishnakumar Ramamurthi",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "M. Bryan Wheeler",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Pelin Aksit",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Khaled Abd-Elmoniem",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Lotta M. Ellingsen",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Xiaofeng Liu",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Bennett A. Landman",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Harsh Agarwal",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Navid Shiee",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Dhruv Lamba",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Ying Bai",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "John Bogovic",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Snehashis Roy",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Sahar Soleimanifard",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Gunnar Sigurdsson",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Kimberly L. Chan",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Maria Ayad",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Min Chen",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Zhen Yang",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Chuyang Ye",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Fangxu Xing",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "name": "Jinwei Zhang",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2023,
+      2024
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Postdoctoral Fellows #23, 6/1/2023-present."
     },
     {
      "name": "Andrew Lang",
-     "role": "student",
+     "role": "phd",
      "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "years": [
+      2016
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Graduated Doctoral Students #28, Jan 2011-July 2016."
     },
     {
      "name": "Murat Bilgel",
-     "role": "student",
+     "role": "phd",
      "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "years": [
+      2016
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": #29, Aug 2011-June 2016."
     },
     {
      "name": "Amod Jog",
-     "role": "student",
+     "role": "phd",
      "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "years": [
+      2016
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": #30, Jan 2012-Feb 2016."
     },
     {
-     "name": "Jeff Glaister",
-     "role": "student",
+     "name": "Jeffrey Glaister",
+     "role": "phd",
      "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Sanjukta Nandi",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Shen \"Sherry\" Rui",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Yuta Hiasa",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "years": [
+      2016,
+      2019
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": #31, Sept 2013-Oct 2019."
     },
     {
      "name": "Can Zhao",
-     "role": "student",
+     "role": "phd",
      "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "years": [
+      2016,
+      2020
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": #32, Nov 2014-Dec 2020."
     },
     {
-     "name": "Jacob Reinhold",
-     "role": "student",
+     "name": "Blake Dewey",
+     "role": "phd",
      "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Zhongyan Xiong",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Shangxian Wang",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Jiang Liu",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Mallika Singh",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Blake E. Dewey",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "years": [
+      2016,
+      2021
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": #33, Sept 2015-Sept 2021."
     },
     {
      "name": "Yufan He",
-     "role": "student",
+     "role": "phd",
      "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "years": [
+      2016,
+      2021
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": #34, Sept 2016-Oct 2021."
     },
     {
      "name": "Shuo Han",
-     "role": "student",
+     "role": "phd",
      "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "years": [
+      2016,
+      2022
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": #35, Sept 2016-Mar 2022."
     },
     {
      "name": "Muhan Shao",
-     "role": "student",
+     "role": "phd",
      "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "years": [
+      2016,
+      2022
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": #36, Sept 2016-Sept 2022."
     },
     {
-     "name": "Peiyu \"Camile\" Duan",
-     "role": "student",
+     "name": "Aaron Carass",
+     "role": "phd",
      "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Rendong Zhang",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Pouria Tohidi",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
-    },
-    {
-     "name": "Yuli Wang",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "years": [
+      2019,
+      2023
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": #37, Sept 2019-Dec 2023."
     },
     {
      "name": "Lianrui Zuo",
-     "role": "student",
+     "role": "phd",
      "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "years": [
+      2018,
+      2024
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": #38, Sept 2018-Jan 2024."
     },
     {
      "name": "Yihao Liu",
-     "role": "student",
+     "role": "phd",
      "section": "alumni",
-     "years": [],
-     "note": "Page explicitly last edited2March2024. Generic Graduate Students is not relabeledPhD; former undated rows remain undated."
+     "years": [
+      2018,
+      2024
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": #39, Sept 2018-Jan 2024."
+    },
+    {
+     "name": "Zhangxing Bian",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2021,
+      2024
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Current Doctoral Students #40, started Sept 2021."
+    },
+    {
+     "name": "Samuel W. Remedios",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2020,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Current Doctoral Students #41, started Sept 2020. Also in the CS PhD directory (years 2023,2024,2025,2026)."
+    },
+    {
+     "name": "Savannah Hays",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022,
+      2024
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Current Doctoral Students #42, started June 2022."
+    },
+    {
+     "name": "Anqi (Amy) Feng",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2023,
+      2024
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Current Doctoral Students #43, started Sept 2023."
+    },
+    {
+     "name": "Xiaokai Wang",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2017,
+      2018
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Graduated Masters with Theses #6 (M.S. thesis June 2018) / with Project (May 2017)."
+    },
+    {
+     "name": "Zhongyan Xiong",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Masters with Theses #8, May 2020."
+    },
+    {
+     "name": "Peiyu (Camille) Duan",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Masters with Theses #9, May 2022."
+    },
+    {
+     "name": "Chenyu Gao",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Masters with Project #23, May 2022."
+    },
+    {
+     "name": "Jinglun Yu",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2022
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Current Masters #24, started Jan 2022."
+    },
+    {
+     "name": "Rendong Zhang",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2022
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Current Masters #25, started May 2022."
+    },
+    {
+     "name": "Shimeng Wang",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2022
+     ],
+     "note": "CV (dated 2024-06-12) \"STUDENTS ADVISED\": Current Masters #26, started Oct 2022."
     }
    ],
-   "notes": "Read all four complete current/former graduate/postdoctoral blocks and deduplicate repeated same-role names. Current headings are explicitly tied to authoredMarch2024 snapshot, not claimed2026PhD presence. Undated former rows stay undated and are counted by strict exclusion rule, not given guessed graduation dates. Generic graduate roles remain unspecified student.",
+   "notes": "Read the \"STUDENTS ADVISED\" section of his CV (postdocs, graduated and current doctoral students, masters) and the CS PhD directory snapshots. Only people whose stated interval overlaps 2016-2026 are listed; earlier entries (1994-2015 graduates, pre-2016 postdocs/masters) are outside the study window and omitted. Years are interval endpoints printed in the CV.",
    "extra_pages": []
   },
   {
-   "pi": "Michael Oberst",
+   "pi": "Jessica Sorrell",
    "stratum": "3+",
    "candidate_urls": [
     {
-     "url": "https://www.cs.jhu.edu/people/phd-students/",
+     "url": "https://www.cs.jhu.edu/phd-students/",
      "source": "student row source"
     },
     {
-     "url": "https://www.michaelkoberst.com/people/",
+     "url": "https://web.archive.org/web/20260101063915id_/https://www.cs.jhu.edu/people/phd-students/",
      "source": "student row source"
     },
     {
-     "url": "https://www.cs.jhu.edu/faculty/michael-oberst/",
+     "url": "https://web.archive.org/web/20250914113916id_/https://jlsorrell.github.io/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260117161334id_/https://jlsorrell.github.io/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260611065334id_/https://jlsorrell.github.io/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://jlsorrell.github.io/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cs.jhu.edu/faculty/jessica-sorrell/",
      "source": "pis.json lab.url"
     }
    ],
    "verdict": "readable",
    "unverifiable_reason": null,
    "page": {
-    "url": "https://www.michaelkoberst.com/people/",
-    "sha256": "68f4d73ce776e1fb48f96c8863b450e656407fdcc7918c53dfd1c153ca6eb22d",
-    "quote": "Current Members"
+    "url": "https://jlsorrell.github.io/",
+    "sha256": "2ec22406c7356a524c0e5b44210fd4f7acc7d456c0acb523e7de25ef8baf7bb7",
+    "quote": "Omobolade Odedoyin (co-advised with Joshua Vogelstein)"
    },
    "listed": [
     {
-     "name": "Erik Skalnes",
+     "name": "Anh Do",
+     "role": "other",
+     "section": "other",
+     "years": [],
+     "note": "Listed under \"Students\" on her homepage (no role or year printed; role not stated, so \"other\"); present in the Wayback copies of 2025-09-14, 2026-01-17 and the live page of 2026-11. . Years are capture years. Years left empty: the page prints no date and no current label (one convention with Anand Bhattad: undated page, no years)."
+    },
+    {
+     "name": "Rupkatha Hira",
+     "role": "other",
+     "section": "other",
+     "years": [],
+     "note": "Listed under \"Students\" on her homepage (no role or year printed; role not stated, so \"other\"); present in the Wayback copies of 2025-09-14, 2026-01-17 and the live page of 2026-11. co-advised with Raman Arora. Years are capture years. Years left empty: the page prints no date and no current label (one convention with Anand Bhattad: undated page, no years)."
+    },
+    {
+     "name": "Moshe Noivirt",
+     "role": "other",
+     "section": "other",
+     "years": [],
+     "note": "Listed under \"Students\" on her homepage (no role or year printed; role not stated, so \"other\"); present in the Wayback copies of 2025-09-14, 2026-01-17 and the live page of 2026-11. . Years are capture years. Years left empty: the page prints no date and no current label (one convention with Anand Bhattad: undated page, no years)."
+    },
+    {
+     "name": "Omobolade Odedoyin",
      "role": "phd",
-     "section": "current",
-     "years": [],
-     "note": ""
-    },
-    {
-     "name": "Sawal Acharya",
-     "role": "phd",
-     "section": "current",
-     "years": [],
-     "note": ""
-    },
-    {
-     "name": "Boyuan Zhang",
-     "role": "phd",
-     "section": "current",
-     "years": [],
-     "note": ""
-    },
-    {
-     "name": "Jiashuo Zhang",
-     "role": "research_assistant",
-     "section": "current",
-     "years": [],
-     "note": ""
-    },
-    {
-     "name": "Jonathan Zhang",
-     "role": "undergrad",
-     "section": "current",
-     "years": [],
-     "note": ""
-    },
-    {
-     "name": "Daniel Yao",
-     "role": "undergrad",
-     "section": "current",
-     "years": [],
-     "note": ""
-    },
-    {
-     "name": "Jacob Chen",
-     "role": "student",
      "section": "other",
      "years": [],
-     "note": "Source explicitly places this person under Collaborators, outside Current Members; no own-lab student membership inferred.",
-     "exclude": "not_a_student"
-    },
-    {
-     "name": "Daniel Jeong",
-     "role": "student",
-     "section": "other",
-     "years": [],
-     "note": "Source explicitly places this person under Collaborators, outside Current Members; no own-lab student membership inferred.",
-     "exclude": "not_a_student"
-    },
-    {
-     "name": "Yewon (Emily) Byun",
-     "role": "student",
-     "section": "other",
-     "years": [],
-     "note": "Source explicitly places this person under Collaborators, outside Current Members; no own-lab student membership inferred.",
-     "exclude": "not_a_student"
-    },
-    {
-     "name": "Andrew Wang",
-     "role": "student",
-     "section": "other",
-     "years": [],
-     "note": "Source explicitly places this person under Collaborators, outside Current Members; no own-lab student membership inferred.",
-     "exclude": "not_a_student"
+     "note": "Listed under \"Students\" on her homepage (no role or year printed; role not stated, so \"other\"); present in the Wayback copies of 2025-09-14, 2026-01-17 and the live page of 2026-11. co-advised with Joshua Vogelstein. Years are capture years. Also in the CS PhD Students directory (2026) as her/Vogelstein co-advisee; role there: phd. Years left empty: the page prints no date and no current label (one convention with Anand Bhattad: undated page, no years)."
     }
    ],
-   "notes": "Entire Current Members and Collaborators blocks read. Retain six current own members and four explicitly separate collaborators; JacobChen is independently advised by IlyaShpitser and the other three have explicit CMU contexts. No cross-line foreign-school exemption fabricated.",
-   "extra_pages": []
+   "notes": "Read her homepage (live, Wayback 2025-09 and 2026-01 copies) in full: a \"Students\" list of four, none with role or year printed. The 2026 CS PhD directory shows Omobolade Odedoyin as PhD co-advised with Vogelstein (only that one). Her faculty page and the homepage list no other members. Year convention applied to both undated roster pages (Sorrell, Bhattad): no years, section \"other\"; capture years are used only where a page carries a \"Current ...\" section heading or a dated snapshot of a dated list (CS PhD directory, Xin Li, Ziang Xiao, Krieger), per the strict rule.",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20250914113916id_/https://jlsorrell.github.io/",
+     "sha256": "698996b0be506b49b53e4b7183e19b932536c145e0a083501099da89ce932cb5"
+    },
+    {
+     "url": "https://web.archive.org/web/20260117161334id_/https://jlsorrell.github.io/",
+     "sha256": "b4e3eba403aa6326130009862a0255d434cd194cbe0cc7fec869ae5cece81852"
+    }
+   ]
   },
   {
-   "pi": "Mihaela Pertea",
+   "pi": "Misha Kazhdan",
    "stratum": "3+",
    "candidate_urls": [
     {
-     "url": "https://web.archive.org/web/20250104180818id_/https://www.cs.jhu.edu/people/phd-students/",
+     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20211130053031id_/https://www.cs.jhu.edu/people/phd-students/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20220112054058id_/https://www.cs.jhu.edu/people/phd-students/",
      "source": "student row source"
     },
     {
@@ -2003,11 +1480,69 @@
      "source": "student row source"
     },
     {
-     "url": "https://pertealab.org/people/",
+     "url": "https://www.cs.jhu.edu/~misha/FullCV.pdf",
      "source": "student row source"
     },
     {
-     "url": "https://salzberg-lab.org/lab-members/",
+     "url": "https://www.cs.jhu.edu/faculty/michael-kazhdan/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20240226165601id_/https://www.cs.jhu.edu/people/phd-students/",
+    "sha256": "6bb7f4111d398bfd1569f8426824e38fe656d61786b06bbf6b5066dd8b8eceeb",
+    "quote": "Current PhD Students"
+   },
+   "listed": [
+    {
+     "name": "Sing Chun Lee",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024
+     ],
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Michael Kazhdan, Nassir Navab. Years are capture years of the snapshots naming this person."
+    }
+   ],
+   "notes": "Read all ten CS PhD directory snapshots (2019-2026) for adviser lines naming Kazhdan: only Sing Chun Lee (co-advised with Nassir Navab), listed 2021-2024. His homepage www.cs.jhu.edu/~misha/ and FullCV.pdf were read: the CV lists committee/oral-exam service and thesis reader roles, no advisee list.",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20211130053031id_/https://www.cs.jhu.edu/people/phd-students/",
+     "sha256": "caf7df4ce3c0780cec654c7bbdbe973f3c2477765ac7844d03a630a04074ae7e"
+    },
+    {
+     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
+     "sha256": "92cc542c738f9eba00837bc3d3b873bbba8b9fdec069033c7788cf5dab28bb25"
+    },
+    {
+     "url": "https://web.archive.org/web/20220112054058id_/https://www.cs.jhu.edu/people/phd-students/",
+     "sha256": "7f7f80e831816b9c73ae7826f196dd00aa88937f435d206a3d5328a26f1feefe"
+    },
+    {
+     "url": "https://web.archive.org/web/20230327095309id_/https://www.cs.jhu.edu/people/phd-students/",
+     "sha256": "5b4423a01b6c79cb051019fc04d954c40d0607b5913fe0fdea7398313fff82a8"
+    },
+    {
+     "url": "https://www.cs.jhu.edu/people/phd-students/",
+     "sha256": "18a13650717b4a908fad5d500640f4f3a0e796152f7ec09612f431cb74c051e3"
+    }
+   ]
+  },
+  {
+   "pi": "Russell Taylor",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://www.cs.jhu.edu/~cmhuang/documents/cv_huang.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cs.jhu.edu/~rht/RHT%20Papers/Russell%20H%20Taylor%20-%20CV.pdf",
      "source": "student row source"
     },
     {
@@ -2021,217 +1556,17 @@
     {
      "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
      "source": "student row source"
-    }
-   ],
-   "verdict": "readable",
-   "unverifiable_reason": null,
-   "page": {
-    "url": "https://pertealab.org/people/",
-    "sha256": "1fa8765c693240ea63b56027562b6c9024a93248faee3101eb62d859786a6b99",
-    "quote": "The Pertea Lab"
-   },
-   "listed": [
-    {
-     "name": "Zoe Rudnick",
-     "role": "phd",
-     "section": "current",
-     "years": [],
-     "note": ""
     },
     {
-     "name": "Bowen Chen",
-     "role": "phd",
-     "section": "current",
-     "years": [],
-     "note": ""
-    },
-    {
-     "name": "Nikola Zadorozhny",
-     "role": "phd",
-     "section": "current",
-     "years": [],
-     "note": ""
-    },
-    {
-     "name": "Julia Malec",
-     "role": "phd",
-     "section": "current",
-     "years": [],
-     "note": "Explicit PhD rotation student included as own roster member; not automatically excluded."
-    },
-    {
-     "name": "Simon Ambrozak",
-     "role": "phd",
-     "section": "current",
-     "years": [],
-     "note": "Explicit PhD rotation student included as own roster member."
-    },
-    {
-     "name": "Beril Erdogdu",
-     "role": "phd",
-     "section": "alumni",
-     "years": [
-      2020,
-      2026
-     ],
-     "note": "Explicit Former Lab Members role and dated episode."
-    },
-    {
-     "name": "Ales Varabyou",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [
-      2023,
-      2026
-     ],
-     "note": "Explicit Former Lab Members role and dated episode."
-    },
-    {
-     "name": "Ida Shinder",
-     "role": "phd",
-     "section": "alumni",
-     "years": [
-      2019,
-      2025
-     ],
-     "note": "Explicit Former Lab Members role and dated episode."
-    },
-    {
-     "name": "Tad Berkery",
-     "role": "student",
-     "section": "alumni",
-     "years": [
-      2024,
-      2025
-     ],
-     "note": "Explicit Former Lab Members role and dated episode."
-    },
-    {
-     "name": "Arshana Welivita",
-     "role": "undergrad",
-     "section": "alumni",
-     "years": [
-      2024,
-      2025
-     ],
-     "note": "Explicit Former Lab Members role and dated episode."
-    },
-    {
-     "name": "Kuan-Hao Chao",
-     "role": "phd",
-     "section": "alumni",
-     "years": [
-      2021,
-      2025
-     ],
-     "note": "Explicit Former Lab Members role and dated episode."
-    },
-    {
-     "name": "Alan Mao",
-     "role": "undergrad",
-     "section": "alumni",
-     "years": [
-      2023,
-      2025
-     ],
-     "note": "Explicit Former Lab Members role and dated episode."
-    },
-    {
-     "name": "Sam Kovaka",
-     "role": "phd",
-     "section": "alumni",
-     "years": [
-      2022
-     ],
-     "note": "Explicit Former Lab Members role and dated episode."
-    },
-    {
-     "name": "Richard Hu",
-     "role": "undergrad",
-     "section": "alumni",
-     "years": [
-      2022,
-      2024
-     ],
-     "note": "Explicit Former Lab Members role and dated episode."
-    },
-    {
-     "name": "Rebecca Yu",
-     "role": "student",
-     "section": "alumni",
-     "years": [
-      2021,
-      2022
-     ],
-     "note": "Explicit Former Lab Members role and dated episode."
-    },
-    {
-     "name": "Brandon Wong",
-     "role": "undergrad",
-     "section": "alumni",
-     "years": [
-      2020,
-      2022
-     ],
-     "note": "Explicit Former Lab Members role and dated episode."
-    },
-    {
-     "name": "Siddhi Nargund",
-     "role": "student",
-     "section": "alumni",
-     "years": [
-      2019,
-      2020
-     ],
-     "note": "Explicit Former Lab Members role and dated episode."
-    },
-    {
-     "name": "Christopher Sohn",
-     "role": "student",
-     "section": "alumni",
-     "years": [
-      2020
-     ],
-     "note": "Explicit Former Lab Members role and dated episode."
-    }
-   ],
-   "notes": "Whole owned current and Former Lab Members blocks read. Current PhD rotations are included; former postdoc and non-PhD students retain their actual source roles and individually stated dates. No coauthor routes used.",
-   "extra_pages": []
-  },
-  {
-   "pi": "Peter Kazanzides",
-   "stratum": "3+",
-   "candidate_urls": [
-    {
-     "url": "https://www.cs.jhu.edu/~cmhuang/documents/cv_huang.pdf",
+     "url": "https://web.archive.org/web/20211130053031id_/https://www.cs.jhu.edu/people/phd-students/",
      "source": "student row source"
     },
     {
-     "url": "https://www.cs.jhu.edu/people/phd-students/",
+     "url": "https://web.archive.org/web/20220112054058id_/https://www.cs.jhu.edu/people/phd-students/",
      "source": "student row source"
     },
     {
      "url": "https://web.archive.org/web/20230327095309id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20240226165601id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20250104180818id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20260101063915id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20211130053031id_/https://www.cs.jhu.edu/people/phd-students/",
      "source": "student row source"
     }
    ],
@@ -2244,82 +1579,110 @@
    },
    "listed": [
     {
-     "name": "Noah Drakes",
+     "name": "Preetham Chalasani",
      "role": "phd",
-     "section": "other",
+     "section": "current",
      "years": [
-      2024,
-      2025,
-      2026
+      2019
      ],
-     "note": "Exact own bounded adviser entry on official JHU CS Current PhD Students directory; capture years are separate observations, no interval interpolation."
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Dr.Russell H Taylor. Years are capture years of the snapshots naming this person."
+    },
+    {
+     "name": "Robert Grupp",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2019,
+      2020
+     ],
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Russell Taylor. Years are capture years of the snapshots naming this person."
+    },
+    {
+     "name": "Xingtong Liu",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2019,
+      2020,
+      2021,
+      2022
+     ],
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Austin Reiter, Russell H. Taylor. Years are capture years of the snapshots naming this person."
+    },
+    {
+     "name": "Molly O'Brien",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2019,
+      2020,
+      2021
+     ],
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Austin Reiter, Russell Taylor. Years are capture years of the snapshots naming this person."
+    },
+    {
+     "name": "Cong Gao",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2020,
+      2021,
+      2022
+     ],
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Mehran Armand, Mathias Unberath, Russell Taylor. Years are capture years of the snapshots naming this person."
+    },
+    {
+     "name": "Max Zhaoshuo Li",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+     ],
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Russell H. Taylor, Mathias Unberath. Years are capture years of the snapshots naming this person. Same person as the separate entry \"Zhaoshuo (Maxwell) Li\" (adviser line \"Russ Taylor, Peter Kazanzides, Emad Boctor\") present in the 2019-2023 snapshots; both entries appear together on the 2021-2023 pages, read as a duplicate listing of one student (Max/Maxwell Zhaoshuo Li, same CIIS/MUSiiC/LCSR labs), so one listed entry; years are the union of both spellings."
     },
     {
      "name": "Hisashi Ishida",
      "role": "phd",
-     "section": "other",
+     "section": "current",
      "years": [
       2023,
       2024,
       2025,
       2026
      ],
-     "note": "Exact own bounded adviser entry on official JHU CS Current PhD Students directory; capture years are separate observations, no interval interpolation."
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Peter Kazanzides, Russell Taylor. Years are capture years of the snapshots naming this person."
     },
     {
-     "name": "Irene (Dayeon) Kim",
+     "name": "Sue Min “Jasmine” Cho",
      "role": "phd",
-     "section": "other",
+     "section": "current",
      "years": [
-      2023,
-      2024,
       2025,
       2026
      ],
-     "note": "Exact own bounded adviser entry on official JHU CS Current PhD Students directory; capture years are separate observations, no interval interpolation."
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: Mathias Unberath , Russell Taylor. Years are capture years of the snapshots naming this person."
     },
     {
-     "name": "Zhaoshuo (Maxwell) Li",
+     "name": "Yixuan Wu",
      "role": "phd",
-     "section": "other",
+     "section": "current",
      "years": [
       2019,
       2020,
       2021,
       2022,
-      2023
+      2023,
+      2024
      ],
-     "note": "Exact own bounded adviser entry on official JHU CS Current PhD Students directory; capture years are separate observations, no interval interpolation."
-    },
-    {
-     "name": "Jie Ying Wu",
-     "role": "phd",
-     "section": "other",
-     "years": [
-      2019,
-      2020,
-      2021,
-      2022,
-      2023
-     ],
-     "note": "Exact own bounded adviser entry on official JHU CS Current PhD Students directory; capture years are separate observations, no interval interpolation."
-    },
-    {
-     "name": "Ehsan Azimi",
-     "role": "phd",
-     "section": "alumni",
-     "years": [
-      2020
-     ],
-     "note": "Huang CV PhD Thesis Committee section explicitly states Ehsan Azimi (CS,JHU), advised by Peter Kazanzides and Russ Taylor,2020; not a committee-only attribution to Kazanzides."
+     "note": "JHU CS PhD Students directory, Current PhD Students section; Advisor line: \"Emad M. Boctor, Russel H. Taylor\" (variant spelling Russel) in the 2019-2024 snapshots; absent from the 2025 and 2026 pages. Years are capture years."
     }
    ],
-   "notes": "Whole current and historical departmental bodies reread and all explicit adviser-scoped entries retained. Unrelated departmental students are not members of this PI. Dates mark capture-year observations; disappearance does not infer graduation or a closed appointment. Additional owned routes can remain unread, so this is scoped retained-source recall, not exhaustive whole-lab proof. Irene/Dayeon spelling continuity is explicitly visible as Irene (Dayeon) Kim in the2024 original; no unsupported student merge.",
+   "notes": "Read the ten CS PhD directory snapshots (2019-2026) for adviser lines naming Russell (H.) Taylor. His long CV (Russell H Taylor - CV.pdf) was searched: it is a publications/service CV with no advisee list. The Huang CV candidate lists only a committee/co-author mention. Only CS-enrolled PhD students are visible here (many of his students are in ME/ECE/BME). Variant spellings of Taylor re-read across all ten stored snapshots (Russ, Russel, Russell H., Dr.Russell H): added Yixuan Wu; folded Zhaoshuo (Maxwell) Li into Max Zhaoshuo Li. No other variants.",
    "extra_pages": [
-    {
-     "url": "https://www.cs.jhu.edu/phd-students/",
-     "sha256": "6e9dec44d1de7019f9245448afc16bfcd3fe94897018e65bde268aad9eccb284"
-    },
     {
      "url": "https://web.archive.org/web/20190203010534id_/https://www.cs.jhu.edu/phd-students/",
      "sha256": "2fa48690517ad9eb47c9a42c079ef1ea53d253578b999f70a63478ec3b3bd3a9"
@@ -2329,12 +1692,12 @@
      "sha256": "ed6425feccd18f3f16d205d6ff3d64414fd83aaa1cf4723c29bc3399fb3c17c7"
     },
     {
-     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
-     "sha256": "92cc542c738f9eba00837bc3d3b873bbba8b9fdec069033c7788cf5dab28bb25"
-    },
-    {
      "url": "https://web.archive.org/web/20211130053031id_/https://www.cs.jhu.edu/people/phd-students/",
      "sha256": "caf7df4ce3c0780cec654c7bbdbe973f3c2477765ac7844d03a630a04074ae7e"
+    },
+    {
+     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
+     "sha256": "92cc542c738f9eba00837bc3d3b873bbba8b9fdec069033c7788cf5dab28bb25"
     },
     {
      "url": "https://web.archive.org/web/20220112054058id_/https://www.cs.jhu.edu/people/phd-students/",
@@ -2355,39 +1718,15 @@
     {
      "url": "https://web.archive.org/web/20260101063915id_/https://www.cs.jhu.edu/people/phd-students/",
      "sha256": "b261b1b7c738d9371fb5f16568580d2b7ec0d44082acd2f59b46e4b85ee5e792"
-    },
-    {
-     "url": "https://www.cs.jhu.edu/~cmhuang/documents/cv_huang.pdf",
-     "sha256": "ffab73bf4988a9871dbf953811883a98669c67c03491ff85427670f51fd16bcb"
     }
    ]
   },
   {
-   "pi": "Raman Arora",
+   "pi": "Xin Li",
    "stratum": "3+",
    "candidate_urls": [
     {
-     "url": "https://www.cs.jhu.edu/~raman/Home.html",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20200511071258id_/https://www.cs.jhu.edu/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20210120194243id_/https://www.cs.jhu.edu/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20211130053031id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20220112054058id_/https://www.cs.jhu.edu/people/phd-students/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://web.archive.org/web/20230327095309id_/https://www.cs.jhu.edu/people/phd-students/",
+     "url": "https://www.cs.jhu.edu/phd-students/",
      "source": "student row source"
     },
     {
@@ -2395,827 +1734,131 @@
      "source": "student row source"
     },
     {
+     "url": "https://web.archive.org/web/20250104180818id_/https://www.cs.jhu.edu/people/phd-students/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260101063915id_/https://www.cs.jhu.edu/people/phd-students/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260721081053id_/https://www.cs.jhu.edu/~lixints/",
+     "source": "student row source"
+    },
+    {
      "url": "https://web.archive.org/web/20190203010534id_/https://www.cs.jhu.edu/phd-students/",
      "source": "student row source"
-    }
-   ],
-   "verdict": "readable",
-   "unverifiable_reason": null,
-   "page": {
-    "url": "https://www.cs.jhu.edu/~raman/Home.html",
-    "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-    "quote": "Group:"
-   },
-   "listed": [
-    {
-     "name": "Thanh Nguyen-Tang",
-     "role": "postdoc",
-     "section": "current",
-     "years": [],
-     "note": ""
     },
     {
-     "name": "Yunjuan Wang",
-     "role": "phd",
-     "section": "current",
-     "years": [],
-     "note": ""
-    },
-    {
-     "name": "Austin Watkins",
-     "role": "phd",
-     "section": "current",
-     "years": [],
-     "note": ""
-    },
-    {
-     "name": "Kaibo Zhang",
-     "role": "phd",
-     "section": "current",
-     "years": [],
-     "note": ""
-    },
-    {
-     "name": "Enayat Ullah",
-     "role": "phd",
-     "section": "alumni",
-     "years": [
-      2024
-     ],
-     "note": "Individually dated completed role; D.Engg. is not a PhD proxy."
-    },
-    {
-     "name": "Teodor Marinov",
-     "role": "phd",
-     "section": "alumni",
-     "years": [
-      2021
-     ],
-     "note": "Individually dated completed role; D.Engg. is not a PhD proxy."
-    },
-    {
-     "name": "Poorya Mianjy",
-     "role": "phd",
-     "section": "alumni",
-     "years": [
-      2022
-     ],
-     "note": "Individually dated completed role; D.Engg. is not a PhD proxy."
-    },
-    {
-     "name": "Tuo Zhao",
-     "role": "phd",
-     "section": "alumni",
-     "years": [
-      2017
-     ],
-     "note": "Individually dated completed role; D.Engg. is not a PhD proxy."
-    },
-    {
-     "name": "Ashley Llorens",
-     "role": "student",
-     "section": "alumni",
-     "years": [
-      2023
-     ],
-     "note": "Individually dated completed role; D.Engg. is not a PhD proxy."
-    },
-    {
-     "name": "Jalaj Upadhyay",
-     "role": "postdoc",
-     "section": "alumni",
-     "years": [
-      2017,
-      2019
-     ],
-     "note": "Individually dated completed role; D.Engg. is not a PhD proxy."
-    },
-    {
-     "name": "Sophia Sklaviadis",
-     "role": "masters",
-     "section": "alumni",
-     "years": [
-      2022
-     ],
-     "note": "Individually dated completed role; D.Engg. is not a PhD proxy."
-    },
-    {
-     "name": "Naomi Saphra",
-     "role": "masters",
-     "section": "alumni",
-     "years": [],
-     "note": "Undated alumni episode. Actual institution/window cannot be established solely from current JHU hosting; school scope remains unknown.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "The own source mixes JHU hosting and earlier TTIC/other institutional career; this undated named alumni episode has no individual JHU year/school. Retain uncertainty rather than declaring foreign or admitting JHU.",
-      "source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Naomi Saphra (M.S., CS)"
-      },
-      "role_source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Naomi Saphra (M.S., CS)"
-      },
-      "context_source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Prior to joining Johns Hopkins, I was a Research Assistant Professor at the Toyota Technological Institute at Chicago (TTIC)"
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Naomi Saphra (M.S., CS)"
-      }
-     }
-    },
-    {
-     "name": "Mina Ghashami",
-     "role": "phd",
-     "section": "alumni",
-     "years": [],
-     "note": "Undated alumni episode. Actual institution/window cannot be established solely from current JHU hosting; school scope remains unknown.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "The own source mixes JHU hosting and earlier TTIC/other institutional career; this undated named alumni episode has no individual JHU year/school. Retain uncertainty rather than declaring foreign or admitting JHU.",
-      "source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Mina Ghashami (Visiting Ph.D. student, CS)"
-      },
-      "role_source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Mina Ghashami (Visiting Ph.D. student, CS)"
-      },
-      "context_source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Prior to joining Johns Hopkins, I was a Research Assistant Professor at the Toyota Technological Institute at Chicago (TTIC)"
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Mina Ghashami (Visiting Ph.D. student, CS)"
-      }
-     }
-    },
-    {
-     "name": "Mo Yu",
-     "role": "phd",
-     "section": "alumni",
-     "years": [],
-     "note": "Undated alumni episode. Actual institution/window cannot be established solely from current JHU hosting; school scope remains unknown.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "The own source mixes JHU hosting and earlier TTIC/other institutional career; this undated named alumni episode has no individual JHU year/school. Retain uncertainty rather than declaring foreign or admitting JHU.",
-      "source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Mo Yu (Visiting Ph.D. student, CLSP, currently at WeChat AI, Tencent)"
-      },
-      "role_source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Mo Yu (Visiting Ph.D. student, CLSP, currently at WeChat AI, Tencent)"
-      },
-      "context_source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Prior to joining Johns Hopkins, I was a Research Assistant Professor at the Toyota Technological Institute at Chicago (TTIC)"
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Mo Yu (Visiting Ph.D. student, CLSP, currently at WeChat AI, Tencent)"
-      }
-     }
-    },
-    {
-     "name": "Anh Do",
-     "role": "masters",
-     "section": "alumni",
-     "years": [],
-     "note": "Undated alumni episode. Actual institution/window cannot be established solely from current JHU hosting; school scope remains unknown.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "The own source mixes JHU hosting and earlier TTIC/other institutional career; this undated named alumni episode has no individual JHU year/school. Retain uncertainty rather than declaring foreign or admitting JHU.",
-      "source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Anh Do (M.S., CS)"
-      },
-      "role_source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Anh Do (M.S., CS)"
-      },
-      "context_source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Prior to joining Johns Hopkins, I was a Research Assistant Professor at the Toyota Technological Institute at Chicago (TTIC)"
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Anh Do (M.S., CS)"
-      }
-     }
-    },
-    {
-     "name": "Sihan Wei",
-     "role": "masters",
-     "section": "alumni",
-     "years": [],
-     "note": "Undated alumni episode. Actual institution/window cannot be established solely from current JHU hosting; school scope remains unknown.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "The own source mixes JHU hosting and earlier TTIC/other institutional career; this undated named alumni episode has no individual JHU year/school. Retain uncertainty rather than declaring foreign or admitting JHU.",
-      "source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Sihan Wei (M.S., CS)"
-      },
-      "role_source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Sihan Wei (M.S., CS)"
-      },
-      "context_source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Prior to joining Johns Hopkins, I was a Research Assistant Professor at the Toyota Technological Institute at Chicago (TTIC)"
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Sihan Wei (M.S., CS)"
-      }
-     }
-    },
-    {
-     "name": "Neil Mallinar",
-     "role": "undergrad",
-     "section": "alumni",
-     "years": [],
-     "note": "Undated alumni episode. Actual institution/window cannot be established solely from current JHU hosting; school scope remains unknown.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "The own source mixes JHU hosting and earlier TTIC/other institutional career; this undated named alumni episode has no individual JHU year/school. Retain uncertainty rather than declaring foreign or admitting JHU.",
-      "source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Neil Mallinar (B.S., currently pursuing Ph.D. at UCSD)"
-      },
-      "role_source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Neil Mallinar (B.S., currently pursuing Ph.D. at UCSD)"
-      },
-      "context_source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Prior to joining Johns Hopkins, I was a Research Assistant Professor at the Toyota Technological Institute at Chicago (TTIC)"
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Neil Mallinar (B.S., currently pursuing Ph.D. at UCSD)"
-      }
-     }
-    },
-    {
-     "name": "Corbin Rosset",
-     "role": "undergrad",
-     "section": "alumni",
-     "years": [],
-     "note": "Undated alumni episode. Actual institution/window cannot be established solely from current JHU hosting; school scope remains unknown.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "The own source mixes JHU hosting and earlier TTIC/other institutional career; this undated named alumni episode has no individual JHU year/school. Retain uncertainty rather than declaring foreign or admitting JHU.",
-      "source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Corbin Rosset (B.S., currently at Microsoft)"
-      },
-      "role_source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Corbin Rosset (B.S., currently at Microsoft)"
-      },
-      "context_source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Prior to joining Johns Hopkins, I was a Research Assistant Professor at the Toyota Technological Institute at Chicago (TTIC)"
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Corbin Rosset (B.S., currently at Microsoft)"
-      }
-     }
-    },
-    {
-     "name": "Chengzhi Shi",
-     "role": "masters",
-     "section": "alumni",
-     "years": [],
-     "note": "Undated alumni episode. Actual institution/window cannot be established solely from current JHU hosting; school scope remains unknown.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "The own source mixes JHU hosting and earlier TTIC/other institutional career; this undated named alumni episode has no individual JHU year/school. Retain uncertainty rather than declaring foreign or admitting JHU.",
-      "source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Chengzhi Shi (M.S., BME)"
-      },
-      "role_source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Chengzhi Shi (M.S., BME)"
-      },
-      "context_source": {
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Prior to joining Johns Hopkins, I was a Research Assistant Professor at the Toyota Technological Institute at Chicago (TTIC)"
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "https://www.cs.jhu.edu/~raman/Home.html",
-       "sha256": "5dc6821cb88ba4baf881e37f8093af678fad5454770226e07361f7da81d4198d",
-       "quote": "Chengzhi Shi (M.S., BME)"
-      }
-     }
-    }
-   ],
-   "notes": "Complete own Group and Alumni blocks read. Current four accepted with source roles; seven dated alumni episodes retained; eight individually undated career/school-ambiguous alumni remain explicit scope holds. Capture-observation fallback preserves conservative doctoral potential; it does not invent an end date or current student role.",
-   "extra_pages": []
-  },
-  {
-   "pi": "Soledad Villar",
-   "stratum": "3+",
-   "candidate_urls": [
-    {
-     "url": "https://web.archive.org/web/20260709091627id_/https://www.ams.jhu.edu/~priebe/students.html",
+     "url": "https://web.archive.org/web/20200511071258id_/https://www.cs.jhu.edu/phd-students/",
      "source": "student row source"
     },
     {
-     "url": "https://mateodd25.github.io/",
-     "source": "student row source"
-    },
-    {
-     "url": "https://www.kunisky.com/static/KuniskyCV.pdf",
-     "source": "student row source"
-    },
-    {
-     "url": "https://engineering.jhu.edu/ams/faculty/soledad-villar/",
-     "source": "pis.json lab.url"
-    }
-   ],
-   "verdict": "readable",
-   "unverifiable_reason": null,
-   "page": {
-    "url": "https://mateodd25.github.io/",
-    "sha256": "995d8d95d1a7677fc098f371ec8763596ba4ecdde9afdc9ab9f168b54757dea0",
-    "quote": "Daniel Lopez-Castaño (JHU, AMS PhD / Co-advised with Soledad Villar, 2024 - )"
-   },
-   "listed": [
-    {
-     "name": "Daniel Lopez-Castaño",
-     "role": "phd",
-     "section": "current",
-     "years": [
-      2024
-     ],
-     "note": "Explicit JHUAMSPhD co-advised withVillar2024– on current shared source."
-    }
-   ],
-   "notes": "Read full MateoDíaz current Group and Alumni lists; only DanielLopez-Castaño explicitly names Villar as co-adviser. Priebe’s dated2024NingyuanHuang and KuniskyCV currentYuxinMa were also read as separate-host source locators; instrument restricts one-host page sets, so do not silently union unrelated hosts or other PIs’ group members.",
-   "extra_pages": []
-  },
-  {
-   "pi": "Susu Xu",
-   "stratum": "3+",
-   "candidate_urls": [
-    {
-     "url": "http://susu-xu.com/group.html",
+     "url": "https://web.archive.org/web/20190918054314id_/http://www.cs.jhu.edu/~lixints/",
      "source": "student row source"
     }
    ],
    "verdict": "readable",
    "unverifiable_reason": null,
    "page": {
-    "url": "http://susu-xu.com/group.html",
-    "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-    "quote": "Group Members"
+    "url": "https://web.archive.org/web/20260721081053id_/https://www.cs.jhu.edu/~lixints/",
+    "sha256": "67ecb9f815267288b3cc3659ae47e1690889e9106c68244e63d721852089ca09",
+    "quote": "Current PhD students"
    },
    "listed": [
     {
-     "name": "Sally Qian Sun",
-     "role": "postdoc",
-     "section": "current",
-     "years": [
-      2025
-     ],
-     "note": "Local explicit Postdoc MooreFoundationPostdocFellow overrides generic Ph.D.Student heading for this person."
-    },
-    {
-     "name": "Graham Hults",
+     "name": "Songtao Mao",
      "role": "phd",
      "section": "current",
      "years": [
-      2024
-     ],
-     "note": ""
-    },
-    {
-     "name": "Ruxiao Chen",
-     "role": "phd",
-     "section": "current",
-     "years": [
-      2025
-     ],
-     "note": ""
-    },
-    {
-     "name": "Yanling Sang",
-     "role": "phd",
-     "section": "current",
-     "years": [
+      2025,
       2026
      ],
-     "note": ""
+     "note": "Page 2026 (Wayback 2026-07-21 of his homepage), \"Current PhD students\". Also in the CS PhD Students directory (years 2025,2026)."
     },
     {
-     "name": "Brianna Monti",
+     "name": "Yan Zhong",
      "role": "phd",
      "section": "current",
-     "years": [
-      2026
-     ],
-     "note": ""
-    },
-    {
-     "name": "Xuechun Li",
-     "role": "student",
-     "section": "alumni",
-     "years": [
-      2021,
-      2025
-     ],
-     "note": "Individually source-labeledJHUCaSE,2021–2025; degree not inferred from separate currentPhD heading."
-    },
-    {
-     "name": "Chenguang Wang",
-     "role": "student",
-     "section": "alumni",
-     "years": [
-      2022,
-      2026
-     ],
-     "note": "Explicit SBU CIV source episode; later VirginiaTechpostdoc is not a currentJHUPhD claim.",
-     "exclude": "outside_school",
-     "outside_school_evidence": {
-      "url": "http://susu-xu.com/group.html",
-      "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-      "quote": "Chenguang Wang, SBU CIV, 2022-2026, now Virginia Tech CS Postdoc",
-      "school": "SBU"
-     }
-    },
-    {
-     "name": "Tongchen Zhu",
-     "role": "student",
-     "section": "alumni",
      "years": [
       2024,
-      2025
+      2025,
+      2026
      ],
-     "note": "Source labels generic AMS/CS or summer program but no individual JHU university; no degree inferred from later position.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "Shared own group source includes explicitJHU and explicitSBU memberships; this named alumni/programme episode has no individual school label. Home source confirms earlierStonyBrook and currentJHU career. Capture-observation fallback preserves potential, not an asserted current doctoral role.",
-      "source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Tongchen Zhu, AMS, 2024-2025, now UCSB Statistics Ph.D."
-      },
-      "role_source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Tongchen Zhu, AMS, 2024-2025, now UCSB Statistics Ph.D."
-      },
-      "context_source": {
-       "url": "http://susu-xu.com/",
-       "sha256": "a4341f122136ca566e1fbeabfad4908d65cd087241cdd8b55fde07e7af6a151b",
-       "quote": "Before that, I was an assistant professor joint at the Department of Civil Engineering and the Department of Computer Science, Stony Brook University."
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Tongchen Zhu, AMS, 2024-2025, now UCSB Statistics Ph.D."
-      }
-     }
+     "note": "Page 2026 (Wayback 2026-07-21), \"Current PhD students\". Also in the CS PhD Students directory (years 2024,2025,2026)."
     },
     {
-     "name": "Mohib Azam",
-     "role": "student",
+     "name": "Kuan Cheng",
+     "role": "phd",
      "section": "alumni",
      "years": [
-      2021,
-      2023
+      2019,
+      2020
      ],
-     "note": "Source labels generic AMS/CS or summer program but no individual JHU university; no degree inferred from later position.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "Shared own group source includes explicitJHU and explicitSBU memberships; this named alumni/programme episode has no individual school label. Home source confirms earlierStonyBrook and currentJHU career. Capture-observation fallback preserves potential, not an asserted current doctoral role.",
-      "source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Mohib Azam, CS, 2021-2023, now at MIT Lincoln Lab"
-      },
-      "role_source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Mohib Azam, CS, 2021-2023, now at MIT Lincoln Lab"
-      },
-      "context_source": {
-       "url": "http://susu-xu.com/",
-       "sha256": "a4341f122136ca566e1fbeabfad4908d65cd087241cdd8b55fde07e7af6a151b",
-       "quote": "Before that, I was an assistant professor joint at the Department of Civil Engineering and the Department of Computer Science, Stony Brook University."
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Mohib Azam, CS, 2021-2023, now at MIT Lincoln Lab"
-      }
-     }
+     "note": "\"Graduated PhD students\" on both the 2019 and 2026 copies; 2019 copy is dated 2019-09-18 (Wayback). Also in the CS PhD Students directory (years 2019,2020)."
     },
     {
-     "name": "Preetam Reddy Lingareddygari",
-     "role": "student",
-     "section": "alumni",
+     "name": "Zhengzhong Jin",
+     "role": "phd",
+     "section": "current",
      "years": [
-      2022,
-      2023
+      2019
      ],
-     "note": "Source labels generic AMS/CS or summer program but no individual JHU university; no degree inferred from later position.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "Shared own group source includes explicitJHU and explicitSBU memberships; this named alumni/programme episode has no individual school label. Home source confirms earlierStonyBrook and currentJHU career. Capture-observation fallback preserves potential, not an asserted current doctoral role.",
-      "source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Preetam Reddy Lingareddygari, CS, 2022-2023, now at Walmart Labs"
-      },
-      "role_source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Preetam Reddy Lingareddygari, CS, 2022-2023, now at Walmart Labs"
-      },
-      "context_source": {
-       "url": "http://susu-xu.com/",
-       "sha256": "a4341f122136ca566e1fbeabfad4908d65cd087241cdd8b55fde07e7af6a151b",
-       "quote": "Before that, I was an assistant professor joint at the Department of Civil Engineering and the Department of Computer Science, Stony Brook University."
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Preetam Reddy Lingareddygari, CS, 2022-2023, now at Walmart Labs"
-      }
-     }
+     "note": "2019 copy (Wayback 2019-09-18): \"Current PhD students\"; in the 2026 copy under \"Graduated PhD students\"."
     },
     {
-     "name": "Vamsi Krishna Palleni",
-     "role": "student",
-     "section": "alumni",
+     "name": "Yu Zheng",
+     "role": "phd",
+     "section": "current",
      "years": [
-      2022,
-      2023
+      2019
      ],
-     "note": "Source labels generic AMS/CS or summer program but no individual JHU university; no degree inferred from later position.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "Shared own group source includes explicitJHU and explicitSBU memberships; this named alumni/programme episode has no individual school label. Home source confirms earlierStonyBrook and currentJHU career. Capture-observation fallback preserves potential, not an asserted current doctoral role.",
-      "source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Vamsi Krishna Palleni, CS, 2022-2023"
-      },
-      "role_source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Vamsi Krishna Palleni, CS, 2022-2023"
-      },
-      "context_source": {
-       "url": "http://susu-xu.com/",
-       "sha256": "a4341f122136ca566e1fbeabfad4908d65cd087241cdd8b55fde07e7af6a151b",
-       "quote": "Before that, I was an assistant professor joint at the Department of Civil Engineering and the Department of Computer Science, Stony Brook University."
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Vamsi Krishna Palleni, CS, 2022-2023"
-      }
-     }
+     "note": "2019 copy (Wayback 2019-09-18): \"Current PhD students\"; in the 2026 copy under \"Graduated PhD students\"."
     },
     {
-     "name": "Andrew Bae",
-     "role": "student",
-     "section": "alumni",
-     "years": [
-      2021,
-      2023
-     ],
-     "note": "Source labels generic AMS/CS or summer program but no individual JHU university; no degree inferred from later position.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "Shared own group source includes explicitJHU and explicitSBU memberships; this named alumni/programme episode has no individual school label. Home source confirms earlierStonyBrook and currentJHU career. Capture-observation fallback preserves potential, not an asserted current doctoral role.",
-      "source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Andrew Bae, CS, 2021-2023, Goldwater Scholarship Awardee , URECA student of the month, now CMU CEE Ph.D."
-      },
-      "role_source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Andrew Bae, CS, 2021-2023, Goldwater Scholarship Awardee , URECA student of the month, now CMU CEE Ph.D."
-      },
-      "context_source": {
-       "url": "http://susu-xu.com/",
-       "sha256": "a4341f122136ca566e1fbeabfad4908d65cd087241cdd8b55fde07e7af6a151b",
-       "quote": "Before that, I was an assistant professor joint at the Department of Civil Engineering and the Department of Computer Science, Stony Brook University."
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Andrew Bae, CS, 2021-2023, Goldwater Scholarship Awardee , URECA student of the month, now CMU CEE Ph.D."
-      }
-     }
-    },
-    {
-     "name": "James Hou",
-     "role": "student",
+     "name": "Venkata Gandikota",
+     "role": "postdoc",
      "section": "alumni",
      "years": [],
-     "note": "Source labels generic AMS/CS or summer program but no individual JHU university; no degree inferred from later position.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "Shared own group source includes explicitJHU and explicitSBU memberships; this named alumni/programme episode has no individual school label. Home source confirms earlierStonyBrook and currentJHU career. Capture-observation fallback preserves potential, not an asserted current doctoral role.",
-      "source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "James Hou, Simons Summer Research Program, Regeneron STS Semifinalist"
-      },
-      "role_source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "James Hou, Simons Summer Research Program, Regeneron STS Semifinalist"
-      },
-      "context_source": {
-       "url": "http://susu-xu.com/",
-       "sha256": "a4341f122136ca566e1fbeabfad4908d65cd087241cdd8b55fde07e7af6a151b",
-       "quote": "Before that, I was an assistant professor joint at the Department of Civil Engineering and the Department of Computer Science, Stony Brook University."
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "James Hou, Simons Summer Research Program, Regeneron STS Semifinalist"
-      }
-     }
+     "note": "\"Previous Postdoc\", no year given."
     },
     {
-     "name": "William Hong",
-     "role": "student",
-     "section": "alumni",
+     "name": "Ke Wu",
+     "role": "staff",
+     "section": "other",
      "years": [],
-     "note": "Source labels generic AMS/CS or summer program but no individual JHU university; no degree inferred from later position.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "Shared own group source includes explicitJHU and explicitSBU memberships; this named alumni/programme episode has no individual school label. Home source confirms earlierStonyBrook and currentJHU career. Capture-observation fallback preserves potential, not an asserted current doctoral role.",
-      "source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "William Hong, Simons Summer Research Program"
-      },
-      "role_source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "William Hong, Simons Summer Research Program"
-      },
-      "context_source": {
-       "url": "http://susu-xu.com/",
-       "sha256": "a4341f122136ca566e1fbeabfad4908d65cd087241cdd8b55fde07e7af6a151b",
-       "quote": "Before that, I was an assistant professor joint at the Department of Civil Engineering and the Department of Computer Science, Stony Brook University."
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "William Hong, Simons Summer Research Program"
-      }
-     }
-    },
-    {
-     "name": "Jasmine Lu",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Source labels generic AMS/CS or summer program but no individual JHU university; no degree inferred from later position.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "Shared own group source includes explicitJHU and explicitSBU memberships; this named alumni/programme episode has no individual school label. Home source confirms earlierStonyBrook and currentJHU career. Capture-observation fallback preserves potential, not an asserted current doctoral role.",
-      "source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Jasmine Lu, Computer Science and Informatics Research Experiences Program (CSIRE)"
-      },
-      "role_source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Jasmine Lu, Computer Science and Informatics Research Experiences Program (CSIRE)"
-      },
-      "context_source": {
-       "url": "http://susu-xu.com/",
-       "sha256": "a4341f122136ca566e1fbeabfad4908d65cd087241cdd8b55fde07e7af6a151b",
-       "quote": "Before that, I was an assistant professor joint at the Department of Civil Engineering and the Department of Computer Science, Stony Brook University."
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Jasmine Lu, Computer Science and Informatics Research Experiences Program (CSIRE)"
-      }
-     }
-    },
-    {
-     "name": "Erin Wong",
-     "role": "student",
-     "section": "alumni",
-     "years": [],
-     "note": "Source labels generic AMS/CS or summer program but no individual JHU university; no degree inferred from later position.",
-     "scope_hold": {
-      "reason": "school_unproven",
-      "note": "Shared own group source includes explicitJHU and explicitSBU memberships; this named alumni/programme episode has no individual school label. Home source confirms earlierStonyBrook and currentJHU career. Capture-observation fallback preserves potential, not an asserted current doctoral role.",
-      "source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Erin Wong, Computer Science and Informatics Research Experiences Program (CSIRE)"
-      },
-      "role_source": {
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Erin Wong, Computer Science and Informatics Research Experiences Program (CSIRE)"
-      },
-      "context_source": {
-       "url": "http://susu-xu.com/",
-       "sha256": "a4341f122136ca566e1fbeabfad4908d65cd087241cdd8b55fde07e7af6a151b",
-       "quote": "Before that, I was an assistant professor joint at the Department of Civil Engineering and the Department of Computer Science, Stony Brook University."
-      },
-      "time_source": {
-       "kind": "capture_observation",
-       "year": 2026,
-       "url": "http://susu-xu.com/group.html",
-       "sha256": "934465dee89becfb21e680b58f533cbd65a723ccb7b8b196d9ae7796a872f10f",
-       "quote": "Erin Wong, Computer Science and Informatics Research Experiences Program (CSIRE)"
-      }
-     }
+     "note": "\"Research Assistant\", no year given; role not a student cue."
     }
    ],
-   "notes": "Read entire current and alumni source and full career homepage. Five directJHU current members kept with person-localPostdoc override; directJHUXuechun alumnus retained. One SBU exclusion has exactsame-line school proof. Nine individually unlabeled/mixed-career alumni remain scope-held, never silently admitted or declared foreign.",
+   "notes": "Read his own group list (\"Past and Current Group Members\") in two Wayback copies (2019-09-18 and 2026-07-21) and the CS PhD directory snapshots. Kuan Cheng (listed in the directory 2019-2020 with adviser Xin Li) is graduated PhD. Names in the group lists carry no explicit year; years are capture years of the dated copies.",
    "extra_pages": [
     {
-     "url": "http://susu-xu.com/",
-     "sha256": "a4341f122136ca566e1fbeabfad4908d65cd087241cdd8b55fde07e7af6a151b"
+     "url": "https://web.archive.org/web/20190918054314id_/http://www.cs.jhu.edu/~lixints/",
+     "sha256": "308a3476946b783bc6a1727520e341d1305d16b470caa9f0af9d4320a77ad725"
+    },
+    {
+     "url": "https://web.archive.org/web/20190203010534id_/https://www.cs.jhu.edu/phd-students/",
+     "sha256": "2fa48690517ad9eb47c9a42c079ef1ea53d253578b999f70a63478ec3b3bd3a9"
+    },
+    {
+     "url": "https://web.archive.org/web/20200511071258id_/https://www.cs.jhu.edu/phd-students/",
+     "sha256": "ed6425feccd18f3f16d205d6ff3d64414fd83aaa1cf4723c29bc3399fb3c17c7"
+    },
+    {
+     "url": "https://web.archive.org/web/20240226165601id_/https://www.cs.jhu.edu/people/phd-students/",
+     "sha256": "6bb7f4111d398bfd1569f8426824e38fe656d61786b06bbf6b5066dd8b8eceeb"
+    },
+    {
+     "url": "https://web.archive.org/web/20250104180818id_/https://www.cs.jhu.edu/people/phd-students/",
+     "sha256": "d8b4b60895d664add81c2b6639b5faed935b9ffe53afdb52ee24305036286a31"
+    },
+    {
+     "url": "https://www.cs.jhu.edu/people/phd-students/",
+     "sha256": "18a13650717b4a908fad5d500640f4f3a0e796152f7ec09612f431cb74c051e3"
+    },
+    {
+     "url": "https://web.archive.org/web/20260101063915id_/https://www.cs.jhu.edu/people/phd-students/",
+     "sha256": "b261b1b7c738d9371fb5f16568580d2b7ec0d44082acd2f59b46e4b85ee5e792"
     }
    ]
   },
@@ -3224,7 +1867,7 @@
    "stratum": "3+",
    "candidate_urls": [
     {
-     "url": "https://www.cs.jhu.edu/phd-students/",
+     "url": "https://www.cs.jhu.edu/people/phd-students/",
      "source": "student row source"
     },
     {
@@ -3232,66 +1875,79 @@
      "source": "student row source"
     },
     {
-     "url": "https://www.cs.jhu.edu/people/phd-students/",
+     "url": "https://jhu-field-lab.github.io/#people",
      "source": "student row source"
     },
     {
-     "url": "https://www.cs.jhu.edu/faculty/ziang-xiao/",
-     "source": "pis.json lab.url"
+     "url": "https://web.archive.org/web/20260210155523id_/https://jhu-field-lab.github.io/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260617215808id_/https://www.ziangxiao.com/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cs.jhu.edu/phd-students/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260413085204id_/https://maieutic-nlp.github.io/website/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260720154123id_/https://www.cs.jhu.edu/~mdredze/group/",
+     "source": "student row source"
     }
    ],
    "verdict": "readable",
    "unverifiable_reason": null,
    "page": {
-    "url": "https://www.ziangxiao.com/",
-    "sha256": "95628edb0b915c411c24e9e998009c43bbc394d4d47bf247fa82a23072fbf9ce",
+    "url": "https://web.archive.org/web/20260617215808id_/https://www.ziangxiao.com/",
+    "sha256": "3f6733903263850728f88969b0e8dea5e2ce040c018917cd5ed905d947e73d69",
     "quote": "Advisees (PhD and Postdoc)."
    },
    "listed": [
     {
      "name": "Yu Lu Liu",
-     "role": "student",
+     "role": "phd",
      "section": "current",
      "years": [
-      2024
+      2024,
+      2025,
+      2026
      ],
-     "note": "Owned section says Advisees (PhD and Postdoc) but this individual has no degree label. Generic student/member role retained; do not infer PhD merely because other entries explicitly say Postdoc."
+     "note": "\"Advisees (PhD and Postdoc)\": [2024-now]."
     },
     {
      "name": "Nikhil Sharma",
-     "role": "student",
+     "role": "phd",
      "section": "current",
      "years": [
-      2024
+      2024,
+      2025,
+      2026
      ],
-     "note": "Owned section says Advisees (PhD and Postdoc) but this individual has no degree label. Generic student/member role retained; do not infer PhD merely because other entries explicitly say Postdoc."
+     "note": "\"Advisees\": [2024-now]."
     },
     {
      "name": "Jonathan Ivey",
-     "role": "student",
+     "role": "phd",
      "section": "current",
      "years": [
-      2025
+      2025,
+      2026
      ],
-     "note": "Owned section says Advisees (PhD and Postdoc) but this individual has no degree label. Generic student/member role retained; do not infer PhD merely because other entries explicitly say Postdoc."
+     "note": "\"Advisees\": [2025-now], co-advised by Anjalie Field."
     },
     {
      "name": "Han Jiang",
-     "role": "student",
+     "role": "phd",
      "section": "current",
      "years": [
-      2025
+      2025,
+      2026
      ],
-     "note": "Owned section says Advisees (PhD and Postdoc) but this individual has no degree label. Generic student/member role retained; do not infer PhD merely because other entries explicitly say Postdoc."
-    },
-    {
-     "name": "Amama Mahmood",
-     "role": "postdoc",
-     "section": "current",
-     "years": [
-      2025
-     ],
-     "note": ""
+     "note": "\"Advisees\": [2025-now]; role \"PhD\" per the section heading (PhD and Postdoc, no postdoc tag)."
     },
     {
      "name": "Jie Gao",
@@ -3299,19 +1955,29 @@
      "section": "current",
      "years": [
       2025,
-      2027
+      2026
      ],
-     "note": ""
+     "note": "\"Advisees\": [2025-now], Postdoc, co-advised by Chien-Ming Huang and Mark Dredze."
+    },
+    {
+     "name": "Amama Mahmood",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2025,
+      2026
+     ],
+     "note": "\"Advisees\": [2025-2026], Postdoc, co-advised by Chien-Ming Huang."
     }
    ],
-   "notes": "Read full owned six-person Advisees block, including both individually markedpostdocs and explicit dates/co-advisers. Mixed PhD/Postdoc heading does not turn postdocs into doctoral students; current JHU context and source as-of observations retained. Individual degree remains unspecified on the four unmarked advisees; no PhD claim inferred from the mixed section title.",
+   "notes": "Read his homepage (Wayback 2026-06-17, last update 04/2026) Advisees block in full and the CS PhD directory (Yu Lu Liu, Nikhil Sharma, Jonathan Ivey list him). The Field Lab people page (Wayback 2026-02-10) names Jonathan Ivey with co-advisor Ziang Xiao (already listed). The Maieutic Lab page is another PI's lab (Nikhil Sharma only as affiliated) and was not used.",
    "extra_pages": []
   }
  ],
- "filled_by": "codex-jhu-final-review07-source-worker",
+ "filled_by": "claude-tier2-recall-fill-jhu",
  "signoff": {
-  "reviewer": "codex-jhu-validation-promotion-independent-1124",
-  "date": "2026-11-24",
-  "note": "Independently reread all30 fixed sampledPIs and complete relevant retained-source sections. Rehashed36original bodies and matched25readable worksheetpage/cache bytepairs; verified5finalnativehashes, defaultseed and unchangedscientificseal. Preserved6eligible-name misses,17scopeholds,11unverifiablePIs and91undated exclusions. Source-scoped measurement, not exhaustivewholelabcoverage. No native03 judgment reused, no scientificinputs edited."
+  "reviewer": "claude-tier2-recall-signoff-jhu",
+  "date": "2026-11-29",
+  "note": "Checked all 30 entries against the stored captures: names, sections, years and exclusions of the 12 readable PIs (incl. fuzzy-spelling pass over all 11 CS PhD directory snapshots for the directory-based PIs), and the stated reasons of the 18 unverifiable PIs (robots/blocked-host rows, 404s, no member list); Taylor's Max/Maxwell Zhaoshuo Li merge accepted."
  }
 }
