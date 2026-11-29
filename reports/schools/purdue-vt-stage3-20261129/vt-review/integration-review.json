@@ -1,0 +1,213 @@
+{
+  "kind": "independent_integration_review",
+  "reviewer": "codex-vt-stage3-independent-1129",
+  "reviewed_at_utc": "2026-11-29T18:51:52.122690+00:00",
+  "inspected_source_commit": "92f23715",
+  "assessment": "No remaining logic or package-coherence issue established for the frozen plan; parent retains responsibility for canonical promotion after reviewed inputs land.",
+  "inspected_scripts": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/purdue-vt-stage3-1129/reports/schools/purdue-vt-stage3-20261129/promote-reviewed-packages.py",
+      "sha256": "5e85f115f7d579e6a2e91a7c6ff1b24b8f26a562daa937bf586afbaca2a1e9aa"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/purdue-vt-stage3-1129/reports/schools/purdue-vt-stage3-20261129/refresh-two-status-rows.py",
+      "sha256": "dae877275249fa7daa6b5d344137d134a60e06ac80410c0ed76978277e055b1a"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/purdue-vt-stage3-1129/reports/schools/purdue-vt-stage3-20261129/import-source-captures.py",
+      "sha256": "25961343bb69a3584f475c168c8378c1128e505d504dbda653357cd64b357e0d"
+    }
+  ],
+  "promotion_plan": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/promotion/plan.json",
+    "sha256": "a5eca3aa6cc690aa982e08fd7e8e82b3f35240501e97b3f9a46db4ff447daaa3"
+  },
+  "canonical_paths": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/canonical-data-paths.json",
+    "sha256": "21b61684067726f6c7e0f45410faee75ba77f9f0d30e3e908ea431e070da28c5"
+  },
+  "candidate_path_manifests": {
+    "purdue": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-candidate-data-paths.json",
+      "sha256": "ada9edf0760fe21df9aab4ae08827d5724b0106deb59cf66ffaa4ac2d1cfcd44"
+    },
+    "vt": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-candidate-data-paths.json",
+      "sha256": "aab10160807d584eee14040f343a32a5f9ca7c87fa9d44ce15beae575fda0537"
+    }
+  },
+  "native_provenance_manifests": {
+    "purdue": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/native-purdue/completed-native-after-semantic-cleanup.json",
+      "sha256": "d0138c2836a9171046c3b8de0e2a6d51c8272c471226959fc6da20bb5e9597f4"
+    },
+    "vt": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/native-vt/completed-native-after-affiliation-cleanup.json",
+      "sha256": "1552287ee917f50199c51d6673c88964804ce5f22d48286f68d978710358a6e6"
+    }
+  },
+  "native_packages": {
+    "purdue": {
+      "native_file_count": 11,
+      "pis": 358,
+      "source_plan_hashes_match": true,
+      "destination_before_hashes_match": true,
+      "recovered_cs_related_capture_rows": 367
+    },
+    "vt": {
+      "native_file_count": 11,
+      "pis": 141,
+      "source_plan_hashes_match": true,
+      "destination_before_hashes_match": true
+    }
+  },
+  "canonical_original_drift": {
+    "purdue": [
+      "schools/purdue/derived/copies.json"
+    ],
+    "vt": [
+      "schools/vt/derived/copies.json"
+    ]
+  },
+  "guards_reviewed": {
+    "exact_runtime_school_name_source_destination_matches_frozen_plan": true,
+    "destination_matches_canonical_manifest": true,
+    "all_frozen_source_hashes_enforced": true,
+    "native_destination_before_hashes_enforced": true,
+    "reviewed_source_drift_limited_to_intentional_copies": true,
+    "all_native_outputs_backed_up_including_identical": true,
+    "delivery_copyfile_updates_publication_mtime_without_changing_bytes": true,
+    "original_builtAt_and_code_pin_preserved": true,
+    "private_incremental_receipts_not_promoted": true
+  },
+  "capture_merges": {
+    "purdue": {
+      "canonical_rows": 1526,
+      "candidate_rows": 1993,
+      "new_append_keys": 467,
+      "shared_metadata_conflicts": 0,
+      "operation": "INSERT only; no existing receipt deletion or replacement"
+    },
+    "vt": {
+      "canonical_rows": 522,
+      "candidate_rows": 848,
+      "new_append_keys": 296,
+      "shared_metadata_conflicts": 0,
+      "operation": "INSERT only; no existing receipt deletion or replacement"
+    }
+  },
+  "vt_render_append": {
+    "canonical_rows": 1,
+    "candidate_rows": 2,
+    "new_rows": 1,
+    "existing_rows_unchanged": true,
+    "original_and_dom_hashes_separately_verified": true,
+    "new_receipt": {
+      "url": "https://hamiltonfour.tech/",
+      "fetched_at": "2026-11-29T12:39:38",
+      "raw_http": 200,
+      "raw_sha256": "b72fa254b5481ade618f578d720cad0a76d7680d3e62ed53b6a8f4066bfcee35",
+      "dom_sha256": "2226f666f43829c3b58b210a9c7173790f446c486692e376a163a74672d4b787"
+    }
+  },
+  "final_counter_freeze": {
+    "purdue": {
+      "local": 6503,
+      "unique_papers": 14482,
+      "share": 0.44904018781936195,
+      "counted_at": "2026-11-29T18:49:07Z",
+      "source": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/derived/copies.json",
+        "sha256": "0063761ce801d273edc5673aca9e62e30a92950996221e0ed7bb660870c7a9b1"
+      },
+      "native_inventory_matches": true
+    },
+    "vt": {
+      "local": 2761,
+      "unique_papers": 4878,
+      "share": 0.5660106601066011,
+      "counted_at": "2026-11-29T18:45:25Z",
+      "source": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/vt-overlay/school-data/vt/derived/copies.json",
+        "sha256": "a8d9bcb06542d9cfb96875ce7fdd8139479826fd4a8e2ed051fabf0886910b70"
+      },
+      "native_inventory_matches": true
+    }
+  },
+  "status_refresh": {
+    "inspected_snapshot": {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/purdue-vt-stage3-1129/reports/schools/easy-wins-20261126/snapshot-ranked.json",
+      "sha256": "3008f98c644a085e8722611fae2addf40e6a734edb735faab6bf39011bd1d521"
+    },
+    "inspected_table": {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/purdue-vt-stage3-1129/reports/schools/easy-wins-20261126/table.md",
+      "sha256": "cff5bd43d596df67f51376c2699f8d4c9d17e87f3e6a25846fe9ff5479b9af56"
+    },
+    "only_school_rows": [
+      "purdue",
+      "vt"
+    ],
+    "all_other_snapshot_row_values_asserted_unchanged": true,
+    "only_two_markdown_school_rows_replaced": true,
+    "all_ranks_preserved": true,
+    "michigan_row_preserved": true,
+    "rank_values": {
+      "epfl": 1,
+      "mit": 2,
+      "cmu": 3,
+      "jhu": 4,
+      "princeton": 5,
+      "stanford": 6,
+      "berkeley": 7,
+      "oxford": 8,
+      "uwashington": 9,
+      "toronto": 10,
+      "uchicago": 11,
+      "cambridge": 12,
+      "hkust": 13,
+      "gatech": 14,
+      "tsinghua": 15,
+      "michigan": 16,
+      "harvard": 17,
+      "purdue": 18,
+      "vt": 19,
+      "ntu": 20,
+      "cornell": 21,
+      "umd": 22,
+      "uiuc": 23,
+      "washu": 24,
+      "ethz": 25,
+      "nus": 26,
+      "cuhk": 27,
+      "whu": 28,
+      "sjtu": 29,
+      "pku": 30,
+      "ustc": 31,
+      "zju": 32,
+      "nyu": 33,
+      "kaist": 34,
+      "utaustin": 35,
+      "seu": 36,
+      "northeastern": 37,
+      "hit": 38,
+      "ucsd": 39,
+      "uestc": 40
+    },
+    "stages_0_to_3_required_pass_zero_open": true,
+    "later_gates": "read-only status observations, not new audits or release",
+    "expected_inputs_guarded_unchanged_during_read": true
+  },
+  "prior_findings_resolved": [
+    "Final copy counters frozen and promotion plan regenerated after completion.",
+    "Runtime path pairs bound to frozen plan and canonical path manifest.",
+    "Promotion delivery timestamps updated for all native files while retaining original build provenance."
+  ],
+  "remaining_issues": [],
+  "reviewer_actions": {
+    "data_mutations": false,
+    "promotion_executed": false,
+    "gates_run": false,
+    "audit_draws": false,
+    "written_artifact": "this receipt only"
+  }
+}
