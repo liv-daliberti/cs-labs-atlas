@@ -1,6 +1,14 @@
 # UMD stage 2: faculty census
 
-Updated November 29, 2026. **Gate 2 remains open pending a fresh independent audit.** All known sampled and supplemental findings have been repaired before another draw. Original failed judgments remain unchanged.
+Updated November 29, 2026. **Canonical gates 0, 1 and 2 pass with zero open items.** The independent reviewer verified both final corrections on the original 50-row sample, with all sealed inputs unchanged. The charter now records stage 2.
+
+The final 431-candidate census contains 118 accepted records, 306 unresolved exclusions, five scope exclusions and two aliases. It prepares **217 physical PI groups** (100 core PIs and 117 additions), preserving all **99 built PI identities** and their existing paper/student package. Native chain coverage has zero unexplained cases. A fresh private native recount confirms **798 local copies of 4,432 unique papers**, up **109** from 689. No persistent acquisition loop remains.
+
+The source landing passed **6,598 tests with 23 skipped**, lint and all 40 charter checks. Canonical integration preserved all existing source hashes and the original 23 host outcomes, added 318 live and three archived source records, and replayed the ten research/teaching and four adjunct/emeritus PI bases. The progress report includes the integration, independent verification and local-copy receipts. Source and report changes land locally; no push or hosting action occurs.
+
+The sections below retain the repair history and its then-current counts; the current result is stated above.
+
+## Earlier census repairs (historical)
 
 The first independent 50-row audit found 47 passes and three false exclusions: Katrina M. Groth, Miao Yu and Xianfeng Terry Yang. Its original judgments and `fixed:false` flags remain in `reviewed/audit-excluded-rework0-20261129.json`. The next audit found 46 passes and four false exclusions: Elizabeth M. Bonsignore, Eric Pacuit, Jin-Oh Hahn and K. J. Ray Liu. That review also found three missed admissions outside the sample: Bruce L. Golden, Michael G. Pecht and Peter Sandborn. The second original failed draw remains in `reviewed/audit-excluded-rework1-20261129.json`, again with all failures `fixed:false`. Neither failed sample is approved by repairing its cases.
 
@@ -86,4 +94,4 @@ The current prepared census has **118 accepted, 306 unresolved exclusions, five 
 
 The independent reviewer verified both corrected actors, ranks and supported years against original bytes, then passed the unchanged 70-input end seal. All other 306 exclusion preimages are identical, the original 308-row population/50-row sample/seed remain, and all 99 built PIs survive the 217-group physical merge. The active audit now retains **48 pass, two independently verified fixes**, with `fixed:true` only on those two originally failed rows. All five historical original failed-audit snapshots keep their failures `fixed:false`.
 
-Native private gates **0, 1 and 2 pass with zero open items**; chain coverage has zero unexplained cases. Canonical source/census integration follows the required tested local source landing. The declared charter stage will advance only after canonical validation. Existing built papers/students remain intact; 798 local copies and the +109 gain are unchanged.
+Native canonical gates **0, 1 and 2 pass with zero open items**, and chain coverage has zero unexplained cases. Canonical source/census integration completed after the tested source landing; the charter records stage 2 after canonical validation. The integration receipt is embedded in the report’s UMD repair-state evidence. Existing built papers/students remain intact; a fresh native recount confirms 798 local copies and the +109 gain. Stage 3 and later package work remains downstream.
