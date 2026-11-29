@@ -36,9 +36,13 @@ def main():
         school = row['school']
         if school not in ('purdue', 'vt'):
             continue
-        names = ('pis.json', 'students.json', 'report.json', 'copies.json', 'lab_papers.jsonl.gz')
+        names = ('pis.json', 'students.json', 'report.json', 'copies.json', 'lab_papers.jsonl.gz',
+                 'home-departments-school.json', 'lab-websites.json', 'census-faculty.json', 'gap-year-evidence.json')
         paths = {n: P.data(n, school) for n in names}
-        before = {n: hashlib.sha256(p.read_bytes()).hexdigest() for n, p in paths.items()}
+        paths.update(shared_census_overrides=P.data('census-overrides.json'),
+                     school_census_overrides=P.data('census-overrides-school.json', school))
+        before = {n: hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else None for n, p in paths.items()}
+        signatures = {n: [p.stat().st_mtime_ns, p.stat().st_size] if p.exists() else None for n, p in paths.items()}
         pis, students, report, copies = (json.loads(paths[n].read_text()) for n in names[:4])
         copies = copies['summary']
         with gzip.open(paths['lab_papers.jsonl.gz'], 'rt') as f:
@@ -50,7 +54,7 @@ def main():
         assert copies['lab_papers'] == unique
         gates = {str(n): G.evaluate(school, n) for n in range(10)}
         assert all(gates[str(n)]['gate'] == 'pass' and gates[str(n)]['open'] == 0 for n in range(4))
-        assert all(hashlib.sha256(p.read_bytes()).hexdigest() == before[n] for n, p in paths.items())
+        assert all((hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else None) == before[n] for n, p in paths.items())
         row.update(pis=total, pis_with_students=ns, pis_with_papers=np, student_percent=100*ns/total,
                    paper_percent=100*np/total, student_rows=sum(sum(student_role_ok(s) for s in students.get(p['pi'], [])) for p in pis),
                    pis_student_count_agrees=ns == sum(p.get('counts', {}).get('students', 0) > 0 for p in pis),
@@ -58,7 +62,7 @@ def main():
                    report_pis_with_members=report['counts']['pis_with_students'], built_at=report.get('builtAt'),
                    stage3_done=total, stage3_total=total, stage3_open_pi_names=[], copies=copies,
                    unique_papers=unique, pi_paper_rows=len(papers), gates=gates,
-                   sources={n: str(p) for n, p in paths.items()}, source_signatures=before,
+                   sources={n: str(p) for n, p in paths.items()}, source_signatures=signatures, source_sha256=before,
                    inputs_changed_during_read=[], measured_at_utc=now,
                    refresh_scope='Purdue/VT only; stages 0–3 completed. Later gates are read-only status observations; no new later-stage audit or release. Original ranks retained.')
         comp = dict(students=ns/total, papers=np/total, homes_websites=1.,
