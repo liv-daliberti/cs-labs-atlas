@@ -5791,6 +5791,27 @@
     "reviewed": "codex-easy-wins-1to10-1126"
    }
   ],
-  "why_periods": "The original official VT Experts page is a JavaScript shell. The guarded one-page render preserved both original HTTP bytes and the rendered DOM with separate verified hashes. Its Academic Positions section explicitly states Assistant Professor, University Libraries, 2017-10-10 through 2023-06-30, followed by Associate Professor from 2023-07-01. The latter is bounded to the 2026-11-27 observation. Each stated boundary is retained; no interpolation from unrelated director roles or degrees is used."
+  "why_periods": "The original official VT Experts page is a JavaScript shell. The guarded one-page render preserved both original HTTP bytes and the rendered DOM with separate verified hashes. Its Academic Positions section explicitly states Assistant Professor, University Libraries, 2017-10-10 through 2023-06-30, followed by Associate Professor from 2023-07-01. The latter is bounded to the 2026-11-27 observation. Each stated boundary is retained; no interpolation from unrelated director roles or degrees is used.",
+  "openalex": [
+   "https://openalex.org/A5087566678",
+   "https://openalex.org/A5053374064"
+  ],
+  "why_openalex": "2026-11-29 (reviewed, claude-tier1-1129): the DBLP pid 161/4606 yields no in-window titles, so the build attributed 0 papers. Two OpenAlex authors in the VT sweep are this person: A5087566678 (15 works 2016-2026, raw names 'Todd Ogle', 'Ogle, Todd', 'J. Todd Ogle' and 'Jeffrey Todd Ogle', ORCID 0000-0003-2940-3594, venues SITE, TechTrends, IEEE VR, IEEE Computer Graphics and Applications; works on immersive/VR reconstructions of the WWI battlefield) and A5053374064 (3 works 2019-2025, raw name 'J. Todd Ogle', Frontiers in Robotics and AI, 'Immersive Analytics', the same WWI tunnel-warfare project), a split profile of the same author. Both match the VT listing 'Ogle, Jeffrey' (University Libraries) and his official experts.vt.edu profile (Assistant Professor, University Libraries, 2017-10-10 to 2023-06-30). No other Ogle in the VT sweep shares the given name or field.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7165864329",
+    "sha256": "13fbc6952ea697d342dacb12e9ccf0b5473e446e037989f682e89ade84942d96",
+    "quote": "Todd Ogle | Virginia Tech, Blacksburg, VA, USA",
+    "observed": "2026-01-01",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/vt/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4412054973",
+    "sha256": "7b31a7990774f79863e6eefa8d067115e11679120b5c6d8a36085ef7ea460d0b",
+    "quote": "J. Todd Ogle | Virginia Tech",
+    "observed": "2025-06-30",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/vt/openalex-sweep.sqlite)"
+   }
+  ]
  }
 }

@@ -977,7 +977,64 @@
   ],
   "why_home_department": "Department-owned source (department or institute page, ETH people list) replaces an appointment notice: ETH who-is-who retired-professors detail page; sha is of the rendered DOM",
   "reviewed": "2026-11-25",
-  "reviewed_by": "claude-ethz-1124"
+  "reviewed_by": "claude-ethz-1124",
+  "periods": [
+   {
+    "id": "override_period_t1_ethz_gerhard_schmitt_2016_20200831",
+    "start": "2016",
+    "end": "2020-08-31",
+    "asof": null,
+    "datePrecision": "year",
+    "endPrecision": "day",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160317150312id_/http://www.ia.arch.ethz.ch:80/team/",
+      "sha256": "1498dbc748e1cfc9d7ce0fa650728d7a34776af7ea86c5a47a2c386a730dd059",
+      "quote": "Team Prof Dr Gerhard Schmitt Professor, Project Leader & Lecturer +41 44 633 78 43 | HIT H 31.8 (Zurich) and SEC (Singapore)",
+      "observed": "2016-03-17",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20170127083641id_/http://www.ia.arch.ethz.ch:80/team/",
+      "sha256": "76f4a8e47f29a588605db143bf1914e998ff6d55969f0bbae5a295dbffdeeda4",
+      "quote": "Team Prof Dr Gerhard Schmitt Professor, Project Leader & Lecturer +41 44 633 78 43 | HIT H 31.8 (Zurich) and SEC (Singapore)",
+      "observed": "2017-01-27",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20180202062542id_/http://www.ia.arch.ethz.ch:80/team/",
+      "sha256": "38e6827ce533f94cd1e2ec6771c35e9fcec9f39d6b51a77fc164dfec940167fc",
+      "quote": "Team Prof Dr Gerhard Schmitt Professor, Project Leader & Lecturer +41 44 633 78 43 | HIT H 31.8 (Zurich) and SEC (Singapore)",
+      "observed": "2018-02-02",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20190202112010id_/http://www.ia.arch.ethz.ch:80/team/",
+      "sha256": "2cf4296cfb26a276d2c73e1ed299e122e34e5c0e73a82fe2ae6099c48100b642",
+      "quote": "Team Prof Dr Gerhard Schmitt Professor, Project Leader & Lecturer +41 44 633 78 43 | HIT H 31.8 (Zurich) and SEC (Singapore)",
+      "observed": "2019-02-02",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200514191146id_/https://www.ia.arch.ethz.ch/team/",
+      "sha256": "fec1d10734da83b24922760632a62eb0c269e9f9921ebe4a8fddc0ee2c723917",
+      "quote": "Team Prof Dr Gerhard Schmitt Professor, Project Leader & Lecturer +41 44 633 78 43 | HIT H 31.8 (Zurich) and SEC (Singapore)",
+      "observed": "2020-05-14",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://ethrat.ch/en/24-new-professors-appointed-at-the-two-federal-institutes-of-technology/",
+      "sha256": "8c55bed0a8dc34e7f6777feb40c2542588486f244e2e15cc73fa8af28affa346",
+      "quote": "Professor Gerhard Schmitt (*1953), currently Full Professor of Information Architecture at ETH Zurich, is to retire at the end of August 2020.",
+      "observed": "2020-03-05",
+      "kind": "faculty_end"
+     }
+    ],
+    "note": "Dated ETH Board / ETH page statement and dated ETH unit captures of the ETH professorship (stage 4, hand search 2026-11-29).",
+    "reviewed": "claude-tier1-1129_2026-11-29"
+   }
+  ],
+  "why_periods": "Dated Wayback captures of the ETH Chair of Information Architecture team page list him as Professor in every year 2016-2020 (HIT H 31.8, Zurich), and the ETH Board notice of 5 March 2020 says the Full Professor of Information Architecture retires at the end of August 2020. The start follows the window convention (2016, year-precise); the end is 2020-08-31."
  },
  "Gisbert Schneider": {
   "openalex": [
@@ -1681,7 +1738,11 @@
     "observed": "2025-05-19",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/ethz/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "no_papers": true,
+  "why_no_papers": "Reviewed 2026-11-29 (claude-tier1-1129): the ETH Board appointed him Tenure Track Assistant Professor of Computer Science on 10 December 2020 (ethrat.ch '18 new professors appointed', sha256 474a00c5...) and its notice of 9 March 2023 states he 'left ETH Zurich at the end of January 2023' for Apple (ethrat.ch 'appointments-march-23', sha256 826794fd...); D-INFK lists him in May and October 2022 only. All nine of his ETH-affiliated works under the reviewed OpenAlex author A5002060759 are dated 2023-05-05 or later, after the departure, so none is attributable to the appointment window.",
+  "no_papers_reviewed_by": "claude-tier1-1129",
+  "no_papers_reviewed_on": "2026-11-29"
  },
  "Timothée Proix": {
   "openalex": [
@@ -2058,7 +2119,36 @@
     "observed": "2020-03-28",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/ethz/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_t1_ethz_jonas_buchli_2012_2018",
+    "start": "2012",
+    "end": "2018",
+    "asof": null,
+    "datePrecision": "year",
+    "endPrecision": "year",
+    "evidence": [
+     {
+      "url": "https://dfab.ch/people/prof-dr-jonas-buchli",
+      "sha256": "0fed5d1f827e11fd0d8fe3c0ce6c4678bfbc3ed02feabd40ed98901b948e3704",
+      "quote": "a SNF Assistant Professor for Agile and Dexterous Robotics at ETH Zurich (2012-2018)",
+      "observed": "2026-11-24",
+      "kind": "own_page_statement"
+     },
+     {
+      "url": "https://web.archive.org/web/20160405023857id_/https://www.mavt.ethz.ch/the-department/people.html",
+      "sha256": "dcb518c6a5c8d6f2b302a17d55c94bbc5483122c1518b19256bfefc40eafff92",
+      "quote": "Buchli, Jonas, Prof. Dr.",
+      "observed": "2016-04-05",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Dated ETH Board / ETH page statement and dated ETH unit captures of the ETH professorship (stage 4, hand search 2026-11-29).",
+    "reviewed": "claude-tier1-1129_2026-11-29"
+   }
+  ],
+  "why_periods": "The NCCR Digital Fabrication (ETH) people page states his SNF Assistant Professorship at ETH Zurich ran 2012-2018, and the dated D-MAVT people page of April 2016 lists him as Prof. Dr.; the period ends with 2018, so papers dated 2018 stay boundary-unresolved and later papers are outside."
  },
  "Robert Weismantel": {
   "openalex": [
@@ -2425,7 +2515,36 @@
     "observed": "2025-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/ethz/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_t1_ethz_rima_alaifari_2016_20250731",
+    "start": "2016",
+    "end": "2025-07-31",
+    "asof": null,
+    "datePrecision": "year",
+    "endPrecision": "day",
+    "evidence": [
+     {
+      "url": "https://ethz.ch/en/news-and-events/eth-news/news/2016/09/nine-professors-appointed-at-eth-zurich.html",
+      "sha256": "579b174aed99a90d0c3481b698fcf0572158b74d894291a6291ed493310c7ae0",
+      "quote": "Dr Rima Alaifari (*1987), currently a post-doctoral student at ETH Zurich, as Assistant Professor of Applied Mathematics.",
+      "observed": "2016-09-30",
+      "kind": "faculty_appointment"
+     },
+     {
+      "url": "https://ethrat.ch/en/appointments-may-25/",
+      "sha256": "f8639ee83dea43d0775e74996f0f3bba5917d37c217efa5574f6d3ea1199dfee",
+      "quote": "Professor Rima Alaifari (*1987), currently Assistant Professor of Applied Mathematics in the Department of Mathematics, is leaving ETH Zurich at the end of July 2025. Rima Alaifari joined ETH Zurich in 2015 as a postdoctoral researcher and was promoted to assistant professor in 2016.",
+      "observed": "2025-05-22",
+      "kind": "faculty_end_moved"
+     }
+    ],
+    "note": "Dated ETH Board / ETH page statement and dated ETH unit captures of the ETH professorship (stage 4, hand search 2026-11-29).",
+    "reviewed": "claude-tier1-1129_2026-11-29"
+   }
+  ],
+  "why_periods": "ETH Board appointment of 28/29 September 2016 (ETH News, 30.09.2016) as Assistant Professor of Applied Mathematics; the ETH Board notice of 22 May 2025 says she was promoted to assistant professor in 2016 and leaves ETH Zurich at the end of July 2025 for RWTH Aachen. The start is year-precise (2016 papers stay boundary-unresolved); the end is 2025-07-31."
  },
  "Matthias Troyer": {
   "home_department": "Physics",
