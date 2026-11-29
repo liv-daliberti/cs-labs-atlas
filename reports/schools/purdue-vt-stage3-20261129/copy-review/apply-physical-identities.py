@@ -30,7 +30,7 @@ def main():
     for fix in report['positives']:
         school, work_id = fix['school'], fix['work_id']
         store = F.P.store(school)
-        assert (RI.STORES / school).resolve() == store.resolve()
+        assert (RI.STORES / school).resolve() == store.resolve()  # route-ok: Assert the existing review_identity legacy API agrees with P.store; all task paths use the helper.
         pdf = Path(fix['source_path'])
         assert pdf.resolve().is_relative_to(store.resolve())
         original = pdf.read_bytes()
