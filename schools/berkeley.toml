@@ -320,4 +320,4 @@ channels = ["oa_arxiv", "openalex", "proceedings", "arxiv_title", "dblp_ee", "s2
 source = "store"   # since 2026-11-17 (R3b method, after Michigan and Princeton)
 shared = "store"
 # files a tool regenerates (student_recall.py: the 30-PI recall check and its dated copies) are audit samples, not decisions: they stay outside the store and the guard
-unmanaged = ["student-recall-check*.json"]
+unmanaged = ["student-recall-check*.json", "listings-input.json"]   # listings-input: the dated-listing toolkit input (Q-0366, 2026-11-29)

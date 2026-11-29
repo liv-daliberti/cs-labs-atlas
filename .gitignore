@@ -40,9 +40,9 @@
 !hierarchy/*/reviewed/live-listing-sources.json
 !hierarchy/*/reviewed/bulletin-listing-sources.json
 !hierarchy/*/reviewed/missed-labs-review.json
-# per-school listing input (PI names, aliases, units) the 2026-11-26 school-layout cutover placed here; MIT only: the store-sourced
-# schools (Berkeley, CMU, EPFL) need a store layer or an [evidence] unmanaged entry first (coordinator question)
-!hierarchy/mit/reviewed/listings-input.json
+# per-school input of the dated-listing toolkit (listings/scripts: build.py, plan_fetch.py, profiles.py), placed here by the 2026-11-26 cutover;
+# a tool input, not a decision: store-sourced charters list it under [evidence] unmanaged (Q-0366)
+!hierarchy/*/reviewed/listings-input.json
 # stage_audit.py seeded independent audits (process v4); a release must carry them
 !hierarchy/*/reviewed/audit-*.json
 # department-wide capture-gap years (periods_school gaps, D-0080); a release must carry them
