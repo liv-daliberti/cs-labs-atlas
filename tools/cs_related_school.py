@@ -612,7 +612,7 @@ ROLE_WORDS = {'graduate', 'undergraduate', 'program', 'director', 'co-director',
               'adjunct', 'affiliate', 'primary', 'joint', 'core', 'emeritus', 'emerita', 'endowed', 'faculty', 'research', 'teaching',
               'department', 'school', 'division', 'college', 'institute', 'center', 'centre', 'computer', 'electrical',
               'information', 'human', 'biomedical', 'industrial', 'mechanical', 'civil', 'applied', 'principal', 'senior', 'founding',
-              'office', 'laboratory', 'building', 'location', 'room', 'contact', 'email', 'phone', 'extension', 'website'}
+              'office', 'laboratory', 'building', 'location', 'room', 'email', 'phone', 'extension', 'website'}
 CONTACT_LEAD = re.compile(r"\s*(?P<phone>\(\d{3}\)\s*\d{3}[-.]\d{4}\s*)?(?P<email>[\w.+-]+@[\w.-]+\.[a-z]{2,}\s*)?(?:[A-Z]{2,5}\s+[A-Z]?\d{1,4}[A-Z]?\s+)?")
 NONFACULTY_ROLE = re.compile(r'\b(?:(?:Senior|Principal)\s+)?(?:Research\s+Scientist|Research\s+(?:Associate|Assistant)(?!\s+Professor\b)|Research\s+Fellow|Postdoc(?:toral)?\b|Staff\b|(?:Research\s+|Software\s+)?Engineer\b)', re.I)
 

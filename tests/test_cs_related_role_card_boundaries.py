@@ -14,10 +14,19 @@ def evidence(text, name):
     'Laboratory Integrated Circuit Systems',
     'Building Electrical Engineering',
     'Location National Research Center',
-    'Contact Faculty Services',
 ])
 def test_post_title_furniture_is_not_another_person(tail):
     rows = evidence('Park, In-Cheol Position Professor ' + tail, 'In-Cheol Park')
+    assert len(rows) == 1 and rows[0]['ladder']
+    assert rows[0]['quote'] == 'Park, In-Cheol Position Professor'
+
+
+@pytest.mark.parametrize('tail', ['Contact Information', 'Contact Faculty Services'])
+def test_ambiguous_contact_heading_requires_a_single_person_profile(tail):
+    text = 'Park, In-Cheol Position Professor ' + tail
+    assert not evidence(text, 'In-Cheol Park')
+    rows = C.faculty_evidence([('EE', 'https://university.example/profile', 'a' * 64,
+                               '20260101', text)], ['In-Cheol Park'], single_person=True)
     assert len(rows) == 1 and rows[0]['ladder']
     assert rows[0]['quote'] == 'Park, In-Cheol Position Professor'
 
