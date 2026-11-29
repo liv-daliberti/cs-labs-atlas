@@ -51,6 +51,7 @@ for case in proposals['cases']:
                  receipt_path=str(policy_path), receipt_sha256=hashlib.sha256(policy_path.read_bytes()).hexdigest())])
         row.pop('url', None)
         row.pop('sha256', None)
+        row.pop('upstream_audit_reason', None)
     else:
         assert name == 'Xiaoxiang Na'
         site, body = case['candidate_site'], pages[-1]

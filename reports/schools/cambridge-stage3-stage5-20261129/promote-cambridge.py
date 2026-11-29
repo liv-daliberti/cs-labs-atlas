@@ -59,7 +59,7 @@ source_checks = []
 with sqlite3.connect(P.data('labpage-audit-captures.sqlite', 'cambridge').resolve().as_uri() + '?mode=ro', uri=True) as target:
     assert target.execute('select count(*) from source_content_repair_history where session=?',
                           ('codex-cambridge-stage3-stage5-1129',)).fetchone()[0] == 10
-    for batch in ('fetch-01', 'fetch-02', 'fetch-03'):
+    for batch in ('fetch-01', 'fetch-02', 'fetch-03', 'fetch-05', 'fetch-06'):
         source = base / 'web-prep' / batch / 'captures-cambridge.sqlite'
         with sqlite3.connect(source.resolve().as_uri() + '?mode=ro', uri=True) as src:
             src.row_factory = sqlite3.Row
