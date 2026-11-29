@@ -1,0 +1,155 @@
+{
+  "mode": "source_preparation_for_whole_matched_home_allocation_class",
+  "formal_verdicts_preserved": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/new-web-review/candidate03-homes-verdicts.json",
+  "reviewer": "codex-cambridge-homes-final-review-1129",
+  "at": "2026-11-29T23:01:32.411709+00:00",
+  "cases": [
+    {
+      "pi": "Guy Emerson",
+      "before_native_home": {
+        "school": "cambridge",
+        "name": "Guy Emerson",
+        "home_department": "Modern and Medieval Languages and Linguistics",
+        "also": [],
+        "no_academic_department": false,
+        "status": "accepted",
+        "evidence": {
+          "url": "https://www.cst.cam.ac.uk/people/gete2",
+          "sha256": "3e62048f4f9cf711480b732e395e63344efa005f64502fb94b9b891df2c947fa",
+          "quote": "Guy Emerson Assistant Research Professor Assistant Professor in NLP (Dept. Theoretical & Applied Linguistics) College Lecturer (Gonville & Caius College) Executive Director (Cambridge Language Sciences) I am a computational linguist. I develop models of human language, implement those models computa"
+        },
+        "note": "the MMLL faculty listing (cs-related-review.json)"
+      },
+      "before_override": {},
+      "root_co_patch": {
+        "home_department": "Computer Science and Technology",
+        "also_home_departments": [
+          "Modern and Medieval Languages and Linguistics"
+        ],
+        "home_selection_basis": "first_listed_site",
+        "primary_stated": false,
+        "primary_unresolved": [],
+        "home_department_evidence": [
+          {
+            "url": "https://www.languagesciences.cam.ac.uk/people/guy-emerson",
+            "sha256": "f910c97109a7dead6e85485f0f9f1d648738790b5b614267b77f6507c1f6f999",
+            "quote": "I pursue research as an Assistant Research Professor at the Department of Computer Science & Technology, I pursue teaching both as an Assistant Professor at the Department of Theoretical and Applied Linguistics and as a College Lecturer at Gonville & Caius College",
+            "observed": "2026-11-29T21:21:07+00:00",
+            "kind": "faculty_owned_site",
+            "subject_name": "Guy Emerson",
+            "ordered_departments": [
+              "Computer Science and Technology",
+              "Modern and Medieval Languages and Linguistics"
+            ],
+            "source_order_scope": "Named subject’s own professor/appointment description; order inside that statement, not global directory/navigation order."
+          },
+          {
+            "url": "https://www.cst.cam.ac.uk/people/gete2",
+            "sha256": "3e62048f4f9cf711480b732e395e63344efa005f64502fb94b9b891df2c947fa",
+            "quote": "Guy Emerson Assistant Research Professor Assistant Professor in NLP (Dept. Theoretical & Applied Linguistics)",
+            "observed": "2026-11-15T21:54:12"
+          }
+        ],
+        "why_home_department": "Named first-person official profile explicitly lists the CST research appointment first and the Theoretical and Applied Linguistics teaching appointment second, with no stated primary. R-HOME-02 permits CST as first-listed-site reporting home and R-HOME-01 retains MMLL as the other departmental appointment. Neither a research/teaching role distinction nor a college or Cambridge Language Sciences centre role establishes a formal primary. This does not change eligibility or appointment periods.",
+        "home_reviewed_by": "codex-cambridge-stage3-stage5-1129",
+        "home_reviewed_on": "2026-11-29"
+      },
+      "original_sources_rehashed": true,
+      "expected_native": {
+        "home_department": "Computer Science and Technology",
+        "also": [
+          "Modern and Medieval Languages and Linguistics"
+        ],
+        "home_basis": "first_listed_site",
+        "status": "accepted"
+      }
+    },
+    {
+      "pi": "Gos Micklem",
+      "before_native_home": {
+        "school": "cambridge",
+        "name": "Gos Micklem",
+        "home_department": "Genetics",
+        "also": [],
+        "no_academic_department": false,
+        "status": "accepted",
+        "evidence": {
+          "url": "https://www.gen.cam.ac.uk/people/gos-micklem",
+          "sha256": "05d44eb3efac7b5597c117c4119a8d0cc3a2a18d026342849c82e6716254e4bd",
+          "quote": "Professor Gos Micklem Professor of Computational and Molecular Biology",
+          "observed": "20261115231053"
+        },
+        "note": "The official department faculty profile supplies this appointment. A mathematical centre or another hosting directory is not substituted for the named department.",
+        "reviewed_home_evidence": [
+          {
+            "url": "https://www.gen.cam.ac.uk/people/gos-micklem",
+            "sha256": "05d44eb3efac7b5597c117c4119a8d0cc3a2a18d026342849c82e6716254e4bd",
+            "quote": "Professor Gos Micklem Professor of Computational and Molecular Biology",
+            "observed": "20261115231053"
+          }
+        ],
+        "home_basis": "listed_title"
+      },
+      "before_override": {
+        "home_department": "Genetics",
+        "home_department_evidence": [
+          {
+            "url": "https://www.gen.cam.ac.uk/people/gos-micklem",
+            "sha256": "05d44eb3efac7b5597c117c4119a8d0cc3a2a18d026342849c82e6716254e4bd",
+            "quote": "Professor Gos Micklem Professor of Computational and Molecular Biology",
+            "observed": "20261115231053"
+          }
+        ],
+        "why_home_department": "The official department faculty profile supplies this appointment. A mathematical centre or another hosting directory is not substituted for the named department."
+      },
+      "root_co_patch": {
+        "home_department": "Genetics",
+        "also_home_departments": [
+          "Applied Mathematics and Theoretical Physics"
+        ],
+        "home_selection_basis": "first_listed_site",
+        "primary_stated": false,
+        "primary_unresolved": [],
+        "home_department_evidence": [
+          {
+            "url": "https://www.micklemlab.org/",
+            "sha256": "8ff6f96fe92548ce7ac9d573bca9236d47653cd71b517eb96b3c997aa294dec9",
+            "quote": "University of Cambridge (Professor of Computational & Molecular Biology) Department of Genetics Department of Applied Mathematics & Theoretical Physics (DAMTP)",
+            "observed": "2026-11-23T21:26:22",
+            "kind": "faculty_owned_site",
+            "subject_name": "Gos Micklem",
+            "ordered_departments": [
+              "Genetics",
+              "Applied Mathematics and Theoretical Physics"
+            ],
+            "source_order_scope": "Named subject’s own professor/appointment description; order inside that statement, not global directory/navigation order."
+          },
+          {
+            "url": "https://www.gen.cam.ac.uk/people/gos-micklem",
+            "sha256": "05d44eb3efac7b5597c117c4119a8d0cc3a2a18d026342849c82e6716254e4bd",
+            "quote": "Professor Gos Micklem Professor of Computational and Molecular Biology",
+            "observed": "2026-11-15T23:10:53"
+          }
+        ],
+        "why_home_department": "Named owned lab/professor heading explicitly lists Cambridge Genetics then DAMTP under his professorship; the official named Genetics faculty profile confirms subject identity and appointment. R-HOME-02 retains Genetics as the first-listed-site reporting home and R-HOME-01 preserves DAMTP as an additional academic affiliation. The following Cambridge Centre for Data-Driven Discovery is a collective and the visiting DBCLS Japan role is external; neither becomes a Cambridge home. This is a reporting allocation, not an exclusive formal-primary claim.",
+        "home_reviewed_by": "codex-cambridge-stage3-stage5-1129",
+        "home_reviewed_on": "2026-11-29"
+      },
+      "original_sources_rehashed": true,
+      "expected_native": {
+        "home_department": "Genetics",
+        "also": [
+          "Applied Mathematics and Theoretical Physics"
+        ],
+        "home_basis": "first_listed_site",
+        "status": "accepted"
+      }
+    }
+  ],
+  "application_requirements": [
+    "Preserve complete previous native home and CO home fields.",
+    "Apply both changes as one source class; keep actual failedC3verdicts.",
+    "Run ordinary homes producer and native build as needed before final gate.",
+    "Independently recheck actual changed rows/fingerprints; no new appointment/identity/paper admission inference."
+  ]
+}

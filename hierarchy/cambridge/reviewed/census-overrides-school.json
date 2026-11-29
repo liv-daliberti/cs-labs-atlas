@@ -246,13 +246,46 @@
   "home_department": "Genetics",
   "home_department_evidence": [
    {
+    "url": "https://www.micklemlab.org/",
+    "sha256": "8ff6f96fe92548ce7ac9d573bca9236d47653cd71b517eb96b3c997aa294dec9",
+    "quote": "University of Cambridge (Professor of Computational & Molecular Biology) Department of Genetics Department of Applied Mathematics & Theoretical Physics (DAMTP)",
+    "observed": "2026-11-23T21:26:22",
+    "kind": "faculty_owned_site",
+    "subject_name": "Gos Micklem",
+    "ordered_departments": [
+     "Genetics",
+     "Applied Mathematics and Theoretical Physics"
+    ],
+    "source_order_scope": "Named subject’s own professor/appointment description; order inside that statement, not global directory/navigation order."
+   },
+   {
     "url": "https://www.gen.cam.ac.uk/people/gos-micklem",
     "sha256": "05d44eb3efac7b5597c117c4119a8d0cc3a2a18d026342849c82e6716254e4bd",
     "quote": "Professor Gos Micklem Professor of Computational and Molecular Biology",
-    "observed": "20261115231053"
+    "observed": "2026-11-15T23:10:53"
    }
   ],
-  "why_home_department": "The official department faculty profile supplies this appointment. A mathematical centre or another hosting directory is not substituted for the named department."
+  "why_home_department": "Named owned lab/professor heading explicitly lists Cambridge Genetics then DAMTP under his professorship; the official named Genetics faculty profile confirms subject identity and appointment. R-HOME-02 retains Genetics as the first-listed-site reporting home and R-HOME-01 preserves DAMTP as an additional academic affiliation. The following Cambridge Centre for Data-Driven Discovery is a collective and the visiting DBCLS Japan role is external; neither becomes a Cambridge home. This is a reporting allocation, not an exclusive formal-primary claim.",
+  "before_secondary_home_class_repair": {
+   "home_department": "Genetics",
+   "home_department_evidence": [
+    {
+     "url": "https://www.gen.cam.ac.uk/people/gos-micklem",
+     "sha256": "05d44eb3efac7b5597c117c4119a8d0cc3a2a18d026342849c82e6716254e4bd",
+     "quote": "Professor Gos Micklem Professor of Computational and Molecular Biology",
+     "observed": "20261115231053"
+    }
+   ],
+   "why_home_department": "The official department faculty profile supplies this appointment. A mathematical centre or another hosting directory is not substituted for the named department."
+  },
+  "also_home_departments": [
+   "Applied Mathematics and Theoretical Physics"
+  ],
+  "home_selection_basis": "first_listed_site",
+  "primary_stated": false,
+  "primary_unresolved": [],
+  "home_reviewed_by": "codex-cambridge-stage3-stage5-1129",
+  "home_reviewed_on": "2026-11-29"
  },
  "Lucy J. Colwell": {
   "home_department": "Chemistry",
@@ -475,7 +508,28 @@
     "note": "The start is the explicitly defined year of entry into this office, not the first roster observation. The open interval is confirmed only through this historical document cutoff; no retirement date or later continuity is inferred."
    }
   ],
-  "why_periods": "Official University Officers tables explicitly define the date before the name as the year of entry into the stated office. Those entry dates and the source-stated historical data cutoffs bound these intervals. No interval is inferred from listing years, no actual departure date is invented, and no period extends to the 2026 retrieval date. Later unobserved appointment history remains open."
+  "why_periods": "Official University Officers tables explicitly define the date before the name as the year of entry into the stated office. Those entry dates and the source-stated historical data cutoffs bound these intervals. No interval is inferred from listing years, no actual departure date is invented, and no period extends to the 2026 retrieval date. Later unobserved appointment history remains open.",
+  "before_reviewed_document_class_repair": [],
+  "not_papers": [
+   {
+    "doi": "10.1061/(asce)cp.1943-5487.0000598",
+    "oa": "https://openalex.org/W2314550153",
+    "why": "The original publisher-deposited Crossref citation explicitly titles this exact ASCE record Errata for the earlier image-mosaicing article and names its authors. Exclude this exact erratum under R-PAP-17/18; this is affirmative document-genre evidence rather than a DOI-only inference.",
+    "evidence": [
+     {
+      "url": "https://api.crossref.org/works/10.1061/%28asce%29cp.1943-5487.0000598",
+      "sha256": "e9ee2c4592c95bb3b8f41e8fd27d69f6c3f4d91bbb3605e7f7dcee48ffb1125c",
+      "quote": "Errata for “Distortion-Free Image Mosaicing for Tunnel Inspection Based on Robust Cylindrical Surface Estimation through Structure from Motion” by Krisada Chaiyasarn, Tae-Kyun Kim, Fabio Viola, Roberto Cipolla, and Kenichi Soga",
+      "source_file": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/new-identity-review/nonresearch-class-prep/publisher-deposited-originals/e9ee2c4592c95bb3b8f41e8fd27d69f6c3f4d91bbb3605e7f7dcee48ffb1125c.json",
+      "kind": "original_primary_publisher_deposited_title_and_genre",
+      "publisher": "American Society of Civil Engineers (ASCE)"
+     }
+    ],
+    "reviewed": "2026-11-29",
+    "reviewed_by": "codex-cambridge-stage3-stage5-1129",
+    "source_prepared_by": "codex-cambridge-identity-copies-review-1129"
+   }
+  ]
  },
  "Graham M. Treece": {
   "periods": [
@@ -1175,7 +1229,28 @@
     "note": "Explicit office-entry year from the column definition; historical asof is the source cutoff. No actual departure or continuity after the cutoff is inferred."
    }
   ],
-  "why_periods": "The source explicitly defines the preceding year as entry into this office. The latest active office observation bounds confirmation at the historical document cutoff. No interval starts at a roster observation or extends to retrieval. Later appointment boundaries remain open."
+  "why_periods": "The source explicitly defines the preceding year as entry into this office. The latest active office observation bounds confirmation at the historical document cutoff. No interval starts at a roster observation or extends to retrieval. Later appointment boundaries remain open.",
+  "before_reviewed_document_class_repair": [],
+  "not_papers": [
+   {
+    "doi": "10.1038/micronano.2016.46",
+    "oa": "https://openalex.org/W2502589354",
+    "why": "The original publisher PDF labels this journal anniversary item EDITORIAL and names White as Executive Editor-in-Chief. It reports journal and editorial-board statistics and thanks readers and reviewers. Exclude this exact work as editorial paratext under R-PAP-18/39.",
+    "evidence": [
+     {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6444716.1/PMC6444716.1.pdf",
+      "sha256": "61b34b2e0c7891746253ef90c6b092f66e5b110617199b017c621167304c2a02",
+      "quote": "EDITORIAL",
+      "source_file": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/cambridge-overlay/school-data/cambridge/store/objects/61b34b2e0c7891746253ef90c6b092f66e5b110617199b017c621167304c2a02.pdf",
+      "kind": "original_primary_document_genre_read",
+      "title": "One-year anniversary: The progress of Microsystems & Nanoengineering"
+     }
+    ],
+    "reviewed": "2026-11-29",
+    "reviewed_by": "codex-cambridge-stage3-stage5-1129",
+    "source_prepared_by": "codex-cambridge-identity-copies-review-1129"
+   }
+  ]
  },
  "Imre Leader": {
   "periods": [
@@ -3504,7 +3579,28 @@
    ]
   },
   "chronology_reviewed_by": "codex-cambridge-stage3-stage5-1129",
-  "chronology_reviewed_on": "2026-11-29"
+  "chronology_reviewed_on": "2026-11-29",
+  "before_reviewed_document_class_repair": [],
+  "not_papers": [
+   {
+    "doi": "10.1111/bjet.12731",
+    "oa": "https://openalex.org/W2914202533",
+    "why": "The complete BJET anniversary manuscript is written by the journal editors, opens by introducing the fiftieth-anniversary volume, and explicitly calls itself an editorial. Exclude this exact issue editorial under R-PAP-39.",
+    "evidence": [
+     {
+      "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/8d02a261-a842-4445-89c3-9735f5c6442d/content",
+      "sha256": "5008127eea3ceac72d8952331e4a6fd5c9282fbe5b210077e8a2c3313a307a80",
+      "quote": "The Editors are thrilled to introduce the 50th Anniversary volume",
+      "source_file": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/new-identity-review/copy-fetch-resume/cambridge/objects/5008127eea3ceac72d8952331e4a6fd5c9282fbe5b210077e8a2c3313a307a80.pdf",
+      "kind": "original_primary_document_genre_read",
+      "title": "BJET Editorial for the 50th Anniversary Volume in 2019: Looking back, reaching forward"
+     }
+    ],
+    "reviewed": "2026-11-29",
+    "reviewed_by": "codex-cambridge-stage3-stage5-1129",
+    "source_prepared_by": "codex-cambridge-identity-copies-review-1129"
+   }
+  ]
  },
  "Nicholas H. Brown": {
   "before_cambridge_stage3_home_repair": {},
@@ -3917,7 +4013,36 @@
    ]
   },
   "chronology_reviewed_by": "codex-cambridge-stage3-stage5-1129",
-  "chronology_reviewed_on": "2026-11-29"
+  "chronology_reviewed_on": "2026-11-29",
+  "before_reviewed_document_class_repair": [],
+  "not_papers": [
+   {
+    "doi": "10.1016/j.compchemeng.2018.03.028",
+    "oa": "https://openalex.org/W4240021221",
+    "why": "The complete author manuscript is explicitly an erratum correcting an earlier article. Its DOI is the same as official DBLP record journals/cce/AdloorIWV18. Exclude this exact document under R-PAP-17/18. Its positively named own-ORCID evidence remains valid for identity and does not admit it as research.",
+    "evidence": [
+     {
+      "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/c4c86afd-1996-4205-b64d-da90c34d7b96/content",
+      "sha256": "d06fa10d0c68683f04062c7aedc122e643f2f4ca694d41f86188b1bb03b9331b",
+      "quote": "Errata to the article by Al Ismaili et al.",
+      "source_file": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/new-identity-review/copy-fetch-resume/cambridge/objects/d06fa10d0c68683f04062c7aedc122e643f2f4ca694d41f86188b1bb03b9331b.pdf",
+      "kind": "original_primary_document_genre_read",
+      "title": "Errata: Heat exchanger network cleaning scheduling: From optimal control to mixed-integer decision making"
+     },
+     {
+      "url": "https://dblp.org/pid/37/4291",
+      "sha256": "fdc1d35513cf3de6ccd0c41befc7b766fa94e683ff9c3bf1fd6910fbb3998644",
+      "quote": "Errata: Heat exchanger network cleaning scheduling: From optimal control to mixed-integer decision making.",
+      "source_file": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/identity-prep/original-dblp-records/fdc1d35513cf3de6ccd0c41befc7b766fa94e683ff9c3bf1fd6910fbb3998644.txt",
+      "original_record_key": "journals/cce/AdloorIWV18",
+      "note": "SameexactDOIandownORCIDidentifierproofkept; thisdoesnotadmittheresearchdocument."
+     }
+    ],
+    "reviewed": "2026-11-29",
+    "reviewed_by": "codex-cambridge-stage3-stage5-1129",
+    "source_prepared_by": "codex-cambridge-identity-copies-review-1129"
+   }
+  ]
  },
  "Dominic A. Orchard": {
   "before_cambridge_stage3_home_repair": {},
@@ -4145,5 +4270,62 @@
   "home_selection_basis": "first_listed_site",
   "home_reviewed_by": "codex-cambridge-stage3-stage5-1129",
   "home_reviewed_on": "2026-11-29"
+ },
+ "Guy Emerson": {
+  "before_secondary_home_class_repair": {},
+  "home_department": "Computer Science and Technology",
+  "also_home_departments": [
+   "Modern and Medieval Languages and Linguistics"
+  ],
+  "home_selection_basis": "first_listed_site",
+  "primary_stated": false,
+  "primary_unresolved": [],
+  "home_department_evidence": [
+   {
+    "url": "https://www.languagesciences.cam.ac.uk/people/guy-emerson",
+    "sha256": "f910c97109a7dead6e85485f0f9f1d648738790b5b614267b77f6507c1f6f999",
+    "quote": "I pursue research as an Assistant Research Professor at the Department of Computer Science & Technology, I pursue teaching both as an Assistant Professor at the Department of Theoretical and Applied Linguistics and as a College Lecturer at Gonville & Caius College",
+    "observed": "2026-11-29T21:21:07+00:00",
+    "kind": "faculty_owned_site",
+    "subject_name": "Guy Emerson",
+    "ordered_departments": [
+     "Computer Science and Technology",
+     "Modern and Medieval Languages and Linguistics"
+    ],
+    "source_order_scope": "Named subject’s own professor/appointment description; order inside that statement, not global directory/navigation order."
+   },
+   {
+    "url": "https://www.cst.cam.ac.uk/people/gete2",
+    "sha256": "3e62048f4f9cf711480b732e395e63344efa005f64502fb94b9b891df2c947fa",
+    "quote": "Guy Emerson Assistant Research Professor Assistant Professor in NLP (Dept. Theoretical & Applied Linguistics)",
+    "observed": "2026-11-15T21:54:12"
+   }
+  ],
+  "why_home_department": "Named first-person official profile explicitly lists the CST research appointment first and the Theoretical and Applied Linguistics teaching appointment second, with no stated primary. R-HOME-02 permits CST as first-listed-site reporting home and R-HOME-01 retains MMLL as the other departmental appointment. Neither a research/teaching role distinction nor a college or Cambridge Language Sciences centre role establishes a formal primary. This does not change eligibility or appointment periods.",
+  "home_reviewed_by": "codex-cambridge-stage3-stage5-1129",
+  "home_reviewed_on": "2026-11-29"
+ },
+ "Jon Crowcroft": {
+  "before_reviewed_document_class_repair": [],
+  "not_papers": [
+   {
+    "doi": "10.1017/dap.2026.10093",
+    "oa": "https://openalex.org/W7213344053",
+    "why": "The original Data & Policy PDF labels this item EDITORIAL, and its Policy Significance Statement calls it an editorial. The named editors discuss the journal and peer-review process. Exclude this exact editorial under R-PAP-18/39; the title word alone is not the evidence.",
+    "evidence": [
+     {
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B6F003950FDE4CA8D1B9E1701826F35F/S2632324926100935a.pdf/div-class-title-the-peer-review-crisis-and-the-future-of-scholarly-publishing-notes-from-the-editorial-frontline-div.pdf",
+      "sha256": "0c80e14478099fe01ae149724f9043dd153eef243301de5fdb83f41622efc03e",
+      "quote": "This editorial reflects on how we arrived here",
+      "source_file": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/cambridge-overlay/school-data/cambridge/store/objects/0c80e14478099fe01ae149724f9043dd153eef243301de5fdb83f41622efc03e.pdf",
+      "kind": "original_primary_document_genre_read",
+      "title": "The peer review crisis and the future of scholarly publishing: notes from the editorial frontline"
+     }
+    ],
+    "reviewed": "2026-11-29",
+    "reviewed_by": "codex-cambridge-stage3-stage5-1129",
+    "source_prepared_by": "codex-cambridge-identity-copies-review-1129"
+   }
+  ]
  }
 }

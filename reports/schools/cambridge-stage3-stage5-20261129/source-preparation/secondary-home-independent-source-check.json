@@ -1,0 +1,99 @@
+{
+  "at": "2026-11-29T23:04:36.053368+00:00",
+  "reviewer": "codex-cambridge-copy-helper-home-1129",
+  "source_preparer": "codex-cambridge-homes-final-review-1129",
+  "review_scope": "Independent source/application review only; generated C4 rows require separate verification before marking original failures fixed",
+  "verdict": "pass",
+  "proposal_sha256": "9e3eb002fc9a6055bdea0444451fd1b81c7e4f5b3face55ebed476b7ca6080e7",
+  "applied_co_sha256": "2042919716fe956aae445168182a92a122fdad57012f25aaefe0daf1cf3aab01",
+  "branch_private_bytes_identical": true,
+  "cases": [
+    {
+      "pi": "Guy Emerson",
+      "verdict": "pass",
+      "applied_all_fields_exact": true,
+      "source_proofs": [
+        {
+          "url": "https://www.languagesciences.cam.ac.uk/people/guy-emerson",
+          "sha256": "f910c97109a7dead6e85485f0f9f1d648738790b5b614267b77f6507c1f6f999",
+          "quote": "I pursue research as an Assistant Research Professor at the Department of Computer Science & Technology, I pursue teaching both as an Assistant Professor at the Department of Theoretical and Applied Linguistics and as a College Lecturer at Gonville & Caius College",
+          "original_rehashed": true,
+          "exact_url": true
+        },
+        {
+          "url": "https://www.cst.cam.ac.uk/people/gete2",
+          "sha256": "3e62048f4f9cf711480b732e395e63344efa005f64502fb94b9b891df2c947fa",
+          "quote": "Guy Emerson Assistant Research Professor Assistant Professor in NLP (Dept. Theoretical & Applied Linguistics)",
+          "original_rehashed": true,
+          "exact_url": true
+        }
+      ],
+      "ordered_departments": [
+        "Computer Science and Technology",
+        "Modern and Medieval Languages and Linguistics"
+      ],
+      "expected_native": {
+        "home_department": "Computer Science and Technology",
+        "also": [
+          "Modern and Medieval Languages and Linguistics"
+        ],
+        "home_basis": "first_listed_site",
+        "status": "accepted"
+      },
+      "prior_history_keys": [
+        "before_secondary_home_class_repair"
+      ],
+      "semantic_review": "Named subject own appointment/professor statement supplies actual department order under R-HOME-02; all academic departments retained. College, collective centre and external visiting unit excluded; no formally stated primary or appointment/identity/paper admission inferred."
+    },
+    {
+      "pi": "Gos Micklem",
+      "verdict": "pass",
+      "applied_all_fields_exact": true,
+      "source_proofs": [
+        {
+          "url": "https://www.micklemlab.org/",
+          "sha256": "8ff6f96fe92548ce7ac9d573bca9236d47653cd71b517eb96b3c997aa294dec9",
+          "quote": "University of Cambridge (Professor of Computational & Molecular Biology) Department of Genetics Department of Applied Mathematics & Theoretical Physics (DAMTP)",
+          "original_rehashed": true,
+          "exact_url": true
+        },
+        {
+          "url": "https://www.gen.cam.ac.uk/people/gos-micklem",
+          "sha256": "05d44eb3efac7b5597c117c4119a8d0cc3a2a18d026342849c82e6716254e4bd",
+          "quote": "Professor Gos Micklem Professor of Computational and Molecular Biology",
+          "original_rehashed": true,
+          "exact_url": true
+        }
+      ],
+      "ordered_departments": [
+        "Genetics",
+        "Applied Mathematics and Theoretical Physics"
+      ],
+      "expected_native": {
+        "home_department": "Genetics",
+        "also": [
+          "Applied Mathematics and Theoretical Physics"
+        ],
+        "home_basis": "first_listed_site",
+        "status": "accepted"
+      },
+      "prior_history_keys": [
+        "before_secondary_home_class_repair"
+      ],
+      "semantic_review": "Named subject own appointment/professor statement supplies actual department order under R-HOME-02; all academic departments retained. College, collective centre and external visiting unit excluded; no formally stated primary or appointment/identity/paper admission inferred."
+    }
+  ],
+  "original_failed_c3_audit": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/cambridge-stage3-stage5-1129/reports/schools/cambridge-stage3-stage5-20261129/audit-history/candidate-03/audit-homes-before-repair.json",
+    "sha256": "eb89194f0903e9d3857aebaa7a555e55570d5ddc313b29555d4f4a837471ce39",
+    "verdicts": 50,
+    "failed_names": [
+      "Gos Micklem",
+      "Guy Emerson"
+    ],
+    "failures_preserved": true
+  },
+  "scientific_edits": false,
+  "generated_native_verified": false,
+  "formal_verdicts_changed": false
+}
