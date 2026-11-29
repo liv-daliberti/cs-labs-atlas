@@ -510,6 +510,20 @@ def ai_dir(school, model):
     return school_dir(school, 'ai') / 'embeddings' / model if data_layout() == 'school' else EMBEDDINGS / model / school
 
 
+def _effective_root(root, layout=None):
+    """None when `root` is this code root and the placement is 'school': there the per-school files live under SCHOOLS_TREE (or an overlay's
+    school-data/), not under <CODE>/schools/<school>/, which holds only the charters. The builder passes root=HERE (= CODE) to many reads; after
+    the 2026-11-26 cutover every such read named <CODE>/schools/<k>/... and the build preflight refused every school on main (2026-11-29).
+    Any other root (a test fixture, a trial copy) keeps its meaning unchanged."""
+    if root is None or (layout or data_layout()) != 'school':
+        return root
+    try:
+        same = os.path.realpath(root) == os.path.realpath(CODE)
+    except (TypeError, ValueError):
+        return root
+    return None if same else root
+
+
 def data(name, school=None, root=None, layout=None):
     """The path of a data file by its DATA_FILES name: data('pis.json', 'mit') -> <CODE>/hierarchy/mit/pis.json today.
     root replaces CODE (tests and trial builds on a copy); without it each top directory follows its slot (HIERARCHY,
@@ -523,6 +537,7 @@ def data(name, school=None, root=None, layout=None):
     if '{school}' in rel and not school:
         raise ValueError(f'{name} is per school')
     rel = rel.format(school=school)
+    root = _effective_root(root, lay)
     if root is not None:
         return Path(root) / rel
     top, _, rest = rel.partition('/')  # without a root, each top directory follows its own slot (CS_ATLAS_HIERARCHY, ...)
@@ -543,6 +558,7 @@ def data_w(name, school=None, root=None, layout=None):
     """data(), for a file about to be written: its directory is created first (the split layout has directories the flat one
     does not). In an overlay code root a 'work' file is the overlay's own copy (its work/ is a real directory, never main's): the first
     write seeds it from main's file when main has one, so a resumable work file (dblp-recover.sqlite) continues and main stays untouched."""
+    root = _effective_root(root, layout)   # root=CODE in the school placement is the live tree: the overlay guards below apply to it too
     p = data(name, school, root=root, layout=layout)
     p.parent.mkdir(parents=True, exist_ok=True)
     if root is None and p.is_symlink() and overlay_main() is not None:   # guard (2026-11-10, HKUST incident): a file that is itself a symlink out of an overlay is main's; writing it would overwrite main
@@ -584,6 +600,7 @@ def school_part(school, part, root=None, layout=None):
     else:
         rel = _PART_REL[part]
     rel = rel.format(school=school)
+    root = _effective_root(root, lay)
     if root is not None:
         return Path(root) / rel
     top, _, rest = rel.partition('/')
