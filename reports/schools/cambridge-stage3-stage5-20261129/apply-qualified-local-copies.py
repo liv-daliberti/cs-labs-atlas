@@ -8,10 +8,12 @@ import os
 from pathlib import Path
 import runpy
 import sqlite3
+import tempfile
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('proposal', type=Path)
 parser.add_argument('--sha256', required=True)
+parser.add_argument('--collector-identity', action='store_true', help='Use the unchanged collector identity rule for a physically reviewed title variant when the older literal-title local importer holds it')
 a = parser.parse_args()
 assert hashlib.sha256(a.proposal.read_bytes()).hexdigest() == a.sha256
 proposal = json.loads(a.proposal.read_text())
@@ -47,7 +49,18 @@ with sqlite3.connect((P.store('cambridge') / 'catalog.sqlite').resolve().as_uri(
         decision = rule['judge'](p1, native['title'], first, native.get('doi'), '', None,
                                  p12=front, author_authoritative=True)
         assert decision[0] in ('pass_title', 'pass_arxiv'), (item['work_id'], decision)
-        pages, identity, size = reuse['check']('cambridge', row, src, sha)
+        legacy_error = None
+        try:
+            pages, identity, size = reuse['check']('cambridge', row, src, sha)
+        except ValueError as exc:
+            assert a.collector_identity and str(exc) == 'identity not positive: provider_link_only_review_pending'
+            import collect_princeton_fulltext as collector
+            with tempfile.TemporaryDirectory() as directory:
+                pages = collector.validate_pdf(src.read_bytes(), Path(directory) / 'copy.pdf')
+            assert F.CQ.file_quality(src, 'pdf')['ok']
+            identity = rule['TAGS'][decision[0]]
+            size = src.stat().st_size
+            legacy_error = str(exc)
         relative = 'objects/' + sha + '.pdf'
         destination = P.store('cambridge') / relative
         placed = reuse['place'](src, destination, sha)
@@ -55,7 +68,7 @@ with sqlite3.connect((P.store('cambridge') / 'catalog.sqlite').resolve().as_uri(
             rule='reviewed_exact_native_title_byline_and_complete_edition', placed=placed,
             pages=pages, identity=identity, bytes=size, file_path=relative,
             detail=dict(proposal=str(a.proposal), proposal_sha256=a.sha256, native=native,
-                        first_author_rule=decision, physical_review=item['physical_review'])))
+                        first_author_rule=decision, legacy_local_importer_error=legacy_error, physical_review=item['physical_review'])))
 stamp = 'cambridge-' + datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S')
 count = reuse['write_school']('cambridge', accepted, stamp, False)
 output.write_text(json.dumps(dict(imported=count, already_local=skipped, proposal_sha256=a.sha256,
