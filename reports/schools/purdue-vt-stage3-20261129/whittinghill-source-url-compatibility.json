@@ -1,0 +1,30 @@
+{
+  "at": "2026-11-29T19:20:43.345380+00:00",
+  "change": "Rebind two current provenance references from byte-identical robots endpoint capture to exact homepage target capture.",
+  "changes": [
+    {
+      "before": "http://www.gamesinnovation.org/robots.txt",
+      "after": "http://www.gamesinnovation.org/",
+      "sha256": "bcafe3f6990dcddb5ed3c9526546d2d2361b8198fdd4a52bc092c28905878d2e"
+    },
+    {
+      "before": "http://www.gamesinnovation.org/robots.txt",
+      "after": "http://www.gamesinnovation.org/",
+      "sha256": "bcafe3f6990dcddb5ed3c9526546d2d2361b8198fdd4a52bc092c28905878d2e"
+    }
+  ],
+  "exact_target_receipts": [
+    {
+      "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+      "url": "http://www.gamesinnovation.org/",
+      "fetched_at": "2026-11-18T01:08:42+00:00",
+      "sha256": "bcafe3f6990dcddb5ed3c9526546d2d2361b8198fdd4a52bc092c28905878d2e",
+      "status": 200
+    }
+  ],
+  "register_sha256_before": "3dd6a78b4c7319e588e6cdee0bcc0ea3569320aa6b4926f35ca70552273cefae",
+  "register_sha256_after": "70c89eb6d198475c5a0516319fffb10a0a16719e91f8bc6cf87c9a2c33ea244a",
+  "home_and_website_population_fingerprints_unchanged": true,
+  "native_outputs_unchanged": true,
+  "note": "Native generator provenance retained unchanged. This corrects two source-reference URLs only, not the source bytes, source interpretation, selected site, home, paper inventory, or scored populations."
+}
