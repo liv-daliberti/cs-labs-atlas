@@ -1,0 +1,50 @@
+{
+  "rule": "R-HIER-05",
+  "exact_candidate": "https://openalex.org/A5024537982",
+  "original_raw_sha_verified": true,
+  "native_negative_source_identity_and_quote_replay_passed": true,
+  "current_Maryland_role_not_used_as_Michigan_role": true,
+  "source": {
+    "name": "Irene Pasquetto",
+    "unit": "UMSI",
+    "url": "https://irenepasquetto.github.io/",
+    "sha256": "622d5712807f53654a97a99926691ab5be2b78b424a5f8570ff0caafe6bc7b03",
+    "observed": "20261129",
+    "quote": "Previously, I was an Assistant Professor at the University of Michigan School of Information, where I taught ethics of information technologies and digital curation.",
+    "ladder": true,
+    "scope_evidence": {
+      "url": "https://irenepasquetto.github.io/",
+      "sha256": "622d5712807f53654a97a99926691ab5be2b78b424a5f8570ff0caafe6bc7b03",
+      "observed": "20261129",
+      "quote": "I research contemporary knowledge production practices, with a focus on how digital technologies shape and mediate them. My most recent research work centers on knowledge production in the context of open science and public participation in science."
+    },
+    "reviewed_by": "codex-michigan-stage2-20261129",
+    "reviewed_on": "2026-11-29",
+    "candidate_review": {
+      "decision": "excluded_scope",
+      "rule": "R-HIER-05",
+      "source": "openalex_rule",
+      "ids": [
+        "https://openalex.org/A5024537982"
+      ],
+      "why": "Existing owner rule R-HIER-05 excludes social scientists whose research object is digital society, ethics or information policy rather than computing methods, even when the venue proxy passes. The exact author describes information/communication scholarship, knowledge-production practices, digital-technology mediation, open-science practices and public participation. Her visually checked original CV further describes misinformation/ethics and ethnographic research. This is a source-bound scope disposition, not a faculty absence or missing-paper decision. No current Michigan title or appointment year is inferred from her current Maryland position or undated historical Michigan role.",
+      "identity_note": "Exact own full-name Irene V. Pasquetto and historical Michigan School of Information role; native candidate aliases Irene V. Pasquetto and scientific-data/ethics bibliography agree. No same-named competing school identity.",
+      "identity_evidence": [
+        {
+          "url": "https://irenepasquetto.github.io/",
+          "sha256": "622d5712807f53654a97a99926691ab5be2b78b424a5f8570ff0caafe6bc7b03",
+          "observed": "20261129",
+          "quote": "Irene V. Pasquetto"
+        }
+      ]
+    }
+  },
+  "counts": {
+    "accepted": 217,
+    "faculty_not_computing": 43,
+    "too_few_school_works": 5,
+    "excluded_unresolved": 440,
+    "census_alias": 5,
+    "excluded_scope": 1
+  }
+}

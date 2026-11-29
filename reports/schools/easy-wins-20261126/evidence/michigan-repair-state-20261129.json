@@ -1,0 +1,132 @@
+{
+  "at_utc": "2026-11-29T19:04:29.718321+00:00",
+  "worker_commit": "30d58f90ac1a477ea08a42d1d6dc343eea0613b3",
+  "decisions": 711,
+  "counts": {
+    "accepted": 216,
+    "faculty_not_computing": 43,
+    "too_few_school_works": 5,
+    "excluded_unresolved": 440,
+    "census_alias": 6,
+    "excluded_scope": 1
+  },
+  "native_preflight": {
+    "decisions": 711,
+    "counts": {
+      "accepted": 216,
+      "faculty_not_computing": 43,
+      "too_few_school_works": 5,
+      "excluded_unresolved": 440,
+      "census_alias": 6,
+      "excluded_scope": 1
+    },
+    "coverage_unexplained": 0,
+    "non_audit_gate2_findings": [],
+    "gate2_audit_findings": [
+      "excluded_unresolved audit stale: 440 rows added/changed and 14 rows removed since the draw (Abhayendra Singh...); redraw and re-review"
+    ],
+    "canonical_core_and_package_unchanged": true,
+    "prior154additions_preserved": true,
+    "new_addition_records": 16,
+    "new_physical_PI_additions": 15,
+    "existing_core_PI_supplement_records": 1,
+    "new_author_anchors": 0,
+    "new_paper_or_student_claims": 0,
+    "independent_audit_started": false
+  },
+  "native_basis_and_physical_identity_check": {
+    "source_checked_nonladder_basis_names": [
+      "jinseok kim",
+      "stephanie d teasley"
+    ],
+    "prospective_PIs": 381,
+    "existing_built_physical_PIs_preserved": 297,
+    "prior_NERS_census_name": "Y Z",
+    "prior_NERS_built_display_name": "Yang Zhang",
+    "no_duplicate_names": true,
+    "DCMB_and_NERS_distinct": true,
+    "canonical_decisions_unchanged": true,
+    "review_not_drawn": true
+  },
+  "full_native_census_merge": {
+    "groups": 381,
+    "merges": [],
+    "counts": {}
+  },
+  "long_nguyen_reconciliation": {
+    "source_id": "https://dblp.org/pid/91/5150",
+    "publication_name": "XuanLong Nguyen",
+    "existing_census_name": "Long Nguyen",
+    "existing_collection_person_id": "michigan_fac_long-nguyen",
+    "existing_built_PI": true,
+    "source": {
+      "url": "https://web.archive.org/web/20260811111925id_/https://dept.stat.lsa.umich.edu/~xuanlong/",
+      "sha256": "0df0f053628ee5938f811cc5042e98f032a6c95af2db4c6aee601c99680496c9",
+      "quote": "Long Nguyen Professor of Statistics, Department of Statistics, University of Michigan",
+      "unit": "STATS",
+      "observed": "20260811111925",
+      "supported_role_year": 2026,
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/michigan-stage2-1129/audit-inputs/retained-native-originals.sqlite",
+      "source_table": "captures",
+      "source_receipt_at": "2026-10-29T16:15:50",
+      "raw_sha256_verified": true,
+      "source_kind": "original_primary_role",
+      "appointment_rank": "ladder",
+      "ladder": true,
+      "formal_role_context_quote": "My Vietnamese name is Nguyễn Xuân Long. Therefore, \"XuanLong Nguyen\" is used in my English publications. Furthermore, the first name is Long for short."
+    },
+    "new_PI_admissions_in_second_repair": 15,
+    "same_physical_PI_reconciliations_in_second_repair": 1,
+    "prospective_PIs": 381,
+    "additional_PIs_relative_to_built297": 84,
+    "census_addition_records": 170,
+    "addition_records_supplementing_core": 1,
+    "review_not_started": true
+  },
+  "second_repair_new_physical_PIs": 15,
+  "second_repair_same_PI_alias_reconciliations": 1,
+  "second_repair_scope_exclusions": 1,
+  "known_failure_current_decisions": {
+    "Jinseok Kim": "accepted",
+    "Yixin Wang": "accepted",
+    "Yongqun He": "accepted",
+    "Erika Benavides": "excluded_unresolved"
+  },
+  "latest_original_audit": {
+    "passes": 46,
+    "failures": 4,
+    "all_original_failure_fixed_flags_false": true
+  },
+  "fresh_draw_or_later_review_started": false,
+  "remaining_known_issue": "Erika Benavides original named research-supervision source bytes unavailable after origin challenge and empty exact archive queries. Clinical appointment is retained; no PhD/stronger rank/fake original hash inferred.",
+  "native_gate2": {
+    "stage": 2,
+    "gate": "fail",
+    "open": 1,
+    "items": [
+      "excluded_unresolved audit stale: 440 rows added/changed and 14 rows removed since the draw (Abhayendra Singh...); redraw and re-review"
+    ],
+    "waiver": null,
+    "waived_items": [],
+    "unwaived_items": [
+      "excluded_unresolved audit stale: 440 rows added/changed and 14 rows removed since the draw (Abhayendra Singh...); redraw and re-review"
+    ],
+    "candidates": 711,
+    "accepted": 216,
+    "faculty_not_computing": 43,
+    "too_few_school_works": 5,
+    "excluded_unresolved": 440,
+    "census_alias": 6,
+    "excluded_scope": 1,
+    "excluded_unresolved_by_reason": {
+      "no_source_covers_window": 406,
+      "research_pi_basis_unresolved": 10,
+      "identity_collision": 24
+    },
+    "audit_sample": 50,
+    "audit_failed": 4,
+    "audit_seed": "f119281a89c0"
+  },
+  "no_new_author_anchors_or_paper_or_student_claims": true,
+  "no_public_hosting_or_push": true
+}

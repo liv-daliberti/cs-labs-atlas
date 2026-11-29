@@ -1,6 +1,6 @@
 # All-school progress refresh
 
-Measured 2026-11-29T15:28:16.118732+00:00 through 2026-11-29T10:39:45.487928-05:00. Code: `ad02eb79c51c34a2d8a1c9b07eb15f8ee1ce70c8`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261127T035227Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json.
+Partial update 2026-11-29T14:01:56.634678-05:00. Newly measured: Michigan. Other rows retain their earlier individual measurement times and source snapshots. Updated-row code: `30d58f90ac1a477ea08a42d1d6dc343eea0613b3`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261127T035227Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json.
 
 | # | School | Score | PIs | PIs w/ students | PIs w/ papers | Lab homes & websites (PIs done) | Copies | Live | Gates passed | Gates failing (open items) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19,9 +19,9 @@ Measured 2026-11-29T15:28:16.118732+00:00 through 2026-11-29T10:39:45.487928-05:
 | 13 | HKUST | 82.9 | 137 | 76.6% | 99.3% | 100% (137/137) | 60% | ✅ | 0–5, 8 | 6 (2), 7 (1), 9 (8) |
 | 14 | Georgia Tech | 81.7 | 456 | 88.8% | 97.6% | 91% (418/459) | 53% | ✅ | 0–2, 4–5, 8 | 3 (47), 6 (4), 7 (2), 9 (3) |
 | 15 | Tsinghua | 81.0 | 371 | 93.0% | 97.3% | 96% (357/371) | 44% | ✅ | 0–2, 4, 8 | 3 (17), 5 (23), 6 (5), 7 (2), 9 (7) |
-| 16 | Michigan | 79.2 | 297 | 94.3% | 98.7% | 76% (226/297) | 60% | ✅ | 0–1, 4–5, 8 | 2 (523), 3 (83), 6 (2), 7 (1), 9 (6) |
-| 17 | Harvard | 75.9 | 214 | 93.9% | 98.6% | 55% (134/244) | 70% | ✅ | 0–1, 4–5, 8 | 2 (136), 3 (144), 6 (2), 7 (1), 9 (9) |
-| 18 | Purdue | 75.9 | 361 | 88.9% | 98.3% | 75% (272/361) | 45% | ✅ | 0–2, 4, 8 | 3 (90), 5 (8), 6 (5), 7 (2), 9 (1) |
+| 16 | Harvard | 75.9 | 214 | 93.9% | 98.6% | 55% (134/244) | 70% | ✅ | 0–1, 4–5, 8 | 2 (136), 3 (144), 6 (2), 7 (1), 9 (9) |
+| 17 | Purdue | 75.9 | 361 | 88.9% | 98.3% | 75% (272/361) | 45% | ✅ | 0–2, 4, 8 | 3 (90), 5 (8), 6 (5), 7 (2), 9 (1) |
+| 18 | Michigan | 73.9 | 297 | 94.3% | 98.7% | 59% (226/381) | 60% | ✅ | 0–1, 4, 8 | 2 (1), 3 (253), 5 (84), 6 (2), 7 (1), 9 (7) |
 | 19 | Virginia Tech | 66.7 | 141 | 55.3% | 96.5% | 66% (93/141) | 56% | ✅ | 0–2, 4–5, 8 | 3 (51), 6 (3), 7 (1), 9 (7) |
 | 20 | NTU | 64.8 | 195 | 81.5% | 97.9% | 40% (177/441) | 47% | ✅ | 0–2, 8 | 3 (515), 4 (30), 5 (38), 6 (5), 7 (2), 9 (3) |
 | 21 | Cornell | 57.2 | 239 | 46.9% | 65.3% | 66% (157/239) | 70% | ✅ | 0–2, 4, 8 | 3 (89), 5 (121), 6 (7), 7 (3), 9 (4) |
@@ -49,6 +49,6 @@ Score = 30 × student share + 20 × paper share + 20 × resolved home/website sh
 
 Student coverage counts explicit student-role memberships under R-STU-34. Lab homes and websites use the stage-3 process inventory, which can differ from the native PI census; resolved outcomes do not necessarily mean a working lab website. Open school-wide audit findings remain in the gates column.
 
-Copies are freshly recounted against each current unique-paper inventory using the native copy-quality and identity checks. Shared catalog and copy-counter files are untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.
+Copy counts retain their individual measurement times; newly measured rows use a fresh native recount of the current unique-paper inventory. Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.
 
 An asterisk marks a provisional score with an unreadable component; no completion credit is inferred from an unavailable measurement.
