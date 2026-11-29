@@ -312,14 +312,12 @@ def g2(key):
     for name, rows in by_name.items():
         if len(rows) < 2:
             continue
-        source_ids = [c.get('dblp') or c.get('author') or (''.join(c['openalex']) if len(c.get('openalex') or []) == 1 else tuple(c.get('openalex') or [])) for c in rows]   # a single OpenAlex id is a string, as the decision's source_id
+        source_ids = [EA.source_selector(c) for c in rows]
         reviewed = [d for d in decisions if d['name'] == name and d.get('source_id')]
         covered = {d['source_id'] for d in reviewed if d['decision'] not in
                    ('pending_openalex', 'pending_identity_collision', 'pending_source_coverage')
-                   and (d['source_id'] in (d.get('cs_basis') or {}).get('dblp', []) + (d.get('cs_basis') or {}).get('openalex', [])
-                        # an unresolved identity is excluded per source id, with its reason (owner ruling 2026-11-17)
-                        or (d['decision'] == 'excluded_unresolved' and not EA.row_errors(d)))}
-        if (len(set(source_ids)) != len(rows) or len(reviewed) != len(rows)
+                   and any(EA.decision_covers(c, d) for c in rows)}
+        if (None in source_ids or len(set(source_ids)) != len(rows) or len(reviewed) != len(rows)
                 or len(covered) != len(rows) or set(source_ids) != covered):
             bad.append(f"{name}: {len(rows)} candidate identities share a display name; resolve source IDs before admission")
     bad += [f"{d['name']}: {d['decision']} ({d['reason'][:100]})" for d in decisions

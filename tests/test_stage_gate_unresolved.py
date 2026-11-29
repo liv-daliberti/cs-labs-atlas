@@ -128,6 +128,88 @@ def test_collision_group_passes_when_each_identity_is_excluded_with_a_reason(env
     assert not any('share a display name' in b for b in bad)
 
 
+def test_conversion_preserves_an_official_profile_beside_metadata_homonyms(env):
+    tmp, state, write = env
+    candidates = [dict(name='Avery Kim', source='dblp_affiliation', dblp='pid-one'),
+                  dict(name='Avery Kim', source='openalex_rule', openalex=['author-two']),
+                  dict(name='Avery Kim', source='official_profile_ladder', unit='EE',
+                       source_url='https://example.edu/faculty/avery', source_sha256='a' * 64)]
+    state['decisions'] = [dict(name='Avery Kim', decision='pending_identity_collision', reason='unresolved sources',
+                              candidate_sources=candidates, units_searched=['EE'])]
+    write()
+    (tmp / 'cs-related-candidates.json').write_text(json.dumps(candidates))
+    assert EA.convert('k') == {'identity_collision': 3}
+    doc = json.loads((tmp / 'cs-related-review.json').read_text())
+    assert {d['source_id'] for d in doc['decisions']} == {EA.source_selector(c) for c in candidates}
+    audit = EA.draw('k', 'w', seed='fixed-fixture')
+    assert len(audit['sample']) == 3
+    EA.record('k', 'independent-reviewer', verdicts(audit['sample']))
+    assert G.g2('k')[0] == []
+    # Substituting a different official source must fail coverage, even with the same name.
+    candidates[-1]['source_url'] += '-different'
+    (tmp / 'cs-related-candidates.json').write_text(json.dumps(candidates))
+    assert any('share a display name' in b for b in G.g2('k')[0])
+
+
+def test_incomplete_collision_source_stops_conversion_without_losing_a_sibling(env):
+    tmp, state, write = env
+    state['decisions'] = [dict(name='Avery Kim', decision='pending_identity_collision', reason='unresolved',
+                              candidate_sources=[dict(dblp='pid-one'), dict(source='official_profile_ladder')])]
+    write()
+    before = (tmp / 'cs-related-review.json').read_bytes()
+    with pytest.raises(ValueError, match='no complete selector'):
+        EA.convert('k')
+    assert (tmp / 'cs-related-review.json').read_bytes() == before
+
+
+@pytest.mark.parametrize(('field', 'value'), [('name', ''), ('unit', ''), ('source_sha256', None),
+                                             ('source_sha256', 'not-a-source-hash')])
+def test_official_selector_needs_a_complete_source_record(field, value):
+    candidate = dict(name='Avery Kim', source='official_profile_ladder', unit='EE',
+                     source_url='https://example.edu/faculty/avery', source_sha256='a' * 64)
+    candidate[field] = value
+    assert EA.source_selector(candidate) is None
+
+
+def test_openalex_coverage_uses_only_its_exact_measured_source_id():
+    candidate = dict(name='Avery Kim', source='openalex_rule', openalex=['https://openalex.org/A1'])
+    decision = dict(name='Avery Kim', source_id='https://openalex.org/A1', decision='accepted',
+                    cs_basis={'openalex_share': {'ids': ['https://openalex.org/A1']}})
+    assert EA.decision_covers(candidate, decision)
+    assert 'openalex' not in decision['cs_basis']   # no numeric identity export is introduced
+    decision['cs_basis']['openalex_share']['ids'] = ['https://openalex.org/A2']
+    assert not EA.decision_covers(candidate, decision)
+    decision['cs_basis']['openalex_share']['ids'] = ['https://openalex.org/A1']
+    candidate.update(source='dblp_affiliation', dblp='https://openalex.org/A1')
+    assert not EA.decision_covers(candidate, decision)
+
+
+def test_source_kind_keeps_context_identifiers_out_of_the_discovery_selector():
+    candidate = dict(name='Avery Kim', source='openalex_rule', openalex=['https://openalex.org/A1'],
+                     dblp='https://dblp.org/pid/context-only')
+    assert EA.source_selector(candidate) == 'https://openalex.org/A1'
+    candidate.update(source='official_profile_ladder', unit='EE', source_url='https://example.edu/avery', source_sha256='a' * 64)
+    assert EA.source_selector(candidate).startswith('source-record:')
+
+
+def test_proved_official_scope_does_not_bind_a_same_name_metadata_id(env):
+    tmp, state, write = env
+    official = dict(name='Avery Kim', source='official_profile_ladder', unit='EE',
+                    source_url='https://example.edu/faculty/avery', source_sha256='a' * 64)
+    metadata = dict(name='Avery Kim', source='openalex_rule', openalex=['author-one'])
+    state['decisions'] = [dict(name='Avery Kim', source_id=EA.source_selector(official), decision='accepted',
+        source_record=official, cs_basis={}, faculty_evidence=[dict(url=official['source_url'], sha256='a' * 64)]),
+        row('Avery Kim', source_id='author-one')]
+    write()
+    (tmp / 'cs-related-candidates.json').write_text(json.dumps([official, metadata]))
+    audit = EA.draw('k', 'w', seed='fixed-fixture')
+    EA.record('k', 'r', verdicts(audit['sample']))
+    assert G.g2('k')[0] == []
+    state['decisions'][0]['source_record']['source_url'] = 'https://other.example/person'
+    write()
+    assert any('share a display name' in b for b in G.g2('k')[0])
+
+
 def _g1(monkeypatch, tmp_path, cov, cfg=None):
     cfg = cfg or {'window': [2016, 2018], 'departments': [{'code': 'D'}]}
     monkeypatch.setattr(G.S, 'get', lambda k: cfg)

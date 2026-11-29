@@ -18,7 +18,7 @@ at most MAX_FAIL rows fail and each failed row has been fixed (it is no longer e
 The audit is stale when an excluded_unresolved row exists now that was not in the drawn population (or changed since the draw), or
 a drawn row left the class without being a recorded failure.
 """
-import argparse, collections, datetime, hashlib, json, random, shutil, sys
+import argparse, collections, datetime, hashlib, json, random, re, shutil, sys
 from pathlib import Path
 
 import atlas_paths as P  # noqa: E402
@@ -27,6 +27,43 @@ EXCLUDED = 'excluded_unresolved'
 LEGACY_PENDING = {'pending_source_coverage': 'no_source_covers_window', 'pending_identity_collision': 'identity_collision'}
 DEFAULT_N = 50
 MAX_FAIL = 2
+
+
+def source_selector(candidate):
+    """A discovery record's selector; an official URL is never a bibliographic ID."""
+    source = candidate.get('source')
+    if source == 'dblp_affiliation':
+        return candidate.get('dblp') or None
+    if source == 'openalex_rule':
+        ids = candidate.get('openalex') or ([candidate['author']] if candidate.get('author') else [])
+        return ids[0] if len(ids) == 1 else None
+    if source not in ('official_profile_ladder', 'unit_roster_discovery') and (candidate.get('dblp') or candidate.get('author')):
+        return candidate.get('dblp') or candidate['author']
+    ids = candidate.get('openalex') or []
+    if source not in ('official_profile_ladder', 'unit_roster_discovery') and len(ids) == 1:
+        return ids[0]
+    if (candidate.get('source') in ('official_profile_ladder', 'unit_roster_discovery')
+            and all(isinstance(candidate.get(k), str) and candidate[k].strip() for k in ('source_url', 'unit', 'name'))
+            and re.fullmatch(r'[0-9a-f]{64}', candidate.get('source_sha256') or '')):
+        body = {k: candidate.get(k) for k in ('source', 'source_url', 'unit', 'source_sha256', 'name')}
+        return 'source-record:' + hashlib.sha256(json.dumps(body, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+    return None
+
+
+def decision_covers(candidate, decision):
+    sid = source_selector(candidate)
+    if not sid or decision.get('source_id') != sid:
+        return False
+    if decision.get('decision') == EXCLUDED:
+        return not row_errors(decision)
+    basis = decision.get('cs_basis') or {}
+    if sid in (basis.get('dblp') or []) + (basis.get('openalex') or []):
+        return True
+    if candidate.get('source') == 'openalex_rule' and sid in (basis.get('openalex_share') or {}).get('ids', []):
+        return True   # measurement provenance for this source record; never an identity binding
+    record = decision.get('source_record') or {}
+    return (sid.startswith('source-record:') and source_selector(record) == sid
+            and bool(decision.get('faculty_evidence')))
 
 
 def _read(path, default=None):
@@ -96,11 +133,13 @@ def convert(key, dry=False):
         if code == 'identity_collision' and d.get('candidate_sources') and not d.get('source_id'):
             # one excluded row per candidate source id: stage_gate g2 wants every identity sharing a display name decided on its own id
             for cs in d['candidate_sources']:
-                sid = cs.get('dblp') or ''.join(cs.get('openalex') or [])
-                if sid:
-                    expanded.append(dict(d, source_id=sid, candidate_sources=[cs]))
-            if any(e['name'] == d['name'] for e in expanded):
-                d['__drop'] = True
+                record = dict(cs)
+                record.setdefault('name', d['name'])
+                sid = source_selector(record)
+                if not sid:
+                    raise ValueError(f"{d['name']}: collision source has no complete selector; preserve and repair it before conversion")
+                expanded.append(dict(d, source_id=sid, candidate_sources=[cs], source_record=record))
+            d['__drop'] = True
     doc['decisions'] = [x for x in doc.get('decisions', []) if not x.get('__drop')] + expanded
     for d in doc.get('decisions', []):
         code = LEGACY_PENDING.get(d.get('decision'))

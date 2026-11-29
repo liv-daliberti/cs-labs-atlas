@@ -14,16 +14,22 @@ usage: census_additions_from_review.py <school> [--apply]      (default: print t
 import argparse, json, re, sys, urllib.parse
 
 import atlas_paths as P  # noqa: E402
+import school_config as S
+from census_build import slug as census_slug
+from dblp_ids_school import identity_binds
+from pihier.names import literal_cjk_name
 
 SUFFIX = re.compile(r'\s+\d{4}$')  # DBLP homonym number: 'Walid Saad 0001'
 
 
 def norm(name):
+    if literal_cjk_name(name):
+        return 'literal:' + ''.join(name.split())
     return re.sub(r'[^a-z ]', '', SUFFIX.sub('', name or '').lower().replace('.', ' ')).split().__str__()
 
 
 def slug(name):
-    return re.sub(r'[^a-z0-9]+', '-', SUFFIX.sub('', name).lower()).strip('-')
+    return census_slug(SUFFIX.sub('', name))
 
 
 def census_names(school):
@@ -41,9 +47,13 @@ def entry(row, school, today):
         return None
     first, last = ev[0], ev[-1]
     cs = row.get('cs_basis') or {}
+    bound = (cs.get('dblp') or [])[:1] if identity_binds(S.get(school).get('identity') or {}, row['name'],
+        row.get('aliases') or [], cs.get('dblp_basis') or 'school_affiliation') else []
+    years = sorted({int(str(e['observed'])[:4]) for e in ev
+                    if not e.get('historical_appointment') and re.match(r'^\d{4}', str(e.get('observed') or ''))})
     return dict(name=SUFFIX.sub('', row['name']), aliases=row.get('aliases') or [], collection_person_id=f"{school}_fac_" + slug(row['name']),
-                dblp=(cs.get('dblp') or [])[:1], rank='ladder', title_as_listed=last['quote'],
-                departments=list(dict.fromkeys(e['unit'] for e in ev)), years_listed=row.get('years_listed') or [],
+                dblp=bound, rank='ladder', title_as_listed=last['quote'],
+                departments=list(dict.fromkeys(e['unit'] for e in ev)), years_listed=years,
                 sources=[dict(url=e['url'], sha256=e['sha256'], quote=e['quote'], kind=f"unit_listing:{e['unit']}", observed=str(e['observed'])) for e in ev],
                 is_pi=True, pi_basis=dict(kind='ladder_faculty', url=first['url'], sha256=first['sha256'], quote=first['quote'], observed=str(first['observed']),
                                           role='professor title on the unit faculty listing',

@@ -1,6 +1,7 @@
 """Original issue dates must not silently revert to platform migration dates."""
 import copy
 import hashlib
+import json
 import sqlite3
 from types import SimpleNamespace
 import zlib
@@ -9,7 +10,9 @@ import pymupdf
 import pytest
 
 from pihier import publisher_issue_dates as D
-from pihier.source_metadata import digest
+from pihier.source_metadata import digest, prepare as prepare_source_reviews
+import schema_check as S
+import validate as V
 
 
 @pytest.fixture
@@ -52,7 +55,9 @@ def case(tmp_path, monkeypatch):
                           pid0={'Ada Lovelace': dict(dblp=['https://dblp.org/pid/1'])},
                           dblp_persons={'persons': {'https://dblp.org/pid/1': {'pubs': [pub]}}},
                           paper_source_review={'decisions': []})
-    monkeypatch.setattr(D.P, 'data', lambda *a, **kw: path)
+    data = D.P.data
+    monkeypatch.setattr(D.P, 'data', lambda name, *a, **kw: path if name == 'school-captures.sqlite'
+                        else data(name, *a, **kw))
     monkeypatch.setattr(D.M, 'prepare', lambda ctx: [review])
     yield ctx, work, review, html, store
     con.close()
@@ -141,3 +146,58 @@ def test_standalone_pdf_acute_accent_is_typography_not_a_new_author(case):
     review['pdf']['printed_names'][0] = 'Another Lovelac\u00b4e'
     with pytest.raises(ValueError, match='requires renewed proof'):
         D.resolve(ctx, 'Ada Lovelace', work, work['publication_date'], None)
+
+
+@pytest.mark.parametrize('mode', ['running_header', 'copyright'])
+def test_generated_publisher_review_validates_on_registered_route_and_replays(case, tmp_path, monkeypatch, mode):
+    ctx, work, review, _, store = case
+    review.update(reviewed_by='source reviewer', reviewed_at='2026-11-28')
+    if mode == 'copyright':
+        document = pymupdf.open()
+        page = document.new_page()
+        page.insert_text((50, 130), 'A Scientific Study\nAda Lovelace\nAlan Turing')
+        quote = 'Copyright (c) 2016, Research Association. All rights reserved.'
+        page.insert_text((50, 720), quote)
+        body = document.tobytes()
+        document.close()
+        review['pdf'].update(store(review['pdf']['url'], body), date_proof=mode,
+                             date_bbox=[20, 695, 590, 740], printed_issue_quote=quote)
+    else:
+        review['pdf']['date_proof'] = mode
+    # The validation CLI's explicit trial root uses its registered flat route.
+    monkeypatch.setenv('CS_ATLAS_DATA_LAYOUT', 'flat')
+    schema = next(s for name, s in V.schemas() if name == 'paper_source_review')
+    path, = V.paths_for(schema['x-file'], ctx.school, root=tmp_path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    document = dict(version=1, school=ctx.school, reviews=[review])
+    path.write_text(json.dumps(document))
+    assert S.validate_file(path, schema) == []
+    # Consume the written review with the production parser, not the fixture stub.
+    monkeypatch.setattr(D.M, 'prepare', prepare_source_reviews)
+    before = copy.deepcopy(work)
+    date, basis = D.resolve(ctx, review['pi'], work, work['publication_date'], None)
+    assert date == '2016-05-17' and basis['oa_date'] == '2021-08-04'
+    assert ctx.paper_source_review['path'] == str(path)
+    assert ctx.paper_source_review['decisions'][0]['status'] == 'projected'
+    assert work == before
+
+
+@pytest.mark.parametrize('fault', ['source_hash', 'publisher_hash', 'pdf_hash', 'byline', 'owned_record',
+                                  'date_proof', 'copyright_without_bbox', 'extra_change',
+                                  'source_path', 'publisher_path', 'missing_reviewer'])
+def test_publisher_review_schema_rejects_incomplete_or_unbounded_proof(case, fault):
+    _, _, review, _, _ = case
+    review.update(reviewed_by='source reviewer', reviewed_at='2026-11-28')
+    if fault == 'source_hash': review['source']['work_sha256'] = 'not-a-hash'
+    elif fault == 'publisher_hash': review['publisher']['sha256'] = ''
+    elif fault == 'pdf_hash': del review['pdf']['sha256']
+    elif fault == 'byline': review['source']['ordered_byline'] = []
+    elif fault == 'owned_record': del review['owned_dblp']['record_sha256']
+    elif fault == 'date_proof': review['pdf']['date_proof'] = 'inferred_from_report_number'
+    elif fault == 'copyright_without_bbox': review['pdf']['date_proof'] = 'copyright'
+    elif fault == 'extra_change': review['changes']['title'] = 'A Different Study'
+    elif fault == 'source_path': review['source']['path'] = '/arbitrary/source.json'
+    elif fault == 'publisher_path': review['publisher']['path'] = '/arbitrary/page.html'
+    elif fault == 'missing_reviewer': del review['independent_reviewer']
+    schema = next(s for name, s in V.schemas() if name == 'paper_source_review')
+    assert S.validate(dict(version=1, school='test', reviews=[review]), schema)

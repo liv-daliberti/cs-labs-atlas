@@ -1,0 +1,808 @@
+{
+  "version": 1,
+  "school": "kaist",
+  "decisions": [
+    {
+      "id": "kaist-choi-2016-typography-genre-unresolved",
+      "pi": "Sunghee Choi",
+      "decision": "hold",
+      "match": {
+        "oa": "https://openalex.org/W2469508494",
+        "doi": "10.1145/2945078.2945099"
+      },
+      "why": "Owned bibliography identifies the same DOI as ACM SIGGRAPH 2016 Posters. The separate paper/poster links do not establish whether this indexed two-page entry is an eligible research manuscript. Withhold this exact claim pending primary-body genre resolution; no person or other work is rejected.",
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28",
+      "evidence": [
+        {
+          "url": "https://sites.google.com/view/kaist-gclab/publications",
+          "sha256": "9095dc1cce332a3745461ee59b91313a298a93a9d2861e3a13699413690d662e",
+          "quote": "Automatic generation of 3D typography (paper) ( poster ) ( video ) Suzi Kim and Sunghee Choi ACM SIGGRAPH 2016 Posters, ACM, 2016",
+          "source_file": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/owned-navigation-r1/originals/9095dc1cce332a3745461ee59b91313a298a93a9d2861e3a13699413690d662e.html"
+        }
+      ]
+    },
+    {
+      "id": "kaist-jaegil-survival-2020-individual-school-flags-uncertain",
+      "pi": "Jae-Gil Lee",
+      "decision": "hold_derived_school_flags",
+      "scope": "derived_school_flags_only",
+      "match": {
+        "oa": "https://openalex.org/W3021462338",
+        "doi": "10.1007/978-3-030-47436-2_39"
+      },
+      "why": "The printed primary byline assigns Sundong Kim to IBS (1), and Hwanjun Song, Sejin Kim, Beomyoung Kim, Jae-Gil Lee to KAIST (2). The derived school list incorrectly includes Sundong Kim. Withhold only this unreliable derived list, preserving the eligible PI paper and full byline.",
+      "evidence": [
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7206260.1/PMC7206260.1.pdf",
+          "sha256": "6629a18938f379a3fd6232043f4d1b20a2694dd0f00b035900ff18d955e5310d",
+          "source_kind": "primary_pdf",
+          "source_format": "PDF",
+          "quote": "Revisit Prediction by Deep Survival Analysis Sundong Kim1(B) , Hwanjun Song2 , Sejin Kim2 , Beomyoung Kim2 , and Jae-Gil Lee2 1 Institute for Basic Science, Daejeon, South Korea sundong@ibs.re.kr 2 KAIST, Daejeon, South Korea {songhwanjun,ksj614,dglidgli,jaegil}@kaist.ac.kr",
+          "quote_note": "Literal first-page text extraction, with whitespace normalized."
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-jooyoung-sac2017-individual-school-flags-unmapped",
+      "pi": "Jooyoung Lee",
+      "decision": "hold_derived_school_flags",
+      "scope": "derived_school_flags_only",
+      "match": {
+        "oa": "https://openalex.org/W2765762650",
+        "doi": "10.1007/978-3-319-69453-5_17"
+      },
+      "why": "The exact 2017 chapter registration credits four authors and leaves every individual affiliation array empty. The native derived list duplicates author observations and lacks a complete 2017 individual mapping. Withhold only derived coauthor school flags as unknown; preserve the eligible chapter. Official SAC2016 slides describe the 2016 event and are not 2017 chapter affiliation proof.",
+      "evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1007%2F978-3-319-69453-5_17",
+          "sha256": "78f0052910bf0a6107efb14b340048969b4fb4dc5da7e4f7ba809c699142957f",
+          "source_kind": "publisher_author_affiliations",
+          "source_format": "Crossref_JSON",
+          "quote": "\"given\":\"Joohee\",\"family\":\"Lee\",\"sequence\":\"additional\",\"affiliation\":[]",
+          "full_author_records": [
+            {
+              "given": "Jung Hee",
+              "family": "Cheon",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Hyunsook",
+              "family": "Hong",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Joohee",
+              "family": "Lee",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Jooyoung",
+              "family": "Lee",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-moon-2012-visualizing-prewindow",
+      "pi": "Sue Bok Moon",
+      "decision": "reject",
+      "match": {
+        "oa": "https://openalex.org/W2182485566",
+        "doi": "10.1609/icwsm.v6i4.14358"
+      },
+      "why": "Publisher DC.Date.issued=2012-06-08, citation_date=2012 and primary printed AAAI Technical Report WS-12-03 identify this as a 2012 work, outside the 2016–2026 window. The 2021-08-03 DC.Date.created is platform creation, not publication. No matching owned DBLP publication exists, so the stricter publisher-issued-date projection is not used. Exact source-proven prewindow exclusion only.",
+      "evidence": [
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/view/14358",
+          "sha256": "39d719bbc83c9526aa8bb76b85386c67750219af006765caf5f51c7b84978c17",
+          "quote": "<meta name=\"DC.Date.issued\" scheme=\"ISO8601\" content=\"2012-06-08\"/>",
+          "source_kind": "publisher_metadata",
+          "source_format": "HTML"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/download/14358/14207",
+          "sha256": "14aec9f114e484cbb3a9e58cb885e53a4b08ec1828b5150b1236def2b8f3204e",
+          "quote": "AAAI Technical Report WS-12-03 Social Media Visualization",
+          "source_kind": "primary_pdf"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-keysun-sigir2017-okbqa-event-description",
+      "pi": "Key-Sun Choi",
+      "decision": "reject",
+      "match": {
+        "doi": "10.1145/3077136.3084372"
+      },
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28",
+      "why": "The complete primary manuscript describes the workshop agenda and planned joint discussion rather than an original research study. Its individual contact is valid person-identifier evidence, but this exact event description is not an eligible lab paper. No person or other publication is rejected.",
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1145/3077136.3084372",
+          "sha256": "804dc49c9d42d3254b27fbb09fcc9a2d9e3bab145ba0340a09dbcaad67b206fc",
+          "source_kind": "primary_pdf",
+          "source_format": "PDF",
+          "source_locator_kind": "publication_DOI_for_preserved_primary_PDF",
+          "quote": "OKBQA’17 is a full day workshop. As well as oral presentations and poster presentations of selected papers, the workshop program will include a joint panel discussion with KG4IR workshop, held in paralell at the SIGIR 2017.",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/cross-catalog-primary-email-query-r1/originals/804dc49c9d42d3254b27fbb09fcc9a2d9e3bab145ba0340a09dbcaad67b206fc.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kaist-alice-bilingual-2016-date-contract-held",
+      "pi": "Alice Oh",
+      "decision": "hold",
+      "match": {
+        "oa": "https://openalex.org/W2578485423",
+        "doi": "10.1609/icwsm.v10i2.14837"
+      },
+      "why": "The publisher and primary manuscript identify the 2016 workshop edition, but the exact indexed source first-author name Soo Young Kim differs from the owned and printed Sooyoung Kim. The existing strict date contract cannot bind these unchanged ordered bylines. Hold this exact unresolved source-date claim pending sufficient binding; no negative identity, genre, appointment or prewindow verdict is made and no name matching rule is relaxed.",
+      "evidence": [
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/view/14837",
+          "sha256": "acc4733e21affb78ca92c8e1a02ac6b87a2614601162663dc04d72fc2524b741",
+          "quote": "<meta name=\"DC.Date.issued\" scheme=\"ISO8601\" content=\"2016-05-17\"/>",
+          "source_kind": "publisher_metadata",
+          "source_format": "HTML"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/download/14837/14687",
+          "sha256": "90b6956dd7d5ea8259bd3ad005d7b031bdc786bb28957a42b2960afac73bcebc",
+          "quote": "Topical Interest and Degree of Involvement of Bilingual Editors in Wikipedia",
+          "source_kind": "primary_pdf",
+          "source_format": "PDF"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-meeyoung-environment-2016-date-contract-held",
+      "pi": "Meeyoung Cha",
+      "decision": "hold",
+      "match": {
+        "oa": "https://openalex.org/W2571645632",
+        "doi": "10.1609/icwsm.v10i2.14854"
+      },
+      "why": "Publisher DC.Date.issued and the exact owned edition identify 2016, while the index date is platform creation in 2021. The primary manuscript has a WS-16-20 report header but no literal readable first-page year or copyright line satisfying the current strict publisher date contract. Hold this exact unresolved date claim pending sufficient primary date proof; this is not a negative authorship, genre, appointment, or prewindow verdict.",
+      "evidence": [
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/view/14854",
+          "sha256": "e5de5ed813118e119e94e8da355b0e4620a074d2dfb1ca2754fea1faad042af2",
+          "quote": "<meta name=\"DC.Date.issued\" scheme=\"ISO8601\" content=\"2016-05-17\"/>",
+          "source_kind": "publisher_metadata",
+          "source_format": "HTML"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/download/14854/14704",
+          "sha256": "0be5e720e3902f16f08cacadb822d1923a72a09b15f9642b7c098dc44c9fcbcb",
+          "quote": "Social Web for Environmental and Ecological Monitoring: Technical Report WS-16-20",
+          "source_kind": "primary_pdf",
+          "source_format": "PDF"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-publisher-prewindow-14300-sung-hyon-myaeng",
+      "pi": "Sung Hyon Myaeng",
+      "decision": "reject",
+      "match": {
+        "oa": "https://openalex.org/W160538113",
+        "doi": "10.1609/icwsm.v6i1.14300"
+      },
+      "why": "Exact original publisher DOI/title and issued date 2012-06-08 agree with the primary printed copyright year 2012. The indexed 2021-08-03 date is publisher platform creation. This work is outside the 2016–2026 paper window, independently of whether the current reviewed faculty identifiers own an indexed publication record. Exact prewindow work exclusion only; no negative person or authorship verdict and no strict date-contract relaxation.",
+      "evidence": [
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/view/14300",
+          "sha256": "d8dd7930413da9e9f1434178d5d9e48520b0e7efeadc653760a82943374da0ec",
+          "quote": "<meta name=\"DC.Date.issued\" scheme=\"ISO8601\" content=\"2012-06-08\"/>",
+          "source_kind": "publisher_metadata",
+          "source_format": "HTML"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/download/14300/14149",
+          "sha256": "c62a490823d7aefc68a9de96606a01f10db658bf8a67887452e107840b6aeacb",
+          "quote": "Copyright © 2012, Association for the Advancement of Artificial Intelli",
+          "source_kind": "primary_pdf",
+          "source_format": "PDF"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-publisher-prewindow-14343-meeyoung-cha",
+      "pi": "Meeyoung Cha",
+      "decision": "reject",
+      "match": {
+        "oa": "https://openalex.org/W2229694010",
+        "doi": "10.1609/icwsm.v6i2.14343"
+      },
+      "why": "Exact original publisher DOI/title and issued date 2012-06-08 agree with the primary printed copyright year 2012. The indexed 2021-08-03 date is publisher platform creation. This work is outside the 2016–2026 paper window, independently of whether the current reviewed faculty identifiers own an indexed publication record. Exact prewindow work exclusion only; no negative person or authorship verdict and no strict date-contract relaxation.",
+      "evidence": [
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/view/14343",
+          "sha256": "116c8bac468acbbe6c60713a6304cb4a7e55d27c5f100af3ce3c37f9d8e15604",
+          "quote": "<meta name=\"DC.Date.issued\" scheme=\"ISO8601\" content=\"2012-06-08\"/>",
+          "source_kind": "publisher_metadata",
+          "source_format": "HTML"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/download/14343/14192",
+          "sha256": "9240c2996473326394b35a298bf5f7e238ee0f0875b9f3c8e01836ab3e6ac067",
+          "quote": "Copyright c⃝2012, Association for the Advancement of Artiﬁcial",
+          "source_kind": "primary_pdf",
+          "source_format": "PDF"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-publisher-prewindow-14398-junehwa-song",
+      "pi": "Junehwa Song",
+      "decision": "reject",
+      "match": {
+        "oa": "https://openalex.org/W2205854710",
+        "doi": "10.1609/icwsm.v7i1.14398"
+      },
+      "why": "Exact original publisher DOI/title and issued date 2013-07-10 agree with the primary printed copyright year 2013. The indexed 2021-08-03 date is publisher platform creation. This work is outside the 2016–2026 paper window, independently of whether the current reviewed faculty identifiers own an indexed publication record. Exact prewindow work exclusion only; no negative person or authorship verdict and no strict date-contract relaxation.",
+      "evidence": [
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/view/14398",
+          "sha256": "130f4955676483d6fe72346d1b3acf4cfbe67cbb202f68c195391afa3ba21f2d",
+          "quote": "<meta name=\"DC.Date.issued\" scheme=\"ISO8601\" content=\"2013-07-10\"/>",
+          "source_kind": "publisher_metadata",
+          "source_format": "HTML"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/download/14398/14247",
+          "sha256": "c77a405a3226e5f6e3b1f8973ea1e6e353461f1b0d3a7c36929fa78f80694869",
+          "quote": "Copyright © 2013, Association for the Advancement of Artificial",
+          "source_kind": "primary_pdf",
+          "source_format": "PDF"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-publisher-prewindow-14405-sung-hyon-myaeng",
+      "pi": "Sung Hyon Myaeng",
+      "decision": "reject",
+      "match": {
+        "oa": "https://openalex.org/W2193014111",
+        "doi": "10.1609/icwsm.v7i1.14405"
+      },
+      "why": "Exact original publisher DOI/title and issued date 2013-07-10 agree with the primary printed copyright year 2013. The indexed 2021-08-03 date is publisher platform creation. This work is outside the 2016–2026 paper window, independently of whether the current reviewed faculty identifiers own an indexed publication record. Exact prewindow work exclusion only; no negative person or authorship verdict and no strict date-contract relaxation.",
+      "evidence": [
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/view/14405",
+          "sha256": "9329e7832fd85c602027caa8179d63fa06531dac153994e0c6d5adbca0a9dc89",
+          "quote": "<meta name=\"DC.Date.issued\" scheme=\"ISO8601\" content=\"2013-07-10\"/>",
+          "source_kind": "publisher_metadata",
+          "source_format": "HTML"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/download/14405/14254",
+          "sha256": "63ac269ba1c7bae9d92375ca16c45562be24d694f102000c407d49861f38354d",
+          "quote": "Copyright © 2013, Association for the Advancement of Artificial Intelli-",
+          "source_kind": "primary_pdf",
+          "source_format": "PDF"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-publisher-prewindow-14476-meeyoung-cha",
+      "pi": "Meeyoung Cha",
+      "decision": "reject",
+      "match": {
+        "oa": "https://openalex.org/W2265445612",
+        "doi": "10.1609/icwsm.v7i3.14476"
+      },
+      "why": "Exact original publisher DOI/title and issued date 2013-07-10 agree with the primary printed copyright year 2013. The indexed 2021-08-03 date is publisher platform creation. This work is outside the 2016–2026 paper window, independently of whether the current reviewed faculty identifiers own an indexed publication record. Exact prewindow work exclusion only; no negative person or authorship verdict and no strict date-contract relaxation.",
+      "evidence": [
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/view/14476",
+          "sha256": "ad11ec4433daf687544d4007929f4ce84e7b15108ddcf81532b462de15e30469",
+          "quote": "<meta name=\"DC.Date.issued\" scheme=\"ISO8601\" content=\"2013-07-10\"/>",
+          "source_kind": "publisher_metadata",
+          "source_format": "HTML"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/download/14476/14325",
+          "sha256": "e7d6c5e333c4c27a7249e84ef4c2c4d305a8318f9fee73308a9ba27b694ef746",
+          "quote": "Copyright c⃝2013, Association for the Advancement of Artiﬁcial",
+          "source_kind": "primary_pdf",
+          "source_format": "PDF"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-publisher-prewindow-14698-alice-oh",
+      "pi": "Alice Oh",
+      "decision": "reject",
+      "match": {
+        "oa": "https://openalex.org/W2591945547",
+        "doi": "10.1609/icwsm.v9i5.14698"
+      },
+      "why": "Exact original publisher DOI/title and issued date 2015-05-26 agree with the primary printed copyright year 2015. The indexed 2021-08-03 date is publisher platform creation. This work is outside the 2016–2026 paper window, independently of whether the current reviewed faculty identifiers own an indexed publication record. Exact prewindow work exclusion only; no negative person or authorship verdict and no strict date-contract relaxation.",
+      "evidence": [
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/view/14698",
+          "sha256": "08b2cddbaed0852ec67235dbcba41cc0fc32c21d51f264679b591b88cf9ba751",
+          "quote": "<meta name=\"DC.Date.issued\" scheme=\"ISO8601\" content=\"2015-05-26\"/>",
+          "source_kind": "publisher_metadata",
+          "source_format": "HTML"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/ICWSM/article/download/14698/14547",
+          "sha256": "378470ca39b3458b91cd83c0234368d35d3f4b2e634cd26ac7cc6613f3266683",
+          "quote": "Copyright c⃝2015, Association for the Advancement of Artiﬁcial",
+          "source_kind": "primary_pdf",
+          "source_format": "PDF"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-actual21-source-disposition-W2742842038-seungwon-shin",
+      "pi": "Seungwon Shin",
+      "decision": "hold",
+      "match": {
+        "oa": "https://openalex.org/W2742842038"
+      },
+      "why": "This exact sole automatic-author-ID claim is indexed as an event preface, has no DOI or independent owned-publication support, and its listed institutional landing source is inaccessible under the retained public-source refusal. Hold it pending primary source and authorship/genre qualification. The index title alone is not treated as proof of a nonpaper or foreign author; no original source record is edited.",
+      "evidence": [
+        {
+          "url": "https://openalex.org/W2742842038",
+          "sha256": "15ed57fc086489d5506c47dae4172972867e4821210e03f19b844aa06496449d",
+          "quote": "SDN-NFV Security 2017 Preface",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-index-records/15ed57fc086489d5506c47dae4172972867e4821210e03f19b844aa06496449d.json",
+          "source_kind": "saved_original_index_record",
+          "source_format": "canonical JSON record from unchanged registered index snapshot",
+          "qualification": "Exact preserved index record identifies the unresolved claim; it is not primary proof of a negative person or research-genre judgment. SHA is the saved record representation, not a newly requested HTTP response."
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-actual21-source-disposition-W2611295841-martin-ziegler",
+      "pi": "Martin Ziegler",
+      "decision": "reject",
+      "match": {
+        "oa": "https://openalex.org/W2611295841",
+        "doi": "10.4115/jla.2017.9.c0"
+      },
+      "why": "The complete three-page publisher original introduces the special issue and workshop, summarizes its background and acknowledges editors and referees. It explicitly identifies itself as the special-issue preface and ends with its editors. This exact item is an editorial preface rather than a standalone research paper. The faculty identity and all research articles in that issue are unaffected.",
+      "evidence": [
+        {
+          "url": "https://openalex.org/W2611295841",
+          "sha256": "6e7e388689273bb86f5fe8653d8e066d17b2d3df8fae519a1d5579e743bcf623",
+          "quote": "Continuity, computability, constructivity: from logic to algorithms 2014 (Preface to the special issue: Continuity, Computability, Constructivity: From Logic to Algorithms 2014)",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-index-records/6e7e388689273bb86f5fe8653d8e066d17b2d3df8fae519a1d5579e743bcf623.json",
+          "source_kind": "saved_original_index_record",
+          "source_format": "canonical JSON record from unchanged registered index snapshot",
+          "qualification": "Exact preserved index record identifies the unresolved claim; it is not primary proof of a negative person or research-genre judgment. SHA is the saved record representation, not a newly requested HTTP response."
+        },
+        {
+          "url": "https://api.crossref.org/works/10.4115%2Fjla.2017.9.c0",
+          "sha256": "9d379229bf9f322d03a5a28ac63e9726d254a949ccf680cf262fc95d4eabddab",
+          "quote": "Continuity, computability, constructivity: from logic to algorithms 2014 (Preface to the special issue: Continuity, Computability, Constructivity: From Logic to Algorithms 2014)",
+          "source_kind": "publisher_deposited_metadata",
+          "source_format": "original Crossref JSON",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-genre-primary-sources-r1/9d379229bf9f322d03a5a28ac63e9726d254a949ccf680cf262fc95d4eabddab.json"
+        },
+        {
+          "url": "http://logicandanalysis.org/index.php/jla/article/download/306/118",
+          "sha256": "09a8692b36d5c5c190e6c13ffcdd2773b94f01745068a24f3f9b74adbfb402d4",
+          "quote": "Preface to the special issue:",
+          "source_kind": "primary_pdf",
+          "source_format": "PDF",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-genre-primary-sources-r1/09a8692b36d5c5c190e6c13ffcdd2773b94f01745068a24f3f9b74adbfb402d4.pdf"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-actual21-source-disposition-W2892924523-hongseok-yang",
+      "pi": "Hongseok Yang",
+      "decision": "hold",
+      "match": {
+        "oa": "https://openalex.org/W2892924523",
+        "doi": "10.4230/lipics.fscd.2021.4"
+      },
+      "why": "The preserved 301-page arXiv introduction names van de Meent, Paige, Hongseok Yang and Wood and remains a valid scholarly work. Its indexed DOI instead belongs to the separate 2021 Dagstuhl invited talk by Sam Staton; that publisher document cites the 2018 introduction in its references. Hold this exact unchanged title/DOI conflation pending supported metadata correction. This is not a negative genre or authorship finding, and neither the raw DOI nor the original work is rewritten.",
+      "evidence": [
+        {
+          "url": "https://openalex.org/W2892924523",
+          "sha256": "e0bad3dc231dbebeacba36f614ad33d6277449a796fd37b875d4d35e9622b030",
+          "quote": "An Introduction to Probabilistic Programming",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-index-records/e0bad3dc231dbebeacba36f614ad33d6277449a796fd37b875d4d35e9622b030.json",
+          "source_kind": "saved_original_index_record",
+          "source_format": "canonical JSON record from unchanged registered index snapshot",
+          "qualification": "Exact preserved index record identifies the unresolved claim; it is not primary proof of a negative person or research-genre judgment. SHA is the saved record representation, not a newly requested HTTP response."
+        },
+        {
+          "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSCD.2021.4",
+          "sha256": "66a0a8887c8093d57cdb0d07877a76aecb89455db01818c1ca802b94ea3cdd52",
+          "quote": "Some Formal Structures in Probability (Invited Talk)",
+          "source_kind": "original_DOI_owning_publisher_record",
+          "source_format": "HTML",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/Hongseok-exact-conflicting-DOI-primary-r1/66a0a8887c8093d57cdb0d07877a76aecb89455db01818c1ca802b94ea3cdd52.html"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-actual21-source-disposition-W3021122395-seungwon-shin",
+      "pi": "Seungwon Shin",
+      "decision": "hold",
+      "match": {
+        "oa": "https://openalex.org/W3021122395"
+      },
+      "why": "This exact sole automatic-author-ID claim is indexed as an event preface, has no DOI or independent owned-publication support, and its listed institutional landing source is inaccessible under the retained public-source refusal. Hold it pending primary source and authorship/genre qualification. The index title alone is not treated as proof of a nonpaper or foreign author; no original source record is edited.",
+      "evidence": [
+        {
+          "url": "https://openalex.org/W3021122395",
+          "sha256": "4508d325180a9b50f721586a35bc50907b106751c7e7908567e730a1044e45ee",
+          "quote": "SDN-NFV security 2019 preface",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-index-records/4508d325180a9b50f721586a35bc50907b106751c7e7908567e730a1044e45ee.json",
+          "source_kind": "saved_original_index_record",
+          "source_format": "canonical JSON record from unchanged registered index snapshot",
+          "qualification": "Exact preserved index record identifies the unresolved claim; it is not primary proof of a negative person or research-genre judgment. SHA is the saved record representation, not a newly requested HTTP response."
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-actual21-source-disposition-W3022288700-ho-jin-choi",
+      "pi": "Ho Jin Choi",
+      "decision": "hold",
+      "match": {
+        "oa": "https://openalex.org/W3022288700",
+        "doi": "10.1109/bigcomp48618.2020.0-110"
+      },
+      "why": "The exact publisher-deposited title explicitly identifies a panel and its extent is one page; the original index labels it a conference abstract. The primary body is unavailable under the retained host refusal. Hold this exact unresolved panel-description claim pending evidence of a qualifying research contribution. No general short-paper exclusion or negative author verdict is inferred.",
+      "evidence": [
+        {
+          "url": "https://openalex.org/W3022288700",
+          "sha256": "181a6d6f954b2b88069d8ee7eacac72c9f934ecd41a2728f9df25e9b74008e64",
+          "quote": "Panel: Data Management for AI-enabled Applications",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-index-records/181a6d6f954b2b88069d8ee7eacac72c9f934ecd41a2728f9df25e9b74008e64.json",
+          "source_kind": "saved_original_index_record",
+          "source_format": "canonical JSON record from unchanged registered index snapshot",
+          "qualification": "Exact preserved index record identifies the unresolved claim; it is not primary proof of a negative person or research-genre judgment. SHA is the saved record representation, not a newly requested HTTP response."
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1109%2Fbigcomp48618.2020.0-110",
+          "sha256": "7748302b6c24fdcddc71e4265eb7a2342d1ae296983f276f4d4c88c1d12f7cf3",
+          "quote": "Panel: Data Management for AI-enabled Applications",
+          "source_kind": "publisher_deposited_metadata",
+          "source_format": "original Crossref JSON",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-genre-primary-sources-r1/7748302b6c24fdcddc71e4265eb7a2342d1ae296983f276f4d4c88c1d12f7cf3.json"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-actual21-source-disposition-W3094608094-juho-kim",
+      "pi": "Juho Kim",
+      "decision": "reject",
+      "match": {
+        "oa": "https://openalex.org/W3094608094",
+        "doi": "10.1145/3415161"
+      },
+      "why": "The exact publisher-deposited item is a one-page PACMHCI issue editorial. Its original title and extent distinguish it from research articles; the adjacent issue editorials also carry deposited abstracts describing the issue and papers-chair review process. Exclude this exact editorial only, preserving faculty identity and the issue research papers. Publisher PDF access refusal is retained and no alternate host was used to retrieve it.",
+      "evidence": [
+        {
+          "url": "https://openalex.org/W3094608094",
+          "sha256": "89628b71e1cd921a703b994779c41f556ef68edde6e036e88e1457c4494ce9fc",
+          "quote": "PACMHCI V4 CSCW2 Oct 2020 Editorial",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-index-records/89628b71e1cd921a703b994779c41f556ef68edde6e036e88e1457c4494ce9fc.json",
+          "source_kind": "saved_original_index_record",
+          "source_format": "canonical JSON record from unchanged registered index snapshot",
+          "qualification": "Exact preserved index record identifies the unresolved claim; it is not primary proof of a negative person or research-genre judgment. SHA is the saved record representation, not a newly requested HTTP response."
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1145%2F3415161",
+          "sha256": "7c04e786215b969407755af2f00d4227d4baf7b15f9596f85136f762febd417b",
+          "quote": "PACMHCI V4 CSCW2 Oct 2020 Editorial",
+          "source_kind": "publisher_deposited_metadata",
+          "source_format": "original Crossref JSON",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-genre-primary-sources-r1/7c04e786215b969407755af2f00d4227d4baf7b15f9596f85136f762febd417b.json"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-actual21-source-disposition-W3120954497-juho-kim",
+      "pi": "Juho Kim",
+      "decision": "reject",
+      "match": {
+        "oa": "https://openalex.org/W3120954497",
+        "doi": "10.1145/3432907"
+      },
+      "why": "The exact publisher-deposited item is a one-page PACMHCI issue editorial. Its original title and extent distinguish it from research articles; the adjacent issue editorials also carry deposited abstracts describing the issue and papers-chair review process. Exclude this exact editorial only, preserving faculty identity and the issue research papers. Publisher PDF access refusal is retained and no alternate host was used to retrieve it.",
+      "evidence": [
+        {
+          "url": "https://openalex.org/W3120954497",
+          "sha256": "ad39455ad95eba949a96757e7eda34b7f0cd889fb7df273dbc9a25d428409ccf",
+          "quote": "PACMHCI V4 CSCW3 December 2020 Continued Editorial",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-index-records/ad39455ad95eba949a96757e7eda34b7f0cd889fb7df273dbc9a25d428409ccf.json",
+          "source_kind": "saved_original_index_record",
+          "source_format": "canonical JSON record from unchanged registered index snapshot",
+          "qualification": "Exact preserved index record identifies the unresolved claim; it is not primary proof of a negative person or research-genre judgment. SHA is the saved record representation, not a newly requested HTTP response."
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1145%2F3432907",
+          "sha256": "87a9da23f1b020e4ba88274f9d16857e11bceffd13c75433f4370a7956058fc1",
+          "quote": "PACMHCI V4 CSCW3 December 2020 Continued Editorial",
+          "source_kind": "publisher_deposited_metadata",
+          "source_format": "original Crossref JSON",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-genre-primary-sources-r1/87a9da23f1b020e4ba88274f9d16857e11bceffd13c75433f4370a7956058fc1.json"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-actual21-source-disposition-W3159936589-juho-kim",
+      "pi": "Juho Kim",
+      "decision": "reject",
+      "match": {
+        "oa": "https://openalex.org/W3159936589",
+        "doi": "10.1145/3449254"
+      },
+      "why": "The exact publisher-deposited item is a one-page PACMHCI issue editorial. Its original title and extent distinguish it from research articles; the adjacent issue editorials also carry deposited abstracts describing the issue and papers-chair review process. Exclude this exact editorial only, preserving faculty identity and the issue research papers. Publisher PDF access refusal is retained and no alternate host was used to retrieve it.",
+      "evidence": [
+        {
+          "url": "https://openalex.org/W3159936589",
+          "sha256": "f47fb0c03ea408eb9ffa7b8e18d3adeb16af5f1d92099b4f7c32819ef79a8fec",
+          "quote": "PACMHCI V5 CSCW1 April 2021 Editorial",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-index-records/f47fb0c03ea408eb9ffa7b8e18d3adeb16af5f1d92099b4f7c32819ef79a8fec.json",
+          "source_kind": "saved_original_index_record",
+          "source_format": "canonical JSON record from unchanged registered index snapshot",
+          "qualification": "Exact preserved index record identifies the unresolved claim; it is not primary proof of a negative person or research-genre judgment. SHA is the saved record representation, not a newly requested HTTP response."
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1145%2F3449254",
+          "sha256": "e628d219ae6f680fb02eacc78bdbf0a1f52cf1631dea9c305d64dbfdccbb1567",
+          "quote": "PACMHCI V5 CSCW1 April 2021 Editorial",
+          "source_kind": "publisher_deposited_metadata",
+          "source_format": "original Crossref JSON",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-genre-primary-sources-r1/e628d219ae6f680fb02eacc78bdbf0a1f52cf1631dea9c305d64dbfdccbb1567.json"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-actual21-source-disposition-W4304588402-john-dongjun-kim",
+      "pi": "John Dongjun Kim",
+      "decision": "hold",
+      "match": {
+        "oa": "https://openalex.org/W4304588402",
+        "doi": "10.1109/nocarc57472.2022.9911421"
+      },
+      "why": "The exact publisher-deposited title explicitly identifies a panel and its extent is one page; the original index labels it a conference abstract. The primary body is unavailable under the retained host refusal. Hold this exact unresolved panel-description claim pending evidence of a qualifying research contribution. No general short-paper exclusion or negative author verdict is inferred.",
+      "evidence": [
+        {
+          "url": "https://openalex.org/W4304588402",
+          "sha256": "98a4fdaf57ecc9ad590ef9a9042a2c3507891b1a13fbd863297b2e368fd2308a",
+          "quote": "Panel: The Future of NoCs: Challenges and Opportunities",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-index-records/98a4fdaf57ecc9ad590ef9a9042a2c3507891b1a13fbd863297b2e368fd2308a.json",
+          "source_kind": "saved_original_index_record",
+          "source_format": "canonical JSON record from unchanged registered index snapshot",
+          "qualification": "Exact preserved index record identifies the unresolved claim; it is not primary proof of a negative person or research-genre judgment. SHA is the saved record representation, not a newly requested HTTP response."
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1109%2Fnocarc57472.2022.9911421",
+          "sha256": "27ff34811c3453480a042c5d24f40d1407736b9799164230bd81ed01fd094938",
+          "quote": "Panel: The Future of NoCs: Challenges and Opportunities",
+          "source_kind": "publisher_deposited_metadata",
+          "source_format": "original Crossref JSON",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-genre-primary-sources-r1/27ff34811c3453480a042c5d24f40d1407736b9799164230bd81ed01fd094938.json"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-actual21-source-disposition-W7153838007-juho-kim",
+      "pi": "Juho Kim",
+      "decision": "hold",
+      "match": {
+        "oa": "https://openalex.org/W7153838007",
+        "doi": "10.1145/3772363.3778709"
+      },
+      "why": "The publisher-deposited seven-page item identifies a workshop, while its primary body has not been inspected under the retained source refusal. Hold this exact unresolved workshop-description claim pending research-genre qualification, preserving its original citation and faculty identity. No negative is inferred from title length, page count, or the workshop keyword alone.",
+      "evidence": [
+        {
+          "url": "https://openalex.org/W7153838007",
+          "sha256": "5719169f83c96d4f5b2588b78f3ab6f91040f30516e1d2c79ab8fc4d016f45c6",
+          "quote": "Third Workshop on Human-Centered Evaluation and Auditing of Language Models: AI Agents-in-the-Loop",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-index-records/5719169f83c96d4f5b2588b78f3ab6f91040f30516e1d2c79ab8fc4d016f45c6.json",
+          "source_kind": "saved_original_index_record",
+          "source_format": "canonical JSON record from unchanged registered index snapshot",
+          "qualification": "Exact preserved index record identifies the unresolved claim; it is not primary proof of a negative person or research-genre judgment. SHA is the saved record representation, not a newly requested HTTP response."
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1145%2F3772363.3778709",
+          "sha256": "d305ebebd89c7c751e95f1fc03057b45745be3a511b8939fd31c6b39dde086aa",
+          "quote": "Third Workshop on Human-Centered Evaluation and Auditing of Language Models: AI Agents-in-the-Loop",
+          "source_kind": "publisher_deposited_metadata",
+          "source_format": "original Crossref JSON",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-genre-primary-sources-r1/d305ebebd89c7c751e95f1fc03057b45745be3a511b8939fd31c6b39dde086aa.json"
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-actual21-source-disposition-W2755777260-myungchul-kim",
+      "pi": "Myungchul Kim",
+      "decision": "hold",
+      "match": {
+        "oa": "https://openalex.org/W2755777260",
+        "doi": "10.1109/services.2017.16"
+      },
+      "why": "This exact Myungchul Kim claim currently enters solely through the indexed ORCID association, while its complete same-name publication contexts place the corresponding publication on another unreviewed person record and provide no matching publication on the reviewed person. The two vision works also have a distinct person-record ORCID; the Secure-EPCIS association remains unresolved. Hold only this PI-work claim pending individual source proof. Do not label the work invalid, infer a foreign person, drop the reviewed person or suppress other independently supported PI claims on the same work.",
+      "evidence": [
+        {
+          "url": "https://openalex.org/W2755777260",
+          "sha256": "754ed9ba32c27ac7796fb5d4691c2123a5fde79438b2abf79814cfd41a889193",
+          "quote": "Secure-EPCIS: Addressing Security Issues in EPCIS for IoT Applications",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-index-records/754ed9ba32c27ac7796fb5d4691c2123a5fde79438b2abf79814cfd41a889193.json",
+          "source_kind": "saved_original_index_record",
+          "source_format": "canonical JSON record from unchanged registered index snapshot",
+          "qualification": "Exact preserved index record identifies the unresolved claim; it is not primary proof of a negative person or research-genre judgment. SHA is the saved record representation, not a newly requested HTTP response."
+        },
+        {
+          "url": "https://dblp.org/rec/conf/services/WooHBKTKNK017",
+          "sha256": "3adf94d61326a29ee889e37252ce94237883fbb19d2a974dbd22bcb85fa3dc15",
+          "quote": "Secure-EPCIS: Addressing Security Issues in EPCIS for IoT Applications.",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-monthly-publication-records/3adf94d61326a29ee889e37252ce94237883fbb19d2a974dbd22bcb85fa3dc15.json",
+          "source_kind": "official_monthly_DBLP_publication_record",
+          "source_format": "canonical JSON representation of unchanged monthly publication record",
+          "qualification": "Exact competing person ownership is unresolved; no foreign/person negative is inferred."
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-actual21-source-disposition-W3119630632-myungchul-kim",
+      "pi": "Myungchul Kim",
+      "decision": "hold",
+      "match": {
+        "oa": "https://openalex.org/W3119630632",
+        "doi": "10.1109/wacv48630.2021.00097"
+      },
+      "why": "This exact Myungchul Kim claim currently enters solely through the indexed ORCID association, while its complete same-name publication contexts place the corresponding publication on another unreviewed person record and provide no matching publication on the reviewed person. The two vision works also have a distinct person-record ORCID; the Secure-EPCIS association remains unresolved. Hold only this PI-work claim pending individual source proof. Do not label the work invalid, infer a foreign person, drop the reviewed person or suppress other independently supported PI claims on the same work.",
+      "evidence": [
+        {
+          "url": "https://openalex.org/W3119630632",
+          "sha256": "b33de18a11bb6c1bd0f687c4f50982e82fa3c1c0a293ccc0c51c689e97e9b86e",
+          "quote": "The Devil is in the Boundary: Exploiting Boundary Representation for Basis-based Instance Segmentation",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-index-records/b33de18a11bb6c1bd0f687c4f50982e82fa3c1c0a293ccc0c51c689e97e9b86e.json",
+          "source_kind": "saved_original_index_record",
+          "source_format": "canonical JSON record from unchanged registered index snapshot",
+          "qualification": "Exact preserved index record identifies the unresolved claim; it is not primary proof of a negative person or research-genre judgment. SHA is the saved record representation, not a newly requested HTTP response."
+        },
+        {
+          "url": "https://dblp.org/rec/conf/wacv/KimWKK21",
+          "sha256": "feac235e4143a6f7971d242bf489c3bba908ad885e7db5bb7eb69f1b2598715a",
+          "quote": "The Devil is in the Boundary: Exploiting Boundary Representation for Basis-based Instance Segmentation.",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-monthly-publication-records/feac235e4143a6f7971d242bf489c3bba908ad885e7db5bb7eb69f1b2598715a.json",
+          "source_kind": "official_monthly_DBLP_publication_record",
+          "source_format": "canonical JSON representation of unchanged monthly publication record",
+          "qualification": "Exact competing person ownership is unresolved; no foreign/person negative is inferred."
+        },
+        {
+          "url": "https://dblp.org/rec/journals/corr/abs-2011-13241",
+          "sha256": "fa1f3fe67461bb1eb3153acf98a238c33e08f00e4c6ebba58d979707e053fd1d",
+          "quote": "The Devil is in the Boundary: Exploiting Boundary Representation for Basis-based Instance Segmentation.",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-monthly-publication-records/fa1f3fe67461bb1eb3153acf98a238c33e08f00e4c6ebba58d979707e053fd1d.json",
+          "source_kind": "official_monthly_DBLP_publication_record",
+          "source_format": "canonical JSON representation of unchanged monthly publication record",
+          "qualification": "Exact competing person ownership is unresolved; no foreign/person negative is inferred."
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "kaist-actual21-source-disposition-W4372267434-myungchul-kim",
+      "pi": "Myungchul Kim",
+      "decision": "hold",
+      "match": {
+        "oa": "https://openalex.org/W4372267434",
+        "doi": "10.1109/icassp49357.2023.10095732"
+      },
+      "why": "This exact Myungchul Kim claim currently enters solely through the indexed ORCID association, while its complete same-name publication contexts place the corresponding publication on another unreviewed person record and provide no matching publication on the reviewed person. The two vision works also have a distinct person-record ORCID; the Secure-EPCIS association remains unresolved. Hold only this PI-work claim pending individual source proof. Do not label the work invalid, infer a foreign person, drop the reviewed person or suppress other independently supported PI claims on the same work.",
+      "evidence": [
+        {
+          "url": "https://openalex.org/W4372267434",
+          "sha256": "eaca15319664faa6d8b35d7f8c0e6b84fc17bd30bcf78fffb600d637c2610051",
+          "quote": "Self-Sufficient Framework for Continuous Sign Language Recognition",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-index-records/eaca15319664faa6d8b35d7f8c0e6b84fc17bd30bcf78fffb600d637c2610051.json",
+          "source_kind": "saved_original_index_record",
+          "source_format": "canonical JSON record from unchanged registered index snapshot",
+          "qualification": "Exact preserved index record identifies the unresolved claim; it is not primary proof of a negative person or research-genre judgment. SHA is the saved record representation, not a newly requested HTTP response."
+        },
+        {
+          "url": "https://dblp.org/rec/conf/icassp/JangOCKKKC23",
+          "sha256": "ce2f17820b785325a2867b01168ec24846bd1e53b7453426405e7f1dcd212906",
+          "quote": "Self-Sufficient Framework for Continuous Sign Language Recognition.",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-monthly-publication-records/ce2f17820b785325a2867b01168ec24846bd1e53b7453426405e7f1dcd212906.json",
+          "source_kind": "official_monthly_DBLP_publication_record",
+          "source_format": "canonical JSON representation of unchanged monthly publication record",
+          "qualification": "Exact competing person ownership is unresolved; no foreign/person negative is inferred."
+        },
+        {
+          "url": "https://dblp.org/rec/journals/corr/abs-2303-11771",
+          "sha256": "0170fd818b12343a75a019991052b5a247d71ffc944baaaca7d28d0ac392e544",
+          "quote": "Self-Sufficient Framework for Continuous Sign Language Recognition.",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/kaist-papers60-1128/actual21-exact-source-dispositions-proposal-r1/original-monthly-publication-records/0170fd818b12343a75a019991052b5a247d71ffc944baaaca7d28d0ac392e544.json",
+          "source_kind": "official_monthly_DBLP_publication_record",
+          "source_format": "canonical JSON representation of unchanged monthly publication record",
+          "qualification": "Exact competing person ownership is unresolved; no foreign/person negative is inferred."
+        }
+      ],
+      "reviewed_by": "codex-kaist-papers60-20261128",
+      "reviewed_at": "2026-11-28"
+    }
+  ]
+}

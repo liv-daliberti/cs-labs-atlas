@@ -558,7 +558,8 @@ def main(key):
                            departments=depts, listed_in=depts, years_listed=sorted(best), ranks_by_year={str(y): sorted(v, key=ORDER.index) for y, v in sorted(ranks_by_year.items())},
                            romanization_missing=bool(pid_rx and HAN_RUN.search(name)) or None, romanization_source=(rom_rec or {}).get('evidence') if rom_rec and rom_rec['status'] == 'page_stated' else None,
                            sources=sources, is_pi=is_pi, pi_basis=basis, not_pi_reason=None if is_pi else why_not,
-                           lab_units=[], collectives=[], emeritus_since=min((y for y, b in best.items() if b == 'emeritus'), default=None)))
+                           lab_units=[], collectives=[], emeritus_since=min((y for y, b in best.items() if b == 'emeritus'), default=None),
+                           **({'reviewed_profile_name': g['reviewed_profile_name']} if g.get('reviewed_profile_name') else {})))
         people.append(dict(id=cid, name=name, roles=['faculty'], contexts=[], profileUrl=profile_url))
         by_dy = {}
         for r in rs:

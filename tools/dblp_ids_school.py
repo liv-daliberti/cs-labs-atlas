@@ -52,6 +52,9 @@ def identity_binds(identity_cfg, name, aliases, basis):
         return True
     if basis in ('unique_name', 'unique_exact_name'):
         return False
+    if basis in ('school_affiliation', 'school_coauthors') and not any(
+            len(re.findall(r'[A-Za-z]+', n)) >= 2 for n in [name] + list(aliases or [])):
+        return False   # an opaque name is not evidence that its surname is rare
     common = {s.lower() for s in (identity_cfg or {}).get('common_surnames') or []}
     # a Korean name is printed family-first or family-last ('Kim Jaechul', 'KIM Joo-Young', 'Kim, Jaechul', 'Jaechul Kim'): its first OR last token may be the family name
     fam = set()

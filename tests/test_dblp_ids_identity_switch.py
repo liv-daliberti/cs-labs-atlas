@@ -3,6 +3,14 @@ import dblp_ids_school as D
 KR = {'name_only': 'propose', 'common_surnames': ['kim', 'lee', 'yoon', 'han']}
 
 
+def test_opaque_names_do_not_bypass_the_strict_common_surname_rule():
+    for basis in ('school_affiliation', 'school_coauthors'):
+        assert not D.identity_binds(KR, '김예시', [], basis)
+        assert not D.identity_binds(KR, '김예시', ['Avery Kim'], basis)
+    assert D.identity_binds(KR, '김예시', [], 'homepage_url')
+    assert D.identity_binds({}, '김예시', [], 'school_affiliation')
+
+
 def test_stock_schools_bind_every_rule():
     for basis in ('homepage_url', 'school_affiliation', 'school_coauthors', 'unique_name', 'unique_exact_name'):
         assert D.identity_binds({}, 'Jane Kim', [], basis)

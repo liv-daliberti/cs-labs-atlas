@@ -7,7 +7,7 @@ import atlas_paths as P  # data paths (DATA_FILES)
 import census_overrides as CO  # reviewed overrides: shared file + an onboarding school's own
 
 from .common import AFF, INST, as_list, collection_work_matcher, read
-from .names import Name, literal_cjk_name, nick_ok, nosuffix, placeholder_name, toks
+from .names import EAST_ASIAN_FAMILY, Name, literal_cjk_name, nick_ok, nosuffix, placeholder_name, toks
 from .periods import drop_listings_outside_periods, listings_after_move, pi_listings, pi_mine, pi_periods
 
 COLLECTIVE = re.compile(r'\b(cent(?:er|re)|initiative|consortium|program(?:me)?|project|cluster|institute)\b', re.I)  # not labs (owner, 2026-10-21)
@@ -92,6 +92,30 @@ def reviewed_inputs(ctx):
     ctx.native_pi_merges = (read(aliases_path) if aliases_path.exists() else {}).get('native_pi_merges', [])
 
 
+def compatible_census_given_names(left, right):
+    """Name-only faculty joins need compatible complete given names.
+
+    Initials can support a spelling, but conflicting full middle names cannot
+    become one PI merely because their first given word and surname agree.
+    """
+    ta, tb = toks(left), toks(right)
+    a, b = nosuffix(ta), nosuffix(tb)
+    sa, sb = ta[len(a):], tb[len(b):]
+    if sa and sb and sa != sb:
+        return False   # an unsuffixed intermediate cannot join two generations
+    if len(a) < 2 or len(b) < 2 or a[-1] != b[-1]:
+        return False
+    if ''.join(a[:-1]) == ''.join(b[:-1]):
+        return True   # joined, spaced and hyphenated given-name spellings
+    if not nick_ok(a[0], b[0]):
+        return False
+    if len(a) != len(b):
+        # A missing East Asian given-name part is not a middle-name omission.
+        return a[-1] not in EAST_ASIAN_FAMILY and min(len(a), len(b)) == 2
+    return all((x[0] == y[0] if len(x) == 1 or len(y) == 1 else nick_ok(x, y))
+               for x, y in zip(a[1:-1], b[1:-1]))
+
+
 def merge_census_rows(census, ov, n, reviewed_merges=()):
     """The census rows that are PIs (is_pi, or a reviewed is_pi), grouped by person: census duplicate pairs (same DBLP
     PID, same collection person, the same name tokens) and same family name with a nickname-equal given name.
@@ -117,8 +141,18 @@ def merge_census_rows(census, ov, n, reviewed_merges=()):
             if name not in present or name in canonical_for:
                 raise ValueError('Missing or overlapping reviewed census merge name: ' + name)
             canonical_for[name] = canonical
-    merged, first, by_family, nick_merges = collections.defaultdict(list), {}, collections.defaultdict(list), []
-    for x in census:  # census duplicate pairs (one person listed twice): same DBLP PID or same collection person
+    source_canonical_for = {}
+    for x in census:
+        qualified = x.get('reviewed_profile_name')
+        target = canonical_for.get(x['name'])
+        if target and qualified is not None:
+            if not isinstance(qualified, str) or not qualified.strip():
+                raise ValueError('Invalid source-reviewed census identity: ' + x['name'])
+            if qualified in source_canonical_for and source_canonical_for[qualified] != target:
+                raise ValueError('Conflicting explicit merges for one source-reviewed census identity: ' + qualified)
+            source_canonical_for[qualified] = target
+    prepared = []
+    for x in census:
         if not (x.get('is_pi') or (ov.get(x['name']) or {}).get('is_pi')) or x.get('not_faculty'):  # a reviewed is_pi wins
             continue
         t = toks(x['name'])
@@ -133,11 +167,67 @@ def merge_census_rows(census, ov, n, reviewed_merges=()):
             nk = 'name:' + source_cjk_name + ':profile:' + profile if profile else None
         reviewed_key = ('reviewed_person:' + canonical_for[x['name']]) if x['name'] in canonical_for else None
         anchors = [reviewed_key, *dblp_of(x), x.get('collection_person_id'), nk]
+        qualified = x.get('reviewed_profile_name')
+        if qualified is not None:
+            if not isinstance(qualified, str) or not qualified.strip():
+                raise ValueError('Invalid source-reviewed census identity: ' + x['name'])
+            qualified = source_canonical_for.get(qualified, qualified)
+            anchors.insert(0, 'source_reviewed_person:' + qualified)
+        prepared.append((x, personal, suffix, [q for q in anchors if q], qualified))
+
+    # Validate the complete strong-identifier graph before nickname grouping.
+    # Otherwise an unqualified intermediate row can hide a source conflict or
+    # make the result depend on which reviewed person appears first.
+    parent = {}
+
+    def root(key):
+        parent.setdefault(key, key)
+        while parent[key] != key:
+            parent[key] = parent[parent[key]]
+            key = parent[key]
+        return key
+
+    for _, _, _, anchors, _ in prepared:
+        if anchors:
+            head = root(anchors[0])
+            for anchor in anchors[1:]:
+                parent[root(anchor)] = head
+    identities = collections.defaultdict(set)
+    for _, _, _, anchors, qualified in prepared:
+        if qualified is not None:
+            identities[root(anchors[0])].add(qualified)
+    for values in identities.values():
+        if len(values) > 1:
+            raise ValueError('Conflicting source-reviewed census identities share a strong identifier: '
+                             + ', '.join(sorted(values)))
+
+    by_name_family = collections.defaultdict(list)
+    for row, personal, _, anchors, _ in prepared:
+        if len(personal) >= 2 and not literal_cjk_name(row.get('actual_name')) and not literal_cjk_name(row['name']):
+            identity = next(iter(identities.get(root(anchors[0]), ())), None)
+            by_name_family[personal[-1]].append((row, identity, root(anchors[0])))
+    ambiguous = set()
+    for family in by_name_family.values():
+        for row, identity, _ in family:
+            witnesses = [(other, anchor) for other, other_identity, anchor in family
+                         if identity == other_identity and compatible_census_given_names(row['name'], other['name'])]
+            if any(anchor != other_anchor and not compatible_census_given_names(a['name'], b['name'])
+                   for i, (a, anchor) in enumerate(witnesses) for b, other_anchor in witnesses[i + 1:]):
+                ambiguous.add(id(row))   # an initial/omission cannot choose between conflicting full names
+
+    merged, first, by_family, nick_merges = collections.defaultdict(list), {}, collections.defaultdict(list), []
+    for x, personal, suffix, anchors, _ in prepared:
+        source_cjk_name = literal_cjk_name(x.get('actual_name')) or literal_cjk_name(x['name'])
+        qualified = next(iter(identities.get(root(anchors[0]), ())), None) if anchors else None
+        if qualified is not None:
+            anchors = list(dict.fromkeys(['source_reviewed_person:' + qualified, *anchors]))
         k = next((first[q] for q in anchors if q and q in first), None)
-        if not k and not source_cjk_name and len(personal) >= 2:  # A generational suffix is not a family name; conflicting explicit generations stay separate.
-            k = next((k_ for g_, k_, suffix_ in by_family[personal[-1]]
-                      if (g_ == personal[0] or nick_ok(g_, personal[0]))
-                      and not (suffix and suffix_ and suffix != suffix_)), None)
+        if not k and not source_cjk_name and len(personal) >= 2 and id(x) not in ambiguous:
+            matches = {k_ for _, k_, suffix_, identity_ in by_family[personal[-1]]
+                       if qualified == identity_ and not (suffix and suffix_ and suffix != suffix_)
+                       and all(id(member) not in ambiguous
+                               and compatible_census_given_names(member['name'], x['name']) for member in merged[k_])}
+            k = next(iter(matches)) if len(matches) == 1 else None
             if k:
                 n['census_rows_merged_by_nickname'] += 1; nick_merges.append([merged[k][0]['name'], x['name']])
         if not k:
@@ -148,7 +238,7 @@ def merge_census_rows(census, ov, n, reviewed_merges=()):
             if q:
                 first.setdefault(q, k)
         if not source_cjk_name and len(personal) >= 2:
-            by_family[personal[-1]].append((personal[0], k, suffix))
+            by_family[personal[-1]].append((personal[0], k, suffix, qualified))
         merged[k].append(x)
     for group in merged.values():
         canonical = {canonical_for[x['name']] for x in group if x['name'] in canonical_for}
@@ -158,6 +248,8 @@ def merge_census_rows(census, ov, n, reviewed_merges=()):
             target = next(iter(canonical))
             group.sort(key=lambda x: x['name'] != target)
             n['census_rows_merged_by_source_review'] += sum(x['name'] != target for x in group)
+        elif any(x.get('reviewed_profile_name') for x in group):
+            group.sort(key=lambda x: not bool(x.get('reviewed_profile_name')))
     return merged, nick_merges
 
 

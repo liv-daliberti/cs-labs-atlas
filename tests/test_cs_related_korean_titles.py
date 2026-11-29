@@ -12,11 +12,15 @@ def test_hangul_name_with_ladder_title_is_evidence():
     assert ev(flat, ['Insu Yun', '윤인수'])[0]['quote'] == '윤인수 직위 교수'
 
 
-def test_korean_non_ladder_titles_and_longer_names_are_not_evidence():
-    assert ev('김현정 겸임교수 연구분야', ['김현정']) == []
-    assert ev('이태식 명예교수', ['이태식']) == []
+def test_korean_non_ladder_titles_are_preserved_without_ladder_credit():
+    for text, name in [('김현정 겸임교수 연구분야', '김현정'), ('이태식 명예교수', '이태식'),
+                       ('정혜원 직위 연구교수', '정혜원')]:
+        facts = ev(text, [name])
+        assert len(facts) == 1 and facts[0]['ladder'] is False
+
+
+def test_a_longer_korean_name_does_not_supply_someone_elses_rank():
     assert ev('박정혜원 직위 교수', ['정혜원']) == []
-    assert ev('정혜원 직위 연구교수', ['정혜원']) == []
 
 
 BTM = ('기술경영학부 | 부교수 권석범(Kwon, Seokbeom) +82-(0)42-350-6313 자세히 보기 기술경영학부 | 교수 권영선 (Kwon, YoungSun) +82 '

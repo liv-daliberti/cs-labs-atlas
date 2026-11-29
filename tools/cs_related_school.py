@@ -87,8 +87,11 @@ import atlas_paths as P  # noqa: E402
 import census_overrides as CO  # noqa: E402
 import school_config as S  # noqa: E402
 import school_web as W  # noqa: E402
-from pi_hierarchy import Name, toks, nick_ok, nosuffix  # noqa: E402
-from pihier.names import middle_conflict  # noqa: E402
+import excluded_audit as EA  # noqa: E402
+from pi_hierarchy import Name, toks, nosuffix, nick_ok  # noqa: E402
+from pihier.names import EAST_ASIAN_FAMILY, full_pair, given_conflict, gwords, middle_conflict  # noqa: E402
+from dblp_ids_school import identity_binds  # noqa: E402
+from census_build import slug as census_slug  # noqa: E402
 
 MIN_DBLP = 5
 SHARE_MIN_CS, SHARE_MIN, SHARE_MIN_N = 5, 0.20, 8
@@ -98,7 +101,9 @@ ENGLISH_MONTHS = {name: month for month, name in enumerate((
     'july', 'august', 'september', 'october', 'november', 'december'), 1)}
 ENGLISH_MONTHS.update({name[:3]: month for name, month in list(ENGLISH_MONTHS.items())})
 ENGLISH_MONTHS['sept'] = 9
-KPROF_T = re.compile(r'(?:조교수|부교수|정교수|석좌교수|(?<![가-힣])교수)')   # Korean ladder titles (KAIST 2026-11-24); 겸임/명예/연구/초빙교수 never match (a Hangul letter precedes 교수)
+KPROF_T = re.compile(r'(?<![가-힣])(?:(?:명예|겸임|겸직|초빙|방문|연구|대우|강의전담|산학협력(?:중점)?)\s*(?:\([^)]*\)\s*)?)?(?:조교수|부교수|정교수|석좌교수|교수)')
+K_NOT_LADDER = re.compile(r'^(?:명예|겸임|겸직|초빙|방문|연구|대우|강의전담|산학협력)')
+FUTURE_APPOINTMENT = re.compile(r'\b(?:will\s+join|joining\s+(?:in\s+)?(?:(?:spring|summer|fall|autumn|winter)(?:\s+semester)?|(?:early\s+|late\s+)?20\d{2}|january|february|march|april|may|june|july|august|september|october|november|december))\b|(?:부임|임용|임명|합류)\s*예정', re.I)
 HANGUL_LETTER = re.compile(r'[\uac00-\ud7af]')
 PROF_T = re.compile(r'\b(?:(?:Assistant|Associate|Full|Collegiate|University|Distinguished|Arthur F\. Thurnau)\s+)?Professor\b(?:\s+of\s+[A-Z][\w&,\- ]{2,80})?', re.I)
 NOT_LADDER = re.compile(r'emerit|adjunct|status[- ]only|teaching[- ]stream|cross[- ]appointed|visiting|research\s+(?:assistant\s+|associate\s+)?professor|clinical|courtesy|professor\s+of\s+(?:the\s+)?practice|lecturer|postdoc', re.I)
@@ -107,6 +112,59 @@ NOT_LADDER = re.compile(r'emerit|adjunct|status[- ]only|teaching[- ]stream|cross
 def read(p, default=None):
     p = Path(p)
     return json.loads(p.read_text()) if p.exists() else default
+
+
+def source_name_match(forms, raw):
+    """A source's full given names cannot be contradicted by a shorter alias.
+
+    Stage 2 compares people, rather than initial-only paper bylines. Preserve
+    literal opaque names, nicknames and joined given-name spellings, but an
+    alias such as M. Kim cannot make Minjun Kim the faculty member Min H. Kim.
+    """
+    if raw in forms:
+        return True
+    def full_words(value):
+        words = gwords(value)
+        if len(words) >= 3 and len(words[0]) == 1 and len(words[1]) > 1:
+            words = [words[1], words[0], *words[2:]]   # L. Jay Guo also writes Jay L. Guo
+        return words if len(words) >= 2 and len(words[0]) > 1 else []
+
+    full = [full_words(name) for name in forms if full_words(name)]
+    words = full_words(raw)
+    if not words:
+        return False
+    def middle_full_conflict(left, right):
+        return len(left) == len(right) and any(len(a) > 1 and len(b) > 1 and not nick_ok(a, b)
+                                              for a, b in zip(left[1:-1], right[1:-1]))
+
+    for other in full:
+        if (len(words) >= 2 and len(other) >= 2 and words[-1] == other[-1]
+                and ''.join(words[:-1]) == ''.join(other[:-1])):
+            return True
+        if other[-1] in EAST_ASIAN_FAMILY and len(words) != len(other):
+            continue   # Chang Lee cannot supply the rank of Chang Hee Lee
+        if middle_full_conflict(words, other):
+            continue   # Hee and Hun are conflicting full names even though both start with H
+        witnesses = [known for known in full if len(known) == len(other) and known[-1] == other[-1]
+                     and nick_ok(known[0], other[0])
+                     and all(nick_ok(a, b) if len(a) > 1 and len(b) > 1 else a[0] == b[0]
+                             for a, b in zip(known[1:-1], other[1:-1]))]
+        specificity = max((sum(len(w) > 1 for w in known[1:-1]) for known in witnesses), default=0)
+        if specificity and all(middle_full_conflict(words, known) for known in witnesses
+                               if sum(len(w) > 1 for w in known[1:-1]) == specificity):
+            continue   # an initial-only alias cannot undo the full source name's contradiction
+        name, observed = ' '.join(other), ' '.join(words)
+        if (Name([name]).match(observed) and not given_conflict([name], observed, strict=True)
+                and not middle_conflict([name], observed)):
+            return True
+    return False
+
+
+def candidate_names(candidate, reviewed=None):
+    """Keep provider aliases as observations, not authority for another full given name."""
+    name = candidate['name']
+    compatible = [a for a in candidate.get('aliases') or [] if source_name_match([name], a)]
+    return list(dict.fromkeys([name, *compatible, *((reviewed or {}).get(name, {}).get('aliases') or [])]))
 
 
 def clean_dblp(n):
@@ -214,8 +272,11 @@ def candidates(key):
         dep_rank = {((s_.get('kind') or '').split(':')[-1], s_.get('rank')) for s_ in x.get('sources') or []}
         if any(cov.get(d) == 'affiliated' and r == 'ladder' for d, r in dep_rank) and not any(cov.get(d) == 'full' and r == 'ladder' for d, r in dep_rank):
             out.append(dict(name=x['name'], aliases=x.get('aliases') or [], source='affiliated_department', departments=x.get('departments') or []))
-    names = [Name([x['name']] + list(x.get('aliases') or [])) for x in census]
-    pi_names = [Name([x['name']] + list(x.get('aliases') or [])) for x in census if x.get('is_pi')]
+    names = [[x['name']] + list(x.get('aliases') or []) for x in census]
+    pi_names = [[x['name']] + list(x.get('aliases') or []) for x in census if x.get('is_pi')]
+    census_by_name = {x['name']: x for x in census}
+    identity_cfg = S.get(key).get('identity') or {}
+    reviewed_ids = CO.section(key)
     excluded_pids = source_exclusions(key)
     seen_exclusions = set()
     for p in read(P.data('dblp-affiliated.json', key), {}).get('persons', []):
@@ -225,22 +286,26 @@ def candidates(key):
         if p.get('n_window', 0) < MIN_DBLP or p.get('disambiguation'):
             continue
         nm = clean_dblp(p['names'][0])
-        if any(N.match(nm) for N in names):
+        if census_alias(census_by_name, candidate_names(dict(name=nm, aliases=p['names'][1:])),
+                        dblp=p['pid'], identity_cfg=identity_cfg, reviewed=reviewed_ids):
             continue
         out.append(dict(name=nm, aliases=[clean_dblp(n) for n in p['names'][1:]], source='dblp_affiliation', dblp=p['pid'], dblp_window=p['n_window'],
                         affiliations=[a['text'] for a in p['affiliations']], matched_by=p['matched_by']))
     assert seen_exclusions == excluded_pids, 'reviewed DBLP exclusion PID missing from affiliated source inventory'
     excluded_openalex = source_excluded_openalex_ids(key, excluded_pids)
-    have = names + [Name([c['name']] + list(c.get('aliases') or [])) for c in out]
+    have = names + [[c['name']] + list(c.get('aliases') or []) for c in out]
     for r in read(P.data('cs-related-candidates-openalex.json', key), []):  # (c)
         if r['author'] in excluded_openalex:
             continue
-        if r.get('name_matches_pi') or any(N.match(n) for N in have for n in r['names'][:3]):
+        source_names = candidate_names(dict(name=r['name'], aliases=r['names']))
+        if census_alias(census_by_name, source_names, openalex=[r['author']], identity_cfg=identity_cfg, reviewed=reviewed_ids):
+            continue
+        if identity_cfg.get('name_only') != 'propose' and any(source_name_match(forms, n) for forms in have for n in source_names):
             continue
         nm = r['name'] if ',' not in r['name'] else ' '.join(reversed([x.strip() for x in r['name'].split(',', 1)]))
         out.append(dict(name=nm, aliases=[n for n in r['names'] if n != r['name']], source='openalex_rule', openalex=[r['author']], oa_works=r['works'],
                         oa_dblp_works=r['dblp_works'], oa_cs_share=r['cs_share'], oa_years=r['years']))
-        have.append(Name([nm] + r['names']))
+        have.append(candidate_names(dict(name=nm, aliases=r['names'])))
     # (d) discovery rosters ([cs_related].discovery_units = {CODE = listing format}): a list that names people without proving their rank (KAIST GSDS: most hold their
     # primary appointment in another unit). Each name is a candidate, proven only by a ladder title on a unit page or profile at `review`; nobody is excluded for the missing title.
     import listing_formats as LF
@@ -253,21 +318,28 @@ def candidates(key):
                 continue
             for lst in u_.get('listings') or []:
                 url_ = lst if lst.startswith('http') else 'https://' + lst
-                for e_ in LF.FORMATS[fmt][0](W.live_html(cdb, url_) or ''):
+                html = W.live_html(cdb, url_) or ''
+                source_row = cdb.execute('SELECT sha256 FROM live WHERE url=? AND status=200', (url_,)).fetchone()
+                for e_ in LF.FORMATS[fmt][0](html):
                     nm = e_['name_listed']
-                    if any(N.match(nm) for N in names) or any(Name([c['name']] + list(c.get('aliases') or [])).match(nm) for c in out):
+                    if any(source_name_match(forms, nm) for forms in names) or any(c['source'] not in ('dblp_affiliation', 'openalex_rule')
+                            and source_name_match([c['name']] + list(c.get('aliases') or []), nm) for c in out):
                         continue
-                    out.append(dict(name=nm, aliases=[], source='unit_roster_discovery', unit=u_['code'], source_url=url_, homepage=e_.get('homepage')))
+                    out.append(dict(name=nm, aliases=[], source='unit_roster_discovery', unit=u_['code'], source_url=url_,
+                                    source_sha256=source_row[0] if source_row else None, homepage=e_.get('homepage')))
     # Preserve bibliographic discovery IDs when adding supporting role evidence.
     # A sparse faculty profile is a fallback candidate only after both routes.
     for e in read(P.data('cs-related-hand.json', key), []):
         if not e.get('ladder') or not e.get('name') or e.get('candidate_review'):
             continue
         nm = e['name']
-        if any(N.match(nm) for N in pi_names) or any(Name([c['name']] + list(c.get('aliases') or [])).match(nm) for c in out):
+        if any(source_name_match(forms, nm) for forms in pi_names) or any(c['source'] not in ('dblp_affiliation', 'openalex_rule')
+                and source_name_match([c['name']] + list(c.get('aliases') or []), nm) for c in out):
             continue
-        out.append(dict(name=nm, aliases=[], source='official_profile_ladder', unit=e.get('unit'),
-                        source_url=e.get('url'), source_sha256=e.get('sha256')))
+        official = dict(name=nm, aliases=[], source='official_profile_ladder', unit=e.get('unit'),
+                        source_url=e.get('url'), source_sha256=e.get('sha256'))
+        if EA.source_selector(official):
+            out.append(official)
     P.data_w('cs-related-candidates.json', key).write_text(json.dumps(out, indent=1, ensure_ascii=False))
     print(json.dumps(dict(candidates=len(out), **collections.Counter(c['source'] for c in out))))
 
@@ -290,11 +362,7 @@ def oa_stats(key):
 
 def strict_name(form, raw):
     """Same family name and the same first spelled-out given name (nicknames allowed); initials never decide."""
-    a, b = nosuffix(toks(form)), nosuffix(toks(raw))
-    if len(a) < 2 or len(b) < 2 or a[-1] != b[-1]:
-        return False
-    fa = next((t for t in a[:-1] if len(t) > 1), None); fb = next((t for t in b[:-1] if len(t) > 1), None)
-    return bool(fa and fb and nick_ok(fa, fb))
+    return source_name_match([form], raw) and any(len(t) > 1 for t in gwords(form)[:-1]) and any(len(t) > 1 for t in gwords(raw)[:-1])
 
 
 def share_test(S_, names, orcids, first_year, author_ids=()):
@@ -470,7 +538,7 @@ def directory_entry_text(html, url, flat):
     """
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(html, 'html.parser')
-    cards = soup.select('.directory-list .item.person, article.profile-card, .profile-teaser, ul.faculty-list > li')
+    cards = soup.select('.directory-list .item.person, article.profile-card, .profile-teaser, ul.faculty-list > li, ul.people-list > li')
     if not cards:
         return None
     rows = []
@@ -543,8 +611,10 @@ CUT = re.compile(r'Send Email|\bProfile\b|\S+@\S+|Ph\.?\s?D\.?\s+(?:Student|Cand
 ROLE_WORDS = {'graduate', 'undergraduate', 'program', 'director', 'co-director', 'associate', 'assistant', 'chair', 'vice', 'head', 'dean',
               'adjunct', 'affiliate', 'primary', 'joint', 'core', 'emeritus', 'emerita', 'endowed', 'faculty', 'research', 'teaching',
               'department', 'school', 'division', 'college', 'institute', 'center', 'centre', 'computer', 'electrical',
-              'information', 'human', 'biomedical', 'industrial', 'mechanical', 'civil', 'applied', 'principal', 'senior', 'founding'}
+              'information', 'human', 'biomedical', 'industrial', 'mechanical', 'civil', 'applied', 'principal', 'senior', 'founding',
+              'office', 'laboratory', 'building', 'location', 'room', 'contact', 'email', 'phone', 'extension', 'website'}
 CONTACT_LEAD = re.compile(r"\s*(?P<phone>\(\d{3}\)\s*\d{3}[-.]\d{4}\s*)?(?P<email>[\w.+-]+@[\w.-]+\.[a-z]{2,}\s*)?(?:[A-Z]{2,5}\s+[A-Z]?\d{1,4}[A-Z]?\s+)?")
+NONFACULTY_ROLE = re.compile(r'\b(?:(?:Senior|Principal)\s+)?(?:Research\s+Scientist|Research\s+(?:Associate|Assistant)(?!\s+Professor\b)|Research\s+Fellow|Postdoc(?:toral)?\b|Staff\b|(?:Research\s+|Software\s+)?Engineer\b)', re.I)
 
 
 def not_ladder_titles(key):
@@ -615,7 +685,20 @@ def faculty_evidence(pages, names, teaching_title='', single_person=False):
                     continue   # inside a longer Hangul name
                 if nxt and (nxt.isalnum() or nxt in "-'") and not korean:
                     continue
+                if not korean and not source_name_match(names, m.group()):
+                    continue   # an inserted middle name cannot silently replace a different full given name
                 seg = flat[m.end():m.end() + 260]
+                if not korean and ',' in m.group():
+                    # A shortened family-first form may stop before another
+                    # spelled-out given name: Kim, Hyun [Sik] Position Professor.
+                    extra = []
+                    leading = re.match(r'(?:\s+[A-Z][\w.\'’-]*)+', seg)
+                    for word in leading.group().split() if leading else []:
+                        if word.casefold().strip('.') in ROLE_WORDS | {'position', 'positions', 'professor', 'prof', 'dr', 'phd', 'ph', 'd', 'md'}:
+                            break
+                        extra.append(word)
+                    if extra and not source_name_match(names, m.group() + ' ' + ' '.join(extra)):
+                        continue
                 # a directory card that puts the contact block between the name and the unit/title ('Morgansen, Kristi (206) 616-5950
                 # morgansn@uw.edu AER 234 Aeronautics & Astronautics Professor', UW facultyfinder 2026-11-22): skip the block, then read as usual
                 lead = CONTACT_LEAD.match(seg)
@@ -628,11 +711,26 @@ def faculty_evidence(pages, names, teaching_title='', single_person=False):
                 cut = CUT.search(seg)
                 seg = seg[:cut.start()] if cut else seg
                 pt = KPROF_T.search(seg) if korean else PROF_T.search(seg)
+                if not korean and pt and NONFACULTY_ROLE.search(seg[:pt.start()]):
+                    continue   # this person's nonfaculty role cannot borrow a later person's professor rank
+                korean_title = korean
+                if not korean and re.match(r'\s*\)', seg):
+                    # Bilingual cards put the Latin name in parentheses and
+                    # state the actual rank in Korean: 예종철(Jong Chul Ye) 직위 : 교수.
+                    kt = KPROF_T.search(seg)
+                    if (kt and (not pt or kt.start() < pt.start())
+                            and re.fullmatch(r'\s*\)\s*(?:(?:직위|직급|Position)\s*[:：]?\s*)?', seg[:kt.start()], re.I)):
+                        pt, korean_title = kt, True
                 if not pt or pt.start() > 60:
                     continue
-                if korean:   # the title follows the name within 60 characters and no other person's name sits between (a Hangul entry has no 'Prof.' prefix to test)
-                    q = flat[m.start():m.end() + off + pt.end()]
-                    ev.append(dict(unit=unit, url=url, sha256=sha, observed=obs, quote=q, ladder=True))
+                suffix = re.match(r'\s*\([^)]*\)', seg[pt.end():])
+                if FUTURE_APPOINTMENT.search(seg[:pt.start()] + (suffix.group() if suffix else '')):
+                    continue   # a planned appointment is not an observed faculty appointment
+                if korean_title:   # a directly adjacent Korean title, including a bilingual card
+                    rank_suffix = suffix.group() if suffix and re.search(r'명예|겸임|겸직|초빙|방문|연구|대우|강의전담|산학협력', suffix.group()) else ''
+                    q = flat[m.start():m.end() + off + pt.end() + len(rank_suffix)]
+                    ev.append(dict(unit=unit, url=url, sha256=sha, observed=obs, quote=q,
+                                   ladder=not bool(K_NOT_LADDER.search(pt.group()) or rank_suffix)))
                     hit = True
                     break
                 # A flat directory can concatenate several people before the next
@@ -669,7 +767,7 @@ def faculty_evidence(pages, names, teaching_title='', single_person=False):
     return ev
 
 
-def census_alias(census, names, dblp=None, openalex=None, oa_map=None):
+def census_alias(census, names, dblp=None, openalex=None, oa_map=None, identity_cfg=None, reviewed=None):
     """The census person a candidate already is: the same DBLP person id (a direct URL binding of a Han-name roster person,
     tools/dblp_url_binding_school.py), a Name match, or the candidate's tokens are the start of a census
     name ('Satinder Singh' is 'Satinder Singh Baveja')."""
@@ -678,12 +776,19 @@ def census_alias(census, names, dblp=None, openalex=None, oa_map=None):
         if (oa_map or {}).get(a) in census:
             return oa_map[a]
     for x in census.values():
-        if pids and pids & set(x.get('dblp') or []):
+        owned = (reviewed or {}).get(x['name']) or {}
+        reviewed_pids = (owned.get('dblp') or []) if (owned.get('dblp_identity_review') or {}).get('decision') == 'owned_person_identifier' else []
+        known_pids = set(x.get('dblp') or []) | set(reviewed_pids)
+        if pids and pids & known_pids:
             return x['name']
-        N = Name([x['name']] + list(x.get('aliases') or []))
+        if pids and known_pids:
+            continue   # distinct person IDs need a source review, even when their display names agree
+        forms = [x['name']] + list(x.get('aliases') or [])
+        if (pids or openalex) and not identity_binds(identity_cfg or {}, x['name'], forms[1:], 'school_affiliation'):
+            continue
         for n in names:
             t = toks(n)
-            if N.match(n) or any(len(t) >= 2 and toks(m)[:len(t)] == t for m in [x['name']] + list(x.get('aliases') or [])):
+            if source_name_match(forms, n) or any(len(t) >= 2 and full_pair(n) and toks(m)[:len(t)] == t for m in forms):
                 return x['name']
     return None
 
@@ -1251,14 +1356,18 @@ def review(key):
               if d.get('basis') == 'pinyin_unique_openalex' for a in d.get('openalex') or []}
     hand = hand_evidence(key)
     group_reviews = reviewed_pi_basis(key)
+    source_aliases = CO.section(key)
     dispositions = reviewed_candidate_dispositions(key, cands, group_reviews)
     dec, adds, n = [], [], collections.Counter()
     seen = set()
-    by_display_name = collections.defaultdict(list)
+    by_family_name = collections.defaultdict(list)
+    scope_forms = {id(c): candidate_names(c, source_aliases) for c in cands}
     for c in cands:
-        by_display_name[' '.join(toks(c['name']))].append(c)
+        for form in scope_forms[id(c)]:
+            words = gwords(form)
+            by_family_name[words[-1] if words else form].append(c)
     for c in cands:
-        names = [c['name']] + list(c.get('aliases') or [])
+        names = candidate_names(c, source_aliases)
         name_key = ' '.join(toks(c['name']))
         disposition = dispositions.get(candidate_identity(c))
         if disposition:
@@ -1280,29 +1389,41 @@ def review(key):
                             identity_note=proof['identity_note'], reviewed_by=e['reviewed_by'], reviewed_on=e['reviewed_on'],
                             years_listed=[], units_searched=searched))
             continue
-        if len(by_display_name[name_key]) > 1:
-            if name_key not in seen:
-                collisions = by_display_name[name_key]
-                dec.append(dict(name=c['name'], aliases=[], source='multiple_candidate_ids', decision='pending_identity_collision',
-                                reason='distinct candidate source records have the same display name; resolve each source identity before PI admission',
-                                candidate_sources=[dict(source=x['source'], dblp=x.get('dblp'), openalex=x.get('openalex')) for x in collisions],
-                                cs_basis={}, faculty_evidence=[], years_listed=[], units_searched=searched))
-                n['pending_identity_collision'] += 1
-            seen.add(name_key)
-            continue
-        if name_key in seen:
-            n['duplicate_dblp_record'] += 1; continue  # two DBLP records of one name: one decision
-        seen.add(name_key)
-        al = census_alias(census, names, c.get('dblp'), c.get('openalex'), OA_MAP) if c['source'] not in ('affiliated_department', 'official_profile_ladder') else None
+        metadata = candidate_identity(c) is not None
+        al = census_alias(census, names, c.get('dblp'), c.get('openalex'), OA_MAP,
+                          identity_cfg=S.get(key).get('identity') or {}, reviewed=source_aliases) if metadata else None
         # a census row whose listing gave no rank ('other': UW's 2016-2024 Allen directory heads every card 'Faculty') and that is no PI does not
         # settle the person: the unit evidence decides, as for a person outside the census (UW 2026-11-22, Emanuel Todorov: AMATH archived listing)
         if al and not census[al].get('is_pi') and census[al].get('rank') == 'other':
             al = None
         if al:
             n['census_alias'] += 1
-            dec.append(dict(name=c['name'], aliases=c.get('aliases') or [], source=c['source'], decision='census_alias', census_name=al,
-                            reason=f'the census person {al} (a DBLP name form of a listed faculty member)', cs_basis=dict(dblp=[c.get('dblp')])))
+            dec.append(dict(name=c['name'], aliases=names[1:], source=c['source'], decision='census_alias', census_name=al,
+                            source_id=EA.source_selector(c),
+                            reason=f'the census person {al} (source identity reconciled with the census)',
+                            cs_basis=dict(dblp=[c['dblp']] if c.get('dblp') else [], openalex=c.get('openalex') or [])))
             continue
+        core_matches = [x['name'] for x in census.values() if x.get('is_pi')
+                        and any(source_name_match([x['name']] + list(x.get('aliases') or []), name) for name in names)]
+        possible_sources = {}
+        for form in names:
+            words = gwords(form)
+            possible_sources.update((id(other), other) for other in by_family_name[words[-1] if words else form])
+        compatible_sources = [other for other in possible_sources.values()
+                              if other is not c and any(source_name_match(names, form) for form in scope_forms[id(other)])]
+        if (metadata and compatible_sources) or core_matches:
+            n['pending_identity_collision'] += 1
+            dec.append(dict(name=c['name'], aliases=names[1:], source=c['source'], decision='pending_identity_collision',
+                            source_id=EA.source_selector(c), source_record=c,
+                            reason=('the display name matches existing census faculty but this discovery identity has no reviewed source or identifier binding: '
+                                    + ', '.join(core_matches)) if core_matches else
+                                   'distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission',
+                            cs_basis={}, faculty_evidence=[], years_listed=[], units_searched=searched))
+            continue
+        selector = EA.source_selector(c) or (c['source'], name_key)
+        if selector in seen:
+            n['duplicate_dblp_record'] += 1; continue
+        seen.add(selector)
         nf = next((r for n_, r in NOT_FACULTY.items() if ' '.join(toks(n_)) == ' '.join(toks(c['name']))), None)
         if nf:
             n['not_faculty_listed'] += 1
@@ -1369,7 +1490,7 @@ def review(key):
                 d = 'accepted'; why = f'faculty ({pi_fac[0]["unit"]} listing, {basis_label}); computing-share test passes: ' + why_s
             elif sh['result'] == 'not_computing':
                 d = 'faculty_not_computing'; why = f'faculty ({pi_fac[0]["unit"]}); computing-share test fails: ' + why_s
-            elif undecided:
+            elif undecided or not comp.get('dblp'):
                 d = 'too_few_school_works'; why = f'faculty ({pi_fac[0]["unit"]}); fewer than {SHARE_MIN_N} school works and no pass, no decided DBLP record: ' + why_s
             elif win >= MIN_DBLP:  # too few school works to measure: the decided DBLP record stands
                 d = 'accepted'; why = f'faculty ({pi_fac[0]["unit"]} listing, {basis_label}) with {win} DBLP records 2016-2026; share test cannot measure (' + why_s + ')'
@@ -1398,14 +1519,25 @@ def review(key):
         if om and pi_fac and d in ('faculty_not_computing', 'too_few_school_works'):   # owner rule 10-28 (computing as object or method) judged by hand: the venue-share test is only a proxy
             d = 'accepted'; why = f'faculty ({pi_fac[0]["unit"]} listing, {basis_label}); computing as object or method, reviewed by hand (the share test was: {why}): {om}'
             comp['object_method_review'] = om
+        measurement = comp.get('openalex_share')
+        if c['source'] == 'openalex_rule' and measurement and not set(c.get('openalex') or []) <= set(measurement['ids']):
+            d = 'pending_identity_collision'
+            why = 'the computing-share measurement excluded this exact discovery author ID; another same-name author cannot settle its faculty association'
         n[d] += 1
-        row = dict(name=c['name'], aliases=c.get('aliases') or [], source=c['source'], decision=d, reason=why, cs_basis=comp,
+        year_evidence = pi_fac if d == 'accepted' else fac
+        row = dict(name=c['name'], aliases=names[1:], source=c['source'], decision=d, reason=why, cs_basis=comp,
                    faculty_evidence=sorted(fac, key=faculty_observed)[:3] + (sorted(fac, key=faculty_observed)[-1:] if len(fac) > 3 else []),
-                   years_listed=sorted({int(faculty_observed(e)[:4]) for e in fac if not e.get('historical_appointment')}), units_searched=searched)
+                   years_listed=sorted({int(faculty_observed(e)[:4]) for e in year_evidence if not e.get('historical_appointment')}), units_searched=searched)
+        if EA.source_selector(c):
+            row.update(source_id=EA.source_selector(c), source_record=c)
         if not SH:
             row['provisional'] = 'computing share pending the OpenAlex sweep (DBLP-indexed share of school works >= 20%)'
         dec.append(row)
         if d == 'accepted' and c['source'] != 'affiliated_department':
+            # Census scope is not a person-identifier review. Honor the same
+            # charter predicate as stage 5 before exporting a proposed DBLP id.
+            bound_dblp = comp['dblp'][:1] if identity_binds(S.get(key).get('identity') or {}, c['name'],
+                row['aliases'], comp.get('dblp_basis') or 'school_affiliation') else []
             first, last = pi_fac[0], sorted(pi_fac, key=faculty_observed)[-1]
             basis = group_basis if using_group else first
             basis_role = 'professor title on the unit faculty listing'
@@ -1417,8 +1549,8 @@ def review(key):
                 basis_role = ('Reader' if basis['dated_listing']['heading'] == 'READERS' else 'Professor') + ' on the dated officer listing'
             elif basis.get('dated_roster'):
                 basis_role = 'professor title on the dated academic appointment roster'
-            adds.append(dict(name=c['name'], aliases=row['aliases'], collection_person_id=f'{key}_fac_' + re.sub(r'[^a-z0-9]+', '-', ' '.join(toks(c['name']))).strip('-'),
-                             dblp=comp['dblp'][:1], rank=group_basis['appointment_rank'] if using_group else 'ladder', title_as_listed=last['quote'], departments=units_by_recency(pi_fac, CENTERS),
+            adds.append(dict(name=c['name'], aliases=row['aliases'], collection_person_id=f'{key}_fac_' + census_slug(c['name']),
+                             dblp=bound_dblp, rank=group_basis['appointment_rank'] if using_group else 'ladder', title_as_listed=last['quote'], departments=units_by_recency(pi_fac, CENTERS),
                              years_listed=row['years_listed'], sources=[dict(url=e['url'], sha256=e['sha256'], quote=e['quote'], kind=f"{'historical_appointment' if e.get('historical_appointment') else 'unit_listing'}:{e['unit']}",
                                                                           observed=faculty_observed(e), **dated_source_fields(e)) for e in sorted(pi_fac, key=faculty_observed)],
                              is_pi=True, pi_basis=dict(kind=group_basis['kind'] if using_group else 'ladder_faculty', url=basis['url'], sha256=basis['sha256'], quote=basis['quote'], observed=faculty_observed(basis),

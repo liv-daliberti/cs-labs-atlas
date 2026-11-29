@@ -1,3 +1,35 @@
+# KAIST Stage 2 — reviewed integration checkpoint, 2026-11-29
+
+**IN PROGRESS. Stage 2 has not passed.** This checkpoint integrates reviewed source inputs and code corrections; it does not accept the private census expansion, exclusion audit, or paper build.
+
+## Reviewed work included
+
+- Source-bound school census overrides, literal aliases, home-unit faculty evidence, publication-source and paper-claim decisions. The hand evidence now contains 58 rows. Fifteen source corrections retain original capture hashes, quotes, role and computing-method evidence, and identity holds. A Korean spelling without a literal bilingual bridge does not grant a Latin alias or provider ID. Kun-Pyo Lee's dated faculty observation proves July 2016 only.
+- Native census fallback now checks complete given names and ambiguous initials across the whole group. The private preview preserves separate Hyun-Sik/Hyun Uk Kim and Chang-Ock/Chang Hee Lee groups; no provider identifiers are carried merely by a name match.
+- Stage 2 preserves exact source selectors through unresolved conversion and gate coverage. Faculty parsing retains individual CBE card boundaries and EE post-title office furniture, while rejecting staff titles and another person's professor title. Publication dates and identifier-switch controls are included.
+- The saved-source cache merge is additive: 134 live captures, 133 transport rows and 14 robots rows (281 new rows). Existing canonical rows and the conflicting canonical robots record are retained. All 58 hand entries and the reviewed method/alias quotes validate against the proposed union. Execution and readback receipts are retained in `scratch/kaist-stage2-1129`.
+
+## Private candidate and remaining audit
+
+The frozen R7 candidate has 777 source records: 92 proposed additions, one core alias and 684 unresolved records. Its private native preview has 170 groups (78 core plus 92 proposed additions), with no identifier carry. The converted private candidate reduced the formal gate findings from 558 to one: the independent exclusion audit. These are private candidate counts, not a completed canonical census refresh.
+
+The actual fixed 50-row sample was drawn once with seed `kaist-stage2-20261129-r1`. It remains unjudged. Independent source review has identified missing-faculty and source-format questions; the working diagnostic initially recorded 13 questions and is not a final failure count. Preserve this sample and all failed evidence. Correct each affected class before a new candidate and any fresh required audit. The R7 review, additions and unjudged audit are not promoted by this integration.
+
+The private O4 paper build also remains unaccepted: 70 of 78 labs have papers, with 2,788 unique papers. The last physical local-copy check (2026-11-29 03:27:57 UTC) verified 1,266/2,788 (45.4%); the 60% threshold is 1,673, leaving 407. These counts describe that frozen paper population, not the proposed 170-group Stage 2 population. No native paper outputs are installed here. The existing SCHOOL60 collector retains sole download ownership.
+
+## Evidence and validation receipts
+
+- Source corrections and retention: `scratch/kaist-papers60-1128/independent-review/stage2-review-1129/actual-R7-source-fact-and-retention-independent-seal-pending-native-guard-r3.json`.
+- Native name guard independent audit: `stage2-f15-native-full-given-code-independent-audit-r1.json` in the same review directory.
+- Role-card and staff boundary integration audit: `stage2-b946-role-card-staff-boundaries-code-independent-integration-audit-r1.json` in the same review directory.
+- Exact integration inputs and canonical preimages: `scratch/kaist-stage2-1129/reviewed-main-integration-manifest-r1.json`.
+- Additive cache proposal: `scratch/kaist-stage2-1129/canonical-cache-additive-union-proposal-r1/receipt.json`.
+- Fixed sample: `scratch/kaist-stage2-1129/fixed-stage2-exclusion-draw-r7/receipt.json`.
+
+The earlier chronology below is retained for provenance; its pre-draw status statements are superseded by this checkpoint.
+
+---
+
 # KAIST onboarding, stage 2 - 2026-11-24 (IN PROGRESS: stopped before the audit draw)
 
 Not complete. The stage-2 gate has not been recorded and no 50-row audit has been drawn: the affiliated-unit search (`cs_related_school.py units kaist`, job 32542312) is still on the shared Wayback clock (about 4-5 min per CDX query or capture; EE alone is a paged directory). All 16 units are in the charter (EE, GSAI, KDS, ISYSE, MAS, GSIS, CT, ME, SEMI, AISEMI, BIOENG, AE, PHYS, CEE, NQE, CBE); the draw must wait for all of them (D-0003, coordinator 2026-11-24).

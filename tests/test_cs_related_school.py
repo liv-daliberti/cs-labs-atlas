@@ -117,7 +117,7 @@ def research_review(monkeypatch, tmp_path, *, own=True, appointment=True, source
     monkeypatch.setattr(C, 'oa_stats', lambda key: {'present': True} if share_result else {})
     if share_result:
         monkeypatch.setattr(C, 'share_test', lambda *args: dict(
-            result=share_result, ids=[], school_works=10, dblp_indexed=1, share=0.1, first_listing_year=args[3]))
+            result=share_result, ids=candidate['openalex'], school_works=10, dblp_indexed=1, share=0.1, first_listing_year=args[3]))
     C.review('cambridge')
     return (json.loads((tmp_path / 'cs-related-review.json').read_text())['decisions'][0],
             json.loads((tmp_path / 'census-additions.json').read_text()))

@@ -25,3 +25,22 @@ def test_missing_adds_only_accepted_ladder_people_not_in_census(tmp_path, monkey
     e = out[0]
     assert e['is_pi'] and e['collection_person_id'] == 'vt_fac_a-b' and e['dblp'] == ['https://dblp.org/pid/1/2']
     assert e['pi_basis']['kind'] == 'ladder_faculty' and e['sources'][0]['kind'] == 'unit_listing:ECE'
+
+
+def test_fallback_preserves_strict_identity_holds_and_only_qualifying_years(monkeypatch):
+    monkeypatch.setattr(A.S, 'get', lambda school: {'identity': {'name_only': 'propose', 'common_surnames': ['kim']}})
+    row = dict(name='Avery Kim', aliases=[], cs_basis={'dblp': ['https://dblp.org/pid/1']}, years_listed=[2018, 2026],
+        faculty_evidence=[dict(ev(), observed='20180101'), dict(ev(), observed='20260101', ladder=False)])
+    result = A.entry(row, 'sample', '20261129')
+    assert result['dblp'] == []
+    assert result['years_listed'] == [2018]
+    assert result['pi_basis']['cs_related']['dblp'] == ['https://dblp.org/pid/1']
+
+
+def test_fallback_keeps_distinct_literal_names_and_native_person_ids(monkeypatch):
+    monkeypatch.setattr(A.S, 'get', lambda school: {})
+    rows = [A.entry(dict(name=name, faculty_evidence=[ev()], cs_basis={}), 'sample', '20261129')
+            for name in ['김예시', '박예시']]
+    assert A.norm('김예시') != A.norm('박예시')
+    assert len({r['collection_person_id'] for r in rows}) == 2
+    assert all(r['collection_person_id'].startswith('sample_fac_name-') for r in rows)

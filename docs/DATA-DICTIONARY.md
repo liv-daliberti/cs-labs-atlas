@@ -2267,13 +2267,13 @@ Hand-reviewed OpenAlex author ids of an onboarding school's PIs.
 
 ## `hierarchy/<school>/paper-source-review.json`
 
-Optional one-field title completion or type correction on complete already eligible originals; preserves original sources/rows/variants and ordinary identity/school/appointment/date/quality gates.
+Optional exact source-bound title/type corrections and independently verified publisher issue dates; preserves original indexed works and ordinary identity, school, appointment, genre and window checks.
 
 - schema: `schemas/paper_source_review.schema.json`
 - kind: reviewed (a decision file, tracked in git)
 - format: JSON
 - writer: Source reviewers
-- readers: tools/pihier/source_metadata.py
+- readers: tools/pihier/source_metadata.py, tools/pihier/publisher_issue_dates.py
 
 | Field | Type | Required | Meaning | Allowed values | Rules |
 |---|---|---|---|---|---|
@@ -2348,6 +2348,38 @@ Optional one-field title completion or type correction on complete already eligi
 | `reviews[].authority.publication.label` | string | yes |  | non-empty |  |
 | `reviews[].authority.publication.paper_href` | string | yes |  | non-empty |  |
 | `reviews[].authority.publication.paper_label` | string | yes |  | non-empty |  |
+| `reviews[].id` | string | yes |  | non-empty |  |
+| `reviews[].pi` | string | yes |  | non-empty |  |
+| `reviews[].decision` | any | yes |  | always `publisher_issued_date` |  |
+| `reviews[].reviewed_by` | string | yes |  | non-empty |  |
+| `reviews[].reviewed_at` | string | yes |  | pattern `^[0-9]{4}-[0-9]{2}-[0-9]{2}$` |  |
+| `reviews[].match` | object | yes |  | no other keys |  |
+| `reviews[].match.oa` | string | yes |  | non-empty |  |
+| `reviews[].match.doi` | string | yes |  | non-empty |  |
+| `reviews[].match.work` | string \| null | no |  |  |  |
+| `reviews[].source` | object | yes |  | no other keys |  |
+| `reviews[].source.work_sha256` | string | yes |  | pattern `^[0-9a-f]{64}$` |  |
+| `reviews[].source.original_title` | string | yes |  | non-empty |  |
+| `reviews[].source.ordered_byline` | array of string | yes |  | at least 1 item(s) |  |
+| `reviews[].source.original_publication_date` | string | yes |  | pattern `^[0-9]{4}-[0-9]{2}-[0-9]{2}$` |  |
+| `reviews[].owned_dblp` | object | yes |  | no other keys |  |
+| `reviews[].owned_dblp.pid` | string | yes |  | non-empty |  |
+| `reviews[].owned_dblp.key` | string | yes |  | non-empty |  |
+| `reviews[].owned_dblp.record_sha256` | string | yes |  | pattern `^[0-9a-f]{64}$` |  |
+| `reviews[].changes` | object | yes |  | no other keys |  |
+| `reviews[].changes.publication_date` | string | yes |  | pattern `^[0-9]{4}-[0-9]{2}-[0-9]{2}$` |  |
+| `reviews[].publisher` | object | yes |  | no other keys |  |
+| `reviews[].publisher.url` | string | yes |  | pattern `^https?://` |  |
+| `reviews[].publisher.sha256` | string | yes |  | pattern `^[0-9a-f]{64}$` |  |
+| `reviews[].pdf` | object | yes |  | no other keys |  |
+| `reviews[].pdf.url` | string | yes |  | pattern `^https?://` |  |
+| `reviews[].pdf.sha256` | string | yes |  | pattern `^[0-9a-f]{64}$` |  |
+| `reviews[].pdf.printed_issue_quote` | string | yes |  | non-empty |  |
+| `reviews[].pdf.printed_names` | array of string | yes |  | at least 1 item(s) |  |
+| `reviews[].pdf.date_proof` | any | no |  | one of `running_header`, `copyright` |  |
+| `reviews[].pdf.date_bbox` | array of number | no |  | at least 4 item(s); items: at least 0 |  |
+| `reviews[].why` | string | yes |  | non-empty |  |
+| `reviews[].independent_reviewer` | string | yes |  | non-empty |  |
 
 ## `hierarchy/<school>/paper-title-review.json`
 
