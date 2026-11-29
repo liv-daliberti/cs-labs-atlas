@@ -4510,7 +4510,6 @@
     }
    ],
    "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
    "verification_quote": "timothy m jones timothy m jones research group publications timothy m jones professor of c",
@@ -4738,7 +4737,14 @@
    "related_source_targets": [
     "https://www.cascade.cst.cam.ac.uk/"
    ],
-   "stage6_requires_separate_scope_review": true
+   "stage6_requires_separate_scope_review": true,
+   "superseded_source_explanations": [
+    {
+     "field": "upstream_audit_reason",
+     "value": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+     "why": "Retained upstream explanation predates the source-reviewed correction; actual historical row preserved."
+    }
+   ]
   },
   {
    "pi": "Markus Kuhn",
@@ -15852,8 +15858,8 @@
   {
    "pi": "Andrew Thomason",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "Reporter appointment and404 Clare card do not prove a readable department profile. Saved named DPMMS roster points to /person/agt2; finite guard returned wayback-only-host. Correct profile-only wording to bounded search/access limit, not global absence.",
+   "reason_code": "host_access_blocked",
+   "reason": "The readable named Mathematics profile literally links https://www.dpmms.cam.ac.uk/~agt2. The exact guarded check returned wayback-only-host at 2026-11-29T22:01:55+00:00. The target body was not read under the collection policy; no absence of a homepage or archived capture is inferred.",
    "audited_at": "2026-11-27T02:41:31+00:00",
    "checks": [
     {
@@ -15966,6 +15972,24 @@
      "result": "wayback-only-host",
      "status": null,
      "scope": "Only exact recorded target outcome. Deferred/unread archives are not empty archives."
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.dpmms.cam.ac.uk/~agt2",
+     "on": "https://www.maths.cam.ac.uk/person/agt2",
+     "at": "2026-11-29T22:07:18.566886+00:00",
+     "sha256": "d735e72a09f42f7012b86dcad98f2df70f5345a978b6c8dfbbd3a162be0bd9d3",
+     "quote": "Personal homepage https://www.dpmms.cam.ac.uk/~agt2",
+     "result": "listed"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://www.dpmms.cam.ac.uk/~agt2",
+     "at": "2026-11-29T22:01:55+00:00",
+     "result": "wayback-only-host",
+     "status": null,
+     "receipt_path": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/web-prep/fetch-04/fetched-cambridge.jsonl",
+     "receipt_sha256": "3ea88e1ddc75c6629d7ab08f34ca67f29558e68916d4a09b3caa674d5b964fa1"
     }
    ],
    "places_checked": [
@@ -15976,13 +16000,12 @@
     "orcid_researcher_urls:no_urls",
     "wayback_pending:wayback_deferred"
    ],
-   "checked_at": "2026-11-29T21:43:29.013720+00:00",
+   "checked_at": "2026-11-29T22:07:18.566886+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
-   "reason_scope": "Exact saved-source and guarded-target limit; no global absence or archive-empty claim.",
-   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Exact named source and target-policy outcome only.",
+   "reason_type": "access_blocked",
    "review_sources": [
     {
      "url": "https://www.admin.cam.ac.uk/reporter/2017-18/special/04/04_UniversityOfficers_PartI_2017-18.pdf",
@@ -15997,7 +16020,7 @@
    "retained_review": {
     "reviewer": "codex-cambridge-stage3-stage5-1129",
     "reviewed_on": "2026-11-29",
-    "why": "Whole known-source class reviewed before native regeneration; preparation SHA256=b24c8dfbe45633b865843a4a5c372128de40baaa17b753b6eedba9521c9b2334"
+    "why": "Independent whole changed-record source precheck corrected before the first formal draw; exact history and source evidence preserved."
    },
    "before_cambridge_stage3_website_repair": {
     "pi": "Andrew Thomason",
@@ -16136,7 +16159,333 @@
     }
    },
    "evidence_gaps": [],
-   "reviewed_outcome_sources": []
+   "reviewed_outcome_sources": [
+    {
+     "url": "https://www.maths.cam.ac.uk/person/agt2",
+     "sha256": "d735e72a09f42f7012b86dcad98f2df70f5345a978b6c8dfbbd3a162be0bd9d3",
+     "quote": "Personal homepage https://www.dpmms.cam.ac.uk/~agt2",
+     "original_hash_recomputed": true,
+     "locations": [
+      {
+       "store": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/cambridge-overlay/school-data/cambridge/raw/labpage-audit-captures.sqlite",
+       "table": "captures",
+       "rowid": 670,
+       "url": "https://www.maths.cam.ac.uk/person/agt2",
+       "capture_url": null,
+       "fetched_at": "2026-11-15T22:47:27",
+       "final_url": "https://www.maths.cam.ac.uk/person/agt2"
+      },
+      {
+       "store": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/cambridge-overlay/school-data/cambridge/raw/school-captures.sqlite",
+       "table": "live",
+       "rowid": 353,
+       "url": "https://www.maths.cam.ac.uk/person/agt2",
+       "capture_url": null,
+       "fetched_at": "2026-11-15T22:47:27",
+       "final_url": null
+      }
+     ]
+    }
+   ],
+   "before_final_source_precheck_correction": {
+    "pi": "Andrew Thomason",
+    "status": "none_found",
+    "reason_code": "no_web_presence_found",
+    "reason": "Reporter appointment and404 Clare card do not prove a readable department profile. Saved named DPMMS roster points to /person/agt2; finite guard returned wayback-only-host. Correct profile-only wording to bounded search/access limit, not global absence.",
+    "audited_at": "2026-11-27T02:41:31+00:00",
+    "checks": [
+     {
+      "source": "department_listing",
+      "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+      "at": "2026-11-27T02:41:30+00:00",
+      "result": "wayback_only_host"
+     },
+     {
+      "source": "department_listing",
+      "url": "https://www.admin.cam.ac.uk/reporter/2017-18/special/04/04_UniversityOfficers_PartI_2017-18.pdf",
+      "at": "2026-11-27T02:41:30+00:00",
+      "result": "wayback_only_host"
+     },
+     {
+      "source": "dblp_person_url",
+      "url": "https://dblp.org/pid/69/2862",
+      "at": "2026-11-27T02:41:30+00:00",
+      "result": "listed",
+      "urls": [
+       "https://www.maths.cam.ac.uk/person/agt2",
+       "https://www.clare.cam.ac.uk/Fellows-and-Staff-Directory/agt2/"
+      ]
+     },
+     {
+      "source": "openalex_author",
+      "url": null,
+      "at": "2026-11-27T02:41:30+00:00",
+      "result": "no_homepage_field_in_schema"
+     },
+     {
+      "source": "candidate_site",
+      "url": "https://www.clare.cam.ac.uk/Fellows-and-Staff-Directory/agt2/",
+      "at": "2026-11-27T02:41:31+00:00",
+      "result": "http_404",
+      "via": "dblp_person_url",
+      "sha256": "66fe68f9f30e7271a97737e554afb5d9784e9d295094114b79fda7cea81cff37"
+     },
+     {
+      "source": "orcid_researcher_urls",
+      "url": "https://orcid.org/0000-0002-1805-4221/person.json",
+      "at": "2026-11-27T02:41:31+00:00",
+      "result": "no_urls",
+      "sha256": "af022ff025945069c6a0efbcaf67e2b1d9f9a304747f18944bd586c7fb8339ca"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.admin.cam.ac.uk%2Freporter%2F2017-18%2Fspecial%2F04%2F04_UniversityOfficers_PartI_2017-18.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:31+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.admin.cam.ac.uk%2Freporter%2F2018-19%2Fspecial%2F05%2FUniversityOfficersPt1-2019.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:31+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cl.cam.ac.uk%2Fpeople%2Facademic.html&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:31+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.clare.cam.ac.uk%2FFellows-and-Staff-Directory%2Fagt2%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:31+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cst.cam.ac.uk%2Fpeople%2Fdirectory&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:31+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "department_listing",
+      "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+      "at": "2026-11-27T02:38:50+00:00",
+      "result": "ok",
+      "sha256": "6c5e5c53e9848e23736ab619b1ba9e2e4d0c4743cbaf7f6e404a9984952d3f59"
+     },
+     {
+      "source": "department_listing",
+      "url": "https://www.admin.cam.ac.uk/reporter/2017-18/special/04/04_UniversityOfficers_PartI_2017-18.pdf",
+      "at": "2026-11-27T02:38:50+00:00",
+      "result": "ok",
+      "sha256": "bce8983e68fceaf6de1319e37d7114f1be0c586b5adbb20829b6ce2f2c79fca1"
+     },
+     {
+      "source": "reviewed_search_outcome",
+      "url": "https://www.admin.cam.ac.uk/reporter/2017-18/special/04/04_UniversityOfficers_PartI_2017-18.pdf",
+      "at": "2026-11-27T04:22:55+00:00",
+      "result": "reviewed_profile_only_no_homepage",
+      "sha256": "bce8983e68fceaf6de1319e37d7114f1be0c586b5adbb20829b6ce2f2c79fca1",
+      "quote": "Sir David Spiegelhalter, CHU A. G. Thomason, CL N. G. Wickramasekera, CHU P. M. H. Wilson, T Departmental Secretaries F. Durup V. M. Gruar Readers T. A. Fisher, T J. P. Miller, T O. Randal-Williams J. A. Rasmussen J. A. Thorne, TH H. J. R. Wilton, T University Senior Lecturer M. R. Tehranchi, T University Lecturers S. A. Bacallado de",
+      "note": "The retained university and Clare sources establish the named academic profile only. The Clare fellows-directory card is institutional; no independent curated personal/group homepage was established in the bounded source inventory. This is a bounded recorded search/access outcome, not proof no homepage or archive capture exists elsewhere. No current employment, student or paper relationship follows."
+     },
+     {
+      "source": "school_listing_or_appointment_review",
+      "url": "https://www.admin.cam.ac.uk/reporter/2017-18/special/04/04_UniversityOfficers_PartI_2017-18.pdf",
+      "at": "2026-11-29T21:43:29.013720+00:00",
+      "sha256": "bce8983e68fceaf6de1319e37d7114f1be0c586b5adbb20829b6ce2f2c79fca1",
+      "result": "named_appointment_source_reviewed_bounded_search"
+     },
+     {
+      "source": "candidate_site_review",
+      "url": "https://www.dpmms.cam.ac.uk/person/agt2",
+      "at": "2026-11-29T21:12:48+00:00",
+      "result": "wayback-only-host",
+      "status": null,
+      "scope": "Only exact recorded target outcome. Deferred/unread archives are not empty archives."
+     }
+    ],
+    "places_checked": [
+     "candidate_site:http_404",
+     "dblp_person_url:listed",
+     "department_listing:ok",
+     "department_listing:wayback_only_host",
+     "orcid_researcher_urls:no_urls",
+     "wayback_pending:wayback_deferred"
+    ],
+    "checked_at": "2026-11-29T21:43:29.013720+00:00",
+    "students_page_status": "pending_review",
+    "papers_page_status": "pending_review",
+    "coverage": "reason",
+    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
+    "reason_scope": "Exact saved-source and guarded-target limit; no global absence or archive-empty claim.",
+    "reason_type": "search_no_eligible_site",
+    "review_sources": [
+     {
+      "url": "https://www.admin.cam.ac.uk/reporter/2017-18/special/04/04_UniversityOfficers_PartI_2017-18.pdf",
+      "sha256": "bce8983e68fceaf6de1319e37d7114f1be0c586b5adbb20829b6ce2f2c79fca1",
+      "fetched_at": "2026-11-16T02:31:07",
+      "quote": "Sir David Spiegelhalter, CHU A. G. Thomason, CL N. G. Wickramasekera, CHU P. M. H. Wilson, T Departmental Secretaries F. Durup V. M. Gruar Readers T. A. Fisher, T J. P. Miller, T O. Randal-Williams J. A. Rasmussen J. A. Thorne, TH H. J. R. Wilton, T University Senior Lecturer M. R. Tehranchi, T University Lecturers S. A. Bacallado de",
+      "source_kind": "pdf",
+      "cache_slot": "school-captures.sqlite",
+      "table": "live"
+     }
+    ],
+    "retained_review": {
+     "reviewer": "codex-cambridge-stage3-stage5-1129",
+     "reviewed_on": "2026-11-29",
+     "why": "Whole known-source class reviewed before native regeneration; preparation SHA256=b24c8dfbe45633b865843a4a5c372128de40baaa17b753b6eedba9521c9b2334"
+    },
+    "before_cambridge_stage3_website_repair": {
+     "pi": "Andrew Thomason",
+     "status": "none_found",
+     "reason_code": "profile_only_no_homepage",
+     "reason": "The retained university and Clare sources establish the named academic profile only. The Clare fellows-directory card is institutional; no independent curated personal/group homepage was established in the bounded source inventory. This is a bounded recorded search/access outcome, not proof no homepage or archive capture exists elsewhere. No current employment, student or paper relationship follows.",
+     "audited_at": "2026-11-27T02:41:31+00:00",
+     "checks": [
+      {
+       "source": "department_listing",
+       "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+       "at": "2026-11-27T02:41:30+00:00",
+       "result": "wayback_only_host"
+      },
+      {
+       "source": "department_listing",
+       "url": "https://www.admin.cam.ac.uk/reporter/2017-18/special/04/04_UniversityOfficers_PartI_2017-18.pdf",
+       "at": "2026-11-27T02:41:30+00:00",
+       "result": "wayback_only_host"
+      },
+      {
+       "source": "dblp_person_url",
+       "url": "https://dblp.org/pid/69/2862",
+       "at": "2026-11-27T02:41:30+00:00",
+       "result": "listed",
+       "urls": [
+        "https://www.maths.cam.ac.uk/person/agt2",
+        "https://www.clare.cam.ac.uk/Fellows-and-Staff-Directory/agt2/"
+       ]
+      },
+      {
+       "source": "openalex_author",
+       "url": null,
+       "at": "2026-11-27T02:41:30+00:00",
+       "result": "no_homepage_field_in_schema"
+      },
+      {
+       "source": "candidate_site",
+       "url": "https://www.clare.cam.ac.uk/Fellows-and-Staff-Directory/agt2/",
+       "at": "2026-11-27T02:41:31+00:00",
+       "result": "http_404",
+       "via": "dblp_person_url",
+       "sha256": "66fe68f9f30e7271a97737e554afb5d9784e9d295094114b79fda7cea81cff37"
+      },
+      {
+       "source": "orcid_researcher_urls",
+       "url": "https://orcid.org/0000-0002-1805-4221/person.json",
+       "at": "2026-11-27T02:41:31+00:00",
+       "result": "no_urls",
+       "sha256": "af022ff025945069c6a0efbcaf67e2b1d9f9a304747f18944bd586c7fb8339ca"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.admin.cam.ac.uk%2Freporter%2F2017-18%2Fspecial%2F04%2F04_UniversityOfficers_PartI_2017-18.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:31+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.admin.cam.ac.uk%2Freporter%2F2018-19%2Fspecial%2F05%2FUniversityOfficersPt1-2019.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:31+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cl.cam.ac.uk%2Fpeople%2Facademic.html&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:31+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.clare.cam.ac.uk%2FFellows-and-Staff-Directory%2Fagt2%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:31+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cst.cam.ac.uk%2Fpeople%2Fdirectory&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:31+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "department_listing",
+       "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+       "at": "2026-11-27T02:38:50+00:00",
+       "result": "ok",
+       "sha256": "6c5e5c53e9848e23736ab619b1ba9e2e4d0c4743cbaf7f6e404a9984952d3f59"
+      },
+      {
+       "source": "department_listing",
+       "url": "https://www.admin.cam.ac.uk/reporter/2017-18/special/04/04_UniversityOfficers_PartI_2017-18.pdf",
+       "at": "2026-11-27T02:38:50+00:00",
+       "result": "ok",
+       "sha256": "bce8983e68fceaf6de1319e37d7114f1be0c586b5adbb20829b6ce2f2c79fca1"
+      },
+      {
+       "source": "reviewed_search_outcome",
+       "url": "https://www.admin.cam.ac.uk/reporter/2017-18/special/04/04_UniversityOfficers_PartI_2017-18.pdf",
+       "at": "2026-11-27T04:22:55+00:00",
+       "result": "reviewed_profile_only_no_homepage",
+       "sha256": "bce8983e68fceaf6de1319e37d7114f1be0c586b5adbb20829b6ce2f2c79fca1",
+       "quote": "Sir David Spiegelhalter, CHU A. G. Thomason, CL N. G. Wickramasekera, CHU P. M. H. Wilson, T Departmental Secretaries F. Durup V. M. Gruar Readers T. A. Fisher, T J. P. Miller, T O. Randal-Williams J. A. Rasmussen J. A. Thorne, TH H. J. R. Wilton, T University Senior Lecturer M. R. Tehranchi, T University Lecturers S. A. Bacallado de",
+       "note": "The retained university and Clare sources establish the named academic profile only. The Clare fellows-directory card is institutional; no independent curated personal/group homepage was established in the bounded source inventory. This is a bounded recorded search/access outcome, not proof no homepage or archive capture exists elsewhere. No current employment, student or paper relationship follows."
+      }
+     ],
+     "places_checked": [
+      "candidate_site:http_404",
+      "dblp_person_url:listed",
+      "department_listing:ok",
+      "department_listing:wayback_only_host",
+      "orcid_researcher_urls:no_urls",
+      "wayback_pending:wayback_deferred"
+     ],
+     "checked_at": "2026-11-27T02:41:31+00:00",
+     "students_page_status": "pending_review",
+     "papers_page_status": "pending_review",
+     "coverage": "reason",
+     "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
+     "reason_scope": "Bounded review of retained source bytes, exact links, access receipts and completed archive queries.",
+     "reason_type": "search_no_eligible_site",
+     "review_sources": [
+      {
+       "url": "https://www.admin.cam.ac.uk/reporter/2017-18/special/04/04_UniversityOfficers_PartI_2017-18.pdf",
+       "sha256": "bce8983e68fceaf6de1319e37d7114f1be0c586b5adbb20829b6ce2f2c79fca1",
+       "fetched_at": "2026-11-16T02:31:07",
+       "quote": "Sir David Spiegelhalter, CHU A. G. Thomason, CL N. G. Wickramasekera, CHU P. M. H. Wilson, T Departmental Secretaries F. Durup V. M. Gruar Readers T. A. Fisher, T J. P. Miller, T O. Randal-Williams J. A. Rasmussen J. A. Thorne, TH H. J. R. Wilton, T University Senior Lecturer M. R. Tehranchi, T University Lecturers S. A. Bacallado de",
+       "source_kind": "pdf",
+       "cache_slot": "school-captures.sqlite",
+       "table": "live"
+      }
+     ],
+     "retained_review": {
+      "reviewer": "codex-cambridge-homes-websites-1126",
+      "reviewed_on": "2026-11-26",
+      "why": "The retained university and Clare sources establish the named academic profile only. The Clare fellows-directory card is institutional; no independent curated personal/group homepage was established in the bounded source inventory. This is a bounded recorded search/access outcome, not proof no homepage or archive capture exists elsewhere. No current employment, student or paper relationship follows."
+     }
+    },
+    "evidence_gaps": [],
+    "reviewed_outcome_sources": []
+   },
+   "linked_site_candidates": [
+    "https://www.dpmms.cam.ac.uk/~agt2"
+   ],
+   "superseded_source_explanations": [
+    {
+     "field": "upstream_audit_reason",
+     "value": "the known site no longer answers and Wayback holds no capture",
+     "why": "Retained upstream explanation predates the source-reviewed correction; actual historical row preserved."
+    }
+   ]
   },
   {
    "pi": "Anna Korhonen",
@@ -18407,8 +18756,8 @@
   {
    "pi": "Eiko Yoneki",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Retained named personal homepage within its dated source scope. Selected dated root is a named frameset. Children stopped by prior host403 without retry. Preserve homepage positive/provenance; flag frame reading limit and do not infer absence of people or publications.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Named personal frameset homepage retained. The saved original identifies Eiko Yoneki at the Computer Laboratory; its four literal frame children were not read because the collection guard preserved a previous host refusal without retry. Separate lab-site content is unverified in this chain; no absence of members or publications is inferred.",
    "audited_at": "2026-11-27T03:31:19+00:00",
    "checks": [
     {
@@ -18563,7 +18912,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "url": "https://www.cl.cam.ac.uk/~ey204/",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
@@ -18588,7 +18937,6 @@
     }
    ],
    "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
    "verified": true,
    "verification_quote": "eiko yoneki computer laboratory sorry but you are not running a frames compatible web",
@@ -18598,7 +18946,7 @@
     "fetched_at": "2026-11-27T03:31:19+00:00",
     "capture_url": "https://web.archive.org/web/20260711031204id_/https://www.cl.cam.ac.uk/~ey204/"
    },
-   "website_scope": "Archived observation; not proof of current employment or membership.",
+   "website_scope": "Named personal frameset homepage retained. The saved original identifies Eiko Yoneki at the Computer Laboratory; its four literal frame children were not read because the collection guard preserved a previous host refusal without retry. Separate lab-site content is unverified in this chain; no absence of members or publications is inferred.",
    "before_cambridge_stage3_website_repair": {
     "pi": "Eiko Yoneki",
     "status": "none_found",
@@ -18766,7 +19114,7 @@
    "retained_review": {
     "reviewer": "codex-cambridge-stage3-stage5-1129",
     "reviewed_on": "2026-11-29",
-    "why": "Whole known-source class reviewed before native regeneration; preparation SHA256=b24c8dfbe45633b865843a4a5c372128de40baaa17b753b6eedba9521c9b2334"
+    "why": "Independent whole changed-record source precheck corrected before the first formal draw; exact history and source evidence preserved."
    },
    "reason_scope": "Selected dated root is a named frameset. Children stopped by prior host403 without retry. Preserve homepage positive/provenance; flag frame reading limit and do not infer absence of people or publications.",
    "reading_limit": "Selected dated root is a named frameset. Children stopped by prior host403 without retry. Preserve homepage positive/provenance; flag frame reading limit and do not infer absence of people or publications.",
@@ -18776,7 +19124,382 @@
     "https://www.cl.cam.ac.uk/~ey204/h_files/home_stat.htm",
     "https://www.cl.cam.ac.uk/~ey204/h_files/bf.htm"
    ],
-   "stage6_requires_separate_scope_review": true
+   "stage6_requires_separate_scope_review": true,
+   "before_final_source_precheck_correction": {
+    "pi": "Eiko Yoneki",
+    "status": "none_found",
+    "reason_code": "lab_site",
+    "reason": "Retained named personal homepage within its dated source scope. Selected dated root is a named frameset. Children stopped by prior host403 without retry. Preserve homepage positive/provenance; flag frame reading limit and do not infer absence of people or publications.",
+    "audited_at": "2026-11-27T03:31:19+00:00",
+    "checks": [
+     {
+      "source": "department_listing",
+      "url": "https://www.cst.cam.ac.uk/people/ey204",
+      "at": "2026-11-27T02:41:25+00:00",
+      "result": "wayback_only_host"
+     },
+     {
+      "source": "dblp_person_url",
+      "url": "https://dblp.org/pid/12/6940",
+      "at": "2026-11-27T02:41:25+00:00",
+      "result": "listed",
+      "urls": [
+       "http://www.cl.cam.ac.uk/~ey204/"
+      ]
+     },
+     {
+      "source": "openalex_author",
+      "url": null,
+      "at": "2026-11-27T02:41:25+00:00",
+      "result": "no_homepage_field_in_schema"
+     },
+     {
+      "source": "candidate_site",
+      "url": "http://www.cl.cam.ac.uk/~ey204/",
+      "at": "2026-11-27T02:41:25+00:00",
+      "result": "http_403",
+      "via": "dblp_person_url"
+     },
+     {
+      "source": "orcid_researcher_urls",
+      "url": "https://orcid.org/0000-0002-5552-4536/person.json",
+      "at": "2026-11-27T02:41:25+00:00",
+      "result": "no_urls",
+      "sha256": "0435858d3b6efa46f312253c711661182f02b27fbebaf5ebde85d53e3ef511a0"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.cl.cam.ac.uk%2F~ey204%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:25+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.admin.cam.ac.uk%2Freporter%2F2017-18%2Fspecial%2F04%2F04_UniversityOfficers_PartI_2017-18.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:25+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.admin.cam.ac.uk%2Freporter%2F2018-19%2Fspecial%2F05%2FUniversityOfficersPt1-2019.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:25+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cl.cam.ac.uk%2Fpeople%2Facademic.html&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:25+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cst.cam.ac.uk%2Fpeople%2Fdirectory&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:25+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cst.cam.ac.uk%2Fpeople%2Fey204&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:25+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "department_listing",
+      "url": "https://www.cst.cam.ac.uk/people/ey204",
+      "at": "2026-11-27T02:38:58+00:00",
+      "result": "ok",
+      "sha256": "f7c39aa83980398a3f2d9e64f55dd4c972a94f1560769599152ab325126d544a"
+     },
+     {
+      "source": "candidate_site",
+      "url": "https://www.cl.cam.ac.uk/~ey204/",
+      "result": "ok_wayback",
+      "via": "school_profile_link",
+      "at": "2026-11-27T03:31:19+00:00",
+      "sha256": "04cc47fab3352eb36ed683522ba697def91b2f9634c65aef102f6ef50a7569ca",
+      "capture_url": "https://web.archive.org/web/20260711031204id_/https://www.cl.cam.ac.uk/~ey204/",
+      "quote": "eiko yoneki computer laboratory sorry but you are not running a frames compatible web",
+      "provenance": "source-bound recovered homepage; source header and school context retained in review receipts"
+     },
+     {
+      "source": "school_profile",
+      "url": "https://www.cst.cam.ac.uk/people/ey204",
+      "at": "2026-11-15T21:54:01",
+      "result": "ok",
+      "sha256": "f7c39aa83980398a3f2d9e64f55dd4c972a94f1560769599152ab325126d544a"
+     },
+     {
+      "source": "school_profile_link",
+      "url": "https://www.cl.cam.ac.uk/~ey204/",
+      "at": "2026-11-15T21:54:01",
+      "result": "listed",
+      "anchor": "Personal webpage",
+      "on": "https://www.cst.cam.ac.uk/people/ey204"
+     },
+     {
+      "source": "candidate_site_review",
+      "url": "https://www.cl.cam.ac.uk/~ey204/h_files/tf.htm",
+      "at": "2026-11-29T21:13:15+00:00",
+      "result": "previous-host-refusal-no-retry",
+      "status": 403,
+      "scope": "Only exact recorded target outcome. Deferred/unread archives are not empty archives."
+     },
+     {
+      "source": "candidate_site_review",
+      "url": "https://www.cl.cam.ac.uk/~ey204/h_files/lf.htm",
+      "at": "2026-11-29T21:13:15+00:00",
+      "result": "previous-host-refusal-no-retry",
+      "status": 403,
+      "scope": "Only exact recorded target outcome. Deferred/unread archives are not empty archives."
+     },
+     {
+      "source": "candidate_site_review",
+      "url": "https://www.cl.cam.ac.uk/~ey204/h_files/home_stat.htm",
+      "at": "2026-11-29T21:13:15+00:00",
+      "result": "previous-host-refusal-no-retry",
+      "status": 403,
+      "scope": "Only exact recorded target outcome. Deferred/unread archives are not empty archives."
+     },
+     {
+      "source": "candidate_site_review",
+      "url": "https://www.cl.cam.ac.uk/~ey204/h_files/bf.htm",
+      "at": "2026-11-29T21:13:16+00:00",
+      "result": "previous-host-refusal-no-retry",
+      "status": 403,
+      "scope": "Only exact recorded target outcome. Deferred/unread archives are not empty archives."
+     }
+    ],
+    "places_checked": [
+     "candidate_site:http_403",
+     "candidate_site:ok_wayback",
+     "dblp_person_url:listed",
+     "department_listing:ok",
+     "department_listing:wayback_only_host",
+     "orcid_researcher_urls:no_urls",
+     "school_profile:ok",
+     "school_profile_link:listed",
+     "wayback_pending:wayback_deferred"
+    ],
+    "checked_at": "2026-11-27T03:31:19+00:00",
+    "students_page_status": "pending_review",
+    "papers_page_status": "pending_review",
+    "url": "https://www.cl.cam.ac.uk/~ey204/",
+    "kind": "lab_site",
+    "people_page": null,
+    "alumni_page": null,
+    "pubs_page": null,
+    "found_via": "school_profile_link",
+    "listed_on": "https://www.cst.cam.ac.uk/people/ey204",
+    "sha256": "04cc47fab3352eb36ed683522ba697def91b2f9634c65aef102f6ef50a7569ca",
+    "evidence": {
+     "url": "https://www.cl.cam.ac.uk/~ey204/",
+     "captured_url": "https://www.cl.cam.ac.uk/~ey204/",
+     "sha256": "04cc47fab3352eb36ed683522ba697def91b2f9634c65aef102f6ef50a7569ca",
+     "quote": null
+    },
+    "official_link_status": "recorded",
+    "official_link_evidence": [
+     {
+      "source": "school_profile_link",
+      "url": "https://www.cl.cam.ac.uk/~ey204/",
+      "at": "2026-11-15T21:54:01",
+      "result": "listed",
+      "anchor": "Personal webpage",
+      "on": "https://www.cst.cam.ac.uk/people/ey204"
+     }
+    ],
+    "coverage": "website",
+    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+    "evidence_gaps": [],
+    "verified": true,
+    "verification_quote": "eiko yoneki computer laboratory sorry but you are not running a frames compatible web",
+    "capture_provenance": {
+     "source_url": "https://web.archive.org/web/20260711031204id_/https://www.cl.cam.ac.uk/~ey204/",
+     "sha256": "04cc47fab3352eb36ed683522ba697def91b2f9634c65aef102f6ef50a7569ca",
+     "fetched_at": "2026-11-27T03:31:19+00:00",
+     "capture_url": "https://web.archive.org/web/20260711031204id_/https://www.cl.cam.ac.uk/~ey204/"
+    },
+    "website_scope": "Archived observation; not proof of current employment or membership.",
+    "before_cambridge_stage3_website_repair": {
+     "pi": "Eiko Yoneki",
+     "status": "none_found",
+     "reason_code": "lab_site",
+     "reason": "Captured lab/group website.",
+     "audited_at": "2026-11-27T03:31:19+00:00",
+     "checks": [
+      {
+       "source": "department_listing",
+       "url": "https://www.cst.cam.ac.uk/people/ey204",
+       "at": "2026-11-27T02:41:25+00:00",
+       "result": "wayback_only_host"
+      },
+      {
+       "source": "dblp_person_url",
+       "url": "https://dblp.org/pid/12/6940",
+       "at": "2026-11-27T02:41:25+00:00",
+       "result": "listed",
+       "urls": [
+        "http://www.cl.cam.ac.uk/~ey204/"
+       ]
+      },
+      {
+       "source": "openalex_author",
+       "url": null,
+       "at": "2026-11-27T02:41:25+00:00",
+       "result": "no_homepage_field_in_schema"
+      },
+      {
+       "source": "candidate_site",
+       "url": "http://www.cl.cam.ac.uk/~ey204/",
+       "at": "2026-11-27T02:41:25+00:00",
+       "result": "http_403",
+       "via": "dblp_person_url"
+      },
+      {
+       "source": "orcid_researcher_urls",
+       "url": "https://orcid.org/0000-0002-5552-4536/person.json",
+       "at": "2026-11-27T02:41:25+00:00",
+       "result": "no_urls",
+       "sha256": "0435858d3b6efa46f312253c711661182f02b27fbebaf5ebde85d53e3ef511a0"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.cl.cam.ac.uk%2F~ey204%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:25+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.admin.cam.ac.uk%2Freporter%2F2017-18%2Fspecial%2F04%2F04_UniversityOfficers_PartI_2017-18.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:25+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.admin.cam.ac.uk%2Freporter%2F2018-19%2Fspecial%2F05%2FUniversityOfficersPt1-2019.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:25+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cl.cam.ac.uk%2Fpeople%2Facademic.html&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:25+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cst.cam.ac.uk%2Fpeople%2Fdirectory&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:25+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cst.cam.ac.uk%2Fpeople%2Fey204&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:25+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "department_listing",
+       "url": "https://www.cst.cam.ac.uk/people/ey204",
+       "at": "2026-11-27T02:38:58+00:00",
+       "result": "ok",
+       "sha256": "f7c39aa83980398a3f2d9e64f55dd4c972a94f1560769599152ab325126d544a"
+      },
+      {
+       "source": "candidate_site",
+       "url": "https://www.cl.cam.ac.uk/~ey204/",
+       "result": "ok_wayback",
+       "via": "school_profile_link",
+       "at": "2026-11-27T03:31:19+00:00",
+       "sha256": "04cc47fab3352eb36ed683522ba697def91b2f9634c65aef102f6ef50a7569ca",
+       "capture_url": "https://web.archive.org/web/20260711031204id_/https://www.cl.cam.ac.uk/~ey204/",
+       "quote": "eiko yoneki computer laboratory sorry but you are not running a frames compatible web",
+       "provenance": "source-bound recovered homepage; source header and school context retained in review receipts"
+      },
+      {
+       "source": "school_profile",
+       "url": "https://www.cst.cam.ac.uk/people/ey204",
+       "at": "2026-11-15T21:54:01",
+       "result": "ok",
+       "sha256": "f7c39aa83980398a3f2d9e64f55dd4c972a94f1560769599152ab325126d544a"
+      },
+      {
+       "source": "school_profile_link",
+       "url": "https://www.cl.cam.ac.uk/~ey204/",
+       "at": "2026-11-15T21:54:01",
+       "result": "listed",
+       "anchor": "Personal webpage",
+       "on": "https://www.cst.cam.ac.uk/people/ey204"
+      }
+     ],
+     "places_checked": [
+      "candidate_site:http_403",
+      "candidate_site:ok_wayback",
+      "dblp_person_url:listed",
+      "department_listing:ok",
+      "department_listing:wayback_only_host",
+      "orcid_researcher_urls:no_urls",
+      "school_profile:ok",
+      "school_profile_link:listed",
+      "wayback_pending:wayback_deferred"
+     ],
+     "checked_at": "2026-11-27T03:31:19+00:00",
+     "students_page_status": "pending_review",
+     "papers_page_status": "pending_review",
+     "url": "https://www.cl.cam.ac.uk/~ey204/",
+     "kind": "lab_site",
+     "people_page": null,
+     "alumni_page": null,
+     "pubs_page": null,
+     "found_via": "school_profile_link",
+     "listed_on": "https://www.cst.cam.ac.uk/people/ey204",
+     "sha256": "04cc47fab3352eb36ed683522ba697def91b2f9634c65aef102f6ef50a7569ca",
+     "evidence": {
+      "url": "https://www.cl.cam.ac.uk/~ey204/",
+      "captured_url": "https://www.cl.cam.ac.uk/~ey204/",
+      "sha256": "04cc47fab3352eb36ed683522ba697def91b2f9634c65aef102f6ef50a7569ca",
+      "quote": null
+     },
+     "official_link_status": "recorded",
+     "official_link_evidence": [
+      {
+       "source": "school_profile_link",
+       "url": "https://www.cl.cam.ac.uk/~ey204/",
+       "at": "2026-11-15T21:54:01",
+       "result": "listed",
+       "anchor": "Personal webpage",
+       "on": "https://www.cst.cam.ac.uk/people/ey204"
+      }
+     ],
+     "coverage": "website",
+     "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+     "evidence_gaps": [],
+     "verified": true,
+     "verification_quote": "eiko yoneki computer laboratory sorry but you are not running a frames compatible web",
+     "capture_provenance": {
+      "source_url": "https://web.archive.org/web/20260711031204id_/https://www.cl.cam.ac.uk/~ey204/",
+      "sha256": "04cc47fab3352eb36ed683522ba697def91b2f9634c65aef102f6ef50a7569ca",
+      "fetched_at": "2026-11-27T03:31:19+00:00",
+      "capture_url": "https://web.archive.org/web/20260711031204id_/https://www.cl.cam.ac.uk/~ey204/"
+     },
+     "website_scope": "Archived observation; not proof of current employment or membership."
+    },
+    "retained_review": {
+     "reviewer": "codex-cambridge-stage3-stage5-1129",
+     "reviewed_on": "2026-11-29",
+     "why": "Whole known-source class reviewed before native regeneration; preparation SHA256=b24c8dfbe45633b865843a4a5c372128de40baaa17b753b6eedba9521c9b2334"
+    },
+    "reason_scope": "Selected dated root is a named frameset. Children stopped by prior host403 without retry. Preserve homepage positive/provenance; flag frame reading limit and do not infer absence of people or publications.",
+    "reading_limit": "Selected dated root is a named frameset. Children stopped by prior host403 without retry. Preserve homepage positive/provenance; flag frame reading limit and do not infer absence of people or publications.",
+    "related_source_targets": [
+     "https://www.cl.cam.ac.uk/~ey204/h_files/tf.htm",
+     "https://www.cl.cam.ac.uk/~ey204/h_files/lf.htm",
+     "https://www.cl.cam.ac.uk/~ey204/h_files/home_stat.htm",
+     "https://www.cl.cam.ac.uk/~ey204/h_files/bf.htm"
+    ],
+    "stage6_requires_separate_scope_review": true
+   },
+   "verification_reason": "Named personal frameset homepage retained. The saved original identifies Eiko Yoneki at the Computer Laboratory; its four literal frame children were not read because the collection guard preserved a previous host refusal without retry. Separate lab-site content is unverified in this chain; no absence of members or publications is inferred."
   },
   {
    "pi": "Florin Udrea",
@@ -19293,7 +20016,6 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Exact saved-source and guarded-target limit; no global absence or archive-empty claim.",
    "reason_type": "access_blocked",
    "review_sources": [
@@ -19422,6 +20144,13 @@
      "sha256": "434eee06a2826ab24570f0736f4d5e263778d0829a41bfb16183a29521d49eae",
      "quote": "Access denied | Department of Engineering Skip to main content Study at Cambridge About the University Research at Cambridge Quicklinks Colleges and departments Email and phone search For alumni For business For current students For staff Libraries and facilities Museum and collections Search form Search this si",
      "observed": "2026-11-29T21:12:51+00:00"
+    }
+   ],
+   "superseded_source_explanations": [
+    {
+     "field": "upstream_audit_reason",
+     "value": "no homepage or lab site at any source checked",
+     "why": "Retained upstream explanation predates the source-reviewed correction; actual historical row preserved."
     }
    ]
   },
@@ -19822,7 +20551,6 @@
     }
    ],
    "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
    "verification_quote": "guangming wang pirlab director guangming wang pirlab research papers profiles cv director ",
@@ -19976,7 +20704,14 @@
    "related_source_targets": [
     "https://guangmingw.github.io/"
    ],
-   "stage6_requires_separate_scope_review": true
+   "stage6_requires_separate_scope_review": true,
+   "superseded_source_explanations": [
+    {
+     "field": "upstream_audit_reason",
+     "value": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+     "why": "Retained upstream explanation predates the source-reviewed correction; actual historical row preserved."
+    }
+   ]
   },
   {
    "pi": "Harald Haas",
@@ -22501,7 +23236,6 @@
     }
    ],
    "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
    "verification_quote": "per ola kristensson per ola kristensson bio publications impact press teaching software ",
@@ -22663,7 +23397,14 @@
    "related_source_targets": [
     "https://www-edc.eng.cam.ac.uk/research/intelligentinteractivesystems/"
    ],
-   "stage6_requires_separate_scope_review": true
+   "stage6_requires_separate_scope_review": true,
+   "superseded_source_explanations": [
+    {
+     "field": "upstream_audit_reason",
+     "value": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+     "why": "Retained upstream explanation predates the source-reviewed correction; actual historical row preserved."
+    }
+   ]
   },
   {
    "pi": "Ramji Venkataramanan",
@@ -23418,7 +24159,6 @@
     }
    ],
    "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": false,
    "capture_provenance": {
@@ -23629,7 +24369,14 @@
    "related_source_targets": [
     "https://www.cam-can.org/"
    ],
-   "stage6_requires_separate_scope_review": true
+   "stage6_requires_separate_scope_review": true,
+   "superseded_source_explanations": [
+    {
+     "field": "upstream_audit_reason",
+     "value": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+     "why": "Retained upstream explanation predates the source-reviewed correction; actual historical row preserved."
+    }
+   ]
   },
   {
    "pi": "Roberto Cipolla",
@@ -24946,7 +25693,6 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "reason_type": "access_blocked",
    "review_sources": [
     {
@@ -25143,7 +25889,14 @@
     }
    },
    "evidence_gaps": [],
-   "reviewed_outcome_sources": []
+   "reviewed_outcome_sources": [],
+   "superseded_source_explanations": [
+    {
+     "field": "upstream_audit_reason",
+     "value": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+     "why": "Retained upstream explanation predates the source-reviewed correction; actual historical row preserved."
+    }
+   ]
   },
   {
    "pi": "Hamza Fawzi",
@@ -26637,9 +27390,9 @@
   },
   {
    "pi": "Xiaoxiang Na",
-   "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "CVDC people page names this PI as University Assistant Professor, but group membership alone does not establish ownership/leadership. Keep bounded institutional-profile outcome and do not transfer David Cole or Cebon centre rosters.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured shared centre research source for the named lead investigator. Shared multi-university centre research source. Na is explicitly a named lead investigator, not the sole director/owner; no centre or other investigators’ entire roster assigned to him.",
    "audited_at": "2026-11-27T02:41:32+00:00",
    "checks": [
     {
@@ -26710,6 +27463,18 @@
      "at": "2026-11-29T21:43:29.013720+00:00",
      "sha256": "76da741ab0c9d1774bf961d51240dadb25143ab0af2f141beb5bd0556a3dbde1",
      "result": "named_appointment_source_reviewed_bounded_search"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.csrf.ac.uk/about/people/",
+     "at": "2026-11-29T22:07:18.566886+00:00",
+     "sha256": "9193a3bf58ee83537d99e4025b883584edc5e697c93f382ed2b9fd4c82fbde5b",
+     "name_quote": "Dr Xiaoxiang Na View Profile",
+     "tie_quote": " Executive Team is lead by David Cebon , Professor of Mechanical Engineering in Cambridge University Engineering Department; Professor Maja Piecyk , Professor in Logistics at the University of Westminster; and Professor Philip Greening , a highly regarded and experienced Supply Chain Consultant and ",
+     "tie_source_url": "https://www.csrf.ac.uk/about/people/",
+     "tie_source_sha256": "9193a3bf58ee83537d99e4025b883584edc5e697c93f382ed2b9fd4c82fbde5b",
+     "reviewer": "codex-cambridge-stage3-stage5-1129",
+     "result": "named_lead_investigator_and_Cambridge_tie_reviewed"
     }
    ],
    "places_checked": [
@@ -26718,13 +27483,11 @@
     "orcid_researcher_urls:listed",
     "wayback_pending:wayback_deferred"
    ],
-   "checked_at": "2026-11-29T21:43:29.013720+00:00",
+   "checked_at": "2026-11-29T22:07:18.566886+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Exact saved-source and guarded-target limit; no global absence or archive-empty claim.",
+   "coverage": "website",
+   "reason_scope": "Shared multi-university centre research source. Na is explicitly a named lead investigator, not the sole director/owner; no centre or other investigators’ entire roster assigned to him.",
    "review_sources": [
     {
      "url": "https://www.eng.cam.ac.uk/profiles/xnhn2",
@@ -26835,10 +27598,339 @@
    "retained_review": {
     "reviewer": "codex-cambridge-stage3-stage5-1129",
     "reviewed_on": "2026-11-29",
-    "why": "Whole known-source class reviewed before native regeneration; preparation SHA256=b24c8dfbe45633b865843a4a5c372128de40baaa17b753b6eedba9521c9b2334"
+    "why": "Independent whole changed-record source precheck corrected before the first formal draw; exact history and source evidence preserved."
    },
    "evidence_gaps": [],
-   "reviewed_outcome_sources": []
+   "reviewed_outcome_sources": [],
+   "before_final_source_precheck_correction": {
+    "pi": "Xiaoxiang Na",
+    "status": "none_found",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "CVDC people page names this PI as University Assistant Professor, but group membership alone does not establish ownership/leadership. Keep bounded institutional-profile outcome and do not transfer David Cole or Cebon centre rosters.",
+    "audited_at": "2026-11-27T02:41:32+00:00",
+    "checks": [
+     {
+      "source": "department_listing",
+      "url": "https://www.eng.cam.ac.uk/profiles/xnhn2",
+      "at": "2026-11-27T02:41:31+00:00",
+      "result": "ok",
+      "sha256": "76da741ab0c9d1774bf961d51240dadb25143ab0af2f141beb5bd0556a3dbde1"
+     },
+     {
+      "source": "dblp_person_url",
+      "url": "https://dblp.org/pid/160/3097",
+      "at": "2026-11-27T02:41:32+00:00",
+      "result": "no_homepage_url"
+     },
+     {
+      "source": "openalex_author",
+      "url": null,
+      "at": "2026-11-27T02:41:32+00:00",
+      "result": "no_homepage_field_in_schema"
+     },
+     {
+      "source": "orcid_researcher_urls",
+      "url": "https://orcid.org/0000-0002-6524-7122/person.json",
+      "at": "2026-11-27T02:41:32+00:00",
+      "result": "listed",
+      "sha256": "8301b0927bd90ae0775ec9d32b1d5f5bd3cec08e4a9729ab489c62d6794aefea",
+      "urls": [
+       "https://orcid.org/0000-0002-6524-7122",
+       "https://www.eng.cam.ac.uk/profiles/xnhn2"
+      ]
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.admin.cam.ac.uk%2Freporter%2F2017-18%2Fspecial%2F04%2F04_UniversityOfficers_PartI_2017-18.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:32+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.admin.cam.ac.uk%2Freporter%2F2018-19%2Fspecial%2F05%2FUniversityOfficersPt1-2019.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:32+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cl.cam.ac.uk%2Fpeople%2Facademic.html&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:32+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cst.cam.ac.uk%2Fpeople%2Fdirectory&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:32+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "reviewed_absence_source",
+      "url": "https://www.eng.cam.ac.uk/profiles/xnhn2",
+      "at": "2026-11-15T22:04:34",
+      "result": "reviewed_profile_only_no_homepage",
+      "sha256": "76da741ab0c9d1774bf961d51240dadb25143ab0af2f141beb5bd0556a3dbde1",
+      "quote": "nting Services Centre for Languages and Inter-Communication Library Intranet Dr Xiaoxiang Na Profiles xnhn2 University Assistant Professor in Applied Mechanics Academic Division: Mechanics, Materials and Design Research group: Applied Mechanics Telephone: +44 1223 7 48526 Email: xnhn2@cam.ac.uk Publications Strategic themes Energy, transport and urban infrastructure Centre For Sustainabl"
+     },
+     {
+      "source": "school_listing_or_appointment_review",
+      "url": "https://www.eng.cam.ac.uk/profiles/xnhn2",
+      "at": "2026-11-29T21:43:29.013720+00:00",
+      "sha256": "76da741ab0c9d1774bf961d51240dadb25143ab0af2f141beb5bd0556a3dbde1",
+      "result": "named_appointment_source_reviewed_bounded_search"
+     }
+    ],
+    "places_checked": [
+     "dblp_person_url:no_homepage_url",
+     "department_listing:ok",
+     "orcid_researcher_urls:listed",
+     "wayback_pending:wayback_deferred"
+    ],
+    "checked_at": "2026-11-29T21:43:29.013720+00:00",
+    "students_page_status": "pending_review",
+    "papers_page_status": "pending_review",
+    "coverage": "reason",
+    "upstream_audit_reason": "no homepage or lab site at any source checked",
+    "reason_type": "search_no_eligible_site",
+    "reason_scope": "Exact saved-source and guarded-target limit; no global absence or archive-empty claim.",
+    "review_sources": [
+     {
+      "url": "https://www.eng.cam.ac.uk/profiles/xnhn2",
+      "sha256": "76da741ab0c9d1774bf961d51240dadb25143ab0af2f141beb5bd0556a3dbde1",
+      "fetched_at": "2026-11-15T22:04:34",
+      "quote": "nting Services Centre for Languages and Inter-Communication Library Intranet Dr Xiaoxiang Na Profiles xnhn2 University Assistant Professor in Applied Mechanics Academic Division: Mechanics, Materials and Design Research group: Applied Mechanics Telephone: +44 1223 7 48526 Email: xnhn2@cam.ac.uk Publications Strategic themes Energy, transport and urban infrastructure Centre For Sustainabl",
+      "source_kind": "html",
+      "cache_slot": "school-captures.sqlite",
+      "table": "live"
+     }
+    ],
+    "before_cambridge_stage3_website_repair": {
+     "pi": "Xiaoxiang Na",
+     "status": "none_found",
+     "reason_code": "profile_only_no_homepage",
+     "reason": "reviewed (codex-cambridge-negative-reviewer-1126, 2026-11-26): Read the named Engineering profile and links. Applied Mechanics and sustainable-freight institutional contexts do not establish a separate PI-owned homepage or lab site; no such literal link found in this captured source. Recommendation describes only the recorded readable-profile inventory; retained historical/deferred source checks are disclosed in limits, not erased. Bounded review only: not proof no personal or lab website exists elsewhere. Known source-discovery leads are preserved in the evidence bundle.",
+     "audited_at": "2026-11-27T02:41:32+00:00",
+     "checks": [
+      {
+       "source": "department_listing",
+       "url": "https://www.eng.cam.ac.uk/profiles/xnhn2",
+       "at": "2026-11-27T02:41:31+00:00",
+       "result": "ok",
+       "sha256": "76da741ab0c9d1774bf961d51240dadb25143ab0af2f141beb5bd0556a3dbde1"
+      },
+      {
+       "source": "dblp_person_url",
+       "url": "https://dblp.org/pid/160/3097",
+       "at": "2026-11-27T02:41:32+00:00",
+       "result": "no_homepage_url"
+      },
+      {
+       "source": "openalex_author",
+       "url": null,
+       "at": "2026-11-27T02:41:32+00:00",
+       "result": "no_homepage_field_in_schema"
+      },
+      {
+       "source": "orcid_researcher_urls",
+       "url": "https://orcid.org/0000-0002-6524-7122/person.json",
+       "at": "2026-11-27T02:41:32+00:00",
+       "result": "listed",
+       "sha256": "8301b0927bd90ae0775ec9d32b1d5f5bd3cec08e4a9729ab489c62d6794aefea",
+       "urls": [
+        "https://orcid.org/0000-0002-6524-7122",
+        "https://www.eng.cam.ac.uk/profiles/xnhn2"
+       ]
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.admin.cam.ac.uk%2Freporter%2F2017-18%2Fspecial%2F04%2F04_UniversityOfficers_PartI_2017-18.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:32+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.admin.cam.ac.uk%2Freporter%2F2018-19%2Fspecial%2F05%2FUniversityOfficersPt1-2019.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:32+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cl.cam.ac.uk%2Fpeople%2Facademic.html&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:32+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cst.cam.ac.uk%2Fpeople%2Fdirectory&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:32+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "reviewed_absence_source",
+       "url": "https://www.eng.cam.ac.uk/profiles/xnhn2",
+       "at": "2026-11-15T22:04:34",
+       "result": "reviewed_profile_only_no_homepage",
+       "sha256": "76da741ab0c9d1774bf961d51240dadb25143ab0af2f141beb5bd0556a3dbde1",
+       "quote": "nting Services Centre for Languages and Inter-Communication Library Intranet Dr Xiaoxiang Na Profiles xnhn2 University Assistant Professor in Applied Mechanics Academic Division: Mechanics, Materials and Design Research group: Applied Mechanics Telephone: +44 1223 7 48526 Email: xnhn2@cam.ac.uk Publications Strategic themes Energy, transport and urban infrastructure Centre For Sustainabl"
+      }
+     ],
+     "places_checked": [
+      "dblp_person_url:no_homepage_url",
+      "department_listing:ok",
+      "orcid_researcher_urls:listed",
+      "wayback_pending:wayback_deferred"
+     ],
+     "checked_at": "2026-11-27T02:41:32+00:00",
+     "students_page_status": "pending_review",
+     "papers_page_status": "pending_review",
+     "coverage": "reason",
+     "upstream_audit_reason": "no homepage or lab site at any source checked",
+     "reason_type": "search_no_eligible_site",
+     "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+     "rejected_reason": "Read the named Engineering profile and links. Applied Mechanics and sustainable-freight institutional contexts do not establish a separate PI-owned homepage or lab site; no such literal link found in this captured source. Recommendation describes only the recorded readable-profile inventory; retained historical/deferred source checks are disclosed in limits, not erased. Bounded review only: not proof no personal or lab website exists elsewhere. Known source-discovery leads are preserved in the evidence bundle.",
+     "review_sources": [
+      {
+       "url": "https://www.eng.cam.ac.uk/profiles/xnhn2",
+       "sha256": "76da741ab0c9d1774bf961d51240dadb25143ab0af2f141beb5bd0556a3dbde1",
+       "fetched_at": "2026-11-15T22:04:34",
+       "quote": "nting Services Centre for Languages and Inter-Communication Library Intranet Dr Xiaoxiang Na Profiles xnhn2 University Assistant Professor in Applied Mechanics Academic Division: Mechanics, Materials and Design Research group: Applied Mechanics Telephone: +44 1223 7 48526 Email: xnhn2@cam.ac.uk Publications Strategic themes Energy, transport and urban infrastructure Centre For Sustainabl",
+       "source_kind": "html",
+       "cache_slot": "school-captures.sqlite",
+       "table": "live"
+      }
+     ]
+    },
+    "retained_review": {
+     "reviewer": "codex-cambridge-stage3-stage5-1129",
+     "reviewed_on": "2026-11-29",
+     "why": "Whole known-source class reviewed before native regeneration; preparation SHA256=b24c8dfbe45633b865843a4a5c372128de40baaa17b753b6eedba9521c9b2334"
+    },
+    "evidence_gaps": [],
+    "reviewed_outcome_sources": []
+   },
+   "url": "https://www.csrf.ac.uk/about/people/",
+   "sha256": "9193a3bf58ee83537d99e4025b883584edc5e697c93f382ed2b9fd4c82fbde5b",
+   "kind": "lab_site",
+   "website_scope": "Shared multi-university centre research source. Na is explicitly a named lead investigator, not the sole director/owner; no centre or other investigators’ entire roster assigned to him.",
+   "verified": true,
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.csrf.ac.uk/about/people/",
+     "at": "2026-11-29T22:07:18.566886+00:00",
+     "sha256": "9193a3bf58ee83537d99e4025b883584edc5e697c93f382ed2b9fd4c82fbde5b",
+     "name_quote": "Dr Xiaoxiang Na View Profile",
+     "tie_quote": " Executive Team is lead by David Cebon , Professor of Mechanical Engineering in Cambridge University Engineering Department; Professor Maja Piecyk , Professor in Logistics at the University of Westminster; and Professor Philip Greening , a highly regarded and experienced Supply Chain Consultant and ",
+     "tie_source_url": "https://www.csrf.ac.uk/about/people/",
+     "tie_source_sha256": "9193a3bf58ee83537d99e4025b883584edc5e697c93f382ed2b9fd4c82fbde5b",
+     "reviewer": "codex-cambridge-stage3-stage5-1129",
+     "result": "named_lead_investigator_and_Cambridge_tie_reviewed"
+    }
+   ],
+   "evidence": {
+    "url": "https://www.csrf.ac.uk/about/people/",
+    "sha256": "9193a3bf58ee83537d99e4025b883584edc5e697c93f382ed2b9fd4c82fbde5b",
+    "quote": "Dr Xiaoxiang Na View Profile",
+    "supporting_proofs": [
+     {
+      "url": "https://www.eng.cam.ac.uk/profiles/xnhn2",
+      "sha256": "76da741ab0c9d1774bf961d51240dadb25143ab0af2f141beb5bd0556a3dbde1",
+      "quote": "He is a lead investigator with both the Centre for Sustainable Road Freight (CSRF) and the Cambridge Vehicle Dynamics Consortium (CVDC).",
+      "original_hash_recomputed": true,
+      "locations": [
+       {
+        "store": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/cambridge-overlay/school-data/cambridge/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "rowid": 622,
+        "url": "https://www.eng.cam.ac.uk/profiles/xnhn2",
+        "capture_url": null,
+        "fetched_at": "2026-11-15T22:04:34",
+        "final_url": "https://www.eng.cam.ac.uk/profiles/xnhn2"
+       },
+       {
+        "store": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/cambridge-overlay/school-data/cambridge/raw/school-captures.sqlite",
+        "table": "live",
+        "rowid": 266,
+        "url": "https://www.eng.cam.ac.uk/profiles/xnhn2",
+        "capture_url": null,
+        "fetched_at": "2026-11-15T22:04:34",
+        "final_url": null
+       }
+      ]
+     },
+     {
+      "url": "https://www.csrf.ac.uk/about/people/",
+      "sha256": "9193a3bf58ee83537d99e4025b883584edc5e697c93f382ed2b9fd4c82fbde5b",
+      "quote": "Dr Xiaoxiang Na View Profile",
+      "original_hash_recomputed": true,
+      "locations": [
+       {
+        "store": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/cambridge-overlay/school-data/cambridge/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "rowid": 1960,
+        "url": "https://www.csrf.ac.uk/about/people/",
+        "capture_url": null,
+        "fetched_at": "2026-11-29T21:24:12+00:00",
+        "final_url": "https://www.csrf.ac.uk/about/people/"
+       }
+      ]
+     }
+    ]
+   },
+   "capture_provenance": {
+    "source_url": "https://www.csrf.ac.uk/about/people/",
+    "sha256": "9193a3bf58ee83537d99e4025b883584edc5e697c93f382ed2b9fd4c82fbde5b",
+    "fetched_at": "2026-11-29T21:24:12+00:00",
+    "capture_url": null
+   },
+   "verification_quote": "Dr Xiaoxiang Na View Profile",
+   "verification_reason": "Shared multi-university centre research source. Na is explicitly a named lead investigator, not the sole director/owner; no centre or other investigators’ entire roster assigned to him.",
+   "source_readiness_proofs": [
+    {
+     "url": "https://www.eng.cam.ac.uk/profiles/xnhn2",
+     "sha256": "76da741ab0c9d1774bf961d51240dadb25143ab0af2f141beb5bd0556a3dbde1",
+     "quote": "He is a lead investigator with both the Centre for Sustainable Road Freight (CSRF) and the Cambridge Vehicle Dynamics Consortium (CVDC).",
+     "original_hash_recomputed": true,
+     "locations": [
+      {
+       "store": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/cambridge-overlay/school-data/cambridge/raw/labpage-audit-captures.sqlite",
+       "table": "captures",
+       "rowid": 622,
+       "url": "https://www.eng.cam.ac.uk/profiles/xnhn2",
+       "capture_url": null,
+       "fetched_at": "2026-11-15T22:04:34",
+       "final_url": "https://www.eng.cam.ac.uk/profiles/xnhn2"
+      },
+      {
+       "store": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/cambridge-overlay/school-data/cambridge/raw/school-captures.sqlite",
+       "table": "live",
+       "rowid": 266,
+       "url": "https://www.eng.cam.ac.uk/profiles/xnhn2",
+       "capture_url": null,
+       "fetched_at": "2026-11-15T22:04:34",
+       "final_url": null
+      }
+     ]
+    },
+    {
+     "url": "https://www.csrf.ac.uk/about/people/",
+     "sha256": "9193a3bf58ee83537d99e4025b883584edc5e697c93f382ed2b9fd4c82fbde5b",
+     "quote": "Dr Xiaoxiang Na View Profile",
+     "original_hash_recomputed": true,
+     "locations": [
+      {
+       "store": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/cambridge-overlay/school-data/cambridge/raw/labpage-audit-captures.sqlite",
+       "table": "captures",
+       "rowid": 1960,
+       "url": "https://www.csrf.ac.uk/about/people/",
+       "capture_url": null,
+       "fetched_at": "2026-11-29T21:24:12+00:00",
+       "final_url": "https://www.csrf.ac.uk/about/people/"
+      }
+     ]
+    }
+   ]
   },
   {
    "pi": "Seb J. Savory",
@@ -27881,7 +28973,6 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Exact saved-source and guarded-target limit; no global absence or archive-empty claim.",
    "review_sources": [
@@ -28010,6 +29101,13 @@
      "sha256": "f910c97109a7dead6e85485f0f9f1d648738790b5b614267b77f6507c1f6f999",
      "quote": "Guy Emerson | Cambridge Language Sciences Skip to main content Cambridge Language Sciences Menu Search Home About Research & Impact Funding Industry Partnerships Join The Community Support CLS More Home About Research & Impact Funding Industry Partnerships Join The Community Support CLS Search About Ab",
      "observed": "2026-11-29T21:21:07+00:00"
+    }
+   ],
+   "superseded_source_explanations": [
+    {
+     "field": "upstream_audit_reason",
+     "value": "no homepage or lab site at any source checked",
+     "why": "Retained upstream explanation predates the source-reviewed correction; actual historical row preserved."
     }
    ]
   },
@@ -28455,7 +29553,6 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Exact saved-source and guarded-target limit; no global absence or archive-empty claim.",
    "reason_type": "access_blocked",
    "review_sources": [
@@ -28586,13 +29683,20 @@
     }
    },
    "evidence_gaps": [],
-   "reviewed_outcome_sources": []
+   "reviewed_outcome_sources": [],
+   "superseded_source_explanations": [
+    {
+     "field": "upstream_audit_reason",
+     "value": "no homepage or lab site at any source checked",
+     "why": "Retained upstream explanation predates the source-reviewed correction; actual historical row preserved."
+    }
+   ]
   },
   {
    "pi": "Ioannis Kontoyiannis",
    "status": "none_found",
    "reason_code": "host_access_blocked",
-   "reason": "New Maths page supplies academic-unit/affiliation evidence only, not an owned website. Retain prior AUEB/charter-limited home-link outcome without treating Maths node as an owned site.",
+   "reason": "The readable named Mathematics profile literally links https://www.dpmms.cam.ac.uk/~ik355/. The exact guarded check returned wayback-only-host at 2026-11-29T22:01:55+00:00. The target body was not read under the collection policy; no absence of a homepage or archived capture is inferred.",
    "audited_at": "2026-11-27T02:41:46+00:00",
    "checks": [
     {
@@ -28689,6 +29793,24 @@
      "at": "2026-11-29T21:43:29.013720+00:00",
      "sha256": "6c5e5c53e9848e23736ab619b1ba9e2e4d0c4743cbaf7f6e404a9984952d3f59",
      "result": "named_appointment_source_reviewed_bounded_search"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.dpmms.cam.ac.uk/~ik355/",
+     "on": "https://www.maths.cam.ac.uk/node/975",
+     "at": "2026-11-29T22:07:18.566886+00:00",
+     "sha256": "1816a63e749d0d3de42d08b1bc033112cd53204af4bb5df2e731ea0fbaa93369",
+     "quote": "Personal homepage https://www.dpmms.cam.ac.uk/~ik355/",
+     "result": "listed"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://www.dpmms.cam.ac.uk/~ik355/",
+     "at": "2026-11-29T22:01:55+00:00",
+     "result": "wayback-only-host",
+     "status": null,
+     "receipt_path": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/web-prep/fetch-04/fetched-cambridge.jsonl",
+     "receipt_sha256": "3ea88e1ddc75c6629d7ab08f34ca67f29558e68916d4a09b3caa674d5b964fa1"
     }
    ],
    "places_checked": [
@@ -28699,12 +29821,11 @@
     "orcid_researcher_urls:listed",
     "wayback_pending:wayback_deferred"
    ],
-   "checked_at": "2026-11-29T21:43:29.013720+00:00",
+   "checked_at": "2026-11-29T22:07:18.566886+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_scope": "Exact saved-source and guarded-target limit; no global absence or archive-empty claim.",
+   "reason_scope": "Exact named source and target-policy outcome only.",
    "reason_type": "access_blocked",
    "review_sources": [
     {
@@ -28720,7 +29841,7 @@
    "retained_review": {
     "reviewer": "codex-cambridge-stage3-stage5-1129",
     "reviewed_on": "2026-11-29",
-    "why": "Whole known-source class reviewed before native regeneration; preparation SHA256=b24c8dfbe45633b865843a4a5c372128de40baaa17b753b6eedba9521c9b2334"
+    "why": "Independent whole changed-record source precheck corrected before the first formal draw; exact history and source evidence preserved."
    },
    "before_cambridge_stage3_website_repair": {
     "pi": "Ioannis Kontoyiannis",
@@ -28846,8 +29967,301 @@
     {
      "url": "https://www.maths.cam.ac.uk/node/975",
      "sha256": "1816a63e749d0d3de42d08b1bc033112cd53204af4bb5df2e731ea0fbaa93369",
-     "quote": "Professor Ioannis Kontoyiannis | Faculty of Mathematics skip to content Study at Cambridge About the University Research at Cambridge Search site Home Study at Cambridge Undergraduate Courses Applying Events and open days Fees and finance Student blogs and videos Graduate Why Cambridge Qualifications directory How t",
-     "observed": "2026-11-29T21:13:15+00:00"
+     "quote": "Personal homepage https://www.dpmms.cam.ac.uk/~ik355/",
+     "original_hash_recomputed": true,
+     "locations": [
+      {
+       "store": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/cambridge-overlay/school-data/cambridge/raw/labpage-audit-captures.sqlite",
+       "table": "captures",
+       "rowid": 1898,
+       "url": "https://www.maths.cam.ac.uk/node/975",
+       "capture_url": null,
+       "fetched_at": "2026-11-29T21:13:15+00:00",
+       "final_url": "https://www.maths.cam.ac.uk/node/975"
+      },
+      {
+       "store": "/n/fs/resemble/homogenizing-science/scratch/cambridge-stage3-stage5-20261129/web-prep/fetch-01/captures-cambridge.sqlite",
+       "table": "captures",
+       "rowid": 27,
+       "url": "https://www.maths.cam.ac.uk/node/975",
+       "capture_url": null,
+       "fetched_at": "2026-11-29T21:13:15+00:00",
+       "final_url": "https://www.maths.cam.ac.uk/node/975"
+      }
+     ]
+    }
+   ],
+   "before_final_source_precheck_correction": {
+    "pi": "Ioannis Kontoyiannis",
+    "status": "none_found",
+    "reason_code": "host_access_blocked",
+    "reason": "New Maths page supplies academic-unit/affiliation evidence only, not an owned website. Retain prior AUEB/charter-limited home-link outcome without treating Maths node as an owned site.",
+    "audited_at": "2026-11-27T02:41:46+00:00",
+    "checks": [
+     {
+      "source": "department_listing",
+      "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+      "at": "2026-11-27T02:41:42+00:00",
+      "result": "wayback_only_host"
+     },
+     {
+      "source": "dblp_person_url",
+      "url": "https://dblp.org/pid/74/5935",
+      "at": "2026-11-27T02:41:42+00:00",
+      "result": "listed",
+      "urls": [
+       "http://pages.cs.aueb.gr/~yiannisk/"
+      ]
+     },
+     {
+      "source": "openalex_author",
+      "url": null,
+      "at": "2026-11-27T02:41:42+00:00",
+      "result": "no_homepage_field_in_schema"
+     },
+     {
+      "source": "candidate_site",
+      "url": "http://pages.cs.aueb.gr/~yiannisk/",
+      "at": "2026-11-27T02:41:46+00:00",
+      "result": "robots_disallowed",
+      "via": "dblp_person_url"
+     },
+     {
+      "source": "orcid_researcher_urls",
+      "url": "https://orcid.org/0000-0001-7242-6375/person.json",
+      "at": "2026-11-27T02:41:46+00:00",
+      "result": "listed",
+      "sha256": "6e2b3e4b2408477b2e86a95e3712f53362f2535ed711aba0332994094162026b",
+      "urls": [
+       "http://www.eng.cam.ac.uk/profiles/ik355",
+       "https://orcid.org/0000-0001-7242-6375"
+      ]
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.admin.cam.ac.uk%2Freporter%2F2017-18%2Fspecial%2F04%2F04_UniversityOfficers_PartI_2017-18.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:46+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.admin.cam.ac.uk%2Freporter%2F2018-19%2Fspecial%2F05%2FUniversityOfficersPt1-2019.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:46+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cl.cam.ac.uk%2Fpeople%2Facademic.html&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:46+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "wayback_pending",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cst.cam.ac.uk%2Fpeople%2Fdirectory&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+      "at": "2026-11-27T02:41:46+00:00",
+      "result": "wayback_deferred"
+     },
+     {
+      "source": "department_listing",
+      "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+      "at": "2026-11-27T02:39:30+00:00",
+      "result": "ok",
+      "sha256": "6c5e5c53e9848e23736ab619b1ba9e2e4d0c4743cbaf7f6e404a9984952d3f59"
+     },
+     {
+      "source": "reviewed_search_outcome",
+      "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+      "at": "2026-11-27T04:22:55+00:00",
+      "result": "reviewed_host_access_blocked",
+      "sha256": "6c5e5c53e9848e23736ab619b1ba9e2e4d0c4743cbaf7f6e404a9984952d3f59",
+      "quote": "M. P. Juniper, T J. M. Kim, CHU I. Kontoyiannis, DAR R. S. Langley, F J. Lasenby, T, Deputy Head of Department (Graduate Studies), 30 Aug. 2022 J. M. Lees, JN M. Lengyel, CHU D. C. McFarlane, JN F. A. McRobie S.-P. G. Madabhushi, G G. Malliaras E. Mastorakos, F C. R. Middleton, K R. J. Miller, CAI T. H. W. Minshall, CHU A. D. Neely, ",
+      "note": "The known AUEB personal candidate is robots-blocked and is not admitted as a Cambridge lab page. The DPMMS Cambridge personal-bio lead remains unverified under its archive-only/TLS access limits; this is an access outcome rather than an assertion of no site. This is a bounded recorded search/access outcome, not proof no homepage or archive capture exists elsewhere. No current employment, student or paper relationship follows."
+     },
+     {
+      "source": "reviewed_source_outcome",
+      "url": "https://www.maths.cam.ac.uk/node/975",
+      "at": "2026-11-29T21:43:29.013720+00:00",
+      "source_fetched_at": "2026-11-29T21:13:15+00:00",
+      "sha256": "1816a63e749d0d3de42d08b1bc033112cd53204af4bb5df2e731ea0fbaa93369",
+      "result": "host_access_blocked",
+      "quote": "Professor Ioannis Kontoyiannis | Faculty of Mathematics skip to content Study at Cambridge About the University Research at Cambridge Search site Home Study at Cambridge Undergraduate Courses Applying Events and open days Fees and finance Student blogs and videos Graduate Why Cambridge Qualifications directory How t"
+     },
+     {
+      "source": "school_listing_or_appointment_review",
+      "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+      "at": "2026-11-29T21:43:29.013720+00:00",
+      "sha256": "6c5e5c53e9848e23736ab619b1ba9e2e4d0c4743cbaf7f6e404a9984952d3f59",
+      "result": "named_appointment_source_reviewed_bounded_search"
+     }
+    ],
+    "places_checked": [
+     "candidate_site:robots_disallowed",
+     "dblp_person_url:listed",
+     "department_listing:ok",
+     "department_listing:wayback_only_host",
+     "orcid_researcher_urls:listed",
+     "wayback_pending:wayback_deferred"
+    ],
+    "checked_at": "2026-11-29T21:43:29.013720+00:00",
+    "students_page_status": "pending_review",
+    "papers_page_status": "pending_review",
+    "coverage": "reason",
+    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
+    "reason_scope": "Exact saved-source and guarded-target limit; no global absence or archive-empty claim.",
+    "reason_type": "access_blocked",
+    "review_sources": [
+     {
+      "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+      "sha256": "6c5e5c53e9848e23736ab619b1ba9e2e4d0c4743cbaf7f6e404a9984952d3f59",
+      "fetched_at": "2026-11-16T03:18:13",
+      "quote": "M. P. Juniper, T J. M. Kim, CHU I. Kontoyiannis, DAR R. S. Langley, F J. Lasenby, T, Deputy Head of Department (Graduate Studies), 30 Aug. 2022 J. M. Lees, JN M. Lengyel, CHU D. C. McFarlane, JN F. A. McRobie S.-P. G. Madabhushi, G G. Malliaras E. Mastorakos, F C. R. Middleton, K R. J. Miller, CAI T. H. W. Minshall, CHU A. D. Neely, ",
+      "source_kind": "pdf",
+      "cache_slot": "school-captures.sqlite",
+      "table": "live"
+     }
+    ],
+    "retained_review": {
+     "reviewer": "codex-cambridge-stage3-stage5-1129",
+     "reviewed_on": "2026-11-29",
+     "why": "Whole known-source class reviewed before native regeneration; preparation SHA256=b24c8dfbe45633b865843a4a5c372128de40baaa17b753b6eedba9521c9b2334"
+    },
+    "before_cambridge_stage3_website_repair": {
+     "pi": "Ioannis Kontoyiannis",
+     "status": "none_found",
+     "reason_code": "host_access_blocked",
+     "reason": "The known AUEB personal candidate is robots-blocked and is not admitted as a Cambridge lab page. The DPMMS Cambridge personal-bio lead remains unverified under its archive-only/TLS access limits; this is an access outcome rather than an assertion of no site. This is a bounded recorded search/access outcome, not proof no homepage or archive capture exists elsewhere. No current employment, student or paper relationship follows.",
+     "audited_at": "2026-11-27T02:41:46+00:00",
+     "checks": [
+      {
+       "source": "department_listing",
+       "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+       "at": "2026-11-27T02:41:42+00:00",
+       "result": "wayback_only_host"
+      },
+      {
+       "source": "dblp_person_url",
+       "url": "https://dblp.org/pid/74/5935",
+       "at": "2026-11-27T02:41:42+00:00",
+       "result": "listed",
+       "urls": [
+        "http://pages.cs.aueb.gr/~yiannisk/"
+       ]
+      },
+      {
+       "source": "openalex_author",
+       "url": null,
+       "at": "2026-11-27T02:41:42+00:00",
+       "result": "no_homepage_field_in_schema"
+      },
+      {
+       "source": "candidate_site",
+       "url": "http://pages.cs.aueb.gr/~yiannisk/",
+       "at": "2026-11-27T02:41:46+00:00",
+       "result": "robots_disallowed",
+       "via": "dblp_person_url"
+      },
+      {
+       "source": "orcid_researcher_urls",
+       "url": "https://orcid.org/0000-0001-7242-6375/person.json",
+       "at": "2026-11-27T02:41:46+00:00",
+       "result": "listed",
+       "sha256": "6e2b3e4b2408477b2e86a95e3712f53362f2535ed711aba0332994094162026b",
+       "urls": [
+        "http://www.eng.cam.ac.uk/profiles/ik355",
+        "https://orcid.org/0000-0001-7242-6375"
+       ]
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.admin.cam.ac.uk%2Freporter%2F2017-18%2Fspecial%2F04%2F04_UniversityOfficers_PartI_2017-18.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:46+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.admin.cam.ac.uk%2Freporter%2F2018-19%2Fspecial%2F05%2FUniversityOfficersPt1-2019.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:46+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cl.cam.ac.uk%2Fpeople%2Facademic.html&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:46+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "wayback_pending",
+       "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cst.cam.ac.uk%2Fpeople%2Fdirectory&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+       "at": "2026-11-27T02:41:46+00:00",
+       "result": "wayback_deferred"
+      },
+      {
+       "source": "department_listing",
+       "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+       "at": "2026-11-27T02:39:30+00:00",
+       "result": "ok",
+       "sha256": "6c5e5c53e9848e23736ab619b1ba9e2e4d0c4743cbaf7f6e404a9984952d3f59"
+      },
+      {
+       "source": "reviewed_search_outcome",
+       "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+       "at": "2026-11-27T04:22:55+00:00",
+       "result": "reviewed_host_access_blocked",
+       "sha256": "6c5e5c53e9848e23736ab619b1ba9e2e4d0c4743cbaf7f6e404a9984952d3f59",
+       "quote": "M. P. Juniper, T J. M. Kim, CHU I. Kontoyiannis, DAR R. S. Langley, F J. Lasenby, T, Deputy Head of Department (Graduate Studies), 30 Aug. 2022 J. M. Lees, JN M. Lengyel, CHU D. C. McFarlane, JN F. A. McRobie S.-P. G. Madabhushi, G G. Malliaras E. Mastorakos, F C. R. Middleton, K R. J. Miller, CAI T. H. W. Minshall, CHU A. D. Neely, ",
+       "note": "The known AUEB personal candidate is robots-blocked and is not admitted as a Cambridge lab page. The DPMMS Cambridge personal-bio lead remains unverified under its archive-only/TLS access limits; this is an access outcome rather than an assertion of no site. This is a bounded recorded search/access outcome, not proof no homepage or archive capture exists elsewhere. No current employment, student or paper relationship follows."
+      }
+     ],
+     "places_checked": [
+      "candidate_site:robots_disallowed",
+      "dblp_person_url:listed",
+      "department_listing:ok",
+      "department_listing:wayback_only_host",
+      "orcid_researcher_urls:listed",
+      "wayback_pending:wayback_deferred"
+     ],
+     "checked_at": "2026-11-27T02:41:46+00:00",
+     "students_page_status": "pending_review",
+     "papers_page_status": "pending_review",
+     "coverage": "reason",
+     "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
+     "reason_scope": "Bounded review of retained source bytes, exact links, access receipts and completed archive queries.",
+     "reason_type": "access_blocked",
+     "review_sources": [
+      {
+       "url": "https://www.admin.cam.ac.uk/reporter/2018-19/special/05/UniversityOfficersPt1-2019.pdf",
+       "sha256": "6c5e5c53e9848e23736ab619b1ba9e2e4d0c4743cbaf7f6e404a9984952d3f59",
+       "fetched_at": "2026-11-16T03:18:13",
+       "quote": "M. P. Juniper, T J. M. Kim, CHU I. Kontoyiannis, DAR R. S. Langley, F J. Lasenby, T, Deputy Head of Department (Graduate Studies), 30 Aug. 2022 J. M. Lees, JN M. Lengyel, CHU D. C. McFarlane, JN F. A. McRobie S.-P. G. Madabhushi, G G. Malliaras E. Mastorakos, F C. R. Middleton, K R. J. Miller, CAI T. H. W. Minshall, CHU A. D. Neely, ",
+       "source_kind": "pdf",
+       "cache_slot": "school-captures.sqlite",
+       "table": "live"
+      }
+     ],
+     "retained_review": {
+      "reviewer": "codex-cambridge-homes-websites-1126",
+      "reviewed_on": "2026-11-26",
+      "why": "The known AUEB personal candidate is robots-blocked and is not admitted as a Cambridge lab page. The DPMMS Cambridge personal-bio lead remains unverified under its archive-only/TLS access limits; this is an access outcome rather than an assertion of no site. This is a bounded recorded search/access outcome, not proof no homepage or archive capture exists elsewhere. No current employment, student or paper relationship follows."
+     }
+    },
+    "evidence_gaps": [],
+    "reviewed_outcome_sources": [
+     {
+      "url": "https://www.maths.cam.ac.uk/node/975",
+      "sha256": "1816a63e749d0d3de42d08b1bc033112cd53204af4bb5df2e731ea0fbaa93369",
+      "quote": "Professor Ioannis Kontoyiannis | Faculty of Mathematics skip to content Study at Cambridge About the University Research at Cambridge Search site Home Study at Cambridge Undergraduate Courses Applying Events and open days Fees and finance Student blogs and videos Graduate Why Cambridge Qualifications directory How t",
+      "observed": "2026-11-29T21:13:15+00:00"
+     }
+    ]
+   },
+   "linked_site_candidates": [
+    "https://www.dpmms.cam.ac.uk/~ik355/"
+   ],
+   "superseded_source_explanations": [
+    {
+     "field": "upstream_audit_reason",
+     "value": "robots.txt disallows the only candidate site; no Wayback capture",
+     "why": "Retained upstream explanation predates the source-reviewed correction; actual historical row preserved."
     }
    ]
   },
@@ -28962,7 +30376,6 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Exact saved-source and guarded-target limit; no global absence or archive-empty claim.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
@@ -29099,6 +30512,13 @@
      "sha256": "4f22dcd906f2db0719ccdb5601246260ed5347b33167d3dece1e73803585f43f",
      "quote": "Francis Nolan | Phonetics Laboratory Skip to main content Phonetics Laboratory Menu Search Home About People News and Events Current Research Projects Past Projects More Home About People News and Events Current Research Projects Past Projects Search About Facilities and Equipment History Maps and Directio",
      "observed": "2026-11-29T21:21:01+00:00"
+    }
+   ],
+   "superseded_source_explanations": [
+    {
+     "field": "upstream_audit_reason",
+     "value": "no homepage or lab site at any source checked",
+     "why": "Retained upstream explanation predates the source-reviewed correction; actual historical row preserved."
     }
    ]
   },
@@ -29355,7 +30775,6 @@
     }
    ],
    "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
    "verification_quote": "professor david stillwell computational social science skip to content ds david stillwell open m",
@@ -29530,7 +30949,14 @@
     "https://www.psychometrics.cam.ac.uk/",
     "https://www.psychometrics.cam.ac.uk/about-us/directory"
    ],
-   "stage6_requires_separate_scope_review": true
+   "stage6_requires_separate_scope_review": true,
+   "superseded_source_explanations": [
+    {
+     "field": "upstream_audit_reason",
+     "value": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+     "why": "Retained upstream explanation predates the source-reviewed correction; actual historical row preserved."
+    }
+   ]
   },
   {
    "pi": "Ivan Vulić",
@@ -29696,7 +31122,6 @@
     }
    ],
    "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
    "verification_quote": "ivan vulic search this site embedded files skip to main content skip to navigation iv",
@@ -29922,7 +31347,14 @@
      "er 2025 I held a position of Research Professor in the Language Technology Lab at the University of Cambridge (where I started as an early-career postdoc in October 2015) . From November 2022 until my resignation in December 2025, my research was co-funded by a personal Royal Society University Research Fellowship . I was a Visiting Researcher at Google DeepMind in Zurich from January 2025 until October 2025. I received the 2021 Microsoft BCS/BCS IRSG Karen Spärck Jones Award for contributions to natural language processing and information retrieval. I hold a PhD in Computer Science from KU Leuven (awarded summa cum laude with congratulations of the board of examiners ). I am very interested in A(G/S)I , natural language processing , machin"
     ],
     "finding": "Own current page explicitly dates Cambridge Research Professor role Oct2022-Dec2025 and resignation Dec2025. Retain historical Cambridge home/owned-site observation; do not infer ongoing2026 role from older CHIA profile. Parent determines faculty_end and website scope; do not transfer current other-institution lab students."
-   }
+   },
+   "superseded_source_explanations": [
+    {
+     "field": "upstream_audit_reason",
+     "value": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+     "why": "Retained upstream explanation predates the source-reviewed correction; actual historical row preserved."
+    }
+   ]
   },
   {
    "pi": "Adrian Weller",
@@ -30844,7 +32276,6 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "website",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Literal director-linked newer centre target returned saved301 without Location. Preserve valid personal homepage; do not retry or guess an alternate host/scheme. A centre link was found; target content unread.",
    "url": "https://suesentance.net",
    "sha256": "ace521fa691b406c43756dba411a80a1dd995e0453f5358c2be223b84e3aff65",
@@ -31056,7 +32487,14 @@
    "related_source_targets": [
     "http://computingeducationresearch.org"
    ],
-   "stage6_requires_separate_scope_review": true
+   "stage6_requires_separate_scope_review": true,
+   "superseded_source_explanations": [
+    {
+     "field": "upstream_audit_reason",
+     "value": "no homepage or lab site at any source checked",
+     "why": "Retained upstream explanation predates the source-reviewed correction; actual historical row preserved."
+    }
+   ]
   },
   {
    "pi": "Thomas Bohné",
@@ -33775,12 +35213,12 @@
  "recovery_date": "2026-11-26",
  "counts": {
   "labs": 182,
-  "website": 136,
-  "reason": 37,
+  "website": 137,
+  "reason": 36,
   "neither": 0,
   "official_link_not_recorded": 0,
   "pending_archive": 0,
-  "access_blocked": 6,
+  "access_blocked": 7,
   "linked_not_fetched": 9,
   "documented": true,
   "complete": true,
@@ -34074,8 +35512,53 @@
   }
  ],
  "reason_type_counts": {
-  "search_no_eligible_site": 25,
+  "search_no_eligible_site": 23,
   "other_institution": 6,
-  "access_blocked": 6
+  "access_blocked": 7
+ },
+ "final_source_readiness_corrections": {
+  "at": "2026-11-29T22:07:18.566886+00:00",
+  "cases": [
+   "Eiko Yoneki",
+   "Ioannis Kontoyiannis",
+   "Andrew Thomason",
+   "Xiaoxiang Na"
+  ],
+  "policy_receipts": [
+   {
+    "url": "https://www.dpmms.cam.ac.uk/~ik355/",
+    "person": "Ioannis Kontoyiannis",
+    "role": "source_preparation",
+    "kind": "literal_owned_homepage_policy_check",
+    "lab": null,
+    "at": "2026-11-29T22:01:55+00:00",
+    "status": null,
+    "error": "wayback-only-host",
+    "sha256": null,
+    "final_url": "https://www.dpmms.cam.ac.uk/~ik355/",
+    "redirect_hops": null,
+    "redirect_to": null,
+    "names_person": false,
+    "last_name_on_page": false,
+    "quote": null
+   },
+   {
+    "url": "https://www.dpmms.cam.ac.uk/~agt2",
+    "person": "Andrew Thomason",
+    "role": "source_preparation",
+    "kind": "literal_owned_homepage_policy_check",
+    "lab": null,
+    "at": "2026-11-29T22:01:55+00:00",
+    "status": null,
+    "error": "wayback-only-host",
+    "sha256": null,
+    "final_url": "https://www.dpmms.cam.ac.uk/~agt2",
+    "redirect_hops": null,
+    "redirect_to": null,
+    "names_person": false,
+    "last_name_on_page": false,
+    "quote": null
+   }
+  ]
  }
 }
