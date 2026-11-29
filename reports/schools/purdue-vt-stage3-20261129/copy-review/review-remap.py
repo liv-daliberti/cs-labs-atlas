@@ -24,7 +24,7 @@ def main():
                 if r.get('status') == 'identity_unconfirmed' and r.get('catalog')}
         missing = defaultdict(list)
         for key, row in measured['papers'].items():
-            if row.get('status') != 'local' and row.get('catalog'):
+            if row.get('status') not in module['LOCAL'] and row.get('catalog'):
                 missing[row['catalog']].append(key)
         target_rows = module['catalog_rows'](school, missing)
         title_forms = {wid: module['F'].nt(r['title']) for wid, r in target_rows.items()}
