@@ -445,3 +445,15 @@ probe = "https://bulletin.wustl.edu/about/prior/"
 ledger_mode = "online"
 owner_quote = "Get everyone on the online path (everybody all the same)"
 reason = "Owner requested the same online copy-discovery path for every release school on 2026-11-14. Unanswered source checks remain incomplete_check; attribution, identity, schema, missing-ledger and stale-ledger checks remain mandatory."
+
+# Stage 2 2026-11-29 (WASHU-STAGE2-CLOSE-1129): School of Medicine faculty profile hosts for two audit fixes (Sotiras, Xiaowei Wang).
+# The live pages return 404 since the wustl.edu -> washu.edu move; the profiles are read from Wayback captures only.
+[[hosts]]
+host = "www.mir.wustl.edu"
+use = "wayback-only"
+purpose = "Mallinckrodt Institute of Radiology faculty profiles (School of Medicine)"
+
+[[hosts]]
+host = "radonc.wustl.edu"
+use = "wayback-only"
+purpose = "Radiation Oncology faculty profiles (School of Medicine)"
