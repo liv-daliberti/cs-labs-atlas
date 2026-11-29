@@ -170,6 +170,7 @@ def pi_row(**kw):
 
 
 def test_a_lab_site_from_dblp_stops_the_search_and_skips_orcid_and_later_candidates(newu, monkeypatch):
+    monkeypatch.setattr(L, 'orcid_fetch_allowed', lambda: True)   # the deferred-ORCID order, as it runs if R-HOST-01 ever allows orcid.org
     monkeypatch.setitem(L.SCHOOLS, 'newu', dict(L.SCHOOLS['newu'], domain='newu\\.edu'))
     pages = {'https://wilson.newu.edu/': PAGE, 'https://other.example.org/~aw/': PAGE}
     ctx = ctx_for(dblp={'d/1': dict(urls=['https://wilson.newu.edu/', 'https://other.example.org/~aw/'])})
@@ -187,6 +188,7 @@ def test_a_lab_site_from_dblp_stops_the_search_and_skips_orcid_and_later_candida
 
 
 def test_without_a_proof_the_orcid_record_is_asked_after_the_local_sources(newu, monkeypatch):
+    monkeypatch.setattr(L, 'orcid_fetch_allowed', lambda: True)   # the deferred-ORCID order, as it runs if R-HOST-01 ever allows orcid.org
     monkeypatch.setitem(L.SCHOOLS, 'newu', dict(L.SCHOOLS['newu'], domain='newu\\.edu'))
     kit = FakeKit({'https://aw.example.org/': PAGE})
     ctx = ctx_for(dblp={'d/1': dict(urls=['https://aw.example.org/'])})   # a personal homepage off the school host: not final, so the search goes on
