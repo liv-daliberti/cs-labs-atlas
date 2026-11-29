@@ -107,7 +107,7 @@ if os.environ.get('ATLAS_PROGRESS_RESUME')=='1' and (D/'snapshot.json').exists()
  assert checkpoint['main_commit']==commit,'Resume requires the same pinned code'
  start=checkpoint['started_at_utc']
  saved={r['school']:r for r in checkpoint['rows']}
-for key in [k for k in KEYS if k!='michigan']+['michigan']:
+for key in [k for k in KEYS if k!='michigan']+(['michigan'] if 'michigan' in KEYS else []):
  prior=saved.get(key)
  if prior and all(sig(Path(prior['sources'][n]))==value for n,value in prior['source_signatures'].items()):
   row=prior;print('REUSE_STABLE_COMPLETED_MEASUREMENT',key,flush=True)
