@@ -4737,8 +4737,8 @@
   {
    "pi": "Mathias Payer",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "the address now redirects to http://hexhive.epfl.ch/ (another institution); the stored page is not the school-era site; the PI left the school",
+   "reason_code": "site_at_other_institution",
+   "reason": "The current owned biography identifies his EPFL professorship and EPFL lab. The separately captured Purdue CS profile also states a Purdue adjunct associate professorship; preserve that source-dated appointment without converting it to an asserted2026current appointment or an end date. The held current lab is at EPFL. A redirect is not proof that every Purdue appointment ended, and no global absence is claimed.",
    "audited_at": "2026-11-17T23:14:01+00:00",
    "checks": [
     {
@@ -4914,6 +4914,22 @@
      "at": "2026-11-17T23:14:01+00:00",
      "result": "ok_wayback",
      "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84"
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://nebelwelt.net/",
+     "at": "2026-11-17T23:08:56+00:00",
+     "sha256": "37d1f877f5927779a76c417bc4be3d0af4f4a49043fd03a9d0c4bb949dddaef2",
+     "result": "site_at_other_institution",
+     "quote": "Mathias joined EPFL in 2018, received tenure in 2021, and was promoted to full in 2026."
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://www.cs.purdue.edu/people/faculty/mpayer",
+     "at": "2026-11-17T23:07:46+00:00",
+     "sha256": "fe575796db75533a480f80156e3d5a9f431ffb697426c9c62dbd8a337f77ed47",
+     "result": "site_at_other_institution",
+     "quote": "Mathias Payer is a security researcher and an assistant professor at the EPFL school of computer and communication sciences (IC) , and adjunct associate professor at Purdue, leading the HexHive group"
     }
    ],
    "places_checked": [
@@ -4936,9 +4952,34 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
-   "rejected_url": "https://hexhive.github.io/",
-   "rejected_reason": "the address now redirects to http://hexhive.epfl.ch/ (another institution); the stored page is not the school-era site",
-   "reason_type": "other_institution"
+   "reason_type": "other_institution",
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": "pi_left_school_site_moved",
+    "reason": "the address now redirects to http://hexhive.epfl.ch/ (another institution); the stored page is not the school-era site; the PI left the school",
+    "coverage": "reason",
+    "evidence_gaps": []
+   },
+   "retained_review": {
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The current owned biography identifies his EPFL professorship and EPFL lab. The separately captured Purdue CS profile also states a Purdue adjunct associate professorship; preserve that source-dated appointment without converting it to an asserted2026current appointment or an end date. The held current lab is at EPFL. A redirect is not proof that every Purdue appointment ended, and no global absence is claimed."
+   },
+   "reason_scope": "Recorded source/access outcome only; no global absence or archive-availability claim.",
+   "reviewed_outcome_sources": [
+    {
+     "url": "https://nebelwelt.net/",
+     "sha256": "37d1f877f5927779a76c417bc4be3d0af4f4a49043fd03a9d0c4bb949dddaef2",
+     "quote": "Mathias joined EPFL in 2018, received tenure in 2021, and was promoted to full in 2026."
+    },
+    {
+     "url": "https://www.cs.purdue.edu/people/faculty/mpayer",
+     "sha256": "fe575796db75533a480f80156e3d5a9f431ffb697426c9c62dbd8a337f77ed47",
+     "quote": "Mathias Payer is a security researcher and an assistant professor at the EPFL school of computer and communication sciences (IC) , and adjunct associate professor at Purdue, leading the HexHive group"
+    }
+   ],
+   "linked_site_candidates": []
   },
   {
    "pi": "Voicu S. Popescu",
@@ -10185,8 +10226,8 @@
   {
    "pi": "Jeremiah M. Blocki",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): lab_websites_register https://www.cs.purdue.edu/homes/jblocki/: registered; department_listing https://cs.purdue.edu/people/faculty/index.html: ok; department_listing https://www.cs.purdue.edu/people/faculty/index.html: ok_wayback; school_profile https://www.cs.purdue.edu/people/faculty/jblocki.html: wayback_only_host; 5 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-18T01:01:29+00:00",
    "checks": [
     {
@@ -10264,6 +10305,16 @@
      "at": "2026-11-18T01:01:29+00:00",
      "result": "wayback_only_host",
      "via": "orcid_researcher_url"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.purdue.edu/homes/jblocki/",
+     "at": "2026-11-08T19:16:10",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "35f50c7481670a71d15c47e55cfa01612a76de454873d2b7694d545b2b55bb2b",
+     "name_quote": "Jeremiah Blocki",
+     "tie_quote": "Associate Professor Department of Computer Science Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
     }
    ],
    "places_checked": [
@@ -10279,24 +10330,56 @@
    "checked_at": "2026-11-18T01:01:29+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "url": "https://www.cs.cmu.edu/~jblocki/",
-   "kind": "other_institution_site",
+   "url": "https://www.cs.purdue.edu/homes/jblocki/",
+   "kind": "pi_homepage",
    "people_page": "https://www.cs.cmu.edu/~jblocki/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "c2200b528ad93d84c649392894ef8acf11f6e1ba716e3a6dbf0aea7145863bd6",
+   "sha256": "35f50c7481670a71d15c47e55cfa01612a76de454873d2b7694d545b2b55bb2b",
    "evidence": {
+    "url": "https://www.cs.purdue.edu/homes/jblocki/",
+    "sha256": "35f50c7481670a71d15c47e55cfa01612a76de454873d2b7694d545b2b55bb2b",
+    "quote": "Jeremiah Blocki | Associate Professor Department of Computer Science Purdue University"
+   },
+   "coverage": "website",
+   "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": [],
+   "stage3_previous_outcome": {
     "url": "https://www.cs.cmu.edu/~jblocki/",
     "sha256": "c2200b528ad93d84c649392894ef8acf11f6e1ba716e3a6dbf0aea7145863bd6",
-    "quote": "Jeremiah Blocki Microsoft Research E-mail: [ jblocki AT cs DOT cmu DOT edu"
+    "reason_code": "site_at_other_institution",
+    "reason": "No eligible website established for this school from the recorded checks (other_institution): lab_websites_register https://www.cs.purdue.edu/homes/jblocki/: registered; department_listing https://cs.purdue.edu/people/faculty/index.html: ok; department_listing https://www.cs.purdue.edu/people/faculty/index.html: ok_wayback; school_profile https://www.cs.purdue.edu/people/faculty/jblocki.html: wayback_only_host; 5 further dated checks retained.",
+    "coverage": "reason",
+    "evidence_gaps": []
    },
-   "coverage": "reason",
-   "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "other_institution",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "retained_review": {
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "Exact original captured complete owned Purdue homepage names the PI and present Purdue appointment. It supersedes the stale or expired external destination; no appointment end is inferred from a redirect."
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.purdue.edu/homes/jblocki/",
+     "at": "2026-11-08T19:16:10",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "35f50c7481670a71d15c47e55cfa01612a76de454873d2b7694d545b2b55bb2b",
+     "name_quote": "Jeremiah Blocki",
+     "tie_quote": "Associate Professor Department of Computer Science Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
+    }
+   ],
+   "verified": true,
+   "source_verification": {
+    "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+    "table": "captures",
+    "url": "https://www.cs.purdue.edu/homes/jblocki/",
+    "sha256": "35f50c7481670a71d15c47e55cfa01612a76de454873d2b7694d545b2b55bb2b"
+   }
   },
   {
    "pi": "Benjamin J. Delaware",
@@ -10429,8 +10512,8 @@
   {
    "pi": "Petros S. Drineas",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "the address now redirects to https://drineas.org/ (another institution); the stored page is not the school-era site; the PI left the school",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-18T01:04:18+00:00",
    "checks": [
     {
@@ -10497,6 +10580,16 @@
      "at": "2026-11-18T01:04:18+00:00",
      "result": "no_urls",
      "sha256": "fada82b641ae99c3bd05e4a6a07295a3d404f288ed05a6d0e16a4637e79888ef"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.purdue.edu/homes/pdrineas/",
+     "at": "2026-11-08T19:16:19",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "21040d4077383337750524befe63d57f4d0bc064ab3891fd4af0e5349e2b780c",
+     "name_quote": "Petros Drineas",
+     "tie_quote": "Professor and Head, Department of Computer Science , Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
     }
    ],
    "places_checked": [
@@ -10512,12 +10605,51 @@
    "checked_at": "2026-11-18T01:04:18+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
-   "rejected_url": "http://www.drineas.org/",
-   "rejected_reason": "the address now redirects to https://drineas.org/ (another institution); the stored page is not the school-era site",
-   "reason_type": "other_institution"
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": "pi_left_school_site_moved",
+    "reason": "the address now redirects to https://drineas.org/ (another institution); the stored page is not the school-era site; the PI left the school",
+    "coverage": "reason",
+    "evidence_gaps": []
+   },
+   "retained_review": {
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "Exact original captured complete owned Purdue homepage names the PI and present Purdue appointment. It supersedes the stale or expired external destination; no appointment end is inferred from a redirect."
+   },
+   "url": "https://www.cs.purdue.edu/homes/pdrineas/",
+   "sha256": "21040d4077383337750524befe63d57f4d0bc064ab3891fd4af0e5349e2b780c",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.purdue.edu/homes/pdrineas/",
+     "at": "2026-11-08T19:16:19",
+     "result": "primary_page_names_pi_and_school",
+     "sha256": "21040d4077383337750524befe63d57f4d0bc064ab3891fd4af0e5349e2b780c",
+     "name_quote": "Petros Drineas",
+     "tie_quote": "Professor and Head, Department of Computer Science , Purdue University",
+     "reviewer": "codex-purdue-vt-stage3-1129"
+    }
+   ],
+   "verified": true,
+   "evidence": {
+    "url": "https://www.cs.purdue.edu/homes/pdrineas/",
+    "sha256": "21040d4077383337750524befe63d57f4d0bc064ab3891fd4af0e5349e2b780c",
+    "quote": "Petros Drineas | Professor and Head, Department of Computer Science , Purdue University"
+   },
+   "source_verification": {
+    "store": "/n/fs/resemble/homogenizing-science/scratch/purdue-vt-stage3-20261129/purdue-overlay/school-data/purdue/raw/labpage-audit-captures.sqlite",
+    "table": "captures",
+    "url": "https://www.cs.purdue.edu/homes/pdrineas/",
+    "sha256": "21040d4077383337750524befe63d57f4d0bc064ab3891fd4af0e5349e2b780c"
+   }
   },
   {
    "pi": "Majid Kazemian",
@@ -29742,8 +29874,8 @@
   {
    "pi": "Lu Su",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://engineering.purdue.edu/ECE/People/Faculty: ok; school_profile https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=246660: ok; dblp_person_url https://dblp.org/pid/63/4152-1: listed; candidate_site https://cse.buffalo.edu/~lusu/: ok; 2 further dated checks retained.",
+   "reason_code": "host_access_blocked",
+   "reason": "The complete Buffalo-hosted source explicitly says Lu Su moved TO Purdue and links a new home; the official named Purdue ECE profile independently lists his Purdue appointment and exact homepage target. The collection guard did not read that target because of a recorded prior host refusal. This is a bounded access outcome, not evidence of departure, lack of website, or archive absence. Guard receipt 2026-11-29T19:01:24+00:00: previous-host-refusal-no-retry.",
    "audited_at": "2026-11-18T01:11:03+00:00",
    "checks": [
     {
@@ -29797,6 +29929,29 @@
      "result": "ok",
      "on": "https://cse.buffalo.edu/~lusu/",
      "sha256": "2b996eaa42c4b8e2295d86c41c8e01dd8193a8fa668683f8762bda3f2223299b"
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=246660",
+     "at": "2026-11-18T01:10:57+00:00",
+     "sha256": "6d06d045bb2568fd0e12cac1a2724075cd6eb972afd6673e20c1ce9be5d3278b",
+     "result": "host_access_blocked",
+     "quote": "Lu Su Associate Professor of Electrical and Computer Engineering"
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://cse.buffalo.edu/~lusu/",
+     "at": "2026-11-18T01:11:00+00:00",
+     "sha256": "2b996eaa42c4b8e2295d86c41c8e01dd8193a8fa668683f8762bda3f2223299b",
+     "result": "host_access_blocked",
+     "quote": "I have moved to Purdue University, please visit my new home page here"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "https://engineering.purdue.edu/~lusu/",
+     "at": "2026-11-29T19:01:24+00:00",
+     "result": "previous-host-refusal-no-retry",
+     "status": 403
     }
    ],
    "places_checked": [
@@ -29810,14 +29965,12 @@
    "checked_at": "2026-11-18T01:11:03+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "url": "https://cse.buffalo.edu/~lusu/",
    "kind": "other_institution_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://cse.buffalo.edu/~lusu/#publications",
    "found_via": "dblp_person_url",
    "listed_on": null,
-   "sha256": "2b996eaa42c4b8e2295d86c41c8e01dd8193a8fa668683f8762bda3f2223299b",
    "evidence": {
     "url": "https://cse.buffalo.edu/~lusu/",
     "sha256": "2b996eaa42c4b8e2295d86c41c8e01dd8193a8fa668683f8762bda3f2223299b",
@@ -29825,9 +29978,37 @@
    },
    "coverage": "reason",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "other_institution",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded source/access outcome only; no global absence or archive-availability claim.",
+   "evidence_gaps": [],
+   "stage3_previous_outcome": {
+    "url": "https://cse.buffalo.edu/~lusu/",
+    "sha256": "2b996eaa42c4b8e2295d86c41c8e01dd8193a8fa668683f8762bda3f2223299b",
+    "reason_code": "site_at_other_institution",
+    "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://engineering.purdue.edu/ECE/People/Faculty: ok; school_profile https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=246660: ok; dblp_person_url https://dblp.org/pid/63/4152-1: listed; candidate_site https://cse.buffalo.edu/~lusu/: ok; 2 further dated checks retained.",
+    "coverage": "reason",
+    "evidence_gaps": []
+   },
+   "retained_review": {
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete Buffalo-hosted source explicitly says Lu Su moved TO Purdue and links a new home; the official named Purdue ECE profile independently lists his Purdue appointment and exact homepage target. The collection guard did not read that target because of a recorded prior host refusal. This is a bounded access outcome, not evidence of departure, lack of website, or archive absence. Guard receipt 2026-11-29T19:01:24+00:00: previous-host-refusal-no-retry."
+   },
+   "reviewed_outcome_sources": [
+    {
+     "sha256": "6d06d045bb2568fd0e12cac1a2724075cd6eb972afd6673e20c1ce9be5d3278b",
+     "quote": "Lu Su Associate Professor of Electrical and Computer Engineering",
+     "url": "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=246660"
+    },
+    {
+     "sha256": "2b996eaa42c4b8e2295d86c41c8e01dd8193a8fa668683f8762bda3f2223299b",
+     "quote": "I have moved to Purdue University, please visit my new home page here",
+     "url": "https://cse.buffalo.edu/~lusu/"
+    }
+   ],
+   "linked_site_candidates": [
+    "https://engineering.purdue.edu/~lusu/"
+   ]
   },
   {
    "pi": "Marcus K. Rogers",
@@ -39983,8 +40164,8 @@
   {
    "pi": "J. George Shanthikumar",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://engineering.purdue.edu/IE/people: ok; department_listing https://engineering.purdue.edu/IE/People: ok; school_profile https://engineering.purdue.edu/IE/people/ptProfile?resource_id=77767: ok; dblp_person_url https://dblp.org/pid/s/JGeorgeShanthikumar: listed; 2 further dated checks retained.",
+   "reason_code": "host_access_blocked",
+   "reason": "The complete named Purdue Business faculty card literally links this owned-homepage target. The collection guard returned robots-disallowed and did not read it. The separately retained Berkeley emeritus profile is not evidence that he left Purdue or that a Purdue homepage does not exist. This is the exact bounded access outcome only; no archive absence is asserted. Guard receipt 2026-11-29T19:01:24+00:00: robots-disallowed.",
    "audited_at": "2026-11-18T01:35:34+00:00",
    "checks": [
     {
@@ -40039,6 +40220,21 @@
      "at": "2026-11-18T01:35:34+00:00",
      "result": "no_urls",
      "sha256": "85baa4af049e6454b5724be7de0223faf547234206e1f73c7b9299f77810a819"
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://business.purdue.edu/directory/view.php?FacAreaList=58&search=FacArea",
+     "at": "2026-11-29T18:05:01+00:00",
+     "sha256": "94ebaa7a476ab0e5ca612bc4adaad5402834f5b26d0c52431dfbce3aef5770d5",
+     "result": "host_access_blocked",
+     "quote": "J.George Shanthikumar Richard E. Dauch Distinguished Chair in Manufacturing and Operations Mgmt Supply Chain and Operations Management"
+    },
+    {
+     "source": "candidate_site_review",
+     "url": "http://web.ics.purdue.edu/~jshanthi",
+     "at": "2026-11-29T19:01:24+00:00",
+     "result": "robots-disallowed",
+     "status": null
     }
    ],
    "places_checked": [
@@ -40051,20 +40247,41 @@
    "checked_at": "2026-11-18T01:35:34+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "url": "http://www.ieor.berkeley.edu/People/Faculty/shanthikumar.htm",
    "kind": "other_institution_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
    "found_via": "dblp_person_url",
    "listed_on": null,
-   "sha256": "0d715ea71f2f2a2f3ea314e9300ae20d60268d7729e76d14ab7ad3164ff644cd",
    "evidence": {},
    "coverage": "reason",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "other_institution",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded source/access outcome only; no global absence or archive-availability claim.",
+   "evidence_gaps": [],
+   "stage3_previous_outcome": {
+    "url": "http://www.ieor.berkeley.edu/People/Faculty/shanthikumar.htm",
+    "sha256": "0d715ea71f2f2a2f3ea314e9300ae20d60268d7729e76d14ab7ad3164ff644cd",
+    "reason_code": "site_at_other_institution",
+    "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://engineering.purdue.edu/IE/people: ok; department_listing https://engineering.purdue.edu/IE/People: ok; school_profile https://engineering.purdue.edu/IE/people/ptProfile?resource_id=77767: ok; dblp_person_url https://dblp.org/pid/s/JGeorgeShanthikumar: listed; 2 further dated checks retained.",
+    "coverage": "reason",
+    "evidence_gaps": []
+   },
+   "retained_review": {
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The complete named Purdue Business faculty card literally links this owned-homepage target. The collection guard returned robots-disallowed and did not read it. The separately retained Berkeley emeritus profile is not evidence that he left Purdue or that a Purdue homepage does not exist. This is the exact bounded access outcome only; no archive absence is asserted. Guard receipt 2026-11-29T19:01:24+00:00: robots-disallowed."
+   },
+   "reviewed_outcome_sources": [
+    {
+     "sha256": "94ebaa7a476ab0e5ca612bc4adaad5402834f5b26d0c52431dfbce3aef5770d5",
+     "quote": "J.George Shanthikumar Richard E. Dauch Distinguished Chair in Manufacturing and Operations Mgmt Supply Chain and Operations Management",
+     "url": "https://business.purdue.edu/directory/view.php?FacAreaList=58&search=FacArea"
+    }
+   ],
+   "linked_site_candidates": [
+    "http://web.ics.purdue.edu/~jshanthi"
+   ]
   },
   {
    "pi": "Brent Jesiek",
@@ -44790,8 +45007,8 @@
   {
    "pi": "David Whittinghill",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "the address now redirects to https://gamesinnovation.org/ (another institution); the stored page is not the school-era site; the PI left the school",
+   "reason_code": "no_web_presence_found",
+   "reason": "The named official Purdue profile links Games Innovation Laboratory, but its captured target now serves unrelated Lele189 commercial-game content without PI or Purdue ownership. The current named ACC faculty roster still lists David Whittinghill in West Lafayette. No eligible owned home was established from these recorded sources; the HTTP/www normalization is not another institution or evidence that he left Purdue. No global website or archive-absence claim is made.",
    "audited_at": "2026-11-18T01:08:42+00:00",
    "checks": [
     {
@@ -44842,6 +45059,30 @@
      "via": "school_profile_link",
      "sha256": "bcafe3f6990dcddb5ed3c9526546d2d2361b8198fdd4a52bc092c28905878d2e",
      "final_url": "https://gamesinnovation.org/"
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "http://www.gamesinnovation.org/robots.txt",
+     "at": "2026-11-18T01:08:39+00:00",
+     "sha256": "bcafe3f6990dcddb5ed3c9526546d2d2361b8198fdd4a52bc092c28905878d2e",
+     "result": "no_web_presence_found",
+     "quote": "Lele189 | Koleksi Fantasy Games Paling Seru, Pengalaman Tak Terlupakan"
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://polytechnic.purdue.edu/profile/davewhit",
+     "at": "2026-11-18T01:08:38+00:00",
+     "sha256": "de1de278df35207a659794d797ac1ea3d84bda4ffe38b68d78844c6e44cc71e9",
+     "result": "no_web_presence_found",
+     "quote": "Games Innovation Laboratory"
+    },
+    {
+     "source": "reviewed_source_outcome",
+     "url": "https://polytechnic.purdue.edu/academic-areas/acc/directory",
+     "at": "2026-11-11T14:05:06",
+     "sha256": "0aefeed7fbbb0310eca76c6e860b575a062d2291557b165198afb6ba6c2a98af",
+     "result": "no_web_presence_found",
+     "quote": "David Whittinghill Associate Professor (West Lafayette)"
     }
    ],
    "places_checked": [
@@ -44857,9 +45098,39 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
-   "rejected_url": "http://www.gamesinnovation.org/",
-   "rejected_reason": "the address now redirects to https://gamesinnovation.org/ (another institution); the stored page is not the school-era site",
-   "reason_type": "other_institution"
+   "reason_type": "search_no_eligible_site",
+   "stage3_previous_outcome": {
+    "url": null,
+    "sha256": null,
+    "reason_code": "pi_left_school_site_moved",
+    "reason": "the address now redirects to https://gamesinnovation.org/ (another institution); the stored page is not the school-era site; the PI left the school",
+    "coverage": "reason",
+    "evidence_gaps": []
+   },
+   "retained_review": {
+    "reviewer": "codex-purdue-vt-stage3-1129",
+    "reviewed_on": "2026-11-29",
+    "why": "The named official Purdue profile links Games Innovation Laboratory, but its captured target now serves unrelated Lele189 commercial-game content without PI or Purdue ownership. The current named ACC faculty roster still lists David Whittinghill in West Lafayette. No eligible owned home was established from these recorded sources; the HTTP/www normalization is not another institution or evidence that he left Purdue. No global website or archive-absence claim is made."
+   },
+   "reason_scope": "Recorded source/access outcome only; no global absence or archive-availability claim.",
+   "reviewed_outcome_sources": [
+    {
+     "url": "http://www.gamesinnovation.org/robots.txt",
+     "sha256": "bcafe3f6990dcddb5ed3c9526546d2d2361b8198fdd4a52bc092c28905878d2e",
+     "quote": "Lele189 | Koleksi Fantasy Games Paling Seru, Pengalaman Tak Terlupakan"
+    },
+    {
+     "url": "https://polytechnic.purdue.edu/profile/davewhit",
+     "sha256": "de1de278df35207a659794d797ac1ea3d84bda4ffe38b68d78844c6e44cc71e9",
+     "quote": "Games Innovation Laboratory"
+    },
+    {
+     "url": "https://polytechnic.purdue.edu/academic-areas/acc/directory",
+     "sha256": "0aefeed7fbbb0310eca76c6e860b575a062d2291557b165198afb6ba6c2a98af",
+     "quote": "David Whittinghill Associate Professor (West Lafayette)"
+    }
+   ],
+   "linked_site_candidates": []
   },
   {
    "pi": "John Springer",
@@ -47039,7 +47310,7 @@
    }
   }
  ],
- "stage3_source_repaired_at": "2026-11-29T17:51:07.518559+00:00",
+ "stage3_source_repaired_at": "2026-11-29T19:03:37.909291+00:00",
  "scope_removed_from_register": [
   "Corinne C. Renguette",
   "Mustafa Abdallah",
