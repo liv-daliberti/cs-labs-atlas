@@ -90,7 +90,7 @@ legacy_sweep = ""
 [census]
 computing_departments = ["CSE", "ECE", "HDSI", "COGS", "MATH", "MAE", "BE", "DBMI", "BSB", "PHYS", "LING", "COMM", "POLI", "RADY", "VISARTS", "SE", "NANO", "DESIGN"]
 center_units = ["SDSC", "QI", "SCCN", "CWC", "SIO", "PROFILES"]
-home_units = { "Computer Science and Engineering" = '^computer science(?: and engineering)?$|^cse$', "Electrical and Computer Engineering" = 'electrical.*computer engineering', "Halicioglu Data Science Institute" = 'hal[ıi]c[ıi]o[gğ]lu|data science|computing, information and data sciences', "Cognitive Science" = 'cognitive science', "Mathematics" = '^mathematics', "Mechanical and Aerospace Engineering" = 'mechanical.*aerospace', "Bioengineering" = 'bioengineering', "Scripps Institution of Oceanography" = 'scripps institution of oceanography|oceanography', "Radiology" = '^radiology', "Medicine" = '^medicine', "Neurosciences" = 'neurosciences', "Psychology" = '^psychology', "Physics" = '^physics', "Economics" = '^economics', "Linguistics" = '^linguistics', "Music" = '^music', "Structural Engineering" = 'structural engineering', "Nanoengineering" = 'nanoengineering', "Chemistry and Biochemistry" = 'chemistry', "Biological Sciences" = 'biological sciences', "Political Science" = 'political science' }
+home_units = { "Computer Science and Engineering" = '^computer science(?: and engineering)?$|^cse$', "Electrical and Computer Engineering" = 'electrical.*computer engineering', "Halicioglu Data Science Institute" = 'hal[ıi]c[ıi]o[gğ]lu|data science|computing, information and data sciences', "Cognitive Science" = 'cognitive science', "Mathematics" = '^mathematics', "Mechanical and Aerospace Engineering" = 'mechanical.*aerospace', "Bioengineering" = 'bioengineering', "Scripps Institution of Oceanography" = 'scripps institution of oceanography|oceanography', "Radiology" = '^radiology', "Medicine" = '^medicine', "Neurosciences" = 'neurosciences', "Psychology" = '^psychology', "Physics" = '^physics', "Economics" = '^economics', "Linguistics" = '^linguistics', "Music" = '^music', "Structural Engineering" = 'structural engineering', "Nanoengineering" = 'nanoengineering', "Chemistry and Biochemistry" = 'chemistry', "Biological Sciences" = 'biological sciences', "Political Science" = 'political science', "Pediatrics" = '^pediatrics$', "Emergency Medicine" = '^emergency medicine$', "Biomedical Informatics" = '^biomedical informatics$', "Herbert Wertheim School of Public Health & Human Longevity Science" = '^herbert wertheim school of public health.*human longevity science$', "Astronomy and Astrophysics" = '^astronomy (?:and|&) astrophysics$' }
 not_pi = [
   { name = "Roger Levy", reason = "D-0069: his CSE 'Affiliate Professor (MIT)' rows (2017-2020) are not UCSD faculty; no dated UCSD Linguistics listing shows him as ladder faculty in 2016 (LING captures start 2023)" },
 ]
@@ -545,3 +545,27 @@ host = "mathweb.ucsd.edu"
 use = "live"
 purpose = "Official-linked owned mathematics faculty homepages and appointment CVs for stage 3/4"
 probe = "https://mathweb.ucsd.edu/~njw/"
+
+[[hosts]]
+host = "senate.ucsd.edu"
+use = "live"
+purpose = "Original in-window Astronomy PhD proposal: faculty roles and source dates"
+probe = "https://senate.ucsd.edu/media/499300/phys-proposed-phd-in-astronomy.pdf"
+
+[[hosts]]
+host = "madlab.ucsd.edu"
+use = "live"
+purpose = "Official-linked own PI lab biography with appointment start"
+probe = "https://madlab.ucsd.edu/our-team"
+
+[[hosts]]
+host = "emergencymed.ucsd.edu"
+use = "live"
+purpose = "Own academic department faculty list for Christian Dameff primary unit and role"
+probe = "https://emergencymed.ucsd.edu/faculty/index.html"
+
+[[hosts]]
+host = "mleok.science"
+use = "live"
+purpose = "Exact redirect target of Melvin Leok's official mathematics CV; owned appointment evidence"
+probe = "https://mleok.science"
