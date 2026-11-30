@@ -185,6 +185,73 @@ def safe(s):
     return s.replace(':', '_')
 
 
+# ------------------------------------------------------------------ citation space
+REFS = OUT / 'refs'
+MIN_REFS, MIN_DF, LSA_DIM = 5, 2, 256
+
+
+def cmd_refs_chunk(a):
+    """One snapshot chunk (absfill.py's split, streamed as citeage.py does, no API): referenced_works of every lab paper with an OpenAlex id."""
+    import re as _re
+    sys.path.insert(0, str(HERE.parent / 'entropy32'))
+    import absfill as AF
+    import oa_snapshot as OA
+    REFS.mkdir(parents=True, exist_ok=True)
+    dest = REFS / f'refs-{a.i:03d}.parquet'
+    if dest.exists():
+        log(chunk=a.i, skipped='done'); return
+    lat = pd.read_parquet(E32 / 'papers_latest.parquet', columns=['oa'])
+    want = {int(x[1:]) for x in lat['oa'].dropna() if _re.match(r'^W\d+$', x)}
+    idrx = _re.compile(rb'^\{"id":"https://openalex\.org/W(\d+)"')
+    rows, t0 = [], time.time()
+    for n, (url, size, _) in enumerate(AF.chunks()[a.i]):
+        for attempt in range(4):
+            try:
+                pr = []
+                for line in OA.stream_lines(url):
+                    m = idrx.match(line)
+                    if not m or int(m.group(1)) not in want:
+                        continue
+                    w = json.loads(line)
+                    pr.append(dict(w=int(m.group(1)), refs=[int(r.rsplit('/W', 1)[1]) for r in (w.get('referenced_works') or [])]))
+                break
+            except Exception as e:  # noqa: BLE001  network or gzip error: the part restarts
+                log(part_retry=url, attempt=attempt, error=str(e)[:120]); time.sleep(20 * (attempt + 1))
+        else:
+            raise SystemExit(f'part failed after retries: {url}')
+        rows += pr
+    tmp = dest.with_name('.tmp-' + dest.name)
+    pd.DataFrame(rows, columns=['w', 'refs']).to_parquet(tmp, index=False); tmp.replace(dest)
+    log(chunk=a.i, papers=len(rows), minutes=round((time.time() - t0) / 60, 1))
+
+
+def cmd_refs_merge(a):
+    """Citation vectors: papers x cited works (works cited by >= MIN_DF lab papers), TF-IDF, truncated SVD to LSA_DIM -> cites_lsa.npz (keys = 'W<id>').
+    Papers with fewer than MIN_REFS kept references are left out (no vector). Coverage by year goes to cites_coverage.csv."""
+    import scipy.sparse as sp
+    from sklearn.decomposition import TruncatedSVD
+    from sklearn.feature_extraction.text import TfidfTransformer
+    fs = sorted(REFS.glob('refs-*.parquet'))
+    r = pd.concat([pd.read_parquet(f) for f in fs]).drop_duplicates('w')
+    ex = r.explode('refs').dropna()
+    ex['refs'] = ex['refs'].astype('int64')
+    df_ = ex.groupby('refs').size()
+    ex = ex[ex['refs'].isin(df_[df_ >= MIN_DF].index)]
+    n = ex.groupby('w').size()
+    keep = n[n >= MIN_REFS].index
+    ex = ex[ex['w'].isin(keep)]
+    pi, pw = pd.factorize(ex['w']); ci, _ = pd.factorize(ex['refs'])
+    M = sp.csr_matrix((np.ones(len(ex), np.float32), (pi, ci)), shape=(len(pw), ci.max() + 1))
+    M.data[:] = 1.0
+    T = TfidfTransformer(sublinear_tf=True).fit_transform(M)
+    X = TruncatedSVD(LSA_DIM, random_state=20261130).fit_transform(T).astype(np.float32)
+    np.savez(OUT / 'cites_lsa.npz', keys=np.array([f'W{w}' for w in pw]), X=X)
+    lat = pd.read_parquet(E32 / 'papers_latest.parquet', columns=['oa', 'year'])
+    lat['has'] = lat['oa'].isin(set(f'W{w}' for w in pw))
+    lat[lat['year'].between(FIRST, LAST)].groupby('year')['has'].mean().rename('share_with_citation_vector').to_csv(OUT / 'cites_coverage.csv')
+    log(chunks=len(fs), papers_with_refs=len(r), vectors=len(pw), cited_works=int(ci.max() + 1))
+
+
 # ------------------------------------------------------------------ PI cohorts (E3)
 def cmd_pis(a):
     rows = []
@@ -320,7 +387,8 @@ def cmd_fit(a):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['measures', 'fit', 'pis'])
+    ap.add_argument('cmd', choices=['measures', 'fit', 'pis', 'refs_chunk', 'refs_merge'])
+    ap.add_argument('i', nargs='?', type=int, default=0)
     ap.add_argument('--space', nargs='*', default=['ft_specter2'])
     a = ap.parse_args()
     if a.cmd == 'measures':
