@@ -22,6 +22,56 @@
     "error": "No redirect followed and no site page fetched."
    },
    "note": "Original official university Research profile names Diana Hicks and explicitly links this Personal Website; robots redirect gives no usable permission. Preserve linked-but-unfetched state instead of inventing an absence."
+  },
+  {
+   "pi": "Lena H. Ting",
+   "status": "ok",
+   "profile_url": "https://bme.gatech.edu/bio/lena-h-ting",
+   "sha256": "7c50df22181bf6b1b18a286a7aaf8e86efcdc142edcc094400cf9eb0208b1928",
+   "fetched_at": "2026-11-30T13:50:48",
+   "link": {
+    "url": "http://neuromechanicslab.emory.edu/",
+    "anchor": "Neuromechanics Lab"
+   },
+   "link_robots": {
+    "host": "neuromechanicslab.emory.edu",
+    "robots_url": "https://neuromechanicslab.emory.edu/robots.txt",
+    "checked_at": "2026-11-30T13:54:05",
+    "status": 302,
+    "allowed": false,
+    "verdict": "no_usable_permission",
+    "rule": "no usable robots.txt (HTTP302 redirect)",
+    "error": "No robots redirect followed and no site content fetched."
+   },
+   "note": "The original named official GT profile/directory explicitly links this lab. Preserve the linked-but-unfetched state; do not infer no site or fetch through denied/unknown robots."
+  },
+  {
+   "pi": "Tushar Krishna",
+   "status": "ok",
+   "profile_url": "https://ece.gatech.edu/research/labs",
+   "sha256": "7df12299b8bddf859a9fab6e414637318034ca378acc446d87c75aad63c95cb9",
+   "fetched_at": "2026-11-30T13:43:19",
+   "link": {
+    "url": "http://synergy.ece.gatech.edu/",
+    "anchor": "Synergy Lab"
+   },
+   "link_robots": {
+    "host": "synergy.ece.gatech.edu",
+    "robots_url": "https://synergy.ece.gatech.edu/robots.txt",
+    "checked_at": "2026-11-30T13:45:17",
+    "status": 301,
+    "allowed": false,
+    "verdict": "no_usable_permission",
+    "rule": "no usable robots.txt (HTTP301 redirect)",
+    "error": "No robots redirect followed and no site content fetched."
+   },
+   "note": "The original named official GT profile/directory explicitly links this lab. Preserve the linked-but-unfetched state; do not infer no site or fetch through denied/unknown robots.",
+   "readable_pi_homepage_alternative": {
+    "url": "https://tushar-krishna.github.io/",
+    "sha256": "6d4a1c3950aeb1ffa0fb55f1099073e455a162564c7d29fc39d83dd6ce4e74ac",
+    "at": "2026-11-30T13:56:59",
+    "quote": "Tushar Krishna"
+   }
   }
  ]
 }

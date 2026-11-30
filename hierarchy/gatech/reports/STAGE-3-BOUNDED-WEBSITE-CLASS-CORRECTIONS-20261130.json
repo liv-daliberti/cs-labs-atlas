@@ -1,0 +1,302 @@
+{
+  "prior_rows": [
+    {
+      "pi": "Karthikeyan Sundaresan",
+      "status": "none_found",
+      "reason_code": "no_web_presence_found",
+      "reason": "Read selected original title/body, named PI and school context and distinct captured candidate/member sources. Classification uses actual named group, substantive distinct members, or actual lab host; a PI-name subdomain alone does not qualify. Selected 2017 archived NEC employee homepage states GT only as degrees; not a captured GT faculty-period homepage. This records the inspected source outcome and known separate-site gap only; it does not assert global web absence, historical-site nonexistence, or change faculty-window admission.",
+      "audited_at": "2026-11-18T04:05:23+00:00",
+      "checks": [
+        {
+          "source": "department_listing",
+          "url": "https://ece.gatech.edu/directory/s",
+          "at": "2026-11-05T20:57:56+00:00",
+          "result": "ok",
+          "sha256": "a307b30ee8d97dc55ad4d0bf76bbe3404c7fc3fdbb4e23d9c55e597a07585578"
+        },
+        {
+          "source": "department_listing",
+          "url": "https://www.ece.gatech.edu/faculty-staff-directory",
+          "at": "2026-11-05T20:57:57+00:00",
+          "result": "ok",
+          "sha256": "571860122431732f4558073dd59e4386b93fc46f02c29ebee20bccbd9c4953d5"
+        },
+        {
+          "source": "dblp_person_url",
+          "url": "https://dblp.org/pid/42/3793",
+          "at": "2026-11-05T20:57:57+00:00",
+          "result": "listed",
+          "urls": [
+            "https://ece.gatech.edu/directory/karthikeyan-sundaresan",
+            "http://www.nec-labs.com/~karthiks/"
+          ]
+        },
+        {
+          "source": "orcid_researcher_urls",
+          "url": "https://orcid.org/0000-0002-8089-4264/person.json",
+          "at": "2026-11-05T20:57:57+00:00",
+          "result": "no_urls",
+          "sha256": "1db7b6d5c85c08a9614668dd8682e66c35d42dc4383f8beaba86932f181c54e3"
+        },
+        {
+          "source": "openalex_author",
+          "url": null,
+          "at": "2026-11-05T20:57:57+00:00",
+          "result": "no_homepage_field_in_schema"
+        },
+        {
+          "source": "candidate_site",
+          "url": "http://www.nec-labs.com/~karthiks/",
+          "at": "2026-11-05T20:58:09+00:00",
+          "result": "ok_wayback",
+          "via": "dblp_person_url",
+          "capture_url": "https://web.archive.org/web/20170312141210id_/http://www.nec-labs.com/~karthiks/",
+          "sha256": "a035206b5805ece9cd54973266a507b6785be9b43e8b7294f707f4c198c63447",
+          "final_url": "https://web.archive.org/web/20170312141210id_/http://www.nec-labs.com/~karthiks/"
+        },
+        {
+          "source": "reviewed_all_positive_original_replay",
+          "url": "http://www.nec-labs.com/~karthiks/",
+          "sha256": "a035206b5805ece9cd54973266a507b6785be9b43e8b7294f707f4c198c63447",
+          "at": "2026-11-30T20:00:48.543870+00:00",
+          "result": "no_web_presence_found",
+          "reviewer": "codex-gatech3-wrap-1130",
+          "quote": "index Karthikeyan (Karthik) Sundaresan Senior Researcher Mobile Communications and Networking Research , NEC Laboratories America 609-951-2912; M.S., Ph.D., Georgia Institute of Technology (ECE) My research i"
+        }
+      ],
+      "places_checked": [
+        "candidate_site:ok_wayback",
+        "dblp_person_url:listed",
+        "department_listing:ok",
+        "orcid_researcher_urls:no_urls"
+      ],
+      "checked_at": "2026-11-05T20:58:09+00:00",
+      "students_page_status": "no_people_section",
+      "papers_page_status": "no_pubs_page",
+      "found_via": "dblp_person_url",
+      "listed_on": null,
+      "sha256": "a035206b5805ece9cd54973266a507b6785be9b43e8b7294f707f4c198c63447",
+      "evidence": {
+        "url": "http://www.nec-labs.com/~karthiks/",
+        "sha256": "a035206b5805ece9cd54973266a507b6785be9b43e8b7294f707f4c198c63447",
+        "quote": "index Karthikeyan (Karthik) Sundaresan Senior Researcher Mobile Communications and Networking Research , NEC Laboratories America 609-951-2912; M.S., Ph.D., Georgia Institute of Technology (ECE) My research i",
+        "capture_url": "https://web.archive.org/web/20170312141210id_/http://www.nec-labs.com/~karthiks/"
+      },
+      "official_link_status": "recorded",
+      "official_link_evidence": [
+        {
+          "source": "dblp_person_url",
+          "url": "https://dblp.org/pid/42/3793",
+          "at": "2026-11-05T20:57:57+00:00",
+          "result": "listed",
+          "urls": [
+            "https://ece.gatech.edu/directory/karthikeyan-sundaresan",
+            "http://www.nec-labs.com/~karthiks/"
+          ]
+        }
+      ],
+      "coverage": "reason",
+      "evidence_gaps": [],
+      "verified": false,
+      "rejected_url": "http://www.nec-labs.com/~karthiks/",
+      "classification_review": {
+        "reviewed_by": "codex-gatech3-wrap-1130",
+        "reviewed_on": "2026-11-30",
+        "reason": "Read selected original title/body, named PI and school context and distinct captured candidate/member sources. Classification uses actual named group, substantive distinct members, or actual lab host; a PI-name subdomain alone does not qualify. Selected 2017 archived NEC employee homepage states GT only as degrees; not a captured GT faculty-period homepage. This records the inspected source outcome and known separate-site gap only; it does not assert global web absence, historical-site nonexistence, or change faculty-window admission.",
+        "selected_title": "index",
+        "source": {
+          "url": "http://www.nec-labs.com/~karthiks/",
+          "sha256": "a035206b5805ece9cd54973266a507b6785be9b43e8b7294f707f4c198c63447",
+          "quote": "index Karthikeyan (Karthik) Sundaresan Senior Researcher Mobile Communications and Networking Research , NEC Laboratories America 609-951-2912; M.S., Ph.D., Georgia Institute of Technology (ECE) My research i",
+          "capture_url": "https://web.archive.org/web/20170312141210id_/http://www.nec-labs.com/~karthiks/"
+        },
+        "qualifying_resources": [],
+        "source_based_notes": [
+          "Read selected original title/body, named PI and school context and distinct captured candidate/member sources. Classification uses actual named group, substantive distinct members, or actual lab host; a PI-name subdomain alone does not qualify.",
+          "Selected 2017 archived NEC employee homepage states GT only as degrees; not a captured GT faculty-period homepage."
+        ],
+        "scope": "Website existence and source-specific lab/homepage classification only; no Stage6/7 or global absence claim."
+      },
+      "retained_review": {
+        "reviewer": "codex-gatech3-wrap-1130",
+        "reviewed_on": "2026-11-30",
+        "why": "Read selected original title/body, named PI and school context and distinct captured candidate/member sources. Classification uses actual named group, substantive distinct members, or actual lab host; a PI-name subdomain alone does not qualify. Selected 2017 archived NEC employee homepage states GT only as degrees; not a captured GT faculty-period homepage. This records the inspected source outcome and known separate-site gap only; it does not assert global web absence, historical-site nonexistence, or change faculty-window admission.",
+        "source": {
+          "url": "http://www.nec-labs.com/~karthiks/",
+          "sha256": "a035206b5805ece9cd54973266a507b6785be9b43e8b7294f707f4c198c63447",
+          "quote": "index Karthikeyan (Karthik) Sundaresan Senior Researcher Mobile Communications and Networking Research , NEC Laboratories America 609-951-2912; M.S., Ph.D., Georgia Institute of Technology (ECE) My research i",
+          "capture_url": "https://web.archive.org/web/20170312141210id_/http://www.nec-labs.com/~karthiks/"
+        },
+        "classification_source_sha256": []
+      },
+      "upstream_audit_reason_before_class_replay": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+      "verification_quote_before_class_replay": "index karthikeyan karthik sundaresan senior researcher mobile communications and networking research nec l",
+      "verification_reason": "Read selected original title/body, named PI and school context and distinct captured candidate/member sources. Classification uses actual named group, substantive distinct members, or actual lab host; a PI-name subdomain alone does not qualify. Selected 2017 archived NEC employee homepage states GT only as degrees; not a captured GT faculty-period homepage. This records the inspected source outcome and known separate-site gap only; it does not assert global web absence, historical-site nonexistence, or change faculty-window admission.",
+      "verified_by": "hand_review_of_original_source"
+    },
+    {
+      "pi": "Viveck Cadambe",
+      "status": "found",
+      "reason_code": "lab_site",
+      "reason": "Captured owned lab/group source: actual named group title or host, or the retained distinct substantive members/named-lab original below supports lab-site classification.",
+      "audited_at": "2026-11-18T04:06:46+00:00",
+      "checks": [
+        {
+          "source": "department_listing",
+          "url": "https://ece.gatech.edu/directory/c",
+          "at": "2026-11-05T21:20:07+00:00",
+          "result": "ok",
+          "sha256": "a1c5ffdbaebe12923ae11e4c93a05bd22dac3e1a73aaa703beae4e885c000f1a"
+        },
+        {
+          "source": "department_listing",
+          "url": "https://ece.gatech.edu/directory?page=1",
+          "at": "2026-11-05T21:20:07+00:00",
+          "result": "ok",
+          "sha256": "8ec8fc06d5c9795a52d7594a8668e599e2e400f438117b9bc41c69c4ad477966"
+        },
+        {
+          "source": "dblp_person_url",
+          "url": "https://dblp.org/pid/53/5503",
+          "at": "2026-11-05T21:20:07+00:00",
+          "result": "person_not_in_dump_extract"
+        },
+        {
+          "source": "orcid_researcher_urls",
+          "url": "https://orcid.org/0000-0001-6786-8785/person.json",
+          "at": "2026-11-05T21:20:07+00:00",
+          "result": "no_urls",
+          "sha256": "dca24eeefd7d83254d2818d39b7abce28d95f06a9efb7e2d465cdf355c2a60e1"
+        },
+        {
+          "source": "openalex_author",
+          "url": null,
+          "at": "2026-11-05T21:20:07+00:00",
+          "result": "no_homepage_field_in_schema"
+        },
+        {
+          "source": "web_search_reviewed",
+          "url": "https://sites.google.com/view/viveck-cadambe",
+          "at": "2026-11-30T13:45:29",
+          "sha256": "191f4168142ec42b63bd76d543935df1b5de5ccddb36ebb1034b055990c1cc22",
+          "name_quote": "Viveck R. Cadambe",
+          "tie_quote": "Associate Professor in the School of Electrical and Computer Engineering at Georgia Tech",
+          "reviewer": "codex-gatech3-wrap-1130",
+          "reviewed_on": "2026-11-30",
+          "result": "owned_page_names_pi_and_school",
+          "note": ""
+        },
+        {
+          "source": "reviewed_cached_website_ownership",
+          "url": "https://sites.google.com/view/viveck-cadambe",
+          "at": "2026-11-30T19:11:49.164360+00:00",
+          "result": "verified",
+          "sha256": "191f4168142ec42b63bd76d543935df1b5de5ccddb36ebb1034b055990c1cc22",
+          "quote": "Viveck R. Cadambe",
+          "school_context_quote": "Associate Professor in the School of Electrical and Computer Engineering at Georgia Tech",
+          "reviewer": "codex-gatech3-wrap-1130",
+          "note": ""
+        },
+        {
+          "source": "reviewed_all_positive_original_replay",
+          "url": "https://sites.google.com/view/viveck-cadambe",
+          "sha256": "191f4168142ec42b63bd76d543935df1b5de5ccddb36ebb1034b055990c1cc22",
+          "at": "2026-11-30T20:00:48.543870+00:00",
+          "result": "lab_site",
+          "reviewer": "codex-gatech3-wrap-1130",
+          "quote": "Viveck Cadambe Search this site Embedded Files Skip to main content Skip to navigation Viveck Cadambe Home Members Publications Teaching Viveck Cadambe Home Members Publications Teaching "
+        }
+      ],
+      "places_checked": [
+        "dblp_person_url:person_not_in_dump_extract",
+        "department_listing:ok",
+        "orcid_researcher_urls:no_urls"
+      ],
+      "checked_at": "2026-11-05T21:20:07+00:00",
+      "students_page_status": "no_lab_page",
+      "papers_page_status": "no_lab_page",
+      "coverage": "website",
+      "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+      "url": "https://sites.google.com/view/viveck-cadambe",
+      "sha256": "191f4168142ec42b63bd76d543935df1b5de5ccddb36ebb1034b055990c1cc22",
+      "kind": "lab_site",
+      "found_via": "web_search_reviewed",
+      "official_link_status": "recorded",
+      "official_link_evidence": [
+        {
+          "source": "web_search_reviewed",
+          "url": "https://sites.google.com/view/viveck-cadambe",
+          "at": "2026-11-30T13:45:29",
+          "sha256": "191f4168142ec42b63bd76d543935df1b5de5ccddb36ebb1034b055990c1cc22",
+          "name_quote": "Viveck R. Cadambe",
+          "tie_quote": "Associate Professor in the School of Electrical and Computer Engineering at Georgia Tech",
+          "reviewer": "codex-gatech3-wrap-1130",
+          "reviewed_on": "2026-11-30",
+          "result": "owned_page_names_pi_and_school",
+          "note": ""
+        }
+      ],
+      "verified": true,
+      "verified_by": "hand_review_of_original_source",
+      "verification_reason": "Captured owned lab/group source: actual named group title or host, or the retained distinct substantive members/named-lab original below supports lab-site classification.",
+      "evidence": {
+        "url": "https://sites.google.com/view/viveck-cadambe",
+        "sha256": "191f4168142ec42b63bd76d543935df1b5de5ccddb36ebb1034b055990c1cc22",
+        "quote": "Viveck Cadambe Search this site Embedded Files Skip to main content Skip to navigation Viveck Cadambe Home Members Publications Teaching Viveck Cadambe Home Members Publications Teaching "
+      },
+      "retained_review": {
+        "reviewer": "codex-gatech3-wrap-1130",
+        "reviewed_on": "2026-11-30",
+        "why": "Captured owned lab/group source: actual named group title or host, or the retained distinct substantive members/named-lab original below supports lab-site classification.",
+        "source": {
+          "url": "https://sites.google.com/view/viveck-cadambe",
+          "sha256": "191f4168142ec42b63bd76d543935df1b5de5ccddb36ebb1034b055990c1cc22",
+          "quote": "Viveck Cadambe Search this site Embedded Files Skip to main content Skip to navigation Viveck Cadambe Home Members Publications Teaching Viveck Cadambe Home Members Publications Teaching "
+        },
+        "classification_source_sha256": []
+      },
+      "classification_review": {
+        "reviewed_by": "codex-gatech3-wrap-1130",
+        "reviewed_on": "2026-11-30",
+        "reason": "Captured owned lab/group source: actual named group title or host, or the retained distinct substantive members/named-lab original below supports lab-site classification.",
+        "selected_title": "Viveck Cadambe",
+        "source": {
+          "url": "https://sites.google.com/view/viveck-cadambe",
+          "sha256": "191f4168142ec42b63bd76d543935df1b5de5ccddb36ebb1034b055990c1cc22",
+          "quote": "Viveck Cadambe Search this site Embedded Files Skip to main content Skip to navigation Viveck Cadambe Home Members Publications Teaching Viveck Cadambe Home Members Publications Teaching "
+        },
+        "qualifying_resources": [],
+        "source_based_notes": [
+          "Read selected original title/body, named PI and school context and distinct captured candidate/member sources. Classification uses actual named group, substantive distinct members, or actual lab host; a PI-name subdomain alone does not qualify."
+        ],
+        "scope": "Website existence and source-specific lab/homepage classification only; no Stage6/7 or global absence claim."
+      },
+      "upstream_audit_reason_before_class_replay": "joined in 2025; no school lab site yet"
+    }
+  ],
+  "independent_receipt": {
+    "reviewer": "codex-gatech3-final-auditor-1130",
+    "reviewed_at": "2026-11-30T20:06:15.061557+00:00",
+    "scope": "Two specific offsample source-classification repairs after actual fresh50 PASS preserved; no new research or admission change.",
+    "originals_file": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-final-audit-1130/bounded-two-originals-class-final.json",
+    "decisions": [
+      {
+        "pi": "Karthikeyan Sundaresan",
+        "original_sha256": "a035206b5805ece9cd54973266a507b6785be9b43e8b7294f707f4c198c63447",
+        "verdict": "source supports proposed enum correction",
+        "recommended": "site_at_other_institution",
+        "evidence": "Actual original archived2017NEC body identifies SeniorResearcher MobileCommunicationsNetworking NEC LaboratoriesAmerica; GeorgiaTech appears as MS/PhD education and thesisawards, not employedGT academic tie in this selected source. Preserve selected2017source date and source-specific limitation; no implication noGT-era website exists or admittedGTfaculty period is wrong."
+      },
+      {
+        "pi": "Viveck Cadambe",
+        "original_sha256": "191f4168142ec42b63bd76d543935df1b5de5ccddb36ebb1034b055990c1cc22",
+        "verdict": "source supports proposed scoped personal-homepage classification",
+        "recommended": "pi_homepage_only_no_lab_site",
+        "evidence": "Actual selected HTMLtitle ViveckCadambe and personalGoogleSites /view/viveck-cadambe path. Original body prominently mentions LITESLab and directorGTrole, but no separately captured members/ownednamedlabchild in retained checks. Under existing title/host/separatecapturedmembers predicate, selectedpersonalhomepage is supported. Explicitly retain that LITESLab is mentioned; no assertion that lab doesnotexist or linkedMembers target is unavailable."
+      }
+    ],
+    "prior_draw_preserved": "79def661b42ab812 exact50PASS in verdicts-class-first50.json/receipt-class-first50.json",
+    "status": "Await worker-authored fixes then verify exact applied rows and freshdraw; no reviewed input edits by reviewer."
+  },
+  "prior_genuine_audit": "STAGE-3-ALL-POSITIVE-WEBSITES-PASS-20261130.json"
+}
