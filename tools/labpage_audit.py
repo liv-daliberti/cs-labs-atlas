@@ -4207,7 +4207,10 @@ def audit_students(kit, ctx, p, lab, plan, auto_plan=False):
                 continue
             if SD.visiting(ctx_decisions(school), pi, nm):
                 best = dict(best, role='visiting', role_basis='reviewer')
-            why_ = (not_a_member_context(kit, school, nm, best) or page_lacks_pi(kit, school, p, best, (lab.get('urls') or {}).get('lab_site')) or page_pi_elsewhere(kit, school, p, best) or names_another_adviser(p, best)
+            dr_ = degree_role(nm, best)
+            if dr_:
+                best = dict(best, role=dr_, role_basis='entry')
+            why_ = (not_a_member_context(kit, school, nm, best) or page_lacks_pi(kit, school, p, best, (lab.get('urls') or {}).get('lab_site')) or page_pi_elsewhere(kit, school, p, best) or names_another_adviser(p, best) or round2_member_guard(school, p, nm, best)
                     or repair_reason(kit, school, nm, dict(best, years=years), pi_start_year(p), p.get('pi')))
             if why_:  # a Stanford Profiles reader / program listing, or a name in a citation (Stanford round 1, 2026-11-01)
                 miss['reason_code'], miss['detail'] = why_
@@ -4963,6 +4966,112 @@ def not_a_member_context(kit, school, name, best):
         if CITATION_CONTEXT.search(t[max(0, k - 160): k + 160]):
             return 'name_unresolved', 'the name sits inside a publication citation'
     return None
+
+
+# ---------------------------------------------------------------- round-2 guards (2026-11-29 hand rounds: CUHK, UCSD, Cornell, ETH)
+NONSTUDENT_HEAD = re.compile(r"\b(?:staff|administration|administrative|admin|research\s+(?:scientists?|engineers?|assistan(?:ts?|ce))|project\s+(?:and\s+research\s+)?assistan(?:ts?|ce)|"
+                             r"assistan(?:ts?|ce)|RAs?|post-?doc(?:s|toral)?|visitors?|visiting\s+(?:scholars?|researchers?|scientists?)|collaborators?)\b", re.I)
+WORKING_WITH_HEAD = re.compile(r"working\s+with\b|\b(?:thesis\s+)?committees?\b", re.I)
+STUDENT_WORD_HEAD = re.compile(r"student|ph\.?\s?d|doctoral\s+(?!researchers?)|graduate|advisees|master|undergrad|candidate", re.I)
+OTHER_INST_HEAD = re.compile(r"@\s*([A-Za-z][^,;()]{1,60})|\bat\s+((?:the\s+)?(?:[A-Z][\w&'-]*\s+){0,4}(?:Institute|University|Academy|College|Laborator(?:y|ies))\b[^,;()]{0,30})")
+PAST_HEAD = re.compile(r"alumni|former|past|graduated|placement|previous", re.I)
+NAME_PARTICLES = {'van', 'von', 'de', 'del', 'della', 'der', 'den', 'di', 'da', 'dos', 'du', 'la', 'le', 'bin', 'bint', 'ibn', 'al', 'el', 'ten', 'ter', 'y', 'e', 'st'}
+MASTERS_DEGREE_RX = re.compile(r"^[^()\[\]]{0,30}?[(\[,]\s*(?:M\.?\s?Phil|MPhil|M\.?\s?Sc|MSc|M\.?\s?S\b|M\.?\s?Eng|MEng)\b", re.I)
+
+
+def own_heading_segment(best):
+    """The entry's own (nearest) heading segment: the last non-link segment of its `head`."""
+    segs = [g for g in (best.get('head') or '').split(' > ') if g.strip() and not LINK_SEGMENT_RX.match(g)]
+    return segs[-1].strip() if segs else ''
+
+
+def pi_name_tokens(p):
+    """Folded name tokens of every spelling of the PI (initials kept as one letter)."""
+    out = []
+    for n in [p.get('pi')] + list(p.get('names') or []):
+        if n:
+            out.append([t for t in re.split(r"[\s.,]+", fold(n).lower()) if t])
+    return out
+
+
+def is_pis_own_name(p, name, quote=None):
+    """True when the name is the PI's own name read as a student (a byline 'Henrik Iskov Christensen' split as 'Henrik Iskov'): at least two tokens,
+    each equal to a PI token, or a PI initial standing for the token when the quote spells the name followed by the PI's family name."""
+    nt = [t for t in re.split(r"[\s.,]+", fold(name or '').lower()) if t]
+    if len(nt) < 2:
+        return False
+    for pt in pi_name_tokens(p):
+        if len(pt) < 2:
+            continue
+        if all(t in pt for t in nt):
+            return True
+        fam = pt[-1]
+        if all(t in pt or any(len(x) == 1 and x == t[0] for x in pt) for t in nt) and any(t in pt for t in nt):
+            if re.search(re.escape(' '.join(nt)) + r'\s+' + re.escape(fam), fold(quote or '').lower()):
+                return True
+    return False
+
+
+def is_merged_name(name):
+    """A run of several people's names glued into one ('Yulun Yao Suraaj Kanniwadi Hanxi'): more than four tokens once particles are set aside;
+    hyphenated parts count as one token."""
+    if re.search(r'[\u4e00-\u9fff]', name or ''):
+        return False
+    toks = [t for t in (name or '').split() if t.lower().strip('.') not in NAME_PARTICLES and not re.fullmatch(r'[A-Z]\.?', t)]
+    return len(toks) > 4
+
+
+def cohort_institution_heading(school, head, role=None):
+    """The other institution a cohort heading names ('Ph.D. Students @Shanghai Innovation Institute'), when it is not the school; else None."""
+    if role == 'visiting' or not head or PAST_HEAD.search(head):
+        return None
+    m = OTHER_INST_HEAD.search(head)
+    if not m:
+        return None
+    phrase = (m.group(1) or m.group(2)).strip()
+    if re.match(r'(?:lab|group|home|work|the\s+lab)\b', phrase, re.I):
+        return None
+    own = own_names(school, OWN_INST) | own_names(school, OWN_INST_NAMES)
+    if {w.upper() for w in re.findall(r'[A-Za-z]{2,}', phrase)} & own or school_abbreviation_at_marker(school, head):
+        return None
+    try:
+        import school_config as SC
+        if SC.aff_rx(school).search(phrase):
+            return None
+    except Exception:  # noqa: BLE001
+        pass
+    return phrase
+
+
+def round2_member_guard(school, p, name, best):
+    """(reason code, detail) when an entry fails one of the 2026-11-29 hand-round membership checks; None for a member."""
+    role = best.get('role')
+    if is_pis_own_name(p, name, best.get('quote')):
+        return 'not_a_student', "the PI's own name (a byline or title read as a student)"
+    if is_merged_name(name):
+        return 'name_unresolved', 'a run of several names glued into one (more than four name tokens)'
+    own = own_heading_segment(best)
+    if own and (WORKING_WITH_HEAD.search(own) or (NONSTUDENT_HEAD.search(own) and not STUDENT_WORD_HEAD.search(own))):
+        if not (role == 'visiting' and not WORKING_WITH_HEAD.search(own) and re.search(r'visit', own, re.I)):
+            return 'not_a_student', f"the entry's own section is not a student section: {own[:60]}"
+    oi = cohort_institution_heading(school, own, role)
+    if oi:
+        return 'site_at_other_institution', f"the entry's section names another institution ({oi[:50]}): a cohort of that institution"
+    return None
+
+
+def degree_role(name, best):
+    """'masters' when the entry states an M.Phil. / MSc / MS degree right after the name ('Lok-Tsun Sinn, Jimmy (M.Phil., 2016)') and the role is a doctoral or unstated one."""
+    if best.get('role') not in (None, 'member', 'phd', 'student', 'other'):
+        return None
+    q = best.get('quote') or ''
+    toks = [t for t in (name or '').split() if t]
+    if not toks:
+        return None
+    j = q.find(toks[-1])
+    if j < 0:
+        return None
+    return 'masters' if MASTERS_DEGREE_RX.match(q[j + len(toks[-1]):j + len(toks[-1]) + 60]) else None
 
 
 ADVISER_LINE_RX = re.compile(r'\bAdvisors?\s*[-:\u2013]\s*(.*?)(?=Research Interests|Employment|Thesis|After graduating|$)', re.S)
