@@ -1,0 +1,62 @@
+{
+ "school": "tsinghua",
+ "shape_correction": {
+  "school": "tsinghua",
+  "source_commit_before": "d9f30d7ab4b775549b0c210ca61478091f72247a",
+  "old_sha256": "1921989008bc34c9fb1fde4b7ca5ed962917950dd7ee96a6a2ecb5f61dd687e7",
+  "new_sha256": "2fe3cbeec969e8ac46dcdaf1b8394c151ff4b827c0c344ef13a3d0654d2f89b9",
+  "changed_json_paths": [
+   "吴建平.dblp_orcid_review.evidence"
+  ],
+  "old_value": [
+   {
+    "url": "https://www.cs.tsinghua.edu.cn/info/1126/3582.htm",
+    "sha256": "9a5dbcad67c30cf8ec07c187da2620d141e6932401882be0ee9f25ec68e13bae",
+    "quote": "吴建平 职称 教授 电话 010-62785983 邮箱 jianping@cernet.edu.cn",
+    "source_kind": "original_official_CS_profile"
+   },
+   {
+    "url": "https://www.civil.tsinghua.edu.cn/ceen/info/1062/1210.htm",
+    "sha256": "37e1756f9fb1a9cbbeccdff2982398b4317d87f032a77b8558d8fac5515b2072",
+    "quote": "E-mail：jianpingwu@tsinghua.edu.cn",
+    "source_kind": "original_distinct_Civil_profile"
+   }
+  ],
+  "new_value": [],
+  "why": "Empty ORCID allowlist has no positive ORCID source items. General identity sources remain separately preserved in openalex_evidence and signed receipts. No admitted ORCID or scope/work disposition changed.",
+  "native_policy_runtime_validated": true,
+  "all_three_audit_populations_unchanged": true
+ },
+ "independent_review": {
+  "source": "/n/fs/resemble/homogenizing-science/scratch/tsinghua-homes-class-1130/wu-orcid-shape-independent-guard.json",
+  "sha256": "4695510409a07fd1d78b1e3ac36d19f8c933cc51f048aa429769b104c4ddb88e",
+  "receipt": {
+   "reviewer": "codex-wrap-1130",
+   "source_before": "d9f30d7ab4b775549b0c210ca61478091f72247a",
+   "applied_sha256": "2fe3cbeec969e8ac46dcdaf1b8394c151ff4b827c0c344ef13a3d0654d2f89b9",
+   "only_change": "Wu.dblp_orcid_review.evidence cleared from general profiles to empty list for zero allowedORCIDs; actual existing schema/runtime validated.",
+   "removed_general_evidence_preserved_in_openalex_evidence": true,
+   "all_other_parsed_values_unchanged": true,
+   "original_schema_failure_retained": true
+  }
+ },
+ "actual_native_startup_validation": {
+  "school": "tsinghua",
+  "pre_sweep_native_consumers_validated": true,
+  "pis": 371,
+  "Wu_dblp": [],
+  "Wu_orcid": [],
+  "Wu_exact_scope_provider_ids": [
+   "https://openalex.org/A5001949272",
+   "https://openalex.org/A5029073494",
+   "https://openalex.org/A5055302018",
+   "https://openalex.org/A5101410279"
+  ],
+  "new_Wu_holds": 165,
+  "canonical_outputs_unchanged": true
+ },
+ "failed_startup_log": {
+  "path": "/n/fs/resemble/homogenizing-science/schools/tsinghua/tmp/s35-wrap-1130/final-native-startup-d9f30d7a.log",
+  "sha256": "324c705849ae2a198ee24eb73861bd20a2c22ee94b6b4b16c897c8be29d94817"
+ }
+}
