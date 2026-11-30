@@ -52,3 +52,10 @@ The reviewed supplement appends these two actual calendar-year observations
 to the registered listings input, preserving every existing row. It does not
 infer a 2023 or 2026 Aaron appointment. The 2022 original has SHA256
 6fa5fd248fccf50eb0a87c30978eb93e13c9c3827f144866a8bec655755f607c.
+
+
+## Final source repair and validation, 2026-11-30 — passed
+
+Approved native job **32659482**, snapshot `402e47eb`, passes gate 4 with **zero open items** across 252 PIs. The source batch adds bounded starts for Nie (2007), Rhoades (2012), Leok (July 2009) and Suk (2017), plus nine exact profile-year observations. Meyer's unproven 2023–2025 years remain held. Michael B. Taylor's conflicting 2016/2017 departure evidence is retained, and stale post-2017 listings do not admit papers. Exact 2025/2026 nonprimary-role holds for Henrik Wann Jensen, Kamalika Chaudhuri and Arun Kumar remain separate from ordinary School appointments.
+
+A dated professor listing establishes its observed calendar year, not an intervening interval. Group membership, programme faculty status, an old alumni header or a current profile never fabricates an appointment start or continuity. All original responses are retained and hashed before gzip decoding. The final native preservation check explains every retired prior PI-paper key and admits no foreign student proposals.

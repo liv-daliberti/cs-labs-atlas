@@ -1,12 +1,13 @@
-# UCSD onboarding, stage 3 (PIs and labs) - in progress, 2026-11-24
+# UCSD stage 3 — passed, 2026-11-30
 
-Run on the CSE census (136 ladder-faculty PIs) while stage 2 continues. `atlas stage-gate ucsd 3 --run --submit --from-worktree --allow-shared`:
-census-refresh ok; homes ok (120 accepted CSE homes, 16 held with no accepted home: people the CSE page lists as ladder whose home unit is another
-department; their homes come from their own unit's listing row once the stage-2 unit captures are reviewed, never from title text); homes-shared ok (ucsd rows only).
-Jobs: build 32543239 (COMPLETED), labpage-discover array 32543240_[0-7], discover-merge 32543241, labpage-audit 32543242.
-Stage 3 is rerun after the stage-2 census is final; discovery is per-PI resumable so only newly admitted PIs are asked.
+The approved native build is job **32659482**, source snapshot `402e47eb`: **252 physical PI labs**, all with accepted sourced homes and documented website outcomes. The register contains **183 verified websites, 59 bounded reasons and 10 official links awaiting permitted fetching**; zero pending archive outcomes or official-provenance gaps remain. Resolution does not imply every lab has a live website.
 
-Discovery shard 7 (32543240_7) was at 12 PIs after 6 h 20 m of its 8 h limit (Wayback-paced PIs take up to ~30 min each). Fallback 32551689 reruns
-`labpage_audit.py discover ucsd --shard 7 --of 8` at the same snapshot commit 55c3c68a, afternotok on shard 7 with kill-on-invalid-dep (discovery skips PIs
-that already have a record). Merge 32543241 now waits afterany on 32543240 and 32551689 (shards 0-6 completed ok), so check before the audit that every
-PI has a discovery record; the stage-4 fetch 32545271 also waits on the fallback.
+The complete source review retains ordinary professor roles, explicit academic secondaries and separately typed graduate-programme associations. Multi-unit allocations without stated-primary or valid owned first-listed evidence remain `primary_unresolved`; the selected home is a reporting unit. Roles, observation dates and primary allocation are distinct. Historical alumni, unproven rank, future appointments and nonprimary cross-affiliations remain bounded or held. No dates, tenure lines or student assignments were inferred from group membership.
+
+The fresh home draw passed **50/50**, seed `f29582208e7f`, sample hash `4a6a8625c9700e66`, reviewer `codex-ucsd-final7-homes-1130`. Website review passed **50/50**, seed `f7d45747f536`, sample hash `fa20462120a4fd96`, reviewer `codex-ucsd-round5-websites-1130`; its native population remained identical throughout the later home-only repairs. All prior actual failed verdicts remain preserved in git history and original review receipts.
+
+Original verification covered three immutable SQLite backups, **1,633 original response hashes** and **12 exact gzip-derived copies**. Bytes were hashed before decoding. All sampled home evidence, the complete latest 18-record allocation repair and prior affiliation repairs replayed literally. Existing non-home metadata references outside the webpage freeze remain identified separately.
+
+The native package has **10,606 PI-paper links**, papers for **213 PIs**, and no admitted student memberships. Preservation compares against 222 built PI keys and 4,059 prior links: 44 source-qualified additions, 14 explained eligibility withdrawals, 4,028 retained paper keys, 6,578 added links and 31 specifically explained retirements. Raw observations and foreign student proposals are preserved; no student proposal was silently admitted.
+
+Gates **0–4 pass with zero open items** against the approved private package. Required local landing tests precede canonical installation; the final report remeasures installed canonical outputs. Reviewed audit files carry the native seeds, verdicts and reviewer identities.
