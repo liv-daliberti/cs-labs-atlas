@@ -1,0 +1,65 @@
+{
+  "native": {
+    "school": "gatech",
+    "started": "2026-11-30T20:08:13.918767+00:00",
+    "finished": "2026-11-30T20:12:18.026045+00:00",
+    "result": {
+      "school": "gatech",
+      "action": "built",
+      "reason": "forced"
+    },
+    "input_fingerprints_unchanged": true,
+    "joint_appointment_read_memoization_equivalence": true,
+    "snapshot_commit": "8a24f40347c5e5fe1889a9d6493c0d1ca3404207",
+    "snapshot_dir": "/tmp/atlas-code-od2961-32664297",
+    "snapshot_repo": "/n/fs/resemble/homogenizing-science/worktrees/gatech-stage3-wrap-1130",
+    "paths": {
+      "pis.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/pis.json",
+      "students.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/students.json",
+      "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/lab_papers.jsonl.gz",
+      "student_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/student_papers.jsonl.gz",
+      "report.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/report.json",
+      "home-departments-school.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/home-departments.json"
+    }
+  },
+  "slurm": {
+    "job": 32664297,
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "elapsed": "00:04:15",
+    "max_rss_kb": 4068724
+  },
+  "gates": [
+    {
+      "stage": 2,
+      "gate": "pass",
+      "open": 0,
+      "waived_items": [],
+      "unwaived_items": [],
+      "candidates": 955,
+      "accepted": 244,
+      "faculty_not_computing": 76,
+      "too_few_school_works": 59,
+      "excluded_unresolved": 563,
+      "census_alias": 8,
+      "research_or_other_rank": 3,
+      "not_faculty_listed": 2,
+      "excluded_unresolved_by_reason": {
+        "no_source_covers_window": 543,
+        "identity_collision": 20
+      },
+      "audit_sample": 50,
+      "audit_failed": 2,
+      "audit_seed": "fb35d916c3f5"
+    },
+    {
+      "stage": 3,
+      "gate": "pass",
+      "open": 0,
+      "waived_items": [],
+      "unwaived_items": [],
+      "pis": 456,
+      "homes": 457
+    }
+  ]
+}
