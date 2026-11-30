@@ -22,9 +22,12 @@
   "Andrew Suk",
   "Angela J. Yu",
   "Arun Kumar",
+  "Arya Mazumdar",
+  "Babak Salimi",
   "Barna Saha",
   "Behrouz Touri",
   "Ben Bergen",
+  "Berk Ustun",
   "Bernhard O. Palsson",
   "Bhaskar D. Rao",
   "Biwei Huang",
@@ -40,6 +43,7 @@
   "Daniel M. Kane",
   "Daniele Micciancio",
   "David A. Meyer",
+  "David Danks",
   "David Kirsh",
   "David Kriegman",
   "Dean M. Tullsen",
@@ -50,6 +54,7 @@
   "Dinesh Bharadia",
   "Drew A. Hall",
   "Earlence Fernandes",
+  "Edward Wang",
   "Eliah Aronoff Spencer",
   "Elizabeth V. Eikey",
   "Eric Hekler",
@@ -59,6 +64,7 @@
   "Florian Meyer",
   "Frank Würthwein",
   "Gabriel M. Rebeiz",
+  "Gal Mishne",
   "Gary Cottrell",
   "Gedeon O. Deák",
   "Geoffrey M. Voelker",
@@ -68,8 +74,11 @@
   "Gert R. G. Lanckriet",
   "Glenn Tesler",
   "Hadi Esmaeilzadeh",
+  "Haijun Xia",
   "Hanh-Phuc Le",
   "Hao Su",
+  "Hao Zhang",
+  "Haojian Jin",
   "Henrik I. Christensen",
   "Henrik Wann Jensen",
   "Henry D. I. Abarbanel",
@@ -105,7 +114,9 @@
   "Laurence B. Milstein",
   "Lawrence K. Saul",
   "Leo Porter",
+  "Leon Bergen",
   "Lianhui Qin",
+  "Lilly Irani",
   "Lindsey J. Powell",
   "Loris D'Antoni",
   "Lucila Ohno-Machado",
@@ -114,6 +125,7 @@
   "Mamadou Diagne",
   "Manmohan Chandraker",
   "Marc Niethammer",
+  "Marcelo Mattar",
   "Margaret E. Roberts",
   "Marta Serra-Garcia",
   "Massimo Franceschetti",
@@ -128,6 +140,8 @@
   "Michael T. Tolley",
   "Michael Yip",
   "Mihir Bellare",
+  "Mikhail Belkin",
+  "Mikio Aoi",
   "Miller S. Puckette",
   "Mingu Kang",
   "Miroslav Krstic",
@@ -173,6 +187,7 @@
   "Russell Impagliazzo",
   "Ruth J. Williams",
   "Ryan Kastner",
+  "Sadik C. Esener",
   "Samuel R. Buss",
   "Sanjoy Dasgupta",
   "Scott B. Baden",
@@ -192,9 +207,11 @@
   "Steven Dow",
   "Steven Swanson",
   "Sujit Dey",
+  "Sylvia Herbert",
   "Tajana Šimunić Rosing",
   "Tania K. Morimoto",
   "Tara Javidi",
+  "Tauhidur Rahman",
   "Taylor Berg-Kirkpatrick",
   "Terrence J. Sejnowski",
   "Terry L. Jernigan",
@@ -213,14 +230,20 @@
   "Vikas Bansal",
   "Vikash Gilja",
   "Vineet Bafna",
+  "Virginia de Sa",
   "Vish Krishnan",
   "Vitaliy Lomakin",
   "Wei Wang",
   "William G. Griswold",
   "William M. McEneaney",
+  "Xiaolong Wang",
   "Xiaoqian Jiang",
   "Xinwei Ma",
+  "Xinyu Zhang",
+  "Yang Zheng",
   "Yannis Papakonstantinou",
+  "Yatish Turakhia",
+  "Yian Ma",
   "Yiying Zhang",
   "Yoav Freund",
   "Young-Han Kim",
@@ -229,6 +252,8 @@
   "Yuanyuan Shi",
   "Yuanyuan Zhou",
   "Yufei Ding",
+  "Yusu Wang",
+  "Zhiting Hu",
   "Zhuowen Tu"
  ],
  "source_exists": true,
@@ -1361,8 +1386,8 @@
   {
    "pi": "Alin Deutsch",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cse.ucsd.edu/people/faculty-profiles: ok; department_listing https://www.jacobsschool.ucsd.edu/faculty/faculty_bios/findprofile.sfe?department=cse: ok; school_profile https://cse.ucsd.edu/people/faculty-profiles/alin-deutsch: ok; school_profile_link http://db.ucsd.edu/People/alin/: listed.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-24T22:22:35+00:00",
    "checks": [
     {
@@ -1411,6 +1436,18 @@
      "url": null,
      "at": "2026-11-24T22:22:35+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160902134609id_/http://db.ucsd.edu/People/alin/",
+     "at": "20160902134609",
+     "sha256": "f2616f5ad5729cc98954bb6f8049453fce62a27fc185a3b0987425f6e70e2afa",
+     "name_quote": "Alin Deutsch",
+     "tie_quote": "UCSD",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
    ],
    "places_checked": [
@@ -1421,11 +1458,38 @@
    "checked_at": "2026-11-24T22:22:35+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20160902134609id_/http://db.ucsd.edu/People/alin/",
+   "kind": "pi_homepage",
+   "sha256": "f2616f5ad5729cc98954bb6f8049453fce62a27fc185a3b0987425f6e70e2afa",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160902134609id_/http://db.ucsd.edu/People/alin/",
+     "at": "20160902134609",
+     "sha256": "f2616f5ad5729cc98954bb6f8049453fce62a27fc185a3b0987425f6e70e2afa",
+     "name_quote": "Alin Deutsch",
+     "tie_quote": "UCSD",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20160902134609id_/http://db.ucsd.edu/People/alin/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Charles Elkan",
@@ -1541,6 +1605,66 @@
    "evidence_gaps": [],
    "verified": true,
    "verification_quote": "charles elkan charles elkan publications presentations press as a professor in the compu"
+  },
+  {
+   "pi": "Sadik C. Esener",
+   "status": "none_found",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.jacobsschool.ucsd.edu/faculty/faculty_bios/findprofile.sfe?department=cse: ok; department_listing https://jacobsschool.ucsd.edu/faculty/faculty_bios/findprofile.sfe?department=cse: ok; school_profile https://www.jacobsschool.ucsd.edu/faculty/faculty_bios/findprofile.sfe?department=cse&fmp_recid=31: ok.",
+   "audited_at": "2026-11-30T06:21:52+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://www.jacobsschool.ucsd.edu/faculty/faculty_bios/findprofile.sfe?department=cse",
+     "at": "2026-11-30T06:21:42+00:00",
+     "result": "ok",
+     "sha256": "ee040585156576a30b034aaf8e81893f71c588f7bee334c747259e3b6a44ca60"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://jacobsschool.ucsd.edu/faculty/faculty_bios/findprofile.sfe?department=cse",
+     "at": "2026-11-30T06:21:43+00:00",
+     "result": "ok",
+     "sha256": "ee040585156576a30b034aaf8e81893f71c588f7bee334c747259e3b6a44ca60"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://www.jacobsschool.ucsd.edu/faculty/faculty_bios/findprofile.sfe?department=cse&fmp_recid=31",
+     "at": "2026-11-30T06:21:52+00:00",
+     "result": "ok",
+     "sha256": "d38b8a6bd32f5e5e21c02f91c0c3e545482d02ec487edcf7a706aca4536ec0f8"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:21:52+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:21:52+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:21:52+00:00",
+     "result": "no_homepage_field_in_schema"
+    }
+   ],
+   "places_checked": [
+    "department_listing:ok",
+    "school_profile:ok"
+   ],
+   "checked_at": "2026-11-30T06:21:52+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "reason",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
   },
   {
    "pi": "Jeanne Ferrante",
@@ -3369,8 +3493,8 @@
   {
    "pi": "Ingolf Krueger",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cse.ucsd.edu/people/faculty-profiles: ok; department_listing https://www.jacobsschool.ucsd.edu/faculty/faculty_bios/findprofile.sfe?department=cse: ok; school_profile http://jacobsschool.ucsd.edu/faculty/faculty_bios/index.sfe?fmp_recid=199: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-25T01:30:53+00:00",
    "checks": [
     {
@@ -3411,6 +3535,18 @@
      "url": null,
      "at": "2026-11-25T01:30:53+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160506134207id_/https://sosa.ucsd.edu/confluence/display/HOME/ikrueger",
+     "at": "20160506134207",
+     "sha256": "2b9559ad09b885a83336a2b7650302ad8eed5cd2c2f10767c25838ce36028eb3",
+     "name_quote": "Ingolf Krueger",
+     "tie_quote": "University of California, San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
    ],
    "places_checked": [
@@ -3420,11 +3556,38 @@
    "checked_at": "2026-11-25T01:30:53+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20160506134207id_/https://sosa.ucsd.edu/confluence/display/HOME/ikrueger",
+   "kind": "pi_homepage",
+   "sha256": "2b9559ad09b885a83336a2b7650302ad8eed5cd2c2f10767c25838ce36028eb3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160506134207id_/https://sosa.ucsd.edu/confluence/display/HOME/ikrueger",
+     "at": "20160506134207",
+     "sha256": "2b9559ad09b885a83336a2b7650302ad8eed5cd2c2f10767c25838ce36028eb3",
+     "name_quote": "Ingolf Krueger",
+     "tie_quote": "University of California, San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20160506134207id_/https://sosa.ucsd.edu/confluence/display/HOME/ikrueger",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Falko Kuester",
@@ -3506,8 +3669,8 @@
   {
    "pi": "Sorin Lerner",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "reviewed (codex-ucsd-stage34-20261129, 2026-11-30): The saved July 2026 owned CSE homepage is a redirect stub to https://www.cs.cornell.edu/~lerner/, not a UCSD lab/homepage body. Older UCSD homepage captures remain preserved. This records the website destination, not a new appointment-end date.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-24T22:19:04+00:00",
    "checks": [
     {
@@ -3568,12 +3731,16 @@
      "final_url": "https://web.archive.org/web/20261019154443id_/https://cseweb.ucsd.edu//~lerner/"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260722125223id_/https://cseweb.ucsd.edu/~lerner/",
-     "at": "2026-11-30T02:46:13.930369+00:00",
-     "result": "reviewed_site_at_other_institution",
-     "sha256": "6b71f82804dbaf437e68e4f8ad3722346e4f6009d1a3b8435ee9e8bfbd006792",
-     "quote": "0; url=https://www.cs.cornell.edu/~lerner/"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160711202737id_/http://cseweb.ucsd.edu:80/~lerner/",
+     "at": "20160711202737",
+     "sha256": "95167dfcd0f8d0a9b71d1be68f830e069a7a337796476224ceb597cdd2a20260",
+     "name_quote": "Sorin Lerner",
+     "tie_quote": "UCSD",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
    ],
    "places_checked": [
@@ -3585,19 +3752,47 @@
    "checked_at": "2026-11-24T22:19:04+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "http://cseweb.ucsd.edu/~lerner/",
-   "rejected_reason": "The saved July 2026 owned CSE homepage is a redirect stub to https://www.cs.cornell.edu/~lerner/, not a UCSD lab/homepage body. Older UCSD homepage captures remain preserved. This records the website destination, not a new appointment-end date.",
-   "reason_type": "other_institution",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20160711202737id_/http://cseweb.ucsd.edu:80/~lerner/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/sorin-lerner",
+   "sha256": "95167dfcd0f8d0a9b71d1be68f830e069a7a337796476224ceb597cdd2a20260",
+   "evidence": {
+    "url": "http://cseweb.ucsd.edu/~lerner/",
+    "sha256": "6b71f82804dbaf437e68e4f8ad3722346e4f6009d1a3b8435ee9e8bfbd006792",
+    "quote": "equiv=\"refresh\" content=\"0; url=https://www.cs.cornell.edu/~lerner/\" /> <meta charset=\"utf-8\"> </head> <body> </body> </html>",
+    "capture_url": "https://web.archive.org/web/20260722125223id_/https://cseweb.ucsd.edu/~lerner/"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260722125223id_/https://cseweb.ucsd.edu/~lerner/",
-     "sha256": "6b71f82804dbaf437e68e4f8ad3722346e4f6009d1a3b8435ee9e8bfbd006792",
-     "quote": "0; url=https://www.cs.cornell.edu/~lerner/",
-     "quote_context": "Literal meta-refresh attribute in verified original HTML"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160711202737id_/http://cseweb.ucsd.edu:80/~lerner/",
+     "at": "20160711202737",
+     "sha256": "95167dfcd0f8d0a9b71d1be68f830e069a7a337796476224ceb597cdd2a20260",
+     "name_quote": "Sorin Lerner",
+     "tie_quote": "UCSD",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20160711202737id_/http://cseweb.ucsd.edu:80/~lerner/",
+    "rejected_url": null
+   },
+   "verification_quote": "sorin lerner toggle navigation sorin lerner projects students teaching papers pl ucsd "
   },
   {
    "pi": "Shachar Lovett",
@@ -4052,8 +4247,8 @@
   {
    "pi": "Alon Orlitsky",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cse.ucsd.edu/people/faculty-profiles: ok; department_listing https://www.jacobsschool.ucsd.edu/faculty/faculty_bios/findprofile.sfe?department=cse: ok; school_profile https://cse.ucsd.edu/people/faculty-profiles/alon-orlitsky: ok; school_profile_link http://alon.ucsd.edu/: listed; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-24T22:38:36+00:00",
    "checks": [
     {
@@ -4109,6 +4304,18 @@
      "at": "2026-11-24T22:38:36+00:00",
      "result": "robots_unknown",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160528084046id_/http://alon.ucsd.edu/",
+     "at": "20160528084046",
+     "sha256": "7f9fb4ca0111f58eaf45c81e70359b8532ba3f8070f6acf36c06abce50595c3f",
+     "name_quote": "Alon Orlitsky",
+     "tie_quote": "UCSD",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
    ],
    "places_checked": [
@@ -4120,17 +4327,44 @@
    "checked_at": "2026-11-24T22:38:36+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20160528084046id_/http://alon.ucsd.edu/",
+   "kind": "pi_homepage",
+   "sha256": "7f9fb4ca0111f58eaf45c81e70359b8532ba3f8070f6acf36c06abce50595c3f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160528084046id_/http://alon.ucsd.edu/",
+     "at": "20160528084046",
+     "sha256": "7f9fb4ca0111f58eaf45c81e70359b8532ba3f8070f6acf36c06abce50595c3f",
+     "name_quote": "Alon Orlitsky",
+     "tie_quote": "UCSD",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20160528084046id_/http://alon.ucsd.edu/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Yannis Papakonstantinou",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cse.ucsd.edu/people/faculty-profiles: ok; department_listing https://www.jacobsschool.ucsd.edu/faculty/faculty_bios/findprofile.sfe?department=cse: ok; school_profile https://cse.ucsd.edu/people/faculty-profiles/yannis-papakonstantinou: ok; school_profile_link http://db.ucsd.edu/People/yannis.htm: listed.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-25T01:30:54+00:00",
    "checks": [
     {
@@ -4179,6 +4413,18 @@
      "url": null,
      "at": "2026-11-25T01:30:54+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160712185055id_/http://db.ucsd.edu:80/People/yannis.htm",
+     "at": "20160712185055",
+     "sha256": "1f3d6f078faf8bf94143d1fda99fea3672e36b3270f7ec986dea4ad47d586c4e",
+     "name_quote": "Yannis Papakonstantinou",
+     "tie_quote": "University of California, San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
    ],
    "places_checked": [
@@ -4189,11 +4435,38 @@
    "checked_at": "2026-11-25T01:30:54+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20160712185055id_/http://db.ucsd.edu:80/People/yannis.htm",
+   "kind": "pi_homepage",
+   "sha256": "1f3d6f078faf8bf94143d1fda99fea3672e36b3270f7ec986dea4ad47d586c4e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160712185055id_/http://db.ucsd.edu:80/People/yannis.htm",
+     "at": "20160712185055",
+     "sha256": "1f3d6f078faf8bf94143d1fda99fea3672e36b3270f7ec986dea4ad47d586c4e",
+     "name_quote": "Yannis Papakonstantinou",
+     "tie_quote": "University of California, San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20160712185055id_/http://db.ucsd.edu:80/People/yannis.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Joseph Pasquale",
@@ -5134,8 +5407,8 @@
   {
    "pi": "Lawrence K. Saul",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cse.ucsd.edu/people/faculty-profiles: ok; department_listing https://www.jacobsschool.ucsd.edu/faculty/faculty_bios/findprofile.sfe?department=cse: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-24T22:47:05+00:00",
    "checks": [
     {
@@ -5169,6 +5442,18 @@
      "url": null,
      "at": "2026-11-24T22:47:05+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160709023335id_/http://cseweb.ucsd.edu/~saul/",
+     "at": "20160709023335",
+     "sha256": "058ea3eb18d62015a10febbd023caadb827150b13d4e6af7b3d6ed31fb6f0ef3",
+     "name_quote": "Lawrence Saul",
+     "tie_quote": "UC San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
    ],
    "places_checked": [
@@ -5177,11 +5462,38 @@
    "checked_at": "2026-11-24T22:47:05+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20160709023335id_/http://cseweb.ucsd.edu/~saul/",
+   "kind": "pi_homepage",
+   "sha256": "058ea3eb18d62015a10febbd023caadb827150b13d4e6af7b3d6ed31fb6f0ef3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160709023335id_/http://cseweb.ucsd.edu/~saul/",
+     "at": "20160709023335",
+     "sha256": "058ea3eb18d62015a10febbd023caadb827150b13d4e6af7b3d6ed31fb6f0ef3",
+     "name_quote": "Lawrence Saul",
+     "tie_quote": "UC San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20160709023335id_/http://cseweb.ucsd.edu/~saul/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Stefan Savage",
@@ -5418,8 +5730,8 @@
   {
    "pi": "Hovav Shacham",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://cse.ucsd.edu/people/faculty-profiles: ok; department_listing https://www.jacobsschool.ucsd.edu/faculty/faculty_bios/findprofile.sfe?department=cse: ok; school_profile https://cse.ucsd.edu/people/faculty-profiles/hovav-shacham: ok; school_profile_link https://www.cs.utexas.edu/~hovav/: listed; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-25T00:44:09+00:00",
    "checks": [
     {
@@ -5476,6 +5788,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "7ce9c900677e54aef9aaddd4798f144949f1367ae5dddaf0101227c714b84ed0"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160720093258id_/http://cseweb.ucsd.edu:80/~hovav/",
+     "at": "20160720093258",
+     "sha256": "120de9e0892addae676caeea62dd003d2f6e3ca43bc6e47568ffcfb138c54c4f",
+     "name_quote": "Hovav Shacham",
+     "tie_quote": "University of California, San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
    ],
    "places_checked": [
@@ -5487,30 +5811,53 @@
    "checked_at": "2026-11-25T00:44:09+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "https://www.cs.utexas.edu/~hovav/",
-   "kind": "other_institution_site",
+   "url": "https://web.archive.org/web/20160720093258id_/http://cseweb.ucsd.edu:80/~hovav/",
+   "kind": "pi_homepage",
    "people_page": "https://www.cs.utexas.edu/~hovav/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/hovav-shacham",
-   "sha256": "7ce9c900677e54aef9aaddd4798f144949f1367ae5dddaf0101227c714b84ed0",
+   "sha256": "120de9e0892addae676caeea62dd003d2f6e3ca43bc6e47568ffcfb138c54c4f",
    "evidence": {
     "url": "https://www.cs.utexas.edu/~hovav/",
     "sha256": "7ce9c900677e54aef9aaddd4798f144949f1367ae5dddaf0101227c714b84ed0",
     "quote": "**Hovav Shacham (חובב שחם)** ![ ](daemon.png width=\"240px\") [Department of"
    },
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the PI left the school; the only site found is at the new institution, not this school's lab page",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160720093258id_/http://cseweb.ucsd.edu:80/~hovav/",
+     "at": "20160720093258",
+     "sha256": "120de9e0892addae676caeea62dd003d2f6e3ca43bc6e47568ffcfb138c54c4f",
+     "name_quote": "Hovav Shacham",
+     "tie_quote": "University of California, San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20160720093258id_/http://cseweb.ucsd.edu:80/~hovav/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Larry Smarr",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (codex-ucsd-stage34-20261129, 2026-11-30): The official-linked site returns a server/SNI configuration notice rather than Smarr’s homepage. No protocol switch or alternative route was requested to get around that outcome. Historical website availability remains unproven.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-24T23:13:05+00:00",
    "checks": [
     {
@@ -5571,12 +5918,16 @@
      "final_url": "https://web.archive.org/web/20250327171538id_/https://lsmarr.calit2.net/"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250327171538id_/https://lsmarr.calit2.net/",
-     "at": "2026-11-30T02:46:13.930369+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "107cb0088167c08f615f504366d88fc7211aed7348b02bed676067e497df1843",
-     "quote": "The site you try to reach is either not hosted here, not set for HTTPS access, or your browser does not support Server Name Indication."
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160703010409id_/http://lsmarr.calit2.net:80/",
+     "at": "20160703010409",
+     "sha256": "642176fdf5841abe5a9e384db3b971f3101c94aacfe74f1d856b31d8c59e2464",
+     "name_quote": "Larry Smarr",
+     "tie_quote": "UC San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
    ],
    "places_checked": [
@@ -5588,19 +5939,47 @@
    "checked_at": "2026-11-24T23:13:05+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "http://lsmarr.calit2.net/",
-   "rejected_reason": "The official-linked site returns a server/SNI configuration notice rather than Smarr’s homepage. No protocol switch or alternative route was requested to get around that outcome. Historical website availability remains unproven.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20160703010409id_/http://lsmarr.calit2.net:80/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/larry-smarr",
+   "sha256": "642176fdf5841abe5a9e384db3b971f3101c94aacfe74f1d856b31d8c59e2464",
+   "evidence": {
+    "url": "http://lsmarr.calit2.net/",
+    "sha256": "107cb0088167c08f615f504366d88fc7211aed7348b02bed676067e497df1843",
+    "quote": null,
+    "capture_url": "https://web.archive.org/web/20250327171538id_/https://lsmarr.calit2.net/"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20250327171538id_/https://lsmarr.calit2.net/",
-     "sha256": "107cb0088167c08f615f504366d88fc7211aed7348b02bed676067e497df1843",
-     "quote": "The site you try to reach is either not hosted here, not set for HTTPS access, or your browser does not support Server Name Indication.",
-     "at": "2026-11-25T20:07:04"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160703010409id_/http://lsmarr.calit2.net:80/",
+     "at": "20160703010409",
+     "sha256": "642176fdf5841abe5a9e384db3b971f3101c94aacfe74f1d856b31d8c59e2464",
+     "name_quote": "Larry Smarr",
+     "tie_quote": "UC San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20160703010409id_/http://lsmarr.calit2.net:80/",
+    "rejected_url": null
+   },
+   "verification_quote": "larry smarr rss facebook google contact larry smarr search this site contact calit2 vi"
   },
   {
    "pi": "Alex C. Snoeren",
@@ -6325,8 +6704,8 @@
   {
    "pi": "Alexander Vardy",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cse.ucsd.edu/people/faculty-profiles: ok; department_listing https://www.jacobsschool.ucsd.edu/faculty/faculty_bios/findprofile.sfe?department=cse: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-25T00:19:34+00:00",
    "checks": [
     {
@@ -6360,6 +6739,18 @@
      "url": null,
      "at": "2026-11-25T00:19:34+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160322015645id_/http://fleece.ucsd.edu/~vardy/",
+     "at": "20160322015645",
+     "sha256": "104125a2ededcd559d4415c828091e8fa69be2107f3aa07d2f6bd2052cac810e",
+     "name_quote": "Alexander Vardy",
+     "tie_quote": "UCSD",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
    ],
    "places_checked": [
@@ -6368,11 +6759,38 @@
    "checked_at": "2026-11-25T00:19:34+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20160322015645id_/http://fleece.ucsd.edu/~vardy/",
+   "kind": "pi_homepage",
+   "sha256": "104125a2ededcd559d4415c828091e8fa69be2107f3aa07d2f6bd2052cac810e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160322015645id_/http://fleece.ucsd.edu/~vardy/",
+     "at": "20160322015645",
+     "sha256": "104125a2ededcd559d4415c828091e8fa69be2107f3aa07d2f6bd2052cac810e",
+     "name_quote": "Alexander Vardy",
+     "tie_quote": "UCSD",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20160322015645id_/http://fleece.ucsd.edu/~vardy/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Victor Vianu",
@@ -8152,8 +8570,8 @@
   {
    "pi": "Hao Su",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cse.ucsd.edu/people/faculty-profiles: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-25T02:05:19+00:00",
    "checks": [
     {
@@ -8180,6 +8598,18 @@
      "url": null,
      "at": "2026-11-25T02:05:19+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260308230534id_/http://ai.stanford.edu/~haosu/",
+     "at": "20260308230534",
+     "sha256": "b7f1a549d6d4a63a789b7447b869cbeadc57a8eb38180dc6717fc9c958b5ae12",
+     "name_quote": "Hao Su",
+     "tie_quote": "UC San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
    ],
    "places_checked": [
@@ -8188,11 +8618,38 @@
    "checked_at": "2026-11-25T02:05:19+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260308230534id_/http://ai.stanford.edu/~haosu/",
+   "kind": "pi_homepage",
+   "sha256": "b7f1a549d6d4a63a789b7447b869cbeadc57a8eb38180dc6717fc9c958b5ae12",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260308230534id_/http://ai.stanford.edu/~haosu/",
+     "at": "20260308230534",
+     "sha256": "b7f1a549d6d4a63a789b7447b869cbeadc57a8eb38180dc6717fc9c958b5ae12",
+     "name_quote": "Hao Su",
+     "tie_quote": "UC San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260308230534id_/http://ai.stanford.edu/~haosu/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Jishen Zhao",
@@ -8315,8 +8772,8 @@
   {
    "pi": "Nadir Weibel",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cse.ucsd.edu/people/faculty-profiles: ok; school_profile https://cse.ucsd.edu/people/faculty-profiles/nadir-weibel: ok; school_profile_link http://weibel.ucsd.edu: listed; school_profile https://ubicomp.ucsd.edu/people/weibel/: robots_unknown; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-25T05:02:30+00:00",
    "checks": [
     {
@@ -8371,6 +8828,18 @@
      "at": "2026-11-25T05:02:30+00:00",
      "result": "robots_unknown",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20170319183204id_/http://ubicomp.ucsd.edu:80/people/weibel/",
+     "at": "20170319183204",
+     "sha256": "b9f26e1d70f2a588bdfc7a612ba205f8a1d1d36d311f0150b01525e0a2b37ba1",
+     "name_quote": "Nadir Weibel",
+     "tie_quote": "UC San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
    ],
    "places_checked": [
@@ -8383,11 +8852,38 @@
    "checked_at": "2026-11-25T05:02:30+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20170319183204id_/http://ubicomp.ucsd.edu:80/people/weibel/",
+   "kind": "pi_homepage",
+   "sha256": "b9f26e1d70f2a588bdfc7a612ba205f8a1d1d36d311f0150b01525e0a2b37ba1",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20170319183204id_/http://ubicomp.ucsd.edu:80/people/weibel/",
+     "at": "20170319183204",
+     "sha256": "b9f26e1d70f2a588bdfc7a612ba205f8a1d1d36d311f0150b01525e0a2b37ba1",
+     "name_quote": "Nadir Weibel",
+     "tie_quote": "UC San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20170319183204id_/http://ubicomp.ucsd.edu:80/people/weibel/",
+    "rejected_url": null
+   },
+   "verification_quote": "nadir weibel human centered and ubiquitous computing lab home people dr nadir weibel p"
   },
   {
    "pi": "Vikas Bansal",
@@ -8510,8 +9006,8 @@
   {
    "pi": "Thomas Bewley",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cse.ucsd.edu/people/faculty-profiles: ok; school_profile https://cse.ucsd.edu/people/faculty-profiles/thomas-bewley: ok; school_profile_link http://fccr.ucsd.edu/Bewley.html: listed; candidate_site http://fccr.ucsd.edu/Bewley.html: robots_unknown.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-25T02:07:00+00:00",
    "checks": [
     {
@@ -8560,6 +9056,18 @@
      "at": "2026-11-25T02:07:00+00:00",
      "result": "robots_unknown",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20170511053151id_/http://fccr.ucsd.edu:80/Bewley.html",
+     "at": "20170511053151",
+     "sha256": "f5d112278ef10cdaa1f0b31a2a6b8841835c192b0192886ec4888e4a63c02a29",
+     "name_quote": "Thomas Bewley",
+     "tie_quote": "UC San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
    ],
    "places_checked": [
@@ -8571,11 +9079,38 @@
    "checked_at": "2026-11-25T02:07:00+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20170511053151id_/http://fccr.ucsd.edu:80/Bewley.html",
+   "kind": "pi_homepage",
+   "sha256": "f5d112278ef10cdaa1f0b31a2a6b8841835c192b0192886ec4888e4a63c02a29",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20170511053151id_/http://fccr.ucsd.edu:80/Bewley.html",
+     "at": "20170511053151",
+     "sha256": "f5d112278ef10cdaa1f0b31a2a6b8841835c192b0192886ec4888e4a63c02a29",
+     "name_quote": "Thomas Bewley",
+     "tie_quote": "UC San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20170511053151id_/http://fccr.ucsd.edu:80/Bewley.html",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Steven Dow",
@@ -8676,8 +9211,8 @@
   {
    "pi": "Shlomo Dubnov",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (codex-ucsd-stage34-20261129, 2026-11-30): The official-linked URL resolves to a third-party SciProfiles/MDPI interstitial with an Akamai verification challenge. It is not a captured UCSD lab/homepage. The challenge is retained without further requests or bypass; archive availability remains unproven.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-25T05:02:35+00:00",
    "checks": [
     {
@@ -8730,12 +9265,16 @@
      "final_url": "https://sciprofiles.com/profile/2440102"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "http://musicweb.ucsd.edu/~sdubnov/",
-     "at": "2026-11-30T02:46:13.930369+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "c4abc2400f7655ad921c061970d5c00447937bab6060e083dbb210fdec9335ec",
-     "quote": "https://www.mdpi.com/akamai/interstitial.html"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20170610112609id_/http://musicweb.ucsd.edu:80/~sdubnov/",
+     "at": "20170610112609",
+     "sha256": "e2ab24af5f2fbe558946c51eb0f3241860ce833cb2c04218c031cdb5a669d8c5",
+     "name_quote": "Shlomo Dubnov",
+     "tie_quote": "UCSD",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
    ],
    "places_checked": [
@@ -8747,19 +9286,46 @@
    "checked_at": "2026-11-25T05:02:35+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "http://musicweb.ucsd.edu/~sdubnov/",
-   "rejected_reason": "The official-linked URL resolves to a third-party SciProfiles/MDPI interstitial with an Akamai verification challenge. It is not a captured UCSD lab/homepage. The challenge is retained without further requests or bypass; archive availability remains unproven.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20170610112609id_/http://musicweb.ucsd.edu:80/~sdubnov/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/shlomo-dubnov",
+   "sha256": "e2ab24af5f2fbe558946c51eb0f3241860ce833cb2c04218c031cdb5a669d8c5",
+   "evidence": {
+    "url": "http://musicweb.ucsd.edu/~sdubnov/",
+    "sha256": "c4abc2400f7655ad921c061970d5c00447937bab6060e083dbb210fdec9335ec",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "http://musicweb.ucsd.edu/~sdubnov/",
-     "sha256": "c4abc2400f7655ad921c061970d5c00447937bab6060e083dbb210fdec9335ec",
-     "quote": "https://www.mdpi.com/akamai/interstitial.html",
-     "quote_context": "Literal iframe src in verified original challenge HTML"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20170610112609id_/http://musicweb.ucsd.edu:80/~sdubnov/",
+     "at": "20170610112609",
+     "sha256": "e2ab24af5f2fbe558946c51eb0f3241860ce833cb2c04218c031cdb5a669d8c5",
+     "name_quote": "Shlomo Dubnov",
+     "tie_quote": "UCSD",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20170610112609id_/http://musicweb.ucsd.edu:80/~sdubnov/",
+    "rejected_url": null
+   },
+   "verification_quote": "shlomo dubnov picture courtesy of k burns cabledrawn caricature professor music departm"
   },
   {
    "pi": "Philip J. Guo",
@@ -9353,8 +9919,8 @@
   {
    "pi": "Michael Norman",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (codex-ucsd-stage34-20261129, 2026-11-30): The captured individual CSE faculty profile is verified for Norman. The previously selected generic SDSC director URL now identifies Frank Würthwein and mentions Norman only as the former director; it is rejected as wrong actor. No eligible actor-owned homepage is verified in the checked captures. Current personal-site and further archive availability remain unproven.",
    "audited_at": "2026-11-25T01:08:19+00:00",
    "checks": [
     {
@@ -9406,6 +9972,22 @@
      "capture_url": "https://web.archive.org/web/20250126045349id_/https://www.sdsc.edu/about_sdsc/director.html",
      "sha256": "4f5a8a054e9471f16a56999fcdeb3f3b7c70b69fdb4830e8e1c5a9669320c9c8",
      "final_url": "https://web.archive.org/web/20250126045349id_/https://www.sdsc.edu/about_sdsc/director.html"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/michael-norman",
+     "at": "2026-11-25T00:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "f7118f0241611381a8a9e3ce75f83fdb2a4cfd64bc7e9cf6317e60aa2fa36e77",
+     "quote": "Michael Norman"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20250126045349id_/https://www.sdsc.edu/about_sdsc/director.html",
+     "at": "2026-11-25T00:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "4f5a8a054e9471f16a56999fcdeb3f3b7c70b69fdb4830e8e1c5a9669320c9c8",
+     "quote": "Frank Würthwein"
     }
    ],
    "places_checked": [
@@ -9417,36 +9999,27 @@
    "checked_at": "2026-11-25T01:08:19+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.sdsc.edu/about_sdsc/director.html",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/michael-norman",
-   "sha256": "4f5a8a054e9471f16a56999fcdeb3f3b7c70b69fdb4830e8e1c5a9669320c9c8",
-   "evidence": {
-    "url": "http://www.sdsc.edu/about_sdsc/director.html",
-    "sha256": "4f5a8a054e9471f16a56999fcdeb3f3b7c70b69fdb4830e8e1c5a9669320c9c8",
-    "quote": "e role July 1, 2021, upon former long-time director Michael Norman’s return to full-time faculty member in the UC San Diego De",
-    "capture_url": "https://web.archive.org/web/20250126045349id_/https://www.sdsc.edu/about_sdsc/director.html"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "http://www.sdsc.edu/about_sdsc/director.html",
-     "at": "2026-11-25T00:49:23+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://cse.ucsd.edu/people/faculty-profiles/michael-norman"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "the role july 1 2021 upon former long time director michael norman s return to full time faculty member in the uc san diego department of ph"
+   "rejected_url": "http://www.sdsc.edu/about_sdsc/director.html",
+   "rejected_reason": "The captured individual CSE faculty profile is verified for Norman. The previously selected generic SDSC director URL now identifies Frank Würthwein and mentions Norman only as the former director; it is rejected as wrong actor. No eligible actor-owned homepage is verified in the checked captures. Current personal-site and further archive availability remain unproven.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/michael-norman",
+     "sha256": "f7118f0241611381a8a9e3ce75f83fdb2a4cfd64bc7e9cf6317e60aa2fa36e77",
+     "quote": "Michael Norman",
+     "observedAt": "2026-11-25T00:49:23+00:00",
+     "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/f7118f0241611381a8a9e3ce75f83fdb2a4cfd64bc7e9cf6317e60aa2fa36e77.html"
+    },
+    {
+     "url": "https://web.archive.org/web/20250126045349id_/https://www.sdsc.edu/about_sdsc/director.html",
+     "sha256": "4f5a8a054e9471f16a56999fcdeb3f3b7c70b69fdb4830e8e1c5a9669320c9c8",
+     "quote": "Frank Würthwein",
+     "observedAt": "20250126045349",
+     "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/4f5a8a054e9471f16a56999fcdeb3f3b7c70b69fdb4830e8e1c5a9669320c9c8.html"
+    }
+   ]
   },
   {
    "pi": "Glenn Tesler",
@@ -11206,6 +11779,2082 @@
    "verification_quote": "rose yu homepage toggle navigation home research group teaching media join us rose yu"
   },
   {
+   "pi": "Marcelo Mattar",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-30T06:22:08+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:21:43+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/marcelo-mattar",
+     "at": "2026-11-30T06:21:57+00:00",
+     "result": "ok",
+     "sha256": "ff22c3aacc065cbb675887f0ede7b7f0e38260264a839c3d5dba4853d0b94e64"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.mattarlab.com/",
+     "at": "2026-11-30T06:21:57+00:00",
+     "result": "listed",
+     "anchor": "https://www.mattarlab.com/",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/marcelo-mattar",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:21:57+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:21:57+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:21:57+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.mattarlab.com/",
+     "at": "2026-11-30T06:22:01+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "df1d5ae74bea10753750fcb60e601a56c4620826ed3a1c8baaa125ae796055ba"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://www.mattarlab.com/",
+     "at": "2026-11-30T06:22:01+00:00",
+     "result": "site_proven_by_school_profile_link"
+    },
+    {
+     "source": "people_link",
+     "url": "https://www.mattarlab.com/people",
+     "at": "2026-11-30T06:22:04+00:00",
+     "result": "ok",
+     "on": "https://www.mattarlab.com/",
+     "sha256": "4739eb2dd8669d65e83180ace52e8cdda2ec33e3aa910676ee85734c69d2a605"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://www.mattarlab.com/publications",
+     "at": "2026-11-30T06:22:07+00:00",
+     "result": "ok",
+     "on": "https://www.mattarlab.com/",
+     "sha256": "08f1b7cc4ebe767bf15f976f4f9581480d8a95e58082547daca1c0afcd3c21ad"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:07+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "https://www.mattarlab.com/",
+   "kind": "lab_site",
+   "people_page": "https://www.mattarlab.com/people",
+   "alumni_page": null,
+   "pubs_page": "https://www.mattarlab.com/publications",
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/marcelo-mattar",
+   "sha256": "df1d5ae74bea10753750fcb60e601a56c4620826ed3a1c8baaa125ae796055ba",
+   "evidence": {
+    "url": "https://www.mattarlab.com/",
+    "sha256": "df1d5ae74bea10753750fcb60e601a56c4620826ed3a1c8baaa125ae796055ba",
+    "quote": "Mattar Lab Search this site Embedded Files Skip to main content Sk"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://www.mattarlab.com/",
+     "at": "2026-11-30T06:21:57+00:00",
+     "result": "listed",
+     "anchor": "https://www.mattarlab.com/",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/marcelo-mattar",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verified_via": {
+    "source": "people_link",
+    "url": "https://www.mattarlab.com/people",
+    "sha256": "4739eb2dd8669d65e83180ace52e8cdda2ec33e3aa910676ee85734c69d2a605"
+   },
+   "verification_quote": "mattar lab people search this site embedded files skip to main content skip to n"
+  },
+  {
+   "pi": "Mikio Aoi",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-30T06:22:00+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:21:43+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/mikio-aoi",
+     "at": "2026-11-30T06:21:54+00:00",
+     "result": "ok",
+     "sha256": "74cac9c4ba9608acfd4758a63887901a2f84b07b2c2691da1a3a900baffd5a55"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.mikioaoi.com/",
+     "at": "2026-11-30T06:21:54+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/mikio-aoi"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:21:54+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:21:54+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:21:54+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.mikioaoi.com/",
+     "at": "2026-11-30T06:21:58+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "e9d785f612638ed27334620c66a9fe780f69518bacd038e885b03057b2a6a03b"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://www.mikioaoi.com/#pubs",
+     "at": "2026-11-30T06:22:00+00:00",
+     "result": "ok",
+     "on": "https://www.mikioaoi.com/",
+     "sha256": "e9d785f612638ed27334620c66a9fe780f69518bacd038e885b03057b2a6a03b"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:00+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "https://www.mikioaoi.com/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": "https://www.mikioaoi.com/#pubs",
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/mikio-aoi",
+   "sha256": "e9d785f612638ed27334620c66a9fe780f69518bacd038e885b03057b2a6a03b",
+   "evidence": {
+    "url": "https://www.mikioaoi.com/",
+    "sha256": "e9d785f612638ed27334620c66a9fe780f69518bacd038e885b03057b2a6a03b",
+    "quote": "Mikio Aoi Toggle navigation Mikio Aoi About CV Works-in-Progress Code"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://www.mikioaoi.com/",
+     "at": "2026-11-30T06:21:54+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/mikio-aoi"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "mikio aoi toggle navigation mikio aoi about cv works in progress code publications con"
+  },
+  {
+   "pi": "Mikhail Belkin",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-30T06:22:19+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:08+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/mikhail-belkin",
+     "at": "2026-11-30T06:22:12+00:00",
+     "result": "ok",
+     "sha256": "cd4094cef3222630dff326f52c3d11514b930bfa912441015827eecfd3c12d71"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://misha.belkin-wang.org/",
+     "at": "2026-11-30T06:22:12+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/mikhail-belkin",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:12+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:12+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:12+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://misha.belkin-wang.org/",
+     "at": "2026-11-30T06:22:16+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "321443c8f782f43d023828f7ad421f929050928987f3fbf601c9a15a0bd84010"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "http://misha.belkin-wang.org/",
+     "at": "2026-11-30T06:22:16+00:00",
+     "result": "site_proven_by_school_profile_link"
+    },
+    {
+     "source": "pubs_link",
+     "url": "http://misha.belkin-wang.org/papers.html",
+     "at": "2026-11-30T06:22:19+00:00",
+     "result": "ok",
+     "on": "http://misha.belkin-wang.org/",
+     "sha256": "704b59d28c58f0b577e0518b2ae2680dd4b82d1d7f1c8088ad037a6792ef5170"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:19+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "http://misha.belkin-wang.org/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": "http://misha.belkin-wang.org/papers.html",
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/mikhail-belkin",
+   "sha256": "321443c8f782f43d023828f7ad421f929050928987f3fbf601c9a15a0bd84010",
+   "evidence": {
+    "url": "http://misha.belkin-wang.org/",
+    "sha256": "321443c8f782f43d023828f7ad421f929050928987f3fbf601c9a15a0bd84010",
+    "quote": "Mikhail Belkin Blog Google Scholar Talks Code Papers Bio Mikhail (Misha) B"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://misha.belkin-wang.org/",
+     "at": "2026-11-30T06:22:12+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/mikhail-belkin",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "mikhail belkin blog google scholar talks code papers bio mikhail misha belkin hdsi endow"
+  },
+  {
+   "pi": "Virginia de Sa",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-30T06:22:11+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:00+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/virginia-de-sa",
+     "at": "2026-11-30T06:22:06+00:00",
+     "result": "ok",
+     "sha256": "961aa778438baf9bcea8ce23ba5157ef8d4f9378bc3c52cddadcad08a46e98c6"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://cogsci.ucsd.edu/~desa/index.html",
+     "at": "2026-11-30T06:22:06+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/virginia-de-sa",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:06+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:06+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:06+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://cogsci.ucsd.edu/~desa/index.html",
+     "at": "2026-11-30T06:22:07+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "34092a9b57a19de84f1cc97f757cd0e75cfdd16dcdb77ee64e0503d9ce871d73",
+     "final_url": "https://pages.ucsd.edu/~desa/index.html"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://cogsci.ucsd.edu/~desa/index.html",
+     "at": "2026-11-30T06:22:07+00:00",
+     "result": "site_proven_by_school_profile_link"
+    },
+    {
+     "source": "people_link",
+     "url": "https://pages.ucsd.edu/~desa/people.html",
+     "at": "2026-11-30T06:22:07+00:00",
+     "result": "ok",
+     "on": "https://cogsci.ucsd.edu/~desa/index.html",
+     "sha256": "18847be36a4b227eb51fdc839f434b78776e29acd3d1aad4d55b921f52da0dc2"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://pages.ucsd.edu/~desa/Publications.html",
+     "at": "2026-11-30T06:22:11+00:00",
+     "result": "ok",
+     "on": "https://cogsci.ucsd.edu/~desa/index.html",
+     "sha256": "d967d1f54fcdccaa0b6dac83e02d901c17478cad7c73c797cf25fd945225551a"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:11+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "https://cogsci.ucsd.edu/~desa/index.html",
+   "kind": "lab_site",
+   "people_page": "https://pages.ucsd.edu/~desa/people.html",
+   "alumni_page": null,
+   "pubs_page": "https://pages.ucsd.edu/~desa/Publications.html",
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/virginia-de-sa",
+   "sha256": "34092a9b57a19de84f1cc97f757cd0e75cfdd16dcdb77ee64e0503d9ce871d73",
+   "evidence": {
+    "url": "https://cogsci.ucsd.edu/~desa/index.html",
+    "sha256": "34092a9b57a19de84f1cc97f757cd0e75cfdd16dcdb77ee64e0503d9ce871d73",
+    "quote": "de Sa Lab Home de Sa Lab Home People Papers Courses Resources Con"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://cogsci.ucsd.edu/~desa/index.html",
+     "at": "2026-11-30T06:22:06+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/virginia-de-sa",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verified_via": {
+    "source": "people_link",
+    "url": "https://pages.ucsd.edu/~desa/people.html",
+    "sha256": "18847be36a4b227eb51fdc839f434b78776e29acd3d1aad4d55b921f52da0dc2"
+   },
+   "verification_quote": "de sa lab people de sa lab home people papers courses resources contact directions "
+  },
+  {
+   "pi": "Sylvia Herbert",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-30T06:22:24+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:09+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/sylvia-herbert",
+     "at": "2026-11-30T06:22:14+00:00",
+     "result": "ok",
+     "sha256": "943f6db83b97f3a14e745f0f8ac863619640a4a6ddb662f0bf55b423326d7395"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://sylviaherbert.com/",
+     "at": "2026-11-30T06:22:14+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/sylvia-herbert",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:14+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:14+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:14+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://sylviaherbert.com/",
+     "at": "2026-11-30T06:22:18+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "edc3e7b0206db89206020a1c2e5118b0c038f4d78186b802ae6da23814f20fe4"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://sylviaherbert.com/",
+     "at": "2026-11-30T06:22:18+00:00",
+     "result": "site_proven_by_school_profile_link"
+    },
+    {
+     "source": "people_link",
+     "url": "https://sylviaherbert.com/people",
+     "at": "2026-11-30T06:22:21+00:00",
+     "result": "ok",
+     "on": "https://sylviaherbert.com/",
+     "sha256": "fb81dc34490f4504c905801b5f0451e7794d25ae5b1fcc627a0efec84bd76d1b"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://sylviaherbert.com/publications",
+     "at": "2026-11-30T06:22:24+00:00",
+     "result": "ok",
+     "on": "https://sylviaherbert.com/",
+     "sha256": "bc30f1cec2c149f0cadd23bb054484e85ff049e5248c0fb3ff5bb19004d657c9"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:24+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "https://sylviaherbert.com/",
+   "kind": "lab_site",
+   "people_page": "https://sylviaherbert.com/people",
+   "alumni_page": null,
+   "pubs_page": "https://sylviaherbert.com/publications",
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/sylvia-herbert",
+   "sha256": "edc3e7b0206db89206020a1c2e5118b0c038f4d78186b802ae6da23814f20fe4",
+   "evidence": {
+    "url": "https://sylviaherbert.com/",
+    "sha256": "edc3e7b0206db89206020a1c2e5118b0c038f4d78186b802ae6da23814f20fe4",
+    "quote": "Join Us! Menu The Safe Autonomous Systems Lab Prof. Sylvia Herbert, UC San Diego Home Hamilton-Jacobi Reachability Safety Filt"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://sylviaherbert.com/",
+     "at": "2026-11-30T06:22:14+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/sylvia-herbert",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "ng join us menu the safe autonomous systems lab prof sylvia herbert uc san diego home hamilton jacobi reachability safety filters robustness"
+  },
+  {
+   "pi": "Zhiting Hu",
+   "status": "none_found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-30T06:22:36+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:24+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/zhiting-hu",
+     "at": "2026-11-30T06:22:32+00:00",
+     "result": "ok",
+     "sha256": "36029579f570f2ee0dd76b1a1cf0910db9d907f140d3e388a04079a72d796576"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://zhiting.ucsd.edu/",
+     "at": "2026-11-30T06:22:32+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/zhiting-hu",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:32+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:32+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:32+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://zhiting.ucsd.edu/",
+     "at": "2026-11-30T06:22:36+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "21a3207a8638d73e4a06ab51cb6a3a36de15f825264c4f1ca02c1eb4b55828df",
+     "final_url": "https://zhiting.ucsd.edu/"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "http://zhiting.ucsd.edu/",
+     "at": "2026-11-30T06:22:36+00:00",
+     "result": "site_proven_by_school_profile_link"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:36+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "http://zhiting.ucsd.edu/",
+   "kind": "lab_site",
+   "people_page": "http://zhiting.ucsd.edu/",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/zhiting-hu",
+   "sha256": "21a3207a8638d73e4a06ab51cb6a3a36de15f825264c4f1ca02c1eb4b55828df",
+   "evidence": {
+    "url": "http://zhiting.ucsd.edu/",
+    "sha256": "21a3207a8638d73e4a06ab51cb6a3a36de15f825264c4f1ca02c1eb4b55828df",
+    "quote": "Zhiting Hu Zhiting Hu zhitinghu at gmail dot com zhh019 at ucsd dot ed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://zhiting.ucsd.edu/",
+     "at": "2026-11-30T06:22:32+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/zhiting-hu",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "zhiting hu zhiting hu zhitinghu at gmail dot com zhh019 at ucsd dot edu assistant profes"
+  },
+  {
+   "pi": "Lilly Irani",
+   "status": "none_found",
+   "reason_code": "official_link_not_fetched_robots",
+   "reason": "linked by the official profile https://cse.ucsd.edu/people/faculty-profiles/lilly-irani; not fetched: robots.txt of quote.ucsd.edu gives no usable permission (no usable robots.txt (HTTP 503)), checked 2026-11-30",
+   "audited_at": "2026-11-30T06:23:06+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:21:52+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:03+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:03+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:03+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://quote.ucsd.edu/lirani/photos-and-bio/",
+     "at": "2026-11-30T06:23:06+00:00",
+     "result": "robots_unknown",
+     "via": "school_profile_link"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/lilly-irani",
+     "at": "2026-11-30T06:22:02+00:00",
+     "result": "ok",
+     "sha256": "91da663dbf3d7675133d8503e30fc1a9527150cde2d92b2988334672d1bcba93"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://quote.ucsd.edu/lirani/photos-and-bio/",
+     "at": "2026-11-30T06:22:02+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/lilly-irani"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:robots_unknown",
+    "department_listing:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:23:06+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "linked_not_fetched",
+   "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "http://quote.ucsd.edu/lirani/photos-and-bio/",
+   "kind": "pi_homepage",
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/lilly-irani",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://quote.ucsd.edu/lirani/photos-and-bio/",
+     "at": "2026-11-30T06:22:02+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/lilly-irani"
+    }
+   ],
+   "robots": {
+    "host": "quote.ucsd.edu",
+    "robots_url": "http://quote.ucsd.edu/robots.txt",
+    "status": 503,
+    "allowed": false,
+    "verdict": "no_usable_permission",
+    "rule": "no usable robots.txt (HTTP 503)",
+    "agent": null,
+    "checked_at": "2026-11-30T06:23:06+00:00",
+    "sha256": "21d0899b9fbd20c6690e637c64bc33a00fe80be14ad351f0c0707124120d33a3",
+    "source_database": "/n/fs/resemble/homogenizing-science/scratch/ucsd-stage34-1129/overlay/school-data/ucsd/raw/labpage-audit-captures.sqlite"
+   },
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Yian Ma",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-30T06:22:25+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:10+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/yian-ma",
+     "at": "2026-11-30T06:22:18+00:00",
+     "result": "ok",
+     "sha256": "ab1802f35ee5139b8cd132ce55fa999193ab5973a11987236af74365aad8afa7"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://sites.google.com/view/yianma/home",
+     "at": "2026-11-30T06:22:18+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/yian-ma",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:18+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:18+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:18+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://sites.google.com/view/yianma/home",
+     "at": "2026-11-30T06:22:18+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "9b45d0cb427aa090e334559ec8b014d95d08017b5069c0504f587eb585a30648"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://sites.google.com/view/yianma/home",
+     "at": "2026-11-30T06:22:18+00:00",
+     "result": "site_proven_by_school_profile_link"
+    },
+    {
+     "source": "people_link",
+     "url": "https://sites.google.com/view/yianma/people",
+     "at": "2026-11-30T06:22:21+00:00",
+     "result": "ok",
+     "on": "https://sites.google.com/view/yianma/home",
+     "sha256": "57ca04ff3504f57284c86df9fe8c604d45216772684bf8693745a4b731d8c4b4"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://sites.google.com/view/yianma/papers",
+     "at": "2026-11-30T06:22:24+00:00",
+     "result": "ok",
+     "on": "https://sites.google.com/view/yianma/home",
+     "sha256": "b2916864a14e016bf558db9dc6c07fbcb0da99452d1785ba8a945d8a8d37740d"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:24+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "https://sites.google.com/view/yianma/home",
+   "kind": "lab_site",
+   "people_page": "https://sites.google.com/view/yianma/people",
+   "alumni_page": null,
+   "pubs_page": "https://sites.google.com/view/yianma/papers",
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/yian-ma",
+   "sha256": "9b45d0cb427aa090e334559ec8b014d95d08017b5069c0504f587eb585a30648",
+   "evidence": {
+    "url": "https://sites.google.com/view/yianma/home",
+    "sha256": "9b45d0cb427aa090e334559ec8b014d95d08017b5069c0504f587eb585a30648",
+    "quote": "Home Search this site Embedded Files Skip to main content Skip to navigation Home People Vita Papers Person"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://sites.google.com/view/yianma/home",
+     "at": "2026-11-30T06:22:18+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/yian-ma",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "home search this site embedded files skip to main content skip to navigation home people vita papers personal home people vit"
+  },
+  {
+   "pi": "Arya Mazumdar",
+   "status": "none_found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-30T06:22:10+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:21:43+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/arya-mazumdar",
+     "at": "2026-11-30T06:22:00+00:00",
+     "result": "ok",
+     "sha256": "7c19db951a671e07f38e1c01b51811d9b0fba4dad16cccd56d3512a9b65301fe"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://mazumdar.ucsd.edu/",
+     "at": "2026-11-30T06:22:00+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/arya-mazumdar",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:00+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:00+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:00+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://mazumdar.ucsd.edu/",
+     "at": "2026-11-30T06:22:04+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "5591de195bfd15b20f9c7ecc605f9f390814be9ff9711b1e34451227a280f2db",
+     "final_url": "https://mazumdar.ucsd.edu/"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "http://mazumdar.ucsd.edu/",
+     "at": "2026-11-30T06:22:04+00:00",
+     "result": "site_proven_by_school_profile_link"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://mazumdar.ucsd.edu/publications.html",
+     "at": "2026-11-30T06:22:10+00:00",
+     "result": "ok",
+     "on": "http://mazumdar.ucsd.edu/",
+     "sha256": "2a0f158d0cdb17ae870fce2b4d3b91d80ab831d20892f8db149a0793fad0c7e0"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:10+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "http://mazumdar.ucsd.edu/",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": "https://mazumdar.ucsd.edu/publications.html",
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/arya-mazumdar",
+   "sha256": "5591de195bfd15b20f9c7ecc605f9f390814be9ff9711b1e34451227a280f2db",
+   "evidence": {
+    "url": "http://mazumdar.ucsd.edu/",
+    "sha256": "5591de195bfd15b20f9c7ecc605f9f390814be9ff9711b1e34451227a280f2db",
+    "quote": "Arya Mazumdar Home Research Publications Teaching Arya Mazumdar HDSI Endo"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://mazumdar.ucsd.edu/",
+     "at": "2026-11-30T06:22:00+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/arya-mazumdar",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "arya mazumdar home research publications teaching arya mazumdar hdsi endowed chair pr"
+  },
+  {
+   "pi": "Gal Mishne",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-30T06:22:30+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:11+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/gal-mishne",
+     "at": "2026-11-30T06:22:21+00:00",
+     "result": "ok",
+     "sha256": "c607cf7fbd7f1135d378ab2504df721c1ad7dbab55be274b15948eabb9f410a7"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://mishne.ucsd.edu/",
+     "at": "2026-11-30T06:22:21+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/gal-mishne",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:21+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:21+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:21+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://mishne.ucsd.edu/",
+     "at": "2026-11-30T06:22:25+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "a7af067ec8d3b5a5916ea4c288b1069d422e7175c0bf16bef58c1cba5e4b2893"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "http://mishne.ucsd.edu/",
+     "at": "2026-11-30T06:22:25+00:00",
+     "result": "site_proven_by_school_profile_link"
+    },
+    {
+     "source": "people_link",
+     "url": "http://mishne.ucsd.edu/group.html",
+     "at": "2026-11-30T06:22:28+00:00",
+     "result": "ok",
+     "on": "http://mishne.ucsd.edu/",
+     "sha256": "4cb78cc3de3d4d1725142895d032bc764a1f9ef69a96f91c0247a3281b1b25df"
+    },
+    {
+     "source": "pubs_link",
+     "url": "http://mishne.ucsd.edu/publications.html",
+     "at": "2026-11-30T06:22:30+00:00",
+     "result": "ok",
+     "on": "http://mishne.ucsd.edu/",
+     "sha256": "791dd892a4ddc6da351c49f08b18ff1162653bd00ae197953d24934c45c91072"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:30+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "http://mishne.ucsd.edu/",
+   "kind": "lab_site",
+   "people_page": "http://mishne.ucsd.edu/group.html",
+   "alumni_page": null,
+   "pubs_page": "http://mishne.ucsd.edu/publications.html",
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/gal-mishne",
+   "sha256": "a7af067ec8d3b5a5916ea4c288b1069d422e7175c0bf16bef58c1cba5e4b2893",
+   "evidence": {
+    "url": "http://mishne.ucsd.edu/",
+    "sha256": "a7af067ec8d3b5a5916ea4c288b1069d422e7175c0bf16bef58c1cba5e4b2893",
+    "quote": "Gal Mishne Gal Mishne Associate Professor Halıcıoğlu Data Science Inst"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://mishne.ucsd.edu/",
+     "at": "2026-11-30T06:22:21+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/gal-mishne",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "gal mishne gal mishne associate professor hal c oglu data science institute uc san d"
+  },
+  {
+   "pi": "Babak Salimi",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-30T06:23:14+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:23:06+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/babak-salimi",
+     "at": "2026-11-30T06:23:08+00:00",
+     "result": "ok",
+     "sha256": "2b373d84fafc10842e1a0f1e8ac663ef04282f4279cc664d52b0103b9937715e"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://bsalimi.github.io/",
+     "at": "2026-11-30T06:23:08+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/babak-salimi",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:23:08+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:23:08+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:23:08+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://bsalimi.github.io/",
+     "at": "2026-11-30T06:23:11+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "3ae87ca957dd58d2e3ee60cce0e933cd39f79ba3d0ca22fc7ed2157d0934bc3b"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://bsalimi.github.io/",
+     "at": "2026-11-30T06:23:11+00:00",
+     "result": "site_proven_by_school_profile_link"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://bsalimi.github.io/publication.html",
+     "at": "2026-11-30T06:23:14+00:00",
+     "result": "ok",
+     "on": "https://bsalimi.github.io/",
+     "sha256": "8e3d7bb3591211081b5d254b4e39cb496ee5fde96e0a5de667e992d7179fa226"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:23:14+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "https://bsalimi.github.io/",
+   "kind": "pi_homepage",
+   "people_page": "https://bsalimi.github.io/",
+   "alumni_page": null,
+   "pubs_page": "https://bsalimi.github.io/publication.html",
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/babak-salimi",
+   "sha256": "3ae87ca957dd58d2e3ee60cce0e933cd39f79ba3d0ca22fc7ed2157d0934bc3b",
+   "evidence": {
+    "url": "https://bsalimi.github.io/",
+    "sha256": "3ae87ca957dd58d2e3ee60cce0e933cd39f79ba3d0ca22fc7ed2157d0934bc3b",
+    "quote": "Babak Salimi Home Research Publication Teaching Services Babak Salimi As"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://bsalimi.github.io/",
+     "at": "2026-11-30T06:23:08+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/babak-salimi",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "babak salimi home research publication teaching services babak salimi assistant profes"
+  },
+  {
+   "pi": "Berk Ustun",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-30T06:22:57+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:37+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/berk-ustun",
+     "at": "2026-11-30T06:22:47+00:00",
+     "result": "ok",
+     "sha256": "a8a6391031861f6b44f8495c3707d43a7c8d391277e5e5453fac3f99c31a9a4c"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.berkustun.com/",
+     "at": "2026-11-30T06:22:47+00:00",
+     "result": "listed",
+     "anchor": "https://www.berkustun.com/",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/berk-ustun",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:47+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:47+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:47+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.berkustun.com/",
+     "at": "2026-11-30T06:22:51+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "973fae24cd86b24e9bd3459702a58fd1c82231fb17c888e68c2cdd5e84d01c58"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://www.berkustun.com/",
+     "at": "2026-11-30T06:22:51+00:00",
+     "result": "site_proven_by_school_profile_link"
+    },
+    {
+     "source": "people_link",
+     "url": "https://www.berkustun.com/group/",
+     "at": "2026-11-30T06:22:54+00:00",
+     "result": "ok",
+     "on": "https://www.berkustun.com/",
+     "sha256": "7a2e53334b2449b7a06321d730c55933ad9e33f8c6258651ea5acdd1d222eac5"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://www.berkustun.com/papers/",
+     "at": "2026-11-30T06:22:57+00:00",
+     "result": "ok",
+     "on": "https://www.berkustun.com/",
+     "sha256": "213900c766558c983d6384faf0cac30e4952c24f3046334b8ab87dce8116261f"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:57+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "https://www.berkustun.com/",
+   "kind": "lab_site",
+   "people_page": "https://www.berkustun.com/group/",
+   "alumni_page": null,
+   "pubs_page": "https://www.berkustun.com/papers/",
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/berk-ustun",
+   "sha256": "973fae24cd86b24e9bd3459702a58fd1c82231fb17c888e68c2cdd5e84d01c58",
+   "evidence": {
+    "url": "https://www.berkustun.com/",
+    "sha256": "973fae24cd86b24e9bd3459702a58fd1c82231fb17c888e68c2cdd5e84d01c58",
+    "quote": "Berk Ustun Berk Ustun Home Papers Group Teaching CV Home Papers Group"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://www.berkustun.com/",
+     "at": "2026-11-30T06:22:47+00:00",
+     "result": "listed",
+     "anchor": "https://www.berkustun.com/",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/berk-ustun",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "berk ustun berk ustun home papers group teaching cv home papers group teaching cv ass"
+  },
+  {
+   "pi": "Edward Wang",
+   "status": "none_found",
+   "reason_code": "official_link_not_fetched_robots",
+   "reason": "linked by the official profile https://cse.ucsd.edu/people/faculty-profiles/edward-wang; not fetched: robots.txt of www.ejaywang.com refuses it (Disallow: /, group ClaudeBot), checked 2026-11-30",
+   "audited_at": "2026-11-30T06:22:30+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:19+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:29+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:29+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:29+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.ejaywang.com/",
+     "at": "2026-11-30T06:22:30+00:00",
+     "result": "robots_disallowed",
+     "via": "school_profile_link"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/edward-wang",
+     "at": "2026-11-30T06:22:29+00:00",
+     "result": "ok",
+     "sha256": "e741a6f0b71abeac45a401f239c4537d11ff5054c7c7940b58587ce7cd6c879c"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.ejaywang.com/",
+     "at": "2026-11-30T06:22:29+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/edward-wang"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:robots_disallowed",
+    "department_listing:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:30+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "linked_not_fetched",
+   "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "https://www.ejaywang.com/",
+   "kind": "pi_homepage",
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/edward-wang",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://www.ejaywang.com/",
+     "at": "2026-11-30T06:22:29+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/edward-wang"
+    }
+   ],
+   "robots": {
+    "host": "www.ejaywang.com",
+    "robots_url": "https://www.ejaywang.com/robots.txt",
+    "status": 200,
+    "allowed": false,
+    "verdict": "refused",
+    "rule": "Disallow: /",
+    "agent": "ClaudeBot",
+    "checked_at": "2026-11-30T06:22:30+00:00",
+    "sha256": "a912c9476f4224f0c9336d5351cb66b517c64836a0b825cf3114b10f97842ce4",
+    "source_database": "/n/fs/resemble/homogenizing-science/scratch/ucsd-stage34-1129/overlay/school-data/ucsd/raw/labpage-audit-captures.sqlite"
+   },
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Xiaolong Wang",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-30T06:22:01+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:21:43+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "department_listing_link",
+     "url": "http://xiaolonw.github.io/",
+     "at": "2026-11-30T06:21:47+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://www.ece.ucsd.edu/people/faculty"
+    },
+    {
+     "source": "department_listing_link",
+     "url": "http://xiaolonw.github.io/",
+     "at": "2026-11-30T06:21:47+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://ece.ucsd.edu/people/faculty"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/xiaolong-wang",
+     "at": "2026-11-30T06:21:51+00:00",
+     "result": "ok",
+     "sha256": "92eecc69e5ad8f8f2f455c5ad7611c881a32faf209878c6204569a3a322677f2"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://xiaolonw.github.io/",
+     "at": "2026-11-30T06:21:51+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/xiaolong-wang",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:21:51+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:21:51+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:21:51+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://xiaolonw.github.io/",
+     "at": "2026-11-30T06:21:55+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "409d414bfe66a5ecfc5a39593be0b6a6ce926c2c5dc31ad87e80c51b99c55d91"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://xiaolonw.github.io/",
+     "at": "2026-11-30T06:21:55+00:00",
+     "result": "site_proven_by_school_profile_link",
+     "skipped": [
+      "department_listing_link"
+     ]
+    },
+    {
+     "source": "people_link",
+     "url": "https://xiaolonw.github.io/group.html",
+     "at": "2026-11-30T06:21:58+00:00",
+     "result": "ok",
+     "on": "https://xiaolonw.github.io/",
+     "sha256": "925245196ad5829753c3dd51e3b8096a879d000c5dfbce709c54a9e970a5ddd0"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://xiaolonw.github.io/publication_select.html",
+     "at": "2026-11-30T06:22:01+00:00",
+     "result": "ok",
+     "on": "https://xiaolonw.github.io/",
+     "sha256": "6f46cfc9603e180f7d287271928a17b55f8e760a833ac91fc01f991568db8128"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "department_listing_link:listed",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:01+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "https://xiaolonw.github.io/",
+   "kind": "lab_site",
+   "people_page": "https://xiaolonw.github.io/group.html",
+   "alumni_page": null,
+   "pubs_page": "https://xiaolonw.github.io/publication_select.html",
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/xiaolong-wang",
+   "sha256": "409d414bfe66a5ecfc5a39593be0b6a6ce926c2c5dc31ad87e80c51b99c55d91",
+   "evidence": {
+    "url": "https://xiaolonw.github.io/",
+    "sha256": "409d414bfe66a5ecfc5a39593be0b6a6ce926c2c5dc31ad87e80c51b99c55d91",
+    "quote": "Xiaolong Wang Xiaolong Wang Research Director, MSL [GitHub] [Google Schol"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "department_listing_link",
+     "url": "http://xiaolonw.github.io/",
+     "at": "2026-11-30T06:21:47+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://www.ece.ucsd.edu/people/faculty"
+    },
+    {
+     "source": "department_listing_link",
+     "url": "http://xiaolonw.github.io/",
+     "at": "2026-11-30T06:21:47+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://ece.ucsd.edu/people/faculty"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://xiaolonw.github.io/",
+     "at": "2026-11-30T06:21:51+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/xiaolong-wang",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "xiaolong wang xiaolong wang research director msl github google scholar cv home publicati"
+  },
+  {
+   "pi": "Yusu Wang",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-30T06:22:39+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:25+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/yusu-wang",
+     "at": "2026-11-30T06:22:35+00:00",
+     "result": "ok",
+     "sha256": "1e9f6796ba81462cca4220072de28715f447114ccc8e1e35c2fa456d7776d86f"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://yusu.belkin-wang.org/",
+     "at": "2026-11-30T06:22:35+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/yusu-wang",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:35+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:35+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:35+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://yusu.belkin-wang.org/",
+     "at": "2026-11-30T06:22:39+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "c7c14015c114be1a725e11b0cca8afc3b52fb0436a501a648f1e75478a60561f"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "http://yusu.belkin-wang.org/",
+     "at": "2026-11-30T06:22:39+00:00",
+     "result": "site_proven_by_school_profile_link"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:39+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "http://yusu.belkin-wang.org/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/yusu-wang",
+   "sha256": "c7c14015c114be1a725e11b0cca8afc3b52fb0436a501a648f1e75478a60561f",
+   "evidence": {
+    "url": "http://yusu.belkin-wang.org/",
+    "sha256": "c7c14015c114be1a725e11b0cca8afc3b52fb0436a501a648f1e75478a60561f",
+    "quote": "Yusu Wang Yusu Wang Contact News Software CV Teaching Research Home I"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://yusu.belkin-wang.org/",
+     "at": "2026-11-30T06:22:35+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/yusu-wang",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "yusu wang yusu wang contact news software cv teaching research home i am a hdsi endow"
+  },
+  {
+   "pi": "Haijun Xia",
+   "status": "none_found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-30T06:22:45+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:30+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/haijun-xia",
+     "at": "2026-11-30T06:22:42+00:00",
+     "result": "ok",
+     "sha256": "5d7a3f81364bf5a4f067c818bbcc328beaa1f7a2437410b6cd3697f39fa05449"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://haijunxia.ucsd.edu/",
+     "at": "2026-11-30T06:22:42+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/haijun-xia",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:42+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:42+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:42+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://haijunxia.ucsd.edu/",
+     "at": "2026-11-30T06:22:45+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "ebeab59068364f8df1fba282882ed635773381e9a182d89452ccef57c8a6217f"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://haijunxia.ucsd.edu/",
+     "at": "2026-11-30T06:22:45+00:00",
+     "result": "site_proven_by_school_profile_link"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:45+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "https://haijunxia.ucsd.edu/",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/haijun-xia",
+   "sha256": "ebeab59068364f8df1fba282882ed635773381e9a182d89452ccef57c8a6217f",
+   "evidence": {
+    "url": "https://haijunxia.ucsd.edu/",
+    "sha256": "ebeab59068364f8df1fba282882ed635773381e9a182d89452ccef57c8a6217f",
+    "quote": "Haijun Xia | HCI@UCSD"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://haijunxia.ucsd.edu/",
+     "at": "2026-11-30T06:22:42+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/haijun-xia",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "haijun xia hci ucsd"
+  },
+  {
+   "pi": "Xinyu Zhang",
+   "status": "none_found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-30T06:22:27+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:11+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/xinyu-zhang",
+     "at": "2026-11-30T06:22:23+00:00",
+     "result": "ok",
+     "sha256": "344511fda53285a16c6ad08ea6002ce071c24d783350f993af06ed1d550ab865"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://xyzhang.ucsd.edu/",
+     "at": "2026-11-30T06:22:23+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/xinyu-zhang",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:23+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:23+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:23+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://xyzhang.ucsd.edu/",
+     "at": "2026-11-30T06:22:27+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "0a1155fd7c297d45663875eb83fde85cd4a387387d72a439fdbffe3ddd087d8e"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "http://xyzhang.ucsd.edu/",
+     "at": "2026-11-30T06:22:27+00:00",
+     "result": "site_proven_by_school_profile_link"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:27+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "http://xyzhang.ucsd.edu/",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/xinyu-zhang",
+   "sha256": "0a1155fd7c297d45663875eb83fde85cd4a387387d72a439fdbffe3ddd087d8e",
+   "evidence": {
+    "url": "http://xyzhang.ucsd.edu/",
+    "sha256": "0a1155fd7c297d45663875eb83fde85cd4a387387d72a439fdbffe3ddd087d8e",
+    "quote": "Xinyu Zhang — UC San Diego Xinyu Zhang XZ Research Interests News Profe"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://xyzhang.ucsd.edu/",
+     "at": "2026-11-30T06:22:23+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/xinyu-zhang",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "xinyu zhang uc san diego xinyu zhang xz research interests news professional services "
+  },
+  {
+   "pi": "Yatish Turakhia",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-30T06:22:36+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:11+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/yatish-turakhia",
+     "at": "2026-11-30T06:22:26+00:00",
+     "result": "ok",
+     "sha256": "0f4598064e522846325ee1c96ce7d79e69faf809a864b1205fa17d879b98b1ed"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://turakhia.ucsd.edu/",
+     "at": "2026-11-30T06:22:26+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/yatish-turakhia",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:26+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:26+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:26+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://turakhia.ucsd.edu/",
+     "at": "2026-11-30T06:22:30+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "cec92257b41e3f10bbb81e98d761b705a2cce2dda75348047908db2f04aaef45"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://turakhia.ucsd.edu/",
+     "at": "2026-11-30T06:22:30+00:00",
+     "result": "site_proven_by_school_profile_link"
+    },
+    {
+     "source": "people_link",
+     "url": "https://turakhia.ucsd.edu/team.html",
+     "at": "2026-11-30T06:22:33+00:00",
+     "result": "ok",
+     "on": "https://turakhia.ucsd.edu/",
+     "sha256": "93cec178aa9e2ad2f5339045350b3193a2229c0a6d5ec51b4d1dbccd54f65186"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://turakhia.ucsd.edu/publication.html",
+     "at": "2026-11-30T06:22:36+00:00",
+     "result": "ok",
+     "on": "https://turakhia.ucsd.edu/",
+     "sha256": "ba3c66996dfbd55f3c6c981ab4e6dbe4a08895c85883597d59af6aee7e17d2a9"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:36+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "https://turakhia.ucsd.edu/",
+   "kind": "lab_site",
+   "people_page": "https://turakhia.ucsd.edu/team.html",
+   "alumni_page": null,
+   "pubs_page": "https://turakhia.ucsd.edu/publication.html",
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/yatish-turakhia",
+   "sha256": "cec92257b41e3f10bbb81e98d761b705a2cce2dda75348047908db2f04aaef45",
+   "evidence": {
+    "url": "https://turakhia.ucsd.edu/",
+    "sha256": "cec92257b41e3f10bbb81e98d761b705a2cce2dda75348047908db2f04aaef45",
+    "quote": "Turakhia Lab Skip to main content Turakhia Lab, UCSD Research Team P"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://turakhia.ucsd.edu/",
+     "at": "2026-11-30T06:22:26+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/yatish-turakhia",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "turakhia lab skip to main content turakhia lab ucsd research team publications t"
+  },
+  {
    "pi": "Mai ElSherief",
    "status": "none_found",
    "reason_code": "lab_site",
@@ -11499,6 +14148,168 @@
    "evidence_gaps": [],
    "verified": true,
    "verification_quote": "ations funding awards teaching students service talks barna saha director of the national nsf tripods institute for emerging core methods in"
+  },
+  {
+   "pi": "Yang Zheng",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-30T06:22:45+00:00",
+   "checks": [
+    {
+     "source": "lab_websites_register",
+     "url": "https://zhengy09.github.io/",
+     "at": "2026-11-30T06:22:30+00:00",
+     "result": "registered"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:31+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "department_listing_link",
+     "url": "https://zhengy09.github.io/",
+     "at": "2026-11-30T06:22:31+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://www.ece.ucsd.edu/people/faculty"
+    },
+    {
+     "source": "department_listing_link",
+     "url": "https://zhengy09.github.io/",
+     "at": "2026-11-30T06:22:31+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://ece.ucsd.edu/people/faculty"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/yang-zheng",
+     "at": "2026-11-30T06:22:44+00:00",
+     "result": "ok",
+     "sha256": "8478ab7e91dfb20fef2545d4e0be16e668ae2c4ddfabffa6920d5bea6f939dea"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://zhengy09.github.io/",
+     "at": "2026-11-30T06:22:44+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/yang-zheng",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:44+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:44+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:44+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://zhengy09.github.io/",
+     "at": "2026-11-30T06:22:45+00:00",
+     "result": "ok",
+     "via": "earlier_homepage_find",
+     "sha256": "3c790452cc90e8c140df7902081feee90d394cf14d2fbca20e7ddc8d874c5b74"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://zhengy09.github.io/",
+     "at": "2026-11-30T06:22:45+00:00",
+     "result": "site_proven_by_earlier_homepage_find"
+    },
+    {
+     "source": "people_link",
+     "url": "https://zhengy09.github.io/people.html",
+     "at": "2026-11-30T06:22:45+00:00",
+     "result": "ok",
+     "on": "https://zhengy09.github.io/",
+     "sha256": "911f6a162819766cf76b685227b26de53baaa0019c8491f484d3e8cbbf48545a"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://zhengy09.github.io/publications.html",
+     "at": "2026-11-30T06:22:45+00:00",
+     "result": "ok",
+     "on": "https://zhengy09.github.io/",
+     "sha256": "421db5a0df51cb39e81e66dcba5ffe67489bf97d18610290ccab60ba71a1440d"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "department_listing_link:listed",
+    "lab_websites_register:registered",
+    "later_sources_skipped:site_proven_by_earlier_homepage_find",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:45+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "https://zhengy09.github.io/",
+   "kind": "lab_site",
+   "people_page": "https://zhengy09.github.io/people.html",
+   "alumni_page": null,
+   "pubs_page": "https://zhengy09.github.io/publications.html",
+   "found_via": "earlier_homepage_find",
+   "listed_on": null,
+   "sha256": "3c790452cc90e8c140df7902081feee90d394cf14d2fbca20e7ddc8d874c5b74",
+   "evidence": {
+    "url": "https://zhengy09.github.io/",
+    "sha256": "3c790452cc90e8c140df7902081feee90d394cf14d2fbca20e7ddc8d874c5b74",
+    "quote": "Yang Zheng - UC San Diego Yang Zheng Home Reserach SOC Lab People Publ"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "department_listing_link",
+     "url": "https://zhengy09.github.io/",
+     "at": "2026-11-30T06:22:31+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://www.ece.ucsd.edu/people/faculty"
+    },
+    {
+     "source": "department_listing_link",
+     "url": "https://zhengy09.github.io/",
+     "at": "2026-11-30T06:22:31+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://ece.ucsd.edu/people/faculty"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://zhengy09.github.io/",
+     "at": "2026-11-30T06:22:44+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/yang-zheng",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "yang zheng uc san diego yang zheng home reserach soc lab people publications presenta"
   },
   {
    "pi": "Michael Coblenz",
@@ -11908,6 +14719,309 @@
    "evidence_gaps": [],
    "verified": true,
    "verification_quote": "amy ousterhout amy ousterhout assistant professor computer science and engineering u"
+  },
+  {
+   "pi": "David Danks",
+   "status": "none_found",
+   "reason_code": "site_at_other_institution",
+   "reason": "reviewed (codex-ucsd-stage34-20261129, 2026-11-30): The complete current owned homepage identifies a University of Virginia professorship and supplies no UCSD homepage body. This bounded website-source outcome preserves the separately captured UCSD professorship; it establishes neither a dated departure nor historical-site absence.",
+   "audited_at": "2026-11-30T06:22:13+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:01+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/david-danks",
+     "at": "2026-11-30T06:22:09+00:00",
+     "result": "ok",
+     "sha256": "cbaabe64f7d31f4269ce54a6a5785bdf7186d0fb5f1efa377247b13d21812672"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.daviddanks.org/",
+     "at": "2026-11-30T06:22:09+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/david-danks",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:09+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:09+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:09+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.daviddanks.org/",
+     "at": "2026-11-30T06:22:12+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "70ad484e65e574b1a8a694a68c5e0da0f7a734eb0588e828c12a9de6f45086e4"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://www.daviddanks.org/",
+     "at": "2026-11-30T06:22:12+00:00",
+     "result": "site_proven_by_school_profile_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.daviddanks.org/",
+     "at": "2026-11-30T06:22:12+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "70ad484e65e574b1a8a694a68c5e0da0f7a734eb0588e828c12a9de6f45086e4",
+     "quote": "University of Virginia"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:12+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "reason",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "rejected_url": "https://www.daviddanks.org/",
+   "rejected_reason": "The complete current owned homepage identifies a University of Virginia professorship and supplies no UCSD homepage body. This bounded website-source outcome preserves the separately captured UCSD professorship; it establishes neither a dated departure nor historical-site absence.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://www.daviddanks.org/",
+     "sha256": "70ad484e65e574b1a8a694a68c5e0da0f7a734eb0588e828c12a9de6f45086e4",
+     "quote": "University of Virginia"
+    }
+   ]
+  },
+  {
+   "pi": "Haojian Jin",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-30T06:22:55+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:39+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/haojian-jin",
+     "at": "2026-11-30T06:22:50+00:00",
+     "result": "ok",
+     "sha256": "526371c49ad0b3ae5a66fb1f4fb544a899c7211923ed63131e42279ce2aaf8a0"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://haojianj.in/",
+     "at": "2026-11-30T06:22:50+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/haojian-jin",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:50+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:50+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:50+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://haojianj.in/",
+     "at": "2026-11-30T06:22:54+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "eee7f0a60920321913beef680231006456cbb32d189eb4795d7c227538e29e88",
+     "final_url": "https://www.haojianj.in/"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "http://haojianj.in/",
+     "at": "2026-11-30T06:22:54+00:00",
+     "result": "site_proven_by_school_profile_link"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:54+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "http://haojianj.in/",
+   "kind": "pi_homepage",
+   "people_page": "http://haojianj.in/",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/haojian-jin",
+   "sha256": "eee7f0a60920321913beef680231006456cbb32d189eb4795d7c227538e29e88",
+   "evidence": {
+    "url": "http://haojianj.in/",
+    "sha256": "eee7f0a60920321913beef680231006456cbb32d189eb4795d7c227538e29e88",
+    "quote": "Haojian Jin | Assistant Professor at UCSD Haojian Jin TEACHING AI-SMITH"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://haojianj.in/",
+     "at": "2026-11-30T06:22:50+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/haojian-jin",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "haojian jin assistant professor at ucsd haojian jin teaching publications ai smith home "
+  },
+  {
+   "pi": "Tauhidur Rahman",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-30T06:23:03+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:57+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/tauhidur-rahman",
+     "at": "2026-11-30T06:22:59+00:00",
+     "result": "ok",
+     "sha256": "a21effd6ac2291ee3df9c7220100dc32fd1727ba213550334758346e470523a1"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.tauhidurrahman.com/",
+     "at": "2026-11-30T06:22:59+00:00",
+     "result": "listed",
+     "anchor": "https://www.tauhidurrahman.com/",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/tauhidur-rahman",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:59+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:59+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:59+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.tauhidurrahman.com/",
+     "at": "2026-11-30T06:23:03+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "aa1e1d948991dfcb2c95fcc9b2d6fb0484d26bcacb312f07debf4b418e61c0d4"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://www.tauhidurrahman.com/",
+     "at": "2026-11-30T06:23:03+00:00",
+     "result": "site_proven_by_school_profile_link"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:23:03+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "https://www.tauhidurrahman.com/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "school_profile_link",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/tauhidur-rahman",
+   "sha256": "aa1e1d948991dfcb2c95fcc9b2d6fb0484d26bcacb312f07debf4b418e61c0d4",
+   "evidence": {
+    "url": "https://www.tauhidurrahman.com/",
+    "sha256": "aa1e1d948991dfcb2c95fcc9b2d6fb0484d26bcacb312f07debf4b418e61c0d4",
+    "quote": "Tauhidur Rahman Search this site Embedded Files Skip to main content Skip t"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://www.tauhidurrahman.com/",
+     "at": "2026-11-30T06:22:59+00:00",
+     "result": "listed",
+     "anchor": "https://www.tauhidurrahman.com/",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/tauhidur-rahman",
+     "field": true
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "tauhidur rahman search this site embedded files skip to main content skip to navigation t"
   },
   {
    "pi": "Prithviraj Ammanabrolu",
@@ -12447,6 +15561,238 @@
    "verification_quote": "lianhui qin lianhui qin lianhui ucsd edu office cse 2116 uc san diego computer science e"
   },
   {
+   "pi": "Hao Zhang",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-30T06:23:39+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:28+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/hao-zhang",
+     "at": "2026-11-30T06:22:38+00:00",
+     "result": "ok",
+     "sha256": "4295c5590c77de47bef88357efeac7c6a16a082e5bddebd599979f3b3ee59586"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://cseweb.ucsd.edu/~haozhang/",
+     "at": "2026-11-30T06:22:38+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/hao-zhang",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:38+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:38+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:38+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://cseweb.ucsd.edu/~haozhang/",
+     "at": "2026-11-30T06:23:39+00:00",
+     "result": "does_not_name_pi_kept_strong_source",
+     "via": "school_profile_link",
+     "capture_url": "https://web.archive.org/web/20260712184132id_/https://cseweb.ucsd.edu/~haozhang/",
+     "sha256": "dbb217f23239a71c4a3d8e3a0b18db6f01a42c517e20aa125ca17215ae3cfbe5",
+     "final_url": "https://web.archive.org/web/20260712184132id_/https://cseweb.ucsd.edu/~haozhang/"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://cseweb.ucsd.edu/~haozhang/",
+     "at": "2026-11-30T06:23:39+00:00",
+     "result": "site_proven_by_school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://haozhang.ai",
+     "at": "2026-11-30T01:59:00",
+     "sha256": "3f692fed0f2721a75e4f10c8c6fc6bef1ddee7a19957f2e6fb0079b16fcc8b36",
+     "name_quote": "Hao Zhang",
+     "tie_quote": "UC San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "The exact literal destination of the saved School homepage redirect is a captured owned academic homepage. It names the PI, the UC San Diego appointment and Hao AI Lab. Academic leave and the separate company role remain source facts; neither implies a departure or new student admissions."
+    }
+   ],
+   "places_checked": [
+    "candidate_site:does_not_name_pi_kept_strong_source",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:23:39+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "https://haozhang.ai",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cse.ucsd.edu/people/faculty-profiles/hao-zhang",
+   "sha256": "3f692fed0f2721a75e4f10c8c6fc6bef1ddee7a19957f2e6fb0079b16fcc8b36",
+   "evidence": {
+    "url": "https://cseweb.ucsd.edu/~haozhang/",
+    "sha256": "dbb217f23239a71c4a3d8e3a0b18db6f01a42c517e20aa125ca17215ae3cfbe5",
+    "quote": "Redirecting to haozhang.ai This page has moved to haozhang.ai",
+    "capture_url": "https://web.archive.org/web/20260712184132id_/https://cseweb.ucsd.edu/~haozhang/"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://haozhang.ai",
+     "at": "2026-11-30T01:59:00",
+     "sha256": "3f692fed0f2721a75e4f10c8c6fc6bef1ddee7a19957f2e6fb0079b16fcc8b36",
+     "name_quote": "Hao Zhang",
+     "tie_quote": "UC San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "The exact literal destination of the saved School homepage redirect is a captured owned academic homepage. It names the PI, the UC San Diego appointment and Hao AI Lab. Academic leave and the separate company role remain source facts; neither implies a departure or new student admissions."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The exact literal destination of the saved School homepage redirect is a captured owned academic homepage. It names the PI, the UC San Diego appointment and Hao AI Lab. Academic leave and the separate company role remain source facts; neither implies a departure or new student admissions.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://haozhang.ai",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
+  },
+  {
+   "pi": "Leon Bergen",
+   "status": "none_found",
+   "reason_code": "official_link_not_fetched_robots",
+   "reason": "linked by the official profile https://linguistics.ucsd.edu/people/faculty/profiles/leon-bergen.html; not fetched: robots.txt of lei.ucsd.edu gives no usable permission (no usable robots.txt (TLS certificate verification failed)), checked 2026-11-30",
+   "audited_at": "2026-11-30T06:22:53+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles",
+     "at": "2026-11-30T06:22:36+00:00",
+     "result": "ok",
+     "sha256": "ca1ec6479288b78929293a239520671fb8fb1bad360bb512b97f9a622f9569f0"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.ucsd.edu/people/faculty-profiles/leon-bergen",
+     "at": "2026-11-30T06:22:53+00:00",
+     "result": "ok",
+     "sha256": "cbf3990e5bf5ae06fab725998cdc9a86502d0578a0e76a864314a8890b5f3e8a"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://linguistics.ucsd.edu/people/faculty/profiles/leon-bergen.html",
+     "at": "2026-11-30T06:22:53+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://cse.ucsd.edu/people/faculty-profiles/leon-bergen",
+     "field": true
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-11-30T06:22:53+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-11-30T06:22:53+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-11-30T06:22:53+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://linguistics.ucsd.edu/people/faculty/profiles/leon-bergen.html",
+     "at": "2026-11-30T01:59:04",
+     "result": "ok",
+     "sha256": "3bcb9225725a4d3e4ffb7d93253bd161b37bb47287054545506e67d20992f327"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://lei.ucsd.edu/",
+     "at": "2026-11-30T01:59:04",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://linguistics.ucsd.edu/people/faculty/profiles/leon-bergen.html"
+    }
+   ],
+   "places_checked": [
+    "department_listing:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-11-30T06:22:53+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "linked_not_fetched",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "https://lei.ucsd.edu/",
+   "kind": "pi_homepage",
+   "found_via": "school_profile_link",
+   "listed_on": "https://linguistics.ucsd.edu/people/faculty/profiles/leon-bergen.html",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://lei.ucsd.edu/",
+     "at": "2026-11-30T01:59:04",
+     "result": "listed",
+     "anchor": "Website",
+     "on": "https://linguistics.ucsd.edu/people/faculty/profiles/leon-bergen.html"
+    }
+   ],
+   "robots": {
+    "host": "lei.ucsd.edu",
+    "robots_url": "https://lei.ucsd.edu/robots.txt",
+    "status": -1,
+    "allowed": false,
+    "verdict": "no_usable_permission",
+    "rule": "no usable robots.txt (TLS certificate verification failed)",
+    "checked_at": "2026-11-30T02:02:55",
+    "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='lei.ucsd.edu', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\"))",
+    "source_database": "/n/fs/resemble/homogenizing-science/scratch/ucsd-stage34-1129/overlay/school-data/ucsd/raw/school-captures.sqlite"
+   },
+   "evidence_gaps": []
+  },
+  {
    "pi": "Loris D'Antoni",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
@@ -12780,8 +16126,8 @@
   {
    "pi": "Alysson R. Muotri",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "official_link_not_fetched_robots",
+   "reason": "linked by the official profile https://profiles.ucsd.edu/alysson.muotri; not fetched: robots.txt of muotri.ucsd.edu gives no usable permission (no usable robots.txt (HTTP 302; redirect not followed)), checked 2026-11-30",
    "audited_at": "2026-11-30T01:19:16+00:00",
    "checks": [
     {
@@ -12790,21 +16136,6 @@
      "at": "2026-11-30T01:18:52+00:00",
      "result": "ok",
      "sha256": "0bd9e05f27a0a43edaf885de531e533011b43733d9aaf4e8d9cc72ada60e2301"
-    },
-    {
-     "source": "school_profile",
-     "url": "https://profiles.ucsd.edu/alysson.muotri",
-     "at": "2026-11-30T01:18:53+00:00",
-     "result": "ok",
-     "sha256": "0bd9e05f27a0a43edaf885de531e533011b43733d9aaf4e8d9cc72ada60e2301"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://muotri.ucsd.edu",
-     "at": "2026-11-30T01:18:54+00:00",
-     "result": "listed",
-     "anchor": "Muotri Lab",
-     "on": "https://profiles.ucsd.edu/alysson.muotri"
     },
     {
      "source": "school_profile_link",
@@ -12866,6 +16197,21 @@
      "url": "https://alumni.ucsd.edu/",
      "at": "2026-11-30T01:19:16+00:00",
      "result": "6 of 9 alumni sub-pages fetched"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://profiles.ucsd.edu/alysson.muotri",
+     "at": "2026-11-30T01:18:52+00:00",
+     "result": "ok",
+     "sha256": "0bd9e05f27a0a43edaf885de531e533011b43733d9aaf4e8d9cc72ada60e2301"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://muotri.ucsd.edu",
+     "at": "2026-11-30T01:18:52+00:00",
+     "result": "listed",
+     "anchor": "Muotri Lab",
+     "on": "https://profiles.ucsd.edu/alysson.muotri"
     }
    ],
    "places_checked": [
@@ -12875,6 +16221,7 @@
     "candidate_site:robots_disallowed",
     "dblp_person_url:person_not_in_dump_extract",
     "department_listing:ok",
+    "openalex_author:no_homepage_field_in_schema",
     "pi_evidence_url:listed",
     "school_profile:ok",
     "school_profile_link:listed"
@@ -12882,10 +16229,35 @@
    "checked_at": "2026-11-30T01:19:16+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "linked_not_fetched",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
+   "url": "https://muotri.ucsd.edu",
+   "kind": "pi_homepage",
+   "found_via": "school_profile_link",
+   "listed_on": "https://profiles.ucsd.edu/alysson.muotri",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://muotri.ucsd.edu",
+     "at": "2026-11-30T01:18:52+00:00",
+     "result": "listed",
+     "anchor": "Muotri Lab",
+     "on": "https://profiles.ucsd.edu/alysson.muotri"
+    }
+   ],
+   "robots": {
+    "host": "muotri.ucsd.edu",
+    "robots_url": "https://muotri.ucsd.edu/robots.txt",
+    "status": 302,
+    "allowed": false,
+    "verdict": "no_usable_permission",
+    "rule": "no usable robots.txt (HTTP 302; redirect not followed)",
+    "source_database": "/n/fs/resemble/homogenizing-science/scratch/ucsd-stage34-1129/overlay/school-data/ucsd/raw/labpage-audit-captures.sqlite",
+    "checked_at": "2026-11-30T01:18:54+00:00",
+    "sha256": "f505571a42bbe412cc39b5792410e0900f849b1d7cf0c13de50f5bd35ac76740"
+   },
    "evidence_gaps": []
   },
   {
@@ -17158,8 +20530,8 @@
   {
    "pi": "Young-Han Kim",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://datascience.ucsd.edu/faculty/: ok; department_listing https://catalog.ucsd.edu/faculty/DSC.html: ok; school_profile http://web.eng.ucsd.edu/~yhk/: ok; school_profile_link http://young-han.kim: listed; 2 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-30T01:19:49+00:00",
    "checks": [
     {
@@ -17215,6 +20587,18 @@
      "at": "2026-11-30T01:19:49+00:00",
      "result": "robots_disallowed",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://web.eng.ucsd.edu/~yhk/",
+     "at": "2026-11-30T01:19:45+00:00",
+     "sha256": "88f7c0a7e4ce6afb35cecf25e7afdcc660df3eb2e32e9562232ebcd045c3d7e9",
+     "name_quote": "Young-Han Kim",
+     "tie_quote": "University of California, San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
    ],
    "places_checked": [
@@ -17227,11 +20611,38 @@
    "checked_at": "2026-11-30T01:19:49+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://web.eng.ucsd.edu/~yhk/",
+   "kind": "pi_homepage",
+   "sha256": "88f7c0a7e4ce6afb35cecf25e7afdcc660df3eb2e32e9562232ebcd045c3d7e9",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://web.eng.ucsd.edu/~yhk/",
+     "at": "2026-11-30T01:19:45+00:00",
+     "sha256": "88f7c0a7e4ce6afb35cecf25e7afdcc660df3eb2e32e9562232ebcd045c3d7e9",
+     "name_quote": "Young-Han Kim",
+     "tie_quote": "University of California, San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://web.eng.ucsd.edu/~yhk/",
+    "rejected_url": null
+   },
+   "verification_quote": "young han kim home young han kim home home about biography arts ice cream research overvie"
   },
   {
    "pi": "Yu-Hwa Lo",
@@ -20579,8 +23990,8 @@
   {
    "pi": "Melvin Leok",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://math.ucsd.edu/people/faculty: ok; department_listing https://catalog.ucsd.edu/faculty/DSC.html: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-30T01:20:53+00:00",
    "checks": [
     {
@@ -20614,6 +24025,18 @@
      "url": "https://openalex.org/A5047012686",
      "at": "2026-11-30T01:20:53+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mleok.science",
+     "at": "2026-11-29T20:41:56",
+     "sha256": "30fa82f1909c2c2aaa45255c443331a7a14c876d0f47d4df86c3b853a08d9a87",
+     "name_quote": "Melvin Leok",
+     "tie_quote": "University of California, San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
    ],
    "places_checked": [
@@ -20622,11 +24045,38 @@
    "checked_at": "2026-11-30T01:20:53+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://mleok.science",
+   "kind": "pi_homepage",
+   "sha256": "30fa82f1909c2c2aaa45255c443331a7a14c876d0f47d4df86c3b853a08d9a87",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mleok.science",
+     "at": "2026-11-29T20:41:56",
+     "sha256": "30fa82f1909c2c2aaa45255c443331a7a14c876d0f47d4df86c3b853a08d9a87",
+     "name_quote": "Melvin Leok",
+     "tie_quote": "University of California, San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://mleok.science",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Boris Kramer",
@@ -21477,8 +24927,8 @@
   {
    "pi": "Adena Schachner",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.ucsd.edu/faculty/PSYC.html: ok.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-30T01:20:30+00:00",
    "checks": [
     {
@@ -21505,6 +24955,18 @@
      "url": "https://openalex.org/A5083632475",
      "at": "2026-11-30T01:20:30+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://madlab.ucsd.edu/our-team",
+     "at": "2026-11-29T20:34:50",
+     "sha256": "67363169ac94937f3b3f8b55dc73d48dfb8be1ed679d1134c0c5730dad9100ba",
+     "name_quote": "Adena Schachner",
+     "tie_quote": "University of California, San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
     }
    ],
    "places_checked": [
@@ -21513,11 +24975,38 @@
    "checked_at": "2026-11-30T01:20:30+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://madlab.ucsd.edu/our-team",
+   "kind": "lab_site",
+   "sha256": "67363169ac94937f3b3f8b55dc73d48dfb8be1ed679d1134c0c5730dad9100ba",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://madlab.ucsd.edu/our-team",
+     "at": "2026-11-29T20:34:50",
+     "sha256": "67363169ac94937f3b3f8b55dc73d48dfb8be1ed679d1134c0c5730dad9100ba",
+     "name_quote": "Adena Schachner",
+     "tie_quote": "University of California, San Diego",
+     "reviewer": "codex-ucsd-stage34-20261129",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Original captured actor-owned University homepage replayed after independent counterevidence. The dated capture proves this historical page; it does not establish current availability or continuous appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://madlab.ucsd.edu/our-team",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Lutz Warnke",
