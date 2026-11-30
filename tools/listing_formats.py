@@ -3828,8 +3828,18 @@ def _nyu_cs_dynamic(h, affiliated):
         if homepage and re.search(r'\s', homepage):
             homepage = None
         if name and titles:
-            out.append(dict(name_listed=name, titles=titles, homepage=homepage,
-                            division='Associated/Affiliated Faculty' if affiliated else None))
+            entry = dict(name_listed=name, titles=titles, homepage=homepage,
+                         division='Associated/Affiliated Faculty' if affiliated else None)
+            # Retain only the literal appointment note, not the neighbouring
+            # degree, contact details, or research interests in p.info.
+            for info in li.select('p.info'):
+                text = ' '.join(info.get_text(' ', strip=True).split())
+                note = re.search(r'\bNote:\s*((?:Starting|Joining|Arriving)\s+(?:(?:January|February|March|April|May|June|July|August|September|October|November|December|Spring|Summer|Fall|Autumn|Winter)\s+)?20\d{2})\b', text, re.I)
+                if note:
+                    entry['appointment_note'] = note.group(1)
+                    entry['quote_parts'] = [name, *titles, note.group(0)]
+                    break
+            out.append(entry)
     return out
 
 

@@ -64,8 +64,12 @@ def rank_of(titles, extra=None):
     return 'other'
 
 
-def listing_rank(titles, dept_titles, kind=None, extra=None):
+def listing_rank(titles, dept_titles, kind=None, extra=None, appointment_note=None, observed_year=None):
     """Classify titles, retaining explicit courtesy, adjunct or emeritus slot context."""
+    if appointment_note and observed_year is not None:
+        year = re.search(r'\b(20\d{2})\b', appointment_note)
+        if year and int(year.group(1)) > observed_year:
+            return 'other'
     rank = rank_of(dept_titles, extra) if dept_titles else 'other'
     if rank == 'other':
         rank = rank_of(titles, extra)
@@ -186,7 +190,8 @@ def live_listing_rows(key, cfg, rw, tm, title_filters, kind_of):
                     links = {f: u for f, u in links.items() if urllib.parse.urlsplit(u).scheme in ('http', 'https')}
                     group_rows.append(dict(name=given_first(entry['name_listed']), name_listed=entry['name_listed'], dept=dept,
                                            slot=slot, kind=kind_of[slot], year=year, half=half, observed=observed.strftime('%Y%m%d%H%M%S'),
-                                           titles=titles, dept_title=dt, rank=listing_rank(titles, dt, kind_of[slot], rw), division=entry.get('division'),
+                                           titles=titles, dept_title=dt, rank=listing_rank(titles, dt, kind_of[slot], rw, entry.get('appointment_note'), year), division=entry.get('division'),
+                                           **({'appointment_note': entry['appointment_note']} if entry.get('appointment_note') else {}),
                                            homepage=links.pop('homepage', None), **links, capture_url=url, sha256=sha, quote=quote,
                                            source_kind='live', fetched_at=fetched))
             if len(buckets) != 1:
@@ -665,7 +670,8 @@ def main(key):
                     n['entries_without_quote'] += 1; continue
                 dt = [t for t in e['titles'] if tm.get(dept, re.compile('.')).search(t)]
                 (side_rows if slot in coverage_only else rows).append(dict(name=given_first(e['name_listed']), name_listed=e['name_listed'], dept=dept, slot=slot, kind=kind_of.get(slot), year=int(obs[:4]),
-                                 half=half, observed=obs, titles=e['titles'], dept_title=dt, rank=listing_rank(e['titles'], dt, kind_of.get(slot), rw), division=e.get('division'),
+                                 half=half, observed=obs, titles=e['titles'], dept_title=dt, rank=listing_rank(e['titles'], dt, kind_of.get(slot), rw, e.get('appointment_note'), int(obs[:4])), division=e.get('division'),
+                                 **({'appointment_note': e['appointment_note']} if e.get('appointment_note') else {}),
                                  **page_links(cap, e), capture_url=cap, sha256=sha, quote=q))
                 n['coverage_only_rows' if slot in coverage_only else 'rows'] += 1
         if parsed_entries == 0:
