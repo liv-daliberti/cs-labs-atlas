@@ -24,8 +24,9 @@
   "WAGNER"
  ],
  "counts": {
-  "accepted": 48,
+  "accepted": 47,
   "excluded_unresolved": 339,
+  "excluded_scope": 1,
   "research_or_other_rank": 3,
   "census_alias": 1
  },
@@ -1718,8 +1719,8 @@
    "name": "Angela Xiao Wu",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "accepted",
-   "reason": "faculty (MCC listing, professor rank) with 9 DBLP records 2016-2026 naming the school",
+   "decision": "excluded_scope",
+   "reason": "R-HIER-05: sourced body of work studies media/platform politics and governance; computing-as-object social-science exclusion. Faculty identity and appointment evidence retained.",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/130/4052"
@@ -1901,7 +1902,23 @@
     "PHYS",
     "PSYCH",
     "WAGNER"
-   ]
+   ],
+   "scope_review": {
+    "decision": "excluded_scope",
+    "rule": "R-HIER-05",
+    "evidence": [
+     {
+      "url": "https://steinhardt.nyu.edu/people/angela-xiao-wu",
+      "sha256": "0c252af9e830fd8f6c301aa2696dce2d07acd455fca6b7da05c9b77bd806c65a",
+      "quote": "Her research intervenes in fields such as critical data studies, platform studies, audience analysis, the political economy of media and media governance, and post/socialism studies.",
+      "observedAt": "2026-11-30T00:19:19"
+     }
+    ],
+    "reviewed_by": "codex-ucsd-stage34-20261129",
+    "reviewed_on": "2026-11-30"
+   },
+   "reviewed_by": "codex-ucsd-stage34-20261129",
+   "reviewed_on": "2026-11-30"
   },
   {
    "name": "Ankit Bhardwaj",
@@ -14341,7 +14358,7 @@
    "aliases": [],
    "source": "dblp_affiliation",
    "decision": "accepted",
-   "reason": "faculty (CUSP listing, professor rank) with 50 DBLP records 2016-2026 naming the school",
+   "reason": "University practice/research appointment, independently source-proven scientific Urban Complexity Lab directorship; ordinary ladder rank is not inferred.",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/133/8494"
@@ -14426,6 +14443,12 @@
       }
      ],
      "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "pi_basis_review": {
+     "kind": "own_group",
+     "url": "https://engineering.nyu.edu/news/nyu-tandon-professors-team-explore-complex-urban-systems",
+     "sha256": "809f5e9ab5595bc0e99839fda4f0ac4f960553b49c623beb8ca342858e4582c9",
+     "quote": "Stanislav Sobolevsky , industry professor and director of the Urban Complexity Lab at CUSP"
     }
    },
    "faculty_evidence": [
@@ -14434,30 +14457,43 @@
      "url": "https://web.archive.org/web/20160120100334id_/http://cusp.nyu.edu:80/people/",
      "sha256": "8ae9ae60223f7a8996bcaa3ce447cc7f1546fff3390d5d91a417fddd466baf70",
      "observed": "20160120100334",
-     "quote": "Stanislav Sobolevsky Associate Professor of Practice CUSP Faculty Read Bio Santonu Goswami Research Scientist CUSP Researcher",
-     "ladder": true
+     "quote": "Stanislav Sobolevsky Associate Professor of Practice",
+     "ladder": false,
+     "appointment_rank": "teaching"
     },
     {
      "unit": "CUSP",
      "url": "https://web.archive.org/web/20170121225203id_/http://cusp.nyu.edu:80/people/",
      "sha256": "2fa176ebdbef9fef11179d9f3fe46ccc7f6de4a5b0dbf477124d1650e7f24904",
      "observed": "20170121225203",
-     "quote": "Stanislav Sobolevsky Associate Professor of Practice CUSP Faculty Read Bio Federica Bianco Research Scientist CUSP Researcher",
-     "ladder": true
+     "quote": "Stanislav Sobolevsky Associate Professor of Practice",
+     "ladder": false,
+     "appointment_rank": "teaching"
     },
     {
      "unit": "CUSP",
      "url": "https://web.archive.org/web/20180108223750id_/http://cusp.nyu.edu:80/people/",
      "sha256": "dc507d30bbfbf5bd93a0458a48420ca2b81b8461ba398404dcad1fcfeac6467b",
      "observed": "20180108223750",
-     "quote": "Stanislav Sobolevsky Associate Professor of Practice CUSP Faculty Read Bio Federica Bianco Research Assistant Professor",
-     "ladder": true
+     "quote": "Stanislav Sobolevsky Associate Professor of Practice",
+     "ladder": false,
+     "appointment_rank": "teaching"
+    },
+    {
+     "unit": "CUSP",
+     "ladder": false,
+     "appointment_rank": "research",
+     "url": "https://engineering.nyu.edu/faculty/stanislav-sobolevsky",
+     "sha256": "57d654c14f335c24089f0215855cdc3f89f77da6524621ddeafd064b5044ae7c",
+     "quote": "Stanislav Sobolevsky Research Professor Center for Urban Science + Progress",
+     "observed": "2026-11-30T00:22:28"
     }
    ],
    "years_listed": [
     2016,
     2017,
-    2018
+    2018,
+    2026
    ],
    "units_searched": [
     "BIO",
@@ -14472,7 +14508,9 @@
     "PHYS",
     "PSYCH",
     "WAGNER"
-   ]
+   ],
+   "reviewed_by": "codex-ucsd-stage34-20261129",
+   "reviewed_on": "2026-11-30"
   },
   {
    "name": "Steven Flanagan",
