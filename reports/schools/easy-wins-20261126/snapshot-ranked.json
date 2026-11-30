@@ -3258,48 +3258,38 @@
     {
       "school": "cambridge",
       "label": "Cambridge",
-      "pis": 168,
+      "pis": 182,
       "pis_with_students": 160,
-      "pis_with_papers": 167,
-      "student_percent": 95.23809523809524,
-      "paper_percent": 99.4047619047619,
+      "pis_with_papers": 181,
+      "student_percent": 87.91208791208791,
+      "paper_percent": 99.45054945054945,
       "student_rows": 1152,
       "pis_student_count_agrees": true,
       "stored_pis_with_students": 160,
       "report_pis_with_members": 160,
-      "built_at": "2026-11-26T14:18:44.607681Z",
-      "stage3_done": 168,
+      "built_at": "2026-11-29T23:17:38.734718Z",
+      "stage3_done": 182,
       "stage3_total": 182,
-      "stage3_open_pi_names": [
-        "Angelica I. Aviles-Rivero",
-        "Cuong Do",
-        "Kirstie J. Whitaker",
-        "Michael I. Barrett",
-        "Milica Gašić",
-        "Nicholas H. Brown",
-        "Olaf Hauk",
-        "Petar Velickovic",
-        "Po-Ling Loh",
-        "Sara Hennessy",
-        "Stefan Scholtes",
-        "Stylianos Kavadias",
-        "Tom L. Blundell",
-        "Vassilios S. Vassiliadis"
-      ],
+      "stage3_open_pi_names": [],
       "copies": {
         "school": "cambridge",
-        "lab_papers": 4632,
-        "local": 3580,
-        "queued": 453,
-        "access_cause:None": 557,
-        "needs_access_review": 557,
-        "identity_unconfirmed": 42,
-        "local_share": 0.773,
-        "counted_at": "2026-11-29T15:32:47Z"
+        "lab_papers": 4810,
+        "local": 3732,
+        "queued": 493,
+        "access_cause:None": 551,
+        "needs_access_review": 551,
+        "identity_unconfirmed": 34,
+        "local_share": 0.776,
+        "counted_at": "2026-11-30T00:05:09Z",
+        "unavailable:found_awaiting_download": 109,
+        "unavailable:identity_unconfirmed": 25,
+        "unavailable:incomplete_check": 768,
+        "unavailable:pending_retry": 124,
+        "ledger_built_at": "2026-11-23T02:30:47.358684+00:00"
       },
       "published": true,
-      "unique_papers": 4632,
-      "pi_paper_rows": 4921,
+      "unique_papers": 4810,
+      "pi_paper_rows": 5100,
       "formal_release_included": false,
       "gates": {
         "0": {
@@ -3362,85 +3352,21 @@
         },
         "3": {
           "stage": 3,
-          "gate": "fail",
-          "open": 31,
-          "items": [
-            "Petar Velickovic: no accepted home department",
-            "Tom L. Blundell: no accepted home department",
-            "Angelica I. Aviles-Rivero: no accepted home department",
-            "Milica Gašić: no accepted home department",
-            "Olaf Hauk: no accepted home department",
-            "Po-Ling Loh: no accepted home department",
-            "Cuong Do: no accepted home department",
-            "Kirstie J. Whitaker: no accepted home department",
-            "Michael I. Barrett: no accepted home department",
-            "Stefan Scholtes: no accepted home department",
-            "Sara Hennessy: no accepted home department",
-            "Stylianos Kavadias: no accepted home department",
-            "Nicholas H. Brown: no accepted home department",
-            "Vassilios S. Vassiliadis: no accepted home department",
-            "stale build: pis.json is older than reviewed/cs-related-review.json (run census-refresh, homes and build again with --force)",
-            "stale build: pis.json is older than reviewed/census-additions.json (run census-refresh, homes and build again with --force)",
-            "website register PI keys differ from pis.json (refresh lab_websites.py build)",
-            "Petar Velickovic: website audit record missing",
-            "Tom L. Blundell: website audit record missing",
-            "Angelica I. Aviles-Rivero: website audit record missing",
-            "Milica Gašić: website audit record missing",
-            "Olaf Hauk: website audit record missing",
-            "Po-Ling Loh: website audit record missing",
-            "Cuong Do: website audit record missing",
-            "Kirstie J. Whitaker: website audit record missing",
-            "Michael I. Barrett: website audit record missing",
-            "Stefan Scholtes: website audit record missing",
-            "Sara Hennessy: website audit record missing",
-            "Stylianos Kavadias: website audit record missing",
-            "Nicholas H. Brown: website audit record missing",
-            "Vassilios S. Vassiliadis: website audit record missing"
-          ],
+          "gate": "pass",
+          "open": 0,
+          "items": [],
           "waiver": null,
           "waived_items": [],
-          "unwaived_items": [
-            "Petar Velickovic: no accepted home department",
-            "Tom L. Blundell: no accepted home department",
-            "Angelica I. Aviles-Rivero: no accepted home department",
-            "Milica Gašić: no accepted home department",
-            "Olaf Hauk: no accepted home department",
-            "Po-Ling Loh: no accepted home department",
-            "Cuong Do: no accepted home department",
-            "Kirstie J. Whitaker: no accepted home department",
-            "Michael I. Barrett: no accepted home department",
-            "Stefan Scholtes: no accepted home department",
-            "Sara Hennessy: no accepted home department",
-            "Stylianos Kavadias: no accepted home department",
-            "Nicholas H. Brown: no accepted home department",
-            "Vassilios S. Vassiliadis: no accepted home department",
-            "stale build: pis.json is older than reviewed/cs-related-review.json (run census-refresh, homes and build again with --force)",
-            "stale build: pis.json is older than reviewed/census-additions.json (run census-refresh, homes and build again with --force)",
-            "website register PI keys differ from pis.json (refresh lab_websites.py build)",
-            "Petar Velickovic: website audit record missing",
-            "Tom L. Blundell: website audit record missing",
-            "Angelica I. Aviles-Rivero: website audit record missing",
-            "Milica Gašić: website audit record missing",
-            "Olaf Hauk: website audit record missing",
-            "Po-Ling Loh: website audit record missing",
-            "Cuong Do: website audit record missing",
-            "Kirstie J. Whitaker: website audit record missing",
-            "Michael I. Barrett: website audit record missing",
-            "Stefan Scholtes: website audit record missing",
-            "Sara Hennessy: website audit record missing",
-            "Stylianos Kavadias: website audit record missing",
-            "Nicholas H. Brown: website audit record missing",
-            "Vassilios S. Vassiliadis: website audit record missing"
-          ],
+          "unwaived_items": [],
           "pis": 182,
-          "homes": 168,
-          "audit_homes_rows": 168,
+          "homes": 182,
+          "audit_homes_rows": 182,
           "audit_homes_sample": 50,
-          "audit_homes_failed": 0,
+          "audit_homes_failed": 2,
           "audit_homes_seed": "d204c6702b12",
-          "audit_websites_rows": 168,
+          "audit_websites_rows": 182,
           "audit_websites_sample": 50,
-          "audit_websites_failed": 1,
+          "audit_websites_failed": 0,
           "audit_websites_seed": "d817d4856688"
         },
         "4": {
@@ -3451,54 +3377,24 @@
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [],
-          "contiguous_listings": 147,
-          "period": 35
+          "contiguous_listings": 136,
+          "period": 46
         },
         "5": {
           "stage": 5,
-          "gate": "fail",
-          "open": 14,
-          "items": [
-            "Petar Velickovic: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Tom L. Blundell: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Angelica I. Aviles-Rivero: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Milica Gašić: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Olaf Hauk: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Po-Ling Loh: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Cuong Do: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Kirstie J. Whitaker: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Michael I. Barrett: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Stefan Scholtes: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Sara Hennessy: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Stylianos Kavadias: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Nicholas H. Brown: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Vassilios S. Vassiliadis: no DBLP id, ORCID or reviewed OpenAlex id"
-          ],
+          "gate": "pass",
+          "open": 0,
+          "items": [],
           "waiver": null,
           "waived_items": [],
-          "unwaived_items": [
-            "Petar Velickovic: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Tom L. Blundell: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Angelica I. Aviles-Rivero: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Milica Gašić: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Olaf Hauk: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Po-Ling Loh: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Cuong Do: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Kirstie J. Whitaker: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Michael I. Barrett: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Stefan Scholtes: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Sara Hennessy: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Stylianos Kavadias: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Nicholas H. Brown: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Vassilios S. Vassiliadis: no DBLP id, ORCID or reviewed OpenAlex id"
-          ],
-          "dblp+orcid": 67,
-          "dblp": 100,
+          "unwaived_items": [],
+          "dblp+orcid": 80,
+          "dblp": 101,
           "dblp+openalex": 1,
           "anchors_yield_checked": true,
-          "pi_cov_lab_papers_gap": 9,
-          "pi_cov_students_gap": 33,
-          "pi_cov_links_gap": 162,
+          "pi_cov_lab_papers_gap": 10,
+          "pi_cov_students_gap": 47,
+          "pi_cov_links_gap": 176,
           "audit_identity_rows": 1,
           "audit_identity_sample": 1,
           "audit_identity_failed": 0,
@@ -3507,35 +3403,37 @@
         "6": {
           "stage": 6,
           "gate": "fail",
-          "open": 6,
+          "open": 7,
           "items": [
             "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "students: 3 unexplained of 168",
+            "students: 10 unexplained of 182",
             "one_person: 1 unexplained of 1",
+            "recall Z: 22 of 182 PIs (12.1%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: bound: the build changed since the draw (students.json, pis.json differ); a rebuild or rule change invalidates the sample: run student_recall.py draw cambridge --force and re-check a NEW sample",
-            "PI coverage links: 162 of 168 PIs (96%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: students_without_paper_links 145, no_students 11, thin_links 6. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: cambridge: 168 PIs; gap lab_papers 9, students 33, links 162 (reason lab_papers 1, students 0, links 0). Ledger: pi_coverage.py report cambridge",
+            "PI coverage links: 176 of 182 PIs (97%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: students_without_paper_links 145, no_students 25, thin_links 6. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: cambridge: 182 PIs; gap lab_papers 10, students 47, links 176 (reason lab_papers 1, students 0, links 0). Ledger: pi_coverage.py report cambridge",
             "students audit missing: 1152 rows (stage_audit.py draw cambridge students, review the page with a fresh independent reviewer, record)"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
             "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "students: 3 unexplained of 168",
+            "students: 10 unexplained of 182",
             "one_person: 1 unexplained of 1",
+            "recall Z: 22 of 182 PIs (12.1%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: bound: the build changed since the draw (students.json, pis.json differ); a rebuild or rule change invalidates the sample: run student_recall.py draw cambridge --force and re-check a NEW sample",
-            "PI coverage links: 162 of 168 PIs (96%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: students_without_paper_links 145, no_students 11, thin_links 6. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: cambridge: 168 PIs; gap lab_papers 9, students 33, links 162 (reason lab_papers 1, students 0, links 0). Ledger: pi_coverage.py report cambridge",
+            "PI coverage links: 176 of 182 PIs (97%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: students_without_paper_links 145, no_students 25, thin_links 6. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: cambridge: 182 PIs; gap lab_papers 10, students 47, links 176 (reason lab_papers 1, students 0, links 0). Ledger: pi_coverage.py report cambridge",
             "students audit missing: 1152 rows (stage_audit.py draw cambridge students, review the page with a fresh independent reviewer, record)"
           ],
           "students": 160,
           "one_person": 0,
           "recall_pis_with_current_phd": 104,
-          "recall_zero_recorded_unreasoned": 8,
+          "recall_zero_recorded_unreasoned": 22,
           "recall_r1": null,
           "recall_u": null,
           "recall_r2": null,
-          "pi_cov_lab_papers_gap": 9,
-          "pi_cov_students_gap": 33,
-          "pi_cov_links_gap": 162,
+          "pi_cov_lab_papers_gap": 10,
+          "pi_cov_students_gap": 47,
+          "pi_cov_links_gap": 176,
           "audit_students_rows": 1152
         },
         "7": {
@@ -3544,15 +3442,15 @@
           "open": 2,
           "items": [
             "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "links: 797 unexplained of 1152"
+            "links: 802 unexplained of 1152"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
             "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "links: 797 unexplained of 1152"
+            "links: 802 unexplained of 1152"
           ],
-          "papers": 167,
+          "papers": 181,
           "links": 26
         },
         "8": {
@@ -3563,25 +3461,23 @@
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [],
-          "lab_papers": 4632,
-          "local": 3580,
-          "local_share": 0.773,
+          "lab_papers": 4810,
+          "local": 3732,
+          "local_share": 0.776,
           "copy_target": 0.85,
           "copy_target_met": false
         },
         "9": {
           "stage": 9,
           "gate": "fail",
-          "open": 2,
+          "open": 1,
           "items": [
-            "accuracy: accuracy/summary-cambridge.json missing (accuracy/sample.py --school cambridge, then the verdicts and summarize.py)",
-            "stale: stage-8-gate.json is older than copies.json; the recorded gate no longer describes the data (`atlas stage-gate cambridge 8 --record` re-evaluates and records it)"
+            "accuracy: accuracy/summary-cambridge.json missing (accuracy/sample.py --school cambridge, then the verdicts and summarize.py)"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
-            "accuracy: accuracy/summary-cambridge.json missing (accuracy/sample.py --school cambridge, then the verdicts and summarize.py)",
-            "stale: stage-8-gate.json is older than copies.json; the recorded gate no longer describes the data (`atlas stage-gate cambridge 8 --record` re-evaluates and records it)"
+            "accuracy: accuracy/summary-cambridge.json missing (accuracy/sample.py --school cambridge, then the verdicts and summarize.py)"
           ]
         }
       },
@@ -3589,43 +3485,47 @@
         "pis.json": "/n/fs/resemble/homogenizing-science/schools/cambridge/derived/pis.json",
         "students.json": "/n/fs/resemble/homogenizing-science/schools/cambridge/derived/students.json",
         "report.json": "/n/fs/resemble/homogenizing-science/schools/cambridge/derived/report.json",
+        "copies.json": "/n/fs/resemble/homogenizing-science/schools/cambridge/derived/copies.json",
+        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/cambridge/derived/lab_papers.jsonl.gz",
         "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/cambridge/derived/home-departments.json",
         "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/cambridge/reviewed/lab-websites.json",
-        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/cambridge/derived/lab_papers.jsonl.gz",
         "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/cambridge/derived/census-faculty.json",
         "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/cambridge/reviewed/gap-year-evidence.json",
         "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
-        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/cambridge/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/report-refresh-1129/shard-3/copy-counts/cambridge/copies.json"
+        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/cambridge/reviewed/census-overrides-school.json"
       },
       "source_signatures": {
         "pis.json": [
-          1795702723537665000,
-          729462
+          1795997391012148000,
+          878996
         ],
         "students.json": [
-          1795702723671760000,
-          1716705
+          1795997391123094000,
+          1717053
         ],
         "report.json": [
-          1795702726680795000,
-          142809
+          1795997391509840000,
+          166665
         ],
-        "home-departments-school.json": [
-          1795500674043656000,
-          100755
-        ],
-        "lab-websites.json": [
-          1795754788893172000,
-          1221009
+        "copies.json": [
+          1795997391587934000,
+          1535566
         ],
         "lab_papers.jsonl.gz": [
-          1795702724529915000,
-          967878
+          1795997391244446000,
+          1022052
+        ],
+        "home-departments-school.json": [
+          1795997390948965000,
+          147722
+        ],
+        "lab-websites.json": [
+          1795997336451169000,
+          2100914
         ],
         "census-faculty.json": [
-          1795926102564511000,
-          547231
+          1795997390697356000,
+          544101
         ],
         "gap-year-evidence.json": null,
         "shared_census_overrides": [
@@ -3633,29 +3533,39 @@
           1516780
         ],
         "school_census_overrides": [
-          1795114076107308000,
-          93981
-        ],
-        "copies.json": [
-          1795966367548169000,
-          906465
+          1795997336146821000,
+          261111
         ]
       },
       "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-11-29T15:32:50.681550+00:00",
-      "seconds": 66.95,
+      "measured_at_utc": "2026-11-30T00:10:32.413397+00:00",
+      "seconds": 3.48,
       "score_components": {
-        "students": 0.9523809523809524,
-        "papers": 0.994047619047619,
-        "homes_websites": 0.9230769230769231,
-        "gates": 0.5,
-        "copies": 0.7728842832469776
+        "students": 0.8791208791208791,
+        "papers": 0.9945054945054945,
+        "homes_websites": 1.0,
+        "gates": 0.7,
+        "copies": 0.7758835758835759
       },
-      "completion_score": 84.6427622463892,
+      "completion_score": 88.02257202257202,
       "unmeasured_components": [],
       "score_provisional": false,
-      "completion_score_max": 84.6427622463892,
-      "rank": 12
+      "completion_score_max": 88.02257202257202,
+      "rank": 12,
+      "source_sha256": {
+        "pis.json": "a6b97599a646201e28724320f56b0b3001d295e2d74fe3858d77e4faf12596a3",
+        "students.json": "e98fa68a8f5e0cb36309df21effda51b6a0d711186421a3786428c452ec9af0f",
+        "report.json": "ff1a901cc5841955de7f04564cc5d007d44a2ccc3bb61d3a7daa6514f4b5dd70",
+        "copies.json": "f21e1f628b422b237c035c8ccda0c6cd47f369e0ab5ba6c0b2403948b869a302",
+        "lab_papers.jsonl.gz": "13dbf633313de561633db2402d223628e77a8fa735669a51222f9b93ea93a8d0",
+        "home-departments-school.json": "8ba725b96213991f95624481c300870f4add873e3e669be3add9af81048096a8",
+        "lab-websites.json": "5ab9b162945d1eed346586b69166d93ccb407c882b1fe2d85d309e0b2380a779",
+        "census-faculty.json": "f794533fe315b303433cafd0e9021f8471ac90e300ba283def682c4afbe44ca9",
+        "gap-year-evidence.json": null,
+        "shared_census_overrides": "5fd29866f655391c7ccf9ae3bc337dcb52ca3131901ca1f034850a0e67988b4a",
+        "school_census_overrides": "db5a4be40d78ce87314cf9f574cd8f1dd4fd0acc36a3428e0c528124269b6c5c"
+      },
+      "refresh_scope": "Cambridge only; stages 0–5 completed. Later gates are read-only status observations; no new later-stage audit or release. Original ranks retained."
     },
     {
       "school": "purdue",
@@ -34035,6 +33945,13 @@
     "schools": [
       "purdue",
       "vt"
+    ]
+  },
+  "targeted_refresh_cambridge": {
+    "at": "2026-11-30T00:10:32.413397+00:00",
+    "retained_ranks": true,
+    "schools": [
+      "cambridge"
     ]
   }
 }

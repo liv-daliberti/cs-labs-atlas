@@ -15,7 +15,7 @@ Partial update 2026-11-29T18:19:54.930841-05:00. Newly measured: UMD. Other rows
 | 9 | U Washington | 89.3 | 229 | 96.1% | 100.0% | 100% (229/229) | 65% | ✅ | 0–5, 8 | 6 (3), 7 (1), 9 (7) |
 | 10 | Toronto | 88.4 | 219 | 96.3% | 98.6% | 100% (216/216) | 58% | ✅ | 0–5, 8 | 6 (3), 7 (1), 9 (6) |
 | 11 | UChicago | 87.3 | 139 | 88.5% | 96.4% | 100% (139/139) | 75% | ✅ | 0–5, 8 | 6 (1), 7 (1), 9 (8) |
-| 12 | Cambridge | 84.6 | 168 | 95.2% | 99.4% | 92% (168/182) | 77% | ✅ | 0–2, 4, 8 | 3 (31), 5 (14), 6 (6), 7 (2), 9 (2) |
+| 12 | Cambridge | 88.0 | 182 | 87.9% | 99.5% | 100% (182/182) | 78% | ✅ | 0–5, 8 | 6 (7), 7 (2), 9 (1) |
 | 13 | Purdue | 83.0 | 358 | 89.4% | 98.3% | 100% (358/358) | 45% | ✅ | 0–4, 8 | 5 (8), 6 (6), 7 (2), 9 (1) |
 | 14 | HKUST | 82.9 | 137 | 76.6% | 99.3% | 100% (137/137) | 60% | ✅ | 0–5, 8 | 6 (2), 7 (1), 9 (8) |
 | 15 | Georgia Tech | 81.7 | 456 | 88.8% | 97.6% | 91% (418/459) | 53% | ✅ | 0–2, 4–5, 8 | 3 (47), 6 (4), 7 (2), 9 (3) |
@@ -52,3 +52,5 @@ Student coverage counts explicit student-role memberships under R-STU-34. Lab ho
 Copy counts retain their individual measurement times; newly measured rows use a fresh native recount of the current unique-paper inventory. Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.
 
 An asterisk marks a provisional score with an unreadable component; no completion credit is inferred from an unavailable measurement.
+
+Targeted Cambridge refresh: 2026-11-30T00:10:32.413397+00:00. This row uses the completed native package, independent Stage 3 and Stage 5 audits and fresh strict copy counts. Later gates are current read-only status observations. Original rank positions and every other school are retained; this is not a new all-school ranking.
