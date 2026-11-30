@@ -114,7 +114,7 @@ def cmd_s2(a):
         if time.time() - t0 > a.budget:
             break
         chunk = by_doi.iloc[i:i + 500]
-        for attempt in range(6):
+        for attempt in range(12):   # the key is shared: a 429 run backs off up to 10 minutes a try (2026-11-30: 6 short tries were not enough)
             with SW.shared_origin_slot('api.semanticscholar.org', GAP):
                 try:
                     r = s.post('https://api.semanticscholar.org/graph/v1/paper/batch', params={'fields': 'title,abstract'},
@@ -123,7 +123,7 @@ def cmd_s2(a):
                     log(s2_error=type(e).__name__); r = None
             if r is not None and r.status_code == 200:
                 break
-            time.sleep(min(120, 10 * (attempt + 1)) if r is None or r.status_code in (429, 500, 502, 503, 504) else 5)
+            time.sleep(min(600, 30 * (attempt + 1)) if r is None or r.status_code in (429, 500, 502, 503, 504) else 5)
         else:
             raise SystemExit('S2 batch failed repeatedly')
         for row, res in zip(chunk.itertuples(index=False), r.json()):
