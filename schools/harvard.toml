@@ -276,7 +276,7 @@ probe = "https://seas.harvard.edu/faculty"
 
 [[hosts]]
 host = "dbmi.hms.harvard.edu"
-use = "live"
+use = "wayback-only"
 purpose = "HMS Department of Biomedical Informatics people (robots: Drupal defaults)"
 probe = "https://dbmi.hms.harvard.edu/people"
 
@@ -684,3 +684,43 @@ probe = "https://openreview.net/pdf?id=I5bxWT7Xfw"
 ledger_mode = "online"
 owner_quote = "Get everyone on the online path (everybody all the same)"
 reason = "Owner requested the same online copy-discovery path for every release school on 2026-11-14. Unanswered source checks remain incomplete_check; attribution, identity, schema, missing-ledger and stale-ledger checks remain mandatory."
+[[hosts]]
+host = "researchers.mgh.harvard.edu"
+use = "wayback-only"
+purpose = "MGH researcher profiles (Harvard Medical School faculty ranks); read only from Wayback captures for Stage 2 role evidence"
+probe = "https://researchers.mgh.harvard.edu/"
+[[hosts]]
+host = "avillach-lab.hms.harvard.edu"
+use = "wayback-only"
+purpose = "HMS DBMI lab people pages; read only from Wayback captures for Stage 2 role evidence"
+probe = "https://avillach-lab.hms.harvard.edu/"
+[[hosts]]
+host = "nac.spl.harvard.edu"
+use = "wayback-only"
+purpose = "Neuroimage Analysis Center (BWH/HMS) people pages; read only from Wayback captures for Stage 2 role evidence"
+probe = "https://nac.spl.harvard.edu/"
+[[hosts]]
+host = "pehlevan.seas.harvard.edu"
+use = "wayback-only"
+purpose = "SEAS lab people pages; read only from Wayback captures for Stage 2 role evidence"
+probe = "https://pehlevan.seas.harvard.edu/"
+[[hosts]]
+host = "people.math.harvard.edu"
+use = "wayback-only"
+purpose = "Mathematics personal faculty pages; read only from Wayback captures for Stage 2 role evidence"
+probe = "https://people.math.harvard.edu/"
+[[hosts]]
+host = "tech.seas.harvard.edu"
+use = "wayback-only"
+purpose = "SEAS staff/role pages; read only from Wayback captures for Stage 2 role evidence"
+probe = "https://tech.seas.harvard.edu/"
+[[hosts]]
+host = "vlsiarch.eecs.harvard.edu"
+use = "wayback-only"
+purpose = "SEAS VLSI architecture lab people pages; read only from Wayback captures for Stage 2 role evidence"
+probe = "https://vlsiarch.eecs.harvard.edu/"
+[[hosts]]
+host = "www.iq.harvard.edu"
+use = "wayback-only"
+purpose = "Institute for Quantitative Social Science people pages; read only from Wayback captures for Stage 2 role evidence"
+probe = "https://www.iq.harvard.edu/"
