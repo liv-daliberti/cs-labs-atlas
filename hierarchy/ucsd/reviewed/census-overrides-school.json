@@ -1748,8 +1748,20 @@
             "sha256": "1ac2b83cb56b247a223a6f9baca5f3c551ad34a25191fd203ab5deadec15dd11",
             "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/papers60-20261127/1ac2b83cb56b247a223a6f9baca5f3c551ad34a25191fd203ab5deadec15dd11.json",
             "source_kind": "publisher_deposited_Crossref_metadata",
-            "quote": "Structured-field summary: exact DOI10.1145/3363542.3363547, titleO-Net, proceedings-article, pages1–1.",
-            "quote_note": "Structured-field source summary, not contiguous literal prose."
+            "quote": "O-Net",
+            "quote_note": "Structured-field source summary, not contiguous literal prose.",
+            "structured_fields": {
+              "DOI": "10.1145/3363542.3363547",
+              "title": [
+                "O-Net"
+              ],
+              "type": "proceedings-article",
+              "page": "1-1",
+              "container-title": [
+                "Proceedings of the ACM SIGCOMM 2019 Workshop on Optical Systems Design"
+              ]
+            },
+            "structured_summary": "Structured-field summary: exact DOI10.1145/3363542.3363547, titleO-Net, proceedings-article, pages1–1."
           },
           {
             "source_kind": "unchanged_provider_record_bound_in_native9_inputs",
@@ -3137,6 +3149,73 @@
         "observed": "2026-06-01",
         "source": "OpenAlex sweep 2026-10-29 (hierarchy/ucsd/openalex-sweep.sqlite)"
       }
+    ],
+    "home_department": "Political Science",
+    "home_department_evidence": [
+      {
+        "url": "https://web.archive.org/web/20260219102610id_/https://catalog.ucsd.edu/faculty/POLI.html",
+        "sha256": "6772f57a89996fd664880139590eeaa2cd3a3825b56d35738ac5402d71062d67",
+        "quote": "Margaret E. Roberts, PhD"
+      },
+      {
+        "url": "https://web.archive.org/web/20240229105320id_/https://datascience.ucsd.edu/faculty/",
+        "sha256": "025cdeff04f965734b90360f67179a698038cadb3c58525da0ff6d1dbfb24609",
+        "quote": "Margaret “Molly” Roberts Professor Council Faculty Tenure-Track",
+        "observedAt": "20240229105320",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/025cdeff04f965734b90360f67179a698038cadb3c58525da0ff6d1dbfb24609.html"
+      },
+      {
+        "url": "https://web.archive.org/web/20201127203223id_/https://datascience.ucsd.edu/faculty/",
+        "sha256": "bd6563f04a635f45e50264189107b72822d2d7ac6fdf216c39b3546e26fac767",
+        "quote": "Margaret “Molly” Roberts Associate Professor",
+        "observedAt": "20201127203223",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/bd6563f04a635f45e50264189107b72822d2d7ac6fdf216c39b3546e26fac767.html"
+      },
+      {
+        "url": "https://web.archive.org/web/20220612003034id_/https://catalog.ucsd.edu/faculty/DSC.html",
+        "sha256": "d28751082632b432194d731730b36d7b52972b303395522717559299ef065c15",
+        "quote": "Molly Roberts, Associate Professor, Political Science and Halıcıoğlu Data Science Institute",
+        "observedAt": "20220612003034",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/d28751082632b432194d731730b36d7b52972b303395522717559299ef065c15.html"
+      }
+    ],
+    "also_home_departments": [
+      "Halicioglu Data Science Institute"
+    ],
+    "secondary_affiliation_evidence": [
+      {
+        "unit": "Halicioglu Data Science Institute",
+        "kind": "official_explicit_name_variant_faculty",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20240229105320id_/https://datascience.ucsd.edu/faculty/",
+            "sha256": "025cdeff04f965734b90360f67179a698038cadb3c58525da0ff6d1dbfb24609",
+            "quote": "Margaret “Molly” Roberts Professor Council Faculty Tenure-Track",
+            "observedAt": "20240229105320",
+            "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/025cdeff04f965734b90360f67179a698038cadb3c58525da0ff6d1dbfb24609.html"
+          },
+          {
+            "url": "https://web.archive.org/web/20201127203223id_/https://datascience.ucsd.edu/faculty/",
+            "sha256": "bd6563f04a635f45e50264189107b72822d2d7ac6fdf216c39b3546e26fac767",
+            "quote": "Margaret “Molly” Roberts Associate Professor",
+            "observedAt": "20201127203223",
+            "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/bd6563f04a635f45e50264189107b72822d2d7ac6fdf216c39b3546e26fac767.html"
+          },
+          {
+            "url": "https://web.archive.org/web/20220612003034id_/https://catalog.ucsd.edu/faculty/DSC.html",
+            "sha256": "d28751082632b432194d731730b36d7b52972b303395522717559299ef065c15",
+            "quote": "Molly Roberts, Associate Professor, Political Science and Halıcıoğlu Data Science Institute",
+            "observedAt": "20220612003034",
+            "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/d28751082632b432194d731730b36d7b52972b303395522717559299ef065c15.html"
+          }
+        ],
+        "why": "The original School HDSI faculty card explicitly binds Margaret and Molly in the displayed person name, and the same School catalogue names Molly’s Political Science/HDSI professor units. This is not a nickname-only or surname-only association. Retain the existing Political Science reporting home and the sourced HDSI affiliation; absent stated primary tenure, do not turn source order into a primary-tenure claim. These dated observations establish no start or continuous interval, and do not themselves establish an owned website."
+      }
+    ],
+    "why_home_department": "The original School HDSI faculty card explicitly binds Margaret and Molly in the displayed person name, and the same School catalogue names Molly’s Political Science/HDSI professor units. This is not a nickname-only or surname-only association. Retain the existing Political Science reporting home and the sourced HDSI affiliation; absent stated primary tenure, do not turn source order into a primary-tenure claim. These dated observations establish no start or continuous interval, and do not themselves establish an owned website.",
+    "primary_unresolved": [
+      "Political Science",
+      "Halicioglu Data Science Institute"
     ]
   },
   "Marta Serra-Garcia": {
@@ -5376,11 +5455,56 @@
         "sha256": "b3c3aa101be08e78f101ef8aae7bfbd0526edb785f7321d7ba5328ffcf8213b3",
         "quote": "Shamim Nemati Assistant Professor, Biomedical Informatics",
         "observedAt": "20200812040603"
+      },
+      {
+        "url": "https://profiles.ucsd.edu/shamim.nemati",
+        "sha256": "fbbed0d02a0b8c71642b0ecb4055768bd799bf2483c60d5e0316e0c9d9ca1e37",
+        "quote": "Shamim Nemati Title(s) Professor, Medicine",
+        "observedAt": "2026-11-30T01:19:42+00:00",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/fbbed0d02a0b8c71642b0ecb4055768bd799bf2483c60d5e0316e0c9d9ca1e37.html"
+      },
+      {
+        "url": "https://web.archive.org/web/20200812040603id_/https://bioinformatics.ucsd.edu/faculty",
+        "sha256": "b3c3aa101be08e78f101ef8aae7bfbd0526edb785f7321d7ba5328ffcf8213b3",
+        "quote": "Shamim Nemati Assistant Professor, Biomedical Informatics",
+        "observedAt": "20200812040603",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/b3c3aa101be08e78f101ef8aae7bfbd0526edb785f7321d7ba5328ffcf8213b3.html"
       }
     ],
-    "why_home_department": "The named actor’s own academic title/unit in the saved official source; a graduate-program listing or CSE affiliate slot does not replace that unit.",
+    "why_home_department": "The current official individual profile literally names the Medicine professorship. Medicine is absent from the current home/also row. Keep the historical Biomedical Informatics statement and its date; source dates alone establish no move, simultaneous joint tenure or transfer date. Retain the sourced units and explicitly leave primary allocation unresolved unless another captured source states it. BISB/BMI graduate-faculty source facts remain programme association, not another department or qualification inferred from programme membership.",
     "home_reviewed_by": "codex-ucsd-stage34-20261129",
-    "home_reviewed_on": "2026-11-29"
+    "home_reviewed_on": "2026-11-29",
+    "also_home_departments": [
+      "Bioinformatics and Systems Biology",
+      "Medicine"
+    ],
+    "secondary_affiliation_evidence": [
+      {
+        "unit": "Medicine",
+        "kind": "official_individual_professor_title",
+        "evidence": [
+          {
+            "url": "https://profiles.ucsd.edu/shamim.nemati",
+            "sha256": "fbbed0d02a0b8c71642b0ecb4055768bd799bf2483c60d5e0316e0c9d9ca1e37",
+            "quote": "Shamim Nemati Title(s) Professor, Medicine",
+            "observedAt": "2026-11-30T01:19:42+00:00",
+            "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/fbbed0d02a0b8c71642b0ecb4055768bd799bf2483c60d5e0316e0c9d9ca1e37.html"
+          },
+          {
+            "url": "https://web.archive.org/web/20200812040603id_/https://bioinformatics.ucsd.edu/faculty",
+            "sha256": "b3c3aa101be08e78f101ef8aae7bfbd0526edb785f7321d7ba5328ffcf8213b3",
+            "quote": "Shamim Nemati Assistant Professor, Biomedical Informatics",
+            "observedAt": "20200812040603",
+            "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/b3c3aa101be08e78f101ef8aae7bfbd0526edb785f7321d7ba5328ffcf8213b3.html"
+          }
+        ],
+        "why": "The current official individual profile literally names the Medicine professorship. Medicine is absent from the current home/also row. Keep the historical Biomedical Informatics statement and its date; source dates alone establish no move, simultaneous joint tenure or transfer date. Retain the sourced units and explicitly leave primary allocation unresolved unless another captured source states it. BISB/BMI graduate-faculty source facts remain programme association, not another department or qualification inferred from programme membership."
+      }
+    ],
+    "primary_unresolved": [
+      "Biomedical Informatics",
+      "Medicine"
+    ]
   },
   "Shankar Subramaniam": {
     "openalex": [
@@ -6041,6 +6165,20 @@
         "affiliation_kind": "official_dated_faculty_membership",
         "affiliation_unit": "Bioengineering",
         "scope_note": "Retain this dated, explicitly named academic affiliation alongside the existing reporting home. No primary tenure line, join date, transfer date or uninterrupted interval is established. The named card is in the Bioengineering Affiliates section; this is faculty membership, not professor-rank evidence or a new primary. Earlier independently retained captures are listed in all-roster-cross-membership-candidates.json; no continuity between captures is asserted."
+      },
+      {
+        "url": "https://web.archive.org/web/20240229105320id_/https://datascience.ucsd.edu/faculty/",
+        "sha256": "025cdeff04f965734b90360f67179a698038cadb3c58525da0ff6d1dbfb24609",
+        "quote": "Terrence ‘Terry’ Sejnowski Distinguished Professor Faculty Courtesy Appointments",
+        "observedAt": "20240229105320",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/025cdeff04f965734b90360f67179a698038cadb3c58525da0ff6d1dbfb24609.html"
+      },
+      {
+        "url": "https://catalog.ucsd.edu/archive/2025-26/faculty/COGS.html",
+        "sha256": "49fe6e20f280915afdc49cc25a8d06b4b0f565d310dd030fa87e674dd612a102",
+        "quote": "Terrence J. Sejnowski, PhD, Professor/HHMI Investigator, Biological Sciences—Neurobiology, Computer Science and Engineering, and Neurosciences",
+        "observedAt": "2026-11-27T05:03:38",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/49fe6e20f280915afdc49cc25a8d06b4b0f565d310dd030fa87e674dd612a102.html"
       }
     ],
     "primary_unresolved": [
@@ -6052,9 +6190,10 @@
       "Computer Science and Engineering",
       "Neurosciences",
       "Cognitive Science",
-      "Bioengineering"
+      "Bioengineering",
+      "Halicioglu Data Science Institute"
     ],
-    "why_home_department": "Retain the sourced reporting home and all explicitly named academic affiliations. Each added dated source proves its literal observation, without a new join date, transfer, tenure allocation or uninterrupted interval. Retain this dated, explicitly named academic affiliation alongside the existing reporting home. No primary tenure line, join date, transfer date or uninterrupted interval is established. The named card is in the Bioengineering Affiliates section; this is faculty membership, not professor-rank evidence or a new primary. Earlier independently retained captures are listed in all-roster-cross-membership-candidates.json; no continuity between captures is asserted.",
+    "why_home_department": "The School HDSI card’s full Terrence family-name binding and literal Terry alias establish the dated faculty/courtesy HDSI association. Preserve the existing Biological Sciences reporting home and the already retained CSE, Neurosciences, Cognitive Science and Bioengineering affiliations. No new primary/joint tenure allocation, join date or uninterrupted interval is inferred. The older Biological Sciences—Neurobiology phrase remains its literal historical parent/subdivision wording, not a claim that a later reorganized department existed then.",
     "secondary_affiliation_evidence": [
       {
         "unit": "Cognitive Science",
@@ -6081,6 +6220,27 @@
           "scope_note": "Retain this dated, explicitly named academic affiliation alongside the existing reporting home. No primary tenure line, join date, transfer date or uninterrupted interval is established. The named card is in the Bioengineering Affiliates section; this is faculty membership, not professor-rank evidence or a new primary. Earlier independently retained captures are listed in all-roster-cross-membership-candidates.json; no continuity between captures is asserted."
         },
         "why": "Retain this dated, explicitly named academic affiliation alongside the existing reporting home. No primary tenure line, join date, transfer date or uninterrupted interval is established. The named card is in the Bioengineering Affiliates section; this is faculty membership, not professor-rank evidence or a new primary. Earlier independently retained captures are listed in all-roster-cross-membership-candidates.json; no continuity between captures is asserted."
+      },
+      {
+        "unit": "Halicioglu Data Science Institute",
+        "kind": "official_explicit_name_variant_courtesy_faculty",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20240229105320id_/https://datascience.ucsd.edu/faculty/",
+            "sha256": "025cdeff04f965734b90360f67179a698038cadb3c58525da0ff6d1dbfb24609",
+            "quote": "Terrence ‘Terry’ Sejnowski Distinguished Professor Faculty Courtesy Appointments",
+            "observedAt": "20240229105320",
+            "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/025cdeff04f965734b90360f67179a698038cadb3c58525da0ff6d1dbfb24609.html"
+          },
+          {
+            "url": "https://catalog.ucsd.edu/archive/2025-26/faculty/COGS.html",
+            "sha256": "49fe6e20f280915afdc49cc25a8d06b4b0f565d310dd030fa87e674dd612a102",
+            "quote": "Terrence J. Sejnowski, PhD, Professor/HHMI Investigator, Biological Sciences—Neurobiology, Computer Science and Engineering, and Neurosciences",
+            "observedAt": "2026-11-27T05:03:38",
+            "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/49fe6e20f280915afdc49cc25a8d06b4b0f565d310dd030fa87e674dd612a102.html"
+          }
+        ],
+        "why": "The School HDSI card’s full Terrence family-name binding and literal Terry alias establish the dated faculty/courtesy HDSI association. Preserve the existing Biological Sciences reporting home and the already retained CSE, Neurosciences, Cognitive Science and Bioengineering affiliations. No new primary/joint tenure allocation, join date or uninterrupted interval is inferred. The older Biological Sciences—Neurobiology phrase remains its literal historical parent/subdivision wording, not a claim that a later reorganized department existed then."
       }
     ]
   },
@@ -6359,8 +6519,22 @@
             "sha256": "bbe8ed787cd6ea565f474b69a5f474344941952d538638873c1d5474d503ffec",
             "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/papers60-20261127/bbe8ed787cd6ea565f474b69a5f474344941952d538638873c1d5474d503ffec.json",
             "source_kind": "publisher_deposited_crossref_metadata",
-            "quote": "10.1016/j.jns.2023.122518; Transcriptomic profiling of neurons from lithium-treated mouse brain; Journal of the Neurological Sciences; volume455; December2023; article122518",
-            "quote_note": "Structured metadata field summary, not contiguous literal prose."
+            "quote": "Transcriptomic profiling of neurons from lithium-treated mouse brain",
+            "quote_note": "Structured metadata field summary, not contiguous literal prose.",
+            "structured_fields": {
+              "DOI": "10.1016/j.jns.2023.122518",
+              "title": [
+                "Transcriptomic profiling of neurons from lithium-treated mouse brain"
+              ],
+              "type": "journal-article",
+              "page": "122518",
+              "container-title": [
+                "Journal of the Neurological Sciences"
+              ],
+              "volume": "455",
+              "article-number": "122518"
+            },
+            "structured_summary": "10.1016/j.jns.2023.122518; Transcriptomic profiling of neurons from lithium-treated mouse brain; Journal of the Neurological Sciences; volume455; December2023; article122518"
           }
         ]
       }
@@ -8116,12 +8290,16 @@
         {
           "url": "https://prithvirajva.com/publications.html",
           "sha256": "0fe5d6488a55925353442e3d78de55450ae1a42f6f63dfd68b634f7da8dfc4ff",
-          "quote": "thviraj (Raj) Ammanabrolu Publications 2023 Zeqiu Wu, Yushi Hu, Weijia Shi, Nouha Dziri, Alane Suhr, Prithviraj Ammanabrolu, Noah A. Smith, Mari Ostendorf, and Hannaneh Hajishirzi Fine-Grained Human Feedback Gives Better Rewards for Language Model Training Thirty-seventh Conference on Neural Information Processing Systems (NeurIPS) (2023) . Conference Paper Link Project Website bibtex @inproceedings{wu2023finegrained, title={Fine-Gr",
+          "quote": "Fine-Grained Human Feedback Gives Better Rewards for Language Model Training",
           "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/papers60-20261127/0fe5d6488a55925353442e3d78de55450ae1a42f6f63dfd68b634f7da8dfc4ff.html",
           "title": "Fine-Grained Human Feedback Gives Better Rewards for Language Model Training",
           "year": 2023,
           "work": "https://openalex.org/W4379474731",
-          "doi": "https://doi.org/10.48550/arxiv.2306.01693"
+          "doi": "https://doi.org/10.48550/arxiv.2306.01693",
+          "quote_parts": [
+            "Prithviraj",
+            "Fine-Grained Human Feedback Gives Better Rewards for Language Model Training"
+          ]
         }
       ],
       "why": "Exact owned work only; one citation does not bind the complete author cluster."
@@ -8789,7 +8967,7 @@
         "year": 2022,
         "work": "https://openalex.org/W4281783332",
         "doi": "https://doi.org/10.1145/3491140.3528278",
-        "quote": "Justin Eldridge jeldridge@eng.ucsd.edu UC San Diego La Jolla, California, USA"
+        "quote": "Justin Eldridge"
       }
     ],
     "why_openalex": "Exact one-work author identity from the primary authored PDF hosted by coauthor Philip J. Guo: full printed name, own email and individual UCSD block. No self-owned bibliography or whole-cluster identity is asserted.",
@@ -8815,7 +8993,7 @@
         "year": 2022,
         "work": "https://openalex.org/W4281783332",
         "doi": "https://doi.org/10.1145/3491140.3528278",
-        "quote": "Aaron Fraenkel afraenkel@ucsd.edu UC San Diego La Jolla, California, USA"
+        "quote": "Aaron Fraenkel"
       }
     ],
     "why_openalex": "Exact one-work author identity from the primary authored PDF hosted by coauthor Philip J. Guo: full printed name, own email and individual UCSD block. No self-owned bibliography or whole-cluster identity is asserted.",
@@ -9196,7 +9374,7 @@
         {
           "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol245-approx-random2022/LIPIcs.APPROX-RANDOM.2022.54/LIPIcs.APPROX-RANDOM.2022.54.pdf",
           "sha256": "e9a46b14e03670e020e14712f2ad021c6eafa8e39d9be4a15c514a175e633680",
-          "quote": "Barna Saha ! Ï",
+          "quote": "Barna Saha",
           "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/papers60-context-20261127/e9a46b14e03670e020e14712f2ad021c6eafa8e39d9be4a15c514a175e633680.pdf",
           "page": 1,
           "source_role": "Physical manuscript author line binding the cached DBLP publication to the existing native person."
@@ -10177,5 +10355,42 @@
       }
     ],
     "why_home_department": "Retain the sourced reporting home and all explicitly named academic affiliations. Each added dated source proves its literal observation, without a new join date, transfer, tenure allocation or uninterrupted interval. Retain this dated, explicitly named academic affiliation alongside the existing reporting home. No primary tenure line, join date, transfer date or uninterrupted interval is established. The named card is in the Bioengineering Affiliates section; this is faculty membership, not professor-rank evidence or a new primary. Earlier independently retained captures are listed in all-roster-cross-membership-candidates.json; no continuity between captures is asserted."
+  },
+  "Yu-Xiang Wang": {
+    "home_department": "Halicioglu Data Science Institute",
+    "home_department_evidence": [
+      {
+        "url": "https://web.archive.org/web/20250116002659id_/https://datascience.ucsd.edu/faculty/",
+        "sha256": "e38f3087f57f226b4075d601e48129998b7064667c44d83255672c05ee86afe7",
+        "quote": "Yu-Xiang Wang Associate Professor"
+      },
+      {
+        "url": "https://datascience.ucsd.edu/people/yu-xiang-wang/",
+        "sha256": "8298cb4e0015d8469af1f5d22f14a843bd2d59cb8734a9379fc07e57698ccc4b",
+        "quote": "I am a faculty member of the Halıcıoğlu Data Science Institute at UC San Diego, also affliated with the CSE department.",
+        "observedAt": "2026-11-30T01:19:40+00:00",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/8298cb4e0015d8469af1f5d22f14a843bd2d59cb8734a9379fc07e57698ccc4b.html"
+      }
+    ],
+    "also_home_departments": [
+      "Computer Science and Engineering"
+    ],
+    "secondary_affiliation_evidence": [
+      {
+        "unit": "Computer Science and Engineering",
+        "kind": "official_individual_affiliated_department",
+        "evidence": [
+          {
+            "url": "https://datascience.ucsd.edu/people/yu-xiang-wang/",
+            "sha256": "8298cb4e0015d8469af1f5d22f14a843bd2d59cb8734a9379fc07e57698ccc4b",
+            "quote": "I am a faculty member of the Halıcıoğlu Data Science Institute at UC San Diego, also affliated with the CSE department.",
+            "observedAt": "2026-11-30T01:19:40+00:00",
+            "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/8298cb4e0015d8469af1f5d22f14a843bd2d59cb8734a9379fc07e57698ccc4b.html"
+          }
+        ],
+        "why": "The School-owned individual biography explicitly names the CSE departmental affiliation alongside HDSI. Preserve the original spelling affliated; it is a literal source typo, not grounds for ignoring the named role. HDSI remains the reporting home, and CSE is secondary. The following UCSB 2018–2023 sentence is prior employment and must not be borrowed into a UCSD interval."
+      }
+    ],
+    "why_home_department": "The School-owned individual biography explicitly names the CSE departmental affiliation alongside HDSI. Preserve the original spelling affliated; it is a literal source typo, not grounds for ignoring the named role. HDSI remains the reporting home, and CSE is secondary. The following UCSB 2018–2023 sentence is prior employment and must not be borrowed into a UCSD interval."
   }
 }
