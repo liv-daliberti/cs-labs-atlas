@@ -1501,6 +1501,27 @@
         "observed": "2021-07-17",
         "source": "OpenAlex sweep 2026-10-29 (hierarchy/ucsd/openalex-sweep.sqlite)"
       }
+    ],
+    "cross_affiliation_holds": [
+      {
+        "action": "hold_company_only_fallback",
+        "years": [
+          2025
+        ],
+        "reason": "Owned page explicitly records a nonprimary University role in this observation year. Hold company-only fallback attribution in that year; retain explicit University-affiliated work and all other independently proven appointment years. No role interval or departure is inferred.",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20250911160336id_/https://cseweb.ucsd.edu/~henrik/",
+            "sha256": "48bdb642946c6a3b12ac31842b631fdacce3c2c4177c09b1d9e34b7c7970db50",
+            "quote": "Professor Emeritus at UC San Diego",
+            "observedAt": "2025-09-11",
+            "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/48bdb642946c6a3b12ac31842b631fdacce3c2c4177c09b1d9e34b7c7970db50.html"
+          }
+        ],
+        "leave_start": null,
+        "leave_end": null,
+        "departure_inferred": false
+      }
     ]
   },
   "Henry D. I. Abarbanel": {
@@ -5124,7 +5145,29 @@
         "observed": "2026-02-10",
         "source": "OpenAlex sweep 2026-10-29 (hierarchy/ucsd/openalex-sweep.sqlite)"
       }
-    ]
+    ],
+    "home_department": "Halicioglu Data Science Institute",
+    "also_home_departments": [
+      "Computer Science and Engineering"
+    ],
+    "home_selection_basis": "first_listed_site",
+    "home_department_evidence": [
+      {
+        "url": "https://lilywenglab.github.io/",
+        "sha256": "773a105dca7d7c0ca8e4d78b3a25819351de7ba989fa2d5c67118d671dfd4531",
+        "quote": "I am an assistant professor in Halıcıoğlu Data Science Institute with affiliation to Computer Science and Engineering Department at UC San Diego.",
+        "observedAt": "2026-11-30T01:19:24+00:00",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/773a105dca7d7c0ca8e4d78b3a25819351de7ba989fa2d5c67118d671dfd4531.html",
+        "kind": "faculty_owned_site",
+        "ordered_departments": [
+          "Halicioglu Data Science Institute",
+          "Computer Science and Engineering"
+        ]
+      }
+    ],
+    "why_home_department": "R-HOME-02: faculty-owned page explicitly names these academic units in this order. Select the first reporting home and retain the other affiliation; no joint-tenure status is inferred.",
+    "home_reviewed_by": "codex-ucsd-stage34-20261129",
+    "home_reviewed_on": "2026-11-29"
   },
   "Rahul Parhi": {
     "openalex": [
@@ -5552,6 +5595,49 @@
           }
         ]
       }
+    ],
+    "home_department": "Computer Science and Engineering",
+    "also_home_departments": [
+      "Halicioglu Data Science Institute"
+    ],
+    "home_selection_basis": "first_listed_site",
+    "home_department_evidence": [
+      {
+        "url": "https://web.archive.org/web/20260711231852id_/https://cseweb.ucsd.edu/~arunkk/",
+        "sha256": "9c53a8d750c82ff953a5ae8cfe646af602512b32b8705b0a1c52648b60265af1",
+        "quote": "Department of Computer Science and Engineering and the Halicioglu Data Science Institute",
+        "observedAt": "2026-07-11",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/9c53a8d750c82ff953a5ae8cfe646af602512b32b8705b0a1c52648b60265af1.html",
+        "kind": "faculty_owned_site",
+        "ordered_departments": [
+          "Computer Science and Engineering",
+          "Halicioglu Data Science Institute"
+        ]
+      }
+    ],
+    "why_home_department": "R-HOME-02: faculty-owned page explicitly names these academic units in this order. Select the first reporting home and retain the other affiliation; no joint-tenure status is inferred.",
+    "home_reviewed_by": "codex-ucsd-stage34-20261129",
+    "home_reviewed_on": "2026-11-29",
+    "cross_affiliation_holds": [
+      {
+        "action": "hold_company_only_fallback",
+        "years": [
+          2026
+        ],
+        "reason": "Owned page explicitly records a nonprimary University role in this observation year. Hold company-only fallback attribution in that year; retain explicit University-affiliated work and all other independently proven appointment years. No role interval or departure is inferred.",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20260711231852id_/https://cseweb.ucsd.edu/~arunkk/",
+            "sha256": "9c53a8d750c82ff953a5ae8cfe646af602512b32b8705b0a1c52648b60265af1",
+            "quote": "I am currently on a leave of absence from UCSD",
+            "observedAt": "2026-07-11",
+            "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/9c53a8d750c82ff953a5ae8cfe646af602512b32b8705b0a1c52648b60265af1.html"
+          }
+        ],
+        "leave_start": null,
+        "leave_end": null,
+        "departure_inferred": false
+      }
     ]
   },
   "Daniel Grier": {
@@ -5625,7 +5711,29 @@
       }
     ],
     "reviewed_by": "codex-ucsd-papers60-20261127",
-    "reviewed_on": "2026-11-27"
+    "reviewed_on": "2026-11-27",
+    "home_department": "Computer Science and Engineering",
+    "also_home_departments": [
+      "Mathematics"
+    ],
+    "home_selection_basis": "first_listed_site",
+    "home_department_evidence": [
+      {
+        "url": "http://danielgrier.com/",
+        "sha256": "54410038a98c665845a6d3e3d96acf5349f8e6e146e004bfed019350e1f0985d",
+        "quote": "Computer Science and Engineering and Mathematics departments at the University of California, San Diego",
+        "observedAt": "2026-11-25T01:23:22+00:00",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/54410038a98c665845a6d3e3d96acf5349f8e6e146e004bfed019350e1f0985d.html",
+        "kind": "faculty_owned_site",
+        "ordered_departments": [
+          "Computer Science and Engineering",
+          "Mathematics"
+        ]
+      }
+    ],
+    "why_home_department": "R-HOME-02: faculty-owned page explicitly names these academic units in this order. Select the first reporting home and retain the other affiliation; no joint-tenure status is inferred.",
+    "home_reviewed_by": "codex-ucsd-stage34-20261129",
+    "home_reviewed_on": "2026-11-29"
   },
   "Deepak Kumar": {
     "openalex": [
@@ -6487,7 +6595,29 @@
         }
       ],
       "qualification": "Fan Chung professional-name alias remains separately source-proven; the 2015 manuscript is identity evidence only. Paturi matches both conference and expanded journal versions without positional affiliation transfer. Saha uses the exact 2022 publisher version, not the earlier Berkeley preprint. Russell uses genuine Comparing Computational Entropies, not the separately held mixed tuple. DBLP-listed name variants are observations and create no reviewed aliases."
-    }
+    },
+    "home_department": "Computer Science and Engineering",
+    "also_home_departments": [
+      "Electrical and Computer Engineering"
+    ],
+    "home_selection_basis": "first_listed_site",
+    "home_department_evidence": [
+      {
+        "url": "https://web.archive.org/web/20260717082149id_/https://cseweb.ucsd.edu/~trosing/",
+        "sha256": "1cbbde551db68137266e0ebb042f45e0f5f748881095a4813465ef6ba611cbe0",
+        "quote": "Computer Science and Engineering and Electrical Engineering",
+        "observedAt": "2026-07-17",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/1cbbde551db68137266e0ebb042f45e0f5f748881095a4813465ef6ba611cbe0.html",
+        "kind": "faculty_owned_site",
+        "ordered_departments": [
+          "Computer Science and Engineering",
+          "Electrical and Computer Engineering"
+        ]
+      }
+    ],
+    "why_home_department": "R-HOME-02: faculty-owned page explicitly names these academic units in this order. Select the first reporting home and retain the other affiliation; no joint-tenure status is inferred.",
+    "home_reviewed_by": "codex-ucsd-stage34-20261129",
+    "home_reviewed_on": "2026-11-29"
   },
   "Daniel M. Kane": {
     "dblp": [
@@ -6750,7 +6880,29 @@
         }
       ],
       "qualification": "Fan Chung professional-name alias remains separately source-proven; the 2015 manuscript is identity evidence only. Paturi matches both conference and expanded journal versions without positional affiliation transfer. Saha uses the exact 2022 publisher version, not the earlier Berkeley preprint. Russell uses genuine Comparing Computational Entropies, not the separately held mixed tuple. DBLP-listed name variants are observations and create no reviewed aliases."
-    }
+    },
+    "home_department": "Computer Science and Engineering",
+    "also_home_departments": [
+      "Halicioglu Data Science Institute"
+    ],
+    "home_selection_basis": "first_listed_site",
+    "home_department_evidence": [
+      {
+        "url": "https://barnasaha.net/",
+        "sha256": "d0cd66fc24472c277596ec3bf521c8e6a3821e391ae566dbfd7a445414a78f8b",
+        "quote": "Department of Computer Science & Engineering , and Halıcıoğlu Data Science Institute",
+        "observedAt": "2026-11-25T01:23:15+00:00",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/d0cd66fc24472c277596ec3bf521c8e6a3821e391ae566dbfd7a445414a78f8b.html",
+        "kind": "faculty_owned_site",
+        "ordered_departments": [
+          "Computer Science and Engineering",
+          "Halicioglu Data Science Institute"
+        ]
+      }
+    ],
+    "why_home_department": "R-HOME-02: faculty-owned page explicitly names these academic units in this order. Select the first reporting home and retain the other affiliation; no joint-tenure status is inferred.",
+    "home_reviewed_by": "codex-ucsd-stage34-20261129",
+    "home_reviewed_on": "2026-11-29"
   },
   "Ramamohan Paturi": {
     "dblp": [
