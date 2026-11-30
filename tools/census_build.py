@@ -30,7 +30,8 @@ from pathlib import Path
 
 import atlas_paths as P  # noqa: E402
 import school_config as S  # noqa: E402
-from pi_hierarchy import Name, toks as _toks, nick_ok, EAST_ASIAN_FAMILY, nosuffix, SUFFIX  # noqa: F401,E402
+import census_overrides as CO
+from pi_hierarchy import Name, toks as _toks, nick_ok, EAST_ASIAN_FAMILY, nosuffix, SUFFIX, as_list  # noqa: F401,E402
 from pihier.names import literal_cjk_name
 
 ORDER = ['ladder', 'research', 'teaching', 'lecturer', 'adjunct', 'visiting', 'courtesy', 'emeritus', 'other']
@@ -475,12 +476,26 @@ def main(key):
     basis_ev = {r['pi']: r for r in read(P.data('pi-basis-evidence.json', key), [])}
     not_pi = {x['name']: x['reason'] for x in S.field(cfg, 'census.not_pi', [])}  # owner decisions: never a PI, whatever the listing says
     dblp_ids = read(P.data('dblp-ids.json', key), {})  # stage 5 (tools/dblp_ids_school.py); folded in when present
+    corrections = CO.section(key)
+    rejected_pids = {name: {p.rstrip('/') for p in as_list(row.get('dblp_drop'))}
+                     for name, row in corrections.items()}
+    for name, row in list(dblp_ids.items()):
+        if (row.get('pid') or '').rstrip('/') in rejected_pids.get(name, set()):
+            # Its ORCIDs came from the rejected person record too. An independently
+            # observed homepage ORCID can still be retained by the loop below.
+            dblp_ids[name] = {}
     for nm_, h_ in read(P.data('homepage-identity.json', key), {}).items():  # the PI's own homepage links (stage 5)
         d0 = dblp_ids.setdefault(nm_, {})
-        if not d0.get('pid') and h_.get('dblp'):
+        if (not d0.get('pid') and h_.get('dblp')
+                and h_['dblp']['pid'].rstrip('/') not in rejected_pids.get(nm_, set())):
             d0.update(pid=h_['dblp']['pid'], basis='pi_homepage_link', url=h_['dblp']['url'], sha256=h_['dblp']['sha256'], quote=h_['dblp']['quote'],
                       dump=None)
         d0['orcid'] = sorted(set(d0.get('orcid') or []) | {o['orcid'] for o in h_.get('orcid') or []})
+    for name, row in dblp_ids.items():
+        rejected_orcids = {re.sub(r'^https?://orcid\.org/', '', o).rstrip('/')
+                           for o in as_list((corrections.get(name) or {}).get('orcid_drop'))}
+        row['orcid'] = [o for o in row.get('orcid') or []
+                        if re.sub(r'^https?://orcid\.org/', '', o).rstrip('/') not in rejected_orcids]
     census, people, listing_rows, n = [], [], [], collections.Counter()
     pid_rx = S.field(cfg, 'census.profile_id_pattern', '') or None
     groups = merge_people(reviewed_profile_names(key, rows), reviewed_name_aliases(key), han_suffix=bool(S.field(cfg, 'census.han_suffix_merge')), profile_id_rx=pid_rx)
