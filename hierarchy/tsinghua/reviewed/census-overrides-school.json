@@ -2385,10 +2385,24 @@
     },
     "reviewer": "claude-tsinghua-bib-1109",
     "reviewed_on": "2026-11-09",
-    "no_papers": true,
-    "why_no_papers": "Reviewed 2026-11-11 (rebuild with the bound DBLP person's full record, 81 titles): the only dated Tsinghua appointment evidence is the 2026 official listing/profile (no earlier period); the 20 identity-confirmed works fall in 2017-2025 and are outside the appointment (funnel outside_appointment_2017..2025, R-PAP-01), none in 2026. DBLP's latest record of this person is 2022 and carries Microsoft/MIT affiliations as well as Tsinghua. No paper is attributed; revisit if an earlier Tsinghua appointment is evidenced.",
     "no_papers_reviewer": "claude-tsinghua-students-1111",
-    "no_papers_reviewed_on": "2026-11-11"
+    "no_papers_reviewed_on": "2026-11-11",
+    "superseded_paper_hold_20261130": {
+      "no_papers": true,
+      "why": "Reviewed 2026-11-11 (rebuild with the bound DBLP person's full record, 81 titles): the only dated Tsinghua appointment evidence is the 2026 official listing/profile (no earlier period); the 20 identity-confirmed works fall in 2017-2025 and are outside the appointment (funnel outside_appointment_2017..2025, R-PAP-01), none in 2026. DBLP's latest record of this person is 2022 and carries Microsoft/MIT affiliations as well as Tsinghua. No paper is attributed; revisit if an earlier Tsinghua appointment is evidenced.",
+      "reviewer": "claude-tsinghua-students-1111",
+      "reviewed_on": "2026-11-11",
+      "resolution": "The original official source explicitly dates joining Tsinghua to 2021; the frozen existing native package already contains20papers. The old2026-only/no-attributed-papers reason is false and is retired, not reworded as a continuing hold.",
+      "evidence": [
+        {
+          "url": "https://air.tsinghua.edu.cn/en/info/1046/1194.htm",
+          "sha256": "abafd4ad82fa08c6b196375eace4cb7723648f231dfec444caeffa0de0321627",
+          "quote": "Prior to joining Tsinghua University in 2021"
+        }
+      ]
+    },
+    "identity_class_reviewed_by": "codex-tsinghua35-wrap-1130",
+    "identity_class_reviewed_on": "2026-11-30"
   },
   "王斌": {
     "dblp": [
@@ -6541,7 +6555,7 @@
       "why_no_identity": "Reviewed 2026-11-10: official profile (and linked homepage where one exists) checked; no name-compatible Tsinghua-affiliated person in the local DBLP dump extract (2026-09-01), no ORCID or reviewed OpenAlex id on the sources. PI role is established by the official faculty listing; bibliographic identity held for a later exact-source admission. No name-only author join or paper admission."
     },
     "no_papers": true,
-    "why_no_papers": "No eligible Tsinghua faculty-time paper was verified in the retained search. The original faculty chronology begins in 2026; inspected 2026 DOI primary records credit CUHK, the earlier EasyMRC paper predates appointment, and a 2027 publication is outside the 2016–2026 window. The owned bibliography identity remains accepted. This is a qualified-paper evidence gap, not an absence of publications.",
+    "why_no_papers": "No eligible Tsinghua faculty-time paper was verified in the retained search. The original faculty chronology begins in 2026; retained OpenAlex metadata for three exact 2026 DOIs credits CUHK rather than proving Tsinghua authorship. These metadata are not primary publisher bylines or primary PDFs. The earlier EasyMRC paper predates appointment, and a 2027 publication is outside the 2016–2026 window. The owned bibliography identity remains accepted. This is a qualified-paper evidence gap, not an absence of publications.",
     "no_papers_evidence": [
       {
         "url": "https://www.cs.tsinghua.edu.cn/info/1113/7367.htm",
@@ -18278,8 +18292,6 @@
     "reviewed_on": "2026-11-10"
   },
   "姚期智": {
-    "no_identity": true,
-    "why_no_identity": "Reviewed 2026-11-10: PI role from the captured IIIS directory rows; DBLP y/AndrewChiChihYao matches by exact Latin name and ITCS note but no ORCID/homepage/>=10-title tie was built (R-PAP-44).",
     "reviewer": "claude-tsinghua-bib-1109",
     "reviewed_on": "2026-11-10",
     "unproven_years": [
@@ -18287,7 +18299,21 @@
       2023,
       2024
     ],
-    "why_unproven": "Searched 2026-11-10 (reviewed IIIS listing_gaps in schools/tsinghua.toml, CDX evidence): 2022 and 2024 have only a 58-byte server-error capture of list-324-1.html and 2023 has no 200 capture of list-324-1.html, rydw.htm or en/People.htm, so no dated listing proves those years (R-PAP-01). He is listed as 院长，教授 on the IIIS directory rows in 2016-2021 and 2025; 2026 rests on the live 2026-11-10 IIIS People page source, not on a listing row."
+    "why_unproven": "Searched 2026-11-10 (reviewed IIIS listing_gaps in schools/tsinghua.toml, CDX evidence): 2022 and 2024 have only a 58-byte server-error capture of list-324-1.html and 2023 has no 200 capture of list-324-1.html, rydw.htm or en/People.htm, so no dated listing proves those years (R-PAP-01). He is listed as 院长，教授 on the IIIS directory rows in 2016-2021 and 2025; 2026 rests on the live 2026-11-10 IIIS People page source, not on a listing row.",
+    "superseded_alias_identity_hold_20261130": {
+      "no_identity": true,
+      "why": "Reviewed 2026-11-10: PI role from the captured IIIS directory rows; DBLP y/AndrewChiChihYao matches by exact Latin name and ITCS note but no ORCID/homepage/>=10-title tie was built (R-PAP-44).",
+      "resolution": "The pre-existing canonical Andrew Chi-Chih Yao override already explicitly accepts this Chinese alias and superseded its duplicate hold; the frozen native package has the owned PID and20papers. Remove only the stale alias hold, retaining the historical gap fields and prior review.",
+      "evidence": [
+        {
+          "url": "https://iiis.tsinghua.edu.cn/en/People/Faculty/yaoqizhi.htm",
+          "sha256": "88683647a37e8bdf517902c95c46472564f8ad15c30b3319abe8c9f6e949b62a",
+          "quote": "Andrew Chi-Chih Yao"
+        }
+      ]
+    },
+    "identity_class_reviewed_by": "codex-tsinghua35-wrap-1130",
+    "identity_class_reviewed_on": "2026-11-30"
   },
   "Yang Liu (Veronica)": {
     "no_identity": true,
