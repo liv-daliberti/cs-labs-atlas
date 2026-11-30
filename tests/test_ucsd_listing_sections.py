@@ -1,4 +1,18 @@
 from listing_formats import ucsd_cse_info_cols
+from listing_rows import rank_of
+
+
+def test_faculty_membership_category_does_not_supply_a_professor_rank():
+    import tomllib
+    from pathlib import Path
+
+    charter = tomllib.loads((Path(__file__).resolve().parents[1] / 'schools' / 'ucsd.toml').read_text())
+    ranks = charter['census']['rank_words']
+    assert rank_of(['Full'], ranks) == 'other'
+    assert rank_of(['Faculty'], ranks) == 'other'
+    assert rank_of(['Associate Professor'], ranks) == 'ladder'
+    assert rank_of(['Associate Teaching Professor'], ranks) == 'teaching'
+    assert rank_of(['Professor of Practice'], ranks) == 'teaching'
 
 
 def test_historical_alumni_do_not_become_faculty_in_the_capture_year():
