@@ -11,6 +11,12 @@ RUNTIME = [
     "portable/readiness.mjs",
     "lib/atlas-storage.mjs",
     "lib/chunked-graph.mjs",
+    "portable/security-store.mjs",
+    "lib/request-security.mjs",
+    "lib/public-data.mjs",
+    "lib/atlas-update-auth.mjs",
+    "lib/ai-crawlers.json",
+    "lib/rights.mjs",
 ]
 
 
@@ -129,7 +135,7 @@ def validate(bundle, projects):
     run(["npm", "run", "build"])
     shutil.copytree(ROOT / "dist", bundle / "code", dirs_exist_ok=True)
     with preview(bundle) as origin:
-        run(["node", "portable/smoke.mjs", origin, before["config"]["manifestSha256"]])
+        run(["node", "portable/smoke.mjs", origin, str(bundle)])
         env = dict(os.environ, ATLAS_BASE_URL=origin)
         args = [
             "npm",
@@ -225,7 +231,7 @@ def activate(bundle, root, command, origin):
         bundle,
         lambda: subprocess.run(command, check=True),
         lambda: run(
-            ["node", "portable/smoke.mjs", origin, receipt["config"]["manifestSha256"]]
+            ["node", "portable/smoke.mjs", origin, str(bundle)]
         ),
     )
 

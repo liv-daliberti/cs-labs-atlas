@@ -1,9 +1,15 @@
 /* Lossless loading of packaged bibliography assets. */
 'use strict';
-window.readResearchJSON=async function(path){
+const researchRequests = new Map();
+window.readResearchJSON=function(path){
+ const target=path.endsWith('.gz')?path:/-(?:sweep|research|students|lab-connections)\.json$/.test(path)?path+'.gz':path;
+ if(!researchRequests.has(target))researchRequests.set(target,loadResearchJSON(path).catch(error=>{researchRequests.delete(target);throw error;}));
+ return researchRequests.get(target);
+};
+async function loadResearchJSON(path){
  const compressed=path.endsWith('.json.gz')||/-(?:sweep|research|students|lab-connections)\.json$/.test(path);
  const target=path.endsWith('.gz')?path:compressed?path+'.gz':path;
- const response=await fetch(target,{cache:'no-cache'});
+ const response=await fetch(target);
  if(!response.ok)throw Error('Could not load '+target+': '+response.status);
  if(!compressed)return response.json();
  const bytes=new Uint8Array(await response.arrayBuffer());

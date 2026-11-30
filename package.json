@@ -18,7 +18,8 @@
     "dev": "node portable/dev.mjs",
     "bootstrap": "python3 scripts/bootstrap.py",
     "publish": "python3 scripts/publish.py",
-    "smoke": "node portable/smoke.mjs"
+    "smoke": "node portable/smoke.mjs",
+    "test:security": "node --test portable/security.test.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.0",

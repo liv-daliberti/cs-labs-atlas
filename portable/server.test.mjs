@@ -104,7 +104,7 @@ test('changed files fail closed, including after a successful cached read', asyn
   const response = await fetch(url);
   assert.equal(response.status, 503);
   assert.match(await response.text(), /temporarily unavailable/);
-  assert.match(f.errors[0], /checksum mismatch/);
+  assert.match(f.errors[0], /request failed/);
 });
 
 test('bucket rejects traversal and symlinks and supports lazy JSON reads', async (t) => {
@@ -119,13 +119,28 @@ test('bucket rejects traversal and symlinks and supports lazy JSON reads', async
   await assert.rejects(() => bucket.head('objects/' + link), /regular file/);
 });
 
-test('health endpoint identifies the bundle without exposing host details', async (t) => {
+test('health endpoint reports status without exposing release or host details', async (t) => {
   const f = await fixture(t);
   assert.deepEqual(await (await fetch(f.base + '/healthz')).json(), {
     status: 'ok',
-    release: 'fixture',
   });
   assert.equal(await (await fetch(f.base + '/healthz', { method: 'HEAD' })).text(), '');
+});
+
+test('real HTTP limits cannot be reset using forged client headers or different JSON URLs', async (t) => {
+  const f = await fixture(t);
+  for (let i = 0; i < 11; i++) {
+    const response = await fetch(f.base + '/missing-' + i + '.json', {
+      headers: {
+        'X-Forwarded-For': '192.0.2.' + i,
+        'X-Real-IP': '192.0.2.' + i,
+        'CF-Connecting-IP': '192.0.2.' + i,
+      },
+    });
+    assert.equal(response.status, i < 10 ? 404 : 429);
+    if (i === 10) assert.ok(Number(response.headers.get('Retry-After')) > 0);
+  }
+  assert.equal((await fetch(f.base + '/api/request-monitor')).status, 403);
 });
 
 test('readiness rejects missing required datasets even while liveness succeeds', async (t) => {

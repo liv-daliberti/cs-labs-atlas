@@ -108,7 +108,11 @@
     $('csd-error').append(retry);
   }
   async function loadSchool(id) {
-    if (!cache[id]) cache[id] = await readResearchJSON('data/cs-hierarchy/' + id + '.json.gz');
+    if (!cache[id])
+      cache[id] = readResearchJSON('data/cs-hierarchy/' + id + '.json.gz').catch((error) => {
+        delete cache[id];
+        throw error;
+      });
     return cache[id];
   }
   function deptLabs(name) {
