@@ -2015,6 +2015,8 @@ Source-backed home-only reviews, overlaid without changing a PI's identity, elig
 | `<key>.also_home_departments` | array of string | no |  |  |  |
 | `<key>.no_academic_department` | boolean | no | A documented research-unit home with no evidenced academic department (owner decision D-0044). |  |  |
 | `<key>.home_selection_basis` | any | no | Owner D-0048: select the first unit on an owned site or authored publication; this does not assert a formally stated primary. | one of `first_listed_site`, `first_listed_publication` |  |
+| `<key>.superseded_home_department` | string | no | Previously recorded unit explicitly superseded by this researched home review; retained as history, not an additional current appointment. | non-empty |  |
+| `<key>.why_superseded_home_department` | string | no | Researched reason the prior unit was superseded. The existing home reader requires this together with superseded_home_department. | non-empty |  |
 
 ## `hierarchy/<school>/labpage-additions.json`
 
@@ -2061,11 +2063,11 @@ A proposed lab member (LP-STU-01): the labpage-evidence row shape plus pi, alumn
 | `note` | string | no | Section note. |  |  |
 | `pi` | string | yes | PI. |  |  |
 | `alumni` | boolean | yes | Listed as alumni. |  |  |
-| `rule` | string | yes | Rule. | always `LP-STU-01` |  |
+| `rule` | string | yes | Existing lab-page rule or source-reviewed OpenReview student-adviser history under R-STU-27. | one of `LP-STU-01`, `R-STU-27` |  |
 | `auto` | boolean | yes | Whether the proposal was generated automatically; manually reviewed additions may be false. Acceptance remains a separate, hash-bound decision. |  |  |
 | `pi_first_year` | integer \| null | no | The PI's first year here. |  |  |
 | `role_basis` | string | no | Where the role comes from. entry_parenthetical: a role in a parenthesis after the name ('(PhD student)'); withheld_role_round_failed: the membership-only wiring withheld it (docs/LAB-PAGES.md); withheld_bio_degree_sentence: the role was read from a bio's degree sentence or a neighbour's cell (R-LAB-05); withheld_hand_check_20261110: a hand check recorded the role as wrong and withheld it (hand_review role_withheld). | one of `section_heading`, `entry`, `entry_parenthetical`, `reviewer`, `withheld_role_round_failed`, `withheld_bio_degree_sentence`, `withheld_heading_conflict`, `withheld_hand_check_20261110`, `none` |  |
-| `years_basis` | string | no | Where the years come from. withheld_role_round_failed: the membership-only wiring withheld them (docs/LAB-PAGES.md). | one of `stated_in_entry`, `section_year_heading`, `reviewer`, `withheld_role_round_failed`, `none` |  |
+| `years_basis` | string | no | Where the years come from. withheld_role_round_failed: the membership-only wiring withheld them (docs/LAB-PAGES.md). | one of `stated_in_entry`, `section_year_heading`, `reviewer`, `withheld_role_round_failed`, `none`, `openreview_history_dates`, `openreview_history_dates_open_end` |  |
 
 ### labpage-additions: shape `paper`
 

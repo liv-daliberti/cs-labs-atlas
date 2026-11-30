@@ -125,6 +125,16 @@
      "first_listed_publication"
     ],
     "description": "Owner D-0048: select the first unit on an owned site or authored publication; this does not assert a formally stated primary."
+   },
+   "superseded_home_department": {
+    "type": "string",
+    "minLength": 1,
+    "description": "Previously recorded unit explicitly superseded by this researched home review; retained as history, not an additional current appointment."
+   },
+   "why_superseded_home_department": {
+    "type": "string",
+    "minLength": 1,
+    "description": "Researched reason the prior unit was superseded. The existing home reader requires this together with superseded_home_department."
    }
   }
  }

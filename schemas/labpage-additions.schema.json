@@ -161,9 +161,12 @@
      "type": "boolean"
     },
     "rule": {
-     "description": "Rule.",
+     "description": "Existing lab-page rule or source-reviewed OpenReview student-adviser history under R-STU-27.",
      "type": "string",
-     "const": "LP-STU-01"
+     "enum": [
+      "LP-STU-01",
+      "R-STU-27"
+     ]
     },
     "auto": {
      "description": "Whether the proposal was generated automatically; manually reviewed additions may be false. Acceptance remains a separate, hash-bound decision.",
@@ -199,7 +202,9 @@
       "section_year_heading",
       "reviewer",
       "withheld_role_round_failed",
-      "none"
+      "none",
+      "openreview_history_dates",
+      "openreview_history_dates_open_end"
      ]
     }
    },
