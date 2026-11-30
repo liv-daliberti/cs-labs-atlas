@@ -214,6 +214,30 @@
       },
       "reviewer": "codex-ucsd-stage34-20261129",
       "note": "Literal official profile link replayed in original bytes. Exact-origin robots evidence prevents fetching; no site content or archival absence is claimed."
+    },
+    {
+      "pi": "Leon Bergen",
+      "status": "ok",
+      "profile_url": "https://linguistics.ucsd.edu/people/faculty/profiles/leon-bergen.html",
+      "sha256": "3bcb9225725a4d3e4ffb7d93253bd161b37bb47287054545506e67d20992f327",
+      "fetched_at": "2026-11-30T01:59:04",
+      "link": {
+        "url": "https://lei.ucsd.edu/",
+        "anchor": "Website"
+      },
+      "link_robots": {
+        "host": "lei.ucsd.edu",
+        "robots_url": "https://lei.ucsd.edu/robots.txt",
+        "status": -1,
+        "allowed": false,
+        "verdict": "no_usable_permission",
+        "rule": "no usable robots.txt (TLS certificate verification failed)",
+        "checked_at": "2026-11-30T02:02:55",
+        "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='lei.ucsd.edu', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\"))",
+        "source_database": "/n/fs/resemble/homogenizing-science/scratch/ucsd-stage34-1129/overlay/school-data/ucsd/raw/school-captures.sqlite"
+      },
+      "reviewer": "codex-ucsd-stage34-20261129",
+      "note": "Literal Website href replayed from the official named Linguistics profile. Exact-origin TLS failure grants no usable robots permission; no insecure transport or protocol bypass was attempted. Historical availability remains unproven."
     }
   ]
 }
