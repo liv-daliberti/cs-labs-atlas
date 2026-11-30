@@ -2604,6 +2604,12 @@ def entry_years(desc, head):
     em = re.match(r'^\W{0,3}\(\s*[-\u2013\u2014]\s*((?:19|20)\d\d)\b', desc or '')
     if em:
         return [None, int(em.group(1))], 'stated_in_entry'   # '(- 2024; Former Postdoc at Caltech)': an end-only range (Berkeley Song Mei's Leo Zhou)
+    fm_ = re.match(r"^\W{0,3}\(\s*[^()]{0,40}?,\s*(?:from|starting(?:\s+in)?|beginning(?:\s+in)?)\s+(?:(?:fall|spring|summer|winter|autumn)\s+)?((?:19|20)\d\d)\b(?!\s*(?:[-\u2013\u2014~]|to\b|until\b))", desc or '', re.I)
+    if fm_:
+        return [int(fm_.group(1)), None], 'stated_in_entry'   # '(PhD, from 2022)': a stated start, still here, never an end year (CUHK Xunying Liu's students, round 3)
+    ds_ = re.match(r"^\W{0,3}(?:ph\.?\s?d\.?|master\S*|m\.?\s?s\.?)\s*[-\u2013\u2014]\s*((?:19|20)\d\d)\s+(?:fall|spring|summer|winter|autumn)\b", desc or '', re.I)
+    if ds_ and not (head and (ALUMNI_HEAD_RX.search(head) or past_range_head(head))):
+        return [int(ds_.group(1)), None], 'stated_in_entry'   # 'Ph.D. - 2021 fall' in a current list: the semester the stay began (CUHK Qiang Xu's CURE Lab)
     sm = re.match(r"^\W{0,3}\(\s*started\s+(?:(?:fall|spring|summer|winter|autumn)\s+|[FSW]\s*['\u2018\u2019]?\s*)?((?:19|20)\d\d|['\u2018\u2019]\d\d)\s*\)", desc or '', re.I)
     if sm:   # "(started F'2022)" / "(started Fall 2022)": an open start, the student is current (CMU Hoe's Current Students)
         y_ = sm.group(1).lstrip("'\u2018\u2019")
@@ -4210,6 +4216,7 @@ def audit_students(kit, ctx, p, lab, plan, auto_plan=False):
             dr_ = degree_role(nm, best)
             if dr_:
                 best = dict(best, role=dr_, role_basis='entry')
+            best, years, ybasis = round3_role_years(nm, best, years, ybasis, page_text_of(kit, school, best))
             why_ = (not_a_member_context(kit, school, nm, best) or page_lacks_pi(kit, school, p, best, (lab.get('urls') or {}).get('lab_site')) or page_pi_elsewhere(kit, school, p, best) or names_another_adviser(p, best) or round2_member_guard(school, p, nm, best, page_text=lambda b=best: page_text_of(kit, school, b))
                     or repair_reason(kit, school, nm, dict(best, years=years), pi_start_year(p), p.get('pi')))
             if why_:  # a Stanford Profiles reader / program listing, or a name in a citation (Stanford round 1, 2026-11-01)
@@ -4221,6 +4228,9 @@ def audit_students(kit, ctx, p, lab, plan, auto_plan=False):
                     point = current_capture_point(best, captured)
                 except (KeyError, ValueError):
                     point = None
+                lu_ = page_last_updated_year(page_text_of(kit, school, best))
+                if point and lu_ and point[0] - lu_ > 2:
+                    point = None   # 'This site was last updated 07/10/17': a stale page does not date a current stay to its capture year
                 if point and appointed_in(p, point[0]):
                     years, ybasis = point, 'capture_year_current'
             try:  # the evidence check the build's lab-page rows pass: the quote is verbatim on the stored capture and names the person
@@ -4970,7 +4980,11 @@ def not_a_member_context(kit, school, name, best):
 
 # ---------------------------------------------------------------- round-2 guards (2026-11-29 hand rounds: CUHK, UCSD, Cornell, ETH)
 NONSTUDENT_HEAD = re.compile(r"\b(?:staff|administration|administrative|admin|research\s+(?:scientists?|engineers?|assistan(?:ts?|ce))|project\s+(?:and\s+research\s+)?assistan(?:ts?|ce)|"
-                             r"assistan(?:ts?|ce)|RAs?|post-?\s?d\s?oc(?:s|toral)?|visitors?|visiting\s+(?:scholars?|researchers?|scientists?)|collaborators?)\b", re.I)   # 'Postd octoral' (a split word, ETH 2026-11-29)
+                             r"assistan(?:ts?|ce)|RAs?|post-?\s?d\s?oc(?:s|toral)?|visitors?|visiting\s+(?:scholars?|researchers?|scientists?)|collaborators?|"
+                             r"interns?|volunteers?|researchers?\s+alumni|researchers)\b", re.I)   # round 3 (2026-11-29): interns, volunteers, 'Researcher Alumni' / 'Researchers'
+# a heading that names visitors or interns is a non-student list even when it also says 'Students' ('Visiting Guests, Students and Interns'); only the explicit role=visiting path (R-STU-17) keeps them
+LEVEL_WORD_HEAD = re.compile(r"ph\.?\s?d|doctoral|master|undergrad|bachelor|graduate|\bM\.?\s?S\.?c?\b", re.I)   # a study level the heading names
+VISITOR_INTERN_HEAD = re.compile(r"\bvisit(?:ors?|ing)\b|\binterns?\b|\bguests?\b", re.I)   # 'Postd octoral' (a split word, ETH 2026-11-29)
 # a publication citation read as a member ('Henrik Iskov (2024). Autonomous Exploration ... ISRR-2024. PDF', UCSD 2026-11-29)
 PUBLICATION_LINE_RX = re.compile(r"\((?:19|20)\d\d\)\.?\s+\S+(?:\s+\S+){3,}.*(?:\bPDF\b|\b(?:IEEE|ACM|ISRR|ICRA|IROS|CVPR|NeurIPS|ICML|arXiv)\b|[A-Z]{3,}-?(?:19|20)\d\d)")
 LOOKBACK_LIST_RX = re.compile(r"thesis\s+committees?|committee\s+member(?:ships?)?|serv(?:e|ing)\s+on\s+(?:the\s+)?committees?|(?:students?|people)\s+I(?:'|\u2019)?(?:ve| have)?\s+(?:been\s+)?(?:recently\s+)?work(?:ed|ing)\s+with", re.I)
@@ -4985,20 +4999,30 @@ def page_text_of(kit, school, best):
         return ''
 
 
-def lookback_nonmember_list(text, quote, window=600):
-    """True when the nearest list heading before the entry on the page is a committee or 'students I've been working with' list and no student / advisee
-    heading follows it before the entry (the row's own `head` keeps only the leaf, e.g. 'Current', Cornell 2026-11-29)."""
-    j = text.find(quote[:60]) if quote else -1
-    if j < 0:
+LOOKBACK_STUDENT_AFTER = re.compile(r"\b(?:advisees|my\s+(?:ph\.?\s?d\.?\s+)?students|current\s+(?:ph\.?\s?d\.?\s+)?students|ph\.?\s?d\.?\s+students|"
+                                    r"(?:graduate|masters?|undergraduate|postdoctoral)\s+students|group\s+members|lab\s+members|alumni)\b", re.I)
+
+
+def lookback_nonmember_list(text, quote, window=6000):
+    """True when, at EVERY occurrence of the entry on the page, the last committee / 'students I've been working with' list heading before it (within `window`
+    characters; round 3 widened the 600 of round 2 for the 1,500-character Cornell committee list) is not followed by a student / advisee heading before
+    the entry (the row's own `head` keeps only the leaf, e.g. 'Current', Cornell 2026-11-29). An occurrence outside any such list keeps the row."""
+    if not quote or not text:
         return False
-    before = text[max(0, j - window):j]
-    hits = list(LOOKBACK_LIST_RX.finditer(before))
-    if not hits:
+    key = quote[:60]
+    starts = [m.start() for m in re.finditer(re.escape(key), text)]
+    if not starts:
         return False
-    after = before[hits[-1].end():]
-    return not re.search(r"\b(?:advisees|my\s+(?:ph\.?\s?d\.?\s+)?students|current\s+(?:ph\.?\s?d\.?\s+)?students|ph\.?\s?d\.?\s+students)\b", after, re.I)
+    for j in starts:
+        before = text[max(0, j - window):j]
+        hits = list(LOOKBACK_LIST_RX.finditer(before))
+        if not hits or LOOKBACK_STUDENT_AFTER.search(before[hits[-1].end():]):
+            return False
+    return True
+
+
 WORKING_WITH_HEAD = re.compile(r"working\s+with\b|\b(?:thesis\s+)?committees?\b", re.I)
-STUDENT_WORD_HEAD = re.compile(r"student|ph\.?\s?d|doctoral\s+(?!researchers?)|graduate|advisees|master|undergrad|candidate", re.I)
+STUDENT_WORD_HEAD = re.compile(r"student|ph\.?\s?d|doctoral\s+(?!researchers?)|graduate|advisees|master|undergrad|candidate|\bM\.?\s?S\.?c?\b|m\.?\s?phil|bachelor", re.I)
 OTHER_INST_HEAD = re.compile(r"@\s*([A-Za-z][^,;()]{1,60})|\bat\s+((?:the\s+)?(?:[A-Z][\w&'-]*\s+){0,4}(?:Institute|University|Academy|College|Laborator(?:y|ies))\b[^,;()]{0,30})")
 PAST_HEAD = re.compile(r"alumni|former|past|graduated|placement|previous", re.I)
 NAME_PARTICLES = {'van', 'von', 'de', 'del', 'della', 'der', 'den', 'di', 'da', 'dos', 'du', 'la', 'le', 'bin', 'bint', 'ibn', 'al', 'el', 'ten', 'ter', 'y', 'e', 'st'}
@@ -5077,15 +5101,19 @@ def round2_member_guard(school, p, name, best, page_text=None):
     if is_merged_name(name):
         return 'name_unresolved', 'a run of several names glued into one (more than four name tokens)'
     quote = best.get('quote') or ''
-    if PUBLICATION_LINE_RX.search(quote):
-        return 'not_a_student', 'a publication citation (year, title and venue), not a member entry'
+    if PUBLICATION_LINE_RX.search(quote) or paper_entry_coauthor(quote, name, page_text() if page_text else ''):
+        return 'not_a_student', 'a publication citation (year, title and venue) or a coauthor on a paper list, not a member entry'
+    er = entry_nonstudent_role(name, quote, page_text() if page_text else '', role, school)
+    if er:
+        return 'not_a_student', f"the entry's own text names a non-student role ({er})"
     pre = quote[:quote.find(name)] if name and quote.find(name) > 0 else ''
     if pre and NONSTUDENT_HEAD.search(pre) and not STUDENT_WORD_HEAD.search(pre):
         return 'not_a_student', f"the quote's own heading is not a student section: {pre.strip()[:60]}"
     if page_text is not None and lookback_nonmember_list(page_text() or '', quote):
         return 'not_a_student', 'the nearest list heading before the entry is a committee or working-with list, not the PI\'s students'
     own = own_heading_segment(best)
-    if own and (WORKING_WITH_HEAD.search(own) or (NONSTUDENT_HEAD.search(own) and not STUDENT_WORD_HEAD.search(own))):
+    if own and (WORKING_WITH_HEAD.search(own) or (NONSTUDENT_HEAD.search(own) and not STUDENT_WORD_HEAD.search(own))
+                or (VISITOR_INTERN_HEAD.search(own) and role != 'visiting' and not (re.search(r'\bintern', own, re.I) and not re.search(r'visit|guest', own, re.I) and LEVEL_WORD_HEAD.search(own)))):
         if not (role == 'visiting' and not WORKING_WITH_HEAD.search(own) and re.search(r'visit', own, re.I)):
             return 'not_a_student', f"the entry's own section is not a student section: {own[:60]}"
     oi = cohort_institution_heading(school, own, role)
@@ -5106,6 +5134,158 @@ def degree_role(name, best):
     if j < 0:
         return None
     return 'masters' if MASTERS_DEGREE_RX.match(q[j + len(toks[-1]):j + len(toks[-1]) + 60]) else None
+
+
+# ---------------------------------------------------------------- round-3 guards (2026-11-29 hand rounds 1-2 failures)
+PUB_VENUE_YEAR_RX = re.compile(r"\b(?:CVPR|ICCV|ECCV|NeurIPS|NIPS|ICLR|ICML|SIGGRAPH(?:\s+Asia)?|TOG|AAAI|IJCAI|ACL|EMNLP|NAACL|KDD|SIGIR|SOSP|OSDI|NSDI|SIGCOMM|ISCA|MICRO|HPCA|ASPLOS|"
+                               r"FOCS|STOC|SODA|UIST|ICRA|IROS|RSS|CoRL|ISRR|arXiv|TPAMI|JMLR)\W{0,3}(?:19|20)\d\d\b")
+PUB_LINKS_RX = re.compile(r"\[\s*(?:www|pdf|code|arxiv|bib|slides|video|project)\b", re.I)
+ET_AL_RX = re.compile(r"\bet\s+al\b\.?", re.I)
+
+
+def paper_entry_coauthor(quote, name, text=''):
+    """True when the entry is a coauthor on a paper list: the quote, or the 45 characters after the name on the page, holds a venue and year ('ICLR 2025'),
+    a paper-link bracket ('[ www , pdf , code ]') or 'et al.' (Cornell Snavely's paper list read Zexiang Xu as an alumnus)."""
+    seg = quote or ''
+    if text and quote:
+        j = text.find(quote[:60])
+        if j >= 0:
+            k = text.find(name, j) if name else -1
+            k = j if k < 0 else k
+            seg = (quote or '') + ' ' + text[k + len(name or ''): k + len(name or '') + 45]
+    return bool(PUB_VENUE_YEAR_RX.search(seg) or PUB_LINKS_RX.search(seg) or ET_AL_RX.search(seg))
+
+
+# a per-entry non-student role inside a student list: 'Sheng-Yen CHOU (Research Assistant 2024)', 'Jinxiu Liu (2025 - 2026): research intern B.S. student',
+# 'PhD @Southeast Univ -> postdoc @CUHK', 'Former Postdoc Matthias Poloczek, Uber'
+ENTRY_NONSTUDENT_RX = re.compile(r"\b(?:research\s+assistant|RA|research\s+intern|intern|(?:former\s+|visiting\s+)?post-?\s?doc(?:toral)?)\b", re.I)   # singular: a plural is a heading ('Postdocs')
+ENTRY_NONSTUDENT_BEFORE_RX = re.compile(r"\b(?:former|visiting)\s+(?:post-?\s?doc(?:toral)?|research\s+assistant|intern)\s*[:,-]?\s*$", re.I)
+ENTRY_ARROW_POST_RX = re.compile(r"(?:->|\u2192)\s*(?:post-?\s?doc\w*|research\s+assistants?|RA)\b[^,;]{0,12}", re.I)
+
+
+def entry_nonstudent_role(name, quote, text='', role=None, school=None):
+    """The non-student role word an entry names for itself, else None. Looks at the span right after the name (up to the first closing bracket, 'Now' or 60
+    characters, whichever is first) and at the words right before it. A later placement ('PhD 2020, now postdoc at MIT') is not read, and the explicit
+    role=visiting path (R-STU-17) is left alone."""
+    if role == 'visiting' or not name:
+        return None
+    ctx_after, ctx_before = quote or '', ''
+    if text and quote:
+        j = text.find(quote[:60])
+        if j >= 0:
+            k = text.find(name, j)
+            k = j if k < 0 else k
+            ctx_after, ctx_before = text[k + len(name):k + len(name) + 160], text[max(0, k - 30):k]
+    else:
+        k = ctx_after.find(name)
+        ctx_before, ctx_after = ctx_after[:k] if k > 0 else '', ctx_after[k + len(name):] if k >= 0 else ctx_after
+    ctx_after = re.sub(r"^\s*\([\d\s\-\u2013\u2014./,]*\)\s*:?", ' :', ctx_after)   # a bare date bracket '(2025 - 2026):' is skipped
+    seg = re.split(r"\)|\bnow\b|\bthen\b|;", ctx_after, maxsplit=1, flags=re.I)[0][:60]
+    m = ENTRY_NONSTUDENT_RX.search(seg) if re.match(r"^\s*[(\[:,\-\u2013\u2014]", seg) else None   # the role word must follow the name in its own bracket or after a separator
+    if m and not re.search(r"\b(?:ph\.?\s?d\.?|m\.?\s?s\.?c?\.?|m\.?\s?phil|master\S*|undergraduate|student)\b", seg[:m.start()], re.I):
+        return m.group(0)
+    am = ENTRY_ARROW_POST_RX.match(ctx_after[ctx_after.find('->') if '->' in ctx_after[:70] else ctx_after.find('\u2192') if '\u2192' in ctx_after[:70] else 0:][:30]) if re.search(r'->|\u2192', ctx_after[:70]) else None   # the entry's FIRST arrow only: a later one belongs to the next entry
+    if am and school:
+        try:
+            import school_config as SC
+            if SC.aff_rx(school).search(am.group(0)) or school_abbreviation_at_marker(school, am.group(0)):
+                return am.group(0).strip()
+        except Exception:  # noqa: BLE001
+            pass
+    bm = ENTRY_NONSTUDENT_BEFORE_RX.search(ctx_before)
+    return bm.group(0).strip() if bm else None
+
+
+MASTERS_HEAD_RX = re.compile(r"\b(?:master['’]?s?|m\.?\s?s\.?|m\.?\s?sc\.?|m\.?\s?phil\.?|mphil)\b", re.I)
+MASTERS_HEAD_RX_STUDENTS = re.compile(MASTERS_HEAD_RX.pattern + r"(?:\s+[\w-]+){0,2}\s+(?:students?|candidates?|advisees|researchers?)\b", re.I)   # not a prior-degree line ('Master University of Southampton')
+HEAD_OTHER_DEGREE_RX = re.compile(r"ph\.?\s?d|doctoral|undergrad|bachelor|post-?\s?doc|\band\b|&|/|\bor\b|,", re.I)
+
+
+def heading_masters_role(best):
+    """'masters' when the entry's own heading names a master's programme only ('Master Project Students', 'MS students'), for a row whose role would otherwise be
+    phd; mixed headings ('M.S. and Undergraduate Students', 'MS / PhD') state no single degree and give None."""
+    own = own_heading_segment(best)
+    if own and best.get('role') == 'phd' and best.get('role_basis') in (None, 'none', 'section_heading') \
+            and MASTERS_HEAD_RX_STUDENTS.search(own) and not HEAD_OTHER_DEGREE_RX.search(own):
+        return 'masters'
+    return None
+
+
+ALUMNI_LABEL_RX = re.compile(r"\balumni\s*:|\b(?:former|past|previous)\s+(?:ph\.?\s?d\.?\s+)?(?:students|members|group\s+members|advisees)\b|\b(?:ph\.?\s?d\.?\s+)?students\s+graduated\b|"
+                             r"\bgraduated\s+(?:ph\.?\s?d\.?\s+)?students\b|\bgraduates\s*:", re.I)
+CURRENT_LABEL_RX = re.compile(r"\b(?:current|present)\s+(?:ph\.?\s?d\.?\s+)?(?:students|members|advisees)\b|\bmy\s+(?:current\s+)?(?:ph\.?\s?d\.?\s+)?students\b|\bph\.?\s?d\.?\s+students\b(?!\s+graduated)", re.I)
+LATER_STATUS_RX = re.compile(r"^[\s,(]*(?:(?:ph\.?\s?d\.?|m\.?\s?s\.?c?\.?|m\.?\s?phil|master\S*|undergraduate|postdoc\w*)\s*(?:student|candidate|researcher|fellow)?\s*(?:@|at\b|in\b|,\s*[A-Z])|now\b|currently\b|\(?[A-Z][\w&.\- ]{1,30}\)\s*,?\s*$|\(?[A-Z][\w&.\- ]{1,30}\)\s*,)", re.I)
+DEGREE_HEAD_RX = re.compile(r"ph\.?\s?d|doctoral|master|\bm\.?\s?s\b|m\.?\s?phil|undergrad|bachelor|post-?\s?doc|candidate", re.I)
+
+
+def inline_alumni(text, quote):
+    """True when, on the stored page, the last alumni label before the entry ('Alumni:', 'phd students graduated') comes after the last current-list label; None without a
+    page. A flattened page loses the heading structure, so this is read from the text (UCSD Li 'Current students: ... Alumni: ...', Voelker 'phd students graduated')."""
+    if not text or not quote:
+        return None
+    j = text.find(quote[:60])
+    if j < 0:
+        return None
+    before = text[max(0, j - 3000):j]
+    a = list(ALUMNI_LABEL_RX.finditer(before))
+    if not a:
+        return False
+    c = [m for m in CURRENT_LABEL_RX.finditer(before) if m.end() <= a[-1].start() or m.start() > a[-1].end()]
+    return not c or a[-1].start() >= c[-1].start()
+
+
+def later_status_role(name, best, alumni, text=''):
+    """True when an alumni entry's role comes from text after the name that gives the person's LATER status ('(PhD student @ Waterloo)', '(Adobe)', 'now at X'), not a
+    degree stated for this lab: the role is then withheld unless the section heading itself names a degree (UCSD Li's alumni Liang, Zhang)."""
+    if not alumni or best.get('role_basis') not in ('entry', 'section_heading'):
+        return False
+    own = own_heading_segment(best)
+    if best.get('role_basis') == 'section_heading':
+        return not DEGREE_HEAD_RX.search(own or '')
+    q = best.get('quote') or ''
+    k = q.find(name) if name else -1
+    after = q[k + len(name):] if k >= 0 else ''
+    j = text.find(q[:60]) if text and q else -1
+    if j >= 0:   # the stored quote stops at a bracket ('Yiwei Zhang (PhD'): read the entry's own text on the page
+        k2 = text.find(name, j)
+        after = text[k2 + len(name):k2 + len(name) + 80] if k2 >= 0 else after
+    return bool(LATER_STATUS_RX.match(after)) and not re.search(r"\b(?:19|20)\d\d\b", after[:40]) and not DEGREE_HEAD_RX.search(own or '')
+
+
+STALE_UPDATED_RX = re.compile(r"\b(?:last\s+(?:updated|modified|update)|updated\s+on|page\s+updated)\b\W{0,12}([^\n]{0,30})", re.I)
+
+
+def page_last_updated_year(text):
+    """The year a page says it was last updated ('This site was last updated 07/10/17', 'Last updated: Oct 2017'), the latest stated; None when it says none."""
+    ys = []
+    for m in STALE_UPDATED_RX.finditer(text or ''):
+        seg = m.group(1)
+        d = re.search(r"\b\d{1,2}[/.-]\d{1,2}[/.-](\d{4}|\d{2})\b", seg)
+        if d:
+            y = int(d.group(1))
+            ys.append(y if y > 99 else 2000 + y)
+            continue
+        y4 = re.search(r"\b(19|20)\d\d\b", seg)
+        if y4:
+            ys.append(int(y4.group(0)))
+    return max(ys) if ys else None
+
+
+def round3_role_years(name, best, years, ybasis, text=''):
+    """The round-3 role and year corrections of a proposed student row: (best, years, ybasis).
+    - masters from a masters-only heading; - alumni role from a LATER status is withheld; - a lone start-year of an alumni-labelled entry is the graduation year."""
+    m = heading_masters_role(best)
+    if m and best.get('role') != 'masters':
+        best = dict(best, role='masters', role_basis='section_heading')
+    ia = inline_alumni(text, best.get('quote') or '')
+    alumni = bool(best.get('alumni')) or bool(ia)
+    if ia and not best.get('alumni'):
+        best = dict(best, alumni=True)
+        if years and years[0] and not years[1] and ybasis == 'stated_in_entry':
+            years = [None, years[0]]   # 'Louis DeKoven (Spring 2019)' under 'phd students graduated': a graduation year ends the stay
+    if later_status_role(name, best, alumni, text) and best.get('role') in ('phd', 'masters', 'undergraduate'):
+        best = dict(best, role=None, role_basis='none')
+    return best, years, ybasis
 
 
 ADVISER_LINE_RX = re.compile(r'\bAdvisors?\s*[-:\u2013]\s*(.*?)(?=Research Interests|Employment|Thesis|After graduating|$)', re.S)
