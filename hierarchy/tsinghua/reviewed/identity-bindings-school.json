@@ -53846,6 +53846,7 @@
    "https://openalex.org/A5001949272": [
     "https://openalex.org/W2517220266",
     "https://openalex.org/W2554326833",
+    "https://openalex.org/W2593964806",
     "https://openalex.org/W2770977462",
     "https://openalex.org/W2785455686",
     "https://openalex.org/W2803898180",
@@ -53858,6 +53859,7 @@
     "https://openalex.org/W2981223859",
     "https://openalex.org/W2984960301",
     "https://openalex.org/W3008207353",
+    "https://openalex.org/W3046182179",
     "https://openalex.org/W3111306191",
     "https://openalex.org/W3118334350",
     "https://openalex.org/W3143752568",
@@ -53868,6 +53870,8 @@
     "https://openalex.org/W4205605218",
     "https://openalex.org/W4210405760",
     "https://openalex.org/W4220870139",
+    "https://openalex.org/W4233900858",
+    "https://openalex.org/W4309224967",
     "https://openalex.org/W4312538879",
     "https://openalex.org/W4324007043",
     "https://openalex.org/W4361762277",
@@ -53883,6 +53887,8 @@
     "https://openalex.org/W4387007013",
     "https://openalex.org/W4407781941",
     "https://openalex.org/W4409145117",
+    "https://openalex.org/W4413756923",
+    "https://openalex.org/W7117662530",
     "https://openalex.org/W7131128789",
     "https://openalex.org/W7161946753",
     "https://openalex.org/W7168465228",
@@ -53890,8 +53896,10 @@
    ],
    "https://openalex.org/A5055302018": [
     "https://openalex.org/W2521389744",
+    "https://openalex.org/W2610117803",
     "https://openalex.org/W2727292068",
     "https://openalex.org/W2741094575",
+    "https://openalex.org/W2946726698",
     "https://openalex.org/W2962718439",
     "https://openalex.org/W3047380981",
     "https://openalex.org/W3091860765",
@@ -53910,6 +53918,7 @@
     "https://openalex.org/W2406097044",
     "https://openalex.org/W2731182695",
     "https://openalex.org/W2883056249",
+    "https://openalex.org/W2920793298",
     "https://openalex.org/W3000696177",
     "https://openalex.org/W3010182509",
     "https://openalex.org/W3038715848",
@@ -53925,7 +53934,7 @@
   "reviewed_by": "codex-tsinghua35-wrap-1130",
   "reviewed_on": "2026-11-30",
   "why_dblp": "Local person82/4905 contains source-proven Civil and CS works. Remove unqualified person anchoring; keep untouched raw person and explicit superseded controls/history.",
-  "why_openalex": "Exact-work scope only: original Wu-specific CS/INSC departmental authorships or actual CS-contact authored primary sources. Every unreviewed provider work remains unapproved; dynamic anchors disabled by exact-work scope. A5055302018 is mixed, neither globally blocked nor blanket accepted.",
+  "why_openalex": "Exact author/work pairs only: Wu-specific CS/INSC metadata, independently named NRC/TNLIST/Zhongguancun roles or BNRist research membership, and actual personally credited primary/project sources support the listed observations. University-only affiliation is insufficient without separate proof. Four provider clusters remain unapproved globally and cannot dynamically anchor. Historical role and research membership evidence does not change academic home, appointment or ORCID.",
   "openalex_evidence": [
    {
     "url": "https://www.cs.tsinghua.edu.cn/info/1126/3582.htm",
@@ -53938,6 +53947,46 @@
     "sha256": "37e1756f9fb1a9cbbeccdff2982398b4317d87f032a77b8558d8fac5515b2072",
     "quote": "E-mail：jianpingwu@tsinghua.edu.cn",
     "source_kind": "original_distinct_Civil_profile"
+   },
+   {
+    "url": "https://www.cs.tsinghua.edu.cn/csen/info/1309/4351.htm",
+    "sha256": "9d3a501fd3ead46db9e38fd10e870e9eecb309ebd5d9bf78d59abcdc1a6fa9fb",
+    "quote": "Network Research Center, Tsinghua University: Director (1994-);",
+    "source_kind": "original_named_official_professional_role",
+    "source_file": "/n/fs/resemble/homogenizing-science/schools/tsinghua/raw/school-captures.sqlite",
+    "source_table": "live"
+   },
+   {
+    "url": "https://www.cs.tsinghua.edu.cn/csen/info/1309/4351.htm",
+    "sha256": "9d3a501fd3ead46db9e38fd10e870e9eecb309ebd5d9bf78d59abcdc1a6fa9fb",
+    "quote": "Tsinghua National Laboratory for Information Science and Technology: Deputy Director (2006-);",
+    "source_kind": "original_named_official_professional_role",
+    "source_file": "/n/fs/resemble/homogenizing-science/schools/tsinghua/raw/school-captures.sqlite",
+    "source_table": "live"
+   },
+   {
+    "url": "https://www.insc.tsinghua.edu.cn/info/1184/4398.htm",
+    "sha256": "c94d674531c936253da40427e1fe0f51350e2674c4e60e0c93b34a817e51d822",
+    "quote": "中关村实验室主任，清华大学校长讲席教授，中国互联网工程科技领域的主要开拓者和学术带头人",
+    "source_kind": "original_named_official_professional_role",
+    "source_file": "/n/fs/resemble/homogenizing-science/schools/tsinghua/raw/school-captures.sqlite",
+    "source_table": "live"
+   },
+   {
+    "url": "https://www.bnrist.tsinghua.edu.cn/szdw/lyys.htm",
+    "sha256": "e729fc081c5091f435f810652e7b1ef1bd3e2f4238094f3651e77afff9d50dd0",
+    "quote": "中国工程院院士 孙家广院士 吴建平院士 戴琼海院士 郑纬民院士 罗毅院士",
+    "source_kind": "original_named_official_research_member_roster",
+    "source_file": "/n/fs/resemble/homogenizing-science/schools/tsinghua/raw/school-captures.sqlite",
+    "source_table": "live"
+   },
+   {
+    "url": "https://www.bnrist.tsinghua.edu.cn/zxgk/lsyg.htm",
+    "sha256": "65924da5d0a383c01a754fd45105202ae4e91984e8ccbe3ab2e7bdf255bf3bab",
+    "quote": "2017年11月21日，北京信息科学与技术国家研究中心在清华信息科学与技术国家实验室（筹）基础上组建。",
+    "source_kind": "original_institutional_succession_history_not_individual_appointment",
+    "source_file": "/n/fs/resemble/homogenizing-science/schools/tsinghua/raw/school-captures.sqlite",
+    "source_table": "live"
    }
   ],
   "source_owned_publication_review": {
