@@ -167,13 +167,27 @@
     ],
     "also_home_departments": [
       "Mathematics",
-      "Mathematics, and Cell Biology"
+      "Cell Biology"
     ],
-    "why_home_department": "The literal professor title names these academic units. The selected unit is a reporting placement; primary appointment is unresolved. Secondary and historical memberships remain visible; no transfer date or tenure line is inferred.",
+    "why_home_department": "The literal professor title names these academic units. The selected unit is a reporting placement; primary appointment is unresolved. Secondary and historical memberships remain visible; no transfer date or tenure line is inferred. Distinct title units retained separately; reporting placement is not a finding of primary tenure.",
     "primary_unresolved": [
       "Computer Science (Courant)",
       "Mathematics",
-      "Mathematics, and Cell Biology"
+      "Cell Biology"
+    ],
+    "superseded_also_home_departments": [
+      {
+        "home_department": "Mathematics, and Cell Biology",
+        "why": "Correct a compound or parent-school parser label to the distinct academic units literally named in the professor title. This corrects an inference and does not deny a historical school affiliation.",
+        "evidence": [
+          {
+            "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+            "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+            "quote": "Bhubaneswar Mishra Professor of Computer Science, Mathematics, and Cell Biology",
+            "observedAt": "2026-11-24T13:10:40"
+          }
+        ]
+      }
     ]
   },
   "Michael Overton": {
@@ -207,13 +221,27 @@
     ],
     "also_home_departments": [
       "Electrical and Computer Engineering",
-      "NYU School of Medicine"
+      "Radiology"
     ],
-    "why_home_department": "The literal professor title names these academic units. The selected unit is a reporting placement; primary appointment is unresolved. Secondary and historical memberships remain visible; no transfer date or tenure line is inferred.",
+    "why_home_department": "The literal professor title names these academic units. The selected unit is a reporting placement; primary appointment is unresolved. Secondary and historical memberships remain visible; no transfer date or tenure line is inferred. Distinct title units retained separately; reporting placement is not a finding of primary tenure.",
     "primary_unresolved": [
       "Computer Science (Courant)",
       "Electrical and Computer Engineering",
-      "NYU School of Medicine"
+      "Radiology"
+    ],
+    "superseded_also_home_departments": [
+      {
+        "home_department": "NYU School of Medicine",
+        "why": "Correct a compound or parent-school parser label to the distinct academic units literally named in the professor title. This corrects an inference and does not deny a historical school affiliation.",
+        "evidence": [
+          {
+            "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+            "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+            "quote": "Theodore Rappaport Professor of Electrical and Computer Engineering, Computer Science, and Radiology",
+            "observedAt": "2026-11-24T13:10:40"
+          }
+        ]
+      }
     ]
   },
   "Lloyd N. Trefethen": {
@@ -553,12 +581,19 @@
         "sha256": "16f2f1424297ca2fe58c7eb9473edf9607652a079d0d90f3444cfd2c9812e504",
         "quote": "Yanjun Han Assistant Professor of Mathematics and Data Science",
         "observedAt": "20240809210107"
+      },
+      {
+        "url": "https://yanjunhan2021.github.io/index.html",
+        "sha256": "819f2e29ae8a8a5fd8918b02018efbb22e4f13175afd89c06eaaa316570109ef",
+        "quote": "Computer Science Department (affiliated), New York University",
+        "observedAt": "2026-11-25T00:03:53+00:00"
       }
     ],
     "also_home_departments": [
-      "Mathematics"
+      "Mathematics",
+      "Computer Science (Courant)"
     ],
-    "why_home_department": "The literal professor title names these academic units. The selected unit is a reporting placement; primary appointment is unresolved. Secondary and historical memberships remain visible; no transfer date or tenure line is inferred.",
+    "why_home_department": "The literal professor title names these academic units. The selected unit is a reporting placement; primary appointment is unresolved. Secondary and historical memberships remain visible; no transfer date or tenure line is inferred. The faculty-owned body explicitly names this affiliation; graduate-adviser listing membership alone is insufficient. The dated body establishes no join date.",
     "primary_unresolved": [
       "Center for Data Science",
       "Mathematics"
@@ -1258,5 +1293,484 @@
     "superseded_home_department": "Music Technology",
     "why_superseded_home_department": "Music Technology names the degree/research programme, whereas this faculty profile names the actual academic department.",
     "why_home_department": "The official faculty profile explicitly places the named professor in Music and Performing Arts Professions; the Music Technology programme is retained in the source quote."
+  },
+  "Boris Aronov": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Boris Aronov Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Ainesh Bakshi": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Ainesh Bakshi Assistant Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Rosanna Bellini": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Rosanna Bellini Assistant Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Juan Pablo Bello": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [
+      "Electrical and Computer Engineering"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Juan Pablo Bello Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      },
+      {
+        "url": "https://web.archive.org/web/20191015050442id_/https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "fbb1a99f8328e2162ce620bf0382327faf07c111c13dbcd0e14e94b50caab591",
+        "quote": "Juan Pablo Bello Professor, Director of CUSP",
+        "observedAt": "20191015050442",
+        "source_section_quote": "Affiliated Faculty"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred. The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Emily Black": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [
+      "Center for Data Science"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Emily Black Assistant Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Justin Cappos": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Justin Cappos Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Yi-Jen Chiang": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Yi-Jen Chiang Associate Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Rachel Greenstadt": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Rachel Greenstadt Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Chinmay Hegde": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Chinmay Hegde Associate Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Pavel Izmailov": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Pavel Izmailov Assistant Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Evan Johnson": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Evan Johnson Assistant Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Robert Krueger": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Robert Krueger Assistant Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Damon McCoy": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Damon McCoy Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Nasir Memon": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Nasir Memon Vice Dean for Academics and Student Affairs and Professor of Computer Science and Engineering, NYU Tandon",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Christopher Musco": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Christopher Musco Institute Associate Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Torsten Suel": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Torsten Suel Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Qi Sun": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Qi Sun Associate Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Julian Togelius": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Julian Togelius Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Paul Torrens": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Paul Torrens Professor of Computer Science and Engineering; Vice Dean for Faculty Affairs, Tandon School of Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Erdem Varol": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Erdem Varol Assistant Professor of Computer Science and Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+  },
+  "Siddharth Garg": {
+    "home_department": "Electrical and Computer Engineering",
+    "also_home_departments": [
+      "Computer Science and Engineering (Tandon)"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "8354c74e66d4d3c57dc11b9d0dfb3d32b68f7e42e3cf4f1d463e02ad07414fe7",
+        "quote": "Siddharth Garg Professor of Electrical and Computer Engineering"
+      },
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/computer-science-and-engineering/faculty-and-staff",
+        "sha256": "c76bf6aa57fadd5f252182b48d0f5f2db4a423c11b281e1173d43b0bb8a6591c",
+        "quote": "Siddharth Garg Professor of Electrical and Computer Engineering",
+        "observedAt": "2026-11-24T16:26:38",
+        "source_section_quote": "Affiliated Faculty"
+      }
+    ],
+    "why_home_department": "professor title in the ECE listing (latest row) The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval."
+  },
+  "Danny Yuxing Huang": {
+    "home_department": "Electrical and Computer Engineering",
+    "also_home_departments": [
+      "Computer Science and Engineering (Tandon)"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "8354c74e66d4d3c57dc11b9d0dfb3d32b68f7e42e3cf4f1d463e02ad07414fe7",
+        "quote": "Danny Yuxing Huang Assistant Professor"
+      },
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/computer-science-and-engineering/faculty-and-staff",
+        "sha256": "c76bf6aa57fadd5f252182b48d0f5f2db4a423c11b281e1173d43b0bb8a6591c",
+        "quote": "Danny Yuxing Huang Assistant Professor",
+        "observedAt": "2026-11-24T16:26:38",
+        "source_section_quote": "Affiliated Faculty"
+      }
+    ],
+    "why_home_department": "the last professor title listed (emeritus or adjunct later) The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval."
+  },
+  "Ramesh Karri": {
+    "home_department": "Electrical and Computer Engineering",
+    "also_home_departments": [
+      "Computer Science and Engineering (Tandon)"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "8354c74e66d4d3c57dc11b9d0dfb3d32b68f7e42e3cf4f1d463e02ad07414fe7",
+        "quote": "Ramesh Karri Electrical and Computer Engineering Department Chair; Professor of ECE"
+      },
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/computer-science-and-engineering/faculty-and-staff",
+        "sha256": "c76bf6aa57fadd5f252182b48d0f5f2db4a423c11b281e1173d43b0bb8a6591c",
+        "quote": "Ramesh Karri Electrical and Computer Engineering Department Chair; Professor of ECE",
+        "observedAt": "2026-11-24T16:26:38",
+        "source_section_quote": "Affiliated Faculty"
+      }
+    ],
+    "why_home_department": "professor title in the ECE listing (latest row) The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval."
+  },
+  "Oded Nov": {
+    "home_department": "Technology Management and Innovation",
+    "also_home_departments": [
+      "Computer Science and Engineering (Tandon)"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://web.archive.org/web/20210226093911id_/https://engineering.nyu.edu/academics/departments/computer-science-and-engineering/people",
+        "sha256": "e841cc4fcad0a7c097c58469fb85a08a6c8c35b5e1462b7a30c070c2cc14cabb",
+        "quote": "Oded Nov Professor, Department Chair, Technology Management and Innovation"
+      },
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/computer-science-and-engineering/faculty-and-staff",
+        "sha256": "c76bf6aa57fadd5f252182b48d0f5f2db4a423c11b281e1173d43b0bb8a6591c",
+        "quote": "Oded Nov Technology Management and Innovation Department Chair; Morton L. Topfer Professor of Technology Management",
+        "observedAt": "2026-11-24T16:26:38",
+        "source_section_quote": "Affiliated Faculty"
+      }
+    ],
+    "why_home_department": "courtesy appointment: the home unit of the same listing row The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval."
+  },
+  "Yann LeCun": {
+    "home_department": "Computer Science (Courant)",
+    "also_home_departments": [
+      "Center for Data Science",
+      "Electrical and Computer Engineering"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Yann LeCun Jacob T. Schwartz Chaired Professor in Computer Science"
+      },
+      {
+        "url": "https://web.archive.org/web/20191015050442id_/https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "fbb1a99f8328e2162ce620bf0382327faf07c111c13dbcd0e14e94b50caab591",
+        "quote": "Yann LeCun Professor",
+        "observedAt": "20191015050442",
+        "source_section_quote": "Affiliated Faculty"
+      }
+    ],
+    "why_home_department": "professor title in the CS listing (latest row); also listed by CDS The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval."
+  },
+  "Daniel Sodickson": {
+    "home_department": "Neuroscience (Grossman)",
+    "also_home_departments": [
+      "Electrical and Computer Engineering"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://web.archive.org/web/20191015050442id_/https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "fbb1a99f8328e2162ce620bf0382327faf07c111c13dbcd0e14e94b50caab591",
+        "quote": "Daniel Sodickson Professor of Radiology, Neuroscience & Physiology, and Biomedical Engineering"
+      },
+      {
+        "url": "https://web.archive.org/web/20191015050442id_/https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "fbb1a99f8328e2162ce620bf0382327faf07c111c13dbcd0e14e94b50caab591",
+        "quote": "Daniel Sodickson Professor of Radiology, Neuroscience & Physiology, and Biomedical Engineering",
+        "observedAt": "20191015050442",
+        "source_section_quote": "Affiliated Faculty"
+      }
+    ],
+    "why_home_department": "courtesy appointment: the home unit of the same listing row The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval."
+  },
+  "Anna Choromanska": {
+    "home_department": "Electrical and Computer Engineering",
+    "also_home_departments": [
+      "Center for Data Science"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "8354c74e66d4d3c57dc11b9d0dfb3d32b68f7e42e3cf4f1d463e02ad07414fe7",
+        "quote": "Anna Choromanska Associate Professor; Alfred. P. Sloan Fellow"
+      },
+      {
+        "url": "https://web.archive.org/web/20170920062123id_/http://cims.nyu.edu:80/~achoroma/",
+        "sha256": "f0964f39dbff67ef0f560c57075f8bcd0558afd6e659f4244e01d9f2a71ef513",
+        "quote": "I am also an affiliated member of NYU Center for Data Science .",
+        "observedAt": "20170920062123"
+      }
+    ],
+    "why_home_department": "the last professor title listed (emeritus or adjunct later) The faculty-owned body explicitly names this affiliation; graduate-adviser listing membership alone is insufficient. The dated body establishes no join date."
+  },
+  "Krzysztof J. Geras": {
+    "home_department": "Radiology",
+    "also_home_departments": [
+      "Center for Data Science",
+      "Computer Science (Courant)"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://web.archive.org/web/20220521160857id_/https://cds.nyu.edu/affilfaculty/",
+        "sha256": "6c3467eefbacc4dd42d467f9bd77eb38972825415454b9774900f268652780cd",
+        "quote": "Krzysztof J. Geras Assistant Professor of Radiology"
+      },
+      {
+        "url": "https://cs.nyu.edu/~kgeras/",
+        "sha256": "2069173ccf349779b4282313828885791eb40eacc2928c3887279fa8c6d5442b",
+        "quote": "(also affiliated at) Center for Data Science, New York University Department of Computer Science, Courant Institute of Mathematical Sciences, New York University",
+        "observedAt": "2026-11-30T07:02:05+00:00"
+      }
+    ],
+    "why_home_department": "the CDS faculty listing (cs-related-review.json) The faculty-owned body explicitly names this affiliation; graduate-adviser listing membership alone is insufficient. The dated body establishes no join date. The faculty-owned body explicitly names this affiliation; graduate-adviser listing membership alone is insufficient. The dated body establishes no join date."
   }
 }
