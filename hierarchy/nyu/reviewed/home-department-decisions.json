@@ -465,7 +465,7 @@
     ]
   },
   "Brandon Reagen": {
-    "home_department": "Computer Science (Courant)",
+    "home_department": "Electrical and Computer Engineering",
     "home_department_evidence": [
       {
         "url": "https://cs.nyu.edu/dynamic/people/faculty/",
@@ -475,14 +475,26 @@
       }
     ],
     "also_home_departments": [
-      "Computer Science and Engineering (Tandon)",
-      "Electrical and Computer Engineering"
+      "Computer Science and Engineering (Tandon)"
     ],
-    "why_home_department": "The literal professor title names these academic units. The selected unit is a reporting placement; primary appointment is unresolved. Secondary and historical memberships remain visible; no transfer date or tenure line is inferred.",
+    "why_home_department": "The two literal units are ECE and CSE. Courant CS is a third unsupported inference from the broad Computer Science substring/shared PhD-advisor registry. Keep ECE and CSE with unresolved primary allocation; the suggested ECE home is a reporting placement, not a tenure-line claim. Preserve the superseded CS inference and its source. The earlier erroneous reporting-unit category is removed through sourced superseded-also history after selecting the corrected reporting unit, so the real multi-unit primary allocation remains explicitly unresolved. The two literal units are ECE and CSE. Courant CS is a third unsupported inference from the broad Computer Science substring/shared PhD-advisor registry. Keep ECE and CSE with unresolved primary allocation; the suggested ECE home is a reporting placement, not a tenure-line claim. Preserve the superseded CS inference and its source.",
     "primary_unresolved": [
-      "Computer Science (Courant)",
-      "Computer Science and Engineering (Tandon)",
-      "Electrical and Computer Engineering"
+      "Electrical and Computer Engineering",
+      "Computer Science and Engineering (Tandon)"
+    ],
+    "superseded_also_home_departments": [
+      {
+        "home_department": "Computer Science (Courant)",
+        "why": "The two literal units are ECE and CSE. Courant CS is a third unsupported inference from the broad Computer Science substring/shared PhD-advisor registry. Keep ECE and CSE with unresolved primary allocation; the suggested ECE home is a reporting placement, not a tenure-line claim. Preserve the superseded CS inference and its source.",
+        "evidence": [
+          {
+            "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+            "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+            "quote": "Brandon Reagen Assistant Professor of Electrical and Computer Engineering and Computer Science and Engineering",
+            "observedAt": "2026-11-24T13:10:40"
+          }
+        ]
+      }
     ]
   },
   "Andrew Gordon Wilson": {
@@ -780,15 +792,26 @@
         "sha256": "9d398a3dfb8767817062dfb21b18cd8981b3dd4b65dae937b88d16e6871440c3",
         "quote": "Shelley, Michael J. WWH 1102 8-3284 Professor of Mathematics, Neural Science, and Mechanical Engineering, and the Lilian and Georg",
         "observedAt": "20161109084703"
+      },
+      {
+        "url": "https://web.archive.org/web/20161109084703id_/http://math.nyu.edu:80/dynamic/people/faculty/",
+        "sha256": "9d398a3dfb8767817062dfb21b18cd8981b3dd4b65dae937b88d16e6871440c3",
+        "quote": "Shelley, Michael J. WWH 1102 8-3284 Professor of Mathematics, Neural Science, and Mechanical Engineering, and the Lilian and Georg",
+        "observedAt": "20161109084703",
+        "affiliation_unit": "Mechanical Engineering",
+        "affiliation_kind": "dated_composite_professor_title",
+        "scope_note": "Retain the literal Mechanical Engineering association alongside Mathematics and CNS. Do not silently expand the source to Mechanical and Aerospace Engineering without a separately evidenced unit-name bridge. This historical observation creates no current ordinary appointment or interval; update the unresolved allocation consistently."
       }
     ],
     "also_home_departments": [
-      "Mathematics"
+      "Mathematics",
+      "Mechanical Engineering"
     ],
-    "why_home_department": "The literal professor title names these academic units. The selected unit is a reporting placement; primary appointment is unresolved. Secondary and historical memberships remain visible; no transfer date or tenure line is inferred.",
+    "why_home_department": "The literal professor title names these academic units. The selected unit is a reporting placement; primary appointment is unresolved. Secondary and historical memberships remain visible; no transfer date or tenure line is inferred. Retain the literal Mechanical Engineering association alongside Mathematics and CNS. Do not silently expand the source to Mechanical and Aerospace Engineering without a separately evidenced unit-name bridge. This historical observation creates no current ordinary appointment or interval; update the unresolved allocation consistently.",
     "primary_unresolved": [
       "Center for Neural Science",
-      "Mathematics"
+      "Mathematics",
+      "Mechanical Engineering"
     ]
   },
   "Olof B. Widlund": {
@@ -1057,17 +1080,42 @@
         "sha256": "cfc83533855e21f7e605e7ad9ea8bb21d16b3b4e01f985f07a4e9dd978fbcdbc",
         "quote": "Magdalena Fuentes Assistant Professor of Music Technology and Integrated Design & Media Integrated Design and Media (IDM) Technology, Culture and Society",
         "observedAt": "2026-11-30T00:45:36"
+      },
+      {
+        "url": "https://steinhardt.nyu.edu/people/magdalena-fuentes",
+        "sha256": "4f40c88d9d9ab33cef7fcbaffc1a6a457bbe17c4128f360ae2639c71d9a5b69f",
+        "quote": "She is core faculty in the Music and Audio Research Laboratory (MARL) and affiliated faculty in the Department of Computer Science and Engineering at Tandon.",
+        "observedAt": "2026-11-30T00:18:34"
       }
     ],
     "also_home_departments": [
       "Technology, Culture and Society",
-      "Computer Science and Engineering (Tandon)",
-      "Computer Science (Courant)"
+      "Computer Science and Engineering (Tandon)"
     ],
-    "why_home_department": "The official individual faculty profile identifies this actor’s department. A degree programme, teaching subject, directory category or parent school is not substituted for the academic department. The paired official Tandon profile identifies Technology, Culture and Society as the department of her IDM appointment; both real departments are retained and primary appointment is unresolved.",
+    "why_home_department": "The official individual faculty profile identifies this actor’s department. A degree programme, teaching subject, directory category or parent school is not substituted for the academic department. The paired official Tandon profile identifies Technology, Culture and Society as the department of her IDM appointment; both real departments are retained and primary appointment is unresolved. Her recorded paired School profiles support MPAP, TCS and the explicit Tandon CSE affiliate. They do not establish an additional Courant-CS department appointment. The current CS page is a PhD-advisor registry; no captured pre-2026 CS department row naming her was found in the frozen corpus. Correct the inference with sourced superseded-also history, retain literal programme/School evidence and the real CSE affiliate, and do not assert that an actual Courant appointment never existed.",
     "primary_unresolved": [
       "Music and Performing Arts Professions",
       "Technology, Culture and Society"
+    ],
+    "superseded_also_home_departments": [
+      {
+        "home_department": "Computer Science (Courant)",
+        "why": "Her recorded paired School profiles support MPAP, TCS and the explicit Tandon CSE affiliate. They do not establish an additional Courant-CS department appointment. The current CS page is a PhD-advisor registry; no captured pre-2026 CS department row naming her was found in the frozen corpus. Correct the inference with sourced superseded-also history, retain literal programme/School evidence and the real CSE affiliate, and do not assert that an actual Courant appointment never existed.",
+        "evidence": [
+          {
+            "url": "https://steinhardt.nyu.edu/people/magdalena-fuentes",
+            "sha256": "4f40c88d9d9ab33cef7fcbaffc1a6a457bbe17c4128f360ae2639c71d9a5b69f",
+            "quote": "She is core faculty in the Music and Audio Research Laboratory (MARL) and affiliated faculty in the Department of Computer Science and Engineering at Tandon.",
+            "observedAt": "2026-11-30T00:18:34"
+          },
+          {
+            "url": "https://engineering.nyu.edu/faculty/magdalena-fuentes",
+            "sha256": "cfc83533855e21f7e605e7ad9ea8bb21d16b3b4e01f985f07a4e9dd978fbcdbc",
+            "quote": "Magdalena Fuentes Assistant Professor of Music Technology and Integrated Design & Media Integrated Design and Media (IDM) Technology, Culture and Society",
+            "observedAt": "2026-11-30T00:45:36"
+          }
+        ]
+      }
     ]
   },
   "Vasant Dhar": {
@@ -1462,11 +1510,47 @@
         "affiliation_unit": "Center for Data Science",
         "affiliation_kind": "owned_explicit_role_list",
         "scope_note": "MPAP and CUSP are professor roles; CDS is explicitly affiliated. Music Technology is the discipline within MPAP, not a fabricated department."
+      },
+      {
+        "url": "https://web.archive.org/web/20191015050442id_/https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "fbb1a99f8328e2162ce620bf0382327faf07c111c13dbcd0e14e94b50caab591",
+        "quote": "Juan Pablo Bello Professor, Director of CUSP",
+        "observedAt": "20191015050442"
+      },
+      {
+        "url": "https://wp.nyu.edu/jpbello/",
+        "sha256": "c621bd06384b9197486f097b72e37510fe02ddb32edc8b73960fda4557a9191c",
+        "quote": "ng, Audio Signal Processing About Affiliations Director, Music and Audio Research Laboratory (MARL) Professor, Music Technology , Dept. of Music and Performing Arts Professions , New York University . Professor, Dept. of Computer Science and Engineering , New York University . Professor, Dept. of Electrical and Computer Engineering , New York University . Professor, Center for Urban Science and Progress (CUSP). Affiliated Faculty, Center for Data Science , New York University . Contact info: Mailing address: 35 West 4th Street, Suite 1077, New York, NY 10012-1172, USA Phone: +1 212.998.5736 Email: jp[lastname] [at] nyu [dot] edu You can also find me at: Linkedin , Google Scholar , ResearchGate Short bio: Juan Pablo Bello is Professor of Music Technology, Computer Science & Engineering, Ele",
+        "observedAt": "2026-11-24T23:06:14+00:00"
+      },
+      {
+        "url": "https://wp.nyu.edu/jpbello/",
+        "sha256": "c621bd06384b9197486f097b72e37510fe02ddb32edc8b73960fda4557a9191c",
+        "quote": "Professor, Music Technology , Dept. of Music and Performing Arts Professions , New York University . Professor, Dept. of Computer Science and Engineering , New York University . Professor, Dept. of Electrical and Computer Engineering , New York University . Professor, Center for Urban Science and Progress (CUSP). Affiliated Faculty, Center for Data Science , New York University .",
+        "observedAt": "2026-11-24T23:06:14+00:00"
       }
     ],
-    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred. The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval. Retain the literal owned explicit role list: Music and Performing Arts Professions. MPAP and CUSP are professor roles; CDS is explicitly affiliated. Music Technology is the discipline within MPAP, not a fabricated department. Retain the literal owned explicit role list: Center for Urban Science and Progress. MPAP and CUSP are professor roles; CDS is explicitly affiliated. Music Technology is the discipline within MPAP, not a fabricated department. Retain the literal owned explicit role list: Center for Data Science. MPAP and CUSP are professor roles; CDS is explicitly affiliated. Music Technology is the discipline within MPAP, not a fabricated department.",
-    "superseded_home_department": "Computer Science (Courant)",
-    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred. The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval. Retain the literal owned explicit role list: Music and Performing Arts Professions. MPAP and CUSP are professor roles; CDS is explicitly affiliated. Music Technology is the discipline within MPAP, not a fabricated department. Retain the literal owned explicit role list: Center for Urban Science and Progress. MPAP and CUSP are professor roles; CDS is explicitly affiliated. Music Technology is the discipline within MPAP, not a fabricated department. Retain the literal owned explicit role list: Center for Data Science. MPAP and CUSP are professor roles; CDS is explicitly affiliated. Music Technology is the discipline within MPAP, not a fabricated department. The actual source gives multiple academic units at the professor role and no stated primary. Make primary_unresolved explicit under R-HOME-01 (or provide a separately reviewed valid R-HOME-02 selection). Keep the sourced reporting unit and every academic association; no tenure line or appointment interval is inferred. This allocation-label issue is recorded separately from the exact sample rule, because the source does not prove the selected reporting unit wrong. CDS is explicitly affiliated; keep it secondary and outside the ordinary primary-allocation candidates. The earlier erroneous reporting-unit category is removed through sourced superseded-also history after selecting the corrected reporting unit, so the real multi-unit primary allocation remains explicitly unresolved. The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment.",
+    "primary_unresolved": [
+      "Computer Science and Engineering (Tandon)",
+      "Electrical and Computer Engineering",
+      "Music and Performing Arts Professions",
+      "Center for Urban Science and Progress"
+    ],
+    "superseded_also_home_departments": [
+      {
+        "home_department": "Computer Science (Courant)",
+        "why": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment.",
+        "evidence": [
+          {
+            "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+            "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+            "quote": "Juan Pablo Bello Professor of Computer Science and Engineering",
+            "observedAt": "2026-11-24T13:10:40"
+          }
+        ]
+      }
+    ]
   },
   "Emily Black": {
     "home_department": "Computer Science and Engineering (Tandon)",
@@ -1550,11 +1634,45 @@
         "affiliation_unit": "Electrical and Computer Engineering",
         "affiliation_kind": "named_school_profile_unit_header",
         "scope_note": "Named School profile and ECE core-faculty roster support ECE; PhD-program admissions wording alone would not."
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/chinmay-hegde",
+        "sha256": "a8240426410cc5f6ea32c611a828747516411e3cc4b32a4b7e3abcc3b8b674c0",
+        "quote": "arch Magazine Community Our Engineers Brooklyn Visit News & Events News Events Social Media faculty Chinmay Hegde Associate Professor Computer Science and Engineering Electrical and Computer Engineering Visualization Imaging and Data Analysis Center (VIDA) Connect Email chinmay.h [at] nyu.edu CV/resume cv-ch-external.pdf Website https://chinmayhegde.github.io/ Watch Office Hours with Chinmay Hegde: Securing AI Against Deepfakes and Accelerating Scientific Discovery Mentee Guidelines Research Interests Machine Learning, Algorithms, Big Data, Signal and Image Processing. Research News View More NYU Tandon study exposes failings of measures to prevent illegal content generation by text-to-image AI models Researchers at NYU Tandon School of Engineering have revealed critical shortcomings in re",
+        "observedAt": "2026-11-24T23:06:33+00:00"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/chinmay-hegde",
+        "sha256": "a8240426410cc5f6ea32c611a828747516411e3cc4b32a4b7e3abcc3b8b674c0",
+        "quote": "faculty Chinmay Hegde Associate Professor Computer Science and Engineering Electrical and Computer Engineering",
+        "observedAt": "2026-11-24T23:06:33+00:00"
+      },
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "8354c74e66d4d3c57dc11b9d0dfb3d32b68f7e42e3cf4f1d463e02ad07414fe7",
+        "quote": "Chinmay Hegde Associate Professor",
+        "observedAt": "2026-11-24T16:26:17"
       }
     ],
-    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred. Retain the literal named school profile unit header: Electrical and Computer Engineering. Named School profile and ECE core-faculty roster support ECE; PhD-program admissions wording alone would not.",
-    "superseded_home_department": "Computer Science (Courant)",
-    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred. Retain the literal named school profile unit header: Electrical and Computer Engineering. Named School profile and ECE core-faculty roster support ECE; PhD-program admissions wording alone would not. The actual source gives multiple academic units at the professor role and no stated primary. Make primary_unresolved explicit under R-HOME-01 (or provide a separately reviewed valid R-HOME-02 selection). Keep the sourced reporting unit and every academic association; no tenure line or appointment interval is inferred. This allocation-label issue is recorded separately from the exact sample rule, because the source does not prove the selected reporting unit wrong. The ECE core-faculty row corroborates the equal-rank named-profile units. Neither directory unit order nor a PhD admissions sentence identifies a primary. The earlier erroneous reporting-unit category is removed through sourced superseded-also history after selecting the corrected reporting unit, so the real multi-unit primary allocation remains explicitly unresolved. The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment.",
+    "primary_unresolved": [
+      "Computer Science and Engineering (Tandon)",
+      "Electrical and Computer Engineering"
+    ],
+    "superseded_also_home_departments": [
+      {
+        "home_department": "Computer Science (Courant)",
+        "why": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment.",
+        "evidence": [
+          {
+            "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+            "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+            "quote": "Chinmay Hegde Associate Professor of Computer Science and Engineering",
+            "observedAt": "2026-11-24T13:10:40"
+          }
+        ]
+      }
+    ]
   },
   "Pavel Izmailov": {
     "home_department": "Computer Science and Engineering (Tandon)",
@@ -1728,11 +1846,39 @@
         "affiliation_unit": "Center for Urban Science and Progress",
         "affiliation_kind": "named_school_profile_unit_header",
         "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/paul-torrens",
+        "sha256": "e4a9b5f0723465db984d6cc2c9eff9d2ce6283ce69f9b0f90013a867c33da317",
+        "quote": "arch Magazine Community Our Engineers Brooklyn Visit News & Events News Events Social Media faculty Paul Torrens Vice Dean of Faculty Affairs Professor Computer Science and Engineering Center for Urban Science + Progress Faculty Affairs Connect Email my.-last.-name [at] nyu.edu Phone (646) 997-0511 Website www.geosimulation.org Dr. Paul M. Torrens is Vice Dean for Faculty Affairs in the Tandon School of Engineering and a Professor in Tandon's Department of Computer Science and Engineering and the Center for Urban Science + Progress at New York University. Paul's research focuses on modeling and simulation (especially the simulations that drive VR/AR) and location-aware technologies and Geographic Information Systems (especially next-generation systems for autonomy, edge computing, and spat",
+        "observedAt": "2026-11-24T23:05:53+00:00"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/paul-torrens",
+        "sha256": "e4a9b5f0723465db984d6cc2c9eff9d2ce6283ce69f9b0f90013a867c33da317",
+        "quote": "Professor in Tandon's Department of Computer Science and Engineering and the Center for Urban Science + Progress at New York University.",
+        "observedAt": "2026-11-24T23:05:53+00:00"
       }
     ],
-    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred. Retain the literal named school profile unit header: Center for Urban Science and Progress. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval.",
-    "superseded_home_department": "Computer Science (Courant)",
-    "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred. Retain the literal named school profile unit header: Center for Urban Science and Progress. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval. The actual source gives multiple academic units at the professor role and no stated primary. Make primary_unresolved explicit under R-HOME-01 (or provide a separately reviewed valid R-HOME-02 selection). Keep the sourced reporting unit and every academic association; no tenure line or appointment interval is inferred. This allocation-label issue is recorded separately from the exact sample rule, because the source does not prove the selected reporting unit wrong.  The earlier erroneous reporting-unit category is removed through sourced superseded-also history after selecting the corrected reporting unit, so the real multi-unit primary allocation remains explicitly unresolved. The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment.",
+    "primary_unresolved": [
+      "Computer Science and Engineering (Tandon)",
+      "Center for Urban Science and Progress"
+    ],
+    "superseded_also_home_departments": [
+      {
+        "home_department": "Computer Science (Courant)",
+        "why": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment.",
+        "evidence": [
+          {
+            "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+            "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+            "quote": "Paul Torrens Professor of Computer Science and Engineering; Vice Dean for Faculty Affairs, Tandon School of Engineering",
+            "observedAt": "2026-11-24T13:10:40"
+          }
+        ]
+      }
+    ]
   },
   "Erdem Varol": {
     "home_department": "Computer Science and Engineering (Tandon)",
@@ -1939,7 +2085,8 @@
   "Anna Choromanska": {
     "home_department": "Electrical and Computer Engineering",
     "also_home_departments": [
-      "Center for Data Science"
+      "Center for Data Science",
+      "Center for Urban Science and Progress"
     ],
     "home_department_evidence": [
       {
@@ -1952,9 +2099,18 @@
         "sha256": "f0964f39dbff67ef0f560c57075f8bcd0558afd6e659f4244e01d9f2a71ef513",
         "quote": "I am also an affiliated member of NYU Center for Data Science .",
         "observedAt": "20170920062123"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/anna-choromanska",
+        "sha256": "a2d41ba6d162769c95410bf139688f797097f61467b02a41e8b3d0b3756c30f6",
+        "quote": "She is also affiliated with the NYU Center for Data Science (CDS) , NYU Center for Urban science and Progress (CUSP)",
+        "observedAt": "2026-11-25T00:17:08+00:00",
+        "affiliation_unit": "Center for Urban Science and Progress",
+        "affiliation_kind": "explicit_affiliated_unit",
+        "scope_note": "The named School profile explicitly says affiliated with CUSP. Preserve this as a dated affiliate observation, not a primary/joint tenure appointment. Its other research-centre names are not automatically departments."
       }
     ],
-    "why_home_department": "the last professor title listed (emeritus or adjunct later) The faculty-owned body explicitly names this affiliation; graduate-adviser listing membership alone is insufficient. The dated body establishes no join date."
+    "why_home_department": "the last professor title listed (emeritus or adjunct later) The faculty-owned body explicitly names this affiliation; graduate-adviser listing membership alone is insufficient. The dated body establishes no join date. The named School profile explicitly says affiliated with CUSP. Preserve this as a dated affiliate observation, not a primary/joint tenure appointment. Its other research-centre names are not automatically departments."
   },
   "Krzysztof J. Geras": {
     "home_department": "Radiology",
@@ -2126,7 +2282,8 @@
   "Tamar Schlick": {
     "home_department": "Computer Science (Courant)",
     "also_home_departments": [
-      "Mathematics"
+      "Mathematics",
+      "Chemistry"
     ],
     "home_department_evidence": [
       {
@@ -2139,12 +2296,22 @@
         "sha256": "778cb96740afd6d0ccfd3cd09e96f0b543edb6531a6d0415d77866cbc25c4987",
         "quote": "Tamar Schlick Professor of Chemistry, Mathematics and Computer Science",
         "observedAt": "20261024103809"
+      },
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Tamar Schlick Professor of Chemistry, Mathematics and Computer Science",
+        "observedAt": "2026-11-24T13:10:40",
+        "affiliation_unit": "Chemistry",
+        "affiliation_kind": "composite_professor_title",
+        "scope_note": "Retain all three named academic units, including Chemistry. Chemistry is a literal unit in the actor-bound professor title, not a donor chair or research subject. Preserve CS as a reporting home and add Chemistry to the unresolved allocation."
       }
     ],
-    "why_home_department": "professor title in the CS listing (latest row) Retain the additional literal explicit multiunit professor title. The selected home remains a reporting unit; no start, transfer or uninterrupted interval is inferred.",
+    "why_home_department": "professor title in the CS listing (latest row) Retain the additional literal explicit multiunit professor title. The selected home remains a reporting unit; no start, transfer or uninterrupted interval is inferred. Retain all three named academic units, including Chemistry. Chemistry is a literal unit in the actor-bound professor title, not a donor chair or research subject. Preserve CS as a reporting home and add Chemistry to the unresolved allocation.",
     "primary_unresolved": [
       "Computer Science (Courant)",
-      "Mathematics"
+      "Mathematics",
+      "Chemistry"
     ]
   },
   "Tony Metger": {
@@ -2636,9 +2803,21 @@
         "affiliation_unit": "Center for Data Science",
         "affiliation_kind": "owned_explicit_affiliated_role",
         "scope_note": "Current NYUAD ordinary role does not imply a current NYC ordinary role. This body explicitly supports NYC affiliated appointments; preserve those and historical NYC ordinary roles separately."
+      },
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Keith Ross Dean of Engineering and Computer Science, NYU Shanghai; Leonard J. Shustek Professor of Computer Science, NYU Tandon",
+        "observedAt": "2026-11-24T13:10:40"
+      },
+      {
+        "url": "https://sites.google.com/nyu.edu/keithross/",
+        "sha256": "091dd95fb78432d10ac0b944c91ef0c4a77b5d4eb8b99a2bd828037dd679875c",
+        "quote": "cience, NYU Abu Dhabi Keith Ross is a Professor of Computer Science at NYU Abu Dhabi. He also holds affiliated appointments with the Department of Computer Science and Engineering at NYU Tandon, with the Department of Computer Science at the Courant Institute of Mathematical Sciences at NYU, with the Center for Data Science at NYU, and with NYU Shanghai. He joined NYU Abu Dhabi in September 2023. Previously he was the Dean of Computer Science, Data Science, and Engineering at NYU Shanghai (10 years) and the Leonard J. Shustek Professor at NYU Tandon (10 years). Before that he was a professor at University of Pennsylvania (13 years) and a professor at Eurecom Institute (5 years). He received a Ph.D. in Computer and Control Engineering from The University of Michigan. His current research in",
+        "observedAt": "2026-11-30T06:42:46+00:00"
       }
     ],
-    "why_home_department": "2026-11-24: the cs.nyu.edu listing gives his chair as 'Leonard J. Shustek Professor of Computer Science, NYU Tandon' (the NYU Shanghai deanship is a second appointment). Retain the literal owned explicit affiliated role: Center for Data Science. Current NYUAD ordinary role does not imply a current NYC ordinary role. This body explicitly supports NYC affiliated appointments; preserve those and historical NYC ordinary roles separately."
+    "why_home_department": "2026-11-24: the cs.nyu.edu listing gives his chair as 'Leonard J. Shustek Professor of Computer Science, NYU Tandon' (the NYU Shanghai deanship is a second appointment). Retain the literal owned explicit affiliated role: Center for Data Science. Current NYUAD ordinary role does not imply a current NYC ordinary role. This body explicitly supports NYC affiliated appointments; preserve those and historical NYC ordinary roles separately. The native primary_stated label lacks an actual stated-primary/tenure-line quotation. The captured title supplies a historical Tandon professor reporting unit; the owned current body explicitly gives an ordinary NYU Abu Dhabi role and NYC CSE/CS/CDS affiliated appointments. Clear the unsupported primary_stated interpretation while preserving historical NYC reporting and literal current affiliates; do not manufacture a current NYC ordinary or joint-tenure role. An outside-campus ordinary appointment is not another NYC department."
   },
   "S. Farokh Atashzar": {
     "home_department": "Electrical and Computer Engineering",
@@ -2669,9 +2848,37 @@
         "affiliation_unit": "Center for Urban Science and Progress",
         "affiliation_kind": "named_school_profile_explicit_center_membership",
         "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+      },
+      {
+        "url": "https://web.archive.org/web/20240912184502id_/https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "46878db204e2d13ed9bbfe4a4d4877c6b3fcbdabff2f516da0a0f919c0fd0f8a",
+        "quote": "S. Farokh Atashzar Assistant Professor",
+        "observedAt": "20240912184502"
+      },
+      {
+        "url": "https://web.archive.org/web/20250124041026id_/https://engineering.nyu.edu/faculty/s-farokh-atashzar",
+        "sha256": "c657b2862351560ea98fdb8dfecf243019edb826371d7d798cc099bef90c6eff",
+        "quote": "ndon website? We promise to take only a few minutes of your time. Give Feedback Maybe Later Faculty S. Farokh Atashzar , Ph.D. Assistant Professor Electrical and Computer Engineering Mechanical and Aerospace Engineering Center for Advanced Technology in Telecommunications (CATT) NYU WIRELESS Connect Email f.atashzar [at] nyu.edu Phone 6469973541 Website Medical Robotics and Interactive Intelligent Technologies Lab Office 370 Jay Street, Room 904, Brooklyn, NY 11201 S. Farokh Atashzar is an Assistant Professor of Electrical and Computer Engineering, as well as Mechanical and Aerospace Engineering at New York University (NYU). Prior to joining NYU, Atashzar was a senior postdoctoral scientist in the Department of Bioengineering, Imperial College London, UK, sponsored by Natural Sciences and ",
+        "observedAt": "20250124041026"
+      },
+      {
+        "url": "https://web.archive.org/web/20250124041026id_/https://engineering.nyu.edu/faculty/s-farokh-atashzar",
+        "sha256": "c657b2862351560ea98fdb8dfecf243019edb826371d7d798cc099bef90c6eff",
+        "quote": "l S. Farokh Atashzar , assistant professor of electrical and computer engineering at NYU Tandon and member of the Center for Urban Science and Progress ( CUSP ), has received a major NSF award (~$400K) to conduct fundamental research on the control of networked dynamic systems in the presence of distributed delays. The COVID pandemic, an example of large-scale disease propagation, can be seen as a \"mega-network\" where complex interactions and distributed delays in the interconnections lead to hard-to-predict, echoing “waves” of disease spread. S. Farokh Atashzar, with the support of a collaborative National Science Foundation Civil, Mechanical and Manufacturing Innovation (NSF CMMI) grant, and in collaboration with Northeastern University, will dive into these \"waves\" by developing novel a",
+        "observedAt": "20250124041026"
+      },
+      {
+        "url": "https://web.archive.org/web/20250124041026id_/https://engineering.nyu.edu/faculty/s-farokh-atashzar",
+        "sha256": "c657b2862351560ea98fdb8dfecf243019edb826371d7d798cc099bef90c6eff",
+        "quote": "is an Assistant Professor of Electrical and Computer Engineering, as well as Mechanical and Aerospace Engineering at New York University (NYU).",
+        "observedAt": "20250124041026"
       }
     ],
-    "why_home_department": "the last professor title listed (emeritus or adjunct later) Retain the literal named school profile unit header: Mechanical and Aerospace Engineering. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval. Retain the literal named school profile explicit center membership: Center for Urban Science and Progress. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+    "why_home_department": "the last professor title listed (emeritus or adjunct later) Retain the literal named school profile unit header: Mechanical and Aerospace Engineering. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval. Retain the literal named school profile explicit center membership: Center for Urban Science and Progress. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval. The actual source gives multiple academic units at the professor role and no stated primary. Make primary_unresolved explicit under R-HOME-01 (or provide a separately reviewed valid R-HOME-02 selection). Keep the sourced reporting unit and every academic association; no tenure line or appointment interval is inferred. This allocation-label issue is recorded separately from the exact sample rule, because the source does not prove the selected reporting unit wrong. CUSP is separately described as membership, not an additional equal-rank professor/joint appointment; retain that secondary observation without putting it into the ordinary primary-allocation pool.",
+    "primary_unresolved": [
+      "Electrical and Computer Engineering",
+      "Mechanical and Aerospace Engineering"
+    ]
   },
   "Xi Chen": {
     "home_department": "Technology, Operations and Statistics (Stern)",
@@ -2773,6 +2980,190 @@
           }
         ]
       }
+    ]
+  },
+  "Juan de Pablo": {
+    "home_department": "Chemical and Biomolecular Engineering",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Juan de Pablo Executive Vice President for Global Science and Technology; Executive Dean of the NYU Tandon School of Engineering; Professor of Chemical and Biomolecular Engineering",
+        "observedAt": "2026-11-24T13:10:40"
+      }
+    ],
+    "why_home_department": "The recorded actor-bound professor title names Chemical and Biomolecular Engineering. The shared CS PhD-advisor directory is not a Courant-CS department appointment. Correct the reporting home and preserve the old inference in sourced superseded-home history; do not infer a transfer date.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "The recorded actor-bound professor title names Chemical and Biomolecular Engineering. The shared CS PhD-advisor directory is not a Courant-CS department appointment. Correct the reporting home and preserve the old inference in sourced superseded-home history; do not infer a transfer date."
+  },
+  "Alan D. Sokal": {
+    "home_department": "Physics",
+    "also_home_departments": [
+      "Mathematics"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://web.archive.org/web/20161109084703id_/http://math.nyu.edu:80/dynamic/people/faculty/",
+        "sha256": "9d398a3dfb8767817062dfb21b18cd8981b3dd4b65dae937b88d16e6871440c3",
+        "quote": "Sokal, Alan Professor of Physics and Mathematics Mathematical Physics"
+      },
+      {
+        "url": "https://web.archive.org/web/20161109084703id_/http://math.nyu.edu:80/dynamic/people/faculty/",
+        "sha256": "9d398a3dfb8767817062dfb21b18cd8981b3dd4b65dae937b88d16e6871440c3",
+        "quote": "Sokal, Alan Professor of Physics and Mathematics Mathematical Physics",
+        "observedAt": "20161109084703",
+        "affiliation_unit": "Mathematics",
+        "affiliation_kind": "dated_nyu_mathematics_associated_affiliated_roster",
+        "scope_note": "The actual NYU Mathematics Associated & Affiliated Faculty section places this actor in its unit roster. Retain ONLY that separately typed dated roster association. The aggregate Professor of Physics and Mathematics title may combine institutions (NYU Physics and external Mathematics), so it does NOT establish NYU Professor of Mathematics, a joint/primary tenure line or an uninterrupted interval. Keep Physics reporting basis; do not add Mathematics to ordinary-primary candidates from this title alone."
+      },
+      {
+        "url": "https://web.archive.org/web/20161109084703id_/http://math.nyu.edu:80/dynamic/people/faculty/",
+        "sha256": "9d398a3dfb8767817062dfb21b18cd8981b3dd4b65dae937b88d16e6871440c3",
+        "quote": "Associated & Affiliated Faculty",
+        "observedAt": "20161109084703",
+        "affiliation_unit": "Mathematics",
+        "affiliation_kind": "dated_nyu_mathematics_associated_affiliated_roster",
+        "scope_note": "The actual NYU Mathematics Associated & Affiliated Faculty section places this actor in its unit roster. Retain ONLY that separately typed dated roster association. The aggregate Professor of Physics and Mathematics title may combine institutions (NYU Physics and external Mathematics), so it does NOT establish NYU Professor of Mathematics, a joint/primary tenure line or an uninterrupted interval. Keep Physics reporting basis; do not add Mathematics to ordinary-primary candidates from this title alone."
+      }
+    ],
+    "why_home_department": "the MATH faculty listing (cs-related-review.json) The actual NYU Mathematics Associated & Affiliated Faculty section places this actor in its unit roster. Retain ONLY that separately typed dated roster association. The aggregate Professor of Physics and Mathematics title may combine institutions (NYU Physics and external Mathematics), so it does NOT establish NYU Professor of Mathematics, a joint/primary tenure line or an uninterrupted interval. Keep Physics reporting basis; do not add Mathematics to ordinary-primary candidates from this title alone."
+  },
+  "Yury Dvorkin": {
+    "home_department": "Electrical and Computer Engineering",
+    "also_home_departments": [
+      "Center for Urban Science and Progress"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://web.archive.org/web/20220302214000id_/https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "ddc7efafe01dc7476d5123fda8456853add2a1f43025edda4a17c97da2f073a4",
+        "quote": "Yury Dvorkin Assistant Professor"
+      },
+      {
+        "url": "https://web.archive.org/web/20220402003854id_/https://engineering.nyu.edu/faculty/yury-dvorkin",
+        "sha256": "af43e1809e1b95cf595dca4bb77be33f75c68877ba6e38905cb23025e375d583",
+        "quote": "with an affiliated appointment at NYU’s Center for Urban Science and Progress",
+        "observedAt": "20220402003854",
+        "affiliation_unit": "Center for Urban Science and Progress",
+        "affiliation_kind": "dated_explicit_affiliated_appointment",
+        "scope_note": "The actual 2022 School profile explicitly states a CUSP affiliated appointment. Keep that historical observation; it does not assert a current-2026 NYU ordinary role or uninterrupted membership."
+      }
+    ],
+    "why_home_department": "the last professor title listed (emeritus or adjunct later) The actual 2022 School profile explicitly states a CUSP affiliated appointment. Keep that historical observation; it does not assert a current-2026 NYU ordinary role or uninterrupted membership."
+  },
+  "Zhong-Ping Jiang": {
+    "home_department": "Electrical and Computer Engineering",
+    "also_home_departments": [
+      "Civil, Urban, and Environmental Engineering",
+      "Center for Urban Science and Progress"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "8354c74e66d4d3c57dc11b9d0dfb3d32b68f7e42e3cf4f1d463e02ad07414fe7",
+        "quote": "Zhong-Ping Jiang Institute Professor"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/zhong-ping-jiang",
+        "sha256": "fb76f77636bcf446361661cf35c4db2b1cbc09cefef9fc823dbff4dc8a5a8b7b",
+        "quote": "faculty Zhong-Ping Jiang Institute Professor Electrical and Computer Engineering Civil, Urban, and Environmental Engineering Center for Advanced Technology in Telecommunications (CATT) Center for Urban Science + Progress C2SMART",
+        "observedAt": "2026-11-24T22:37:28+00:00",
+        "affiliation_unit": "Civil, Urban, and Environmental Engineering",
+        "affiliation_kind": "named_school_profile_unit_header",
+        "scope_note": "The named individual School profile associates this actor with CUE and CUSP, beyond his explicit ECE ordinary role. Preserve unit association only; the header does not establish joint tenure, primary allocation or an appointment interval. Do not automatically promote CATT/C2SMART research-centre labels to departments."
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/zhong-ping-jiang",
+        "sha256": "fb76f77636bcf446361661cf35c4db2b1cbc09cefef9fc823dbff4dc8a5a8b7b",
+        "quote": "faculty Zhong-Ping Jiang Institute Professor Electrical and Computer Engineering Civil, Urban, and Environmental Engineering Center for Advanced Technology in Telecommunications (CATT) Center for Urban Science + Progress C2SMART",
+        "observedAt": "2026-11-24T22:37:28+00:00",
+        "affiliation_unit": "Center for Urban Science and Progress",
+        "affiliation_kind": "named_school_profile_unit_header",
+        "scope_note": "The named individual School profile associates this actor with CUE and CUSP, beyond his explicit ECE ordinary role. Preserve unit association only; the header does not establish joint tenure, primary allocation or an appointment interval. Do not automatically promote CATT/C2SMART research-centre labels to departments."
+      }
+    ],
+    "why_home_department": "the last professor title listed (emeritus or adjunct later) The named individual School profile associates this actor with CUE and CUSP, beyond his explicit ECE ordinary role. Preserve unit association only; the header does not establish joint tenure, primary allocation or an appointment interval. Do not automatically promote CATT/C2SMART research-centre labels to departments. The named individual School profile associates this actor with CUE and CUSP, beyond his explicit ECE ordinary role. Preserve unit association only; the header does not establish joint tenure, primary allocation or an appointment interval. Do not automatically promote CATT/C2SMART research-centre labels to departments."
+  },
+  "David Sontag": {
+    "home_department": "Computer Science (Courant)",
+    "also_home_departments": [
+      "Center for Data Science"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://web.archive.org/web/20170424073359id_/http://cs.nyu.edu:80/dynamic/people/faculty/",
+        "sha256": "1dc55039a5f5e5f1c18f752f139746c2203468b0a06106eb661af6bbf9aac21f",
+        "quote": "David Sontag Assistant Professor of Computer Science"
+      },
+      {
+        "url": "https://web.archive.org/web/20170424073359id_/http://cs.nyu.edu:80/dynamic/people/faculty/",
+        "sha256": "1dc55039a5f5e5f1c18f752f139746c2203468b0a06106eb661af6bbf9aac21f",
+        "quote": "David Sontag Assistant Professor of Computer Science",
+        "observedAt": "20170424073359"
+      },
+      {
+        "url": "https://web.archive.org/web/20160723002927id_/http://cs.nyu.edu:80/~dsontag/",
+        "sha256": "68a0fc22aafd25c765c12703e526e97ed2c5dc4812559f19d3d14ef6d8cd602c",
+        "quote": "I am an Assistant Professor of Computer Science and Data Science at NYU.",
+        "observedAt": "20160723002927"
+      }
+    ],
+    "why_home_department": "professor title in the CS listing (latest row); also listed by CDS The actual source gives multiple academic units at the professor role and no stated primary. Make primary_unresolved explicit under R-HOME-01 (or provide a separately reviewed valid R-HOME-02 selection). Keep the sourced reporting unit and every academic association; no tenure line or appointment interval is inferred. This allocation-label issue is recorded separately from the exact sample rule, because the source does not prove the selected reporting unit wrong. ",
+    "primary_unresolved": [
+      "Computer Science (Courant)",
+      "Center for Data Science"
+    ]
+  },
+  "Alex Mogilner": {
+    "home_department": "Mathematics",
+    "also_home_departments": [
+      "Biology"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://web.archive.org/web/20161109084703id_/http://math.nyu.edu:80/dynamic/people/faculty/",
+        "sha256": "9d398a3dfb8767817062dfb21b18cd8981b3dd4b65dae937b88d16e6871440c3",
+        "quote": "Mogilner, Alex WWH 903 2-7546 Professor of Mathematics and Biology Computational Biology, Cell Biophysics and Mathematical B"
+      },
+      {
+        "url": "https://web.archive.org/web/20161109084703id_/http://math.nyu.edu:80/dynamic/people/faculty/",
+        "sha256": "9d398a3dfb8767817062dfb21b18cd8981b3dd4b65dae937b88d16e6871440c3",
+        "quote": "Mogilner, Alex WWH 903 2-7546 Professor of Mathematics and Biology Computational Biology, Cell Biophysics and Mathematical B",
+        "observedAt": "20161109084703"
+      }
+    ],
+    "why_home_department": "the MATH faculty listing (cs-related-review.json) The actual source gives multiple academic units at the professor role and no stated primary. Make primary_unresolved explicit under R-HOME-01 (or provide a separately reviewed valid R-HOME-02 selection). Keep the sourced reporting unit and every academic association; no tenure line or appointment interval is inferred. This allocation-label issue is recorded separately from the exact sample rule, because the source does not prove the selected reporting unit wrong. ",
+    "primary_unresolved": [
+      "Mathematics",
+      "Biology"
+    ]
+  },
+  "Chen Feng": {
+    "home_department": "Mechanical and Aerospace Engineering",
+    "also_home_departments": [
+      "Computer Science and Engineering (Tandon)",
+      "Civil and Urban Engineering",
+      "Civil, Urban, and Environmental Engineering"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://engineering.nyu.edu/faculty/chen-feng",
+        "sha256": "3691b0625295cabeaaf5aaec554703f56b77e24fba3baf673bdca3e1ffcc1b5e",
+        "quote": "Mechanical and Aerospace Engineering Computer Science and Engineering Civil, Urban, and Environmental Engineering"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/chen-feng",
+        "sha256": "3691b0625295cabeaaf5aaec554703f56b77e24fba3baf673bdca3e1ffcc1b5e",
+        "quote": "Mechanical and Aerospace Engineering Computer Science and Engineering Civil, Urban, and Environmental Engineering",
+        "observedAt": "2026-11-24T20:42:28"
+      }
+    ],
+    "why_home_department": "2026-11-24: Chen Feng's own NYU Tandon profile (fetched live, robots honoured) lists three units under 'Institute Associate Professor' (MAE, CSE, CUE) and states no primary; MAE is listed first. Not a title-text home. The actual source gives multiple academic units at the professor role and no stated primary. Make primary_unresolved explicit under R-HOME-01 (or provide a separately reviewed valid R-HOME-02 selection). Keep the sourced reporting unit and every academic association; no tenure line or appointment interval is inferred. This allocation-label issue is recorded separately from the exact sample rule, because the source does not prove the selected reporting unit wrong. The actual named School profile gives three professor-unit associations and the existing note explicitly says no primary is stated. Preserve literal CUE wording/any independently evidenced unit-name alias; a School profile unit order alone is not an owned-site R-HOME-02 selection.",
+    "primary_unresolved": [
+      "Mechanical and Aerospace Engineering",
+      "Computer Science and Engineering (Tandon)",
+      "Civil, Urban, and Environmental Engineering"
     ]
   }
 }
