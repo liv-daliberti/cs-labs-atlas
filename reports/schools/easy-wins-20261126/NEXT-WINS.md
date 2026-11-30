@@ -1,6 +1,6 @@
 # Next wins from the November 30 measurements
 
-**Start with WashU Stage 4, then its small Stage 5 identity batch.** UIUC’s Stages 3 and 4, KAIST’s Stage 2 and Purdue’s Stage 5 passed during this refresh, so those tasks have been removed from the unfinished list. These are the smallest concrete remaining tasks in the fresh gate findings. A small finding count is not a guarantee of a short repair: source correctness and independent approval still apply.
+**Start with WashU Stage 4, then its small Stage 5 identity batch.** UIUC’s Stages 3 and 4, KAIST’s Stage 2 and Purdue’s Stage 5 passed during the all-school refresh; the requested followup also closes Georgia Tech Stage 3 and Tsinghua Stages 3 and 5. Those completed stages are excluded from the unfinished list. These are the smallest concrete remaining tasks in the fresh gate findings. A small finding count is not a guarantee of a short repair: source correctness and independent approval still apply.
 
 | Priority | Task | Current evidence | Work needed |
 | --- | --- | --- | --- |

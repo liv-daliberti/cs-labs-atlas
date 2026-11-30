@@ -1,6 +1,6 @@
 # Current all-school progress — November 30, 2026
 
-This refresh remeasures all 40 schools from their canonical native packages, recounts explicit student roles and qualifying local papers, and reevaluates every gate against the latest canonical source views. The ranked table uses the existing score formula. Each school retains its actual measurement time, source signatures and code pin; the final gate pass separately records its later observation time. No historical factual row is carried forward as a fresh measurement.
+The latest followup remeasures Georgia Tech and Tsinghua after the requested Stage 3/5 closeouts. Their frozen final native packages are measured privately and verified byte-for-byte at canonical promotion; the other 38 factual rows retain their earlier November 30 measurement times, source signatures and code pins. Purdue Stage 5 already passed in that retained baseline. Scores use the existing formula and are reranked from the recorded facts; retained rows are not presented as fresh measurements.
 
 [Full 40-school table](table.md) · [CSV](table.csv) · [Easiest next wins](NEXT-WINS.md) · [Machine-readable snapshot](snapshot-ranked.json) · [Yesterday's local acquisitions](YESTERDAY-LOCAL.md)
 
@@ -12,9 +12,9 @@ Scores retain the formula: 30% student coverage, 20% PI-paper coverage, 20% reso
 
 The home/website column measures resolved process outcomes, including supported bounded reasons and official links that could not be fetched under the recorded access policy. It does not mean every PI has a working lab website. A prospective process inventory can differ from the built PI census; the table preserves those distinct denominators. An explicitly unproven appointment year remains unproven even when the relevant workflow gate passes.
 
-The Live column retains the independently observed provisional website-publication baseline in website-publication.json. It is not a fresh deployment check or a formal research-release approval. These changes land locally; no push, publication or hosting is part of this refresh.
+The Live column retains the independently observed provisional website-publication baseline in website-publication.json. It is not a fresh deployment check or a formal research-release approval. The requested stage closeouts and this report followup include the user-authorized push to `origin/dev`. Website publication and hosting are outside this update.
 
-`refresh.py` and `render.py` preserve the table recipe. The all-school evidence receipt binds the 40 fresh measurements and exact private copy-counter files. Final gate evaluations follow concurrent source and review landings; package-signature checks require remeasurement if a native package changes during closeout. Shared copy-counter files and original paper catalogs are not edited by the report refresh. Sources, original audit failures, whole-class repairs and independent approvals remain in the school artifacts and evidence manifest.
+`refresh.py` and `render.py` preserve the table recipe. The earlier all-school evidence receipt binds its original 40 measurements. `STAGE-WRAP-EVIDENCE-20261130.json` binds the two updated rows, exact frozen packages and private copy counters, and verifies that the other 38 factual rows are unchanged. The updated rows retain their own gate times and source commits; earlier all-school gate metadata remains identified as baseline metadata. Package-signature checks require remeasurement if a native package changes during closeout. Shared copy-counter files and original paper catalogs are not edited by the report refresh. Sources, original audit failures, whole-class repairs and independent approvals remain in the school artifacts and evidence manifest.
 
 ## Historical completed November 26 batch
 

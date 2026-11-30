@@ -1,0 +1,746 @@
+{
+  "reviewer": "codex-wrap-1130",
+  "remeasured": [
+    "gatech",
+    "tsinghua"
+  ],
+  "retained_factual_rows": 38,
+  "baseline_snapshot_sha256": "448b40c99de5c98c6e67ab3ba9a4268cf124fa58c04b4539d6c3fab83583bde7",
+  "actual_runs": [
+    {
+      "code_commit": "1e7add6dd4e86dde6240968c0b85a7cd8c318b50",
+      "started_at_utc": "2026-11-30T20:45:40.105135+00:00",
+      "schools": [
+        "gatech"
+      ],
+      "original_measurement_snapshot": "/n/fs/resemble/homogenizing-science/scratch/stage-wrap-table-1130/gatech/snapshot.json",
+      "sha256": "3183827ee300e05618f6914a8f8f80e15a61b9442b8206d605c9513c2f003eb0"
+    },
+    {
+      "code_commit": "2782d7851d8a96647772b456d73b1d0f5672d679",
+      "started_at_utc": "2026-11-30T23:15:47.029509+00:00",
+      "schools": [
+        "tsinghua"
+      ],
+      "original_measurement_snapshot": "/n/fs/resemble/homogenizing-science/scratch/stage-wrap-table-1130/tsinghua/snapshot.json",
+      "sha256": "c915b59360e42d04b99ee6b24f68a42152fcb13e64669bc9520a3e19f100833a"
+    }
+  ],
+  "all38_prior_factual_rows_identical": true,
+  "new_rows": {
+    "gatech": {
+      "school": "gatech",
+      "label": "Georgia Tech",
+      "pis": 456,
+      "pis_with_students": 405,
+      "pis_with_papers": 443,
+      "student_percent": 88.8157894736842,
+      "paper_percent": 97.14912280701755,
+      "student_rows": 2132,
+      "pis_student_count_agrees": true,
+      "stored_pis_with_students": 405,
+      "report_pis_with_members": 406,
+      "built_at": "2026-11-30T20:43:08.123652Z",
+      "stage3_done": 456,
+      "stage3_total": 456,
+      "stage3_open_pi_names": [],
+      "copies": {
+        "school": "gatech",
+        "lab_papers": 22288,
+        "local": 11806,
+        "access_cause:None": 3184,
+        "needs_access_review": 3184,
+        "queued": 7195,
+        "identity_unconfirmed": 97,
+        "copy_quality_unconfirmed": 6,
+        "local_share": 0.53,
+        "counted_at": "2026-11-30T20:33:04Z"
+      },
+      "published": true,
+      "unique_papers": 22288,
+      "pi_paper_rows": 24629,
+      "formal_release_included": true,
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 32,
+          "snapshot_works": 202471
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 6,
+          "reviewed_gap_years": 11,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [
+                "2025: unusable: paged directory: pages ['n'] of 23 not archived in this half-year (page numbers or A-Z letters); unusable: paged directory: pages [1, 2, 3, 4] of 5 not archived in this half-year (page numbers or A-Z letters)"
+              ],
+              "has_roster_source": true
+            },
+            "IC": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "CSE": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "CSP": {
+              "partial_or_uncovered": [
+                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: paged directory: pages [1] of 2 not archived in this half-year (page numbers or A-Z letters)",
+                "2024: unusable: paged directory: pages [1, 2] of 3 not archived in this half-year (page numbers or A-Z letters); unusable: paged directory: pages [1] of 2 not archived in this half-year (page numbers or A-Z letters)"
+              ],
+              "has_roster_source": true
+            },
+            "ECE": {
+              "partial_or_uncovered": [
+                "2026: unusable: paged directory: pages ['u', 'v', 'y'] of 27 not archived in this half-year (page numbers or A-Z letters); unusable: paged directory: pages [1, 2, 3, 4, 5, 6, 7, 8, 9] of 10 not archived in this half-year (page numbers or A-Z letters)"
+              ],
+              "has_roster_source": true
+            },
+            "ISYE": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 11
+        },
+        "2": {
+          "stage": 2,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "candidates": 955,
+          "accepted": 244,
+          "faculty_not_computing": 76,
+          "too_few_school_works": 59,
+          "excluded_unresolved": 563,
+          "census_alias": 8,
+          "research_or_other_rank": 3,
+          "not_faculty_listed": 2,
+          "excluded_unresolved_by_reason": {
+            "no_source_covers_window": 543,
+            "identity_collision": 20
+          },
+          "audit_sample": 50,
+          "audit_failed": 2,
+          "audit_seed": "fb35d916c3f5"
+        },
+        "3": {
+          "stage": 3,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "pis": 456,
+          "homes": 457
+        },
+        "4": {
+          "stage": 4,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "contiguous_listings": 388,
+          "period": 47,
+          "gap_reviewed_unproven": 21
+        },
+        "5": {
+          "stage": 5,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "dblp+orcid": 203,
+          "dblp+openalex": 48,
+          "openalex": 40,
+          "dblp": 142,
+          "dblp+orcid+openalex": 19,
+          "reviewed_no_identity": 4,
+          "anchors_yield_checked": true,
+          "pi_cov_lab_papers_gap": 32,
+          "pi_cov_students_gap": 165,
+          "pi_cov_links_gap": 120
+        },
+        "6": {
+          "stage": 6,
+          "gate": "fail",
+          "open": 4,
+          "items": [
+            "students: 25 unexplained of 456",
+            "recall Z: 50 of 456 PIs (11.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw gatech; read 30 sampled member-list pages; student_recall.py check gatech)",
+            "reasons: 188 of 456 PIs rest on the tool-written boilerplate `sources_exhausted` reason (> 25%); do the researched few-students pass (CVs, group pages, rosters) or have the owner waive stage 6 in gate-exceptions.json"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "students: 25 unexplained of 456",
+            "recall Z: 50 of 456 PIs (11.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw gatech; read 30 sampled member-list pages; student_recall.py check gatech)",
+            "reasons: 188 of 456 PIs rest on the tool-written boilerplate `sources_exhausted` reason (> 25%); do the researched few-students pass (CVs, group pages, rosters) or have the owner waive stage 6 in gate-exceptions.json"
+          ],
+          "students": 406,
+          "one_person": 2201,
+          "recall_pis_with_current_phd": 215,
+          "recall_zero_recorded_unreasoned": 50,
+          "recall_r1": null,
+          "recall_u": null,
+          "recall_r2": null,
+          "pi_cov_lab_papers_gap": 32,
+          "pi_cov_students_gap": 165,
+          "pi_cov_links_gap": 120
+        },
+        "7": {
+          "stage": 7,
+          "gate": "fail",
+          "open": 2,
+          "items": [
+            "papers: 5 unexplained of 456",
+            "links: 302 unexplained of 2201"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "papers: 5 unexplained of 456",
+            "links: 302 unexplained of 2201"
+          ],
+          "papers": 443,
+          "links": 1471
+        },
+        "8": {
+          "stage": 8,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "lab_papers": 21946,
+          "local": 11633,
+          "local_share": 0.53,
+          "copy_target": 0.85,
+          "copy_target_met": false
+        },
+        "9": {
+          "stage": 9,
+          "gate": "fail",
+          "open": 8,
+          "items": [
+            "accuracy: the included PIs changed since the draw (452 now, 448 drawn); redraw on the current subset",
+            "accuracy: the included PIs' package content changed since the draw (subset files differ); redraw",
+            "stale: stage-2-gate.json is older than census-additions.json; the recorded gate no longer describes the data (`atlas stage-gate gatech 2 --record` re-evaluates and records it)",
+            "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate gatech 4 --record` re-evaluates and records it)",
+            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate gatech 5 --record` re-evaluates and records it)",
+            "stale: stage-6-gate.json is older than student-decisions.json; the recorded gate no longer describes the data (`atlas stage-gate gatech 6 --record` re-evaluates and records it)",
+            "stale: stage-7-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate gatech 7 --record` re-evaluates and records it)",
+            "stale: stage-8-gate.json is older than copies.json; the recorded gate no longer describes the data (`atlas stage-gate gatech 8 --record` re-evaluates and records it)"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "accuracy: the included PIs changed since the draw (452 now, 448 drawn); redraw on the current subset",
+            "accuracy: the included PIs' package content changed since the draw (subset files differ); redraw",
+            "stale: stage-2-gate.json is older than census-additions.json; the recorded gate no longer describes the data (`atlas stage-gate gatech 2 --record` re-evaluates and records it)",
+            "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate gatech 4 --record` re-evaluates and records it)",
+            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate gatech 5 --record` re-evaluates and records it)",
+            "stale: stage-6-gate.json is older than student-decisions.json; the recorded gate no longer describes the data (`atlas stage-gate gatech 6 --record` re-evaluates and records it)",
+            "stale: stage-7-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate gatech 7 --record` re-evaluates and records it)",
+            "stale: stage-8-gate.json is older than copies.json; the recorded gate no longer describes the data (`atlas stage-gate gatech 8 --record` re-evaluates and records it)"
+          ],
+          "n_verdicts": 180,
+          "subset_pis": 448
+        }
+      },
+      "sources": {
+        "pis.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/pis.json",
+        "students.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/students.json",
+        "report.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/report.json",
+        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/home-departments.json",
+        "lab-websites.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/reviewed/lab-websites.json",
+        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/lab_papers.jsonl.gz",
+        "census-faculty.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/census-faculty.json",
+        "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/reviewed/gap-year-evidence.json",
+        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/hierarchy/reviewed/census-overrides.json",
+        "school_census_overrides": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/reviewed/census-overrides-school.json",
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/stage-wrap-table-1130/gatech/copy-counts/gatech/copies.json"
+      },
+      "source_signatures": {
+        "pis.json": [
+          1796071385093881000,
+          2123754
+        ],
+        "students.json": [
+          1796071385211310000,
+          1989072
+        ],
+        "report.json": [
+          1796071401544798000,
+          217153
+        ],
+        "home-departments-school.json": [
+          1796067702070676000,
+          263199
+        ],
+        "lab-websites.json": [
+          1796070419801441000,
+          3256531
+        ],
+        "lab_papers.jsonl.gz": [
+          1796071387688020000,
+          4765854
+        ],
+        "census-faculty.json": [
+          1796066808742959000,
+          6656962
+        ],
+        "gap-year-evidence.json": [
+          1796060541655388000,
+          56637
+        ],
+        "shared_census_overrides": [
+          1796060549294600000,
+          1514140
+        ],
+        "school_census_overrides": [
+          1796070419677022000,
+          260332
+        ],
+        "copies.json": [
+          1796070784690145000,
+          4306852
+        ]
+      },
+      "inputs_changed_during_read": [],
+      "measured_at_utc": "2026-11-30T20:45:58.217492+00:00",
+      "seconds": 18.11,
+      "measurement_code_commit": "1e7add6dd4e86dde6240968c0b85a7cd8c318b50",
+      "gates_code_commit": "1e7add6dd4e86dde6240968c0b85a7cd8c318b50",
+      "gates_measured_at_utc": "2026-11-30T20:45:58.217492+00:00",
+      "measurement_source_scope": "Actual frozen private final package, whose exact hashes are required at canonical promotion; original catalogs read-only and copy counters isolated.",
+      "measured_package_sha256": {
+        "pis.json": "60c49f1a1e41c7544448f32ad403615886b82999569cb5bed10569e6c1e08455",
+        "students.json": "b479b9d151c67f731f6f1f52d8a4f011bc305b91302eea7e18a7993d4bd9003f",
+        "lab_papers.jsonl.gz": "d9b2ecbe72ea5997449b300c5e220328cdafaed1c780df73b49c767dad73e32f",
+        "report.json": "6e4e1bc4c1ea4a57a52a23b37dcbd8327c463c9c294a88ba610aeb2edc5aec12",
+        "home-departments-school.json": "3fd9a59461043cf9ac3c290b8f0828dc32439d3f0d5fd272e81a1e1d96a93188",
+        "lab-websites.json": "b725a70995c741473c63d6b4c8e699c7cb21734e220973b36881f5d69aa9cd86",
+        "census-faculty.json": "6c2515bd643035cb4f843cbefe1c476620e26ab459389d6c7c856409ccff407e",
+        "copies.json": "13647e03e99b606e55116d8d9eefbc667ec58f159af87cc6985bdb94c0dc29a7"
+      }
+    },
+    "tsinghua": {
+      "school": "tsinghua",
+      "label": "Tsinghua",
+      "pis": 371,
+      "pis_with_students": 345,
+      "pis_with_papers": 362,
+      "student_percent": 92.99191374663073,
+      "paper_percent": 97.57412398921834,
+      "student_rows": 1848,
+      "pis_student_count_agrees": true,
+      "stored_pis_with_students": 345,
+      "report_pis_with_members": 346,
+      "built_at": "2026-11-30T22:56:57.937915Z",
+      "stage3_done": 371,
+      "stage3_total": 371,
+      "stage3_open_pi_names": [],
+      "copies": {
+        "school": "tsinghua",
+        "lab_papers": 20797,
+        "local": 9128,
+        "queued": 8738,
+        "access_cause:None": 2587,
+        "needs_access_review": 2879,
+        "access_cause:landing_no_pdf": 175,
+        "access_cause:robots_disallow": 84,
+        "access_cause:paywall_or_forbidden": 12,
+        "identity_unconfirmed": 52,
+        "access_cause:not_pdf": 3,
+        "access_cause:not_found": 1,
+        "access_cause:robots_unavailable": 6,
+        "access_cause:challenge": 5,
+        "access_cause:unapproved_redirect": 3,
+        "access_cause:identity_mismatch": 1,
+        "access_cause:transient": 2,
+        "local_share": 0.439,
+        "counted_at": "2026-11-30T23:16:52Z"
+      },
+      "published": false,
+      "unique_papers": 20797,
+      "pi_paper_rows": 24398,
+      "formal_release_included": false,
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 68,
+          "snapshot_works": 417270
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 11,
+          "reviewed_gap_years": 61,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "IIIS": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "SW": {
+              "partial_or_uncovered": [
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "AIR": {
+              "partial_or_uncovered": [
+                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "AU": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "EE": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "INSC": {
+              "partial_or_uncovered": [
+                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2026: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "ME": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "MATH": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "BME": {
+              "partial_or_uncovered": [
+                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "PI": {
+              "partial_or_uncovered": [
+                "2018: unusable: listing format tsinghua_banded_text parses 0 person entries (< 5)",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: listing format tsinghua_banded_text parses 0 person entries (< 5)",
+                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: listing format tsinghua_banded_text parses 0 person entries (< 5)",
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2024: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2025: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2026: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 16,
+          "unit_founding_years": {
+            "AIR": 2020
+          },
+          "pre_founding_years_not_applicable": [
+            "AIR 2016",
+            "AIR 2017",
+            "AIR 2018",
+            "AIR 2019"
+          ]
+        },
+        "2": {
+          "stage": 2,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "candidates": 2062,
+          "not_faculty_listed": 1627,
+          "accepted": 131,
+          "excluded_scope": 81,
+          "census_alias": 124,
+          "faculty_not_computing": 16,
+          "research_or_other_rank": 83,
+          "excluded_unresolved": 0,
+          "excluded_unresolved_by_reason": {}
+        },
+        "3": {
+          "stage": 3,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "pis": 371,
+          "homes": 373,
+          "audit_homes_rows": 373,
+          "audit_homes_sample": 50,
+          "audit_homes_failed": 0,
+          "audit_homes_seed": "tsinghua-homes-final-qualified-affiliations-20261130",
+          "audit_websites_rows": 371,
+          "audit_websites_sample": 50,
+          "audit_websites_failed": 0,
+          "audit_websites_seed": "tsinghua-websites-final-complete-class-replay-20261130"
+        },
+        "4": {
+          "stage": 4,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "contiguous_listings": 162,
+          "period": 209
+        },
+        "5": {
+          "stage": 5,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "openalex": 98,
+          "dblp": 247,
+          "reviewed_no_identity": 4,
+          "owned_per_work": 16,
+          "dblp+orcid": 3,
+          "dblp+openalex": 3,
+          "anchors_yield_checked": true,
+          "pi_cov_lab_papers_gap": 49,
+          "pi_cov_students_gap": 264,
+          "pi_cov_links_gap": 276,
+          "audit_identity_rows": 25,
+          "audit_identity_sample": 25,
+          "audit_identity_failed": 0,
+          "audit_identity_seed": "tsinghua-identity-final-scoped-wu-20261130"
+        },
+        "6": {
+          "stage": 6,
+          "gate": "fail",
+          "open": 5,
+          "items": [
+            "students: 21 unexplained of 371",
+            "recall Z: 24 of 371 PIs (6.5%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw tsinghua; read 30 sampled member-list pages; student_recall.py check tsinghua)",
+            "PI coverage students: 264 of 371 PIs (71%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: thin_students 223, no_website 26, website_without_members 15. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: tsinghua: 371 PIs; gap lab_papers 49, students 264, links 276 (reason lab_papers 0, students 3, links 2). Ledger: pi_coverage.py report tsinghua",
+            "students audit missing: 1967 rows (stage_audit.py draw tsinghua students, review the page with a fresh independent reviewer, record)"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "students: 21 unexplained of 371",
+            "recall Z: 24 of 371 PIs (6.5%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw tsinghua; read 30 sampled member-list pages; student_recall.py check tsinghua)",
+            "PI coverage students: 264 of 371 PIs (71%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: thin_students 223, no_website 26, website_without_members 15. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: tsinghua: 371 PIs; gap lab_papers 49, students 264, links 276 (reason lab_papers 0, students 3, links 2). Ledger: pi_coverage.py report tsinghua",
+            "students audit missing: 1967 rows (stage_audit.py draw tsinghua students, review the page with a fresh independent reviewer, record)"
+          ],
+          "students": 346,
+          "one_person": 1967,
+          "recall_pis_with_current_phd": 175,
+          "recall_zero_recorded_unreasoned": 24,
+          "recall_r1": null,
+          "recall_u": null,
+          "recall_r2": null,
+          "pi_cov_lab_papers_gap": 49,
+          "pi_cov_students_gap": 264,
+          "pi_cov_links_gap": 276,
+          "audit_students_rows": 1967
+        },
+        "7": {
+          "stage": 7,
+          "gate": "fail",
+          "open": 2,
+          "items": [
+            "papers: 5 unexplained of 371",
+            "links: 618 unexplained of 1967"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "papers: 5 unexplained of 371",
+            "links: 618 unexplained of 1967"
+          ],
+          "papers": 362,
+          "links": 791
+        },
+        "8": {
+          "stage": 8,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "lab_papers": 20828,
+          "local": 9139,
+          "local_share": 0.439,
+          "copy_target": 0.85,
+          "copy_target_met": false
+        },
+        "9": {
+          "stage": 9,
+          "gate": "fail",
+          "open": 10,
+          "items": [
+            "accuracy: lab_precision_uniform 0.9 < 0.95",
+            "accuracy: the included PIs changed since the draw (362 now, 286 drawn); redraw on the current subset",
+            "accuracy: the included PIs' package content changed since the draw (subset files differ); redraw",
+            "stale: stage-2-gate.json is older than cs-related-review.json; the recorded gate no longer describes the data (`atlas stage-gate tsinghua 2 --record` re-evaluates and records it)",
+            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate tsinghua 3 --record` re-evaluates and records it)",
+            "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate tsinghua 4 --record` re-evaluates and records it)",
+            "stale: stage-5-gate.json is older than openalex-identity-review.json; the recorded gate no longer describes the data (`atlas stage-gate tsinghua 5 --record` re-evaluates and records it)",
+            "stale: stage-6-gate.json is older than student-decisions.json; the recorded gate no longer describes the data (`atlas stage-gate tsinghua 6 --record` re-evaluates and records it)",
+            "stale: stage-7-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate tsinghua 7 --record` re-evaluates and records it)",
+            "stale: stage-8-gate.json is older than copies.json; the recorded gate no longer describes the data (`atlas stage-gate tsinghua 8 --record` re-evaluates and records it)"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "accuracy: lab_precision_uniform 0.9 < 0.95",
+            "accuracy: the included PIs changed since the draw (362 now, 286 drawn); redraw on the current subset",
+            "accuracy: the included PIs' package content changed since the draw (subset files differ); redraw",
+            "stale: stage-2-gate.json is older than cs-related-review.json; the recorded gate no longer describes the data (`atlas stage-gate tsinghua 2 --record` re-evaluates and records it)",
+            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate tsinghua 3 --record` re-evaluates and records it)",
+            "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate tsinghua 4 --record` re-evaluates and records it)",
+            "stale: stage-5-gate.json is older than openalex-identity-review.json; the recorded gate no longer describes the data (`atlas stage-gate tsinghua 5 --record` re-evaluates and records it)",
+            "stale: stage-6-gate.json is older than student-decisions.json; the recorded gate no longer describes the data (`atlas stage-gate tsinghua 6 --record` re-evaluates and records it)",
+            "stale: stage-7-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate tsinghua 7 --record` re-evaluates and records it)",
+            "stale: stage-8-gate.json is older than copies.json; the recorded gate no longer describes the data (`atlas stage-gate tsinghua 8 --record` re-evaluates and records it)"
+          ],
+          "n_verdicts": 175,
+          "subset_pis": 286
+        }
+      },
+      "sources": {
+        "pis.json": "/n/fs/resemble/homogenizing-science/schools/tsinghua/tmp/s35-wrap-1130/school-data/tsinghua/derived/pis.json",
+        "students.json": "/n/fs/resemble/homogenizing-science/schools/tsinghua/tmp/s35-wrap-1130/school-data/tsinghua/derived/students.json",
+        "report.json": "/n/fs/resemble/homogenizing-science/schools/tsinghua/tmp/s35-wrap-1130/school-data/tsinghua/derived/report.json",
+        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/tsinghua/tmp/s35-wrap-1130/school-data/tsinghua/derived/home-departments.json",
+        "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/tsinghua/tmp/s35-wrap-1130/school-data/tsinghua/reviewed/lab-websites.json",
+        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/tsinghua/tmp/s35-wrap-1130/school-data/tsinghua/derived/lab_papers.jsonl.gz",
+        "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/tsinghua/tmp/s35-wrap-1130/school-data/tsinghua/derived/census-faculty.json",
+        "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/tsinghua/tmp/s35-wrap-1130/school-data/tsinghua/reviewed/gap-year-evidence.json",
+        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/schools/tsinghua/tmp/s35-wrap-1130/hierarchy/reviewed/census-overrides.json",
+        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/tsinghua/tmp/s35-wrap-1130/school-data/tsinghua/reviewed/census-overrides-school.json",
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/stage-wrap-table-1130/tsinghua/copy-counts/tsinghua/copies.json"
+      },
+      "source_signatures": {
+        "pis.json": [
+          1796079415912210000,
+          1696596
+        ],
+        "students.json": [
+          1796079416021050000,
+          1487143
+        ],
+        "report.json": [
+          1796079446682986000,
+          788255
+        ],
+        "home-departments-school.json": [
+          1796064925435030000,
+          329602
+        ],
+        "lab-websites.json": [
+          1796071458335972000,
+          438603
+        ],
+        "lab_papers.jsonl.gz": [
+          1796079417796723000,
+          4102112
+        ],
+        "census-faculty.json": [
+          1794185028220137000,
+          120
+        ],
+        "gap-year-evidence.json": null,
+        "shared_census_overrides": [
+          1796060546286381000,
+          1514140
+        ],
+        "school_census_overrides": [
+          1796071457623865000,
+          1223857
+        ],
+        "copies.json": [
+          1796080613266202000,
+          4087586
+        ]
+      },
+      "inputs_changed_during_read": [],
+      "measured_at_utc": "2026-11-30T23:17:14.834747+00:00",
+      "seconds": 87.8,
+      "measurement_code_commit": "2782d7851d8a96647772b456d73b1d0f5672d679",
+      "gates_code_commit": "2782d7851d8a96647772b456d73b1d0f5672d679",
+      "gates_measured_at_utc": "2026-11-30T23:17:14.834747+00:00",
+      "measurement_source_scope": "Actual frozen private final package, whose exact hashes are required at canonical promotion; original catalogs read-only and copy counters isolated.",
+      "measured_package_sha256": {
+        "pis.json": "f8aa5782a2fe59b3a64acf2c89c81474eb59ba0ab2913d8e5aee39b751dd4cd3",
+        "students.json": "ae25c859940caa9814a8c3b124f593e3e508ca5f6c49f313248172bbedb3ba4e",
+        "lab_papers.jsonl.gz": "37e5c2acbffcbc1cd51ce29fc36b3f7bc7d918b3dc5604136ba34fd863d93192",
+        "report.json": "9ef88640341ad85ad824a2e73b26f355d5d11c39ecfaae53acb84b0461c120bb",
+        "home-departments-school.json": "9c22b233aa6b55a16dbe692c9f8c524cb90cbbe57a8ace1f14ba3e439c27c588",
+        "lab-websites.json": "8c10cad9e778c9e68448e387c9394f52c8b84e9ffe0d5b86800986c599c30e18",
+        "census-faculty.json": "d0810e00f8cc8276b34f0f2e8f8479330745f087f85f99f9a057f173a7aeb46d",
+        "copies.json": "5bbd461b79dcd8d3fc63365fcad5f94dbf78a7d4a554a3742d46ff704b96c120"
+      }
+    }
+  },
+  "canonical_promotion_hash_verification_required": true,
+  "ranking_formula_unchanged": true
+}
