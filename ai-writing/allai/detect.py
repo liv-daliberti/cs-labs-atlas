@@ -34,11 +34,15 @@ def main(style):
     tok = AutoTokenizer.from_pretrained(V1 / 'model')
     model = AutoModelForSequenceClassification.from_pretrained(V1 / 'model').cuda().eval()
     rw = sqlite3.connect(f'file:{ALLAI / f"rewrites_{style}.sqlite"}?mode=ro', uri=True)
-    rows = rw.execute('select paper_id, text from rw where ok = 1').fetchall()
-    all_ids = [r[0] for r in rw.execute('select paper_id from rw')]
     tx = sqlite3.connect(f'file:{C.TEXTS_DB}?mode=ro', uri=True, timeout=600)
-    src = {p: (t or '', a) for p, t, a in tx.execute('select paper_id, title, abstract from abstracts')}
+    src, hsrc = {}, {}
+    for p_, t, a, h in tx.execute('select paper_id, title, abstract, text_hash from abstracts'):
+        src[p_] = (t or '', a); hsrc[p_] = h
     tx.close()
+    # as build_texts.py: a rewrite counts only for a paper still in the universe and only if it was made from that paper's current abstract
+    cur = [(p_, t, ok) for p_, t, ok, h in rw.execute('select paper_id, text, ok, text_hash_src from rw') if p_ in src and (not h or h == hsrc[p_])]
+    rows = [(p_, t) for p_, t, ok in cur if ok == 1]
+    all_ids = [p_ for p_, _, _ in cur]
     uni = sqlite3.connect(f'file:{C.UNIVERSE_DB}?mode=ro', uri=True)
     year = dict(uni.execute('select paper_id, year from papers'))
     uni.close()
