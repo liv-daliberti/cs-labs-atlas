@@ -11,6 +11,8 @@
 set -euo pipefail
 . /n/fs/resemble/homogenizing-science/code/paths.sh || exit 1
 export LD_LIBRARY_PATH="$CS_ATLAS_ENV_LIB${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=32
+# the paper merge groups the GPU score tables in SQLite: its temp files go to project scratch, not a node /tmp that may be full (2026-11-30 failure)
+export SQLITE_TMPDIR=/n/fs/resemble/homogenizing-science/scratch/e32-sqlite-tmp-${SLURM_JOB_ID:-$$}; mkdir -p "$SQLITE_TMPDIR"; trap 'rm -rf "$SQLITE_TMPDIR"' EXIT
 cd "${E32_HERE:-/n/fs/resemble/homogenizing-science/code/ai-writing/entropy32}"
 [ "${SKIP_MERGE:-0}" = 1 ] || $CS_ATLAS_ENV_PY -u e32.py paper --id "${E32_ID:-20261123}"
 $CS_ATLAS_ENV_PY -u analyze.py "${STAGE:-all}" --id "${E32_ID:-20261123}"
