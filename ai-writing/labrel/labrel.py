@@ -409,9 +409,44 @@ def cmd_fit(a):
         log(fit=sp, E1=res['E1']['post'])
 
 
+SITE_SPACES = [   # page order: the wording control (original vs rewritten abstracts) sits between the whole paper and citations
+    ('ft_specter2', 'Whole paper, original wording', 'SPECTER2 on the main body of the full text'),
+    ('abs:specter2_proximity', 'Abstract, original wording', 'SPECTER2 (proximity adapter) on title and abstract as published'),
+    ('abs:specter2_proximity__allai', 'Abstract, every one AI-rewritten', 'the same model on each abstract after Qwen2.5-7B rewrote it with one fixed prompt: wording is AI for every paper'),
+    ('cites', 'Citations', 'what the paper cites: TF-IDF over cited works, 256-dimensional SVD; no wording at all'),
+    ('abs:specter2_base', 'Abstract, original wording (SPECTER2 base)', 'robustness: the base model'),
+    ('abs:specter2_base__allai', 'Abstract, AI-rewritten (SPECTER2 base)', 'robustness: the base model'),
+]
+
+
+def cmd_site(a):
+    """The Distinct or Converging page's data: OUT/site/distinct.json from every space whose fit exists (E1, E2; E3 stays in the fit files)."""
+    out = dict(meta=dict(generated=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), distance='cosine distance (1 - cosine similarity) on centred, unit-length vectors',
+                         bands=[b[2] for b in BANDS], years=dict(pre=[FIRST, PRE_LAST], post=[POST_FIRST, LAST], placebo=[NOV_FIRST, PRE_LAST]),
+                         k_field=K_FIELD, k_novelty=K_NOV, novelty_years_back=NOV_BACK, min_pre_papers=MIN_PRE, topics=N_TOPICS,
+                         llm_title_pattern=LLM_RX.pattern, schools=len(AS.ALL40)), spaces=[])
+    cov = OUT / 'cites_coverage.csv'
+    if cov.exists():
+        out['meta']['citation_coverage_by_year'] = {str(int(r.year)): round(float(r.share_with_citation_vector), 4) for r in pd.read_csv(cov).itertuples()}
+    for sid, label, how in SITE_SPACES:
+        f, b = OUT / f'fit_{safe(sid)}.json', OUT / f'bins_{safe(sid)}.parquet'
+        if not f.exists() or not b.exists():
+            continue
+        r = json.loads(f.read_text())
+        bins = pd.read_parquet(b)
+        out['spaces'].append(dict(id=sid, label=label, how=how, main=not sid.startswith('abs:specter2_base'),
+                                  shift=r['shift'], E1=r['E1'], E2=r['E2'],
+                                  bins={o: [dict(band=x.band, mean=round(x.mean, 4), lo=round(x.lo, 4), hi=round(x.hi, 4), n=int(x.n)) for x in g.itertuples()]
+                                        for o, g in bins.groupby('outcome')}))
+    d = OUT / 'site'
+    d.mkdir(exist_ok=True)
+    (d / 'distinct.json').write_text(json.dumps(out, separators=(',', ':')))
+    log(site=str(d / 'distinct.json'), spaces=[x['id'] for x in out['spaces']])
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['measures', 'fit', 'pis', 'refs_chunk', 'refs_merge'])
+    ap.add_argument('cmd', choices=['measures', 'fit', 'pis', 'refs_chunk', 'refs_merge', 'site'])
     ap.add_argument('i', nargs='?', type=int, default=0)
     ap.add_argument('--space', nargs='*', default=['ft_specter2'])
     a = ap.parse_args()
