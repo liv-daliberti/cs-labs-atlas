@@ -5278,7 +5278,60 @@
         "note": "All interior listing gaps [2023] have separately dated original profile captures naming the actor with a professor rank. The first listed year is a lower bound, not a newly inferred hire date; no month/day or departure is inferred."
       }
     ],
-    "why_periods": "Reviewed native deep-gap method: source-backed faculty listing span plus a dated professor observation for every interior gap year."
+    "why_periods": "Reviewed native deep-gap method: source-backed faculty listing span plus a dated professor observation for every interior gap year.",
+    "home_department": "Cognitive Science",
+    "home_department_evidence": [
+      {
+        "url": "https://web.archive.org/web/20221003174732id_/https://cogsci.ucsd.edu/people/faculty/",
+        "sha256": "1e5a2ce11cf3a04894e0144779f04cc3c4ae82263800a095fe075fbb402c585c",
+        "quote": "Terry L. Jernigan Distinguished Professor"
+      },
+      {
+        "url": "https://web.archive.org/web/20230120203243id_/https://cogsci.ucsd.edu/people/faculty/terry-l-jernigan.html",
+        "sha256": "41b131a9f216910bad8f923f5bf806cdb1a831d94c385928e9b7b9738f9e5966",
+        "quote": "Terry L. Jernigan Distinguished Professor of Cognitive Science, Psychiatry, and Radiology",
+        "observedAt": "20230120203243",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/41b131a9f216910bad8f923f5bf806cdb1a831d94c385928e9b7b9738f9e5966.html"
+      }
+    ],
+    "also_home_departments": [
+      "Psychiatry",
+      "Radiology"
+    ],
+    "secondary_affiliation_evidence": [
+      {
+        "unit": "Psychiatry",
+        "kind": "dated_official_profile_multiunit_title",
+        "evidence": {
+          "url": "https://web.archive.org/web/20230120203243id_/https://cogsci.ucsd.edu/people/faculty/terry-l-jernigan.html",
+          "sha256": "41b131a9f216910bad8f923f5bf806cdb1a831d94c385928e9b7b9738f9e5966",
+          "quote": "Terry L. Jernigan Distinguished Professor of Cognitive Science, Psychiatry, and Radiology",
+          "observedAt": "20230120203243",
+          "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/41b131a9f216910bad8f923f5bf806cdb1a831d94c385928e9b7b9738f9e5966.html"
+        },
+        "why": "The same 2023 profile already used for period proof explicitly supplies three professor units. Psychiatry is not retained. Keep the source year; no transfer date is established."
+      },
+      {
+        "unit": "Radiology",
+        "kind": "dated_official_profile_multiunit_title",
+        "evidence": {
+          "url": "https://web.archive.org/web/20230120203243id_/https://cogsci.ucsd.edu/people/faculty/terry-l-jernigan.html",
+          "sha256": "41b131a9f216910bad8f923f5bf806cdb1a831d94c385928e9b7b9738f9e5966",
+          "quote": "Terry L. Jernigan Distinguished Professor of Cognitive Science, Psychiatry, and Radiology",
+          "observedAt": "20230120203243",
+          "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/41b131a9f216910bad8f923f5bf806cdb1a831d94c385928e9b7b9738f9e5966.html"
+        },
+        "why": "Radiology is also explicit in the 2023 professor title and absent from the home record."
+      }
+    ],
+    "primary_unresolved": [
+      "Cognitive Science",
+      "Psychiatry",
+      "Radiology"
+    ],
+    "why_home_department": "Retain the sourced reporting home and every explicit named departmental affiliation. The added evidence proves only its dated statement; no join date, uninterrupted interval or primary tenure allocation is inferred. The same 2023 profile already used for period proof explicitly supplies three professor units. Psychiatry is not retained. Keep the source year; no transfer date is established. Radiology is also explicit in the 2023 professor title and absent from the home record.",
+    "home_reviewed_by": "codex-ucsd-stage34-20261129",
+    "home_reviewed_on": "2026-11-30"
   },
   "Thomas Bewley": {
     "openalex": [
@@ -5744,7 +5797,7 @@
       {
         "url": "https://web.archive.org/web/20260109200913id_/https://rady.ucsd.edu/faculty-research/faculty-directory/",
         "sha256": "86a6f039160c52c6607305cf0277da3d6a49d5aafdc2b78c88a45966169a2c66",
-        "quote": "Vish Krishnan Professor of Innovation, Technology and OperationsJacobs Family Chair in Management and Engine"
+        "quote": "Vish Krishnan Professor of Innovation, Technology and Operations"
       },
       {
         "url": "https://mae.ucsd.edu/people/faculty-profiles",
@@ -8512,14 +8565,40 @@
         "quote": "Mikio Aoi, Assistant Professor, Halıcıoğlu Data Science Institute",
         "observedAt": "20210303172603",
         "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/e8f4928258230e37ddca27ff12de8b59a8962e5c70ed96ba31e6026f7d1aca64.html"
+      },
+      {
+        "url": "https://www.mikioaoi.com/",
+        "sha256": "e9d785f612638ed27334620c66a9fe780f69518bacd038e885b03057b2a6a03b",
+        "quote": "I am an Assistant Professor at University of California, San Diego with a joint appointment in Neurobiology and the Halıcıoğlu Data Science Institute",
+        "observedAt": "2026-11-30T06:21:57+00:00",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/e9d785f612638ed27334620c66a9fe780f69518bacd038e885b03057b2a6a03b.html"
       }
     ],
-    "why_home_department": "The ordinary professor title belongs to the named University home academic unit. CSE membership is an affiliate role; its category supplies no professor grade.",
+    "why_home_department": "Retain the sourced reporting home and every explicit named departmental affiliation. The added evidence proves only its dated statement; no join date, uninterrupted interval or primary tenure allocation is inferred. The current owned statement explicitly names the joint Neurobiology unit, which is absent. Keep HDSI and CSE; preserve the owned order Neurobiology then HDSI if using R-HOME-02, or explicitly retain unresolved primary allocation. Do not backdate this subdivision from the 2022 Biological Sciences parent-unit clause. Neurobiology is not backdated from the separately captured 2022 Biological Sciences parent-unit statement.",
     "also_home_departments": [
-      "Computer Science and Engineering"
+      "Computer Science and Engineering",
+      "Neurobiology"
     ],
     "home_reviewed_by": "codex-ucsd-stage34-20261129",
-    "home_reviewed_on": "2026-11-30"
+    "home_reviewed_on": "2026-11-30",
+    "secondary_affiliation_evidence": [
+      {
+        "unit": "Neurobiology",
+        "kind": "owned_joint_department",
+        "evidence": {
+          "url": "https://www.mikioaoi.com/",
+          "sha256": "e9d785f612638ed27334620c66a9fe780f69518bacd038e885b03057b2a6a03b",
+          "quote": "I am an Assistant Professor at University of California, San Diego with a joint appointment in Neurobiology and the Halıcıoğlu Data Science Institute",
+          "observedAt": "2026-11-30T06:21:57+00:00",
+          "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/e9d785f612638ed27334620c66a9fe780f69518bacd038e885b03057b2a6a03b.html"
+        },
+        "why": "The current owned statement explicitly names the joint Neurobiology unit, which is absent. Keep HDSI and CSE; preserve the owned order Neurobiology then HDSI if using R-HOME-02, or explicitly retain unresolved primary allocation. Do not backdate this subdivision from the 2022 Biological Sciences parent-unit clause."
+      }
+    ],
+    "primary_unresolved": [
+      "Halicioglu Data Science Institute",
+      "Neurobiology"
+    ]
   },
   "Mikhail Belkin": {
     "home_department": "Halicioglu Data Science Institute",
@@ -8552,14 +8631,40 @@
           "academic_unit": "Cognitive Science",
           "scope": "Official named academic unit faculty source; the professor grade belongs to this actor."
         }
+      },
+      {
+        "url": "https://web.archive.org/web/20220612003034id_/https://catalog.ucsd.edu/faculty/DSC.html",
+        "sha256": "d28751082632b432194d731730b36d7b52972b303395522717559299ef065c15",
+        "quote": "Virginia de Sa, Professor, Cognitive Science and Halıcıoğlu Data Science Institute",
+        "observedAt": "20220612003034",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/d28751082632b432194d731730b36d7b52972b303395522717559299ef065c15.html"
       }
     ],
-    "why_home_department": "The ordinary professor title belongs to the named University home academic unit. CSE membership is an affiliate role; its category supplies no professor grade.",
+    "why_home_department": "Retain the sourced reporting home and every explicit named departmental affiliation. The added evidence proves only its dated statement; no join date, uninterrupted interval or primary tenure allocation is inferred. The 2022 per-person professor clause explicitly names both units, unlike mere participation in the DSC program. The same clause is present in the later catalog SHA b9729d00056c281b364bf20373a1d63c47256e331f2dc86873e9926c09520ecf. Retain dated HDSI affiliation without inventing a join date.",
     "also_home_departments": [
-      "Computer Science and Engineering"
+      "Computer Science and Engineering",
+      "Halicioglu Data Science Institute"
     ],
     "home_reviewed_by": "codex-ucsd-stage34-20261129",
-    "home_reviewed_on": "2026-11-30"
+    "home_reviewed_on": "2026-11-30",
+    "secondary_affiliation_evidence": [
+      {
+        "unit": "Halicioglu Data Science Institute",
+        "kind": "dated_catalog_multiunit_title",
+        "evidence": {
+          "url": "https://web.archive.org/web/20220612003034id_/https://catalog.ucsd.edu/faculty/DSC.html",
+          "sha256": "d28751082632b432194d731730b36d7b52972b303395522717559299ef065c15",
+          "quote": "Virginia de Sa, Professor, Cognitive Science and Halıcıoğlu Data Science Institute",
+          "observedAt": "20220612003034",
+          "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/d28751082632b432194d731730b36d7b52972b303395522717559299ef065c15.html"
+        },
+        "why": "The 2022 per-person professor clause explicitly names both units, unlike mere participation in the DSC program. The same clause is present in the later catalog SHA b9729d00056c281b364bf20373a1d63c47256e331f2dc86873e9926c09520ecf. Retain dated HDSI affiliation without inventing a join date."
+      }
+    ],
+    "primary_unresolved": [
+      "Cognitive Science",
+      "Halicioglu Data Science Institute"
+    ]
   },
   "Sylvia Herbert": {
     "home_department": "Mechanical and Aerospace Engineering",
@@ -8629,14 +8734,36 @@
         "quote": "Arya Mazumdar, Associate Professor, Halıcıoğlu Data Science Institute",
         "observedAt": "20220612003034",
         "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/d28751082632b432194d731730b36d7b52972b303395522717559299ef065c15.html"
+      },
+      {
+        "url": "http://mazumdar.ucsd.edu/",
+        "sha256": "5591de195bfd15b20f9c7ecc605f9f390814be9ff9711b1e34451227a280f2db",
+        "quote": "an affiliated professor in the Computer Science and Engineering and Electrical and Computer Engineering departments at UCSD.",
+        "observedAt": "2026-11-30T06:22:03+00:00",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/5591de195bfd15b20f9c7ecc605f9f390814be9ff9711b1e34451227a280f2db.html"
       }
     ],
-    "why_home_department": "The ordinary professor title belongs to the named University home academic unit. CSE membership is an affiliate role; its category supplies no professor grade.",
+    "why_home_department": "Retain the sourced reporting home and every explicit named departmental affiliation. The added evidence proves only its dated statement; no join date, uninterrupted interval or primary tenure allocation is inferred. The complete own biography, not merely its navigation header, explicitly gives both CSE and ECE affiliations. ECE is missing.",
     "also_home_departments": [
-      "Computer Science and Engineering"
+      "Computer Science and Engineering",
+      "Electrical and Computer Engineering"
     ],
     "home_reviewed_by": "codex-ucsd-stage34-20261129",
-    "home_reviewed_on": "2026-11-30"
+    "home_reviewed_on": "2026-11-30",
+    "secondary_affiliation_evidence": [
+      {
+        "unit": "Electrical and Computer Engineering",
+        "kind": "owned_affiliated_department",
+        "evidence": {
+          "url": "http://mazumdar.ucsd.edu/",
+          "sha256": "5591de195bfd15b20f9c7ecc605f9f390814be9ff9711b1e34451227a280f2db",
+          "quote": "an affiliated professor in the Computer Science and Engineering and Electrical and Computer Engineering departments at UCSD.",
+          "observedAt": "2026-11-30T06:22:03+00:00",
+          "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/5591de195bfd15b20f9c7ecc605f9f390814be9ff9711b1e34451227a280f2db.html"
+        },
+        "why": "The complete own biography, not merely its navigation header, explicitly gives both CSE and ECE affiliations. ECE is missing."
+      }
+    ]
   },
   "Gal Mishne": {
     "home_department": "Halicioglu Data Science Institute",
@@ -8647,14 +8774,36 @@
         "quote": "Gal Mishne, Assistant Professor, Halıcıoğlu Data Science Institute",
         "observedAt": "20210303172603",
         "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/e8f4928258230e37ddca27ff12de8b59a8962e5c70ed96ba31e6026f7d1aca64.html"
+      },
+      {
+        "url": "http://mishne.ucsd.edu/",
+        "sha256": "a7af067ec8d3b5a5916ea4c288b1069d422e7175c0bf16bef58c1cba5e4b2893",
+        "quote": "I am an associate professor in the Halıcıoğlu Data Science Institute (HDSI) and affiliated with the ECE department, the CSE department, the Neurosciences Graduate program and the Institute for Neural Computation at UC San Diego.",
+        "observedAt": "2026-11-30T06:22:24+00:00",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/a7af067ec8d3b5a5916ea4c288b1069d422e7175c0bf16bef58c1cba5e4b2893.html"
       }
     ],
-    "why_home_department": "The ordinary professor title belongs to the named University home academic unit. CSE membership is an affiliate role; its category supplies no professor grade.",
+    "why_home_department": "Retain the sourced reporting home and every explicit named departmental affiliation. The added evidence proves only its dated statement; no join date, uninterrupted interval or primary tenure allocation is inferred. ECE is an explicitly named department affiliation. The Neurosciences Graduate program and Institute for Neural Computation are different roles and must not be converted into departmental or primary appointments. Neurosciences Graduate program and Institute for Neural Computation remain programme/institute roles, not department appointments.",
     "also_home_departments": [
-      "Computer Science and Engineering"
+      "Computer Science and Engineering",
+      "Electrical and Computer Engineering"
     ],
     "home_reviewed_by": "codex-ucsd-stage34-20261129",
-    "home_reviewed_on": "2026-11-30"
+    "home_reviewed_on": "2026-11-30",
+    "secondary_affiliation_evidence": [
+      {
+        "unit": "Electrical and Computer Engineering",
+        "kind": "owned_affiliated_department",
+        "evidence": {
+          "url": "http://mishne.ucsd.edu/",
+          "sha256": "a7af067ec8d3b5a5916ea4c288b1069d422e7175c0bf16bef58c1cba5e4b2893",
+          "quote": "I am an associate professor in the Halıcıoğlu Data Science Institute (HDSI) and affiliated with the ECE department, the CSE department, the Neurosciences Graduate program and the Institute for Neural Computation at UC San Diego.",
+          "observedAt": "2026-11-30T06:22:24+00:00",
+          "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/a7af067ec8d3b5a5916ea4c288b1069d422e7175c0bf16bef58c1cba5e4b2893.html"
+        },
+        "why": "ECE is an explicitly named department affiliation. The Neurosciences Graduate program and Institute for Neural Computation are different roles and must not be converted into departmental or primary appointments."
+      }
+    ]
   },
   "Babak Salimi": {
     "home_department": "Halicioglu Data Science Institute",
@@ -8811,14 +8960,41 @@
           "academic_unit": "Electrical and Computer Engineering",
           "scope": "ordinary ECE faculty card; middle initial variant does not create another actor"
         }
+      },
+      {
+        "url": "https://turakhia.ucsd.edu/",
+        "sha256": "cec92257b41e3f10bbb81e98d761b705a2cce2dda75348047908db2f04aaef45",
+        "quote": "with joint appointments in Computer Science and Engineering (CSE), Bioengineering , and the Bioinformatics and Systems Biology (BISB) graduate program.",
+        "observedAt": "2026-11-30T06:22:30+00:00",
+        "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/cec92257b41e3f10bbb81e98d761b705a2cce2dda75348047908db2f04aaef45.html"
       }
     ],
-    "why_home_department": "The ordinary professor title belongs to the named University home academic unit. CSE membership is an affiliate role; its category supplies no professor grade.",
+    "why_home_department": "Retain the sourced reporting home and every explicit named departmental affiliation. The added evidence proves only its dated statement; no join date, uninterrupted interval or primary tenure allocation is inferred. Bioengineering is a named joint academic unit absent from also. BISB is explicitly a graduate program and should be retained distinctly; nearby collaborator centres do not establish faculty affiliation. BISB remains a graduate-program role, not another department.",
     "also_home_departments": [
-      "Computer Science and Engineering"
+      "Computer Science and Engineering",
+      "Bioengineering"
     ],
     "home_reviewed_by": "codex-ucsd-stage34-20261129",
-    "home_reviewed_on": "2026-11-30"
+    "home_reviewed_on": "2026-11-30",
+    "secondary_affiliation_evidence": [
+      {
+        "unit": "Bioengineering",
+        "kind": "owned_joint_department",
+        "evidence": {
+          "url": "https://turakhia.ucsd.edu/",
+          "sha256": "cec92257b41e3f10bbb81e98d761b705a2cce2dda75348047908db2f04aaef45",
+          "quote": "with joint appointments in Computer Science and Engineering (CSE), Bioengineering , and the Bioinformatics and Systems Biology (BISB) graduate program.",
+          "observedAt": "2026-11-30T06:22:30+00:00",
+          "source_file": "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/stage34-20261129/cec92257b41e3f10bbb81e98d761b705a2cce2dda75348047908db2f04aaef45.html"
+        },
+        "why": "Bioengineering is a named joint academic unit absent from also. BISB is explicitly a graduate program and should be retained distinctly; nearby collaborator centres do not establish faculty affiliation."
+      }
+    ],
+    "primary_unresolved": [
+      "Electrical and Computer Engineering",
+      "Computer Science and Engineering",
+      "Bioengineering"
+    ]
   },
   "Yang Zheng": {
     "home_department": "Electrical and Computer Engineering",
