@@ -30270,5 +30270,15 @@
       "reviewed_by": "codex-tsinghua-closeout-1120",
       "reviewed_on": "2026-11-20"
     }
+  ],
+  "吴建平": [
+    {
+      "title": "TopoScope",
+      "year": 2020,
+      "url": "https://rma.cs.tsinghua.edu.cn/toposcope/",
+      "sha256": "ecbc33fd204a860a04695d9a01e830b1ae09c78ab4f9bd99c048a61ce8cae4d9",
+      "quote": "served. Algorithm Design of TopoScope error rate under different observation groups Bayesian Network structure TopoScope works in four steps as follows. Divide the whole data set into several groups, apply some existing empirical inference algorithm (i.e., AS-Rank) to each group, and use voting to find a set of consensus links , for which a majority of groups can reach an agreement on their inferred relationships. Among consensus links , we find that the p2c links seen by the majority of VPs and the p2p links seen by the minority of VPs have higher inference accuracy. We determine these two categoris of links as trusted links . Train and optimize a Bayesian Network with Expectation Maximization for inference on fuzzy links , which include all links that have not been identified as trusted links in step 2. Train a decision tree for detour couples , use it to find potential detour couples, and decide relationships on the corresponding hidden links . Publications TopoScope: Recover AS Relationships From Fragmentary Observations Zitong Jin, Xingang Shi, Yan Yang, Xia Yin, Zhiliang Wang, Jianping Wu from Tsinghua University TopoScope is an AS relationship inference algorithm that combines ensemble learning and Bayesian networks. In addition, TopoScope also supports hidden link inference. You can learn more about TopoScope in IMC 2020. [ PDF ] Code We release the following code on Github: TopoScope You can also download the zip file here . Presentation TBA. Inference Result You can download the basic inference and hidden link inference of TopoScope here . Authors Zitong Jin, Zhongguancun Laborarty, jinzt@mail.zgclab.edu.cn Xingang Shi, Tsinghua University, shixg@cernet.edu.cn Yan Yang, Tsinghua University, yangyan15@mails.tsinghua.edu.cn Xia Yin, Tsinghua University, yxia@tsi",
+      "why": "Owned institutional project page links the full cited TopoScope paper and names Jianping Wu with his official CS contact. Native short label is preserved; full source citation is retained here."
+    }
   ]
 }
