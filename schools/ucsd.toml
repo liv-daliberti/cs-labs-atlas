@@ -599,3 +599,11 @@ host = "kvaccaro.com"
 use = "wayback-only"
 purpose = "Robots returned HTTP 403 on 2026-11-29; no live use or alternative route. University doctoral-adviser evidence is independently available on the Design Lab roster."
 probe = "https://kvaccaro.com/"
+
+[[hosts]]
+host = "cmrr-star.ucsd.edu"
+use = "live"
+probe = "http://cmrr-star.ucsd.edu/psiegel/"
+http_origin = true
+min_delay = 3.2
+purpose = "Exact Personal Website link in the original named CMRR Paul H. Siegel profile; no protocol switch or alternative origin."
