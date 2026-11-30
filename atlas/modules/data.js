@@ -6,7 +6,7 @@ async function fetchAsset(path) {
       path,
       (async () => {
         if (!DATA.assets[path]) throw new Error('Unrecognized data file');
-        const response = await fetch(path, { cache: 'no-cache' });
+        const response = await fetch(path);
         if (!response.ok) throw new Error('Request failed (' + response.status + ')');
         const bytes = await response.arrayBuffer();
         if (globalThis.crypto?.subtle) {

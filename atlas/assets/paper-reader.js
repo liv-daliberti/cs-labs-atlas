@@ -13,7 +13,7 @@ window.PaperReader = (() => {
   };
   async function files() {
     if (!manifest)
-      manifest = fetch('data/local-papers.json', { cache: 'no-cache' })
+      manifest = fetch('data/local-papers.json')
         .then((r) => {
           if (!r.ok) throw Error('Stored-paper index unavailable');
           return r.json();
@@ -47,7 +47,7 @@ window.PaperReader = (() => {
   }
   async function verified(path, hash) {
     if (!/^papers\/[a-f0-9]{64}\.(?:pdf|txt|xml)$/.test(path)) throw Error('Invalid stored file');
-    const r = await fetch(path, { cache: 'no-cache' });
+    const r = await fetch(path);
     if (!r.ok) throw Error('Stored file could not load (' + r.status + ')');
     const bytes = await r.arrayBuffer();
     const digest = await crypto.subtle.digest('SHA-256', bytes),

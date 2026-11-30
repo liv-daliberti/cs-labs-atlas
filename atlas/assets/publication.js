@@ -2,7 +2,7 @@
 (() => {
   const target = document.querySelector('[data-publication]');
   if (!target) return;
-  fetch('data/publication.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error('Release label unavailable'); return r.json(); }).then(data => {
+  fetch('data/publication.json').then(r => { if (!r.ok) throw new Error('Release label unavailable'); return r.json(); }).then(data => {
     const label = document.createElement('span');
     label.textContent = 'Release ' + data.release + ' · ' + data.coverage;
     target.append(label);

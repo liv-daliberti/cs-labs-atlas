@@ -4,7 +4,7 @@ window.DatasetUpdates=(()=>{
  let etag='',timer=null,pending=false,changed=false,lastCheck=0;
  function observe(response){etag=response.headers.get('ETag')||'';}
  async function check(){
-  if(!etag||pending||changed||document.hidden||Date.now()-lastCheck<10000)return;
+  if(!etag||pending||changed||document.hidden||Date.now()-lastCheck<120000)return;
   pending=true;lastCheck=Date.now();
   try{const response=await fetch('data.json',{method:'HEAD',cache:'no-store'}),next=response.headers.get('ETag');
    if(response.ok&&next&&next!==etag){changed=true;const notice=document.getElementById('dataset-update');if(notice)notice.hidden=false;}

@@ -9,8 +9,14 @@ for (const filename of [
   'portable/server.mjs',
   'portable/file-bucket.mjs',
   'portable/readiness.mjs',
+  'portable/security-store.mjs',
   'lib/atlas-storage.mjs',
   'lib/chunked-graph.mjs',
+  'lib/request-security.mjs',
+  'lib/public-data.mjs',
+  'lib/atlas-update-auth.mjs',
+  'lib/ai-crawlers.json',
+  'lib/rights.mjs',
 ]) {
   await mkdir(path.dirname(path.join(output, filename)), { recursive: true });
   await cp(path.join(root, filename), path.join(output, filename));
