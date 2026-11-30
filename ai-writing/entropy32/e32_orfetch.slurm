@@ -12,7 +12,7 @@
 set -uo pipefail
 . /n/fs/resemble/homogenizing-science/code/paths.sh || exit 1
 export LD_LIBRARY_PATH="$CS_ATLAS_ENV_LIB${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" PYTHONDONTWRITEBYTECODE=1
-HERE=/n/fs/resemble/homogenizing-science/worktrees/ai-entropy-32/ai-writing/entropy32
+HERE="${E32_HERE:-/n/fs/resemble/homogenizing-science/code/ai-writing/entropy32}"
 W=/n/fs/resemble/homogenizing-science/studies/homogenization/work/entropy32-20261123-field
 cd $HERE
 tomorrow() { sbatch --begin="$(date -d "$(date -u -d 'tomorrow 00:05' '+%Y-%m-%d %H:%M:%S') UTC" '+%Y-%m-%dT%H:%M:%S')" "$HERE/e32_orfetch.slurm"; }

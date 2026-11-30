@@ -16,7 +16,7 @@ set -uo pipefail
 export LD_LIBRARY_PATH="$CS_ATLAS_ENV_LIB${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" PYTHONDONTWRITEBYTECODE=1
 ID=${E32_BASE:-20261123}
 W=/n/fs/resemble/homogenizing-science/studies/homogenization/work/entropy32-$ID
-HERE=/n/fs/resemble/homogenizing-science/worktrees/ai-entropy-32/ai-writing/entropy32
+HERE="${E32_HERE:-/n/fs/resemble/homogenizing-science/code/ai-writing/entropy32}"
 cd "$HERE"
 if [ -e "$W/REFRESH_STOP" ]; then echo "REFRESH_STOP present: not running, not rescheduling"; exit 0; fi
 # never stack rounds: if an earlier round's jobs are still queued or running, only reschedule

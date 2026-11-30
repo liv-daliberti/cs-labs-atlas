@@ -13,6 +13,6 @@ set -uo pipefail
 . /n/fs/resemble/homogenizing-science/code/paths.sh || exit 1
 export LD_LIBRARY_PATH="$CS_ATLAS_ENV_LIB${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=4
 export HF_HOME=$CS_ATLAS_HF_HOME HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 TOKENIZERS_PARALLELISM=false TRITON_CACHE_DIR=/tmp/triton-${SLURM_JOB_ID}
-cd /n/fs/resemble/homogenizing-science/worktrees/ai-entropy-32/ai-writing/entropy32
+cd "${E32_HERE:-/n/fs/resemble/homogenizing-science/code/ai-writing/entropy32}"
 nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 $CS_ATLAS_ENV_PY -u e32.py gpu --id "${E32_ID:-20261123}" --shard "$SLURM_ARRAY_TASK_ID" --budget 3100

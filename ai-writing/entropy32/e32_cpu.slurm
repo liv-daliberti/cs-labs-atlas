@@ -12,5 +12,5 @@ set -uo pipefail
 . /n/fs/resemble/homogenizing-science/code/paths.sh || exit 1
 export LD_LIBRARY_PATH="$CS_ATLAS_ENV_LIB${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1
 export TMPDIR=${TMPDIR:-/tmp}
-cd /n/fs/resemble/homogenizing-science/worktrees/ai-entropy-32/ai-writing/entropy32
+cd "${E32_HERE:-/n/fs/resemble/homogenizing-science/code/ai-writing/entropy32}"
 $CS_ATLAS_ENV_PY -u e32.py sections --id "${E32_ID:-20261123}" --shard "$SLURM_ARRAY_TASK_ID" -j 8 --budget 3000

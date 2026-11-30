@@ -4,6 +4,7 @@ the JSON files the three site pages read, and `ai/manifest.json` with their hash
 
   ai/ai_hist.json, ai/ai_position.json, ai/labs_ai_hist_<school>.json[.gz]     page "How much AI" and "Given AI, how much"
                                                                                (ai-writing/dose/dose_site.py; git-ignored)
+  ai/ai_hist_schools.json                                                      optional: page "How much AI" over every school with stored copies (ai-writing/dose/dose_site40.py, 2026-11-30)
   ai/ai_share.json                                                             optional: the homogenization study's AI-share layer (ai-writing/study/study_ai_share.py): year-by-year rise with
                                                                                lab-bootstrap intervals, main body vs main body + appendix, false-positive correction, coverage, detector error table
   ai/lab_ai_scores_2025.json                                                   optional: each lab's 2025 AI-use score (Data page and CS departments page)
@@ -25,6 +26,7 @@ LAST_YEAR = 2025
 DOSE_FILES = ['ai_hist.json', 'ai_position.json']
 LAB_SCORE_FILE = 'lab_ai_scores_2025.json'
 SHARE_FILE = 'ai_share.json'
+SCHOOLS_FILE = 'ai_hist_schools.json'    # optional: the every-school histograms the How much AI page reads (dose_site40.py)
 SHARE_MEASURES = ['heavy_main', 'heavy_main_appendix', 'dose_main', 'dose_main_appendix']
 LAB_FILE = re.compile(r'^labs_ai_hist_[a-z0-9_-]+\.json(\.gz)?$')
 ALL_AI_FILES = ['labs.json', 'methods.json', 'novelty.json', 'overall.json', 'preservation.json', 'schools.json', 'trend.json']
@@ -55,6 +57,8 @@ def collect(root):
         src[f'ai/{p.name}'] = p
     if (root / LAB_SCORE_FILE).is_file():    # optional: the per-lab 2025 AI-use scores (ai-writing/dose/lab_ai_score.py, site/ copy)
         src[f'ai/{LAB_SCORE_FILE}'] = root / LAB_SCORE_FILE
+    if (root / SCHOOLS_FILE).is_file():
+        src[f'ai/{SCHOOLS_FILE}'] = root / SCHOOLS_FILE
     if (root / SHARE_FILE).is_file():        # optional: the AI-share layer of the study snapshot; checked by check_share
         src[f'ai/{SHARE_FILE}'] = root / SHARE_FILE
     for n in ALL_AI_FILES:

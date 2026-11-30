@@ -11,5 +11,5 @@
 set -uo pipefail
 . /n/fs/resemble/homogenizing-science/code/paths.sh || exit 1
 export LD_LIBRARY_PATH="$CS_ATLAS_ENV_LIB${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" PYTHONDONTWRITEBYTECODE=1
-cd /n/fs/resemble/homogenizing-science/worktrees/ai-entropy-32/ai-writing/entropy32
+cd "${E32_HERE:-/n/fs/resemble/homogenizing-science/code/ai-writing/entropy32}"
 $CS_ATLAS_ENV_PY -u fieldft.py fetch "$SLURM_ARRAY_TASK_ID" --budget 3100
