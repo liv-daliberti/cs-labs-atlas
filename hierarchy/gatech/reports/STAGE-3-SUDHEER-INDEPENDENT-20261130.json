@@ -1,0 +1,37 @@
+{
+  "school": "gatech",
+  "pi": "Sudheer Chava",
+  "reviewer": "codex-wrap-1130",
+  "worker": "codex-gatech3-wrap-1130",
+  "reviewed_on": "2026-11-30",
+  "verdict": "pass",
+  "method": "Independently viewed the actual screenshot and read the original application JavaScript director record; independently rehashed the original root HTML, main/vendor JavaScript and screenshot against the renderer receipt.",
+  "source": {
+    "source_url": "https://fintech.gatech.edu/#/people",
+    "method": "Firefox140 ESR rendered original captured public HTML and its two original captured JavaScript resources; all external HTTP/HTTPS traffic forced to an unserved local proxy; only the temporary local static capture server bypassed that proxy. No remote API results or browser credentials used.",
+    "resources": [
+      {
+        "url": "https://fintech.gatech.edu/",
+        "sha256": "647595ae8c2a1e6597bddc2f035504638aeced723f95a8bef99497ea051b2109"
+      },
+      {
+        "url": "https://fintech.gatech.edu/static/js/2.d73c2b2e.chunk.js",
+        "sha256": "493eaa11146376179861d008d53a1eab08c1670aae47490efca4b6c7af7ed68e"
+      },
+      {
+        "url": "https://fintech.gatech.edu/static/js/main.facda7a2.chunk.js",
+        "sha256": "c8515283ed6debb63a0b302c13c524c12bdc31b349ae493976fbe25c2b14aaa9"
+      }
+    ],
+    "screenshot": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-fintech-render/people-hashroute.png",
+    "screenshot_sha256": "145e6a9072a4d826b37943c8c6ed46acf0a6401942652cd381549142a21ad2e3",
+    "note": "The original application uses hash routing; /people returns404 but its advertised root+#/people is the real app people view. Root and scripts are unmodified original captures. Prior people.png shows the root view and is not the final ownership screenshot."
+  },
+  "primary_quote": {
+    "url": "https://fintech.gatech.edu/static/js/main.facda7a2.chunk.js",
+    "sha256": "c8515283ed6debb63a0b302c13c524c12bdc31b349ae493976fbe25c2b14aaa9",
+    "quote": "Dr. Sudheer Chava leads the Financial Services Innovation Lab alongside the top-10 ranked Masters in Quantitative & Computational Finance program and the Center for Finance and Technology at Scheller College of Business."
+  },
+  "finding": "Rendered /#/people shows the real app people view: GT Financial Services Innovation Lab, Director Dr. Sudheer Chava. The original main script contains the same named director, lab and Scheller affiliation. The HTML and two JavaScript files match their captured source digests; no changed HTML or inserted source text is used.",
+  "limits": "Ownership is supported by the retained composite app resources and visible rendering. Do not label the source quote as contained in the root HTML alone, and do not treat the former /people404 as absence of the hash-routed page."
+}

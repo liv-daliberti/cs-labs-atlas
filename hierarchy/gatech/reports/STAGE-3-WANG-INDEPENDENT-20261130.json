@@ -1,0 +1,35 @@
+{
+  "school": "gatech",
+  "reviewer": "codex-wrap-1130",
+  "worker": "codex-gatech3-wrap-1130",
+  "reviewed_on": "2026-11-30",
+  "verdict": "pass_bounded_source_correction",
+  "sources": [
+    {
+      "artifact": "hierarchy/gatech/reviewed/identity-sources/a6457d24f27121029bb4ada14315f222bdeca7203cb4b82afec9a4aba5810e3d.html",
+      "sha256": "a6457d24f27121029bb4ada14315f222bdeca7203cb4b82afec9a4aba5810e3d",
+      "quote": "Ph.D. student Wei Chun Wang, advised by ECE Professor Saibal Mukhopadhyay",
+      "read": true
+    },
+    {
+      "artifact": "hierarchy/gatech/reviewed/identity-sources/b18ddbf070f5f2b2debc582115262d5b2e8bcb0c374cec2304d0df3ea0c9c067.html",
+      "sha256": "b18ddbf070f5f2b2debc582115262d5b2e8bcb0c374cec2304d0df3ea0c9c067",
+      "quote": "2016-2021: School of Industrial Design, Georgia Institute of Technology, Assistant Professor",
+      "read": true
+    }
+  ],
+  "findings": [
+    "The old duplicate faculty admission quotes only Wei Wang from the Industrial Design roster, not Wei-Chun Wang. The current primary sources separately identify the Industrial Design professor and the ECE student.",
+    "The real professor retains the same original faculty observations and DBLP35/7092-188. The unsupported extra faculty admission is held; student-specific PID/OA/ORCID no longer establish this professor.",
+    "Original additions, overrides, native PI records and lab-paper observations remain in the correction history. This is not a declaration that every person with either name is the same individual."
+  ],
+  "checks": {
+    "real_professor_retained": true,
+    "unsupported_duplicate_not_admitted": true,
+    "wrong_global_anchors_rejected": true,
+    "original_history_sha256": "1a3dfb40ca865ee1121af05710a0d631f537dde6c6e8fcc6b55e5240f23e8edc"
+  },
+  "limits": [
+    "Final native additions/removals require a separate inventory comparison; this source receipt does not certify the full rebuilt scientific corpus."
+  ]
+}
