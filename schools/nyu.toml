@@ -526,8 +526,8 @@ probe = "http://angelaxiaowu.com"
 
 [[hosts]]
 host = "anirudhsk.github.io"
-use = "live"
+use = "wayback-only"
 probe = "http://anirudhsk.github.io/"
 http_origin = true
 min_delay = 3.2
-purpose = "Exact literal meta-refresh destination of the saved Anirudh Sivaraman School homepage; no protocol bypass if the exact origin gives no permission"
+purpose = "Exact published HTTP origin returned robots HTTP 301, no usable permission. Do not follow by switching scheme or host; historical availability remains unproven."
