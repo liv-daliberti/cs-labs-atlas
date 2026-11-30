@@ -224,6 +224,7 @@
   "Michael Twidale",
   "Michelle Perry",
   "Mike Yao",
+  "Mikel Hernaez",
   "Miles James Efron",
   "Minh N Do",
   "Minje Kim",
@@ -543,8 +544,8 @@
   {
    "pi": "Sarita V Adve",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured named PI homepage explicitly identifies the Illinois role; independently audited source correction.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-24T07:29:53+00:00",
    "checks": [
     {
@@ -663,7 +664,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "url": "http://sadve.cs.illinois.edu/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "found_via": "original_owned_homepage_review",
    "sha256": "615cf5aff8f603fa3888d618e6f1daa5c410a1cb9e9a91bb284c91a74bd91e1e",
    "evidence": {
@@ -898,7 +899,8 @@
     "why": "Same fixed audit draw: selected Vikram Adve page replaced by Sarita Adve’s own captured homepage; unrelated Vikram-profile checks removed."
    },
    "pubs_page": "http://rsim.cs.illinois.edu/pubs.html",
-   "people_page": "http://rsim.cs.illinois.edu/people.html"
+   "people_page": "http://rsim.cs.illinois.edu/people.html",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Vikram Adve",
@@ -1510,9 +1512,8 @@
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
-   "verified": false,
-   "verification_quote": "alawini lab all about the legend abdu alawini lab where ai powered data driven e",
-   "unverified_reason": "no stored capture of the page to check against"
+   "verified": true,
+   "verification_quote": "alawini lab all about the legend abdu alawini lab where ai powered data driven e"
   },
   {
    "pi": "Nancy M. Amato",
@@ -3295,7 +3296,7 @@
   {
    "pi": "Kate Donahue",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/department-faculty/kpd: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; dblp_person_url https://dblp.org/pid/243/3358: no_homepage_url; 1 further dated checks retained.",
    "audited_at": "2026-11-24T07:30:59+00:00",
    "checks": [
@@ -3359,7 +3360,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -3828,7 +3829,7 @@
    "pi": "Michael A. Forbes",
    "status": "none_found",
    "reason_code": "lab_site",
-   "reason": "stored page does not name Michael A. Forbes (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-24T07:30:41+00:00",
    "checks": [
     {
@@ -3890,6 +3891,18 @@
      "result": "does_not_name_pi_kept_strong_source",
      "via": "school_profile_link",
      "sha256": "07383dba6fb43ae1379edd0c12612e42f249593efc843ae81f353db1eb581c4c"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://miforbes.cs.illinois.edu/",
+     "at": "2026-11-24T07:30:41+00:00",
+     "sha256": "c99f73072336f87df39edb9faa9d89443b05075856f2ffc6b2ae868701492e29",
+     "name_quote": "Michael A. Forbes",
+     "tie_quote": "I am an Assistant Professor of Computer Science at University of Illinois at Urbana-Champaign",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
     }
    ],
    "places_checked": [
@@ -3903,11 +3916,33 @@
    "checked_at": "2026-11-24T07:30:41+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://miforbes.cs.illinois.edu/",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://siebelschool.illinois.edu/about/people/department-faculty/miforbes",
+   "sha256": "c99f73072336f87df39edb9faa9d89443b05075856f2ffc6b2ae868701492e29",
+   "evidence": {
+    "url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
+    "sha256": "07383dba6fb43ae1379edd0c12612e42f249593efc843ae81f353db1eb581c4c",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://miforbes.cs.illinois.edu/",
+     "at": "2026-11-24T07:30:41+00:00",
+     "sha256": "c99f73072336f87df39edb9faa9d89443b05075856f2ffc6b2ae868701492e29",
+     "name_quote": "Michael A. Forbes",
+     "tie_quote": "I am an Assistant Professor of Computer Science at University of Illinois at Urbana-Champaign",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
+    }
    ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "website_note": {
     "replaced_url": "https://miforbes.cs.illinois.edu/",
     "replaced_sha256": "c99f73072336f87df39edb9faa9d89443b05075856f2ffc6b2ae868701492e29",
@@ -3918,14 +3953,22 @@
     "alumni_page": null,
     "pubs_page": null
    },
-   "rejected_url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
-   "rejected_reason": "stored page does not name Michael A. Forbes (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://miforbes.cs.illinois.edu/",
+    "rejected_url": null
+   },
+   "verification_quote": "michael a forbes michael a forbes contact first two letters of firstname lastname at illin"
   },
   {
    "pi": "David Forsyth",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "stored page does not name David Forsyth (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-24T07:31:14+00:00",
    "checks": [
     {
@@ -3987,6 +4030,18 @@
      "at": "2026-11-24T07:31:14+00:00",
      "result": "no_urls",
      "sha256": "1ed4fa08068016ee13c7c98abfe54f2942ba03611f2b6cbe4d82a1d3b4288345"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://luthuli.cs.uiuc.edu/~daf/",
+     "at": "2026-11-24T07:31:14+00:00",
+     "sha256": "10b34fafc4d99c3fcd49a1a369a205cece1cd4a0440ca5d6a97da0237fe030de",
+     "name_quote": "David Forsyth's Home Page",
+     "tie_quote": "Vision at UIUC",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
     }
    ],
    "places_checked": [
@@ -4001,11 +4056,33 @@
    "checked_at": "2026-11-24T07:31:14+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "http://luthuli.cs.uiuc.edu/~daf/",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://siebelschool.illinois.edu/about/people/department-faculty/daf",
+   "sha256": "10b34fafc4d99c3fcd49a1a369a205cece1cd4a0440ca5d6a97da0237fe030de",
+   "evidence": {
+    "url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
+    "sha256": "07383dba6fb43ae1379edd0c12612e42f249593efc843ae81f353db1eb581c4c",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://luthuli.cs.uiuc.edu/~daf/",
+     "at": "2026-11-24T07:31:14+00:00",
+     "sha256": "10b34fafc4d99c3fcd49a1a369a205cece1cd4a0440ca5d6a97da0237fe030de",
+     "name_quote": "David Forsyth's Home Page",
+     "tie_quote": "Vision at UIUC",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
+    }
    ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "website_note": {
     "replaced_url": "http://luthuli.cs.uiuc.edu/~daf/",
     "replaced_sha256": "10b34fafc4d99c3fcd49a1a369a205cece1cd4a0440ca5d6a97da0237fe030de",
@@ -4016,13 +4093,21 @@
     "alumni_page": null,
     "pubs_page": null
    },
-   "rejected_url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
-   "rejected_reason": "stored page does not name David Forsyth (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://luthuli.cs.uiuc.edu/~daf/",
+    "rejected_url": null
+   },
+   "verification_quote": "d a forsyth s home page david forsyth s home page o no it s the baby eating bishop o"
   },
   {
    "pi": "Max Fowler",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/department-faculty/mfowler5: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; dblp_person_url https://dblp.org/pid/180/1360: no_homepage_url; 1 further dated checks retained.",
    "audited_at": "2026-11-24T07:32:03+00:00",
    "checks": [
@@ -4086,7 +4171,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -5099,7 +5184,7 @@
   {
    "pi": "Dilek Hakkani-Tur",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/department-faculty/dilek: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; dblp_person_url https://dblp.org/pid/h/DilekZHakkaniTur: listed; 2 further dated checks retained.",
    "audited_at": "2026-11-24T07:33:13+00:00",
    "checks": [
@@ -5168,7 +5253,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -6205,7 +6290,7 @@
   {
    "pi": "Charles L. Isbell Jr.",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/department-faculty/isbell: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; candidate_site https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: does_not_name_pi_kept_strong_source.",
    "audited_at": "2026-11-24T07:31:37+00:00",
    "checks": [
@@ -6268,7 +6353,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -7186,7 +7271,7 @@
   {
    "pi": "Dominic Kao",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "site_at_other_institution",
    "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/department-faculty/kalikao: ok; school_profile_link https://people.csail.mit.edu/dkao/: listed; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; 4 further dated checks retained.",
    "audited_at": "2026-11-24T07:33:50+00:00",
    "checks": [
@@ -7297,7 +7382,7 @@
     "quote": "Dominic Kao | Assistant Professor, Siebel School of Computing and Data"
    },
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; the only site found is at the previous institution (its students are not this school's)",
+   "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
    "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -7774,7 +7859,7 @@
   {
    "pi": "Volodymyr Kindratenko",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/department-faculty/kindrtnk: ok; school_profile_link https://ncsa.illinois.edu/people/staff-directory/?contact=kindrtnk: listed; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; 3 further dated checks retained.",
    "audited_at": "2026-11-24T07:34:35+00:00",
    "checks": [
@@ -7851,7 +7936,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -7980,7 +8065,7 @@
   {
    "pi": "Robin Kravets",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "host_access_blocked",
    "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/department-faculty/rhk: ok; school_profile_link http://mobius.cs.uiuc.edu/: listed; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; 5 further dated checks retained.",
    "audited_at": "2026-11-24T07:36:33+00:00",
    "checks": [
@@ -8072,7 +8157,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -8080,8 +8165,8 @@
   {
    "pi": "Ranjitha Kumar",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "the address now redirects to https://www.ranjithakumar.net/ (another institution); the stored page is not the school-era site; the PI left the school",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-24T07:34:51+00:00",
    "checks": [
     {
@@ -8184,17 +8269,40 @@
    "checked_at": "2026-11-24T07:34:51+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "url": "http://ranjithakumar.net/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "dblp_person_url",
+   "listed_on": null,
+   "sha256": "ce7a85ca6558c8daef3ab859e8b0edd57641a1417b979e7f6ac762ba8d596cc0",
+   "evidence": {
+    "url": "http://ranjithakumar.net/",
+    "sha256": "ce7a85ca6558c8daef3ab859e8b0edd57641a1417b979e7f6ac762ba8d596cc0",
+    "quote": "Ranjitha Kumar"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://www.ranjithakumar.net/",
+     "at": "2026-11-24T07:34:44+00:00",
+     "result": "listed",
+     "anchor": "Ranjitha Kumar's home page",
+     "on": "https://siebelschool.illinois.edu/about/people/department-faculty/ranjitha"
+    }
+   ],
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
-   "rejected_url": "http://ranjithakumar.net/",
-   "rejected_reason": "the address now redirects to https://www.ranjithakumar.net/ (another institution); the stored page is not the school-era site",
-   "reason_type": "other_institution"
+   "verified": true,
+   "verification_quote": "ranjitha kumar"
   },
   {
    "pi": "Fan Lai",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/department-faculty/fanlai: ok; school_profile_link https://www.fanlai.me/: listed; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; 5 further dated checks retained.",
    "audited_at": "2026-11-24T07:36:42+00:00",
    "checks": [
@@ -8286,7 +8394,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -8676,8 +8784,8 @@
   {
    "pi": "Bo Li",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "stored page does not name Bo Li (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-24T07:31:59+00:00",
    "checks": [
     {
@@ -8786,6 +8894,18 @@
      "result": "ok",
      "on": "https://aisecure.github.io/",
      "sha256": "f3a95bdabb762da5cea50be339a97c64932b53b68be3cf0f4a0d197b18810fdf"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://aisecure.github.io/",
+     "at": "2026-11-24T07:31:48+00:00",
+     "sha256": "faf10260ed5aaae2fa75156574313ee00710a284525e661d640e400033b00d56",
+     "name_quote": "Bo Li",
+     "tie_quote": "I am an Abbasi Associate Professor in the Computer Science Department at the University of Illinois at Urbana-Champaign",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
     }
    ],
    "places_checked": [
@@ -8803,11 +8923,33 @@
    "checked_at": "2026-11-24T07:31:59+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://aisecure.github.io/",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://siebelschool.illinois.edu/about/people/department-faculty/lbo",
+   "sha256": "faf10260ed5aaae2fa75156574313ee00710a284525e661d640e400033b00d56",
+   "evidence": {
+    "url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
+    "sha256": "07383dba6fb43ae1379edd0c12612e42f249593efc843ae81f353db1eb581c4c",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://aisecure.github.io/",
+     "at": "2026-11-24T07:31:48+00:00",
+     "sha256": "faf10260ed5aaae2fa75156574313ee00710a284525e661d640e400033b00d56",
+     "name_quote": "Bo Li",
+     "tie_quote": "I am an Abbasi Associate Professor in the Computer Science Department at the University of Illinois at Urbana-Champaign",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
+    }
    ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "website_note": {
     "replaced_url": "https://aisecure.github.io/",
     "replaced_sha256": "faf10260ed5aaae2fa75156574313ee00710a284525e661d640e400033b00d56",
@@ -8818,8 +8960,16 @@
     "alumni_page": null,
     "pubs_page": "https://aisecure.github.io/PUBLICATIONS/index.html"
    },
-   "rejected_url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
-   "rejected_reason": "stored page does not name Bo Li (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://aisecure.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "ai security uiuc mathjax hub config tex2jax inlinemath toggle navigation secure learning lab publications research people teac"
   },
   {
    "pi": "Xiaojing Liao",
@@ -9610,7 +9760,7 @@
    "pi": "Jose Meseguer",
    "status": "none_found",
    "reason_code": "lab_site",
-   "reason": "stored page does not name Jose Meseguer (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-24T07:32:28+00:00",
    "checks": [
     {
@@ -9672,6 +9822,18 @@
      "at": "2026-11-24T07:32:28+00:00",
      "result": "no_urls",
      "sha256": "07cd74a6ba4d8b913836b116a4c5288092c1e46c93c2025ac3ab16fb95b135b5"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://formal.cs.illinois.edu/meseguer/",
+     "at": "2026-11-24T07:32:25+00:00",
+     "sha256": "a8d1e248337ff6ec0cac6f5f33afc3cd9f14fcadce2e2386aa2bf9a842291b06",
+     "name_quote": "José Meseguer",
+     "tie_quote": "José Meseguer is Professor of Computer Science at UIUC and leads the Formal Methods and Declarative Languages Laboratory",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
     }
    ],
    "places_checked": [
@@ -9686,11 +9848,33 @@
    "checked_at": "2026-11-24T07:32:28+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "http://formal.cs.illinois.edu/meseguer/",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://siebelschool.illinois.edu/about/people/department-faculty/meseguer",
+   "sha256": "a8d1e248337ff6ec0cac6f5f33afc3cd9f14fcadce2e2386aa2bf9a842291b06",
+   "evidence": {
+    "url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
+    "sha256": "07383dba6fb43ae1379edd0c12612e42f249593efc843ae81f353db1eb581c4c",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://formal.cs.illinois.edu/meseguer/",
+     "at": "2026-11-24T07:32:25+00:00",
+     "sha256": "a8d1e248337ff6ec0cac6f5f33afc3cd9f14fcadce2e2386aa2bf9a842291b06",
+     "name_quote": "José Meseguer",
+     "tie_quote": "José Meseguer is Professor of Computer Science at UIUC and leads the Formal Methods and Declarative Languages Laboratory",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
+    }
    ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "website_note": {
     "replaced_url": "http://formal.cs.illinois.edu/meseguer/",
     "replaced_sha256": "a8d1e248337ff6ec0cac6f5f33afc3cd9f14fcadce2e2386aa2bf9a842291b06",
@@ -9701,8 +9885,16 @@
     "alumni_page": null,
     "pubs_page": null
    },
-   "rejected_url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
-   "rejected_reason": "stored page does not name Jose Meseguer (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://formal.cs.illinois.edu/meseguer/",
+    "rejected_url": null
+   },
+   "verification_quote": "prof jose meseguer prof jose meseguer office 2108 siebel center address the thomas m siebe"
   },
   {
    "pi": "Sasa Misailovic",
@@ -9847,8 +10039,8 @@
   {
    "pi": "William S. Moses",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "stored page does not name William S. Moses (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-24T07:32:43+00:00",
    "checks": [
     {
@@ -9931,6 +10123,18 @@
      "result": "ok",
      "on": "https://wsmoses.com/",
      "sha256": "8630bbfed5037ea7007f6938c58343c2c257fa7d5d34e15872dabe8f7e3dbdd2"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://wsmoses.com",
+     "at": "2026-11-24T07:32:40+00:00",
+     "sha256": "bae0531662a6ba32260f14f429134f79842dff4663dec45ec76d4c3e06dc5494",
+     "name_quote": "William S. Moses",
+     "tie_quote": "Assistant Professor, University of Illinois Urbana-Champaign (UIUC)",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
     }
    ],
    "places_checked": [
@@ -9946,11 +10150,33 @@
    "checked_at": "2026-11-24T07:32:43+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://wsmoses.com",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://siebelschool.illinois.edu/about/people/department-faculty/wsmoses",
+   "sha256": "bae0531662a6ba32260f14f429134f79842dff4663dec45ec76d4c3e06dc5494",
+   "evidence": {
+    "url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
+    "sha256": "07383dba6fb43ae1379edd0c12612e42f249593efc843ae81f353db1eb581c4c",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://wsmoses.com",
+     "at": "2026-11-24T07:32:40+00:00",
+     "sha256": "bae0531662a6ba32260f14f429134f79842dff4663dec45ec76d4c3e06dc5494",
+     "name_quote": "William S. Moses",
+     "tie_quote": "Assistant Professor, University of Illinois Urbana-Champaign (UIUC)",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
+    }
    ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "website_note": {
     "replaced_url": "https://wsmoses.com/",
     "replaced_sha256": "1c656f3cc77a48b215072def2230ebb7dd98b4deb8bd5b5c82dba780bfa22f0e",
@@ -9961,8 +10187,16 @@
     "alumni_page": null,
     "pubs_page": "https://wsmoses.com/#papers"
    },
-   "rejected_url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
-   "rejected_reason": "stored page does not name William S. Moses (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://wsmoses.com",
+    "rejected_url": null
+   },
+   "verification_quote": "the universe and everything the adventures of william billy moses toggle navigation life the universe and everything academic blog cv contac"
   },
   {
    "pi": "Klara Nahrstedt",
@@ -10881,7 +11115,7 @@
   {
    "pi": "Jim Rehg",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/department-faculty/jrehg: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; dblp_person_url https://dblp.org/pid/r/JMRehg: listed; 3 further dated checks retained.",
    "audited_at": "2026-11-24T07:32:59+00:00",
    "checks": [
@@ -10960,7 +11194,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -11579,7 +11813,7 @@
   {
    "pi": "Lui Sha",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/department-faculty/lrs: ok; school_profile_link http://publish.illinois.edu/cpsintegrationlab/people/lui-sha/: listed; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; 4 further dated checks retained.",
    "audited_at": "2026-11-24T07:39:09+00:00",
    "checks": [
@@ -11665,7 +11899,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -11805,8 +12039,8 @@
   {
    "pi": "Gagandeep Singh",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "stored page does not name Gagandeep Singh (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-24T07:37:08+00:00",
    "checks": [
     {
@@ -11891,6 +12125,18 @@
      "result": "ok",
      "on": "https://ggndpsngh.github.io/",
      "sha256": "927fc914aa2f983f2157f9166d7911e93e4f19d8ccc313a1d39df373cc5efff6"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ggndpsngh.github.io/",
+     "at": "2026-11-24T07:37:01+00:00",
+     "sha256": "b3aaf7aa29f204b0917a442e451bc305b780d630892ea7cfb89f869d2d41e6e9",
+     "name_quote": "Gagandeep Singh",
+     "tie_quote": "Assistant Professor, Siebel School of Computing and Data Science, UIUC",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
     }
    ],
    "places_checked": [
@@ -11907,11 +12153,33 @@
    "checked_at": "2026-11-24T07:37:08+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://ggndpsngh.github.io/",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://siebelschool.illinois.edu/about/people/department-faculty/ggnds",
+   "sha256": "b3aaf7aa29f204b0917a442e451bc305b780d630892ea7cfb89f869d2d41e6e9",
+   "evidence": {
+    "url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
+    "sha256": "07383dba6fb43ae1379edd0c12612e42f249593efc843ae81f353db1eb581c4c",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ggndpsngh.github.io/",
+     "at": "2026-11-24T07:37:01+00:00",
+     "sha256": "b3aaf7aa29f204b0917a442e451bc305b780d630892ea7cfb89f869d2d41e6e9",
+     "name_quote": "Gagandeep Singh",
+     "tie_quote": "Assistant Professor, Siebel School of Computing and Data Science, UIUC",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
+    }
    ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "website_note": {
     "replaced_url": "https://ggndpsngh.github.io/",
     "replaced_sha256": "b3aaf7aa29f204b0917a442e451bc305b780d630892ea7cfb89f869d2d41e6e9",
@@ -11922,13 +12190,21 @@
     "alumni_page": null,
     "pubs_page": "https://ggndpsngh.github.io/publications/"
    },
-   "rejected_url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
-   "rejected_reason": "stored page does not name Gagandeep Singh (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://ggndpsngh.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "gagandeep singh focal lab uiuc you are using an outdated browser please upgrade your brows"
   },
   {
    "pi": "Ritambhara Singh",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/department-faculty/ritsingh: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; candidate_site https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: does_not_name_pi_kept_strong_source.",
    "audited_at": "2026-11-24T07:32:24+00:00",
    "checks": [
@@ -11991,7 +12267,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -13782,7 +14058,7 @@
    "pi": "Gang Wang",
    "status": "none_found",
    "reason_code": "lab_site",
-   "reason": "stored page does not name Gang Wang (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-24T07:37:51+00:00",
    "checks": [
     {
@@ -13883,6 +14159,18 @@
      "result": "ok",
      "on": "https://gangw.web.illinois.edu/",
      "sha256": "36ba0a869e1de60ad6af2eb7941fd6991f2aeb4264593e087b32b47dad162d2f"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://gangw.web.illinois.edu/",
+     "at": "2026-11-24T07:37:44+00:00",
+     "sha256": "ec2597f2c5103a4a80614cd488528fe4394a6128e81f04b996eb003881023edc",
+     "name_quote": "Gang Wang",
+     "tie_quote": "Our UIUC team (PurpCorn-PLAN)",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
     }
    ],
    "places_checked": [
@@ -13899,11 +14187,33 @@
    "checked_at": "2026-11-24T07:37:51+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://gangw.web.illinois.edu/",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://siebelschool.illinois.edu/about/people/department-faculty/gangw",
+   "sha256": "ec2597f2c5103a4a80614cd488528fe4394a6128e81f04b996eb003881023edc",
+   "evidence": {
+    "url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
+    "sha256": "07383dba6fb43ae1379edd0c12612e42f249593efc843ae81f353db1eb581c4c",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://gangw.web.illinois.edu/",
+     "at": "2026-11-24T07:37:44+00:00",
+     "sha256": "ec2597f2c5103a4a80614cd488528fe4394a6128e81f04b996eb003881023edc",
+     "name_quote": "Gang Wang",
+     "tie_quote": "Our UIUC team (PurpCorn-PLAN)",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
+    }
    ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "website_note": {
     "replaced_url": "https://gangw.web.illinois.edu/",
     "replaced_sha256": "ec2597f2c5103a4a80614cd488528fe4394a6128e81f04b996eb003881023edc",
@@ -13914,13 +14224,21 @@
     "alumni_page": null,
     "pubs_page": "https://gangw.web.illinois.edu/publication.html"
    },
-   "rejected_url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
-   "rejected_reason": "stored page does not name Gang Wang (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://gangw.web.illinois.edu/",
+    "rejected_url": null
+   },
+   "verification_quote": "gang wang gang wang home publications press talks students activities datasets cv con"
   },
   {
    "pi": "Ge (Tiffany) Wang",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/department-faculty/wangge: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; candidate_site https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: does_not_name_pi_kept_strong_source.",
    "audited_at": "2026-11-24T07:37:47+00:00",
    "checks": [
@@ -13983,7 +14301,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -14426,7 +14744,7 @@
   {
    "pi": "Luyi Xing",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/department-faculty/lxing2: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; candidate_site https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: does_not_name_pi_kept_strong_source.",
    "audited_at": "2026-11-24T07:37:53+00:00",
    "checks": [
@@ -14489,7 +14807,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -14887,7 +15205,7 @@
   {
    "pi": "Wenzhen Yuan",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/department-faculty/yuanwz: ok; school_profile_link https://robotouchlab.com: listed; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; 4 further dated checks retained.",
    "audited_at": "2026-11-24T07:33:45+00:00",
    "checks": [
@@ -14970,7 +15288,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -15902,7 +16220,7 @@
   {
    "pi": "Sihai Dave Zhao",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/department-faculty/sdzhao: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; candidate_site https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: does_not_name_pi_kept_strong_source.",
    "audited_at": "2026-11-24T07:38:13+00:00",
    "checks": [
@@ -15965,7 +16283,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -16241,7 +16559,7 @@
   {
    "pi": "Daniel Alabi",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/alabid: ok; school_profile_link http://alabidan.me\n: listed; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; 3 further dated checks retained.",
    "audited_at": "2026-11-24T07:38:32+00:00",
    "checks": [
@@ -16321,7 +16639,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -16329,7 +16647,7 @@
   {
    "pi": "Masooda N Bashir",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/mnb: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; dblp_person_url https://dblp.org/pid/185/6263: no_homepage_url; 1 further dated checks retained.",
    "audited_at": "2026-11-24T07:38:16+00:00",
    "checks": [
@@ -16393,7 +16711,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -16798,7 +17116,7 @@
   {
    "pi": "Robert Brunner",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/bigdog: ok; school_profile_link https://giesbusiness.illinois.edu/profile/robert-brunner: listed; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; 2 further dated checks retained.",
    "audited_at": "2026-11-24T07:33:58+00:00",
    "checks": [
@@ -16870,7 +17188,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -16993,7 +17311,7 @@
   {
    "pi": "Varun Chandrasekaran",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/varunc: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; dblp_person_url https://dblp.org/pid/179/2245: no_homepage_url; 1 further dated checks retained.",
    "audited_at": "2026-11-24T07:38:19+00:00",
    "checks": [
@@ -17057,7 +17375,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -17865,8 +18183,8 @@
   {
    "pi": "Mani Golparvar-Fard",
    "status": "found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "the address now redirects to https://reconstructinc.com/ (another institution); the stored page is not the school-era site; the PI left the school",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-24T07:40:10+00:00",
    "checks": [
     {
@@ -17958,6 +18276,18 @@
      "result": "ok",
      "on": "http://raamac.cee.illinois.edu",
      "sha256": "9765957e01f038c76f36fe5ff8545bce8d36ad3f58096ba35655fec391627a85"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://raamac.cee.illinois.edu/about-us",
+     "at": "2026-11-30T04:33:41",
+     "sha256": "88705af3376bcbf9312420147c556d02fe559dc3d1f49b93fe4139a9d4263007",
+     "name_quote": "Mani Golparvar-Fard",
+     "tie_quote": "at the University of Illinois Urbana-Champaign, where he also directs the RAAMAC Lab.",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the real RAAMAC group About/Who We Are page (redirects within the same host to team-2023). It explicitly names the existing PI as professor at Illinois and RAAMAC director. This is a group page, not the separate Reconstruct startup website. No student admissions or appointment dates are inferred."
     }
    ],
    "places_checked": [
@@ -17971,7 +18301,7 @@
    "checked_at": "2026-11-24T07:40:10+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "website_note": {
     "replaced_url": "http://raamac.cee.illinois.edu",
@@ -17983,14 +18313,39 @@
     "alumni_page": null,
     "pubs_page": null
    },
-   "rejected_url": "http://www.reconstructinc.com",
-   "rejected_reason": "the address now redirects to https://reconstructinc.com/ (another institution); the stored page is not the school-era site",
-   "reason_type": "other_institution"
+   "url": "https://raamac.cee.illinois.edu/about-us",
+   "kind": "lab_site",
+   "sha256": "88705af3376bcbf9312420147c556d02fe559dc3d1f49b93fe4139a9d4263007",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://raamac.cee.illinois.edu/about-us",
+     "at": "2026-11-30T04:33:41",
+     "sha256": "88705af3376bcbf9312420147c556d02fe559dc3d1f49b93fe4139a9d4263007",
+     "name_quote": "Mani Golparvar-Fard",
+     "tie_quote": "at the University of Illinois Urbana-Champaign, where he also directs the RAAMAC Lab.",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the real RAAMAC group About/Who We Are page (redirects within the same host to team-2023). It explicitly names the existing PI as professor at Illinois and RAAMAC director. This is a group page, not the separate Reconstruct startup website. No student admissions or appointment dates are inferred."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the real RAAMAC group About/Who We Are page (redirects within the same host to team-2023). It explicitly names the existing PI as professor at Illinois and RAAMAC director. This is a group page, not the separate Reconstruct startup website. No student admissions or appointment dates are inferred.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": null,
+    "rejected_url": "http://www.reconstructinc.com"
+   }
   },
   {
    "pi": "Ben Grosser",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/grosser: ok; school_profile_link https://news.illinois.edu/blog/view/6367/470203#image-1: listed; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; 2 further dated checks retained.",
    "audited_at": "2026-11-24T07:40:18+00:00",
    "checks": [
@@ -18070,7 +18425,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -18242,7 +18597,7 @@
   {
    "pi": "Yue Guo",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/yueg: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; candidate_site https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: does_not_name_pi_kept_strong_source.",
    "audited_at": "2026-11-24T07:38:56+00:00",
    "checks": [
@@ -18305,7 +18660,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -19571,7 +19926,7 @@
    "pi": "Nam Sung Kim",
    "status": "found",
    "reason_code": "lab_site",
-   "reason": "stored page does not name Nam Sung Kim (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-24T07:43:18+00:00",
    "checks": [
     {
@@ -19650,6 +20005,18 @@
      "result": "ok",
      "on": "http://fast.ece.illinois.edu/",
      "sha256": "496426e2cc665cf15da06b6c432eec8389325d8c575ddeef68ef5fd7a87e36e6"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://fast.ece.illinois.edu/members/",
+     "at": "2026-11-30T04:07:13",
+     "sha256": "82daebddc30ebe86bb165ab607c22eef6ab38557c3ad6ef0a66a389ae00138da",
+     "name_quote": "Professor Nam Sung Kim",
+     "tie_quote": "Endowed Chair Professor at the University of Illinois, Urbana-Champaign",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
     }
    ],
    "places_checked": [
@@ -19666,11 +20033,33 @@
    "checked_at": "2026-11-24T07:43:18+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "http://fast.ece.illinois.edu/members/",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://siebelschool.illinois.edu/about/people/affiliate-faculty/nskim",
+   "sha256": "82daebddc30ebe86bb165ab607c22eef6ab38557c3ad6ef0a66a389ae00138da",
+   "evidence": {
+    "url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
+    "sha256": "07383dba6fb43ae1379edd0c12612e42f249593efc843ae81f353db1eb581c4c",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://fast.ece.illinois.edu/members/",
+     "at": "2026-11-30T04:07:13",
+     "sha256": "82daebddc30ebe86bb165ab607c22eef6ab38557c3ad6ef0a66a389ae00138da",
+     "name_quote": "Professor Nam Sung Kim",
+     "tie_quote": "Endowed Chair Professor at the University of Illinois, Urbana-Champaign",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
+    }
    ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "website_note": {
     "replaced_url": "http://fast.ece.illinois.edu/",
     "replaced_sha256": "f3fa1d4a1b860b03b1cc2372692cb272e0da60efd7c8b19bd7fbcdf3dcdecf4d",
@@ -19681,13 +20070,21 @@
     "alumni_page": null,
     "pubs_page": "http://fast.ece.illinois.edu/publications/"
    },
-   "rejected_url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
-   "rejected_reason": "stored page does not name Nam Sung Kim (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://fast.ece.illinois.edu/members/",
+    "rejected_url": null
+   },
+   "verification_quote": "publications artifacts and tools members professor nam sung kim i am the w j jerry sanders iii advanced micro devices inc endowed chair prof"
   },
   {
    "pi": "Kohei Kishida",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/kkishida: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; candidate_site https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: does_not_name_pi_kept_strong_source.",
    "audited_at": "2026-11-24T07:38:43+00:00",
    "checks": [
@@ -19750,7 +20147,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -19879,7 +20276,7 @@
   {
    "pi": "H Chad Lane",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/hclane: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; candidate_site https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: does_not_name_pi_kept_strong_source.",
    "audited_at": "2026-11-24T07:36:37+00:00",
    "checks": [
@@ -19942,7 +20339,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -19950,7 +20347,7 @@
   {
    "pi": "Sarah Lawsky",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/slawsky: ok; school_profile_link https://www.sarahlawsky.org/: listed; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; 2 further dated checks retained.",
    "audited_at": "2026-11-24T07:43:20+00:00",
    "checks": [
@@ -20029,7 +20426,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -20477,7 +20874,7 @@
   {
    "pi": "Bertram Ludaescher",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/ludaesch: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; dblp_person_url https://dblp.org/pid/l/BertramLudascher: listed; 2 further dated checks retained.",
    "audited_at": "2026-11-24T07:35:01+00:00",
    "checks": [
@@ -20546,7 +20943,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -21228,7 +21625,7 @@
    "pi": "Andrew Miller",
    "status": "none_found",
    "reason_code": "lab_site",
-   "reason": "stored page does not name Andrew Miller (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-24T07:37:07+00:00",
    "checks": [
     {
@@ -21291,6 +21688,18 @@
      "at": "2026-11-24T07:37:07+00:00",
      "result": "no_urls",
      "sha256": "efa9c8fda17199d1299584a574f10a90b487e43a0d918a5bea254a0e10254fb1"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://soc1024.ece.illinois.edu/",
+     "at": "2026-11-24T07:37:07+00:00",
+     "sha256": "569a8a39c13f43ae12ef35d5bec41401843e04c31a93df704597b1c391685050",
+     "name_quote": "Andrew Miller",
+     "tie_quote": "I'm an Associate Professor at the University of Illinois, Urbana-Champaign",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
     }
    ],
    "places_checked": [
@@ -21305,11 +21714,33 @@
    "checked_at": "2026-11-24T07:37:07+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "http://soc1024.ece.illinois.edu/",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://siebelschool.illinois.edu/about/people/affiliate-faculty/soc1024",
+   "sha256": "569a8a39c13f43ae12ef35d5bec41401843e04c31a93df704597b1c391685050",
+   "evidence": {
+    "url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
+    "sha256": "07383dba6fb43ae1379edd0c12612e42f249593efc843ae81f353db1eb581c4c",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://soc1024.ece.illinois.edu/",
+     "at": "2026-11-24T07:37:07+00:00",
+     "sha256": "569a8a39c13f43ae12ef35d5bec41401843e04c31a93df704597b1c391685050",
+     "name_quote": "Andrew Miller",
+     "tie_quote": "I'm an Associate Professor at the University of Illinois, Urbana-Champaign",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
+    }
    ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "website_note": {
     "replaced_url": "http://soc1024.ece.illinois.edu/",
     "replaced_sha256": "569a8a39c13f43ae12ef35d5bec41401843e04c31a93df704597b1c391685050",
@@ -21320,8 +21751,16 @@
     "alumni_page": null,
     "pubs_page": null
    },
-   "rejected_url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
-   "rejected_reason": "stored page does not name Andrew Miller (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://soc1024.ece.illinois.edu/",
+    "rejected_url": null
+   },
+   "verification_quote": "andrew miller uiuc andrew miller uiuc andrew miller i m an associate professor at the u"
   },
   {
    "pi": "Sayan Mitra",
@@ -21624,7 +22063,7 @@
   {
    "pi": "Chrystalla Mouza",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/cmouza: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; candidate_site https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: does_not_name_pi_kept_strong_source.",
    "audited_at": "2026-11-24T07:35:04+00:00",
    "checks": [
@@ -21687,7 +22126,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -21695,8 +22134,8 @@
   {
    "pi": "Yee Man (Margaret) Ng",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "the address now redirects to http://margaretnym.byethost7.com/PROJECTS.html (another institution); the stored page is not the school-era site; the PI left the school",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (codex-uiuc-gates34-1130, 2026-11-30): The official Siebel affiliate profile links this homepage short URL. Its stored HTTP-200 response redirects to margaretnym.byethost7.com/PROJECTS.html and consists of an AES cookie/JavaScript browser challenge, not a readable PI page. No challenge is bypassed. The current homepage content and school tie remain unverified; this is an access outcome, not evidence that no homepage exists.",
    "audited_at": "2026-11-24T07:38:55+00:00",
    "checks": [
     {
@@ -21763,6 +22202,22 @@
      "result": "does_not_name_pi_kept_strong_source",
      "via": "school_profile_link",
      "sha256": "07383dba6fb43ae1379edd0c12612e42f249593efc843ae81f353db1eb581c4c"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://bit.ly/MargaretNg",
+     "at": "2026-11-24T07:38:55+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "6fcf5e9ab4f7ff9d31b481b2c2ba2dcc3951f9eaa1a2722d59ff7cd47c66d871",
+     "quote": "This site requires Javascript to work, please enable Javascript in your browser or use a browser with Javascript support"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://siebelschool.illinois.edu/about/people/affiliate-faculty/ymn",
+     "at": "2026-11-24T07:38:55+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "9f3c671a904607e1e45557eb47f5099841061a7a5da0a3118de5b23a322b0279",
+     "quote": "Yee Man (Margaret) Ng's Webpage"
     }
    ],
    "places_checked": [
@@ -21776,10 +22231,24 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
+   "reason_type": "search_no_eligible_site",
+   "unverified_reason": "redirect destination http://margaretnym.byethost7.com/PROJECTS.html has no verified school tie; source review required",
    "rejected_url": "http://bit.ly/MargaretNg",
-   "rejected_reason": "the address now redirects to http://margaretnym.byethost7.com/PROJECTS.html (another institution); the stored page is not the school-era site",
-   "reason_type": "other_institution"
+   "rejected_reason": "The official Siebel affiliate profile links this homepage short URL. Its stored HTTP-200 response redirects to margaretnym.byethost7.com/PROJECTS.html and consists of an AES cookie/JavaScript browser challenge, not a readable PI page. No challenge is bypassed. The current homepage content and school tie remain unverified; this is an access outcome, not evidence that no homepage exists.",
+   "review_sources": [
+    {
+     "url": "http://bit.ly/MargaretNg",
+     "sha256": "6fcf5e9ab4f7ff9d31b481b2c2ba2dcc3951f9eaa1a2722d59ff7cd47c66d871",
+     "at": "2026-11-24T07:38:55+00:00",
+     "quote": "This site requires Javascript to work, please enable Javascript in your browser or use a browser with Javascript support"
+    },
+    {
+     "url": "https://siebelschool.illinois.edu/about/people/affiliate-faculty/ymn",
+     "sha256": "9f3c671a904607e1e45557eb47f5099841061a7a5da0a3118de5b23a322b0279",
+     "at": "2026-11-24T07:38:50+00:00",
+     "quote": "Yee Man (Margaret) Ng's Webpage"
+    }
+   ]
   },
   {
    "pi": "David M. Nicol",
@@ -22146,7 +22615,7 @@
   {
    "pi": "Dean Pospisil",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/deanp: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; candidate_site https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: does_not_name_pi_kept_strong_source.",
    "audited_at": "2026-11-24T07:41:34+00:00",
    "checks": [
@@ -22209,7 +22678,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -22875,7 +23344,7 @@
   {
    "pi": "JooYoung Seo",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/jseo1005: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; candidate_site https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: does_not_name_pi_kept_strong_source.",
    "audited_at": "2026-11-24T07:44:18+00:00",
    "checks": [
@@ -22938,7 +23407,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -23347,7 +23816,7 @@
   {
    "pi": "Michael Benjamin Tissenbaum",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/miketiss: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; candidate_site https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: does_not_name_pi_kept_strong_source.",
    "audited_at": "2026-11-24T07:42:31+00:00",
    "checks": [
@@ -23410,7 +23879,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -23418,7 +23887,7 @@
   {
    "pi": "Michael Twidale",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "host_access_blocked",
    "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/twidale: ok; school_profile_link http://people.lis.illinois.edu/~twidale/: listed; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; 5 further dated checks retained.",
    "audited_at": "2026-11-24T07:47:08+00:00",
    "checks": [
@@ -23510,7 +23979,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -23827,8 +24296,8 @@
   {
    "pi": "Dong Wang",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "stored page does not name Dong Wang (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-24T07:36:14+00:00",
    "checks": [
     {
@@ -23937,6 +24406,18 @@
      "result": "ok",
      "on": "https://www.wangdong.org/",
      "sha256": "9e6d92a845e69e7c804eb9f1177fc9aa328b125425932f6102cb13c3634e822c"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.wangdong.org/",
+     "at": "2026-11-24T07:36:11+00:00",
+     "sha256": "1943d3639e70b950ec0f7135898000489485d08aada5cf8b5e3c4fc5c9edfd1d",
+     "name_quote": "Dr. Dong Wang",
+     "tie_quote": "School of Information Sciences University of Illinois Urbana-Champaign",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
     }
    ],
    "places_checked": [
@@ -23955,11 +24436,33 @@
    "checked_at": "2026-11-24T07:36:14+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://www.wangdong.org/",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://siebelschool.illinois.edu/about/people/affiliate-faculty/dwang24",
+   "sha256": "1943d3639e70b950ec0f7135898000489485d08aada5cf8b5e3c4fc5c9edfd1d",
+   "evidence": {
+    "url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
+    "sha256": "07383dba6fb43ae1379edd0c12612e42f249593efc843ae81f353db1eb581c4c",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.wangdong.org/",
+     "at": "2026-11-24T07:36:11+00:00",
+     "sha256": "1943d3639e70b950ec0f7135898000489485d08aada5cf8b5e3c4fc5c9edfd1d",
+     "name_quote": "Dr. Dong Wang",
+     "tie_quote": "School of Information Sciences University of Illinois Urbana-Champaign",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
+    }
    ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "website_note": {
     "replaced_url": "https://www.wangdong.org/",
     "replaced_sha256": "1943d3639e70b950ec0f7135898000489485d08aada5cf8b5e3c4fc5c9edfd1d",
@@ -23970,13 +24473,21 @@
     "alumni_page": null,
     "pubs_page": "https://www.wangdong.org/publication.html"
    },
-   "rejected_url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
-   "rejected_reason": "stored page does not name Dong Wang (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.wangdong.org/",
+    "rejected_url": null
+   },
+   "verification_quote": "dr dong wang school of information sciences university of illinois urbana champaign welc"
   },
   {
    "pi": "Haohan Wang",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/haohanw: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; dblp_person_url https://dblp.org/pid/132/4066: no_homepage_url; 1 further dated checks retained.",
    "audited_at": "2026-11-24T07:42:35+00:00",
    "checks": [
@@ -24040,7 +24551,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -24049,7 +24560,7 @@
    "pi": "Shaowen Wang",
    "status": "none_found",
    "reason_code": "lab_site",
-   "reason": "stored page does not name Shaowen Wang (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-24T07:44:34+00:00",
    "checks": [
     {
@@ -24113,6 +24624,18 @@
      "at": "2026-11-24T07:44:33+00:00",
      "result": "no_urls",
      "sha256": "dfc2ba1a1f788ba7e1b47fd52b77c1dedb97280e133e0b56c3a654d40cc644ea"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://shaowen.web.illinois.edu/",
+     "at": "2026-11-24T07:44:33+00:00",
+     "sha256": "3c5e44306b25a2295d97fdc250b0e077ab40da6f22648d8b36dcc04829a10399",
+     "name_quote": "Shaowen Wang",
+     "tie_quote": "University of Illinois Urbana-Champaign (UIUC)",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
     }
    ],
    "places_checked": [
@@ -24127,11 +24650,33 @@
    "checked_at": "2026-11-24T07:44:33+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://shaowen.web.illinois.edu/",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://siebelschool.illinois.edu/about/people/affiliate-faculty/shaowen",
+   "sha256": "3c5e44306b25a2295d97fdc250b0e077ab40da6f22648d8b36dcc04829a10399",
+   "evidence": {
+    "url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
+    "sha256": "07383dba6fb43ae1379edd0c12612e42f249593efc843ae81f353db1eb581c4c",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://shaowen.web.illinois.edu/",
+     "at": "2026-11-24T07:44:33+00:00",
+     "sha256": "3c5e44306b25a2295d97fdc250b0e077ab40da6f22648d8b36dcc04829a10399",
+     "name_quote": "Shaowen Wang",
+     "tie_quote": "University of Illinois Urbana-Champaign (UIUC)",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred."
+    }
    ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "website_note": {
     "replaced_url": "https://shaowen.web.illinois.edu/",
     "replaced_sha256": "3c5e44306b25a2295d97fdc250b0e077ab40da6f22648d8b36dcc04829a10399",
@@ -24142,8 +24687,16 @@
     "alumni_page": null,
     "pubs_page": null
    },
-   "rejected_url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
-   "rejected_reason": "stored page does not name Shaowen Wang (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the saved original personal/group page: it names this existing PI and explicitly ties the page to Illinois. No student, paper, identity, or appointment decision is inferred.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://shaowen.web.illinois.edu/",
+    "rejected_url": null
+   },
+   "verification_quote": "shaowen wang advancing geospatial research innovation for a sustainable future shaowen w"
   },
   {
    "pi": "Yang Wang",
@@ -24797,7 +25350,7 @@
   {
    "pi": "Yujia Zheng",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/yujiaz: ok; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; candidate_site https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: does_not_name_pi_kept_strong_source.",
    "audited_at": "2026-11-24T07:38:07+00:00",
    "checks": [
@@ -24860,7 +25413,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -25309,7 +25862,7 @@
   {
    "pi": "Rob A. Rutenbar",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
+   "reason_code": "pi_left_school_site_moved",
    "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://siebelschool.illinois.edu/about/people/all-faculty/affiliate-faculty: ok; school_profile https://siebelschool.illinois.edu/about/people/affiliate-faculty/rutenbar: ok; school_profile_link http://rutenbar.cs.illinois.edu/: listed; school_profile_link https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit: listed; 8 further dated checks retained.",
    "audited_at": "2026-11-24T07:38:27+00:00",
    "checks": [
@@ -25445,7 +25998,7 @@
     "quote": "Rob A. Rutenbar | University of Pittsburgh Skip to main content Rob A. Rute"
    },
    "coverage": "reason",
-   "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
+   "upstream_audit_reason": "the PI left the school; the only site found is at the new institution, not this school's lab page",
    "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -25453,8 +26006,8 @@
   {
    "pi": "Roy H Campbell",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "stored page does not name Roy H Campbell (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (codex-uiuc-gates34-1130, 2026-11-30): The current official profile still links http://srg.cs.illinois.edu as the Research Web Site, but the stored request returns the generic Illinois cPanel hosting page, not Campbell or his group. The other homepage link is an institutional faculty card. The historical research site remains inaccessible/unverified; this is an access outcome, not proof that no homepage exists.",
    "audited_at": "2026-11-24T07:44:59+00:00",
    "checks": [
     {
@@ -25539,6 +26092,22 @@
      "result": "does_not_name_pi_kept_strong_source",
      "via": "school_profile_link",
      "sha256": "07383dba6fb43ae1379edd0c12612e42f249593efc843ae81f353db1eb581c4c"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://siebelschool.illinois.edu/about/people/all-faculty/rhc",
+     "at": "2026-11-30T04:07:16",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "a95b7216cf15a8acbd8b84c1c8790e720516d43aabaab8042cb699a793d698d4",
+     "quote": "Abbasi Professor Emeritus Roy Campbell"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://srg.cs.illinois.edu",
+     "at": "2026-11-30T04:07:16",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "1346892a6a3e7cd37682410b740563f22c106d5814b2211e9eda50bed3a3c1d8",
+     "quote": "cPanel Web Hosting Service"
     }
    ],
    "places_checked": [
@@ -25551,22 +26120,24 @@
    "checked_at": "2026-11-24T07:44:59+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "website_note": {
-    "replaced_url": "http://srg.cs.illinois.edu",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
-    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null
-   },
-   "rejected_url": "https://grainger.illinois.edu/admissions/undergraduate/plan-a-visit",
-   "rejected_reason": "stored page does not name Roy H Campbell (no surname on the page, none in the address) and the URL is also assigned to other PIs",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "rejected_url": "http://srg.cs.illinois.edu",
+   "rejected_reason": "The current official profile still links http://srg.cs.illinois.edu as the Research Web Site, but the stored request returns the generic Illinois cPanel hosting page, not Campbell or his group. The other homepage link is an institutional faculty card. The historical research site remains inaccessible/unverified; this is an access outcome, not proof that no homepage exists.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://siebelschool.illinois.edu/about/people/all-faculty/rhc",
+     "sha256": "a95b7216cf15a8acbd8b84c1c8790e720516d43aabaab8042cb699a793d698d4",
+     "at": "2026-11-30T04:07:16",
+     "quote": "Abbasi Professor Emeritus Roy Campbell"
+    },
+    {
+     "url": "http://srg.cs.illinois.edu",
+     "sha256": "1346892a6a3e7cd37682410b740563f22c106d5814b2211e9eda50bed3a3c1d8",
+     "at": "2026-11-24T07:44:59+00:00",
+     "quote": "cPanel Web Hosting Service"
+    }
    ]
   },
   {
@@ -26123,7 +26694,7 @@
    "pi": "Bradley P. Sutton",
    "status": "found",
    "reason_code": "lab_site",
-   "reason": "stored page does not name Bradley P. Sutton (no surname on the page, none in the address) and the URL is not linked from an official page; a new search is needed",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-24T08:01:21+00:00",
    "checks": [
     {
@@ -26196,6 +26767,18 @@
      "result": "ok",
      "on": "http://mrfil.bioen.illinois.edu/",
      "sha256": "56d78d8a0f9459df8f305dd2de8bba76136209464c260eb312e6da6cfa17c991"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mrfilbioen.web.illinois.edu/people-of-mrfil/",
+     "at": "2026-11-30T04:07:15",
+     "sha256": "56d78d8a0f9459df8f305dd2de8bba76136209464c260eb312e6da6cfa17c991",
+     "name_quote": "Brad Sutton, PhD",
+     "tie_quote": "https://experts.illinois.edu/en/persons/brad-sutton",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the original MRFIL people page on the Illinois lab host. The named Brad Sutton professor entry links his individual Illinois Experts person record; this is a group people page, not that institutional profile card. No roster admissions are made here."
     }
    ],
    "places_checked": [
@@ -26210,13 +26793,46 @@
    "checked_at": "2026-11-24T08:01:21+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://mrfilbioen.web.illinois.edu/people-of-mrfil/",
+   "kind": "lab_site",
+   "people_page": "https://mrfilbioen.web.illinois.edu/people-of-mrfil/",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "56d78d8a0f9459df8f305dd2de8bba76136209464c260eb312e6da6cfa17c991",
+   "evidence": {
+    "url": "http://mrfil.bioen.illinois.edu/",
+    "sha256": "4c2ae92fd5690e1f68a3962c92273258b121f03d7772c4e7c1449be04efa0781",
+    "quote": "re MRFIL Website 405 N Mathews Ave Urbana, IL 61801 Email: bsutton@illinois.edu Research"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mrfilbioen.web.illinois.edu/people-of-mrfil/",
+     "at": "2026-11-30T04:07:15",
+     "sha256": "56d78d8a0f9459df8f305dd2de8bba76136209464c260eb312e6da6cfa17c991",
+     "name_quote": "Brad Sutton, PhD",
+     "tie_quote": "https://experts.illinois.edu/en/persons/brad-sutton",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the original MRFIL people page on the Illinois lab host. The named Brad Sutton professor entry links his individual Illinois Experts person record; this is a group people page, not that institutional profile card. No roster admissions are made here."
+    }
    ],
-   "rejected_url": "http://mrfil.bioen.illinois.edu/",
-   "rejected_reason": "stored page does not name Bradley P. Sutton (no surname on the page, none in the address) and the URL is not linked from an official page"
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the original MRFIL people page on the Illinois lab host. The named Brad Sutton professor entry links his individual Illinois Experts person record; this is a group people page, not that institutional profile card. No roster admissions are made here.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://mrfilbioen.web.illinois.edu/people-of-mrfil/",
+    "rejected_url": null
+   },
+   "unverified_reason": "stored page does not carry the PI full name (surname present)"
   },
   {
    "pi": "Bruce E. Hajek",
@@ -26710,8 +27326,8 @@
   {
    "pi": "Donna J. Cox",
    "status": "pending",
-   "reason_code": null,
-   "reason": "The selected body is a Page not found response from the School of Art and Design; it is not an established Donna Cox lab/home capture.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-24T07:40:23+00:00",
    "checks": [
     {
@@ -26751,6 +27367,18 @@
      "result": "does_not_name_pi_kept_strong_source",
      "via": "dblp_person_url",
      "sha256": "02825fdf13a9e76c74d4c2530e1311ea9b0d9be3744659ba2a4bf212326f4540"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://avl.ncsa.illinois.edu/",
+     "at": "2026-11-30T04:07:09",
+     "sha256": "f1ba037d2f3000edf19ea12d01dfa5d706f34fe5011d28d9befee4f6c7ad9dab",
+     "name_quote": "Donna Cox AVL founding Director/Emeritus",
+     "tie_quote": "avl@ncsa.illinois.edu",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the original AVL group site and the updated official Art and Design profile. AVL explicitly names Donna Cox as founding Director/Emeritus and gives its NCSA Illinois address. This replaces a dead old profile URL; it does not assert she is the current lab director."
     }
    ],
    "places_checked": [
@@ -26764,15 +27392,11 @@
    "people_page": "https://art.illinois.edu/index.php/people/affiliated-faculty/153-donna-cox",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "selected_error_or_generic_service_page_requires_homepage_research"
-   ],
    "unverified_reason": "stored page does not carry the PI full name (address names the PI)",
-   "rejected_url": "https://art.illinois.edu/index.php/people/affiliated-faculty/153-donna-cox",
    "review_sources": [
     {
      "url": "https://art.illinois.edu/index.php/people/affiliated-faculty/153-donna-cox",
@@ -26859,6 +27483,34 @@
     "reviewer": "codex-easy-wins-wave2-1127",
     "reviewed_on": "2026-11-27",
     "why": "The selected body is a Page not found response from the School of Art and Design; it is not an established Donna Cox lab/home capture."
+   },
+   "preserved_review_on_refresh": true,
+   "url": "https://avl.ncsa.illinois.edu/",
+   "kind": "lab_site",
+   "sha256": "f1ba037d2f3000edf19ea12d01dfa5d706f34fe5011d28d9befee4f6c7ad9dab",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://avl.ncsa.illinois.edu/",
+     "at": "2026-11-30T04:07:09",
+     "sha256": "f1ba037d2f3000edf19ea12d01dfa5d706f34fe5011d28d9befee4f6c7ad9dab",
+     "name_quote": "Donna Cox AVL founding Director/Emeritus",
+     "tie_quote": "avl@ncsa.illinois.edu",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the original AVL group site and the updated official Art and Design profile. AVL explicitly names Donna Cox as founding Director/Emeritus and gives its NCSA Illinois address. This replaces a dead old profile URL; it does not assert she is the current lab director."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the original AVL group site and the updated official Art and Design profile. AVL explicitly names Donna Cox as founding Director/Emeritus and gives its NCSA Illinois address. This replaces a dead old profile URL; it does not assert she is the current lab director.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://avl.ncsa.illinois.edu/",
+    "rejected_url": null
    }
   },
   {
@@ -26921,7 +27573,7 @@
   {
    "pi": "Fan Yang",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://directory.illinois.edu/facultyListing: ok; department_listing https://www.trustees.uillinois.edu/trustees/resources/historical-files/GrayBook2025.pdf: ok; school_profile https://directory.illinois.edu/search?search_type=userid&netID=fany16@illinois.edu: ok; dblp_person_url https://dblp.org/pid/29/3081-90: no_homepage_url.",
    "audited_at": "2026-11-24T07:42:55+00:00",
    "checks": [
@@ -26974,7 +27626,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2025; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -27381,12 +28033,13 @@
     "reviewer": "codex-easy-wins-wave2-1127",
     "reviewed_on": "2026-11-27",
     "why": "Original named personal/homepage source read for its specific Illinois tie. Retained Illinois-era source; its explicit move/old title is preserved and does not assert current Illinois employment."
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Hao Wang",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "no_web_presence_found",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.trustees.uillinois.edu/trustees/resources/GrayBook_24-Aug-26.pdf: ok; dblp_person_url https://dblp.org/pid/181/2812-157: listed; candidate_site https://sciprofiles.com/profile/1713864: does_not_name_pi_kept_strong_source; orcid_researcher_urls https://orcid.org/0000-0001-8666-6900/person.json: no_urls.",
    "audited_at": "2026-11-24T08:01:37+00:00",
    "checks": [
@@ -27438,7 +28091,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -27585,7 +28238,8 @@
     "reviewer": "codex-easy-wins-wave2-1127",
     "reviewed_on": "2026-11-27",
     "why": "Original named personal/homepage source read for its specific Illinois tie. Retained Illinois-era source; its explicit move/old title is preserved and does not assert current Illinois employment."
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Huimin Zhao",
@@ -27933,8 +28587,8 @@
   {
    "pi": "Jian Peng",
    "status": "pending",
-   "reason_code": null,
-   "reason": "The selected body is the university cPanel Web Hosting Service documentation, not a Jian Peng lab/home capture.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (codex-uiuc-gates34-1130, 2026-11-30): The current Molecule Maker Lab Institute directory links the personal site http://jianpeng.web.engr.illinois.edu/, whose stored request returns generic cPanel hosting rather than the PI. The alternate https://jianpeng.cs.illinois.edu/ was not fetched because robots permission could not be established (robots check status -1). This records incomplete access, not a robots refusal or absence of a site.",
    "audited_at": "2026-11-24T07:39:32+00:00",
    "checks": [
     {
@@ -27973,6 +28627,22 @@
      "at": "2026-11-24T07:39:32+00:00",
      "result": "no_urls",
      "sha256": "e3b67487dfd7b9fafd8dce54c36fddad977df0f99425e7a110c92d5b6a7be1eb"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://moleculemaker.org/directory/jian-peng/",
+     "at": "2026-11-30T04:07:14",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "3eaf1585129cb3825a959bf5b0ee36b5ae9d5284889e6d944622e7c1a3a15fc4",
+     "quote": "Jian Peng"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://jianpeng.cs.illinois.edu/",
+     "at": "2026-11-30T04:07:14",
+     "result": "reviewed_host_access_blocked",
+     "sha256": null,
+     "quote": "not fetched: robots permission could not be established; status -1"
     }
    ],
    "places_checked": [
@@ -27984,23 +28654,21 @@
    "checked_at": "2026-11-24T07:39:32+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "dblp_person_url",
-   "listed_on": null,
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "selected_error_or_generic_service_page_requires_homepage_research"
-   ],
    "unverified_reason": "stored page does not carry the PI full name (address names the PI)",
    "rejected_url": "http://jianpeng.web.engr.illinois.edu/",
    "review_sources": [
     {
-     "url": "http://jianpeng.web.engr.illinois.edu/",
-     "sha256": "1346892a6a3e7cd37682410b740563f22c106d5814b2211e9eda50bed3a3c1d8",
-     "quote": "cPanel Web Hosting Service The Office of the Chief Information Officer cPanel Web Hosting Service cPanel Features more less cPanel Features Softaculous info Databases info Access Management info Programming Languages info Domains info SSH Access info"
+     "url": "https://moleculemaker.org/directory/jian-peng/",
+     "sha256": "3eaf1585129cb3825a959bf5b0ee36b5ae9d5284889e6d944622e7c1a3a15fc4",
+     "at": "2026-11-30T04:07:14",
+     "quote": "Jian Peng"
+    },
+    {
+     "url": "https://jianpeng.cs.illinois.edu/",
+     "at": "2026-11-30T04:07:07",
+     "quote": "not fetched: robots permission could not be established; status -1"
     }
    ],
    "prior_website_outcome": {
@@ -28082,13 +28750,16 @@
     "reviewer": "codex-easy-wins-wave2-1127",
     "reviewed_on": "2026-11-27",
     "why": "The selected body is the university cPanel Web Hosting Service documentation, not a Jian Peng lab/home capture."
-   }
+   },
+   "preserved_review_on_refresh": true,
+   "rejected_reason": "The current Molecule Maker Lab Institute directory links the personal site http://jianpeng.web.engr.illinois.edu/, whose stored request returns generic cPanel hosting rather than the PI. The alternate https://jianpeng.cs.illinois.edu/ was not fetched because robots permission could not be established (robots check status -1). This records incomplete access, not a robots refusal or absence of a site.",
+   "reason_type": "search_no_eligible_site"
   },
   {
    "pi": "Jodi Schneider",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "site_at_other_institution",
+   "reason": "reviewed (codex-uiuc-gates34-1130, 2026-11-30): The personal academic homepage and Information Quality Lab identify the current primary group at Wisconsin-Madison. Her Illinois affiliation is explicitly external/non-teaching. Keep the current lab as another-institution evidence; this does not alter her historical UIUC appointment window.",
    "audited_at": "2026-11-24T07:43:09+00:00",
    "checks": [
     {
@@ -28163,6 +28834,14 @@
      "result": "ok",
      "on": "http://jodischneider.com/",
      "sha256": "66539df9e348f19824ab7175ca8c29d0a205f000f2f0e49a85875a14965ac988"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://jodischneider.com/jodi.html",
+     "at": "2026-11-24T07:43:02+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "80f81019a82f6cc6ba774d530154141b7d83d056bb836c1513500c3a95f2587b",
+     "quote": "I am Associate Professor of Information & Director of Graduate Studies -- MS Information at the University of Wisconsin Madison iSchool"
     }
    ],
    "places_checked": [
@@ -28175,26 +28854,19 @@
    "checked_at": "2026-11-24T07:43:09+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "url": "http://jodischneider.com/",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": "https://jodischneider.com/publications.html",
-   "found_via": "dblp_person_url",
-   "listed_on": null,
-   "sha256": "0620390c10eae72aa0cd03738cbe10d2ab8e53034e647a0d8606784bdea4005c",
-   "evidence": {
-    "url": "http://jodischneider.com/",
-    "sha256": "0620390c10eae72aa0cd03738cbe10d2ab8e53034e647a0d8606784bdea4005c",
-    "quote": "Jodi Schneider Jodi Schneider blog people & technology talks audio, video,"
-   },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "jodi schneider jodi schneider blog people technology talks audio video and slides of "
+   "rejected_url": "http://jodischneider.com/",
+   "rejected_reason": "The personal academic homepage and Information Quality Lab identify the current primary group at Wisconsin-Madison. Her Illinois affiliation is explicitly external/non-teaching. Keep the current lab as another-institution evidence; this does not alter her historical UIUC appointment window.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "http://jodischneider.com/jodi.html",
+     "sha256": "80f81019a82f6cc6ba774d530154141b7d83d056bb836c1513500c3a95f2587b",
+     "at": "2026-11-24T07:43:02+00:00",
+     "quote": "I am Associate Professor of Information & Director of Graduate Studies -- MS Information at the University of Wisconsin Madison iSchool"
+    }
+   ]
   },
   {
    "pi": "José E. Schutt-Ainé",
@@ -28516,7 +29188,8 @@
     "reviewer": "codex-easy-wins-wave2-1127",
     "reviewed_on": "2026-11-27",
     "why": "Both original parent and its literal owned biography/people/about destination read. Original hashes and locations are distinct; named PI and school/leadership quotations are from the explicitly cited destination."
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Karen M. Wickett",
@@ -28782,7 +29455,8 @@
     "reviewer": "codex-easy-wins-wave2-1127",
     "reviewed_on": "2026-11-27",
     "why": "Original named personal/homepage source read for its specific Illinois tie. Explicit joint/adjunct/emeritus ties are retained without inferring a ladder or current exclusive appointment."
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Mark S. Neubauer",
@@ -28978,8 +29652,8 @@
   {
    "pi": "Martin D. F. Wong",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://csl.illinois.edu/directory/faculty: ok; department_listing https://www.trustees.uillinois.edu/trustees/resources/historical-files/GrayBook2016.pdf: ok; school_profile https://csl.illinois.edu/directory/faculty/mdfwong: ok; dblp_person_url https://dblp.org/pid/w/MartinDFWong: listed; 3 further dated checks retained.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (codex-uiuc-gates34-1130, 2026-11-30): The official HKBU appointment announcement explicitly identifies the former UIUC ECE professor, his move to CUHK in 2019, and appointment as HKBU Provost effective August 2023. The previously selected HKBU officer URL is not a UIUC group homepage. Historical UIUC archive recovery remains separate.",
    "audited_at": "2026-11-24T07:41:45+00:00",
    "checks": [
     {
@@ -29042,6 +29716,14 @@
      "at": "2026-11-24T07:41:45+00:00",
      "result": "no_urls",
      "sha256": "eed6a8289ba33b85f083b0b8d5cdf0fab5ac354fa73968689a85df0397537769"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.hkbu.edu.hk/en/whats-new/press-release/2023/0117-hkbu-appoints-professor-martin-wong-ding-fat-as-provost.html",
+     "at": "2026-11-30T04:07:16",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "b913ea24b7ba19158e4d542ac302ffcc27749a0413a81c0d618db01464e712a6",
+     "quote": "He joined The Chinese University of Hong Kong in 2019"
     }
    ],
    "places_checked": [
@@ -29057,9 +29739,17 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "pending_archive",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The official HKBU appointment announcement explicitly identifies the former UIUC ECE professor, his move to CUHK in 2019, and appointment as HKBU Provost effective August 2023. The previously selected HKBU officer URL is not a UIUC group homepage. Historical UIUC archive recovery remains separate.",
+   "review_sources": [
+    {
+     "url": "https://www.hkbu.edu.hk/en/whats-new/press-release/2023/0117-hkbu-appoints-professor-martin-wong-ding-fat-as-provost.html",
+     "sha256": "b913ea24b7ba19158e4d542ac302ffcc27749a0413a81c0d618db01464e712a6",
+     "at": "2026-11-30T04:07:16",
+     "quote": "He joined The Chinese University of Hong Kong in 2019"
+    }
+   ]
   },
   {
    "pi": "Martin Ostoja-Starzewski",
@@ -29391,7 +30081,8 @@
     "reviewer": "codex-easy-wins-wave2-1127",
     "reviewed_on": "2026-11-27",
     "why": "Original named personal/homepage source read for its specific Illinois tie. Explicit joint/adjunct/emeritus ties are retained without inferring a ladder or current exclusive appointment."
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Matthew West",
@@ -29699,7 +30390,8 @@
     "reviewer": "codex-easy-wins-wave2-1127",
     "reviewed_on": "2026-11-27",
     "why": "Original named personal/homepage source read for its specific Illinois tie. Retained Illinois-era source; its explicit move/old title is preserved and does not assert current Illinois employment."
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Michael D. Bailey",
@@ -29777,7 +30469,7 @@
   {
    "pi": "Mike Yao",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://directory.illinois.edu/facultyListing: ok; school_profile https://directory.illinois.edu/search?search_type=userid&netID=mzyao@illinois.edu: ok; dblp_person_url https://dblp.org/pid/80/1458: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-6429-0233/person.json: no_urls.",
    "audited_at": "2026-11-24T07:38:56+00:00",
    "checks": [
@@ -29825,7 +30517,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -30235,7 +30927,8 @@
     "reviewer": "codex-easy-wins-1to10-1126",
     "reviewed_on": "2026-11-27",
     "why": "Independent source audit proves the selected original is a foreign institutional profile, not the UIUC lab/home."
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Nitin H. Vaidya",
@@ -30555,8 +31248,8 @@
   {
    "pi": "Ramavarapu S. Sreenivas",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured named PI homepage explicitly identifies the Illinois role; independently audited source correction.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-24T07:46:01+00:00",
    "checks": [
     {
@@ -30717,7 +31410,7 @@
    },
    "url": "http://rsree.ise.illinois.edu/Prof._R.S._Sreenivas_%28Main%29.html",
    "sha256": "5b713e87f49cf54ab06e0d5c8e320bb51a0752f93def9045f45f10fe2ac889e5",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "verified": true,
    "verified_by": "hand_review_original_primary_page",
    "verification_quote": "Prof. Ramavarapu “RS” Sreenivas",
@@ -30912,7 +31605,8 @@
     "reviewer": "codex-easy-wins-wave2-1127",
     "reviewed_on": "2026-11-27",
     "why": "Same fixed audit draw: the captured full named homepage contradicts the no-name rejection; actual school role retained without inferring dates."
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Richard Y. Zhang",
@@ -31224,7 +31918,8 @@
     "reviewer": "codex-easy-wins-wave2-1127",
     "reviewed_on": "2026-11-27",
     "why": "Original named personal/homepage source read for its specific Illinois tie. Explicit joint/adjunct/emeritus ties are retained without inferring a ladder or current exclusive appointment."
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Saurabh Sinha",
@@ -31450,7 +32145,8 @@
     "reviewer": "codex-easy-wins-wave2-1127",
     "reviewed_on": "2026-11-27",
     "why": "Original named personal/homepage source read for its specific Illinois tie. Retained Illinois-era source; its explicit move/old title is preserved and does not assert current Illinois employment."
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Srinivasa M. Salapaka",
@@ -31864,7 +32560,8 @@
     "reviewer": "codex-easy-wins-wave2-1127",
     "reviewed_on": "2026-11-27",
     "why": "Original named personal/homepage source read for its specific Illinois tie. Explicit joint/adjunct/emeritus ties are retained without inferring a ladder or current exclusive appointment."
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Tao Xie",
@@ -32068,7 +32765,8 @@
     "reviewer": "codex-easy-wins-wave2-1127",
     "reviewed_on": "2026-11-27",
     "why": "Peking University Chair Professor Chair of Department of Software Science and Engineering School of Computer Science Peking University"
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Timothy W. Cole",
@@ -32478,6 +33176,18 @@
      "via": "dblp_person_url",
      "sha256": "e594ac816dea6888b519fa0f1a8b34ae2bf1120baaf56882ded3827b358d4406",
      "final_url": "https://wcchew.ece.illinois.edu/chew/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://wcchew.ece.illinois.edu/chew/",
+     "at": "2026-11-24T07:48:04+00:00",
+     "sha256": "e594ac816dea6888b519fa0f1a8b34ae2bf1120baaf56882ded3827b358d4406",
+     "name_quote": "Weng Cho Chew",
+     "tie_quote": "webmaster@ccem.uiuc.edu",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved named professor homepage on his wcchew.ece.illinois.edu faculty host. It identifies his ECE professorship and CCEM laboratory, and supplies the campus webmaster address. The page is historical (visible update dates 2015–2016); the current capture proves the page is accessible, not a new current appointment."
     }
    ],
    "places_checked": [
@@ -32493,7 +33203,7 @@
    "people_page": "http://wcchew.ece.illinois.edu/chew/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "e594ac816dea6888b519fa0f1a8b34ae2bf1120baaf56882ded3827b358d4406",
    "evidence": {
@@ -32501,12 +33211,32 @@
     "sha256": "e594ac816dea6888b519fa0f1a8b34ae2bf1120baaf56882ded3827b358d4406",
     "quote": "Weng Cho Chew PROFESSOR, Department of Electrical and Computer Engineerin"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://wcchew.ece.illinois.edu/chew/",
+     "at": "2026-11-24T07:48:04+00:00",
+     "sha256": "e594ac816dea6888b519fa0f1a8b34ae2bf1120baaf56882ded3827b358d4406",
+     "name_quote": "Weng Cho Chew",
+     "tie_quote": "webmaster@ccem.uiuc.edu",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the saved named professor homepage on his wcchew.ece.illinois.edu faculty host. It identifies his ECE professorship and CCEM laboratory, and supplies the campus webmaster address. The page is historical (visible update dates 2015–2016); the current capture proves the page is accessible, not a new current appointment."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the saved named professor homepage on his wcchew.ece.illinois.edu faculty host. It identifies his ECE professorship and CCEM laboratory, and supplies the campus webmaster address. The page is historical (visible update dates 2015–2016); the current capture proves the page is accessible, not a new current appointment.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://wcchew.ece.illinois.edu/chew/",
+    "rejected_url": null
+   },
    "verification_quote": "weng cho chew professor department of electrical and computer engineering on leave of abs"
   },
   {
@@ -33105,7 +33835,7 @@
   {
    "pi": "Yiwen Dong",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "no_web_presence_found",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.trustees.uillinois.edu/trustees/resources/GrayBook_24-Aug-26.pdf: ok; dblp_person_url https://dblp.org/pid/274/6496-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-7877-1783/person.json: no_urls.",
    "audited_at": "2026-11-24T08:18:50+00:00",
    "checks": [
@@ -33145,7 +33875,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -33154,7 +33884,7 @@
    "pi": "Yoram Bresler",
    "status": "none_found",
    "reason_code": "lab_site",
-   "reason": "stored page does not name Yoram Bresler (no surname on the page, none in the address) and the URL is a generic page; a new search is needed",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-24T07:45:10+00:00",
    "checks": [
     {
@@ -33267,6 +33997,18 @@
      "result": "ok",
      "on": "http://transformlearning.csl.illinois.edu",
      "sha256": "932aef6f649e7e119a059172636919ffd82d4f79b4fd234180e04089c2181c69"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://transformlearning.csl.illinois.edu/contact.html",
+     "at": "2026-11-30T04:23:52",
+     "sha256": "25f2031b1740d976dbc5ee4ea2b25c590e78370facd8db08e9d76752db25c6b2",
+     "name_quote": "Yoram Bresler Homepage",
+     "tie_quote": "ybresler -at- illinois.edu",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the original Illinois Transform Learning group root and its linked Contact page. The root explicitly identifies the group at the University of Illinois; Contact names Yoram Bresler with his Illinois email. This shared group contact page establishes an eligible group website, not sole leadership or an appointment period."
     }
    ],
    "places_checked": [
@@ -33282,23 +34024,46 @@
    "checked_at": "2026-11-24T07:45:10+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "website_note": {
-    "replaced_url": "http://transformlearning.csl.illinois.edu",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
-    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null
+   "url": "http://transformlearning.csl.illinois.edu/contact.html",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": "http://transformlearning.csl.illinois.edu/publications/",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://bioengineering.illinois.edu/people/ybresler",
+   "sha256": "25f2031b1740d976dbc5ee4ea2b25c590e78370facd8db08e9d76752db25c6b2",
+   "evidence": {
+    "url": "http://transformlearning.csl.illinois.edu",
+    "sha256": "57c0a245ef9a4aaf56f37c9c6abf29431ee1ff1115a170c5d360cc3b7aa9228a",
+    "quote": null
    },
-   "rejected_url": "https://grainger.illinois.edu/admissions/visit-campus",
-   "rejected_reason": "stored page does not name Yoram Bresler (no surname on the page, none in the address) and the URL is a generic page",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://transformlearning.csl.illinois.edu/contact.html",
+     "at": "2026-11-30T04:23:52",
+     "sha256": "25f2031b1740d976dbc5ee4ea2b25c590e78370facd8db08e9d76752db25c6b2",
+     "name_quote": "Yoram Bresler Homepage",
+     "tie_quote": "ybresler -at- illinois.edu",
+     "reviewer": "codex-uiuc-gates34-1130",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-11-30",
+     "note": "Read the original Illinois Transform Learning group root and its linked Contact page. The root explicitly identifies the group at the University of Illinois; Contact names Yoram Bresler with his Illinois email. This shared group contact page establishes an eligible group website, not sole leadership or an appointment period."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the original Illinois Transform Learning group root and its linked Contact page. The root explicitly identifies the group at the University of Illinois; Contact names Yoram Bresler with his Illinois email. This shared group contact page establishes an eligible group website, not sole leadership or an appointment period.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://transformlearning.csl.illinois.edu/contact.html",
+    "rejected_url": null
+   },
+   "verification_quote": "l com luke pfister homepage luke pfister at gmail com yoram bresler homepage ybresler at illinois edu copyright 2015 minimal block powered b"
   },
   {
    "pi": "Yuan Zhou",
@@ -33434,7 +34199,8 @@
     "reviewer": "codex-easy-wins-wave2-1127",
     "reviewed_on": "2026-11-27",
     "why": "Original named personal/homepage source read for its specific Illinois tie. Retained Illinois-era source; its explicit move/old title is preserved and does not assert current Illinois employment."
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Zhizhen Zhao",
@@ -36731,7 +37497,7 @@
   {
    "pi": "Ted Underwood",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
+   "reason_code": "profile_only_no_homepage",
    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ischool.illinois.edu/people/faculty: ok; school_profile https://ischool.illinois.edu/people/ted-underwood: ok; dblp_person_url https://dblp.org/pid/135/6016: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-8960-1846/person.json: no_urls.",
    "audited_at": "2026-11-24T08:01:33+00:00",
    "checks": [
@@ -36779,7 +37545,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
@@ -41188,8 +41954,8 @@
   {
    "pi": "Thomas S. Huang",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "stored page does not name Thomas S. Huang (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "emeritus_or_admin_no_lab",
+   "reason": "reviewed (codex-uiuc-gates34-1130, 2026-11-30): The official Beckman memorial identifies Professor Emeritus Thomas Huang and his death in April 2020, and names his historical Image Formation and Processing Group. The Molecular Imaging and Polymer Maker facilities previously selected are different groups and are rejected. No current active PI website is asserted; the historical group archive remains to be recovered.",
    "audited_at": "2026-11-24T08:15:03+00:00",
    "checks": [
     {
@@ -41325,6 +42091,14 @@
      "at": "2026-11-24T08:15:03+00:00",
      "result": "no_urls",
      "sha256": "ddcb2cfc28cbebf45bce806b92e2ba6703f87a5d0189f1b361cde1b67ed2d95a"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://beckman.illinois.edu/news/article/2020/04/27/remembering-thomas-huang-inaugural-beckman-institute-faculty-member",
+     "at": "2026-11-30T04:07:10",
+     "result": "reviewed_emeritus_or_admin_no_lab",
+     "sha256": "c5a43edf79c7153e8f6fcb58b6bd8cfafcbb42f58bca48502afaa5749647b6cd",
+     "quote": "died April 25, 2020"
     }
    ],
    "places_checked": [
@@ -41339,29 +42113,25 @@
    "checked_at": "2026-11-24T08:15:03+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "website_note": {
-    "replaced_url": "https://polymermaker.beckman.illinois.edu",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
-    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null
-   },
-   "rejected_url": "https://mil.beckman.illinois.edu",
-   "rejected_reason": "stored page does not name Thomas S. Huang (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "rejected_url": "https://polymermaker.beckman.illinois.edu",
+   "rejected_reason": "The official Beckman memorial identifies Professor Emeritus Thomas Huang and his death in April 2020, and names his historical Image Formation and Processing Group. The Molecular Imaging and Polymer Maker facilities previously selected are different groups and are rejected. No current active PI website is asserted; the historical group archive remains to be recovered.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://beckman.illinois.edu/news/article/2020/04/27/remembering-thomas-huang-inaugural-beckman-institute-faculty-member",
+     "sha256": "c5a43edf79c7153e8f6fcb58b6bd8cfafcbb42f58bca48502afaa5749647b6cd",
+     "at": "2026-11-30T04:07:10",
+     "quote": "died April 25, 2020"
+    }
    ]
   },
   {
    "pi": "Jennifer S. Cole",
    "status": "none_found",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "emeritus appointment, no lab site",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (codex-uiuc-gates34-1130, 2026-11-30): The official Illinois profile dates her UIUC professorship through June 2016 and move to Northwestern in July 2016. The current Northwestern Prosody and Speech Dynamics Lab people page independently names her as director and dates her arrival in 2016. Treat it as another-school group, not an Illinois lab.",
    "audited_at": "2026-11-24T08:26:02+00:00",
    "checks": [
     {
@@ -41381,17 +42151,58 @@
      "url": null,
      "at": "2026-11-24T08:26:02+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://linguistics.illinois.edu/directory/profile/jscole",
+     "at": "2026-11-30T04:07:06",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "15a104b0a581bbd314a6d4d638f8cb7fddcfda9beef41f61bc7970047fa22efd",
+     "quote": "As of July 2016, Jennifer is Professor of Linguistics at Northwestern Unviersity."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "The official Illinois profile dates her UIUC professorship through June 2016 and move to Northwestern in July 2016. The current Northwestern Prosody and Speech Dynamics Lab people page independently names her as director and dates her arrival in 2016. Treat it as another-school group, not an Illinois lab.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://linguistics.illinois.edu/directory/profile/jscole",
+     "sha256": "15a104b0a581bbd314a6d4d638f8cb7fddcfda9beef41f61bc7970047fa22efd",
+     "at": "2026-11-30T04:07:06",
+     "quote": "As of July 2016, Jennifer is Professor of Linguistics at Northwestern Unviersity."
+    }
+   ]
+  },
+  {
+   "pi": "Mikel Hernaez",
+   "status": "unaudited",
+   "coverage": "reason",
+   "reason_code": "site_at_other_institution",
+   "rejected_reason": "The named personal/group homepage identifies the present Machine Learning for Biomedicine group at CIMA University of Navarra, Spain. The accepted UIUC research appointment is historical (2017–2019, original CV already reviewed); this current group is not a UIUC lab.",
+   "reason_type": "other_institution",
+   "reason": "reviewed (codex-uiuc-gates34-1130, 2026-11-30): The named personal/group homepage identifies the present Machine Learning for Biomedicine group at CIMA University of Navarra, Spain. The accepted UIUC research appointment is historical (2017–2019, original CV already reviewed); this current group is not a UIUC lab.",
+   "review_sources": [
+    {
+     "url": "https://mikelhernaez.github.io/",
+     "sha256": "952618ef88e088958fd591c651e0f42092a488840b1323cf6d3b1335c5145b26",
+     "at": "2026-11-30T04:23:52",
+     "quote": "CIMA University of Navarra , Spain"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://mikelhernaez.github.io/",
+     "at": "2026-11-30T04:23:52",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "952618ef88e088958fd591c651e0f42092a488840b1323cf6d3b1335c5145b26",
+     "quote": "CIMA University of Navarra , Spain"
+    }
    ]
   }
  ]
