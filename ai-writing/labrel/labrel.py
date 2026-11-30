@@ -38,6 +38,12 @@ OUT = STUDY / 'work' / 'ai40-20261130' / 'labrel'
 FIRST, LAST, PRE_LAST, POST_FIRST = 2016, 2025, 2022, 2023
 NOV_FIRST, NOV_BACK = 2019, 3
 K_FIELD, K_NOV, MIN_PRE, MIN_PRE_NOV = 10, 5, 8, 5
+# LLM-topic flag on titles (robustness: is the AI-share effect a move into LLM topics?). Terms specific to language-model work only; generic words
+# with other meanings in CS and engineering (transformer, attention, agent, prompt alone) are left out on purpose.
+import re as _re0
+LLM_RX = _re0.compile(r'\b(llms?|large language models?|language models?|chatgpt|gpt-?[34o]|gpt-?4o|foundation models?|in-context learning|'
+                      r'prompt(ing| engineering| tuning)|rlhf|instruction[- ]tun\w*|chain[- ]of[- ]thought|vision[- ]language models?|vlms?)\b', _re0.I)
+N_TOPICS = 100
 BANDS = [(-1, 0, '0'), (0, 0.10, '<10%'), (0.10, 0.25, '10-25%'), (0.25, 0.50, '25-50%'), (0.50, 1.01, '50%+')]
 
 
@@ -47,10 +53,11 @@ def log(**kw):
 
 # ------------------------------------------------------------------ inputs
 def papers():
-    df = pd.read_parquet(E32 / 'papers_scored.parquet', columns=['k', 'paper_id', 'year', 'schools', 'labs', 'ai_share_main', 'emb_row', 'has_emb'])
+    df = pd.read_parquet(E32 / 'papers_scored.parquet', columns=['k', 'paper_id', 'year', 'title', 'schools', 'labs', 'ai_share_main', 'emb_row', 'has_emb'])
     df = df[df['year'].between(FIRST, LAST)].reset_index(drop=True)
     df['labs'] = df['labs'].map(json.loads)
     df['schools'] = df['schools'].map(json.loads)
+    df['llm'] = df['title'].fillna('').str.contains(LLM_RX)
     return df
 
 
@@ -160,13 +167,15 @@ def cmd_measures(a):
     sub['r'] = np.arange(len(sub))
     lp = lab_distances(sub, V)
     log(lab_rows=len(lp), labs=lp['lab'].nunique())
+    from sklearn.cluster import MiniBatchKMeans   # topic fixed effects: 100 k-means clusters in the same space (unit vectors: cosine geometry)
+    sub['topic'] = MiniBatchKMeans(N_TOPICS, random_state=20261130, batch_size=8192, n_init=3).fit_predict(V)
     d_field, nov = field_and_novelty(sub, V)
     sub['d_field'] = d_field; sub['nov'] = nov
     # year-standardised field measures (E3: no lab baseline needed)
     for c in ('d_field', 'nov'):
         g = sub.groupby('year')[c]
         sub[c + '_zy'] = (sub[c] - g.transform('mean')) / g.transform('std')
-    lp = lp.merge(sub[['r', 'k', 'paper_id', 'year', 'ai_share_main', 'd_field', 'nov', 'd_field_zy', 'nov_zy', 'labs']], on='r')
+    lp = lp.merge(sub[['r', 'k', 'paper_id', 'year', 'ai_share_main', 'd_field', 'nov', 'd_field_zy', 'nov_zy', 'labs', 'topic', 'llm']], on='r')
     lp['w'] = 1.0 / lp['labs'].map(len)
     lp['z_lab'] = standardise_within_lab(lp, 'd_lab', lp['pre'], MIN_PRE)
     lp['rel'] = lp['d_field'] - lp['d_lab']
@@ -277,9 +286,13 @@ def cmd_pis(a):
 
 # ------------------------------------------------------------------ fits
 def within(df, cols, by):
+    """Demean cols within one grouping (str) or several (list: alternating projections until stable, the multi-way fixed-effects transform)."""
     out = df.copy()
-    for c in cols:
-        out[c] = out[c] - out.groupby(by)[c].transform('mean')
+    groups = [by] if isinstance(by, str) else list(by)
+    for _ in range(1 if len(groups) == 1 else 30):
+        for g in groups:
+            for c in cols:
+                out[c] = out[c] - out.groupby(g)[c].transform('mean')
     return out
 
 
@@ -304,18 +317,21 @@ def ols_cluster(d, y, xs, cl, w=None):
                     p=float(2 * stats.t.sf(abs(beta[i] / se[i]), G - 1)) if se[i] > 0 else None) for i, x in enumerate(xs)}, int(N)
 
 
-def dose_fit(lp, outcome, years):
-    """outcome ~ AI share (per 10 points) + year dummies, lab fixed effects (within), weights 1/n_labs, SE clustered on lab."""
+def dose_fit(lp, outcome, years, fe=('lab',), drop_llm=False):
+    """outcome ~ AI share (per 10 points) + year dummies, lab fixed effects (within; + topic with fe=('lab','topic')), weights 1/n_labs,
+    SE clustered on lab. drop_llm: papers whose title names language-model work left out."""
     d = lp[lp['year'].isin(years) & lp[outcome].notna() & lp['ai_share_main'].notna()].copy()
+    if drop_llm and 'llm' in d:
+        d = d[~d['llm'].astype(bool)]
     if len(d) < 200:
         return None
     d['ai10'] = d['ai_share_main'] * 10
     yd = pd.get_dummies(d['year'], prefix='y', drop_first=True, dtype=float)
     d = pd.concat([d, yd], axis=1)
     xs = ['ai10'] + list(yd.columns)
-    d = within(d, [outcome] + xs, 'lab')
+    d = within(d, [outcome] + xs, list(fe) if len(fe) > 1 else fe[0])
     res, n = ols_cluster(d, outcome, xs, 'lab', 'w')
-    return dict(ai_per_10pts=res['ai10'], n=n, labs=int(d['lab'].nunique()))
+    return dict(ai_per_10pts=res['ai10'], n=n, labs=int(d['lab'].nunique()), fe=list(fe), drop_llm=drop_llm)
 
 
 def bins(lp, outcome, years, B=300, seed=0):
@@ -372,10 +388,17 @@ def cmd_fit(a):
                    shift={o: dict(pre=float(np.average(lp.loc[lp['pre'] & lp[o].notna(), o], weights=lp.loc[lp['pre'] & lp[o].notna(), 'w'])),
                                   post=float(np.average(lp.loc[(lp['year'] >= POST_FIRST) & lp[o].notna(), o], weights=lp.loc[(lp['year'] >= POST_FIRST) & lp[o].notna(), 'w'])))
                           for o in ('z_lab', 'z_field_lab', 'z_nov_lab', 'rel')},
-                   E1=dict(post=dose_fit(lp, 'z_lab', post), placebo_2019_2022=dose_fit(lp, 'z_lab', placebo)),
-                   E2=dict(z_field_lab=dict(post=dose_fit(lp, 'z_field_lab', post), placebo_2019_2022=dose_fit(lp, 'z_field_lab', placebo)),
+                   E1=dict(post=dose_fit(lp, 'z_lab', post), placebo_2019_2022=dose_fit(lp, 'z_lab', placebo),
+                           post_topic_fe=dose_fit(lp, 'z_lab', post, fe=('lab', 'topic')) if 'topic' in lp else None,
+                           post_no_llm_titles=dose_fit(lp, 'z_lab', post, drop_llm=True) if 'llm' in lp else None,
+                           llm_title_share_post=float(lp.loc[lp['year'] >= POST_FIRST, 'llm'].mean()) if 'llm' in lp else None),
+                   E2=dict(z_field_lab=dict(post=dose_fit(lp, 'z_field_lab', post), placebo_2019_2022=dose_fit(lp, 'z_field_lab', placebo),
+                                            post_topic_fe=dose_fit(lp, 'z_field_lab', post, fe=('lab', 'topic')) if 'topic' in lp else None,
+                                            post_no_llm_titles=dose_fit(lp, 'z_field_lab', post, drop_llm=True) if 'llm' in lp else None),
                            rel=dict(post=dose_fit(lp, 'rel', post), placebo_2019_2022=dose_fit(lp, 'rel', placebo)),
-                           z_nov_lab=dict(post=dose_fit(lp, 'z_nov_lab', post))),
+                           z_nov_lab=dict(post=dose_fit(lp, 'z_nov_lab', post), placebo_2019_2022=None,
+                                          post_topic_fe=dose_fit(lp, 'z_nov_lab', post, fe=('lab', 'topic')) if 'topic' in lp else None,
+                                          post_no_llm_titles=dose_fit(lp, 'z_nov_lab', post, drop_llm=True) if 'llm' in lp else None)),
                    E3=dict(d_field_zy=cohort_fit(pp, coh, 'd_field_zy'), nov_zy=cohort_fit(pp, coh, 'nov_zy')) if coh is not None else None)
         (OUT / f'fit_{safe(sp)}.json').write_text(json.dumps(res, indent=1))
         b = []
