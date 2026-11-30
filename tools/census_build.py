@@ -68,6 +68,12 @@ PRACTICE_TITLE = re.compile(r'Professor of (?:the )?Practice', re.I)  # teaching
 HOME_PROF_OF = re.compile(r"^(?:[A-Z][\w.'\u201c\u201d\- ]+ )?(?:Assistant |Associate )?Professor of ([^,]+?)(?: and [A-Z](?:(?! and )[^,])* (?:Scholar|Director|Chair)\b.*)?$")  # 'Bessie Darling Massey Professor of Biomedical Engineering' (opt-in: [census].courtesy_title_of)
 HOME_PROF_I = re.compile(HOME_PROF.pattern, re.I)  # 'Associate professor, Department of Philosophy' (lowercase p)
 NOT_HOME_CLAUSE = re.compile(r'courtesy|affiliat|emerit|adjunct|visiting', re.I)
+FELLOW_ROLE = re.compile(r'(?:(?:faculty|research|postdoctoral|senior|visiting)\s+)?fellow(?:ship)?', re.I)
+
+
+def fellowship_home(match):
+    """A fellowship label after a comma supplies no home-unit appointment."""
+    return bool(FELLOW_ROLE.fullmatch(re.split(r'[;,]', match.group(1), maxsplit=1)[0].strip()))
 HOME_HEAD = re.compile(r'^(?:head|chair|director|dean)[^,]*, (.+)$', re.I)
 
 
@@ -81,13 +87,13 @@ def home_professor(title):
     the whole title contained 'courtesy')."""
     if 'emerit' in title.lower():
         return None, None
-    if 'courtesy' not in title.lower() and (m := HOME_PROF.match(title)):
+    if 'courtesy' not in title.lower() and (m := HOME_PROF.match(title)) and not fellowship_home(m):
         return m, m.group(1).strip()
     clauses = [c.strip() for c in re.split(r';\s*(?:and\s+)?', title) if c.strip()]
     for i, c in enumerate(clauses):
         if NOT_HOME_CLAUSE.search(c):
             continue
-        if m := HOME_PROF_I.match(c):
+        if (m := HOME_PROF_I.match(c)) and not fellowship_home(m):
             return m, m.group(1).strip()
         if re.search(r'\bprofessor\b', c, re.I) and not re.search(r'\bprofessor\b[^,]*,', c, re.I):
             for later in clauses[i + 1:]:
