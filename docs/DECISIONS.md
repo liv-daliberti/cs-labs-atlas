@@ -38,6 +38,7 @@ section by the coordinator.
 | 2026-11-01 | Stanford and CMU students get rounds 4 and 5 (recorded exception to the 3-round limit); Princeton is not included; Michigan keeps its limit | `docs/LAB-PAGES.md`; `round_limit_extended_by_owner` in the acceptance files; commit 9ed4030 |
 | 2026-11-01 | Repairs apply to all schools: committee words, reference blocks, co-advised-with names, parenthetical roles, other-institution markers, older-lab undated rule for every plan, administrative staff and affiliates | `tools/labpage_audit.py` (`repair_reason`); commits ee5b9f4, f3a38f9, 468d2a1, 0706082 |
 | 2026-11-01 | After any rule change, 10 students are re-sampled at every accepted school | `docs/LAB-PAGES.md` (acceptance bar 3) |
+| 2026-11-29 | Georgia Tech adopts the CUHK D-0079 tie (a site listed on the PI's own DBLP record or ORCID researcher-urls counts as the official discovery link) as a fallback, used only after official profile links and reviewed pages naming the PI at Georgia Tech | `schools/gatech.toml` `[labpages].official_tie_sources`; `tools/lab_websites.py` |
 
 ## Working practice
 | date | decision | where it lives |

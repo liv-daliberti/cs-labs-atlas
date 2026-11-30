@@ -4,7 +4,9 @@
  "decisions": {
   "verified": "counts as verified",
   "rejected": "the page is something else; the URL is dropped",
-  "unresolved": "cannot be read now; stays hidden (verified false), queued for Wayback"
+  "unresolved": "cannot be read now; stays hidden (verified false), queued for Wayback",
+  "website_found": "a reviewed site: its stored page names the PI and states the Georgia Tech tie (owner ruling 2026-11-11); recorded as the official discovery link (web_search_reviewed)",
+  "absence": "a reviewed absence: a supported absence/access reason code with its reason (lab_websites.ABSENCE_REASONS)"
  },
  "rows": [
   {
@@ -69,13 +71,24 @@
   },
   {
    "person": "Alessandro Orso",
-   "role": "pi",
-   "kind": "pi_home",
    "url": "http://www.cc.gatech.edu/home/orso/",
-   "decision": "verified",
-   "reason": "reviewed: the page title carries the person's surname with a given-name variant (title 'Alex Orso - Home Page')",
-   "reviewed_at": "2026-11-08",
-   "reviewer": "claude-websites-b"
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "3e90cf0f95ce555e43453f06d3dc69f4c4773ed65a441bdab84e86aab8147d68",
+   "name_quote": "Alex Orso - Home Page After 25 great years at Georgia Tech, I moved to UGA to serve as Dean of Engineering.",
+   "tie_quote": "Alex Orso - Home Page After 25 great years at Georgia Tech, I moved to UGA to serve as Dean of Engineering",
+   "reason": "the stored page of http://www.cc.gatech.edu/home/orso/ (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)",
+   "_ok": true,
+   "prior_review": {
+    "decision": "verified",
+    "reason": "reviewed: the page title carries the person's surname with a given-name variant (title 'Alex Orso - Home Page')",
+    "reviewed_at": "2026-11-08",
+    "reviewer": "claude-websites-b",
+    "kind": "pi_home",
+    "role": "pi"
+   }
   },
   {
    "person": "Santosh Pande",
@@ -289,13 +302,24 @@
   },
   {
    "person": "Eric Feron",
-   "role": "pi",
-   "kind": "pi_home",
    "url": "http://www.feron.org/Eric/",
-   "decision": "unresolved",
-   "reason": "lab/home page that does not name the person in its text (title ''); stays hidden",
-   "reviewed_at": "2026-11-08",
-   "reviewer": "claude-websites-b"
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "8ce8e1d620b810d4ff921c2c1b5be4d264510f49253dc7e33741e08c7e332d7b",
+   "name_quote": "Eric Feron · I am a professor in the division of Computer, Electrical and Mathematical Sciences and",
+   "tie_quote": "· I am a part-time lecturer at the Georgia Institute of Technology within the College of Computing · I am a consulting Professor at Ecole Nationale de l'Avi",
+   "reason": "the stored page of http://www.feron.org/Eric/ (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)",
+   "_ok": true,
+   "prior_review": {
+    "decision": "unresolved",
+    "reason": "lab/home page that does not name the person in its text (title ''); stays hidden",
+    "reviewed_at": "2026-11-08",
+    "reviewer": "claude-websites-b",
+    "kind": "pi_home",
+    "role": "pi"
+   }
   },
   {
    "person": "Anirban Mazumdar",
@@ -349,13 +373,20 @@
   },
   {
    "person": "Abeed Sarker",
-   "role": "pi",
-   "kind": "pi_profile",
    "url": "https://abeedsarker.com",
-   "decision": "rejected",
-   "reason": "fetched page is 'Contact Verification Suspension Page', not this person's website",
-   "reviewed_at": "2026-11-08",
-   "reviewer": "claude-websites-b"
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "reason": "His BME profile (Wayback capture of www.bme.gatech.edu/bme/faculty/Abeed-Sarker) links his own site abeedsarker.com; on 2026-11-08 the domain served a hosting \"Contact Verification Suspension Page\", and the current check records robots.txt disallowing our client, so nothing is read from it. The other profile link is the shared PAIR-ME job page.",
+   "prior_review": {
+    "decision": "rejected",
+    "reason": "fetched page is 'Contact Verification Suspension Page', not this person's website",
+    "reviewed_at": "2026-11-08",
+    "reviewer": "claude-websites-b",
+    "kind": "pi_profile",
+    "role": "pi"
+   }
   },
   {
    "person": "Alexander Oettl",
@@ -496,6 +527,278 @@
    "reason": "page not readable now (React App); stays hidden, queued for Wayback",
    "reviewed_at": "2026-11-08",
    "reviewer": "claude-websites-b"
+  },
+  {
+   "person": "Concettina Guerra",
+   "url": "http://www.cc.gatech.edu/~guerra/",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "d37bddb9a440006f8285256b241073c87c3a2da25391b2094aa68f828f1a5f93",
+   "name_quote": "Concettina Guerra College of Computing, Georgia Institute of Technology email: guerra@cc.gatech.edu address: Tech",
+   "tie_quote": "Web Class Concettina Guerra College of Computing, Georgia Institute of Technology email: guerra@cc",
+   "reason": "the stored page of http://www.cc.gatech.edu/~guerra/ (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Blair MacIntyre",
+   "url": "https://blairmacintyre.me/",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "b51162723465f9e0425b83774bf3583561b2985b34b799cfdd932ba927217db6",
+   "name_quote": "Blair MacIntyre's Blog Blog Work Consulting Contact Pubs Teaching Blog Topics Search Professor, Designer, Husband,",
+   "tie_quote": "Previously I was a Professor in the School of Interactive Computing at Georgia Tech, where I worked for 23 years",
+   "reason": "the stored page of https://blairmacintyre.me/ (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Jarek Rossignac",
+   "url": "http://www.gvu.gatech.edu/~jarek/",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "108a6001eba382d0463283cae0ba5ef645568748914616e4e7434bf6e8b8f765",
+   "name_quote": "Jarek Rossignac : homepage at Georgia Tech Professor Jarek Rossignac School of Interactive Computing College of",
+   "tie_quote": "Jarek Rossignac : homepage at Georgia Tech Professor Jarek Rossignac School of Interactive Computing College of Computing , Georgia",
+   "reason": "the stored page of http://www.gvu.gatech.edu/~jarek/ (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Natashia Boland",
+   "url": "https://www.isye.gatech.edu/users/natashia-boland",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "5ed0725b7f2d43203c564299638b6a14687e1ab05113570886898e088eb764a4",
+   "name_quote": "Natashia Boland | ISyE | Georgia Institute of Technology | Atlanta, GA Updates on the campus response to",
+   "tie_quote": "Georgia Institute of Technology",
+   "reason": "the stored page of https://www.isye.gatech.edu/users/natashia-boland (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Prasad Tetali",
+   "url": "http://people.math.gatech.edu/~tetali/",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "b460ab6b5b02ef2fbf0ac32d9872b387cb69d800f420ac294166b95eb161b43c",
+   "name_quote": "Prasad Tetali - Home Page Prasad Tetali Regents' Professor, School of Mathematics and School of Computer Science",
+   "tie_quote": "ge Prasad Tetali Regents' Professor, School of Mathematics and School of Computer Science Georgia Institute of Technology Atlanta, GA 30332-0160 Office: Skiles 132 email : lastname at math daught gatech dot edu",
+   "reason": "the stored page of http://people.math.gatech.edu/~tetali/ (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Ian F Akyildiz",
+   "url": "http://www.ianakyildiz.com",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "58214efe967cf5db42401a3b0daf4af68fcc7adb721e537ed6b3ef56c4abc348",
+   "name_quote": "Ian F. Akyildiz Press \"Enter\" to skip to content Dr. Ian F. Akyildiz Professor, Telecommunications President & CTO",
+   "tie_quote": "t Projects Publications Teaching Media Awards Journals/Books/Patents Talks News BWN Lab @ Georgia Tech Professor in Telecommunications President & CTO Truva Inc",
+   "reason": "the stored page of http://www.ianakyildiz.com (found via orcid_researcher_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Magnus B Egerstedt",
+   "url": "http://users.ece.gatech.edu/~magnus/",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "5967f3003a9d4b0ebea091f5525069bfd39afc4ba84169084f0085fc89c23d4b",
+   "name_quote": "Magnus Egerstedt Magnus Egerstedt <p> <b>Magnus B. Egerstedt</b> was born in Stockholm, Sweden, and is an Assistant",
+   "tie_quote": "and is an Assistant Professor in the School of Electrical and Computer Engineering at the Georgia Institute of Technology",
+   "reason": "the stored page of http://users.ece.gatech.edu/~magnus/ (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Geoffrey Ye Li",
+   "url": "http://users.ece.gatech.edu/~liye/",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "baa6c099f35587e4f8fd368f53b349450b25f9df74af982ace1eab6982e7586a",
+   "name_quote": "Geoffrey Ye Li Prof. Geoffrey Ye Li The School of Electrical and Computer Engineering Georgia Institute of",
+   "tie_quote": "Geoffrey Ye Li The School of Electrical and Computer Engineering Georgia Institute of Technology Atlanta , GA 30332-0250 Phone: (404) 385-2256 Fax: (404) 894-7883 E-Mail: liye@ece",
+   "reason": "the stored page of http://users.ece.gatech.edu/~liye/ (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Raghupathy Sivakumar",
+   "url": "http://users.ece.gatech.edu/~siva/",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "94761d2a090d6d006924e561a0a73cda36568ada5acbe0df806d9482a6ddce02",
+   "name_quote": "Raghupathy (Siva) Sivakumar – ECE Faculty Skip to content Raghupathy (Siva) Sivakumar Raghupathy (Siva) Sivakumar Vice",
+   "tie_quote": "Georgia Institute of Technology, Atlanta, GA 30308 Email: siva@gatech",
+   "reason": "the stored page of http://users.ece.gatech.edu/~siva/ (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Hua Wang",
+   "url": "https://gems.ece.gatech.edu/About.html",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "1d9cb8a99da2cdfd2609e4d3598bccb3c537c6d119655c2f27283eae90b2a0e2",
+   "name_quote": "Hua Wang EDUCATION Ph.D. California Institute of Technology, 2009 M.Sc. California Institute of Technology,",
+   "tie_quote": "About Jump to content , Georgia Institute of Technology , College of Engineering , School of Electrical and Computer Engineering (ECE) , ECE Rese",
+   "reason": "the stored page of https://gems.ece.gatech.edu/About.html (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Sudhakar Yalamanchili",
+   "url": "http://users.ece.gatech.edu/~sudha/",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "c49cb7e883f93b5815c3432fae780d2143b119d5852fbf09ccb6a48fd6e0de97",
+   "name_quote": "Sudhakar Yalamanchili Sudhakar Yalamanchili Regents Professor & Joseph M. Pettit Professor The School of Electrical and",
+   "tie_quote": "Pettit Professor The School of Electrical and Computer Engineering Georgia Institute of Technology Mailing Address : 266 Ferst Drive , KACB 2316 Atlanta , GA 30332-0765 Phone : (404) 894-2",
+   "reason": "the stored page of http://users.ece.gatech.edu/~sudha/ (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Vivek Sarkar",
+   "url": "https://vsarkar.cc.gatech.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "97e95ed95ea6b8a3a288310ad0fe891f0657121dbffe5106aeb315bf1cef0d7a",
+   "name_quote": "Vivek Sarkar Skip to content Vivek Sarkar Vivek Sarkar John P. Imlay, Jr. Dean , College of Computing Professor",
+   "tie_quote": "Dean , College of Computing Professor , School of Computer Science Email: vsarkar@gatech",
+   "reason": "the stored page of https://vsarkar.cc.gatech.edu/ (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Jamie Morgenstern",
+   "url": "https://jamiemorgenstern.com/",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "bcfd10d642fe562ad6ccc6d0751ad4df8bdcd61d93d24cff2be8573f22918229",
+   "name_quote": "Jamie Morgenstern's Homepage Show Menu Home Teaching ￬ Introduction to Machine Learning (Winter 2023) Introduction",
+   "tie_quote": "I was previously an assistant professor in the School of Computer Science at Georgia Tech",
+   "reason": "the stored page of https://jamiemorgenstern.com/ (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Weijun Xie",
+   "url": "https://sites.google.com/site/weijunxieor",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "30bdfb8763607cb5937a3d1be5b98f58942914963792bb79bcf70e17a06ebe63",
+   "name_quote": "Weijun Xie Search this site Embedded Files Skip to main content Skip to navigation Weijun Xie Home",
+   "tie_quote": "Milton Stewart School of Industrial and Systems Engineering, Georgia Tech, A ugust 2022- August 2025 Assistant Professor, Grado Department of Industrial & Systems",
+   "reason": "the stored page of https://sites.google.com/site/weijunxieor (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Alexander Lerch",
+   "url": "https://music.gatech.edu/node/21",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "684e203f732b2a64388d32371909914bf61a6b0bb2489bc9676b379d2ca40ff4",
+   "name_quote": "Alexander Lerch | School of Music Skip to main navigation Skip to main content MENU School of Music College of",
+   "tie_quote": "lerch@gatech",
+   "reason": "the stored page of https://music.gatech.edu/node/21 (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Charles C. Kemp",
+   "url": "http://www.charliekemp.com/",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "f2b5c1e5111c4aab8a5cd542a56540fb07e2279fa5a4cbebb864bd1186061131",
+   "name_quote": "Charles C. Kemp's personal website Skip to content Charlie Kemp Charles C. Kemp's personal website Menu + ×",
+   "tie_quote": "I joined Georgia Tech in 2006, where my research focused on enabling robots to provide intelligent physical ass",
+   "reason": "the stored page of http://www.charliekemp.com/ (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Jason Freeman",
+   "url": "https://distributedmusic.gatech.edu/jason/",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "62b90874028feba7ead592260f6c3cd1e3b8fbfd985cdac93d019dc540978b37",
+   "name_quote": "Jason Freeman Jason Freeman Professor, School of Music , College of Design , Georgia Institute of Technology",
+   "tie_quote": "Jason Freeman Jason Freeman Professor, School of Music , College of Design , Georgia Institute of Technology Site Navigation [Skip] Home Music Contact Home “Composing’s one thing, performing’s anoth",
+   "reason": "the stored page of https://distributedmusic.gatech.edu/jason/ (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Nassim Parvin",
+   "url": "http://nassim.lmc.gatech.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "595d450b807689801b3eb9c3bdf6c30f97290dcbbc44aeb63693613c896ff50d",
+   "name_quote": "Nassim Parvin Skip to content Toggle Navigation BIO Research Teaching Studio Publications About Me Nassim Parvin",
+   "tie_quote": "ssim Parvin Associate Professor, Digital Media Director, Design and Social Justice Studio Georgia Institute of Technology Email: nassim@gatech",
+   "reason": "the stored page of http://nassim.lmc.gatech.edu/ (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "William T. Trotter",
+   "url": "http://www.math.gatech.edu/~trotter/",
+   "decision": "website_found",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "at": "2026-11-29T22:00:00",
+   "sha256": "d8b193624e747509c36a577b8c5eab411ee81f425b86dc38cb09f74bce66ef88",
+   "name_quote": "William T. Trotter - Home Page William T. Trotter, Chair School of Mathematics Georgia Institute of Technology",
+   "tie_quote": "Trotter, Chair School of Mathematics Georgia Institute of Technology Atlanta, Georgia 30332 Contact Information Mailing Address Email: trotter at gatech dot e",
+   "reason": "the stored page of http://www.math.gatech.edu/~trotter/ (found via dblp_person_url) names the PI and states the Georgia Tech tie; GT Stage 3 close 2026-11-29 (official-link step 2, before the DBLP/ORCID fallback)"
+  },
+  {
+   "person": "Yu (Jeffrey) Hu",
+   "url": "https://www.scheller.gatech.edu/directory/faculty/hu/index.html",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "reason": "Only the Scheller College of Business directory profile exists (30 Wayback captures 2016-2019 of directory/faculty/hu); his DBLP record lists no homepage and his ORCID lists no researcher URLs; no lab or personal site found."
+  },
+  {
+   "person": "Babak Mahmoudi",
+   "url": "https://www.bme.gatech.edu/bme/faculty/Babak-Mahmoudi",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "reason": "Only the BME faculty profile (Wayback capture); the one outbound link it gives is the shared PAIR-ME job-posting page (pairme.bme.gatech.edu/post-a-job/, assigned to several PIs, not his site); DBLP lists no homepage; no ORCID."
+  },
+  {
+   "person": "Konstantin Tikhomirov",
+   "url": "https://math.gatech.edu/people/konstantin-tikhomirov",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "reason": "The School of Mathematics profile links people.math.gatech.edu/~ktikhomirov6, which serves the web server's default page (rejected 2026-11-08); no DBLP person, no ORCID; the profile is the only page."
+  },
+  {
+   "person": "Hua Huang",
+   "url": "https://huanghua1994.github.io",
+   "decision": "rejected",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "reason": "Not this PI: the page is the site of Hua Huang, a Georgia Tech CSE PhD (advised by Prof. Edmond Chow); the PI is the CEE Turnipseed Family Chair & Professor. The DBLP pid 70/5618-11 and ORCID 0000-0003-1060-5639 bound to the PI list that student site, so the identity binding itself needs review (Stage 2/5 finding)."
+  },
+  {
+   "person": "Hua Huang",
+   "url": "https://ce.gatech.edu/people?page=1",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reviewer": "claude-seu-stage2-20261128",
+   "reviewed_on": "2026-11-29",
+   "reason": "After rejecting the namesake student site, only the CEE people listing is known for the CEE professor; no lab or personal site found in the recorded checks. Identity binding flagged for review (see the rejected row)."
   }
  ]
 }
