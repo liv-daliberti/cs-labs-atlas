@@ -522,11 +522,16 @@
   },
   {
    "pi": "赵曦滨",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://thss-sec.github.io/posts/intro/ was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
-   "candidate_site_not_accepted": "https://thss-sec.github.io/posts/intro/",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://thss-sec.github.io/posts/intro/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "d0f581a83bbc78247d20743e53c153baaa4f9f60be667adcfc84b0166a6be0db",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://www.thss.tsinghua.edu.cn/faculty/zhaoxibin.htm",
+   "checked_at": "2026-11-08T01:41:56",
    "checks": [
     {
      "source": "school_profile_page",
@@ -534,16 +539,78 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "255a086a37320f1d69417538c2f7e176d8d0a8ade6e69d7636646cb1df04cf36"
+    },
+    {
+     "source": "official_link_chain",
+     "url": "https://thss-sec.github.io/posts/intro/",
+     "on": "https://www.thss.tsinghua.edu.cn/faculty/zhaoxibin.htm",
+     "at": "2026-11-08T01:41:56",
+     "result": "listed",
+     "provenance_chain": [
+      {
+       "source_url": "https://www.thss.tsinghua.edu.cn/faculty/zhaoxibin.htm",
+       "url": "https://thss-sec.github.io/",
+       "href": "https://thss-sec.github.io/",
+       "source_sha256": "255a086a37320f1d69417538c2f7e176d8d0a8ade6e69d7636646cb1df04cf36",
+       "source_fetched_at": "2026-11-10T00:00:00",
+       "kind": "literal_visible_profile_url"
+      },
+      {
+       "source_url": "https://thss-sec.github.io/",
+       "url": "https://thss-sec.github.io/posts/intro/",
+       "href": "/posts/intro/",
+       "source_sha256": "31ba80c079f2fe6b48a4f6eb279c2eb6feb71445d92594fa8c09aeb096167464",
+       "source_fetched_at": "2026-11-08T00:16:40",
+       "kind": "meta_refresh"
+      }
+     ]
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://thss-sec.github.io/posts/intro/",
+     "at": "2026-11-08T01:41:56",
+     "result": "ok",
+     "sha256": "d0f581a83bbc78247d20743e53c153baaa4f9f60be667adcfc84b0166a6be0db"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://thss-sec.github.io/posts/intro/",
+    "sha256": "d0f581a83bbc78247d20743e53c153baaa4f9f60be667adcfc84b0166a6be0db",
+    "quote": "hss.tsinghua.edu.cn/faculty/sunjiaguang.htm 学术带头人 赵曦滨 ，长聘副教授、博士生导师，清华大学信息系统安全教育部重点实验室副主任，清华大学-中央国债登记结算有限责任公司金融信息科技创新联合研究院院长，清华大学-中车四方所智能装备工业物联网联合研究中心副主任。科技部“十二五”863先进制造领域重大项目“核心软件”总体专家组成员，“十四五”国家重点研发计划“社会治理与智慧社会科技支撑”专家。CCF高级会员、IEEE高级会员、中国自动化学会高级会员、中国自动化学会智能制造专业委员会委员、中国城"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "赵曦滨",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://thss-sec.github.io/posts/intro/ was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
+    "candidate_site_not_accepted": "https://thss-sec.github.io/posts/intro/",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.thss.tsinghua.edu.cn/faculty/zhaoxibin.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "255a086a37320f1d69417538c2f7e176d8d0a8ade6e69d7636646cb1df04cf36"
+     }
+    ]
+   }
   },
   {
    "pi": "龙明盛",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://ise.thss.tsinghua.edu.cn/~mlong/ was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
-   "candidate_site_not_accepted": "https://ise.thss.tsinghua.edu.cn/~mlong/",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://ise.thss.tsinghua.edu.cn/~mlong/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "f9c2101868c0c079cca5727761600b8ba10f034219bdae77f7f1ecc3d3abba08",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://www.thss.tsinghua.edu.cn/faculty/longmingsheng.htm",
+   "checked_at": "2026-11-08T01:41:56",
    "checks": [
     {
      "source": "school_profile_page",
@@ -551,16 +618,63 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "8fbc00bbdea053886b564f4db2b9f6d4971f9f244855ff5ebeec631f566bcbbb"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://ise.thss.tsinghua.edu.cn/~mlong/",
+     "on": "https://www.thss.tsinghua.edu.cn/faculty/longmingsheng.htm",
+     "at": "2026-11-10T00:00:00",
+     "result": "listed",
+     "source_sha256": "8fbc00bbdea053886b564f4db2b9f6d4971f9f244855ff5ebeec631f566bcbbb",
+     "quote": "职称： 长聘副教授 邮件： mingsheng@tsinghua.edu.cn 地址： 清华大学东配楼11区413室 研究领域： 机器学习，大数据分析，人工智能大模型 个人主页： http://ise.thss.tsinghua.edu.cn/~mlong 个人简介： 龙明盛，清华大学华为副教授",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://ise.thss.tsinghua.edu.cn/~mlong/",
+     "at": "2026-11-08T01:41:56",
+     "result": "ok",
+     "sha256": "f9c2101868c0c079cca5727761600b8ba10f034219bdae77f7f1ecc3d3abba08"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://ise.thss.tsinghua.edu.cn/~mlong/",
+    "sha256": "f9c2101868c0c079cca5727761600b8ba10f034219bdae77f7f1ecc3d3abba08",
+    "quote": "Mingsheng Long - Tsinghua University Mingsheng Long Associate Professor (with tenure and endowed professorship) Machine Learning Lab School of Software Tsinghua University longmingsheng@gmail.com , mingsheng@tsinghua.edu"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "龙明盛",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://ise.thss.tsinghua.edu.cn/~mlong/ was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
+    "candidate_site_not_accepted": "https://ise.thss.tsinghua.edu.cn/~mlong/",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.thss.tsinghua.edu.cn/faculty/longmingsheng.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "8fbc00bbdea053886b564f4db2b9f6d4971f9f244855ff5ebeec631f566bcbbb"
+     }
+    ]
+   }
   },
   {
    "pi": "刘世霞",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://shixialiu.com/ was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
-   "candidate_site_not_accepted": "https://shixialiu.com/",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://shixialiu.com/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "0b38c226951d7da9a7702f73ba56483d92d324e6a34f6ff1965a254b18db11c4",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://www.thss.tsinghua.edu.cn/faculty/liushixia.htm",
+   "checked_at": "2026-11-08T01:41:56",
    "checks": [
     {
      "source": "school_profile_page",
@@ -568,16 +682,63 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "4949e157b7ff571d4e63777b3c5839940b4a377fd3d718c6c1d4948c39a76b6e"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://shixialiu.com/",
+     "on": "https://www.thss.tsinghua.edu.cn/faculty/liushixia.htm",
+     "at": "2026-11-10T00:00:00",
+     "result": "listed",
+     "source_sha256": "4949e157b7ff571d4e63777b3c5839940b4a377fd3d718c6c1d4948c39a76b6e",
+     "quote": "E Transactions on Big Data 和ACM Transactions on Interactive Intelligent Systems的编委。 个人主页: http://shixialiu.com/ 教育背景 1998.09-2002.0",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://shixialiu.com/",
+     "at": "2026-11-08T01:41:56",
+     "result": "ok",
+     "sha256": "0b38c226951d7da9a7702f73ba56483d92d324e6a34f6ff1965a254b18db11c4"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://shixialiu.com/",
+    "sha256": "0b38c226951d7da9a7702f73ba56483d92d324e6a34f6ff1965a254b18db11c4",
+    "quote": "Liu's Homepage - Tsinghua University Shixia Liu  (刘世霞) I am a professor in the School of Software, Tsinghua University. I received a B.S. and M.S. from Harbin Institute of Technology, a Ph.D. from Tsinghua University. Before I joined Tsinghua, I worked as a lead researc"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "刘世霞",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://shixialiu.com/ was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
+    "candidate_site_not_accepted": "https://shixialiu.com/",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.thss.tsinghua.edu.cn/faculty/liushixia.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "4949e157b7ff571d4e63777b3c5839940b4a377fd3d718c6c1d4948c39a76b6e"
+     }
+    ]
+   }
   },
   {
    "pi": "杨铮",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://tns.thss.tsinghua.edu.cn/~yangzheng/ was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
-   "candidate_site_not_accepted": "https://tns.thss.tsinghua.edu.cn/~yangzheng/",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://tns.thss.tsinghua.edu.cn/~yangzheng/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "fcd87082fcd860f15d9058d7d03d0d3da577f2bbca0ec905dfb0013f94182d23",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://www.thss.tsinghua.edu.cn/faculty/yangzheng.htm",
+   "checked_at": "2026-11-08T01:39:22",
    "checks": [
     {
      "source": "school_profile_page",
@@ -585,16 +746,63 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "5f81daf7d37949a17427a7f076f90659aeb45d0a6301ec98bab08e7f112c0e71"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://tns.thss.tsinghua.edu.cn/~yangzheng/",
+     "on": "https://www.thss.tsinghua.edu.cn/faculty/yangzheng.htm",
+     "at": "2026-11-10T00:00:00",
+     "result": "listed",
+     "source_sha256": "5f81daf7d37949a17427a7f076f90659aeb45d0a6301ec98bab08e7f112c0e71",
+     "quote": "a.edu.cn 研究领域: 物联网、工业互联网、智能计算系统等 教育背景: 2006年在清华大学计算机系获得学士学位，2010年在香港科技大学计算机系获得博士学位。 个人主页: http://tns.thss.tsinghua.edu.cn/~yangzheng/ 友情链接 清华大学 清华新闻 清华大学",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://tns.thss.tsinghua.edu.cn/~yangzheng/",
+     "at": "2026-11-08T01:39:22",
+     "result": "ok",
+     "sha256": "fcd87082fcd860f15d9058d7d03d0d3da577f2bbca0ec905dfb0013f94182d23"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://tns.thss.tsinghua.edu.cn/~yangzheng/",
+    "sha256": "fcd87082fcd860f15d9058d7d03d0d3da577f2bbca0ec905dfb0013f94182d23",
+    "quote": "Tsinghua University Beijing, China Zheng Yang  |  杨铮 Associate Professor IEEE Fellow Institute of Trustworthy Network and System , School of Software, Tsinghua University Email: hmilyyz [at] gmail [dot] com [ Google Scholar ]   [ DBLP ] News Hands-on Wireless Sensing wi"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "杨铮",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://tns.thss.tsinghua.edu.cn/~yangzheng/ was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
+    "candidate_site_not_accepted": "https://tns.thss.tsinghua.edu.cn/~yangzheng/",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.thss.tsinghua.edu.cn/faculty/yangzheng.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "5f81daf7d37949a17427a7f076f90659aeb45d0a6301ec98bab08e7f112c0e71"
+     }
+    ]
+   }
   },
   {
    "pi": "王继良",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://tns.thss.tsinghua.edu.cn/~jiliang/ was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
-   "candidate_site_not_accepted": "https://tns.thss.tsinghua.edu.cn/~jiliang/",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://tns.thss.tsinghua.edu.cn/~jiliang/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "1d9179d7bb5be0f0d9319e3f3633143c0bd580dad641891f221323fe38fc4ffa",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://www.thss.tsinghua.edu.cn/faculty/wangjiliang.htm",
+   "checked_at": "2026-11-08T01:39:25",
    "checks": [
     {
      "source": "school_profile_page",
@@ -602,16 +810,63 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "44796737d5299296b24af395b78b6ae7e2687447eebc1e69e52a21c689ba137c"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://tns.thss.tsinghua.edu.cn/~jiliang/",
+     "on": "https://www.thss.tsinghua.edu.cn/faculty/wangjiliang.htm",
+     "at": "2026-11-10T00:00:00",
+     "result": "listed",
+     "source_sha256": "44796737d5299296b24af395b78b6ae7e2687447eebc1e69e52a21c689ba137c",
+     "quote": "社团 奖助学金 分享到 师资队伍 姓名: 王继良 职称: 副教授 电子邮件: jiliangwang@tsinghua.edu.cn 研究领域: 物联网、无源感知网络 个人主页: http://tns.thss.tsinghua.edu.cn/~jiliang/ 教育背景 2007年于中国科学技术大学",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://tns.thss.tsinghua.edu.cn/~jiliang/",
+     "at": "2026-11-08T01:39:25",
+     "result": "ok",
+     "sha256": "1d9179d7bb5be0f0d9319e3f3633143c0bd580dad641891f221323fe38fc4ffa"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://tns.thss.tsinghua.edu.cn/~jiliang/",
+    "sha256": "1d9179d7bb5be0f0d9319e3f3633143c0bd580dad641891f221323fe38fc4ffa",
+    "quote": "Jiliang Wang (王继良) - Tsinghua University Research Publications Professional Activities Jiliang Wang (王继良) Professor School of Software, Tsinghua University jiliangwang@tsinghua.edu.cn PhD, CSE, Hong Kong University of Science and Tech"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "王继良",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://tns.thss.tsinghua.edu.cn/~jiliang/ was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
+    "candidate_site_not_accepted": "https://tns.thss.tsinghua.edu.cn/~jiliang/",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.thss.tsinghua.edu.cn/faculty/wangjiliang.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "44796737d5299296b24af395b78b6ae7e2687447eebc1e69e52a21c689ba137c"
+     }
+    ]
+   }
   },
   {
    "pi": "何秀强",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://xiuq-he.github.io/ was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
-   "candidate_site_not_accepted": "https://xiuq-he.github.io/",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://xiuq-he.github.io/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "529ffc8c075c145309305e92abaa6fa9135c83b0b389e50ae16fce8768e293b8",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://www.au.tsinghua.edu.cn/info/1079/4192.htm",
+   "checked_at": "2026-11-08T01:40:59",
    "checks": [
     {
      "source": "school_profile_page",
@@ -619,16 +874,62 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "58dba4703d48461c6639bd35a213fce4804752562187f1f6bb45e70572235712"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://xiuq-he.github.io/",
+     "on": "https://www.au.tsinghua.edu.cn/info/1079/4192.htm",
+     "at": "2026-11-30",
+     "result": "listed",
+     "source_sha256": "58dba4703d48461c6639bd35a213fce4804752562187f1f6bb45e70572235712",
+     "quote": "EEE PEAC 优秀会议论文 2017 年中国电源学会学术年会优秀论文 学术成果 详见 https://xiuq-he.github.io/ 代表性论文： X. He, M. A. Desai, L."
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://xiuq-he.github.io/",
+     "at": "2026-11-08T01:40:59",
+     "result": "ok",
+     "sha256": "529ffc8c075c145309305e92abaa6fa9135c83b0b389e50ae16fce8768e293b8"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://xiuq-he.github.io/",
+    "sha256": "529ffc8c075c145309305e92abaa6fa9135c83b0b389e50ae16fce8768e293b8",
+    "quote": " accessible online. © 2026 Xiuqiang He (何秀强).\n  Published with GitHub Pages ,\n  powered by Jekyll ,\n  based on the Minimal Mistakes theme.\n  Source code for this website can be found here ."
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "何秀强",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://xiuq-he.github.io/ was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
+    "candidate_site_not_accepted": "https://xiuq-he.github.io/",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.au.tsinghua.edu.cn/info/1079/4192.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "58dba4703d48461c6639bd35a213fce4804752562187f1f6bb45e70572235712"
+     }
+    ]
+   }
   },
   {
    "pi": "张长水",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://bigeye.au.tsinghua.edu.cn/paperlist.html was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
-   "candidate_site_not_accepted": "https://bigeye.au.tsinghua.edu.cn/paperlist.html",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://bigeye.au.tsinghua.edu.cn/index.html",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Official faculty profile supplies this lab publication-list URL; following captured Return/Home navigation establishes the lab homepage. Its captured People page names this PI at Tsinghua. Research-output pages themselves are not selected.",
+   "sha256": "632912bf0085153e969ba65a318ad1399c2290c61335c95028d1bcda181d9d71",
+   "found_via": "official_profile_publication_link_to_lab_home",
+   "listed_on": "https://www.au.tsinghua.edu.cn/info/1078/3257.htm",
+   "checked_at": "2026-11-30T14:00:23",
    "checks": [
     {
      "source": "school_profile_page",
@@ -636,16 +937,89 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "d55cc7174597074e0cd10e2a1885635bfa2139d5aa01742545c3519d467397b5"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://bigeye.au.tsinghua.edu.cn/index.html",
+     "at": "2026-11-30T14:00:23",
+     "sha256": "632912bf0085153e969ba65a318ad1399c2290c61335c95028d1bcda181d9d71",
+     "name_quote": "负责人： 张长水教授",
+     "tie_quote": "本实验室隶属于 清华大学自动化系信息研究所",
+     "reviewer": "codex-tsinghua35-wrap-1130",
+     "discovery_method": "Exact official-profile literal publication URL followed through retained Return/Home navigation and named People page; no search-engine query claimed.",
+     "proof_page": "https://bigeye.au.tsinghua.edu.cn/index.html",
+     "proof_sha256": "632912bf0085153e969ba65a318ad1399c2290c61335c95028d1bcda181d9d71"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://bigeye.au.tsinghua.edu.cn/index.html",
+     "at": "2026-11-30T14:00:23",
+     "result": "ok",
+     "sha256": "632912bf0085153e969ba65a318ad1399c2290c61335c95028d1bcda181d9d71"
+    }
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://bigeye.au.tsinghua.edu.cn/members.html",
+    "sha256": "3bec3910b3862a01de7952963aa14f92edc7a6c2b877447763f3cf46632f027d",
+    "quote": "页 关注我们 English 首页 人员 项目 论著 新闻 访问 相册 负责人 张长水 博士生 姓名 研究方向 宋阳秋 研究方向 蔡聚棠 研究方向 王征 研究方向 陈守纯 研究方向 聂飞平 研究方向 张见闻 研究方向 盖坤 研究方向 陈钢 研究方向 刘斌 研究方向 龚平华 研究方向 王志岗 研究方向 硕士生 姓名 研究方向 赵斌 研究方向 贾扬清 研究方向 陈硕 研究方向 钱明杰 研究方向 雷绍泽 研究方向 陈光昀 研究方向 |- 怀念老友 -| Copyright © 2008. All Rights Reserved 电子信箱： zcs@mail.tsinghua.edu.cn 电话：86-010-62796872 地址：清华大"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "张长水",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://bigeye.au.tsinghua.edu.cn/paperlist.html was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
+    "candidate_site_not_accepted": "https://bigeye.au.tsinghua.edu.cn/paperlist.html",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.au.tsinghua.edu.cn/info/1078/3257.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "d55cc7174597074e0cd10e2a1885635bfa2139d5aa01742545c3519d467397b5"
+     }
+    ]
+   },
+   "owned_child_source": {
+    "url": "https://bigeye.au.tsinghua.edu.cn/members.html",
+    "sha256": "3bec3910b3862a01de7952963aa14f92edc7a6c2b877447763f3cf46632f027d",
+    "at": "2026-11-30T14:00:28",
+    "quote": "页 关注我们 English 首页 人员 项目 论著 新闻 访问 相册 负责人 张长水 博士生 姓名 研究方向 宋阳秋 研究方向 蔡聚棠 研究方向 王征 研究方向 陈守纯 研究方向 聂飞平 研究方向 张见闻 研究方向 盖坤 研究方向 陈钢 研究方向 刘斌 研究方向 龚平华 研究方向 王志岗 研究方向 硕士生 姓名 研究方向 赵斌 研究方向 贾扬清 研究方向 陈硕 研究方向 钱明杰 研究方向 雷绍泽 研究方向 陈光昀 研究方向 |- 怀念老友 -| Copyright © 2008. All Rights Reserved 电子信箱： zcs@mail.tsinghua.edu.cn 电话：86-010-62796872 地址：清华大"
+   },
+   "ordinary_navigation_sources": [
+    {
+     "url": "https://bigeye.au.tsinghua.edu.cn/paperlist.html",
+     "sha256": "709718604727a6084e3a894475d86e87897799925769a1ae631087c330c48c12",
+     "at": "2026-11-08T01:41:01"
+    },
+    {
+     "url": "https://bigeye.au.tsinghua.edu.cn/members.html",
+     "sha256": "3bec3910b3862a01de7952963aa14f92edc7a6c2b877447763f3cf46632f027d",
+     "at": "2026-11-30T14:00:28"
+    },
+    {
+     "url": "https://bigeye.au.tsinghua.edu.cn/2002.html",
+     "sha256": "5365633e0fca9d471fccf7d171c4344e3799c08cb81e299ecbda8e93acd2bafd",
+     "at": "2026-11-08T02:37:15",
+     "role": "Publication list Return link; this page explicitly links首页 to selected index.html"
     }
    ]
   },
   {
    "pi": "朱松纯",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://zhusongchun.net/ was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
-   "candidate_site_not_accepted": "https://zhusongchun.net/",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://zhusongchun.net/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "fd6979b82964c43b23aa99f7d09477cf601398a979ed311afbb6832d06034499",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://www.au.tsinghua.edu.cn/info/1078/3256.htm",
+   "checked_at": "2026-11-08T01:39:21",
    "checks": [
     {
      "source": "school_profile_page",
@@ -653,16 +1027,62 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "bdfdb11304563fa3de31a243afd0d0005767aa560e07ab0226c110e3f8a26801"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://zhusongchun.net/",
+     "on": "https://www.au.tsinghua.edu.cn/info/1078/3256.htm",
+     "at": "2026-11-30",
+     "result": "listed",
+     "source_sha256": "bdfdb11304563fa3de31a243afd0d0005767aa560e07ab0226c110e3f8a26801",
+     "quote": "箱： sczhu@tsinghua.edu.cn 电话： 地点：清华大学自动化系 网页： https://zhusongchun.net/ 教育背景 1986-1991年，中国科学技术大学，计算机专"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://zhusongchun.net/",
+     "at": "2026-11-08T01:39:21",
+     "result": "ok",
+     "sha256": "fd6979b82964c43b23aa99f7d09477cf601398a979ed311afbb6832d06034499"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://zhusongchun.net/",
+    "sha256": "fd6979b82964c43b23aa99f7d09477cf601398a979ed311afbb6832d06034499",
+    "quote": "Song-Chun Zhu - Homepage Song-Chun Zhu Home Biography Publications Invited Talks Collaborators Blogs Song-Chun Zhu Founding Director, Beijing Institute for General Artificial Intelligence (BIGAI) Dean, School of Intelligence Science and Technology, Peking University Chair Profess"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "朱松纯",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://zhusongchun.net/ was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
+    "candidate_site_not_accepted": "https://zhusongchun.net/",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.au.tsinghua.edu.cn/info/1078/3256.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "bdfdb11304563fa3de31a243afd0d0005767aa560e07ab0226c110e3f8a26801"
+     }
+    ]
+   }
   },
   {
    "pi": "鲁继文",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://ivg.au.tsinghua.edu.cn/Jiwen_Lu/ was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
-   "candidate_site_not_accepted": "https://ivg.au.tsinghua.edu.cn/Jiwen_Lu/",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://ivg.au.tsinghua.edu.cn/Jiwen_Lu/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "7e2cae5b7781d8d0040be5be77bd411f0389abdc996b10fb8bf0b7b05869c90a",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://www.au.tsinghua.edu.cn/info/1078/3156.htm",
+   "checked_at": "2026-11-08T01:41:56",
    "checks": [
     {
      "source": "school_profile_page",
@@ -670,8 +1090,49 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "876055c5f1883cc20d45858d524c2e19fbf28cd369ad91e9a7ca528fe841570c"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://ivg.au.tsinghua.edu.cn/Jiwen_Lu/",
+     "on": "https://www.au.tsinghua.edu.cn/info/1078/3156.htm",
+     "at": "2026-11-30",
+     "result": "listed",
+     "source_sha256": "876055c5f1883cc20d45858d524c2e19fbf28cd369ad91e9a7ca528fe841570c",
+     "quote": "，2023，排名第8 8.中国电子学会自然科学奖一等奖，2020，排名第1 学术成果 见 http://ivg.au.tsinghua.edu.cn/Jiwen_Lu/ 地址：北京市海淀区清华园1号 100084     电话："
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://ivg.au.tsinghua.edu.cn/Jiwen_Lu/",
+     "at": "2026-11-08T01:41:56",
+     "result": "ok",
+     "sha256": "7e2cae5b7781d8d0040be5be77bd411f0389abdc996b10fb8bf0b7b05869c90a"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://ivg.au.tsinghua.edu.cn/Jiwen_Lu/",
+    "sha256": "7e2cae5b7781d8d0040be5be77bd411f0389abdc996b10fb8bf0b7b05869c90a",
+    "quote": "Jiwen Lu Contact Biography Experiences Research Publications Students Jiwen Lu Tsinghua University, China Contact Info Dr. Jiwen Lu Room 626D, Central Main Building Department of Automation Tsinghua University, Beijing, China Phone: +86 (10) 62795528 E-mail: lujiwen@tsinghua.edu."
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "鲁继文",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://ivg.au.tsinghua.edu.cn/Jiwen_Lu/ was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
+    "candidate_site_not_accepted": "https://ivg.au.tsinghua.edu.cn/Jiwen_Lu/",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.au.tsinghua.edu.cn/info/1078/3156.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "876055c5f1883cc20d45858d524c2e19fbf28cd369ad91e9a7ca528fe841570c"
+     }
+    ]
+   }
   },
   {
    "pi": "冯建华",
@@ -761,10 +1222,16 @@
   },
   {
    "pi": "李涓子",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "Every candidate site refuses our agent (robots.txt or HTTP refusal); not fetched.",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://keg.cs.tsinghua.edu.cn/persons/ljz/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "4a5e02bde236191acec4f47aefc3e0259fafd04c8ca47fb77634e1c04ecbec0e",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://www.cs.tsinghua.edu.cn/info/1111/3487.htm",
+   "checked_at": "2026-11-30T13:59:55",
    "checks": [
     {
      "source": "school_profile_page",
@@ -772,28 +1239,61 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "2d5efa7c2275a95c4bbb4ec7f94faf9ca7c89902a87687fef7944aed42fae51f"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://keg.cs.tsinghua.edu.cn/persons/ljz/",
+     "on": "https://www.cs.tsinghua.edu.cn/info/1111/3487.htm",
+     "at": "2026-11-30",
+     "result": "listed",
+     "source_sha256": "2d5efa7c2275a95c4bbb4ec7f94faf9ca7c89902a87687fef7944aed42fae51f",
+     "quote": "：李涓子 职称：教授 邮箱：lijuanzi@tsinghua.edu.cn 个人主页： http://keg.cs.tsinghua.edu.cn/persons/ljz AMiner： https://www.aminer.cn"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://keg.cs.tsinghua.edu.cn/persons/ljz/",
+     "at": "2026-11-30T13:59:55",
+     "result": "ok",
+     "sha256": "4a5e02bde236191acec4f47aefc3e0259fafd04c8ca47fb77634e1c04ecbec0e"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://keg.cs.tsinghua.edu.cn/persons/ljz/",
+    "sha256": "4a5e02bde236191acec4f47aefc3e0259fafd04c8ca47fb77634e1c04ecbec0e",
+    "quote": ", Taylor & Francis Group, 2014 3. 张磊 江勇 李涓子: 万维网科学的研究框架 清华大学出版社 2009年 译自 Tim Berners-Lee ， Wendy Hall ， James A. Hendler : A Framework for Web Science 4. 黄昌宁 李涓子： 语料库语言学 商务印书馆 2002年 PUBLICATIONS 2024 Jifan Yu, Xiaozhi Wang, Shangqing Tu, Shulin Cao, Daniel Zhang-Li, Xin Lv, Hao Peng, Zijun Yao, Xiaohan Zhang, Hanming L"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "李涓子",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "host_blocked_by_robots",
+    "reason": "Every candidate site refuses our agent (robots.txt or HTTP refusal); not fetched.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.cs.tsinghua.edu.cn/info/1111/3487.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "2d5efa7c2275a95c4bbb4ec7f94faf9ca7c89902a87687fef7944aed42fae51f"
+     }
+    ]
+   }
   },
   {
    "pi": "唐杰",
-   "status": "reviewed_live_website",
+   "status": "found",
    "coverage": "website",
-   "url": "https://www.cs.tsinghua.edu.cn/__local/F/E8/85/823F74585A4C6E98E291B37B455_45C91C38_2ACB10.pptx?e=.pptx",
-   "kind": "lab_or_homepage",
+   "url": "https://keg.cs.tsinghua.edu.cn/jietang/",
+   "kind": "pi_homepage",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
-   "sha256": "c6c727d9e795e11f5a1ba717808b9a7cb9fba83e25e283709336385fa42ba6f6",
-   "checked_at": "2026-11-10T00:54:05",
-   "official_link_status": "recorded",
-   "found_via": "school_profile_link",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "aa341e858e173a421a73e276b1891091ba739c834cee7072fab064e030c2e1d1",
+   "found_via": "official_profile_visible_url",
    "listed_on": "https://www.cs.tsinghua.edu.cn/info/1111/3486.htm",
-   "evidence": {
-    "url": "https://www.cs.tsinghua.edu.cn/__local/F/E8/85/823F74585A4C6E98E291B37B455_45C91C38_2ACB10.pptx?e=.pptx",
-    "sha256": "c6c727d9e795e11f5a1ba717808b9a7cb9fba83e25e283709336385fa42ba6f6",
-    "quote": "https://www.cs.tsinghua.edu.cn/__local/F/E8/85/823F74585A4C6E98E291B37B455_45C91C38_2ACB10.pptx?e=.pptx",
-    "observed": "2026-11-10T00:54:05"
-   },
+   "checked_at": "2026-11-30T13:52:52",
    "checks": [
     {
      "source": "school_profile_link",
@@ -803,8 +1303,63 @@
      "result": "robots_or_blocked",
      "source_sha256": "18e73b53486cc86e12a70293a2d61829802b8afe18ab55f9b92569d69c0272be",
      "sha256": "c6c727d9e795e11f5a1ba717808b9a7cb9fba83e25e283709336385fa42ba6f6"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://keg.cs.tsinghua.edu.cn/jietang/",
+     "on": "https://www.cs.tsinghua.edu.cn/info/1111/3486.htm",
+     "at": "2026-11-10T00:53:56",
+     "result": "listed",
+     "source_sha256": "18e73b53486cc86e12a70293a2d61829802b8afe18ab55f9b92569d69c0272be",
+     "quote": "n 姓名：唐杰 职称：教授 邮箱：jietang@tsinghua.edu.cn 主页： https://keg.cs.tsinghua.edu.cn/jietang/ 教育背景 工学博士 (计算机科学与技术), 清华大学, 中"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://keg.cs.tsinghua.edu.cn/jietang/",
+     "at": "2026-11-30T13:52:52",
+     "result": "ok",
+     "sha256": "aa341e858e173a421a73e276b1891091ba739c834cee7072fab064e030c2e1d1"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://keg.cs.tsinghua.edu.cn/jietang/",
+    "sha256": "aa341e858e173a421a73e276b1891091ba739c834cee7072fab064e030c2e1d1",
+    "quote": "Jie Tang (Tang, Jie) 's Homepage Jie Tang (Tang, Jie) 唐 杰 Homepage Research Publications Services Awards Students Jie Tang (Tang, Jie) 唐 杰 Professor ACM/AAAI/IEEE Fellow NSFC Distinguished Young Scholar Knowledge Engineering Group (KEG) , Department of Computer Science, Tsinghua University E-Mail: j"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "唐杰",
+    "status": "reviewed_live_website",
+    "coverage": "website",
+    "url": "https://www.cs.tsinghua.edu.cn/__local/F/E8/85/823F74585A4C6E98E291B37B455_45C91C38_2ACB10.pptx?e=.pptx",
+    "kind": "lab_or_homepage",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
+    "sha256": "c6c727d9e795e11f5a1ba717808b9a7cb9fba83e25e283709336385fa42ba6f6",
+    "checked_at": "2026-11-10T00:54:05",
+    "official_link_status": "recorded",
+    "found_via": "school_profile_link",
+    "listed_on": "https://www.cs.tsinghua.edu.cn/info/1111/3486.htm",
+    "evidence": {
+     "url": "https://www.cs.tsinghua.edu.cn/__local/F/E8/85/823F74585A4C6E98E291B37B455_45C91C38_2ACB10.pptx?e=.pptx",
+     "sha256": "c6c727d9e795e11f5a1ba717808b9a7cb9fba83e25e283709336385fa42ba6f6",
+     "quote": "https://www.cs.tsinghua.edu.cn/__local/F/E8/85/823F74585A4C6E98E291B37B455_45C91C38_2ACB10.pptx?e=.pptx",
+     "observed": "2026-11-10T00:54:05"
+    },
+    "checks": [
+     {
+      "source": "school_profile_link",
+      "url": "https://www.cs.tsinghua.edu.cn/__local/F/E8/85/823F74585A4C6E98E291B37B455_45C91C38_2ACB10.pptx?e=.pptx",
+      "on": "https://www.cs.tsinghua.edu.cn/info/1111/3486.htm",
+      "at": "2026-11-10T00:53:56",
+      "result": "robots_or_blocked",
+      "source_sha256": "18e73b53486cc86e12a70293a2d61829802b8afe18ab55f9b92569d69c0272be",
+      "sha256": "c6c727d9e795e11f5a1ba717808b9a7cb9fba83e25e283709336385fa42ba6f6"
+     }
+    ]
+   }
   },
   {
    "pi": "王建勇",
@@ -839,23 +1394,16 @@
   },
   {
    "pi": "许斌",
-   "status": "reviewed_live_website",
+   "status": "found",
    "coverage": "website",
-   "url": "https://edukg.cn/",
-   "kind": "lab_or_homepage",
+   "url": "https://keg.cs.tsinghua.edu.cn/persons/xubin/",
+   "kind": "pi_homepage",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
-   "sha256": "a2b7e6c79cb9c0d3d9503ca715eec2d09ebac4431edcdfe2109d76d69061141c",
-   "checked_at": "2026-11-10T00:54:51",
-   "official_link_status": "recorded",
-   "found_via": "school_profile_link",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "37c406c23c71f08a5addd7be72fdc363ebf59b5b4801031a3b60196343061e7e",
+   "found_via": "official_profile_visible_url",
    "listed_on": "https://www.cs.tsinghua.edu.cn/info/1111/5271.htm",
-   "evidence": {
-    "url": "https://edukg.cn/",
-    "sha256": "a2b7e6c79cb9c0d3d9503ca715eec2d09ebac4431edcdfe2109d76d69061141c",
-    "quote": "http://edukg.cn/",
-    "observed": "2026-11-10T00:54:51"
-   },
+   "checked_at": "2026-11-30T13:52:04",
    "checks": [
     {
      "source": "school_profile_link",
@@ -865,8 +1413,63 @@
      "result": "robots_or_blocked",
      "source_sha256": "b8c5b45907a4cf6313101dc76c0aabcdf9174b8bc5d1ae81790d3e4f737944b6",
      "sha256": "a2b7e6c79cb9c0d3d9503ca715eec2d09ebac4431edcdfe2109d76d69061141c"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://keg.cs.tsinghua.edu.cn/persons/xubin/",
+     "on": "https://www.cs.tsinghua.edu.cn/info/1111/5271.htm",
+     "at": "2026-11-10T00:54:42",
+     "result": "listed",
+     "source_sha256": "b8c5b45907a4cf6313101dc76c0aabcdf9174b8bc5d1ae81790d3e4f737944b6",
+     "quote": "员 电话：62771736 邮箱：xubin@tsinghua.edu.cn 个人主页： http://keg.cs.tsinghua.edu.cn/persons/xubin/ 教育背景 工学学士 (计算机科学与技术), 清华大学, 中"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://keg.cs.tsinghua.edu.cn/persons/xubin/",
+     "at": "2026-11-30T13:52:04",
+     "result": "ok",
+     "sha256": "37c406c23c71f08a5addd7be72fdc363ebf59b5b4801031a3b60196343061e7e"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://keg.cs.tsinghua.edu.cn/persons/xubin/",
+    "sha256": "37c406c23c71f08a5addd7be72fdc363ebf59b5b4801031a3b60196343061e7e",
+    "quote": "About me - Bin Xu 许斌 Bin Xu 许斌 Publications Professional Services Awards Bin Xu Professor at Tsinghua University Follow Beijing, China Email (010)62771736 Google Scholar Research Platforms Educational Knowledge Graph International Educational Knowledge Graph Standard About me I am a professor in D"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "许斌",
+    "status": "reviewed_live_website",
+    "coverage": "website",
+    "url": "https://edukg.cn/",
+    "kind": "lab_or_homepage",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
+    "sha256": "a2b7e6c79cb9c0d3d9503ca715eec2d09ebac4431edcdfe2109d76d69061141c",
+    "checked_at": "2026-11-10T00:54:51",
+    "official_link_status": "recorded",
+    "found_via": "school_profile_link",
+    "listed_on": "https://www.cs.tsinghua.edu.cn/info/1111/5271.htm",
+    "evidence": {
+     "url": "https://edukg.cn/",
+     "sha256": "a2b7e6c79cb9c0d3d9503ca715eec2d09ebac4431edcdfe2109d76d69061141c",
+     "quote": "http://edukg.cn/",
+     "observed": "2026-11-10T00:54:51"
+    },
+    "checks": [
+     {
+      "source": "school_profile_link",
+      "url": "https://edukg.cn/",
+      "on": "https://www.cs.tsinghua.edu.cn/info/1111/5271.htm",
+      "at": "2026-11-10T00:54:42",
+      "result": "robots_or_blocked",
+      "source_sha256": "b8c5b45907a4cf6313101dc76c0aabcdf9174b8bc5d1ae81790d3e4f737944b6",
+      "sha256": "a2b7e6c79cb9c0d3d9503ca715eec2d09ebac4431edcdfe2109d76d69061141c"
+     }
+    ]
+   }
   },
   {
    "pi": "喻文健",
@@ -901,23 +1504,16 @@
   },
   {
    "pi": "陈渝",
-   "status": "reviewed_live_website",
+   "status": "found",
    "coverage": "website",
-   "url": "https://soft.cs.tsinghua.edu.cn/~chen/",
-   "kind": "lab_or_homepage",
+   "url": "https://chyyuu.github.io/zh/",
+   "kind": "pi_homepage",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
-   "sha256": "13f217d7cb5515dc170b8e6050c4ffcce234f36296f55b14e6ff70cbeac97568",
-   "checked_at": "2026-11-10T00:55:01",
-   "official_link_status": "recorded",
-   "found_via": "school_profile_link",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "a9f15f9ab88efdd5241d0efffb038b2d174e91b1dfd86d5f342a88612c849118",
+   "found_via": "official_source_chain",
    "listed_on": "https://www.cs.tsinghua.edu.cn/info/1112/3500.htm",
-   "evidence": {
-    "url": "https://soft.cs.tsinghua.edu.cn/~chen/",
-    "sha256": "13f217d7cb5515dc170b8e6050c4ffcce234f36296f55b14e6ff70cbeac97568",
-    "quote": "http://soft.cs.tsinghua.edu.cn/~chen/",
-    "observed": "2026-11-10T00:55:01"
-   },
+   "checked_at": "2026-11-07T20:32:06",
    "checks": [
     {
      "source": "school_profile_link",
@@ -927,15 +1523,93 @@
      "result": "ok",
      "source_sha256": "63740197490406fcea420ed9fbb4ab56ad64af89bd32838d1f1e762eaffa83ab",
      "sha256": "13f217d7cb5515dc170b8e6050c4ffcce234f36296f55b14e6ff70cbeac97568"
+    },
+    {
+     "source": "official_link_chain",
+     "url": "https://chyyuu.github.io/zh/",
+     "on": "https://www.cs.tsinghua.edu.cn/info/1112/3500.htm",
+     "at": "2026-11-07T20:32:06",
+     "result": "listed",
+     "provenance_chain": [
+      {
+       "source_url": "https://www.cs.tsinghua.edu.cn/info/1112/3500.htm",
+       "url": "https://soft.cs.tsinghua.edu.cn/~chen/",
+       "href": "https://soft.cs.tsinghua.edu.cn/~chen/",
+       "source_sha256": "63740197490406fcea420ed9fbb4ab56ad64af89bd32838d1f1e762eaffa83ab",
+       "source_fetched_at": "2026-11-10T00:55:01",
+       "kind": "literal_official_profile_link"
+      },
+      {
+       "source_url": "https://soft.cs.tsinghua.edu.cn/~chen/",
+       "url": "https://chyyuu.github.io/zh/",
+       "href": "https://chyyuu.github.io/zh/",
+       "source_sha256": "13f217d7cb5515dc170b8e6050c4ffcce234f36296f55b14e6ff70cbeac97568",
+       "source_fetched_at": "2026-11-07T18:24:40",
+       "kind": "retained_source_redirect"
+      }
+     ]
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://chyyuu.github.io/zh/",
+     "at": "2026-11-07T20:32:06",
+     "result": "ok",
+     "sha256": "a9f15f9ab88efdd5241d0efffb038b2d174e91b1dfd86d5f342a88612c849118"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://chyyuu.github.io/zh/",
+    "sha256": "a9f15f9ab88efdd5241d0efffb038b2d174e91b1dfd86d5f342a88612c849118",
+    "quote": "首页 | 计算机科学与技术系，清华大学 陈渝 Yu Chen 长聘副教授 清华大学 计算机科学与技术系 首页 论文 教学 招生 English | 中文 yuchen@tsinghua.edu.cn github.com/chyyuu (+86) 13911178569 北京市清华大学自强科技楼 1 号楼 915 室，100084 研究兴趣 操作系统 ：研究面向新型存储、网络和计算体系结构的高性能、高可用、低开销操作系统原理、设计与实现。 面向多核体系结构的操作系统性能优化。 跨硬件特权接口的灵活操作系统内核组件。 面向 Rust、RISC-V 等定制硬件和语言生态的操作系统。 操作系统漏洞分"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "陈渝",
+    "status": "reviewed_live_website",
+    "coverage": "website",
+    "url": "https://soft.cs.tsinghua.edu.cn/~chen/",
+    "kind": "lab_or_homepage",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
+    "sha256": "13f217d7cb5515dc170b8e6050c4ffcce234f36296f55b14e6ff70cbeac97568",
+    "checked_at": "2026-11-10T00:55:01",
+    "official_link_status": "recorded",
+    "found_via": "school_profile_link",
+    "listed_on": "https://www.cs.tsinghua.edu.cn/info/1112/3500.htm",
+    "evidence": {
+     "url": "https://soft.cs.tsinghua.edu.cn/~chen/",
+     "sha256": "13f217d7cb5515dc170b8e6050c4ffcce234f36296f55b14e6ff70cbeac97568",
+     "quote": "http://soft.cs.tsinghua.edu.cn/~chen/",
+     "observed": "2026-11-10T00:55:01"
+    },
+    "checks": [
+     {
+      "source": "school_profile_link",
+      "url": "https://soft.cs.tsinghua.edu.cn/~chen/",
+      "on": "https://www.cs.tsinghua.edu.cn/info/1112/3500.htm",
+      "at": "2026-11-10T00:55:01",
+      "result": "ok",
+      "source_sha256": "63740197490406fcea420ed9fbb4ab56ad64af89bd32838d1f1e762eaffa83ab",
+      "sha256": "13f217d7cb5515dc170b8e6050c4ffcce234f36296f55b14e6ff70cbeac97568"
+     }
+    ]
+   },
+   "redirect_scope": "Captured root directs to this target; intermediate protocol/slash normalization responses retained in private school-captures and source-import selection."
   },
   {
    "pi": "东昱晓",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "Every candidate site refuses our agent (robots.txt or HTTP refusal); not fetched.",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://keg.cs.tsinghua.edu.cn/yuxiao/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "2a6ecc24e1655602d42f8f1347c48da37903ddb2a2283670654f6ace2ea24eb0",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://www.cs.tsinghua.edu.cn/info/1112/5837.htm",
+   "checked_at": "2026-11-30T13:58:31",
    "checks": [
     {
      "source": "school_profile_page",
@@ -943,8 +1617,48 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "362e3676260fc07f6468e87a56295b31c3d214b1b45742faf86180ae2a2bb2ab"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://keg.cs.tsinghua.edu.cn/yuxiao/",
+     "on": "https://www.cs.tsinghua.edu.cn/info/1112/5837.htm",
+     "at": "2026-11-30",
+     "result": "listed",
+     "source_sha256": "362e3676260fc07f6468e87a56295b31c3d214b1b45742faf86180ae2a2bb2ab",
+     "quote": "：东昱晓 职称：副教授 邮箱：yuxiaod@tsinghua.edu.cn 个人主页: https://keg.cs.tsinghua.edu.cn/yuxiao/ 研究领域 数据挖掘，机器学习，人工智能，网络科学 研究概况"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://keg.cs.tsinghua.edu.cn/yuxiao/",
+     "at": "2026-11-30T13:58:31",
+     "result": "ok",
+     "sha256": "2a6ecc24e1655602d42f8f1347c48da37903ddb2a2283670654f6ace2ea24eb0"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://keg.cs.tsinghua.edu.cn/yuxiao/",
+    "sha256": "2a6ecc24e1655602d42f8f1347c48da37903ddb2a2283670654f6ace2ea24eb0",
+    "quote": "Yuxiao Dong | Tsinghua University Yuxiao Dong @ericdongyx Associate Professor Computer Science, Tsinghua Publications | Students | Talks | Services | Contact | Top 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 Yuxiao is an Associate Professor of Computer Science at Tsinghua University.\r\n\t\t\tHis research focuse"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "东昱晓",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "host_blocked_by_robots",
+    "reason": "Every candidate site refuses our agent (robots.txt or HTTP refusal); not fetched.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.cs.tsinghua.edu.cn/info/1112/5837.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "362e3676260fc07f6468e87a56295b31c3d214b1b45742faf86180ae2a2bb2ab"
+     }
+    ]
+   }
   },
   {
    "pi": "王健楠",
@@ -1141,23 +1855,16 @@
   },
   {
    "pi": "钱学海",
-   "status": "reviewed_live_website",
+   "status": "found",
    "coverage": "website",
    "url": "https://alchem.cs.tsinghua.edu.cn",
-   "kind": "lab_or_homepage",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "ALCHEM is a Tsinghua research lab; its linked People page names Xuehai Qian as professor with Tsinghua office/address. Old US collaborator news does not establish another current home.",
    "sha256": "1e693297c9fe59bf46b779b9c7f86c401707ac993b4983bd645f226dceb8ce39",
-   "checked_at": "2026-11-10T00:55:19",
-   "official_link_status": "recorded",
-   "found_via": "school_profile_link",
+   "found_via": "official_profile_visible_url",
    "listed_on": "https://www.cs.tsinghua.edu.cn/info/1107/6209.htm",
-   "evidence": {
-    "url": "https://alchem.cs.tsinghua.edu.cn",
-    "sha256": "1e693297c9fe59bf46b779b9c7f86c401707ac993b4983bd645f226dceb8ce39",
-    "quote": "https://alchem.cs.tsinghua.edu.cn",
-    "observed": "2026-11-10T00:55:19"
-   },
+   "checked_at": "2026-11-07T20:04:29",
    "checks": [
     {
      "source": "school_profile_link",
@@ -1167,8 +1874,69 @@
      "result": "ok",
      "source_sha256": "08fa4dd8a1050787eab45bda25d05f0f7e2effc26b0834d37f70aa4f1d0605f8",
      "sha256": "1e693297c9fe59bf46b779b9c7f86c401707ac993b4983bd645f226dceb8ce39"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://alchem.cs.tsinghua.edu.cn",
+     "on": "https://www.cs.tsinghua.edu.cn/info/1107/6209.htm",
+     "at": "2026-11-10T00:55:19",
+     "result": "listed",
+     "source_sha256": "08fa4dd8a1050787eab45bda25d05f0f7e2effc26b0834d37f70aa4f1d0605f8",
+     "quote": "名：钱学海 职称：长聘教授 邮箱：xuehaiq@tsinghua.edu.cn 主页： https://alchem.cs.tsinghua.edu.cn 教育背景 博士（计算机科学），伊利诺伊大学香槟分校，美国，"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://alchem.cs.tsinghua.edu.cn",
+     "at": "2026-11-07T20:04:29",
+     "result": "ok",
+     "sha256": "1e693297c9fe59bf46b779b9c7f86c401707ac993b4983bd645f226dceb8ce39"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://alchem.cs.tsinghua.edu.cn/people.html",
+    "sha256": "309badaa9bd22b039574bc92ba3bc7d0d9b7df8e7f38ecd7e5a0794c27b9bc06",
+    "quote": "ions Research Teaching Location CAT HoF Xuehai Qian Professor Department of Computer Science Office 615, Ziqiang Technology Building, Tsinghua University Email xuehaiq [at] tsinghua [dot] edu [dot] cn Address Tsinghua University - Department of Computer Science Department of Computer Science and Technology, Tsinghua Un"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "钱学海",
+    "status": "reviewed_live_website",
+    "coverage": "website",
+    "url": "https://alchem.cs.tsinghua.edu.cn",
+    "kind": "lab_or_homepage",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
+    "sha256": "1e693297c9fe59bf46b779b9c7f86c401707ac993b4983bd645f226dceb8ce39",
+    "checked_at": "2026-11-10T00:55:19",
+    "official_link_status": "recorded",
+    "found_via": "school_profile_link",
+    "listed_on": "https://www.cs.tsinghua.edu.cn/info/1107/6209.htm",
+    "evidence": {
+     "url": "https://alchem.cs.tsinghua.edu.cn",
+     "sha256": "1e693297c9fe59bf46b779b9c7f86c401707ac993b4983bd645f226dceb8ce39",
+     "quote": "https://alchem.cs.tsinghua.edu.cn",
+     "observed": "2026-11-10T00:55:19"
+    },
+    "checks": [
+     {
+      "source": "school_profile_link",
+      "url": "https://alchem.cs.tsinghua.edu.cn",
+      "on": "https://www.cs.tsinghua.edu.cn/info/1107/6209.htm",
+      "at": "2026-11-10T00:55:19",
+      "result": "ok",
+      "source_sha256": "08fa4dd8a1050787eab45bda25d05f0f7e2effc26b0834d37f70aa4f1d0605f8",
+      "sha256": "1e693297c9fe59bf46b779b9c7f86c401707ac993b4983bd645f226dceb8ce39"
+     }
+    ]
+   },
+   "owned_child_source": {
+    "url": "https://alchem.cs.tsinghua.edu.cn/people.html",
+    "sha256": "309badaa9bd22b039574bc92ba3bc7d0d9b7df8e7f38ecd7e5a0794c27b9bc06",
+    "at": "2026-11-07T20:38:55",
+    "quote": "ions Research Teaching Location CAT HoF Xuehai Qian Professor Department of Computer Science Office 615, Ziqiang Technology Building, Tsinghua University Email xuehaiq [at] tsinghua [dot] edu [dot] cn Address Tsinghua University - Department of Computer Science Department of Computer Science and Technology, Tsinghua Un"
+   }
   },
   {
    "pi": "舒继武",
@@ -1250,23 +2018,16 @@
   },
   {
    "pi": "薛巍",
-   "status": "reviewed_live_website",
+   "status": "found",
    "coverage": "website",
    "url": "https://hpc.cs.tsinghua.edu.cn/",
-   "kind": "lab_or_homepage",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Shared high-performance-computing research institute website, not an individual homepage or exclusive PI lab. The linked faculty page explicitly lists Xue Wei as professor/email; official faculty profile links this root.",
    "sha256": "a5a7d639e3626590ecc85cb64bcbba8db6c3973358aa734b811341df94004402",
-   "checked_at": "2026-11-10T00:55:49",
-   "official_link_status": "recorded",
-   "found_via": "school_profile_link",
+   "found_via": "official_profile_visible_url",
    "listed_on": "https://www.cs.tsinghua.edu.cn/info/1107/5272.htm",
-   "evidence": {
-    "url": "https://hpc.cs.tsinghua.edu.cn/",
-    "sha256": "a5a7d639e3626590ecc85cb64bcbba8db6c3973358aa734b811341df94004402",
-    "quote": "https://hpc.cs.tsinghua.edu.cn/",
-    "observed": "2026-11-10T00:55:49"
-   },
+   "checked_at": "2026-11-24T12:47:33",
    "checks": [
     {
      "source": "school_profile_link",
@@ -1276,8 +2037,69 @@
      "result": "ok",
      "source_sha256": "e676416837814b06c2663b7ca1557e681050d650add1bc5b7d0f682793fefc75",
      "sha256": "a5a7d639e3626590ecc85cb64bcbba8db6c3973358aa734b811341df94004402"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://hpc.cs.tsinghua.edu.cn/",
+     "on": "https://www.cs.tsinghua.edu.cn/info/1107/5272.htm",
+     "at": "2026-11-10T00:55:49",
+     "result": "listed",
+     "source_sha256": "e676416837814b06c2663b7ca1557e681050d650add1bc5b7d0f682793fefc75",
+     "quote": "DINGS (ICPP 2005), 2005.137-144. 高性能计算研究所主页： https://hpc.cs.tsinghua.edu.cn/ 上一篇： 武永卫 下一篇： 杨广文 【 关闭 】 师资状况"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://hpc.cs.tsinghua.edu.cn/",
+     "at": "2026-11-24T12:47:33",
+     "result": "ok",
+     "sha256": "a5a7d639e3626590ecc85cb64bcbba8db6c3973358aa734b811341df94004402"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://hpc.cs.tsinghua.edu.cn/szdw.htm",
+    "sha256": "cc3be4288b2f290cc09bc437759fab1e901111dc4e122f30b3b168308d6482b5",
+    "quote": "cn 武永卫 教授 62796341 wuyw@tsinghua.edu.cn 薛巍 教授 xuewei@tsinghua.edu.cn 杨广文 教授 62798985 ygw@tsinghua.edu.cn 翟季冬 教授 62795471 zhaijidong@tsinghua.edu.cn 郑纬民 教授 62783505-8003 zwm-dcs@tsinghua.edu.cn 张悠慧 研究员 010-62783505-8003 zyh02@tsinghua.edu.cn 副高 章明星 副教授 zhang_mingxing@mail.tsinghua.edu.cn 黄震春 副研究员 62783820 huangzc@tsingh"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "薛巍",
+    "status": "reviewed_live_website",
+    "coverage": "website",
+    "url": "https://hpc.cs.tsinghua.edu.cn/",
+    "kind": "lab_or_homepage",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
+    "sha256": "a5a7d639e3626590ecc85cb64bcbba8db6c3973358aa734b811341df94004402",
+    "checked_at": "2026-11-10T00:55:49",
+    "official_link_status": "recorded",
+    "found_via": "school_profile_link",
+    "listed_on": "https://www.cs.tsinghua.edu.cn/info/1107/5272.htm",
+    "evidence": {
+     "url": "https://hpc.cs.tsinghua.edu.cn/",
+     "sha256": "a5a7d639e3626590ecc85cb64bcbba8db6c3973358aa734b811341df94004402",
+     "quote": "https://hpc.cs.tsinghua.edu.cn/",
+     "observed": "2026-11-10T00:55:49"
+    },
+    "checks": [
+     {
+      "source": "school_profile_link",
+      "url": "https://hpc.cs.tsinghua.edu.cn/",
+      "on": "https://www.cs.tsinghua.edu.cn/info/1107/5272.htm",
+      "at": "2026-11-10T00:55:49",
+      "result": "ok",
+      "source_sha256": "e676416837814b06c2663b7ca1557e681050d650add1bc5b7d0f682793fefc75",
+      "sha256": "a5a7d639e3626590ecc85cb64bcbba8db6c3973358aa734b811341df94004402"
+     }
+    ]
+   },
+   "owned_child_source": {
+    "url": "https://hpc.cs.tsinghua.edu.cn/szdw.htm",
+    "sha256": "cc3be4288b2f290cc09bc437759fab1e901111dc4e122f30b3b168308d6482b5",
+    "at": "2026-11-30T13:46:05",
+    "quote": "cn 武永卫 教授 62796341 wuyw@tsinghua.edu.cn 薛巍 教授 xuewei@tsinghua.edu.cn 杨广文 教授 62798985 ygw@tsinghua.edu.cn 翟季冬 教授 62795471 zhaijidong@tsinghua.edu.cn 郑纬民 教授 62783505-8003 zwm-dcs@tsinghua.edu.cn 张悠慧 研究员 010-62783505-8003 zyh02@tsinghua.edu.cn 副高 章明星 副教授 zhang_mingxing@mail.tsinghua.edu.cn 黄震春 副研究员 62783820 huangzc@tsingh"
+   }
   },
   {
    "pi": "杨广文",
@@ -1626,23 +2448,16 @@
   },
   {
    "pi": "徐昆",
-   "status": "reviewed_live_website",
+   "status": "found",
    "coverage": "website",
-   "url": "https://cg.cs.tsinghua.edu.cn/people/~kun/",
-   "kind": "lab_or_homepage",
+   "url": "https://xukun85.github.io/",
+   "kind": "pi_homepage",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
-   "sha256": "f76570640072f5e47227c7eab2c321bf3655184536e06e90c4dc1b8464117239",
-   "checked_at": "2026-11-10T00:56:42",
-   "official_link_status": "recorded",
-   "found_via": "school_profile_link",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "a2ad9f57902c48fc33a82919b49753f21878edb894a1f077cb8cc929ad6aa18a",
+   "found_via": "official_source_chain",
    "listed_on": "https://www.cs.tsinghua.edu.cn/info/1117/3540.htm",
-   "evidence": {
-    "url": "https://cg.cs.tsinghua.edu.cn/people/~kun/",
-    "sha256": "f76570640072f5e47227c7eab2c321bf3655184536e06e90c4dc1b8464117239",
-    "quote": "http://cg.cs.tsinghua.edu.cn/people/~kun/",
-    "observed": "2026-11-10T00:56:42"
-   },
+   "checked_at": "2026-11-07T20:30:26",
    "checks": [
     {
      "source": "school_profile_link",
@@ -1652,8 +2467,80 @@
      "result": "ok",
      "source_sha256": "2e9e18ca8a0a125787e3ed533429c67fe979c1880d064d66e729f4dcd02f5a96",
      "sha256": "f76570640072f5e47227c7eab2c321bf3655184536e06e90c4dc1b8464117239"
+    },
+    {
+     "source": "official_link_chain",
+     "url": "https://xukun85.github.io/",
+     "on": "https://www.cs.tsinghua.edu.cn/info/1117/3540.htm",
+     "at": "2026-11-07T20:30:26",
+     "result": "listed",
+     "provenance_chain": [
+      {
+       "source_url": "https://www.cs.tsinghua.edu.cn/info/1117/3540.htm",
+       "url": "https://cg.cs.tsinghua.edu.cn/people/~kun/",
+       "href": "https://cg.cs.tsinghua.edu.cn/people/~kun/",
+       "source_sha256": "2e9e18ca8a0a125787e3ed533429c67fe979c1880d064d66e729f4dcd02f5a96",
+       "source_fetched_at": "2026-11-10T00:56:42",
+       "kind": "literal_official_profile_link"
+      },
+      {
+       "source_url": "https://cg.cs.tsinghua.edu.cn/people/~kun/",
+       "url": "https://xukun85.github.io/",
+       "href": "https://xukun85.github.io/",
+       "source_sha256": "f76570640072f5e47227c7eab2c321bf3655184536e06e90c4dc1b8464117239",
+       "source_fetched_at": "2026-11-07T18:24:39",
+       "kind": "retained_source_redirect"
+      }
+     ]
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://xukun85.github.io/",
+     "at": "2026-11-07T20:30:26",
+     "result": "ok",
+     "sha256": "a2ad9f57902c48fc33a82919b49753f21878edb894a1f077cb8cc929ad6aa18a"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://xukun85.github.io/",
+    "sha256": "a2ad9f57902c48fc33a82919b49753f21878edb894a1f077cb8cc929ad6aa18a",
+    "quote": "Kun Xu — Tsinghua University Kun Xu 徐昆 Associate Professor · Tsinghua University I am an associate professor in the Department of Computer\n          Science and Technology , Tsinghua\n          University . I received my Ph.D. (2009) and B.S. (2005) degrees, both from the Department of Computer Science\n          and"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "徐昆",
+    "status": "reviewed_live_website",
+    "coverage": "website",
+    "url": "https://cg.cs.tsinghua.edu.cn/people/~kun/",
+    "kind": "lab_or_homepage",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
+    "sha256": "f76570640072f5e47227c7eab2c321bf3655184536e06e90c4dc1b8464117239",
+    "checked_at": "2026-11-10T00:56:42",
+    "official_link_status": "recorded",
+    "found_via": "school_profile_link",
+    "listed_on": "https://www.cs.tsinghua.edu.cn/info/1117/3540.htm",
+    "evidence": {
+     "url": "https://cg.cs.tsinghua.edu.cn/people/~kun/",
+     "sha256": "f76570640072f5e47227c7eab2c321bf3655184536e06e90c4dc1b8464117239",
+     "quote": "http://cg.cs.tsinghua.edu.cn/people/~kun/",
+     "observed": "2026-11-10T00:56:42"
+    },
+    "checks": [
+     {
+      "source": "school_profile_link",
+      "url": "https://cg.cs.tsinghua.edu.cn/people/~kun/",
+      "on": "https://www.cs.tsinghua.edu.cn/info/1117/3540.htm",
+      "at": "2026-11-10T00:56:42",
+      "result": "ok",
+      "source_sha256": "2e9e18ca8a0a125787e3ed533429c67fe979c1880d064d66e729f4dcd02f5a96",
+      "sha256": "f76570640072f5e47227c7eab2c321bf3655184536e06e90c4dc1b8464117239"
+     }
+    ]
+   },
+   "redirect_scope": "Captured root directs to this target; intermediate protocol/slash normalization responses retained in private school-captures and source-import selection."
   },
   {
    "pi": "喻纯",
@@ -1752,10 +2639,16 @@
   },
   {
    "pi": "黄民烈",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The official unit profile (captured 2026-11-10) names no homepage or lab site; a candidate site https://coai.cs.tsinghua.edu.cn/hml was found by search but is not accepted without an official link (rule: official discovery link required). Not proof that no site exists.",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://coai.cs.tsinghua.edu.cn/hml",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "188444f409fc83fa6942ca6274452d22a72616e34d3f04ef6606b03517b24dfc",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://www.cs.tsinghua.edu.cn/info/1121/5620.htm",
+   "checked_at": "2026-11-07T19:18:15",
    "checks": [
     {
      "source": "school_profile_page",
@@ -1763,8 +2656,49 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "655cd8ae5403a1e4e8f114e973c57b7bc3654c447dc920921b6c0bd82eeda360"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://coai.cs.tsinghua.edu.cn/hml",
+     "on": "https://www.cs.tsinghua.edu.cn/info/1121/5620.htm",
+     "at": "2026-11-10T00:00:00",
+     "result": "listed",
+     "source_sha256": "655cd8ae5403a1e4e8f114e973c57b7bc3654c447dc920921b6c0bd82eeda360",
+     "quote": "文 黄民烈 职称 教授 电话 邮箱 aihuang@tsinghua.edu.cn 姓名：黄民烈 职称：教授 电子邮件：aihuang@tsinghua.edu.cn 个人主页： http://coai.cs.tsinghua.edu.cn/hml/ 教育背景 工学学士 (工程物理), 清",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://coai.cs.tsinghua.edu.cn/hml",
+     "at": "2026-11-07T19:18:15",
+     "result": "ok",
+     "sha256": "188444f409fc83fa6942ca6274452d22a72616e34d3f04ef6606b03517b24dfc"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://coai.cs.tsinghua.edu.cn/hml",
+    "sha256": "188444f409fc83fa6942ca6274452d22a72616e34d3f04ef6606b03517b24dfc",
+    "quote": "Dr. Minlie Huang's Homepage Minlie Huang(黄民烈) Full Professor\r\nDepartment of Computer Science,\r\nInstitute for Artificial Intelligence,\r\nTsinghua University DBLP Google Scholar Email ai{my_last_name}@tsinghua.edu.cn Phone +86 - 10 - 62777699 Office Room 4-504, FI"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "黄民烈",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The official unit profile (captured 2026-11-10) names no homepage or lab site; a candidate site https://coai.cs.tsinghua.edu.cn/hml was found by search but is not accepted without an official link (rule: official discovery link required). Not proof that no site exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.cs.tsinghua.edu.cn/info/1121/5620.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "655cd8ae5403a1e4e8f114e973c57b7bc3654c447dc920921b6c0bd82eeda360"
+     }
+    ]
+   }
   },
   {
    "pi": "季铮锋",
@@ -1816,10 +2750,15 @@
   },
   {
    "pi": "刘奕群",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "Every candidate site refuses our agent (robots.txt or HTTP refusal); not fetched.",
+   "status": "linked_not_fetched",
+   "coverage": "reason",
+   "url": "http://www.thuir.cn/group/~yqliu/",
+   "kind": "linked_homepage_unfetched",
+   "reason_code": "official_link_not_fetched_robots",
+   "reason": "Official faculty profile literally supplies this homepage address. Target not fetched because robots.txt gave no usable permission (status 200). This is a bounded access outcome, not proof that the site is absent.",
+   "reason_type": "access_blocked",
+   "reason_scope": "Known literal URL; no claim to have read target content.",
+   "checked_at": "2026-11-07T18:35:44",
    "checks": [
     {
      "source": "school_profile_page",
@@ -1827,8 +2766,50 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "4b084d4190d48b78952a0febccc12004fce8c78d0a9ec393d5394692387a6973"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://www.cs.tsinghua.edu.cn/info/1121/3557.htm",
+     "at": "2026-11-30",
+     "result": "ok",
+     "sha256": "4b084d4190d48b78952a0febccc12004fce8c78d0a9ec393d5394692387a6973"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://www.thuir.cn/group/~yqliu/",
+     "on": "https://www.cs.tsinghua.edu.cn/info/1121/3557.htm",
+     "at": "2026-11-30",
+     "result": "listed",
+     "source_sha256": "4b084d4190d48b78952a0febccc12004fce8c78d0a9ec393d5394692387a6973",
+     "quote": "R）最佳短论文提名奖(2019) 科技部科技创新领军人才(2020) 学术成果 (完整列表请参见： http://www.thuir.cn/group/~yqliu/ ) [1] Yiqun Liu, Jiaxin "
     }
-   ]
+   ],
+   "robots": {
+    "host": "www.thuir.cn",
+    "robots_url": "https://www.thuir.cn/robots.txt",
+    "allowed": false,
+    "verdict": "no_usable_permission",
+    "rule": "no usable robots.txt: status 200; # As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via Content-Signal with respect to the corresponding use.\n\n# The content signals and their meanings are:\n\n# search:   building a search index and providing search results (e.g., returning\n#           hyperlinks and short excerpts from your website's contents). Search does not\n#           include providing AI-generated search summaries.\n# ai-input: inputting content into one or more AI models (e.g., retrieval\n#           augmented generation, grounding, or other real-time taking of content for\n#           generative AI search answers).\n# ai-train: training or fine-tuning AI models.\n# use:      how AI systems may consume the content (immediate, reference, or full).\n\n# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF\n# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT\n# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.\n\n# BEGIN Cloudflare Managed content\n\n\nUser-agent: *\nContent-Signal: search=yes,ai-train=no,use=reference\nAllow: /\n\n# Training crawlers\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: MistralAI-Training\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: GoogleOther\nDisallow: /\n\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: AwarioSmartBot\nUser-agent: AwarioRssBot\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: QualifiedBot\nDisallow: /\n\nUser-agent: Cotoyogi\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: atlassian-bot\nDisallow: /\n\nUser-agent: FishBot\nDisallow: /\n\nUser-agent: BorderxBot\nDisallow: /\n\nUser-agent: NavuBot\nDisallow: /\n\nUser-agent: SemrushBot-SWA\nDisallow: /\n\nUser-agent: WARDBot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: KimiBot\nDisallow: /\n\nUser-agent: CitibotSiteCrawler\nDisallow: /\n\n# END Cloudflare Managed Content\n\nSitemap: http://www.thuir.cn/sitemap.xml\n",
+    "checked_at": "2026-11-07T18:35:44"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "刘奕群",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "host_blocked_by_robots",
+    "reason": "Every candidate site refuses our agent (robots.txt or HTTP refusal); not fetched.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.cs.tsinghua.edu.cn/info/1121/3557.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "4b084d4190d48b78952a0febccc12004fce8c78d0a9ec393d5394692387a6973"
+     }
+    ]
+   }
   },
   {
    "pi": "刘知远",
@@ -1928,23 +2909,16 @@
   },
   {
    "pi": "朱军",
-   "status": "reviewed_live_website",
+   "status": "found",
    "coverage": "website",
-   "url": "https://ml.cs.tsinghua.edu.cn/~jun/",
-   "kind": "lab_or_homepage",
+   "url": "https://ml.cs.tsinghua.edu.cn/~jun/index.shtml",
+   "kind": "pi_homepage",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
-   "sha256": "dbd0cdf06aea3fe73327c868f0d099e4eb474eade7e9731536d7cbfe5378fda2",
-   "checked_at": "2026-11-10T00:57:14",
-   "official_link_status": "recorded",
-   "found_via": "school_profile_link",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "60e43c6ef120480d4a4ed1a382af0c9cf0450d7d4f2f9e0ecd49883c6c37dd98",
+   "found_via": "official_source_chain",
    "listed_on": "https://www.cs.tsinghua.edu.cn/info/1121/3551.htm",
-   "evidence": {
-    "url": "https://ml.cs.tsinghua.edu.cn/~jun/",
-    "sha256": "dbd0cdf06aea3fe73327c868f0d099e4eb474eade7e9731536d7cbfe5378fda2",
-    "quote": "http://ml.cs.tsinghua.edu.cn/~jun/",
-    "observed": "2026-11-10T00:57:14"
-   },
+   "checked_at": "2026-11-30T13:52:06",
    "checks": [
     {
      "source": "school_profile_link",
@@ -1954,8 +2928,80 @@
      "result": "ok",
      "source_sha256": "c316fb73e6e4cf120dd1513e4cac5acf38eab1432156d959ffa700496c1687ca",
      "sha256": "dbd0cdf06aea3fe73327c868f0d099e4eb474eade7e9731536d7cbfe5378fda2"
+    },
+    {
+     "source": "official_link_chain",
+     "url": "https://ml.cs.tsinghua.edu.cn/~jun/index.shtml",
+     "on": "https://www.cs.tsinghua.edu.cn/info/1121/3551.htm",
+     "at": "2026-11-30T13:52:06",
+     "result": "listed",
+     "provenance_chain": [
+      {
+       "source_url": "https://www.cs.tsinghua.edu.cn/info/1121/3551.htm",
+       "url": "https://ml.cs.tsinghua.edu.cn/~jun/",
+       "href": "https://ml.cs.tsinghua.edu.cn/~jun/",
+       "source_sha256": "c316fb73e6e4cf120dd1513e4cac5acf38eab1432156d959ffa700496c1687ca",
+       "source_fetched_at": "2026-11-10T00:57:14",
+       "kind": "literal_official_profile_link"
+      },
+      {
+       "source_url": "https://ml.cs.tsinghua.edu.cn/~jun/",
+       "url": "https://ml.cs.tsinghua.edu.cn/~jun/index.shtml",
+       "href": "http://ml.cs.tsinghua.edu.cn/~jun/index.shtml",
+       "source_sha256": "dbd0cdf06aea3fe73327c868f0d099e4eb474eade7e9731536d7cbfe5378fda2",
+       "source_fetched_at": "2026-11-07T20:27:44",
+       "kind": "retained_source_redirect"
+      }
+     ]
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://ml.cs.tsinghua.edu.cn/~jun/index.shtml",
+     "at": "2026-11-30T13:52:06",
+     "result": "ok",
+     "sha256": "60e43c6ef120480d4a4ed1a382af0c9cf0450d7d4f2f9e0ecd49883c6c37dd98"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://ml.cs.tsinghua.edu.cn/~jun/index.shtml",
+    "sha256": "60e43c6ef120480d4a4ed1a382af0c9cf0450d7d4f2f9e0ecd49883c6c37dd98",
+    "quote": "Jun Zhu's Homepage Jun Zhu Prof. @ THU Home Research Publications Teaching Software People Professional Bio Contact About me IEEE Fellow, AAAI Fellow Bosch AI Professor, Computer Science Department , Tsinghua University Co-Director, TSAIL Group Director, Tsinghua-Bosch Joint Cent"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "朱军",
+    "status": "reviewed_live_website",
+    "coverage": "website",
+    "url": "https://ml.cs.tsinghua.edu.cn/~jun/",
+    "kind": "lab_or_homepage",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
+    "sha256": "dbd0cdf06aea3fe73327c868f0d099e4eb474eade7e9731536d7cbfe5378fda2",
+    "checked_at": "2026-11-10T00:57:14",
+    "official_link_status": "recorded",
+    "found_via": "school_profile_link",
+    "listed_on": "https://www.cs.tsinghua.edu.cn/info/1121/3551.htm",
+    "evidence": {
+     "url": "https://ml.cs.tsinghua.edu.cn/~jun/",
+     "sha256": "dbd0cdf06aea3fe73327c868f0d099e4eb474eade7e9731536d7cbfe5378fda2",
+     "quote": "http://ml.cs.tsinghua.edu.cn/~jun/",
+     "observed": "2026-11-10T00:57:14"
+    },
+    "checks": [
+     {
+      "source": "school_profile_link",
+      "url": "https://ml.cs.tsinghua.edu.cn/~jun/",
+      "on": "https://www.cs.tsinghua.edu.cn/info/1121/3551.htm",
+      "at": "2026-11-10T00:57:14",
+      "result": "ok",
+      "source_sha256": "c316fb73e6e4cf120dd1513e4cac5acf38eab1432156d959ffa700496c1687ca",
+      "sha256": "dbd0cdf06aea3fe73327c868f0d099e4eb474eade7e9731536d7cbfe5378fda2"
+     }
+    ]
+   },
+   "redirect_scope": "Captured root directs to this target; intermediate protocol/slash normalization responses retained in private school-captures and source-import selection."
   },
   {
    "pi": "艾清遥",
@@ -2226,23 +3272,16 @@
   },
   {
    "pi": "徐明伟",
-   "status": "reviewed_live_website",
+   "status": "found",
    "coverage": "website",
    "url": "https://routing.netlab.tsinghua.edu.cn/tiki-index.php?page=Mingwei+Xu",
-   "kind": "lab_or_homepage",
+   "kind": "pi_homepage",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
-   "sha256": "aead39c6fb81d65cc14d0909ef106f6447a47555302582e83a543fd6845ee81f",
-   "checked_at": "2026-11-10T00:58:07",
-   "official_link_status": "recorded",
-   "found_via": "school_profile_link",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "caa4d7feeefa1c3eb1ba1841e99d8ff652272694fced7cf4dcc97556703cb215",
+   "found_via": "official_profile_visible_url",
    "listed_on": "https://www.cs.tsinghua.edu.cn/info/1126/3580.htm",
-   "evidence": {
-    "url": "https://routing.netlab.tsinghua.edu.cn/tiki-index.php?page=Mingwei+Xu",
-    "sha256": "aead39c6fb81d65cc14d0909ef106f6447a47555302582e83a543fd6845ee81f",
-    "quote": "http://routing.netlab.tsinghua.edu.cn/tiki-index.php?page=Mingwei+Xu",
-    "observed": "2026-11-10T00:58:07"
-   },
+   "checked_at": "2026-11-07T20:27:55",
    "checks": [
     {
      "source": "school_profile_link",
@@ -2252,8 +3291,64 @@
      "result": "ok",
      "source_sha256": "30b0a6a83f7bf2f9ff1c023527697ed5f256f5639e6679e94fc63393e8eecf68",
      "sha256": "aead39c6fb81d65cc14d0909ef106f6447a47555302582e83a543fd6845ee81f"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://routing.netlab.tsinghua.edu.cn/tiki-index.php?page=Mingwei+Xu",
+     "on": "https://www.cs.tsinghua.edu.cn/info/1126/3580.htm",
+     "at": "2026-11-10T00:58:07",
+     "result": "listed",
+     "source_sha256": "30b0a6a83f7bf2f9ff1c023527697ed5f256f5639e6679e94fc63393e8eecf68",
+     "quote": "cn 姓名：徐明伟 职称：教授 邮箱：xumw@tsinghua.edu.cn URL： http://routing.netlab.tsinghua.edu.cn/tiki-index.php?page=Mingwei+Xu 教育背景 工学学士 (计算机科学与技术), 清华大学, 中"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://routing.netlab.tsinghua.edu.cn/tiki-index.php?page=Mingwei+Xu",
+     "at": "2026-11-07T20:27:55",
+     "result": "ok",
+     "sha256": "caa4d7feeefa1c3eb1ba1841e99d8ff652272694fced7cf4dcc97556703cb215"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://routing.netlab.tsinghua.edu.cn/tiki-index.php?page=Mingwei+Xu",
+    "sha256": "caa4d7feeefa1c3eb1ba1841e99d8ff652272694fced7cf4dcc97556703cb215",
+    "quote": "Mingwei Xu | Routing Lab Loading... Skip to main content Site identity, navigation, etc. Routing Group Tsinghua University, China Log in 用户名称 密码 忘记密码 CapsLock is on. 记住我\n                            (针对\n                                                            1 月) Log in Naviga"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "徐明伟",
+    "status": "reviewed_live_website",
+    "coverage": "website",
+    "url": "https://routing.netlab.tsinghua.edu.cn/tiki-index.php?page=Mingwei+Xu",
+    "kind": "lab_or_homepage",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
+    "sha256": "aead39c6fb81d65cc14d0909ef106f6447a47555302582e83a543fd6845ee81f",
+    "checked_at": "2026-11-10T00:58:07",
+    "official_link_status": "recorded",
+    "found_via": "school_profile_link",
+    "listed_on": "https://www.cs.tsinghua.edu.cn/info/1126/3580.htm",
+    "evidence": {
+     "url": "https://routing.netlab.tsinghua.edu.cn/tiki-index.php?page=Mingwei+Xu",
+     "sha256": "aead39c6fb81d65cc14d0909ef106f6447a47555302582e83a543fd6845ee81f",
+     "quote": "http://routing.netlab.tsinghua.edu.cn/tiki-index.php?page=Mingwei+Xu",
+     "observed": "2026-11-10T00:58:07"
+    },
+    "checks": [
+     {
+      "source": "school_profile_link",
+      "url": "https://routing.netlab.tsinghua.edu.cn/tiki-index.php?page=Mingwei+Xu",
+      "on": "https://www.cs.tsinghua.edu.cn/info/1126/3580.htm",
+      "at": "2026-11-10T00:58:07",
+      "result": "ok",
+      "source_sha256": "30b0a6a83f7bf2f9ff1c023527697ed5f256f5639e6679e94fc63393e8eecf68",
+      "sha256": "aead39c6fb81d65cc14d0909ef106f6447a47555302582e83a543fd6845ee81f"
+     }
+    ]
+   },
+   "superseded_target_hash_status": "Historical selected SHA not located despite full carrier replay; current target proof is the newly preserved original200body. No claim the historical body was read."
   },
   {
    "pi": "尹 霞",
@@ -2725,7 +3820,7 @@
   },
   {
    "pi": "Chen Yilei",
-   "status": "none_found",
+   "status": "found",
    "coverage": "website",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Replaces earlier directory-only absence explanation. Actual individual profile and official group source inspected; website existence does not certify roster/bibliography completeness.",
@@ -2792,7 +3887,7 @@
   },
   {
    "pi": "Chen Binyi",
-   "status": "none_found",
+   "status": "found",
    "coverage": "website",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Both official IIIS profiles visibly print Personal homepage / 个人主页 followed by this exact URL. The field is plain visible text, not an HTML anchor. The owned page independently names Binyi Chen as a current IIIS assistant professor and provides the bibliography; no student roster is published.",
@@ -3248,10 +4343,16 @@
   },
   {
    "pi": "Guyue Zhou",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The official unit profile (captured 2026-11-10) names no homepage or lab site: no outgoing link other than the unit navigation, and no URL in its text; no prior-ledger website. Not proof that no site exists.",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://air.tsinghua.edu.cn/en/Research1/DISCOVER_Laboratory.htm",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Official named AIR faculty bio explicitly says Guyue Zhou leads AIR DISCOVER Lab, and the same captured page links the selected official DISCOVER Laboratory page. Target is the named research lab; the target itself does not print the PI name.",
+   "sha256": "244833ca0d82f169883e735e36464df6e2857a81a62582e51f92eb7f84dc2f04",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://air.tsinghua.edu.cn/en/our_team/Research_Team.htm",
+   "checked_at": "2026-11-30T13:46:02",
    "checks": [
     {
      "source": "school_profile_page",
@@ -3259,8 +4360,48 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "4aa7de060f2719fdd89b3fa00593e96bb7a10eb6736c652d8fcd56dbc7079a49"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://air.tsinghua.edu.cn/en/Research1/DISCOVER_Laboratory.htm",
+     "on": "https://air.tsinghua.edu.cn/en/our_team/Research_Team.htm",
+     "at": "2026-11-10",
+     "result": "listed",
+     "source_sha256": "4aa7de060f2719fdd89b3fa00593e96bb7a10eb6736c652d8fcd56dbc7079a49",
+     "quote": "DISCOVER Laboratory"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://air.tsinghua.edu.cn/en/Research1/DISCOVER_Laboratory.htm",
+     "at": "2026-11-30T13:46:02",
+     "result": "ok",
+     "sha256": "244833ca0d82f169883e735e36464df6e2857a81a62582e51f92eb7f84dc2f04"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://air.tsinghua.edu.cn/en/our_team/Research_Team.htm",
+    "sha256": "4aa7de060f2719fdd89b3fa00593e96bb7a10eb6736c652d8fcd56dbc7079a49",
+    "quote": "Dr. Guyue Zhou is currently an associate professor at Institute for AI Industry Research (AIR) and School of Vehicle and Mobility, Tsinghua University, leading AIR DISCOVER Lab."
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "Guyue Zhou",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The official unit profile (captured 2026-11-10) names no homepage or lab site: no outgoing link other than the unit navigation, and no URL in its text; no prior-ledger website. Not proof that no site exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://air.tsinghua.edu.cn/en/our_team/Research_Team.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "4aa7de060f2719fdd89b3fa00593e96bb7a10eb6736c652d8fcd56dbc7079a49"
+     }
+    ]
+   }
   },
   {
    "pi": "Jianzhu MA",
@@ -3376,23 +4517,16 @@
   },
   {
    "pi": "叶晓俊",
-   "status": "reviewed_live_website",
+   "status": "found",
    "coverage": "website",
    "url": "https://ise.thss.tsinghua.edu.cn/",
-   "kind": "lab_or_homepage",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Shared information-systems research institute website, not an individual homepage or exclusive PI lab. The linked team page explicitly lists Ye Xiaojun as professor and describes his research; official faculty profile links this root.",
    "sha256": "c7515aee975db446caaf0a85db40e55046509cb26144e2a4fbc2915dc51960a1",
-   "checked_at": "2026-11-10T00:59:30",
-   "official_link_status": "recorded",
-   "found_via": "school_profile_link",
+   "found_via": "official_profile_visible_url",
    "listed_on": "https://www.thss.tsinghua.edu.cn/faculty/yexiaojun.htm",
-   "evidence": {
-    "url": "https://ise.thss.tsinghua.edu.cn/",
-    "sha256": "c7515aee975db446caaf0a85db40e55046509cb26144e2a4fbc2915dc51960a1",
-    "quote": "http://ise.thss.tsinghua.edu.cn",
-    "observed": "2026-11-10T00:59:30"
-   },
+   "checked_at": "2026-11-24T12:49:53",
    "checks": [
     {
      "source": "school_profile_link",
@@ -3402,8 +4536,69 @@
      "result": "ok",
      "source_sha256": "c6eed2ec03b06856e268fdb1feff3bf98a7424d46edcf4d04a49185134c73c1d",
      "sha256": "c7515aee975db446caaf0a85db40e55046509cb26144e2a4fbc2915dc51960a1"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://ise.thss.tsinghua.edu.cn/",
+     "on": "https://www.thss.tsinghua.edu.cn/faculty/yexiaojun.htm",
+     "at": "2026-11-10T00:59:30",
+     "result": "listed",
+     "source_sha256": "c6eed2ec03b06856e268fdb1feff3bf98a7424d46edcf4d04a49185134c73c1d",
+     "quote": "发的数据库安全评估工具支撑了国家重要信息系统安全评估和网络安全审查评估工作。 个人主页: http://ise.thss.tsinghua.edu.cn 教育背景 1983--1987　西北工业大学飞行器制造工程"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://ise.thss.tsinghua.edu.cn/",
+     "at": "2026-11-24T12:49:53",
+     "result": "ok",
+     "sha256": "c7515aee975db446caaf0a85db40e55046509cb26144e2a4fbc2915dc51960a1"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://ise.thss.tsinghua.edu.cn/team/Index.html",
+    "sha256": "5b953a4a2de4599ce8b39bfbc070fd15698eed4529c591a86616d9ba53eac0f2",
+    "quote": "、业务过程与产品生命周期管理、数字版权与系统安全技术、数据库测试技术等领域研究 叶晓俊 教授 近年主要围绕信息系统、数据组织与管理、数据库测试技术、数据安全与隐私保护展开研究。 丁贵广 长聘教授 主要从事多媒体信息检索与管理相关研究工作，包括多媒体内容理解、海量图像/视频检索、社会媒体数据检索与挖掘等。 刘璘 研究员 主要从事需求工程与知识工程领域的研究工作，包括需求建模与分析，医疗数据的分析与处理，新型网络应用软件开发等 闻立杰 长聘副教授 研究领域为流程大数据管理与挖掘，包括并行流程挖掘、流程模型分析、流程数据索引、流程数据检索、流程模型相似性、流程日志分析、流程日志修复。 王朝坤 副教授 主要从事非结构化大数据管理相关研究工作"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "叶晓俊",
+    "status": "reviewed_live_website",
+    "coverage": "website",
+    "url": "https://ise.thss.tsinghua.edu.cn/",
+    "kind": "lab_or_homepage",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "Site linked literally by the named official unit profile (captured 2026-11-10); live fetch recorded; student worker sweep.",
+    "sha256": "c7515aee975db446caaf0a85db40e55046509cb26144e2a4fbc2915dc51960a1",
+    "checked_at": "2026-11-10T00:59:30",
+    "official_link_status": "recorded",
+    "found_via": "school_profile_link",
+    "listed_on": "https://www.thss.tsinghua.edu.cn/faculty/yexiaojun.htm",
+    "evidence": {
+     "url": "https://ise.thss.tsinghua.edu.cn/",
+     "sha256": "c7515aee975db446caaf0a85db40e55046509cb26144e2a4fbc2915dc51960a1",
+     "quote": "http://ise.thss.tsinghua.edu.cn",
+     "observed": "2026-11-10T00:59:30"
+    },
+    "checks": [
+     {
+      "source": "school_profile_link",
+      "url": "https://ise.thss.tsinghua.edu.cn/",
+      "on": "https://www.thss.tsinghua.edu.cn/faculty/yexiaojun.htm",
+      "at": "2026-11-10T00:59:30",
+      "result": "ok",
+      "source_sha256": "c6eed2ec03b06856e268fdb1feff3bf98a7424d46edcf4d04a49185134c73c1d",
+      "sha256": "c7515aee975db446caaf0a85db40e55046509cb26144e2a4fbc2915dc51960a1"
+     }
+    ]
+   },
+   "owned_child_source": {
+    "url": "https://ise.thss.tsinghua.edu.cn/team/Index.html",
+    "sha256": "5b953a4a2de4599ce8b39bfbc070fd15698eed4529c591a86616d9ba53eac0f2",
+    "at": "2026-11-24T12:50:00",
+    "quote": "、业务过程与产品生命周期管理、数字版权与系统安全技术、数据库测试技术等领域研究 叶晓俊 教授 近年主要围绕信息系统、数据组织与管理、数据库测试技术、数据安全与隐私保护展开研究。 丁贵广 长聘教授 主要从事多媒体信息检索与管理相关研究工作，包括多媒体内容理解、海量图像/视频检索、社会媒体数据检索与挖掘等。 刘璘 研究员 主要从事需求工程与知识工程领域的研究工作，包括需求建模与分析，医疗数据的分析与处理，新型网络应用软件开发等 闻立杰 长聘副教授 研究领域为流程大数据管理与挖掘，包括并行流程挖掘、流程模型分析、流程数据索引、流程数据检索、流程模型相似性、流程日志分析、流程日志修复。 王朝坤 副教授 主要从事非结构化大数据管理相关研究工作"
+   }
   },
   {
    "pi": "王建民",
@@ -3727,10 +4922,16 @@
   },
   {
    "pi": "黄高",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "Candidate links from the profile did not give a usable lab site (404, publisher or news pages). (candidate sites were dead or not lab pages at the 2026-11-10 live check; Wayback not consulted.)",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://gaohuang-net.github.io",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "8ed1b1d0166de3e9fcc880b145e13a79b3c78cfb3c77441e57d628ca31dc4cc8",
+   "found_via": "official_source_chain",
+   "listed_on": "https://www.au.tsinghua.edu.cn/info/1075/3183.htm",
+   "checked_at": "2026-11-30T13:52:02",
    "checks": [
     {
      "source": "school_profile_page",
@@ -3738,8 +4939,65 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "909767bb3bb0d43b68b200e8ef70d39996bf5dcaec57dfe1c8e54c8a4c3486c4"
+    },
+    {
+     "source": "official_link_chain",
+     "url": "https://gaohuang-net.github.io",
+     "on": "https://www.au.tsinghua.edu.cn/info/1075/3183.htm",
+     "at": "2026-11-30T13:52:02",
+     "result": "listed",
+     "provenance_chain": [
+      {
+       "source_url": "https://www.au.tsinghua.edu.cn/info/1075/3183.htm",
+       "url": "http://www.gaohuang.net",
+       "href": "http://www.gaohuang.net",
+       "source_sha256": "909767bb3bb0d43b68b200e8ef70d39996bf5dcaec57dfe1c8e54c8a4c3486c4",
+       "source_fetched_at": "2026-11-30",
+       "kind": "literal_official_profile_link"
+      },
+      {
+       "source_url": "http://www.gaohuang.net",
+       "url": "https://gaohuang-net.github.io",
+       "href": "https://gaohuang-net.github.io",
+       "source_sha256": "5ceab86d425e4c2d40d5fd7ebf32c0bf99bdd0ba3c5a754ce4abf56523dfc209",
+       "source_fetched_at": "2026-11-30T13:45:48",
+       "kind": "retained_source_redirect"
+      }
+     ]
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://gaohuang-net.github.io",
+     "at": "2026-11-30T13:52:02",
+     "result": "ok",
+     "sha256": "8ed1b1d0166de3e9fcc880b145e13a79b3c78cfb3c77441e57d628ca31dc4cc8"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://gaohuang-net.github.io",
+    "sha256": "8ed1b1d0166de3e9fcc880b145e13a79b3c78cfb3c77441e57d628ca31dc4cc8",
+    "quote": "Gao Huang Homepage Contact Students Awards Publications Home Gao Huang Bio I am an Associate Professor in the Department of Automation at Tsinghua University ,\r\n            where I lead the LEarning And Perception (LEAP) Lab .\r\n            Previously, I was a postdoctoral researc"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "黄高",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "site_dead_no_wayback",
+    "reason": "Candidate links from the profile did not give a usable lab site (404, publisher or news pages). (candidate sites were dead or not lab pages at the 2026-11-10 live check; Wayback not consulted.)",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.au.tsinghua.edu.cn/info/1075/3183.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "909767bb3bb0d43b68b200e8ef70d39996bf5dcaec57dfe1c8e54c8a4c3486c4"
+     }
+    ]
+   },
+   "redirect_scope": "Captured root directs to this target; intermediate protocol/slash normalization responses retained in private school-captures and source-import selection."
   },
   {
    "pi": "彭黎辉",
@@ -4191,10 +5449,15 @@
   },
   {
    "pi": "江奔奔",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "Every candidate site refuses our agent (robots.txt or HTTP refusal); not fetched.",
+   "status": "linked_not_fetched",
+   "coverage": "reason",
+   "url": "http://www.benbenjiang.net",
+   "kind": "linked_homepage_unfetched",
+   "reason_code": "official_link_not_fetched_robots",
+   "reason": "Official faculty profile literally supplies this homepage address. Target not fetched because robots.txt gave no usable permission (status -1). This is a bounded access outcome, not proof that the site is absent.",
+   "reason_type": "access_blocked",
+   "reason_scope": "Known literal URL; no claim to have read target content.",
+   "checked_at": "2026-11-30T13:45:51",
    "checks": [
     {
      "source": "school_profile_page",
@@ -4202,8 +5465,50 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "87ec1243a417c54910608f6bec04fbe278d362a01ecaad1aa692142da8603de3"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://www.au.tsinghua.edu.cn/info/1076/3176.htm",
+     "at": "2026-11-30",
+     "result": "ok",
+     "sha256": "87ec1243a417c54910608f6bec04fbe278d362a01ecaad1aa692142da8603de3"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://www.benbenjiang.net",
+     "on": "https://www.au.tsinghua.edu.cn/info/1076/3176.htm",
+     "at": "2026-11-30",
+     "result": "listed",
+     "source_sha256": "87ec1243a417c54910608f6bec04fbe278d362a01ecaad1aa692142da8603de3",
+     "quote": "乔诺法(Chorafas)青年研究奖, 2016 清华大学优秀博士论文, 2015 学术成果 详见：http://www.benbenjiang.net 代表性 论文 1. Benben Jiang, "
     }
-   ]
+   ],
+   "robots": {
+    "host": "www.benbenjiang.net",
+    "robots_url": "https://www.benbenjiang.net/robots.txt",
+    "allowed": false,
+    "verdict": "no_usable_permission",
+    "rule": "no usable robots.txt: status -1; SSLError(MaxRetryError(\"HTTPSConnectionPool(host='www.benbenjiang.net', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)')))\"))",
+    "checked_at": "2026-11-30T13:45:51"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "江奔奔",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "host_blocked_by_robots",
+    "reason": "Every candidate site refuses our agent (robots.txt or HTTP refusal); not fetched.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.au.tsinghua.edu.cn/info/1076/3176.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "87ec1243a417c54910608f6bec04fbe278d362a01ecaad1aa692142da8603de3"
+     }
+    ]
+   }
   },
   {
    "pi": "封硕",
@@ -4239,11 +5544,16 @@
   },
   {
    "pi": "张学工",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://xglab.tech/member/Publications.html was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
-   "candidate_site_not_accepted": "https://xglab.tech/member/Publications.html",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://xglab.tech/member/index.html",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Official faculty profile supplies this lab publication-list URL; following captured Return/Home navigation establishes the lab homepage. Its captured People page names this PI at Tsinghua. Research-output pages themselves are not selected.",
+   "sha256": "a7e8fefba85fd527eebdccf33977b4624a8785c9bfc2914373b3d97fa146c824",
+   "found_via": "official_profile_publication_link_to_lab_home",
+   "listed_on": "https://www.au.tsinghua.edu.cn/info/1078/3135.htm",
+   "checked_at": "2026-11-30T13:59:29",
    "checks": [
     {
      "source": "school_profile_page",
@@ -4251,6 +5561,68 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "7b3e2cf55792ffea738529998578c6f9b72cef808395de65c27a0a850870fa70"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://xglab.tech/member/index.html",
+     "at": "2026-11-30T13:59:29",
+     "sha256": "a7e8fefba85fd527eebdccf33977b4624a8785c9bfc2914373b3d97fa146c824",
+     "name_quote": "Xuegong Zhang (张学工)",
+     "tie_quote": "Department of Automation, Tsinghua University",
+     "reviewer": "codex-tsinghua35-wrap-1130",
+     "discovery_method": "Exact official-profile literal publication URL followed through retained Return/Home navigation and named People page; no search-engine query claimed.",
+     "proof_page": "https://xglab.tech/member/People.html",
+     "proof_sha256": "46940d699819861eb668d29e1e424c19fcee6bc459b1e83adaec9a17e83f2c70"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://xglab.tech/member/index.html",
+     "at": "2026-11-30T13:59:29",
+     "result": "ok",
+     "sha256": "a7e8fefba85fd527eebdccf33977b4624a8785c9bfc2914373b3d97fa146c824"
+    }
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://xglab.tech/member/People.html",
+    "sha256": "46940d699819861eb668d29e1e424c19fcee6bc459b1e83adaec9a17e83f2c70",
+    "quote": "ion group / 创新群体 Faculty Xuegong Zhang (张学工) , Ph.D. Professor of Bioinformatics and Pattern Recognition Director, Bioinformatics Division, TNLIST Department of Automation, Tsinghua University FIT 1-107, Tsinghua University, Beijing 100084, China phone: +86-10-62794919 email: zhangxg@tsinghua.edu.cn Current Xi Xi (席熙) "
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "张学工",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The official unit profile does not link a lab or home site that satisfies the register rules: a candidate https://xglab.tech/member/Publications.html was found (owned or cached, earlier review) but has no recorded official discovery link with a dated check, or is a publications page. Not proof that no site exists.",
+    "candidate_site_not_accepted": "https://xglab.tech/member/Publications.html",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.au.tsinghua.edu.cn/info/1078/3135.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "7b3e2cf55792ffea738529998578c6f9b72cef808395de65c27a0a850870fa70"
+     }
+    ]
+   },
+   "owned_child_source": {
+    "url": "https://xglab.tech/member/People.html",
+    "sha256": "46940d699819861eb668d29e1e424c19fcee6bc459b1e83adaec9a17e83f2c70",
+    "at": "2026-11-30T14:00:29",
+    "quote": "ion group / 创新群体 Faculty Xuegong Zhang (张学工) , Ph.D. Professor of Bioinformatics and Pattern Recognition Director, Bioinformatics Division, TNLIST Department of Automation, Tsinghua University FIT 1-107, Tsinghua University, Beijing 100084, China phone: +86-10-62794919 email: zhangxg@tsinghua.edu.cn Current Xi Xi (席熙) "
+   },
+   "ordinary_navigation_sources": [
+    {
+     "url": "https://xglab.tech/member/Publications.html",
+     "sha256": "75f51a18d4154ea50846eaecad4ee489dd59325b6c2c03abaa16fb1e20556d45",
+     "at": "2026-11-30T13:58:59"
+    },
+    {
+     "url": "https://xglab.tech/member/People.html",
+     "sha256": "46940d699819861eb668d29e1e424c19fcee6bc459b1e83adaec9a17e83f2c70",
+     "at": "2026-11-30T14:00:29"
     }
    ]
   },
@@ -4336,10 +5708,16 @@
   },
   {
    "pi": "古槿",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "Every candidate site refuses our agent (robots.txt or HTTP refusal); not fetched.",
+   "status": "found",
+   "coverage": "website",
+   "url": "http://lifeome.net/glab/jgu/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "8fd9e0261b1ba80e5fe328212a7a225532c69e26dd95aaaa41b6e9c73e636a8d",
+   "found_via": "official_source_chain",
+   "listed_on": "https://www.au.tsinghua.edu.cn/info/1078/3255.htm",
+   "checked_at": "2026-11-20T13:22:10",
    "checks": [
     {
      "source": "school_profile_page",
@@ -4347,8 +5725,65 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "cde905e54fdecca5d98cef02dd4adfeac07c87b7ee1f24785585c555838f262e"
+    },
+    {
+     "source": "official_link_chain",
+     "url": "http://lifeome.net/glab/jgu/",
+     "on": "https://www.au.tsinghua.edu.cn/info/1078/3255.htm",
+     "at": "2026-11-20T13:22:10",
+     "result": "listed",
+     "provenance_chain": [
+      {
+       "source_url": "https://www.au.tsinghua.edu.cn/info/1078/3255.htm",
+       "url": "http://lifeome.net/",
+       "href": "http://lifeome.net/",
+       "source_sha256": "cde905e54fdecca5d98cef02dd4adfeac07c87b7ee1f24785585c555838f262e",
+       "source_fetched_at": "2026-11-30",
+       "kind": "literal_official_profile_link"
+      },
+      {
+       "source_url": "http://lifeome.net/",
+       "url": "http://lifeome.net/glab/jgu/",
+       "href": "./glab/jgu",
+       "source_sha256": "fa38aafa1637ea067a46054685594179a0f51b6ce9916335a10d7be400d45438",
+       "source_fetched_at": "2026-11-20T12:54:55",
+       "kind": "retained_source_redirect"
+      }
+     ]
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://lifeome.net/glab/jgu/",
+     "at": "2026-11-20T13:22:10",
+     "result": "ok",
+     "sha256": "8fd9e0261b1ba80e5fe328212a7a225532c69e26dd95aaaa41b6e9c73e636a8d"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "http://lifeome.net/glab/jgu/",
+    "sha256": "8fd9e0261b1ba80e5fe328212a7a225532c69e26dd95aaaa41b6e9c73e636a8d",
+    "quote": "rch Group [ 点击此处查看 中文版 ] Jin Gu Ph.D. ( 古槿 ),\r\n    Principal Investigator MOE\r\n    Key Laboratory of Bioinformatics BNRIST Bioinformatics\r\n    Division Department of Automation Tsinghua University , Beijing\r\n    100084, China Contact Information: Email: jgu@tsinghua.edu.cn Phone (Lab): +86 10 62794294-866 Fax (Lab): +8"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "古槿",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "host_blocked_by_robots",
+    "reason": "Every candidate site refuses our agent (robots.txt or HTTP refusal); not fetched.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.au.tsinghua.edu.cn/info/1078/3255.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "cde905e54fdecca5d98cef02dd4adfeac07c87b7ee1f24785585c555838f262e"
+     }
+    ]
+   },
+   "redirect_scope": "Captured root directs to this target; intermediate protocol/slash normalization responses retained in private school-captures and source-import selection."
   },
   {
    "pi": "冯建江",
@@ -4448,10 +5883,16 @@
   },
   {
    "pi": "李勇",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The named official EE profile (captured 2026-11-10) is hosted on the PI's own page space and names no separate homepage or lab site in the captured text; not proof that none exists.",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://fi.ee.tsinghua.edu.cn/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "96a16f8f3a52e02e5febe31338f567a4affce378e9c5d93b3a1680964be546b0",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://web.ee.tsinghua.edu.cn/liyong/zh_CN/index.htm",
+   "checked_at": "2026-11-30T13:12:27",
    "checks": [
     {
      "source": "school_profile_page",
@@ -4459,8 +5900,49 @@
      "at": "2026-11-10T10:30:00",
      "result": "ok",
      "sha256": "b345ecfad1473d7fd20fe4f1346ada8a1e9723a8251f8586ba4d9da9e67619fe"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://fi.ee.tsinghua.edu.cn/",
+     "on": "https://web.ee.tsinghua.edu.cn/liyong/zh_CN/index.htm",
+     "at": "2026-11-10T10:30:00",
+     "result": "listed",
+     "source_sha256": "b345ecfad1473d7fd20fe4f1346ada8a1e9723a8251f8586ba4d9da9e67619fe",
+     "quote": "际期刊（客座）编委，获教育部科技进步一等奖、湖北省技术发明一等奖、电子学会科技进步一等奖、IEEE ComSoc亚太区杰出青年学者奖、吴文俊人工智能优秀青年奖等。 课题组主页 ： https://fi.ee.tsinghua.edu.cn/ ； 谷歌学术主页 ： https://",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://fi.ee.tsinghua.edu.cn/",
+     "at": "2026-11-30T13:12:27",
+     "result": "ok",
+     "sha256": "96a16f8f3a52e02e5febe31338f567a4affce378e9c5d93b3a1680964be546b0"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://fi.ee.tsinghua.edu.cn/",
+    "sha256": "96a16f8f3a52e02e5febe31338f567a4affce378e9c5d93b3a1680964be546b0",
+    "quote": "科学问题与技术挑战、现有解决方案不足之处、重要未来研究方向等进行了深入探讨。清华大学电子系长聘副教授李勇、快手推荐算法副总裁宋洋、快手排序模型中心负责人牛亚男，以及数据科学与智能实验室博士后高宸、研究生、本科生、快手推荐系统算法工程师等近20人参加了此次研讨会。 Nature子刊：移动行为数据驱动的疫苗分配策略可兼顾社会公平与效用 Oct 19, 2022 近日发表于《自然·人类行为》（Nature Human Behaviour）的题为Strategic COVID-19 vaccine distribution can simul"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "李勇",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The named official EE profile (captured 2026-11-10) is hosted on the PI's own page space and names no separate homepage or lab site in the captured text; not proof that none exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://web.ee.tsinghua.edu.cn/liyong/zh_CN/index.htm",
+      "at": "2026-11-10T10:30:00",
+      "result": "ok",
+      "sha256": "b345ecfad1473d7fd20fe4f1346ada8a1e9723a8251f8586ba4d9da9e67619fe"
+     }
+    ]
+   }
   },
   {
    "pi": "陶晓明",
@@ -4519,10 +6001,10 @@
   },
   {
    "pi": "周盛",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The named official EE profile (captured 2026-11-10) is hosted on the PI's own page space and names no separate homepage or lab site in the captured text; not proof that none exists.",
+   "status": "unavailable",
+   "coverage": "reason",
+   "reason_code": "host_access_blocked",
+   "reason": "The official profile explicitly supplies the retained website address(es), so website existence is not denied. Checked HTTPS targets returned HTTP404 after retained same-host redirects; no person/group homepage body was captured from these URLs. This describes these failed requests only and does not assert complete Wayback coverage.",
    "checks": [
     {
      "source": "school_profile_page",
@@ -4530,8 +6012,46 @@
      "at": "2026-11-10T10:30:00",
      "result": "ok",
      "sha256": "a0877bfa68c7e97bb0451430d29194ff36a2a3b1d1668504107e3937c75fc82e"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://network.ee.tsinghua.edu.cn/shengzhou/",
+     "at": "2026-11-30T13:21:20",
+     "result": "http_404",
+     "sha256": "2010be0406624d4d92058492e1afee0b99c9e1d986b1fddb1f76783549bb0348"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://network.ee.tsinghua.edu.cn/niulab/",
+     "at": "2026-11-30T13:21:23",
+     "result": "http_404",
+     "sha256": "2010be0406624d4d92058492e1afee0b99c9e1d986b1fddb1f76783549bb0348"
     }
-   ]
+   ],
+   "reason_type": "site_unavailable",
+   "linked_candidate_urls": [
+    "http://network.ee.tsinghua.edu.cn/niulab/",
+    "http://network.ee.tsinghua.edu.cn/shengzhou/"
+   ],
+   "reason_scope": "Recorded URL-level request outcomes; no universal absence or unsearched-archive claim.",
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "周盛",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The named official EE profile (captured 2026-11-10) is hosted on the PI's own page space and names no separate homepage or lab site in the captured text; not proof that none exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://web.ee.tsinghua.edu.cn/zhousheng/zh_CN/index.htm",
+      "at": "2026-11-10T10:30:00",
+      "result": "ok",
+      "sha256": "a0877bfa68c7e97bb0451430d29194ff36a2a3b1d1668504107e3937c75fc82e"
+     }
+    ]
+   }
   },
   {
    "pi": "陈文华",
@@ -4551,10 +6071,16 @@
   },
   {
    "pi": "李越",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The named official EE profile (captured 2026-11-10) is hosted on the PI's own page space and names no separate homepage or lab site in the captured text; not proof that none exists.",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://oa.ee.tsinghua.edu.cn/~liyue/chinese.html",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "e6043af01eaa8e7826b00a7ed5c2e61231289cfb7c216c16db19a36d575f363f",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://web.ee.tsinghua.edu.cn/liyue/zh_CN/index.htm",
+   "checked_at": "2026-11-30T13:12:38",
    "checks": [
     {
      "source": "school_profile_page",
@@ -4562,15 +6088,62 @@
      "at": "2026-11-10T10:30:00",
      "result": "ok",
      "sha256": "5633f6d7490d38197bc076dfd9470edd259856ea8ea206f7a9efba14795d1cab"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://oa.ee.tsinghua.edu.cn/~liyue/chinese.html",
+     "on": "https://web.ee.tsinghua.edu.cn/liyue/zh_CN/index.htm",
+     "at": "2026-11-10T10:30:00",
+     "result": "listed",
+     "source_sha256": "5633f6d7490d38197bc076dfd9470edd259856ea8ea206f7a9efba14795d1cab",
+     "quote": "fac291da8a5b106ed171 所在单位：电子工程系 办公地点：罗姆楼8-302 在职信息：在职 主要任职：无穹书院副院长 其他任职：微波所党支部书记、副所长 个人主页：https://oa.ee.tsinghua.edu.cn/~liyue/chinese.html 邮编： 62bda03a21f6be4",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://oa.ee.tsinghua.edu.cn/~liyue/chinese.html",
+     "at": "2026-11-30T13:12:38",
+     "result": "ok",
+     "sha256": "e6043af01eaa8e7826b00a7ed5c2e61231289cfb7c216c16db19a36d575f363f"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://oa.ee.tsinghua.edu.cn/~liyue/chinese.html",
+    "sha256": "e6043af01eaa8e7826b00a7ed5c2e61231289cfb7c216c16db19a36d575f363f",
+    "quote": "李越-清华大学-电子工程系-个人主页 李越 长聘副教授，博士生导师 清华大学无穹书院副院长 清华大学电子工程系微波所党支部书记 清华大学电子工程系微波与天线研究所副所长 办公地址 : 北京市清华大学罗姆楼 8-302 办公室电话 : 010-62798582 Email:\r\nlyee@tsinghua.edu.cn, lyee@mail.tsinghua.edu.cn 教育背景： 2007.09\r\n- 2012.06 工学博士 清华大学"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "李越",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The named official EE profile (captured 2026-11-10) is hosted on the PI's own page space and names no separate homepage or lab site in the captured text; not proof that none exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://web.ee.tsinghua.edu.cn/liyue/zh_CN/index.htm",
+      "at": "2026-11-10T10:30:00",
+      "result": "ok",
+      "sha256": "5633f6d7490d38197bc076dfd9470edd259856ea8ea206f7a9efba14795d1cab"
+     }
+    ]
+   }
   },
   {
    "pi": "黄永峰",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The named official EE profile (captured 2026-11-10) is hosted on the PI's own page space and names no separate homepage or lab site in the captured text; not proof that none exists.",
+   "status": "found",
+   "coverage": "website",
+   "url": "http://thungnlab.cn/members/yongfeng-huang.html",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "2377ecaa032a91ca2509c7e8bf3a6e796c04e9276caea446fb4113bdbbfcde29",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://web.ee.tsinghua.edu.cn/huangyongfeng/zh_CN/index.htm",
+   "checked_at": "2026-11-30T13:12:42",
    "checks": [
     {
      "source": "school_profile_page",
@@ -4578,15 +6151,61 @@
      "at": "2026-11-10T10:30:00",
      "result": "ok",
      "sha256": "4b315d5bcd8edcddf7f6148b79cb0dffb44b261e54b902135787f758878de5c9"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://thungnlab.cn/members/yongfeng-huang.html",
+     "on": "https://web.ee.tsinghua.edu.cn/huangyongfeng/zh_CN/index.htm",
+     "at": "2026-11-10T10:30:00",
+     "result": "listed",
+     "source_sha256": "4b315d5bcd8edcddf7f6148b79cb0dffb44b261e54b902135787f758878de5c9",
+     "quote": "of excellent textbooks, and two teaching achievement awards of Tsinghua University. 个人主页： http://thungnlab.cn/members/yongfeng-huang.html 实验室网址： http://thung",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://thungnlab.cn/members/yongfeng-huang.html",
+     "at": "2026-11-30T13:12:42",
+     "result": "ok",
+     "sha256": "2377ecaa032a91ca2509c7e8bf3a6e796c04e9276caea446fb4113bdbbfcde29"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "http://thungnlab.cn/members/yongfeng-huang.html",
+    "sha256": "2377ecaa032a91ca2509c7e8bf3a6e796c04e9276caea446fb4113bdbbfcde29",
+    "quote": "黄永峰 | NGNLab NGNLab 主页 研究方向 研究队伍 论文发表 研究项目 科技奖励 联系方式 NGNLab Lab of New Generation Network Technology & Applications\nTsinghua University 主页 研究方向 研究队伍 论文发表 研究项目 科技奖励 联系方式 黄永峰 无标签 发布日期:  \n                    2026-06-18 黄永峰 "
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "黄永峰",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The named official EE profile (captured 2026-11-10) is hosted on the PI's own page space and names no separate homepage or lab site in the captured text; not proof that none exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://web.ee.tsinghua.edu.cn/huangyongfeng/zh_CN/index.htm",
+      "at": "2026-11-10T10:30:00",
+      "result": "ok",
+      "sha256": "4b315d5bcd8edcddf7f6148b79cb0dffb44b261e54b902135787f758878de5c9"
+     }
+    ]
+   }
   },
   {
    "pi": "吴及",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The named official EE profile (captured 2026-11-10) is hosted on the PI's own page space and names no separate homepage or lab site in the captured text; not proof that none exists.",
+   "status": "linked_not_fetched",
+   "coverage": "reason",
+   "url": "http://msiip.tsinghua.edu.cn/",
+   "kind": "linked_homepage_unfetched",
+   "reason_code": "official_link_not_fetched_robots",
+   "reason": "The original official profile literally supplies this website address. Its robots.txt gave no usable permission (status -1), so the target was not fetched. This is an access outcome, not proof that the website is absent.",
+   "reason_type": "access_blocked",
+   "reason_scope": "Known literal URL; original target ownership/content remains unverified because permission was not usable.",
+   "checked_at": "2026-11-30T13:15:43",
    "checks": [
     {
      "source": "school_profile_page",
@@ -4594,8 +6213,50 @@
      "at": "2026-11-10T10:30:00",
      "result": "ok",
      "sha256": "d8398fb2ab80d1a2095c2ffe2b392840186b29bf620cf5441c01f800f54e7448"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://web.ee.tsinghua.edu.cn/wuji/zh_CN/index.htm",
+     "at": "2026-11-10T10:30:00",
+     "result": "ok",
+     "sha256": "d8398fb2ab80d1a2095c2ffe2b392840186b29bf620cf5441c01f800f54e7448"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://msiip.tsinghua.edu.cn/",
+     "on": "https://web.ee.tsinghua.edu.cn/wuji/zh_CN/index.htm",
+     "at": "2026-11-10T10:30:00",
+     "result": "listed",
+     "source_sha256": "d8398fb2ab80d1a2095c2ffe2b392840186b29bf620cf5441c01f800f54e7448",
+     "quote": "京市教育教学成果奖一等奖和2023年度国家科技进步一等奖。2022年当选清华大学第十八届“良师益友”，入选2022-2023年度“高校计算机专业优秀教师奖励计划”。 实验室主页： http://msiip.tsinghua.edu.cn/ 教育经历 [1]  1996.9-20"
     }
-   ]
+   ],
+   "robots": {
+    "host": "msiip.tsinghua.edu.cn",
+    "robots_url": "https://msiip.tsinghua.edu.cn/robots.txt",
+    "allowed": false,
+    "verdict": "no_usable_permission",
+    "rule": "no usable robots.txt: status -1; ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'msiip.tsinghua.edu.cn\\', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host=\\'msiip.tsinghua.edu.cn\\', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"",
+    "checked_at": "2026-11-30T13:15:43"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "吴及",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The named official EE profile (captured 2026-11-10) is hosted on the PI's own page space and names no separate homepage or lab site in the captured text; not proof that none exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://web.ee.tsinghua.edu.cn/wuji/zh_CN/index.htm",
+      "at": "2026-11-10T10:30:00",
+      "result": "ok",
+      "sha256": "d8398fb2ab80d1a2095c2ffe2b392840186b29bf620cf5441c01f800f54e7448"
+     }
+    ]
+   }
   },
   {
    "pi": "周伯文",
@@ -4631,10 +6292,16 @@
   },
   {
    "pi": "李学清",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The named official EE profile (captured 2026-11-10) is hosted on the PI's own page space and names no separate homepage or lab site in the captured text; not proof that none exists.",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://nics.ee.tsinghua.edu.cn/people/Xueqing/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "a8e000fda76edef227123c937c92a4acfefa636fca0f15ea2f50393d74a9710f",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://web.ee.tsinghua.edu.cn/lixueqing/zh_CN/index.htm",
+   "checked_at": "2026-11-30T13:15:46",
    "checks": [
     {
      "source": "school_profile_page",
@@ -4642,15 +6309,62 @@
      "at": "2026-11-10T10:30:00",
      "result": "ok",
      "sha256": "69253b308fd4f181d95566a4d3a69a0cb758c841ca19c41e8bd9b71020c321d4"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://nics.ee.tsinghua.edu.cn/people/Xueqing/",
+     "on": "https://web.ee.tsinghua.edu.cn/lixueqing/zh_CN/index.htm",
+     "at": "2026-11-10T10:30:00",
+     "result": "listed",
+     "source_sha256": "69253b308fd4f181d95566a4d3a69a0cb758c841ca19c41e8bd9b71020c321d4",
+     "quote": "3843e 学历：研究生(博士)毕业 办公地点：清华大学罗姆电子工程馆4304 性别：男 联系方式：+86-10-6278-0591 学位：博士学位 毕业院校：清华大学 个人主页：https://nics.ee.tsinghua.edu.cn/people/Xueqing/ 其他联系方式 Other Contac",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://nics.ee.tsinghua.edu.cn/people/Xueqing/",
+     "at": "2026-11-30T13:15:46",
+     "result": "ok",
+     "sha256": "a8e000fda76edef227123c937c92a4acfefa636fca0f15ea2f50393d74a9710f"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://nics.ee.tsinghua.edu.cn/people/Xueqing/",
+    "sha256": "a8e000fda76edef227123c937c92a4acfefa636fca0f15ea2f50393d74a9710f",
+    "quote": "a University | we're hiring PostDocs! Xueqing Li (李学清) Associate Professor, Ph.D. Email: xueqingli@tsinghua.edu.cn Phone: +86-10-6278-0591 Address: 4304 EE Building, Tsinghua University, Beijing 100084, China 北京市清华大学电子工程馆4304，邮编100084 Google Scholar >> Lab of Nanoscale "
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "李学清",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The named official EE profile (captured 2026-11-10) is hosted on the PI's own page space and names no separate homepage or lab site in the captured text; not proof that none exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://web.ee.tsinghua.edu.cn/lixueqing/zh_CN/index.htm",
+      "at": "2026-11-10T10:30:00",
+      "result": "ok",
+      "sha256": "69253b308fd4f181d95566a4d3a69a0cb758c841ca19c41e8bd9b71020c321d4"
+     }
+    ]
+   }
   },
   {
    "pi": "李刚",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The named official EE profile (captured 2026-11-10) is hosted on the PI's own page space and names no separate homepage or lab site in the captured text; not proof that none exists.",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://oa.ee.tsinghua.edu.cn/~ligang/index.htm",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "fcba6b3925519390bc66ac1bbff339b116a23de2c53254e0b7f62108ec301d66",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://web.ee.tsinghua.edu.cn/ligang/zh_CN/index.htm",
+   "checked_at": "2026-11-30T13:21:28",
    "checks": [
     {
      "source": "school_profile_page",
@@ -4658,8 +6372,49 @@
      "at": "2026-11-10T10:30:00",
      "result": "ok",
      "sha256": "e7a0631f50f1ae8221e7b5e83fade9b111a3ded54e863d4bf387209730364756"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://oa.ee.tsinghua.edu.cn/~ligang/index.htm",
+     "on": "https://web.ee.tsinghua.edu.cn/ligang/zh_CN/index.htm",
+     "at": "2026-11-10T10:30:00",
+     "result": "listed",
+     "source_sha256": "e7a0631f50f1ae8221e7b5e83fade9b111a3ded54e863d4bf387209730364756",
+     "quote": "itor，国际雷达奖IEEE Dennis J. Picard Medal for Radar Technologies and Applications评委会成员。 个人主页： http://oa.ee.tsinghua.edu.cn/~ligang/index.htm 教育经历 Education Back",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://oa.ee.tsinghua.edu.cn/~ligang/index.htm",
+     "at": "2026-11-30T13:21:28",
+     "result": "ok",
+     "sha256": "fcba6b3925519390bc66ac1bbff339b116a23de2c53254e0b7f62108ec301d66"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://oa.ee.tsinghua.edu.cn/~ligang/index.htm",
+    "sha256": "fcba6b3925519390bc66ac1bbff339b116a23de2c53254e0b7f62108ec301d66",
+    "quote": "清华大学 电子工程系 李刚 Welcome to Gang Li's Homepage ( English ) 李刚 博士 教授，博士生导师 清华大学 , 电子工程系 , 北京 100084, 中国 Email:\r\ngangli[AT]tsinghua.edu.cn 教育背景 § 2007.07 ，获工学博士学位，清华大学电子工程系 § 2002.07 ，获工学学士学位，清华大学电子工程系 职业经历 § 2019.06 至今，长聘教授，清华大学电子工程系 §"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "李刚",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The named official EE profile (captured 2026-11-10) is hosted on the PI's own page space and names no separate homepage or lab site in the captured text; not proof that none exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://web.ee.tsinghua.edu.cn/ligang/zh_CN/index.htm",
+      "at": "2026-11-10T10:30:00",
+      "result": "ok",
+      "sha256": "e7a0631f50f1ae8221e7b5e83fade9b111a3ded54e863d4bf387209730364756"
+     }
+    ]
+   }
   },
   {
    "pi": "李洪",
@@ -4743,10 +6498,16 @@
   },
   {
    "pi": "汪玉",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The named official EE profile (captured 2026-11-10) is hosted on the PI's own page space and names no separate homepage or lab site in the captured text; not proof that none exists.",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://nicsefc.ee.tsinghua.edu.cn/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Official personal profile explicitly names this group homepage. Its ordinary public People page declares a public faculty endpoint whose original payload explicitly identifies Yu Wang as Tsinghua EE professor; the root HTML alone does not name the PI.",
+   "sha256": "094025b86fd370c9c3e02983531f539875999825ffa6f1d89b937e42fa20fc37",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://web.ee.tsinghua.edu.cn/wangyu/zh_CN/index.htm",
+   "checked_at": "2026-11-30T13:21:29",
    "checks": [
     {
      "source": "school_profile_page",
@@ -4754,8 +6515,54 @@
      "at": "2026-11-10T10:30:00",
      "result": "ok",
      "sha256": "f9d188a26c5c3e1546e2b4d3201ae81a31d8836d4e46273510b770c4608d45ae"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://nicsefc.ee.tsinghua.edu.cn/",
+     "on": "https://web.ee.tsinghua.edu.cn/wangyu/zh_CN/index.htm",
+     "at": "2026-11-10T10:30:00",
+     "result": "listed",
+     "source_sha256": "f9d188a26c5c3e1546e2b4d3201ae81a31d8836d4e46273510b770c4608d45ae",
+     "quote": "，2018年被业内龙头企业赛灵思（现AMD）收购。2023年推动成立无问芯穹，形成面向大模型的软硬件联合优化平台，在国内外十余种芯片上实现业界领先的大模型推理性能。 课题组主页： http://nicsefc.ee.tsinghua.edu.cn 清华大学学者库主页： https://"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://nicsefc.ee.tsinghua.edu.cn/nicsadmin/front/list?type=people/people&peopleType=people/5&limit=0",
+    "sha256": "d96d0bec6d949ad1f0bb9935e650b55b221e012d5332b8a72cbe44a65b2c66aa",
+    "quote": "Yu Wang,  Professor in EE Dept, Tsinghua University."
+   },
+   "ordinary_rendering_sources": [
+    {
+     "url": "https://nicsefc.ee.tsinghua.edu.cn/people.html",
+     "sha256": "8b9525d7fb1230f6b20bc268f2f27c2ebe5eb03efa1ead13688004e876050e84",
+     "at": "2026-11-30T13:25:05"
+    },
+    {
+     "url": "https://nicsefc.ee.tsinghua.edu.cn/nicsadmin/front/list?type=people/people&peopleType=people/5&limit=0",
+     "sha256": "d96d0bec6d949ad1f0bb9935e650b55b221e012d5332b8a72cbe44a65b2c66aa",
+     "at": "2026-11-30T13:27:27",
+     "role": "Faculty list selected by captured People page and public menu"
+    }
+   ],
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "汪玉",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The named official EE profile (captured 2026-11-10) is hosted on the PI's own page space and names no separate homepage or lab site in the captured text; not proof that none exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://web.ee.tsinghua.edu.cn/wangyu/zh_CN/index.htm",
+      "at": "2026-11-10T10:30:00",
+      "result": "ok",
+      "sha256": "f9d188a26c5c3e1546e2b4d3201ae81a31d8836d4e46273510b770c4608d45ae"
+     }
+    ]
+   }
   },
   {
    "pi": "张晗",
@@ -4798,10 +6605,16 @@
   },
   {
    "pi": "王会",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The named official profile (captured 2026-11-10) names no separate homepage or lab site in the captured text; not proof that none exists.",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://jessiehuiwang.github.io",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "b494c1e945ac7178a0710ce91068824f476471123d201b72d84e95b2b5d2a7bd",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://www.insc.tsinghua.edu.cn/info/1157/2852.htm",
+   "checked_at": "2026-11-30T13:15:51",
    "checks": [
     {
      "source": "school_profile_page",
@@ -4809,8 +6622,49 @@
      "at": "2026-11-10T11:43:34",
      "result": "ok",
      "sha256": "6b16642b2da9848a10b3233f4b8e0fad5bf2b9aa43580c3571dab778455cb424"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://jessiehuiwang.github.io",
+     "on": "https://www.insc.tsinghua.edu.cn/info/1157/2852.htm",
+     "at": "2026-11-10T11:43:34",
+     "result": "listed",
+     "source_sha256": "6b16642b2da9848a10b3233f4b8e0fad5bf2b9aa43580c3571dab778455cb424",
+     "quote": "资概况 教师名录 王会 副教授 个人介绍 姓名：王会 职称：副教授 电话：+86 10 62603212 邮箱： jessiewang@tsinghua.edu.cn 个人主页： https://jessiehuiwang.github.io 教育背景 学士，计算机科学与技术系，清",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://jessiehuiwang.github.io",
+     "at": "2026-11-30T13:15:51",
+     "result": "ok",
+     "sha256": "b494c1e945ac7178a0710ce91068824f476471123d201b72d84e95b2b5d2a7bd"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://jessiehuiwang.github.io",
+    "sha256": "b494c1e945ac7178a0710ce91068824f476471123d201b72d84e95b2b5d2a7bd",
+    "quote": "Jessie Hui Wang @ Tsinghua University Jessie Hui Wang Home Research Papers Team Jessie Hui Wang Tenured Associate Professor Institute for Network Sciences and Cyberspace Tsinghua University Beijing, China Phone: 86-10-62603212 "
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "王会",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The named official profile (captured 2026-11-10) names no separate homepage or lab site in the captured text; not proof that none exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.insc.tsinghua.edu.cn/info/1157/2852.htm",
+      "at": "2026-11-10T11:43:34",
+      "result": "ok",
+      "sha256": "6b16642b2da9848a10b3233f4b8e0fad5bf2b9aa43580c3571dab778455cb424"
+     }
+    ]
+   }
   },
   {
    "pi": "王继龙",
@@ -4990,10 +6844,16 @@
   },
   {
    "pi": "欧智坚",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The named official profile (captured 2026-11-10) names no separate homepage or lab site in the captured text; not proof that none exists.",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://oa.ee.tsinghua.edu.cn/~ouzhijian/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "a70dce36a8bb21cf47a7c01266049babeb5068683687c6c63ad8a594b5c1c3eb",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://web.ee.tsinghua.edu.cn/ouzhijian/zh_CN/index.htm",
+   "checked_at": "2026-11-30T13:23:29",
    "checks": [
     {
      "source": "school_profile_page",
@@ -5001,15 +6861,56 @@
      "at": "2026-11-10T11:43:34",
      "result": "ok",
      "sha256": "1541dab2fcf915402d492b3c905b20738807db001190ee3126a11048cdb3c517"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://oa.ee.tsinghua.edu.cn/~ouzhijian/",
+     "on": "https://web.ee.tsinghua.edu.cn/ouzhijian/zh_CN/index.htm",
+     "at": "2026-11-10T11:43:34",
+     "result": "listed",
+     "source_sha256": "1541dab2fcf915402d492b3c905b20738807db001190ee3126a11048cdb3c517",
+     "quote": "35dc93093eff54052384ac09e486d6859c7bdb153a827a77841eb87e3ff77 个人简介 Personal Profile 个人主页： http://oa.ee.tsinghua.edu.cn/~ouzhijian 欧智坚，清华大学电子工程系研究员、博士",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://oa.ee.tsinghua.edu.cn/~ouzhijian/",
+     "at": "2026-11-30T13:23:29",
+     "result": "ok",
+     "sha256": "a70dce36a8bb21cf47a7c01266049babeb5068683687c6c63ad8a594b5c1c3eb"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://oa.ee.tsinghua.edu.cn/~ouzhijian/",
+    "sha256": "a70dce36a8bb21cf47a7c01266049babeb5068683687c6c63ad8a594b5c1c3eb",
+    "quote": "Zhijian Ou @ Tsinghua University Zhijian Ou - Professor, Department of Electronic Engineering, Tsinghua University Home Teaching Research Paper Software News Talk videos can be found here at bilibili;\r\nCode here at githu"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "欧智坚",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The named official profile (captured 2026-11-10) names no separate homepage or lab site in the captured text; not proof that none exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://web.ee.tsinghua.edu.cn/ouzhijian/zh_CN/index.htm",
+      "at": "2026-11-10T11:43:34",
+      "result": "ok",
+      "sha256": "1541dab2fcf915402d492b3c905b20738807db001190ee3126a11048cdb3c517"
+     }
+    ]
+   }
   },
   {
    "pi": "牛志升",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The named official profile (captured 2026-11-10) names no separate homepage or lab site in the captured text; not proof that none exists.",
+   "status": "unavailable",
+   "coverage": "reason",
+   "reason_code": "host_access_blocked",
+   "reason": "The official profile explicitly supplies the retained website address(es), so website existence is not denied. Checked HTTPS targets returned HTTP404 after retained same-host redirects; no person/group homepage body was captured from these URLs. This describes these failed requests only and does not assert complete Wayback coverage.",
    "checks": [
     {
      "source": "school_profile_page",
@@ -5017,8 +6918,38 @@
      "at": "2026-11-10T11:43:34",
      "result": "ok",
      "sha256": "ee51c3445abd317a9b0fb5a347593321fe140822700c37f2c8f44d621b491681"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://network.ee.tsinghua.edu.cn/niulab/",
+     "at": "2026-11-30T13:21:23",
+     "result": "http_404",
+     "sha256": "2010be0406624d4d92058492e1afee0b99c9e1d986b1fddb1f76783549bb0348"
     }
-   ]
+   ],
+   "reason_type": "site_unavailable",
+   "linked_candidate_urls": [
+    "http://network.ee.tsinghua.edu.cn/niulab/"
+   ],
+   "reason_scope": "Recorded URL-level request outcomes; no universal absence or unsearched-archive claim.",
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "牛志升",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The named official profile (captured 2026-11-10) names no separate homepage or lab site in the captured text; not proof that none exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://web.ee.tsinghua.edu.cn/niuzhisheng/zh_CN/index.htm",
+      "at": "2026-11-10T11:43:34",
+      "result": "ok",
+      "sha256": "ee51c3445abd317a9b0fb5a347593321fe140822700c37f2c8f44d621b491681"
+     }
+    ]
+   }
   },
   {
    "pi": "杨昉",
@@ -5676,10 +7607,15 @@
   },
   {
    "pi": "张超",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The named official profile does not link a lab or personal site (links with a homepage label: none).",
+   "status": "linked_not_fetched",
+   "coverage": "reason",
+   "url": "http://avionics.hy.tsinghua.edu.cn",
+   "kind": "linked_homepage_unfetched",
+   "reason_code": "official_link_not_fetched_robots",
+   "reason": "The original official profile literally supplies this website address. Its robots.txt gave no usable permission (status -1), so the target was not fetched. This is an access outcome, not proof that the website is absent.",
+   "reason_type": "access_blocked",
+   "reason_scope": "Known literal URL; original target ownership/content remains unverified because permission was not usable.",
+   "checked_at": "2026-11-30T13:18:55",
    "checks": [
     {
      "source": "school_profile_page",
@@ -5687,8 +7623,50 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "29df5da1cff71d2711c928ce583450aa0fb5629dafef6d4ae4ccdfcc3ad74346"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://www.hy.tsinghua.edu.cn/info/1151/1871.htm",
+     "at": "2026-11-10T00:00:00",
+     "result": "ok",
+     "sha256": "29df5da1cff71d2711c928ce583450aa0fb5629dafef6d4ae4ccdfcc3ad74346"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://avionics.hy.tsinghua.edu.cn",
+     "on": "https://www.hy.tsinghua.edu.cn/info/1151/1871.htm",
+     "at": "2026-11-10T00:00:00",
+     "result": "listed",
+     "source_sha256": "29df5da1cff71d2711c928ce583450aa0fb5629dafef6d4ae4ccdfcc3ad74346",
+     "quote": "onics）负责人，清华大学航空系飞行器设计所所长 联系方式 电话：+86-10-62797480 E-mail：zhangchao@tsinghua.edu.cn 实验室网站： http://avionics.hy.tsinghua.edu.cn （http://101.6.32.20"
     }
-   ]
+   ],
+   "robots": {
+    "host": "avionics.hy.tsinghua.edu.cn",
+    "robots_url": "https://avionics.hy.tsinghua.edu.cn/robots.txt",
+    "allowed": false,
+    "verdict": "no_usable_permission",
+    "rule": "no usable robots.txt: status -1; ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='avionics.hy.tsinghua.edu.cn', port=443): Read timed out. (read timeout=30)\"))",
+    "checked_at": "2026-11-30T13:18:55"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "张超",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The named official profile does not link a lab or personal site (links with a homepage label: none).",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.hy.tsinghua.edu.cn/info/1151/1871.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "29df5da1cff71d2711c928ce583450aa0fb5629dafef6d4ae4ccdfcc3ad74346"
+     }
+    ]
+   }
   },
   {
    "pi": "王琛",
@@ -5772,10 +7750,15 @@
   },
   {
    "pi": "姜海",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The named official profile does not link a lab or personal site (links with a homepage label: none).",
+   "status": "linked_not_fetched",
+   "coverage": "reason",
+   "url": "http://alum.mit.edu/www/haijiang",
+   "kind": "linked_homepage_unfetched",
+   "reason_code": "official_link_not_fetched_robots",
+   "reason": "The original official profile literally supplies this website address. Its robots.txt gave no usable permission (status 403), so the target was not fetched. This is an access outcome, not proof that the website is absent.",
+   "reason_type": "access_blocked",
+   "reason_scope": "Known literal URL; original target ownership/content remains unverified because permission was not usable.",
+   "checked_at": "2026-11-30T13:18:55",
    "checks": [
     {
      "source": "school_profile_page",
@@ -5783,8 +7766,50 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "068ce9fc163d8b81bc2706eec0f5dc0cafcd3b1b57f8a5680df2d6fec6f991a1"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://www.ie.tsinghua.edu.cn/info/1051/2317.htm",
+     "at": "2026-11-10T00:00:00",
+     "result": "ok",
+     "sha256": "068ce9fc163d8b81bc2706eec0f5dc0cafcd3b1b57f8a5680df2d6fec6f991a1"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://alum.mit.edu/www/haijiang",
+     "on": "https://www.ie.tsinghua.edu.cn/info/1051/2317.htm",
+     "at": "2026-11-10T00:00:00",
+     "result": "listed",
+     "source_sha256": "068ce9fc163d8b81bc2706eec0f5dc0cafcd3b1b57f8a5680df2d6fec6f991a1",
+     "quote": "公电话： +86-10-62796513 邮箱：haijiang@tsinghua.edu.cn 传真号码：+86-10-62794399 地点：清华大学舜德楼403B 教师主页：http://alum.mit.edu/www/haijiang 个人简介 （2026年6月24日更新）"
     }
-   ]
+   ],
+   "robots": {
+    "host": "alum.mit.edu",
+    "robots_url": "https://alum.mit.edu/robots.txt",
+    "allowed": false,
+    "verdict": "no_usable_permission",
+    "rule": "no usable robots.txt: status 403; ",
+    "checked_at": "2026-11-30T13:18:55"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "姜海",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The named official profile does not link a lab or personal site (links with a homepage label: none).",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.ie.tsinghua.edu.cn/info/1051/2317.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "068ce9fc163d8b81bc2706eec0f5dc0cafcd3b1b57f8a5680df2d6fec6f991a1"
+     }
+    ]
+   }
   },
   {
    "pi": "刘红岩",
@@ -5916,10 +7941,16 @@
   },
   {
    "pi": "周俊杰",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The named official profile does not link a lab or personal site (links with a homepage label: none).",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://zhoujunjie.weebly.com",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "1fce41666b46b288a8f1bc1a927d69ed44b27b5fdec3ce8857d3968eba0f37ed",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://www.sem.tsinghua.edu.cn/info/1206/33307.htm",
+   "checked_at": "2026-11-30T13:18:56",
    "checks": [
     {
      "source": "school_profile_page",
@@ -5927,15 +7958,62 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "5577d30367809b44947fdf6b12e10016de6371a089fc0b5fafa457e4d65ba8fe"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://zhoujunjie.weebly.com",
+     "on": "https://www.sem.tsinghua.edu.cn/info/1206/33307.htm",
+     "at": "2026-11-10T00:00:00",
+     "result": "listed",
+     "source_sha256": "5577d30367809b44947fdf6b12e10016de6371a089fc0b5fafa457e4d65ba8fe",
+     "quote": "Entry in Multi-sided Markets.” The Review of Economic Studies , 88(2), 1002–1030. 详细发表见主页 https://zhoujunjie.weebly.com 更多 业界经历 学术服务 副主编（As",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://zhoujunjie.weebly.com",
+     "at": "2026-11-30T13:18:56",
+     "result": "ok",
+     "sha256": "1fce41666b46b288a8f1bc1a927d69ed44b27b5fdec3ce8857d3968eba0f37ed"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://zhoujunjie.weebly.com",
+    "sha256": "1fce41666b46b288a8f1bc1a927d69ed44b27b5fdec3ce8857d3968eba0f37ed",
+    "quote": "Home Junjie Zhou's website Menu Junjie Zhou（周俊杰）​ ​ Professor of Economics , School of Economics and Management , Tsinghua University Research Interest: Networks and  Industrial Organization Curriculum Vitae (updated: 2026/08) ​ Contact information: ​ B611 Lihua B"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "周俊杰",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The named official profile does not link a lab or personal site (links with a homepage label: none).",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.sem.tsinghua.edu.cn/info/1206/33307.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "5577d30367809b44947fdf6b12e10016de6371a089fc0b5fafa457e4d65ba8fe"
+     }
+    ]
+   }
   },
   {
    "pi": "赵磊",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The named official profile does not link a lab or personal site (links with a homepage label: none).",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://www2.ie.tsinghua.edu.cn/lzhao/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "fdabaa452e6ed7585e6baefdb96b8beb74c20a668b726d2c891151c80aac5a35",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://www.ie.tsinghua.edu.cn/info/1051/1056.htm",
+   "checked_at": "2026-11-30T13:23:31",
    "checks": [
     {
      "source": "school_profile_page",
@@ -5943,8 +8021,49 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "9dd098467b64006e94d3ca5b774304952e375f628dec6eda9846abe171b0c0bd"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www2.ie.tsinghua.edu.cn/lzhao/",
+     "on": "https://www.ie.tsinghua.edu.cn/info/1051/1056.htm",
+     "at": "2026-11-10T00:00:00",
+     "result": "listed",
+     "source_sha256": "9dd098467b64006e94d3ca5b774304952e375f628dec6eda9846abe171b0c0bd",
+     "quote": " 办公电话： +86-10-6278-0815 邮箱：lzhao@tsinghua.edu.cn 传真号码：+86-10-6279-4399 地点：清华大学舜德楼408 教师主页：http://www2.ie.tsinghua.edu.cn/lzhao RESEARCH AND TEACHI",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www2.ie.tsinghua.edu.cn/lzhao/",
+     "at": "2026-11-30T13:23:31",
+     "result": "ok",
+     "sha256": "fdabaa452e6ed7585e6baefdb96b8beb74c20a668b726d2c891151c80aac5a35"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://www2.ie.tsinghua.edu.cn/lzhao/",
+    "sha256": "fdabaa452e6ed7585e6baefdb96b8beb74c20a668b726d2c891151c80aac5a35",
+    "quote": "Lei Zhao's homepage <body>\n</body>"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "赵磊",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The named official profile does not link a lab or personal site (links with a homepage label: none).",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.ie.tsinghua.edu.cn/info/1051/1056.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "9dd098467b64006e94d3ca5b774304952e375f628dec6eda9846abe171b0c0bd"
+     }
+    ]
+   }
   },
   {
    "pi": "郑力",
@@ -6106,10 +8225,15 @@
   },
   {
    "pi": "徐勇",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The named official profile does not link a lab or personal site (links with a homepage label: none).",
+   "status": "unavailable",
+   "coverage": "reason",
+   "reason_code": "host_access_blocked",
+   "reason_type": "site_unavailable",
+   "reason": "Official faculty profile explicitly supplies https://thu-cmt.group/professors/xuy.html as the personal webpage. The retained request returned HTTP404, so no personal-site body was read there. This is the checked URL outcome only, not a claim that no website exists or that archives were exhaustively searched.",
+   "linked_candidate_urls": [
+    "https://thu-cmt.group/professors/xuy.html"
+   ],
+   "checked_at": "2026-11-30T13:58:25",
    "checks": [
     {
      "source": "school_profile_page",
@@ -6117,8 +8241,42 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "720d1bc5e3b2ab910c10ec5ad1c8fffe59204bec6916e424b8a5d8a1964597f1"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://thu-cmt.group/professors/xuy.html",
+     "on": "https://www.phys.tsinghua.edu.cn/info/1101/4264.htm",
+     "at": "2026-11-30",
+     "result": "listed",
+     "source_sha256": "720d1bc5e3b2ab910c10ec5ad1c8fffe59204bec6916e424b8a5d8a1964597f1",
+     "quote": "传真：010-62781604 yongxu@mail.tsinghua.edu.cn 个人网页： https://thu-cmt.group/professors/xuy.html 个人简历 工作经历： 2021-今 2018-2"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://thu-cmt.group/professors/xuy.html",
+     "at": "2026-11-30T13:58:25",
+     "result": "http_404",
+     "sha256": "ed33a515832d215e1cef042b3214fa390174b904a8d127ac75c6c9433ec6f5ae"
     }
-   ]
+   ],
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "徐勇",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "The named official profile does not link a lab or personal site (links with a homepage label: none).",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.phys.tsinghua.edu.cn/info/1101/4264.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "720d1bc5e3b2ab910c10ec5ad1c8fffe59204bec6916e424b8a5d8a1964597f1"
+     }
+    ]
+   }
   },
   {
    "pi": "周源",
@@ -6266,10 +8424,16 @@
   },
   {
    "pi": "张晨",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No separate homepage or lab site captured (directory row and official profile only); not proof that none exists.",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://thu-sail-lab.github.io/home/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "97f20989de4eb6dfe2edd09d84d45d0df7b645a20c291fcc070c1aa5ba1b5451",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://www.ie.tsinghua.edu.cn/info/1051/1048.htm",
+   "checked_at": "2026-11-30T13:19:01",
    "checks": [
     {
      "source": "school_profile_page",
@@ -6277,15 +8441,62 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "557b04bef4e0c388d39b66b7946e9747c749fe8dfcd8c3df0f4cb78f9a900751"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://thu-sail-lab.github.io/home/",
+     "on": "https://www.ie.tsinghua.edu.cn/info/1051/1048.htm",
+     "at": "2026-11-10T00:00:00",
+     "result": "listed",
+     "source_sha256": "557b04bef4e0c388d39b66b7946e9747c749fe8dfcd8c3df0f4cb78f9a900751",
+     "quote": "得工业系统工程管理博士学位。研究方向包括基于统计学方法和人工智能方法的大规模复杂系统建模、根因分析、在线监控、异常检测、 自适应数据采集，以及分布式计算策略。 更多信息请访问主页：https://thu-sail-lab.github.io/home/ 张晨老师每年都有计划招收博士、硕士、科",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://thu-sail-lab.github.io/home/",
+     "at": "2026-11-30T13:19:01",
+     "result": "ok",
+     "sha256": "97f20989de4eb6dfe2edd09d84d45d0df7b645a20c291fcc070c1aa5ba1b5451"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://thu-sail-lab.github.io/home/",
+    "sha256": "97f20989de4eb6dfe2edd09d84d45d0df7b645a20c291fcc070c1aa5ba1b5451",
+    "quote": "[Paper] Sept 2025 INFORMS QSR Best Teaching Award Chen Zhang received the INFORMS Quality, Statistics and Reliability (QSR) Best Teaching Award. Aug 2025 Paper Accepted by NeurIPS Our paper “FAME: Adaptive Functional Attention with Expert Routing for Function-on-Functio"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "张晨",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "No separate homepage or lab site captured (directory row and official profile only); not proof that none exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.ie.tsinghua.edu.cn/info/1051/1048.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "557b04bef4e0c388d39b66b7946e9747c749fe8dfcd8c3df0f4cb78f9a900751"
+     }
+    ]
+   }
   },
   {
    "pi": "陈建军",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No separate homepage or lab site captured (directory row and official profile only); not proof that none exists.",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://jianjunchen.com",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "56b3b78d4077c1ec149bed2098d7c561cedb8837db8d17c457629ce0b28b9198",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://www.insc.tsinghua.edu.cn/info/1157/2448.htm",
+   "checked_at": "2026-11-30T13:19:02",
    "checks": [
     {
      "source": "school_profile_page",
@@ -6293,8 +8504,49 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "ca5af304ff0b26a46d12c9b394528a8e81035d13bd9a0a2f6e6f864cedf1448c"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://jianjunchen.com",
+     "on": "https://www.insc.tsinghua.edu.cn/info/1157/2448.htm",
+     "at": "2026-11-10T00:00:00",
+     "result": "listed",
+     "source_sha256": "ca5af304ff0b26a46d12c9b394528a8e81035d13bd9a0a2f6e6f864cedf1448c",
+     "quote": "               正文 师资概况 教师名录 陈建军 副教授 个人介绍 姓名： 陈建军 职称：副教授 邮箱： jianjun@tsinghua.edu.cn 个人主页： https://jianjunchen.com 教育背景 工学博士（计算机科学与技术）",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://jianjunchen.com",
+     "at": "2026-11-30T13:19:02",
+     "result": "ok",
+     "sha256": "56b3b78d4077c1ec149bed2098d7c561cedb8837db8d17c457629ce0b28b9198"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://jianjunchen.com",
+    "sha256": "56b3b78d4077c1ec149bed2098d7c561cedb8837db8d17c457629ce0b28b9198",
+    "quote": "Jianjun Chen | Associate Professor | Tsinghua University About Publications Awards Service Teaching Jianjun Chen Associate Professor at Tsinghua University Office: Room 1-213, FIT building, Tsinghua University, Beijing, "
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "陈建军",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "No separate homepage or lab site captured (directory row and official profile only); not proof that none exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.insc.tsinghua.edu.cn/info/1157/2448.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "ca5af304ff0b26a46d12c9b394528a8e81035d13bd9a0a2f6e6f864cedf1448c"
+     }
+    ]
+   }
   },
   {
    "pi": "黄晋",
@@ -6346,10 +8598,16 @@
   },
   {
    "pi": "李雪明",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No separate homepage or lab site captured (directory row and official profile only); not proof that none exists.",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://thuem.net/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "107acabbfa6677e3de20aae1fab15cc56912554c0178cf5d84afb1ada8b802df",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://life.tsinghua.edu.cn/info/1033/1282.htm",
+   "checked_at": "2026-11-30T13:52:03",
    "checks": [
     {
      "source": "school_profile_page",
@@ -6357,8 +8615,48 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "c8aae18179bfb56b0d6dcb246aaa472f5679fdda42ab5a9b1da132eadbbf74ee"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://thuem.net/",
+     "on": "https://life.tsinghua.edu.cn/info/1033/1282.htm",
+     "at": "2026-11-30",
+     "result": "listed",
+     "source_sha256": "c8aae18179bfb56b0d6dcb246aaa472f5679fdda42ab5a9b1da132eadbbf74ee",
+     "quote": "ature Methods , 2018, 15, 1083-1089 ●  联系方式： http://thuem.net 欢迎关注清华生命学院公众号 人才招聘 教师招聘 博士后招聘"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://thuem.net/",
+     "at": "2026-11-30T13:52:03",
+     "result": "ok",
+     "sha256": "107acabbfa6677e3de20aae1fab15cc56912554c0178cf5d84afb1ada8b802df"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://thuem.net/",
+    "sha256": "107acabbfa6677e3de20aae1fab15cc56912554c0178cf5d84afb1ada8b802df",
+    "quote": "Research · Xueming Li Lab ABOUT Research Publication SOFTWARE THUNDER Overview EPicker Download Installation Training Picking File Convention Tutorial ReleaseNote MPicker Download Installation Manual Tutorial Advanced Tutorial 2D Classification Programs List ReleaseNote Citation CTFMeasure "
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "李雪明",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "No separate homepage or lab site captured (directory row and official profile only); not proof that none exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://life.tsinghua.edu.cn/info/1033/1282.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "c8aae18179bfb56b0d6dcb246aaa472f5679fdda42ab5a9b1da132eadbbf74ee"
+     }
+    ]
+   }
   },
   {
    "pi": "刘义",
@@ -6490,10 +8788,16 @@
   },
   {
    "pi": "张强锋",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "profile links with a homepage label: none",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://zhanglab.net/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "17bb06d1a3487da7936db8ea8610115f5e173d04fa8089599e6dcc32916aa3f9",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://life.tsinghua.edu.cn/info/1034/1286.htm",
+   "checked_at": "2026-11-30T13:21:34",
    "checks": [
     {
      "source": "school_profile_page",
@@ -6501,8 +8805,49 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "db4605924b6dec9481665d425961e8e64953021c2a9474654d19380681372d62"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://zhanglab.net/",
+     "on": "https://life.tsinghua.edu.cn/info/1034/1286.htm",
+     "at": "2026-11-10T00:00:00",
+     "result": "listed",
+     "source_sha256": "db4605924b6dec9481665d425961e8e64953021c2a9474654d19380681372d62",
+     "quote": "75-886 ●  联系方式： 电子邮件：qczhang@tsinghua.edu.cn 电话：010-6279-6439（办公室），010-6279-5823（实验室） 主页: http://zhanglab.net 欢迎关注清华生命学院公众号 人才招聘 ",
+     "provenance_kind": "literal_visible_url_or_labelled_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://zhanglab.net/",
+     "at": "2026-11-30T13:21:34",
+     "result": "ok",
+     "sha256": "17bb06d1a3487da7936db8ea8610115f5e173d04fa8089599e6dcc32916aa3f9"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://zhanglab.net/",
+    "sha256": "17bb06d1a3487da7936db8ea8610115f5e173d04fa8089599e6dcc32916aa3f9",
+    "quote": "张强锋实验室 We're sorry but zhanglab-web doesn't work properly without JavaScript enabled. Please enable it to continue. NEWS PEOPLE RESEARCH RESOURCES COURSE PUBLICATIONS ALBUM CONTACT Our laboratory is affiliated to the Sch"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "张强锋",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "profile links with a homepage label: none",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://life.tsinghua.edu.cn/info/1034/1286.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "db4605924b6dec9481665d425961e8e64953021c2a9474654d19380681372d62"
+     }
+    ]
+   }
   },
   {
    "pi": "徐心",
@@ -6538,10 +8883,15 @@
   },
   {
    "pi": "李升波",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "profile links with a homepage label: none",
+   "status": "linked_not_fetched",
+   "coverage": "reason",
+   "url": "http://www.idlab-tsinghua.com",
+   "kind": "linked_homepage_unfetched",
+   "reason_code": "official_link_not_fetched_robots",
+   "reason": "The original official profile literally supplies this website address. Its robots.txt gave no usable permission (status -1), so the target was not fetched. This is an access outcome, not proof that the website is absent.",
+   "reason_type": "access_blocked",
+   "reason_scope": "Known literal URL; original target ownership/content remains unverified because permission was not usable.",
+   "checked_at": "2026-11-30T13:20:06",
    "checks": [
     {
      "source": "school_profile_page",
@@ -6549,15 +8899,62 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "8fffebb1467b9bea6f7a3ab90fcace275f6f400da63d5f6924ea73f9c81696ec"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://www.svm.tsinghua.edu.cn/essay/80/2123.html",
+     "at": "2026-11-10T00:00:00",
+     "result": "ok",
+     "sha256": "8fffebb1467b9bea6f7a3ab90fcace275f6f400da63d5f6924ea73f9c81696ec"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://www.idlab-tsinghua.com",
+     "on": "https://www.svm.tsinghua.edu.cn/essay/80/2123.html",
+     "at": "2026-11-10T00:00:00",
+     "result": "listed",
+     "source_sha256": "8fffebb1467b9bea6f7a3ab90fcace275f6f400da63d5f6924ea73f9c81696ec",
+     "quote": " 长聘教授，博士生导师 地址：清华大学李兆基科技大楼A643室 电话： (010) 6279-6150 邮件: lishbo[AT]tsinghua.edu.cn 课题组网站 : http://www.idlab-tsinghua.com 个人主页 : https://www."
     }
-   ]
+   ],
+   "robots": {
+    "host": "www.idlab-tsinghua.com",
+    "robots_url": "https://www.idlab-tsinghua.com/robots.txt",
+    "allowed": false,
+    "verdict": "no_usable_permission",
+    "rule": "no usable robots.txt: status -1; SSLError(MaxRetryError(\"HTTPSConnectionPool(host='www.idlab-tsinghua.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))\"))",
+    "checked_at": "2026-11-30T13:20:06"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "李升波",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "profile links with a homepage label: none",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.svm.tsinghua.edu.cn/essay/80/2123.html",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "8fffebb1467b9bea6f7a3ab90fcace275f6f400da63d5f6924ea73f9c81696ec"
+     }
+    ]
+   }
   },
   {
    "pi": "王文军",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "profile links with a homepage label: none",
+   "status": "linked_not_fetched",
+   "coverage": "reason",
+   "url": "http://wangxiaowenjun.icoc.me/",
+   "kind": "linked_homepage_unfetched",
+   "reason_code": "official_link_not_fetched_robots",
+   "reason": "The original official profile literally supplies this website address. Its robots.txt gave no usable permission (status 302), so the target was not fetched. This is an access outcome, not proof that the website is absent.",
+   "reason_type": "access_blocked",
+   "reason_scope": "Known literal URL; original target ownership/content remains unverified because permission was not usable.",
+   "checked_at": "2026-11-30T13:20:09",
    "checks": [
     {
      "source": "school_profile_page",
@@ -6565,15 +8962,63 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "63bfaa3fbbf6c84afd5c9c0ee3fa1ea8f1fe5ebe7c612017739ea963b5ca1125"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://www.svm.tsinghua.edu.cn/essay/80/1825.html",
+     "at": "2026-11-10T00:00:00",
+     "result": "ok",
+     "sha256": "63bfaa3fbbf6c84afd5c9c0ee3fa1ea8f1fe5ebe7c612017739ea963b5ca1125"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://wangxiaowenjun.icoc.me/",
+     "on": "https://www.svm.tsinghua.edu.cn/essay/80/1825.html",
+     "at": "2026-11-10T00:00:00",
+     "result": "listed",
+     "source_sha256": "63bfaa3fbbf6c84afd5c9c0ee3fa1ea8f1fe5ebe7c612017739ea963b5ca1125",
+     "quote": "个人主页"
     }
-   ]
+   ],
+   "robots": {
+    "host": "wangxiaowenjun.icoc.me",
+    "robots_url": "https://wangxiaowenjun.icoc.me/robots.txt",
+    "allowed": false,
+    "verdict": "no_usable_permission",
+    "rule": "no usable robots.txt: status 302; ",
+    "checked_at": "2026-11-30T13:20:09"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "王文军",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "profile links with a homepage label: none",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://www.svm.tsinghua.edu.cn/essay/80/1825.html",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "63bfaa3fbbf6c84afd5c9c0ee3fa1ea8f1fe5ebe7c612017739ea963b5ca1125"
+     }
+    ]
+   }
   },
   {
    "pi": "Yan Wang",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "profile links with a homepage label: none",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://yanwang202199.github.io",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "82ea65becd02acbde668f567c7d3f76e42417718097c9e0d9b7597f1ded8455c",
+   "found_via": "official_profile_visible_url",
+   "listed_on": "https://air.tsinghua.edu.cn/en/info/1046/1379.htm",
+   "checked_at": "2026-11-30T13:46:00",
    "checks": [
     {
      "source": "school_profile_page",
@@ -6581,8 +9026,48 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "adf63337411bec38529cb1074c6f2e83c16d9c13a3137fbd0c76eb08b2d95cb4"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://yanwang202199.github.io",
+     "on": "https://air.tsinghua.edu.cn/en/info/1046/1379.htm",
+     "at": "2026-11-30",
+     "result": "listed",
+     "source_sha256": "adf63337411bec38529cb1074c6f2e83c16d9c13a3137fbd0c76eb08b2d95cb4",
+     "quote": "l fluid dynamics and public safety. Profile： https://yanwang202199.github.io Email address: wangyan@air.ts"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://yanwang202199.github.io",
+     "at": "2026-11-30T13:46:00",
+     "result": "ok",
+     "sha256": "82ea65becd02acbde668f567c7d3f76e42417718097c9e0d9b7597f1ded8455c"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://yanwang202199.github.io",
+    "sha256": "82ea65becd02acbde668f567c7d3f76e42417718097c9e0d9b7597f1ded8455c",
+    "quote": "s Awards Projects 学会 Students Resources Yan Wang Compression for Compression and AGI Follow Beijing, China Email Google Scholar About me Dr. Yan Wang is an assistant professor at the Institute for AI Industry Research (AIR), Tsinghua University. Before joining AIR, he was a senior researcher and team leader at SenseTim"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "Yan Wang",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "profile_only_no_homepage",
+    "reason": "profile links with a homepage label: none",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "https://air.tsinghua.edu.cn/en/info/1046/1379.htm",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "adf63337411bec38529cb1074c6f2e83c16d9c13a3137fbd0c76eb08b2d95cb4"
+     }
+    ]
+   }
   },
   {
    "pi": "任玉新",
@@ -6714,23 +9199,16 @@
   },
   {
    "pi": "李琦",
-   "status": "reviewed_live_website",
+   "status": "found",
    "coverage": "website",
    "url": "https://sites.google.com/site/qili2012",
-   "kind": "lab_or_homepage",
+   "kind": "pi_homepage",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Homepage linked literally by the named official unit profile (captured 2026-11-10); one fetch recorded.",
-   "sha256": "0e9bbb170d02b4978e46f5b5598cc0211e7f70270bc263e5b745d2884e3d4ca4",
-   "checked_at": "2026-11-10T21:00:00",
-   "official_link_status": "recorded",
-   "found_via": "school_profile_link",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "58e9d7692b8a6a2449d732c1f92f181f775beec50c3b906a2fef5983cd6fcf69",
+   "found_via": "official_profile_visible_url",
    "listed_on": "https://www.insc.tsinghua.edu.cn/info/1157/2851.htm",
-   "evidence": {
-    "url": "https://sites.google.com/site/qili2012",
-    "sha256": "0e9bbb170d02b4978e46f5b5598cc0211e7f70270bc263e5b745d2884e3d4ca4",
-    "quote": "https://sites.google.com/site/qili2012",
-    "observed": "2026-11-10T21:00:00"
-   },
+   "checked_at": "2026-11-30T13:52:06",
    "checks": [
     {
      "source": "school_profile_link",
@@ -6740,8 +9218,64 @@
      "result": "ok",
      "source_sha256": "fd22cc6afe08ed71a4eac9542d0f2ffa10ed6b8d168c853ff35de16f86ac40cc",
      "sha256": "0e9bbb170d02b4978e46f5b5598cc0211e7f70270bc263e5b745d2884e3d4ca4"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://sites.google.com/site/qili2012",
+     "on": "https://www.insc.tsinghua.edu.cn/info/1157/2851.htm",
+     "at": "2026-11-10T21:00:00",
+     "result": "listed",
+     "source_sha256": "fd22cc6afe08ed71a4eac9542d0f2ffa10ed6b8d168c853ff35de16f86ac40cc",
+     "quote": "副主任 职称：长聘副教授 邮箱： qli01@tsinghua.edu.cn 个人主页： https://sites.google.com/site/qili2012 教育背景 工学博士 (计算机科学与技术), 清华大学, 中"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://sites.google.com/site/qili2012",
+     "at": "2026-11-30T13:52:06",
+     "result": "ok",
+     "sha256": "58e9d7692b8a6a2449d732c1f92f181f775beec50c3b906a2fef5983cd6fcf69"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://sites.google.com/site/qili2012",
+    "sha256": "58e9d7692b8a6a2449d732c1f92f181f775beec50c3b906a2fef5983cd6fcf69",
+    "quote": "Dr. Qi Li at Tsinghua Univ. Search this site Embedded Files Skip to main content Skip to navigation Dr. Qi Li at Tsinghua Univ. Home News Bio Research Publications Source Code Students and Postdocs Professional Experience Professional Services Honors and Awards Contact Info Dr. Qi Li"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "李琦",
+    "status": "reviewed_live_website",
+    "coverage": "website",
+    "url": "https://sites.google.com/site/qili2012",
+    "kind": "lab_or_homepage",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "Homepage linked literally by the named official unit profile (captured 2026-11-10); one fetch recorded.",
+    "sha256": "0e9bbb170d02b4978e46f5b5598cc0211e7f70270bc263e5b745d2884e3d4ca4",
+    "checked_at": "2026-11-10T21:00:00",
+    "official_link_status": "recorded",
+    "found_via": "school_profile_link",
+    "listed_on": "https://www.insc.tsinghua.edu.cn/info/1157/2851.htm",
+    "evidence": {
+     "url": "https://sites.google.com/site/qili2012",
+     "sha256": "0e9bbb170d02b4978e46f5b5598cc0211e7f70270bc263e5b745d2884e3d4ca4",
+     "quote": "https://sites.google.com/site/qili2012",
+     "observed": "2026-11-10T21:00:00"
+    },
+    "checks": [
+     {
+      "source": "school_profile_link",
+      "url": "https://sites.google.com/site/qili2012",
+      "on": "https://www.insc.tsinghua.edu.cn/info/1157/2851.htm",
+      "at": "2026-11-10T21:00:00",
+      "result": "ok",
+      "source_sha256": "fd22cc6afe08ed71a4eac9542d0f2ffa10ed6b8d168c853ff35de16f86ac40cc",
+      "sha256": "0e9bbb170d02b4978e46f5b5598cc0211e7f70270bc263e5b745d2884e3d4ca4"
+     }
+    ]
+   },
+   "superseded_target_hash_status": "Historical selected SHA not located despite full carrier replay; current target proof is the newly preserved original200body. No claim the historical body was read."
   },
   {
    "pi": "朱小燕",
@@ -6809,10 +9343,16 @@
   },
   {
    "pi": "王东",
-   "status": "reviewed_absence",
-   "coverage": "none",
-   "reason_code": "no_web_presence_found",
-   "reason": "Only an owner-supplied profile text was seen; no homepage or lab site was captured by this review; not proof that none exists.",
+   "status": "found",
+   "coverage": "website",
+   "url": "http://wangd.cslt.org/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Original official profile supplies the personal/lab URL in visible text or a labelled link; original final200body names this PI. Roster and paper admissions remain separate.",
+   "sha256": "2b4082e8ceccf33f83ab3c8b28dbb0434b306edef3a14f8bbe9ac7d1d42fee3c",
+   "found_via": "owner_supplied_url_rechecked",
+   "listed_on": "/n/fs/resemble/homogenizing-science/scratch/tsinghua-s2-focus-1110/final/owner-supplied-dongwang-cslt-homepage.txt",
+   "checked_at": "2026-11-20T11:00:35",
    "checks": [
     {
      "source": "school_profile_page",
@@ -6820,8 +9360,49 @@
      "at": "2026-11-10T00:00:00",
      "result": "ok",
      "sha256": "b94d4600422b54b0a17d964f01c642db4028f05452e343262d276b93d21bff9c"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://wangd.cslt.org/",
+     "at": "2026-11-20T11:00:35",
+     "sha256": "2b4082e8ceccf33f83ab3c8b28dbb0434b306edef3a14f8bbe9ac7d1d42fee3c",
+     "name_quote": "Dong Wang",
+     "tie_quote": "Associate Professor @ Tsinghua Univ.",
+     "reviewer": "codex-tsinghua35-wrap-1130",
+     "discovery_method": "Owner-supplied exact URL; rechecked original200body. No web-search query is claimed."
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://wangd.cslt.org/",
+     "at": "2026-11-20T11:00:35",
+     "result": "ok",
+     "sha256": "2b4082e8ceccf33f83ab3c8b28dbb0434b306edef3a14f8bbe9ac7d1d42fee3c"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "http://wangd.cslt.org/",
+    "sha256": "2b4082e8ceccf33f83ab3c8b28dbb0434b306edef3a14f8bbe9ac7d1d42fee3c",
+    "quote": "Dong Wang @ Tsinghua University Dong Wang Associate Professor @ Tsinghua Univ. Leading Scientist @ FreeNeb Short Bio I got my college degree in 1999 and master degree in 2002 at Tsinghua University of China. From 2006-20"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "王东",
+    "status": "reviewed_absence",
+    "coverage": "none",
+    "reason_code": "no_web_presence_found",
+    "reason": "Only an owner-supplied profile text was seen; no homepage or lab site was captured by this review; not proof that none exists.",
+    "checks": [
+     {
+      "source": "school_profile_page",
+      "url": "/n/fs/resemble/homogenizing-science/scratch/tsinghua-s2-focus-1110/final/owner-supplied-dongwang-cslt-homepage.txt",
+      "at": "2026-11-10T00:00:00",
+      "result": "ok",
+      "sha256": "b94d4600422b54b0a17d964f01c642db4028f05452e343262d276b93d21bff9c"
+     }
+    ]
+   }
   },
   {
    "pi": "李佳",
@@ -6844,7 +9425,7 @@
    "status": "reviewed_absence",
    "coverage": "none",
    "reason_code": "no_web_presence_found",
-   "reason": "Only an owner-supplied homepage text copy was seen; no URL or capture; not proof that no site exists.",
+   "reason": "The retained owner-supplied transcript explicitly describes this personal homepage but supplies no source URL for it. No selectable homepage address is established by that retained text. This is a source-address evidence gap, not a claim that no homepage exists.",
    "checks": [
     {
      "source": "school_profile_page",
@@ -6853,7 +9434,8 @@
      "result": "ok",
      "sha256": "152f6890dd77e423fc132d8cca0b703011806e89b84872b446b31b3ea10ed838"
     }
-   ]
+   ],
+   "reason_scope": "Owner-supplied text file hash, not originalHTMLhash; homepage URL not supplied."
   },
   {
    "pi": "Yang Liu (Veronica)",
@@ -7012,24 +9594,16 @@
   },
   {
    "pi": "杨家海（校内兼职）",
-   "status": "reviewed_live_website",
+   "status": "found",
    "coverage": "website",
-   "url": "https://nmgroup.tsinghua.edu.cn/",
-   "kind": "lab_or_homepage",
+   "url": "https://nmgroup.tsinghua.edu.cn/yjs/index.htm",
+   "kind": "lab_site",
    "reason_code": "lab_site",
-   "reason": "Site linked literally by the named official INSC unit profile ('实验室主页： http://nmgroup.tsinghua.edu.cn'); live fetch recorded 2026-11-12. The profile's http link redirects (302) to https; the https root is registered.",
-   "sha256": "166f6cbb2f60adbc6e06669646d764c6d410e8f82e5a486c02ac69539b0df90b",
-   "checked_at": "2026-11-12T15:46:16",
-   "official_link_status": "recorded",
-   "found_via": "school_profile_link",
+   "reason": "Official discovery link and original captured homepage establish this PI’s website; source and final target verified. Website selection does not admit students or papers.",
+   "sha256": "6fe704408d2d9c8527b00952dd813069dcb8c58573393076a75f9239bcfbccd8",
+   "found_via": "official_source_chain",
    "listed_on": "https://www.insc.tsinghua.edu.cn/info/1157/2854.htm",
-   "people_page": "https://nmgroup.tsinghua.edu.cn/xsgl/index.htm",
-   "evidence": {
-    "url": "https://nmgroup.tsinghua.edu.cn/",
-    "sha256": "166f6cbb2f60adbc6e06669646d764c6d410e8f82e5a486c02ac69539b0df90b",
-    "quote": "http://nmgroup.tsinghua.edu.cn",
-    "observed": "2026-11-12T15:46:16"
-   },
+   "checked_at": "2026-11-07T20:32:06",
    "checks": [
     {
      "source": "school_profile_link",
@@ -7039,8 +9613,81 @@
      "result": "ok",
      "source_sha256": "040c978ebc9da495300aef2b5fee989a87fb895c8c8331bba80d8decbee84ae5",
      "sha256": "166f6cbb2f60adbc6e06669646d764c6d410e8f82e5a486c02ac69539b0df90b"
+    },
+    {
+     "source": "official_link_chain",
+     "url": "https://nmgroup.tsinghua.edu.cn/yjs/index.htm",
+     "on": "https://www.insc.tsinghua.edu.cn/info/1157/2854.htm",
+     "at": "2026-11-07T20:32:06",
+     "result": "listed",
+     "provenance_chain": [
+      {
+       "source_url": "https://www.insc.tsinghua.edu.cn/info/1157/2854.htm",
+       "url": "https://nmgroup.tsinghua.edu.cn/",
+       "href": "https://nmgroup.tsinghua.edu.cn/",
+       "source_sha256": "040c978ebc9da495300aef2b5fee989a87fb895c8c8331bba80d8decbee84ae5",
+       "source_fetched_at": "2026-11-12T15:46:16",
+       "kind": "literal_official_profile_link"
+      },
+      {
+       "source_url": "https://nmgroup.tsinghua.edu.cn/",
+       "url": "https://nmgroup.tsinghua.edu.cn/yjs/index.htm",
+       "href": "yjs/index.htm",
+       "source_sha256": "166f6cbb2f60adbc6e06669646d764c6d410e8f82e5a486c02ac69539b0df90b",
+       "source_fetched_at": "2026-11-07T18:43:16",
+       "kind": "retained_source_redirect"
+      }
+     ]
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://nmgroup.tsinghua.edu.cn/yjs/index.htm",
+     "at": "2026-11-07T20:32:06",
+     "result": "ok",
+     "sha256": "6fe704408d2d9c8527b00952dd813069dcb8c58573393076a75f9239bcfbccd8"
     }
-   ]
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://nmgroup.tsinghua.edu.cn/yjs/index.htm",
+    "sha256": "6fe704408d2d9c8527b00952dd813069dcb8c58573393076a75f9239bcfbccd8",
+    "quote": "关于2018学年度青年骨干教师国内访问学者接受计划申报工作的通知 新闻动态 祝贺杨家海团队宋光磊博士生荣获首届“IPv6技术应用创新大赛”总决赛二等奖 杨家海教授团队获国际顶级安全会议NDSS 2023杰出论文奖 祝贺杨家海教授获得第十八届“良师益友”称号 祝贺我院战队在2021国际AIOps挑战赛决赛荣获亚军 国家重点研发计划“互联网基础行为测量与分析”项目组成员单位组织CNCC2020技术分论坛 2020年全国首届网络空间测绘大会在京成功举办 研究团队 背景和历史沿革 网络管理是伴随着网络建设全过程的活动。自1994年开始规划、设计和建设CERNET主干网示范工程以来，网络管理经历了不平凡的历程，从最初的手工配置管理，到采购国外"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "superseded_website_review": {
+    "pi": "杨家海（校内兼职）",
+    "status": "reviewed_live_website",
+    "coverage": "website",
+    "url": "https://nmgroup.tsinghua.edu.cn/",
+    "kind": "lab_or_homepage",
+    "reason_code": "lab_site",
+    "reason": "Site linked literally by the named official INSC unit profile ('实验室主页： http://nmgroup.tsinghua.edu.cn'); live fetch recorded 2026-11-12. The profile's http link redirects (302) to https; the https root is registered.",
+    "sha256": "166f6cbb2f60adbc6e06669646d764c6d410e8f82e5a486c02ac69539b0df90b",
+    "checked_at": "2026-11-12T15:46:16",
+    "official_link_status": "recorded",
+    "found_via": "school_profile_link",
+    "listed_on": "https://www.insc.tsinghua.edu.cn/info/1157/2854.htm",
+    "people_page": "https://nmgroup.tsinghua.edu.cn/xsgl/index.htm",
+    "evidence": {
+     "url": "https://nmgroup.tsinghua.edu.cn/",
+     "sha256": "166f6cbb2f60adbc6e06669646d764c6d410e8f82e5a486c02ac69539b0df90b",
+     "quote": "http://nmgroup.tsinghua.edu.cn",
+     "observed": "2026-11-12T15:46:16"
+    },
+    "checks": [
+     {
+      "source": "school_profile_link",
+      "url": "https://nmgroup.tsinghua.edu.cn/",
+      "on": "https://www.insc.tsinghua.edu.cn/info/1157/2854.htm",
+      "at": "2026-11-12T15:46:16",
+      "result": "ok",
+      "source_sha256": "040c978ebc9da495300aef2b5fee989a87fb895c8c8331bba80d8decbee84ae5",
+      "sha256": "166f6cbb2f60adbc6e06669646d764c6d410e8f82e5a486c02ac69539b0df90b"
+     }
+    ]
+   },
+   "redirect_scope": "Captured root directs to this target; intermediate protocol/slash normalization responses retained in private school-captures and source-import selection."
   },
   {
    "pi": "Alex Lamb",
