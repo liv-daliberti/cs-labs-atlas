@@ -33,6 +33,17 @@ def held_host(host):
     return host in HOLD_HOSTS or host.endswith('.archive.org')
 
 
+def deferred_cooldown(wrapper, host, environ=os.environ):
+    """Leave cooling sources for a later pass without occupying a worker."""
+    if environ.get('COLLECTOR_DEFER_COOLDOWN') != '1':
+        return None
+    key = 'arxiv.org' if host in {'arxiv.org', 'export.arxiv.org'} else host
+    left = wrapper.HT.cooldown_left(key)
+    if left > 0:
+        return f'source_paused: {key} cooling down for {left:.0f}s; deferred to a later pass'
+    return None
+
+
 def install(wrapper, quality):
     """Only byte eligibility changes; the original client's policy checks run first."""
     client = wrapper.c.PublicClient
@@ -46,6 +57,9 @@ def install(wrapper, quality):
         # collector's get() follows each hop with its own get_lock(host) while the check above only saw the first URL. Every hop asks get_lock first.
         if os.environ.get('WAYBACK_HOLD') == '1' and held_host(host or ''):
             raise RuntimeError(HOLD_REASON)
+        reason = deferred_cooldown(wrapper, host)
+        if reason:
+            raise RuntimeError(reason)
         return original_get_lock(self, host)
 
     if original_get_lock is not None:
