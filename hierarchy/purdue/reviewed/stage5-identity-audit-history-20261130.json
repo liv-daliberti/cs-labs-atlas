@@ -1,0 +1,534 @@
+{
+ "school": "purdue",
+ "worker": "codex-wrap-1130",
+ "reviewed_on": "2026-11-30",
+ "prior_unjudged_draw": {
+  "sha256": "36e231732e52a60b13257f013e54a398783355daa25a27ffd5696fbe53d083da",
+  "drawn_at": "2026-11-18T22:46:34Z",
+  "worker": "claude-anchors-1118",
+  "seed": "5576b7f60bac",
+  "sample_hash": "ada41a2d78c6374d",
+  "note": "Original uncommitted draw preserved byte-for-byte in the task scratch archive; not committed as another worker’s unfinished input."
+ },
+ "first_judged_audit": {
+  "school": "purdue",
+  "cls": "identity",
+  "stage": "5",
+  "drawn_at": "2026-11-30T17:49:13Z",
+  "seed": "purdue-stage5-20261130",
+  "n": 50,
+  "worker": "codex-wrap-1130",
+  "population": {
+   "Anne Carpenter": "0f4ec9dc41905da9",
+   "Buster Dunsmore": "e7d56f582c6b1548",
+   "Jiang Yu Zheng": "349c9c44ad09ce5e",
+   "Ahmed K. Elmagarmid": "3e68d4de956a6aaa",
+   "Kihong Park": "4a0a5b2aa6f6948e",
+   "Hatef Monajemi": "9e434886c0a14845",
+   "Midhul Vuppalapati": "0d02b0d5f3086665",
+   "Ying Zhu": "18530943cc98f687"
+  },
+  "sample": [
+   "Ahmed K. Elmagarmid",
+   "Anne Carpenter",
+   "Buster Dunsmore",
+   "Hatef Monajemi",
+   "Jiang Yu Zheng",
+   "Kihong Park",
+   "Midhul Vuppalapati",
+   "Ying Zhu"
+  ],
+  "sample_hash": "0717076021d0ca02",
+  "reviewer": "codex-purdue5-auditor-1130",
+  "verdicts": [
+   {
+    "name": "Ahmed K. Elmagarmid",
+    "verdict": "pass",
+    "evidence": "Read original archived Purdue2016roster d1c58fac... and faculty profile3a2bd2cb... https://web.archive.org/web/20260722072123id_/https://www.cs.purdue.edu/people/faculty/ake.html, literal \"Professor Emeritus of Computer Science\". Read pinned e/AKElmagarmid record and all7retained own-window candidates: ORLF DOI10.1109/icde.2016.7498349 individual affiliation Qatar Computing Research Institute, three Purdue-affiliated encyclopedia reissues have2009DBLP predecessors; later research QCRI-only. No read source establishes a qualifying own-Purdue paper. Pass the narrowly scoped searched-corpus reason; not a claim of universal absence.",
+    "fixed": false,
+    "reviewed_by": "codex-purdue5-auditor-1130",
+    "seed": "purdue-stage5-20261130",
+    "sample_hash": "0717076021d0ca02"
+   },
+   {
+    "name": "Anne Carpenter",
+    "verdict": "pass",
+    "evidence": "Read original2026Purdue roster b2b232d4..., https://carpentershenlab.org/people/ SHAde722343... literal \"Anne E. Carpenter Principal Investigator Professor, Biological Sciences and Computer Science\", owned bibliography and three primary PMC author blocks (PMC13144522, PMC12918978, PMC12988037). Each maps Carpenter individually to Broad, not Purdue. Correct Anne E.Carpenter identity preserved and no earlier work retroactively affiliated. No qualifying own-Purdue paper proved by sources read.",
+    "fixed": false,
+    "reviewed_by": "codex-purdue5-auditor-1130",
+    "seed": "purdue-stage5-20261130",
+    "sample_hash": "0717076021d0ca02"
+   },
+   {
+    "name": "Buster Dunsmore",
+    "verdict": "pass",
+    "evidence": "Read original institutional alias bridge https://web.archive.org/web/20251207074837id_/https://www.cs.purdue.edu/news/articles/2018/cs407-project-spotlight.html SHAa38cfea5..., literal Professor H.E. (\"Buster\") Dunsmore teaches the course, and second bridge cbf7c74d.... Read pinned d/HubertEDunsmore bibliography linked to same faculty homepage:17works all1978–1989. No read source supplies2016–2026research; known identity retained, searched-corpus no-paper reason not contradicted.",
+    "fixed": false,
+    "reviewed_by": "codex-purdue5-auditor-1130",
+    "seed": "purdue-stage5-20261130",
+    "sample_hash": "0717076021d0ca02"
+   },
+   {
+    "name": "Hatef Monajemi",
+    "verdict": "pass",
+    "evidence": "Read original2020faculty roster https://web.archive.org/web/20200930032536id_/https://www.cs.purdue.edu/people/faculty/index.html SHA52b0f4bb..., literal \"Hatef Monajemi Assistant Professor\"; current package2020–2021faculty observations. Read all6pinned DBLP194/7583works, dates2016–2019. These precede supported faculty years. No read source proves own-Purdue research in supported window; no interval inferred.",
+    "fixed": false,
+    "reviewed_by": "codex-purdue5-auditor-1130",
+    "seed": "purdue-stage5-20261130",
+    "sample_hash": "0717076021d0ca02"
+   },
+   {
+    "name": "Jiang Yu Zheng",
+    "verdict": "fail",
+    "evidence": "FAIL: pinned local DBLP person https://dblp.org/pid/07/334 is exactly \"Jiang Yu Zheng\",108publications, no disambiguation suffix. The legacy no_identity claim incorrectly checked only Jiang Zheng0001/0002/0003 and states no attributable record exists. Original institution roster https://web.archive.org/web/20241003014552id_/https://www.cs.purdue.edu/people/faculty/index.html SHA4e5cfc31... still explicitly identifies Jiang Zheng as Professor of Computer Science, Indianapolis; that campus exclusion is distinct and remains supported. Remove misleading no_identity assertion while preserving campus exclusion/history; this audit finding does not admit any WestLafayette papers.",
+    "fixed": false,
+    "reviewed_by": "codex-purdue5-auditor-1130",
+    "seed": "purdue-stage5-20261130",
+    "sample_hash": "0717076021d0ca02"
+   },
+   {
+    "name": "Kihong Park",
+    "verdict": "pass",
+    "evidence": "Read original owned homepage https://web.archive.org/web/20260710081044id_/https://www.cs.purdue.edu/homes/park/ SHA28d1837d..., literal research on \"computer networks and communication, network security, and fault-tolerant distributed computing\"; read faculty profile47793e63.... Read mixed pinned p/KihongPark titles and all4own-Purdue OpenAlex candidates, all K.Park/A5056562604 polymer/drug-delivery/biomedical works. None proves this networking PI authored a qualifying own-Purdue paper. No-paper searched-corpus reason not contradicted; entire mixedPIDpublication list not certified.",
+    "fixed": false,
+    "reviewed_by": "codex-purdue5-auditor-1130",
+    "seed": "purdue-stage5-20261130",
+    "sample_hash": "0717076021d0ca02"
+   },
+   {
+    "name": "Midhul Vuppalapati",
+    "verdict": "pass",
+    "evidence": "Read original owned Purdue profile https://www.cs.purdue.edu/people/faculty/mvuppala.html SHA731d16fb..., literal \"Joined department: Fall 2026\", owned homepage9a4cab4f..., and full first2pages of CXL in Cloud Practice PDF https://pages.cs.wisc.edu/~markhill/papers/ieeetoc2026_cxl_practice.pdf SHAc27dee80.... Primary byline maps Midhul to Microsoft Azure/Cornell, not Purdue. Dissertation listed explicitly as PhD Dissertation2026. No source read establishes qualifying own-Purdue research.",
+    "fixed": false,
+    "reviewed_by": "codex-purdue5-auditor-1130",
+    "seed": "purdue-stage5-20261130",
+    "sample_hash": "0717076021d0ca02"
+   },
+   {
+    "name": "Ying Zhu",
+    "verdict": "pass",
+    "evidence": "Read original owned homepage https://sites.google.com/view/ying-zhu/ SHA6aebf850..., literal \"Assistant Professor of Statistics and Computer Science, Purdue University, West Lafayette, 2018-2019\" and both exact credited titles; read primary PMLR AISTATS2019PDF SHA77eb9048... whose byline maps Ying Zhu to Purdue West Lafayette Statistics/CS. Final positive owned-per-work identity records these exact sources and keeps mixed DBLP01/2082dropped. This is positive per-work identity, not no_identity/no_papers.",
+    "fixed": false,
+    "reviewed_by": "codex-purdue5-auditor-1130",
+    "seed": "purdue-stage5-20261130",
+    "sample_hash": "0717076021d0ca02"
+   }
+  ],
+  "reviewed_at": "2026-11-30T17:53:00Z"
+ },
+ "independent_source_review": {
+  "reviewer": "codex-purdue5-auditor-1130",
+  "worker": "codex-wrap-1130",
+  "reviewed_at": "2026-11-30T17:52:29.362136+00:00",
+  "seed": "purdue-stage5-20261130",
+  "sample_hash": "0717076021d0ca02",
+  "sample": [
+   "Ahmed K. Elmagarmid",
+   "Anne Carpenter",
+   "Buster Dunsmore",
+   "Hatef Monajemi",
+   "Jiang Yu Zheng",
+   "Kihong Park",
+   "Midhul Vuppalapati",
+   "Ying Zhu"
+  ],
+  "population": {
+   "Anne Carpenter": "0f4ec9dc41905da9",
+   "Buster Dunsmore": "e7d56f582c6b1548",
+   "Jiang Yu Zheng": "349c9c44ad09ce5e",
+   "Ahmed K. Elmagarmid": "3e68d4de956a6aaa",
+   "Kihong Park": "4a0a5b2aa6f6948e",
+   "Hatef Monajemi": "9e434886c0a14845",
+   "Midhul Vuppalapati": "0d02b0d5f3086665",
+   "Ying Zhu": "18530943cc98f687"
+  },
+  "passes": 7,
+  "failures": 1,
+  "unfixed_failures": [
+   "Jiang Yu Zheng"
+  ],
+  "verdicts": [
+   {
+    "name": "Ahmed K. Elmagarmid",
+    "verdict": "pass",
+    "evidence": "Read original archived Purdue2016roster d1c58fac... and faculty profile3a2bd2cb... https://web.archive.org/web/20260722072123id_/https://www.cs.purdue.edu/people/faculty/ake.html, literal \"Professor Emeritus of Computer Science\". Read pinned e/AKElmagarmid record and all7retained own-window candidates: ORLF DOI10.1109/icde.2016.7498349 individual affiliation Qatar Computing Research Institute, three Purdue-affiliated encyclopedia reissues have2009DBLP predecessors; later research QCRI-only. No read source establishes a qualifying own-Purdue paper. Pass the narrowly scoped searched-corpus reason; not a claim of universal absence.",
+    "fixed": false
+   },
+   {
+    "name": "Anne Carpenter",
+    "verdict": "pass",
+    "evidence": "Read original2026Purdue roster b2b232d4..., https://carpentershenlab.org/people/ SHAde722343... literal \"Anne E. Carpenter Principal Investigator Professor, Biological Sciences and Computer Science\", owned bibliography and three primary PMC author blocks (PMC13144522, PMC12918978, PMC12988037). Each maps Carpenter individually to Broad, not Purdue. Correct Anne E.Carpenter identity preserved and no earlier work retroactively affiliated. No qualifying own-Purdue paper proved by sources read.",
+    "fixed": false
+   },
+   {
+    "name": "Buster Dunsmore",
+    "verdict": "pass",
+    "evidence": "Read original institutional alias bridge https://web.archive.org/web/20251207074837id_/https://www.cs.purdue.edu/news/articles/2018/cs407-project-spotlight.html SHAa38cfea5..., literal Professor H.E. (\"Buster\") Dunsmore teaches the course, and second bridge cbf7c74d.... Read pinned d/HubertEDunsmore bibliography linked to same faculty homepage:17works all1978–1989. No read source supplies2016–2026research; known identity retained, searched-corpus no-paper reason not contradicted.",
+    "fixed": false
+   },
+   {
+    "name": "Hatef Monajemi",
+    "verdict": "pass",
+    "evidence": "Read original2020faculty roster https://web.archive.org/web/20200930032536id_/https://www.cs.purdue.edu/people/faculty/index.html SHA52b0f4bb..., literal \"Hatef Monajemi Assistant Professor\"; current package2020–2021faculty observations. Read all6pinned DBLP194/7583works, dates2016–2019. These precede supported faculty years. No read source proves own-Purdue research in supported window; no interval inferred.",
+    "fixed": false
+   },
+   {
+    "name": "Jiang Yu Zheng",
+    "verdict": "fail",
+    "evidence": "FAIL: pinned local DBLP person https://dblp.org/pid/07/334 is exactly \"Jiang Yu Zheng\",108publications, no disambiguation suffix. The legacy no_identity claim incorrectly checked only Jiang Zheng0001/0002/0003 and states no attributable record exists. Original institution roster https://web.archive.org/web/20241003014552id_/https://www.cs.purdue.edu/people/faculty/index.html SHA4e5cfc31... still explicitly identifies Jiang Zheng as Professor of Computer Science, Indianapolis; that campus exclusion is distinct and remains supported. Remove misleading no_identity assertion while preserving campus exclusion/history; this audit finding does not admit any WestLafayette papers.",
+    "fixed": false
+   },
+   {
+    "name": "Kihong Park",
+    "verdict": "pass",
+    "evidence": "Read original owned homepage https://web.archive.org/web/20260710081044id_/https://www.cs.purdue.edu/homes/park/ SHA28d1837d..., literal research on \"computer networks and communication, network security, and fault-tolerant distributed computing\"; read faculty profile47793e63.... Read mixed pinned p/KihongPark titles and all4own-Purdue OpenAlex candidates, all K.Park/A5056562604 polymer/drug-delivery/biomedical works. None proves this networking PI authored a qualifying own-Purdue paper. No-paper searched-corpus reason not contradicted; entire mixedPIDpublication list not certified.",
+    "fixed": false
+   },
+   {
+    "name": "Midhul Vuppalapati",
+    "verdict": "pass",
+    "evidence": "Read original owned Purdue profile https://www.cs.purdue.edu/people/faculty/mvuppala.html SHA731d16fb..., literal \"Joined department: Fall 2026\", owned homepage9a4cab4f..., and full first2pages of CXL in Cloud Practice PDF https://pages.cs.wisc.edu/~markhill/papers/ieeetoc2026_cxl_practice.pdf SHAc27dee80.... Primary byline maps Midhul to Microsoft Azure/Cornell, not Purdue. Dissertation listed explicitly as PhD Dissertation2026. No source read establishes qualifying own-Purdue research.",
+    "fixed": false
+   },
+   {
+    "name": "Ying Zhu",
+    "verdict": "pass",
+    "evidence": "Read original owned homepage https://sites.google.com/view/ying-zhu/ SHA6aebf850..., literal \"Assistant Professor of Statistics and Computer Science, Purdue University, West Lafayette, 2018-2019\" and both exact credited titles; read primary PMLR AISTATS2019PDF SHA77eb9048... whose byline maps Ying Zhu to Purdue West Lafayette Statistics/CS. Final positive owned-per-work identity records these exact sources and keeps mixed DBLP01/2082dropped. This is positive per-work identity, not no_identity/no_papers.",
+    "fixed": false
+   }
+  ],
+  "scientific_input_sha256": {
+   "census-overrides-school.json": "80e41373ad47e060e1b159c014805f50c110f67609d35aeaab38b5f5b201d824",
+   "identity-bindings-school.json": "2e47ba997013cdfdb8f38530c8ba158003bb38ba76023feff5666e356a253146",
+   "pi-publication-lists.json": "68c9d542ac252ec747e38c281d35ea1f409ad66021e121a3e2d7b357934bf558"
+  },
+  "source_validation": {
+   "seed": "purdue-stage5-20261130",
+   "sample_hash": "0717076021d0ca02",
+   "checks": [
+    {
+     "pi": "Ahmed K. Elmagarmid",
+     "sha256": "d1c58fac525b97c9ccb18ada2fec1041b1e5d2ec7dd6ebdf8e390c5c52262444",
+     "found": "listings-captures.sqlite",
+     "hash_ok": true,
+     "quote_ok": true
+    },
+    {
+     "pi": "Ahmed K. Elmagarmid",
+     "sha256": "3a2bd2cbb6a59310d9ef2cd59981aa63b6a0cfaf1a7fb3f538706332873492c8",
+     "found": "labpage-audit-captures.sqlite",
+     "hash_ok": true,
+     "quote_ok": true
+    },
+    {
+     "pi": "Anne Carpenter",
+     "sha256": "b2b232d4f9c25e74889494d8995aab019ecbbc93aa022bbab6499ec3da442282",
+     "found": "listings-captures.sqlite",
+     "hash_ok": true,
+     "quote_ok": true
+    },
+    {
+     "pi": "Anne Carpenter",
+     "sha256": "de7223439e2d596c35f0fccf65e9315c7aaa8992e66cca734deac6de11511363",
+     "found": "/n/fs/resemble/homogenizing-science/scratch/ut-purdue-papers-1120/purdue/captures/de7223439e2d596c35f0fccf65e9315c7aaa8992e66cca734deac6de11511363.html",
+     "hash_ok": true,
+     "quote_ok": true
+    },
+    {
+     "pi": "Buster Dunsmore",
+     "sha256": "d1c58fac525b97c9ccb18ada2fec1041b1e5d2ec7dd6ebdf8e390c5c52262444",
+     "found": "listings-captures.sqlite",
+     "hash_ok": true,
+     "quote_ok": true
+    },
+    {
+     "pi": "Buster Dunsmore",
+     "sha256": "a38cfea57b959f37374561e2aa23289d0fc0e07af591163c635291a59c8940b4",
+     "found": "/n/fs/resemble/homogenizing-science/scratch/purdue-stage5-1130/overlay/school-data/purdue/raw/identity-sources/a38cfea57b959f37374561e2aa23289d0fc0e07af591163c635291a59c8940b4.html",
+     "hash_ok": true,
+     "quote_ok": true
+    },
+    {
+     "pi": "Buster Dunsmore",
+     "sha256": "cbf7c74d4a70074d98cad7c3eb0f6e22d0af18004c353c4e5d75a8963f1c931b",
+     "found": "/n/fs/resemble/homogenizing-science/scratch/purdue-stage5-1130/overlay/school-data/purdue/raw/identity-sources/cbf7c74d4a70074d98cad7c3eb0f6e22d0af18004c353c4e5d75a8963f1c931b.html",
+     "hash_ok": true,
+     "quote_ok": true
+    },
+    {
+     "pi": "Hatef Monajemi",
+     "sha256": "52b0f4bbe259b39678320476ef01585bead3652c0fd11fc6f506282107a1cd5e",
+     "found": "listings-captures.sqlite",
+     "hash_ok": true,
+     "quote_ok": true
+    },
+    {
+     "pi": "Kihong Park",
+     "sha256": "d1c58fac525b97c9ccb18ada2fec1041b1e5d2ec7dd6ebdf8e390c5c52262444",
+     "found": "listings-captures.sqlite",
+     "hash_ok": true,
+     "quote_ok": true
+    },
+    {
+     "pi": "Kihong Park",
+     "sha256": "28d1837db63b453a1be470e1ea6315e92eaa9b1594820d6dd780c93e97c7c4df",
+     "found": "labpage-audit-captures.sqlite",
+     "hash_ok": true,
+     "quote_ok": true
+    },
+    {
+     "pi": "Midhul Vuppalapati",
+     "sha256": "b2b232d4f9c25e74889494d8995aab019ecbbc93aa022bbab6499ec3da442282",
+     "found": "listings-captures.sqlite",
+     "hash_ok": true,
+     "quote_ok": true
+    },
+    {
+     "pi": "Midhul Vuppalapati",
+     "sha256": "9a4cab4f876bf60a7b908ca52955f8788762468b06213ce1b8c096c163270c5a",
+     "found": "labpage-audit-captures.sqlite",
+     "hash_ok": true,
+     "quote_ok": true
+    },
+    {
+     "pi": "Ying Zhu",
+     "sha256": "6aebf850e7e754f921e8fecf31fba62fc572cb3303f68737a1d0d975dcb00411",
+     "found": "/n/fs/resemble/homogenizing-science/scratch/purdue-stage5-1130/overlay/school-data/purdue/raw/identity-sources/6aebf850e7e754f921e8fecf31fba62fc572cb3303f68737a1d0d975dcb00411.html",
+     "hash_ok": true,
+     "quote_ok": true
+    }
+   ]
+  },
+  "source_observations": {
+   "Ying Zhu": {
+    "sources": [
+     {
+      "url": "https://sites.google.com/view/ying-zhu/",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/purdue/raw/identity-sources/6aebf850e7e754f921e8fecf31fba62fc572cb3303f68737a1d0d975dcb00411.html",
+      "sha256": "6aebf850e7e754f921e8fecf31fba62fc572cb3303f68737a1d0d975dcb00411",
+      "expected_sha256": "6aebf850e7e754f921e8fecf31fba62fc572cb3303f68737a1d0d975dcb00411",
+      "sha256_matches": true,
+      "quote": "High Dimensional Inference in Partially Linear Models by Ying Zhu , Zhuqing Yu, Guang Cheng, AISTATS 2019",
+      "quote_in_visible_text": true
+     }
+    ],
+    "read_observation": "Owned homepage explicitly lists Purdue Statistics/CS2018–2019 and both native credited titles. Read PMLR primary PDF77eb9048 first page: Ying Zhu Purdue West Lafayette Statistics/CS, Zhuqing Yu AbbVie, Guang Cheng Purdue Statistics. Mixed DBLP record must remain unbound. Exact-owned-publication identity is supported, independently of any global identifier."
+   },
+   "Buster Dunsmore": {
+    "sources": [
+     {
+      "url": "https://web.archive.org/web/20251207074837id_/https://www.cs.purdue.edu/news/articles/2018/cs407-project-spotlight.html",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/purdue/raw/identity-sources/a38cfea57b959f37374561e2aa23289d0fc0e07af591163c635291a59c8940b4.html",
+      "sha256": "a38cfea57b959f37374561e2aa23289d0fc0e07af591163c635291a59c8940b4",
+      "expected_sha256": "a38cfea57b959f37374561e2aa23289d0fc0e07af591163c635291a59c8940b4",
+      "sha256_matches": true,
+      "quote": "Professor H.E. (\"Buster\") Dunsmore teaches the course",
+      "quote_in_visible_text": true
+     }
+    ],
+    "read_observation": "Owned institutional page establishes H.E./Buster alias. Pinned local DBLP d/HubertEDunsmore links same faculty homepage;17publications dated1978–1989, none in2016–2026. No source read supplies qualifying in-window research."
+   },
+   "Ahmed K. Elmagarmid": {
+    "sources": [
+     {
+      "url": "https://web.archive.org/web/20160305190652id_/https://www.cs.purdue.edu/people/faculty/index.html",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/purdue/listings/raw/captures.sqlite",
+      "sha256": "d1c58fac525b97c9ccb18ada2fec1041b1e5d2ec7dd6ebdf8e390c5c52262444",
+      "expected_sha256": "d1c58fac525b97c9ccb18ada2fec1041b1e5d2ec7dd6ebdf8e390c5c52262444",
+      "sha256_matches": true,
+      "quote": "Ahmed Elmagarmid Professor",
+      "quote_in_visible_text": true
+     },
+     {
+      "url": "https://web.archive.org/web/20260722072123id_/https://www.cs.purdue.edu/people/faculty/ake.html",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/purdue/raw/labpage-audit-captures.sqlite",
+      "sha256": "3a2bd2cbb6a59310d9ef2cd59981aa63b6a0cfaf1a7fb3f538706332873492c8",
+      "expected_sha256": "3a2bd2cbb6a59310d9ef2cd59981aa63b6a0cfaf1a7fb3f538706332873492c8",
+      "sha256_matches": true,
+      "quote": "Joined department: 1988",
+      "quote_in_visible_text": true
+     }
+    ],
+    "read_observation": "2016faculty observation retained. Captured faculty profile selected publications are2007–2009. Local DBLP has genuine recent QCRI bibliography. Read all7retained OpenAlex candidates: ORLF2016 QCRI-only; EXPLAINER2019, Human-Centric Framework2019, Horizon2021 QCRI-only. Three own-Purdue hits are two encyclopedia titles already indexed in2009 and reissued2017/2018. No verified eligible own-Purdue research paper identified; not a claim of no publications anywhere."
+   },
+   "Kihong Park": {
+    "sources": [
+     {
+      "url": "https://web.archive.org/web/20260710081044id_/https://www.cs.purdue.edu/homes/park/",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/purdue/raw/labpage-audit-captures.sqlite",
+      "sha256": "28d1837db63b453a1be470e1ea6315e92eaa9b1594820d6dd780c93e97c7c4df",
+      "expected_sha256": "28d1837db63b453a1be470e1ea6315e92eaa9b1594820d6dd780c93e97c7c4df",
+      "sha256_matches": true,
+      "quote": "My research concerns the theory and practice of computer networks and communication, network security, and fault-tolerant distributed computing.",
+      "quote_in_visible_text": true
+     }
+    ],
+    "read_observation": "Read owned networking homepage and faculty profile. Local PID is visibly mixed with vision/climate/control/sensor records. Read all4retained own-Purdue candidates: all K.Park/A5056562604 on polymer/drug-delivery/biomedical topics; they do not identify this networking researcher. No verified in-window own-Purdue paper identified. PID retained as existing identity without certifying every assigned publication."
+   },
+   "Hatef Monajemi": {
+    "sources": [
+     {
+      "url": "https://web.archive.org/web/20200930032536id_/https://www.cs.purdue.edu/people/faculty/index.html",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/purdue/listings/raw/captures.sqlite",
+      "sha256": "52b0f4bbe259b39678320476ef01585bead3652c0fd11fc6f506282107a1cd5e",
+      "expected_sha256": "52b0f4bbe259b39678320476ef01585bead3652c0fd11fc6f506282107a1cd5e",
+      "sha256_matches": true,
+      "quote": "Hatef Monajemi Assistant Professor",
+      "quote_in_visible_text": true
+     }
+    ],
+    "read_observation": "Original2020faculty listing verifies role; current package retains2020and2021observations. Local DBLP194/7583 has6works all2016–2019, preceding supported faculty years; no interval inferred. No eligible own-Purdue research verified in supported window."
+   },
+   "Anne Carpenter": {
+    "sources": [
+     {
+      "url": "https://www.bio.purdue.edu/People/profile/annec.html",
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/ut-purdue-under5-1120/purdue/captures/0043043170605fde7f99a125f88f75cefe505299876e1057ae9f6b8bdca82c66.html",
+      "sha256": "0043043170605fde7f99a125f88f75cefe505299876e1057ae9f6b8bdca82c66",
+      "expected_sha256": "0043043170605fde7f99a125f88f75cefe505299876e1057ae9f6b8bdca82c66",
+      "sha256_matches": true,
+      "quote": "Professor 60% Biological Sciences, 40% Computer Science",
+      "quote_in_visible_text": true
+     },
+     {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13144522/",
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/ut-purdue-under5-1120/purdue/captures/6c16e1681afa75c277581f69fe04d8cd680c4fd9d8ad9dbf5bcdc505dfe49703.html",
+      "sha256": "6c16e1681afa75c277581f69fe04d8cd680c4fd9d8ad9dbf5bcdc505dfe49703",
+      "expected_sha256": "6c16e1681afa75c277581f69fe04d8cd680c4fd9d8ad9dbf5bcdc505dfe49703",
+      "sha256_matches": true,
+      "quote": "Anne E Carpenter 7 Imaging Platform, Broad Institute of MIT and Harvard, Cambridge, MA USA",
+      "quote_in_visible_text": true
+     }
+    ],
+    "read_observation": "Owned Purdue profile verifies2026appointment. Independently read full primary author blocks in3articles: PMC13144522, PMC12918978, PMC12988037. Carpenter individually mapped to Broad in each; no Purdue affiliation in those full texts. Correct Anne E.Carpenter bibliography retained; no qualified own-Purdue research verified from inspected sources."
+   },
+   "Midhul Vuppalapati": {
+    "sources": [
+     {
+      "url": "https://www.cs.purdue.edu/people/faculty/mvuppala.html",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/purdue/raw/labpage-audit-captures.sqlite",
+      "sha256": "731d16fbc1faf7bda396bfe9ddae84576a53091ef1b175c90d0487f2e768666d",
+      "expected_sha256": "731d16fbc1faf7bda396bfe9ddae84576a53091ef1b175c90d0487f2e768666d",
+      "sha256_matches": true,
+      "quote": "Joined department: Fall 2026",
+      "quote_in_visible_text": true
+     },
+     {
+      "url": "https://pages.cs.wisc.edu/~markhill/papers/ieeetoc2026_cxl_practice.pdf",
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/ut-purdue-under5-1120/purdue/captures/c27dee802bc466b0e33a7b43e9062b0ab3d860f2b85bb25f0e5220f3a52abd97.pdf",
+      "sha256": "c27dee802bc466b0e33a7b43e9062b0ab3d860f2b85bb25f0e5220f3a52abd97",
+      "expected_sha256": "c27dee802bc466b0e33a7b43e9062b0ab3d860f2b85bb25f0e5220f3a52abd97",
+      "sha256_matches": true,
+      "quote": "Midhul Vuppalapati Microsoft Azure Cornell University",
+      "quote_in_visible_text": null
+     }
+    ],
+    "read_observation": "Institutional profile explicitly Fall2026join. Read owned homepage and full first2pages of CXL2026primary PDF: Midhul marked *dagger; *=Microsoft Azure,dagger=Cornell University, not Purdue. Listed dissertation remains outside paper scope. No eligible own-Purdue research verified."
+   }
+  },
+  "jiang_dblp_record_sha256": "06157da8b51bb423dbeaf549e4e0e42d692b056b054183d4563fbd3ce758ba03",
+  "limitations": [
+   "Pass means no source read proves the scoped decision wrong; no-paper reasons describe the fixed searched corpus, not universal publication absence.",
+   "No scientific package was rebuilt or changed by this independent review.",
+   "Jiang campus exclusion remains supported; no WLfaculty admission follows from recognizing a bibliography identity."
+  ]
+ },
+ "independent_fix_review": {
+  "reviewer": "codex-purdue5-auditor-1130",
+  "reviewed_at": "2026-11-30T17:53:56.991270+00:00",
+  "seed": "purdue-stage5-20261130",
+  "sample_hash": "0717076021d0ca02",
+  "sample": [
+   "Ahmed K. Elmagarmid",
+   "Anne Carpenter",
+   "Buster Dunsmore",
+   "Hatef Monajemi",
+   "Jiang Yu Zheng",
+   "Kihong Park",
+   "Midhul Vuppalapati",
+   "Ying Zhu"
+  ],
+  "verdicts": [
+   {
+    "name": "Ahmed K. Elmagarmid",
+    "verdict": "pass",
+    "evidence": "Read original archived Purdue2016roster d1c58fac... and faculty profile3a2bd2cb... https://web.archive.org/web/20260722072123id_/https://www.cs.purdue.edu/people/faculty/ake.html, literal \"Professor Emeritus of Computer Science\". Read pinned e/AKElmagarmid record and all7retained own-window candidates: ORLF DOI10.1109/icde.2016.7498349 individual affiliation Qatar Computing Research Institute, three Purdue-affiliated encyclopedia reissues have2009DBLP predecessors; later research QCRI-only. No read source establishes a qualifying own-Purdue paper. Pass the narrowly scoped searched-corpus reason; not a claim of universal absence.",
+    "fixed": false
+   },
+   {
+    "name": "Anne Carpenter",
+    "verdict": "pass",
+    "evidence": "Read original2026Purdue roster b2b232d4..., https://carpentershenlab.org/people/ SHAde722343... literal \"Anne E. Carpenter Principal Investigator Professor, Biological Sciences and Computer Science\", owned bibliography and three primary PMC author blocks (PMC13144522, PMC12918978, PMC12988037). Each maps Carpenter individually to Broad, not Purdue. Correct Anne E.Carpenter identity preserved and no earlier work retroactively affiliated. No qualifying own-Purdue paper proved by sources read.",
+    "fixed": false
+   },
+   {
+    "name": "Buster Dunsmore",
+    "verdict": "pass",
+    "evidence": "Read original institutional alias bridge https://web.archive.org/web/20251207074837id_/https://www.cs.purdue.edu/news/articles/2018/cs407-project-spotlight.html SHAa38cfea5..., literal Professor H.E. (\"Buster\") Dunsmore teaches the course, and second bridge cbf7c74d.... Read pinned d/HubertEDunsmore bibliography linked to same faculty homepage:17works all1978–1989. No read source supplies2016–2026research; known identity retained, searched-corpus no-paper reason not contradicted.",
+    "fixed": false
+   },
+   {
+    "name": "Hatef Monajemi",
+    "verdict": "pass",
+    "evidence": "Read original2020faculty roster https://web.archive.org/web/20200930032536id_/https://www.cs.purdue.edu/people/faculty/index.html SHA52b0f4bb..., literal \"Hatef Monajemi Assistant Professor\"; current package2020–2021faculty observations. Read all6pinned DBLP194/7583works, dates2016–2019. These precede supported faculty years. No read source proves own-Purdue research in supported window; no interval inferred.",
+    "fixed": false
+   },
+   {
+    "name": "Jiang Yu Zheng",
+    "verdict": "fail",
+    "evidence": "FAIL: pinned local DBLP person https://dblp.org/pid/07/334 is exactly \"Jiang Yu Zheng\",108publications, no disambiguation suffix. The legacy no_identity claim incorrectly checked only Jiang Zheng0001/0002/0003 and states no attributable record exists. Original institution roster https://web.archive.org/web/20241003014552id_/https://www.cs.purdue.edu/people/faculty/index.html SHA4e5cfc31... still explicitly identifies Jiang Zheng as Professor of Computer Science, Indianapolis; that campus exclusion is distinct and remains supported. Remove misleading no_identity assertion while preserving campus exclusion/history; this audit finding does not admit any WestLafayette papers. Independently verified bounded correction on2026-11-30: removed only active no_identity and why_no_identity keys, preserving their exact previous values under superseded_no_identity_review with candidate07/334 and original audit0717076021d0ca02. Existing exclude:true, why and complete scope_review equal the prior committed source row byte-for-value. Original8-row failed audit is preserved in stage5-identity-audit-history-20261130.json with Jiang fail/unfixed. Same seeded draw and seven passing population fingerprints retained; no package, identifier or WLadmission change.",
+    "fixed": true
+   },
+   {
+    "name": "Kihong Park",
+    "verdict": "pass",
+    "evidence": "Read original owned homepage https://web.archive.org/web/20260710081044id_/https://www.cs.purdue.edu/homes/park/ SHA28d1837d..., literal research on \"computer networks and communication, network security, and fault-tolerant distributed computing\"; read faculty profile47793e63.... Read mixed pinned p/KihongPark titles and all4own-Purdue OpenAlex candidates, all K.Park/A5056562604 polymer/drug-delivery/biomedical works. None proves this networking PI authored a qualifying own-Purdue paper. No-paper searched-corpus reason not contradicted; entire mixedPIDpublication list not certified.",
+    "fixed": false
+   },
+   {
+    "name": "Midhul Vuppalapati",
+    "verdict": "pass",
+    "evidence": "Read original owned Purdue profile https://www.cs.purdue.edu/people/faculty/mvuppala.html SHA731d16fb..., literal \"Joined department: Fall 2026\", owned homepage9a4cab4f..., and full first2pages of CXL in Cloud Practice PDF https://pages.cs.wisc.edu/~markhill/papers/ieeetoc2026_cxl_practice.pdf SHAc27dee80.... Primary byline maps Midhul to Microsoft Azure/Cornell, not Purdue. Dissertation listed explicitly as PhD Dissertation2026. No source read establishes qualifying own-Purdue research.",
+    "fixed": false
+   },
+   {
+    "name": "Ying Zhu",
+    "verdict": "pass",
+    "evidence": "Read original owned homepage https://sites.google.com/view/ying-zhu/ SHA6aebf850..., literal \"Assistant Professor of Statistics and Computer Science, Purdue University, West Lafayette, 2018-2019\" and both exact credited titles; read primary PMLR AISTATS2019PDF SHA77eb9048... whose byline maps Ying Zhu to Purdue West Lafayette Statistics/CS. Final positive owned-per-work identity records these exact sources and keeps mixed DBLP01/2082dropped. This is positive per-work identity, not no_identity/no_papers.",
+    "fixed": false
+   }
+  ],
+  "passes": 7,
+  "failures": 1,
+  "fixed_failures": [
+   "Jiang Yu Zheng"
+  ],
+  "unfixed_failures": [],
+  "fix_checks": {
+   "only_bad_active_fields_removed": true,
+   "exact_old_hold_preserved": true,
+   "campus_exclusion_unchanged": true,
+   "failed_audit_preserved": true,
+   "same_draw": true,
+   "seven_passing_fingerprints_unchanged": true,
+   "scientific_package_unchanged": {
+    "pis.json": true,
+    "students.json": true,
+    "lab_papers.jsonl.gz": true,
+    "student_papers.jsonl.gz": true
+   }
+  },
+  "history_sha256": "ac60cc80dc78f6fee31f3ffdfa3e3ab28a663a3a2eb4b057e6a985b0b895ea30",
+  "final_reviewed_input_sha256": {
+   "census-overrides-school.json": "f60cf5f047c938c79350baf5e05d518074a8f14e523c85250d4eb617bd0bcf8e",
+   "identity-bindings-school.json": "2e47ba997013cdfdb8f38530c8ba158003bb38ba76023feff5666e356a253146",
+   "pi-publication-lists.json": "68c9d542ac252ec747e38c281d35ea1f409ad66021e121a3e2d7b357934bf558"
+  },
+  "initial_receipt_sha256": "bd026e53e50551838dc824fdb81e71d40027a14fc6eaecf16f99d43618ae42cb",
+  "limitations": [
+   "Pass means no source read proves the scoped decision wrong; no-paper reasons describe the fixed searched corpus, not universal publication absence.",
+   "No scientific package was rebuilt or changed by this independent review.",
+   "Jiang campus exclusion remains supported; no WLfaculty admission follows from recognizing a bibliography identity."
+  ]
+ }
+}

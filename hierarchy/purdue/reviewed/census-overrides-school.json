@@ -4842,11 +4842,114 @@
     "kind": "courtesy_affiliation"
    }
   ],
-  "primary_stated": false
+  "primary_stated": false,
+  "no_papers": true,
+  "why_no_papers": "2026-11-30 source review: The sourced Anne E. Carpenter identity and Purdue lab are retained; the former namesake/no-identity hold is superseded. The verified 2026 faculty observation and owned lab bibliography do not retroactively affiliate her earlier Broad Institute work with Purdue. Primary articles inspected in the prior source review identify her with Broad rather than an individual Purdue affiliation; the earlier S.A. Carpenter school hit is another person. No eligible own-Purdue research paper was verified in the fixed current corpus.",
+  "no_papers_review": {
+   "reviewed_by": "codex-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "decision": "no_eligible_paper_verified_in_searched_corpus",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20261008103440id_/https://www.cs.purdue.edu/people/faculty/index.html",
+     "sha256": "b2b232d4f9c25e74889494d8995aab019ecbbc93aa022bbab6499ec3da442282",
+     "quote": "Anne Carpenter Irwin Tessman Named Term Professor of Biology and Professor of Computer Science"
+    },
+    {
+     "url": "https://carpentershenlab.org/people/",
+     "sha256": "de7223439e2d596c35f0fccf65e9315c7aaa8992e66cca734deac6de11511363",
+     "quote": "Anne E. Carpenter Principal Investigator Professor, Biological Sciences and Computer Science"
+    }
+   ],
+   "prior_research": "hierarchy/purdue/reports/PAPER-GAPS-UNDER5-20261121.md",
+   "package_sha256": {
+    "pis.json": "677c7a2f29bdcc985099b7628d44b1902985452a5ab55a023421c768c071380e",
+    "students.json": "a577e83d340f01a78f8f6f55604c2dffe04e16011b59d48fe4f2b3fe25628a4f",
+    "lab_papers.jsonl.gz": "52462252796e88499cc7a106009dab610f54916c8944106c5c8a77c7f0bf570c",
+    "student_papers.jsonl.gz": "a21ab5f795d9dbd358962f29fee785630c97f6318357fee27a85c1ea53f312d6"
+   },
+   "bibliography_snapshot": {
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sidecar_sha256": "62dea0c61dbfed48da7cd76249dfd515c48b5569f0c3251236b1ba920f8f3add",
+    "person": "https://dblp.org/pid/84/7069",
+    "record_sha256": "5baa60e3368a7f8ac35e9c1bd5fb9ac7c23c7f68debaa169ff57348d39844a7a",
+    "publications": 44,
+    "years": [
+     2005,
+     2008,
+     2009,
+     2010,
+     2011,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "note": "Hash of the complete local parsed sidecar and canonical person record; these are not claimed as original XML record hashes. A mixed person record does not identify its individual works."
+   }
+  }
  },
  "Buster Dunsmore": {
   "no_identity": true,
-  "why_no_identity": "2026-11-18: searched the DBLP dump (full-name persons, ORCID, urls, affiliation notes), the school's OpenAlex author statistics (school-affiliated authors, computing-share test) and the PI's captured pages for DBLP/ORCID links; no record is attributable to this person. Independent reviewer: No candidates."
+  "why_no_identity": "2026-11-18: searched the DBLP dump (full-name persons, ORCID, urls, affiliation notes), the school's OpenAlex author statistics (school-affiliated authors, computing-share test) and the PI's captured pages for DBLP/ORCID links; no record is attributable to this person. Independent reviewer: No candidates.",
+  "no_papers": true,
+  "why_no_papers": "2026-11-30 source review: The sourced H.E./Buster alias and reviewed Hubert E. Dunsmore DBLP identity are retained. The pinned bibliography has 17 works from 1978–1989, outside 2016–2026; the current school sweep and prior owned-profile/alias searches verified no eligible in-window own-Purdue research paper. This records the searched corpus, not an assertion that he has never published.",
+  "no_papers_review": {
+   "reviewed_by": "codex-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "decision": "no_eligible_paper_verified_in_searched_corpus",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20160305190652id_/https://www.cs.purdue.edu/people/faculty/index.html",
+     "sha256": "d1c58fac525b97c9ccb18ada2fec1041b1e5d2ec7dd6ebdf8e390c5c52262444",
+     "quote": "Buster Dunsmore Associate Professor"
+    },
+    {
+     "url": "https://web.archive.org/web/20251207074837id_/https://www.cs.purdue.edu/news/articles/2018/cs407-project-spotlight.html",
+     "sha256": "a38cfea57b959f37374561e2aa23289d0fc0e07af591163c635291a59c8940b4",
+     "quote": "Professor H.E. (\"Buster\") Dunsmore teaches the course"
+    },
+    {
+     "url": "https://web.archive.org/web/20260611044455id_/https://cs.purdue.edu/history/60-anniversary/dunsmore.html",
+     "sha256": "cbf7c74d4a70074d98cad7c3eb0f6e22d0af18004c353c4e5d75a8963f1c931b",
+     "quote": "H.E. \"Buster\" Dunsmore, associate professor of computer science, Purdue University"
+    }
+   ],
+   "prior_research": "hierarchy/purdue/reports/PAPER-GAPS-UNDER5-20261121.md",
+   "package_sha256": {
+    "pis.json": "677c7a2f29bdcc985099b7628d44b1902985452a5ab55a023421c768c071380e",
+    "students.json": "a577e83d340f01a78f8f6f55604c2dffe04e16011b59d48fe4f2b3fe25628a4f",
+    "lab_papers.jsonl.gz": "52462252796e88499cc7a106009dab610f54916c8944106c5c8a77c7f0bf570c",
+    "student_papers.jsonl.gz": "a21ab5f795d9dbd358962f29fee785630c97f6318357fee27a85c1ea53f312d6"
+   },
+   "bibliography_snapshot": {
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sidecar_sha256": "62dea0c61dbfed48da7cd76249dfd515c48b5569f0c3251236b1ba920f8f3add",
+    "person": "https://dblp.org/pid/d/HubertEDunsmore",
+    "record_sha256": "0fd41705ad7da393146dc3761b6f349af8626f4986a52e0e22fcd60ac3eceae2",
+    "publications": 17,
+    "years": [
+     1978,
+     1979,
+     1980,
+     1981,
+     1983,
+     1984,
+     1985,
+     1988,
+     1989
+    ],
+    "note": "Hash of the complete local parsed sidecar and canonical person record; these are not claimed as original XML record hashes. A mixed person record does not identify its individual works."
+   }
+  }
  },
  "Chunwei Liu": {
   "no_identity": true,
@@ -4857,8 +4960,6 @@
   "why_no_identity": "2026-11-18: searched the DBLP dump (full-name persons, ORCID, urls, affiliation notes), the school's OpenAlex author statistics (school-affiliated authors, computing-share test) and the PI's captured pages for DBLP/ORCID links; no record is attributable to this person. Independent reviewer: Common name; no evidence in any candidate."
  },
  "Jiang Yu Zheng": {
-  "no_identity": true,
-  "why_no_identity": "2026-11-18: searched the DBLP dump (full-name persons, ORCID, urls, affiliation notes), the school's OpenAlex author statistics (school-affiliated authors, computing-share test) and the PI's captured pages for DBLP/ORCID links; no record is attributable to this person. Independent reviewer: DBLP Jiang Zheng 0001/0002/0003 have different affiliations and years ended before the listing; no school link.",
   "exclude": true,
   "why": "R-HIER-01; PurduecharterWestLafayetteboundary. Purdue charter restricts cohort to West Lafayette, excluding Indianapolis and predecessor IUPUI. Every captured faculty row/history for this person is2024+ CS Indianapolis or current COMP Indianapolis; no evidenced WLfaculty period. Preserve scientific observations; no claim of no publications.",
   "scope_review": {
@@ -4877,6 +4978,15 @@
     "sha256": "7a96dc68695c78d972d5b15d0869abc237835265bd00a0a5a768ef52ac7224a0"
    },
    "preserve_original_observations": true
+  },
+  "superseded_no_identity_review": {
+   "no_identity": true,
+   "why_no_identity": "2026-11-18: searched the DBLP dump (full-name persons, ORCID, urls, affiliation notes), the school's OpenAlex author statistics (school-affiliated authors, computing-share test) and the PI's captured pages for DBLP/ORCID links; no record is attributable to this person. Independent reviewer: DBLP Jiang Zheng 0001/0002/0003 have different affiliations and years ended before the listing; no school link.",
+   "superseded_by": "codex-wrap-1130",
+   "superseded_on": "2026-11-30",
+   "why": "Independent Stage 5 audit found the full-name DBLP person 07/334. The earlier no-identity search considered different shortened-name persons. Remove the false identity hold while preserving the sourced Indianapolis exclusion; no West Lafayette paper claim or global author-ID assignment is added.",
+   "audit_sample_hash": "0717076021d0ca02",
+   "candidate": "https://dblp.org/pid/07/334"
   }
  },
  "Ruizhe Zhang": {
@@ -8180,5 +8290,231 @@
     "role": "courtesy_source_spells_Mathemtics"
    }
   ]
+ },
+ "Ahmed K. Elmagarmid": {
+  "no_papers": true,
+  "why_no_papers": "2026-11-30 source review: Retain his real 2016 professor observation and reviewed DBLP identity. The inspected in-window research candidate ORLF attributes this author to Qatar Computing Research Institute. The school-affiliated Generalization of ACID Properties and Correctness Criteria Beyond Serializability hits are reference entries with 2009 predecessors, not newly verified in-window research papers. The prior source search and fixed native corpus verify no eligible own-Purdue paper; later emeritus listing years do not extend his ladder-faculty window.",
+  "no_papers_review": {
+   "reviewed_by": "codex-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "decision": "no_eligible_paper_verified_in_searched_corpus",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20160305190652id_/https://www.cs.purdue.edu/people/faculty/index.html",
+     "sha256": "d1c58fac525b97c9ccb18ada2fec1041b1e5d2ec7dd6ebdf8e390c5c52262444",
+     "quote": "Ahmed Elmagarmid Professor"
+    },
+    {
+     "url": "https://web.archive.org/web/20260722072123id_/https://www.cs.purdue.edu/people/faculty/ake.html",
+     "sha256": "3a2bd2cbb6a59310d9ef2cd59981aa63b6a0cfaf1a7fb3f538706332873492c8",
+     "quote": "Ahmed K. Elmagarmid Professor Emeritus of Computer Science"
+    }
+   ],
+   "prior_research": "hierarchy/purdue/reports/PAPER-GAPS-UNDER5-20261121.md",
+   "package_sha256": {
+    "pis.json": "677c7a2f29bdcc985099b7628d44b1902985452a5ab55a023421c768c071380e",
+    "students.json": "a577e83d340f01a78f8f6f55604c2dffe04e16011b59d48fe4f2b3fe25628a4f",
+    "lab_papers.jsonl.gz": "52462252796e88499cc7a106009dab610f54916c8944106c5c8a77c7f0bf570c",
+    "student_papers.jsonl.gz": "a21ab5f795d9dbd358962f29fee785630c97f6318357fee27a85c1ea53f312d6"
+   },
+   "bibliography_snapshot": {
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sidecar_sha256": "62dea0c61dbfed48da7cd76249dfd515c48b5569f0c3251236b1ba920f8f3add",
+    "person": "https://dblp.org/pid/e/AKElmagarmid",
+    "record_sha256": "3398f6eb7be86dfa5a1bfe26939d53e124fd48bf51c55c23c18bb20a7c8ba199",
+    "publications": 229,
+    "years": [
+     1985,
+     1986,
+     1987,
+     1988,
+     1989,
+     1990,
+     1991,
+     1992,
+     1993,
+     1994,
+     1995,
+     1996,
+     1997,
+     1998,
+     1999,
+     2000,
+     2001,
+     2002,
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2021,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "note": "Hash of the complete local parsed sidecar and canonical person record; these are not claimed as original XML record hashes. A mixed person record does not identify its individual works."
+   }
+  }
+ },
+ "Kihong Park": {
+  "no_papers": true,
+  "why_no_papers": "2026-11-30 source review: Retain the Purdue networking researcher and existing identity evidence. The local DBLP person is mixed: its recent vision, sensing, climate and control titles cannot be inherited as this PI solely from the PID. The owned Purdue page describes computer networks, network security and distributed computing. Four school-affiliated index hits inspected in the prior search are polymer/drug-delivery works under K. Park, not verified works of this computing PI. No eligible 2016–2026 own-Purdue research paper was verified; no namesake paper is admitted.",
+  "no_papers_review": {
+   "reviewed_by": "codex-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "decision": "no_eligible_paper_verified_in_searched_corpus",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20160305190652id_/https://www.cs.purdue.edu/people/faculty/index.html",
+     "sha256": "d1c58fac525b97c9ccb18ada2fec1041b1e5d2ec7dd6ebdf8e390c5c52262444",
+     "quote": "Kihong Park Associate Professor"
+    },
+    {
+     "url": "https://web.archive.org/web/20260710081044id_/https://www.cs.purdue.edu/homes/park/",
+     "sha256": "28d1837db63b453a1be470e1ea6315e92eaa9b1594820d6dd780c93e97c7c4df",
+     "quote": "My research concerns the theory and practice of computer networks and communication, network security, and fault-tolerant distributed computing."
+    }
+   ],
+   "prior_research": "hierarchy/purdue/reports/PAPER-GAPS-UNDER5-20261121.md",
+   "package_sha256": {
+    "pis.json": "677c7a2f29bdcc985099b7628d44b1902985452a5ab55a023421c768c071380e",
+    "students.json": "a577e83d340f01a78f8f6f55604c2dffe04e16011b59d48fe4f2b3fe25628a4f",
+    "lab_papers.jsonl.gz": "52462252796e88499cc7a106009dab610f54916c8944106c5c8a77c7f0bf570c",
+    "student_papers.jsonl.gz": "a21ab5f795d9dbd358962f29fee785630c97f6318357fee27a85c1ea53f312d6"
+   },
+   "bibliography_snapshot": {
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sidecar_sha256": "62dea0c61dbfed48da7cd76249dfd515c48b5569f0c3251236b1ba920f8f3add",
+    "person": "https://dblp.org/pid/p/KihongPark",
+    "record_sha256": "6fa1fd19748aec146f628b1fb3286f4c4f262bb6d14db7b11a97a0b04f58ebff",
+    "publications": 79,
+    "years": [
+     1993,
+     1994,
+     1995,
+     1996,
+     1997,
+     1998,
+     1999,
+     2000,
+     2001,
+     2002,
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2024,
+     2025
+    ],
+    "note": "Hash of the complete local parsed sidecar and canonical person record; these are not claimed as original XML record hashes. A mixed person record does not identify its individual works."
+   }
+  }
+ },
+ "Hatef Monajemi": {
+  "no_papers": true,
+  "why_no_papers": "2026-11-30 source review: Retain the sourced Purdue faculty observations in 2020 and 2021 and existing DBLP anchor. The six publications in the pinned bibliography date from 2016–2019, before those observed faculty years; the indexed school corpus and prior owned-page search verified no paper carrying this PI’s own Purdue affiliation within his supported faculty time. No appointment interval is interpolated.",
+  "no_papers_review": {
+   "reviewed_by": "codex-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "decision": "no_eligible_paper_verified_in_searched_corpus",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20200930032536id_/https://www.cs.purdue.edu/people/faculty/index.html",
+     "sha256": "52b0f4bbe259b39678320476ef01585bead3652c0fd11fc6f506282107a1cd5e",
+     "quote": "Hatef Monajemi Assistant Professor"
+    }
+   ],
+   "prior_research": "hierarchy/purdue/reports/PAPER-GAPS-UNDER5-20261121.md",
+   "package_sha256": {
+    "pis.json": "677c7a2f29bdcc985099b7628d44b1902985452a5ab55a023421c768c071380e",
+    "students.json": "a577e83d340f01a78f8f6f55604c2dffe04e16011b59d48fe4f2b3fe25628a4f",
+    "lab_papers.jsonl.gz": "52462252796e88499cc7a106009dab610f54916c8944106c5c8a77c7f0bf570c",
+    "student_papers.jsonl.gz": "a21ab5f795d9dbd358962f29fee785630c97f6318357fee27a85c1ea53f312d6"
+   },
+   "bibliography_snapshot": {
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sidecar_sha256": "62dea0c61dbfed48da7cd76249dfd515c48b5569f0c3251236b1ba920f8f3add",
+    "person": "https://dblp.org/pid/194/7583",
+    "record_sha256": "d58009007af1ed24cf282dc929116a3aade5a418315055ac709cc27836055db5",
+    "publications": 6,
+    "years": [
+     2016,
+     2017,
+     2018,
+     2019
+    ],
+    "note": "Hash of the complete local parsed sidecar and canonical person record; these are not claimed as original XML record hashes. A mixed person record does not identify its individual works."
+   }
+  }
+ },
+ "Midhul Vuppalapati": {
+  "no_papers": true,
+  "why_no_papers": "2026-11-30 source review: Retain the verified 2026 Purdue faculty observation and reviewed DBLP identity. Earlier 2019–2024 publications precede the supported Purdue faculty year. The full 2026 CXL in Cloud Practice article identifies his Microsoft/Cornell affiliations, not Purdue; Disaggregated Memory Management is his Cornell dissertation and outside the research-paper scope. The owned page and prior primary-source search verify no eligible own-Purdue paper in the fixed current corpus.",
+  "no_papers_review": {
+   "reviewed_by": "codex-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "decision": "no_eligible_paper_verified_in_searched_corpus",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20261008103440id_/https://www.cs.purdue.edu/people/faculty/index.html",
+     "sha256": "b2b232d4f9c25e74889494d8995aab019ecbbc93aa022bbab6499ec3da442282",
+     "quote": "Midhul Vuppalapati Assistant Professor"
+    },
+    {
+     "url": "https://midhul.com/",
+     "sha256": "9a4cab4f876bf60a7b908ca52955f8788762468b06213ce1b8c096c163270c5a",
+     "quote": "Disaggregated Memory Management [PDF] Midhul Vuppalapati PhD Dissertation 2026"
+    }
+   ],
+   "prior_research": "hierarchy/purdue/reports/PAPER-GAPS-UNDER5-20261121.md",
+   "package_sha256": {
+    "pis.json": "677c7a2f29bdcc985099b7628d44b1902985452a5ab55a023421c768c071380e",
+    "students.json": "a577e83d340f01a78f8f6f55604c2dffe04e16011b59d48fe4f2b3fe25628a4f",
+    "lab_papers.jsonl.gz": "52462252796e88499cc7a106009dab610f54916c8944106c5c8a77c7f0bf570c",
+    "student_papers.jsonl.gz": "a21ab5f795d9dbd358962f29fee785630c97f6318357fee27a85c1ea53f312d6"
+   },
+   "bibliography_snapshot": {
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sidecar_sha256": "62dea0c61dbfed48da7cd76249dfd515c48b5569f0c3251236b1ba920f8f3add",
+    "person": "https://dblp.org/pid/237/0851",
+    "record_sha256": "577a495dd713f71e199b78169a276a6caa2db6befb25eee165fb80d26b690014",
+    "publications": 14,
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2026
+    ],
+    "note": "Hash of the complete local parsed sidecar and canonical person record; these are not claimed as original XML record hashes. A mixed person record does not identify its individual works."
+   }
+  }
  }
 }
