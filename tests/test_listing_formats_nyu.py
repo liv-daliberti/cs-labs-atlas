@@ -1,6 +1,15 @@
 from listing_formats import parse
 
 
+def test_nyu_broken_homepage_label_keeps_faculty_without_invented_url():
+    html = ('<ul><li><p class="name bold"><a href="Personal website">Magdalena Fuentes</a></p>'
+            '<p class="title">Assistant Professor, Faculty Fellow</p></li></ul>')
+    rows = parse(html, 'nyu_cs_dynamic')[1]
+    assert len(rows) == 1 and rows[0]['name_listed'] == 'Magdalena Fuentes'
+    assert rows[0]['titles'] == ['Assistant Professor, Faculty Fellow']
+    assert rows[0]['homepage'] is None
+
+
 def test_nyu_cs_dynamic_keeps_name_title_and_homepage_only():
     html = ('<ul><li class="col-sm-6"><span class="row"><div><p class="name bold"><a href="http://cs.nyu.edu/~khot/">Subhash Khot</a></p>'
             '<p class="title">Silver Professor of Computer Science</p><p class="info">Email: khot at cs.nyu.edu<br/>Office: WWH 416</p></div></span></li>'

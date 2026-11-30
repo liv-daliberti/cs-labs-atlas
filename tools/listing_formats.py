@@ -3822,8 +3822,13 @@ def _nyu_cs_dynamic(h, affiliated):
         titles = [t for t in titles if t]
         name = ' '.join(p.get_text(' ', strip=True).split())
         a = p.find('a', href=True)
+        homepage = a['href'].strip() if a else None
+        # A broken NYU template puts the label "Personal website" in href.
+        # Keep the faculty row without manufacturing a relative profile URL.
+        if homepage and re.search(r'\s', homepage):
+            homepage = None
         if name and titles:
-            out.append(dict(name_listed=name, titles=titles, homepage=a['href'].strip() if a else None,
+            out.append(dict(name_listed=name, titles=titles, homepage=homepage,
                             division='Associated/Affiliated Faculty' if affiliated else None))
     return out
 
