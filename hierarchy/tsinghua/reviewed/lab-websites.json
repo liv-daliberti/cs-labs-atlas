@@ -2435,7 +2435,7 @@
    "pi": "Duan Luming",
    "status": "found",
    "coverage": "website",
-   "reason_code": "actual_individual_profile_and_group_followed",
+   "reason_code": "lab_site",
    "reason": "Replaces earlier directory-only absence explanation. Actual individual profile and official group source inspected; website existence does not certify roster/bibliography completeness.",
    "checks": [
     {
@@ -2451,6 +2451,24 @@
      "sha256": "7bee1250742f184f5dd2399a92ebe1ebe087ef7eb77ff79f0c627ab24b5e1c1f",
      "at": "2026-11-18",
      "result": "ok"
+    },
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/Duan_Luming_Research_Group.htm",
+     "at": "2026-11-30",
+     "reason": "Retained faculty profile and current research-group index were read: neither links this retained original individually named Duan group page. No absent discovery anchor is invented.",
+     "pages_read": [
+      {
+       "url": "https://iiis.tsinghua.edu.cn/en/People/Faculty/DuanLuming.htm",
+       "sha256": "921b75c0f7e7bb5d216ca3ba86e9b1b4f3fd41369867df7e604fe3d0a7227119",
+       "at": "2026-11-07T19:08:35"
+      },
+      {
+       "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+       "sha256": "19fe7060e7caa501a3f6f2ef82ff660b885c95a6b143b6f4199463af2e27c227",
+       "at": "2026-11-07T19:13:56"
+      }
+     ]
     }
    ],
    "superseded_pi_level_website_review": {
@@ -2469,7 +2487,7 @@
      }
     ]
    },
-   "kind": "official_group_page",
+   "kind": "lab_site",
    "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/Duan_Luming_Research_Group.htm",
    "sha256": "7bee1250742f184f5dd2399a92ebe1ebe087ef7eb77ff79f0c627ab24b5e1c1f",
    "pubs_page": null,
@@ -2494,7 +2512,8 @@
      "quote": "PI：Luming Duan",
      "provenance": "Official school-hosted research-group page explicitly names the PI. No discovery anchor from the current group index is claimed."
     }
-   ]
+   ],
+   "official_link_status": "absent_reviewed"
   },
   {
    "pi": "Duan Ran",
@@ -2610,59 +2629,35 @@
   },
   {
    "pi": "Deng Dongling",
-   "status": "none_found",
+   "status": "found",
    "coverage": "website",
-   "reason_code": "actual_individual_profile_and_group_followed",
-   "reason": "Replaces earlier directory-only absence explanation. Actual individual profile and official group source inspected; website existence does not certify roster/bibliography completeness.",
+   "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/Deng_Dongling_Research_Group.htm",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "The original official IIIS index links this individually named research group.",
+   "sha256": "c251c69e0f6ce12d23b3e978d67d80ecafed305c523fe7eeefb191fb912d382b",
+   "found_via": "school_profile_link",
+   "listed_on": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+   "checked_at": "2026-11-07T19:21:49",
    "checks": [
     {
-     "source": "school_profile_page",
-     "url": "https://iiis.tsinghua.edu.cn/en/People.htm",
-     "at": "2026-11-10T00:00:00",
-     "result": "ok",
-     "sha256": "eb8f5b682f3619f39bbe138f2a2f766f684de83e2f80de8784085dd230b0ea01"
-    },
-    {
-     "source": "pi_level_actual_source_review",
-     "url": "https://iiis.tsinghua.edu.cn/en/People/Faculty/DengDongling.htm",
-     "sha256": "3726d3acca92934701e86da772c16db85eeb5fafafb561fc6a4a8d3d8c55a960",
-     "at": "2026-11-18",
-     "result": "ok"
+     "source": "school_profile_link",
+     "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/Deng_Dongling_Research_Group.htm",
+     "on": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+     "at": "2026-11-07T19:13:56",
+     "result": "listed",
+     "source_sha256": "19fe7060e7caa501a3f6f2ef82ff660b885c95a6b143b6f4199463af2e27c227",
+     "quote": "Deng Dongling Research Group Research Direction Quantum artificial intelligence, Quantum information and computation, topological phases of matter, quantum nonequilibrium systems PI Deng Dongling",
+     "reviewer": "codex-tsinghua35-wrap-1130"
     }
    ],
-   "superseded_pi_level_website_review": {
-    "pi": "Deng Dongling",
-    "status": "reviewed_absence",
-    "coverage": "none",
-    "reason_code": "profile_only_no_homepage",
-    "reason": "The official unit profile (captured 2026-11-10) names no homepage or lab site: no outgoing link other than the unit navigation, and no URL in its text; no prior-ledger website. Not proof that no site exists.",
-    "checks": [
-     {
-      "source": "school_profile_page",
-      "url": "https://iiis.tsinghua.edu.cn/en/People.htm",
-      "at": "2026-11-10T00:00:00",
-      "result": "ok",
-      "sha256": "eb8f5b682f3619f39bbe138f2a2f766f684de83e2f80de8784085dd230b0ea01"
-     }
-    ]
-   },
-   "kind": "official_pi_profile",
-   "url": "https://iiis.tsinghua.edu.cn/en/People/Faculty/DengDongling.htm",
-   "sha256": "3726d3acca92934701e86da772c16db85eeb5fafafb561fc6a4a8d3d8c55a960",
-   "pubs_page": "https://iiis.tsinghua.edu.cn/en/People/Faculty/DengDongling.htm",
-   "people_page": null,
-   "students_page_status": "no_complete_roster_found",
-   "papers_page_status": "audited",
-   "found_via": "school_profile_link",
-   "listed_on": "https://iiis.tsinghua.edu.cn/en/People.htm",
-   "checked_at": "2026-11-18",
-   "reviewed_by": "codex-pi-batch4-1118",
+   "official_link_status": "recorded",
    "evidence": {
-    "url": "https://iiis.tsinghua.edu.cn/en/People/Faculty/DengDongling.htm",
-    "sha256": "3726d3acca92934701e86da772c16db85eeb5fafafb561fc6a4a8d3d8c55a960",
-    "quote": "2024- Tenured Associate Professor, IIIS, Tsinghua University",
-    "observed": "2026-11-18T02:26:33.820383+00:00"
-   }
+    "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/Deng_Dongling_Research_Group.htm",
+    "sha256": "c251c69e0f6ce12d23b3e978d67d80ecafed305c523fe7eeefb191fb912d382b",
+    "quote": "Deng Dongling Research Group"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130"
   },
   {
    "pi": "Gao Mingyu",
@@ -2732,7 +2727,7 @@
    "pi": "Chen Yilei",
    "status": "none_found",
    "coverage": "website",
-   "reason_code": "actual_individual_profile_and_group_followed",
+   "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Replaces earlier directory-only absence explanation. Actual individual profile and official group source inspected; website existence does not certify roster/bibliography completeness.",
    "checks": [
     {
@@ -2748,6 +2743,16 @@
      "sha256": "937c9420f559766c00643468217108122c06cc2f7d3a7eb8667c33523447582c",
      "at": "2026-11-18",
      "result": "ok"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.chenyilei.net/",
+     "on": "https://iiis.tsinghua.edu.cn/en/People/Faculty/ChenYilei.htm",
+     "at": "2026-11-07T19:09:07",
+     "result": "listed",
+     "source_sha256": "2228e0b59b5ee8a40c385a54e2a8c46774ae16252ba8437d2fd9510d0758ac45",
+     "quote": "http://www.chenyilei.net/",
+     "reviewer": "codex-tsinghua35-wrap-1130"
     }
    ],
    "superseded_pi_level_website_review": {
@@ -2782,7 +2787,8 @@
     "sha256": "2228e0b59b5ee8a40c385a54e2a8c46774ae16252ba8437d2fd9510d0758ac45",
     "quote": "I am an assistant professor at Tsinghua University Institute for Interdisciplinary Information Science (IIIS)",
     "observed": "2026-11-18T02:26:30.841287+00:00"
-   }
+   },
+   "official_link_status": "recorded"
   },
   {
    "pi": "Chen Binyi",
@@ -2805,6 +2811,17 @@
      "result": "ok",
      "sha256": "9aa51592c0866023b19bf9fa3419733cbd0f9ae4c70470e5d42fe7bc62593296",
      "quote": "I am an assistant professor at Tsinghua University Institute for Interdisciplinary Information Science (IIIS)"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://chancharles92.github.io/",
+     "on": "https://iiis.tsinghua.edu.cn/en/People/Faculty/chenbinyi_01.htm",
+     "at": "2026-11-07T19:09:10",
+     "result": "listed",
+     "source_sha256": "b9c7d16e6071f94c50b176f43e20ec3cb704da6327a83510bca01297f56481f0",
+     "quote": "Personal homepage https://chancharles92.github.io/",
+     "reviewer": "codex-tsinghua35-wrap-1130",
+     "provenance_kind": "literal_visible_official_profile_url"
     }
    ],
    "superseded_pi_level_website_review": {
@@ -7024,9 +7041,340 @@
      "sha256": "166f6cbb2f60adbc6e06669646d764c6d410e8f82e5a486c02ac69539b0df90b"
     }
    ]
+  },
+  {
+   "pi": "Alex Lamb",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Lamb_Lab.htm",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Source-reviewed individual research-group home page; roster and publication admissions remain separate.",
+   "sha256": "95679638f67e90046c3ef7ea15b9eea647d689231b05454249f7178ff451ab94",
+   "found_via": "school_profile_link",
+   "listed_on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+   "checked_at": "2026-11-18",
+   "checks": [
+    {
+     "source": "school_profile_link",
+     "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Lamb_Lab.htm",
+     "on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+     "at": "2026-11-18",
+     "result": "listed",
+     "source_sha256": "b2600d3cebe8cc49511a84d7cb6685206336e5c00c8db5f99134fd72afa463ea",
+     "quote": "Lamb Lab Research Direction Developing learning systems that rapidly acquire knowledge and adapt to new environments PI Alex LAMB",
+     "reviewer": "codex-tsinghua35-wrap-1130"
+    }
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Lamb_Lab.htm",
+    "sha256": "95679638f67e90046c3ef7ea15b9eea647d689231b05454249f7178ff451ab94",
+    "quote": "PI：Alex LAMB"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30"
+  },
+  {
+   "pi": "Tonghan Wang",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/DeltaILab.htm",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Source-reviewed individual research-group home page; roster and publication admissions remain separate.",
+   "sha256": "7d36aceea425c2f39b4c89b82c428f991cc01a3cfea650565c5427b0c9ec9a91",
+   "found_via": "school_profile_link",
+   "listed_on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+   "checked_at": "2026-11-30T12:53:22",
+   "checks": [
+    {
+     "source": "school_profile_link",
+     "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/DeltaILab.htm",
+     "on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+     "at": "2026-11-18",
+     "result": "listed",
+     "source_sha256": "b2600d3cebe8cc49511a84d7cb6685206336e5c00c8db5f99134fd72afa463ea",
+     "quote": "Delta-I Lab Research Direction Next-generation foundation models, AI agents, and their economies PI Tonghan WANG",
+     "reviewer": "codex-tsinghua35-wrap-1130"
+    }
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/DeltaILab.htm",
+    "sha256": "7d36aceea425c2f39b4c89b82c428f991cc01a3cfea650565c5427b0c9ec9a91",
+    "quote": "PI：Tonghan WANG"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30"
+  },
+  {
+   "pi": "Miao Liu",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/MEOW_LAB_Modeling_Egocentric_Omniscient_Worlds_.htm",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Source-reviewed individual research-group home page; roster and publication admissions remain separate.",
+   "sha256": "1ed7f8dd6dc076dfedc6751df58e4843c9861e259fbc8707f0bacaede45ffc23",
+   "found_via": "school_profile_link",
+   "listed_on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+   "checked_at": "2026-11-30T12:53:26",
+   "checks": [
+    {
+     "source": "school_profile_link",
+     "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/MEOW_LAB_Modeling_Egocentric_Omniscient_Worlds_.htm",
+     "on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+     "at": "2026-11-18",
+     "result": "listed",
+     "source_sha256": "b2600d3cebe8cc49511a84d7cb6685206336e5c00c8db5f99134fd72afa463ea",
+     "quote": "MEOW LAB（Modeling Egocentric Omniscient Worlds） Research Direction Egocentric Vision & Multimodal Generative AI PI Miao LIU",
+     "reviewer": "codex-tsinghua35-wrap-1130"
+    }
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/MEOW_LAB_Modeling_Egocentric_Omniscient_Worlds_.htm",
+    "sha256": "1ed7f8dd6dc076dfedc6751df58e4843c9861e259fbc8707f0bacaede45ffc23",
+    "quote": "PI：Miao LIU"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30"
+  },
+  {
+   "pi": "Xinyang Li",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Li_Lab_for_Intelligent_Imaging.htm",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Source-reviewed individual research-group home page; roster and publication admissions remain separate.",
+   "sha256": "0f26059532fe35d17c8d36ec1824f1be6fddb3ce9fac63f921b872d142be7b41",
+   "found_via": "school_profile_link",
+   "listed_on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+   "checked_at": "2026-11-30T12:53:29",
+   "checks": [
+    {
+     "source": "school_profile_link",
+     "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Li_Lab_for_Intelligent_Imaging.htm",
+     "on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+     "at": "2026-11-18",
+     "result": "listed",
+     "source_sha256": "b2600d3cebe8cc49511a84d7cb6685206336e5c00c8db5f99134fd72afa463ea",
+     "quote": "Li Lab for Intelligent Imaging Research Direction Imaging and vision, AI-empowered scientific observation PI Xinyang LI",
+     "reviewer": "codex-tsinghua35-wrap-1130"
+    }
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Li_Lab_for_Intelligent_Imaging.htm",
+    "sha256": "0f26059532fe35d17c8d36ec1824f1be6fddb3ce9fac63f921b872d142be7b41",
+    "quote": "PI：Xinyang LI"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30"
+  },
+  {
+   "pi": "Xueyan Zou",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/E__Interactive_Embodied_Intelligence__Lab.htm",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Source-reviewed individual research-group home page; roster and publication admissions remain separate.",
+   "sha256": "745e5ad2d323e278c1857933f45fe14ad40165655a31191a4ca734b3613110f3",
+   "found_via": "school_profile_link",
+   "listed_on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+   "checked_at": "2026-11-30T12:53:32",
+   "checks": [
+    {
+     "source": "school_profile_link",
+     "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/E__Interactive_Embodied_Intelligence__Lab.htm",
+     "on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+     "at": "2026-11-18",
+     "result": "listed",
+     "source_sha256": "b2600d3cebe8cc49511a84d7cb6685206336e5c00c8db5f99134fd72afa463ea",
+     "quote": "E (Interactive Embodied Intelligence) Lab Research Direction Interactive Embodied Intelligence powered by World Model, Dexterous Control and Sensing, and Embodied Foundation Model. PI Xueyan ZOU",
+     "reviewer": "codex-tsinghua35-wrap-1130"
+    }
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/E__Interactive_Embodied_Intelligence__Lab.htm",
+    "sha256": "745e5ad2d323e278c1857933f45fe14ad40165655a31191a4ca734b3613110f3",
+    "quote": "PI：Xueyan ZOU"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30"
+  },
+  {
+   "pi": "Yuan Yao",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Multimodal_Intelligence_Research_Group.htm",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Source-reviewed individual research-group home page; roster and publication admissions remain separate.",
+   "sha256": "ebc37427af6462cc3718e548b0a048e2100f62e00a1b472dbc866617d19691b8",
+   "found_via": "school_profile_link",
+   "listed_on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+   "checked_at": "2026-11-30T12:53:35",
+   "checks": [
+    {
+     "source": "school_profile_link",
+     "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Multimodal_Intelligence_Research_Group.htm",
+     "on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+     "at": "2026-11-18",
+     "result": "listed",
+     "source_sha256": "b2600d3cebe8cc49511a84d7cb6685206336e5c00c8db5f99134fd72afa463ea",
+     "quote": "Multimodal Intelligence Research Group Research Direction Mainly engaged in research related to multimodal large models and natural language processing. PI Yuan YAO",
+     "reviewer": "codex-tsinghua35-wrap-1130"
+    }
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Multimodal_Intelligence_Research_Group.htm",
+    "sha256": "ebc37427af6462cc3718e548b0a048e2100f62e00a1b472dbc866617d19691b8",
+    "quote": "PI：Yuan YAO"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30"
+  },
+  {
+   "pi": "Yue Song",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Structured_Representation_Learning_Lab__SRL_Lab_.htm",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Source-reviewed individual research-group home page; roster and publication admissions remain separate.",
+   "sha256": "8eee663f6a406857367132367f1ee7cf9fa437d0fb3b192d271ecd61df4f29c2",
+   "found_via": "school_profile_link",
+   "listed_on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+   "checked_at": "2026-11-30T12:53:38",
+   "checks": [
+    {
+     "source": "school_profile_link",
+     "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Structured_Representation_Learning_Lab__SRL_Lab_.htm",
+     "on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+     "at": "2026-11-18",
+     "result": "listed",
+     "source_sha256": "b2600d3cebe8cc49511a84d7cb6685206336e5c00c8db5f99134fd72afa463ea",
+     "quote": "Structured Representation Learning Lab (SRL Lab） Research Direction Structured Representation Learning for Scientific Intelligence: Bidirectional Synergy between AI and Science PI Yue SONG",
+     "reviewer": "codex-tsinghua35-wrap-1130"
+    }
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Structured_Representation_Learning_Lab__SRL_Lab_.htm",
+    "sha256": "8eee663f6a406857367132367f1ee7cf9fa437d0fb3b192d271ecd61df4f29c2",
+    "quote": "PI：Yue SONG"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30"
+  },
+  {
+   "pi": "Ziming Liu",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Liu_Ziming_AI_Science_Research_Group.htm",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Source-reviewed individual research-group home page; roster and publication admissions remain separate.",
+   "sha256": "0f34d3436c11a4bbbe4ef9d4c1b58e77ef7f520a79516e1a00a7b7559545db0a",
+   "found_via": "school_profile_link",
+   "listed_on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+   "checked_at": "2026-11-30T12:53:41",
+   "checks": [
+    {
+     "source": "school_profile_link",
+     "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Liu_Ziming_AI_Science_Research_Group.htm",
+     "on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+     "at": "2026-11-18",
+     "result": "listed",
+     "source_sha256": "b2600d3cebe8cc49511a84d7cb6685206336e5c00c8db5f99134fd72afa463ea",
+     "quote": "Liu Ziming AI Science Research Group Research Direction AI+Science PI Ziming LIU",
+     "reviewer": "codex-tsinghua35-wrap-1130"
+    }
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Liu_Ziming_AI_Science_Research_Group.htm",
+    "sha256": "0f34d3436c11a4bbbe4ef9d4c1b58e77ef7f520a79516e1a00a7b7559545db0a",
+    "quote": "PI：Ziming LIU"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30"
+  },
+  {
+   "pi": "Yuduo Guo",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Physics_informed_AI_for_Science_Laboratory_PAIS_La.htm",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Source-reviewed individual research-group home page; roster and publication admissions remain separate.",
+   "sha256": "f83166274c48b6a7ede7612f96aec55ce89ec36b05c2f4745e1b3c62b83cc991",
+   "found_via": "school_profile_link",
+   "listed_on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+   "checked_at": "2026-11-30T12:53:44",
+   "checks": [
+    {
+     "source": "school_profile_link",
+     "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Physics_informed_AI_for_Science_Laboratory_PAIS_La.htm",
+     "on": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups.htm",
+     "at": "2026-11-18",
+     "result": "listed",
+     "source_sha256": "b2600d3cebe8cc49511a84d7cb6685206336e5c00c8db5f99134fd72afa463ea",
+     "quote": "Physics-informed AI for Science Laboratory（PAIS Lab） Research Direction We develop Physics-informed AI for Science, targeting astronomical imaging, atmospheric turbulence sensing, and computational optics to push observational detection limits beyond classical physics and close the loop from raw photons to astrophysical disco PI Yuduo GUO",
+     "reviewer": "codex-tsinghua35-wrap-1130"
+    }
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/Physics_informed_AI_for_Science_Laboratory_PAIS_La.htm",
+    "sha256": "f83166274c48b6a7ede7612f96aec55ce89ec36b05c2f4745e1b3c62b83cc991",
+    "quote": "PI：Yuduo GUO"
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30"
+  },
+  {
+   "pi": "Ning Ding",
+   "status": "found",
+   "coverage": "website",
+   "url": "https://www.stingning.cn",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured individually owned homepage linked by official TsinghuaC3I page.",
+   "sha256": "08d775e5e5da7033b40d9e0fc21248afc14729dde650c447ab6976e6e5b277d7",
+   "found_via": "school_profile_link",
+   "listed_on": "https://c3i.ee.tsinghua.edu.cn/people/ning_ding/",
+   "checked_at": "2026-11-20T13:05:58",
+   "checks": [
+    {
+     "source": "school_profile_link",
+     "url": "https://www.stingning.cn",
+     "on": "https://c3i.ee.tsinghua.edu.cn/people/ning_ding/",
+     "at": "2026-11-18",
+     "result": "listed",
+     "source_sha256": "766c2246726953bb00d932bb591411b61d925d4d20940ed48bc01d64c4a3d0fc",
+     "quote": "Website",
+     "reviewer": "codex-tsinghua35-wrap-1130"
+    }
+   ],
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://www.stingning.cn",
+    "sha256": "08d775e5e5da7033b40d9e0fc21248afc14729dde650c447ab6976e6e5b277d7",
+    "quote": "I am a tenure-track Assistant Professor at the Department of Electronic Engineering , Tsinghua University ."
+   },
+   "reviewed_by": "codex-tsinghua35-wrap-1130",
+   "reviewed_on": "2026-11-30"
   }
  ],
  "pi_keys": [
+  "Alex Lamb",
   "Andrew Chi-Chih Yao",
   "Chen Binyi",
   "Chen Jianyu",
@@ -7046,6 +7394,7 @@
   "He Tianxing",
   "Hou Pan-Yu",
   "Huang Longbo",
+  "Jiahai Yang",
   "Jianfu Zhang",
   "Jianzhu MA",
   "Jing Xu",
@@ -7055,20 +7404,25 @@
   "Lyu Kaifeng",
   "Ma Kaisheng",
   "Ma Xiongfeng",
+  "Miao Liu",
+  "Ning Ding",
   "Peng Li",
   "Pu Yunfei",
   "Song Yifan",
   "Sun Luyan",
   "Tianyang Wang",
   "Ting Cao",
+  "Tonghan Wang",
   "Wei-Ying Ma",
   "Wu Yukai",
   "Xianyuan Zhan",
+  "Xinyang Li",
   "Xinyi Fu",
   "Xu Huazhe",
   "Xu Mengdi",
   "Xu Wei",
   "Xu Yong",
+  "Xueyan Zou",
   "Ya-Qin Zhang",
   "Yan Wang",
   "Yang Liu (Veronica)",
@@ -7076,12 +7430,16 @@
   "Yao Jiang",
   "Yi Li",
   "Yuan Yang",
+  "Yuan Yao",
+  "Yuduo Guo",
+  "Yue Song",
   "Yunxin Liu",
   "Zaiqing Nie",
   "Zhang Huanchen",
   "Zhang Jingzhao",
   "Zhao Hang",
   "Zheng Shuran",
+  "Ziming Liu",
   "丁贵广",
   "东昱晓",
   "乔晖",
@@ -7244,7 +7602,6 @@
   "李雪明",
   "李骏",
   "杨健",
-  "杨家海（校内兼职）",
   "杨帆",
   "杨帆 [EE]",
   "杨广文",
