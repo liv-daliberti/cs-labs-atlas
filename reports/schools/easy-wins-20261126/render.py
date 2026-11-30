@@ -59,6 +59,9 @@ scope=x.get('refresh_scope') or {}
 if scope.get('remeasured_schools'):
  measurement_note=(f"Partial update {x['generated_at_eastern']}. Newly measured: {', '.join(scope['remeasured_schools'])}. "
                    f"Other rows retain their earlier individual measurement times and source snapshots. Updated-row code: `{x['main_commit']}`. {live_note}")
+elif x.get('measurement_runs') and x.get('final_gates_code_commit'):
+ measurement_note=(f"All 40 schools remeasured {x['started_at_utc']} through {x['generated_at_eastern']}. "
+                   f"Final gate checks use `{x['final_gates_code_commit']}`; individual measurement times and code pins are retained in snapshot-ranked.json. {live_note}")
 else:
  measurement_note=f"Measured {x['started_at_utc']} through {x['generated_at_eastern']}. Code: `{x['main_commit']}`. {live_note}"
 intro=['# All-school progress refresh','',measurement_note,'']
