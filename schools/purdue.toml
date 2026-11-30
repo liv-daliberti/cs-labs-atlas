@@ -277,7 +277,8 @@ note = "Purdue repositories: HAMMER answered 202 and docs.lib.purdue.edu (e-Pubs
 
 [collector]
 # 2026-11-17 (owner): CORE is allowed everywhere (DECISIONS 2026-11-15); core, core_bulk, europepmc and pmc added like the other loop charters. No wayback.
-channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+# Keep open conference copies in every discovery cycle as well as one-off recovery passes.
+channels = ["oa_arxiv", "openalex", "proceedings", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
 
 [students]
 directories = []
