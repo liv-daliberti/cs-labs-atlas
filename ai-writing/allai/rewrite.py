@@ -123,11 +123,11 @@ def shard_db(style, shard, of):
 def run(style, shard, of, subsample, limit, budget):
     t0 = time.time()
     db = shard_db(style, shard, of)
-    done = {r[0] for r in db.execute('select paper_id from rw')}
+    done = dict(db.execute('select paper_id, text_hash_src from rw'))   # a row whose source abstract has changed since is redone
     tx = sqlite3.connect(f'file:{C.TEXTS_DB}?mode=ro', uri=True, timeout=600)
     want = set(json.loads(subsample_path().read_text())) if subsample else None
     todo = [(p, t or '', a, h) for p, t, a, h in tx.execute('select paper_id, title, abstract, text_hash from abstracts order by paper_id')
-            if p not in done and shard_of(p, of) == shard and (want is None or p in want)]
+            if done.get(p) != h and shard_of(p, of) == shard and (want is None or p in want)]
     tx.close()
     if limit:
         todo = todo[:limit]
