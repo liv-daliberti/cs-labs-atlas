@@ -53,3 +53,27 @@ def test_mphil_entry_is_masters():
     assert LA.degree_role('Lok-Tsun Sinn', dict(role='phd', quote=q)) == 'masters'
     assert LA.degree_role('Kin-Ming Wong', dict(role='phd', quote='王健明, Kin-Ming Wong (Ph.D., 2018) " Spherical')) is None
     assert LA.degree_role('Ann Lee', dict(role='postdoc', quote='Ann Lee (MSc, 2016)')) is None
+
+
+def test_round2b_publication_line_split_postdoc_heading_and_lookback_lists():
+    import labpage_audit as LA
+    p = {'pi': 'Henrik I. Christensen', 'names': []}
+    pub = {'quote': 'Henrik Iskov (2024). Autonomous Exploration and Mapping Payload Integrated on a Quadruped Robot . ISRR-2024. PDF', 'head': 'Graduated - PhDs', 'role': 'phd'}
+    assert LA.round2_member_guard('ucsd', p, 'Henrik Iskov', pub)[0] == 'not_a_student'
+    ok = {'quote': 'Graduated - PhDs Jane Roe (2024), now at Google', 'head': 'Graduated - PhDs', 'role': 'phd'}
+    assert LA.round2_member_guard('ucsd', p, 'Jane Roe', ok) is None
+    q = {'pi': 'Florian Dörfler', 'names': []}
+    split = {'quote': 'Postd octoral researchers Ilia Shilov Feiran Zhao Verena Häberle', 'head': 'researchers', 'role': None}
+    assert LA.round2_member_guard('ethz', q, 'Verena Häberle', split)[0] == 'not_a_student'
+    mixed = {'quote': 'Postdocs: Ilia Shilov. PhD Students: Verena Häberle', 'head': 'PhD Students', 'role': 'phd'}
+    assert LA.round2_member_guard('ethz', q, 'Verena Häberle', mixed) is None
+    b = {'pi': 'David Bindel', 'names': []}
+    row = {'quote': 'Samuel Speas (Applied Math)', 'head': 'Current', 'role': None}
+    page = 'Students: Ana Lee (CS) Thesis committees Current Samuel Speas (Applied Math) Mohammad Mousavi (Mechanical Engineering)'
+    assert LA.round2_member_guard('cornell', b, 'Samuel Speas', row, page_text=lambda: page)[0] == 'not_a_student'
+    own = 'Thesis committees Past: Zed Old. My PhD students: Samuel Speas (Applied Math)'
+    assert LA.round2_member_guard('cornell', b, 'Samuel Speas', row, page_text=lambda: own) is None
+    g = {'pi': 'Paul Gölz', 'names': []}
+    ww = "Other students I've been recently working with: Shayan Ranjbarzadeh (ORIE 3rd year),"
+    r2 = {'quote': 'Shayan Ranjbarzadeh (ORIE 3rd year),', 'head': '4th year ORIE PhD', 'role': 'phd'}
+    assert LA.round2_member_guard('cornell', g, 'Shayan Ranjbarzadeh', r2, page_text=lambda: ww)[0] == 'not_a_student'

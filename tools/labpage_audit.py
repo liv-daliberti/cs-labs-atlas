@@ -4210,7 +4210,7 @@ def audit_students(kit, ctx, p, lab, plan, auto_plan=False):
             dr_ = degree_role(nm, best)
             if dr_:
                 best = dict(best, role=dr_, role_basis='entry')
-            why_ = (not_a_member_context(kit, school, nm, best) or page_lacks_pi(kit, school, p, best, (lab.get('urls') or {}).get('lab_site')) or page_pi_elsewhere(kit, school, p, best) or names_another_adviser(p, best) or round2_member_guard(school, p, nm, best)
+            why_ = (not_a_member_context(kit, school, nm, best) or page_lacks_pi(kit, school, p, best, (lab.get('urls') or {}).get('lab_site')) or page_pi_elsewhere(kit, school, p, best) or names_another_adviser(p, best) or round2_member_guard(school, p, nm, best, page_text=lambda b=best: page_text_of(kit, school, b))
                     or repair_reason(kit, school, nm, dict(best, years=years), pi_start_year(p), p.get('pi')))
             if why_:  # a Stanford Profiles reader / program listing, or a name in a citation (Stanford round 1, 2026-11-01)
                 miss['reason_code'], miss['detail'] = why_
@@ -4970,7 +4970,33 @@ def not_a_member_context(kit, school, name, best):
 
 # ---------------------------------------------------------------- round-2 guards (2026-11-29 hand rounds: CUHK, UCSD, Cornell, ETH)
 NONSTUDENT_HEAD = re.compile(r"\b(?:staff|administration|administrative|admin|research\s+(?:scientists?|engineers?|assistan(?:ts?|ce))|project\s+(?:and\s+research\s+)?assistan(?:ts?|ce)|"
-                             r"assistan(?:ts?|ce)|RAs?|post-?doc(?:s|toral)?|visitors?|visiting\s+(?:scholars?|researchers?|scientists?)|collaborators?)\b", re.I)
+                             r"assistan(?:ts?|ce)|RAs?|post-?\s?d\s?oc(?:s|toral)?|visitors?|visiting\s+(?:scholars?|researchers?|scientists?)|collaborators?)\b", re.I)   # 'Postd octoral' (a split word, ETH 2026-11-29)
+# a publication citation read as a member ('Henrik Iskov (2024). Autonomous Exploration ... ISRR-2024. PDF', UCSD 2026-11-29)
+PUBLICATION_LINE_RX = re.compile(r"\((?:19|20)\d\d\)\.?\s+\S+(?:\s+\S+){3,}.*(?:\bPDF\b|\b(?:IEEE|ACM|ISRR|ICRA|IROS|CVPR|NeurIPS|ICML|arXiv)\b|[A-Z]{3,}-?(?:19|20)\d\d)")
+LOOKBACK_LIST_RX = re.compile(r"thesis\s+committees?|committee\s+member(?:ships?)?|serv(?:e|ing)\s+on\s+(?:the\s+)?committees?|(?:students?|people)\s+I(?:'|\u2019)?(?:ve| have)?\s+(?:been\s+)?(?:recently\s+)?work(?:ed|ing)\s+with", re.I)
+LOOKBACK_STUDENT_HEAD = re.compile(r"\b(?:my\s+|current\s+|graduate\s+|ph\.?\s?d\.?\s+)?(?:students|advisees|group\s+members|lab\s+members)\s*:?\s*$|\b(?:advisees|my\s+students|current\s+students|ph\.?\s?d\.?\s+students)\b", re.I)
+
+
+def page_text_of(kit, school, best):
+    """The stored page text of an entry (its capture or sha256), or '' when it is not stored."""
+    try:
+        return kit.lpev.text(school, best.get('capture_url') or best['sha256']) or ''
+    except (KeyError, ValueError, TypeError):
+        return ''
+
+
+def lookback_nonmember_list(text, quote, window=600):
+    """True when the nearest list heading before the entry on the page is a committee or 'students I've been working with' list and no student / advisee
+    heading follows it before the entry (the row's own `head` keeps only the leaf, e.g. 'Current', Cornell 2026-11-29)."""
+    j = text.find(quote[:60]) if quote else -1
+    if j < 0:
+        return False
+    before = text[max(0, j - window):j]
+    hits = list(LOOKBACK_LIST_RX.finditer(before))
+    if not hits:
+        return False
+    after = before[hits[-1].end():]
+    return not re.search(r"\b(?:advisees|my\s+(?:ph\.?\s?d\.?\s+)?students|current\s+(?:ph\.?\s?d\.?\s+)?students|ph\.?\s?d\.?\s+students)\b", after, re.I)
 WORKING_WITH_HEAD = re.compile(r"working\s+with\b|\b(?:thesis\s+)?committees?\b", re.I)
 STUDENT_WORD_HEAD = re.compile(r"student|ph\.?\s?d|doctoral\s+(?!researchers?)|graduate|advisees|master|undergrad|candidate", re.I)
 OTHER_INST_HEAD = re.compile(r"@\s*([A-Za-z][^,;()]{1,60})|\bat\s+((?:the\s+)?(?:[A-Z][\w&'-]*\s+){0,4}(?:Institute|University|Academy|College|Laborator(?:y|ies))\b[^,;()]{0,30})")
@@ -5043,13 +5069,21 @@ def cohort_institution_heading(school, head, role=None):
     return phrase
 
 
-def round2_member_guard(school, p, name, best):
+def round2_member_guard(school, p, name, best, page_text=None):
     """(reason code, detail) when an entry fails one of the 2026-11-29 hand-round membership checks; None for a member."""
     role = best.get('role')
     if is_pis_own_name(p, name, best.get('quote')):
         return 'not_a_student', "the PI's own name (a byline or title read as a student)"
     if is_merged_name(name):
         return 'name_unresolved', 'a run of several names glued into one (more than four name tokens)'
+    quote = best.get('quote') or ''
+    if PUBLICATION_LINE_RX.search(quote):
+        return 'not_a_student', 'a publication citation (year, title and venue), not a member entry'
+    pre = quote[:quote.find(name)] if name and quote.find(name) > 0 else ''
+    if pre and NONSTUDENT_HEAD.search(pre) and not STUDENT_WORD_HEAD.search(pre):
+        return 'not_a_student', f"the quote's own heading is not a student section: {pre.strip()[:60]}"
+    if page_text is not None and lookback_nonmember_list(page_text() or '', quote):
+        return 'not_a_student', 'the nearest list heading before the entry is a committee or working-with list, not the PI\'s students'
     own = own_heading_segment(best)
     if own and (WORKING_WITH_HEAD.search(own) or (NONSTUDENT_HEAD.search(own) and not STUDENT_WORD_HEAD.search(own))):
         if not (role == 'visiting' and not WORKING_WITH_HEAD.search(own) and re.search(r'visit', own, re.I)):
