@@ -33,9 +33,9 @@
     "STP"
   ],
   "counts": {
-    "excluded_unresolved": 659,
-    "accepted": 108,
-    "census_alias": 10
+    "excluded_unresolved": 644,
+    "census_alias": 21,
+    "accepted": 112
   },
   "decisions": [
     {
@@ -1560,7 +1560,6 @@
       "name": "Chanyoung Park",
       "aliases": [],
       "source": "dblp_affiliation",
-      "decision": "excluded_unresolved",
       "source_id": "https://dblp.org/pid/170/5430",
       "source_record": {
         "name": "Chanyoung Park",
@@ -1577,59 +1576,224 @@
           "url_domain"
         ]
       },
-      "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
-      "cs_basis": {},
-      "faculty_evidence": [],
-      "years_listed": [],
-      "units_searched": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "decision": "census_alias",
+      "reason": "The original individual /professor page explicitly prints both Chanyoung Park and박찬영, AssociateProfessor KAIST ISE, with dated2020–2025 AssistantProfessor and2025–present AssociateProfessor experience. It is the exact DBLP person URL. Already admitted박찬영 has this same original source SHA; do not create another faculty person. Candidate-person admission only; no scientific whole-cluster grant or appointment extension.",
+      "cs_basis": {
+        "dblp": [
+          "https://dblp.org/pid/170/5430"
+        ],
+        "dblp_window": 173,
+        "openalex": [],
+        "object_method_review": "The original individual /professor page explicitly prints both Chanyoung Park and박찬영, AssociateProfessor KAIST ISE, with dated2020–2025 AssistantProfessor and2025–present AssociateProfessor experience. It is the exact DBLP person URL. Already admitted박찬영 has this same original source SHA; do not create another faculty person."
+      },
+      "faculty_evidence": [
+        {
+          "url": "https://dsail.kaist.ac.kr/professor/",
+          "sha256": "56bce188ab52afd3e499fe6e58cce7ceb2a239e82248e3b3e0506ba8746377fd",
+          "status": 200,
+          "raw_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/rework-r9/exact-profile-class-review/semantic-original-56bce188ab52afd3e499fe6e58cce7ceb2a239e82248e3b3e0506ba8746377fd.bin",
+          "observed": "2026-11-28T20:44:55",
+          "fetched_at": "2026-11-28T20:44:55",
+          "quote": "Chanyoung Park 박찬영 Associate Professor, KAIST Department of Industrial and Systems Engineering",
+          "unit": "ISYSE",
+          "ladder": true,
+          "source_date": "2026-11-28T20:44:55",
+          "discovered_in": "ISYSE"
+        }
       ],
-      "converted_from": "pending_identity_collision",
-      "reason_code": "identity_collision",
-      "sources_tried": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "years_listed": [
+        2026
       ],
-      "converted_on": "2026-11-30"
+      "identity_bridge_review": {
+        "source_id": "https://dblp.org/pid/170/5430",
+        "reviewed_by": "review-kaist-profile-class-1130",
+        "faculty_allocation": "existing_source_bound_faculty",
+        "source_bound_faculty_name": "박찬영",
+        "existing_census_mapping": "박찬영",
+        "new_faculty_name": null,
+        "reason": "The original individual /professor page explicitly prints both Chanyoung Park and박찬영, AssociateProfessor KAIST ISE, with dated2020–2025 AssistantProfessor and2025–present AssociateProfessor experience. It is the exact DBLP person URL. Already admitted박찬영 has this same original source SHA; do not create another faculty person.",
+        "scope": "Candidate-person stage2 admissibility only. No scientific paper/student change, whole-cluster ownership, ORCID grant, global alias or appointment extension.",
+        "exact_person_records": [
+          {
+            "pid": "https://dblp.org/pid/170/5430",
+            "versions": [
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+                "person": {
+                  "pid": "https://dblp.org/pid/170/5430",
+                  "names": [
+                    "Chanyoung Park 0001"
+                  ],
+                  "affiliations": [
+                    {
+                      "text": "KAIST, Daejeon, South Korea",
+                      "former": false
+                    },
+                    {
+                      "text": "POSTECH, Pohang, South Korea",
+                      "former": true
+                    }
+                  ],
+                  "urls": [
+                    "https://dsail.kaist.ac.kr/professor/",
+                    "https://scholar.google.com/citations?user=lWk2LtQAAAAJ",
+                    "https://openreview.net/profile?id=~Chanyoung_Park1",
+                    "https://orcid.org/0000-0002-5957-5816",
+                    "https://www.wikidata.org/entity/Q130800188"
+                  ],
+                  "orcid": [
+                    "0000-0002-5957-5816"
+                  ],
+                  "matched_by": [
+                    "affiliation_note",
+                    "url_domain"
+                  ],
+                  "disambiguation": false,
+                  "pubs_by_year": {
+                    "2016": 3,
+                    "2017": 3,
+                    "2018": 2,
+                    "2019": 10,
+                    "2020": 7,
+                    "2021": 8,
+                    "2022": 20,
+                    "2023": 31,
+                    "2024": 31,
+                    "2025": 44,
+                    "2026": 14
+                  },
+                  "n_window": 173,
+                  "n_all": 174
+                }
+              }
+            ]
+          }
+        ],
+        "exact_owned_links": [
+          {
+            "source_url": "https://dsail.kaist.ac.kr/",
+            "source_sha256": "7fab5ca4cafc7d740885d4f703c8eb0226986df67f8a6d9df2f25e5bf47a4b2c",
+            "anchor_text": "Professor",
+            "literal_href": "/professor/",
+            "resolved_href": "https://dsail.kaist.ac.kr/professor/"
+          },
+          {
+            "source_url": "https://dsail.kaist.ac.kr/",
+            "source_sha256": "7fab5ca4cafc7d740885d4f703c8eb0226986df67f8a6d9df2f25e5bf47a4b2c",
+            "anchor_text": "Prof. Chanyoung Park",
+            "literal_href": "/professor",
+            "resolved_href": "https://dsail.kaist.ac.kr/professor"
+          },
+          {
+            "source_url": "https://dsail.kaist.ac.kr/professor/",
+            "source_sha256": "56bce188ab52afd3e499fe6e58cce7ceb2a239e82248e3b3e0506ba8746377fd",
+            "anchor_text": "Professor",
+            "literal_href": "/professor/",
+            "resolved_href": "https://dsail.kaist.ac.kr/professor/"
+          }
+        ],
+        "faculty_evidence": [
+          {
+            "url": "https://dsail.kaist.ac.kr/professor/",
+            "sha256": "56bce188ab52afd3e499fe6e58cce7ceb2a239e82248e3b3e0506ba8746377fd",
+            "status": 200,
+            "raw_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/rework-r9/exact-profile-class-review/semantic-original-56bce188ab52afd3e499fe6e58cce7ceb2a239e82248e3b3e0506ba8746377fd.bin",
+            "observed": "2026-11-28T20:44:55",
+            "fetched_at": "2026-11-28T20:44:55",
+            "quote": "Chanyoung Park 박찬영 Associate Professor, KAIST Department of Industrial and Systems Engineering",
+            "unit": "ISYSE",
+            "ladder": true,
+            "source_date": "2026-11-28T20:44:55",
+            "discovered_in": "ISYSE"
+          }
+        ],
+        "computing_measure": {
+          "dblp": "https://dblp.org/pid/170/5430",
+          "dblp_window": 173,
+          "source": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+          "source_sha256": "b275cad19eb95deb066dfeb45b5fb3c498e7721c06403f7cd99976e4de72ff53",
+          "qualification": "Exact source-bound person DBLP window measurement for stage2 only; no scientific identifier grant."
+        },
+        "original_oa_proof": null
+      },
+      "superseded_exclusion": {
+        "name": "Chanyoung Park",
+        "aliases": [],
+        "source": "dblp_affiliation",
+        "decision": "excluded_unresolved",
+        "source_id": "https://dblp.org/pid/170/5430",
+        "source_record": {
+          "name": "Chanyoung Park",
+          "aliases": [],
+          "source": "dblp_affiliation",
+          "dblp": "https://dblp.org/pid/170/5430",
+          "dblp_window": 173,
+          "affiliations": [
+            "KAIST, Daejeon, South Korea",
+            "POSTECH, Pohang, South Korea"
+          ],
+          "matched_by": [
+            "affiliation_note",
+            "url_domain"
+          ]
+        },
+        "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
+        "cs_basis": {},
+        "faculty_evidence": [],
+        "years_listed": [],
+        "units_searched": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_from": "pending_identity_collision",
+        "reason_code": "identity_collision",
+        "sources_tried": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_on": "2026-11-30"
+      },
+      "reviewed_by": "codex-uiuc-gates34-1130",
+      "reviewed_on": "2026-11-30",
+      "census_name": "박찬영"
     },
     {
       "name": "Chin-Wan Chung",
@@ -4842,7 +5006,6 @@
       "name": "Edward Choi",
       "aliases": [],
       "source": "dblp_affiliation",
-      "decision": "excluded_unresolved",
       "source_id": "https://dblp.org/pid/41/3886-3",
       "source_record": {
         "name": "Edward Choi",
@@ -4861,59 +5024,224 @@
           "affiliation_note"
         ]
       },
-      "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
-      "cs_basis": {},
-      "faculty_evidence": [],
-      "years_listed": [],
-      "units_searched": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "decision": "accepted",
+      "reason": "Original2020/2021 GSAI individual cards explicitly state EdwardChoi AssistantProfessor, MachineLearning/Healthcare/NLP, and the exact personal Website mp2893.com recorded by DBLP41/3886-3. The named faculty card binds ownership; this is not a generic lab-domain inference. Candidate-person admission only; no scientific whole-cluster grant or appointment extension.",
+      "cs_basis": {
+        "dblp": [
+          "https://dblp.org/pid/41/3886-3"
+        ],
+        "dblp_window": 188,
+        "openalex": [],
+        "object_method_review": "Original2020/2021 GSAI individual cards explicitly state EdwardChoi AssistantProfessor, MachineLearning/Healthcare/NLP, and the exact personal Website mp2893.com recorded by DBLP41/3886-3. The named faculty card binds ownership; this is not a generic lab-domain inference."
+      },
+      "faculty_evidence": [
+        {
+          "unit": "GSAI",
+          "url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+          "sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+          "quote": "Edward Choi Position : Assistant Professor Research Area : Machine Learning, Healthcare, Natural Language Processing Email : mp2893@gmail.com Website : http://mp2893.com",
+          "observed": "20200227195835",
+          "ladder": true,
+          "discovered_in": "GSAI"
+        },
+        {
+          "unit": "GSAI",
+          "url": "https://web.archive.org/web/20210123170315id_/http://gsai.kaist.ac.kr/people/",
+          "sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+          "quote": "Edward Choi Position : Assistant Professor Research Area : Machine Learning, Healthcare, Natural Language Processing Office : N5, 2221 Email : edwardchoi@kaist.ac.kr Website : http://mp2893.com",
+          "observed": "20210123170315",
+          "ladder": true,
+          "discovered_in": "GSAI"
+        }
       ],
-      "converted_from": "pending_identity_collision",
-      "reason_code": "identity_collision",
-      "sources_tried": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "years_listed": [
+        2020,
+        2021
       ],
-      "converted_on": "2026-11-30"
+      "identity_bridge_review": {
+        "source_id": "https://dblp.org/pid/41/3886-3",
+        "reviewed_by": "review-kaist-profile-class-1130",
+        "faculty_allocation": "new_source_qualified_faculty",
+        "source_bound_faculty_name": "Edward Choi",
+        "existing_census_mapping": null,
+        "new_faculty_name": "Edward Choi",
+        "reason": "Original2020/2021 GSAI individual cards explicitly state EdwardChoi AssistantProfessor, MachineLearning/Healthcare/NLP, and the exact personal Website mp2893.com recorded by DBLP41/3886-3. The named faculty card binds ownership; this is not a generic lab-domain inference.",
+        "scope": "Candidate-person stage2 admissibility only. No scientific paper/student change, whole-cluster ownership, ORCID grant, global alias or appointment extension.",
+        "exact_person_records": [
+          {
+            "pid": "https://dblp.org/pid/41/3886-3",
+            "versions": [
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+                "person": {
+                  "pid": "https://dblp.org/pid/41/3886-3",
+                  "names": [
+                    "Edward Choi 0003",
+                    "Edward Yoonjae Choi"
+                  ],
+                  "affiliations": [
+                    {
+                      "text": "Korea Advanced Institute of Science and Technology (KAIST), Kim Jaechul Graduate School of AI, Daejeon, Korea",
+                      "former": false
+                    },
+                    {
+                      "text": "Google AI, Google Health",
+                      "former": false
+                    },
+                    {
+                      "text": "Georgia Institute of Technology, Atlanta, GA, USA",
+                      "former": false
+                    }
+                  ],
+                  "urls": [
+                    "https://mp2893.com/",
+                    "https://scholar.google.com/citations?user=GUlGIPkAAAAJ",
+                    "https://orcid.org/0000-0002-5958-3509"
+                  ],
+                  "orcid": [
+                    "0000-0002-5958-3509"
+                  ],
+                  "matched_by": [
+                    "affiliation_note"
+                  ],
+                  "disambiguation": false,
+                  "pubs_by_year": {
+                    "2016": 7,
+                    "2017": 6,
+                    "2018": 8,
+                    "2019": 5,
+                    "2020": 6,
+                    "2021": 14,
+                    "2022": 32,
+                    "2023": 31,
+                    "2024": 34,
+                    "2025": 31,
+                    "2026": 14
+                  },
+                  "n_window": 188,
+                  "n_all": 194
+                }
+              }
+            ]
+          }
+        ],
+        "exact_owned_links": [
+          {
+            "source_url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+            "source_sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+            "anchor_text": "http://mp2893.com",
+            "literal_href": "http://mp2893.com",
+            "resolved_href": "http://mp2893.com"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20210123170315id_/http://gsai.kaist.ac.kr/people/",
+            "source_sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+            "anchor_text": "http://mp2893.com",
+            "literal_href": "http://mp2893.com",
+            "resolved_href": "http://mp2893.com"
+          }
+        ],
+        "faculty_evidence": [
+          {
+            "url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+            "sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+            "quote": "Edward Choi Position : Assistant Professor Research Area : Machine Learning, Healthcare, Natural Language Processing Email : mp2893@gmail.com Website : http://mp2893.com",
+            "observed": "20200227195835",
+            "unit": "GSAI",
+            "ladder": true,
+            "source_date": "20200227195835",
+            "fetched_at": "2026-11-25T19:41:35",
+            "discovered_in": "GSAI"
+          }
+        ],
+        "computing_measure": {
+          "dblp": "https://dblp.org/pid/41/3886-3",
+          "dblp_window": 188,
+          "source": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+          "source_sha256": "b275cad19eb95deb066dfeb45b5fb3c498e7721c06403f7cd99976e4de72ff53",
+          "qualification": "Exact source-bound person DBLP window measurement for stage2 only; no scientific identifier grant."
+        },
+        "original_oa_proof": null
+      },
+      "superseded_exclusion": {
+        "name": "Edward Choi",
+        "aliases": [],
+        "source": "dblp_affiliation",
+        "decision": "excluded_unresolved",
+        "source_id": "https://dblp.org/pid/41/3886-3",
+        "source_record": {
+          "name": "Edward Choi",
+          "aliases": [
+            "Edward Yoonjae Choi"
+          ],
+          "source": "dblp_affiliation",
+          "dblp": "https://dblp.org/pid/41/3886-3",
+          "dblp_window": 188,
+          "affiliations": [
+            "Korea Advanced Institute of Science and Technology (KAIST), Kim Jaechul Graduate School of AI, Daejeon, Korea",
+            "Google AI, Google Health",
+            "Georgia Institute of Technology, Atlanta, GA, USA"
+          ],
+          "matched_by": [
+            "affiliation_note"
+          ]
+        },
+        "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
+        "cs_basis": {},
+        "faculty_evidence": [],
+        "years_listed": [],
+        "units_searched": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_from": "pending_identity_collision",
+        "reason_code": "identity_collision",
+        "sources_tried": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_on": "2026-11-30"
+      },
+      "reviewed_by": "codex-uiuc-gates34-1130",
+      "reviewed_on": "2026-11-30"
     },
     {
       "name": "Eun Jung Kim",
@@ -14478,7 +14806,6 @@
       "name": "Juho Lee",
       "aliases": [],
       "source": "dblp_affiliation",
-      "decision": "excluded_unresolved",
       "source_id": "https://dblp.org/pid/55/3410-1",
       "source_record": {
         "name": "Juho Lee",
@@ -14496,59 +14823,210 @@
           "affiliation_note"
         ]
       },
-      "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
-      "cs_basis": {},
-      "faculty_evidence": [],
-      "years_listed": [],
-      "units_searched": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "decision": "accepted",
+      "reason": "Original2021 GSAI individual card states JuhoLee AssistantProfessor, MachineLearning/AI/BayesianModels, with the exact personal Website juho-lee.github.io recorded by DBLP55/3410-1. Candidate-person admission only; no scientific whole-cluster grant or appointment extension.",
+      "cs_basis": {
+        "dblp": [
+          "https://dblp.org/pid/55/3410-1"
+        ],
+        "dblp_window": 151,
+        "openalex": [],
+        "object_method_review": "Original2021 GSAI individual card states JuhoLee AssistantProfessor, MachineLearning/AI/BayesianModels, with the exact personal Website juho-lee.github.io recorded by DBLP55/3410-1."
+      },
+      "faculty_evidence": [
+        {
+          "unit": "GSAI",
+          "url": "https://web.archive.org/web/20210123170315id_/http://gsai.kaist.ac.kr/people/",
+          "sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+          "quote": "Juho Lee Position : Assistant Professor Research Area : Machine Learning, Artificial Intelligence, Bayesian Models Office : N5, 2223 Email : juholee@kaist.ac.kr Website : https://juho-lee.github.io/",
+          "observed": "20210123170315",
+          "ladder": true,
+          "discovered_in": "GSAI"
+        }
       ],
-      "converted_from": "pending_identity_collision",
-      "reason_code": "identity_collision",
-      "sources_tried": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "years_listed": [
+        2021
       ],
-      "converted_on": "2026-11-30"
+      "identity_bridge_review": {
+        "source_id": "https://dblp.org/pid/55/3410-1",
+        "reviewed_by": "review-kaist-profile-class-1130",
+        "faculty_allocation": "new_source_qualified_faculty",
+        "source_bound_faculty_name": "Juho Lee",
+        "existing_census_mapping": null,
+        "new_faculty_name": "Juho Lee",
+        "reason": "Original2021 GSAI individual card states JuhoLee AssistantProfessor, MachineLearning/AI/BayesianModels, with the exact personal Website juho-lee.github.io recorded by DBLP55/3410-1.",
+        "scope": "Candidate-person stage2 admissibility only. No scientific paper/student change, whole-cluster ownership, ORCID grant, global alias or appointment extension.",
+        "exact_person_records": [
+          {
+            "pid": "https://dblp.org/pid/55/3410-1",
+            "versions": [
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+                "person": {
+                  "pid": "https://dblp.org/pid/55/3410-1",
+                  "names": [
+                    "Juho Lee 0001"
+                  ],
+                  "affiliations": [
+                    {
+                      "text": "KAIST, Daejeon, South Korea",
+                      "former": false
+                    },
+                    {
+                      "text": "AITRICS",
+                      "former": false
+                    },
+                    {
+                      "text": "University of Oxford, UK",
+                      "former": true
+                    },
+                    {
+                      "text": "Pohang University of Science and Technology, South Korea",
+                      "former": true
+                    }
+                  ],
+                  "urls": [
+                    "https://juho-lee.github.io/",
+                    "https://scholar.google.com/citations?user=Py4URJUAAAAJ",
+                    "https://openreview.net/profile?id=~Juho_Lee2",
+                    "https://orcid.org/0000-0002-6725-6874"
+                  ],
+                  "orcid": [
+                    "0000-0002-6725-6874"
+                  ],
+                  "matched_by": [
+                    "affiliation_note"
+                  ],
+                  "disambiguation": false,
+                  "pubs_by_year": {
+                    "2016": 1,
+                    "2017": 2,
+                    "2018": 8,
+                    "2019": 8,
+                    "2020": 9,
+                    "2021": 17,
+                    "2022": 14,
+                    "2023": 26,
+                    "2024": 34,
+                    "2025": 28,
+                    "2026": 4
+                  },
+                  "n_window": 151,
+                  "n_all": 157
+                }
+              }
+            ]
+          }
+        ],
+        "exact_owned_links": [
+          {
+            "source_url": "https://web.archive.org/web/20210123170315id_/http://gsai.kaist.ac.kr/people/",
+            "source_sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+            "anchor_text": "https://juho-lee.github.io/",
+            "literal_href": "https://juho-lee.github.io/",
+            "resolved_href": "https://juho-lee.github.io/"
+          }
+        ],
+        "faculty_evidence": [
+          {
+            "url": "https://web.archive.org/web/20210123170315id_/http://gsai.kaist.ac.kr/people/",
+            "sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+            "quote": "Juho Lee Position : Assistant Professor Research Area : Machine Learning, Artificial Intelligence, Bayesian Models Office : N5, 2223 Email : juholee@kaist.ac.kr Website : https://juho-lee.github.io/",
+            "observed": "20210123170315",
+            "unit": "GSAI",
+            "ladder": true,
+            "source_date": "20210123170315",
+            "fetched_at": "2026-11-25T19:43:49",
+            "discovered_in": "GSAI"
+          }
+        ],
+        "computing_measure": {
+          "dblp": "https://dblp.org/pid/55/3410-1",
+          "dblp_window": 151,
+          "source": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+          "source_sha256": "b275cad19eb95deb066dfeb45b5fb3c498e7721c06403f7cd99976e4de72ff53",
+          "qualification": "Exact source-bound person DBLP window measurement for stage2 only; no scientific identifier grant."
+        },
+        "original_oa_proof": null
+      },
+      "superseded_exclusion": {
+        "name": "Juho Lee",
+        "aliases": [],
+        "source": "dblp_affiliation",
+        "decision": "excluded_unresolved",
+        "source_id": "https://dblp.org/pid/55/3410-1",
+        "source_record": {
+          "name": "Juho Lee",
+          "aliases": [],
+          "source": "dblp_affiliation",
+          "dblp": "https://dblp.org/pid/55/3410-1",
+          "dblp_window": 151,
+          "affiliations": [
+            "KAIST, Daejeon, South Korea",
+            "AITRICS",
+            "University of Oxford, UK",
+            "Pohang University of Science and Technology, South Korea"
+          ],
+          "matched_by": [
+            "affiliation_note"
+          ]
+        },
+        "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
+        "cs_basis": {},
+        "faculty_evidence": [],
+        "years_listed": [],
+        "units_searched": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_from": "pending_identity_collision",
+        "reason_code": "identity_collision",
+        "sources_tried": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_on": "2026-11-30"
+      },
+      "reviewed_by": "codex-uiuc-gates34-1130",
+      "reviewed_on": "2026-11-30"
     },
     {
       "name": "Juho Lee",
@@ -21847,7 +22325,6 @@
         "SeYoung Yun"
       ],
       "source": "dblp_affiliation",
-      "decision": "excluded_unresolved",
       "source_id": "https://dblp.org/pid/23/8862",
       "source_record": {
         "name": "Se-Young Yun",
@@ -21870,59 +22347,253 @@
           "affiliation_note"
         ]
       },
-      "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
-      "cs_basis": {},
-      "faculty_evidence": [],
-      "years_listed": [],
-      "units_searched": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "decision": "accepted",
+      "reason": "Original2020/2021 GSAI individual cards state Se-YoungYun AssistantProfessor, MachineLearning/StatisticalInference, and the exact personal Website fbsqkd.github.io recorded by DBLP23/8862. Candidate-person admission only; no scientific whole-cluster grant or appointment extension.",
+      "cs_basis": {
+        "dblp": [
+          "https://dblp.org/pid/23/8862"
+        ],
+        "dblp_window": 244,
+        "openalex": [],
+        "object_method_review": "Original2020/2021 GSAI individual cards state Se-YoungYun AssistantProfessor, MachineLearning/StatisticalInference, and the exact personal Website fbsqkd.github.io recorded by DBLP23/8862."
+      },
+      "faculty_evidence": [
+        {
+          "unit": "GSAI",
+          "url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+          "sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+          "quote": "Se-Young Yun Position : Assistant Professor Research Area : Machine Learning, Statistical inference Office : E2-1, 1203 Email : yunseyoung@kaist.ac.kr Website : fbsqkd.github.io",
+          "observed": "20200227195835",
+          "ladder": true,
+          "discovered_in": "GSAI"
+        },
+        {
+          "unit": "GSAI",
+          "url": "https://web.archive.org/web/20210123170315id_/http://gsai.kaist.ac.kr/people/",
+          "sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+          "quote": "Se-Young Yun Position : Assistant Professor Research Area : Machine Learning, Statistical Inference Office : E2-1, 1203 Email : yunseyoung@kaist.ac.kr Website : fbsqkd.github.io",
+          "observed": "20210123170315",
+          "ladder": true,
+          "discovered_in": "GSAI"
+        }
       ],
-      "converted_from": "pending_identity_collision",
-      "reason_code": "identity_collision",
-      "sources_tried": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "years_listed": [
+        2020,
+        2021
       ],
-      "converted_on": "2026-11-30"
+      "identity_bridge_review": {
+        "source_id": "https://dblp.org/pid/23/8862",
+        "reviewed_by": "review-kaist-profile-class-1130",
+        "faculty_allocation": "new_source_qualified_faculty",
+        "source_bound_faculty_name": "Se-Young Yun",
+        "existing_census_mapping": null,
+        "new_faculty_name": "Se-Young Yun",
+        "reason": "Original2020/2021 GSAI individual cards state Se-YoungYun AssistantProfessor, MachineLearning/StatisticalInference, and the exact personal Website fbsqkd.github.io recorded by DBLP23/8862.",
+        "scope": "Candidate-person stage2 admissibility only. No scientific paper/student change, whole-cluster ownership, ORCID grant, global alias or appointment extension.",
+        "exact_person_records": [
+          {
+            "pid": "https://dblp.org/pid/23/8862",
+            "versions": [
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+                "person": {
+                  "pid": "https://dblp.org/pid/23/8862",
+                  "names": [
+                    "Se-Young Yun",
+                    "Se-young Yun",
+                    "Seyoung Yun",
+                    "SeYoung Yun"
+                  ],
+                  "affiliations": [
+                    {
+                      "text": "Korea Advanced Institute of Science and Technology (KAIST), Graduate School of AI Korea, Daejeon, South Korea",
+                      "former": false
+                    },
+                    {
+                      "text": "Los Alamos National Laboratory, NM, USA",
+                      "former": false
+                    },
+                    {
+                      "text": "Microsoft Research, Cambridge, UK",
+                      "former": false
+                    },
+                    {
+                      "text": "Microsoft Research-INRIA Joint Centre, Paris, France",
+                      "former": false
+                    },
+                    {
+                      "text": "KTH Royal Institute of Technology, Stockholm, Sweden",
+                      "former": false
+                    }
+                  ],
+                  "urls": [
+                    "https://fbsqkd.github.io/",
+                    "https://sites.google.com/site/yunseyoung/",
+                    "https://scholar.google.com/citations?user=X_IAjb8AAAAJ",
+                    "https://openreview.net/profile?id=~Se-Young_Yun1",
+                    "https://www.linkedin.com/in/seyoung-yun-395130ab",
+                    "https://orcid.org/0000-0001-6675-5113",
+                    "https://ieeexplore.ieee.org/author/37075574100"
+                  ],
+                  "orcid": [
+                    "0000-0001-6675-5113"
+                  ],
+                  "matched_by": [
+                    "affiliation_note"
+                  ],
+                  "disambiguation": false,
+                  "pubs_by_year": {
+                    "2016": 6,
+                    "2017": 4,
+                    "2018": 4,
+                    "2019": 9,
+                    "2020": 15,
+                    "2021": 12,
+                    "2022": 36,
+                    "2023": 50,
+                    "2024": 43,
+                    "2025": 42,
+                    "2026": 23
+                  },
+                  "n_window": 244,
+                  "n_all": 269
+                }
+              }
+            ]
+          }
+        ],
+        "exact_owned_links": [
+          {
+            "source_url": "https://web.archive.org/web/20191024022058id_/http://gsai.kaist.ac.kr/people/",
+            "source_sha256": "610489375ffa4460114b286e382f42b8790a693d4422267c76b53b64d9ed7427",
+            "anchor_text": "fbsqkd.github.io",
+            "literal_href": "http://fbsqkd.github.io",
+            "resolved_href": "http://fbsqkd.github.io"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+            "source_sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+            "anchor_text": "fbsqkd.github.io",
+            "literal_href": "http://fbsqkd.github.io",
+            "resolved_href": "http://fbsqkd.github.io"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20210123170315id_/http://gsai.kaist.ac.kr/people/",
+            "source_sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+            "anchor_text": "fbsqkd.github.io",
+            "literal_href": "http://fbsqkd.github.io",
+            "resolved_href": "http://fbsqkd.github.io"
+          }
+        ],
+        "faculty_evidence": [
+          {
+            "url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+            "sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+            "quote": "Se-Young Yun Position : Assistant Professor Research Area : Machine Learning, Statistical inference Office : E2-1, 1203 Email : yunseyoung@kaist.ac.kr Website : fbsqkd.github.io",
+            "observed": "20200227195835",
+            "unit": "GSAI",
+            "ladder": true,
+            "source_date": "20200227195835",
+            "fetched_at": "2026-11-25T19:41:35",
+            "discovered_in": "GSAI"
+          }
+        ],
+        "computing_measure": {
+          "dblp": "https://dblp.org/pid/23/8862",
+          "dblp_window": 244,
+          "source": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+          "source_sha256": "b275cad19eb95deb066dfeb45b5fb3c498e7721c06403f7cd99976e4de72ff53",
+          "qualification": "Exact source-bound person DBLP window measurement for stage2 only; no scientific identifier grant."
+        },
+        "original_oa_proof": null
+      },
+      "superseded_exclusion": {
+        "name": "Se-Young Yun",
+        "aliases": [
+          "Se-young Yun",
+          "Seyoung Yun",
+          "SeYoung Yun"
+        ],
+        "source": "dblp_affiliation",
+        "decision": "excluded_unresolved",
+        "source_id": "https://dblp.org/pid/23/8862",
+        "source_record": {
+          "name": "Se-Young Yun",
+          "aliases": [
+            "Se-young Yun",
+            "Seyoung Yun",
+            "SeYoung Yun"
+          ],
+          "source": "dblp_affiliation",
+          "dblp": "https://dblp.org/pid/23/8862",
+          "dblp_window": 244,
+          "affiliations": [
+            "Korea Advanced Institute of Science and Technology (KAIST), Graduate School of AI Korea, Daejeon, South Korea",
+            "Los Alamos National Laboratory, NM, USA",
+            "Microsoft Research, Cambridge, UK",
+            "Microsoft Research-INRIA Joint Centre, Paris, France",
+            "KTH Royal Institute of Technology, Stockholm, Sweden"
+          ],
+          "matched_by": [
+            "affiliation_note"
+          ]
+        },
+        "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
+        "cs_basis": {},
+        "faculty_evidence": [],
+        "years_listed": [],
+        "units_searched": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_from": "pending_identity_collision",
+        "reason_code": "identity_collision",
+        "sources_tried": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_on": "2026-11-30"
+      },
+      "reviewed_by": "codex-uiuc-gates34-1130",
+      "reviewed_on": "2026-11-30"
     },
     {
       "name": "Sejin Kim",
@@ -25096,7 +25767,6 @@
         "Steven Whang"
       ],
       "source": "dblp_affiliation",
-      "decision": "excluded_unresolved",
       "source_id": "https://dblp.org/pid/w/StevenEuijongWhang",
       "source_record": {
         "name": "Steven Euijong Whang",
@@ -25115,59 +25785,239 @@
           "affiliation_note"
         ]
       },
-      "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
-      "cs_basis": {},
-      "faculty_evidence": [],
-      "years_listed": [],
-      "units_searched": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "decision": "accepted",
+      "reason": "Original2020/2021 GSAI individual cards explicitly state AssistantProfessor/AssociateProfessor of ElectricalEngineering and computing research, with exact personal Website stevenwhang.com recorded by DBLPw/StevenEuijongWhang. Candidate-person admission only; no scientific whole-cluster grant or appointment extension.",
+      "cs_basis": {
+        "dblp": [
+          "https://dblp.org/pid/w/StevenEuijongWhang"
+        ],
+        "dblp_window": 81,
+        "openalex": [],
+        "object_method_review": "Original2020/2021 GSAI individual cards explicitly state AssistantProfessor/AssociateProfessor of ElectricalEngineering and computing research, with exact personal Website stevenwhang.com recorded by DBLPw/StevenEuijongWhang."
+      },
+      "faculty_evidence": [
+        {
+          "unit": "EE",
+          "url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+          "sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+          "quote": "Steven Euijong Whang Position : Assistant Professor, School of Electrical Engineering Research Area : Big data – AI Integration, Big data analytics, Big data systems Office : ITC B/D (N1), 516 Email : swhang@kaist.ac.kr Website : http://stevenwhang.com",
+          "observed": "20200227195835",
+          "ladder": true,
+          "discovered_in": "GSAI"
+        },
+        {
+          "unit": "EE",
+          "url": "https://web.archive.org/web/20210123170315id_/http://gsai.kaist.ac.kr/people/",
+          "sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+          "quote": "Steven Euijong Whang Position : Associate Professor, School of Electrical Engineering Research Area : Big data – AI Integration, Big data analytics, Big data systems Office : ITC B/D (N1), 516 Email : swhang@kaist.ac.kr Website : http://stevenwhang.com",
+          "observed": "20210123170315",
+          "ladder": true,
+          "discovered_in": "GSAI"
+        }
       ],
-      "converted_from": "pending_identity_collision",
-      "reason_code": "identity_collision",
-      "sources_tried": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "years_listed": [
+        2020,
+        2021
       ],
-      "converted_on": "2026-11-30"
+      "identity_bridge_review": {
+        "source_id": "https://dblp.org/pid/w/StevenEuijongWhang",
+        "reviewed_by": "review-kaist-profile-class-1130",
+        "faculty_allocation": "new_source_qualified_faculty",
+        "source_bound_faculty_name": "Steven Euijong Whang",
+        "existing_census_mapping": null,
+        "new_faculty_name": "Steven Euijong Whang",
+        "reason": "Original2020/2021 GSAI individual cards explicitly state AssistantProfessor/AssociateProfessor of ElectricalEngineering and computing research, with exact personal Website stevenwhang.com recorded by DBLPw/StevenEuijongWhang.",
+        "scope": "Candidate-person stage2 admissibility only. No scientific paper/student change, whole-cluster ownership, ORCID grant, global alias or appointment extension.",
+        "exact_person_records": [
+          {
+            "pid": "https://dblp.org/pid/w/StevenEuijongWhang",
+            "versions": [
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+                "person": {
+                  "pid": "https://dblp.org/pid/w/StevenEuijongWhang",
+                  "names": [
+                    "Steven Euijong Whang",
+                    "Euijong Whang",
+                    "Steven Whang 0001"
+                  ],
+                  "affiliations": [
+                    {
+                      "text": "Korea Advanced Institute of Science and Technology (KAIST), Korea",
+                      "former": false
+                    },
+                    {
+                      "text": "Stanford University, CA, USA",
+                      "former": true
+                    }
+                  ],
+                  "urls": [
+                    "http://stevenwhang.com/",
+                    "https://openreview.net/profile?id=~Steven_Euijong_Whang1",
+                    "https://orcid.org/0000-0001-6419-931X",
+                    "https://www.wikidata.org/entity/Q136678220",
+                    "https://scholar.google.com/citations?user=w6hts30AAAAJ"
+                  ],
+                  "orcid": [
+                    "0000-0001-6419-931X"
+                  ],
+                  "matched_by": [
+                    "affiliation_note"
+                  ],
+                  "disambiguation": false,
+                  "pubs_by_year": {
+                    "2016": 4,
+                    "2017": 2,
+                    "2018": 3,
+                    "2019": 4,
+                    "2020": 14,
+                    "2021": 11,
+                    "2022": 3,
+                    "2023": 10,
+                    "2024": 13,
+                    "2025": 10,
+                    "2026": 7
+                  },
+                  "n_window": 81,
+                  "n_all": 102
+                }
+              }
+            ]
+          }
+        ],
+        "exact_owned_links": [
+          {
+            "source_url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+            "source_sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+            "anchor_text": "http://stevenwhang.com",
+            "literal_href": "http://stevenwhang.com",
+            "resolved_href": "http://stevenwhang.com"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20210123170315id_/http://gsai.kaist.ac.kr/people/",
+            "source_sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+            "anchor_text": "http://stevenwhang.com",
+            "literal_href": "http://stevenwhang.com",
+            "resolved_href": "http://stevenwhang.com"
+          },
+          {
+            "source_url": "https://ee.kaist.ac.kr/professor-s1/?page=4",
+            "source_sha256": "a45db20d72c7840a04e545613a07219839f5864477ad284e16c0a549b1521882",
+            "anchor_text": "http://stevenwhang.com",
+            "literal_href": "http://stevenwhang.com",
+            "resolved_href": "http://stevenwhang.com"
+          },
+          {
+            "source_url": "https://ee.kaist.ac.kr/en/professor-s1/?page=3",
+            "source_sha256": "2295b7ae58977b289f17da802175792dc2d2286a8501600c5a1caa812329dbb9",
+            "anchor_text": "http://stevenwhang.com",
+            "literal_href": "http://stevenwhang.com",
+            "resolved_href": "http://stevenwhang.com"
+          }
+        ],
+        "faculty_evidence": [
+          {
+            "url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+            "sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+            "quote": "Steven Euijong Whang Position : Assistant Professor, School of Electrical Engineering Research Area : Big data – AI Integration, Big data analytics, Big data systems Office : ITC B/D (N1), 516 Email : swhang@kaist.ac.kr Website : http://stevenwhang.com",
+            "observed": "20200227195835",
+            "unit": "EE",
+            "ladder": true,
+            "source_date": "20200227195835",
+            "fetched_at": "2026-11-25T19:41:35",
+            "discovered_in": "GSAI"
+          }
+        ],
+        "computing_measure": {
+          "dblp": "https://dblp.org/pid/w/StevenEuijongWhang",
+          "dblp_window": 81,
+          "source": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+          "source_sha256": "b275cad19eb95deb066dfeb45b5fb3c498e7721c06403f7cd99976e4de72ff53",
+          "qualification": "Exact source-bound person DBLP window measurement for stage2 only; no scientific identifier grant."
+        },
+        "original_oa_proof": null
+      },
+      "superseded_exclusion": {
+        "name": "Steven Euijong Whang",
+        "aliases": [
+          "Steven Whang"
+        ],
+        "source": "dblp_affiliation",
+        "decision": "excluded_unresolved",
+        "source_id": "https://dblp.org/pid/w/StevenEuijongWhang",
+        "source_record": {
+          "name": "Steven Euijong Whang",
+          "aliases": [
+            "Euijong Whang",
+            "Steven Whang"
+          ],
+          "source": "dblp_affiliation",
+          "dblp": "https://dblp.org/pid/w/StevenEuijongWhang",
+          "dblp_window": 81,
+          "affiliations": [
+            "Korea Advanced Institute of Science and Technology (KAIST), Korea",
+            "Stanford University, CA, USA"
+          ],
+          "matched_by": [
+            "affiliation_note"
+          ]
+        },
+        "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
+        "cs_basis": {},
+        "faculty_evidence": [],
+        "years_listed": [],
+        "units_searched": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_from": "pending_identity_collision",
+        "reason_code": "identity_collision",
+        "sources_tried": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_on": "2026-11-30"
+      },
+      "reviewed_by": "codex-uiuc-gates34-1130",
+      "reviewed_on": "2026-11-30"
     },
     {
       "name": "Subin Kim",
@@ -29352,7 +30202,6 @@
         "Yong-Man Ro"
       ],
       "source": "dblp_affiliation",
-      "decision": "excluded_unresolved",
       "source_id": "https://dblp.org/pid/02/1221",
       "source_record": {
         "name": "Yong Man Ro",
@@ -29372,59 +30221,219 @@
           "url_domain"
         ]
       },
-      "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
-      "cs_basis": {},
-      "faculty_evidence": [],
-      "years_listed": [],
-      "units_searched": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "decision": "census_alias",
+      "reason": "Original English EE full-time faculty card links the exact individual profile /en/professor/12171/ present in DBLP02/1221 and states Professor plus computing research. Its image alt is노용만.jpg; English and Korean cards share emailymro@kaist.ac.kr, phone3494, officeN1#414 and exact ownedWebsite. Korean profile12170 and English12171 differ; no adjacent-ID inference is used. Existing admitted노용만 is the same source-bound person. Candidate-person admission only; no scientific whole-cluster grant or appointment extension.",
+      "cs_basis": {
+        "dblp": [
+          "https://dblp.org/pid/02/1221"
+        ],
+        "dblp_window": 287,
+        "openalex": [],
+        "object_method_review": "Original English EE full-time faculty card links the exact individual profile /en/professor/12171/ present in DBLP02/1221 and states Professor plus computing research. Its image alt is노용만.jpg; English and Korean cards share emailymro@kaist.ac.kr, phone3494, officeN1#414 and exact ownedWebsite. Korean profile12170 and English12171 differ; no adjacent-ID inference is used. Existing admitted노용만 is the same source-bound person."
+      },
+      "faculty_evidence": [
+        {
+          "url": "https://ee.kaist.ac.kr/en/professor-s1/?page=3",
+          "sha256": "2295b7ae58977b289f17da802175792dc2d2286a8501600c5a1caa812329dbb9",
+          "quote": "Ro, Yong Man Position Professor (IEEE Fellow, KAIST ICT Endowed Chair Professor) Office Kim Beang-Ho KIM Sam-Youl ITC B/D (N1) 414 Extension #3494 Research Multimodal learning, Integrating Vision, Speech, and Language for AI, Computer Vision and Multimedia Email ymro@kaist.ac.kr Website https://www.ivylab.kaist.ac.kr/ivylab-ivllab Division Signal , Computer division",
+          "observed": "2026-11-24T21:36:04",
+          "unit": "EE",
+          "ladder": true,
+          "source_date": "2026-11-24T21:36:04",
+          "fetched_at": "2026-11-24T21:36:04",
+          "discovered_in": "EE"
+        }
       ],
-      "converted_from": "pending_identity_collision",
-      "reason_code": "identity_collision",
-      "sources_tried": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "years_listed": [
+        2026
       ],
-      "converted_on": "2026-11-30"
+      "identity_bridge_review": {
+        "source_id": "https://dblp.org/pid/02/1221",
+        "reviewed_by": "review-kaist-profile-class-1130",
+        "faculty_allocation": "existing_source_bound_faculty",
+        "source_bound_faculty_name": "노용만",
+        "existing_census_mapping": "노용만",
+        "new_faculty_name": null,
+        "reason": "Original English EE full-time faculty card links the exact individual profile /en/professor/12171/ present in DBLP02/1221 and states Professor plus computing research. Its image alt is노용만.jpg; English and Korean cards share emailymro@kaist.ac.kr, phone3494, officeN1#414 and exact ownedWebsite. Korean profile12170 and English12171 differ; no adjacent-ID inference is used. Existing admitted노용만 is the same source-bound person.",
+        "scope": "Candidate-person stage2 admissibility only. No scientific paper/student change, whole-cluster ownership, ORCID grant, global alias or appointment extension.",
+        "exact_person_records": [
+          {
+            "pid": "https://dblp.org/pid/02/1221",
+            "versions": [
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+                "person": {
+                  "pid": "https://dblp.org/pid/02/1221",
+                  "names": [
+                    "Yong Man Ro",
+                    "Yong-Man Ro"
+                  ],
+                  "affiliations": [
+                    {
+                      "text": "Korea Advanced Institute of Science and Technology, School of Electrical Engineering, Image and Video Systems Lab, Daejeon, South Korea",
+                      "former": false
+                    },
+                    {
+                      "text": "Information and Communications University, Yusong, South Korea",
+                      "former": true
+                    },
+                    {
+                      "text": "Korea Advanced Institute of Science and Technology, Daejeon, South Korea",
+                      "former": false
+                    }
+                  ],
+                  "urls": [
+                    "https://www.ivylab.kaist.ac.kr/people/professor",
+                    "https://ee.kaist.ac.kr/en/professor/12171/",
+                    "https://orcid.org/0000-0001-5306-6853",
+                    "https://scholar.google.com/citations?user=IPzfF7cAAAAJ",
+                    "https://ieeexplore.ieee.org/author/37302252100",
+                    "https://ieeexplore.ieee.org/author/37087260963",
+                    "https://openreview.net/profile?id=~Yong_Man_Ro3",
+                    "https://www.wikidata.org/entity/Q126735935"
+                  ],
+                  "orcid": [
+                    "0000-0001-5306-6853"
+                  ],
+                  "matched_by": [
+                    "affiliation_note",
+                    "url_domain"
+                  ],
+                  "disambiguation": false,
+                  "pubs_by_year": {
+                    "2016": 17,
+                    "2017": 19,
+                    "2018": 17,
+                    "2019": 19,
+                    "2020": 32,
+                    "2021": 21,
+                    "2022": 32,
+                    "2023": 40,
+                    "2024": 51,
+                    "2025": 26,
+                    "2026": 13
+                  },
+                  "n_window": 287,
+                  "n_all": 491
+                }
+              }
+            ]
+          }
+        ],
+        "exact_owned_links": [
+          {
+            "source_url": "https://ee.kaist.ac.kr/en/professor-s1/?page=3",
+            "source_sha256": "2295b7ae58977b289f17da802175792dc2d2286a8501600c5a1caa812329dbb9",
+            "anchor_text": "Ro, Yong Man",
+            "literal_href": "https://ee.kaist.ac.kr/en/professor/12171/",
+            "resolved_href": "https://ee.kaist.ac.kr/en/professor/12171/"
+          }
+        ],
+        "faculty_evidence": [
+          {
+            "url": "https://ee.kaist.ac.kr/en/professor-s1/?page=3",
+            "sha256": "2295b7ae58977b289f17da802175792dc2d2286a8501600c5a1caa812329dbb9",
+            "quote": "Ro, Yong Man Position Professor (IEEE Fellow, KAIST ICT Endowed Chair Professor) Office Kim Beang-Ho KIM Sam-Youl ITC B/D (N1) 414 Extension #3494 Research Multimodal learning, Integrating Vision, Speech, and Language for AI, Computer Vision and Multimedia Email ymro@kaist.ac.kr Website https://www.ivylab.kaist.ac.kr/ivylab-ivllab Division Signal , Computer division",
+            "observed": "2026-11-24T21:36:04",
+            "unit": "EE",
+            "ladder": true,
+            "source_date": "2026-11-24T21:36:04",
+            "fetched_at": "2026-11-24T21:36:04",
+            "discovered_in": "EE"
+          }
+        ],
+        "computing_measure": {
+          "dblp": "https://dblp.org/pid/02/1221",
+          "dblp_window": 287,
+          "source": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+          "source_sha256": "b275cad19eb95deb066dfeb45b5fb3c498e7721c06403f7cd99976e4de72ff53",
+          "qualification": "Exact source-bound person DBLP window measurement for stage2 only; no scientific identifier grant."
+        },
+        "original_oa_proof": null
+      },
+      "superseded_exclusion": {
+        "name": "Yong Man Ro",
+        "aliases": [
+          "Yong-Man Ro"
+        ],
+        "source": "dblp_affiliation",
+        "decision": "excluded_unresolved",
+        "source_id": "https://dblp.org/pid/02/1221",
+        "source_record": {
+          "name": "Yong Man Ro",
+          "aliases": [
+            "Yong-Man Ro"
+          ],
+          "source": "dblp_affiliation",
+          "dblp": "https://dblp.org/pid/02/1221",
+          "dblp_window": 287,
+          "affiliations": [
+            "Korea Advanced Institute of Science and Technology, School of Electrical Engineering, Image and Video Systems Lab, Daejeon, South Korea",
+            "Information and Communications University, Yusong, South Korea",
+            "Korea Advanced Institute of Science and Technology, Daejeon, South Korea"
+          ],
+          "matched_by": [
+            "affiliation_note",
+            "url_domain"
+          ]
+        },
+        "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
+        "cs_basis": {},
+        "faculty_evidence": [],
+        "years_listed": [],
+        "units_searched": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_from": "pending_identity_collision",
+        "reason_code": "identity_collision",
+        "sources_tried": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_on": "2026-11-30"
+      },
+      "reviewed_by": "codex-uiuc-gates34-1130",
+      "reviewed_on": "2026-11-30",
+      "census_name": "노용만"
     },
     {
       "name": "Yonghun Kim",
@@ -29769,7 +30778,6 @@
       "name": "Youjip Won",
       "aliases": [],
       "source": "dblp_affiliation",
-      "decision": "excluded_unresolved",
       "source_id": "https://dblp.org/pid/89/5039",
       "source_record": {
         "name": "Youjip Won",
@@ -29785,59 +30793,201 @@
           "url_domain"
         ]
       },
-      "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
-      "cs_basis": {},
-      "faculty_evidence": [],
-      "years_listed": [],
-      "units_searched": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "decision": "census_alias",
+      "reason": "Original official CS individual profile 원유집 supplies the exact personal OSlab professor-youjip-won URL recorded by DBLP89/5039 and its bio identifies EEICTChairProfessor. Original2019 English EE roster separately states Won,Youjip Professor in computing; source-owned individual Website plus matching professional role/contact binds existing admitted원유집 without a phonetic-name guess. Candidate-person admission only; no scientific whole-cluster grant or appointment extension.",
+      "cs_basis": {
+        "dblp": [
+          "https://dblp.org/pid/89/5039"
+        ],
+        "dblp_window": 55,
+        "openalex": [],
+        "object_method_review": "Original official CS individual profile 원유집 supplies the exact personal OSlab professor-youjip-won URL recorded by DBLP89/5039 and its bio identifies EEICTChairProfessor. Original2019 English EE roster separately states Won,Youjip Professor in computing; source-owned individual Website plus matching professional role/contact binds existing admitted원유집 without a phonetic-name guess."
+      },
+      "faculty_evidence": [
+        {
+          "url": "https://web.archive.org/web/20190722212533id_/https://ee.kaist.ac.kr/professor_s2?page=8",
+          "sha256": "2a616bf3a17b2dd5a46f7db8954b68a12948211171c209946b6bd20b179ec90a",
+          "status": 200,
+          "raw_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/rework-r9/exact-profile-class-review/semantic-original-2a616bf3a17b2dd5a46f7db8954b68a12948211171c209946b6bd20b179ec90a.bin",
+          "observed": "20190722212533",
+          "fetched_at": "2026-11-25T18:23:50",
+          "quote": "Won, Youjip Position Professor",
+          "unit": "EE",
+          "ladder": true,
+          "source_date": "20190722212533",
+          "discovered_in": "EE"
+        }
       ],
-      "converted_from": "pending_identity_collision",
-      "reason_code": "identity_collision",
-      "sources_tried": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "years_listed": [
+        2019
       ],
-      "converted_on": "2026-11-30"
+      "identity_bridge_review": {
+        "source_id": "https://dblp.org/pid/89/5039",
+        "reviewed_by": "review-kaist-profile-class-1130",
+        "faculty_allocation": "existing_source_bound_faculty",
+        "source_bound_faculty_name": "원유집",
+        "existing_census_mapping": "원유집",
+        "new_faculty_name": null,
+        "reason": "Original official CS individual profile 원유집 supplies the exact personal OSlab professor-youjip-won URL recorded by DBLP89/5039 and its bio identifies EEICTChairProfessor. Original2019 English EE roster separately states Won,Youjip Professor in computing; source-owned individual Website plus matching professional role/contact binds existing admitted원유집 without a phonetic-name guess.",
+        "scope": "Candidate-person stage2 admissibility only. No scientific paper/student change, whole-cluster ownership, ORCID grant, global alias or appointment extension.",
+        "exact_person_records": [
+          {
+            "pid": "https://dblp.org/pid/89/5039",
+            "versions": [
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+                "person": {
+                  "pid": "https://dblp.org/pid/89/5039",
+                  "names": [
+                    "Youjip Won"
+                  ],
+                  "affiliations": [
+                    {
+                      "text": "KAIST, Daejeon, Korea",
+                      "former": false
+                    }
+                  ],
+                  "urls": [
+                    "https://oslab.kaist.ac.kr/professor-youjip-won/",
+                    "https://ee.kaist.ac.kr/node/16613",
+                    "https://scholar.google.com/citations?user=qy7uO-UAAAAJ"
+                  ],
+                  "orcid": [],
+                  "matched_by": [
+                    "affiliation_note",
+                    "url_domain"
+                  ],
+                  "disambiguation": false,
+                  "pubs_by_year": {
+                    "2016": 8,
+                    "2017": 6,
+                    "2018": 11,
+                    "2019": 5,
+                    "2020": 2,
+                    "2021": 3,
+                    "2022": 6,
+                    "2023": 2,
+                    "2024": 3,
+                    "2025": 8,
+                    "2026": 1
+                  },
+                  "n_window": 55,
+                  "n_all": 151
+                }
+              }
+            ]
+          }
+        ],
+        "exact_owned_links": [
+          {
+            "source_url": "https://cs.kaist.ac.kr/people/view?idx=665&kind=faculty",
+            "source_sha256": "ed5116f259dd9fe93fd65c8c9cc1524f278c6ff9019120f5b0bf30b45e0d4947",
+            "anchor_text": "https://oslab.kaist.ac.kr/professor-youjip-won/",
+            "literal_href": "https://oslab.kaist.ac.kr/professor-youjip-won/",
+            "resolved_href": "https://oslab.kaist.ac.kr/professor-youjip-won/"
+          }
+        ],
+        "faculty_evidence": [
+          {
+            "url": "https://web.archive.org/web/20190722212533id_/https://ee.kaist.ac.kr/professor_s2?page=8",
+            "sha256": "2a616bf3a17b2dd5a46f7db8954b68a12948211171c209946b6bd20b179ec90a",
+            "status": 200,
+            "raw_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/rework-r9/exact-profile-class-review/semantic-original-2a616bf3a17b2dd5a46f7db8954b68a12948211171c209946b6bd20b179ec90a.bin",
+            "observed": "20190722212533",
+            "fetched_at": "2026-11-25T18:23:50",
+            "quote": "Won, Youjip Position Professor",
+            "unit": "EE",
+            "ladder": true,
+            "source_date": "20190722212533",
+            "discovered_in": "EE"
+          }
+        ],
+        "computing_measure": {
+          "dblp": "https://dblp.org/pid/89/5039",
+          "dblp_window": 55,
+          "source": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+          "source_sha256": "b275cad19eb95deb066dfeb45b5fb3c498e7721c06403f7cd99976e4de72ff53",
+          "qualification": "Exact source-bound person DBLP window measurement for stage2 only; no scientific identifier grant."
+        },
+        "original_oa_proof": null
+      },
+      "superseded_exclusion": {
+        "name": "Youjip Won",
+        "aliases": [],
+        "source": "dblp_affiliation",
+        "decision": "excluded_unresolved",
+        "source_id": "https://dblp.org/pid/89/5039",
+        "source_record": {
+          "name": "Youjip Won",
+          "aliases": [],
+          "source": "dblp_affiliation",
+          "dblp": "https://dblp.org/pid/89/5039",
+          "dblp_window": 55,
+          "affiliations": [
+            "KAIST, Daejeon, Korea"
+          ],
+          "matched_by": [
+            "affiliation_note",
+            "url_domain"
+          ]
+        },
+        "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
+        "cs_basis": {},
+        "faculty_evidence": [],
+        "years_listed": [],
+        "units_searched": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_from": "pending_identity_collision",
+        "reason_code": "identity_collision",
+        "sources_tried": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_on": "2026-11-30"
+      },
+      "reviewed_by": "codex-uiuc-gates34-1130",
+      "reviewed_on": "2026-11-30",
+      "census_name": "원유집"
     },
     {
       "name": "Young-Ho Park",
@@ -30116,49 +31266,6 @@
       "name": "Youngdae Kim",
       "aliases": [],
       "source": "dblp_affiliation",
-      "decision": "excluded_unresolved",
-      "reason": "no faculty evidence in the collected pages of AE, AISEMI, BIOENG, BUS, CBE, CEE, CT, DHCSS, EE, GSAI, GSDS, GSIS, HSS, ID, ISYSE, MAS, ME, NQE, PHYS, SEMI, STP; directory coverage and pagination require review before exclusion",
-      "cs_basis": {
-        "dblp": [
-          "https://dblp.org/pid/57/574"
-        ],
-        "dblp_window": 18,
-        "affiliation_notes": [
-          "KAIST"
-        ],
-        "evidence": [
-          {
-            "url": "https://dblp.org/pid/57/574",
-            "source": "DBLP dump dblp-2026-09-01.xml.gz",
-            "quote": "KAIST"
-          }
-        ]
-      },
-      "faculty_evidence": [],
-      "years_listed": [],
-      "units_searched": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
-      ],
       "source_id": "https://dblp.org/pid/57/574",
       "source_record": {
         "name": "Youngdae Kim",
@@ -30174,32 +31281,328 @@
           "url_domain"
         ]
       },
-      "converted_from": "pending_source_coverage",
-      "reason_code": "no_source_covers_window",
-      "sources_tried": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "decision": "census_alias",
+      "reason": "Original2019 English GSIS and EE individual cards name YongdaeKim/Kim,Yongdae Professor and supply exact personal URL syssec.kaist.ac.kr/~yongdaek recorded on the discovery selector57/574 namedYoungdaeKim. Original2020 Korean GSIS/EE cards give김용대 with that exact personalURL. This binds the selector to existing admittedYongdaeKim; no global spelling alias is granted. Candidate-person admission only; no scientific whole-cluster grant or appointment extension.",
+      "cs_basis": {
+        "dblp": [
+          "https://dblp.org/pid/57/574"
+        ],
+        "dblp_window": 18,
+        "openalex": [],
+        "object_method_review": "Original2019 English GSIS and EE individual cards name YongdaeKim/Kim,Yongdae Professor and supply exact personal URL syssec.kaist.ac.kr/~yongdaek recorded on the discovery selector57/574 namedYoungdaeKim. Original2020 Korean GSIS/EE cards give김용대 with that exact personalURL. This binds the selector to existing admittedYongdaeKim; no global spelling alias is granted."
+      },
+      "faculty_evidence": [
+        {
+          "url": "https://web.archive.org/web/20190819000849id_/https://gsis.kaist.ac.kr/people/faculty",
+          "sha256": "a2172e6d61b09d669072587871b5e07f985a4fcf15eed830ba6bb475c6a6a2ed",
+          "quote": "Yongdae Kim Professor School of Electrical Engineering Website http://syssec.kaist.ac.kr/~yongdaek E-mail Phone 042-350-7430 Network & Distributed System Security, Applied Cryptography",
+          "observed": "20190819000849",
+          "unit": "GSIS",
+          "ladder": true,
+          "source_date": "20190819000849",
+          "fetched_at": "2026-11-25T04:41:34",
+          "discovered_in": "GSIS"
+        }
       ],
-      "converted_on": "2026-11-30"
+      "years_listed": [
+        2019
+      ],
+      "identity_bridge_review": {
+        "source_id": "https://dblp.org/pid/57/574",
+        "reviewed_by": "review-kaist-profile-class-1130",
+        "faculty_allocation": "existing_source_bound_faculty",
+        "source_bound_faculty_name": "Yongdae Kim",
+        "existing_census_mapping": "Yongdae Kim",
+        "new_faculty_name": null,
+        "reason": "Original2019 English GSIS and EE individual cards name YongdaeKim/Kim,Yongdae Professor and supply exact personal URL syssec.kaist.ac.kr/~yongdaek recorded on the discovery selector57/574 namedYoungdaeKim. Original2020 Korean GSIS/EE cards give김용대 with that exact personalURL. This binds the selector to existing admittedYongdaeKim; no global spelling alias is granted.",
+        "scope": "Candidate-person stage2 admissibility only. No scientific paper/student change, whole-cluster ownership, ORCID grant, global alias or appointment extension.",
+        "exact_person_records": [
+          {
+            "pid": "https://dblp.org/pid/57/574",
+            "versions": [
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+                "person": {
+                  "pid": "https://dblp.org/pid/57/574",
+                  "names": [
+                    "Youngdae Kim"
+                  ],
+                  "affiliations": [
+                    {
+                      "text": "KAIST",
+                      "former": false
+                    }
+                  ],
+                  "urls": [
+                    "http://syssec.kaist.ac.kr/~yongdaek/",
+                    "https://scholar.google.com/citations?user=hLVtE9cAAAAJ",
+                    "https://twitter.com/yongdaek"
+                  ],
+                  "orcid": [],
+                  "matched_by": [
+                    "affiliation_note",
+                    "url_domain"
+                  ],
+                  "disambiguation": false,
+                  "pubs_by_year": {
+                    "2018": 2,
+                    "2019": 1,
+                    "2021": 3,
+                    "2022": 5,
+                    "2023": 1,
+                    "2024": 2,
+                    "2025": 2,
+                    "2026": 2
+                  },
+                  "n_window": 18,
+                  "n_all": 26
+                }
+              }
+            ]
+          }
+        ],
+        "exact_owned_links": [
+          {
+            "source_url": "https://web.archive.org/web/20220523103745id_/https://ee.kaist.ac.kr/professor-s1/",
+            "source_sha256": "b2ba5cf1012def069a21e73317a0e9dedb8e3a49b454e881be5470d272feadfa",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20250513060755id_/https://ee.kaist.ac.kr/professor-s1/",
+            "source_sha256": "286c70e7d73f44ac8ca072d39dc63e2305f5df4a6822b286cdd6ccbbce5bfb7c",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20260212183552id_/https://ee.kaist.ac.kr/professor-s1/",
+            "source_sha256": "62d9d77d856eb5e5cb10c3d06c8bfad5370e2dbef085d927d6fa42d0ebe8f58d",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20190819000849id_/https://gsis.kaist.ac.kr/people/faculty",
+            "source_sha256": "a2172e6d61b09d669072587871b5e07f985a4fcf15eed830ba6bb475c6a6a2ed",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20200814075040id_/https://gsis.kaist.ac.kr/people/faculty",
+            "source_sha256": "29a772872cfb33f9ced44e8c487b2f7a09a0b0d877054c2d944e68c7a2a75841",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20210117183954id_/https://gsis.kaist.ac.kr/people/faculty",
+            "source_sha256": "c085819d19d67a306ce446f17f1598d08cd58624d37d6c88dc6dfe8bf0501bc3",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20231204125105id_/https://gsis.kaist.ac.kr/people/faculty",
+            "source_sha256": "d937f12ec1aef0957eb3bd32da89aa4958b4314756f0a86dcfb6bd7b25986697",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20240421155123id_/https://gsis.kaist.ac.kr/people/faculty",
+            "source_sha256": "6005d17a0de3f621f473608843f578f6d58d938a7149c78f96f9c8e956867deb",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20250531080622id_/https://gsis.kaist.ac.kr/people/faculty",
+            "source_sha256": "0f6a36db19ba0de5cb303238904c4a43980ddb97cace2f4a9550a13713a9626c",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20260118170040id_/https://gsis.kaist.ac.kr/people/faculty",
+            "source_sha256": "4c816d4c57016e919b794df228ef2e8cf599f2da5011e9e8a8902736ebeaeb37",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20190722211402id_/https://ee.kaist.ac.kr/professor_s2?page=4",
+            "source_sha256": "7aa500cf8b44e76836cfe05d551e21a5c43f604f5e429dae67aba6b667447592",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20200608013758id_/https://ee.kaist.ac.kr/professor_s2",
+            "source_sha256": "8e74bb422e41db592ca5630318e782ff90d2da9d0576779b95739697d3c85d27",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20200803215859id_/https://ee.kaist.ac.kr/professor_s2?page=4",
+            "source_sha256": "885466ed74716d3375428d3edd4d11ea9a34785cc963e3ddaab87fdcd0baf4da",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20210412135130id_/https://ee.kaist.ac.kr/professor_s2?page=4",
+            "source_sha256": "753d412a0a35a906aba7ab4343c3c49b83272e2cb799c6b5f0234c49c7c330c4",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://ee.kaist.ac.kr/professor-s1/",
+            "source_sha256": "5366833fb3848eb3e835e0b37994b901f4f517fecfa825b48fab3a6c56665603",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://gsis.kaist.ac.kr/people/faculty",
+            "source_sha256": "cd2f5270ef674298d752b5182d21c4ddc7057cc29cca282ac5f439223dc5a7d3",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://ee.kaist.ac.kr/professor-s1/?page=1",
+            "source_sha256": "305f884dc32f03b35cec1f695c3acd1088417ac41a2eedcbeeabe7081123287d",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          },
+          {
+            "source_url": "https://ee.kaist.ac.kr/en/professor-s1/?page=2",
+            "source_sha256": "21f16535ea82701b0124c459b9a0fa346edabfc2ab15242a92696b1a5d4ec296",
+            "anchor_text": "http://syssec.kaist.ac.kr/~yongdaek",
+            "literal_href": "http://syssec.kaist.ac.kr/~yongdaek",
+            "resolved_href": "http://syssec.kaist.ac.kr/~yongdaek"
+          }
+        ],
+        "faculty_evidence": [
+          {
+            "url": "https://web.archive.org/web/20190819000849id_/https://gsis.kaist.ac.kr/people/faculty",
+            "sha256": "a2172e6d61b09d669072587871b5e07f985a4fcf15eed830ba6bb475c6a6a2ed",
+            "quote": "Yongdae Kim Professor School of Electrical Engineering Website http://syssec.kaist.ac.kr/~yongdaek E-mail Phone 042-350-7430 Network & Distributed System Security, Applied Cryptography",
+            "observed": "20190819000849",
+            "unit": "GSIS",
+            "ladder": true,
+            "source_date": "20190819000849",
+            "fetched_at": "2026-11-25T04:41:34",
+            "discovered_in": "GSIS"
+          }
+        ],
+        "computing_measure": {
+          "dblp": "https://dblp.org/pid/57/574",
+          "dblp_window": 18,
+          "source": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+          "source_sha256": "b275cad19eb95deb066dfeb45b5fb3c498e7721c06403f7cd99976e4de72ff53",
+          "qualification": "Exact source-bound person DBLP window measurement for stage2 only; no scientific identifier grant."
+        },
+        "original_oa_proof": null
+      },
+      "superseded_exclusion": {
+        "name": "Youngdae Kim",
+        "aliases": [],
+        "source": "dblp_affiliation",
+        "decision": "excluded_unresolved",
+        "reason": "no faculty evidence in the collected pages of AE, AISEMI, BIOENG, BUS, CBE, CEE, CT, DHCSS, EE, GSAI, GSDS, GSIS, HSS, ID, ISYSE, MAS, ME, NQE, PHYS, SEMI, STP; directory coverage and pagination require review before exclusion",
+        "cs_basis": {
+          "dblp": [
+            "https://dblp.org/pid/57/574"
+          ],
+          "dblp_window": 18,
+          "affiliation_notes": [
+            "KAIST"
+          ],
+          "evidence": [
+            {
+              "url": "https://dblp.org/pid/57/574",
+              "source": "DBLP dump dblp-2026-09-01.xml.gz",
+              "quote": "KAIST"
+            }
+          ]
+        },
+        "faculty_evidence": [],
+        "years_listed": [],
+        "units_searched": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "source_id": "https://dblp.org/pid/57/574",
+        "source_record": {
+          "name": "Youngdae Kim",
+          "aliases": [],
+          "source": "dblp_affiliation",
+          "dblp": "https://dblp.org/pid/57/574",
+          "dblp_window": 18,
+          "affiliations": [
+            "KAIST"
+          ],
+          "matched_by": [
+            "affiliation_note",
+            "url_domain"
+          ]
+        },
+        "converted_from": "pending_source_coverage",
+        "reason_code": "no_source_covers_window",
+        "sources_tried": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_on": "2026-11-30"
+      },
+      "reviewed_by": "codex-uiuc-gates34-1130",
+      "reviewed_on": "2026-11-30",
+      "census_name": "Yongdae Kim"
     },
     {
       "name": "Youngin Kim",
@@ -31732,7 +33135,6 @@
         "Yong Ro"
       ],
       "source": "openalex_rule",
-      "decision": "excluded_unresolved",
       "source_id": "https://openalex.org/A5038798134",
       "source_record": {
         "name": "Yong Man Ro",
@@ -31753,59 +33155,242 @@
           2026
         ]
       },
-      "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
-      "cs_basis": {},
-      "faculty_evidence": [],
-      "years_listed": [],
-      "units_searched": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "decision": "census_alias",
+      "reason": "Original English EE full-time faculty card links the exact individual profile /en/professor/12171/ present in DBLP02/1221 and states Professor plus computing research. Its image alt is노용만.jpg; English and Korean cards share emailymro@kaist.ac.kr, phone3494, officeN1#414 and exact ownedWebsite. Korean profile12170 and English12171 differ; no adjacent-ID inference is used. Existing admitted노용만 is the same source-bound person. Candidate-person admission only; no scientific whole-cluster grant or appointment extension.",
+      "cs_basis": {
+        "dblp": [
+          "https://dblp.org/pid/02/1221"
+        ],
+        "dblp_window": 287,
+        "openalex": [
+          "https://openalex.org/A5038798134"
+        ],
+        "object_method_review": "Original English EE full-time faculty card links the exact individual profile /en/professor/12171/ present in DBLP02/1221 and states Professor plus computing research. Its image alt is노용만.jpg; English and Korean cards share emailymro@kaist.ac.kr, phone3494, officeN1#414 and exact ownedWebsite. Korean profile12170 and English12171 differ; no adjacent-ID inference is used. Existing admitted노용만 is the same source-bound person."
+      },
+      "faculty_evidence": [
+        {
+          "url": "https://ee.kaist.ac.kr/en/professor-s1/?page=3",
+          "sha256": "2295b7ae58977b289f17da802175792dc2d2286a8501600c5a1caa812329dbb9",
+          "quote": "Ro, Yong Man Position Professor (IEEE Fellow, KAIST ICT Endowed Chair Professor) Office Kim Beang-Ho KIM Sam-Youl ITC B/D (N1) 414 Extension #3494 Research Multimodal learning, Integrating Vision, Speech, and Language for AI, Computer Vision and Multimedia Email ymro@kaist.ac.kr Website https://www.ivylab.kaist.ac.kr/ivylab-ivllab Division Signal , Computer division",
+          "observed": "2026-11-24T21:36:04",
+          "unit": "EE",
+          "ladder": true,
+          "source_date": "2026-11-24T21:36:04",
+          "fetched_at": "2026-11-24T21:36:04",
+          "discovered_in": "EE"
+        }
       ],
-      "converted_from": "pending_identity_collision",
-      "reason_code": "identity_collision",
-      "sources_tried": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "years_listed": [
+        2026
       ],
-      "converted_on": "2026-11-30"
+      "identity_bridge_review": {
+        "source_id": "https://openalex.org/A5038798134",
+        "reviewed_by": "review-kaist-profile-class-1130",
+        "faculty_allocation": "existing_source_bound_faculty",
+        "source_bound_faculty_name": "노용만",
+        "existing_census_mapping": "노용만",
+        "new_faculty_name": null,
+        "reason": "Original English EE full-time faculty card links the exact individual profile /en/professor/12171/ present in DBLP02/1221 and states Professor plus computing research. Its image alt is노용만.jpg; English and Korean cards share emailymro@kaist.ac.kr, phone3494, officeN1#414 and exact ownedWebsite. Korean profile12170 and English12171 differ; no adjacent-ID inference is used. Existing admitted노용만 is the same source-bound person.",
+        "scope": "Candidate-person stage2 admissibility only. No scientific paper/student change, whole-cluster ownership, ORCID grant, global alias or appointment extension.",
+        "exact_person_records": [
+          {
+            "pid": "https://dblp.org/pid/02/1221",
+            "versions": [
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+                "person": {
+                  "pid": "https://dblp.org/pid/02/1221",
+                  "names": [
+                    "Yong Man Ro",
+                    "Yong-Man Ro"
+                  ],
+                  "affiliations": [
+                    {
+                      "text": "Korea Advanced Institute of Science and Technology, School of Electrical Engineering, Image and Video Systems Lab, Daejeon, South Korea",
+                      "former": false
+                    },
+                    {
+                      "text": "Information and Communications University, Yusong, South Korea",
+                      "former": true
+                    },
+                    {
+                      "text": "Korea Advanced Institute of Science and Technology, Daejeon, South Korea",
+                      "former": false
+                    }
+                  ],
+                  "urls": [
+                    "https://www.ivylab.kaist.ac.kr/people/professor",
+                    "https://ee.kaist.ac.kr/en/professor/12171/",
+                    "https://orcid.org/0000-0001-5306-6853",
+                    "https://scholar.google.com/citations?user=IPzfF7cAAAAJ",
+                    "https://ieeexplore.ieee.org/author/37302252100",
+                    "https://ieeexplore.ieee.org/author/37087260963",
+                    "https://openreview.net/profile?id=~Yong_Man_Ro3",
+                    "https://www.wikidata.org/entity/Q126735935"
+                  ],
+                  "orcid": [
+                    "0000-0001-5306-6853"
+                  ],
+                  "matched_by": [
+                    "affiliation_note",
+                    "url_domain"
+                  ],
+                  "disambiguation": false,
+                  "pubs_by_year": {
+                    "2016": 17,
+                    "2017": 19,
+                    "2018": 17,
+                    "2019": 19,
+                    "2020": 32,
+                    "2021": 21,
+                    "2022": 32,
+                    "2023": 40,
+                    "2024": 51,
+                    "2025": 26,
+                    "2026": 13
+                  },
+                  "n_window": 287,
+                  "n_all": 491
+                }
+              }
+            ]
+          }
+        ],
+        "exact_owned_links": [
+          {
+            "source_url": "https://ee.kaist.ac.kr/en/professor-s1/?page=3",
+            "source_sha256": "2295b7ae58977b289f17da802175792dc2d2286a8501600c5a1caa812329dbb9",
+            "anchor_text": "Ro, Yong Man",
+            "literal_href": "https://ee.kaist.ac.kr/en/professor/12171/",
+            "resolved_href": "https://ee.kaist.ac.kr/en/professor/12171/"
+          }
+        ],
+        "faculty_evidence": [
+          {
+            "url": "https://ee.kaist.ac.kr/en/professor-s1/?page=3",
+            "sha256": "2295b7ae58977b289f17da802175792dc2d2286a8501600c5a1caa812329dbb9",
+            "quote": "Ro, Yong Man Position Professor (IEEE Fellow, KAIST ICT Endowed Chair Professor) Office Kim Beang-Ho KIM Sam-Youl ITC B/D (N1) 414 Extension #3494 Research Multimodal learning, Integrating Vision, Speech, and Language for AI, Computer Vision and Multimedia Email ymro@kaist.ac.kr Website https://www.ivylab.kaist.ac.kr/ivylab-ivllab Division Signal , Computer division",
+            "observed": "2026-11-24T21:36:04",
+            "unit": "EE",
+            "ladder": true,
+            "source_date": "2026-11-24T21:36:04",
+            "fetched_at": "2026-11-24T21:36:04",
+            "discovered_in": "EE"
+          }
+        ],
+        "computing_measure": {
+          "dblp": "https://dblp.org/pid/02/1221",
+          "dblp_window": 287,
+          "source": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+          "source_sha256": "b275cad19eb95deb066dfeb45b5fb3c498e7721c06403f7cd99976e4de72ff53",
+          "qualification": "Exact source-bound person DBLP window measurement for stage2 only; no scientific identifier grant."
+        },
+        "original_oa_proof": {
+          "work_id": "https://openalex.org/W2308837722",
+          "title": "Collaborative expression representation using peak expression and intra class variation face images for practical subject-independent emotion recognition in videos",
+          "year": 2016,
+          "author": {
+            "display_name": "Yong Man Ro",
+            "id": "https://openalex.org/A5038798134",
+            "orcid": "https://orcid.org/0000-0001-5306-6853",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5306-6853"
+            ]
+          },
+          "raw_author_name": "Yong Man Ro",
+          "page": {
+            "year": 2016,
+            "page": 3,
+            "fetched_at": "2026-11-24T20:25:01Z",
+            "decoded_body_sha256": "1cbe062619e7600499e5a166a098915bd9c1dc7009190bf2ff39e42478129bf9"
+          }
+        }
+      },
+      "superseded_exclusion": {
+        "name": "Yong Man Ro",
+        "aliases": [
+          "Ro, Yong Man",
+          "Yong Ro"
+        ],
+        "source": "openalex_rule",
+        "decision": "excluded_unresolved",
+        "source_id": "https://openalex.org/A5038798134",
+        "source_record": {
+          "name": "Yong Man Ro",
+          "aliases": [
+            "Ro, Yong Man",
+            "Yong Ro",
+            "Yang Man Ra"
+          ],
+          "source": "openalex_rule",
+          "openalex": [
+            "https://openalex.org/A5038798134"
+          ],
+          "oa_works": 197,
+          "oa_dblp_works": 173,
+          "oa_cs_share": 0.878,
+          "oa_years": [
+            2016,
+            2026
+          ]
+        },
+        "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
+        "cs_basis": {},
+        "faculty_evidence": [],
+        "years_listed": [],
+        "units_searched": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_from": "pending_identity_collision",
+        "reason_code": "identity_collision",
+        "sources_tried": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_on": "2026-11-30"
+      },
+      "reviewed_by": "codex-uiuc-gates34-1130",
+      "reviewed_on": "2026-11-30",
+      "census_name": "노용만"
     },
     {
       "name": "Woontack Woo",
@@ -34166,7 +35751,6 @@
         "Yun, Seyoung"
       ],
       "source": "openalex_rule",
-      "decision": "excluded_unresolved",
       "source_id": "https://openalex.org/A5091674853",
       "source_record": {
         "name": "Se-Young Yun",
@@ -34187,59 +35771,273 @@
           2026
         ]
       },
-      "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
-      "cs_basis": {},
-      "faculty_evidence": [],
-      "years_listed": [],
-      "units_searched": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "decision": "census_alias",
+      "reason": "Original2020/2021 GSAI individual cards state Se-YoungYun AssistantProfessor, MachineLearning/StatisticalInference, and the exact personal Website fbsqkd.github.io recorded by DBLP23/8862. Candidate-person admission only; no scientific whole-cluster grant or appointment extension.",
+      "cs_basis": {
+        "dblp": [
+          "https://dblp.org/pid/23/8862"
+        ],
+        "dblp_window": 244,
+        "openalex": [
+          "https://openalex.org/A5091674853"
+        ],
+        "object_method_review": "Original2020/2021 GSAI individual cards state Se-YoungYun AssistantProfessor, MachineLearning/StatisticalInference, and the exact personal Website fbsqkd.github.io recorded by DBLP23/8862."
+      },
+      "faculty_evidence": [
+        {
+          "unit": "GSAI",
+          "url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+          "sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+          "quote": "Se-Young Yun Position : Assistant Professor Research Area : Machine Learning, Statistical inference Office : E2-1, 1203 Email : yunseyoung@kaist.ac.kr Website : fbsqkd.github.io",
+          "observed": "20200227195835",
+          "ladder": true,
+          "discovered_in": "GSAI"
+        },
+        {
+          "unit": "GSAI",
+          "url": "https://web.archive.org/web/20210123170315id_/http://gsai.kaist.ac.kr/people/",
+          "sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+          "quote": "Se-Young Yun Position : Assistant Professor Research Area : Machine Learning, Statistical Inference Office : E2-1, 1203 Email : yunseyoung@kaist.ac.kr Website : fbsqkd.github.io",
+          "observed": "20210123170315",
+          "ladder": true,
+          "discovered_in": "GSAI"
+        }
       ],
-      "converted_from": "pending_identity_collision",
-      "reason_code": "identity_collision",
-      "sources_tried": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "years_listed": [
+        2020,
+        2021
       ],
-      "converted_on": "2026-11-30"
+      "identity_bridge_review": {
+        "source_id": "https://openalex.org/A5091674853",
+        "reviewed_by": "review-kaist-profile-class-1130",
+        "faculty_allocation": "new_source_qualified_faculty",
+        "source_bound_faculty_name": "Se-Young Yun",
+        "existing_census_mapping": null,
+        "new_faculty_name": "Se-Young Yun",
+        "reason": "Original2020/2021 GSAI individual cards state Se-YoungYun AssistantProfessor, MachineLearning/StatisticalInference, and the exact personal Website fbsqkd.github.io recorded by DBLP23/8862.",
+        "scope": "Candidate-person stage2 admissibility only. No scientific paper/student change, whole-cluster ownership, ORCID grant, global alias or appointment extension.",
+        "exact_person_records": [
+          {
+            "pid": "https://dblp.org/pid/23/8862",
+            "versions": [
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+                "person": {
+                  "pid": "https://dblp.org/pid/23/8862",
+                  "names": [
+                    "Se-Young Yun",
+                    "Se-young Yun",
+                    "Seyoung Yun",
+                    "SeYoung Yun"
+                  ],
+                  "affiliations": [
+                    {
+                      "text": "Korea Advanced Institute of Science and Technology (KAIST), Graduate School of AI Korea, Daejeon, South Korea",
+                      "former": false
+                    },
+                    {
+                      "text": "Los Alamos National Laboratory, NM, USA",
+                      "former": false
+                    },
+                    {
+                      "text": "Microsoft Research, Cambridge, UK",
+                      "former": false
+                    },
+                    {
+                      "text": "Microsoft Research-INRIA Joint Centre, Paris, France",
+                      "former": false
+                    },
+                    {
+                      "text": "KTH Royal Institute of Technology, Stockholm, Sweden",
+                      "former": false
+                    }
+                  ],
+                  "urls": [
+                    "https://fbsqkd.github.io/",
+                    "https://sites.google.com/site/yunseyoung/",
+                    "https://scholar.google.com/citations?user=X_IAjb8AAAAJ",
+                    "https://openreview.net/profile?id=~Se-Young_Yun1",
+                    "https://www.linkedin.com/in/seyoung-yun-395130ab",
+                    "https://orcid.org/0000-0001-6675-5113",
+                    "https://ieeexplore.ieee.org/author/37075574100"
+                  ],
+                  "orcid": [
+                    "0000-0001-6675-5113"
+                  ],
+                  "matched_by": [
+                    "affiliation_note"
+                  ],
+                  "disambiguation": false,
+                  "pubs_by_year": {
+                    "2016": 6,
+                    "2017": 4,
+                    "2018": 4,
+                    "2019": 9,
+                    "2020": 15,
+                    "2021": 12,
+                    "2022": 36,
+                    "2023": 50,
+                    "2024": 43,
+                    "2025": 42,
+                    "2026": 23
+                  },
+                  "n_window": 244,
+                  "n_all": 269
+                }
+              }
+            ]
+          }
+        ],
+        "exact_owned_links": [
+          {
+            "source_url": "https://web.archive.org/web/20191024022058id_/http://gsai.kaist.ac.kr/people/",
+            "source_sha256": "610489375ffa4460114b286e382f42b8790a693d4422267c76b53b64d9ed7427",
+            "anchor_text": "fbsqkd.github.io",
+            "literal_href": "http://fbsqkd.github.io",
+            "resolved_href": "http://fbsqkd.github.io"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+            "source_sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+            "anchor_text": "fbsqkd.github.io",
+            "literal_href": "http://fbsqkd.github.io",
+            "resolved_href": "http://fbsqkd.github.io"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20210123170315id_/http://gsai.kaist.ac.kr/people/",
+            "source_sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+            "anchor_text": "fbsqkd.github.io",
+            "literal_href": "http://fbsqkd.github.io",
+            "resolved_href": "http://fbsqkd.github.io"
+          }
+        ],
+        "faculty_evidence": [
+          {
+            "url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+            "sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+            "quote": "Se-Young Yun Position : Assistant Professor Research Area : Machine Learning, Statistical inference Office : E2-1, 1203 Email : yunseyoung@kaist.ac.kr Website : fbsqkd.github.io",
+            "observed": "20200227195835",
+            "unit": "GSAI",
+            "ladder": true,
+            "source_date": "20200227195835",
+            "fetched_at": "2026-11-25T19:41:35",
+            "discovered_in": "GSAI"
+          }
+        ],
+        "computing_measure": {
+          "dblp": "https://dblp.org/pid/23/8862",
+          "dblp_window": 244,
+          "source": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+          "source_sha256": "b275cad19eb95deb066dfeb45b5fb3c498e7721c06403f7cd99976e4de72ff53",
+          "qualification": "Exact source-bound person DBLP window measurement for stage2 only; no scientific identifier grant."
+        },
+        "original_oa_proof": {
+          "work_id": "https://openalex.org/W2344655795",
+          "title": "Distributed Medium Access Over Time-Varying Channels",
+          "year": 2016,
+          "author": {
+            "display_name": "Se-Young Yun",
+            "id": "https://openalex.org/A5091674853",
+            "orcid": "https://orcid.org/0000-0001-6675-5113",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6675-5113"
+            ]
+          },
+          "raw_author_name": "Se-Young Yun",
+          "page": {
+            "year": 2016,
+            "page": 5,
+            "fetched_at": "2026-11-24T20:25:01Z",
+            "decoded_body_sha256": "215ac1b248e44b6e3fa76105ed8fac085dad5af6b141bfd2b5d391a2b5ea7d62"
+          }
+        }
+      },
+      "superseded_exclusion": {
+        "name": "Se-Young Yun",
+        "aliases": [
+          "Yun, Se-Young",
+          "Seyoung Yun",
+          "Yun, Seyoung"
+        ],
+        "source": "openalex_rule",
+        "decision": "excluded_unresolved",
+        "source_id": "https://openalex.org/A5091674853",
+        "source_record": {
+          "name": "Se-Young Yun",
+          "aliases": [
+            "Yun, Se-Young",
+            "Seyoung Yun",
+            "Yun, Seyoung"
+          ],
+          "source": "openalex_rule",
+          "openalex": [
+            "https://openalex.org/A5091674853"
+          ],
+          "oa_works": 127,
+          "oa_dblp_works": 87,
+          "oa_cs_share": 0.685,
+          "oa_years": [
+            2016,
+            2026
+          ]
+        },
+        "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
+        "cs_basis": {},
+        "faculty_evidence": [],
+        "years_listed": [],
+        "units_searched": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_from": "pending_identity_collision",
+        "reason_code": "identity_collision",
+        "sources_tried": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_on": "2026-11-30"
+      },
+      "reviewed_by": "codex-uiuc-gates34-1130",
+      "reviewed_on": "2026-11-30",
+      "census_name": "Se-Young Yun"
     },
     {
       "name": "Jun Kyun Choi",
@@ -38562,7 +40360,6 @@
         "Park, Chanyoung"
       ],
       "source": "openalex_rule",
-      "decision": "excluded_unresolved",
       "source_id": "https://openalex.org/A5101629748",
       "source_record": {
         "name": "Chanyoung Park",
@@ -38581,59 +40378,249 @@
           2026
         ]
       },
-      "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
-      "cs_basis": {},
-      "faculty_evidence": [],
-      "years_listed": [],
-      "units_searched": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "decision": "census_alias",
+      "reason": "The original individual /professor page explicitly prints both Chanyoung Park and박찬영, AssociateProfessor KAIST ISE, with dated2020–2025 AssistantProfessor and2025–present AssociateProfessor experience. It is the exact DBLP person URL. Already admitted박찬영 has this same original source SHA; do not create another faculty person. Candidate-person admission only; no scientific whole-cluster grant or appointment extension.",
+      "cs_basis": {
+        "dblp": [
+          "https://dblp.org/pid/170/5430"
+        ],
+        "dblp_window": 173,
+        "openalex": [
+          "https://openalex.org/A5101629748"
+        ],
+        "object_method_review": "The original individual /professor page explicitly prints both Chanyoung Park and박찬영, AssociateProfessor KAIST ISE, with dated2020–2025 AssistantProfessor and2025–present AssociateProfessor experience. It is the exact DBLP person URL. Already admitted박찬영 has this same original source SHA; do not create another faculty person."
+      },
+      "faculty_evidence": [
+        {
+          "url": "https://dsail.kaist.ac.kr/professor/",
+          "sha256": "56bce188ab52afd3e499fe6e58cce7ceb2a239e82248e3b3e0506ba8746377fd",
+          "status": 200,
+          "raw_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/rework-r9/exact-profile-class-review/semantic-original-56bce188ab52afd3e499fe6e58cce7ceb2a239e82248e3b3e0506ba8746377fd.bin",
+          "observed": "2026-11-28T20:44:55",
+          "fetched_at": "2026-11-28T20:44:55",
+          "quote": "Chanyoung Park 박찬영 Associate Professor, KAIST Department of Industrial and Systems Engineering",
+          "unit": "ISYSE",
+          "ladder": true,
+          "source_date": "2026-11-28T20:44:55",
+          "discovered_in": "ISYSE"
+        }
       ],
-      "converted_from": "pending_identity_collision",
-      "reason_code": "identity_collision",
-      "sources_tried": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "years_listed": [
+        2026
       ],
-      "converted_on": "2026-11-30"
+      "identity_bridge_review": {
+        "source_id": "https://openalex.org/A5101629748",
+        "reviewed_by": "review-kaist-profile-class-1130",
+        "faculty_allocation": "existing_source_bound_faculty",
+        "source_bound_faculty_name": "박찬영",
+        "existing_census_mapping": "박찬영",
+        "new_faculty_name": null,
+        "reason": "The original individual /professor page explicitly prints both Chanyoung Park and박찬영, AssociateProfessor KAIST ISE, with dated2020–2025 AssistantProfessor and2025–present AssociateProfessor experience. It is the exact DBLP person URL. Already admitted박찬영 has this same original source SHA; do not create another faculty person.",
+        "scope": "Candidate-person stage2 admissibility only. No scientific paper/student change, whole-cluster ownership, ORCID grant, global alias or appointment extension.",
+        "exact_person_records": [
+          {
+            "pid": "https://dblp.org/pid/170/5430",
+            "versions": [
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+                "person": {
+                  "pid": "https://dblp.org/pid/170/5430",
+                  "names": [
+                    "Chanyoung Park 0001"
+                  ],
+                  "affiliations": [
+                    {
+                      "text": "KAIST, Daejeon, South Korea",
+                      "former": false
+                    },
+                    {
+                      "text": "POSTECH, Pohang, South Korea",
+                      "former": true
+                    }
+                  ],
+                  "urls": [
+                    "https://dsail.kaist.ac.kr/professor/",
+                    "https://scholar.google.com/citations?user=lWk2LtQAAAAJ",
+                    "https://openreview.net/profile?id=~Chanyoung_Park1",
+                    "https://orcid.org/0000-0002-5957-5816",
+                    "https://www.wikidata.org/entity/Q130800188"
+                  ],
+                  "orcid": [
+                    "0000-0002-5957-5816"
+                  ],
+                  "matched_by": [
+                    "affiliation_note",
+                    "url_domain"
+                  ],
+                  "disambiguation": false,
+                  "pubs_by_year": {
+                    "2016": 3,
+                    "2017": 3,
+                    "2018": 2,
+                    "2019": 10,
+                    "2020": 7,
+                    "2021": 8,
+                    "2022": 20,
+                    "2023": 31,
+                    "2024": 31,
+                    "2025": 44,
+                    "2026": 14
+                  },
+                  "n_window": 173,
+                  "n_all": 174
+                }
+              }
+            ]
+          }
+        ],
+        "exact_owned_links": [
+          {
+            "source_url": "https://dsail.kaist.ac.kr/",
+            "source_sha256": "7fab5ca4cafc7d740885d4f703c8eb0226986df67f8a6d9df2f25e5bf47a4b2c",
+            "anchor_text": "Professor",
+            "literal_href": "/professor/",
+            "resolved_href": "https://dsail.kaist.ac.kr/professor/"
+          },
+          {
+            "source_url": "https://dsail.kaist.ac.kr/",
+            "source_sha256": "7fab5ca4cafc7d740885d4f703c8eb0226986df67f8a6d9df2f25e5bf47a4b2c",
+            "anchor_text": "Prof. Chanyoung Park",
+            "literal_href": "/professor",
+            "resolved_href": "https://dsail.kaist.ac.kr/professor"
+          },
+          {
+            "source_url": "https://dsail.kaist.ac.kr/professor/",
+            "source_sha256": "56bce188ab52afd3e499fe6e58cce7ceb2a239e82248e3b3e0506ba8746377fd",
+            "anchor_text": "Professor",
+            "literal_href": "/professor/",
+            "resolved_href": "https://dsail.kaist.ac.kr/professor/"
+          }
+        ],
+        "faculty_evidence": [
+          {
+            "url": "https://dsail.kaist.ac.kr/professor/",
+            "sha256": "56bce188ab52afd3e499fe6e58cce7ceb2a239e82248e3b3e0506ba8746377fd",
+            "status": 200,
+            "raw_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/rework-r9/exact-profile-class-review/semantic-original-56bce188ab52afd3e499fe6e58cce7ceb2a239e82248e3b3e0506ba8746377fd.bin",
+            "observed": "2026-11-28T20:44:55",
+            "fetched_at": "2026-11-28T20:44:55",
+            "quote": "Chanyoung Park 박찬영 Associate Professor, KAIST Department of Industrial and Systems Engineering",
+            "unit": "ISYSE",
+            "ladder": true,
+            "source_date": "2026-11-28T20:44:55",
+            "discovered_in": "ISYSE"
+          }
+        ],
+        "computing_measure": {
+          "dblp": "https://dblp.org/pid/170/5430",
+          "dblp_window": 173,
+          "source": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+          "source_sha256": "b275cad19eb95deb066dfeb45b5fb3c498e7721c06403f7cd99976e4de72ff53",
+          "qualification": "Exact source-bound person DBLP window measurement for stage2 only; no scientific identifier grant."
+        },
+        "original_oa_proof": {
+          "work_id": "https://openalex.org/W3087752076",
+          "title": "Learning to utilize auxiliary reviews for recommendation",
+          "year": 2020,
+          "author": {
+            "display_name": "Chanyoung Park",
+            "id": "https://openalex.org/A5101629748",
+            "orcid": "https://orcid.org/0000-0002-5957-5816",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5957-5816"
+            ]
+          },
+          "raw_author_name": "Chanyoung Park",
+          "page": {
+            "year": 2020,
+            "page": 15,
+            "fetched_at": "2026-11-24T20:25:23Z",
+            "decoded_body_sha256": "d89d52a44aecd32b086d2bbab330d849763b54b378ef747759849d0cdd3e05c7"
+          }
+        }
+      },
+      "superseded_exclusion": {
+        "name": "Chanyoung Park",
+        "aliases": [
+          "Park, Chanyoung"
+        ],
+        "source": "openalex_rule",
+        "decision": "excluded_unresolved",
+        "source_id": "https://openalex.org/A5101629748",
+        "source_record": {
+          "name": "Chanyoung Park",
+          "aliases": [
+            "Park, Chanyoung"
+          ],
+          "source": "openalex_rule",
+          "openalex": [
+            "https://openalex.org/A5101629748"
+          ],
+          "oa_works": 55,
+          "oa_dblp_works": 47,
+          "oa_cs_share": 0.855,
+          "oa_years": [
+            2020,
+            2026
+          ]
+        },
+        "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
+        "cs_basis": {},
+        "faculty_evidence": [],
+        "years_listed": [],
+        "units_searched": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_from": "pending_identity_collision",
+        "reason_code": "identity_collision",
+        "sources_tried": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_on": "2026-11-30"
+      },
+      "reviewed_by": "codex-uiuc-gates34-1130",
+      "reviewed_on": "2026-11-30",
+      "census_name": "박찬영"
     },
     {
       "name": "Sang-il Oum",
@@ -38784,7 +40771,6 @@
         "Choi, Edward"
       ],
       "source": "openalex_rule",
-      "decision": "excluded_unresolved",
       "source_id": "https://openalex.org/A5034622258",
       "source_record": {
         "name": "Edward Choi",
@@ -38803,59 +40789,248 @@
           2026
         ]
       },
-      "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
-      "cs_basis": {},
-      "faculty_evidence": [],
-      "years_listed": [],
-      "units_searched": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "decision": "census_alias",
+      "reason": "Original2020/2021 GSAI individual cards explicitly state EdwardChoi AssistantProfessor, MachineLearning/Healthcare/NLP, and the exact personal Website mp2893.com recorded by DBLP41/3886-3. The named faculty card binds ownership; this is not a generic lab-domain inference. Candidate-person admission only; no scientific whole-cluster grant or appointment extension.",
+      "cs_basis": {
+        "dblp": [
+          "https://dblp.org/pid/41/3886-3"
+        ],
+        "dblp_window": 188,
+        "openalex": [
+          "https://openalex.org/A5034622258"
+        ],
+        "object_method_review": "Original2020/2021 GSAI individual cards explicitly state EdwardChoi AssistantProfessor, MachineLearning/Healthcare/NLP, and the exact personal Website mp2893.com recorded by DBLP41/3886-3. The named faculty card binds ownership; this is not a generic lab-domain inference."
+      },
+      "faculty_evidence": [
+        {
+          "unit": "GSAI",
+          "url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+          "sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+          "quote": "Edward Choi Position : Assistant Professor Research Area : Machine Learning, Healthcare, Natural Language Processing Email : mp2893@gmail.com Website : http://mp2893.com",
+          "observed": "20200227195835",
+          "ladder": true,
+          "discovered_in": "GSAI"
+        },
+        {
+          "unit": "GSAI",
+          "url": "https://web.archive.org/web/20210123170315id_/http://gsai.kaist.ac.kr/people/",
+          "sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+          "quote": "Edward Choi Position : Assistant Professor Research Area : Machine Learning, Healthcare, Natural Language Processing Office : N5, 2221 Email : edwardchoi@kaist.ac.kr Website : http://mp2893.com",
+          "observed": "20210123170315",
+          "ladder": true,
+          "discovered_in": "GSAI"
+        }
       ],
-      "converted_from": "pending_identity_collision",
-      "reason_code": "identity_collision",
-      "sources_tried": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "years_listed": [
+        2020,
+        2021
       ],
-      "converted_on": "2026-11-30"
+      "identity_bridge_review": {
+        "source_id": "https://openalex.org/A5034622258",
+        "reviewed_by": "review-kaist-profile-class-1130",
+        "faculty_allocation": "new_source_qualified_faculty",
+        "source_bound_faculty_name": "Edward Choi",
+        "existing_census_mapping": null,
+        "new_faculty_name": "Edward Choi",
+        "reason": "Original2020/2021 GSAI individual cards explicitly state EdwardChoi AssistantProfessor, MachineLearning/Healthcare/NLP, and the exact personal Website mp2893.com recorded by DBLP41/3886-3. The named faculty card binds ownership; this is not a generic lab-domain inference.",
+        "scope": "Candidate-person stage2 admissibility only. No scientific paper/student change, whole-cluster ownership, ORCID grant, global alias or appointment extension.",
+        "exact_person_records": [
+          {
+            "pid": "https://dblp.org/pid/41/3886-3",
+            "versions": [
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+                "person": {
+                  "pid": "https://dblp.org/pid/41/3886-3",
+                  "names": [
+                    "Edward Choi 0003",
+                    "Edward Yoonjae Choi"
+                  ],
+                  "affiliations": [
+                    {
+                      "text": "Korea Advanced Institute of Science and Technology (KAIST), Kim Jaechul Graduate School of AI, Daejeon, Korea",
+                      "former": false
+                    },
+                    {
+                      "text": "Google AI, Google Health",
+                      "former": false
+                    },
+                    {
+                      "text": "Georgia Institute of Technology, Atlanta, GA, USA",
+                      "former": false
+                    }
+                  ],
+                  "urls": [
+                    "https://mp2893.com/",
+                    "https://scholar.google.com/citations?user=GUlGIPkAAAAJ",
+                    "https://orcid.org/0000-0002-5958-3509"
+                  ],
+                  "orcid": [
+                    "0000-0002-5958-3509"
+                  ],
+                  "matched_by": [
+                    "affiliation_note"
+                  ],
+                  "disambiguation": false,
+                  "pubs_by_year": {
+                    "2016": 7,
+                    "2017": 6,
+                    "2018": 8,
+                    "2019": 5,
+                    "2020": 6,
+                    "2021": 14,
+                    "2022": 32,
+                    "2023": 31,
+                    "2024": 34,
+                    "2025": 31,
+                    "2026": 14
+                  },
+                  "n_window": 188,
+                  "n_all": 194
+                }
+              }
+            ]
+          }
+        ],
+        "exact_owned_links": [
+          {
+            "source_url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+            "source_sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+            "anchor_text": "http://mp2893.com",
+            "literal_href": "http://mp2893.com",
+            "resolved_href": "http://mp2893.com"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20210123170315id_/http://gsai.kaist.ac.kr/people/",
+            "source_sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+            "anchor_text": "http://mp2893.com",
+            "literal_href": "http://mp2893.com",
+            "resolved_href": "http://mp2893.com"
+          }
+        ],
+        "faculty_evidence": [
+          {
+            "url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+            "sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+            "quote": "Edward Choi Position : Assistant Professor Research Area : Machine Learning, Healthcare, Natural Language Processing Email : mp2893@gmail.com Website : http://mp2893.com",
+            "observed": "20200227195835",
+            "unit": "GSAI",
+            "ladder": true,
+            "source_date": "20200227195835",
+            "fetched_at": "2026-11-25T19:41:35",
+            "discovered_in": "GSAI"
+          }
+        ],
+        "computing_measure": {
+          "dblp": "https://dblp.org/pid/41/3886-3",
+          "dblp_window": 188,
+          "source": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+          "source_sha256": "b275cad19eb95deb066dfeb45b5fb3c498e7721c06403f7cd99976e4de72ff53",
+          "qualification": "Exact source-bound person DBLP window measurement for stage2 only; no scientific identifier grant."
+        },
+        "original_oa_proof": {
+          "work_id": "https://openalex.org/W3092984062",
+          "title": "Knowledge Graph-based Question Answering with Electronic Health Records",
+          "year": 2020,
+          "author": {
+            "display_name": "Edward Choi",
+            "id": "https://openalex.org/A5034622258",
+            "orcid": "https://orcid.org/0000-0002-5958-3509",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5958-3509"
+            ]
+          },
+          "raw_author_name": "Choi, Edward",
+          "page": {
+            "year": 2020,
+            "page": 16,
+            "fetched_at": "2026-11-24T20:25:23Z",
+            "decoded_body_sha256": "7eb5f7e59995bb03a3bc02ad3c39f9d4a83f5c88f6edeac0ee4eb2c3614035d1"
+          }
+        }
+      },
+      "superseded_exclusion": {
+        "name": "Edward Choi",
+        "aliases": [
+          "Choi, Edward"
+        ],
+        "source": "openalex_rule",
+        "decision": "excluded_unresolved",
+        "source_id": "https://openalex.org/A5034622258",
+        "source_record": {
+          "name": "Edward Choi",
+          "aliases": [
+            "Choi, Edward"
+          ],
+          "source": "openalex_rule",
+          "openalex": [
+            "https://openalex.org/A5034622258"
+          ],
+          "oa_works": 66,
+          "oa_dblp_works": 46,
+          "oa_cs_share": 0.697,
+          "oa_years": [
+            2020,
+            2026
+          ]
+        },
+        "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
+        "cs_basis": {},
+        "faculty_evidence": [],
+        "years_listed": [],
+        "units_searched": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_from": "pending_identity_collision",
+        "reason_code": "identity_collision",
+        "sources_tried": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_on": "2026-11-30"
+      },
+      "reviewed_by": "codex-uiuc-gates34-1130",
+      "reviewed_on": "2026-11-30",
+      "census_name": "Edward Choi"
     },
     {
       "name": "Jay H. Lee",
@@ -41011,7 +43186,6 @@
         "Steven Whang"
       ],
       "source": "openalex_rule",
-      "decision": "excluded_unresolved",
       "source_id": "https://openalex.org/A5012631773",
       "source_record": {
         "name": "Steven Euijong Whang",
@@ -41032,59 +43206,265 @@
           2026
         ]
       },
-      "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
-      "cs_basis": {},
-      "faculty_evidence": [],
-      "years_listed": [],
-      "units_searched": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "decision": "census_alias",
+      "reason": "Original2020/2021 GSAI individual cards explicitly state AssistantProfessor/AssociateProfessor of ElectricalEngineering and computing research, with exact personal Website stevenwhang.com recorded by DBLPw/StevenEuijongWhang. Candidate-person admission only; no scientific whole-cluster grant or appointment extension.",
+      "cs_basis": {
+        "dblp": [
+          "https://dblp.org/pid/w/StevenEuijongWhang"
+        ],
+        "dblp_window": 81,
+        "openalex": [
+          "https://openalex.org/A5012631773"
+        ],
+        "object_method_review": "Original2020/2021 GSAI individual cards explicitly state AssistantProfessor/AssociateProfessor of ElectricalEngineering and computing research, with exact personal Website stevenwhang.com recorded by DBLPw/StevenEuijongWhang."
+      },
+      "faculty_evidence": [
+        {
+          "unit": "EE",
+          "url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+          "sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+          "quote": "Steven Euijong Whang Position : Assistant Professor, School of Electrical Engineering Research Area : Big data – AI Integration, Big data analytics, Big data systems Office : ITC B/D (N1), 516 Email : swhang@kaist.ac.kr Website : http://stevenwhang.com",
+          "observed": "20200227195835",
+          "ladder": true,
+          "discovered_in": "GSAI"
+        },
+        {
+          "unit": "EE",
+          "url": "https://web.archive.org/web/20210123170315id_/http://gsai.kaist.ac.kr/people/",
+          "sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+          "quote": "Steven Euijong Whang Position : Associate Professor, School of Electrical Engineering Research Area : Big data – AI Integration, Big data analytics, Big data systems Office : ITC B/D (N1), 516 Email : swhang@kaist.ac.kr Website : http://stevenwhang.com",
+          "observed": "20210123170315",
+          "ladder": true,
+          "discovered_in": "GSAI"
+        }
       ],
-      "converted_from": "pending_identity_collision",
-      "reason_code": "identity_collision",
-      "sources_tried": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "years_listed": [
+        2020,
+        2021
       ],
-      "converted_on": "2026-11-30"
+      "identity_bridge_review": {
+        "source_id": "https://openalex.org/A5012631773",
+        "reviewed_by": "review-kaist-profile-class-1130",
+        "faculty_allocation": "new_source_qualified_faculty",
+        "source_bound_faculty_name": "Steven Euijong Whang",
+        "existing_census_mapping": null,
+        "new_faculty_name": "Steven Euijong Whang",
+        "reason": "Original2020/2021 GSAI individual cards explicitly state AssistantProfessor/AssociateProfessor of ElectricalEngineering and computing research, with exact personal Website stevenwhang.com recorded by DBLPw/StevenEuijongWhang.",
+        "scope": "Candidate-person stage2 admissibility only. No scientific paper/student change, whole-cluster ownership, ORCID grant, global alias or appointment extension.",
+        "exact_person_records": [
+          {
+            "pid": "https://dblp.org/pid/w/StevenEuijongWhang",
+            "versions": [
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+                "person": {
+                  "pid": "https://dblp.org/pid/w/StevenEuijongWhang",
+                  "names": [
+                    "Steven Euijong Whang",
+                    "Euijong Whang",
+                    "Steven Whang 0001"
+                  ],
+                  "affiliations": [
+                    {
+                      "text": "Korea Advanced Institute of Science and Technology (KAIST), Korea",
+                      "former": false
+                    },
+                    {
+                      "text": "Stanford University, CA, USA",
+                      "former": true
+                    }
+                  ],
+                  "urls": [
+                    "http://stevenwhang.com/",
+                    "https://openreview.net/profile?id=~Steven_Euijong_Whang1",
+                    "https://orcid.org/0000-0001-6419-931X",
+                    "https://www.wikidata.org/entity/Q136678220",
+                    "https://scholar.google.com/citations?user=w6hts30AAAAJ"
+                  ],
+                  "orcid": [
+                    "0000-0001-6419-931X"
+                  ],
+                  "matched_by": [
+                    "affiliation_note"
+                  ],
+                  "disambiguation": false,
+                  "pubs_by_year": {
+                    "2016": 4,
+                    "2017": 2,
+                    "2018": 3,
+                    "2019": 4,
+                    "2020": 14,
+                    "2021": 11,
+                    "2022": 3,
+                    "2023": 10,
+                    "2024": 13,
+                    "2025": 10,
+                    "2026": 7
+                  },
+                  "n_window": 81,
+                  "n_all": 102
+                }
+              }
+            ]
+          }
+        ],
+        "exact_owned_links": [
+          {
+            "source_url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+            "source_sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+            "anchor_text": "http://stevenwhang.com",
+            "literal_href": "http://stevenwhang.com",
+            "resolved_href": "http://stevenwhang.com"
+          },
+          {
+            "source_url": "https://web.archive.org/web/20210123170315id_/http://gsai.kaist.ac.kr/people/",
+            "source_sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+            "anchor_text": "http://stevenwhang.com",
+            "literal_href": "http://stevenwhang.com",
+            "resolved_href": "http://stevenwhang.com"
+          },
+          {
+            "source_url": "https://ee.kaist.ac.kr/professor-s1/?page=4",
+            "source_sha256": "a45db20d72c7840a04e545613a07219839f5864477ad284e16c0a549b1521882",
+            "anchor_text": "http://stevenwhang.com",
+            "literal_href": "http://stevenwhang.com",
+            "resolved_href": "http://stevenwhang.com"
+          },
+          {
+            "source_url": "https://ee.kaist.ac.kr/en/professor-s1/?page=3",
+            "source_sha256": "2295b7ae58977b289f17da802175792dc2d2286a8501600c5a1caa812329dbb9",
+            "anchor_text": "http://stevenwhang.com",
+            "literal_href": "http://stevenwhang.com",
+            "resolved_href": "http://stevenwhang.com"
+          }
+        ],
+        "faculty_evidence": [
+          {
+            "url": "https://web.archive.org/web/20200227195835id_/http://gsai.kaist.ac.kr:80/people/",
+            "sha256": "06fcc9f9f52503425f533c58da6f9d63539737267ac06c2be4094d5357c9bb48",
+            "quote": "Steven Euijong Whang Position : Assistant Professor, School of Electrical Engineering Research Area : Big data – AI Integration, Big data analytics, Big data systems Office : ITC B/D (N1), 516 Email : swhang@kaist.ac.kr Website : http://stevenwhang.com",
+            "observed": "20200227195835",
+            "unit": "EE",
+            "ladder": true,
+            "source_date": "20200227195835",
+            "fetched_at": "2026-11-25T19:41:35",
+            "discovered_in": "GSAI"
+          }
+        ],
+        "computing_measure": {
+          "dblp": "https://dblp.org/pid/w/StevenEuijongWhang",
+          "dblp_window": 81,
+          "source": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+          "source_sha256": "b275cad19eb95deb066dfeb45b5fb3c498e7721c06403f7cd99976e4de72ff53",
+          "qualification": "Exact source-bound person DBLP window measurement for stage2 only; no scientific identifier grant."
+        },
+        "original_oa_proof": {
+          "work_id": "https://openalex.org/W2905588001",
+          "title": "Data Lifecycle Challenges in Production Machine Learning",
+          "year": 2018,
+          "author": {
+            "display_name": "Steven Euijong Whang",
+            "id": "https://openalex.org/A5012631773",
+            "orcid": "https://orcid.org/0000-0001-6419-931X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6419-931X"
+            ]
+          },
+          "raw_author_name": "Steven Euijong Whang",
+          "page": {
+            "year": 2018,
+            "page": 19,
+            "fetched_at": "2026-11-24T20:25:11Z",
+            "decoded_body_sha256": "f95035e6018b93895a2ac3ccfae2a25518faa743c8615ea028cc3843e29b0ca8"
+          }
+        }
+      },
+      "superseded_exclusion": {
+        "name": "Steven Euijong Whang",
+        "aliases": [
+          "Whang, Steven Euijong",
+          "Whang, Steven",
+          "Steven Whang"
+        ],
+        "source": "openalex_rule",
+        "decision": "excluded_unresolved",
+        "source_id": "https://openalex.org/A5012631773",
+        "source_record": {
+          "name": "Steven Euijong Whang",
+          "aliases": [
+            "Whang, Steven Euijong",
+            "Whang, Steven",
+            "Steven Whang"
+          ],
+          "source": "openalex_rule",
+          "openalex": [
+            "https://openalex.org/A5012631773"
+          ],
+          "oa_works": 49,
+          "oa_dblp_works": 39,
+          "oa_cs_share": 0.796,
+          "oa_years": [
+            2018,
+            2026
+          ]
+        },
+        "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
+        "cs_basis": {},
+        "faculty_evidence": [],
+        "years_listed": [],
+        "units_searched": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_from": "pending_identity_collision",
+        "reason_code": "identity_collision",
+        "sources_tried": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_on": "2026-11-30"
+      },
+      "reviewed_by": "codex-uiuc-gates34-1130",
+      "reviewed_on": "2026-11-30",
+      "census_name": "Steven Euijong Whang"
     },
     {
       "name": "Hae-Won Park",
@@ -60715,7 +63095,6 @@
         "Sungju Lee"
       ],
       "source": "openalex_rule",
-      "decision": "excluded_unresolved",
       "source_id": "https://openalex.org/A5101948265",
       "source_record": {
         "name": "Sung-Ju Lee",
@@ -60735,59 +63114,268 @@
           2026
         ]
       },
-      "reason": "the display name matches existing census faculty but this discovery identity has no reviewed source or identifier binding: Sung-Ju Lee",
-      "cs_basis": {},
-      "faculty_evidence": [],
-      "years_listed": [],
-      "units_searched": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "decision": "census_alias",
+      "reason": "Original official individual profile508 links the owned GoogleSite root. On that exact original the owner self-name/Home anchor resolves literally to /site/wewantsj/home, the exact DBLP28/1552 URL; the owned page states KAIST EndowedChairProfessor since2015. Original2016 roster states AssociateProfessor. Existing scientific dblp_orcid_review.allowed=[] remains in force; candidate-person admissibility is not an ORCID or provider-cluster propagation grant. Candidate-person admission only; no scientific whole-cluster grant or appointment extension.",
+      "cs_basis": {
+        "dblp": [
+          "https://dblp.org/pid/28/1552"
+        ],
+        "dblp_window": 106,
+        "openalex": [
+          "https://openalex.org/A5101948265"
+        ],
+        "object_method_review": "Original official individual profile508 links the owned GoogleSite root. On that exact original the owner self-name/Home anchor resolves literally to /site/wewantsj/home, the exact DBLP28/1552 URL; the owned page states KAIST EndowedChairProfessor since2015. Original2016 roster states AssociateProfessor. Existing scientific dblp_orcid_review.allowed=[] remains in force; candidate-person admissibility is not an ORCID or provider-cluster propagation grant."
+      },
+      "faculty_evidence": [
+        {
+          "url": "https://web.archive.org/web/20160503040827id_/https://cs.kaist.ac.kr/people/faculty",
+          "sha256": "d4132148a6814786f2d5d3aa72d9e47fbbf209d8d829556ea45e2637dab13918",
+          "status": 200,
+          "raw_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/rework-r9/exact-profile-class-review/semantic-original-d4132148a6814786f2d5d3aa72d9e47fbbf209d8d829556ea45e2637dab13918.bin",
+          "observed": "20160503040827",
+          "fetched_at": "2026-11-24T13:24:05",
+          "quote": "Sung-Ju Lee Associate Professor, IEEE Fellow",
+          "unit": "CS",
+          "ladder": true,
+          "source_date": "20160503040827",
+          "discovered_in": "CS"
+        }
       ],
-      "converted_from": "pending_identity_collision",
-      "reason_code": "identity_collision",
-      "sources_tried": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "years_listed": [
+        2016
       ],
-      "converted_on": "2026-11-30"
+      "identity_bridge_review": {
+        "source_id": "https://openalex.org/A5101948265",
+        "reviewed_by": "review-kaist-profile-class-1130",
+        "faculty_allocation": "existing_source_bound_faculty",
+        "source_bound_faculty_name": "Sung-Ju Lee",
+        "existing_census_mapping": "Sung-Ju Lee",
+        "new_faculty_name": null,
+        "reason": "Original official individual profile508 links the owned GoogleSite root. On that exact original the owner self-name/Home anchor resolves literally to /site/wewantsj/home, the exact DBLP28/1552 URL; the owned page states KAIST EndowedChairProfessor since2015. Original2016 roster states AssociateProfessor. Existing scientific dblp_orcid_review.allowed=[] remains in force; candidate-person admissibility is not an ORCID or provider-cluster propagation grant.",
+        "scope": "Candidate-person stage2 admissibility only. No scientific paper/student change, whole-cluster ownership, ORCID grant, global alias or appointment extension.",
+        "exact_person_records": [
+          {
+            "pid": "https://dblp.org/pid/28/1552",
+            "versions": [
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/dblp-dump-persons-school.json.gz",
+                "person": {
+                  "names": [
+                    "Sung-Ju Lee 0001",
+                    "Sung Ju Lee 0001"
+                  ],
+                  "urls": [
+                    "https://sites.google.com/site/wewantsj/home",
+                    "https://scholar.google.com/citations?user=d_DQh8IAAAAJ",
+                    "https://openreview.net/profile?id=~Sung-Ju_Lee1",
+                    "https://dl.acm.org/profile/81381593966",
+                    "https://ieeexplore.ieee.org/author/37281145700",
+                    "https://orcid.org/0000-0002-5518-2126"
+                  ],
+                  "orcid": [
+                    "0000-0002-5518-2126"
+                  ],
+                  "affiliations": [
+                    "Korea Advanced Institute of Science and Technology, Daejeon, South Korea",
+                    "Hewlett Packard Laboratories, USA",
+                    "University of California, Los Angeles, CA, USA"
+                  ],
+                  "disambiguation": false
+                }
+              },
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+                "person": {
+                  "pid": "https://dblp.org/pid/28/1552",
+                  "names": [
+                    "Sung-Ju Lee 0001",
+                    "Sung Ju Lee 0001"
+                  ],
+                  "affiliations": [
+                    {
+                      "text": "Korea Advanced Institute of Science and Technology, Daejeon, South Korea",
+                      "former": false
+                    },
+                    {
+                      "text": "Hewlett Packard Laboratories, USA",
+                      "former": true
+                    },
+                    {
+                      "text": "University of California, Los Angeles, CA, USA",
+                      "former": false
+                    }
+                  ],
+                  "urls": [
+                    "https://sites.google.com/site/wewantsj/home",
+                    "https://scholar.google.com/citations?user=d_DQh8IAAAAJ",
+                    "https://openreview.net/profile?id=~Sung-Ju_Lee1",
+                    "https://dl.acm.org/profile/81381593966",
+                    "https://ieeexplore.ieee.org/author/37281145700",
+                    "https://orcid.org/0000-0002-5518-2126"
+                  ],
+                  "orcid": [
+                    "0000-0002-5518-2126"
+                  ],
+                  "matched_by": [
+                    "affiliation_note"
+                  ],
+                  "disambiguation": false,
+                  "pubs_by_year": {
+                    "2016": 4,
+                    "2017": 7,
+                    "2018": 2,
+                    "2019": 16,
+                    "2020": 4,
+                    "2021": 3,
+                    "2022": 13,
+                    "2023": 10,
+                    "2024": 19,
+                    "2025": 20,
+                    "2026": 8
+                  },
+                  "n_window": 106,
+                  "n_all": 208
+                }
+              }
+            ]
+          }
+        ],
+        "exact_owned_links": [
+          {
+            "source_url": "https://sites.google.com/site/wewantsj/",
+            "source_sha256": "fbb373d23a4e425889f6fb44fcf379cfece705c7abeff0a4338d6dc13162af56",
+            "anchor_text": "Sung-Ju Lee",
+            "literal_href": "/site/wewantsj/home",
+            "resolved_href": "https://sites.google.com/site/wewantsj/home"
+          }
+        ],
+        "faculty_evidence": [
+          {
+            "url": "https://web.archive.org/web/20160503040827id_/https://cs.kaist.ac.kr/people/faculty",
+            "sha256": "d4132148a6814786f2d5d3aa72d9e47fbbf209d8d829556ea45e2637dab13918",
+            "status": 200,
+            "raw_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/rework-r9/exact-profile-class-review/semantic-original-d4132148a6814786f2d5d3aa72d9e47fbbf209d8d829556ea45e2637dab13918.bin",
+            "observed": "20160503040827",
+            "fetched_at": "2026-11-24T13:24:05",
+            "quote": "Sung-Ju Lee Associate Professor, IEEE Fellow",
+            "unit": "CS",
+            "ladder": true,
+            "source_date": "20160503040827",
+            "discovered_in": "CS"
+          }
+        ],
+        "computing_measure": {
+          "dblp": "https://dblp.org/pid/28/1552",
+          "dblp_window": 106,
+          "source": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+          "source_sha256": "b275cad19eb95deb066dfeb45b5fb3c498e7721c06403f7cd99976e4de72ff53",
+          "qualification": "Exact source-bound person DBLP window measurement for stage2 only; no scientific identifier grant."
+        },
+        "original_oa_proof": {
+          "work_id": "https://openalex.org/W2265166395",
+          "title": "A Picture is Worth a Thousand Words",
+          "year": 2016,
+          "author": {
+            "display_name": "Sung-Ju Lee",
+            "id": "https://openalex.org/A5101948265",
+            "orcid": "https://orcid.org/0000-0002-5518-2126",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5518-2126"
+            ]
+          },
+          "raw_author_name": "Sung-Ju Lee",
+          "page": {
+            "year": 2016,
+            "page": 1,
+            "fetched_at": "2026-11-24T20:25:01Z",
+            "decoded_body_sha256": "5c60c78d99b887e461fcde616b1344f6af412fafd877c45e9afdec9acc09dae7"
+          }
+        }
+      },
+      "superseded_exclusion": {
+        "name": "Sung-Ju Lee",
+        "aliases": [
+          "Lee, Sung-Ju",
+          "Sungju Lee"
+        ],
+        "source": "openalex_rule",
+        "decision": "excluded_unresolved",
+        "source_id": "https://openalex.org/A5101948265",
+        "source_record": {
+          "name": "Sung-Ju Lee",
+          "aliases": [
+            "Lee, Sung-Ju",
+            "Sungju Lee"
+          ],
+          "source": "openalex_rule",
+          "openalex": [
+            "https://openalex.org/A5101948265"
+          ],
+          "oa_works": 68,
+          "oa_dblp_works": 60,
+          "oa_cs_share": 0.882,
+          "oa_years": [
+            2016,
+            2026
+          ]
+        },
+        "reason": "the display name matches existing census faculty but this discovery identity has no reviewed source or identifier binding: Sung-Ju Lee",
+        "cs_basis": {},
+        "faculty_evidence": [],
+        "years_listed": [],
+        "units_searched": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_from": "pending_identity_collision",
+        "reason_code": "identity_collision",
+        "sources_tried": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_on": "2026-11-30"
+      },
+      "reviewed_by": "codex-uiuc-gates34-1130",
+      "reviewed_on": "2026-11-30",
+      "census_name": "Sung-Ju Lee"
     },
     {
       "name": "Jinkyoo Park",
@@ -62105,7 +64693,6 @@
         "Kim, Tae-Kyun"
       ],
       "source": "openalex_rule",
-      "decision": "excluded_unresolved",
       "source_id": "https://openalex.org/A5100653784",
       "source_record": {
         "name": "Tae-Kyun Kim",
@@ -62125,59 +64712,293 @@
           2026
         ]
       },
-      "reason": "the display name matches existing census faculty but this discovery identity has no reviewed source or identifier binding: Tae-Kyun Kim",
-      "cs_basis": {},
-      "faculty_evidence": [],
-      "years_listed": [],
-      "units_searched": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "decision": "census_alias",
+      "reason": "Original official individual profile588 links the owned GoogleSite root. On that exact original the personal Home anchor resolves literally to /view/tkkim/home, the exact DBLP28/787-1 URL; the owner states Professor at KAIST since2020. Original2020 roster states AssociateProfessor. Existing scientific dblp_orcid_review.allowed=[] remains in force; no ORCID or provider-cluster propagation grant is made. Candidate-person admission only; no scientific whole-cluster grant or appointment extension.",
+      "cs_basis": {
+        "dblp": [
+          "https://dblp.org/pid/28/787-1"
+        ],
+        "dblp_window": 220,
+        "openalex": [
+          "https://openalex.org/A5100653784"
+        ],
+        "object_method_review": "Original official individual profile588 links the owned GoogleSite root. On that exact original the personal Home anchor resolves literally to /view/tkkim/home, the exact DBLP28/787-1 URL; the owner states Professor at KAIST since2020. Original2020 roster states AssociateProfessor. Existing scientific dblp_orcid_review.allowed=[] remains in force; no ORCID or provider-cluster propagation grant is made."
+      },
+      "faculty_evidence": [
+        {
+          "url": "https://web.archive.org/web/20200810192525id_/https://cs.kaist.ac.kr/people/faculty",
+          "sha256": "f1eb63a3c0917cec2f65cc35820facc1bd414b1436aaa9ed3753ec12c1fdf250",
+          "status": 200,
+          "raw_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/rework-r9/exact-profile-class-review/semantic-original-f1eb63a3c0917cec2f65cc35820facc1bd414b1436aaa9ed3753ec12c1fdf250.bin",
+          "observed": "20200810192525",
+          "fetched_at": "2026-11-24T13:27:05",
+          "quote": "Tae-Kyun Kim Associate Professor",
+          "unit": "CS",
+          "ladder": true,
+          "source_date": "20200810192525",
+          "discovered_in": "CS"
+        }
       ],
-      "converted_from": "pending_identity_collision",
-      "reason_code": "identity_collision",
-      "sources_tried": [
-        "AE",
-        "AISEMI",
-        "BIOENG",
-        "BUS",
-        "CBE",
-        "CEE",
-        "CT",
-        "DHCSS",
-        "EE",
-        "GSAI",
-        "GSDS",
-        "GSIS",
-        "HSS",
-        "ID",
-        "ISYSE",
-        "MAS",
-        "ME",
-        "NQE",
-        "PHYS",
-        "SEMI",
-        "STP"
+      "years_listed": [
+        2020
       ],
-      "converted_on": "2026-11-30"
+      "identity_bridge_review": {
+        "source_id": "https://openalex.org/A5100653784",
+        "reviewed_by": "review-kaist-profile-class-1130",
+        "faculty_allocation": "existing_source_bound_faculty",
+        "source_bound_faculty_name": "Tae-Kyun Kim",
+        "existing_census_mapping": "Tae-Kyun Kim",
+        "new_faculty_name": null,
+        "reason": "Original official individual profile588 links the owned GoogleSite root. On that exact original the personal Home anchor resolves literally to /view/tkkim/home, the exact DBLP28/787-1 URL; the owner states Professor at KAIST since2020. Original2020 roster states AssociateProfessor. Existing scientific dblp_orcid_review.allowed=[] remains in force; no ORCID or provider-cluster propagation grant is made.",
+        "scope": "Candidate-person stage2 admissibility only. No scientific paper/student change, whole-cluster ownership, ORCID grant, global alias or appointment extension.",
+        "exact_person_records": [
+          {
+            "pid": "https://dblp.org/pid/28/787-1",
+            "versions": [
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/dblp-dump-persons-school.json.gz",
+                "person": {
+                  "names": [
+                    "Tae-Kyun Kim 0001"
+                  ],
+                  "urls": [
+                    "https://sites.google.com/view/tkkim/home",
+                    "https://orcid.org/0000-0002-7587-6053"
+                  ],
+                  "orcid": [
+                    "0000-0002-7587-6053"
+                  ],
+                  "affiliations": [
+                    "Korea Advanced Institute of Science and Technology, School of Computing, Daejeon, South Korea",
+                    "Imperial College London, UK",
+                    "University of Cambridge, UK"
+                  ],
+                  "disambiguation": false
+                }
+              },
+              {
+                "source_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+                "person": {
+                  "pid": "https://dblp.org/pid/28/787-1",
+                  "names": [
+                    "Tae-Kyun Kim 0001"
+                  ],
+                  "affiliations": [
+                    {
+                      "text": "Korea Advanced Institute of Science and Technology, School of Computing, Daejeon, South Korea",
+                      "former": false
+                    },
+                    {
+                      "text": "Imperial College London, UK",
+                      "former": false
+                    },
+                    {
+                      "text": "University of Cambridge, UK",
+                      "former": false
+                    }
+                  ],
+                  "urls": [
+                    "https://sites.google.com/view/tkkim/home",
+                    "https://orcid.org/0000-0002-7587-6053"
+                  ],
+                  "orcid": [
+                    "0000-0002-7587-6053"
+                  ],
+                  "matched_by": [
+                    "affiliation_note"
+                  ],
+                  "disambiguation": false,
+                  "pubs_by_year": {
+                    "2016": 20,
+                    "2017": 22,
+                    "2018": 27,
+                    "2019": 14,
+                    "2020": 31,
+                    "2021": 19,
+                    "2022": 13,
+                    "2023": 21,
+                    "2024": 26,
+                    "2025": 19,
+                    "2026": 8
+                  },
+                  "n_window": 220,
+                  "n_all": 293
+                }
+              }
+            ]
+          }
+        ],
+        "exact_owned_links": [
+          {
+            "source_url": "https://sites.google.com/view/tkkim/",
+            "source_sha256": "0cbd883de4e6fb5ce39e012c3e7de0f6193726c32edab06d064bfa4b3f760342",
+            "anchor_text": "",
+            "literal_href": "/view/tkkim/home",
+            "resolved_href": "https://sites.google.com/view/tkkim/home"
+          },
+          {
+            "source_url": "https://sites.google.com/view/tkkim/",
+            "source_sha256": "0cbd883de4e6fb5ce39e012c3e7de0f6193726c32edab06d064bfa4b3f760342",
+            "anchor_text": "Home",
+            "literal_href": "/view/tkkim/home",
+            "resolved_href": "https://sites.google.com/view/tkkim/home"
+          },
+          {
+            "source_url": "https://sites.google.com/view/tkkim/",
+            "source_sha256": "0cbd883de4e6fb5ce39e012c3e7de0f6193726c32edab06d064bfa4b3f760342",
+            "anchor_text": "Home",
+            "literal_href": "/view/tkkim/home",
+            "resolved_href": "https://sites.google.com/view/tkkim/home"
+          },
+          {
+            "source_url": "https://mhsung.github.io/",
+            "source_sha256": "13ae5939214fe86248332f6f096f8567b56db961cb0b5c30573dd5a7c4cdc1c6",
+            "anchor_text": "Tae-Kyun Kim",
+            "literal_href": "https://sites.google.com/view/tkkim/home",
+            "resolved_href": "https://sites.google.com/view/tkkim/home"
+          },
+          {
+            "source_url": "https://mhsung.github.io/",
+            "source_sha256": "13ae5939214fe86248332f6f096f8567b56db961cb0b5c30573dd5a7c4cdc1c6",
+            "anchor_text": "Tae-Kyun Kim",
+            "literal_href": "https://sites.google.com/view/tkkim/home",
+            "resolved_href": "https://sites.google.com/view/tkkim/home"
+          },
+          {
+            "source_url": "https://mhsung.github.io/",
+            "source_sha256": "13ae5939214fe86248332f6f096f8567b56db961cb0b5c30573dd5a7c4cdc1c6",
+            "anchor_text": "Tae-Kyun Kim",
+            "literal_href": "https://sites.google.com/view/tkkim/home",
+            "resolved_href": "https://sites.google.com/view/tkkim/home"
+          }
+        ],
+        "faculty_evidence": [
+          {
+            "url": "https://web.archive.org/web/20200810192525id_/https://cs.kaist.ac.kr/people/faculty",
+            "sha256": "f1eb63a3c0917cec2f65cc35820facc1bd414b1436aaa9ed3753ec12c1fdf250",
+            "status": 200,
+            "raw_path": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/rework-r9/exact-profile-class-review/semantic-original-f1eb63a3c0917cec2f65cc35820facc1bd414b1436aaa9ed3753ec12c1fdf250.bin",
+            "observed": "20200810192525",
+            "fetched_at": "2026-11-24T13:27:05",
+            "quote": "Tae-Kyun Kim Associate Professor",
+            "unit": "CS",
+            "ladder": true,
+            "source_date": "20200810192525",
+            "discovered_in": "CS"
+          }
+        ],
+        "computing_measure": {
+          "dblp": "https://dblp.org/pid/28/787-1",
+          "dblp_window": 220,
+          "source": "/n/fs/resemble/homogenizing-science/scratch/kaist-stage2-1130/overlay/school-data/kaist/derived/dblp-affiliated.json",
+          "source_sha256": "b275cad19eb95deb066dfeb45b5fb3c498e7721c06403f7cd99976e4de72ff53",
+          "qualification": "Exact source-bound person DBLP window measurement for stage2 only; no scientific identifier grant."
+        },
+        "original_oa_proof": {
+          "work_id": "https://openalex.org/W2531530917",
+          "title": "Metaphoric Hand Gestures for Orientation-Aware VR Object Manipulation With an Egocentric Viewpoint",
+          "year": 2016,
+          "author": {
+            "display_name": "Tae‐Kyun Kim",
+            "id": "https://openalex.org/A5100653784",
+            "orcid": "https://orcid.org/0000-0002-7587-6053",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7587-6053"
+            ]
+          },
+          "raw_author_name": "Tae-Kyun Kim",
+          "page": {
+            "year": 2016,
+            "page": 15,
+            "fetched_at": "2026-11-24T20:25:01Z",
+            "decoded_body_sha256": "41ade52a4c497661525fd82c68348e00be6e053ad21c6b6c505acfcf6f1704f6"
+          }
+        }
+      },
+      "superseded_exclusion": {
+        "name": "Tae-Kyun Kim",
+        "aliases": [
+          "Taekyun Kim",
+          "Kim, Tae-Kyun"
+        ],
+        "source": "openalex_rule",
+        "decision": "excluded_unresolved",
+        "source_id": "https://openalex.org/A5100653784",
+        "source_record": {
+          "name": "Tae-Kyun Kim",
+          "aliases": [
+            "Taekyun Kim",
+            "Kim, Tae-Kyun"
+          ],
+          "source": "openalex_rule",
+          "openalex": [
+            "https://openalex.org/A5100653784"
+          ],
+          "oa_works": 48,
+          "oa_dblp_works": 37,
+          "oa_cs_share": 0.771,
+          "oa_years": [
+            2020,
+            2026
+          ]
+        },
+        "reason": "the display name matches existing census faculty but this discovery identity has no reviewed source or identifier binding: Tae-Kyun Kim",
+        "cs_basis": {},
+        "faculty_evidence": [],
+        "years_listed": [],
+        "units_searched": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_from": "pending_identity_collision",
+        "reason_code": "identity_collision",
+        "sources_tried": [
+          "AE",
+          "AISEMI",
+          "BIOENG",
+          "BUS",
+          "CBE",
+          "CEE",
+          "CT",
+          "DHCSS",
+          "EE",
+          "GSAI",
+          "GSDS",
+          "GSIS",
+          "HSS",
+          "ID",
+          "ISYSE",
+          "MAS",
+          "ME",
+          "NQE",
+          "PHYS",
+          "SEMI",
+          "STP"
+        ],
+        "converted_on": "2026-11-30"
+      },
+      "reviewed_by": "codex-uiuc-gates34-1130",
+      "reviewed_on": "2026-11-30",
+      "census_name": "Tae-Kyun Kim"
     },
     {
       "name": "Minhyuk Sung",
@@ -76816,6 +79637,7 @@
     "reason": "Every existing candidate identity is explicitly represented; a missing name is not treated as absence. Prior source-supported role facts are preserved by exact source selector. No prior sample verdict is carried."
   },
   "notes": [
-    "2026-11-30 R9: actual R8 independent audit failed3/50. Rechecked all668 exclusions against exact native and source-reviewed identifiers; all9 independently source-proven faculty-person bridges resolved.659 other holds remain byte-for-byte unchanged. No scientific provider-cluster grants or appointment extensions. Failed R8 sample and original source facts preserved."
+    "2026-11-30 R9: actual R8 independent audit failed3/50. Rechecked all668 exclusions against exact native and source-reviewed identifiers; all9 independently source-proven faculty-person bridges resolved.659 other holds remain byte-for-byte unchanged. No scientific provider-cluster grants or appointment extensions. Failed R8 sample and original source facts preserved.",
+    "R10: whole remaining659-row exact-profile/identifier pattern reviewed independently; 15 proven false exclusions across10faculty repaired, including4 source-qualified new faculty. Other644 holds and all prior108 positive admissions preserved. Every original discovery selector retained. No scientific identifiers/ORCIDs or papers propagated. Original R8 and R9 source reviews preserved."
   ]
 }
