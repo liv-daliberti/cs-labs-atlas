@@ -54,7 +54,36 @@
     ],
     "why_home_department": "The named faculty member’s own academic unit or an explicit title in the unit’s official faculty roster; source year remains attached.",
     "home_reviewed_by": "codex-ucsd-stage34-20261129",
-    "home_reviewed_on": "2026-11-29"
+    "home_reviewed_on": "2026-11-29",
+    "periods": [
+      {
+        "id": "override_period_ucsd_stage34_adena_schachner",
+        "start": "2024",
+        "end": null,
+        "asof": "2025-01-14",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20260117080923id_/https://catalog.ucsd.edu/faculty/PSYC.html",
+            "sha256": "631ef826f42004d94b59f46f4dac437e290a354eabb03a788a0021220b81d59c",
+            "quote": "Adena Schachner, PhD",
+            "observed": "2026-01-17",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "https://web.archive.org/web/20250114092909id_/https://madlab.ucsd.edu/our-team",
+            "sha256": "eef5e9dca53e2232e87d450ed5adcfbc1eee5026a1df7ef7b296ef5e21437af4",
+            "quote": "Dr. Schachner is Associate Professor of psychology at the University of California, San Diego",
+            "observed": "2025-01-14",
+            "kind": "homepage_capture",
+            "page": "https://madlab.ucsd.edu/our-team"
+          }
+        ],
+        "reviewed": "codex-ucsd-stage34-20261129",
+        "note": "All interior listing gaps [2025] have separately dated original profile captures naming the actor with a professor rank. The first listed year is a lower bound, not a newly inferred hire date; no month/day or departure is inferred."
+      }
+    ],
+    "why_periods": "Reviewed native deep-gap method: source-backed faculty listing span plus a dated professor observation for every interior gap year."
   },
   "Albert Chern": {
     "openalex": [
@@ -354,7 +383,36 @@
           }
         ]
       }
-    ]
+    ],
+    "periods": [
+      {
+        "id": "override_period_ucsd_stage34_anastasia_kiyonaga",
+        "start": "2022",
+        "end": null,
+        "asof": "2023-01-20",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20221003174732id_/https://cogsci.ucsd.edu/people/faculty/",
+            "sha256": "1e5a2ce11cf3a04894e0144779f04cc3c4ae82263800a095fe075fbb402c585c",
+            "quote": "Anastasia Kiyonaga Assistant Professor",
+            "observed": "2022-10-03",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "https://web.archive.org/web/20230120203411id_/https://cogsci.ucsd.edu/people/faculty/anastasia-kiyonaga.html",
+            "sha256": "58f82544124c4c7281aee3a74211a7bc1166d99a2b588bf245c04b0122c674b9",
+            "quote": "Anastasia Kiyonaga Assistant Professor",
+            "observed": "2023-01-20",
+            "kind": "unit_page_capture",
+            "page": "https://cogsci.ucsd.edu/people/faculty/anastasia-kiyonaga.html"
+          }
+        ],
+        "reviewed": "codex-ucsd-stage34-20261129",
+        "note": "All interior listing gaps [2023] have separately dated original profile captures naming the actor with a professor rank. The first listed year is a lower bound, not a newly inferred hire date; no month/day or departure is inferred."
+      }
+    ],
+    "why_periods": "Reviewed native deep-gap method: source-backed faculty listing span plus a dated professor observation for every interior gap year."
   },
   "Andrew B. Kahng": {
     "openalex": [
@@ -482,7 +540,36 @@
         "observed": "2026-08-12",
         "source": "OpenAlex sweep 2026-10-29 (hierarchy/ucsd/openalex-sweep.sqlite)"
       }
-    ]
+    ],
+    "periods": [
+      {
+        "id": "override_period_ucsd_stage34_ben_bergen",
+        "start": "2022",
+        "end": null,
+        "asof": "2023-01-20",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20221003174732id_/https://cogsci.ucsd.edu/people/faculty/",
+            "sha256": "1e5a2ce11cf3a04894e0144779f04cc3c4ae82263800a095fe075fbb402c585c",
+            "quote": "Benjamin Bergen Professor",
+            "observed": "2022-10-03",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "https://web.archive.org/web/20230120202211id_/https://cogsci.ucsd.edu/people/faculty/benjamin-bergen.html",
+            "sha256": "474d5f42f02a74f327b55ef3414e9d436c924fb37b81b15577d2e903041032be",
+            "quote": "Benjamin Bergen Professor",
+            "observed": "2023-01-20",
+            "kind": "unit_page_capture",
+            "page": "https://cogsci.ucsd.edu/people/faculty/benjamin-bergen.html"
+          }
+        ],
+        "reviewed": "codex-ucsd-stage34-20261129",
+        "note": "All interior listing gaps [2023] have separately dated original profile captures naming the actor with a professor rank. The first listed year is a lower bound, not a newly inferred hire date; no month/day or departure is inferred."
+      }
+    ],
+    "why_periods": "Reviewed native deep-gap method: source-backed faculty listing span plus a dated professor observation for every interior gap year."
   },
   "Bernhard O. Palsson": {
     "openalex": [
@@ -660,7 +747,13 @@
         "observed": "2026-05-31",
         "source": "OpenAlex sweep 2026-10-29 (hierarchy/ucsd/openalex-sweep.sqlite)"
       }
-    ]
+    ],
+    "unproven_years": [
+      2023,
+      2024,
+      2025
+    ],
+    "why_unproven": "Bounded primary-source review on 2026-11-29: the exact published Mathematics faculty profile was queried in Wayback for 2022–2025 and original HTTP-200 captures were read for all four years. The 2022 body explicitly says David Meyer Professor and proves 2022. The 2023, 2024 and 2025 bodies name Meyer and his University email but omit a professor rank. The current owned homepage has only old Fall-2012 teaching/group notices and no appointment chronology. These three years remain unproven under R-PAP-01; neither the 2022/2026 endpoints nor degree dates are used to invent continuity. Saved checks and raw hashes are in deep-gap-evidence.json. No faculty absence or exhaustive archive absence is claimed."
   },
   "David Kirsh": {
     "openalex": [
@@ -1201,7 +1294,36 @@
         "observed": "2026-06-03",
         "source": "OpenAlex sweep 2026-10-29 (hierarchy/ucsd/openalex-sweep.sqlite)"
       }
-    ]
+    ],
+    "periods": [
+      {
+        "id": "override_period_ucsd_stage34_gedeon_o_de_k",
+        "start": "2022",
+        "end": null,
+        "asof": "2023-01-20",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20221003174732id_/https://cogsci.ucsd.edu/people/faculty/",
+            "sha256": "1e5a2ce11cf3a04894e0144779f04cc3c4ae82263800a095fe075fbb402c585c",
+            "quote": "Gedeon Deák Professor",
+            "observed": "2022-10-03",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "https://web.archive.org/web/20230120202730id_/https://cogsci.ucsd.edu/people/faculty/gedeon-deak.html",
+            "sha256": "ec0f0780f59fc7c6d6a914415db9d07592f0a9719e4b49f61450a635d7b7ec69",
+            "quote": "Gedeon Deák Professor",
+            "observed": "2023-01-20",
+            "kind": "unit_page_capture",
+            "page": "https://cogsci.ucsd.edu/people/faculty/gedeon-deak.html"
+          }
+        ],
+        "reviewed": "codex-ucsd-stage34-20261129",
+        "note": "All interior listing gaps [2023] have separately dated original profile captures naming the actor with a professor rank. The first listed year is a lower bound, not a newly inferred hire date; no month/day or departure is inferred."
+      }
+    ],
+    "why_periods": "Reviewed native deep-gap method: source-backed faculty listing span plus a dated professor observation for every interior gap year."
   },
   "Geoffrey M. Voelker": {
     "openalex": [
@@ -2428,7 +2550,36 @@
         "observed": "2026-06-01",
         "source": "OpenAlex sweep 2026-10-29 (hierarchy/ucsd/openalex-sweep.sqlite)"
       }
-    ]
+    ],
+    "periods": [
+      {
+        "id": "override_period_ucsd_stage34_michael_t_tolley",
+        "start": "2024",
+        "end": null,
+        "asof": "2025-02-07",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20240510201214id_/https://mae.ucsd.edu/people/faculty-profiles",
+            "sha256": "9b407f8fcf6120d8973f7021dfc70cb3a0937fb454aed258e7998ca20c244cc6",
+            "quote": "Michael Tolley Associate Professor",
+            "observed": "2024-05-10",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "https://web.archive.org/web/20250207020511id_/https://jacobsschool.ucsd.edu/faculty/profile?id=379",
+            "sha256": "0dd179396d9bb848d27fcac9a3deac6098d6e4af2f8b6f01e22a85ddc032dab8",
+            "quote": "Michael Tolley Professor, MAE",
+            "observed": "2025-02-07",
+            "kind": "unit_page_capture",
+            "page": "https://jacobsschool.ucsd.edu/faculty/profile?id=379"
+          }
+        ],
+        "reviewed": "codex-ucsd-stage34-20261129",
+        "note": "All interior listing gaps [2025] have separately dated original profile captures naming the actor with a professor rank. The first listed year is a lower bound, not a newly inferred hire date; no month/day or departure is inferred."
+      }
+    ],
+    "why_periods": "Reviewed native deep-gap method: source-backed faculty listing span plus a dated professor observation for every interior gap year."
   },
   "Michael Yip": {
     "openalex": [
@@ -3669,7 +3820,44 @@
           }
         ]
       }
-    ]
+    ],
+    "periods": [
+      {
+        "id": "override_period_ucsd_stage34_seana_coulson",
+        "start": "2022",
+        "end": null,
+        "asof": "2024-02-20",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20221003174732id_/https://cogsci.ucsd.edu/people/faculty/",
+            "sha256": "1e5a2ce11cf3a04894e0144779f04cc3c4ae82263800a095fe075fbb402c585c",
+            "quote": "Seana Coulson Professor",
+            "observed": "2022-10-03",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "https://web.archive.org/web/20230120202545id_/https://cogsci.ucsd.edu/people/faculty/seana-coulson.html",
+            "sha256": "0f2aea14339f536e0624c970fabcad931576a432af2fb6ce3b6b1d0a8e3dcd4a",
+            "quote": "Seana Coulson Professor",
+            "observed": "2023-01-20",
+            "kind": "unit_page_capture",
+            "page": "https://cogsci.ucsd.edu/people/faculty/seana-coulson.html"
+          },
+          {
+            "url": "https://web.archive.org/web/20240220201528id_/https://cogsci.ucsd.edu/people/faculty/seana-coulson.html",
+            "sha256": "48a4f065f7c66a29182330fdf80a800d6e36640a42a4622e66c263d1d6070f54",
+            "quote": "Seana Coulson Professor",
+            "observed": "2024-02-20",
+            "kind": "unit_page_capture",
+            "page": "https://cogsci.ucsd.edu/people/faculty/seana-coulson.html"
+          }
+        ],
+        "reviewed": "codex-ucsd-stage34-20261129",
+        "note": "All interior listing gaps [2023, 2024] have separately dated original profile captures naming the actor with a professor rank. The first listed year is a lower bound, not a newly inferred hire date; no month/day or departure is inferred."
+      }
+    ],
+    "why_periods": "Reviewed native deep-gap method: source-backed faculty listing span plus a dated professor observation for every interior gap year."
   },
   "Shachar Lovett": {
     "openalex": [
@@ -4132,7 +4320,36 @@
         "observed": "2026-06-11",
         "source": "OpenAlex sweep 2026-10-29 (hierarchy/ucsd/openalex-sweep.sqlite)"
       }
-    ]
+    ],
+    "periods": [
+      {
+        "id": "override_period_ucsd_stage34_terry_l_jernigan",
+        "start": "2022",
+        "end": null,
+        "asof": "2023-01-20",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20221003174732id_/https://cogsci.ucsd.edu/people/faculty/",
+            "sha256": "1e5a2ce11cf3a04894e0144779f04cc3c4ae82263800a095fe075fbb402c585c",
+            "quote": "Terry L. Jernigan Distinguished Professor",
+            "observed": "2022-10-03",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "https://web.archive.org/web/20230120203243id_/https://cogsci.ucsd.edu/people/faculty/terry-l-jernigan.html",
+            "sha256": "41b131a9f216910bad8f923f5bf806cdb1a831d94c385928e9b7b9738f9e5966",
+            "quote": "Terry L. Jernigan Distinguished Professor of Cognitive Science, Psychiatry, and Radiology",
+            "observed": "2023-01-20",
+            "kind": "unit_page_capture",
+            "page": "https://cogsci.ucsd.edu/people/faculty/terry-l-jernigan.html"
+          }
+        ],
+        "reviewed": "codex-ucsd-stage34-20261129",
+        "note": "All interior listing gaps [2023] have separately dated original profile captures naming the actor with a professor rank. The first listed year is a lower bound, not a newly inferred hire date; no month/day or departure is inferred."
+      }
+    ],
+    "why_periods": "Reviewed native deep-gap method: source-backed faculty listing span plus a dated professor observation for every interior gap year."
   },
   "Thomas Bewley": {
     "openalex": [
