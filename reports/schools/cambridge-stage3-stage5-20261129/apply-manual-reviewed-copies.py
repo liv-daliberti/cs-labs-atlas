@@ -137,7 +137,7 @@ def main():
     import collect_princeton_fulltext as collector
     store = P.store('cambridge')
     assert (F.FT / 'cambridge').resolve() == store.resolve()
-    assert (RI.STORES / 'cambridge').resolve() == store.resolve()
+    assert (RI.STORES / 'cambridge').resolve() == store.resolve()  # route-ok: verify the legacy cmd_apply writer's actual STORES join equals atlas_paths.store before allowing a write
     os.environ['COPY_QUALITY_CACHE_DIR'] = str(P.SCRATCH / 'cambridge-stage3-stage5-20261129/copy-apply-quality')
     current_native = P.data('lab_papers.jsonl.gz', 'cambridge')
     native_before = digest(current_native)
