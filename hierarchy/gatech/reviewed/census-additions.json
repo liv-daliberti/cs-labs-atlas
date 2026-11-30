@@ -2067,7 +2067,7 @@
     "observed": "20261103"
    }
   ],
-  "is_pi": true,
+  "is_pi": false,
   "pi_basis": {
    "kind": "ladder_faculty",
    "url": "https://web.archive.org/web/20260419092459id_/https://www.ce.gatech.edu/people?page=2",
@@ -2085,7 +2085,21 @@
    }
   },
   "lab_units": [],
-  "added": "cs_related_review_20261104"
+  "added": "cs_related_review_20261104",
+  "not_faculty": true,
+  "pi_admission_review": {
+   "decision": "rejected_malformed_faculty_name",
+   "reviewer": "codex-gatech3-wrap-1130",
+   "reviewed_on": "2026-11-30",
+   "reason": "Exclude unsupported concatenated faculty addition. Preserve the student identity and old one-paper ownership here; transfer no identifiers, papers or students to either real Wang faculty.",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260419092459id_/https://www.ce.gatech.edu/people?page=2",
+    "sha256": "09e67bb9ac49e1b08888d33292fe9ee3b2598ca811741d5d8f99477dd47fe15a",
+    "quote": "Jingfeng Wang Professor",
+    "additional_quote": "Yang Wang Professor",
+    "note": "Separate DOM faculty cards link /directory/person/jingfeng-wang and /directory/person/yang-wang. The combined name Jingfeng Yang is not a faculty card; its prior quote concatenated adjacent cards."
+   }
+  }
  },
  {
   "name": "John E. Taylor",

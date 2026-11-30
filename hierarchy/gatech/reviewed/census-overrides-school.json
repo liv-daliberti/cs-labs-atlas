@@ -4653,5 +4653,16 @@
  "Jason Zutty": {
   "no_identity": true,
   "why_no_identity": "Stage-2 source-only faculty admission. Exact DBLP/OpenAlex paper-author ownership has not been reviewed for this repair; hold identifiers until stage 5."
+ },
+ "Jingfeng Yang": {
+  "exclude": true,
+  "why_exclude": "The original faculty source has separate Jingfeng Wang and Yang Wang cards; no faculty card for Jingfeng Yang. Prior addition concatenated their names and attached a student identity. Original record and paper ownership preserved in STAGE-3-JINGFENG-MALFORMED-ADMISSION-20261130.json.",
+  "exclude_evidence": {
+   "url": "https://web.archive.org/web/20260419092459id_/https://www.ce.gatech.edu/people?page=2",
+   "sha256": "09e67bb9ac49e1b08888d33292fe9ee3b2598ca811741d5d8f99477dd47fe15a",
+   "quote": "Jingfeng Wang Professor",
+   "additional_quote": "Yang Wang Professor",
+   "note": "Separate DOM faculty cards link /directory/person/jingfeng-wang and /directory/person/yang-wang. The combined name Jingfeng Yang is not a faculty card; its prior quote concatenated adjacent cards."
+  }
  }
 }
