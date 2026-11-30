@@ -18,7 +18,9 @@ UNIVERSE_DB = EMB / 'universe.sqlite'   # papers, lab_papers (this study's paper
 OA_FIELDS = EMB / 'oa_fields.sqlite'    # OpenAlex abstract_inverted_index + topics of the universe's works (from the bulk snapshot)
 TEXTS_DB = EMB / 'texts.sqlite'         # abstracts and full-text bodies (zlib) with their hashes, keyed by paper id
 
-SCHOOLS = ['princeton', 'cmu', 'epfl', 'mit', 'berkeley', 'stanford', 'michigan', 'uchicago', 'gatech']  # the 7 released + 2 onboarding
+_sys.path.append(str(_Path(__file__).resolve().parents[1]))   # ai_schools; appended so it never shadows this directory's modules
+import ai_schools as _AS  # noqa: E402
+SCHOOLS = _AS.schools(['princeton', 'cmu', 'epfl', 'mit', 'berkeley', 'stanford', 'michigan', 'uchicago', 'gatech'])  # the 7 released + 2 onboarding; CS_ATLAS_AI_SCHOOLS=all: the 40
 RELEASED = ['princeton', 'cmu', 'epfl', 'mit', 'berkeley', 'stanford', 'michigan']
 MIN_ABSTRACT_WORDS = 10                 # shorter strings are scraps ("Abstract", a DOI), not abstracts
 SEED = 20261104

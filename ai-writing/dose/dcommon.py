@@ -32,7 +32,9 @@ DETECTOR_VERSION = 'v1abs+v2par'
 if os.environ.get('AI_DETECTOR') == 'v3':      # owner 2026-11-05: the v3 container (dose_build_v3.py): main-body passages, 0.3% threshold on z, abstained passages excluded
     V2_THRESHOLD = json.load(open(MAIN_AIW / 'detector_v3' / 'results' / 'operating_point.json'))['thr_z']
     DETECTOR_VERSION = 'v3main'
-SCHOOLS = ['princeton', 'cmu', 'epfl', 'mit', 'berkeley', 'stanford', 'michigan', 'uchicago', 'gatech']
+_sys.path.append(str(_Path(__file__).resolve().parents[1]))   # ai_schools; appended so it never shadows this directory's modules
+import ai_schools as _AS  # noqa: E402
+SCHOOLS = _AS.schools(['princeton', 'cmu', 'epfl', 'mit', 'berkeley', 'stanford', 'michigan', 'uchicago', 'gatech'])   # CS_ATLAS_AI_SCHOOLS=all: the 40
 PRE_YEARS = range(2016, 2022)               # the placebo window: before ChatGPT (30 Nov 2022), so the "dose" there is detector noise
 LAST_FULL_YEAR = 2025                       # owner 2026-11-04: 2026 is a partial year, so it appears in no plot and in no post-period estimate (it stays in the containers)
 POST_YEARS = range(2023, LAST_FULL_YEAR + 1)

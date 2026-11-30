@@ -41,7 +41,7 @@ YEARS = list(range(2016, LAST_YEAR + 1))
 PRE, POST = list(range(2016, 2023)), list(range(2023, LAST_YEAR + 1))
 M_ALL, M_ALL_TOPIC, M_SCHOOL, M_LAB = (int(os.environ.get(k, v)) for k, v in (('ALLAI_M_ALL', 1000), ('ALLAI_M_ALL_TOPIC', 2000), ('ALLAI_M_SCHOOL', 500), ('ALLAI_M_LAB', 20)))
 DRAWS, BOOT, LAB_DRAWS = int(os.environ.get('ALLAI_DRAWS', 30)), int(os.environ.get('ALLAI_BOOT', 100)), 50
-SCHOOLS = C.RELEASED + ['uchicago', 'gatech']
+SCHOOLS = C.SCHOOLS if os.environ.get('CS_ATLAS_AI_SCHOOLS') else C.RELEASED + ['uchicago', 'gatech']
 KM_K = 100
 BT_MODELS = ('specter2_proximity', 'qwen3_0p6b')
 
