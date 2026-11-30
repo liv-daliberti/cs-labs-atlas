@@ -638,3 +638,11 @@ by path, by basename and by module import, then checked by hand: every hit not l
 | `stcap.py` | Stanford support for the lab-page publication pass (2026-10-27): | none | deferred: owned by the lab-page agent: left in place |
 | `stlp.py` | Review CLI for the Stanford lab-page publication pass. | none | deferred: owned by the lab-page agent: left in place |
 | `verify.py` | Independent re-verification of hierarchy/stanford/labpage-pubs.jsonl.gz against labpage-captures.sqlite. | none | deferred: owned by the lab-page agent: left in place |
+
+## November 30, 2026: completed Tsinghua producer
+
+The one-off driver executed from source snapshot `2782d785` in successful job `32666315`. Its bytes remain unchanged (SHA256 `2d2edc047934e43c8bc8df11d65c5880b7abae3831d6acbc8f472f25e0722d61`); the archive preserves the actual producer without adding a live school-specific script.
+
+| script | what it does | live callers | fate |
+|---|---|---|---|
+| `hierarchy/tsinghua/reports/STAGE-3-5-NATIVE-DRIVER-20261130.py` | Frozen complete native build with independently reviewed pure tokenizer caches and diagnostic stage logs. | none; completed snapshot job only | retired: `archive/hierarchy/tsinghua/reports/STAGE-3-5-NATIVE-DRIVER-20261130.py` |
