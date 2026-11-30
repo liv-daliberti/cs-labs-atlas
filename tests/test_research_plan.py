@@ -742,3 +742,35 @@ def test_cdx_search_record_is_not_a_dated_page_or_a_source_version(tmp_path):
     versions, refusals = Q.cached_audit_sources(audit, {url, cdx})
     assert url in versions and cdx not in versions
     assert 'HTTP 403' in refusals['web.archive.org']
+
+
+@pytest.mark.parametrize('corruption', [None, 'original', 'decoded', 'unlabelled', 'missing_original'])
+def test_decoded_gzip_copy_requires_rehashed_original_and_identical_payload(tmp_path, corruption):
+    import gzip
+
+    audit = tmp_path / 'audit.sqlite'
+    original = tmp_path / 'school-captures.sqlite'
+    url = 'https://lab.example/people'
+    payload = b'<html>Actual named members</html>'
+    wire = gzip.compress(payload)
+    sha = hashlib.sha256(wire).hexdigest()
+    make_audit_cache(audit, [dict(url=url, raw=b'wrong' if corruption == 'decoded' else payload, sha256=sha)])
+    with sqlite3.connect(audit) as conn:
+        conn.execute('alter table captures add column copied_from text')
+        if corruption != 'unlabelled':
+            conn.execute('update captures set copied_from=?', (original.name,))
+    with sqlite3.connect(original) as conn:
+        conn.execute('create table captures (sha256 text, raw_zlib blob)')
+        conn.execute('insert into captures values (?,?)', (sha, zlib.compress(b'wrong' if corruption == 'original' else wire)))
+    before = audit.read_bytes(), original.read_bytes()
+    originals = [] if corruption == 'missing_original' else [original]
+    if corruption is None:
+        versions, _ = Q.cached_audit_sources(audit, {url}, original_paths=originals)
+        assert versions[url]['sha256'] == sha
+        assert versions[url]['decoded_copy_of_verified_original'] is True
+        merged, _ = Q.source_caches([original, audit], {url}, optional_live=[original], audit_paths=[audit])
+        assert merged == versions
+    else:
+        with pytest.raises(ValueError, match='audit source bytes do not match'):
+            Q.cached_audit_sources(audit, {url}, original_paths=originals)
+    assert (audit.read_bytes(), original.read_bytes()) == before

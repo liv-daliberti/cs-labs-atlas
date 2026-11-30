@@ -10,6 +10,7 @@ import contextlib
 import copy
 import datetime
 import hashlib
+import gzip
 import json
 from pathlib import Path
 import re
@@ -259,7 +260,40 @@ def merge_cached_version(versions, url, source):
         current['snapshots'] = [snapshots[key] for key in sorted(snapshots)]
 
 
-def cached_audit_sources(path, urls):
+def verified_decoded_copy(body, sha, copied_from, original_paths):
+    """A known audit copy may unwrap HTTP gzip while retaining the wire SHA.
+
+    Accept it only after rehashing an original from its explicitly named
+    registered source store and comparing the complete decoded payload.
+    """
+    if not copied_from or body is None or not sha:
+        return False
+    for path in original_paths:
+        path = Path(path)
+        if path.name != copied_from or not path.exists():
+            continue
+        with contextlib.closing(sqlite3.connect(path.resolve().as_uri() + '?mode=ro', uri=True)) as conn:
+            tables = {r[0] for r in conn.execute("select name from sqlite_master where type='table'")}
+            for table in ('live', 'captures'):
+                if table not in tables:
+                    continue
+                columns = {r[1] for r in conn.execute('pragma table_info(' + table + ')')}
+                if not {'sha256', 'raw_zlib'} <= columns:
+                    continue
+                for (compressed,) in conn.execute('select raw_zlib from ' + table + ' where sha256=?', (sha,)):
+                    if compressed is None:
+                        continue
+                    try:
+                        original = zlib.decompress(compressed)
+                        if (hashlib.sha256(original).hexdigest() == sha and original.startswith(b'\x1f\x8b')
+                                and gzip.decompress(original) == body):
+                            return True
+                    except (OSError, EOFError, zlib.error):
+                        continue
+    return False
+
+
+def cached_audit_sources(path, urls, original_paths=()):
     """Read registered lpcap stores without fetching, copying or accepting rows.
 
     Unlike school_web's live table, captures can hold many versions per URL;
@@ -286,14 +320,16 @@ def cached_audit_sources(path, urls):
                 host = (urlsplit(target or '').hostname or '').lower().removeprefix('www.')
                 if host:
                     blocked[host].add(reason + ' at ' + (capture or url))
+        columns = {r[1] for r in conn.execute('pragma table_info(captures)')}
+        copied_column = 'copied_from' if 'copied_from' in columns else 'NULL'
         requested, seen = set(urls), set()
         ordered = sorted(requested)
         for start in range(0, len(ordered), 200):
             batch = ordered[start:start + 200]
             marks = ','.join('?' for _ in batch)
-            rows = conn.execute('select id,url,capture_url,final_url,fetched_at,status,sha256,content,error from captures '
+            rows = conn.execute('select id,url,capture_url,final_url,fetched_at,status,sha256,content,error,' + copied_column + ' from captures '
                                 f'where url in ({marks}) or capture_url in ({marks}) order by id desc', batch + batch)
-            for ident, url, capture, final, fetched, status, sha, raw, error in rows:
+            for ident, url, capture, final, fetched, status, sha, raw, error, copied_from in rows:
                 if ident in seen:
                     continue
                 seen.add(ident)
@@ -322,7 +358,9 @@ def cached_audit_sources(path, urls):
                     else:
                         body = None
                     if body is None or not sha or hashlib.sha256(body).hexdigest() != sha:
-                        raise ValueError('Cached audit source bytes do not match their hash: ' + url)
+                        if not verified_decoded_copy(body, sha, copied_from, original_paths):
+                            raise ValueError('Cached audit source bytes do not match their hash: ' + url)
+                        source['decoded_copy_of_verified_original'] = True
                     source['sha256'] = sha
                 for target in {url, capture} & requested:
                     merge_cached_version(versions, target, source)
@@ -345,7 +383,7 @@ def source_caches(paths, urls, optional_live=(), audit_paths=()):
             continue
         seen.add(identity)
         if identity in audit_paths:
-            incoming, refusals = cached_audit_sources(path, urls)
+            incoming, refusals = cached_audit_sources(path, urls, original_paths=paths)
         elif identity in optional_live:
             incoming, refusals = cached_sources(path, urls, allow_missing_live=True)
         else:
