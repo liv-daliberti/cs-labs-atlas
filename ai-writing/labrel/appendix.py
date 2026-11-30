@@ -4,7 +4,7 @@ Inputs: the e32 split of every full text (main body / appendix words, appendix f
 memberships, and OpenAlex venue + subfield (oameta.parquet for the November list; the rest streamed from the same snapshot by meta_chunk).
 Outcomes per paper: has_app (an appendix was found), app_share = appendix words / (main + appendix words), log_app_words (papers with an
 appendix), log_main_words (for contrast). Exposure: ai_share_main (main-body passages flagged), per 10 points.
-  meta_chunk I / meta_merge    venue (primary source id, name, type) and subfield for lab papers oameta lacks -> OUT/meta40.parquet
+  meta_chunk I / meta_merge    venue (primary source id, name, type), topic, subfield, field, cited_by, fwci for lab papers oameta lacks -> OUT/meta40.parquet
   analyze                      trends by year and venue type; fits (paper-lab rows, weight 1/n_labs, SE clustered on lab):
                                  lab + year FE | + venue FE | + venue + subfield FE | placebo 2019-2022; dose bands -> OUT/appendix.json
 Venue fixed effects matter: page limits (and so appendices) are venue rules, and AI use differs by venue.
@@ -56,7 +56,8 @@ def cmd_meta_chunk(a):
                     src = ((w.get('primary_location') or {}).get('source') or {})
                     pt = w.get('primary_topic') or {}
                     pr.append(dict(k=f'W{m.group(1)}', source_id=(src.get('id') or '').rsplit('/', 1)[-1] or None, venue=src.get('display_name'), venue_type=src.get('type'),
-                                   subfield=(pt.get('subfield') or {}).get('display_name'), topic=pt.get('display_name')))
+                                   subfield=(pt.get('subfield') or {}).get('display_name'), topic=pt.get('display_name'), topic_id=(pt.get('id') or '').rsplit('/', 1)[-1] or None,
+                                   field=(pt.get('field') or {}).get('display_name'), cited_by=w.get('cited_by_count'), fwci=w.get('fwci')))
                 break
             except Exception as e:  # noqa: BLE001  network or gzip error: the part restarts
                 log(part_retry=url, attempt=attempt, error=str(e)[:120]); time.sleep(20 * (attempt + 1))
@@ -64,12 +65,12 @@ def cmd_meta_chunk(a):
             raise SystemExit(f'part failed after retries: {url}')
         rows += pr
     tmp = dest.with_name('.tmp-' + dest.name)
-    pd.DataFrame(rows, columns=['k', 'source_id', 'venue', 'venue_type', 'subfield', 'topic']).to_parquet(tmp, index=False); tmp.replace(dest)
+    pd.DataFrame(rows, columns=['k', 'source_id', 'venue', 'venue_type', 'subfield', 'topic', 'topic_id', 'field', 'cited_by', 'fwci']).to_parquet(tmp, index=False); tmp.replace(dest)
     log(chunk=a.i, papers=len(rows), minutes=round((time.time() - t0) / 60, 1))
 
 
 def cmd_meta_merge(a):
-    old = pd.read_parquet(OAMETA, columns=['k', 'source_id', 'venue', 'venue_type', 'subfield', 'topic'])
+    old = pd.read_parquet(OAMETA, columns=['k', 'source_id', 'venue', 'venue_type', 'subfield', 'topic', 'topic_id', 'field', 'cited_by', 'fwci'])
     new = pd.concat([pd.read_parquet(f) for f in sorted((OUT / 'meta').glob('meta-*.parquet'))])
     m = pd.concat([old, new]).drop_duplicates('k')
     m.to_parquet(OUT / 'meta40.parquet', index=False)
