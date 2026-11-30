@@ -22,12 +22,16 @@ def policy(year=2020):
                 leave_start=None, leave_end=None, departure_inferred=False)
 
 
-def prepared(tmp_path, monkeypatch, year=2020, hold=True, upto='papers'):
+def prepared(tmp_path, monkeypatch, year=2020, hold=True, upto='papers', source_quote=None):
     sweep = cross()
     for w in sweep:
         w['publication_year'] = year; w['publication_date'] = f'{year}-01-01'
     overrides = copy.deepcopy(T.OVERRIDES)
-    if hold: overrides[T.SCHOOL]['Ada Lovelace']['cross_affiliation_holds'] = [policy()]
+    if hold:
+        review = policy()
+        if source_quote is not None:
+            review['evidence'][0]['quote'] = source_quote
+        overrides[T.SCHOOL]['Ada Lovelace']['cross_affiliation_holds'] = [review]
     monkeypatch.setattr(T, 'OVERRIDES', overrides)
     T.write_school(tmp_path, sweep)
     return T.run_stages(tmp_path, upto=upto), sweep
@@ -44,6 +48,19 @@ def test_native_uncertain_company_fallback_is_held_without_rejecting_person_or_d
     assert held['reviews'][0] == policy()  # Before November observation; leave start remains unknown.
     assert held['admitting_appointment']['periodId'] == 'reviewed:ada-lovelace:1'
     assert ctx.pid0['Ada Lovelace']['periods'][0]['start'] == '2015'
+
+
+@pytest.mark.usefixtures('layout')
+@pytest.mark.parametrize('quote', ['I am currently on leave from the university.',
+                                  'I am currently on a leave of absence from the university.'])
+def test_literal_leave_wording_holds_only_company_fallback(tmp_path, monkeypatch, quote):
+    ctx, _ = prepared(tmp_path, monkeypatch, source_quote=quote)
+    assert set(T.rows_of(ctx, 'Ada Lovelace')) == {'Same Year Affiliated 0', 'Same Year Affiliated 1'}
+    assert ctx.n['cross_affiliation_review_hold'] == 1
+    review = ctx.cross_affiliation_hold_review[0]['reviews'][0]
+    assert review['evidence'][0]['quote'] == quote
+    assert review['years'] == [2020] and review['leave_start'] is review['leave_end'] is None
+    assert review['departure_inferred'] is False
 
 
 @pytest.mark.usefixtures('layout')

@@ -977,7 +977,7 @@ STRONG_IDENTITY = ('reviewed_openalex_author_id', 'pi_orcid', 'dblp_verified_col
 # R-PAP-29 (2026-11-03): a cross-affiliated byline does not count when the PI's appointment at the school is not a primary one: an adjunct's,
 # consultant's or leave-taker's company paper was not done at the school (fresh hand check, 3 of 20 wrong: Savarese's Salesforce paper under a
 # Stanford adjunct listing, Metze's Meta paper under 'Associate Research Professor (On Leave)', Kalai's Microsoft paper under 'Adjunct Associate Professor')
-NONPRIMARY = re.compile(r'\b(adjunct|on leave|consulting|visiting|courtesy|affiliate|emerit|part[- ]time)', re.I)
+NONPRIMARY = re.compile(r'\b(adjunct|on (?:a )?leave|consulting|visiting|courtesy|affiliate|emerit|part[- ]time)', re.I)
 CROSS_KINDS = {'company', 'nonprofit', 'government', 'facility', 'other', 'archive'}  # R-PAP-29: not another university
 
 
