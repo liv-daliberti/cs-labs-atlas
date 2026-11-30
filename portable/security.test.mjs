@@ -135,7 +135,8 @@ test('missing trusted identity, secret or database fails closed; proxy headers c
   });
   assert.equal(cloudflareClient(spoof), null);
   Object.defineProperty(spoof, 'cf', { value: { colo: 'TEST' } });
-  assert.equal(cloudflareClient(spoof), '1.2.3.4');
+  assert.equal(cloudflareClient(spoof), null);
+  assert.equal(cloudflareClient(spoof, true), '1.2.3.4');
   for (const options of [
     { ...f.options, db: null },
     { ...f.options, secret: '' },
