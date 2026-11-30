@@ -731,3 +731,14 @@ def test_cached_advising_and_mentoring_cohorts_preserve_owned_account_scope(tmp_
     board = Q.plan('u', [dict(pi='Ada')], {}, leads, versions, {}, 'policy', {}, {})
     assert len(board['cases']) == 3
     assert all(case['status'] == 'pending' for case in board['cases'])
+
+
+def test_cdx_search_record_is_not_a_dated_page_or_a_source_version(tmp_path):
+    audit = tmp_path / 'audit.sqlite'
+    url = 'https://lab.example/people'
+    cdx = 'https://web.archive.org/cdx/search/cdx?url=' + url
+    make_audit_cache(audit, [dict(url=url), dict(url=cdx, status=403, raw=None),
+                             dict(url=cdx, raw=b'[["timestamp","original"]]')])
+    versions, refusals = Q.cached_audit_sources(audit, {url, cdx})
+    assert url in versions and cdx not in versions
+    assert 'HTTP 403' in refusals['web.archive.org']

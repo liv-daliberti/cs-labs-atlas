@@ -298,6 +298,11 @@ def cached_audit_sources(path, urls):
                     continue
                 seen.add(ident)
                 actual = final or capture or url
+                # CDX responses are search/transport records, never dated page
+                # captures. Refusals were inventoried above and remain visible.
+                parts = urlsplit(actual)
+                if parts.hostname in ('archive.org', 'web.archive.org') and parts.path.startswith('/cdx/'):
+                    continue
                 archive = re.match(r'^https?://(?:web\.)?archive\.org/web/(\d{4})', actual)
                 if (urlsplit(actual).hostname or '') in ('archive.org', 'web.archive.org') and not archive:
                     raise ValueError('Audit archive URL has no dated timestamp: ' + actual)
