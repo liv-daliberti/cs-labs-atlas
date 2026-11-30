@@ -142,6 +142,85 @@ def cells(g, seed):
     return years
 
 
+def passage_deciles(e32, keys):
+    """Per paper (k) and position decile 0-9 of its scored main-body passages (abstained ones left out, as in the dose): (flagged, total).
+    Every round's GPU score tables are read; a paper scored in a later round keeps the later one."""
+    import sqlite3
+    dirs = [e32] + sorted(e32.parent.glob(e32.name + '-d*'), key=lambda d: int(d.name.rsplit('-d', 1)[1]))
+    parts = []
+    for rnd, d in enumerate(dirs):
+        for f in sorted((d / 'gpu').glob('scores-*.sqlite')):
+            db = sqlite3.connect(f'file:{f}?mode=ro', uri=True)
+            p = pd.read_sql("select k, i, flagged from scores where section = 'main' and abstain = 0", db)
+            db.close()
+            p = p[p['k'].isin(keys)]
+            if p.empty:
+                continue
+            p = p.sort_values(['k', 'i'])
+            r = p.groupby('k').cumcount().to_numpy()
+            n = p.groupby('k')['i'].transform('size').to_numpy()
+            p['dec'] = np.minimum((r / n * 10).astype(int), 9)
+            g = p.groupby(['k', 'dec']).agg(fl=('flagged', 'sum'), tot=('flagged', 'size')).reset_index()
+            g['rnd'] = rnd
+            parts.append(g)
+    g = pd.concat(parts)
+    last = g.groupby('k')['rnd'].transform('max')
+    return g[g['rnd'] == last].drop(columns='rnd')
+
+
+def position(df, ex, order, e32):
+    """ai_position: {school: {pre|post: {flagged: [101][10], total: [101][10]}}}: flagged passage share by position decile, per paper-dose bin."""
+    ft = df[df['ft']]
+    dec = passage_deciles(e32, set(ft['k']))
+    info = ft[['k', 'year', 'ai_share_main']].assign(bin=lambda x: dose_bin(x['ai_share_main']))
+    dec = dec.merge(info, on='k')
+    mem = ex.loc[ex['ft'], ['k', 'school']]
+    out = {}
+    for s in ['all'] + order:
+        q = dec if s == 'all' else dec[dec['k'].isin(set(mem.loc[mem['school'] == s, 'k']))]
+        res = {}
+        for name, years in (('pre', range(FIRST, FLOOR_LAST + 1)), ('post', range(2023, LAST + 1))):
+            z = q[q['year'].isin(years)]
+            tot = np.zeros((NB, 10), int); fl = np.zeros((NB, 10), int)
+            np.add.at(tot, (z['bin'].to_numpy(), z['dec'].to_numpy()), z['tot'].to_numpy())
+            np.add.at(fl, (z['bin'].to_numpy(), z['dec'].to_numpy()), z['fl'].to_numpy())
+            res[name] = dict(flagged=fl.tolist(), total=tot.tolist())
+        out[s] = res
+    log(position_papers=int(dec['k'].nunique()))
+    return out
+
+
+MIN_LAB = 5
+
+
+def lab_hists(df, order):
+    """labs_ai_hist_<school>: per lab-year with >= MIN_LAB full-text papers, a sparse histogram (dose_site.lab_hists' schema).
+    Labs are the e32 'school::pi' memberships; lab id and name come from the school's pis.json (universe.py lab_table's rule)."""
+    ft = df[df['ft']][['k', 'year', 'labs', 'ai_share_main']].copy()
+    ft['lab'] = ft['labs'].map(json.loads)
+    ft = ft.explode('lab').dropna(subset=['lab'])
+    ft['school'] = ft['lab'].str.split('::', n=1).str[0]
+    ft['pi'] = ft['lab'].str.split('::', n=1).str[1]
+    out = {}
+    for s in order:
+        names = {}
+        pf = P.data('pis.json', s)
+        if pf.exists():
+            for q in json.load(open(pf)):
+                lab = q.get('lab') or {}
+                names[q['pi']] = (q.get('labId') or f'atl:l:{s}:{q["pi"]}', lab.get('name') or q['pi'])
+        rows = []
+        for (pi, y), g in ft[ft['school'] == s].groupby(['pi', 'year']):
+            if len(g) < MIN_LAB:
+                continue
+            c, sm = hist(g['ai_share_main'])
+            nz = np.nonzero(c)[0]
+            lid, lname = names.get(pi, (f'atl:l:{s}:{pi}', pi))
+            rows.append(dict(lab_id=lid, lab=lname, pi=pi, year=int(y), n=int(len(g)), bins=nz.tolist(), counts=c[nz].tolist(), sums=[round(float(v), 4) for v in sm[nz]]))
+        out[s] = rows
+    return out
+
+
 def run(a):
     e32 = Path(a.e32)
     df = load(e32)
@@ -180,12 +259,32 @@ def run(a):
     raw = json.dumps(dict(meta=meta, series=series), separators=(',', ':'))
     (out / 'ai_hist_schools.json').write_text(raw)
     log(wrote=str(out / 'ai_hist_schools.json'), bytes=len(raw), schools=len(order))
+    if a.frame:   # the AI-words page's detector frame (ai_words_site.py CS_ATLAS_AI_DETECTOR_FRAME): its schema, from this build
+        fr = pd.DataFrame(dict(paper_id=df['paper_id'], year=df['year'], schools=df['schools'].map(','.join), ai_share=df['ai_share_main'],
+                               ai_share_cal=np.nan, flag_abstract=df['flag_abstract'].astype(float), p_ai_abstract=df['flag_abstract'].astype(float)))
+        Path(a.frame).parent.mkdir(parents=True, exist_ok=True)
+        fr.to_parquet(a.frame, index=False)
+        log(wrote=a.frame, rows=len(fr))
+    if a.given:   # the Given AI page over the same schools (owner 2026-11-30)
+        pm = dict(generated=meta['generated'], bins=NB, bin_rule=meta['bin_rule'], last_year=LAST, schools=meta['schools'],
+                  note='flagged share of scored main-body passages (abstained left out) by position decile, per paper-dose bin; pre 2016-2021, post 2023-2025')
+        raw = json.dumps(dict(meta=pm, position_bins=10, series=position(df, ex, order, e32)), separators=(',', ':'))
+        (out / 'ai_position_schools.json').write_text(raw)
+        log(wrote=str(out / 'ai_position_schools.json'), bytes=len(raw))
+        ld = out / 'labs40'
+        ld.mkdir(exist_ok=True)
+        for s, rows in lab_hists(df, order).items():
+            (ld / f'labs_ai_hist_{s}.json').write_text(json.dumps(dict(meta=dict(generated=meta['generated'], min_papers=MIN_LAB, bin_rule=meta['bin_rule']), labs=rows),
+                                                                  separators=(',', ':')))
+        log(wrote=str(ld), labs_files=len(order))
 
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--e32', default=str(E32))
     ap.add_argument('--out', required=True)
+    ap.add_argument('--frame', help='also write the AI-words detector frame here (paper_id, year, schools, ai_share, ai_share_cal, flag_abstract, p_ai_abstract)')
+    ap.add_argument('--given', action='store_true', help='also the Given AI page: ai_position_schools.json and labs40/labs_ai_hist_<school>.json')
     ap.add_argument('--prev', default=str(Path(P.CODE).parent / 'site' / 'atlas' / 'data' / 'ai' / 'ai_hist.json'),
                     help='the published ai_hist.json: its detector block and global threshold carry over (same detector)')
     run(ap.parse_args())

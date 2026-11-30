@@ -54,6 +54,8 @@ def build(out):
     schools = {'scope': 'each school, 500 papers per draw; intervals as overall.json', 'schools': {}}
     for (sid, meas), g in yr[yr['scope'] == 'school'].groupby(['scope_id', 'measure']):
         schools['schools'].setdefault(sid, {})[meas] = {m: rows(h.sort_values('year'), ycols) for m, h in g.groupby('model')}
+    import ai_schools as AS   # the page's school list and names, in page order (owner 2026-11-30: all 40 when CS_ATLAS_AI_SCHOOLS=all)
+    schools['order'] = AS.site_meta([s for s in C.SCHOOLS if s in schools['schools']])
     ccols = ['orig', 'orig_lo', 'orig_hi', 'ai', 'ai_lo', 'ai_hi', 'gap', 'gap_lo', 'gap_hi']
     trend = {'definition': 'mean of 2023-2025 minus mean of 2016-2022; orig = original abstracts, ai = every abstract rewritten, gap = orig - ai (the part of the change due to wording)', 'rows': []}
     for r in chg.itertuples(index=False):
