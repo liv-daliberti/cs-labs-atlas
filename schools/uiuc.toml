@@ -249,7 +249,8 @@ robots = "unreachable"
 note = "IDEALS holds Illinois theses and dissertations and exposes Director of Research / Advisor indexing. Its robots.txt returned HTTP 403 on 2026-11-23: no live requests; Wayback-only under the 2026-11-05 owner access rule, or metadata through OpenAlex/CORE. Use explicit adviser evidence only, never bypass embargoes. The current platform endpoints and compatibility with the generic thesis adapter require verification."
 
 [collector]
-channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+# Recheck official proceedings for newly admitted works on every collector cycle.
+channels = ["oa_arxiv", "openalex", "proceedings", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
 
 [students]
 directories = []
