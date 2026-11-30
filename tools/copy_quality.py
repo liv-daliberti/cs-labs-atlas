@@ -17,6 +17,7 @@ from lxml import etree as ET
 PENDING = 'provider_link_only_review_pending'
 _CACHE = {}
 CACHE_NAME = '.copy-quality-cache.jsonl'
+PDF_RULES_VERSION = 2  # Earlier cached positives did not check explicit Beamer creator metadata.
 _TRANSIENT = {'pdf_parse_unconfirmed', 'asset_parse_unconfirmed', 'asset_changed_during_check'}   # never persisted: a retry may succeed
 _PERSIST = {}   # cache file -> {key string: result}
 
@@ -27,7 +28,10 @@ def _cache_file(store):
 
 
 def _persist_key(path, st, kind):
-    return json.dumps([str(path), st.st_size, st.st_mtime_ns, kind])
+    fields = [str(path), st.st_size, st.st_mtime_ns, kind]
+    if kind == 'pdf':
+        fields.append(PDF_RULES_VERSION)
+    return json.dumps(fields)
 
 
 def _persist_get(store, key):
@@ -114,11 +118,12 @@ def xml_quality(data):
 def pdf_nonpaper_reason(frontmatter, metadata=''):
     """Positive asset-type evidence; never infer work eligibility from a failed asset."""
     slide_label = re.search(r'(?im)^Title:\s*(?:slides(?:\.[a-z]+)?|.*powerpoint presentation)\s*$', metadata)
+    slide_creator = re.search(r'(?im)^Creator:\s*LaTeX with Beamer class\b', metadata)
     bullets = len(re.findall(r'(?m)^\s*[•●✔-]\s*\S', frontmatter))
     narrative = re.search(r'(?im)^\s*(?:abstract|(?:\d+\.?\s+)?introduction)\b', frontmatter)
     if not narrative and re.search(r'(?i)do not permit archiving in PMC', frontmatter):
         return 'pdf_rights_notice_only'
-    if slide_label and bullets >= 2 and not narrative:
+    if (slide_label or slide_creator) and bullets >= 2 and not narrative:
         return 'pdf_slide_deck'
     head = frontmatter[:1200]
     if re.search(r'(?im)^\s*(?:panel session\s*:|CHI\s+20\d\d\s+(?:Panel(?:\s*&\s*Roundtable Discussion)?|SIG)\b)', head):
@@ -135,7 +140,8 @@ def file_quality(path, kind, store=None):
         return dict(ok=False, reason='asset_quarantined')
     try:
         st = path.stat()
-        key = (str(path.resolve()), st.st_dev, st.st_ino, st.st_size, st.st_mtime_ns, kind)
+        key = (str(path.resolve()), st.st_dev, st.st_ino, st.st_size, st.st_mtime_ns, kind,
+               PDF_RULES_VERSION if kind == 'pdf' else 0)
     except OSError:
         return dict(ok=False, reason='asset_missing')
     if key in _CACHE:

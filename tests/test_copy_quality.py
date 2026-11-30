@@ -1,5 +1,6 @@
 """Actual body and asset eligibility, distinct from work scope and licence/identity."""
 import hashlib
+import json
 import sqlite3
 from types import SimpleNamespace
 
@@ -64,6 +65,36 @@ def test_slide_metadata_needs_document_content_and_does_not_reclassify_a_work():
     assert Q.pdf_nonpaper_reason(slides, 'Title: slides.dvi\n') == 'pdf_slide_deck'
     assert Q.pdf_nonpaper_reason('Real Paper\nAbstract\n' + TEXT, 'Title: slides.dvi\n') is None
     assert Q.pdf_nonpaper_reason('Real Paper\nAbstract\nOur panel-data analysis studies CHI.\n') is None
+
+
+def test_beamer_creator_needs_slide_content_and_preserves_article_text():
+    front = 'A research title\n\fA machine learning perspective\n• A learned representation\n• An example\n2 / 19\n'
+    info = 'Title: A research title\nCreator: LaTeX with Beamer class version 3.36\nProducer: pdfTeX-1.40.16\n'
+    assert Q.pdf_nonpaper_reason(front, info) == 'pdf_slide_deck'
+    assert Q.pdf_nonpaper_reason('Abstract\n' + TEXT + front, info) is None
+    assert Q.pdf_nonpaper_reason('1. Introduction\n' + TEXT + front, info) is None
+    assert Q.pdf_nonpaper_reason(front, 'Creator: LaTeX with hyperref\n') is None
+
+
+def test_old_saved_pdf_positive_does_not_bypass_revised_asset_rules(tmp_path, monkeypatch):
+    path = tmp_path / 'candidate.pdf'; path.write_bytes(b'%PDF-1.5\nunchanged local asset')
+    st = path.stat(); digest = hashlib.sha256(path.read_bytes()).hexdigest()
+    previous = dict(ok=True, reason=None, actual_sha256=digest, actual_bytes=st.st_size)
+    legacy_key = json.dumps([str(path.resolve()), st.st_size, st.st_mtime_ns, 'pdf'])
+    (tmp_path / Q.CACHE_NAME).write_text(json.dumps(dict(k=legacy_key, v=previous)) + '\n')
+    calls = []
+    def parse(argv, **kwargs):
+        calls.append(argv[0])
+        text = ('Title: Research title\nCreator: LaTeX with Beamer class version 3.36\n'
+                if argv[0] == 'pdfinfo' else 'Research title\n• First point\n• Second point\n2 / 19\n')
+        return SimpleNamespace(returncode=0, stdout=text)
+    monkeypatch.setattr(Q.subprocess, 'run', parse)
+    result = Q.file_quality(path, 'pdf', store=tmp_path)
+    assert result['ok'] is False and result['reason'] == 'pdf_slide_deck'
+    assert calls == ['pdfinfo', 'pdftotext']
+    Q._CACHE.clear(); Q._PERSIST.clear()
+    assert Q.file_quality(path, 'pdf', store=tmp_path) == result
+    assert calls == ['pdfinfo', 'pdftotext']  # The current-version result remains reusable.
 
 
 @pytest.mark.parametrize('front', ['Panel Session: Rising CS Enrollments\nSIGCSE2018\n',
