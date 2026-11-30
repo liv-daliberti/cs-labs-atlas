@@ -1,0 +1,366 @@
+{
+  "school": "nyu",
+  "source": "Explicit retained multi-document CMCL decisions; native build generates the complete School register",
+  "labs": [
+    {
+      "pi": "Margaret Wright",
+      "status": "none_found",
+      "reason_code": "lab_site",
+      "reason": "Captured shared CMCL laboratory website; the independently captured group member page explicitly lists the PI as Faculty.",
+      "audited_at": "2026-11-30T06:40:08+00:00",
+      "checks": [
+        {
+          "source": "department_listing",
+          "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+          "at": "2026-11-30T06:40:02+00:00",
+          "result": "ok",
+          "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903"
+        },
+        {
+          "source": "dblp_person_url",
+          "url": null,
+          "at": "2026-11-30T06:40:08+00:00",
+          "result": "no_dblp_person"
+        },
+        {
+          "source": "orcid_researcher_urls",
+          "url": null,
+          "at": "2026-11-30T06:40:08+00:00",
+          "result": "no_orcid"
+        },
+        {
+          "source": "openalex_author",
+          "url": "https://openalex.org/A5103458692",
+          "at": "2026-11-30T06:40:08+00:00",
+          "result": "no_homepage_field_in_schema"
+        },
+        {
+          "source": "school_profile",
+          "url": "https://cims.nyu.edu/cmcl/",
+          "at": "20181214115458",
+          "result": "ok_wayback",
+          "sha256": "9b60f197b500542a2db71e7e7849aa7abbacf8575a9c831b100fd331f07798cf",
+          "capture_url": "https://web.archive.org/web/20181214115458id_/https://cims.nyu.edu/cmcl/"
+        },
+        {
+          "source": "school_profile_link",
+          "url": "https://cims.nyu.edu/cmcl/people.html",
+          "at": "20181214115458",
+          "result": "listed",
+          "anchor": "People",
+          "on": "https://cims.nyu.edu/cmcl/"
+        }
+      ],
+      "places_checked": [
+        "department_listing:ok",
+        "openalex_author:no_homepage_field_in_schema",
+        "school_profile:ok_wayback",
+        "school_profile_link:listed"
+      ],
+      "checked_at": "2026-11-30T06:40:08+00:00",
+      "students_page_status": "no_lab_page",
+      "papers_page_status": "no_lab_page",
+      "coverage": "website",
+      "upstream_audit_reason": "no homepage or lab site at any source checked",
+      "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+      "url": "https://cims.nyu.edu/cmcl/people.html",
+      "kind": "lab_site",
+      "found_via": "school_profile_link",
+      "listed_on": "https://cims.nyu.edu/cmcl/",
+      "sha256": "8b71d65475034d20f582329830ceeedadd88626183ea3bbc45705672d95fe1a9",
+      "evidence": {
+        "url": "https://cims.nyu.edu/cmcl/people.html",
+        "captured_url": "https://cims.nyu.edu/cmcl/people.html",
+        "sha256": "8b71d65475034d20f582329830ceeedadd88626183ea3bbc45705672d95fe1a9",
+        "quote": null
+      },
+      "official_link_status": "recorded",
+      "official_link_evidence": [
+        {
+          "source": "school_profile_link",
+          "url": "https://cims.nyu.edu/cmcl/people.html",
+          "at": "20181214115458",
+          "result": "listed",
+          "anchor": "People",
+          "on": "https://cims.nyu.edu/cmcl/"
+        }
+      ],
+      "evidence_gaps": [],
+      "verified": true,
+      "verified_by": "hand_review",
+      "verification_reason": "Separate original group-front School context and literal People link bind the member body to the same School laboratory. No single-body name/School quote or2018membership is fabricated.",
+      "retained_review": {
+        "reviewer": "codex-ucsd-stage34-20261129",
+        "reviewed_on": "2026-11-30",
+        "why": "Explicit multi-document School group-to-member provenance, with2022Faculty membership. Shared laboratory does not merge PIs or assign students; it supplies no new faculty or advising interval.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20220124001447id_/https://cims.nyu.edu/cmcl/people.html",
+            "sha256": "8b71d65475034d20f582329830ceeedadd88626183ea3bbc45705672d95fe1a9",
+            "quote": " Home People Software Projects Alumni Links People The research personnel of the CMCL consists of 7 faculty members, 8 graduate students, and several postdoctoral fellows. Principal Investigators Marsha Berger Leslie Greengard Faculty Jonathan Goodman Michael Shelley Eric Vanden-Eijnden Margaret Wright Jun Zhang Postdoctoral Fellows Tong (Tony) Gao Lise-Marie Imbert-Gerard Hassan Masoud Graduate Students Travis Askham Yuan Xun (Bill) Bao Steven Delong Fang Fang Keyue Gao Jihun Han Rachel Hodos Jinzi Huang Simeng Kuang Michael Lewis Manas Rachh Jospeh Shao Yifei Sun Sunli Tang Jiajun Tong Guanyu Wang Accessibility",
+            "observedAt": "20220124001447"
+          },
+          {
+            "url": "https://web.archive.org/web/20181214115458id_/https://cims.nyu.edu/cmcl/",
+            "sha256": "9b60f197b500542a2db71e7e7849aa7abbacf8575a9c831b100fd331f07798cf",
+            "quote": "ourant Mathematics and Computing Laboratory The Courant Mathematics and Computing Laboratory (CMCL) is a research center at the Courant Institute of New York University. Our program is devoted to the formulation, analysis and numerical resolution of a broad class of scientific problems, drawn from aerodynamics, multi-phase flow, combustion, electromagnetics, optics and materials science. One component of the CMCL involves the design of new schemes for partial differential equations, particularly those which support adaptive mesh refinement, fast algorithms, and parallel computation. A second component of our effort concerns the modeling and numerical investigation of a variety of questions in materials science, complex fluid dynamics, interface motion, and electromagnetics. The third compo",
+            "observedAt": "20181214115458"
+          },
+          {
+            "url": "https://web.archive.org/web/20220124001447id_/https://cims.nyu.edu/cmcl/people.html",
+            "sha256": "8b71d65475034d20f582329830ceeedadd88626183ea3bbc45705672d95fe1a9",
+            "quote": "CMCL People Home People Software Projects Alumni Links People The research personnel of the CMCL consists of 7 faculty members, 8 graduate students, and several postdoctoral fellows. Principal Investigators Marsha Berger Leslie Greengard Faculty Jonathan Goodman Michael Shelley Eric Vanden-Eijnden Margaret Wright Jun Zhang Postdoctoral Fellows Tong (Tony) Gao Lise-Marie Imbert-Gerard Hassan Masoud Graduate Students Travis Askham Yuan Xun (Bill) Bao Steven Delong Fang Fang Keyue Gao Jihun Han Rachel Hodos Jinzi Huang Simeng Kuang Michael Lewis Manas Rachh Jospeh Shao Yifei Sun Sunli Tang Jiajun Tong Guanyu Wang Accessibility",
+            "observedAt": "20220124001447"
+          },
+          {
+            "url": "https://web.archive.org/web/20220124001447id_/https://cims.nyu.edu/cmcl/people.html",
+            "sha256": "8b71d65475034d20f582329830ceeedadd88626183ea3bbc45705672d95fe1a9",
+            "quote": "igators Marsha Berger Leslie Greengard Faculty Jonathan Goodman Michael Shelley Eric Vanden-Eijnden Margaret Wright Jun Zhang Postdoctoral Fellows Tong (Tony) Gao Lise-Marie Imbert-Gerard Hassan Masoud Graduate Students Travis Askham Yuan Xun (Bill) Bao Steven Delong Fang Fang Keyue Gao Jihun Han Rachel Hodos Jinzi Huang Simeng Kuang Michael Lewis Manas Rachh Jospeh Shao Yifei Sun Sunli Tang Jiajun Tong Guanyu Wang Accessibility",
+            "observedAt": "20220124001447"
+          }
+        ]
+      }
+    },
+    {
+      "pi": "Michael J. Shelley",
+      "status": "none_found",
+      "reason_code": "lab_site",
+      "reason": "Captured shared CMCL laboratory website; the independently captured group member page explicitly lists the PI as Faculty.",
+      "audited_at": "2026-11-30T06:51:19+00:00",
+      "checks": [
+        {
+          "source": "department_listing",
+          "url": "https://math.nyu.edu/dynamic/people/faculty/",
+          "at": "2026-11-30T06:51:18+00:00",
+          "result": "ok_wayback",
+          "capture_url": "https://web.archive.org/web/20261120051653id_/https://math.nyu.edu/dynamic/people/faculty/",
+          "sha256": "c3f456869ae9894775ab18f76715afcd62e80f5c84b628d607785fd5c373e38f"
+        },
+        {
+          "source": "dblp_person_url",
+          "url": "https://dblp.org/pid/08/1805",
+          "at": "2026-11-30T06:51:19+00:00",
+          "result": "no_homepage_url"
+        },
+        {
+          "source": "openalex_author",
+          "url": null,
+          "at": "2026-11-30T06:51:19+00:00",
+          "result": "no_homepage_field_in_schema"
+        },
+        {
+          "source": "orcid_researcher_urls",
+          "url": "https://orcid.org/0000-0002-4835-0339/person.json",
+          "at": "2026-11-30T06:51:19+00:00",
+          "result": "never_contact_host"
+        },
+        {
+          "source": "school_profile",
+          "url": "https://cims.nyu.edu/cmcl/",
+          "at": "20181214115458",
+          "result": "ok_wayback",
+          "sha256": "9b60f197b500542a2db71e7e7849aa7abbacf8575a9c831b100fd331f07798cf",
+          "capture_url": "https://web.archive.org/web/20181214115458id_/https://cims.nyu.edu/cmcl/"
+        },
+        {
+          "source": "school_profile_link",
+          "url": "https://cims.nyu.edu/cmcl/people.html",
+          "at": "20181214115458",
+          "result": "listed",
+          "anchor": "People",
+          "on": "https://cims.nyu.edu/cmcl/"
+        }
+      ],
+      "places_checked": [
+        "dblp_person_url:no_homepage_url",
+        "department_listing:ok_wayback",
+        "orcid_researcher_urls:never_contact_host",
+        "school_profile:ok_wayback",
+        "school_profile_link:listed"
+      ],
+      "checked_at": "2026-11-30T06:51:19+00:00",
+      "students_page_status": "pending_review",
+      "papers_page_status": "pending_review",
+      "coverage": "website",
+      "upstream_audit_reason": "no homepage or lab site at any source checked",
+      "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+      "url": "https://cims.nyu.edu/cmcl/people.html",
+      "kind": "lab_site",
+      "found_via": "school_profile_link",
+      "listed_on": "https://cims.nyu.edu/cmcl/",
+      "sha256": "8b71d65475034d20f582329830ceeedadd88626183ea3bbc45705672d95fe1a9",
+      "evidence": {
+        "url": "https://cims.nyu.edu/cmcl/people.html",
+        "captured_url": "https://cims.nyu.edu/cmcl/people.html",
+        "sha256": "8b71d65475034d20f582329830ceeedadd88626183ea3bbc45705672d95fe1a9",
+        "quote": null
+      },
+      "official_link_status": "recorded",
+      "official_link_evidence": [
+        {
+          "source": "school_profile_link",
+          "url": "https://cims.nyu.edu/cmcl/people.html",
+          "at": "20181214115458",
+          "result": "listed",
+          "anchor": "People",
+          "on": "https://cims.nyu.edu/cmcl/"
+        }
+      ],
+      "evidence_gaps": [],
+      "verified": true,
+      "verified_by": "hand_review",
+      "verification_reason": "Separate original group-front School context and literal People link bind the member body to the same School laboratory. No single-body name/School quote or2018membership is fabricated.",
+      "retained_review": {
+        "reviewer": "codex-ucsd-stage34-20261129",
+        "reviewed_on": "2026-11-30",
+        "why": "Explicit multi-document School group-to-member provenance, with2022Faculty membership. Shared laboratory does not merge PIs or assign students; it supplies no new faculty or advising interval.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20220124001447id_/https://cims.nyu.edu/cmcl/people.html",
+            "sha256": "8b71d65475034d20f582329830ceeedadd88626183ea3bbc45705672d95fe1a9",
+            "quote": " Home People Software Projects Alumni Links People The research personnel of the CMCL consists of 7 faculty members, 8 graduate students, and several postdoctoral fellows. Principal Investigators Marsha Berger Leslie Greengard Faculty Jonathan Goodman Michael Shelley Eric Vanden-Eijnden Margaret Wright Jun Zhang Postdoctoral Fellows Tong (Tony) Gao Lise-Marie Imbert-Gerard Hassan Masoud Graduate Students Travis Askham Yuan Xun (Bill) Bao Steven Delong Fang Fang Keyue Gao Jihun Han Rachel Hodos Jinzi Huang Simeng Kuang Michael Lewis Manas Rachh Jospeh Shao Yifei Sun Sunli Tang Jiajun Tong Guanyu Wang Accessibility",
+            "observedAt": "20220124001447"
+          },
+          {
+            "url": "https://web.archive.org/web/20181214115458id_/https://cims.nyu.edu/cmcl/",
+            "sha256": "9b60f197b500542a2db71e7e7849aa7abbacf8575a9c831b100fd331f07798cf",
+            "quote": "ourant Mathematics and Computing Laboratory The Courant Mathematics and Computing Laboratory (CMCL) is a research center at the Courant Institute of New York University. Our program is devoted to the formulation, analysis and numerical resolution of a broad class of scientific problems, drawn from aerodynamics, multi-phase flow, combustion, electromagnetics, optics and materials science. One component of the CMCL involves the design of new schemes for partial differential equations, particularly those which support adaptive mesh refinement, fast algorithms, and parallel computation. A second component of our effort concerns the modeling and numerical investigation of a variety of questions in materials science, complex fluid dynamics, interface motion, and electromagnetics. The third compo",
+            "observedAt": "20181214115458"
+          },
+          {
+            "url": "https://web.archive.org/web/20220124001447id_/https://cims.nyu.edu/cmcl/people.html",
+            "sha256": "8b71d65475034d20f582329830ceeedadd88626183ea3bbc45705672d95fe1a9",
+            "quote": "CMCL People Home People Software Projects Alumni Links People The research personnel of the CMCL consists of 7 faculty members, 8 graduate students, and several postdoctoral fellows. Principal Investigators Marsha Berger Leslie Greengard Faculty Jonathan Goodman Michael Shelley Eric Vanden-Eijnden Margaret Wright Jun Zhang Postdoctoral Fellows Tong (Tony) Gao Lise-Marie Imbert-Gerard Hassan Masoud Graduate Students Travis Askham Yuan Xun (Bill) Bao Steven Delong Fang Fang Keyue Gao Jihun Han Rachel Hodos Jinzi Huang Simeng Kuang Michael Lewis Manas Rachh Jospeh Shao Yifei Sun Sunli Tang Jiajun Tong Guanyu Wang Accessibility",
+            "observedAt": "20220124001447"
+          },
+          {
+            "url": "https://web.archive.org/web/20220124001447id_/https://cims.nyu.edu/cmcl/people.html",
+            "sha256": "8b71d65475034d20f582329830ceeedadd88626183ea3bbc45705672d95fe1a9",
+            "quote": "stdoctoral fellows. Principal Investigators Marsha Berger Leslie Greengard Faculty Jonathan Goodman Michael Shelley Eric Vanden-Eijnden Margaret Wright Jun Zhang Postdoctoral Fellows Tong (Tony) Gao Lise-Marie Imbert-Gerard Hassan Masoud Graduate Students Travis Askham Yuan Xun (Bill) Bao Steven Delong Fang Fang Keyue Gao Jihun Han Rachel Hodos Jinzi Huang Simeng Kuang Michael Lewis Manas Rachh Jospeh Shao Yifei Sun Sunli Tang Jiajun Tong Guanyu Wang Accessibility",
+            "observedAt": "20220124001447"
+          }
+        ]
+      }
+    },
+    {
+      "pi": "Eric Vanden-Eijnden",
+      "status": "none_found",
+      "reason_code": "lab_site",
+      "reason": "Captured shared CMCL laboratory website; the independently captured group member page explicitly lists the PI as Faculty.",
+      "audited_at": "2026-11-30T06:45:16+00:00",
+      "checks": [
+        {
+          "source": "department_listing",
+          "url": "https://math.nyu.edu/dynamic/people/faculty/",
+          "at": "2026-11-30T06:45:15+00:00",
+          "result": "ok_wayback",
+          "capture_url": "https://web.archive.org/web/20261120051653id_/https://math.nyu.edu/dynamic/people/faculty/",
+          "sha256": "c3f456869ae9894775ab18f76715afcd62e80f5c84b628d607785fd5c373e38f"
+        },
+        {
+          "source": "dblp_person_url",
+          "url": "https://dblp.org/pid/88/7927",
+          "at": "2026-11-30T06:45:16+00:00",
+          "result": "no_homepage_url"
+        },
+        {
+          "source": "orcid_researcher_urls",
+          "url": null,
+          "at": "2026-11-30T06:45:16+00:00",
+          "result": "no_orcid"
+        },
+        {
+          "source": "openalex_author",
+          "url": null,
+          "at": "2026-11-30T06:45:16+00:00",
+          "result": "no_homepage_field_in_schema"
+        },
+        {
+          "source": "school_profile",
+          "url": "https://cims.nyu.edu/cmcl/",
+          "at": "20181214115458",
+          "result": "ok_wayback",
+          "sha256": "9b60f197b500542a2db71e7e7849aa7abbacf8575a9c831b100fd331f07798cf",
+          "capture_url": "https://web.archive.org/web/20181214115458id_/https://cims.nyu.edu/cmcl/"
+        },
+        {
+          "source": "school_profile_link",
+          "url": "https://cims.nyu.edu/cmcl/people.html",
+          "at": "20181214115458",
+          "result": "listed",
+          "anchor": "People",
+          "on": "https://cims.nyu.edu/cmcl/"
+        }
+      ],
+      "places_checked": [
+        "dblp_person_url:no_homepage_url",
+        "department_listing:ok_wayback",
+        "school_profile:ok_wayback",
+        "school_profile_link:listed"
+      ],
+      "checked_at": "2026-11-30T06:45:16+00:00",
+      "students_page_status": "pending_review",
+      "papers_page_status": "pending_review",
+      "coverage": "website",
+      "upstream_audit_reason": "no homepage or lab site at any source checked",
+      "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+      "url": "https://cims.nyu.edu/cmcl/people.html",
+      "kind": "lab_site",
+      "found_via": "school_profile_link",
+      "listed_on": "https://cims.nyu.edu/cmcl/",
+      "sha256": "8b71d65475034d20f582329830ceeedadd88626183ea3bbc45705672d95fe1a9",
+      "evidence": {
+        "url": "https://cims.nyu.edu/cmcl/people.html",
+        "captured_url": "https://cims.nyu.edu/cmcl/people.html",
+        "sha256": "8b71d65475034d20f582329830ceeedadd88626183ea3bbc45705672d95fe1a9",
+        "quote": null
+      },
+      "official_link_status": "recorded",
+      "official_link_evidence": [
+        {
+          "source": "school_profile_link",
+          "url": "https://cims.nyu.edu/cmcl/people.html",
+          "at": "20181214115458",
+          "result": "listed",
+          "anchor": "People",
+          "on": "https://cims.nyu.edu/cmcl/"
+        }
+      ],
+      "evidence_gaps": [],
+      "verified": true,
+      "verified_by": "hand_review",
+      "verification_reason": "Separate original group-front School context and literal People link bind the member body to the same School laboratory. No single-body name/School quote or2018membership is fabricated.",
+      "retained_review": {
+        "reviewer": "codex-ucsd-stage34-20261129",
+        "reviewed_on": "2026-11-30",
+        "why": "Explicit multi-document School group-to-member provenance, with2022Faculty membership. Shared laboratory does not merge PIs or assign students; it supplies no new faculty or advising interval.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20220124001447id_/https://cims.nyu.edu/cmcl/people.html",
+            "sha256": "8b71d65475034d20f582329830ceeedadd88626183ea3bbc45705672d95fe1a9",
+            "quote": " Home People Software Projects Alumni Links People The research personnel of the CMCL consists of 7 faculty members, 8 graduate students, and several postdoctoral fellows. Principal Investigators Marsha Berger Leslie Greengard Faculty Jonathan Goodman Michael Shelley Eric Vanden-Eijnden Margaret Wright Jun Zhang Postdoctoral Fellows Tong (Tony) Gao Lise-Marie Imbert-Gerard Hassan Masoud Graduate Students Travis Askham Yuan Xun (Bill) Bao Steven Delong Fang Fang Keyue Gao Jihun Han Rachel Hodos Jinzi Huang Simeng Kuang Michael Lewis Manas Rachh Jospeh Shao Yifei Sun Sunli Tang Jiajun Tong Guanyu Wang Accessibility",
+            "observedAt": "20220124001447"
+          },
+          {
+            "url": "https://web.archive.org/web/20181214115458id_/https://cims.nyu.edu/cmcl/",
+            "sha256": "9b60f197b500542a2db71e7e7849aa7abbacf8575a9c831b100fd331f07798cf",
+            "quote": "ourant Mathematics and Computing Laboratory The Courant Mathematics and Computing Laboratory (CMCL) is a research center at the Courant Institute of New York University. Our program is devoted to the formulation, analysis and numerical resolution of a broad class of scientific problems, drawn from aerodynamics, multi-phase flow, combustion, electromagnetics, optics and materials science. One component of the CMCL involves the design of new schemes for partial differential equations, particularly those which support adaptive mesh refinement, fast algorithms, and parallel computation. A second component of our effort concerns the modeling and numerical investigation of a variety of questions in materials science, complex fluid dynamics, interface motion, and electromagnetics. The third compo",
+            "observedAt": "20181214115458"
+          },
+          {
+            "url": "https://web.archive.org/web/20220124001447id_/https://cims.nyu.edu/cmcl/people.html",
+            "sha256": "8b71d65475034d20f582329830ceeedadd88626183ea3bbc45705672d95fe1a9",
+            "quote": "CMCL People Home People Software Projects Alumni Links People The research personnel of the CMCL consists of 7 faculty members, 8 graduate students, and several postdoctoral fellows. Principal Investigators Marsha Berger Leslie Greengard Faculty Jonathan Goodman Michael Shelley Eric Vanden-Eijnden Margaret Wright Jun Zhang Postdoctoral Fellows Tong (Tony) Gao Lise-Marie Imbert-Gerard Hassan Masoud Graduate Students Travis Askham Yuan Xun (Bill) Bao Steven Delong Fang Fang Keyue Gao Jihun Han Rachel Hodos Jinzi Huang Simeng Kuang Michael Lewis Manas Rachh Jospeh Shao Yifei Sun Sunli Tang Jiajun Tong Guanyu Wang Accessibility",
+            "observedAt": "20220124001447"
+          },
+          {
+            "url": "https://web.archive.org/web/20220124001447id_/https://cims.nyu.edu/cmcl/people.html",
+            "sha256": "8b71d65475034d20f582329830ceeedadd88626183ea3bbc45705672d95fe1a9",
+            "quote": "ws. Principal Investigators Marsha Berger Leslie Greengard Faculty Jonathan Goodman Michael Shelley Eric Vanden-Eijnden Margaret Wright Jun Zhang Postdoctoral Fellows Tong (Tony) Gao Lise-Marie Imbert-Gerard Hassan Masoud Graduate Students Travis Askham Yuan Xun (Bill) Bao Steven Delong Fang Fang Keyue Gao Jihun Han Rachel Hodos Jinzi Huang Simeng Kuang Michael Lewis Manas Rachh Jospeh Shao Yifei Sun Sunli Tang Jiajun Tong Guanyu Wang Accessibility",
+            "observedAt": "20220124001447"
+          }
+        ]
+      }
+    }
+  ]
+}

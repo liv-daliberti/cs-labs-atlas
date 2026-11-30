@@ -674,14 +674,26 @@
       }
     ],
     "also_home_departments": [
-      "Center for Data Science",
-      "Computer Science (Courant)"
+      "Center for Data Science"
     ],
-    "why_home_department": "The literal professor title names these academic units. The selected unit is a reporting placement; primary appointment is unresolved. Secondary and historical memberships remain visible; no transfer date or tenure line is inferred.",
+    "why_home_department": "The literal professor title names these academic units. The selected unit is a reporting placement; primary appointment is unresolved. Secondary and historical memberships remain visible; no transfer date or tenure line is inferred. Correct the specific Courant-CS department inference from broad School/Institute, subject-title, or shared PhD-adviser categories. The raw named School faculty/programme records and their literal broader affiliations remain preserved. This is not a finding that an actual CS department affiliation never existed; no captured department-level appointment proof establishes this extra unit in the reviewed record.",
     "primary_unresolved": [
       "Computer Science and Engineering (Tandon)",
-      "Center for Data Science",
-      "Computer Science (Courant)"
+      "Center for Data Science"
+    ],
+    "superseded_also_home_departments": [
+      {
+        "home_department": "Computer Science (Courant)",
+        "why": "Correct the specific Courant-CS department inference from broad School/Institute, subject-title, or shared PhD-adviser categories. The raw named School faculty/programme records and their literal broader affiliations remain preserved. This is not a finding that an actual CS department affiliation never existed; no captured department-level appointment proof establishes this extra unit in the reviewed record.",
+        "evidence": [
+          {
+            "url": "https://engineering.nyu.edu/academics/departments/computer-science-and-engineering/faculty-and-staff",
+            "sha256": "c76bf6aa57fadd5f252182b48d0f5f2db4a423c11b281e1173d43b0bb8a6591c",
+            "quote": "Martín Farach-Colton Computer Science and Engineering Department Chair; Leonard J. Shustek Professor of Computer Science; Affiliated Faculty, NYU Center for Data Science",
+            "observedAt": "2026-11-24T16:26:38"
+          }
+        ]
+      }
     ]
   },
   "Eunsol Choi": {
@@ -1193,8 +1205,7 @@
   "Juliana Freire": {
     "home_department": "Computer Science and Engineering (Tandon)",
     "also_home_departments": [
-      "Center for Data Science",
-      "Computer Science (Courant)"
+      "Center for Data Science"
     ],
     "primary_unresolved": [
       "Computer Science and Engineering (Tandon)",
@@ -1208,13 +1219,27 @@
         "observedAt": "2026-11-24T20:44:51"
       }
     ],
-    "why_home_department": "The named official Tandon biography explicitly identifies the CSE and data-science professorships. CSE is the reporting placement while primary appointment remains unresolved; the separate Courant affiliated faculty listing is retained as a secondary membership, not a second ordinary CS tenure line."
+    "why_home_department": "The named official Tandon biography explicitly identifies the CSE and data-science professorships. CSE is the reporting placement while primary appointment remains unresolved; the separate Courant affiliated faculty listing is retained as a secondary membership, not a second ordinary CS tenure line. Correct the specific Courant-CS department inference from broad School/Institute, subject-title, or shared PhD-adviser categories. The raw named School faculty/programme records and their literal broader affiliations remain preserved. This is not a finding that an actual CS department affiliation never existed; no captured department-level appointment proof establishes this extra unit in the reviewed record.",
+    "superseded_also_home_departments": [
+      {
+        "home_department": "Computer Science (Courant)",
+        "why": "Correct the specific Courant-CS department inference from broad School/Institute, subject-title, or shared PhD-adviser categories. The raw named School faculty/programme records and their literal broader affiliations remain preserved. This is not a finding that an actual CS department affiliation never existed; no captured department-level appointment proof establishes this extra unit in the reviewed record.",
+        "evidence": [
+          {
+            "url": "https://engineering.nyu.edu/faculty/juliana-freire",
+            "sha256": "b23519911836a1d391a736ec0331113319a5980380c26acec1ea02a3d80f88a4",
+            "quote": "Juliana Freire is an Institute Professor at the Tandon School of Engineering and Professor of Computer Science and Engineering and Data Science at New York University.",
+            "observedAt": "2026-11-24T20:44:51"
+          }
+        ]
+      }
+    ]
   },
   "Claudio Silva": {
     "home_department": "Computer Science and Engineering (Tandon)",
     "also_home_departments": [
       "Center for Data Science",
-      "Computer Science (Courant)"
+      "Center for Urban Science and Progress"
     ],
     "primary_unresolved": [
       "Computer Science and Engineering (Tandon)",
@@ -1226,15 +1251,37 @@
         "sha256": "5e7e0413904f74cdc7ff4894c9a9e27342cfb66ed8093cdd5925fe909448c8b3",
         "quote": "Cláudio T. Silva is Institute Professor of Computer Science and Engineering at NYU Tandon School of Engineering, and Professor of Data Science at the NYU Center for Data Science.",
         "observedAt": "2026-11-24T22:46:21"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/claudio-silva",
+        "sha256": "5e7e0413904f74cdc7ff4894c9a9e27342cfb66ed8093cdd5925fe909448c8b3",
+        "quote": "NYU Tandon School of Engineering, and Professor of Data Science at the NYU Center for Data Science. He is also affiliated with the Center for Urban Science and Progress (which he helped co-found in 2012) and the Courant Institute of Mathematical Sciences. He received his BS in mathematics from the Universidade Federal do Ceará (Brazil) in 1990, and his MS and PhD in computer science at the State University of New York at Stony Brook in 1996. Claudio has advised 20+ PhD, 10 MS students, and mentored 20+ post-doctoral associates. He has published over 300 publications, including 20 that have received best paper awards. He has over 26,000 citations according to Google Scholar. Claudio is active in service to the research community and is a past elected Chair of the IEEE Technical Committee on",
+        "observedAt": "2026-11-24T22:46:21",
+        "affiliation_unit": "Center for Urban Science and Progress",
+        "affiliation_kind": "explicit_affiliated_role",
+        "scope_note": "Keep explicit CUSP affiliated role. Courant Institute association alone does not establish a Courant-CS department appointment."
       }
     ],
-    "why_home_department": "The named official Tandon biography explicitly identifies the CSE and data-science professorships. CSE is the reporting placement while primary appointment remains unresolved; the separate Courant affiliated faculty listing is retained as a secondary membership, not a second ordinary CS tenure line."
+    "why_home_department": "The named official Tandon biography explicitly identifies the CSE and data-science professorships. CSE is the reporting placement while primary appointment remains unresolved; the separate Courant affiliated faculty listing is retained as a secondary membership, not a second ordinary CS tenure line. Retain the literal explicit affiliated role: Center for Urban Science and Progress. Keep explicit CUSP affiliated role. Courant Institute association alone does not establish a Courant-CS department appointment. Correct the specific Courant-CS department inference from broad School/Institute, subject-title, or shared PhD-adviser categories. The raw named School faculty/programme records and their literal broader affiliations remain preserved. This is not a finding that an actual CS department affiliation never existed; no captured department-level appointment proof establishes this extra unit in the reviewed record.",
+    "superseded_also_home_departments": [
+      {
+        "home_department": "Computer Science (Courant)",
+        "why": "Correct the specific Courant-CS department inference from broad School/Institute, subject-title, or shared PhD-adviser categories. The raw named School faculty/programme records and their literal broader affiliations remain preserved. This is not a finding that an actual CS department affiliation never existed; no captured department-level appointment proof establishes this extra unit in the reviewed record.",
+        "evidence": [
+          {
+            "url": "https://engineering.nyu.edu/faculty/claudio-silva",
+            "sha256": "5e7e0413904f74cdc7ff4894c9a9e27342cfb66ed8093cdd5925fe909448c8b3",
+            "quote": "Cláudio T. Silva is Institute Professor of Computer Science and Engineering at NYU Tandon School of Engineering, and Professor of Data Science at the NYU Center for Data Science.",
+            "observedAt": "2026-11-24T22:46:21"
+          }
+        ]
+      }
+    ]
   },
   "Julia Stoyanovich": {
     "home_department": "Computer Science and Engineering (Tandon)",
     "also_home_departments": [
-      "Center for Data Science",
-      "Computer Science (Courant)"
+      "Center for Data Science"
     ],
     "primary_unresolved": [
       "Computer Science and Engineering (Tandon)",
@@ -1248,7 +1295,21 @@
         "observedAt": "2026-11-30T00:14:21"
       }
     ],
-    "why_home_department": "The named official Tandon biography explicitly identifies the CSE and data-science professorships. CSE is the reporting placement while primary appointment remains unresolved; the separate Courant affiliated faculty listing is retained as a secondary membership, not a second ordinary CS tenure line."
+    "why_home_department": "The named official Tandon biography explicitly identifies the CSE and data-science professorships. CSE is the reporting placement while primary appointment remains unresolved; the separate Courant affiliated faculty listing is retained as a secondary membership, not a second ordinary CS tenure line. Correct the specific Courant-CS department inference from broad School/Institute, subject-title, or shared PhD-adviser categories. The raw named School faculty/programme records and their literal broader affiliations remain preserved. This is not a finding that an actual CS department affiliation never existed; no captured department-level appointment proof establishes this extra unit in the reviewed record.",
+    "superseded_also_home_departments": [
+      {
+        "home_department": "Computer Science (Courant)",
+        "why": "Correct the specific Courant-CS department inference from broad School/Institute, subject-title, or shared PhD-adviser categories. The raw named School faculty/programme records and their literal broader affiliations remain preserved. This is not a finding that an actual CS department affiliation never existed; no captured department-level appointment proof establishes this extra unit in the reviewed record.",
+        "evidence": [
+          {
+            "url": "https://engineering.nyu.edu/faculty/julia-stoyanovich",
+            "sha256": "ff33c1adeab17cd31d65cc5d50fad834fc31282456ca33f6e6ac9ba7d4b53de3",
+            "quote": "Dr. Julia Stoyanovich is Professor of Computer Science & Engineering at the NYU Tandon School of Engineering, Professor of Data Science at the Courant Institute School of Mathematics, Computing, and Data Science, and Associate Dean of AI Initiatives at NYU Tandon.",
+            "observedAt": "2026-11-30T00:14:21"
+          }
+        ]
+      }
+    ]
   },
   "Alyssa Friend Wise": {
     "home_department": "Administration, Leadership, and Technology",
@@ -1356,7 +1417,10 @@
   "Juan Pablo Bello": {
     "home_department": "Computer Science and Engineering (Tandon)",
     "also_home_departments": [
-      "Electrical and Computer Engineering"
+      "Electrical and Computer Engineering",
+      "Music and Performing Arts Professions",
+      "Center for Urban Science and Progress",
+      "Center for Data Science"
     ],
     "home_department_evidence": [
       {
@@ -1371,9 +1435,36 @@
         "quote": "Juan Pablo Bello Professor, Director of CUSP",
         "observedAt": "20191015050442",
         "source_section_quote": "Affiliated Faculty"
+      },
+      {
+        "url": "https://wp.nyu.edu/jpbello/",
+        "sha256": "c621bd06384b9197486f097b72e37510fe02ddb32edc8b73960fda4557a9191c",
+        "quote": "ng, Audio Signal Processing About Affiliations Director, Music and Audio Research Laboratory (MARL) Professor, Music Technology , Dept. of Music and Performing Arts Professions , New York University . Professor, Dept. of Computer Science and Engineering , New York University . Professor, Dept. of Electrical and Computer Engineering , New York University . Professor, Center for Urban Science and Progress (CUSP). Affiliated Faculty, Center for Data Science , New York University . Contact info: Mailing address: 35 West 4th Street, Suite 1077, New York, NY 10012-1172, USA Phone: +1 212.998.5736 Email: jp[lastname] [at] nyu [dot] edu You can also find me at: Linkedin , Google Scholar , ResearchGate Short bio: Juan Pablo Bello is Professor of Music Technology, Computer Science & Engineering, Ele",
+        "observedAt": "2026-11-24T23:06:14+00:00",
+        "affiliation_unit": "Music and Performing Arts Professions",
+        "affiliation_kind": "owned_explicit_role_list",
+        "scope_note": "MPAP and CUSP are professor roles; CDS is explicitly affiliated. Music Technology is the discipline within MPAP, not a fabricated department."
+      },
+      {
+        "url": "https://wp.nyu.edu/jpbello/",
+        "sha256": "c621bd06384b9197486f097b72e37510fe02ddb32edc8b73960fda4557a9191c",
+        "quote": "ng, Audio Signal Processing About Affiliations Director, Music and Audio Research Laboratory (MARL) Professor, Music Technology , Dept. of Music and Performing Arts Professions , New York University . Professor, Dept. of Computer Science and Engineering , New York University . Professor, Dept. of Electrical and Computer Engineering , New York University . Professor, Center for Urban Science and Progress (CUSP). Affiliated Faculty, Center for Data Science , New York University . Contact info: Mailing address: 35 West 4th Street, Suite 1077, New York, NY 10012-1172, USA Phone: +1 212.998.5736 Email: jp[lastname] [at] nyu [dot] edu You can also find me at: Linkedin , Google Scholar , ResearchGate Short bio: Juan Pablo Bello is Professor of Music Technology, Computer Science & Engineering, Ele",
+        "observedAt": "2026-11-24T23:06:14+00:00",
+        "affiliation_unit": "Center for Urban Science and Progress",
+        "affiliation_kind": "owned_explicit_role_list",
+        "scope_note": "MPAP and CUSP are professor roles; CDS is explicitly affiliated. Music Technology is the discipline within MPAP, not a fabricated department."
+      },
+      {
+        "url": "https://wp.nyu.edu/jpbello/",
+        "sha256": "c621bd06384b9197486f097b72e37510fe02ddb32edc8b73960fda4557a9191c",
+        "quote": "ng, Audio Signal Processing About Affiliations Director, Music and Audio Research Laboratory (MARL) Professor, Music Technology , Dept. of Music and Performing Arts Professions , New York University . Professor, Dept. of Computer Science and Engineering , New York University . Professor, Dept. of Electrical and Computer Engineering , New York University . Professor, Center for Urban Science and Progress (CUSP). Affiliated Faculty, Center for Data Science , New York University . Contact info: Mailing address: 35 West 4th Street, Suite 1077, New York, NY 10012-1172, USA Phone: +1 212.998.5736 Email: jp[lastname] [at] nyu [dot] edu You can also find me at: Linkedin , Google Scholar , ResearchGate Short bio: Juan Pablo Bello is Professor of Music Technology, Computer Science & Engineering, Ele",
+        "observedAt": "2026-11-24T23:06:14+00:00",
+        "affiliation_unit": "Center for Data Science",
+        "affiliation_kind": "owned_explicit_role_list",
+        "scope_note": "MPAP and CUSP are professor roles; CDS is explicitly affiliated. Music Technology is the discipline within MPAP, not a fabricated department."
       }
     ],
-    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred. The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval.",
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred. The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval. Retain the literal owned explicit role list: Music and Performing Arts Professions. MPAP and CUSP are professor roles; CDS is explicitly affiliated. Music Technology is the discipline within MPAP, not a fabricated department. Retain the literal owned explicit role list: Center for Urban Science and Progress. MPAP and CUSP are professor roles; CDS is explicitly affiliated. Music Technology is the discipline within MPAP, not a fabricated department. Retain the literal owned explicit role list: Center for Data Science. MPAP and CUSP are professor roles; CDS is explicitly affiliated. Music Technology is the discipline within MPAP, not a fabricated department.",
     "superseded_home_department": "Computer Science (Courant)",
     "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
   },
@@ -1441,16 +1532,27 @@
   },
   "Chinmay Hegde": {
     "home_department": "Computer Science and Engineering (Tandon)",
-    "also_home_departments": [],
+    "also_home_departments": [
+      "Electrical and Computer Engineering"
+    ],
     "home_department_evidence": [
       {
         "url": "https://cs.nyu.edu/dynamic/people/faculty/",
         "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
         "quote": "Chinmay Hegde Associate Professor of Computer Science and Engineering",
         "observedAt": "2026-11-24T13:10:40"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/chinmay-hegde",
+        "sha256": "a8240426410cc5f6ea32c611a828747516411e3cc4b32a4b7e3abcc3b8b674c0",
+        "quote": "arch Magazine Community Our Engineers Brooklyn Visit News & Events News Events Social Media faculty Chinmay Hegde Associate Professor Computer Science and Engineering Electrical and Computer Engineering Visualization Imaging and Data Analysis Center (VIDA) Connect Email chinmay.h [at] nyu.edu CV/resume cv-ch-external.pdf Website https://chinmayhegde.github.io/ Watch Office Hours with Chinmay Hegde: Securing AI Against Deepfakes and Accelerating Scientific Discovery Mentee Guidelines Research Interests Machine Learning, Algorithms, Big Data, Signal and Image Processing. Research News View More NYU Tandon study exposes failings of measures to prevent illegal content generation by text-to-image AI models Researchers at NYU Tandon School of Engineering have revealed critical shortcomings in re",
+        "observedAt": "2026-11-24T23:06:33+00:00",
+        "affiliation_unit": "Electrical and Computer Engineering",
+        "affiliation_kind": "named_school_profile_unit_header",
+        "scope_note": "Named School profile and ECE core-faculty roster support ECE; PhD-program admissions wording alone would not."
       }
     ],
-    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred. Retain the literal named school profile unit header: Electrical and Computer Engineering. Named School profile and ECE core-faculty roster support ECE; PhD-program admissions wording alone would not.",
     "superseded_home_department": "Computer Science (Courant)",
     "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
   },
@@ -1567,16 +1669,27 @@
   },
   "Qi Sun": {
     "home_department": "Computer Science and Engineering (Tandon)",
-    "also_home_departments": [],
+    "also_home_departments": [
+      "Center for Urban Science and Progress"
+    ],
     "home_department_evidence": [
       {
         "url": "https://cs.nyu.edu/dynamic/people/faculty/",
         "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
         "quote": "Qi Sun Associate Professor of Computer Science and Engineering",
         "observedAt": "2026-11-24T13:10:40"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/qi-sun",
+        "sha256": "c76422b739c6d71a22f59a5123bdafd8064dd6f72ac63568f413422ae97e4fb0",
+        "quote": "arch Magazine Community Our Engineers Brooklyn Visit News & Events News Events Social Media faculty Qi Sun Associate Professor Computer Science and Engineering Center for Urban Science + Progress Connect Email qisun [at] nyu.edu Website www.immersivecomputinglab.org/ For Prospective Students: Contact me if you are enthusiastic about cutting edge research across computer graphics, physics, and computational cognition, aiming at unprecedented virtual and augmented reality that revolutionizes urban life. Our research directions include novel multimodal/low-latency/immersive interaction devices, bio-physically inspired wearable displays, perception-aware VR/AR, and beyond. Watch Office Hours with Qi Sun: Empowering Humans with AI Mentee Guidelines Research Interests Virtual/Augmented Reality; ",
+        "observedAt": "2026-11-30T06:57:22+00:00",
+        "affiliation_unit": "Center for Urban Science and Progress",
+        "affiliation_kind": "named_school_profile_unit_header",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
       }
     ],
-    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred. Retain the literal named school profile unit header: Center for Urban Science and Progress. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval.",
     "superseded_home_department": "Computer Science (Courant)",
     "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
   },
@@ -1597,16 +1710,27 @@
   },
   "Paul Torrens": {
     "home_department": "Computer Science and Engineering (Tandon)",
-    "also_home_departments": [],
+    "also_home_departments": [
+      "Center for Urban Science and Progress"
+    ],
     "home_department_evidence": [
       {
         "url": "https://cs.nyu.edu/dynamic/people/faculty/",
         "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
         "quote": "Paul Torrens Professor of Computer Science and Engineering; Vice Dean for Faculty Affairs, Tandon School of Engineering",
         "observedAt": "2026-11-24T13:10:40"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/paul-torrens",
+        "sha256": "e4a9b5f0723465db984d6cc2c9eff9d2ce6283ce69f9b0f90013a867c33da317",
+        "quote": "arch Magazine Community Our Engineers Brooklyn Visit News & Events News Events Social Media faculty Paul Torrens Vice Dean of Faculty Affairs Professor Computer Science and Engineering Center for Urban Science + Progress Faculty Affairs Connect Email my.-last.-name [at] nyu.edu Phone (646) 997-0511 Website www.geosimulation.org Dr. Paul M. Torrens is Vice Dean for Faculty Affairs in the Tandon School of Engineering and a Professor in Tandon's Department of Computer Science and Engineering and the Center for Urban Science + Progress at New York University. Paul's research focuses on modeling and simulation (especially the simulations that drive VR/AR) and location-aware technologies and Geographic Information Systems (especially next-generation systems for autonomy, edge computing, and spat",
+        "observedAt": "2026-11-24T23:05:53+00:00",
+        "affiliation_unit": "Center for Urban Science and Progress",
+        "affiliation_kind": "named_school_profile_unit_header",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
       }
     ],
-    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred.",
+    "why_home_department": "The literal named professor title states Computer Science and Engineering. Correct the broad title-match inference; retain independently sourced other departmental roles. Tandon/Courant school membership does not by itself establish two CS departments. No appointment start, transfer date or tenure allocation is inferred. Retain the literal named school profile unit header: Center for Urban Science and Progress. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval.",
     "superseded_home_department": "Computer Science (Courant)",
     "why_superseded_home_department": "The broad Computer Science title match incorrectly assigned the Courant unit to an explicit Computer Science and Engineering title. The PhD-advisor directory spans departments and is not evidence of another departmental appointment."
   },
@@ -1649,7 +1773,8 @@
   "Danny Yuxing Huang": {
     "home_department": "Electrical and Computer Engineering",
     "also_home_departments": [
-      "Computer Science and Engineering (Tandon)"
+      "Computer Science and Engineering (Tandon)",
+      "Center for Urban Science and Progress"
     ],
     "home_department_evidence": [
       {
@@ -1663,9 +1788,22 @@
         "quote": "Danny Yuxing Huang Assistant Professor",
         "observedAt": "2026-11-24T16:26:38",
         "source_section_quote": "Affiliated Faculty"
+      },
+      {
+        "url": "https://mlab.cyber.nyu.edu/",
+        "sha256": "ef8482845e9705c7a4192302f909f224160a8dd84d41749bdc572eaa4b80fd81",
+        "quote": "NYU mLab Toggle navigation NYU mLab Publications Team Classes Talks About Danny Yuxing Huang, PhD Assistant Professor in Electrical & Computer Engineering Dept and Center for Urban Science + Progress at New York University's Tandon School of Engineering . He leads the NYU mLab . If you are interested in working together (especially at the intersection of HCI, security, and privacy), join us! Email Twitter LinkedIn Google Scholar Research at mLab We are broadly interested in real-world security and privacy threats in healthcare and consumer technologies (see this video ). We build systems to measure these threats at scale. Our techniques are heavily based on empirical measurements —hence our name, NYU m Lab (also short for momoLab ). Our past research covers three ",
+        "observedAt": "2026-11-30T07:01:56+00:00",
+        "affiliation_unit": "Center for Urban Science and Progress",
+        "affiliation_kind": "owned_explicit_professor_role",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
       }
     ],
-    "why_home_department": "the last professor title listed (emeritus or adjunct later) The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval."
+    "why_home_department": "the last professor title listed (emeritus or adjunct later) The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval. Retain the literal owned explicit professor role: Center for Urban Science and Progress. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval.",
+    "primary_unresolved": [
+      "Electrical and Computer Engineering",
+      "Center for Urban Science and Progress"
+    ]
   },
   "Ramesh Karri": {
     "home_department": "Electrical and Computer Engineering",
@@ -1691,7 +1829,8 @@
   "Oded Nov": {
     "home_department": "Technology Management and Innovation",
     "also_home_departments": [
-      "Computer Science and Engineering (Tandon)"
+      "Computer Science and Engineering (Tandon)",
+      "Center for Urban Science and Progress"
     ],
     "home_department_evidence": [
       {
@@ -1705,15 +1844,25 @@
         "quote": "Oded Nov Technology Management and Innovation Department Chair; Morton L. Topfer Professor of Technology Management",
         "observedAt": "2026-11-24T16:26:38",
         "source_section_quote": "Affiliated Faculty"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/oded-nov",
+        "sha256": "3e200ef6c5c574768230ec9930aae4e92c50362bcc0e507456bdb7b499710201",
+        "quote": "arch Magazine Community Our Engineers Brooklyn Visit News & Events News Events Social Media faculty Oded Nov Technology Management and Innovation Department Chair Morton L. Topfer Professor of Technology Management Technology Management and Innovation Center for Urban Science + Progress Connect Email onov [at] nyu.edu Phone 646-997-3562 Websites wp.nyu.edu/odednov Digital Health Work Oded Nov is a leading scholar at the intersection of technology, organizations, and people. His work explores human-computer and human-AI interaction, the future of work, digital health, and social computing, with a particular focus on how emerging technologies can be designed and deployed to improve decision-making, collaboration, and productivity. Working across engineering, medicine, and management, Nov has",
+        "observedAt": "2026-11-30T06:41:36+00:00",
+        "affiliation_unit": "Center for Urban Science and Progress",
+        "affiliation_kind": "named_school_profile_unit_header",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
       }
     ],
-    "why_home_department": "courtesy appointment: the home unit of the same listing row The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval."
+    "why_home_department": "courtesy appointment: the home unit of the same listing row The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval. Retain the literal named school profile unit header: Center for Urban Science and Progress. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
   },
   "Yann LeCun": {
     "home_department": "Computer Science (Courant)",
     "also_home_departments": [
       "Center for Data Science",
-      "Electrical and Computer Engineering"
+      "Electrical and Computer Engineering",
+      "Center for Neural Science"
     ],
     "home_department_evidence": [
       {
@@ -1727,15 +1876,29 @@
         "quote": "Yann LeCun Professor",
         "observedAt": "20191015050442",
         "source_section_quote": "Affiliated Faculty"
+      },
+      {
+        "url": "https://web.archive.org/web/20170726091247id_/http://cds.nyu.edu:80/people/",
+        "sha256": "240ff4f5866900110b34c8afd5ee9ffdb0487177e51a7f3ceadae22534130a46",
+        "quote": "an for the Social Sciences Crowd-sourced data coding; Automated text analysis; Agent-based modeling Yann LeCun Founding Director of the NYU Center for Data Science; Courant Institute of Mathematical Sciences Silver Professor of Computer Science, Neural Science, Data Science and Electrical & Computer Engineering Machine learning; Computer vision; Mobile robotics; Computational neuroscience. Foster Provost Professor Information Systems; Professor of Data Science Data science; Data mining; Knowledge discovery; Machine learning; Predictive modeling; Integrating human and machine computation; Learning; Inference in network data; Social network analysis, Crowdsourcing; Micro-outsourcing systems Cristina Savin (Starting Fall 2017) Assistant Professor of Neural Science and Data Science Computation",
+        "observedAt": "20170726091247",
+        "affiliation_unit": "Center for Neural Science",
+        "affiliation_kind": "professor_title",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
       }
     ],
-    "why_home_department": "professor title in the CS listing (latest row); also listed by CDS The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval."
+    "why_home_department": "professor title in the CS listing (latest row); also listed by CDS The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval. Retain the literal professor title: Center for Neural Science. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval.",
+    "primary_unresolved": [
+      "Computer Science (Courant)",
+      "Center for Neural Science"
+    ]
   },
   "Daniel Sodickson": {
     "home_department": "Neuroscience (Grossman)",
     "also_home_departments": [
       "Electrical and Computer Engineering",
-      "Radiology"
+      "Radiology",
+      "Biomedical Engineering"
     ],
     "home_department_evidence": [
       {
@@ -1755,12 +1918,22 @@
         "sha256": "fbb1a99f8328e2162ce620bf0382327faf07c111c13dbcd0e14e94b50caab591",
         "quote": "Daniel Sodickson Professor of Radiology, Neuroscience & Physiology, and Biomedical Engineering",
         "observedAt": "20191015050442"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/daniel-sodickson",
+        "sha256": "fc4bc014bb2cc7a4c1020f31dd0d8391c81d71c9917caf4bdf0a106c47e75a41",
+        "quote": "arch Magazine Community Our Engineers Brooklyn Visit News & Events News Events Social Media faculty Daniel Sodickson , MD, PhD Professor of Radiology Neuroscience and Physiology, and Biomedical Engineering Biomedical Engineering Electrical and Computer Engineering Connect Email daniel.sodickson [at] nyulangone.org Phone 212.263.4844 Websites Center for Advanced Imaging Innovation and Research Bernard and Irene Schwartz Center for Biomedical Imaging Tech4Health Institute School of Medicine Profile Vice Chair for Research, Radiology Director of the Bernard and Irene Schwartz Center for Biomedical Imaging Principal Investigator of the Center for Advanced Imaging Innovation and Research Co-director, Tech4Health Prof. Dan Sodickson’s research primarily addressed the development of new technique",
+        "observedAt": "2026-11-30T06:51:00+00:00",
+        "affiliation_unit": "Biomedical Engineering",
+        "affiliation_kind": "professor_title",
+        "scope_note": "Existing Neuroscience (Grossman) already covers literal Neuroscience & Physiology; do not add a duplicate neuroscience unit."
       }
     ],
-    "why_home_department": "courtesy appointment: the home unit of the same listing row The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval. Retain the additional literal explicit multiunit professor title. The selected home remains a reporting unit; no start, transfer or uninterrupted interval is inferred.",
+    "why_home_department": "courtesy appointment: the home unit of the same listing row The department’s explicitly labelled Affiliated Faculty section establishes this secondary department association, without claiming a primary tenure allocation or uninterrupted interval. Retain the additional literal explicit multiunit professor title. The selected home remains a reporting unit; no start, transfer or uninterrupted interval is inferred. Retain the literal professor title: Biomedical Engineering. Existing Neuroscience (Grossman) already covers literal Neuroscience & Physiology; do not add a duplicate neuroscience unit.",
     "primary_unresolved": [
       "Neuroscience (Grossman)",
-      "Radiology"
+      "Radiology",
+      "Biomedical Engineering"
     ]
   },
   "Anna Choromanska": {
@@ -1807,7 +1980,8 @@
   "Richard Bonneau": {
     "home_department": "Computer Science (Courant)",
     "also_home_departments": [
-      "Biology"
+      "Biology",
+      "Center for Data Science"
     ],
     "home_department_evidence": [
       {
@@ -1820,9 +1994,18 @@
         "sha256": "3e731c2b131224571e796f4ad4ee83dc04c7fa627b2feeeef2f5a1112cf07472",
         "quote": "Richard Bonneau Professor of Biology and Computer Science",
         "observedAt": "20230308113638"
+      },
+      {
+        "url": "https://web.archive.org/web/20170726091247id_/http://cds.nyu.edu:80/people/",
+        "sha256": "240ff4f5866900110b34c8afd5ee9ffdb0487177e51a7f3ceadae22534130a46",
+        "quote": "tics, Optimization, Probability, Information Theory, Signal Processing, Mathematics of Data Science Richard Bonneau Associate Professor of Biology and Computer Science Systems biology and protein modeling. Sam Bowman Assistant Professor of Linguistics and Data Science Natural language processing, artificial neural networks, and computational semantics. Joan Bruna Assistant Professor of Computer Science and Data Science Machine Learning, Signal Processing and High-Dimensional Statistics Kyunghyun Cho Assistant Professor, Computer Science and Data Science Research focuses in the area of Natural Language Processing (NLP) Vasant Dhar Professor of Data Science; Professor of Information Systems Prediction; Data Mining; AI, Decision Making Carlos Fernandez-Granda Assistant Professor of Mathematic",
+        "observedAt": "20170726091247",
+        "affiliation_unit": "Center for Data Science",
+        "affiliation_kind": "dated_center_faculty_association",
+        "scope_note": "Actual named faculty entry on CDS people roster supports a CDS faculty association, not an invented professor-of-data-science title or primary appointment."
       }
     ],
-    "why_home_department": "professor title in the CS listing (latest row) Retain the additional literal explicit multiunit professor title. The selected home remains a reporting unit; no start, transfer or uninterrupted interval is inferred.",
+    "why_home_department": "professor title in the CS listing (latest row) Retain the additional literal explicit multiunit professor title. The selected home remains a reporting unit; no start, transfer or uninterrupted interval is inferred. Retain the literal dated center faculty association: Center for Data Science. Actual named faculty entry on CDS people roster supports a CDS faculty association, not an invented professor-of-data-science title or primary appointment.",
     "primary_unresolved": [
       "Computer Science (Courant)",
       "Biology"
@@ -1855,7 +2038,10 @@
   "Joel S. Schuman": {
     "home_department": "Electrical and Computer Engineering",
     "also_home_departments": [
-      "Center for Neural Science"
+      "Center for Neural Science",
+      "Biomedical Engineering",
+      "Neuroscience (Grossman)",
+      "Ophthalmology"
     ],
     "home_department_evidence": [
       {
@@ -1868,12 +2054,42 @@
         "sha256": "fbb1a99f8328e2162ce620bf0382327faf07c111c13dbcd0e14e94b50caab591",
         "quote": "Joel S. Schuman Professor of Ophthalmology, Neuroscience & Physiology, Neural Science, Biomedical Engineering, and Electrical & Computer Engineering",
         "observedAt": "20191015050442"
+      },
+      {
+        "url": "https://web.archive.org/web/20191015050442id_/https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "fbb1a99f8328e2162ce620bf0382327faf07c111c13dbcd0e14e94b50caab591",
+        "quote": "hysics Juan Pablo Bello Professor, Director of CUSP Leslie Greengard Professor Yann LeCun Professor Joel S. Schuman Professor of Ophthalmology, Neuroscience & Physiology, Neural Science, Biomedical Engineering, and Electrical & Computer Engineering Daniel Sodickson Professor of Radiology, Neuroscience & Physiology, and Biomedical Engineering Adjunct Professors Zdzislaw Bochynski Adjunct Professor John Neil Carter Adjunct Lecturer Xiao-Kang Chen Graduate Program Coordinator and Advisor Shirin Jalali Adjunct Lecturer Nina Krikorian-Ezik Adjunct Lecturer Prashanth Krishnamurthy Research Scientist Pei Liu Research Assistant Professor Jonathan Mamou Adjunct Lecturer Yang Xu Research Associate Professor Zhengxue Zhao Adjunct Electrical Engineering Emeritus Faculty Henry Bertoni Professor Emeritu",
+        "observedAt": "20191015050442",
+        "affiliation_unit": "Biomedical Engineering",
+        "affiliation_kind": "professor_title",
+        "scope_note": "Literal Neuroscience & Physiology maps to existing Grossman neuroscience family; it is not Center for Neural Science. Keep all actual named units and leave primary unresolved where evidence does not identify it."
+      },
+      {
+        "url": "https://web.archive.org/web/20191015050442id_/https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "fbb1a99f8328e2162ce620bf0382327faf07c111c13dbcd0e14e94b50caab591",
+        "quote": "hysics Juan Pablo Bello Professor, Director of CUSP Leslie Greengard Professor Yann LeCun Professor Joel S. Schuman Professor of Ophthalmology, Neuroscience & Physiology, Neural Science, Biomedical Engineering, and Electrical & Computer Engineering Daniel Sodickson Professor of Radiology, Neuroscience & Physiology, and Biomedical Engineering Adjunct Professors Zdzislaw Bochynski Adjunct Professor John Neil Carter Adjunct Lecturer Xiao-Kang Chen Graduate Program Coordinator and Advisor Shirin Jalali Adjunct Lecturer Nina Krikorian-Ezik Adjunct Lecturer Prashanth Krishnamurthy Research Scientist Pei Liu Research Assistant Professor Jonathan Mamou Adjunct Lecturer Yang Xu Research Associate Professor Zhengxue Zhao Adjunct Electrical Engineering Emeritus Faculty Henry Bertoni Professor Emeritu",
+        "observedAt": "20191015050442",
+        "affiliation_unit": "Neuroscience (Grossman)",
+        "affiliation_kind": "professor_title",
+        "scope_note": "Literal Neuroscience & Physiology maps to existing Grossman neuroscience family; it is not Center for Neural Science. Keep all actual named units and leave primary unresolved where evidence does not identify it."
+      },
+      {
+        "url": "https://web.archive.org/web/20191015050442id_/https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "fbb1a99f8328e2162ce620bf0382327faf07c111c13dbcd0e14e94b50caab591",
+        "quote": "hysics Juan Pablo Bello Professor, Director of CUSP Leslie Greengard Professor Yann LeCun Professor Joel S. Schuman Professor of Ophthalmology, Neuroscience & Physiology, Neural Science, Biomedical Engineering, and Electrical & Computer Engineering Daniel Sodickson Professor of Radiology, Neuroscience & Physiology, and Biomedical Engineering Adjunct Professors Zdzislaw Bochynski Adjunct Professor John Neil Carter Adjunct Lecturer Xiao-Kang Chen Graduate Program Coordinator and Advisor Shirin Jalali Adjunct Lecturer Nina Krikorian-Ezik Adjunct Lecturer Prashanth Krishnamurthy Research Scientist Pei Liu Research Assistant Professor Jonathan Mamou Adjunct Lecturer Yang Xu Research Associate Professor Zhengxue Zhao Adjunct Electrical Engineering Emeritus Faculty Henry Bertoni Professor Emeritu",
+        "observedAt": "20191015050442",
+        "affiliation_unit": "Ophthalmology",
+        "affiliation_kind": "professor_title",
+        "scope_note": "Literal Neuroscience & Physiology maps to existing Grossman neuroscience family; it is not Center for Neural Science. Keep all actual named units and leave primary unresolved where evidence does not identify it."
       }
     ],
-    "why_home_department": "courtesy appointment: the home unit of the same listing row Retain the additional literal explicit multiunit professor title. The selected home remains a reporting unit; no start, transfer or uninterrupted interval is inferred.",
+    "why_home_department": "courtesy appointment: the home unit of the same listing row Retain the additional literal explicit multiunit professor title. The selected home remains a reporting unit; no start, transfer or uninterrupted interval is inferred. Retain the literal professor title: Biomedical Engineering. Literal Neuroscience & Physiology maps to existing Grossman neuroscience family; it is not Center for Neural Science. Keep all actual named units and leave primary unresolved where evidence does not identify it. Retain the literal professor title: Neuroscience (Grossman). Literal Neuroscience & Physiology maps to existing Grossman neuroscience family; it is not Center for Neural Science. Keep all actual named units and leave primary unresolved where evidence does not identify it. Retain the literal professor title: Ophthalmology. Literal Neuroscience & Physiology maps to existing Grossman neuroscience family; it is not Center for Neural Science. Keep all actual named units and leave primary unresolved where evidence does not identify it.",
     "primary_unresolved": [
       "Electrical and Computer Engineering",
-      "Center for Neural Science"
+      "Center for Neural Science",
+      "Biomedical Engineering",
+      "Neuroscience (Grossman)",
+      "Ophthalmology"
     ]
   },
   "Romain Lopez": {
@@ -2011,6 +2227,20 @@
       "Computer Science (Courant)",
       "Public Service (Wagner)",
       "Center for Urban Science and Progress"
+    ],
+    "superseded_also_home_departments": [
+      {
+        "home_department": "Urban Science",
+        "why": "The literal source names CUSP; UrbanScience duplicates that named unit and UrbanAnalytics is a discipline, not another department.",
+        "evidence": [
+          {
+            "url": "http://www.cs.nyu.edu/%7Eneill",
+            "sha256": "4fc90fae563cb66b6a081c06f49f002b31182bef05a136a73cba24a4f628fa9f",
+            "quote": "jointly tenured at NYU's Courant Institute Department of Computer Science, Robert F. Wagner Graduate School of Public Service, and the Center for Urban Science and Progress",
+            "observedAt": "2026-11-24T23:01:04+00:00"
+          }
+        ]
+      }
     ]
   },
   "Benjamin Riviere": {
@@ -2041,6 +2271,508 @@
     "primary_unresolved": [
       "Computer Science (Courant)",
       "Mechanical and Aerospace Engineering"
+    ]
+  },
+  "Edward Wong": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "fice: 60 Fifth Ave 604 Ext: 8-3365 Machine learning, Bayesian statistics, numerical linear algebra. Ed K Wong Associate Professor of Computer Science and Engineering Email: emw334 at nyu.edu Saining Xie Assistant Professor of Computer Science Ph.D., Computer Science, University of California, San Diego, USA, 2018 Email: saining.xie at nyu.edu Office: 60 Fifth Ave 518 Ext: 2-7530 Computer Vision, Machine Learning, Deep Learning Sherry Yang Assistant Professor of Computer Science Ph.D., UC Berkeley Email: my3149 at nyu.edu Ext: 83482 Machine Learning, Reinforcement Learning, Generative Modeling, Robot Learning, AI for Science Chee Yap Professor of Computer Science Ph.D., Computer Science, Yale University, USA, 1979 Email: yap at cs.nyu.edu Office: WWH 301 Ext: 8-3115 Computational geometry, ",
+        "observedAt": "2026-11-24T13:10:40"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/edward-wong",
+        "sha256": "d7710f2afad29bfff4a8255af6d9ca70f0badd1842c7209104b7ee2167392220",
+        "quote": "arch Magazine Community Our Engineers Brooklyn Visit News & Events News Events Social Media faculty Edward Wong Associate Professor Computer Science and Engineering Connect Email ewong [at] nyu.edu Phone 646.997.3523 Edward K. Wong received his B.E. degree from the State University of New York at Stony Brook, his Sc.M. degree from Brown University, and his Ph.D. degree from Purdue University, all in Electrical Engineering. He is currently Associate Professor in the Department of Computer Science and Engineering at NYU Tandon School of Engineering. His research interests are in the areas of image processing, computer vision, and pattern recognition. He has published extensively and his research had been funded by federal and state government agencies, as well as private industry. He was a t",
+        "observedAt": "2026-11-24T22:37:23+00:00"
+      }
+    ],
+    "why_home_department": "Use literal CSE appointment rather than shared PhD-advisor directory membership as Courant-CS proof. Native aliases Edward Wong / Ed K Wong / Edward K. Wong and School profile bind the same PI; no new merge required.",
+    "superseded_home_department": "Computer Science (Courant)",
+    "why_superseded_home_department": "Use literal CSE appointment rather than shared PhD-advisor directory membership as Courant-CS proof."
+  },
+  "Guido Gerig": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [
+      "Biomedical Engineering",
+      "Computer Science (Courant)",
+      "Child and Adolescent Psychiatry",
+      "Psychiatry",
+      "Radiology"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/computer-science-and-engineering/faculty-and-staff",
+        "sha256": "c76bf6aa57fadd5f252182b48d0f5f2db4a423c11b281e1173d43b0bb8a6591c",
+        "quote": "Guido Gerig Professor Emeritus"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/guido-gerig",
+        "sha256": "0ef8772ab22b86878500b04e03354c2ab6e64b95a38a3da079037abd6511d821",
+        "quote": "gerig/ Guido Gerig is Institute Professor in the Department of Computer Science and Engineering and he is a professor of Biomedical Engineering. He also holds associated/affiliated appointments at NYU Courant CS, NYU Langone Child and Adolescent Psychiatry, Psychiatry and Radiology. He was Department Chair of Tandon CSE department 2016-2021. Guido Gerig has been awarded the Enduring Impact Award of the MICCAI society (2023), was named IEEE Fellow (class of 2019) and has also been appointed as a Fellow of the American Institute for Medical and Biological Engineering (AIMBE) in 2010. Starting image analysis with applications to satellite imaging, he became increasingly interested in driving problems from medicine, tackled in close multidisciplinary collaboration between medicine, engineering",
+        "observedAt": "2026-11-30T06:43:27+00:00",
+        "affiliation_unit": "Biomedical Engineering",
+        "affiliation_kind": "professor_title",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/guido-gerig",
+        "sha256": "0ef8772ab22b86878500b04e03354c2ab6e64b95a38a3da079037abd6511d821",
+        "quote": "the Department of Computer Science and Engineering and he is a professor of Biomedical Engineering. He also holds associated/affiliated appointments at NYU Courant CS, NYU Langone Child and Adolescent Psychiatry, Psychiatry and Radiology. He was Department Chair of Tandon CSE department 2016-2021. Guido Gerig has been awarded the Enduring Impact Award of the MICCAI society (2023), was named IEEE Fellow (class of 2019) and has also been appointed as a Fellow of the American Institute for Medical and Biological Engineering (AIMBE) in 2010. Starting image analysis with applications to satellite imaging, he became increasingly interested in driving problems from medicine, tackled in close multidisciplinary collaboration between medicine, engineering, and statistics. His research supports a num",
+        "observedAt": "2026-11-30T06:43:27+00:00",
+        "affiliation_unit": "Computer Science (Courant)",
+        "affiliation_kind": "explicit_associated_affiliated_appointments",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/guido-gerig",
+        "sha256": "0ef8772ab22b86878500b04e03354c2ab6e64b95a38a3da079037abd6511d821",
+        "quote": "the Department of Computer Science and Engineering and he is a professor of Biomedical Engineering. He also holds associated/affiliated appointments at NYU Courant CS, NYU Langone Child and Adolescent Psychiatry, Psychiatry and Radiology. He was Department Chair of Tandon CSE department 2016-2021. Guido Gerig has been awarded the Enduring Impact Award of the MICCAI society (2023), was named IEEE Fellow (class of 2019) and has also been appointed as a Fellow of the American Institute for Medical and Biological Engineering (AIMBE) in 2010. Starting image analysis with applications to satellite imaging, he became increasingly interested in driving problems from medicine, tackled in close multidisciplinary collaboration between medicine, engineering, and statistics. His research supports a num",
+        "observedAt": "2026-11-30T06:43:27+00:00",
+        "affiliation_unit": "Child and Adolescent Psychiatry",
+        "affiliation_kind": "explicit_associated_affiliated_appointments",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/guido-gerig",
+        "sha256": "0ef8772ab22b86878500b04e03354c2ab6e64b95a38a3da079037abd6511d821",
+        "quote": "the Department of Computer Science and Engineering and he is a professor of Biomedical Engineering. He also holds associated/affiliated appointments at NYU Courant CS, NYU Langone Child and Adolescent Psychiatry, Psychiatry and Radiology. He was Department Chair of Tandon CSE department 2016-2021. Guido Gerig has been awarded the Enduring Impact Award of the MICCAI society (2023), was named IEEE Fellow (class of 2019) and has also been appointed as a Fellow of the American Institute for Medical and Biological Engineering (AIMBE) in 2010. Starting image analysis with applications to satellite imaging, he became increasingly interested in driving problems from medicine, tackled in close multidisciplinary collaboration between medicine, engineering, and statistics. His research supports a num",
+        "observedAt": "2026-11-30T06:43:27+00:00",
+        "affiliation_unit": "Psychiatry",
+        "affiliation_kind": "explicit_associated_affiliated_appointments",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/guido-gerig",
+        "sha256": "0ef8772ab22b86878500b04e03354c2ab6e64b95a38a3da079037abd6511d821",
+        "quote": "the Department of Computer Science and Engineering and he is a professor of Biomedical Engineering. He also holds associated/affiliated appointments at NYU Courant CS, NYU Langone Child and Adolescent Psychiatry, Psychiatry and Radiology. He was Department Chair of Tandon CSE department 2016-2021. Guido Gerig has been awarded the Enduring Impact Award of the MICCAI society (2023), was named IEEE Fellow (class of 2019) and has also been appointed as a Fellow of the American Institute for Medical and Biological Engineering (AIMBE) in 2010. Starting image analysis with applications to satellite imaging, he became increasingly interested in driving problems from medicine, tackled in close multidisciplinary collaboration between medicine, engineering, and statistics. His research supports a num",
+        "observedAt": "2026-11-30T06:43:27+00:00",
+        "affiliation_unit": "Radiology",
+        "affiliation_kind": "explicit_associated_affiliated_appointments",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+      }
+    ],
+    "why_home_department": "professor title in the CSE listing (latest row) Retain the literal professor title: Biomedical Engineering. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval. Retain the literal explicit associated affiliated appointments: Computer Science (Courant). Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval. Retain the literal explicit associated affiliated appointments: Child and Adolescent Psychiatry. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval. Retain the literal explicit associated affiliated appointments: Psychiatry. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval. Retain the literal explicit associated affiliated appointments: Radiology. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval.",
+    "primary_unresolved": [
+      "Computer Science and Engineering (Tandon)",
+      "Biomedical Engineering"
+    ]
+  },
+  "Ivan Selesnick": {
+    "home_department": "Electrical and Computer Engineering",
+    "also_home_departments": [
+      "Biomedical Engineering",
+      "Radiology"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "8354c74e66d4d3c57dc11b9d0dfb3d32b68f7e42e3cf4f1d463e02ad07414fe7",
+        "quote": "Ivan Selesnick Professor of Electrical and Computer Engineering & Biomedical Engineering"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/ivan-selesnick",
+        "sha256": "ca08f652cfaa75a83166cc7def7d98ee449873826c8a2556c2e516869bd261c3",
+        "quote": "Email iws211 [at] nyu.edu Phone 646.997.3416 Website Selesnick Lab Office 370 Jay Street (Room 805) Ivan Selesnick is a Professor of Electrical and Computer Engineering and Professor of Biomedical Engineering, and Radiology at NYU Tandon School of Engineering. He received the BS, MEE, and PhD degrees in Electrical Engineering from Rice University in Houston, Texas. He joined Polytechnic University in 1997 (now NYU Tandon School of Engineering). He received an Alexander von Humboldt Fellowship in 1997 and a National Science Foundation Career award in 1999. In 2003, he received the Jacobs Excellence in Education Award from Polytechnic University. He became an IEEE Fellow in 2016. His research interests are in signal and image processing, wavelet-based signal processing, sparsity techniques, ",
+        "observedAt": "2026-11-25T01:22:59+00:00",
+        "affiliation_unit": "Biomedical Engineering",
+        "affiliation_kind": "professor_title",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/ivan-selesnick",
+        "sha256": "ca08f652cfaa75a83166cc7def7d98ee449873826c8a2556c2e516869bd261c3",
+        "quote": "Email iws211 [at] nyu.edu Phone 646.997.3416 Website Selesnick Lab Office 370 Jay Street (Room 805) Ivan Selesnick is a Professor of Electrical and Computer Engineering and Professor of Biomedical Engineering, and Radiology at NYU Tandon School of Engineering. He received the BS, MEE, and PhD degrees in Electrical Engineering from Rice University in Houston, Texas. He joined Polytechnic University in 1997 (now NYU Tandon School of Engineering). He received an Alexander von Humboldt Fellowship in 1997 and a National Science Foundation Career award in 1999. In 2003, he received the Jacobs Excellence in Education Award from Polytechnic University. He became an IEEE Fellow in 2016. His research interests are in signal and image processing, wavelet-based signal processing, sparsity techniques, ",
+        "observedAt": "2026-11-25T01:22:59+00:00",
+        "affiliation_unit": "Radiology",
+        "affiliation_kind": "professor_title",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+      }
+    ],
+    "why_home_department": "professor title in the ECE listing (latest row) Retain the literal professor title: Biomedical Engineering. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval. Retain the literal professor title: Radiology. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval.",
+    "primary_unresolved": [
+      "Electrical and Computer Engineering",
+      "Biomedical Engineering",
+      "Radiology"
+    ]
+  },
+  "Ludovic Righetti": {
+    "home_department": "Computer Science (Courant)",
+    "also_home_departments": [
+      "Electrical and Computer Engineering",
+      "Mechanical and Aerospace Engineering",
+      "Center for Urban Science and Progress"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Ludovic Righetti Professor of Electrical and Computer Engineering, Mechanical and Space Engineering, and Computer Science"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/ludovic-righetti",
+        "sha256": "2de2fc1e33fad6e303b94c69f896c960da0281043de60ba3ff872a56c997ca27",
+        "quote": "Phone 646.997.3602 Website Machines in Motion Office 370 Jay Street, Office 801, Brooklyn, NY 11201 Ludovic Righetti is jointly appointed in the Electrical and Computer Engineering Department and in the Mechanical and Aerospace Engineering Department at the Tandon School of Engineering of New York University. He is also holder of an International Chair at the Artificial and Natural Intelligence Toulouse Institute . He co-created and co-directs the Center for Robotics and Embodied Intelligence. He is also a member of the Center for Responsible AI , Center for Urban Science and Progress and Center for Advanced Technology in Telecommunications . He leads the Machines in Motion Laboratory , where his research focuses on the planning and control of movements for autonomous robots, with a specia",
+        "observedAt": "2026-11-24T23:07:54+00:00",
+        "affiliation_unit": "Electrical and Computer Engineering",
+        "affiliation_kind": "explicit_joint_appointment",
+        "scope_note": "Explicit ECE/MAE joint appointment corroborates roster Mechanical and Space Engineering wording. Retain any independently supported CS role; resolve primary placement honestly, without manufacturing a transfer."
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/ludovic-righetti",
+        "sha256": "2de2fc1e33fad6e303b94c69f896c960da0281043de60ba3ff872a56c997ca27",
+        "quote": "Phone 646.997.3602 Website Machines in Motion Office 370 Jay Street, Office 801, Brooklyn, NY 11201 Ludovic Righetti is jointly appointed in the Electrical and Computer Engineering Department and in the Mechanical and Aerospace Engineering Department at the Tandon School of Engineering of New York University. He is also holder of an International Chair at the Artificial and Natural Intelligence Toulouse Institute . He co-created and co-directs the Center for Robotics and Embodied Intelligence. He is also a member of the Center for Responsible AI , Center for Urban Science and Progress and Center for Advanced Technology in Telecommunications . He leads the Machines in Motion Laboratory , where his research focuses on the planning and control of movements for autonomous robots, with a specia",
+        "observedAt": "2026-11-24T23:07:54+00:00",
+        "affiliation_unit": "Mechanical and Aerospace Engineering",
+        "affiliation_kind": "explicit_joint_appointment",
+        "scope_note": "Explicit ECE/MAE joint appointment corroborates roster Mechanical and Space Engineering wording. Retain any independently supported CS role; resolve primary placement honestly, without manufacturing a transfer."
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/ludovic-righetti",
+        "sha256": "2de2fc1e33fad6e303b94c69f896c960da0281043de60ba3ff872a56c997ca27",
+        "quote": "arch Magazine Community Our Engineers Brooklyn Visit News & Events News Events Social Media faculty Ludovic Righetti Glenn Y. Louie Professor Electrical and Computer Engineering Mechanical and Aerospace Engineering NYU Center for Robotics and Embodied Intelligence (CREO) Center for Advanced Technology in Telecommunications (CATT) Center for Responsible AI Center for Urban Science + Progress Connect Email ludovic.righetti [at] nyu.edu Phone 646.997.3602 Website Machines in Motion Office 370 Jay Street, Office 801, Brooklyn, NY 11201 Ludovic Righetti is jointly appointed in the Electrical and Computer Engineering Department and in the Mechanical and Aerospace Engineering Department at the Tandon School of Engineering of New York University. He is also holder of an International Chair at the ",
+        "observedAt": "2026-11-24T23:07:54+00:00",
+        "affiliation_unit": "Center for Urban Science and Progress",
+        "affiliation_kind": "named_school_profile_unit_header",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+      }
+    ],
+    "why_home_department": "professor title in the CS listing (latest row) Retain the literal explicit joint appointment: Electrical and Computer Engineering. Explicit ECE/MAE joint appointment corroborates roster Mechanical and Space Engineering wording. Retain any independently supported CS role; resolve primary placement honestly, without manufacturing a transfer. Retain the literal explicit joint appointment: Mechanical and Aerospace Engineering. Explicit ECE/MAE joint appointment corroborates roster Mechanical and Space Engineering wording. Retain any independently supported CS role; resolve primary placement honestly, without manufacturing a transfer. Retain the literal named school profile unit header: Center for Urban Science and Progress. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval.",
+    "primary_unresolved": [
+      "Computer Science (Courant)",
+      "Electrical and Computer Engineering",
+      "Mechanical and Aerospace Engineering"
+    ]
+  },
+  "Yao Wang": {
+    "home_department": "Electrical and Computer Engineering",
+    "also_home_departments": [
+      "Biomedical Engineering",
+      "Radiology"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "8354c74e66d4d3c57dc11b9d0dfb3d32b68f7e42e3cf4f1d463e02ad07414fe7",
+        "quote": "Yao Wang Professor of Electrical and Computer Engineering & Biomedical Engineering"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/yao-wang",
+        "sha256": "08bb63241121b47c99891689adc36175c8b5d34668b6a2dda8eebcd5afd3140c",
+        "quote": "n 1990 as an assistant professor and became an associate professor in 1996 and a professor in 2000. She holds a joint appointment in Dept. Electrical and Computer Engineering and Dept. Biomedical Engineering, both in NYU Tandon School of Engineering, and has an Affiliated Appointment in the Radiology Department of NYU School of Medicine. She was the Speaker for the NYU Tandon Faculty from Sept. 2017 – Aug. 2019. She has been the Associate Dean for Faculty Affairs at NYU Tandon since June 2019. Wang received her Bachelor of Science and Master of Science in Electronic Engineering from Tsinghua University in Beijing, China in 1983 and 1985, respectively, and a PhD in Electrical and Computer Engineering from the University of California at Santa Barbara in 1990. She authored the well-known tex",
+        "observedAt": "2026-11-25T01:11:09+00:00",
+        "affiliation_unit": "Biomedical Engineering",
+        "affiliation_kind": "joint_and_affiliated_appointments",
+        "scope_note": "BME is explicitly joint; Radiology is explicitly affiliated in this body. Preserve the separate historical professor-title point without expanding either into an interval."
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/yao-wang",
+        "sha256": "08bb63241121b47c99891689adc36175c8b5d34668b6a2dda8eebcd5afd3140c",
+        "quote": "n 1990 as an assistant professor and became an associate professor in 1996 and a professor in 2000. She holds a joint appointment in Dept. Electrical and Computer Engineering and Dept. Biomedical Engineering, both in NYU Tandon School of Engineering, and has an Affiliated Appointment in the Radiology Department of NYU School of Medicine. She was the Speaker for the NYU Tandon Faculty from Sept. 2017 – Aug. 2019. She has been the Associate Dean for Faculty Affairs at NYU Tandon since June 2019. Wang received her Bachelor of Science and Master of Science in Electronic Engineering from Tsinghua University in Beijing, China in 1983 and 1985, respectively, and a PhD in Electrical and Computer Engineering from the University of California at Santa Barbara in 1990. She authored the well-known tex",
+        "observedAt": "2026-11-25T01:11:09+00:00",
+        "affiliation_unit": "Radiology",
+        "affiliation_kind": "joint_and_affiliated_appointments",
+        "scope_note": "BME is explicitly joint; Radiology is explicitly affiliated in this body. Preserve the separate historical professor-title point without expanding either into an interval."
+      }
+    ],
+    "why_home_department": "professor title in the ECE listing (latest row) Retain the literal joint and affiliated appointments: Biomedical Engineering. BME is explicitly joint; Radiology is explicitly affiliated in this body. Preserve the separate historical professor-title point without expanding either into an interval. Retain the literal joint and affiliated appointments: Radiology. BME is explicitly joint; Radiology is explicitly affiliated in this body. Preserve the separate historical professor-title point without expanding either into an interval.",
+    "primary_unresolved": [
+      "Electrical and Computer Engineering",
+      "Biomedical Engineering"
+    ]
+  },
+  "Sai Qian Zhang": {
+    "home_department": "Computer Science (Courant)",
+    "also_home_departments": [
+      "Electrical and Computer Engineering"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Sai Qian Zhang Assistant Professor of Electrical and Computer Engineering and Computer Science"
+      },
+      {
+        "url": "https://web.archive.org/web/20261024103809id_/https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "778cb96740afd6d0ccfd3cd09e96f0b543edb6531a6d0415d77866cbc25c4987",
+        "quote": "issues and exact computation. Sha Yi PhD, Carnegie Mellon University, 2024 Note: Incoming Fall 2027 Sai Qian Zhang Assistant Professor of Electrical and Computer Engineering and Computer Science Ph.D., Computer Science, Harvard, USA, 2021 Email: sai.zhang at nyu.edu Ext: 83195 Efficient AI, AI Hardware System, AR/VR Computing Denis Zorin Silver Professor of Computer Science and Mathematics Ph.D., Computer Science, California Institute of Technology, USA, 1997 Email: dzorin at cs.nyu.edu Office: 60 Fifth Ave 512 Ext: 8-3405 Computer graphics, geometric modeling, subdivision surfaces, multiresolution surface representations, fluid and solid simulation, and perceptually based methods for computer graphics. Associated/Affiliated Faculty Nadav Brandes Assistant Professor, Department of Biochemi",
+        "observedAt": "20261024103809",
+        "affiliation_unit": "Electrical and Computer Engineering",
+        "affiliation_kind": "professor_title",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+      }
+    ],
+    "why_home_department": "professor title in the CS listing (latest row) Retain the literal professor title: Electrical and Computer Engineering. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval.",
+    "primary_unresolved": [
+      "Computer Science (Courant)",
+      "Electrical and Computer Engineering"
+    ]
+  },
+  "Onur Mutlu": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [
+      "Electrical and Computer Engineering"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/computer-science-and-engineering/faculty-and-staff",
+        "sha256": "c76bf6aa57fadd5f252182b48d0f5f2db4a423c11b281e1173d43b0bb8a6591c",
+        "quote": "Onur Mutlu Professor"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/onur-mutlu",
+        "sha256": "e82cfa55d831a5f44e4cdef0f76a103cad115a98640e5bdbf31a757684e4e9cb",
+        "quote": "ering Email onur.mutlu [at] nyu.edu Websites Personal Website Youtube Channel Safari Research Group Onur Mutlu is a Professor of ECE & CSE at NYU and a Professor of Computer Science at ETH Zurich. He previously held the William D. and Nancy W. Strecker Early Career Professorship at Carnegie Mellon University. His research interests are in computer architecture, computing systems, hardware security, memory & storage systems, and bioinformatics, with a major focus on designing fundamentally energy-efficient, high-performance, and robust computing systems. He started the Computer Architecture Group at Microsoft Research (2006-2009), and held product, research and visiting positions at Intel Corporation, Advanced Micro Devices, VMware, Google, Microsoft, and Stanford University. He received va",
+        "observedAt": "2026-11-30T06:51:40+00:00",
+        "affiliation_unit": "Electrical and Computer Engineering",
+        "affiliation_kind": "explicit_professor_appointment",
+        "scope_note": "Preserve actual NYU ECE/CSE role as a dated point alongside the separately bounded current ETH website outcome."
+      }
+    ],
+    "why_home_department": "the last professor title listed (emeritus or adjunct later) Retain the literal explicit professor appointment: Electrical and Computer Engineering. Preserve actual NYU ECE/CSE role as a dated point alongside the separately bounded current ETH website outcome.",
+    "primary_unresolved": [
+      "Computer Science and Engineering (Tandon)",
+      "Electrical and Computer Engineering"
+    ]
+  },
+  "Rumi Chunara": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [
+      "Biostatistics",
+      "Center for Urban Science and Progress"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/computer-science-and-engineering/faculty-and-staff",
+        "sha256": "c76bf6aa57fadd5f252182b48d0f5f2db4a423c11b281e1173d43b0bb8a6591c",
+        "quote": "Rumi Chunara Associate Professor, Computer Science and Engineering and Biostatistics (Global Public Health); Director, Tandon Emerging Technologies M.S. program"
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/rumi-chunara",
+        "sha256": "43d93b8e5967653ace99a8501ac964c12faca380a0754247b03e1bf47c2dbbaf",
+        "quote": "arch Magazine Community Our Engineers Brooklyn Visit News & Events News Events Social Media faculty Rumi Chunara Associate Professor, Computer Science and Engineering and Biostatistics (Global Public Health) Director, Tandon Emerging Technologies M.S. program Computer Science and Engineering Center for Urban Science + Progress Visualization Imaging and Data Analysis Center (VIDA) Connect Email rumi.chunara [at] nyu.edu Website https://rumichunara.github.io/ Dr. Chunara is Director of the Center for Health Data Science, and jointly appointed in Computer Science (Engineering) and Biostatistics (Public Health). Her work and innovations in computer science and biostatistics are driven by themes of public health and equity. These themes have led to a focus on 1) Design and development of data m",
+        "observedAt": "2026-11-25T00:35:46+00:00",
+        "affiliation_unit": "Biostatistics",
+        "affiliation_kind": "explicit_joint_appointment",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+      },
+      {
+        "url": "https://engineering.nyu.edu/faculty/rumi-chunara",
+        "sha256": "43d93b8e5967653ace99a8501ac964c12faca380a0754247b03e1bf47c2dbbaf",
+        "quote": "arch Magazine Community Our Engineers Brooklyn Visit News & Events News Events Social Media faculty Rumi Chunara Associate Professor, Computer Science and Engineering and Biostatistics (Global Public Health) Director, Tandon Emerging Technologies M.S. program Computer Science and Engineering Center for Urban Science + Progress Visualization Imaging and Data Analysis Center (VIDA) Connect Email rumi.chunara [at] nyu.edu Website https://rumichunara.github.io/ Dr. Chunara is Director of the Center for Health Data Science, and jointly appointed in Computer Science (Engineering) and Biostatistics (Public Health). Her work and innovations in computer science and biostatistics are driven by themes of public health and equity. These themes have led to a focus on 1) Design and development of data m",
+        "observedAt": "2026-11-25T00:35:46+00:00",
+        "affiliation_unit": "Center for Urban Science and Progress",
+        "affiliation_kind": "named_school_profile_unit_header",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+      }
+    ],
+    "why_home_department": "professor title in the CSE listing (latest row); also listed by CS Retain the literal explicit joint appointment: Biostatistics. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval. Retain the literal named school profile unit header: Center for Urban Science and Progress. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval. Correct the specific Courant-CS department inference from broad School/Institute, subject-title, or shared PhD-adviser categories. The raw named School faculty/programme records and their literal broader affiliations remain preserved. This is not a finding that an actual CS department affiliation never existed; no captured department-level appointment proof establishes this extra unit in the reviewed record.",
+    "primary_unresolved": [
+      "Computer Science and Engineering (Tandon)",
+      "Biostatistics"
+    ],
+    "superseded_also_home_departments": [
+      {
+        "home_department": "Computer Science (Courant)",
+        "why": "Correct the specific Courant-CS department inference from broad School/Institute, subject-title, or shared PhD-adviser categories. The raw named School faculty/programme records and their literal broader affiliations remain preserved. This is not a finding that an actual CS department affiliation never existed; no captured department-level appointment proof establishes this extra unit in the reviewed record.",
+        "evidence": [
+          {
+            "url": "https://engineering.nyu.edu/academics/departments/computer-science-and-engineering/faculty-and-staff",
+            "sha256": "c76bf6aa57fadd5f252182b48d0f5f2db4a423c11b281e1173d43b0bb8a6591c",
+            "quote": "Rumi Chunara Associate Professor, Computer Science and Engineering and Biostatistics (Global Public Health); Director, Tandon Emerging Technologies M.S. program",
+            "observedAt": "2026-11-24T16:26:38"
+          }
+        ]
+      }
+    ]
+  },
+  "Sumit Chopra": {
+    "home_department": "Computer Science (Courant)",
+    "also_home_departments": [
+      "Radiology"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Sumit Chopra Associate Professor of Computer Science"
+      },
+      {
+        "url": "https://www.spchopra.net/",
+        "sha256": "350231a51896f58aef7d1ce5423818ecd16b3393bf4585382696447d2ce4aa58",
+        "quote": "Professor in the Department of Computer Science at Courant Institute of Mathematical Sciences, NYU. I'm also an Associate Professor and the Director of Machine Learning Research in the Department of Radiology at the NYU Grossman School of Medicine. My research focuses on developing machine learning (specifically deep learning) models for representation learning with a particular focus on applications in healthcare. More Research at the chopralab The prevailing approach to AI in healthcare primarily relies on retrospectively collected datasets—such as medical images and electronic health records (EHRs)—to train machine learning models that mimic clinical inference. While this method seems reasonable, it is fundamentally suboptimal, as evidenced by the limited adoption of AI in real-world cl",
+        "observedAt": "2026-11-25T00:35:35+00:00",
+        "affiliation_unit": "Radiology",
+        "affiliation_kind": "owned_explicit_professor_role",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+      }
+    ],
+    "why_home_department": "professor title in the CS listing (latest row) Retain the literal owned explicit professor role: Radiology. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval.",
+    "primary_unresolved": [
+      "Computer Science (Courant)",
+      "Radiology"
+    ]
+  },
+  "Keith Ross": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [
+      "Computer Science (Courant)",
+      "Center for Data Science"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+        "sha256": "3c2e2dfb0c14db476ec6ac69d1837736468b69f5d63159e4280a1bf890887903",
+        "quote": "Keith Ross Dean of Engineering and Computer Science, NYU Shanghai; Leonard J. Shustek Professor of Computer Science, NYU Tandon"
+      },
+      {
+        "url": "https://sites.google.com/nyu.edu/keithross/",
+        "sha256": "091dd95fb78432d10ac0b944c91ef0c4a77b5d4eb8b99a2bd828037dd679875c",
+        "quote": "cience, NYU Abu Dhabi Keith Ross is a Professor of Computer Science at NYU Abu Dhabi. He also holds affiliated appointments with the Department of Computer Science and Engineering at NYU Tandon, with the Department of Computer Science at the Courant Institute of Mathematical Sciences at NYU, with the Center for Data Science at NYU, and with NYU Shanghai. He joined NYU Abu Dhabi in September 2023. Previously he was the Dean of Computer Science, Data Science, and Engineering at NYU Shanghai (10 years) and the Leonard J. Shustek Professor at NYU Tandon (10 years). Before that he was a professor at University of Pennsylvania (13 years) and a professor at Eurecom Institute (5 years). He received a Ph.D. in Computer and Control Engineering from The University of Michigan. His current research in",
+        "observedAt": "2026-11-30T06:42:46+00:00",
+        "affiliation_unit": "Center for Data Science",
+        "affiliation_kind": "owned_explicit_affiliated_role",
+        "scope_note": "Current NYUAD ordinary role does not imply a current NYC ordinary role. This body explicitly supports NYC affiliated appointments; preserve those and historical NYC ordinary roles separately."
+      }
+    ],
+    "why_home_department": "2026-11-24: the cs.nyu.edu listing gives his chair as 'Leonard J. Shustek Professor of Computer Science, NYU Tandon' (the NYU Shanghai deanship is a second appointment). Retain the literal owned explicit affiliated role: Center for Data Science. Current NYUAD ordinary role does not imply a current NYC ordinary role. This body explicitly supports NYC affiliated appointments; preserve those and historical NYC ordinary roles separately."
+  },
+  "S. Farokh Atashzar": {
+    "home_department": "Electrical and Computer Engineering",
+    "also_home_departments": [
+      "Mechanical and Aerospace Engineering",
+      "Center for Urban Science and Progress"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://web.archive.org/web/20240912184502id_/https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people",
+        "sha256": "46878db204e2d13ed9bbfe4a4d4877c6b3fcbdabff2f516da0a0f919c0fd0f8a",
+        "quote": "S. Farokh Atashzar Assistant Professor"
+      },
+      {
+        "url": "https://web.archive.org/web/20250124041026id_/https://engineering.nyu.edu/faculty/s-farokh-atashzar",
+        "sha256": "c657b2862351560ea98fdb8dfecf243019edb826371d7d798cc099bef90c6eff",
+        "quote": "ndon website? We promise to take only a few minutes of your time. Give Feedback Maybe Later Faculty S. Farokh Atashzar , Ph.D. Assistant Professor Electrical and Computer Engineering Mechanical and Aerospace Engineering Center for Advanced Technology in Telecommunications (CATT) NYU WIRELESS Connect Email f.atashzar [at] nyu.edu Phone 6469973541 Website Medical Robotics and Interactive Intelligent Technologies Lab Office 370 Jay Street, Room 904, Brooklyn, NY 11201 S. Farokh Atashzar is an Assistant Professor of Electrical and Computer Engineering, as well as Mechanical and Aerospace Engineering at New York University (NYU). Prior to joining NYU, Atashzar was a senior postdoctoral scientist in the Department of Bioengineering, Imperial College London, UK, sponsored by Natural Sciences and ",
+        "observedAt": "20250124041026",
+        "affiliation_unit": "Mechanical and Aerospace Engineering",
+        "affiliation_kind": "named_school_profile_unit_header",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+      },
+      {
+        "url": "https://web.archive.org/web/20250124041026id_/https://engineering.nyu.edu/faculty/s-farokh-atashzar",
+        "sha256": "c657b2862351560ea98fdb8dfecf243019edb826371d7d798cc099bef90c6eff",
+        "quote": "l S. Farokh Atashzar , assistant professor of electrical and computer engineering at NYU Tandon and member of the Center for Urban Science and Progress ( CUSP ), has received a major NSF award (~$400K) to conduct fundamental research on the control of networked dynamic systems in the presence of distributed delays. The COVID pandemic, an example of large-scale disease propagation, can be seen as a \"mega-network\" where complex interactions and distributed delays in the interconnections lead to hard-to-predict, echoing “waves” of disease spread. S. Farokh Atashzar, with the support of a collaborative National Science Foundation Civil, Mechanical and Manufacturing Innovation (NSF CMMI) grant, and in collaboration with Northeastern University, will dive into these \"waves\" by developing novel a",
+        "observedAt": "20250124041026",
+        "affiliation_unit": "Center for Urban Science and Progress",
+        "affiliation_kind": "named_school_profile_explicit_center_membership",
+        "scope_note": "Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+      }
+    ],
+    "why_home_department": "the last professor title listed (emeritus or adjunct later) Retain the literal named school profile unit header: Mechanical and Aerospace Engineering. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval. Retain the literal named school profile explicit center membership: Center for Urban Science and Progress. Retain the literal role as a dated observation; do not infer a primary appointment, tenure line, transfer date, or continuous interval."
+  },
+  "Xi Chen": {
+    "home_department": "Technology, Operations and Statistics (Stern)",
+    "also_home_departments": [
+      "Center for Data Science"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://web.archive.org/web/20160116012827id_/http://www.stern.nyu.edu:80/experience-stern/about/departments-centers-initiatives/academic-departments/ioms-dept/faculty-staff/full-time-faculty",
+        "sha256": "4fc9b8b217f77df6ab7894babe1c52d1d0622cd91c25b7d4a241b9e454229fa8",
+        "quote": "Xi Chen Assistant Professor of Information, Operations and Management Sciences"
+      },
+      {
+        "url": "https://www.stern.nyu.edu/faculty/bio/xi-chen",
+        "sha256": "b51d57204cf7b69fee8c7eb3ae8fb066b50be48ae166c614f290bdfd28cf035d",
+        "quote": "ment of Technology, Operations, and Statistics at the New York University Stern School of Business. He is also an affiliated faculty member of the Courant Institute of Mathematical Sciences and the Center for Data Science at NYU. Professor Chen’s research lies at the intersection of machine learning, artificial intelligence, statistics, and operations research, with applications to digital platforms, online advertising, dynamic and personalized pricing, recommender systems, algorithmic fairness and privacy, and quantitative finance. In recent years, his work has expanded into the economics of blockchain, Web3, decentralized finance, and real-world asset (RWA) tokenization, integrating mechanism design, tokenomics, and AI-driven decision systems. His research has been published extensively ",
+        "observedAt": "2026-11-30T05:26:45+00:00",
+        "affiliation_unit": "Center for Data Science",
+        "affiliation_kind": "explicit_affiliated_role",
+        "scope_note": "Actual CDS affiliated role; Courant Institute association alone does not establish a CS or Mathematics department appointment."
+      }
+    ],
+    "why_home_department": "the STERN faculty listing (cs-related-review.json) Retain the literal explicit affiliated role: Center for Data Science. Actual CDS affiliated role; Courant Institute association alone does not establish a CS or Mathematics department appointment."
+  },
+  "Yindalon Aphinyanaphongs": {
+    "home_department": "Population Health",
+    "also_home_departments": [
+      "Medicine (Grossman)"
+    ],
+    "home_department_evidence": [
+      {
+        "url": "https://web.archive.org/web/20190718093210id_/https://med.nyu.edu/departments-institutes/population-health/faculty",
+        "sha256": "6f0384497502c195bb8abb2dfcf336ba219055a0a4b6f784def17888e8f96a7a",
+        "quote": "Yindalon Aphinyanaphongs, PhD, MD Assistant Professor"
+      },
+      {
+        "url": "https://med.nyu.edu/faculty/yindalon-aphinyanaphongs",
+        "sha256": "59fd165977e44989cfb624abaa0dca2d493f03f6e78319ccd4c16184643be5ef",
+        "quote": "pply Alumni Events Give . Opens in a new tab Contact Main content Yindalon Aphinyanaphongs, MD, PhD Research Professor, Department of Population Health Research Professor, Department of Medicine My Research Positions & Education Publications Related News My Research Keywords machine learning, predictive analytics, translational clinical data science, translational predictive analytics Read more Read more Contact Phone 212-263-9041 Email Yin. A @nyulangone.org Academic office 227 East 30th Street Seventh Floor New York, NY 10016 Is this your profile? Edit profile Positions & Education Positions Research Professor, Department of Population Health at NYU Grossman School of Medicine Research Professor, Department of Medicine at NYU Grossman School of Medicine Director, Operational Data Science",
+        "observedAt": "2026-11-30T05:24:41+00:00",
+        "affiliation_unit": "Medicine (Grossman)",
+        "affiliation_kind": "explicit_research_professor_role",
+        "scope_note": "Keep literal Research Professor role; Stage2 scientific-PI qualification is a separate reviewed question."
+      }
+    ],
+    "why_home_department": "the GROSSMAN faculty listing (cs-related-review.json) Retain the literal explicit research professor role: Medicine (Grossman). Keep literal Research Professor role; Stage2 scientific-PI qualification is a separate reviewed question.",
+    "primary_unresolved": [
+      "Population Health",
+      "Medicine (Grossman)"
+    ]
+  },
+  "Lisa Hellerstein": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/computer-science-and-engineering/faculty-and-staff",
+        "sha256": "c76bf6aa57fadd5f252182b48d0f5f2db4a423c11b281e1173d43b0bb8a6591c",
+        "quote": "Lisa Hellerstein Professor"
+      }
+    ],
+    "why_home_department": "professor title in the CSE listing (latest row); also listed by CS Correct the specific Courant-CS department inference from broad School/Institute, subject-title, or shared PhD-adviser categories. The raw named School faculty/programme records and their literal broader affiliations remain preserved. This is not a finding that an actual CS department affiliation never existed; no captured department-level appointment proof establishes this extra unit in the reviewed record.",
+    "superseded_also_home_departments": [
+      {
+        "home_department": "Computer Science (Courant)",
+        "why": "Correct the specific Courant-CS department inference from broad School/Institute, subject-title, or shared PhD-adviser categories. The raw named School faculty/programme records and their literal broader affiliations remain preserved. This is not a finding that an actual CS department affiliation never existed; no captured department-level appointment proof establishes this extra unit in the reviewed record.",
+        "evidence": [
+          {
+            "url": "https://engineering.nyu.edu/academics/departments/computer-science-and-engineering/faculty-and-staff",
+            "sha256": "c76bf6aa57fadd5f252182b48d0f5f2db4a423c11b281e1173d43b0bb8a6591c",
+            "quote": "Lisa Hellerstein Professor",
+            "observedAt": "2026-11-24T16:26:38"
+          }
+        ]
+      }
+    ]
+  },
+  "Aaron Bernstein": {
+    "home_department": "Computer Science and Engineering (Tandon)",
+    "also_home_departments": [],
+    "home_department_evidence": [
+      {
+        "url": "https://engineering.nyu.edu/academics/departments/computer-science-and-engineering/faculty-and-staff",
+        "sha256": "c76bf6aa57fadd5f252182b48d0f5f2db4a423c11b281e1173d43b0bb8a6591c",
+        "quote": "Aaron Bernstein Charles S. Baylis Associate Professor of Computer Science"
+      }
+    ],
+    "why_home_department": "professor title in the CSE listing (latest row); also listed by CS Correct the specific Courant-CS department inference from broad School/Institute, subject-title, or shared PhD-adviser categories. The raw named School faculty/programme records and their literal broader affiliations remain preserved. This is not a finding that an actual CS department affiliation never existed; no captured department-level appointment proof establishes this extra unit in the reviewed record.",
+    "superseded_also_home_departments": [
+      {
+        "home_department": "Computer Science (Courant)",
+        "why": "Correct the specific Courant-CS department inference from broad School/Institute, subject-title, or shared PhD-adviser categories. The raw named School faculty/programme records and their literal broader affiliations remain preserved. This is not a finding that an actual CS department affiliation never existed; no captured department-level appointment proof establishes this extra unit in the reviewed record.",
+        "evidence": [
+          {
+            "url": "https://engineering.nyu.edu/academics/departments/computer-science-and-engineering/faculty-and-staff",
+            "sha256": "c76bf6aa57fadd5f252182b48d0f5f2db4a423c11b281e1173d43b0bb8a6591c",
+            "quote": "Aaron Bernstein Charles S. Baylis Associate Professor of Computer Science",
+            "observedAt": "2026-11-24T16:26:38"
+          }
+        ]
+      }
     ]
   }
 }
