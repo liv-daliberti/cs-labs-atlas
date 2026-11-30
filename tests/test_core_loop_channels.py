@@ -35,7 +35,11 @@ def test_onboarding_charters_carry_the_standard_download_channels():
     pages, and no Wayback channel. SEU keeps its longer list and gains core and core_bulk after s2."""
     have = dict(lists())
     for school in ONBOARDING_STANDARD:
-        assert have[school] == ['oa_arxiv', 'openalex', 's2', 'core', 'core_bulk', 'europepmc', 'pmc', 'labpages'], school
+        expected = ['oa_arxiv', 'openalex', 's2', 'core', 'core_bulk', 'europepmc', 'pmc', 'labpages']
+        if school == 'purdue':
+            # Keep conference discovery in recurring passes after the direct venue audit.
+            expected.insert(2, 'proceedings')
+        assert have[school] == expected, school
     for longer in ('seu', 'ustc'):
         ch = have[longer]
         assert ch[ch.index('s2') + 1:ch.index('s2') + 3] == ['core', 'core_bulk'], longer
