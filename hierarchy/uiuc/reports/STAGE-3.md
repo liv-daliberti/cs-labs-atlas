@@ -1,0 +1,13 @@
+# UIUC stages 3 and 4 — independently reviewed 2026-11-30
+
+The final private native gates pass with zero open findings for stages 3 and 4. Stage 3 covers 371 PI website decisions and 429 home-unit decisions. Two independent reviewers read the fixed 50-row samples: `review-uiuc-homes-1130` and `review-uiuc-websites-1130`; each recorded 50 passes and zero failures. The original seeds, population fingerprints and fixed samples were preserved.
+
+The audits judge the recorded evidence under the native rules. A documented access refusal, move or unresolved website search is not a working website. For Cynthia D'Angelo and Yuliy Baryshnikov, the homes reviewer could not retrieve the first-listed owned-site originals; original Gray Books showed compatible joint appointments without proving a different home. Their verdicts explicitly retain that limitation. Website verdicts likewise preserve unavailable directory bodies, sparse pages, and Ranxiao Wang's separate retained ownership evidence rather than certify an empty canonical body.
+
+Original annual Urbana-Champaign appointment books establish individual observed years, including 765 faculty-year observations for 98 people. Supplemental source checks resolve documented moves and retain unproven years as holds. The historical Hernaez research home is supported by his original CV. These observations do not infer continuous appointments across undocumented years.
+
+The stable native package has 371 PIs and 8,772 distinct papers (9,493 PI-paper rows), up from 370 PIs and 5,806 distinct papers. Seven superseded primary paper keys survive as explicit editions; none was silently discarded. All 2,164 student objects and their PI/person pairs are unchanged. Native source review checked 20 newly eligible paper claims against exact appointment-year and identity evidence. This stage closeout does not complete the later paper/student/accuracy gates.
+
+A current-code native copy recount (job 32659297, code `4414adb7`) measured 5,011/8,772 local papers, 57.1%, at 2026-11-30 15:39:36 UTC. Reaching 60% requires 253 more. Recovery continues through the existing collector with official proceedings and author-page sources; paper scope and eligibility rules are unchanged.
+
+Receipts: `scratch/uiuc-gates34-1130/reviewed-private-gates34.json`, `independent-homes/receipt.json`, `independent-homes/verdicts.json`, `independent-websites/bindings.json`, `independent-websites/verdicts.json`, `canonical-promotion-receipt.json`, `native-delta-source-review.json`, and `final-native-copies/baseline.json`. Canonical gate readback follows the audited-input landing.
