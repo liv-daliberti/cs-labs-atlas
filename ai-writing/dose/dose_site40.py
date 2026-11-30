@@ -16,8 +16,9 @@ Per school (a paper counts at every school it belongs to; "all" counts it once) 
   hist_out_of_sample (2016-2021)  the same histogram without the detector-v3 training papers: the false-positive floor population
   abstract_only  papers with no usable full text but an abstract score (v1 abstract detector, flag p >= 1.246e-6, the 1% rule), as (n, flagged)
   passages_scored / passages_abstained / abstained_share
-Abstract scores: the sealed 2026-11-08 study table (12 schools), else the field-300 snapshot's abstract table (by OpenAlex id). Papers
-with neither are in `papers` but in no share.
+Abstract scores: the sealed 2026-11-08 study table (12 schools), else the field-300 snapshot's abstract table, else the fill of every
+remaining lab paper (entropy32/absfill.py, same detector and rules; by OpenAlex id). Papers with none (no OpenAlex abstract of >= 50
+English words) are in `papers` but in no share; meta.coverage counts them.
 """
 import argparse
 import json
@@ -106,8 +107,13 @@ def load(e32):
     df['trained'] = tr.fillna(False).astype(bool) & df['year'].le(FLOOR_LAST)
     fa = df['paper_id'].map(by_pid['flag_abstract'])
     fa = fa.where(fa.notna(), df['oa'].map(by_oa['flag_abstract']))
-    f3 = pd.read_parquet(SNAP_F300, columns=['paper_id', 'p_v1']).drop_duplicates('paper_id').set_index('paper_id')['p_v1']
-    fa = fa.where(fa.notna(), (df['oa'].map(f3) >= V1_THRESHOLD).where(df['oa'].map(f3).notna()))
+    for src in (SNAP_F300, e32 / 'absfill' / 'abstract_scores.parquet'):     # field-300 snapshot, then the fill of every remaining lab paper (absfill.py)
+        if not src.exists():
+            log(abstract_source_missing=str(src))
+            continue
+        f3 = pd.read_parquet(src, columns=['paper_id', 'p_v1']).drop_duplicates('paper_id').set_index('paper_id')['p_v1']
+        p = df['oa'].map(f3)
+        fa = fa.where(fa.notna(), (p >= V1_THRESHOLD).where(p.notna()))
     df['flag_abstract'] = fa
     log(papers=len(df), full_text=int(df.ft.sum()), trained=int(df.trained.sum()), abstract_scored=int(df.flag_abstract.notna().sum()),
         abstract_only=int((~df.ft & df.flag_abstract.notna()).sum()))
@@ -162,6 +168,11 @@ def run(a):
                 source=dict(build='ai-writing/entropy32 (detector v3, uniform over every school store)', run=str(e32.name),
                             rounds=[run_json['id']] + sorted(p.name.replace('entropy32-', '') for p in e32.parent.glob(e32.name + '-d*')),
                             papers=int(len(df)), full_text=int(df.ft.sum())))
+    def cov(g):
+        ab = ~g['ft'] & g['flag_abstract'].notna()
+        return dict(papers=int(len(g)), full_text=int(g['ft'].sum()), abstract_only=int(ab.sum()), uncounted=int((~g['ft'] & ~ab).sum()))
+    meta['coverage'] = dict(all=cov(df), **{s: cov(ex[ex['school'] == s]) for s in order})
+    log(coverage_all=meta['coverage']['all'])
     if 'detector' in prev:
         meta['detector'] = prev['detector']
     out = Path(a.out)
