@@ -1,0 +1,883 @@
+{
+  "school": "gatech",
+  "source_commit": "1e7add6dd4e86dde6240968c0b85a7cd8c318b50",
+  "source_and_tests_pushed_to": "origin/dev",
+  "source_test_summary": "6655passed23skipped;lint40charterspass;historyscan193files0findings",
+  "artifacts": {
+    "manifest": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-postland-promotion-manifest.json",
+      "sha256": "cb077cab0ecb5f961f37d56ac1d0cc236988f9d5abd1b081fef331bd6ce9676e",
+      "data": {
+        "school": "gatech",
+        "source_commit": "1e7add6d",
+        "previous_native_build_archive": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-pre-postland-rebuild",
+        "reason": "Genuine rebuild after landed reviewed-source checkout; no timestamp-only correction. Scientific outputs must match the already promoted package logically.",
+        "native_receipt": {
+          "scientific_outputs_logically_identical_to_promoted_baseline": {
+            "pis.json": true,
+            "students.json": true,
+            "lab_papers.jsonl.gz": true,
+            "student_papers.jsonl.gz": true
+          },
+          "school": "gatech",
+          "started": "2026-11-30T20:39:19.823050+00:00",
+          "finished": "2026-11-30T20:43:24.551557+00:00",
+          "result": {
+            "school": "gatech",
+            "action": "built",
+            "reason": "forced"
+          },
+          "input_fingerprints_unchanged": true,
+          "joint_appointment_read_memoization_equivalence": true,
+          "snapshot_commit": "1e7add6dd4e86dde6240968c0b85a7cd8c318b50",
+          "snapshot_dir": "/tmp/atlas-code-od2961-32664707",
+          "snapshot_repo": "/n/fs/resemble/homogenizing-science/worktrees/gatech-stage3-wrap-1130",
+          "paths": {
+            "pis.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/pis.json",
+            "students.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/students.json",
+            "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/lab_papers.jsonl.gz",
+            "student_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/student_papers.jsonl.gz",
+            "report.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/report.json",
+            "home-departments-school.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/home-departments.json"
+          }
+        },
+        "files": [
+          {
+            "file": "pis.json",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/pis.json",
+            "baseline_sha256": "60c49f1a1e41c7544448f32ad403615886b82999569cb5bed10569e6c1e08455",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/pis.json",
+            "final_sha256": "60c49f1a1e41c7544448f32ad403615886b82999569cb5bed10569e6c1e08455",
+            "bytes": 2123754,
+            "content_changed": false,
+            "promote_required": true,
+            "reason": "Actual complete native-builder output from genuine post-landing rebuild; promote even when content is identical so the generated artifact is newer than the landed source checkout.",
+            "actual_builder_output_modified_ns": 1796071385093881000,
+            "canonical_baseline_modified_ns": 1796069513272796000
+          },
+          {
+            "file": "students.json",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/students.json",
+            "baseline_sha256": "b479b9d151c67f731f6f1f52d8a4f011bc305b91302eea7e18a7993d4bd9003f",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/students.json",
+            "final_sha256": "b479b9d151c67f731f6f1f52d8a4f011bc305b91302eea7e18a7993d4bd9003f",
+            "bytes": 1989072,
+            "content_changed": false,
+            "promote_required": true,
+            "reason": "Actual complete native-builder output from genuine post-landing rebuild; promote even when content is identical so the generated artifact is newer than the landed source checkout.",
+            "actual_builder_output_modified_ns": 1796071385211310000,
+            "canonical_baseline_modified_ns": 1796069513422447000
+          },
+          {
+            "file": "lab_papers.jsonl.gz",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/lab_papers.jsonl.gz",
+            "baseline_sha256": "d9b2ecbe72ea5997449b300c5e220328cdafaed1c780df73b49c767dad73e32f",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/lab_papers.jsonl.gz",
+            "final_sha256": "d9b2ecbe72ea5997449b300c5e220328cdafaed1c780df73b49c767dad73e32f",
+            "bytes": 4765854,
+            "content_changed": false,
+            "promote_required": true,
+            "reason": "Actual complete native-builder output from genuine post-landing rebuild; promote even when content is identical so the generated artifact is newer than the landed source checkout.",
+            "actual_builder_output_modified_ns": 1796071387688020000,
+            "canonical_baseline_modified_ns": 1796069515919043000
+          },
+          {
+            "file": "student_papers.jsonl.gz",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/student_papers.jsonl.gz",
+            "baseline_sha256": "d7d8e401233f38eb974a268cc7ff756131fd6743a9adfc7eaeba5b7257daeb87",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/student_papers.jsonl.gz",
+            "final_sha256": "d7d8e401233f38eb974a268cc7ff756131fd6743a9adfc7eaeba5b7257daeb87",
+            "bytes": 987237,
+            "content_changed": false,
+            "promote_required": true,
+            "reason": "Actual complete native-builder output from genuine post-landing rebuild; promote even when content is identical so the generated artifact is newer than the landed source checkout.",
+            "actual_builder_output_modified_ns": 1796071388082547000,
+            "canonical_baseline_modified_ns": 1796069516285078000
+          },
+          {
+            "file": "report.json",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/report.json",
+            "baseline_sha256": "3962b35361123906338600f8433f1719984e45fedd4363f4f266e338ac81a27e",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/report.json",
+            "final_sha256": "6e4e1bc4c1ea4a57a52a23b37dcbd8327c463c9c294a88ba610aeb2edc5aec12",
+            "bytes": 217153,
+            "content_changed": true,
+            "promote_required": true,
+            "reason": "Actual complete native-builder output from genuine post-landing rebuild; promote even when content is identical so the generated artifact is newer than the landed source checkout.",
+            "actual_builder_output_modified_ns": 1796071401544798000,
+            "canonical_baseline_modified_ns": 1796069536663336000
+          },
+          {
+            "file": "home-departments-school.json",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/home-departments.json",
+            "baseline_sha256": "3fd9a59461043cf9ac3c290b8f0828dc32439d3f0d5fd272e81a1e1d96a93188",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/home-departments.json",
+            "final_sha256": "3fd9a59461043cf9ac3c290b8f0828dc32439d3f0d5fd272e81a1e1d96a93188",
+            "bytes": 263199,
+            "content_changed": false,
+            "promote_required": false,
+            "reason": "Already promoted source dependency remains byte-identical; listed for full guard, no replacement needed.",
+            "actual_builder_output_modified_ns": 1796067702070676000,
+            "canonical_baseline_modified_ns": 1796067702070676000
+          },
+          {
+            "file": "census-faculty.json",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/census-faculty.json",
+            "baseline_sha256": "6c2515bd643035cb4f843cbefe1c476620e26ab459389d6c7c856409ccff407e",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/census-faculty.json",
+            "final_sha256": "6c2515bd643035cb4f843cbefe1c476620e26ab459389d6c7c856409ccff407e",
+            "bytes": 6656962,
+            "content_changed": false,
+            "promote_required": false,
+            "reason": "Already promoted source dependency remains byte-identical; listed for full guard, no replacement needed.",
+            "actual_builder_output_modified_ns": 1796066808742959000,
+            "canonical_baseline_modified_ns": 1796066808742959000
+          },
+          {
+            "file": "labpage-audit.jsonl.gz",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/labpage-audit.jsonl.gz",
+            "baseline_sha256": "4c2f7f03aa0cbd3db0db986381b7ebd181fb52c2d0780dbfdba86eca8ea0db30",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/labpage-audit.jsonl.gz",
+            "final_sha256": "4c2f7f03aa0cbd3db0db986381b7ebd181fb52c2d0780dbfdba86eca8ea0db30",
+            "bytes": 1029861,
+            "content_changed": false,
+            "promote_required": false,
+            "reason": "Already promoted source dependency remains byte-identical; listed for full guard, no replacement needed.",
+            "actual_builder_output_modified_ns": 1794975021003795000,
+            "canonical_baseline_modified_ns": 1794975021003795000
+          },
+          {
+            "file": "labpage-audit-discovery.jsonl",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/raw/labpage-audit-discovery.jsonl",
+            "baseline_sha256": "58559f5ae8812b1972695d46ddb051a80b9773734386e465a4f3b042991c3f57",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/raw/labpage-audit-discovery.jsonl",
+            "final_sha256": "58559f5ae8812b1972695d46ddb051a80b9773734386e465a4f3b042991c3f57",
+            "bytes": 1436609,
+            "content_changed": false,
+            "promote_required": false,
+            "reason": "Already promoted source dependency remains byte-identical; listed for full guard, no replacement needed.",
+            "actual_builder_output_modified_ns": 1796061038372587000,
+            "canonical_baseline_modified_ns": 1796061038372587000
+          }
+        ],
+        "inventory_before": {
+          "pis": 456,
+          "paper_ownership_rows": 24629,
+          "student_lab_pairs": 2201,
+          "student_paper_rows": 9540,
+          "unique_students": 2068
+        },
+        "inventory_after": {
+          "pis": 456,
+          "paper_ownership_rows": 24629,
+          "student_lab_pairs": 2201,
+          "student_paper_rows": 9540,
+          "unique_students": 2068
+        },
+        "inventory_delta": {
+          "pis": 0,
+          "paper_ownership_rows": 0,
+          "student_lab_pairs": 0,
+          "student_paper_rows": 0,
+          "unique_students": 0
+        },
+        "promotion_rule": "Hash-guard all current canonical baseline and final private files, then promote the five actual native-builder outputs marked promote_required, including equal-content outputs. Do not edit timestamps; preserve the actual completed builder output artifact. Do not replace any shared SQLite. Other listed source dependencies remain unchanged.",
+        "historical_delta_report": "STAGE-3-FINAL-NATIVE-COMPARISON-20261130.json",
+        "asim_comparison_semantics": "The earlier other-valid-owner byte equality was intermediate458-PI candidate to final456. Against the original canonical baseline, two excluded Asim ownership edges are removed and qualified Omer T Inan ownership edges are newly present. No IDs transferred from Asim; native Inan identity uses its preexisting pi_orcid anchor and explicit GT byline affiliations.",
+        "legacy_thesis_carrier_qualification": {
+          "path": "/n/fs/resemble/homogenizing-science/code/fulltext-push/raw/etd_crawl/gatech.sqlite",
+          "table": "pages",
+          "limitation": "Legacy crawler retained metadata, original hash and short quote only, no original HTML bodies; no fresh full-byte validation claim for Saha/Ernala legacy thesis sources. Existing original relation objects remain preserved."
+        }
+      }
+    },
+    "validation": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-postland-validation.json",
+      "sha256": "263fa8ff69906959d7a00aad3f6fd1257956f85b19c1c6503a3813bb722a8293",
+      "data": {
+        "native_receipt": {
+          "scientific_outputs_logically_identical_to_promoted_baseline": {
+            "pis.json": true,
+            "students.json": true,
+            "lab_papers.jsonl.gz": true,
+            "student_papers.jsonl.gz": true
+          },
+          "school": "gatech",
+          "started": "2026-11-30T20:39:19.823050+00:00",
+          "finished": "2026-11-30T20:43:24.551557+00:00",
+          "result": {
+            "school": "gatech",
+            "action": "built",
+            "reason": "forced"
+          },
+          "input_fingerprints_unchanged": true,
+          "joint_appointment_read_memoization_equivalence": true,
+          "snapshot_commit": "1e7add6dd4e86dde6240968c0b85a7cd8c318b50",
+          "snapshot_dir": "/tmp/atlas-code-od2961-32664707",
+          "snapshot_repo": "/n/fs/resemble/homogenizing-science/worktrees/gatech-stage3-wrap-1130",
+          "paths": {
+            "pis.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/pis.json",
+            "students.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/students.json",
+            "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/lab_papers.jsonl.gz",
+            "student_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/student_papers.jsonl.gz",
+            "report.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/report.json",
+            "home-departments-school.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/home-departments.json"
+          }
+        },
+        "scientific_output_equality": {
+          "pis.json": true,
+          "students.json": true,
+          "lab_papers.jsonl.gz": true,
+          "student_papers.jsonl.gz": true
+        },
+        "report_counts_equal": true,
+        "new_provenance_code": {
+          "commit": "1e7add6dd4e86dde6240968c0b85a7cd8c318b50",
+          "dirty": false,
+          "dirty_paths": [],
+          "other_dirty_paths": [],
+          "snapshot": true
+        },
+        "old_builtAt": "2026-11-30T20:11:56.299706Z",
+        "new_builtAt": "2026-11-30T20:43:08.123652Z",
+        "all9_canonical_baseline_hashes_unchanged": true,
+        "tracked_worktree_unchanged": true,
+        "private_live_gates": [
+          {
+            "stage": 2,
+            "gate": "pass",
+            "open": 0,
+            "waived_items": [],
+            "unwaived_items": [],
+            "candidates": 955,
+            "accepted": 244,
+            "faculty_not_computing": 76,
+            "too_few_school_works": 59,
+            "excluded_unresolved": 563,
+            "census_alias": 8,
+            "research_or_other_rank": 3,
+            "not_faculty_listed": 2,
+            "excluded_unresolved_by_reason": {
+              "no_source_covers_window": 543,
+              "identity_collision": 20
+            },
+            "audit_sample": 50,
+            "audit_failed": 2,
+            "audit_seed": "fb35d916c3f5"
+          },
+          {
+            "stage": 3,
+            "gate": "pass",
+            "open": 0,
+            "waived_items": [],
+            "unwaived_items": [],
+            "pis": 456,
+            "homes": 457
+          }
+        ],
+        "slurm": {
+          "job": 32664707,
+          "state": "COMPLETED",
+          "exit_code": "0:0",
+          "elapsed": "00:04:12",
+          "max_rss_kb": 4038532
+        }
+      }
+    },
+    "native_receipt": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-postland-native-receipt.json",
+      "sha256": "e947388fda158dfef7a5d4421180df687d0461e6635f7b2cceb2afc924989f13",
+      "data": {
+        "scientific_outputs_logically_identical_to_promoted_baseline": {
+          "pis.json": true,
+          "students.json": true,
+          "lab_papers.jsonl.gz": true,
+          "student_papers.jsonl.gz": true
+        },
+        "school": "gatech",
+        "started": "2026-11-30T20:39:19.823050+00:00",
+        "finished": "2026-11-30T20:43:24.551557+00:00",
+        "result": {
+          "school": "gatech",
+          "action": "built",
+          "reason": "forced"
+        },
+        "input_fingerprints_unchanged": true,
+        "joint_appointment_read_memoization_equivalence": true,
+        "snapshot_commit": "1e7add6dd4e86dde6240968c0b85a7cd8c318b50",
+        "snapshot_dir": "/tmp/atlas-code-od2961-32664707",
+        "snapshot_repo": "/n/fs/resemble/homogenizing-science/worktrees/gatech-stage3-wrap-1130",
+        "paths": {
+          "pis.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/pis.json",
+          "students.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/students.json",
+          "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/lab_papers.jsonl.gz",
+          "student_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/student_papers.jsonl.gz",
+          "report.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/report.json",
+          "home-departments-school.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/home-departments.json"
+        }
+      }
+    },
+    "root_independent_native_verification": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage-wrap-land-1130/gatech-native-independent-verification.json",
+      "sha256": "b9d9b36703c6becc2df67ef97295c7e372ce46377aa5d385a5143ebfb3e3ea11",
+      "data": {
+        "school": "gatech",
+        "reviewer": "codex-wrap-1130",
+        "worker": "codex-gatech3-wrap-1130",
+        "source_freeze": "8a24f403",
+        "membership_additions_to_existing_relations": [
+          {
+            "pi": "Munmun De Choudhury",
+            "person": "ext:gatech:koustuv-saha",
+            "fields": [
+              "relations",
+              "roles"
+            ],
+            "added_relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2021,
+                  2021
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://repository.gatech.edu/entities/publication/10fcadf1-e352-4201-a03d-bcb414eb920f",
+                    "sha256": "71a564d00f8c13440c5131d036f159a35a3f27a48ab4ec7513d64313f226af2e",
+                    "quote": "Author(s) Saha, Koustuv | Advisor(s) De Choudhury, Munmun | Date 2021-07-29 | Resource Subtype Dissertation"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "pi": "Munmun De Choudhury",
+            "person": "ext:gatech:sindhu-kiranmai-ernala",
+            "fields": [
+              "relations",
+              "roles"
+            ],
+            "added_relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2021,
+                  2021
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://repository.gatech.edu/entities/publication/21d8b925-6b84-4478-8429-eaf6dc8e8acd",
+                    "sha256": "59a9605b012375a0c99f17deede2dfc71a4716d53cd482cddf1fce543dcf5d48",
+                    "quote": "Author(s) Ernala, Sindhu Kiranmai | Advisor(s) De Choudhury, Munmun | Date 2021-07-29 | Resource Subtype Dissertation"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "pi": "Duen Horng \"Polo\" Chau",
+            "person": "ext:gatech:alec-helbling",
+            "fields": [
+              "auto",
+              "relations"
+            ],
+            "added_relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2023,
+                  2023
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://cse.gatech.edu/cse-biweekly-roundup-july-december-2023",
+                    "sha256": "0a1b9ab04116869a0053dc39cb775ea88e4287016a772b6b9a0ca4253d281a42",
+                    "quote": "Ph.D. student Alec Helbling"
+                  },
+                  {
+                    "url": "https://cse.gatech.edu/cse-biweekly-roundup-july-december-2023",
+                    "sha256": "0a1b9ab04116869a0053dc39cb775ea88e4287016a772b6b9a0ca4253d281a42",
+                    "quote": "Advised by School of CSE Associate Professor Polo Chau"
+                  }
+                ],
+                "auto": true
+              },
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://cse.gatech.edu/cse-biweekly-roundup-january-june-2026",
+                    "sha256": "ad817b0d242c142d4023289d5cc9432caf0bff6bb67e74c134146751bfed9236",
+                    "quote": "Ph.D. student Alec Helbling"
+                  },
+                  {
+                    "url": "https://cse.gatech.edu/cse-biweekly-roundup-january-june-2026",
+                    "sha256": "ad817b0d242c142d4023289d5cc9432caf0bff6bb67e74c134146751bfed9236",
+                    "quote": "Advised by School of CSE Professor Polo Chau"
+                  }
+                ],
+                "auto": true
+              }
+            ]
+          },
+          {
+            "pi": "Nikolaos Sahinidis",
+            "person": "ext:gatech:selin-bayramoglu",
+            "fields": [
+              "relations"
+            ],
+            "added_relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://web.archive.org/web/20260606132526id_/https://sahinidis.coe.gatech.edu/group",
+                    "sha256": "ac2a8b402db2d67c81728256004a691757491d3b7fd59a679d94aa6f145d6e67",
+                    "quote": "Current Group Members PhD Students Selin Bayramoglu (supervised jointly with George Nemhauser) Sourabh Choudhary (supervised jointly with Santanu Dey) Anatoliy Kuznetsov Yijiang Li (supervised jointly with Santanu Dey) Kaiwen Ma Donghyun Oh Owais Sarwar"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "pi": "Nikolaos Sahinidis",
+            "person": "ext:gatech:sourabh-choudhary",
+            "fields": [
+              "relations"
+            ],
+            "added_relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://web.archive.org/web/20260606132526id_/https://sahinidis.coe.gatech.edu/group",
+                    "sha256": "ac2a8b402db2d67c81728256004a691757491d3b7fd59a679d94aa6f145d6e67",
+                    "quote": "Current Group Members PhD Students Selin Bayramoglu (supervised jointly with George Nemhauser) Sourabh Choudhary (supervised jointly with Santanu Dey) Anatoliy Kuznetsov Yijiang Li (supervised jointly with Santanu Dey) Kaiwen Ma Donghyun Oh Owais Sarwar"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "pi": "Nikolaos Sahinidis",
+            "person": "ext:gatech:anatoliy-kuznetsov",
+            "fields": [
+              "relations"
+            ],
+            "added_relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://web.archive.org/web/20260606132526id_/https://sahinidis.coe.gatech.edu/group",
+                    "sha256": "ac2a8b402db2d67c81728256004a691757491d3b7fd59a679d94aa6f145d6e67",
+                    "quote": "Current Group Members PhD Students Selin Bayramoglu (supervised jointly with George Nemhauser) Sourabh Choudhary (supervised jointly with Santanu Dey) Anatoliy Kuznetsov Yijiang Li (supervised jointly with Santanu Dey) Kaiwen Ma Donghyun Oh Owais Sarwar"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "pi": "Nikolaos Sahinidis",
+            "person": "ext:gatech:yijiang-li",
+            "fields": [
+              "relations"
+            ],
+            "added_relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://web.archive.org/web/20260606132526id_/https://sahinidis.coe.gatech.edu/group",
+                    "sha256": "ac2a8b402db2d67c81728256004a691757491d3b7fd59a679d94aa6f145d6e67",
+                    "quote": "Current Group Members PhD Students Selin Bayramoglu (supervised jointly with George Nemhauser) Sourabh Choudhary (supervised jointly with Santanu Dey) Anatoliy Kuznetsov Yijiang Li (supervised jointly with Santanu Dey) Kaiwen Ma Donghyun Oh Owais Sarwar"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "pi": "Nikolaos Sahinidis",
+            "person": "ext:gatech:kaiwen-ma",
+            "fields": [
+              "relations"
+            ],
+            "added_relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://web.archive.org/web/20260606132526id_/https://sahinidis.coe.gatech.edu/group",
+                    "sha256": "ac2a8b402db2d67c81728256004a691757491d3b7fd59a679d94aa6f145d6e67",
+                    "quote": "Current Group Members PhD Students Selin Bayramoglu (supervised jointly with George Nemhauser) Sourabh Choudhary (supervised jointly with Santanu Dey) Anatoliy Kuznetsov Yijiang Li (supervised jointly with Santanu Dey) Kaiwen Ma Donghyun Oh Owais Sarwar"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "pi": "Nikolaos Sahinidis",
+            "person": "ext:gatech:donghyun-oh",
+            "fields": [
+              "relations"
+            ],
+            "added_relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://web.archive.org/web/20260606132526id_/https://sahinidis.coe.gatech.edu/group",
+                    "sha256": "ac2a8b402db2d67c81728256004a691757491d3b7fd59a679d94aa6f145d6e67",
+                    "quote": "Current Group Members PhD Students Selin Bayramoglu (supervised jointly with George Nemhauser) Sourabh Choudhary (supervised jointly with Santanu Dey) Anatoliy Kuznetsov Yijiang Li (supervised jointly with Santanu Dey) Kaiwen Ma Donghyun Oh Owais Sarwar"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "pi": "Nikolaos Sahinidis",
+            "person": "ext:gatech:owais-sarwar",
+            "fields": [
+              "relations"
+            ],
+            "added_relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://web.archive.org/web/20260606132526id_/https://sahinidis.coe.gatech.edu/group",
+                    "sha256": "ac2a8b402db2d67c81728256004a691757491d3b7fd59a679d94aa6f145d6e67",
+                    "quote": "Current Group Members PhD Students Selin Bayramoglu (supervised jointly with George Nemhauser) Sourabh Choudhary (supervised jointly with Santanu Dey) Anatoliy Kuznetsov Yijiang Li (supervised jointly with Santanu Dey) Kaiwen Ma Donghyun Oh Owais Sarwar"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "manifest_hash": "005efde9e2235f4e4e3dcd37aa348713419d0c7c55a13efb04f0032ec57dc6c1",
+        "all9baseline_and_final_hashes_verified": [
+          {
+            "file": "pis.json",
+            "baseline_sha256": "240f4ee506f9b67db3edbf399ff94c550948d21aa4a73c994afc1f51f96e8338",
+            "final_sha256": "60c49f1a1e41c7544448f32ad403615886b82999569cb5bed10569e6c1e08455",
+            "changed": true
+          },
+          {
+            "file": "students.json",
+            "baseline_sha256": "5f78e5dfdbcb3c9831967790f3c3a8c617c8723bb6f9aa52e176f57f7461ad3e",
+            "final_sha256": "b479b9d151c67f731f6f1f52d8a4f011bc305b91302eea7e18a7993d4bd9003f",
+            "changed": true
+          },
+          {
+            "file": "lab_papers.jsonl.gz",
+            "baseline_sha256": "95774fcf53626a759eb2c6b222c2324757a99db11cc09f024401d33c1fffa867",
+            "final_sha256": "d9b2ecbe72ea5997449b300c5e220328cdafaed1c780df73b49c767dad73e32f",
+            "changed": true
+          },
+          {
+            "file": "student_papers.jsonl.gz",
+            "baseline_sha256": "1ad78eea2624879f69290769e7196aa7bf58625e51d109ca39e8946131c6b7a5",
+            "final_sha256": "d7d8e401233f38eb974a268cc7ff756131fd6743a9adfc7eaeba5b7257daeb87",
+            "changed": true
+          },
+          {
+            "file": "report.json",
+            "baseline_sha256": "9b1df0f22540f98dd6d270b6f203c88ab1cca5e38b6daad6e8fb97509c0e0544",
+            "final_sha256": "3962b35361123906338600f8433f1719984e45fedd4363f4f266e338ac81a27e",
+            "changed": true
+          },
+          {
+            "file": "home-departments-school.json",
+            "baseline_sha256": "5087931f99fd4dd529d42435af2bfbc2ae945bef4af384ccc33e972e86f3478c",
+            "final_sha256": "3fd9a59461043cf9ac3c290b8f0828dc32439d3f0d5fd272e81a1e1d96a93188",
+            "changed": true
+          },
+          {
+            "file": "census-faculty.json",
+            "baseline_sha256": "2d767af8c75b8e16fb74b30b25e6bcbcf6af34636f25d8cae10e86dbf28fa888",
+            "final_sha256": "6c2515bd643035cb4f843cbefe1c476620e26ab459389d6c7c856409ccff407e",
+            "changed": true
+          },
+          {
+            "file": "labpage-audit.jsonl.gz",
+            "baseline_sha256": "4c2f7f03aa0cbd3db0db986381b7ebd181fb52c2d0780dbfdba86eca8ea0db30",
+            "final_sha256": "4c2f7f03aa0cbd3db0db986381b7ebd181fb52c2d0780dbfdba86eca8ea0db30",
+            "changed": false
+          },
+          {
+            "file": "labpage-audit-discovery.jsonl",
+            "baseline_sha256": "47509fd8e505d27dfba4aca2e4b769279f654ce5e33190b58e56e5f4823b98b0",
+            "final_sha256": "58559f5ae8812b1972695d46ddb051a80b9773734386e465a4f3b042991c3f57",
+            "changed": true
+          }
+        ],
+        "counts": {
+          "old_paper_rows": 24240,
+          "new_paper_rows": 24629,
+          "added_full_keys": 395,
+          "removed_full_keys": 6,
+          "representative_replacements": 3,
+          "true_excluded_admission_edges": 3,
+          "changed_retained_fieldsets": [
+            {
+              "fields": [
+                "appointment"
+              ],
+              "rows": 317
+            },
+            {
+              "fields": [
+                "editions"
+              ],
+              "rows": 1
+            }
+          ],
+          "original_memberships": 2191,
+          "retained_memberships": 2191,
+          "added_memberships": 10,
+          "old_links": 9244,
+          "new_links": 9540,
+          "retired_links": 0,
+          "changed_link_fields": [
+            {
+              "fields": [
+                "relation_source"
+              ],
+              "rows": 33
+            },
+            {
+              "fields": [
+                "basis"
+              ],
+              "rows": 2
+            },
+            {
+              "fields": [
+                "basis",
+                "byline"
+              ],
+              "rows": 3
+            }
+          ]
+        },
+        "verdict": "pass_preservation_and_reviewed_admission_delta",
+        "asim_other_owner_baseline_qualification": "The two Omer T Inan rows are added relative to canonical baseline, whose corresponding rows belonged only to excluded Asim. Worker unchanged comparison uses its intermediate candidate. Publication identifiers survive under qualified existing Inan ownership.",
+        "scope": "Exact native inventory/byte verification, not a fresh human audit of every generated publication or candidate student-paper link; source-admitted Divan/Zutty retain explicit no-identity holds. No new admission rules/code changes.",
+        "legacy_thesis_carrier_limit": {
+          "store": "/n/fs/resemble/homogenizing-science/code/fulltext-push/raw/etd_crawl/gatech.sqlite",
+          "table": "pages",
+          "rows": [
+            "Koustuv Saha",
+            "Sindhu Kiranmai Ernala"
+          ],
+          "source_sha256s": [
+            "71a564d00f8c13440c5131d036f159a35a3f27a48ab4ec7513d64313f226af2e",
+            "59a9605b012375a0c99f17deede2dfc71a4716d53cd482cddf1fce543dcf5d48"
+          ],
+          "actual_retained_metadata_read": true,
+          "original_html_retained": false,
+          "scope": "Preexisting thesis evidence newly wired by canonical PI alias; actual crawler retains metadata/hash/shortquote only. No current rehash of original HTML claimed; original prior relations retained unchanged."
+        },
+        "changed_link_interpretation": "33relation_source-only updates use existing newly wired canonical aliases;2Saha basis updates full-name->advisee-name;3AaronYoung edition representative changes basis/byline order/spelling. All9244oldlink logicalkeys retained; allnewlinks remain native candidates, not newly hand-certified."
+      }
+    },
+    "canonical_promotion": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage-wrap-land-1130/gatech-completed-rebuild-promotion-receipt.json",
+      "sha256": "58ea368f47bac9cec7b37777264797125f6abe8804e9ed2af6da520a02619036",
+      "data": {
+        "school": "gatech",
+        "promoted_at": "2026-11-30T20:45:10.601082+00:00",
+        "landed_commit": "1e7add6dd4e86dde6240968c0b85a7cd8c318b50",
+        "genuine_completed_job": 32664707,
+        "manifest_sha256": "cb077cab0ecb5f961f37d56ac1d0cc236988f9d5abd1b081fef331bd6ce9676e",
+        "files": [
+          {
+            "file": "pis.json",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/pis.json",
+            "baseline_sha256": "60c49f1a1e41c7544448f32ad403615886b82999569cb5bed10569e6c1e08455",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/pis.json",
+            "final_sha256": "60c49f1a1e41c7544448f32ad403615886b82999569cb5bed10569e6c1e08455",
+            "bytes": 2123754,
+            "content_changed": false,
+            "promote_required": true,
+            "reason": "Actual complete native-builder output from genuine post-landing rebuild; promote even when content is identical so the generated artifact is newer than the landed source checkout.",
+            "actual_builder_output_modified_ns": 1796071385093881000,
+            "canonical_baseline_modified_ns": 1796069513272796000
+          },
+          {
+            "file": "students.json",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/students.json",
+            "baseline_sha256": "b479b9d151c67f731f6f1f52d8a4f011bc305b91302eea7e18a7993d4bd9003f",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/students.json",
+            "final_sha256": "b479b9d151c67f731f6f1f52d8a4f011bc305b91302eea7e18a7993d4bd9003f",
+            "bytes": 1989072,
+            "content_changed": false,
+            "promote_required": true,
+            "reason": "Actual complete native-builder output from genuine post-landing rebuild; promote even when content is identical so the generated artifact is newer than the landed source checkout.",
+            "actual_builder_output_modified_ns": 1796071385211310000,
+            "canonical_baseline_modified_ns": 1796069513422447000
+          },
+          {
+            "file": "lab_papers.jsonl.gz",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/lab_papers.jsonl.gz",
+            "baseline_sha256": "d9b2ecbe72ea5997449b300c5e220328cdafaed1c780df73b49c767dad73e32f",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/lab_papers.jsonl.gz",
+            "final_sha256": "d9b2ecbe72ea5997449b300c5e220328cdafaed1c780df73b49c767dad73e32f",
+            "bytes": 4765854,
+            "content_changed": false,
+            "promote_required": true,
+            "reason": "Actual complete native-builder output from genuine post-landing rebuild; promote even when content is identical so the generated artifact is newer than the landed source checkout.",
+            "actual_builder_output_modified_ns": 1796071387688020000,
+            "canonical_baseline_modified_ns": 1796069515919043000
+          },
+          {
+            "file": "student_papers.jsonl.gz",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/student_papers.jsonl.gz",
+            "baseline_sha256": "d7d8e401233f38eb974a268cc7ff756131fd6743a9adfc7eaeba5b7257daeb87",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/student_papers.jsonl.gz",
+            "final_sha256": "d7d8e401233f38eb974a268cc7ff756131fd6743a9adfc7eaeba5b7257daeb87",
+            "bytes": 987237,
+            "content_changed": false,
+            "promote_required": true,
+            "reason": "Actual complete native-builder output from genuine post-landing rebuild; promote even when content is identical so the generated artifact is newer than the landed source checkout.",
+            "actual_builder_output_modified_ns": 1796071388082547000,
+            "canonical_baseline_modified_ns": 1796069516285078000
+          },
+          {
+            "file": "report.json",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/report.json",
+            "baseline_sha256": "3962b35361123906338600f8433f1719984e45fedd4363f4f266e338ac81a27e",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/report.json",
+            "final_sha256": "6e4e1bc4c1ea4a57a52a23b37dcbd8327c463c9c294a88ba610aeb2edc5aec12",
+            "bytes": 217153,
+            "content_changed": true,
+            "promote_required": true,
+            "reason": "Actual complete native-builder output from genuine post-landing rebuild; promote even when content is identical so the generated artifact is newer than the landed source checkout.",
+            "actual_builder_output_modified_ns": 1796071401544798000,
+            "canonical_baseline_modified_ns": 1796069536663336000
+          },
+          {
+            "file": "home-departments-school.json",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/home-departments.json",
+            "baseline_sha256": "3fd9a59461043cf9ac3c290b8f0828dc32439d3f0d5fd272e81a1e1d96a93188",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/home-departments.json",
+            "final_sha256": "3fd9a59461043cf9ac3c290b8f0828dc32439d3f0d5fd272e81a1e1d96a93188",
+            "bytes": 263199,
+            "content_changed": false,
+            "promote_required": false,
+            "reason": "Already promoted source dependency remains byte-identical; listed for full guard, no replacement needed.",
+            "actual_builder_output_modified_ns": 1796067702070676000,
+            "canonical_baseline_modified_ns": 1796067702070676000
+          },
+          {
+            "file": "census-faculty.json",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/census-faculty.json",
+            "baseline_sha256": "6c2515bd643035cb4f843cbefe1c476620e26ab459389d6c7c856409ccff407e",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/census-faculty.json",
+            "final_sha256": "6c2515bd643035cb4f843cbefe1c476620e26ab459389d6c7c856409ccff407e",
+            "bytes": 6656962,
+            "content_changed": false,
+            "promote_required": false,
+            "reason": "Already promoted source dependency remains byte-identical; listed for full guard, no replacement needed.",
+            "actual_builder_output_modified_ns": 1796066808742959000,
+            "canonical_baseline_modified_ns": 1796066808742959000
+          },
+          {
+            "file": "labpage-audit.jsonl.gz",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/labpage-audit.jsonl.gz",
+            "baseline_sha256": "4c2f7f03aa0cbd3db0db986381b7ebd181fb52c2d0780dbfdba86eca8ea0db30",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/derived/labpage-audit.jsonl.gz",
+            "final_sha256": "4c2f7f03aa0cbd3db0db986381b7ebd181fb52c2d0780dbfdba86eca8ea0db30",
+            "bytes": 1029861,
+            "content_changed": false,
+            "promote_required": false,
+            "reason": "Already promoted source dependency remains byte-identical; listed for full guard, no replacement needed.",
+            "actual_builder_output_modified_ns": 1794975021003795000,
+            "canonical_baseline_modified_ns": 1794975021003795000
+          },
+          {
+            "file": "labpage-audit-discovery.jsonl",
+            "canonical_target": "/n/fs/resemble/homogenizing-science/schools/gatech/raw/labpage-audit-discovery.jsonl",
+            "baseline_sha256": "58559f5ae8812b1972695d46ddb051a80b9773734386e465a4f3b042991c3f57",
+            "final_private_path": "/n/fs/resemble/homogenizing-science/scratch/gatech-stage3-wrap-1130-overlay/school-data/gatech/raw/labpage-audit-discovery.jsonl",
+            "final_sha256": "58559f5ae8812b1972695d46ddb051a80b9773734386e465a4f3b042991c3f57",
+            "bytes": 1436609,
+            "content_changed": false,
+            "promote_required": false,
+            "reason": "Already promoted source dependency remains byte-identical; listed for full guard, no replacement needed.",
+            "actual_builder_output_modified_ns": 1796061038372587000,
+            "canonical_baseline_modified_ns": 1796061038372587000
+          }
+        ],
+        "backup": "/n/fs/resemble/homogenizing-science/scratch/stage-wrap-land-1130/gatech-before-completed-rebuild",
+        "all4_scientific_files_byte_identical": true,
+        "source_output_timestamps_preserved_from_actual_completed_builder": true,
+        "no_timestamp_adjustment_performed": true,
+        "original_databases_replaced": false
+      }
+    },
+    "canonical_gate": {
+      "path": "/n/fs/resemble/homogenizing-science/schools/gatech/reports/stage-3-gate.json",
+      "sha256": "a23ae074f32ac9541898781d3d184c939dcfca2c27a1ed72c02238abf27f2331",
+      "data": {
+        "school": "gatech",
+        "at": "2026-11-30T20:45:26Z",
+        "run": null,
+        "result": {
+          "stage": 3,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "pis": 456,
+          "homes": 457
+        }
+      }
+    }
+  }
+}
