@@ -531,3 +531,17 @@ probe = "http://anirudhsk.github.io/"
 http_origin = true
 min_delay = 3.2
 purpose = "Exact published HTTP origin returned robots HTTP 301, no usable permission. Do not follow by switching scheme or host; historical availability remains unproven."
+
+[[hosts]]
+host = "www.nogsky.com"
+use = "live"
+probe = "https://www.nogsky.com/"
+purpose = "Named PI primary academic webpage lead; check exact original origin robots before requesting content"
+
+[[hosts]]
+host = "www.cns.nyu.edu"
+use = "live"
+probe = "http://www.cns.nyu.edu/corefaculty/Rinzel.php"
+purpose = "Named PI primary academic webpage lead; check exact original origin robots before requesting content"
+http_origin = true
+min_delay = 3.2
