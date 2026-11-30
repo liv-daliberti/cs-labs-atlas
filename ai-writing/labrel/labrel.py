@@ -323,20 +323,21 @@ def bins(lp, outcome, years, B=300, seed=0):
     d = lp[lp['year'].isin(years) & lp[outcome].notna() & lp['ai_share_main'].notna()].copy()
     d[outcome] = d[outcome] - d.groupby('lab')[outcome].transform('mean') + d[outcome].mean()
     d['band'] = pd.cut(d['ai_share_main'], [b[0] for b in BANDS] + [BANDS[-1][1]], labels=[b[2] for b in BANDS], right=True)
-    labs = d['lab'].unique()
-    rng = np.random.default_rng(seed)
-    g = {l: x for l, x in d.groupby('lab')}
     rows = []
     for band, x in d.groupby('band', observed=True):
         rows.append(dict(band=str(band), mean=float(np.average(x[outcome], weights=x['w'])), n=int(len(x))))
-    boot = []
-    for _ in range(B):
-        s = pd.concat([g[l] for l in rng.choice(labs, len(labs))])
-        boot.append(s.groupby('band', observed=True).apply(lambda x: np.average(x[outcome], weights=x['w'])))
-    bt = pd.DataFrame(boot)
+    # lab-cluster bootstrap, vectorised: per lab and band the weighted sum and the weight; a draw re-weights labs by multinomial counts
+    li, labs = pd.factorize(d['lab']); bi = d['band'].cat.codes.to_numpy()
+    nb = len(d['band'].cat.categories)
+    num = np.zeros((len(labs), nb)); den = np.zeros((len(labs), nb))
+    np.add.at(num, (li, bi), (d[outcome] * d['w']).to_numpy()); np.add.at(den, (li, bi), d['w'].to_numpy())
+    cnt = np.random.default_rng(seed).multinomial(len(labs), np.full(len(labs), 1.0 / len(labs)), size=B).astype(float)
+    with np.errstate(invalid='ignore', divide='ignore'):
+        est = (cnt @ num) / (cnt @ den)
+    cats = [str(c) for c in d['band'].cat.categories]
     for r in rows:
-        if r['band'] in bt:
-            r['lo'], r['hi'] = (float(v) for v in np.nanpercentile(bt[r['band']], [2.5, 97.5]))
+        j = cats.index(r['band'])
+        r['lo'], r['hi'] = (float(v) for v in np.nanpercentile(est[:, j], [2.5, 97.5]))
     return rows
 
 
