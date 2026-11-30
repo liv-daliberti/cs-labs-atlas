@@ -165,10 +165,14 @@ def ucsd_cse_info_cols(h):
     """UC San Diego CSE faculty page, 2017H2-2019 (Drupal 8 'faculty__info__col' blocks): name in <h2>, then the printed title.
 
     Contact lines (e-mail, phone, office) follow the title in the same block and are never kept.
+    Faculty Alumni is historical employment, not an appointment in the capture year.
     """
     soup = BeautifulSoup(h, 'html.parser')
     out = []
     for col in soup.select('div.faculty__info__col'):
+        section = col.find_previous(lambda t: t.name in ('h2', 'h3') and 'block-title' in (t.get('class') or []))
+        if section and re.fullmatch(r'Faculty Alumni|Alumni|Former Faculty', clean(section.get_text(' ', strip=True)), re.I):
+            continue
         h2 = col.find('h2')
         if h2 is None:
             continue

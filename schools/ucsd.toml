@@ -90,11 +90,11 @@ legacy_sweep = ""
 [census]
 computing_departments = ["CSE", "ECE", "HDSI", "COGS", "MATH", "MAE", "BE", "DBMI", "BSB", "PHYS", "LING", "COMM", "POLI", "RADY", "VISARTS", "SE", "NANO", "DESIGN"]
 center_units = ["SDSC", "QI", "SCCN", "CWC", "SIO", "PROFILES"]
-home_units = { "Computer Science and Engineering" = 'computer science|computer engineering|\bcse\b', "Electrical and Computer Engineering" = 'electrical.*computer engineering', "Halicioglu Data Science Institute" = 'hal[ıi]c[ıi]o[gğ]lu|data science|computing, information and data sciences', "Cognitive Science" = 'cognitive science', "Mathematics" = '^mathematics', "Mechanical and Aerospace Engineering" = 'mechanical.*aerospace', "Bioengineering" = 'bioengineering', "Scripps Institution of Oceanography" = 'scripps institution of oceanography|oceanography', "Radiology" = '^radiology', "Medicine" = '^medicine', "Neurosciences" = 'neurosciences', "Psychology" = '^psychology', "Physics" = '^physics', "Economics" = '^economics', "Linguistics" = '^linguistics', "Music" = '^music', "Structural Engineering" = 'structural engineering', "Nanoengineering" = 'nanoengineering', "Chemistry and Biochemistry" = 'chemistry', "Biological Sciences" = 'biological sciences', "Political Science" = 'political science' }
+home_units = { "Computer Science and Engineering" = '^computer science(?: and engineering)?$|^cse$', "Electrical and Computer Engineering" = 'electrical.*computer engineering', "Halicioglu Data Science Institute" = 'hal[ıi]c[ıi]o[gğ]lu|data science|computing, information and data sciences', "Cognitive Science" = 'cognitive science', "Mathematics" = '^mathematics', "Mechanical and Aerospace Engineering" = 'mechanical.*aerospace', "Bioengineering" = 'bioengineering', "Scripps Institution of Oceanography" = 'scripps institution of oceanography|oceanography', "Radiology" = '^radiology', "Medicine" = '^medicine', "Neurosciences" = 'neurosciences', "Psychology" = '^psychology', "Physics" = '^physics', "Economics" = '^economics', "Linguistics" = '^linguistics', "Music" = '^music', "Structural Engineering" = 'structural engineering', "Nanoengineering" = 'nanoengineering', "Chemistry and Biochemistry" = 'chemistry', "Biological Sciences" = 'biological sciences', "Political Science" = 'political science' }
 not_pi = [
   { name = "Roger Levy", reason = "D-0069: his CSE 'Affiliate Professor (MIT)' rows (2017-2020) are not UCSD faculty; no dated UCSD Linguistics listing shows him as ladder faculty in 2016 (LING captures start 2023)" },
 ]
-rank_words = { courtesy = '^affiliated$|faculty-affiliate', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', lecturer = '\blp?soe\b|^(?:continuing\s+)?lecturers?$', teaching = '\bteaching\s+professor|\bprofessor of teaching', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bassociate\s+research\b|^researchers?$|^scientist\b', adjunct = '\badjunct\b|\badjt\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|adjunct|adjt|visiting|affiliated|affiliate)\b', ladder = '\b(?:assistant\s+|associate\s+|asst\s+|assoc\s+)?prof(?:essor)?\b|^(?:full|faculty)$' }
+rank_words = { courtesy = '\baffiliate(?:d)?\b|\bcourtesy\b', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', lecturer = '\blp?soe\b|^(?:continuing\s+)?lecturers?$', teaching = '\bteaching\s+professor|\bprofessor of teaching', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bassociate\s+research\b|^researchers?$|^scientist\b', adjunct = '\badjunct\b|\badjt\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|adjunct|adjt|visiting|affiliated|affiliate)\b', ladder = '\b(?:assistant\s+|associate\s+|asst\s+|assoc\s+)?prof(?:essor)?\b|^(?:full|faculty)$' }
 
 [sweep_check]
 exceptions = []
@@ -255,79 +255,79 @@ listings = ["designlab.ucsd.edu/people/"]
 
 [[affiliated_units]]
 code = "CAT_MUS"
-name = "UC San Diego General Catalog faculty roster, MUS (rank headings; official, archived yearly)"
+name = "Music"
 url = "https://catalog.ucsd.edu/faculty/MUS.html"
 listings = ["catalog.ucsd.edu/faculty/MUS.html"]
 
 [[affiliated_units]]
 code = "CAT_PSYC"
-name = "UC San Diego General Catalog faculty roster, PSYC (rank headings; official, archived yearly)"
+name = "Psychology"
 url = "https://catalog.ucsd.edu/faculty/PSYC.html"
 listings = ["catalog.ucsd.edu/faculty/PSYC.html"]
 
 [[affiliated_units]]
 code = "CAT_PHYS"
-name = "UC San Diego General Catalog faculty roster, PHYS (rank headings; official, archived yearly)"
+name = "Physics"
 url = "https://catalog.ucsd.edu/faculty/PHYS.html"
 listings = ["catalog.ucsd.edu/faculty/PHYS.html"]
 
 [[affiliated_units]]
 code = "CAT_POLI"
-name = "UC San Diego General Catalog faculty roster, POLI (rank headings; official, archived yearly)"
+name = "Political Science"
 url = "https://catalog.ucsd.edu/faculty/POLI.html"
 listings = ["catalog.ucsd.edu/faculty/POLI.html"]
 
 [[affiliated_units]]
 code = "CAT_ECON"
-name = "UC San Diego General Catalog faculty roster, ECON (rank headings; official, archived yearly)"
+name = "Economics"
 url = "https://catalog.ucsd.edu/faculty/ECON.html"
 listings = ["catalog.ucsd.edu/faculty/ECON.html"]
 
 [[affiliated_units]]
 code = "CAT_SE"
-name = "UC San Diego General Catalog faculty roster, SE (rank headings; official, archived yearly)"
+name = "Structural Engineering"
 url = "https://catalog.ucsd.edu/faculty/SE.html"
 listings = ["catalog.ucsd.edu/faculty/SE.html"]
 
 [[affiliated_units]]
 code = "CAT_LING"
-name = "UC San Diego General Catalog faculty roster, LING (rank headings; official, archived yearly)"
+name = "Linguistics"
 url = "https://catalog.ucsd.edu/faculty/LING.html"
 listings = ["catalog.ucsd.edu/faculty/LING.html"]
 
 [[affiliated_units]]
 code = "CAT_COMM"
-name = "UC San Diego General Catalog faculty roster, COMM (rank headings; official, archived yearly)"
+name = "Communication"
 url = "https://catalog.ucsd.edu/faculty/COMM.html"
 listings = ["catalog.ucsd.edu/faculty/COMM.html"]
 
 [[affiliated_units]]
 code = "CAT_VIS"
-name = "UC San Diego General Catalog faculty roster, VIS (rank headings; official, archived yearly)"
+name = "Visual Arts"
 url = "https://catalog.ucsd.edu/faculty/VIS.html"
 listings = ["catalog.ucsd.edu/faculty/VIS.html"]
 
 [[affiliated_units]]
 code = "CAT_CHEM"
-name = "UC San Diego General Catalog faculty roster, CHEM (rank headings; official, archived yearly)"
+name = "Chemistry and Biochemistry"
 url = "https://catalog.ucsd.edu/faculty/CHEM.html"
 listings = ["catalog.ucsd.edu/faculty/CHEM.html"]
 
 [[affiliated_units]]
 code = "CAT_BIOL"
-name = "UC San Diego General Catalog faculty roster, BIOL (rank headings; official, archived yearly)"
+name = "Biological Sciences"
 url = "https://catalog.ucsd.edu/faculty/BIOL.html"
 listings = ["catalog.ucsd.edu/faculty/BIOL.html"]
 
 [[affiliated_units]]
 code = "CAT_CSE"
-name = "UC San Diego General Catalog faculty roster, CSE (rank headings; official, archived yearly)"
+name = "Computer Science and Engineering"
 url = "https://catalog.ucsd.edu/faculty/CSE.html"
 listings = ["catalog.ucsd.edu/faculty/CSE.html"]
 
 [[affiliated_units]]
 code = "CAT_DSC"
-name = "UC San Diego General Catalog faculty roster, DSC (rank headings; official, archived yearly)"
+name = "Halicioglu Data Science Institute"
 url = "https://catalog.ucsd.edu/faculty/DSC.html"
 listings = ["catalog.ucsd.edu/faculty/DSC.html"]
 
@@ -539,3 +539,9 @@ host = "catalog.ucsd.edu"
 use = "live"
 purpose = "UC San Diego General Catalog: per-department faculty rosters under rank headings (no robots.txt: 404); fills departments whose own directory is missing or a script shell"
 probe = "https://catalog.ucsd.edu/faculty/MUS.html"
+
+[[hosts]]
+host = "mathweb.ucsd.edu"
+use = "live"
+purpose = "Official-linked owned mathematics faculty homepages and appointment CVs for stage 3/4"
+probe = "https://mathweb.ucsd.edu/~njw/"
