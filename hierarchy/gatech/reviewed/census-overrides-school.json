@@ -1494,7 +1494,33 @@
     "reviewed": "periods_school_deep_20261104"
    }
   ],
-  "why_periods": "Gap years closed by dated captures in the second look (tools/periods_school.py deep)."
+  "why_periods": "Gap years closed by dated captures in the second look (tools/periods_school.py deep).",
+  "not_openalex": [
+   "https://openalex.org/A5112670794"
+  ],
+  "dblp_drop": [
+   "https://dblp.org/pid/183/6062-1"
+  ],
+  "orcid_drop": [
+   "0009-0004-5081-1730"
+  ],
+  "why_identity_correction": "Namesake source correction2026-11-30: the student-specific author/profile identifiers formerly entered through a merged Wei-Chun Wang alias. The actual professor retains DBLP35/7092-188 and his original faculty appointment sources. This blocks only the student author/profile cluster; normal exact-work evidence can still support a true paper.",
+  "identity_correction_evidence": [
+   {
+    "url": "https://ece.gatech.edu/news/2025/03/ece-preparing-busy-weekend-ieee-international-reliability-physics-symposium",
+    "sha256": "a6457d24f27121029bb4ada14315f222bdeca7203cb4b82afec9a4aba5810e3d",
+    "quote": "Ph.D. student Wei Chun Wang, advised by ECE Professor Saibal Mukhopadhyay",
+    "artifact": "hierarchy/gatech/reviewed/identity-sources/a6457d24f27121029bb4ada14315f222bdeca7203cb4b82afec9a4aba5810e3d.html",
+    "observed": "2026-11-30"
+   },
+   {
+    "url": "https://design.hnu.edu.cn/info/1114/6863.htm",
+    "sha256": "b18ddbf070f5f2b2debc582115262d5b2e8bcb0c374cec2304d0df3ea0c9c067",
+    "quote": "2016-2021: School of Industrial Design, Georgia Institute of Technology, Assistant Professor",
+    "artifact": "hierarchy/gatech/reviewed/identity-sources/b18ddbf070f5f2b2debc582115262d5b2e8bcb0c374cec2304d0df3ea0c9c067.html",
+    "observed": "2026-11-30"
+   }
+  ]
  },
  "Wei-Chun Wang": {
   "unproven_years": [
@@ -1502,7 +1528,27 @@
    2018,
    2019
   ],
-  "why_unproven": "Second look 2026-11-04: 21 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Second look 2026-11-04: 21 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
+  "exclude": true,
+  "why": "Source-reviewed namesake correction2026-11-30: the only faculty-basis source literally names Wei Wang, the Industrial Design professor. It does not name Wei-Chun Wang. Original ECE university article explicitly identifies Wei Chun Wang as a PhD student advised by Saibal Mukhopadhyay; the Hunan official faculty biography independently identifies the actual Wei Wang as GT Industrial Design Assistant Professor2016–2021. Exclude this unsupported duplicate faculty admission; preserve the student as a possible real advisee, not as a PI. No assertion about a different person of this name.",
+  "reviewed_by": "codex-gatech3-wrap-1130",
+  "reviewed_on": "2026-11-30",
+  "exclusion_evidence": [
+   {
+    "url": "https://ece.gatech.edu/news/2025/03/ece-preparing-busy-weekend-ieee-international-reliability-physics-symposium",
+    "sha256": "a6457d24f27121029bb4ada14315f222bdeca7203cb4b82afec9a4aba5810e3d",
+    "quote": "Ph.D. student Wei Chun Wang, advised by ECE Professor Saibal Mukhopadhyay",
+    "artifact": "hierarchy/gatech/reviewed/identity-sources/a6457d24f27121029bb4ada14315f222bdeca7203cb4b82afec9a4aba5810e3d.html",
+    "observed": "2026-11-30"
+   },
+   {
+    "url": "https://design.hnu.edu.cn/info/1114/6863.htm",
+    "sha256": "b18ddbf070f5f2b2debc582115262d5b2e8bcb0c374cec2304d0df3ea0c9c067",
+    "quote": "2016-2021: School of Industrial Design, Georgia Institute of Technology, Assistant Professor",
+    "artifact": "hierarchy/gatech/reviewed/identity-sources/b18ddbf070f5f2b2debc582115262d5b2e8bcb0c374cec2304d0df3ea0c9c067.html",
+    "observed": "2026-11-30"
+   }
+  ]
  },
  "William T. Trotter": {
   "unproven_years": [
