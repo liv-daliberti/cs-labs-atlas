@@ -84,6 +84,13 @@ def space(name, df):
         m = rows.notna().to_numpy()
         idx = np.nonzero(m)[0]
         V = np.asarray(Z['X'][rows[m].astype(int).to_numpy()], dtype=np.float32)
+    elif name.startswith('npz:'):   # a paper-keyed space written by another stage (wiki.py: npz:wiki, npz:wikigraph; features)
+        Z = np.load(OUT / f'{name[4:]}.npz', allow_pickle=True)
+        pos = {k: i for i, k in enumerate(Z['keys'])}
+        rows = df['paper_id'].map(pos)
+        m = rows.notna().to_numpy()
+        idx = np.nonzero(m)[0]
+        V = np.asarray(Z['X'][rows[m].astype(int).to_numpy()], dtype=np.float32)
     else:
         raise SystemExit(f'unknown space {name}')
     V -= V.mean(0, keepdims=True)
