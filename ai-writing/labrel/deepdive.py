@@ -236,6 +236,32 @@ def extraction(toks):
             for c in ('n_bench', 'n_method', 'n_kw', 'generic_kw')}
 
 
+def cmd_cites(a):
+    """The citation space was built with the same TF-IDF + SVD step: E2 on raw reference sets too (Jaccard, k = 5 / 10 / 25), as sensitivity()."""
+    df = LR.papers()
+    refs = pd.concat([pd.read_parquet(f) for f in sorted((LR.OUT / 'refs').glob('refs-*.parquet'))]).drop_duplicates('w')
+    k2p = df.set_index('k')['paper_id']
+    sets = {}
+    for w, r in zip(refs['w'], refs['refs']):
+        p = k2p.get(f'W{w}')
+        if p is not None and r is not None and len(r) >= 5:
+            sets[p] = set(int(x) for x in r)
+    log(cite_sets=len(sets))
+    lp = pd.read_parquet(LR.OUT / 'measures_cites.parquet')
+    sub = df[['paper_id', 'k', 'year', 'labs']]
+    jds = jaccard_field(sets, sub[sub['paper_id'].isin(sets.keys())])
+    post, plac = range(LR.POST_FIRST, LR.LAST + 1), range(LR.NOV_FIRST, LR.PRE_LAST + 1)
+    res = {}
+    for k in (5, 10, 25):
+        lp[f'jd{k}'] = lp['paper_id'].map(jds[k])
+        lp[f'z_jd{k}'] = LR.standardise_within_lab(lp, f'jd{k}', lp['pre'], LR.MIN_PRE)
+        res[f'cites_jaccard_k{k}'] = dict(lab_sd=LR.dose_fit(lp, f'z_jd{k}', post), lab_sd_topic_fe=LR.dose_fit(lp, f'z_jd{k}', post, fe=('lab', 'topic')),
+                                          placebo=LR.dose_fit(lp, f'z_jd{k}', plac),
+                                          shift_pre_post=[float(lp.loc[lp['pre'], f'jd{k}'].mean()), float(lp.loc[lp['year'] >= LR.POST_FIRST, f'jd{k}'].mean())])
+        log(cites_k=k, lab=res[f'cites_jaccard_k{k}']['lab_sd'] and res[f'cites_jaccard_k{k}']['lab_sd']['ai_per_10pts'])
+    (OUT / 'deepdive_cites.json').write_text(json.dumps(res, indent=1, default=float))
+
+
 def cmd_run(a):
     OUT.mkdir(parents=True, exist_ok=True)
     df = LR.papers()
@@ -253,7 +279,7 @@ def cmd_run(a):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['run'])
+    ap.add_argument('cmd', choices=['run', 'cites'])
     a = ap.parse_args()
     globals()['cmd_' + a.cmd](a)
 
