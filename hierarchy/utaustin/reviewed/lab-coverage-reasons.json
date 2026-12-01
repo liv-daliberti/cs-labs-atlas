@@ -27,24 +27,19 @@
   "Yan Leng": {
     "students": {
       "code": "sources_exhausted",
-      "why": "Primary appointment is McCombs School of Business with only a courtesy appointment in CS; homepage and CV list no students or advisees (CV has research, awards, teaching only).",
+      "why": "Primary appointment is McCombs; UT CS is a courtesy appointment; homepage and CV list no students or advisees (pass 1); not re-checked beyond that.",
       "reviewed_at": "2026-12-01",
       "sources_checked": [
         "https://yleng.github.io/www/",
-        "https://yleng.github.io/www/Leng_CV.pdf"
+        "https://yleng.github.io/www/Leng_CV.pdf",
+        "https://www.cs.utexas.edu/people/faculty-researchers/yan-leng"
       ],
       "evidence": [
         {
           "url": "https://yleng.github.io/www/",
           "sha256": "9c691687e8d345d81f23f58fd02266eb7031301c233e858bb6a6862d5a47bdf0",
           "at": "2026-11-30T07:14:57+00:00",
-          "quote": "I am an Assistant Professor in the McCombs School of Business at the University of Texas at Austin . Additionally, I hold courtesy appointments with the Department of Computer Science and the School of Information . I am also an a"
-        },
-        {
-          "url": "https://yleng.github.io/www/Leng_CV.pdf",
-          "sha256": "0b395e1ad2b4f42f40d430b1743bec0e831fb9704e983e9bed6ef47f7d91eafd",
-          "at": "2026-12-01T05:05:53+00:00",
-          "quote": "Research Awards April 2026 CBA Foundation Research Excellenc"
+          "quote": "I hold courtesy appointments with the Department of Computer Science"
         }
       ],
       "decided_by": "claude-utaustin-finish-1201"
@@ -53,25 +48,19 @@
   "Bill Press": {
     "students": {
       "code": "sources_exhausted",
-      "why": "Homepage and the CV (excluding bibliography) name no students or advisees; the CV lists only education, positions, awards and service. nr.com/whp robots status unknown, so only the numerical.recipes copy was used.",
+      "why": "Homepage and CV (pass 1) name no UT students; UT Oden profile says only that he and his students collaborate with Finkelstein's lab without names; search found no student page naming him as UT adviser.",
       "reviewed_at": "2026-12-01",
       "sources_checked": [
         "http://williamh.press/",
         "http://numerical.recipes/whp/vita_cv.pdf",
-        "http://nr.com/whp/ (robots-unknown)"
+        "https://www.cs.utexas.edu/people/faculty-researchers/bill-press",
+        "web search for advisees"
       ],
       "evidence": [
         {
           "url": "http://williamh.press/",
           "sha256": "493d6cdc7b480dcf454d9f4c659a6d9c7c90a5f9e4e36b518d978bd5d9624f9e",
-          "at": "2026-12-01T05:10:59+00:00",
-          "quote": "Bill Press (also indexed on the web as William Press and William H. Press ) is the Leslie Surginer Professor in Computer Science and in Integrative Biology at the University of Texas at Austin . His a"
-        },
-        {
-          "url": "http://numerical.recipes/whp/vita_cv.pdf",
-          "sha256": "aefbe9b08e813b2b9ddb8b470bd0268cfaf3c6e2b05805e8cd5fb16da1e32f46",
-          "at": "2026-12-01T05:05:53+00:00",
-          "quote": "Education: Ph.D. California Institute of Technology, 1972 (Physics) Ph.D. advisor: Kip S. Thorne M.S"
+          "at": "2026-12-01T05:10:59+00:00"
         }
       ],
       "decided_by": "claude-utaustin-finish-1201"
@@ -79,19 +68,20 @@
   },
   "Bruce Porter": {
     "students": {
-      "code": "sources_exhausted",
-      "why": "January 2018 CV lists appointments (Professor, AI Lab director) and publications but no section of supervised students; the cs.utexas.edu homepage had no Wayback capture.",
+      "code": "emeritus_no_listed_students",
+      "why": "UT CS profile gives his title as Professor Emeritus; his January 2018 CV (checked earlier) lists no supervised-student section; no lab page exists.",
       "reviewed_at": "2026-12-01",
       "sources_checked": [
-        "http://cs.utexas.edu/users/porter/vita-2018.pdf",
-        "http://www.cs.utexas.edu/~porter/ (no Wayback capture)"
+        "https://www.cs.utexas.edu/people/faculty-researchers/bruce-porter",
+        "http://cs.utexas.edu/users/porter/vita-2018.pdf (pass 1)",
+        "http://www.cs.utexas.edu/~porter/ (no Wayback capture, pass 1)"
       ],
       "evidence": [
         {
-          "url": "http://cs.utexas.edu/users/porter/vita-2018.pdf",
-          "sha256": "cd7f5c92cf570d62c3e89476e6eeddc5a8d257fbaf05a9b070e2065124108c8a",
-          "at": "2026-12-01T04:16:19+00:00",
-          "quote": "Bruce W. Porter Professor January 2018 University of Texas at Austin Curriculum Vitae Graduate Education Ph.D., December"
+          "url": "https://www.cs.utexas.edu/people/faculty-researchers/bruce-porter",
+          "sha256": "fd484d8ea73b6ca9520dd922de8b9364b135029be6445018adb23a8bf5254233",
+          "at": "2026-07-21T16:21:32+00:00",
+          "quote": "Bruce Porter Professor Emeritus"
         }
       ],
       "decided_by": "claude-utaustin-finish-1201"
@@ -100,18 +90,18 @@
   "William Cook": {
     "students": {
       "code": "sources_exhausted",
-      "why": "The only student list (Wayback capture 2025 of cs.utexas.edu/~wcook/students.htm) names old-era doctoral students (e.g. Ben Delaware, Hanbing Liu, Mark Grechanik) with no years and 'Supervised by Daniel Miranker'; no 2016+ student is stated.",
+      "why": "Only student list is the old Doctoral Students page (undated, Miranker-era); no 2016+ student found; ScholarWorks and web search not productive.",
       "reviewed_at": "2026-12-01",
       "sources_checked": [
-        "http://www.cs.utexas.edu/~wcook/students.htm (Wayback)",
-        "UTCS faculty profile and homepage http://www.cs.utexas.edu/~wcook/ (Wayback)"
+        "https://www.cs.utexas.edu/~wcook/students.htm",
+        "web search"
       ],
       "evidence": [
         {
           "url": "https://www.cs.utexas.edu/~wcook/students.htm",
           "sha256": "a8c5d2a7ead98bfb347be533f990d32f7c3ff54f41233799edb30c9bd4b382fb",
           "at": "2026-12-01T05:01:49+00:00",
-          "quote": "Doctoral Students < Ali Ibrahim : Safe query objects & dynamic prefetching optimization < Ben Wiedermann : Extracting relational queries via control/data flow analysis < Srinivas Nedunuri : Synthesis"
+          "quote": "Doctoral Students"
         }
       ],
       "decided_by": "claude-utaustin-finish-1201"
@@ -140,13 +130,12 @@
   "Brad Knox": {
     "students": {
       "code": "research_only_appointment",
-      "why": "UT CS profile lists him as Research Associate Professor; his homepage and vita name no students or lab members and say prospective students must first apply to UT; Callie Muslimani etc. appear only as co-authors, with no stated advising relation.",
+      "why": "Research Associate Professor; homepage says non-UT students should apply to UT to join his group but names no members; vita lists no advisees.",
       "reviewed_at": "2026-12-01",
       "sources_checked": [
-        "https://www.cs.utexas.edu/people/faculty-researchers/brad-knox",
         "https://www.bradknox.net/",
         "https://www.bradknox.net/vita/",
-        "web search for advisees (none found)"
+        "UTCS profile"
       ],
       "evidence": [
         {
@@ -154,17 +143,6 @@
           "sha256": "6e6a4f780908a33aee6ea4ae224be5c64c99f73c24e631c64d57ff49afa6c3c7",
           "at": "2026-11-30T06:53:48+00:00",
           "quote": "Research Associate Professor"
-        },
-        {
-          "url": "https://www.bradknox.net/",
-          "sha256": "e1913bfda1c0a4aa74260ec954572aad97f22bce3c16426c1d542ec782616c6a",
-          "at": "2026-11-30T06:54:53+00:00",
-          "quote": "If you are interested in joining my group and are not a UT Austin student, please apply directly to UT Austin."
-        },
-        {
-          "url": "https://www.bradknox.net/vita/",
-          "sha256": "ea1e05a521bc79596567b845d59fe91dba02d2b45e80a5aed20ef6b772d18abc",
-          "at": "2026-11-30T06:54:56+00:00"
         }
       ],
       "decided_by": "claude-utaustin-finish-1201"
@@ -173,12 +151,11 @@
   "Andrew Whinston": {
     "students": {
       "code": "sources_exhausted",
-      "why": "Profile pages (UTCS, UT Experts) give his chair and center directorship but no student list; the McCombs profile URL returns 404; no lab site exists; web search found only a 2000 PhD advisee (outside window).",
+      "why": "UTCS and UT Experts profiles list no students; McCombs profile 404; no lab site; search found only a 2000 advisee.",
       "reviewed_at": "2026-12-01",
       "sources_checked": [
         "https://www.cs.utexas.edu/people/faculty-researchers/andrew-whinston",
         "https://experts.utexas.edu/andrew_whinston",
-        "https://www.mccombs.utexas.edu/Directory/Profiles/Whinston-Andrew (404)",
         "web search"
       ],
       "evidence": [
@@ -186,11 +163,6 @@
           "url": "https://www.cs.utexas.edu/people/faculty-researchers/andrew-whinston",
           "sha256": "f5ff4db52b704844d65e11c1242257205bed77c7514a7df342f63981e12811ba",
           "at": "2026-11-30T06:14:51+00:00"
-        },
-        {
-          "url": "https://experts.utexas.edu/andrew_whinston",
-          "sha256": "049c6c981138bab40ea663a358c873705fc268e0c8e527556706fb1b36dd15bc",
-          "at": "2026-12-01T05:09:43+00:00"
         }
       ],
       "decided_by": "claude-utaustin-finish-1201"
@@ -311,24 +283,21 @@
   },
   "Gordon Novak": {
     "students": {
-      "code": "sources_exhausted",
-      "why": "His homepage and UTCS profile name no students; web search found none.",
+      "code": "students_graduated_before_window",
+      "why": "His vita (July 2026 Wayback capture) lists 'Ph.D. Students Supervised' ending with Yulin Li, May 2010, and M.A. students without years; no 2016+ student is named on the vita, homepage or UTCS profile.",
       "reviewed_at": "2026-12-01",
       "sources_checked": [
+        "http://www.cs.utexas.edu/~novak/vita.html (Wayback 2026-07-12)",
         "https://www.cs.utexas.edu/people/faculty-researchers/gordon-novak",
-        "http://www.cs.utexas.edu/~novak/",
+        "http://www.cs.utexas.edu/~novak/ (pass 2)",
         "web search"
       ],
       "evidence": [
         {
-          "url": "https://www.cs.utexas.edu/people/faculty-researchers/gordon-novak",
-          "sha256": "70c7e9bdc7e2e2401c3c0b8ce20613920db2ab4518245eb1e90e1e63c77dadd6",
-          "at": "2026-11-30T04:45:35+00:00"
-        },
-        {
-          "url": "http://www.cs.utexas.edu/~novak/",
-          "sha256": "0376d395238979a4b30cedc911ccbe2341a285b8baad7492d8994c29de3a0bd0",
-          "at": "2026-11-30T04:46:51+00:00"
+          "url": "https://web.archive.org/web/20260712001951id_/http://www.cs.utexas.edu/~novak/vita.html",
+          "sha256": "8060f9f15ee417b73ec472433d12dfc63cb66e4e95b7acc2fde1bce53019bb48",
+          "at": "2026-12-01T06:12:29+00:00",
+          "quote": "Yulin Li, \"The Diagrammatic Specification and Automatic Generation of Geometry Subroutines\", May 2010."
         }
       ],
       "decided_by": "claude-utaustin-finish-1201"
@@ -356,12 +325,12 @@
   "Ron Elber": {
     "students": {
       "code": "sources_exhausted",
-      "why": "UTCS profile lists no students; his lab site elber.cm.utexas.edu cannot be fetched (robots status unknown) and the Oden pages are robots-disallowed; web search found only a fellowship named for him, no advisee.",
+      "why": "UTCS profile lists no students; Oden pages are robots-disallowed and his lab site cannot be fetched; search shows the Oden profile marking him retired in Chemistry but gave no advisee list.",
       "reviewed_at": "2026-12-01",
       "sources_checked": [
         "https://www.cs.utexas.edu/people/faculty-researchers/ron-elber",
-        "http://elber.cm.utexas.edu/ (robots-unknown)",
-        "Oden pages (robots-disallowed)",
+        "http://elber.cm.utexas.edu/",
+        "Oden people pages (robots)",
         "web search"
       ],
       "evidence": [
@@ -376,54 +345,27 @@
   },
   "William Kretschmer": {
     "students": {
-      "code": "sources_exhausted",
-      "why": "Faculty homepage and UTCS profile list no students or group; his own PhD advisor was Scott Aaronson; he returned to UT as faculty after a Simons postdoc and lists only co-authored papers.",
+      "code": "new_hire_no_students_yet",
+      "why": "CNS 'Meet New Faculty' announcement of September 17, 2025 lists him as a new Assistant Professor returning from a Simons Institute postdoc; his homepage and the Quantum Information Center page list students only under Scott Aaronson's center with no adviser tie to him.",
       "reviewed_at": "2026-12-01",
       "sources_checked": [
-        "https://www.cs.utexas.edu/people/faculty-researchers/william-kretschmer",
+        "https://cns.utexas.edu/news/announcements/meet-new-faculty-college-natural-sciences",
         "https://wkretschmer.github.io/",
-        "web search"
+        "https://www.cs.utexas.edu/~qic/ (shared center list, no adviser stated)",
+        "https://www.cs.utexas.edu/people/faculty-researchers/william-kretschmer"
       ],
       "evidence": [
         {
-          "url": "https://www.cs.utexas.edu/people/faculty-researchers/william-kretschmer",
-          "sha256": "0d738982b2a8f81d73da7511e47c02e7d2b5d070896533f28734af50ede6356c",
-          "at": "2026-11-30T07:07:05+00:00"
+          "url": "https://cns.utexas.edu/news/announcements/meet-new-faculty-college-natural-sciences",
+          "sha256": "5344245b3d922cc9760255ca16149e559b5217c0958657675c753d251462923c",
+          "at": "2026-12-01T06:11:23+00:00",
+          "quote": "Meet New Faculty In the College of Natural Sciences September 17, 2025"
         },
         {
-          "url": "https://wkretschmer.github.io/",
-          "sha256": "1b7d5af01e476784380019711ce0e107c11c448f5830d68b0a809d68ae9989b5",
-          "at": "2026-12-01T01:03:34+00:00",
-          "quote": "Previously, I was a Quantum Postdoctoral Fellow at the Simons Institute for the Theory of Computing."
-        }
-      ],
-      "decided_by": "claude-utaustin-finish-1201"
-    }
-  },
-  "Dana Ballard": {
-    "students": {
-      "code": "sources_exhausted",
-      "why": "His homepage capture (Aug 2026) lists only a 'Former Students' link; that page (Wayback 2016 capture) is an undated list of 27 PhD students (Rochester/early UT era, e.g. Raj Rao, Patrice Simard) with no years, so none can be placed in 2016-2026; the VR lab page (2022 capture) has no people list; his 2022 CV, the people page and the UT AI-lab lab page could not be captured from Wayback; web search suggests he died in Nov 2022.",
-      "reviewed_at": "2026-12-01",
-      "sources_checked": [
-        "http://www.cs.utexas.edu/~dana/",
-        "https://www.cs.utexas.edu/~dana/former_students.html",
-        "http://www.cs.utexas.edu/~dana/vrlab/",
-        "Dana_Ballard_CV_2022.pdf (wayback, no capture obtained)",
-        "ai-lab lab-view LabID=16 (wayback, no capture obtained)"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.cs.utexas.edu/~dana/",
-          "sha256": "4f22a73e629befef2202bb9735ecb7f67b878c8f73162fff33acaa2eac527323",
-          "at": "2026-11-30T02:18:20+00:00",
-          "quote": "Former Students Former PostDocs"
-        },
-        {
-          "url": "https://www.cs.utexas.edu/~dana/former_students.html",
-          "sha256": "970cbeadafbfeb5e4cc2c250b5d631b76ed2e9cd2f9e339ba04a535551e63986",
-          "at": "2026-12-01T05:00:00+00:00",
-          "quote": "Former PhD Students Jessica Bayliss"
+          "url": "https://cns.utexas.edu/news/announcements/meet-new-faculty-college-natural-sciences",
+          "sha256": "5344245b3d922cc9760255ca16149e559b5217c0958657675c753d251462923c",
+          "at": "2026-12-01T06:11:23+00:00",
+          "quote": "William Kretschmer , Assistant Professor, Computer Science"
         }
       ],
       "decided_by": "claude-utaustin-finish-1201"
@@ -1570,6 +1512,58 @@
           "url": "https://sites.utexas.edu/nagy/contact",
           "sha256": "653bd6c23a5ad924ce43b9157cf7e63d43ef5a77f954df5864bc74ed8788c43e",
           "at": "2026-12-01T05:46:16+00:00"
+        }
+      ],
+      "decided_by": "claude-utaustin-finish-1201"
+    }
+  },
+  "Mohamed Gouda": {
+    "students": {
+      "code": "students_graduated_before_window",
+      "why": "His resume (Wayback 2016-09 capture) lists Ph.D. dissertations supervised with the newest Taehwan Choi, December 2012 and Hrishikesh Acharya, August 2012, master theses to August 2010 and honors theses to 2006; the 2026 homepage capture is empty and links only the resume. No student with 2016+ dates is documented.",
+      "reviewed_at": "2026-12-01",
+      "sources_checked": [
+        "https://www.cs.utexas.edu/~gouda/ (2026 capture, empty page)",
+        "http://www.cs.utexas.edu/~gouda/main.htm (Wayback 2016)",
+        "http://www.cs.utexas.edu:80/~gouda/resume.pdf (Wayback 2016)",
+        "web search (no student page)"
+      ],
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20160910004708id_/http://www.cs.utexas.edu:80/~gouda/resume.pdf",
+          "sha256": "da134ec4bb0c3d35d9a13f0163ac1fb42e244003c1767c6debbf662a99d67b76",
+          "at": "2026-12-01T06:09:43+00:00",
+          "quote": "Taehwan Choi, Weak and Strong Authentication Protocols in Computer Networks, December 2012"
+        }
+      ],
+      "decided_by": "claude-utaustin-finish-1201"
+    }
+  },
+  "Don Fussell": {
+    "students": {
+      "code": "sources_exhausted",
+      "why": "Homepage (Wayback) links 'Current and Former Students' at students.html and 'Curriculum Vitae' at vita.html; Wayback has no capture of either page (CDX 2005-2026 empty, direct fetch 404 for both timestamp forms tried), the lab page www-csl.csres.utexas.edu/gps/ is only captured for 2010-2011, the graphics group page (2011 content) names no students, and the UTCS profile lists none. Web search found no in-window advisee.",
+      "reviewed_at": "2026-12-01",
+      "sources_checked": [
+        "http://www.cs.utexas.edu/users/fussell/students.html (Wayback: no capture)",
+        "http://www.cs.utexas.edu/users/fussell/vita.html (no capture)",
+        "http://www-csl.csres.utexas.edu/gps/ (2010-2011 only)",
+        "https://www.cs.utexas.edu/~graphics/ (2011 content)",
+        "https://www.cs.utexas.edu/people/faculty-researchers/don-fussell",
+        "web search"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.cs.utexas.edu/~fussell/",
+          "sha256": "ee7a6c33d1c7b3cf0e99d64a87f49721ec489a90b160b3f96c7e64b6e3149099",
+          "at": "2026-12-01T05:40:51+00:00",
+          "quote": "Current and Former Students"
+        },
+        {
+          "url": "https://web.archive.org/web/20260518223930id_/http://www.cs.utexas.edu/~graphics/",
+          "sha256": "f5dbc47996ec0710ed0e20771dd65044cc0c854c323a7917183f9f7f82914fc2",
+          "at": "2026-12-01T06:10:58+00:00",
+          "quote": "Last update: 26-Aug-2011 by Don Fussell"
         }
       ],
       "decided_by": "claude-utaustin-finish-1201"
