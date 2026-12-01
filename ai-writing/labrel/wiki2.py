@@ -15,7 +15,6 @@ and a few "hub" articles sat near thousands of unrelated papers. Version 2:
   wiki2.py concepts | match | oatags_chunk I | oatags_merge | validate | graph | measures
 """
 import argparse
-import gzip
 import json
 import re
 import sys
@@ -80,9 +79,12 @@ def cmd_match(a):
     for f in sorted((W1.OUT / 'vec').glob('vec-*.npz')):
         z = np.load(f); m = np.isin(z['ids'], list(want))
         aid.append(z['ids'][m]); AX.append(z['X'][m])
-    aid = np.concatenate(aid); A = torch.nn.functional.normalize(torch.tensor(np.concatenate(AX).astype(np.float32)).cuda(), dim=1)
+    aid = np.concatenate(aid)
     ids, M, _ = L.vectors(W1.MODEL, 'abstract')
-    P = torch.nn.functional.normalize(torch.tensor(np.asarray(M, np.float32)).cuda(), dim=1)
+    # each side centred on its own mean before cosine (papers and article leads are different text kinds; their shared mean direction
+    # made a few generic leads near-universal neighbours even after CSLS), then unit length
+    A = torch.tensor(np.concatenate(AX).astype(np.float32)).cuda(); A = torch.nn.functional.normalize(A - A.mean(0, keepdim=True), dim=1)
+    P = torch.tensor(np.asarray(M, np.float32)).cuda(); P = torch.nn.functional.normalize(P - P.mean(0, keepdim=True), dim=1)
     log(papers=len(ids), concept_articles=len(aid))
     # r_article: mean cosine of each article to its CSLS_K nearest papers; r_paper: to its CSLS_K nearest articles
     r_a = torch.full((len(aid),), -1.0, device='cuda'); topA = torch.full((len(aid), CSLS_K), -2.0, device='cuda')
@@ -130,7 +132,7 @@ def cmd_oatags_chunk(a):
                     if not m or int(m.group(1)) not in want:
                         continue
                     for c in json.loads(line).get('concepts') or []:
-                        pr.append((f'W{m.group(1)}', c['id'].rsplit('/', 1)[-1], c.get('level'), c.get('score')))
+                        pr.append((f'W{m.group(1).decode()}', c['id'].rsplit('/', 1)[-1], c.get('level'), c.get('score')))
                 break
             except Exception as e:  # noqa: BLE001
                 log(part_retry=url, attempt=attempt, error=str(e)[:120]); time.sleep(20 * (attempt + 1))
@@ -150,6 +152,7 @@ def cmd_oatags_merge(a):
 
 def tag_sets(min_level=MIN_LEVEL):
     t = pd.read_parquet(OUT / 'oatags.parquet')
+    t['k'] = t['k'].str.replace(r"^Wb'(\d+)'$", r'W\1', regex=True)   # the chunk writer stored the id's bytes repr (2026-12-01)
     t = t[(t['score'] >= TAG_MIN) & (t['level'] >= min_level)]
     k2p = LR.papers().set_index('k')['paper_id']
     t['paper_id'] = t['k'].map(k2p)
@@ -165,7 +168,11 @@ def cmd_validate(a):
     v2 = pd.read_parquet(OUT / 'match.parquet')
     v1 = pd.read_parquet(W1.OUT / 'match.parquet'); v1['cid'] = v1['art'].map(art2cid)
     res = {}
-    for name, m in (('v1_all_articles', v1), ('v2_concepts_csls', v2)):
+    runs = [('v1_all_articles', v1)]
+    if (OUT / 'match_csls_only.parquet').exists():
+        runs.append(('v2_csls_only', pd.read_parquet(OUT / 'match_csls_only.parquet')))
+    runs.append(('v2_centred_csls', v2))
+    for name, m in runs:
         top5 = m[m['rank'] < 5].groupby('paper_id')['cid'].apply(lambda s: [c for c in s if isinstance(c, str)])
         top10 = m.groupby('paper_id')['cid'].apply(lambda s: {c for c in s if isinstance(c, str)})
         p5, r10, n = [], [], 0
@@ -279,8 +286,11 @@ def cmd_measures(a):
     C = pd.read_parquet(OUT / 'concepts_mapped.parquet')
     anc = {c: set(json.loads(x)) for c, x in zip(C['cid'], C['ancestors'])}
     level = dict(zip(C['cid'], C['level']))
-    m = pd.read_parquet(OUT / 'match.parquet')
-    sets = concept_sets(m)
+    if a.source == 'oatags':     # OpenAlex's own classifier: tags of level >= 2 with score >= 0.3
+        sets = tag_sets()
+    else:                        # our projection: top-K matched concepts
+        sets = concept_sets(pd.read_parquet(OUT / 'match.parquet'))
+    tag = '' if a.source == 'match' else '_' + a.source
     df = LR.papers()
     lp = pd.read_parquet(LR.OUT / 'measures_abs_specter2_proximity.parquet', columns=['r', 'lab', 'k', 'paper_id', 'year', 'pre', 'ai_share_main', 'w', 'topic', 'llm'])
     lp = lp[lp['paper_id'].isin(sets.keys())].copy()
@@ -349,15 +359,16 @@ def cmd_measures(a):
     name = dict(zip(C['cid'], C['name']))
     gain = [dict(concept=name.get(c, c), level=int(level.get(c, -1)), heavy=float(r.heavy), none=float(r.none), ratio=float(r.ratio)) for c, r in sh.sort_values('ratio', ascending=False).head(25).iterrows()]
     loss = [dict(concept=name.get(c, c), level=int(level.get(c, -1)), heavy=float(r.heavy), none=float(r.none), ratio=float(r.ratio)) for c, r in sh.sort_values('ratio').head(25).iterrows()]
-    lp.drop(columns=['llm']).to_parquet(OUT / 'measures.parquet', index=False)
-    (OUT / 'wiki2.json').write_text(json.dumps(dict(fits=fits, gains=gain, losses=loss, papers=int(pp['paper_id'].nunique()), heavy=len(heavy), none=len(none_)), indent=1, default=float))
-    log(wrote=str(OUT / 'wiki2.json'))
+    lp.drop(columns=['llm']).to_parquet(OUT / f'measures{tag}.parquet', index=False)
+    (OUT / f'wiki2{tag}.json').write_text(json.dumps(dict(fits=fits, gains=gain, losses=loss, papers=int(pp['paper_id'].nunique()), heavy=len(heavy), none=len(none_)), indent=1, default=float))
+    log(wrote=str(OUT / f'wiki2{tag}.json'))
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('cmd', choices=['concepts', 'match', 'oatags_chunk', 'oatags_merge', 'validate', 'graph', 'measures'])
     ap.add_argument('i', nargs='?', type=int, default=0)
+    ap.add_argument('--source', default='match', choices=['match', 'oatags'])
     a = ap.parse_args()
     globals()['cmd_' + ('oatags_chunk' if a.cmd == 'oatags_chunk' else a.cmd)](a)
 
