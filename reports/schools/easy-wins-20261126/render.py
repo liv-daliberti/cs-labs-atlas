@@ -1,4 +1,6 @@
 import csv,json,os
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 D=Path(os.environ.get('ATLAS_PROGRESS_OUT_DIR', str(Path(__file__).parent)))
 x=json.loads((D/'snapshot.json').read_text())
@@ -60,12 +62,13 @@ if scope.get('remeasured_schools'):
  measurement_note=(f"Partial update {x['generated_at_eastern']}. Newly measured: {', '.join(scope['remeasured_schools'])}. "
                    f"Other rows retain their earlier individual measurement times and source snapshots. Updated-row code: `{x['main_commit']}`. {live_note}")
 elif x.get('measurement_runs') and x.get('final_gates_code_commit'):
- measurement_note=(f"All 40 schools remeasured {x['started_at_utc']} through {x['generated_at_eastern']}. "
+ started_eastern=datetime.fromisoformat(x['started_at_utc']).astimezone(ZoneInfo('America/New_York')).isoformat(timespec='seconds')
+ measurement_note=(f"All 40 schools remeasured {started_eastern} through {x['generated_at_eastern']}. "
                    f"Final gate checks use `{x['final_gates_code_commit']}`; individual measurement times and code pins are retained in snapshot-ranked.json. {live_note}")
 else:
  measurement_note=f"Measured {x['started_at_utc']} through {x['generated_at_eastern']}. Code: `{x['main_commit']}`. {live_note}"
 intro=['# All-school progress refresh','',measurement_note,'']
-notes=['','Score = 30 × student share + 20 × paper share + 20 × resolved home/website share + 20 × resolved gate share + 10 × local-copy share. Shares are fractions from zero to one; gates are stages 0–9.','','Student coverage counts explicit student-role memberships under R-STU-34. Lab homes and websites use the stage-3 process inventory, which can differ from the native PI census; resolved outcomes do not necessarily mean a working lab website. Open school-wide audit findings remain in the gates column.','',('Copy counts retain their individual measurement times; newly measured rows use a fresh native recount of the current unique-paper inventory. ' if scope.get('remeasured_schools') else 'Copies are freshly recounted against each current unique-paper inventory using the native copy-quality and identity checks. ')+'Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.','','An asterisk marks a provisional score with an unreadable component; no completion credit is inferred from an unavailable measurement.']
+notes=['','Score = 30 × student share + 20 × paper share + 20 × resolved home/website share + 20 × resolved gate share + 10 × local-copy share. Shares are fractions from zero to one; gates are stages 0–9.','','Student coverage counts explicit student-role memberships under R-STU-34. Lab homes and websites use the stage-3 process inventory, which can differ from the native PI census; resolved outcomes do not necessarily mean a working lab website. Open school-wide audit findings remain in the gates column.','',('Copy counts retain their individual measurement times; newly measured rows use a fresh native recount of the current unique-paper inventory. ' if scope.get('remeasured_schools') else 'Copy counts use the native quality and identity checks for each current unique-paper inventory and retain their actual measurement times. ')+'Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.','','An asterisk marks a provisional score with an unreadable component; no completion credit is inferred from an unavailable measurement.']
 (D/'table.md').write_text('\n'.join(intro+lines+notes)+'\n')
 validation=dict(rows=len(rows),ranked_by_current_score=True,prior_scores_and_ranks_unused=True,all_pis_counted=True,all_student_percentages_recounted=True,all_rows_stable_during_read=not any(r['inputs_changed_during_read'] for r in rows),package_student_count_disagreements=[r['school'] for r in rows if not r['pis_student_count_agrees']],provisional_scores={r['school']:{'score':r['completion_score'],'maximum':r['completion_score_max'],'unknown':r['unmeasured_components']} for r in rows if r['score_provisional']},gate_errors={r['school']:{s:g['error'] for s,g in r['gates'].items() if g['gate']=='error'} for r in rows if any(g['gate']=='error' for g in r['gates'].values())})
 if scope.get('remeasured_schools'):
