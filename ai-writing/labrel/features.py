@@ -1,0 +1,207 @@
+"""C1: paper features as a similarity space (owner 2026-11-30: "benchmarks, type of data, claim framed around a user study / observational study ...
+a list of features that distinguish similar questions / methods"). A local open model reads each paper and fills a fixed schema; the features
+then become one more space for E1/E2 (cosine), next to the text, rewritten-text and citation spaces. Paper text never leaves the cluster.
+
+Input per paper (40-school text store, CS_ATLAS_EMBEDDINGS): title, abstract, the first OPEN_WORDS words of the main body, and up to EVAL_WORDS
+words of paragraphs that talk about evaluation (experiment, evaluat, dataset, benchmark, participant, user study, survey, theorem, proof, simulat).
+Model: Qwen2.5-7B-Instruct (the rewrite model), vLLM, greedy, seed 20261130, JSON constrained to SCHEMA when vLLM supports guided decoding.
+  features.py pilot                         a 200-paper stratified sample -> OUT/features/pilot.sqlite (then read and check it)
+  features.py run --shard I --of N          -> OUT/features/shards/feat-I-of-N.sqlite  (resumable; stops after --budget seconds)
+  features.py merge | status
+Rows: feats(paper_id PK, year, json, ok, why).
+"""
+import argparse
+import hashlib
+import json
+import os
+import re
+import sqlite3
+import sys
+import time
+import zlib
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / 'embeddings'))
+sys.path.insert(0, str(HERE.parent / 'allai'))
+import ecommon as C  # noqa: E402
+
+OUT = Path(C.P.HOMOGENIZATION_STUDY) / 'work' / 'ai40-20261130' / 'labrel' / 'features'
+SEED, OPEN_WORDS, EVAL_WORDS, MAX_PROMPT_TOKENS, CHUNK = 20261130, 500, 900, 3300, 256
+EVAL_RX = re.compile(r'\b(experiment|evaluat|dataset|benchmark|participant|user stud|interview|survey|theorem|proof|we prove|simulat|baseline|accuracy|measure)', re.I)
+CLAIMS = ['new system or artifact', 'new algorithm or method', 'theory or proof', 'benchmark evaluation of methods', 'controlled experiment',
+          'user study with people', 'observational or measurement study', 'simulation study', 'new dataset or benchmark', 'survey or review', 'position or vision']
+DATA = ['text', 'images', 'video', 'audio or speech', 'source code', 'graphs or networks', 'tabular', 'time series', 'robot or sensor data',
+        'biological or medical', 'human behaviour or interaction logs', 'mathematical objects', 'synthetic', 'none']
+SCHEMA = {'type': 'object', 'properties': {
+    'claim_types': {'type': 'array', 'items': {'type': 'string', 'enum': CLAIMS}, 'minItems': 1, 'maxItems': 3},
+    'data_types': {'type': 'array', 'items': {'type': 'string', 'enum': DATA}, 'minItems': 1, 'maxItems': 4},
+    'benchmarks_datasets': {'type': 'array', 'items': {'type': 'string'}, 'maxItems': 10},
+    'methods_models': {'type': 'array', 'items': {'type': 'string'}, 'maxItems': 10},
+    'task': {'type': 'string'},
+    'keywords': {'type': 'array', 'items': {'type': 'string'}, 'maxItems': 8}},
+    'required': ['claim_types', 'data_types', 'benchmarks_datasets', 'methods_models', 'task', 'keywords']}
+SYSTEM = 'You extract structured facts from research papers. Use only what the text states. Never invent names.'
+PROMPT = '''Read this computer science paper excerpt and fill the JSON fields.
+- claim_types: what kind of contribution and evidence the paper offers (1-3), from: {claims}
+- data_types: the kinds of data the work uses or produces (1-4), from: {data}
+- benchmarks_datasets: named benchmarks or datasets the paper uses or introduces, exactly as named (empty list if none)
+- methods_models: named methods, models, algorithms or tools the paper builds on or compares against, exactly as named (at most 10)
+- task: the problem studied, in at most 8 words
+- keywords: up to 8 short topic keywords
+
+Title: {title}
+
+Abstract: {abstract}
+
+Opening of the paper: {opening}
+
+Evaluation passages: {evaluation}
+
+Answer with the JSON object only.'''
+
+
+def log(**kw):
+    print(json.dumps(dict(at=time.strftime('%H:%M:%S'), **kw), default=str), flush=True)
+
+
+def excerpt(body):
+    paras = [p.strip() for p in re.split(r'\n\s*\n', body or '') if len(p.split()) > 15]
+    opening = ' '.join(' '.join(paras).split()[:OPEN_WORDS])
+    ev, n = [], 0
+    for p in paras[3:]:
+        if EVAL_RX.search(p):
+            w = p.split()
+            ev.append(' '.join(w[:250])); n += min(len(w), 250)
+            if n >= EVAL_WORDS:
+                break
+    return opening, ' '.join(ev)
+
+
+def papers(ids=None, keep=None):
+    """[(paper_id, year, title, abstract, body)] for papers with a usable full text (the 40-school text store)."""
+    tx = sqlite3.connect(f'file:{C.TEXTS_DB}?mode=ro', uri=True, timeout=600)
+    ab = {p: (t or '', a or '') for p, t, a in tx.execute('select paper_id, title, abstract from abstracts')}
+    uni = sqlite3.connect(f'file:{C.UNIVERSE_DB}?mode=ro', uri=True)
+    yr = dict(uni.execute('select paper_id, year from papers')); uni.close()
+    q = 'select paper_id, body from fulltext where usable = 1'
+    out = []
+    for p, body in tx.execute(q):
+        if (ids is not None and p not in ids) or (keep is not None and not keep(p)):
+            continue
+        y = yr.get(p)
+        if not y or not 2016 <= y <= 2025:
+            continue
+        t, a = ab.get(p, ('', ''))
+        out.append((p, y, t, a, zlib.decompress(body).decode('utf-8', 'ignore') if body else ''))
+    tx.close()
+    return out
+
+
+def pilot_ids(n=200):
+    uni = sqlite3.connect(f'file:{C.UNIVERSE_DB}?mode=ro', uri=True)
+    rows = list(uni.execute('select paper_id, year, home_school from papers where year between 2016 and 2025')); uni.close()
+    tx = sqlite3.connect(f'file:{C.TEXTS_DB}?mode=ro', uri=True)
+    have = {r[0] for r in tx.execute('select paper_id from fulltext where usable = 1')}; tx.close()
+    rows = [r for r in rows if r[0] in have]
+    rows.sort(key=lambda r: hashlib.sha1(f'{SEED}|{r[0]}'.encode()).hexdigest())
+    pre = [r[0] for r in rows if r[1] <= 2022][:n // 2]; post = [r[0] for r in rows if r[1] >= 2023][:n - n // 2]
+    return set(pre + post)
+
+
+def shard_of(p, n):
+    return int(hashlib.sha1(p.encode()).hexdigest()[:8], 16) % n
+
+
+def open_db(path):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    db = sqlite3.connect(path, timeout=600)
+    db.execute('create table if not exists feats (paper_id text primary key, year int, json text, ok int, why text)')
+    db.execute('create table if not exists meta (key text primary key, value text)')
+    return db
+
+
+def extract(rows, db, budget):
+    os.environ.setdefault('VLLM_USE_V1', '0')
+    import rewrite as RW
+    from vllm import LLM, SamplingParams
+    t0 = time.time()
+    llm = LLM(RW.snapshot_dir(), tensor_parallel_size=1, max_model_len=4096, gpu_memory_utilization=0.9, seed=SEED, disable_custom_all_reduce=True)
+    tok = llm.get_tokenizer()
+    try:
+        from vllm.sampling_params import GuidedDecodingParams
+        guided = GuidedDecodingParams(json=SCHEMA)
+    except Exception:  # noqa: BLE001  older vLLM: free JSON, validated below
+        guided = None
+    sp = SamplingParams(temperature=0.0, max_tokens=500, seed=SEED, **({'guided_decoding': guided} if guided else {}))
+    db.executemany('insert or replace into meta values (?,?)', [('model', RW.GEN), ('revision', Path(RW.snapshot_dir()).name), ('guided', str(bool(guided))),
+                                                                ('prompt', PROMPT), ('system', SYSTEM), ('schema', json.dumps(SCHEMA)), ('started', C.now())])
+    db.commit()
+    done = {r[0] for r in db.execute('select paper_id from feats')}
+    rows = [r for r in rows if r[0] not in done]
+    log(todo=len(rows), already=len(done), guided=bool(guided))
+    for c0 in range(0, len(rows), CHUNK):
+        if time.time() - t0 > budget:
+            log(stopped_for_budget=True, remaining=len(rows) - c0); break
+        chunk = rows[c0:c0 + CHUNK]
+        prompts = []
+        for p, y, t, a, body in chunk:
+            op, ev = excerpt(body)
+            text = PROMPT.format(claims='; '.join(CLAIMS), data='; '.join(DATA), title=t, abstract=a, opening=op, evaluation=ev or '(none found)')
+            ids = tok(text)['input_ids']
+            if len(ids) > MAX_PROMPT_TOKENS:
+                text = tok.decode(ids[:MAX_PROMPT_TOKENS]) + '\n\nAnswer with the JSON object only.'
+            prompts.append(tok.apply_chat_template([{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': text}], tokenize=False, add_generation_prompt=True))
+        outs = llm.generate(prompts, sp, use_tqdm=False)
+        recs = []
+        for (p, y, *_), o in zip(chunk, outs):
+            raw = o.outputs[0].text
+            try:
+                j = json.loads(raw[raw.index('{'):raw.rindex('}') + 1])
+                ok = all(k in j for k in SCHEMA['required'])
+                recs.append((p, y, json.dumps(j), int(ok), '' if ok else 'missing_fields'))
+            except Exception:  # noqa: BLE001
+                recs.append((p, y, raw[:2000], 0, 'not_json'))
+        db.executemany('insert or replace into feats values (?,?,?,?,?)', recs); db.commit()
+        log(done=c0 + len(chunk), of=len(rows), ok=sum(r[3] for r in recs), seconds=round(time.time() - t0))
+
+
+def cmd_pilot(a):
+    ids = pilot_ids()
+    extract(papers(ids), open_db(OUT / 'pilot.sqlite'), a.budget)
+
+
+def cmd_run(a):
+    rows = papers(keep=lambda p: shard_of(p, a.of) == a.shard)
+    extract(rows, open_db(OUT / 'shards' / f'feat-{a.shard}-of-{a.of}.sqlite'), a.budget)
+
+
+def cmd_merge(a):
+    out = open_db(OUT / 'features.sqlite')
+    for f in sorted((OUT / 'shards').glob('feat-*.sqlite')):
+        s = sqlite3.connect(f'file:{f}?mode=ro', uri=True)
+        out.executemany('insert or replace into feats values (?,?,?,?,?)', s.execute('select * from feats')); s.close()
+    out.commit()
+    log(merged=out.execute('select count(*), sum(ok) from feats').fetchone())
+
+
+def cmd_status(a):
+    n = ok = 0
+    for f in sorted((OUT / 'shards').glob('feat-*.sqlite')):
+        s = sqlite3.connect(f'file:{f}?mode=ro', uri=True); x = s.execute('select count(*), sum(ok) from feats').fetchone(); s.close()
+        n += x[0]; ok += x[1] or 0
+    log(rows=n, ok=ok)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('cmd', choices=['pilot', 'run', 'merge', 'status'])
+    ap.add_argument('--shard', type=int, default=int(os.environ.get('SLURM_ARRAY_TASK_ID', 0)))
+    ap.add_argument('--of', type=int, default=8)
+    ap.add_argument('--budget', type=int, default=3000)
+    a = ap.parse_args()
+    globals()['cmd_' + a.cmd](a)
+
+
+if __name__ == '__main__':
+    main()
