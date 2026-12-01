@@ -409,6 +409,46 @@ def cmd_fit(a):
         log(fit=sp, E1=res['E1']['post'])
 
 
+def cmd_citeage(a):
+    """Citation age against AI share (owner 2026-11-30: the citation-age gradient as a page panel). Citation age = mean years between a paper and
+    the works its own reference section cites (e32 ftrefs; 97% of full texts). Per paper-lab row (the ft_specter2 lab table, weights 1/n_labs):
+    cite_age (years), z_cite_lab (in SDs of the lab's own 2016-2022 citation ages: how far from what the lab usually cites), recent2 (share of
+    references from the last two years). Fits as E1 (lab + year FE; + topic FE; placebo 2019-2022); bands: mean by AI band for each post year,
+    lab-cluster bootstrap; reference: the 2016-2022 mean. -> OUT/citeage.json"""
+    lp = pd.read_parquet(OUT / 'measures_ft_specter2.parquet', columns=['r', 'lab', 'k', 'year', 'pre', 'ai_share_main', 'w', 'topic'])
+    ft = pd.read_parquet(E32 / 'ftrefs' / 'ftrefs.parquet', columns=['k', 'ft_cite_age_mean', 'ft_recent2'])
+    lp = lp.merge(ft.rename(columns={'ft_cite_age_mean': 'cite_age', 'ft_recent2': 'recent2'}), on='k', how='left')
+    lp['z_cite_lab'] = standardise_within_lab(lp, 'cite_age', lp['pre'], MIN_PRE)
+    post, placebo = range(POST_FIRST, LAST + 1), range(NOV_FIRST, PRE_LAST + 1)
+    fits = {o: dict(post=dose_fit(lp, o, post), post_topic_fe=dose_fit(lp, o, post, fe=('lab', 'topic')), placebo_2019_2022=dose_fit(lp, o, placebo))
+            for o in ('cite_age', 'z_cite_lab', 'recent2')}
+    rng = np.random.default_rng(20261130)
+    edges = [b[0] for b in BANDS] + [BANDS[-1][1]]
+    by_year = {}
+    for y in post:
+        d = lp[(lp['year'] == y) & lp['cite_age'].notna() & lp['ai_share_main'].notna()].copy()
+        d['band'] = pd.cut(d['ai_share_main'], edges, labels=[b[2] for b in BANDS])
+        li, labs = pd.factorize(d['lab']); bi = d['band'].cat.codes.to_numpy(); nb = len(BANDS)
+        num = np.zeros((len(labs), nb)); den = np.zeros((len(labs), nb))
+        np.add.at(num, (li, bi), (d['cite_age'] * d['w']).to_numpy()); np.add.at(den, (li, bi), d['w'].to_numpy())
+        cnt = rng.multinomial(len(labs), np.full(len(labs), 1.0 / len(labs)), size=300).astype(float)
+        with np.errstate(invalid='ignore', divide='ignore'):
+            est = (cnt @ num) / (cnt @ den)
+        rows = []
+        for j, b in enumerate(BANDS):
+            x = d[d['band'] == b[2]]
+            if len(x) < 50:
+                continue
+            lo, hi = np.nanpercentile(est[:, j], [2.5, 97.5])
+            rows.append(dict(band=b[2], mean=round(float(np.average(x['cite_age'], weights=x['w'])), 3), lo=round(float(lo), 3), hi=round(float(hi), 3), n=int(len(x))))
+        by_year[str(y)] = rows
+    pre = lp[lp['pre'] & lp['cite_age'].notna()]
+    out = dict(generated=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), source='citation ages from each paper\'s own reference section (e32 ftrefs)',
+               coverage=float(lp['cite_age'].notna().mean()), pre_mean=float(np.average(pre['cite_age'], weights=pre['w'])), fits=fits, by_year=by_year)
+    (OUT / 'citeage.json').write_text(json.dumps(out, indent=1))
+    log(citeage=fits['cite_age']['post'], z=fits['z_cite_lab']['post'])
+
+
 SITE_SPACES = [   # page order: the wording control (original vs rewritten abstracts) sits between the whole paper and citations
     ('ft_specter2', 'Whole paper, original wording', 'SPECTER2 on the main body of the full text'),
     ('abs:specter2_proximity', 'Abstract, original wording', 'SPECTER2 (proximity adapter) on title and abstract as published'),
@@ -438,6 +478,8 @@ def cmd_site(a):
                                   shift=r['shift'], E1=r['E1'], E2=r['E2'],
                                   bins={o: [dict(band=x.band, mean=round(x.mean, 4), lo=round(x.lo, 4), hi=round(x.hi, 4), n=int(x.n)) for x in g.itertuples()]
                                         for o, g in bins.groupby('outcome')}))
+    if (OUT / 'citeage.json').exists():
+        out['citeage'] = json.loads((OUT / 'citeage.json').read_text())
     d = OUT / 'site'
     d.mkdir(exist_ok=True)
     (d / 'distinct.json').write_text(json.dumps(out, separators=(',', ':')))
@@ -446,7 +488,7 @@ def cmd_site(a):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['measures', 'fit', 'pis', 'refs_chunk', 'refs_merge', 'site'])
+    ap.add_argument('cmd', choices=['measures', 'fit', 'pis', 'refs_chunk', 'refs_merge', 'site', 'citeage'])
     ap.add_argument('i', nargs='?', type=int, default=0)
     ap.add_argument('--space', nargs='*', default=['ft_specter2'])
     a = ap.parse_args()

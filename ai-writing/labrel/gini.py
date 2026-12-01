@@ -83,6 +83,14 @@ def gini(x, w=None):
     return float(1 - np.sum((P[1:] - P[:-1]) * (L[1:] + L[:-1])))
 
 
+def null_gini(sizes, p, rng, B=B):
+    """Paper-weighted Gini the venues would show if every venue had the same AI rate p (binomial counts at the observed venue sizes): the
+    inequality that sampling noise alone produces. Mean and SD over B draws."""
+    n = np.asarray(sizes, int)
+    g = [gini(rng.binomial(n, p) / n, n) for _ in range(B)]
+    return float(np.nanmean(g)), float(np.nanstd(g))
+
+
 def table(d, rng):
     """d: paper rows (subfield, year, source_id, ai bool). -> per subfield-year: venues, papers, ubiquity, G (unweighted, paper-weighted) + CIs."""
     rows = []
@@ -97,20 +105,23 @@ def table(d, rng):
             s = v.iloc[rng.integers(0, len(v), len(v))]
             bt.append(gini(s['mean'], s['size']))
         lo, hi = np.nanpercentile(bt, [2.5, 97.5])
-        rows.append(dict(subfield=sf, year=int(y), venues=int(len(v)), papers=int(v['size'].sum()), ubiquity=float((v['mean'] * v['size']).sum() / v['size'].sum()),
-                         gini=G, gini_w=Gw, gini_w_lo=float(lo), gini_w_hi=float(hi)))
+        u = float((v['mean'] * v['size']).sum() / v['size'].sum())
+        nm, ns = null_gini(v['size'], u, rng)
+        rows.append(dict(subfield=sf, year=int(y), venues=int(len(v)), papers=int(v['size'].sum()), ubiquity=u,
+                         gini=G, gini_w=Gw, gini_w_lo=float(lo), gini_w_hi=float(hi), null_gini_w=nm, null_sd=ns,
+                         excess_gini=Gw - nm, excess_lo=float(lo) - nm, excess_hi=float(hi) - nm, z_vs_null=(Gw - nm) / ns if ns > 0 else None))
     return pd.DataFrame(rows)
 
 
-def ubiquity_fit(t, years):
-    """Across subfield-years: paper-weighted Gini on ubiquity (per 10 points) with year fixed effects; SE clustered on subfield."""
+def ubiquity_fit(t, years, y='gini_w'):
+    """Across subfield-years: paper-weighted Gini (or its excess over the null) on ubiquity (per 10 points) with year fixed effects; SE on subfield."""
     x = t[t['year'].isin(years)].copy()
     if len(x) < 20:
         return None
     x['u10'] = x['ubiquity'] * 10
     yd = pd.get_dummies(x['year'], prefix='y', drop_first=True, dtype=float)
     x = pd.concat([x, yd], axis=1); x['c'] = 1.0; x['w'] = 1.0
-    res, n = LR.ols_cluster(x, 'gini_w', ['u10', 'c'] + list(yd.columns), 'subfield', 'w')
+    res, n = LR.ols_cluster(x, y, ['u10', 'c'] + list(yd.columns), 'subfield', 'w')
     return dict(gini_per_10pts_ubiquity=res['u10'], subfield_years=n, subfields=int(x['subfield'].nunique()))
 
 
@@ -129,9 +140,11 @@ def cmd_compute(a):
     cs = []
     for y, g in d.dropna(subset=['source_id']).groupby('year'):
         v = g.groupby('source_id')['ai'].agg(['mean', 'size']); v = v[v['size'] >= MIN_VENUE]
-        cs.append(dict(year=int(y), venues=int(len(v)), ubiquity=float((v['mean'] * v['size']).sum() / v['size'].sum()), gini=gini(v['mean']), gini_w=gini(v['mean'], v['size'])))
+        u = float((v['mean'] * v['size']).sum() / v['size'].sum()); gw = gini(v['mean'], v['size']); nm, ns = null_gini(v['size'], u, rng)
+        cs.append(dict(year=int(y), venues=int(len(v)), ubiquity=u, gini=gini(v['mean']), gini_w=gw, null_gini_w=nm, excess_gini=gw - nm, z_vs_null=(gw - nm) / ns if ns > 0 else None))
     out['field300'] = dict(rows=t.round(5).to_dict('records'), cs_by_year=cs, fit_post=ubiquity_fit(t, range(LR.POST_FIRST, LR.LAST + 1)),
-                           fit_all=ubiquity_fit(t, range(LR.FIRST, LR.LAST + 1)), papers=int(len(d)), source_coverage=float(d['source_id'].notna().mean()))
+                           fit_all=ubiquity_fit(t, range(LR.FIRST, LR.LAST + 1)), fit_post_excess=ubiquity_fit(t, range(LR.POST_FIRST, LR.LAST + 1), 'excess_gini'),
+                           fit_all_excess=ubiquity_fit(t, range(LR.FIRST, LR.LAST + 1), 'excess_gini'), papers=int(len(d)), source_coverage=float(d['source_id'].notna().mean()))
     log(field300_rows=len(t), fit_post=out['field300']['fit_post'])
     # labs40: main-body heavy AI, meta40 venue + subfield
     meta = pd.read_parquet(LR.OUT / 'appendix' / 'meta40.parquet', columns=['k', 'source_id', 'subfield'])
