@@ -30,6 +30,37 @@
    "paper_score": null,
    "result": "fail",
    "note": "Failed: the proposal rules need fixing (see items) before a re-run and a fresh seed; no acceptance recorded."
+  },
+  {
+   "round": 2,
+   "date": "2026-12-01",
+   "label": "ethz students round 2: researched roster package (roster-evidence.json), fresh seed 50 rows, scaled bar 2.5 / 5, independent reviewer independent-auditor-ethz-r3-1201",
+   "package": "hierarchy/ethz/reviewed/roster-evidence.json",
+   "package_sha256": "384b4f3958c2728feb69e806afcd775ac0212b9fe04deb6057c4f67482d9b275",
+   "students": {
+    "sampled": 50,
+    "seed": "ethz-students-round3-20261201-c",
+    "membership_errors": 0,
+    "doubtful_count": 5,
+    "role_or_year_errors": 0
+   },
+   "papers": null,
+   "items": {
+    "membership": [],
+    "doubtful": [
+     "Wasu Mekniran (Elgar Fleisch): Alumni table (columns Name / At Chair / Title of Thesis) gives 'Dr. Wasu Mekniran 2022-2026' with a thesis title; the 'PhD Students' heading is not in the stored JSON, so the student role is inferred from Dr. plus thesis.",
+     "Brown Wilfried Ebouky (Christoph Studer): Listed in the Studer IIP 'Doctoral Students' list JSON and group photo, but his only email is @ibm.com and nothing states ETH enrolment (possible external/IBM-based student).",
+     "Patrick Langer (Elgar Fleisch): Alumni table gives 'Dr. Patrick Langer 2022-2025' with thesis title; the 'PhD Students' heading is not in the stored JSON, so the student role is inferred.",
+     "Johannes Hübner (Elgar Fleisch): Alumni table gives 'Dr. Johannes Hübner 2016-2019' with thesis title; the 'PhD Students' heading is not in the stored JSON, so the student role is inferred.",
+     "Jonathan Ehrenreich Laursen (Klaas Enno Stephan): TNU team page (director Stephan) lists 'Laursen, Jonathan Ehrenreich MSc Student' but never says the MSc is at ETH rather than UZH (TNU is a joint unit)."
+    ],
+    "role_or_year": []
+   },
+   "membership_score": 2.5,
+   "role_year_errors": 0,
+   "paper_score": null,
+   "result": "pass",
+   "note": "Two earlier internal draws on this package (seeds ethz-students-pass1-20261201 6/50 fail, ethz-students-round2-20261201-b 6/50 fail) were fixed as classes (undated alumni, UZH/other-university students, unlabelled or assistant roles, directory rows corroborated by the group list) before this fresh draw; their verdicts are in reports/schools/ethz-students-1201/. The automatic lab-page additions of round 1 stay unwired."
   }
  ]
 }
