@@ -330,10 +330,25 @@ def cmd_c4(a):
     stype = pd.read_parquet(srcf).set_index('work')['source_type'] if srcf.exists() else pd.Series(dtype=object)
     ex = r[['k', 'refs']].explode('refs').dropna()
     ex['refs'] = ex['refs'].astype('int64')
+    # own-lab citations: a cited work that is a paper of one of the citing paper's labs (labs cite themselves and share a writing style)
+    lab_rows = LR.papers()[['k', 'labs']]
+    sc2 = pd.read_parquet(LR.E32 / 'papers_scored.parquet', columns=['k', 'oa'])
+    sc2 = sc2[sc2['oa'].fillna('').str.match(r'^W\d+$')].merge(lab_rows, on='k')
+    cited_labs = pd.Series(sc2['labs'].map(set).to_numpy(), index=sc2['oa'].str[1:].astype('int64')).groupby(level=0).agg(lambda v: set().union(*v))
+    citing_labs = lab_rows.set_index('k')['labs'].map(set)
     res = dict(base={})
+    variants = []
     for name, s in (('ours_fulltext', ours), ('field300_abstract', f300)):
         e = ex[ex['refs'].isin(s.index)].copy()
         e['flag'] = e['refs'].map(s)
+        cl = e['refs'].map(cited_labs)
+        own = [bool(c) and isinstance(c, set) and bool(c & citing_labs.get(k, set())) for k, c in zip(e['k'], cl)]
+        e['own_lab'] = own
+        res['base'][name + '_own_lab_citation_share'] = float(np.mean(own))
+        for tag, ee in (('', e), ('_no_own_lab', e[~e['own_lab']])):
+            variants.append((name + tag, ee))
+    for name, e in variants:
+        s = ours if name.startswith('ours') else f300
         per = e.groupby('k')['flag'].agg(['mean', 'size'])
         col = f'cited_flag_{name}'
         pl[col] = pl['k'].map(per['mean'].where(per['size'] >= 2))
