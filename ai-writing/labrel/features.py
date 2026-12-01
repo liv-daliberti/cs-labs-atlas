@@ -216,6 +216,54 @@ def cmd_merge(a):
     log(merged=out.execute('select count(*), sum(ok) from feats').fetchone())
 
 
+def norm_name(x):
+    """Comparable entity name: lower case, punctuation and spaces folded, a trailing version / size dropped ("ResNet-50" -> "resnet",
+    "CoNLL 2003" -> "conll2003" stays one token since digits inside a name are kept unless they follow a separator at the end)."""
+    x = re.sub(r'\(.*?\)', ' ', str(x).lower())
+    x = re.sub(r'[^a-z0-9+#.]+', ' ', x).strip()
+    x = re.sub(r'[\s\-]+v?\d+(\.\d+)*[kmb]?$', '', x)
+    x = re.sub(r'\s+', '', x)
+    return re.sub(r'^([a-z+#.]{3,}?)\.?\d+(\.\d+)*[kmb]?$', r'\1', x)   # family level: conll2003 -> conll, gpt4 -> gpt; t5 keeps its digit
+
+
+def cmd_space(a):
+    """The paper-features space: a bag of bench:/method:/task:/kw: tokens per paper (claim and data types left out: the 7B model's labels
+    were unreliable in the pilots), TF-IDF, SVD to 256 -> labrel OUT/features.npz (keys = paper ids). Tokens used by fewer than 2 papers drop."""
+    import numpy as np
+    import scipy.sparse as sp
+    from sklearn.decomposition import TruncatedSVD
+    from sklearn.feature_extraction.text import TfidfTransformer
+    db = sqlite3.connect(f'file:{OUT / "features.sqlite"}?mode=ro', uri=True)
+    rows = [(p, json.loads(j)) for p, j in db.execute('select paper_id, json from feats where ok = 1')]
+    docs = []
+    for p, j in rows:
+        t = {'bench:' + norm_name(x) for x in j.get('benchmarks_datasets', []) if norm_name(x)}
+        t |= {'method:' + norm_name(x) for x in j.get('methods_models', []) if norm_name(x)}
+        t |= {'kw:' + norm_name(x) for x in j.get('keywords', []) if norm_name(x)}
+        t |= {'task:' + w for w in re.findall(r'[a-z]{4,}', (j.get('task') or '').lower())}
+        docs.append(t)
+    vocab = {}
+    for t in docs:
+        for x in t:
+            vocab[x] = vocab.get(x, 0) + 1
+    keep = {x: i for i, x in enumerate(sorted(k for k, v in vocab.items() if v >= 2))}
+    r, c = [], []
+    for i, t in enumerate(docs):
+        for x in t:
+            if x in keep:
+                r.append(i); c.append(keep[x])
+    M = sp.csr_matrix((np.ones(len(r), np.float32), (r, c)), shape=(len(docs), len(keep)))
+    ok = np.asarray(M.sum(1)).ravel() >= 2
+    T = TfidfTransformer(sublinear_tf=True).fit_transform(M[ok])
+    X = TruncatedSVD(256, random_state=SEED).fit_transform(T).astype(np.float32)
+    lr = OUT.parent
+    np.savez(lr / 'features.npz', keys=np.array([p for (p, _), k in zip(rows, ok) if k]), X=X)
+    kinds = {}
+    for x in keep:
+        kinds[x.split(':')[0]] = kinds.get(x.split(':')[0], 0) + 1
+    log(papers=int(ok.sum()), of=len(rows), tokens=len(keep), by_kind=kinds)
+
+
 def cmd_status(a):
     n = ok = 0
     for f in sorted((OUT / 'shards').glob('feat-*.sqlite')):
@@ -226,7 +274,7 @@ def cmd_status(a):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['pilot', 'run', 'merge', 'status'])
+    ap.add_argument('cmd', choices=['pilot', 'run', 'merge', 'status', 'space'])
     ap.add_argument('--shard', type=int, default=int(os.environ.get('SLURM_ARRAY_TASK_ID', 0)))
     ap.add_argument('--of', type=int, default=8)
     ap.add_argument('--budget', type=int, default=3000)
