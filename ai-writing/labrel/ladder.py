@@ -214,8 +214,8 @@ def _draw(g, refk, rng):
 def cmd_pool(a):
     """Per year: in every OpenAlex topic with both AI-heavy (>= 25%) and unflagged (0) papers, draw the same number m = min(n_heavy, n_zero) from
     each group; pool the draws across topics, so both pools have equal size and the same topic mix ('matched'). 'raw': pools of the same size
-    drawn from the whole year, as C3 does, so the topic part shows. Levels: mean of D draws. Gaps (heavy - zero top-1% share) get a lab-cluster
-    bootstrap (B resamples of the papers' first labs, one draw each), and so does the topic part of the gap = 1 - matched gap / raw gap."""
+    drawn from the whole year, as C3 does, so the topic part shows. Levels: mean of D draws. Gaps (heavy - zero top-1% share) get a grouped
+    jackknife over labs (G groups of the papers' first labs), and so does the topic part of the gap = 1 - matched gap / raw gap."""
     OUT.mkdir(parents=True, exist_ok=True)
     rng = np.random.default_rng(20261201)
     r = X.refs()
@@ -224,7 +224,7 @@ def cmd_pool(a):
     pp = pp[pp['k'].isin(refk.keys())]
     pp['grp'] = np.where(pp['ai_share_main'] >= X.HEAVY, 'heavy', np.where(pp['ai_share_main'] == 0, 'zero', None))
     pp = pp.dropna(subset=['grp'])
-    D, B, rows, gaps = 30, 200, [], []
+    D, G, DJ, rows, gaps = 30, 20, 10, [], []
     for y, g in pp[pp['year'] >= LR.POST_FIRST].groupby('year'):
         g = g.reset_index(drop=True)
         res = {}
@@ -239,21 +239,28 @@ def cmd_pool(a):
                              top1_share=float(v[:, 1].mean()), top1_lo=float(np.percentile(v[:, 1], 2.5)), top1_hi=float(np.percentile(v[:, 1], 97.5))))
         lev = {k: float(np.mean([x[1] for x in v])) for k, v in res.items()}
         gm, gr = lev[('matched', 'heavy')] - lev[('matched', 'zero')], lev[('raw', 'heavy')] - lev[('raw', 'zero')]
-        ix = g.groupby('lab').indices
-        labs = np.array(list(ix))
-        bm, br, bt = [], [], []
-        for _ in range(B):
-            take = np.concatenate([ix[l] for l in rng.choice(labs, len(labs), replace=True)])
-            _, _, d = _draw(g.iloc[take], refk, rng)
-            m_ = d[('matched', 'heavy')][1] - d[('matched', 'zero')][1]; r_ = d[('raw', 'heavy')][1] - d[('raw', 'zero')][1]
-            bm.append(m_); br.append(r_); bt.append(1 - m_ / r_ if r_ > 0 else np.nan)
-        ci = lambda v: [float(np.nanpercentile(v, 2.5)), float(np.nanpercentile(v, 97.5))]
+        # grouped jackknife over labs: G random lab groups, each left out once (no paper is duplicated, unlike a bootstrap of pooled sets),
+        # each replicate the mean of DJ draws; se = sqrt((G-1)/G * sum (theta_i - mean)^2); 95% interval = estimate +- 1.96 se
+        labs = g['lab'].unique()
+        grp_of = dict(zip(labs, rng.permutation(len(labs)) % G))
+        gl = g['lab'].map(grp_of).to_numpy()
+        jm, jr, jt = [], [], []
+        for k in range(G):
+            sub = g[gl != k]
+            ds = [_draw(sub, refk, rng)[2] for _ in range(DJ)]
+            m_ = np.mean([d[('matched', 'heavy')][1] - d[('matched', 'zero')][1] for d in ds])
+            r_ = np.mean([d[('raw', 'heavy')][1] - d[('raw', 'zero')][1] for d in ds])
+            jm.append(m_); jr.append(r_); jt.append(1 - m_ / r_ if r_ > 0 else np.nan)
+        def ci(est_, v):
+            v = np.asarray(v, float); se = float(np.sqrt((G - 1) / G * np.nansum((v - np.nanmean(v)) ** 2)))
+            return [est_ - 1.96 * se, est_ + 1.96 * se]
+        tp = 1 - gm / gr if gr > 0 else None
         gaps.append(dict(year=int(y), pool_papers=int(n), topics=nt, labs=int(len(labs)),
                          heavy_matched=lev[('matched', 'heavy')], zero_matched=lev[('matched', 'zero')], heavy_raw=lev[('raw', 'heavy')], zero_raw=lev[('raw', 'zero')],
-                         gap_matched=gm, gap_matched_ci=ci(bm), gap_raw=gr, gap_raw_ci=ci(br), topic_part=1 - gm / gr if gr > 0 else None, topic_part_ci=ci(bt)))
-        log(year=int(y), gap_matched=round(gm, 4), ci=[round(x, 4) for x in ci(bm)], gap_raw=round(gr, 4), topic_part=round(gaps[-1]['topic_part'], 3),
-            topic_ci=[round(x, 3) for x in ci(bt)])
-    (OUT / 'pool.json').write_text(json.dumps(dict(generated=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), draws=D, boot=B, heavy=X.HEAVY,
+                         gap_matched=gm, gap_matched_ci=ci(gm, jm), gap_raw=gr, gap_raw_ci=ci(gr, jr), topic_part=tp, topic_part_ci=ci(tp, jt) if tp is not None else None))
+        log(year=int(y), gap_matched=round(gm, 4), ci=[round(x, 4) for x in gaps[-1]['gap_matched_ci']], gap_raw=round(gr, 4), raw_ci=[round(x, 4) for x in gaps[-1]['gap_raw_ci']],
+            topic_part=tp and round(tp, 3), topic_ci=tp and [round(x, 3) for x in gaps[-1]['topic_part_ci']])
+    (OUT / 'pool.json').write_text(json.dumps(dict(generated=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), draws=D, jackknife_groups=G, jackknife_draws=DJ, heavy=X.HEAVY,
                                                    rows=rows, gaps=gaps), indent=1, default=float))
     log(wrote=str(OUT / 'pool.json'))
 

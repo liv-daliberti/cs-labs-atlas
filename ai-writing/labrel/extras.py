@@ -421,6 +421,20 @@ def cmd_i1(a):
 
 
 # ------------------------------------------------------------------ page data: the Citations page (owner 2026-12-01: "a separate citation page / citation story")
+def _pool_block():
+    """The narrower-pool check within topic (ladder.py pool): per year, AI-heavy vs unflagged pools of equal size, topic-matched and raw, with
+    lab-bootstrap intervals for the gaps and for the topic part of the raw gap. None until ladder.py pool has run with the bootstrap."""
+    f = LR.OUT / 'ladder' / 'pool.json'
+    if not f.exists():
+        return None
+    p = json.loads(f.read_text())
+    if 'gaps' not in p:
+        return None
+    r4 = lambda v: None if v is None else (round(v, 4) if not isinstance(v, list) else [round(x, 4) for x in v])
+    return dict(heavy_cut=p['heavy'], draws=p['draws'], jackknife_groups=p.get('jackknife_groups'),
+                rows=[{k: (r4(v) if isinstance(v, (float, list)) else v) for k, v in g.items()} for g in p['gaps']])
+
+
 def cmd_site(a):
     """OUT/extras/citations.json: the citation story in one file. Estimates are per 10 percentage points of the paper's AI share (2023-2025, lab +
     year fixed effects unless named), with 95% intervals; z_ outcomes are in SDs of the lab's own 2016-2022 papers."""
@@ -454,6 +468,7 @@ def cmd_site(a):
                      core={y: est(f) for y, f in c2.get('core', {}).items()}, abstract_other_labs={y: est(f) for y, f in c2['abstract']['z_field_lab'].items()}),
         cite_age=dict(pre_mean=round(ca['pre_mean'], 3), by_year=ca['by_year']),
         concentration=c3['concentration'],
+        concentration_within_topic=_pool_block(),
         ai_cited=dict(base={k: v for k, v in c4['base'].items()},
                       fits={k: dict(post=est(c4[k]['post']), topic_fe=est(c4[k]['topic_fe']), no_llm_titles=est(c4[k]['no_llm_titles']),
                                     by_citing_venue={vt: est(f) for vt, f in c4[k]['by_citing_venue'].items()})
