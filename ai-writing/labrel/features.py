@@ -59,17 +59,24 @@ def normalise(j):
         return out[:cap]
     j['claim_types'] = pick(j.get('claim_types'), CLAIMS, 3)
     j['data_types'] = pick(j.get('data_types'), DATA, 4)
+    GENERIC = re.compile(r'^(the )?((real[- ]world|public|benchmark|standard|synthetic|several|various|multiple|our|own|custom|\w+) )?(data ?sets?|data|benchmarks?|corpus|corpora)$', re.I)
     for k, cap in (('benchmarks_datasets', 10), ('methods_models', 10), ('keywords', 8)):
-        j[k] = [str(x).strip() for x in (j.get(k) or []) if str(x).strip()][:cap]
+        j[k] = [str(x).strip() for x in (j.get(k) or []) if str(x).strip() and not (k == 'benchmarks_datasets' and GENERIC.match(str(x).strip()))][:cap]
     j['task'] = str(j.get('task') or '').strip()
     return bool(j['claim_types']) and bool(j['data_types'])
 
 
 SYSTEM = 'You extract structured facts from research papers. Use only what the text states. Never invent names.'
 PROMPT = '''Read this computer science paper excerpt and fill the JSON fields.
-- claim_types: what kind of contribution and evidence the paper offers (1-3), from: {claims}
-- data_types: the kinds of data the work uses or produces (1-4), from: {data}
-- benchmarks_datasets: named benchmarks or datasets the paper uses or introduces, exactly as named (empty list if none)
+- claim_types: what the paper contributes and how it supports it (1-3), from: {claims}
+  Definitions: "new algorithm or method" = a new model, algorithm, technique or training procedure; "new system or artifact" = software, hardware,
+  a tool or a platform that was built (not just a model); "theory or proof" = theorems, bounds or formal analysis; "simulation study" = results
+  from numerical simulation or physics-based computation (e.g. DFT, finite elements); "benchmark evaluation of methods" = comparing existing
+  methods; "controlled experiment" = an experiment with manipulated conditions on non-human systems; "user study with people" = participants,
+  interviews or surveys of people; "observational or measurement study" = measuring existing systems, people or data without intervention.
+- data_types: the kinds of data the work uses or produces (1-4), from: {data}. Use "none" only for purely theoretical work with no data at all.
+- benchmarks_datasets: named benchmarks or datasets, exactly as named (e.g. "ImageNet", "CoNLL-2003"); never generic descriptions such as
+  "text datasets" or "real-world data". Empty list if none is named.
 - methods_models: named methods, models, algorithms or tools the paper builds on or compares against, exactly as named (at most 10)
 - task: the problem studied, in at most 8 words
 - keywords: up to 8 short topic keywords
@@ -192,7 +199,7 @@ def extract(rows, db, budget):
 
 def cmd_pilot(a):
     ids = pilot_ids()
-    extract(papers(ids), open_db(OUT / 'pilot.sqlite'), a.budget)
+    extract(papers(ids), open_db(OUT / f'pilot{a.tag}.sqlite'), a.budget)
 
 
 def cmd_run(a):
@@ -223,6 +230,7 @@ def main():
     ap.add_argument('--shard', type=int, default=int(os.environ.get('SLURM_ARRAY_TASK_ID', 0)))
     ap.add_argument('--of', type=int, default=8)
     ap.add_argument('--budget', type=int, default=3000)
+    ap.add_argument('--tag', default='')
     a = ap.parse_args()
     globals()['cmd_' + a.cmd](a)
 
