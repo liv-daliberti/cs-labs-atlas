@@ -1,0 +1,40 @@
+{
+ "school": "uiuc",
+ "cls": "identity",
+ "stage": "5",
+ "drawn_at": "2026-12-01T20:17:44Z",
+ "seed": "b8dda7250d70",
+ "n": 50,
+ "worker": "claude-uiuc-1201",
+ "population": {
+  "Leslie G Gasser": "17a9bf0de8c0dd0b",
+  "Yujia Zheng": "082ed9cb62033168"
+ },
+ "sample": [
+  "Leslie G Gasser",
+  "Yujia Zheng"
+ ],
+ "sample_hash": "308472f991630551",
+ "reviewer": "independent-sonnet-identity-audit-1201",
+ "verdicts": [
+  {
+   "name": "Leslie G Gasser",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": "schools/uiuc/raw/dblp-dump-persons-school.json.gz pid 08/6002 'Les Gasser': 58 pubs, latest years 2008, 2008, 2008, 2009, 2010, 2012 (none 2016-2018). openalex-sweep.sqlite (129,351 works scanned): no 'Les/Leslie Gasser' author at UIUC; only 'Leslie L. Gasser' 2018 'IMPROVING 3-D GEOLOGIC MAPPING' with no institution (a geologist, not attributable), plus Thomas/Robin/Susan Gasser elsewhere. labpage-audit-captures publish.illinois.edu/catherineblake/publications lists only a 2011 item 'Blake, C., Gasser, L., and Downie, S. (2011)'. No 2016-2018 paper attributable to him found.",
+   "reviewed_by": "independent-sonnet-identity-audit-1201",
+   "seed": "b8dda7250d70",
+   "sample_hash": "308472f991630551"
+  },
+  {
+   "name": "Yujia Zheng",
+   "verdict": "fail",
+   "fixed": true,
+   "evidence": "Live https://stat.illinois.edu/directory/profile/yujiaz (Assistant Professor, Statistics; 'Education PhD, Carnegie Mellon University, 2026'; research: 'causal representation learning') lists Recent Publications 'DSReg: Provably Recovering Individual World Latents without Reconstruction', 'How Causality Bridges the Semantic Gap', 'SplitJEPA: Learning Invariant and Variant Latent Worlds without Reconstruction'. openalex-sweep.sqlite has those exact works with 'Yujia Zheng' affiliated 'University of Illinois Urbana-Champaign': W7220904180 -> author A5157894592, W7220356257 -> A5157378862, W7221154048 -> A5158009283 (also W7214023049 -> A5127283267 UIUC). So the row's claim 'OpenAlex sweep has no school-affiliated author of this name' is wrong, and the PhD-CMU line plus ICML/ICLR/NeurIPS items ('From Generalist to Specialist Representation ... Kun Zhang', Kun Zhang being co-author of DBLP pid 245/6109-1 'Yujia Zheng 0001', CMU, yjzheng.com) point to that DBLP person. Note: the OpenAlex ids are split one-paper authors, so binding may be to the works rather than one author id. FIX (claude-uiuc-1201, 2026-12-01): hold replaced by the three profile-confirmed OpenAlex ids; the row left the no_identity class.",
+   "reviewed_by": "independent-sonnet-identity-audit-1201",
+   "seed": "b8dda7250d70",
+   "sample_hash": "308472f991630551"
+  }
+ ],
+ "reviewed_at": "2026-12-01T20:22:46Z"
+}
