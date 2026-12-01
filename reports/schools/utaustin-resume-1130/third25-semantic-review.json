@@ -1,0 +1,17 @@
+{
+  "reviewer": "claude-utaustin-finish-1201",
+  "independent_of_author": "codex-utaustin-resume-1130",
+  "at": "2026-12-01",
+  "proposal": "/n/fs/resemble/homogenizing-science/scratch/utaustin-resume-1130/proposed-third25-v1.json",
+  "proposal_sha256": "10546c26c638d13be6ed941ee279afef9892ad1794fdfb3d0d4681cf257660d8",
+  "literal_bindings_receipt": "/n/fs/resemble/homogenizing-science/scratch/utaustin-students50-review-resume-1130/literal-bindings-proposed-third25-v1.json (LITERAL_BINDINGS_PASS, 0 failures)",
+  "groups": 25,
+  "rows": 218,
+  "checks": [
+    "every group read: source kind (lab people page, own CV supervision section, PI news items, co-adviser entries) and role distribution",
+    "close reading of the weakest groups: Richard Tsai (own research page 'Graduate Students:' + 2026 defense), Deepayan Chakrabarti (own homepage '(current)' students), Jacek Gwizdka ('my PhD student' statements), Lili Qiu ('My PhD student Wenguang Mao'), Ngoc Mai Tran and Francois Baccelli (explicit co-advised entries on colleagues' pages)",
+    "regex scan of each row's name context for postdoc/scientist/staff/high-school/visiting-scholar/professor words: 4 hits, all post-graduation destinations, none a lab role"
+  ],
+  "failures": 0,
+  "verdict": "SEMANTIC_PASS"
+}
