@@ -111,10 +111,17 @@ ROW = {'page': re.compile(rb"\((\d+),(-?\d+),'((?:[^'\\]|\\.)*)',(\d),"),
 
 
 def rows(table):
+    """Tuples of a dump table. Current dumps write `INSERT INTO ... VALUES` alone, then one row per line (2026-11-30: the parser that read
+    rows from the INSERT line found none); older dumps pack many rows into the INSERT line, so both layouts are read."""
+    rx = ROW[table]
     with gzip.open(WIKI / 'dumps' / f'enwiki-latest-{table}.sql.gz', 'rb') as f:
         for line in f:
-            if line.startswith(b'INSERT INTO'):
-                yield from ROW[table].findall(line)
+            if line.startswith(b'('):
+                m = rx.match(line)
+                if m:
+                    yield m.groups()
+            elif line.startswith(b'INSERT INTO'):
+                yield from rx.findall(line)
 
 
 def cmd_graph(a):
