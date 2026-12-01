@@ -33,7 +33,7 @@ MIN_Y = 2016
 
 
 def prep_dir(date):
-    return C.SCRATCH / f'cn-stream-{date}'
+    return C.SCRATCH / f"cn-stream-{date}{os.environ.get('CN_PREP_TAG', '')}"     # CN_PREP_TAG keeps a second paper set's parts apart
 
 
 def cmd_prepare(date):
