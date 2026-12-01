@@ -420,9 +420,63 @@ def cmd_i1(a):
     save('i1' + ('_' + '_'.join(LR.safe(s) for s in a.space) if a.space else ''), out)
 
 
+# ------------------------------------------------------------------ page data: the Citations page (owner 2026-12-01: "a separate citation page / citation story")
+def cmd_site(a):
+    """OUT/extras/citations.json: the citation story in one file. Estimates are per 10 percentage points of the paper's AI share (2023-2025, lab +
+    year fixed effects unless named), with 95% intervals; z_ outcomes are in SDs of the lab's own 2016-2022 papers."""
+    def est(f):
+        if not f:
+            return None
+        x = f['ai_per_10pts']
+        return dict(b=round(x['b'], 5), lo=round(x['lo'], 5), hi=round(x['hi'], 5), n=f['n'], labs=f['labs'])
+    def three(d, post='post', topic='topic_fe', plac='placebo'):
+        return dict(post=est(d.get(post)), topic_fe=est(d.get(topic)), placebo=est(d.get(plac)))
+    J = lambda n: json.loads((OUT / f'{n}.json').read_text())
+    fc = json.loads((LR.OUT / 'fit_cites.json').read_text())
+    c1, c2, c3, c4, b3, b5 = J('c1'), J('c2'), J('c3'), J('c4'), J('b3'), J('b5')
+    ca = json.loads((LR.OUT / 'citeage.json').read_text())
+    cov = pd.read_csv(LR.OUT / 'cites_coverage.csv', index_col=0).iloc[:, 0]
+    i1 = J('i1_cites').get('cites', {}) if (OUT / 'i1_cites.json').exists() else {}
+    out = dict(
+        generated=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), years=[LR.FIRST, LR.LAST], post=[LR.POST_FIRST, LR.LAST],
+        coverage=dict(citation_vector_share_by_year={str(k): round(float(v), 4) for k, v in cov.items() if LR.FIRST <= int(k) <= LR.LAST},
+                      citeage_coverage=round(ca['coverage'], 4)),
+        headline=dict(
+            own_lab_space=three(fc['E1'], 'post', 'post_topic_fe', 'placebo_2019_2022'),
+            core=dict(three(c1['z_core_lab']), no_llm_titles=est(c1['z_core_lab']['no_llm_titles']), ref_count_control=est(c1['z_core_lab']['ref_count_control'])),
+            other_labs_space=three(fc['E2']['z_field_lab'], 'post', 'post_topic_fe', 'placebo_2019_2022'),
+            popularity=three(c3['z_pop_lab']),
+            cite_age=three(ca['fits']['cite_age'], 'post', 'post_topic_fe', 'placebo_2019_2022')),
+        core=dict(pre_mean_share=round(c1['describe']['pre_mean_core_share'], 4), share_by_year={k: round(v, 4) for k, v in c1['describe']['by_year'].items()},
+                  share_per_10pts=three(c1['core_share']), core_min=CORE_MIN,
+                  bands_by_year=[dict(r, mean=round(r['mean'], 5)) for r in c1['bands_by_year']]),
+        by_year=dict(own_lab_space={y: est(f) for y, f in c2['cites']['z_lab'].items()}, other_labs_space={y: est(f) for y, f in c2['cites']['z_field_lab'].items()},
+                     core={y: est(f) for y, f in c2.get('core', {}).items()}, abstract_other_labs={y: est(f) for y, f in c2['abstract']['z_field_lab'].items()}),
+        cite_age=dict(pre_mean=round(ca['pre_mean'], 3), by_year=ca['by_year']),
+        concentration=c3['concentration'],
+        ai_cited=dict(base={k: v for k, v in c4['base'].items()},
+                      fits={k: dict(post=est(c4[k]['post']), topic_fe=est(c4[k]['topic_fe']), no_llm_titles=est(c4[k]['no_llm_titles']),
+                                    by_citing_venue={vt: est(f) for vt, f in c4[k]['by_citing_venue'].items()})
+                            for k in ('ours_fulltext', 'ours_fulltext_no_own_lab', 'field300_abstract', 'field300_abstract_no_own_lab') if k in c4},
+                      bands_by_year=c4['field300_abstract_no_own_lab']['bands_by_year'],
+                      by_cited_source_type=c4.get('flagged_share_by_cited_source_type'), heavy_cut=HEAVY),
+        placebo_check=dict(main=est(b3['main']), by_year={y: est(f) for y, f in b3['by_year'].items()},
+                           checks={k: est(b3[k]) for k in ('ref_count_control', 'no_reviews', 'topic_fe_openalex', 'year_standardised', 'flagged_only_share')},
+                           describe=b3['describe'], text_space_placebo=b3['text_space_placebo']),
+        schools=dict(own_lab=dict(pooled=b5['cites']['school']['z_lab']['pooled'], sig_pos=b5['cites']['school']['z_lab']['sig_pos'], sig_neg=b5['cites']['school']['z_lab']['sig_neg'],
+                                  groups=len(b5['cites']['school']['z_lab']['rows'])),
+                     other_labs=dict(pooled=b5['cites']['school']['z_field_lab']['pooled'], sig_pos=b5['cites']['school']['z_field_lab']['sig_pos'],
+                                     sig_neg=b5['cites']['school']['z_field_lab']['sig_neg'], groups=len(b5['cites']['school']['z_field_lab']['rows']))),
+        identifiability={y: dict(top1=round(v['top1'], 4), lo=round(v['lo'], 4), hi=round(v['hi'], 4)) for y, v in i1.get('accuracy_by_year', {}).items()})
+    txt = json.dumps(out, separators=(',', ':'), default=float)
+    assert '2026' not in re.sub(r'"generated":"[^"]*"', '', txt), 'no 2026 in the page data (owner rule)'
+    (OUT / 'citations.json').write_text(txt)
+    log(wrote=str(OUT / 'citations.json'), bytes=len(txt))
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['n5', 'b3', 'b5', 'c1', 'c2', 'c3', 'c4', 'i1'])
+    ap.add_argument('cmd', choices=['n5', 'b3', 'b5', 'c1', 'c2', 'c3', 'c4', 'i1', 'site'])
     ap.add_argument('--space', nargs='*', default=None)
     a = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
