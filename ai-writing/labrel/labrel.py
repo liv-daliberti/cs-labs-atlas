@@ -68,10 +68,10 @@ def space(name, df):
         m = df['has_emb'].fillna(False).to_numpy() & df['emb_row'].notna().to_numpy()
         idx = np.nonzero(m)[0]
         V = np.asarray(X[df.loc[m, 'emb_row'].astype(int).to_numpy()], dtype=np.float32)
-    elif name.startswith('abs:'):
+    elif name.startswith('abs:') or name.startswith('ft:'):   # the 40-school store: abstract vectors, or whole-paper (mean of chunk) vectors
         sys.path.insert(0, str(HERE.parent / 'embeddings'))
         import emb_load as L
-        ids, M, _ = L.vectors(name[4:], 'abstract')
+        ids, M, _ = L.vectors(name.split(':', 1)[1], 'abstract' if name.startswith('abs:') else 'fulltext')
         pos = {p: i for i, p in enumerate(ids)}
         rows = df['paper_id'].map(pos)
         m = rows.notna().to_numpy()
