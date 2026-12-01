@@ -107,14 +107,15 @@ def saturation():
 
 
 # ------------------------------------------------------------------ 2 sensitivity
-def jaccard_field(sets, sub, k, cap=2000):
-    """Per paper: mean Jaccard DISTANCE to its k most similar same-year papers of other labs, on raw token sets. Exact, via a sparse binary
+def jaccard_field(sets, sub, ks=(5, 10, 25), cap=2000):
+    """Per paper and k in ks: mean Jaccard DISTANCE to its k most similar same-year papers of other labs (one pass, top max(ks) kept), on raw token sets. Exact, via a sparse binary
     paper x token matrix per year (intersections = X X^T); tokens used by more than `cap` papers that year are dropped (they carry little)."""
     import scipy.sparse as sp
-    out = {}
+    out = {k: {} for k in ks}
+    K = max(ks)
     for y, g in sub.groupby('year'):
         ids = [p for p in g['paper_id'] if sets.get(p)]
-        if len(ids) < k + 2:
+        if len(ids) < K + 2:
             continue
         labs = g.set_index('paper_id')['labs'].reindex(ids).tolist()
         vocab, r, c = {}, [], []
@@ -136,10 +137,12 @@ def jaccard_field(sets, sub, k, cap=2000):
                 J[row, i] = -1
                 for x in labs[i]:
                     J[row, lab_of[x]] = -1          # same-lab papers are not "other labs"
-            top = -np.partition(-J, k - 1, axis=1)[:, :k]
+            top = -np.sort(np.partition(-J, K - 1, axis=1)[:, :K], axis=1)   # the K largest similarities, descending
             top = np.clip(top, 0, None)
-            for row in range(J.shape[0]):
-                out[ids[s0 + row]] = 1.0 - float(top[row].mean())
+            for k in ks:
+                m = top[:, :k].mean(1)
+                for row in range(J.shape[0]):
+                    out[k][ids[s0 + row]] = 1.0 - float(m[row])
         log(jaccard_year=int(y), papers=len(ids))
     return out
 
@@ -151,9 +154,9 @@ def sensitivity(df, toks, wsets):
     feat_sets = {p: {'b:' + x for x in v['bench']} | {'m:' + x for x in v['method']} | {'k:' + x for x in v['kw']} for p, v in toks.items()}
     for name, sets, space in (('features_jaccard', feat_sets, 'npz:features'), ('wiki_jaccard', wsets, 'npz:wiki')):
         lp = pd.read_parquet(LR.OUT / f'measures_{LR.safe(space)}.parquet')
+        jds = jaccard_field(sets, sub[sub['paper_id'].isin(sets.keys())])
         for k in (5, 10, 25):
-            jd = jaccard_field(sets, sub[sub['paper_id'].isin(sets.keys())], k)
-            lp[f'jd{k}'] = lp['paper_id'].map(jd)
+            lp[f'jd{k}'] = lp['paper_id'].map(jds[k])
             lp[f'z_jd{k}'] = LR.standardise_within_lab(lp, f'jd{k}', lp['pre'], LR.MIN_PRE)
             g = lp.drop_duplicates('k').groupby('year')[f'jd{k}']
             lp[f'zy_jd{k}'] = (lp[f'jd{k}'] - lp['year'].map(g.mean())) / lp['year'].map(g.std())
