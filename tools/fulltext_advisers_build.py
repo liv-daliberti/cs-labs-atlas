@@ -272,17 +272,46 @@ def washu(etd_json, out):
     return dict(c)
 
 
+def thesis_unit_guard(school):
+    """The charter's [students].thesis_departments {home unit: regex over the repository's department field} (UMD DRUM, 2026-12-01), or None.
+    A thesis row is wired only when its department matches a unit of the matched PI (home or also, home-departments-school.json), or the '*'
+    entry (campus-wide interdisciplinary programs): an adviser
+    string that names a PI of another field (a namesake: a Chemistry 'Wang, Ping' for the CS PI Ping Wang) is held, never wired."""
+    import school_config as SC
+    tmap = SC.field(SC.get(school), 'students.thesis_departments', None)
+    if not tmap:
+        return None
+    homes = {}
+    f = P.data('home-departments-school.json', school)
+    for h in (json.loads(f.read_text()) if f.exists() else []):
+        homes[h['name']] = [u for u in [h.get('home_department')] + list(h.get('also') or []) if u]
+
+    def ok(pi, discipline):
+        units = homes.get(pi) or []
+        rx = [tmap[u] for u in units if u in tmap] + [tmap[k] for k in tmap for u in units if k != u and re.fullmatch(r'(?:the )?' + re.escape(k), u, re.I)]
+        rx += [tmap['*']] if '*' in tmap and units else []   # interdisciplinary programs open to every unit
+        return bool(discipline) and any(re.search(r, discipline, re.I) for r in rx), units
+    return ok
+
+
 def ecommons(school, etd_json, out):
-    """Cornell eCommons PhD dissertation records (tools/cornell_ecommons.py parse) -> researched-evidence rows: the chair (`dc.contributor.chair`, else
-    `dc.contributor.advisor`) names the student's adviser when it matches a PI of the school (R-STU-03 names, given-name guard) and the degree year is in
-    the PI's package window (R-STU-14). The quote is two verbatim excerpts of the stored API page ('<author> [...] <chair>'). Every row carries the
-    discipline for the hand check: a chair name that matches a PI of another field (namesake) shows there."""
+    """DSpace 7 dissertation/thesis records (tools/cornell_ecommons.py parse: Cornell eCommons, UMD DRUM) -> researched-evidence rows: the chair
+    (`dc.contributor.chair`, else `dc.contributor.advisor`) names the student's adviser when it matches a PI of the school (R-STU-03 names, given-name
+    guard) and the degree year is in the PI's package window (R-STU-14). The quote is two verbatim excerpts of the stored API page ('<author> [...] <chair>').
+    Every row carries the discipline for the hand check; where the charter has [students].thesis_departments, a row whose department matches none of
+    the PI's units is held (<out stem>-held.json), not wired. Role: 'Doctor of Philosophy' -> phd, 'Master' (DRUM dc.type Thesis) -> masters."""
     S = School(school)
+    guard = thesis_unit_guard(school)
     out_rows = collections.defaultdict(dict)
+    held = []
     c = collections.Counter()
-    for r in json.loads(Path(etd_json).read_text())['rows']:
+    doc = json.loads(Path(etd_json).read_text())
+    src = (doc.get('source') or 'eCommons').split(' ')[0]
+    for r in doc['rows']:
         c['records'] += 1
         year = r.get('year')
+        level = r.get('level') or ''
+        role = 'phd' if re.search(r'doctor', level, re.I) else 'masters' if re.match(r'master', level, re.I) else role_of(r.get('degree'))
         for a in r['chair']:
             pi = S.pi_for(natural(a))
             if pi in (None, 'AMBIGUOUS'):
@@ -298,13 +327,22 @@ def ecommons(school, etd_json, out):
             if (pi, nt(nm)) in S.have:
                 c['already_held'] += 1
                 continue
-            out_rows[pi][nt(nm)] = dict(
-                name=nm, role='phd', years=[year, year], url=r['page_url'], sha256=r['page_sha256'], quote=f"{r['author']} [...] {a}",
-                note=f"eCommons record {r['url']} ({r['degree']}; {r['discipline']}; issued {year}): '{r['title']}'; {r['chair_field']} '{a}' = {pi}.")
+            row = dict(name=nm, role=role, years=[year, year], url=r['page_url'], sha256=r['page_sha256'], quote=f"{r['author']} [...] {a}",
+                       note=f"{src} record {r['url']} ({r['degree']}; {r['discipline']}; issued {year}): '{r['title']}'; {r['chair_field']} '{a}' = {pi}.")
+            if guard is not None:
+                fits, units = guard(pi, r.get('discipline'))
+                if not fits:
+                    held.append(dict(pi=pi, units=units, reason='department_not_a_pi_unit', **row))
+                    c['held_department'] += 1
+                    continue
+            out_rows[pi][nt(nm)] = row
             c['rows'] += 1
     rows = [dict(pi=p, students=sorted(v.values(), key=lambda s: (s['years'][0], s['name'])),
-                 notes='Cornell eCommons dissertation chair rows (REST API record pages).') for p, v in sorted(out_rows.items())]
+                 notes=f'{src} dissertation/thesis adviser rows (REST API record pages).') for p, v in sorted(out_rows.items())]
     Path(out).write_text(json.dumps(rows, indent=1, ensure_ascii=False))
+    if guard is not None:
+        Path(out).with_name(Path(out).stem + '-held.json').write_text(json.dumps(held, indent=1, ensure_ascii=False))
+    c['pis'] = len(out_rows)
     return dict(c)
 
 

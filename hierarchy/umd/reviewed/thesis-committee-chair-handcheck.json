@@ -1,0 +1,197 @@
+{
+ "school": "umd",
+ "source": "DRUM REST API discover/search/objects, dc.type Dissertation/Thesis 2016-2027, dc.contributor.advisor rows (tools/cornell_ecommons.py --school umd; tools/fulltext_advisers_build.py ecommons with the [students].thesis_departments guard)",
+ "seed": 20261201,
+ "n": 30,
+ "population": 1235,
+ "sample_hash": "ee7977b404c1f45c",
+ "rule": "R-STU-23 analogue: 27 of 30 correct on advisor-to-PI, student, degree type and year, else the rows stay held",
+ "reviewer": "claude-umd-drum-check-1201",
+ "worker": "claude-umd-1201",
+ "reviewed_on": "2026-12-01",
+ "passed": 30,
+ "failed": 0,
+ "checks": "each row: stored API page sha256 verified; item by handle; author, dc.contributor.advisor, dc.type (Dissertation=phd, Thesis=masters) and dc.date.issued match; advisor names this PI and the thesis department fits the PI home/also units. 37 department-mismatch/no-department rows are held in thesis-committee-chair-held.json, not wired.",
+ "rows": [
+  {
+   "pi": "Diganta Das",
+   "student": "Rudra Bipinbhai Vora",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (masters, 2025); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Jin-Oh Hahn",
+   "student": "Junxi Zhu",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (masters, 2017); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Dinesh Manocha",
+   "student": "Puneet Mathur",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2023); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Jeffrey Foster",
+   "student": "Brianna Ren",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2019); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Hanan Samet",
+   "student": "Addison Logan Hanrattie",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (masters, 2026); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Eyad H. Abed",
+   "student": "Byungchul Kim",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2026); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Barton A. Forman",
+   "student": "Jawairia Ahmad",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2021); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Bruce L. Golden",
+   "student": "Shuhan Kou",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2025); dept fits pi_home/also. pi_periods empty so period not checkable. Note: dept AMSC, not Smith School; advisor name exact; plausible (OR/applied math) but no page corroboration read"
+  },
+  {
+   "pi": "Jacob M. Taylor",
+   "student": "Xunnong Xu",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2016); dept fits pi_home/also. pi_periods empty so period not checkable. Note: co-advised with Sau; Taylor listed"
+  },
+  {
+   "pi": "Diganta Das",
+   "student": "Nathan Allen Valentine",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (masters, 2017); dept fits pi_home/also. pi_periods empty so period not checkable. Note: co-advised with Pecht; Das is listed advisor"
+  },
+  {
+   "pi": "Katie Shilton",
+   "student": "Amy Wickner",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2024); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Anandasivam Gopal",
+   "student": "Abdullah Alhauli",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2021); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Mohammad Modarres",
+   "student": "Reuel Calvin Smith",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2017); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Furong Huang",
+   "student": "Souradip Chakraborty",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2026); dept fits pi_home/also. pi_periods empty so period not checkable. Note: co-advisor Manocha"
+  },
+  {
+   "pi": "Chris Justice",
+   "student": "Jie Zhang",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2017); dept fits pi_home/also. pi_periods empty so period not checkable. Note: advisor 'Justice, Christopher' vs 'Chris Justice' (given-name variant), Geography matches home unit"
+  },
+  {
+   "pi": "Jordan Boyd-Graber",
+   "student": "Alison Marie Renner",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2020); dept fits pi_home/also. pi_periods empty so period not checkable. Note: co-advisor Findlater"
+  },
+  {
+   "pi": "Eric Pacuit",
+   "student": "Yichi Zhang",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2022); dept fits pi_home/also. pi_periods empty so period not checkable. Note: co-advisor Santorio"
+  },
+  {
+   "pi": "Sennur Ulukus",
+   "student": "Sajani Pallegoda Vithana",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2023); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Soheil Feizi",
+   "student": "Mazda Moayeri",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2025); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Katrina M. Groth",
+   "student": "Lauren Michelle Reising",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (masters, 2026); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Xianfeng Terry Yang",
+   "student": "Sayantan Tarafdar",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2025); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Siva Viswanathan",
+   "student": "Raveesh K Mayya",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2020); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Jin-Oh Hahn",
+   "student": "Xin Jin",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2019); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Michael G. Pecht",
+   "student": "Arvind Sai Sarathi Vasan",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2016); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Nuno C. Martins",
+   "student": "David Pratt Ward",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2017); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Tom Goldstein",
+   "student": "Yuxin Wen",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2025); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "William Gasarch",
+   "student": "Robert Brady",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (masters, 2023); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Dana Nau",
+   "student": "Sunandita Patra",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2020); dept fits pi_home/also. pi_periods empty so period not checkable."
+  },
+  {
+   "pi": "Ramani Duraiswami",
+   "student": "Sreyan Ghosh",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2026); dept fits pi_home/also. pi_periods empty so period not checkable. Note: co-advisor Manocha; Duraiswami listed"
+  },
+  {
+   "pi": "Mario Dagenais",
+   "student": "Yang Meng",
+   "verdict": "pass",
+   "evidence": "api page sha256 verified; item hdl found; author/advisor/dept/type/year match row (phd, 2017); dept fits pi_home/also. pi_periods empty so period not checkable."
+  }
+ ]
+}

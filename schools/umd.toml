@@ -252,6 +252,31 @@ defense_lists = []
 adviser_alumni = []
 rosters = []
 sources = ["DRUM thesis repository with explicit advisor metadata", "official dissertation and defense announcements naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+# DRUM dc.contributor.department values compatible with each home/also unit (tools/fulltext_advisers_build.py thesis_unit_guard, 2026-12-01).
+# A DRUM row whose advisor names a PI is wired only when its department matches one of that PI's units; any other row is held (namesake guard).
+[students.thesis_departments]
+"*" = 'applied mathematics and scientific computation|neuroscience and cognitive science|biophysics|computational biology|bioinformatics'   # campus-wide interdisciplinary programs: any PI's unit
+"Computer Science" = 'physics|computer science|applied mathematics|scientific computation|neuroscience and cognitive|electrical|computer engineering|information|library|linguistics|mathematic|statistic|systems engineering|bioinformatics|computational biology|biophysics'
+"University of Maryland Institute for Advanced Computer Studies" = 'computer science|applied mathematics|scientific computation|neuroscience and cognitive|electrical|computer engineering|information|library|linguistics|mathematic|statistic|bioinformatics|computational biology|biophysics|physics|geograph|human development|education'
+"Electrical and Computer Engineering" = 'electrical|computer|applied mathematics|scientific computation|systems engineering|physics|reliability|bioengineering|telecommunication|neuroscience and cognitive|material|mechanical|aerospace'
+"College of Information" = 'information|library|computer science|communication|human development|education|curriculum|neuroscience and cognitive|journalism'
+"College of Information Studies" = 'information|library|computer science|communication|human development|education|curriculum|journalism'
+"Robert H. Smith School of Business" = 'mathematic|statistic|business|management|decision|information technolog|economics|operations|marketing|finance|logistics'
+"Mechanical Engineering" = 'mechanical|reliability|systems engineering|aerospace|bioengineering|material|fire protection|electrical|energy|civil'
+"Institute for Systems Research" = 'systems engineering|electrical|computer|mechanical|civil|aerospace|reliability|bioengineering|applied mathematics|business|management|kinesiology|neuroscience'
+"Geographical Sciences" = 'geograph|environmental|atmospheric|marine-estuarine|geology|computer science|applied mathematics'
+"Mathematics" = 'mathematic|statistic|scientific computation|computer science|physics'
+"Civil and Environmental Engineering" = 'civil|environmental|systems engineering|transportation|reliability|mechanical|urban'
+"Physics" = 'physics|astronomy|electrical|computer science|material'
+"Aerospace Engineering" = 'aerospace|mechanical|systems engineering|reliability|electrical'
+"Linguistics" = 'linguistic|second language|neuroscience and cognitive|hearing|computer science'
+"Psychology" = 'psychology|neuroscience and cognitive|human development'
+"Philosophy" = 'philosophy|linguistic|computer science'
+"Kinesiology" = 'kinesiology|neuroscience and cognitive|bioengineering|mechanical'
+"Human Development and Quantitative Methodology" = 'human development|measurement, statistics|education|psychology|neuroscience and cognitive'
+"Teaching and Learning, Policy and Leadership" = 'education|curriculum|teaching|leadership|policy'
+"Maryland Energy Innovation Institute" = 'mechanical|energy|chemical|material'
+"Center for Risk and Reliability" = 'reliability|mechanical|systems engineering'
 
 [labpages]
 skip_pages = []
