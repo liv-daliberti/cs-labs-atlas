@@ -556,12 +556,13 @@ def cmd_embed4b(a):
         allids = json.loads((d / f'ids_{a.vectors}.json').read_text())
         part = allids[a.i::a.shards]
         db = sqlite3.connect(f'file:{_texts_db(a.vectors)}?mode=ro', uri=True)
-        ids, texts = [], []
-        for p in part:
-            r = db.execute('select title, abstract from abstracts where paper_id = ?', (p,)).fetchone()
-            if r and r[1]:
-                ids.append(p); texts.append(f'Instruct: {TASK4B}\nQuery:{r[0] or ""}\n\n{r[1]}')
-        ids = np.array(ids)
+        got = {}
+        for s in range(0, len(part), 900):        # batched reads: one query per row took 40+ minutes over NFS on some nodes (node203, 2026-12-01)
+            q = part[s:s + 900]
+            for pid, t, ab in db.execute(f'select paper_id, title, abstract from abstracts where paper_id in ({",".join("?" * len(q))})', q):
+                if ab:
+                    got[pid] = f'Instruct: {TASK4B}\nQuery:{t or ""}\n\n{ab}'
+        ids = np.array([p for p in part if p in got]); texts = [got[p] for p in ids]
     log(dest=dest.name, texts=len(texts))
     X = _embedder()(texts)
     tmp = dest.with_name('.tmp-' + dest.name)
