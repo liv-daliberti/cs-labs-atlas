@@ -468,6 +468,13 @@ def cmd_site(a):
                      other_labs=dict(pooled=b5['cites']['school']['z_field_lab']['pooled'], sig_pos=b5['cites']['school']['z_field_lab']['sig_pos'],
                                      sig_neg=b5['cites']['school']['z_field_lab']['sig_neg'], groups=len(b5['cites']['school']['z_field_lab']['rows']))),
         identifiability={y: dict(top1=round(v['top1'], 4), lo=round(v['lo'], 4), hi=round(v['hi'], 4)) for y, v in i1.get('accuracy_by_year', {}).items()})
+    kf = LR.OUT / 'k1' / 'k1.json'
+    if kf.exists():   # K1: labs in AI-heavy fields vs the rest, half-year event study (labrel/k1.py)
+        k = json.loads(kf.read_text())
+        out['fields_after_2022'] = dict(labs=k['labs'], exposed_subfields=k['exposed_subfields'],
+                                        half_year={o: dict(ref=r['half_year']['ref'], rows=r['dated_rows'], betas={p: {q: round(v, 5) for q, v in e.items()} for p, e in r['half_year']['betas'].items()})
+                                                   for o, r in k['results'].items() if 'half_year' in r},
+                                        did={o: {q: round(v, 5) if isinstance(v, float) else v for q, v in r['did'].items()} for o, r in k['results'].items()})
     txt = json.dumps(out, separators=(',', ':'), default=float)
     assert '2026' not in re.sub(r'"generated":"[^"]*"', '', txt), 'no 2026 in the page data (owner rule)'
     (OUT / 'citations.json').write_text(txt)

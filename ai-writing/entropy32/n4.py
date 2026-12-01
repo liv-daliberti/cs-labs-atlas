@@ -87,14 +87,33 @@ def summary(a):
     print(json.dumps(out, indent=1))
 
 
+def site(a):
+    """n4/topic-space.json for the Distinct page's topic section: the same three results under topics fitted on 2016-2022, 2023-2025 (the published
+    map) and all years. Effective topics = exp(entropy) of 1,000-paper draws (school x year re-weighted), paper topic rarity per 10 points of AI share
+    (within labs and school-years), lab change in topic entropy per 10 points of lab AI share."""
+    real = e32.work_dir(a.id)
+    out = dict(schema=1, years=[e32.FIRST, e32.LAST], k=AN.K, fits={})
+    for fit, (lo, hi) in FITS.items():
+        A = real / 'n4' / fit / 'analysis'
+        p = json.loads((A / 'paper.json').read_text()); l_ = json.loads((A / 'lab.json').read_text()); s = json.loads((A / 'entropy_scale.json').read_text())
+        out['fits'][fit] = dict(years=[lo, hi], geometries={m: dict(
+            eff_topics={b: s[m][b]['eff_topics'] for b in ('0%', '25–50%', '50%+')},
+            gap_nats=s[m]['_yardsticks']['gap_50plus_vs_0'], gap_in_school_sds=s[m]['_yardsticks']['gap_in_school_sds'],
+            paper=dict(b=p[m]['slope_per_10pts_school_year_lab_fe'], lo=p[m]['ci'][0], hi=p[m]['ci'][1], papers=p[m]['papers'], labs=p[m]['labs']),
+            lab=dict(b=l_[m]['slope_dh_per_10pts'], lo=l_[m]['boot_ci'][0], hi=l_[m]['boot_ci'][1], labs=l_[m]['labs'])) for m in AN.METRICS})
+    txt = json.dumps(out, separators=(',', ':'))
+    (real / 'n4' / 'topic-space.json').write_text(txt)
+    print(json.dumps(dict(wrote=str(real / 'n4' / 'topic-space.json'), bytes=len(txt))))
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['run', 'summary'])
+    ap.add_argument('cmd', choices=['run', 'summary', 'site'])
     ap.add_argument('--fit', choices=list(FITS), default='post')
     ap.add_argument('--stages', default='paper,lab,entropy_scale')
     ap.add_argument('--id', default='20261123')
     a = ap.parse_args()
-    (run if a.cmd == 'run' else summary)(a)
+    {'run': run, 'summary': summary, 'site': site}[a.cmd](a)
 
 
 if __name__ == '__main__':
