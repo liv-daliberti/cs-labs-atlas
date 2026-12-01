@@ -195,41 +195,66 @@ def _conc(refk, ks):
     return float(np.exp(-(p * np.log(p)).sum()) / c.sum()), float(cs[:max(1, len(cs) // 100)].sum() / c.sum())
 
 
+def _draw(g, refk, rng):
+    """One pair of topic-matched pools and one pair of raw pools (same size) from a year's papers -> (n, topics, {(how, grp): (eff, top1)})."""
+    cells = []
+    for _, gt in g.groupby('topic_id'):
+        h, z = gt.loc[gt['grp'] == 'heavy', 'k'].to_numpy(), gt.loc[gt['grp'] == 'zero', 'k'].to_numpy()
+        m = min(len(h), len(z))
+        if m >= 1:
+            cells.append((h, z, m))
+    n = sum(m for _, _, m in cells)
+    H, Z = g.loc[g['grp'] == 'heavy', 'k'].to_numpy(), g.loc[g['grp'] == 'zero', 'k'].to_numpy()
+    hk = np.concatenate([rng.choice(h, m, replace=False) for h, _, m in cells])
+    zk = np.concatenate([rng.choice(z, m, replace=False) for _, z, m in cells])
+    return n, len(cells), {('matched', 'heavy'): _conc(refk, hk), ('matched', 'zero'): _conc(refk, zk),
+                           ('raw', 'heavy'): _conc(refk, rng.choice(H, n, replace=False)), ('raw', 'zero'): _conc(refk, rng.choice(Z, n, replace=False))}
+
+
 def cmd_pool(a):
     """Per year: in every OpenAlex topic with both AI-heavy (>= 25%) and unflagged (0) papers, draw the same number m = min(n_heavy, n_zero) from
-    each group; pool the draws across topics, so both pools have equal size and the same topic mix. Repeat D times. Also the raw comparison
-    (pools of the same size drawn from the whole year, as C3 does) so the topic part shows."""
+    each group; pool the draws across topics, so both pools have equal size and the same topic mix ('matched'). 'raw': pools of the same size
+    drawn from the whole year, as C3 does, so the topic part shows. Levels: mean of D draws. Gaps (heavy - zero top-1% share) get a lab-cluster
+    bootstrap (B resamples of the papers' first labs, one draw each), and so does the topic part of the gap = 1 - matched gap / raw gap."""
     OUT.mkdir(parents=True, exist_ok=True)
     rng = np.random.default_rng(20261201)
     r = X.refs()
     refk = {k: v for k, v in zip(r['k'], r['refs']) if len(v) >= 5}
-    pp = X.paper_labs().drop_duplicates('k')[['k', 'year', 'ai_share_main', 'topic_id']].dropna()
+    pp = X.paper_labs().drop_duplicates('k')[['k', 'lab', 'year', 'ai_share_main', 'topic_id']].dropna()
     pp = pp[pp['k'].isin(refk.keys())]
     pp['grp'] = np.where(pp['ai_share_main'] >= X.HEAVY, 'heavy', np.where(pp['ai_share_main'] == 0, 'zero', None))
     pp = pp.dropna(subset=['grp'])
-    D, rows = 30, []
+    D, B, rows, gaps = 30, 200, [], []
     for y, g in pp[pp['year'] >= LR.POST_FIRST].groupby('year'):
-        cells = []
-        for t, gt in g.groupby('topic_id'):
-            h, z = gt.loc[gt['grp'] == 'heavy', 'k'].to_numpy(), gt.loc[gt['grp'] == 'zero', 'k'].to_numpy()
-            m = min(len(h), len(z))
-            if m >= 1:
-                cells.append((h, z, m))
-        n = sum(m for _, _, m in cells)
-        H, Z = g.loc[g['grp'] == 'heavy', 'k'].to_numpy(), g.loc[g['grp'] == 'zero', 'k'].to_numpy()
-        res = {('matched', 'heavy'): [], ('matched', 'zero'): [], ('raw', 'heavy'): [], ('raw', 'zero'): []}
+        g = g.reset_index(drop=True)
+        res = {}
         for _ in range(D):
-            hk = np.concatenate([rng.choice(h, m, replace=False) for h, _, m in cells])
-            zk = np.concatenate([rng.choice(z, m, replace=False) for _, z, m in cells])
-            res[('matched', 'heavy')].append(_conc(refk, hk)); res[('matched', 'zero')].append(_conc(refk, zk))
-            res[('raw', 'heavy')].append(_conc(refk, rng.choice(H, n, replace=False))); res[('raw', 'zero')].append(_conc(refk, rng.choice(Z, n, replace=False)))
+            n, nt, d = _draw(g, refk, rng)
+            for key, v in d.items():
+                res.setdefault(key, []).append(v)
         for (how, grp), v in res.items():
             v = np.array(v)
-            rows.append(dict(year=int(y), how=how, group=grp, pool_papers=int(n), topics=len(cells),
+            rows.append(dict(year=int(y), how=how, group=grp, pool_papers=int(n), topics=nt,
                              eff_per_cite=float(v[:, 0].mean()), eff_lo=float(np.percentile(v[:, 0], 2.5)), eff_hi=float(np.percentile(v[:, 0], 97.5)),
                              top1_share=float(v[:, 1].mean()), top1_lo=float(np.percentile(v[:, 1], 2.5)), top1_hi=float(np.percentile(v[:, 1], 97.5))))
-            log(year=int(y), how=how, group=grp, pool=int(n), top1=round(rows[-1]['top1_share'], 4), eff=round(rows[-1]['eff_per_cite'], 3))
-    (OUT / 'pool.json').write_text(json.dumps(dict(generated=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), draws=D, heavy=X.HEAVY, rows=rows), indent=1, default=float))
+        lev = {k: float(np.mean([x[1] for x in v])) for k, v in res.items()}
+        gm, gr = lev[('matched', 'heavy')] - lev[('matched', 'zero')], lev[('raw', 'heavy')] - lev[('raw', 'zero')]
+        ix = g.groupby('lab').indices
+        labs = np.array(list(ix))
+        bm, br, bt = [], [], []
+        for _ in range(B):
+            take = np.concatenate([ix[l] for l in rng.choice(labs, len(labs), replace=True)])
+            _, _, d = _draw(g.iloc[take], refk, rng)
+            m_ = d[('matched', 'heavy')][1] - d[('matched', 'zero')][1]; r_ = d[('raw', 'heavy')][1] - d[('raw', 'zero')][1]
+            bm.append(m_); br.append(r_); bt.append(1 - m_ / r_ if r_ > 0 else np.nan)
+        ci = lambda v: [float(np.nanpercentile(v, 2.5)), float(np.nanpercentile(v, 97.5))]
+        gaps.append(dict(year=int(y), pool_papers=int(n), topics=nt, labs=int(len(labs)),
+                         heavy_matched=lev[('matched', 'heavy')], zero_matched=lev[('matched', 'zero')], heavy_raw=lev[('raw', 'heavy')], zero_raw=lev[('raw', 'zero')],
+                         gap_matched=gm, gap_matched_ci=ci(bm), gap_raw=gr, gap_raw_ci=ci(br), topic_part=1 - gm / gr if gr > 0 else None, topic_part_ci=ci(bt)))
+        log(year=int(y), gap_matched=round(gm, 4), ci=[round(x, 4) for x in ci(bm)], gap_raw=round(gr, 4), topic_part=round(gaps[-1]['topic_part'], 3),
+            topic_ci=[round(x, 3) for x in ci(bt)])
+    (OUT / 'pool.json').write_text(json.dumps(dict(generated=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), draws=D, boot=B, heavy=X.HEAVY,
+                                                   rows=rows, gaps=gaps), indent=1, default=float))
     log(wrote=str(OUT / 'pool.json'))
 
 
