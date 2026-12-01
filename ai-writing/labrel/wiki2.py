@@ -267,6 +267,33 @@ def cmd_style(a):
     log(papers=n, wording_concepts=len(drop), examples=[x['concept'] for x in top[:15]])
 
 
+def consensus_sets(anc, level, max_meet=0.6):
+    """OpenAlex's tags kept only where our independent projection (top-K concepts of the same paper) supports them: meet() <= max_meet, i.e. the
+    same concept or a shared ancestor of level >= 2. Drops each method's own misfires (OpenAlex's word-triggered tags such as 'Key (lock)' from
+    'key insights'; the projection's odd neighbours). Writes what was kept and dropped to consensus_report.json."""
+    oa = tag_sets()
+    pr = concept_sets(pd.read_parquet(OUT / 'match.parquet'))
+    out, kept, dropped = {}, {}, {}
+    for p, tg in oa.items():
+        q = pr.get(p)
+        if not q:
+            continue
+        ok = {t for t in tg if any(meet(t, c, anc, level) <= max_meet for c in q)}
+        for t in tg:
+            (kept if t in ok else dropped)[t] = (kept if t in ok else dropped).get(t, 0) + 1
+        if ok:
+            out[p] = ok
+    C = pd.read_parquet(OUT / 'concepts_mapped.parquet'); name = dict(zip(C['cid'], C['name']))
+    rate = {t: dropped.get(t, 0) / (dropped.get(t, 0) + kept.get(t, 0)) for t in set(kept) | set(dropped) if kept.get(t, 0) + dropped.get(t, 0) >= 300}
+    worst = sorted(rate, key=rate.get, reverse=True)[:30]; best = sorted(rate, key=rate.get)[:15]
+    rep = dict(papers_with_tags=len(oa), papers_kept=len(out), tags=int(sum(kept.values()) + sum(dropped.values())), tags_kept=int(sum(kept.values())),
+               most_dropped=[dict(concept=name.get(t, t), dropped_share=round(rate[t], 3), n=kept.get(t, 0) + dropped.get(t, 0)) for t in worst],
+               most_kept=[dict(concept=name.get(t, t), dropped_share=round(rate[t], 3), n=kept.get(t, 0) + dropped.get(t, 0)) for t in best])
+    (OUT / 'consensus_report.json').write_text(json.dumps(rep, indent=1))
+    log(consensus_papers=len(out), tags_kept_share=round(rep['tags_kept'] / max(rep['tags'], 1), 3))
+    return out
+
+
 def concept_sets(m, top=K):
     return m[m['rank'] < top].groupby('paper_id')['cid'].apply(set).to_dict()
 
@@ -317,6 +344,8 @@ def cmd_measures(a):
         drop = set(json.loads((OUT / 'style_concepts.json').read_text())['drop'])
         sets = {p: s - drop for p, s in tag_sets().items()}
         sets = {p: s for p, s in sets.items() if s}
+    elif a.source == 'consensus':   # OpenAlex tags that our semantic projection supports (same concept, or a shared ancestor of level >= 2)
+        sets = consensus_sets(anc, level)
     elif a.source == 'allai':    # our projection of the AI-rewritten abstracts (same papers, AI wording for every one)
         sets = concept_sets(pd.read_parquet(OUT / 'match_allai.parquet'))
     else:                        # our projection of the original abstracts: top-K matched concepts
@@ -399,7 +428,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('cmd', choices=['concepts', 'match', 'oatags_chunk', 'oatags_merge', 'validate', 'graph', 'measures', 'style'])
     ap.add_argument('i', nargs='?', type=int, default=0)
-    ap.add_argument('--source', default='match', choices=['match', 'oatags', 'oatags_nostyle', 'allai'])
+    ap.add_argument('--source', default='match', choices=['match', 'oatags', 'oatags_nostyle', 'allai', 'consensus'])
     ap.add_argument('--vectors', default='original', choices=['original', 'allai'])
     a = ap.parse_args()
     globals()['cmd_' + ('oatags_chunk' if a.cmd == 'oatags_chunk' else a.cmd)](a)
