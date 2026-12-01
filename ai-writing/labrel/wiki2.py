@@ -16,6 +16,7 @@ and a few "hub" articles sat near thousands of unrelated papers. Version 2:
 """
 import argparse
 import json
+import os
 import re
 import sys
 import time
@@ -30,7 +31,10 @@ sys.path.insert(0, str(HERE.parent / 'embeddings'))
 import labrel as LR  # noqa: E402
 import wiki as W1  # noqa: E402
 
-OUT = LR.OUT / 'wiki2'
+# WIKI_MAP selects the map directory: wiki2 (symmetric Qwen3-Embedding-0.6B, the default) or wiki3 (owner 2026-12-01: instructed
+# Qwen3-Embedding-4B retrieval + CSLS; stages embed4b / match4b). Every later stage reads and writes OUT, so it reruns unchanged on either map.
+MAP = os.environ.get('WIKI_MAP', 'wiki2')
+OUT = LR.OUT / MAP
 CONCEPTS = Path('/n/fs/resemble/homogenizing-science/external/openalex-concepts/concepts.parquet')
 K, CSLS_K, TAG_MIN, MIN_LEVEL = 10, 10, 0.3, 2
 rng = np.random.default_rng(20261201)
@@ -296,9 +300,11 @@ def consensus_sets(anc, level, max_meet=0.6):
 
 MAPPINGS = [   # page order; the first leads (null placebos)
     ('oatags', 'OpenAlex concept tags', "OpenAlex's own classifier tags each paper with concepts (level 2 or deeper, score 0.3 or more)"),
-    ('', 'Our projection, original abstracts', 'each abstract matched to its 10 nearest concept articles (same embedding model for both, each side centred, hubness-corrected)'),
+    ('', 'Our projection, original abstracts', 'each abstract matched to its 10 nearest concept articles (same embedding model for both, each side centred, hubness-corrected)'
+     if MAP == 'wiki2' else 'each abstract matched to its 10 nearest concept articles by an instructed retrieval model (Qwen3-Embedding-4B: the abstract as a query, '
+     'the article lead as a document), hubness-corrected'),
     ('allai', 'Our projection, AI-rewritten abstracts', 'the same projection after every abstract was rewritten by one model: wording is AI wording for every paper'),
-    ('consensus', 'Both routes agree (strict)', 'OpenAlex tags kept only where the projection found the same concept; keeps 11% of tags'),
+    ('consensus', 'Both routes agree (strict)', 'OpenAlex tags kept only where the projection found the same concept; keeps {kept} of tags'),
 ]
 
 
@@ -321,6 +327,9 @@ def cmd_site(a):
         if not f.exists():
             continue
         d = json.loads(f.read_text())['fits']
+        if '{kept}' in how:
+            rep = json.loads((OUT / 'consensus_report.json').read_text())
+            how = how.format(kept=f"{rep['tags_kept'] / max(rep['tags'], 1):.0%}")
         maps.append(dict(id=tag or 'projection', label=label, how=how, e2=d['z_e2_jac'], e1=d['z_e1_jac']))
     val = json.loads((OUT / 'validate.json').read_text())
     oa = tag_sets(); pr = concept_sets(pd.read_parquet(OUT / 'match.parquet'))
@@ -489,9 +498,113 @@ def cmd_measures(a):
     log(wrote=str(OUT / f'wiki2{tag}.json'))
 
 
+# ---------- wiki3: instructed retrieval (owner 2026-12-01, option 2) ----------
+# Pilot (labrel/wiki3-pilot, 2,000 random papers): wiki2's symmetric encoding matched titles by surface form ("Revec" -> Reteplase,
+# "HOBBIT" -> Eucommia ulmoides). Qwen3-Embedding is a retrieval model: the query side takes an instruction, documents do not.
+# Precision@5 against OpenAlex's tags: wiki2 .098, instructed 0.6B .128, instructed 4B .153; CSLS keeps .147 and halves the share of the
+# 20 most-used concepts (10% -> 4%), so generic hubs ("Deep learning", "Residual neural network") do not create overlap between labs.
+E4B, TASK4B, MAXLEN4B = 'Qwen/Qwen3-Embedding-4B', ('Given the title and abstract of a research paper, retrieve Wikipedia articles about the '
+                                                    'research concepts, methods, tasks and problems the paper is about'), 512
+STORE_OF = dict(original='qwen3_0p6b', allai='qwen3_0p6b__allai')     # wiki2's paper sets, so both maps cover the same papers
+
+
+def _texts_db(vectors):
+    return LR.STUDY / 'work' / 'ai40-20261130' / 'emb' / ('allai/texts_polish.sqlite' if vectors == 'allai' else 'texts.sqlite')
+
+
+def cmd_ids4b(a):
+    """The paper ids of wiki2's vector store (original / allai) -> OUT/vec4b/ids_<vectors>.json, read by the embed shards."""
+    import emb_load as L
+    (OUT / 'vec4b').mkdir(parents=True, exist_ok=True)
+    ids, _, _ = L.vectors(STORE_OF[a.vectors], 'abstract')
+    (OUT / 'vec4b' / f'ids_{a.vectors}.json').write_text(json.dumps(ids))
+    log(vectors=a.vectors, papers=len(ids))
+
+
+def _embedder():
+    import torch
+    from transformers import AutoModel, AutoTokenizer
+    tok = AutoTokenizer.from_pretrained(E4B, padding_side='left')
+    model = AutoModel.from_pretrained(E4B, torch_dtype=torch.float16).cuda().eval()
+
+    @torch.no_grad()
+    def embed(texts, bs=32):
+        order = np.argsort([len(t) for t in texts]); X = np.zeros((len(texts), model.config.hidden_size), np.float16)
+        for s in range(0, len(texts), bs):
+            idx = order[s:s + bs]
+            b = tok([texts[i] for i in idx], padding=True, truncation=True, max_length=MAXLEN4B, return_tensors='pt').to('cuda')
+            h = torch.nn.functional.normalize(model(**b).last_hidden_state[:, -1].float(), dim=1)   # left padding: last position = last token
+            X[idx] = h.cpu().numpy().astype(np.float16)
+        return X
+    return embed
+
+
+def cmd_embed4b(a):
+    """i = -1: the concept articles as documents ("title\n\nlead", no instruction). i >= 0: shard i of --shards of the papers as instructed
+    queries ("Instruct: ...\nQuery:title\n\nabstract"; allai = the AI-rewritten abstract). -> OUT/vec4b/*.npz (float16, unit length)."""
+    import sqlite3
+    d = OUT / 'vec4b'; d.mkdir(parents=True, exist_ok=True)
+    dest = d / ('articles.npz' if a.i < 0 else f'{a.vectors}-{a.i:02d}.npz')
+    if dest.exists():
+        log(skipped=dest.name); return
+    if a.i < 0:
+        C = pd.read_parquet(OUT / 'concepts_mapped.parquet').dropna(subset=['art'])
+        leads = pd.concat([pd.read_parquet(f, columns=['id', 'title', 'lead']) for f in sorted((W1.OUT / 'leads').glob('lead-*.parquet'))])
+        leads = leads[leads['id'].isin(set(C['art'].astype('int64')))].drop_duplicates('id')
+        ids, texts = leads['id'].to_numpy(np.int64), [f'{t}\n\n{l}' for t, l in zip(leads['title'], leads['lead'])]
+    else:
+        allids = json.loads((d / f'ids_{a.vectors}.json').read_text())
+        part = allids[a.i::a.shards]
+        db = sqlite3.connect(f'file:{_texts_db(a.vectors)}?mode=ro', uri=True)
+        ids, texts = [], []
+        for p in part:
+            r = db.execute('select title, abstract from abstracts where paper_id = ?', (p,)).fetchone()
+            if r and r[1]:
+                ids.append(p); texts.append(f'Instruct: {TASK4B}\nQuery:{r[0] or ""}\n\n{r[1]}')
+        ids = np.array(ids)
+    log(dest=dest.name, texts=len(texts))
+    X = _embedder()(texts)
+    tmp = dest.with_name('.tmp-' + dest.name)
+    np.savez(open(tmp, 'wb'), ids=ids, X=X); tmp.replace(dest)
+    log(saved=dest.name)
+
+
+def cmd_match4b(a):
+    """Top-K concept articles per paper by CSLS over cosine (2 cos - r_paper - r_article, r = mean cosine to the CSLS_K nearest of the other
+    side, both computed over ALL papers of the set) -> OUT/match.parquet or match_allai.parquet, in wiki2's schema."""
+    import torch
+    C = pd.read_parquet(OUT / 'concepts_mapped.parquet').dropna(subset=['art'])
+    z = np.load(OUT / 'vec4b' / 'articles.npz'); aid = z['ids']; A = torch.tensor(z['X'].astype(np.float32)).cuda()
+    fs = sorted((OUT / 'vec4b').glob(f'{a.vectors}-*.npz'))
+    if len(fs) != a.shards:
+        raise SystemExit(f'{len(fs)} of {a.shards} {a.vectors} shards present')
+    ids = np.concatenate([np.load(f)['ids'] for f in fs]); P = torch.tensor(np.concatenate([np.load(f)['X'] for f in fs]).astype(np.float32)).cuda()
+    B = 4096
+    r_p = torch.empty(len(ids), device='cuda'); topA = torch.full((len(aid), CSLS_K), -2.0, device='cuda')
+    for s in range(0, len(ids), B):
+        S = P[s:s + B] @ A.T
+        r_p[s:s + B] = S.topk(CSLS_K, dim=1).values.mean(1)
+        topA = torch.cat([topA, S.topk(min(CSLS_K, S.shape[0]), dim=0).values.T], 1).topk(CSLS_K, dim=1).values
+    r_a = topA.mean(1)
+    rows = []
+    for s in range(0, len(ids), B):
+        S = P[s:s + B] @ A.T
+        v, j = (2 * S - r_p[s:s + B, None] - r_a[None, :]).topk(K, dim=1); cs = S.gather(1, j)
+        rows.append((np.repeat(np.arange(s, s + len(v)), K), aid[j.cpu().numpy()].ravel(), v.cpu().numpy().ravel(), cs.cpu().numpy().ravel()))
+    pi = np.concatenate([r[0] for r in rows])
+    df = pd.DataFrame(dict(paper_id=ids[pi], art=np.concatenate([r[1] for r in rows]), csls=np.concatenate([r[2] for r in rows]),
+                           cos=np.concatenate([r[3] for r in rows]), rank=np.tile(np.arange(K), len(pi) // K)))
+    df = df.merge(C[['art', 'cid', 'name', 'level']].astype({'art': 'int64'}), on='art', how='left')
+    df.to_parquet(OUT / ('match_allai.parquet' if a.vectors == 'allai' else 'match.parquet'), index=False)
+    u = df.groupby('art').size()
+    log(papers=len(ids), concepts_used=int(df['art'].nunique()), max_papers_one_concept=int(u.max()), top20_share=float(u.nlargest(20).sum() / len(df)))
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['concepts', 'match', 'oatags_chunk', 'oatags_merge', 'validate', 'graph', 'measures', 'style', 'site'])
+    ap.add_argument('cmd', choices=['concepts', 'match', 'oatags_chunk', 'oatags_merge', 'validate', 'graph', 'measures', 'style', 'site',
+                                    'ids4b', 'embed4b', 'match4b'])
+    ap.add_argument('--shards', type=int, default=16)
     ap.add_argument('i', nargs='?', type=int, default=0)
     ap.add_argument('--source', default='match', choices=['match', 'oatags', 'oatags_nostyle', 'allai', 'consensus'])
     ap.add_argument('--vectors', default='original', choices=['original', 'allai'])
