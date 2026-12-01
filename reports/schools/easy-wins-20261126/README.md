@@ -1,4 +1,4 @@
-# Current all-school progress — November 30, 2026
+# Current all-school progress — December 1, 2026
 
 All 40 schools have fresh measurements of their current canonical native packages, live gate findings and exact-inventory local-copy counts. Each row retains its actual observation time and pinned measurement-code revision. Scores use the existing formula and are reranked from these measured facts. The current receipt identifies working-tree evidence versions, including pending source edits, without treating the refresh as approval of those edits.
 
@@ -12,9 +12,9 @@ Scores retain the formula: 30% student coverage, 20% PI-paper coverage, 20% reso
 
 The home/website column measures resolved process outcomes, including supported bounded reasons and official links that could not be fetched under the recorded access policy. It does not mean every PI has a working lab website. A prospective process inventory can differ from the built PI census; the table preserves those distinct denominators. An explicitly unproven appointment year remains unproven even when the relevant workflow gate passes.
 
-The Live column retains the independently observed provisional website-publication baseline in website-publication.json. It is not a fresh deployment check or a formal research-release approval. The requested stage closeouts and this report followup include the user-authorized push to `origin/dev`. Website publication and hosting are outside this update.
+The Live column retains the independently observed provisional website-publication baseline in website-publication.json. It is not a fresh deployment check or a formal research-release approval. The December 1 update reconciles these measurements with the latest website publication; it does not approve uncommitted research decisions or declare the formal research release complete.
 
-`refresh.py` and `render.py` preserve the table recipe. `LATEST-REFRESH-EVIDENCE-20261130.json` binds all 40 new observations, the actual execution helper, isolated copy counters and input-version checks. Accuracy summaries are read from canonical live data, including retained local review rounds. Each row guards declared native and reviewed inputs, its accuracy summaries and package files; all sources are rechecked before rendering. Recent exact-inventory counters from this refresh may be reused with their original `counted_at` retained. Earlier all-school evidence and `STAGE-WRAP-EVIDENCE-20261130.json` remain historical records of their own measurements. Original catalogs, shared counters, school decisions and scientific outputs are preserved.
+`refresh.py` and `render.py` preserve the table recipe. `LATEST-REFRESH-EVIDENCE-20261201.json` binds all 40 December 1 observations, the execution helpers, isolated copy counters and input-version checks. Actively collected KAIST and UIUC capture databases are read from consistent SQLite backups; the live collectors and catalogs remain unchanged. Accuracy summaries are read from canonical live data, including retained local review rounds. Each row guards declared native and reviewed inputs, its accuracy summaries and package files; all sources are rechecked before rendering. Recent exact-inventory counters from this refresh may be reused with their original `counted_at` retained. Earlier all-school evidence and `STAGE-WRAP-EVIDENCE-20261130.json` remain historical records of their own measurements. Original catalogs, shared counters, school decisions and scientific outputs are preserved.
 
 ## Historical completed November 26 batch
 
