@@ -461,6 +461,9 @@ SITE_SPACES = [   # page order: the wording control (original vs rewritten abstr
     ('abs:specter2_proximity', 'Abstract, original wording', 'SPECTER2 (proximity adapter) on title and abstract as published'),
     ('abs:specter2_proximity__allai', 'Abstract, every one AI-rewritten', 'the same model on each abstract after Qwen2.5-7B rewrote it with one fixed prompt: wording is AI for every paper'),
     ('cites', 'Citations', 'what the paper cites: TF-IDF over cited works, 256-dimensional SVD; no wording at all'),
+    ('npz:features', 'Paper features', 'named benchmarks and datasets, methods and models, task and keywords that a local language model read from each paper (TF-IDF, 256-dimensional SVD)'),
+    ('npz:wikigraph', 'Wikipedia link graph', 'each paper placed on its 10 nearest Wikipedia articles, smoothed one hop over the links between articles: linked concepts count as near'),
+    ('npz:wiki', 'Wikipedia concepts (no links)', 'robustness: the same nearest articles without the link smoothing'),
     ('abs:specter2_base', 'Abstract, original wording (SPECTER2 base)', 'robustness: the base model'),
     ('abs:specter2_base__allai', 'Abstract, AI-rewritten (SPECTER2 base)', 'robustness: the base model'),
 ]
@@ -481,7 +484,7 @@ def cmd_site(a):
             continue
         r = json.loads(f.read_text())
         bins = pd.read_parquet(b)
-        out['spaces'].append(dict(id=sid, label=label, how=how, main=not sid.startswith('abs:specter2_base'),
+        out['spaces'].append(dict(id=sid, label=label, how=how, main=not (sid.startswith('abs:specter2_base') or sid == 'npz:wiki'),
                                   shift=r['shift'], E1=r['E1'], E2=r['E2'],
                                   bins={o: [dict(band=x.band, mean=round(x.mean, 4), lo=round(x.lo, 4), hi=round(x.hi, 4), n=int(x.n)) for x in g.itertuples()]
                                         for o, g in bins.groupby('outcome')}))
