@@ -948,17 +948,37 @@
    "coordinator_check": "claude-umd-1201 2026-12-01: quotes re-verified verbatim against stored bytes"
   },
   {
-   "person": "Tamara Clegg",
-   "url": "https://yxlab.info.umd.edu/people/faculty/",
+   "person": "Howard Elman",
+   "url": "https://www.cs.umd.edu/users/elman/",
    "decision": "website_found",
-   "reviewer": "claude-umd-websites-w2-1201",
+   "reviewer": "claude-umd-1201",
    "reviewed_on": "2026-12-01",
-   "at": "2026-12-01T16:40:00",
-   "sha256": "a56a991a0ecfc714a7e9a2d1cf93edbc7f903779db4a3b2c7c3a0593ea26e5de",
-   "name_quote": "Tamara Clegg Tamara Clegg is an associate professor in the College of Information Studies",
-   "tie_quote": "Faculty - Youth eXperience (YX) Lab - iSchool - University of Maryland",
-   "reason": "YX Lab (co-directed by Clegg and Subramaniam per the lab contact page sha 69721a7e) faculty page names her; the reviewer first picked the contact page, which the gate rejects as a contact form. Coordinator claude-umd-1201 replaced it with the lab faculty page (live capture via school_web, quotes verified).",
-   "coordinator_check": "claude-umd-1201 2026-12-01"
+   "at": "2026-12-01T11:45:36",
+   "sha256": "3284846827631f63fbad287864b7af9eae78e1634a703eafe230712db3cc6d74",
+   "name_quote": "Howard Elman",
+   "tie_quote": "Position, University of Maryland at College Park Professor Department of Computer Science",
+   "reason": "stage-3 websites audit fix (independent reviewer claude-umd-audit-websites3-1201, seed 10bd4a7457ec, sample f324caf5c0f4e03d): his CS department profile (www.cs.umd.edu/people/helman, stored sha 9e3ad36d) links his name to https://www.cs.umd.edu/users/elman/, his own UMD homepage (live capture 200, sha above: name, Professor, Department of Computer Science, CV, IFISS software). The register had profile_only_no_homepage."
+  },
+  {
+   "person": "Tamara Clegg",
+   "url": "https://ischool.umd.edu/faculty-staff/tamara-clegg",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reviewer": "claude-umd-1201",
+   "reviewed_on": "2026-12-01",
+   "reason": "stage-3 websites audit fix (independent reviewer claude-umd-audit-websites3-1201, seed 10bd4a7457ec, sample f324caf5c0f4e03d): her iSchool profile (stored 200 capture, sha 4c4df31f) links no personal site. She co-directs the Youth eXperience (YX) Lab, whose shared site names her only on its contact page (\"YX Lab Co-Directors: Dr. Mega Subramaniam or Dr. Tammy Clegg\", sha 69721a7e); its faculty page is a roster of several faculty (sha a56a991a), so no page of her own or naming her as the site's leader was found.",
+   "sources": [
+    "https://ischool.umd.edu/faculty-staff/tamara-clegg",
+    "https://yxlab.info.umd.edu/contact-us/",
+    "https://yxlab.info.umd.edu/people/faculty/"
+   ],
+   "evidence": [
+    {
+     "url": "https://ischool.umd.edu/faculty-staff/tamara-clegg",
+     "sha256": "4c4df31fcff7d1d40e4af1b40446f499ae0181f626a6c6fd2d1ca1b73d65b693",
+     "quote": "Tamara Clegg Research Areas of Expertise"
+    }
+   ]
   }
  ]
 }

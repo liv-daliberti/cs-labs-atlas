@@ -43,3 +43,14 @@ Per-PI process v4: stage 3 ran as soon as stage 1 passed; stage 2 (computing-rel
 
 ## Exceptions
 None. The labpage-additions.json proposal file written by the audit is unreviewed and not committed.
+
+## 2026-12-01: stage 3 for the 217-PI census (claude-umd-1201)
+
+Stage 2 (passed 2026-11-29) grew the census from 99 to 217 PIs; this pass took the 118 new PIs through stage 3. Gate 3 PASS, 0 open, recorded 2026-12-01T16:58Z.
+
+- **Homes.** 205 inferred from listings; 13 reviewed `census-overrides-school.json` entries from Codex's source precheck (`scratch/umd-stage3-1130`), every quote re-verified against stored bytes, plus Jing Liu (College of Education directory: Teaching and Learning, Policy and Leadership). Charter `home_units` gained Kinesiology, HDQM and TLPL. Homes audit redraw (seed `bd9d1ec78ed3`, sample `8be3bb91b2f7ed65`, independent reviewer `claude-umd-audit-homes-1201`): 49 pass / 1 fail; Skakun fixed to Geographical Sciences (GEOG professors page). Shared `hierarchy/reviewed/home-departments.json`: only the umd rows replaced (99 -> 217), left uncommitted in main like the other onboardings.
+- **Build.** `pis.json` 217 PIs; every build was a trial to scratch first and compared per PI against the live package (no paper, student or student-paper link lost).
+- **Lab-page discovery.** The 118 new PIs: live-first (the shared Wayback slot was booked ~5 min ahead), then full mode with Wayback for the 93 without a site; merge and audit; the audit's regenerated `labpage-additions.json` was restored (proposals kept in scratch only).
+- **Website register.** Built to scratch and merged: the 99 reviewed rows kept byte-identical (except Elman, an audit fix), 118 rows added, `pi_keys` = 217. Two reviewers (`claude-umd-websites-w1/w2-1201`) checked all 118 new rows: 57 `person-website-review.json` decisions after fixes. Register: 164 websites, 53 reasons, 0 neither, 0 pending archive.
+- **Websites audit redraw** (seed `10bd4a7457ec`, sample `f324caf5c0f4e03d`, independent reviewer `claude-umd-audit-websites3-1201`): 48 pass / 2 fail, both fixed: Howard Elman has a UMD homepage (cs.umd.edu/users/elman/, linked by his profile); Tamara Clegg's YX Lab faculty roster is not her page (now `profile_only_no_homepage`; the shared co-directed lab site names her only on its contact page).
+- **Known soft rows (passed by the auditor):** Ball's scholar.rhsmith page is robots-disallowed live (Wayback-sourced); Chopra's and Pecht's lab home pages name them only on other pages of the same officially linked sites; Abshire's pick is an ISR lab page.

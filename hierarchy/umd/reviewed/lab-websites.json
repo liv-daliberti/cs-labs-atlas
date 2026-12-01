@@ -1840,9 +1840,9 @@
   {
    "pi": "Howard Elman",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cs.umd.edu/people/faculty: ok; department_listing https://cs.umd.edu/people/faculty: ok_wayback; school_profile https://www.cs.umd.edu/people/helman: ok.",
-   "audited_at": "2026-11-25T03:30:16+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-01T16:18:36+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -1883,6 +1883,18 @@
      "url": null,
      "at": "2026-11-24T23:00:50+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.umd.edu/users/elman/",
+     "at": "2026-12-01T11:45:36",
+     "sha256": "3284846827631f63fbad287864b7af9eae78e1634a703eafe230712db3cc6d74",
+     "name_quote": "Howard Elman",
+     "tie_quote": "Position, University of Maryland at College Park Professor Department of Computer Science",
+     "reviewer": "claude-umd-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "stage-3 websites audit fix (independent reviewer claude-umd-audit-websites3-1201, seed 10bd4a7457ec, sample f324caf5c0f4e03d): his CS department profile (www.cs.umd.edu/people/helman, stored sha 9e3ad36d) links his name to https://www.cs.umd.edu/users/elman/, his own UMD homepage (live capture 200, sha above: name, Professor, Department of Computer Science, CV, IFISS software). The register had profile_only_no_homepage."
     }
    ],
    "places_checked": [
@@ -1893,11 +1905,37 @@
    "checked_at": "2026-11-24T23:00:50+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.cs.umd.edu/users/elman/",
+   "kind": "lab_site",
+   "sha256": "3284846827631f63fbad287864b7af9eae78e1634a703eafe230712db3cc6d74",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.umd.edu/users/elman/",
+     "at": "2026-12-01T11:45:36",
+     "sha256": "3284846827631f63fbad287864b7af9eae78e1634a703eafe230712db3cc6d74",
+     "name_quote": "Howard Elman",
+     "tie_quote": "Position, University of Maryland at College Park Professor Department of Computer Science",
+     "reviewer": "claude-umd-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "stage-3 websites audit fix (independent reviewer claude-umd-audit-websites3-1201, seed 10bd4a7457ec, sample f324caf5c0f4e03d): his CS department profile (www.cs.umd.edu/people/helman, stored sha 9e3ad36d) links his name to https://www.cs.umd.edu/users/elman/, his own UMD homepage (live capture 200, sha above: name, Professor, Department of Computer Science, CV, IFISS software). The register had profile_only_no_homepage."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "stage-3 websites audit fix (independent reviewer claude-umd-audit-websites3-1201, seed 10bd4a7457ec, sample f324caf5c0f4e03d): his CS department profile (www.cs.umd.edu/people/helman, stored sha 9e3ad36d) links his name to https://www.cs.umd.edu/users/elman/, his own UMD homepage (live capture 200, sha above: name, Professor, Department of Computer Science, CV, IFISS software). The register had profile_only_no_homepage.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Jeffrey Foster",
@@ -16510,8 +16548,8 @@
   {
    "pi": "Tamara Clegg",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-umd-1201, 2026-12-01): stage-3 websites audit fix (independent reviewer claude-umd-audit-websites3-1201, seed 10bd4a7457ec, sample f324caf5c0f4e03d): her iSchool profile (stored 200 capture, sha 4c4df31f) links no personal site. She co-directs the Youth eXperience (YX) Lab, whose shared site names her only on its contact page (\"YX Lab Co-Directors: Dr. Mega Subramaniam or Dr. Tammy Clegg\", sha 69721a7e); its faculty page is a roster of several faculty (sha a56a991a), so no page of her own or naming her as the site's leader was found.",
    "audited_at": "2026-12-01T16:22:41+00:00",
    "checks": [
     {
@@ -16610,16 +16648,28 @@
      "final_url": "https://web.archive.org/web/20191213014411id_/https://ischool.umd.edu/researchprojects/bering-land-bridge-alaskan-animal-adaptations-web-page"
     },
     {
-     "source": "web_search_reviewed",
+     "source": "reviewed_absence_source",
+     "url": "https://ischool.umd.edu/faculty-staff/tamara-clegg",
+     "at": "2026-12-01T00:00:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": null,
+     "quote": null
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://yxlab.info.umd.edu/contact-us/",
+     "at": "2026-12-01T00:00:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": null,
+     "quote": null
+    },
+    {
+     "source": "reviewed_absence_source",
      "url": "https://yxlab.info.umd.edu/people/faculty/",
-     "at": "2026-12-01T16:40:00",
-     "sha256": "a56a991a0ecfc714a7e9a2d1cf93edbc7f903779db4a3b2c7c3a0593ea26e5de",
-     "name_quote": "Tamara Clegg Tamara Clegg is an associate professor in the College of Information Studies",
-     "tie_quote": "Faculty - Youth eXperience (YX) Lab - iSchool - University of Maryland",
-     "reviewer": "claude-umd-websites-w2-1201",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-01",
-     "note": "YX Lab (co-directed by Clegg and Subramaniam per the lab contact page sha 69721a7e) faculty page names her; the reviewer first picked the contact page, which the gate rejects as a contact form. Coordinator claude-umd-1201 replaced it with the lab faculty page (live capture via school_web, quotes verified)."
+     "at": "2026-12-01T00:00:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": null,
+     "quote": null
     }
    ],
    "places_checked": [
@@ -16632,46 +16682,16 @@
    "checked_at": "2026-12-01T15:55:26+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://yxlab.info.umd.edu/people/faculty/",
-   "kind": "pi_homepage",
-   "people_page": "https://ischool.umd.edu/centers-and-labs/hcil",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "web_search_reviewed",
-   "listed_on": "https://www.ischool.umd.edu/faculty-staff/tamara-clegg",
-   "sha256": "a56a991a0ecfc714a7e9a2d1cf93edbc7f903779db4a3b2c7c3a0593ea26e5de",
-   "evidence": {
-    "url": "https://ischool.umd.edu/centers-and-labs/hcil",
-    "sha256": "fd272005ea7bf5a2f2132776d6a2ba653b3585b74148d8a7715c760d20537b87",
-    "quote": null
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "web_search_reviewed",
-     "url": "https://yxlab.info.umd.edu/people/faculty/",
-     "at": "2026-12-01T16:40:00",
-     "sha256": "a56a991a0ecfc714a7e9a2d1cf93edbc7f903779db4a3b2c7c3a0593ea26e5de",
-     "name_quote": "Tamara Clegg Tamara Clegg is an associate professor in the College of Information Studies",
-     "tie_quote": "Faculty - Youth eXperience (YX) Lab - iSchool - University of Maryland",
-     "reviewer": "claude-umd-websites-w2-1201",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-01",
-     "note": "YX Lab (co-directed by Clegg and Subramaniam per the lab contact page sha 69721a7e) faculty page names her; the reviewer first picked the contact page, which the gate rejects as a contact form. Coordinator claude-umd-1201 replaced it with the lab faculty page (live capture via school_web, quotes verified)."
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified": false,
-   "verified_by": "hand_review",
-   "verification_reason": "YX Lab (co-directed by Clegg and Subramaniam per the lab contact page sha 69721a7e) faculty page names her; the reviewer first picked the contact page, which the gate rejects as a contact form. Coordinator claude-umd-1201 replaced it with the lab faculty page (live capture via school_web, quotes verified).",
-   "review_prior": {
-    "coverage": "website",
-    "reason_code": "lab_site",
-    "url": "https://ischool.umd.edu/centers-and-labs/hcil",
-    "rejected_url": null
-   },
-   "unverified_reason": "no stored capture of the page to check against"
+   "rejected_url": "https://ischool.umd.edu/centers-and-labs/hcil",
+   "rejected_reason": "stage-3 websites audit fix (independent reviewer claude-umd-audit-websites3-1201, seed 10bd4a7457ec, sample f324caf5c0f4e03d): her iSchool profile (stored 200 capture, sha 4c4df31f) links no personal site. She co-directs the Youth eXperience (YX) Lab, whose shared site names her only on its contact page (\"YX Lab Co-Directors: Dr. Mega Subramaniam or Dr. Tammy Clegg\", sha 69721a7e); its faculty page is a roster of several faculty (sha a56a991a), so no page of her own or naming her as the site's leader was found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    "https://ischool.umd.edu/faculty-staff/tamara-clegg",
+    "https://yxlab.info.umd.edu/contact-us/",
+    "https://yxlab.info.umd.edu/people/faculty/"
+   ]
   },
   {
    "pi": "Alireza Khaligh",
