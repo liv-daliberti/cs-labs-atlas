@@ -298,7 +298,7 @@ MAPPINGS = [   # page order; the first leads (null placebos)
     ('oatags', 'OpenAlex concept tags', "OpenAlex's own classifier tags each paper with concepts (level 2 or deeper, score 0.3 or more)"),
     ('', 'Our projection, original abstracts', 'each abstract matched to its 10 nearest concept articles (same embedding model for both, each side centred, hubness-corrected)'),
     ('allai', 'Our projection, AI-rewritten abstracts', 'the same projection after every abstract was rewritten by one model: wording is AI wording for every paper'),
-    ('consensus', 'Both routes agree (strict)', 'OpenAlex tags kept only where the projection supports them (same concept or a shared specific ancestor); keeps 11% of tags'),
+    ('consensus', 'Both routes agree (strict)', 'OpenAlex tags kept only where the projection found the same concept; keeps 11% of tags'),
 ]
 
 
@@ -308,6 +308,10 @@ def cmd_site(a):
     but lists a concept only when our projection supports it in at least SUPPORT of its taggings, so word-triggered misfires ('Key (lock)' from
     'key insights') do not appear as findings."""
     SUPPORT, MIN_SHARE = 0.15, 0.004
+    # OpenAlex no longer serves the concept hierarchy (ancestors are null in the snapshot and the API, checked 2026-12-01), so a concept's field
+    # cannot be read off it; a Wikipedia title qualifier that names another field marks a same-word concept of that field ('Anomaly (physics)',
+    # 'Key (lock)') and is left out of the table
+    OK_QUAL = re.compile(r'\b(comput\w*|math\w*|statistics|machine learning|programming|software|algorithms?|graph theory|logic|data|networking|signal processing|optimi[sz]ation|engineering|cryptography|linguistics|probability|information theory)\b', re.I)
     C = pd.read_parquet(OUT / 'concepts_mapped.parquet')
     anc = {c: set(json.loads(x)) for c, x in zip(C['cid'], C['ancestors'])}
     level = dict(zip(C['cid'], C['level'])); name = dict(zip(C['cid'], C['name']))
@@ -332,20 +336,25 @@ def cmd_site(a):
             elif p in none_:
                 cn[t] = cn.get(t, 0) + 1
             tot[t] = tot.get(t, 0) + 1
-            if q and any(meet(t, c, anc, level) <= 0.6 for c in q):
+            if t in q:          # the projection found the same concept
                 sup[t] = sup.get(t, 0) + 1
     t = pd.DataFrame(dict(heavy=pd.Series(ch) / len(heavy), none=pd.Series(cn) / len(none_))).fillna(0)
     t['support'] = pd.Series({c: sup.get(c, 0) / tot[c] for c in t.index})
-    t = t[((t['heavy'] >= MIN_SHARE) | (t['none'] >= MIN_SHARE)) & (t['support'] >= SUPPORT)]
+    def other_field(c):
+        m = re.search(r'\(([^)]*)\)\s*$', name.get(c, ''))
+        return bool(m) and not OK_QUAL.search(m.group(1)) and not re.fullmatch(r'[A-Z0-9-]+', m.group(1))   # an acronym is no field
+    infield = {c for c in t.index if not other_field(c)}
+    dropped = sorted(name.get(c, c) for c in t.index if c not in infield and t.loc[c, 'support'] >= SUPPORT and max(t.loc[c, 'heavy'], t.loc[c, 'none']) >= MIN_SHARE)
+    t = t[((t['heavy'] >= MIN_SHARE) | (t['none'] >= MIN_SHARE)) & (t['support'] >= SUPPORT) & t.index.isin(infield)]
     t['ratio'] = (t['heavy'] + 1e-3) / (t['none'] + 1e-3)
     def rows(df):
         return [dict(concept=name.get(c, c), level=int(level.get(c, -1)), heavy=round(float(r.heavy), 4), none=round(float(r.none), 4), ratio=round(float(r.ratio), 2)) for c, r in df.iterrows()]
     out = dict(generated=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), concepts=int(len(C)), concepts_with_article=int(C['art'].notna().sum()),
-               papers_tagged=len(oa), heavy_papers=len(heavy), none_papers=len(none_), support_min=SUPPORT,
+               papers_tagged=len(oa), heavy_papers=len(heavy), none_papers=len(none_), support_min=SUPPORT, other_field_dropped=dropped,
                validation=dict(precision_at5_v1=val['v1_all_articles']['precision_at5'], precision_at5_v2=val['v2_centred_csls']['precision_at5'],
                                random_precision_at5=val['random_baseline_precision_at5'], concept_share_v1=val['v1_all_articles']['concept_share_of_matches'],
                                top20_share_v1=val['v1_all_articles']['top20_share'], top20_share_v2=val['v2_centred_csls']['top20_share']),
-               mappings=maps, gains=rows(t.sort_values('ratio', ascending=False).head(15)), losses=rows(t.sort_values('ratio').head(15)))
+               mappings=maps, gains=rows(t[t['ratio'] >= 1.25].sort_values('ratio', ascending=False).head(15)), losses=rows(t[t['ratio'] <= 0.8].sort_values('ratio').head(15)))
     (OUT / 'site.json').write_text(json.dumps(out, indent=1, default=float))
     log(site=str(OUT / 'site.json'), mappings=len(maps), gains=[g['concept'] for g in out['gains'][:8]], losses=[g['concept'] for g in out['losses'][:8]])
 
