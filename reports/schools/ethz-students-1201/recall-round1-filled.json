@@ -1,0 +1,5209 @@
+{
+ "schema": 1,
+ "scope_hold_schema": 1,
+ "school": "ethz",
+ "drawn_at": "2026-12-01T19:07:31Z",
+ "drawn_by": "claude-ethz-students-1201",
+ "seed": 3272210102,
+ "binds": {
+  "students.json": "3b54c84581b47bb43c1240a838284866090562d945dbb9b4292a7c9f0bc64e86",
+  "pis.json": "293a0b18705b975377a4cb696393dac7bf80f7534284e23f8894e83d6b2dc17d"
+ },
+ "current_from_year": 2025,
+ "sizes": {
+  "0": 66,
+  "1-2": 24,
+  "3+": 120
+ },
+ "picked": {
+  "0": 10,
+  "1-2": 10,
+  "3+": 10
+ },
+ "how": "tools/student_recall.py draw: seeded stratified sample by recorded student rows (0 / 1-2 / 3+); the checker fills `verdict`, `page` and `listed`",
+ "sample": [
+  {
+   "pi": "Christoph Hölscher",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "cog.ethz.ch/people.html is a group-photo page; the site lists five individual profile pages but no member list; web search found no group list page."
+  },
+  {
+   "pi": "Christopher Onder",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "No candidate URLs; web search found no group or member page for him at ETH."
+  },
+  {
+   "pi": "Francesco Corman",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://francescocorman.eu/",
+     "source": "audit lab_page.lab_site"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.ivt.ethz.ch/en/ts/team/researchers.html",
+    "sha256": "bb99c6af48dcd6dab879c1667c6eba498ab66f64e165f8a800e5d8c921fa4e9a",
+    "quote": "Transportsysteme",
+    "fetched_at": "2026-12-01T14:12:38"
+   },
+   "listed": [
+    {
+     "name": "Elisabeth Brugger",
+     "role": "researcher",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Thomas Dubach",
+     "role": "researcher",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Florian Flükiger-Fuchs",
+     "role": "researcher",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tom Janssen",
+     "role": "researcher",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Viera Klasovitá",
+     "role": "researcher",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jan Lordieck",
+     "role": "researcher",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tongcheng Ouyang",
+     "role": "researcher",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Role is the heading \"Researchers\" (no PhD/postdoc split on the page); list is JSON-loaded.",
+   "extra_pages": [
+    {
+     "url": "https://www.ivt.ethz.ch/en/ts/team/researchers/_jcr_content/par/personlist_1785485106.list.json?language=en",
+     "sha256": "10130bb442780a80916e78f17517ea21536a2ad704575694ac3ae6297f31d72a"
+    }
+   ]
+  },
+  {
+   "pi": "Friedemann Mattern",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://people.inf.ethz.ch/mattern/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "http://www.vs.inf.ethz.ch/",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://people.inf.ethz.ch/mattern/publ.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://www.inf.ethz.ch/people/person-detail.mattern.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "people.inf.ethz.ch/mattern/ (captured) is a personal page: led the group 1999-2020, links to the old vs.inf group site but lists no members."
+  },
+  {
+   "pi": "Gábor Székely",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "http://www.vision.ee.ethz.ch/index.en.html",
+     "source": "audit lab_page.lab_site"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "candidate http://www.vision.ee.ethz.ch/index.en.html redirects (non-approved target) and the final vision.ee.ethz.ch/index.en.html returns 404."
+  },
+  {
+   "pi": "Luca Benini",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "http://www.iis.ee.ethz.ch/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://ethz.ch/content/specialinterest/itet/integrated-systems-lab/integrated-systems-lab/en",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://iis.ee.ethz.ch/people.html",
+    "sha256": "d81ecbbd56ae6102224783943bcc2e9eb63e4d4b12ad4b30fbec6dc65cb2a38b",
+    "quote": "Digital Circuits and Systems (Prof. Benini)",
+    "fetched_at": "2026-12-01T14:12:02"
+   },
+   "listed": [
+    {
+     "name": "Andrea Acquaviva",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Thomas Benz",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kai Berszin",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Marco Bertuletti",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Christine Braun-Roth",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Glenn Bucagu",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Danilo Cammarata",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Luca Colagrande",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Andrea Cossettini",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Pu Deng",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sahand Divsalar",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gianmarco Fortunelli",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sebastian Frey",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tim Frey",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zexin Fu",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Paolo Galfano",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Andrea Mattia Garavagno",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Petr Grinberg",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Frank Kagan Gürkaynak",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Germain Haugou",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Cédric Hirschi",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Caroline Holck",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Thorir Ingolfsson",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gamze Islamoglu",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jayanth Jonnalagadda",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Victor Jung",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Victor Kartsch Morinigo",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lionnus Kesting",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Cyril Koenig",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Navaneeth Kunhi Purayil",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lorenzo Lamberti",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Christoph Leitner",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lorenzo Leone",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jakub Mandula",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Philipp Mayer",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sergio Mazzola",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Rafael Medina Morillas",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yukio Miyasaka",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Julian Moosmann",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Vira Ohorodnyk",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Alice Pagnoux",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Daniele Palossi",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Hong Pang",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Viviane Potocnik",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Irina Rau",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Christopher Reinwardt",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Philippe Sauter",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lukas Schulthess",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Aofeng Shen",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Diyou Shen",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Giusy Spacone",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Anna Tegon",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Alessandro Vanelli Coralli",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Federico Villani",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Bowen Wang",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Run Wang",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Philip Wiese",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Chen Wu",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Enrico Zelioli",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Chi Zhang",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yichao Zhang",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Daoxin Zhong",
+     "role": "member",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Group list is JSON under the heading \"Digital Circuits and Systems (Prof. Benini)\"; the list gives no role per person, so all are role member. UNSURE: includes staff/admin.",
+   "extra_pages": [
+    {
+     "url": "https://iis.ee.ethz.ch/people/_jcr_content/par/personlist_247677858.list.json?language=en",
+     "sha256": "1fd77791362cb3d44854c1043ddb732297d44fc0cef0a651a3c53e4c48e8bf5b"
+    }
+   ]
+  },
+  {
+   "pi": "Matthias Troyer",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "No candidate URLs; his former ETH host tcmp.ethz.ch is robots-blocked for the tool; no other member page found."
+  },
+  {
+   "pi": "Metin Sitti",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "No candidate URLs; web search shows only the Max Planck (Stuttgart) department site and an affiliated ETH chair; no ETH group member page."
+  },
+  {
+   "pi": "Qiuting Huang",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "http://www.iis.ee.ethz.ch/",
+     "source": "audit lab_page.lab_site"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Candidate iis.ee.ethz.ch people page (captured) has no group heading for his analog group; no own member page found."
+  },
+  {
+   "pi": "Ulrik Brandes",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://sn.ethz.ch/team/brandes_group.html",
+    "sha256": "d256c5ecc230a3f59240bbce5f23bf7fee603ae725f4a827d48890ef40c700ac",
+    "quote": "Scientific Team",
+    "fetched_at": "2026-12-01T14:14:18"
+   },
+   "listed": [
+    {
+     "name": "Gordana Marmulla",
+     "role": "postdoc",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Hugo Fabrègues",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Amod Sahasrabudhe",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Oliver Chiriac",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Aline Isenschmid",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "pi": "Andrew Jackson",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://epm.ethz.ch/",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://epm.ethz.ch/people/phd-students.html",
+    "sha256": "ad37f8554b8d75c6a5cc920f7f44ac9918486597d56a0ad8e607a6b7d606b882",
+    "quote": "Doctoral students",
+    "fetched_at": "2026-12-01T14:10:21"
+   },
+   "listed": [
+    {
+     "name": "Sofya Dobrynina",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lennart Kira",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Marco Loncar",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jingtao Min",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Marco Ribi",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Longhui Yuan",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yutong Zhang",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Matthew Maitra",
+     "role": "postdoc",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Dmitrii Tolmachev",
+     "role": "postdoc",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "",
+   "extra_pages": [
+    {
+     "url": "https://epm.ethz.ch/people/phd-students/_jcr_content/par/personlist_0.list.json?language=en",
+     "sha256": "1e83dcf1c4e0a6760cff11aa39e11b814a8ad4efc6d22cf4f8be5c0c19c16cc2"
+    },
+    {
+     "url": "https://epm.ethz.ch/people/postdocs.html",
+     "sha256": "b039804cba57ecc256bb8c125db7a7156a9e5d009713dcf254549e300769e7b3"
+    },
+    {
+     "url": "https://epm.ethz.ch/people/postdocs/_jcr_content/par/personlist.list.json?language=en",
+     "sha256": "f7bb4e545d04164bac7b3d80322a64452c34a86dab3c2c07c2a4df9bea61a498"
+    }
+   ]
+  },
+  {
+   "pi": "Bernhard Schölkopf",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://lre.inf.ethz.ch/team",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ethz.ch/de/die-eth-zuerich/organisation/who-is-who/infk/details.MTkyMjY0.TGlzdC8xOTA5LDg5MTA1NjU2NQ==.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Candidate lre.inf.ethz.ch/team/ (captured) is Mrinmaya Sachan's lab page, not the PI's own group; Schölkopf appears only as co-advisor there."
+  },
+  {
+   "pi": "Jules Jacobs",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://julesjacobs.com/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://julesjacobs.com/#students",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://julesjacobs.com/#publications-heading",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20260102043325id_/https://julesjacobs.com/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20260413113327id_/https://julesjacobs.com/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20261107043743id_/https://julesjacobs.com/",
+     "source": "audit students.pages"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://julesjacobs.com/",
+    "sha256": "c0eac07cb7d4ab18dccccef622555d9e605fe1b63b01afe9b70d910ecaded705",
+    "quote": "Current PhD students.",
+    "fetched_at": "2026-12-01T14:08:17"
+   },
+   "listed": [
+    {
+     "name": "Fabian Lukas Grubmüller",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "pi": "Komei Fukuda",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://people.inf.ethz.ch/fukudak/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://people.inf.ethz.ch/fukudak/publ/publ.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20250715165316id_/https://people.inf.ethz.ch/fukudak/",
+     "source": "audit students.pages"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://people.inf.ethz.ch/fukudak/",
+    "sha256": "fb0f4ca6f8c2129521cc1b7dbe17c283f6f5dbc83268214ac6b42c3e837b1733",
+    "quote": "Doctoral Students",
+    "fetched_at": "2026-12-01T14:08:18"
+   },
+   "listed": [
+    {
+     "name": "May Szedlák",
+     "role": "phd",
+     "section": "other",
+     "years": []
+    }
+   ],
+   "notes": "Single name under \"Doctoral Students\", no date or current marker."
+  },
+  {
+   "pi": "Marc Pollefeys",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.inf.ethz.ch/personal/pomarc/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://people.inf.ethz.ch/pomarc/publications.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20160223220855id_/https://www.inf.ethz.ch/personal/pomarc/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20160509224559id_/https://www.inf.ethz.ch/personal/pomarc/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://people.inf.ethz.ch/pomarc/",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://people.inf.ethz.ch/pomarc/",
+    "sha256": "eb277a185d907fb6e06b8a36d27917fa80c7673470dd5ed1be9f3172bb74f867",
+    "quote": "Current PhD students",
+    "fetched_at": "2026-12-01T14:08:27"
+   },
+   "listed": [
+    {
+     "name": "Lubor Ladicky",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Torsten Sattler",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Martin Oswald",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Yagız Aksoy",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Federico Camposeco",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ian Cherabier",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Andrea Cohen",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Christian Haene",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Dominik Honegger",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Bastien Jacquet",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Peidong Liu",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Fabio Maninchedda",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lorenz Meier",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Nikolay Savinov",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Thomas Schoeps",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lukas Schneider",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Pablo Speciale",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Olivier Saurer",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Petri Tanskanen",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Bernhard Zeisl",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Aparna Taneja",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Lionel Heng",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Jens Puwein",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Gim Hee Lee",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Alexander Schwing",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Georges Baatz",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Roland Angst",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Rahul Raguram",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "David Gallup",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Brian Clipp",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Changchang Wu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Li Guan",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Sudipta Sinha",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Seon Joo Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Jingyu Yan",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Paul Merrell",
+     "role": "masters",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Sriram-Thirthala Venkata",
+     "role": "masters",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Jason Repko",
+     "role": "masters",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Luca Ballan",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2009,
+      2015
+     ]
+    },
+    {
+     "name": "Amael Delaunoy",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2012,
+      2015
+     ]
+    },
+    {
+     "name": "Kalin Kolev",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2012,
+      2015
+     ]
+    },
+    {
+     "name": "Jean-Charles Bazin",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Friedrich Fraundorfer",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2007,
+      2012
+     ]
+    },
+    {
+     "name": "Kevin Koeser",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2009,
+      2013
+     ]
+    },
+    {
+     "name": "Roland Memisevic",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Christopher Zach",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2008,
+      2011
+     ]
+    },
+    {
+     "name": "Gabriel Brostow",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2008,
+      2009
+     ]
+    },
+    {
+     "name": "Jean-Sebastien Franco",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2006,
+      2007
+     ]
+    },
+    {
+     "name": "Philippos Mordohai",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2005,
+      2007
+     ]
+    },
+    {
+     "name": "Jan-Michael Frahm",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2005,
+      2007
+     ]
+    },
+    {
+     "name": "Oisin Mac Aodha",
+     "role": "visiting",
+     "section": "alumni",
+     "years": [
+      2008,
+      2009
+     ]
+    },
+    {
+     "name": "Pranav Singh",
+     "role": "visiting",
+     "section": "alumni",
+     "years": [
+      2009,
+      2011
+     ]
+    },
+    {
+     "name": "Olga Diamanti",
+     "role": "masters",
+     "section": "alumni",
+     "years": [
+      2008,
+      2010
+     ]
+    },
+    {
+     "name": "Golnoosh Samei",
+     "role": "masters",
+     "section": "alumni",
+     "years": [
+      2008,
+      2010
+     ]
+    }
+   ],
+   "notes": "Old (about 2015-16) group page. UNSURE: roles of the undated \"2008-2009/2009-2011\" collaborators (Mac Aodha, Singh) recorded as visiting."
+  },
+  {
+   "pi": "Marco Stampanoni",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.biomed.ee.ethz.ch/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.psi.ch/en/x-ray-tomography-group/alumni",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.psi.ch/en/x-ray-tomography-group/people",
+    "sha256": "74eb14ae76b3ecc85ea0b552297dfb72ef68f71183a51ac43ded31bb18bd76f4",
+    "quote": "PhD Students",
+    "fetched_at": "2026-12-01T14:14:09"
+   },
+   "listed": [
+    {
+     "name": "Bryan Benz",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Dominik Etter",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Abel Hecker",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Amit Korde",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Daniel Vera Nieto",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Hongjian Wang",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Xia Li",
+     "role": "postdoc",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Griffin Fischer Rodgers",
+     "role": "postdoc",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ruizhi Tang",
+     "role": "postdoc",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "PSI X-ray Tomography Group page (psi.ch, not an ETH host); Master/Bachelor/Alumni headings empty; Shubhangi Makkar, Ji Hye Kang (process engineer) omitted as role unclear/staff."
+  },
+  {
+   "pi": "Philipp Grohs",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://math.ethz.ch/news-and-events/events/doctoral-exams.html?y=2016",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Only candidate is a D-MATH doctoral-exam listing, not a group member page; no own group page found."
+  },
+  {
+   "pi": "Raphael Steiner",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://sites.google.com/view/raphael-mario-steiner",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://sites.google.com/view/raphael-mario-steiner",
+    "sha256": "172a6aa70e80b1a87b03161e51b1ecf90da1aa0890eb895e29e7ec1fb719ba37",
+    "quote": "first own PhD student at ETH, Micha Christoph",
+    "fetched_at": "2026-12-01T14:08:29"
+   },
+   "listed": [
+    {
+     "name": "Micha Christoph",
+     "role": "phd",
+     "section": "other",
+     "years": []
+    }
+   ],
+   "notes": "UNSURE: homepage prose only (no member list page); names one PhD student funded by the 2023-2026 Ambizione grant."
+  },
+  {
+   "pi": "Sebastian Kozerke",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.biomed.ee.ethz.ch/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://cmr.ethz.ch/",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://cmr.ethz.ch/group/people/phd-students.html",
+    "sha256": "ec293020ede9c7def83d4b7e3532d791964d5a7ff71d2fbb677e4144ce068e72",
+    "quote": "PhD Students",
+    "fetched_at": "2026-12-01T14:10:25"
+   },
+   "listed": [
+    {
+     "name": "Cederic Aßmann",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sébastien Emery",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sandra Haltmeier",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Luuk Jacobs",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Bilal Kabas",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jacob Malich",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Isabel Margolis",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Simone Sgorbati",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Vincent Vousten",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gloria Wolkerstorfer",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Chang Yan",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Pietro Dirix",
+     "role": "postdoc",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Pia Leuders",
+     "role": "postdoc",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Valery Visser",
+     "role": "postdoc",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Laura Dal Toso",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Valeriy Vishnevsky",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Gevin von Witte",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Charles McGrath",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Jonathan Weine",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Alexander Gotschy",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Manuel Christanell",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Johanna Stimm",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Christian Guenthner",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Hannes Dillinger",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Vencel Somai",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Rabea Schlenker",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Tobias Hoh",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Eva Peper",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Mohammed Albannay",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Andreas Dounas",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Robbert van Gorkum",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Malgorzata Polacin",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Thomas Joyce",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Ezgi Berberoglu",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Sophie Peereboom",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Moritz Platscher",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Jonathan Zopes",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Conny Waschkies",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Christian Federau",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Felix Kreis",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Jonas Walheim",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Greg Kwiatkowski",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Mareike Gastl",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Georg Spinner",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Xavier Montoya",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Constantin von Deuster",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Patrick Wespi",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Julia Busch",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Dian Liu",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Lukas Wissmann",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Claudio Santelli",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Christian Binter",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Darach O h-Ici",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Martin Genet",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Marcin Krajewski",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Johannes Schmidt",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Verena Knobloch",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Rudolf Fischer",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Andreas Sigfridsson",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Kilian Weiss",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Tobias Hahn",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Jelena Curcic",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Daniel Giese",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Viton Vitanis",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Andrea Rutz",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Martin Buehrer",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Urs Gamper",
+     "role": "alumnus",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    }
+   ],
+   "notes": "Alumni page groups names by year with no role stated (role alumnus).",
+   "extra_pages": [
+    {
+     "url": "https://cmr.ethz.ch/group/people/postdocs.html",
+     "sha256": "713470b7d6e8d2c92674e6bdabd75a9f90756d05379b6a0daa41fdabe8eafb26"
+    },
+    {
+     "url": "https://cmr.ethz.ch/group/people/alumni.html",
+     "sha256": "53ec34b6d567fd318115e2750d894a961242446104e71dd16c48880d59bb70a3"
+    }
+   ]
+  },
+  {
+   "pi": "Theodoros Rekatsinas",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://thodrek.github.io/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://thodrek.github.io/students/",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://thodrek.github.io/papers/",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20220125113308id_/https://thodrek.github.io/students/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20240724153927id_/https://thodrek.github.io/students/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20260916173344id_/https://thodrek.github.io/students/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://www.systems.ethz.ch/people/alumni.html",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://thodrek.github.io/students/",
+    "sha256": "6930719fe2ad31d7f95d306663d9fcb9c11953cfe9ac3545661fb37b1a66db73",
+    "quote": "Current PhD Students",
+    "fetched_at": "2026-12-01T14:08:31"
+   },
+   "listed": [
+    {
+     "name": "Jason Mohoney",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zifan Liu",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Roger Waleffe",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yunjia Zhang",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Akshata Bhat",
+     "role": "masters",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Ankur Goswami",
+     "role": "masters",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Hadar Odana",
+     "role": "undergraduate",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Joshua McGrath",
+     "role": "undergraduate",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Sidharth Mudgal",
+     "role": "masters",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Sherine Zhang",
+     "role": "undergraduate",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    }
+   ],
+   "notes": "UNSURE: page content looks stale (his contact is now an apple.com address; students are from his earlier Wisconsin group); listed as the page states."
+  },
+  {
+   "pi": "Afonso S. Bandeira",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://people.math.ethz.ch/~abandeira/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://people.math.ethz.ch/~abandeira/publicationsAfonso.pdf",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20191016183350id_/https://people.math.ethz.ch/~abandeira/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20211129143823id_/https://people.math.ethz.ch/~abandeira//",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20260415095740id_/https://people.math.ethz.ch/~abandeira/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://people.math.ethz.ch/~abandeira//cvAfonso.pdf",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://people.math.ethz.ch/~abandeira/",
+    "sha256": "0509f9a456e686f14197e22309c5bd0ec33733484029e3892f1392eed3afa114",
+    "quote": "Group Members and researchers (co-)affiliated with the group",
+    "fetched_at": "2026-12-01T14:08:33"
+   },
+   "listed": [
+    {
+     "name": "Anastasia Kireeva",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ruben Jimenez",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kevin Lucca",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Chiara Meroni",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Petar Nizic-Nikolac",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Almut Roedder",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lucas Pesenti",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Georg Anegg",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Annette Ryter",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Members listed by name only (no roles); alumni only in the CV."
+  },
+  {
+   "pi": "Daniel Razansky",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://www.biomed.ee.ethz.ch",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "http://www.razanskylab.org/members",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "http://www.razanskylab.org/members",
+    "sha256": "dc67e00fbfeb1eb96870116e4d5de94a0eb84f95ed14a14d514f94ec4995294a",
+    "quote": "Great science needs a great team. Meet ours.",
+    "fetched_at": "2026-12-01T14:08:34"
+   },
+   "listed": [
+    {
+     "name": "Daniel Razansky",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Hikari Yoshihara",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tian Jin",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Daewoon Seong",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Baoyuan Zhang",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Cristian Ciobanu",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Diana Kindler",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Michael Reiss",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Altay Takaz",
+     "role": "masters",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Nikolaus Berschin",
+     "role": "undergraduate",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Luis Deán-Ben",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Nunu Mchedlishvili Corrodi",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Isaac Esteban Varela",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Nima Mahkam",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Shruti Sundar",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Georgios Mavrakis",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Elshad Feyzili",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zhuoran Sheng",
+     "role": "masters",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Nic Hammer",
+     "role": "undergraduate",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Andrea Arvedi",
+     "role": "undergraduate",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Héctor Estrada",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lukas Glandorf",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lin Tang",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Irmak Gezginer",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Xuyang Chang",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Eline Veldhuijzen",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Marcia Mürner",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Luca Gislimberti",
+     "role": "masters",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "David Seifert",
+     "role": "masters",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Leo Brömme",
+     "role": "undergraduate",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Quanyu Zhou",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yi Chen",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Maria Eleni Karakatsani",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Paul Wrede",
+     "role": "staff",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Eva Remlova",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Xiyan Chen",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Burak Arslan",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Maximilian Hartwanger",
+     "role": "masters",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sofia Motto",
+     "role": "masters",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Vitus Büchel",
+     "role": "undergraduate",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Rui Ma",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Andreas Buehler",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Martin Distel",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Lilian Kettner",
+     "role": "undergraduate",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sebastian Soentgen",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Erdem Baseqmez",
+     "role": "undergraduate",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Amir Hajiaboli",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Magesh Sadasivam",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Genny Pang",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Erwin Bay",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Steven Ford",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Christian Lutzweiler",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Moritz Kneipp",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Andrii Kravtsiv",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jake Turner",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Michael Zwack",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Gali Sela",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yuxiang Gong",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Thomas Fehm",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Xiao Huang",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Vishvanath Sudarshan",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jiawen Xu",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ho Nhu Y Nguyen",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Subhamoy Mandal",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Vinod Kumar",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Lu Ding",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Amy Lin",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sam Serhan",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ana Orive Benito",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nikolaus Knauer",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Francisco Oyaga",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Adrian Rodriguez-Contreras",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Elena Merčep",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sven Gottschalk",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Magdalena Hutter",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kausik Basak",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Stefan Matl",
+     "role": "staff",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Megan Goh",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kaan Ozulkulu",
+     "role": "undergraduate",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Marie Floryan",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jasmine Belfrage",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Volker Neuschmelting",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Benedikt Schnell",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sönke Metelmann",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Vijitha Periyasamy",
+     "role": "staff",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Qianwan Yang",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hongtong Li",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jianuo Xu",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Wuwei Ren",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Aileen Schröter",
+     "role": "staff",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Lin Yang",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Francisco Montero",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ben McLarney",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Avihai Ron",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ilker Oguz",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sergio Pérez-López",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Johannes Rebling",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ivana Ivankovic",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Justine Robin",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Romesa Khan",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mauro Luciano Baesso",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nawel Naas",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Emilia Occhiodori",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Oleksiy Degtyaruk",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Alina Paunoiu",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Urs Hofmann",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jim Zhao",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Elisa Hoskovec",
+     "role": "undergraduate",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Elizaveta Maksimova",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Baturay Özgürün",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Anton Schirg",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mark-Aurel Augath",
+     "role": "staff",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Neda Davoudi",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Berkan Lafci",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Filip Stanisic",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sujeni Ragavan",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ali Özbek",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Qendresa Parduzi",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yu-Hang",
+     "role": "staff",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Liu",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ya Gao",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yiming Chen",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Etienne Jessen",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Tsering Chockchampa",
+     "role": "undergraduate",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Michael Schmotzer",
+     "role": "undergraduate",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Savannah Tiemann",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yi-Hsuan",
+     "role": "staff",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Shao",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Rintaro Shimojo",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sandeep Kumar Kalva",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Lucía Pancorbo Fernández",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ananya Amitabh",
+     "role": "undergraduate",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Shuxin Lyu",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nina Chromec",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Çağla Özsoy",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yitong Li",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jérôme Bonvin",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Xiaohan Han",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Zhenyue Chen",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yuan Xu",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Marcus Bammel",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kombat Bakpen",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Blanca Mestre Torà",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Irene Pi Martín",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Weiye Li",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jaber Malekzadeh-Najafabadi",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Maxim Dneprov",
+     "role": "undergraduate",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Audrey Bowden",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Marco Canutti",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Natalia Czopek-Rowinska",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Tim Wünsch",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Leon Nhan",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Miho Sato",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Fan Wang",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Anudeep Vadrevu",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Daniil Nozdriukhin",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Xiang Liu",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Rebekka Füllemann",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Michele Adagazza",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Martina Lavolpicella",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jhonatan Berrar",
+     "role": "visiting",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Cedric Schmucki",
+     "role": "masters",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jennifer Drifte",
+     "role": "undergraduate",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "Current members then an Alumni block \"Name (role)\"; undated. Role mapping from stated roles."
+  },
+  {
+   "pi": "David Steurer",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://www.dsteurer.org/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://inf.ethz.ch/people/person-detail.steurer.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.dsteurer.org/",
+    "sha256": "13634775b1007246fb051066bff3124b8bdc54ae8208a73e70fce0abffac73b5",
+    "quote": "group and alumni",
+    "fetched_at": "2026-12-01T14:08:36"
+   },
+   "listed": [
+    {
+     "name": "Stefan Tiegel",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Rares Buhai",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Jingqiu Ding",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Rajai Nasser",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Chih-Hung Liu",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Tommaso d'Orsi",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Gleb Novikov",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Sam Hopkins",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013,
+      2018
+     ]
+    },
+    {
+     "name": "Jonathan Shi",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013,
+      2019
+     ]
+    },
+    {
+     "name": "Aaron Potechin",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "pi": "Hua Wang",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://ideas.ethz.ch/people/professor/prof--dr--hua-wang.html",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.alumni.ethz.ch/en/",
+     "source": "audit lab_page.alumni_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20220410094753id_/https://www.alumni.ethz.ch/en/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20261116104337id_/https://www.alumni.ethz.ch/en/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://ideas.ethz.ch/people/_jcr_content/par/table_32490307_copy.tableComp.json",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ethz.ch/content/specialinterest/itet/integrated-systems-lab/integrated-systems-lab/en",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://iis.ee.ethz.ch/people.html",
+    "sha256": "d81ecbbd56ae6102224783943bcc2e9eb63e4d4b12ad4b30fbec6dc65cb2a38b",
+    "quote": "Integrated Devices, Electronics, And Systems (IDEAS) (Prof. Wang)",
+    "fetched_at": "2026-12-01T14:12:02"
+   },
+   "listed": [
+    {
+     "name": "Islam Atef Ali Tolaib",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Apostolos Christou",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Chenhao Chu",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Giorgio Cristiano",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Abdelrahman Elsayed",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Maiko Fukui",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zhikai Huang",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Marcel Jaquiéry",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Argyro Kamperi",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Thomas Kleier",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zhuoran Li",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Maxime Marchionno",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jonas Nann",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Alessandro Novello",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Felix Radtke",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Marco Saif",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Silke Seyock",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yuguo Sheng",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Filippo Svelto",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Caroline Turner",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Özcan Urhan",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Pietro Velcich",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Niccolò Villaggi",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Adam Wang",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Erfu Wu",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jinglong Xu",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jianping Zeng",
+     "role": "member",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "IDEAS group list (JSON) on the IIS people page; no per-person role. His own ideas.ethz.ch people pages are empty in static HTML.",
+   "extra_pages": [
+    {
+     "url": "https://iis.ee.ethz.ch/people/_jcr_content/par/personlist_1277352316.list.json?language=en",
+     "sha256": "02e9c050ac28fca630da50a2293454b0dde874743c0fd6882e6b0be831ae0edc"
+    }
+   ]
+  },
+  {
+   "pi": "Irena Hajnsek",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://eo.ifu.ethz.ch/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://eo.ifu.ethz.ch/the-group/people/_jcr_content/par/personlist_1357677039.list.json?language=en",
+     "source": "student row source"
+    },
+    {
+     "url": "https://eo.ifu.ethz.ch/the-group/people/_jcr_content/par/table_591073246.tableComp.json",
+     "source": "student row source"
+    },
+    {
+     "url": "https://eo.ifu.ethz.ch/the-group/people/_jcr_content/par/table_166071628.tableComp.json",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://eo.ifu.ethz.ch/the-group/people.html",
+    "sha256": "94707e3af6c76610dd942392ce87284eb703af53b7e2399b16396d98cb9a1012",
+    "quote": "Joint ETH-DLR PhD students",
+    "fetched_at": "2026-12-01T14:14:45"
+   },
+   "listed": [
+    {
+     "name": "Marion Marie-Louise Dugué",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Magnus Heimpel",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kathrin Maier",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Esther Mas i Sanz",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Davide Patrone",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Isabel Pieruschka",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Paloma Saporta",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Esra Erten",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2010,
+      2012
+     ]
+    },
+    {
+     "name": "Armando Marino",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2011,
+      2015
+     ]
+    },
+    {
+     "name": "Wang Haijing",
+     "role": "staff",
+     "section": "alumni",
+     "years": [
+      2012,
+      2016
+     ]
+    },
+    {
+     "name": "Manuele Pichierri",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012,
+      2016
+     ]
+    },
+    {
+     "name": "Simon Zwieback",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012,
+      2017
+     ]
+    },
+    {
+     "name": "Onur Yüzügüllü",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012,
+      2017
+     ]
+    },
+    {
+     "name": "Celia Lucas",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013,
+      2017
+     ]
+    },
+    {
+     "name": "Virginia Brancato",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014,
+      2017
+     ]
+    },
+    {
+     "name": "Muhammad Adnan Siddique",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013,
+      2018
+     ]
+    },
+    {
+     "name": "Simone Baffelli",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013,
+      2018
+     ]
+    },
+    {
+     "name": "Silvan Leinss",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009,
+      2021
+     ]
+    },
+    {
+     "name": "Roberto Coscione",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016,
+      2021
+     ]
+    },
+    {
+     "name": "Philipp Bernhard",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017,
+      2022
+     ]
+    },
+    {
+     "name": "Choi Changhyun",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018,
+      2022
+     ]
+    },
+    {
+     "name": "Marcel Stefko",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018,
+      2024
+     ]
+    },
+    {
+     "name": "Roman Guliaev",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019,
+      2023
+     ]
+    },
+    {
+     "name": "Philipp Bernhard",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017,
+      2024
+     ]
+    },
+    {
+     "name": "Lanqing Huang",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2021,
+      2023
+     ]
+    },
+    {
+     "name": "Mansour, Islam (Alam Saad)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    }
+   ],
+   "notes": "PhD list is JSON under heading \"PhD students\"; Post Doc and External tables are empty; alumni table has position and duration.",
+   "extra_pages": [
+    {
+     "url": "https://eo.ifu.ethz.ch/the-group/people/_jcr_content/par/personlist_1357677039.list.json?language=en",
+     "sha256": "b5889a83ee2bb3dd7ed6473915429be5f1275c1ffd22a0ec31da6aab61df152b"
+    },
+    {
+     "url": "https://eo.ifu.ethz.ch/the-group/people/_jcr_content/par/table_591073246.tableComp.json",
+     "sha256": "830cac257b8af89c28a7a56b2a16acf912887e8c4d9bf0e11f26584aa6283feb"
+    },
+    {
+     "url": "https://eo.ifu.ethz.ch/the-group/people/_jcr_content/par/table_166071628.tableComp.json",
+     "sha256": "ebd920bfa3abfdf42f1a5d1a05c3ecef3a9aba01f3b3fc22205e76aa5d1d57cd"
+    },
+    {
+     "url": "https://eo.ifu.ethz.ch/the-group/people/_jcr_content/par/table_1513192467.tableComp.json",
+     "sha256": "67b0627c4e3ffefb495caeb0efefabfd54ba5a134c788b7758c9db6157a06761"
+    }
+   ]
+  },
+  {
+   "pi": "Lothar Thiele",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://people.ee.ethz.ch/~thiele/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://people.ee.ethz.ch/~thiele/publications",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://people.ee.ethz.ch/~thiele/phds.html",
+     "source": "student row source"
+    },
+    {
+     "url": "http://www.tik.ee.ethz.ch/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://people.ee.ethz.ch/~thiele/phds.html",
+    "sha256": "e5b7a2187248747399c32f4c3cfe63f8870dbe1df1a2db8c062e040cb7beaacb",
+    "quote": "Supervised Phd Theses",
+    "fetched_at": "2026-12-01T14:08:41"
+   },
+   "listed": [
+    {
+     "name": "Juergen Teich",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1993
+     ]
+    },
+    {
+     "name": "Ulrich Arzt",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1994
+     ]
+    },
+    {
+     "name": "Wolfgang Backes",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1994
+     ]
+    },
+    {
+     "name": "Christian Heckler",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1995
+     ]
+    },
+    {
+     "name": "Alexander Bachmann",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1995
+     ]
+    },
+    {
+     "name": "Jean-Paul Theis",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1996
+     ]
+    },
+    {
+     "name": "Joachim Koenig--Baltes",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1996
+     ]
+    },
+    {
+     "name": "Lee Zhang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1996
+     ]
+    },
+    {
+     "name": "Tobias Blickle",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1996
+     ]
+    },
+    {
+     "name": "Rob Esser",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1996
+     ]
+    },
+    {
+     "name": "Martin Gerber",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1999
+     ]
+    },
+    {
+     "name": "Eckart Zitzler",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1999
+     ]
+    },
+    {
+     "name": "Martin Naedele",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2000
+     ]
+    },
+    {
+     "name": "Karsten Strehl",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2000
+     ]
+    },
+    {
+     "name": "Joern Janneck",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2000
+     ]
+    },
+    {
+     "name": "Matthias Gries",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2001
+     ]
+    },
+    {
+     "name": "Michael Eisenring",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "Ferdinand Gramsamer",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Samarjit Chakraborty",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Marco Laumanns",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Philipp Kutter",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Andreas Hubert Moglestue",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Philipp Blum",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Herbert Walder",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Jan Beutel",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Gero Dittmann",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Alexander Maxiaguine",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Lennart Meier",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Jonas Greutert",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Simon Kuenzli",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Christian Plessl",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Ernesto Wandeler",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Rene Beutler",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Matthias Dyer",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Harald Romsdorfer",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Clemens Moser",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Andreas Meier",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Tobias Kaufmann",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Matthias Woehrle",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Wolfgang Haid",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Kai Huang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Michael Gerber",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Andreas Schranzhofer",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Simon Perathoner",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Nikolay Stoimenov",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Tamara Ulrich",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Thomas Ewender",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Matthias Keller",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Federico Ferrari",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Pratyush Kumar",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Sarah Hoffmann",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Daniel Crisan",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Lars Schor",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "David Hasenfratz",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Bernhard Raget Buchli",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Devendra Rai",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Marco Zimmerling",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Tofigh Naghibi",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Pengcheng Huang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Georgia Giannopoulpou",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Roman Lim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Andreea-Simona Anghel",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Felix Ernst Sutton",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Andreas Tretter",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Andres Gomez",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Mirela Botezatu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Balz Maag",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Romain Jacob",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Lukas Sigrist",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Philipp Miedl",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Stefan Draskovic",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Matthias Meyer",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Roman Trueb",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Yun Cheng",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Xiaoxi He",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Zhongnan Qu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Andreas Biri",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Naomi Stricker",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    }
+   ],
+   "notes": "Page lists \"some of\" the PhD theses supervised (Saarbruecken and ETH), each with thesis year; no current members."
+  },
+  {
+   "pi": "Matthias Kohler",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://gramaziokohler.arch.ethz.ch/web/e/team/index.html",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://gramaziokohler.arch.ethz.ch/web/e/team/index.html",
+    "sha256": "6f36118f468f2642a4c6621145ff1eacea8e95967d69ce31b53843797835c5db",
+    "quote": "Open Positions",
+    "fetched_at": "2026-12-01T14:08:43"
+   },
+   "listed": [
+    {
+     "name": "Fabio Gramazio",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Petrus Aejmelaeus-Lindström",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Mohamed Aboeloyoon Ahmed",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Paola Ak",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Inés Ariza",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ivan Bagaturiya",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Luis Berka",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Aline Bolle",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Taha Bouizargan",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Mara Brunner",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Oliver Bucklin",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gonzalo Casas",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kunaljit Chadha",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sama Daas",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Carlotta Daro",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Angelina Derzhitskaya-Zeman",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Alexander Erny",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Elias Ettlin",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tanja Fehr",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Teresa Pearlita Fröhlich",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Fiona Gehrig",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Mattia Nicca Geschwentner",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Eric Gozzi",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Linus Greter",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jonas Haldemann",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Halima Hassan",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gamal Hassan",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Matthias Helmreich",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Simona Iwert",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Severin Jeitziner",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Leon Jordan",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ananya Kango",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Chen Kasirer",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Elia Kilcher",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zan Kocunik",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Anja Kunic",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Chia-Wei Lee",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Amelie Seraina Leu",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yu-Syuan Li",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tzu-Hsien Lo",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Leon Elias Lüthi",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Fabian Marx",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Nadja Milas",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Cami Nicola Minger",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Alexandra Moisi",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "José Miguel Moreno Lopez",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Daniel Nunes Locatelli",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Karine Osipova-Häuselmann",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Carl Pantos-Conquilla",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Panayiotis Papacharalambous",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Georgios Papadimitriou",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Min Ghi Park",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Nicola Piccioli-Cappelli",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Daniel Valentin Pinzello",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Maria Paula Pop",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Luca Tobia Preier",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Spyridon Pyrgiotis",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lucija Ratkic",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Fernando Stork",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Paula Maya Strunden",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Anastasiia Stryzhevska",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Paul Thiévent",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Oliver Tönz",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lauren Vasey",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Florian Weinke",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lorin Wiedemeier",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Achilleas Xydis",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Amarin Zeltner",
+     "role": "member",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Team page lists names only, no roles or sections; role member. UNSURE: includes the co-PI and staff."
+  },
+  {
+   "pi": "Olivier Lambercy",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://relab.ethz.ch/laboratory/team.html",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://relab.ethz.ch/laboratory/team.html",
+    "sha256": "ccc42ab17251b5747b7bbd1363716353e020269c5580623318d637a4ebe49714",
+    "quote": "Doctoral Students",
+    "fetched_at": "2026-12-01T14:08:44"
+   },
+   "listed": [
+    {
+     "name": "Lena Salzmann",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Nadine Domnik",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Camille Pescatore",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Cléo Perrin",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Clément Lhoste",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Federico Bauducco",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Eva Josse",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Laura Mayrhuber",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Alexandra Retevoi",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Mathieu Berthet",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Asli Karamanlargil",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tim Unger",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Elisa Gusmeroli",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Anna Knill",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tala El Kaissi",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Dominik Wyser",
+     "role": "postdoc",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Eleftheria Giannouli",
+     "role": "postdoc",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Wala Jaser",
+     "role": "postdoc",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Paola Di Florio",
+     "role": "visiting",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Oliver Bichsel",
+     "role": "visiting",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Dane Donegan",
+     "role": "visiting",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Paulius Viskaitis",
+     "role": "visiting",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Headings: Doctoral Students (incl. SEC PhD researchers), External Doctoral Students, Postdoctoral Fellows, Guests/Affiliates. UNSURE: Wala Jaser (Guests, postdoc) and the Guests classed visiting; staff omitted."
+  },
+  {
+   "pi": "Patrick Jenny",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://ifd.ethz.ch/people/person-detail/_jcr_content/listinfo.person-info.Mjg4NTMy.json",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ifd.ethz.ch/people/person-detail/_jcr_content/listinfo.person-info.MzAyMzM1.json",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ifd.ethz.ch/people/person-detail/_jcr_content/listinfo.person-info.MzAyNTIz.json",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ifd.ethz.ch/people/person-detail/_jcr_content/listinfo.person-info.MjIxNzU5.json",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ifd.ethz.ch/people/person-detail/_jcr_content/listinfo.person-info.MjcyODg2.json",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ifd.ethz.ch/people/person-detail/_jcr_content/listinfo.person-info.Mjc1MTUy.json",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ifd.ethz.ch/people/person-detail/_jcr_content/listinfo.person-info.MjM4ODY5.json",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ifd.ethz.ch/people/person-detail/_jcr_content/listinfo.person-info.MjgwNDQ3.json",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://ifd.ethz.ch/people/group-jenny.html",
+    "sha256": "6db4ddda389c5f69c784a77f1a2f5c03dec70703504f7ce8916da0dcd953a8fa",
+    "quote": "Group Jenny Persons A-Z",
+    "fetched_at": "2026-12-01T14:11:21"
+   },
+   "listed": [
+    {
+     "name": "Shangyi Cao",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lukas Codispoti",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Giulia Conti",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Arthur Couteau",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Blanca Fuentes Monjas",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Maria Halbleib",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Heinrich Heinzer",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Anna Alexandra Kubik",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kira Luther",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Daniel Werner Meyer-Massetti",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Justin Plogmann",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Armin Riess",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Daniel Stalder",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yijun Wang",
+     "role": "member",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Group list is JSON, A-Z, no roles.",
+   "extra_pages": [
+    {
+     "url": "https://ifd.ethz.ch/people/group-jenny/_jcr_content/par/personlist.list.json?language=en",
+     "sha256": "2ee0b90dc5d0d0d174da57d0af71ef98e583ac95dd3bd4a64283002c71130303"
+    }
+   ]
+  },
+  {
+   "pi": "Ralf Jung",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://research.ralfj.de/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://research.ralfj.de/publications.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20220714145339id_/https://research.ralfj.de/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20241116064707id_/https://research.ralfj.de/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20260627141830id_/https://research.ralfj.de/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://plf.inf.ethz.ch/people.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://cms-author.ethz.ch/editor.html/content/specialinterest/infk/department/de/personen/faculty/professoren-professorinnen.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://plf.inf.ethz.ch/people.html",
+    "sha256": "24a2a98d8e2c5487ffac4c0e1a4d893f4cc9cdf28b86b730d0f70f80de3d0447",
+    "quote": "Doctoral Student",
+    "fetched_at": "2026-12-01T14:08:46"
+   },
+   "listed": [
+    {
+     "name": "Max Vistrup",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Isaac van Bakel",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Eugène Flesselle",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Johannes Hostert",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Alessio Duè",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Fabian Zaiser",
+     "role": "postdoc",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "filled_by": "ethz-recall-filler-1201",
+ "signoff": {
+  "reviewer": "",
+  "date": "",
+  "note": "a fresh reviewer: not the drawer and not the filler"
+ }
+}
