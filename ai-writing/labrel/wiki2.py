@@ -80,7 +80,8 @@ def cmd_match(a):
         z = np.load(f); m = np.isin(z['ids'], list(want))
         aid.append(z['ids'][m]); AX.append(z['X'][m])
     aid = np.concatenate(aid)
-    ids, M, _ = L.vectors(W1.MODEL, 'abstract')
+    store = W1.MODEL + ('__allai' if a.vectors == 'allai' else '')      # allai: the AI-rewritten abstracts (wording control)
+    ids, M, _ = L.vectors(store, 'abstract')
     # each side centred on its own mean before cosine (papers and article leads are different text kinds; their shared mean direction
     # made a few generic leads near-universal neighbours even after CSLS), then unit length
     A = torch.tensor(np.concatenate(AX).astype(np.float32)).cuda(); A = torch.nn.functional.normalize(A - A.mean(0, keepdim=True), dim=1)
@@ -105,7 +106,7 @@ def cmd_match(a):
     df = pd.DataFrame(dict(paper_id=np.array(ids)[pi], art=np.concatenate([r[1] for r in rows]), csls=np.concatenate([r[2] for r in rows]),
                            cos=np.concatenate([r[3] for r in rows]), rank=np.tile(np.arange(K), len(pi) // K)))
     df = df.merge(C[['art', 'cid', 'name', 'level']].astype({'art': 'int64'}), on='art', how='left')
-    df.to_parquet(OUT / 'match.parquet', index=False)
+    df.to_parquet(OUT / ('match_allai.parquet' if a.vectors == 'allai' else 'match.parquet'), index=False)
     u = df.groupby('art').size()
     log(papers=len(ids), concepts_used=int(df['art'].nunique()), max_papers_one_concept=int(u.max()), top20_share=float(u.nlargest(20).sum() / len(df)))
 
@@ -242,6 +243,30 @@ def cmd_graph(a):
     log(concept_articles=len(M), edges=len(e))
 
 
+def cmd_style(a):
+    """Wording-triggered concepts: on the same papers, concepts that our projection assigns far more often to the AI-rewritten abstract than to the
+    original (rewritten share / original share >= RATIO, used by >= 0.2% of papers). Rewriting changes the wording, not the content, so a
+    concept that the rewrite alone attracts is a wording concept. Also: of OpenAlex's tags, how many fall among them."""
+    RATIO = 1.5
+    o = concept_sets(pd.read_parquet(OUT / 'match.parquet')); r = concept_sets(pd.read_parquet(OUT / 'match_allai.parquet'))
+    both = set(o) & set(r)
+    co, cr = {}, {}
+    for p in both:
+        for c in o[p]:
+            co[c] = co.get(c, 0) + 1
+        for c in r[p]:
+            cr[c] = cr.get(c, 0) + 1
+    n = len(both)
+    t = pd.DataFrame(dict(orig=pd.Series(co), rew=pd.Series(cr))).fillna(0) / n
+    t = t[(t['orig'] >= 0.002) | (t['rew'] >= 0.002)]
+    t['ratio'] = (t['rew'] + 1e-4) / (t['orig'] + 1e-4)
+    C = pd.read_parquet(OUT / 'concepts_mapped.parquet'); name = dict(zip(C['cid'], C['name']))
+    drop = t[t['ratio'] >= RATIO].index.tolist()
+    top = [dict(concept=name.get(c, c), orig=float(t.loc[c, 'orig']), rewritten=float(t.loc[c, 'rew']), ratio=float(t.loc[c, 'ratio'])) for c in t.sort_values('ratio', ascending=False).index[:40]]
+    (OUT / 'style_concepts.json').write_text(json.dumps(dict(papers=n, ratio=RATIO, drop=drop, top=top), indent=1, default=float))
+    log(papers=n, wording_concepts=len(drop), examples=[x['concept'] for x in top[:15]])
+
+
 def concept_sets(m, top=K):
     return m[m['rank'] < top].groupby('paper_id')['cid'].apply(set).to_dict()
 
@@ -288,7 +313,13 @@ def cmd_measures(a):
     level = dict(zip(C['cid'], C['level']))
     if a.source == 'oatags':     # OpenAlex's own classifier: tags of level >= 2 with score >= 0.3
         sets = tag_sets()
-    else:                        # our projection: top-K matched concepts
+    elif a.source == 'oatags_nostyle':   # the same tags without wording-triggered concepts (style_concepts)
+        drop = set(json.loads((OUT / 'style_concepts.json').read_text())['drop'])
+        sets = {p: s - drop for p, s in tag_sets().items()}
+        sets = {p: s for p, s in sets.items() if s}
+    elif a.source == 'allai':    # our projection of the AI-rewritten abstracts (same papers, AI wording for every one)
+        sets = concept_sets(pd.read_parquet(OUT / 'match_allai.parquet'))
+    else:                        # our projection of the original abstracts: top-K matched concepts
         sets = concept_sets(pd.read_parquet(OUT / 'match.parquet'))
     tag = '' if a.source == 'match' else '_' + a.source
     df = LR.papers()
@@ -366,9 +397,10 @@ def cmd_measures(a):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['concepts', 'match', 'oatags_chunk', 'oatags_merge', 'validate', 'graph', 'measures'])
+    ap.add_argument('cmd', choices=['concepts', 'match', 'oatags_chunk', 'oatags_merge', 'validate', 'graph', 'measures', 'style'])
     ap.add_argument('i', nargs='?', type=int, default=0)
-    ap.add_argument('--source', default='match', choices=['match', 'oatags'])
+    ap.add_argument('--source', default='match', choices=['match', 'oatags', 'oatags_nostyle', 'allai'])
+    ap.add_argument('--vectors', default='original', choices=['original', 'allai'])
     a = ap.parse_args()
     globals()['cmd_' + ('oatags_chunk' if a.cmd == 'oatags_chunk' else a.cmd)](a)
 
