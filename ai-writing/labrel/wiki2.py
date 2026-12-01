@@ -294,6 +294,62 @@ def consensus_sets(anc, level, max_meet=0.6):
     return out
 
 
+MAPPINGS = [   # page order; the first leads (null placebos)
+    ('oatags', 'OpenAlex concept tags', "OpenAlex's own classifier tags each paper with concepts (level 2 or deeper, score 0.3 or more)"),
+    ('', 'Our projection, original abstracts', 'each abstract matched to its 10 nearest concept articles (same embedding model for both, each side centred, hubness-corrected)'),
+    ('allai', 'Our projection, AI-rewritten abstracts', 'the same projection after every abstract was rewritten by one model: wording is AI wording for every paper'),
+    ('consensus', 'Both routes agree (strict)', 'OpenAlex tags kept only where the projection supports them (same concept or a shared specific ancestor); keeps 11% of tags'),
+]
+
+
+def cmd_site(a):
+    """The page section 'On Wikipedia's map of research' -> OUT/site.json: fits of the four mappings (concept overlap with other labs, own-lab
+    drift; post, topic FE, placebo), validation, and the concepts gaining / losing share in AI-heavy papers. The concept table uses OpenAlex's tags
+    but lists a concept only when our projection supports it in at least SUPPORT of its taggings, so word-triggered misfires ('Key (lock)' from
+    'key insights') do not appear as findings."""
+    SUPPORT, MIN_SHARE = 0.15, 0.004
+    C = pd.read_parquet(OUT / 'concepts_mapped.parquet')
+    anc = {c: set(json.loads(x)) for c, x in zip(C['cid'], C['ancestors'])}
+    level = dict(zip(C['cid'], C['level'])); name = dict(zip(C['cid'], C['name']))
+    maps = []
+    for tag, label, how in MAPPINGS:
+        f = OUT / f"wiki2{'_' + tag if tag else ''}.json"
+        if not f.exists():
+            continue
+        d = json.loads(f.read_text())['fits']
+        maps.append(dict(id=tag or 'projection', label=label, how=how, e2=d['z_e2_jac'], e1=d['z_e1_jac']))
+    val = json.loads((OUT / 'validate.json').read_text())
+    oa = tag_sets(); pr = concept_sets(pd.read_parquet(OUT / 'match.parquet'))
+    lp = pd.read_parquet(OUT / 'measures_oatags.parquet', columns=['paper_id', 'year', 'ai_share_main']).drop_duplicates('paper_id')
+    lp = lp[(lp['year'] >= LR.POST_FIRST) & lp['paper_id'].isin(oa.keys())]
+    heavy, none_ = set(lp.loc[lp['ai_share_main'] >= 0.25, 'paper_id']), set(lp.loc[lp['ai_share_main'] == 0, 'paper_id'])
+    ch, cn, sup, tot = {}, {}, {}, {}
+    for p, tg in oa.items():
+        q = pr.get(p, set())
+        for t in tg:
+            if p in heavy:
+                ch[t] = ch.get(t, 0) + 1
+            elif p in none_:
+                cn[t] = cn.get(t, 0) + 1
+            tot[t] = tot.get(t, 0) + 1
+            if q and any(meet(t, c, anc, level) <= 0.6 for c in q):
+                sup[t] = sup.get(t, 0) + 1
+    t = pd.DataFrame(dict(heavy=pd.Series(ch) / len(heavy), none=pd.Series(cn) / len(none_))).fillna(0)
+    t['support'] = pd.Series({c: sup.get(c, 0) / tot[c] for c in t.index})
+    t = t[((t['heavy'] >= MIN_SHARE) | (t['none'] >= MIN_SHARE)) & (t['support'] >= SUPPORT)]
+    t['ratio'] = (t['heavy'] + 1e-3) / (t['none'] + 1e-3)
+    def rows(df):
+        return [dict(concept=name.get(c, c), level=int(level.get(c, -1)), heavy=round(float(r.heavy), 4), none=round(float(r.none), 4), ratio=round(float(r.ratio), 2)) for c, r in df.iterrows()]
+    out = dict(generated=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), concepts=int(len(C)), concepts_with_article=int(C['art'].notna().sum()),
+               papers_tagged=len(oa), heavy_papers=len(heavy), none_papers=len(none_), support_min=SUPPORT,
+               validation=dict(precision_at5_v1=val['v1_all_articles']['precision_at5'], precision_at5_v2=val['v2_centred_csls']['precision_at5'],
+                               random_precision_at5=val['random_baseline_precision_at5'], concept_share_v1=val['v1_all_articles']['concept_share_of_matches'],
+                               top20_share_v1=val['v1_all_articles']['top20_share'], top20_share_v2=val['v2_centred_csls']['top20_share']),
+               mappings=maps, gains=rows(t.sort_values('ratio', ascending=False).head(15)), losses=rows(t.sort_values('ratio').head(15)))
+    (OUT / 'site.json').write_text(json.dumps(out, indent=1, default=float))
+    log(site=str(OUT / 'site.json'), mappings=len(maps), gains=[g['concept'] for g in out['gains'][:8]], losses=[g['concept'] for g in out['losses'][:8]])
+
+
 def concept_sets(m, top=K):
     return m[m['rank'] < top].groupby('paper_id')['cid'].apply(set).to_dict()
 
@@ -426,7 +482,7 @@ def cmd_measures(a):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['concepts', 'match', 'oatags_chunk', 'oatags_merge', 'validate', 'graph', 'measures', 'style'])
+    ap.add_argument('cmd', choices=['concepts', 'match', 'oatags_chunk', 'oatags_merge', 'validate', 'graph', 'measures', 'style', 'site'])
     ap.add_argument('i', nargs='?', type=int, default=0)
     ap.add_argument('--source', default='match', choices=['match', 'oatags', 'oatags_nostyle', 'allai', 'consensus'])
     ap.add_argument('--vectors', default='original', choices=['original', 'allai'])
