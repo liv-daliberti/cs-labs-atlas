@@ -487,8 +487,11 @@ def cmd_site(a):
                                   shift=r['shift'], E1=r['E1'], E2=r['E2'],
                                   bins={o: [dict(band=x.band, mean=round(x.mean, 4), lo=round(x.lo, 4), hi=round(x.hi, 4), n=int(x.n)) for x in g.itertuples()]
                                         for o, g in bins.groupby('outcome')}))
-    if (OUT / 'wiki2' / 'site.json').exists():
-        out['wikimap'] = json.loads((OUT / 'wiki2' / 'site.json').read_text())
+    # the Wikipedia map: wiki3 (instructed Qwen3-Embedding-4B + CSLS, owner 2026-12-01) when it has been built, else wiki2
+    for m in ('wiki3', 'wiki2'):
+        if (OUT / m / 'site.json').exists():
+            out['wikimap'] = dict(json.loads((OUT / m / 'site.json').read_text()), map=m)
+            break
     if (OUT / 'citeage.json').exists():
         out['citeage'] = json.loads((OUT / 'citeage.json').read_text())
     d = OUT / 'site'
