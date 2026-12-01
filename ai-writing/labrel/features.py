@@ -41,6 +41,30 @@ SCHEMA = {'type': 'object', 'properties': {
     'task': {'type': 'string'},
     'keywords': {'type': 'array', 'items': {'type': 'string'}, 'maxItems': 8}},
     'required': ['claim_types', 'data_types', 'benchmarks_datasets', 'methods_models', 'task', 'keywords']}
+# The constraint vLLM enforces: the same fields without enums or item counts, which xgrammar compiles fast (with enums vLLM fell back to outlines
+# and the 2026-11-30 pilot made no progress in 50 minutes). Allowed claim / data values are enforced after decoding by normalise().
+SCHEMA_FAST = {'type': 'object', 'properties': {k: ({'type': 'string'} if k == 'task' else {'type': 'array', 'items': {'type': 'string'}}) for k in SCHEMA['properties']},
+               'required': SCHEMA['required']}
+
+
+def normalise(j):
+    """Keep only allowed claim / data values (case-insensitive, prefix match), cap list lengths as SCHEMA says; True when the record is usable."""
+    def pick(vals, allowed, cap):
+        out = []
+        for v in vals or []:
+            v = str(v).strip().lower()
+            hit = next((a for a in allowed if a == v or a.startswith(v) or v.startswith(a)), None)
+            if hit and hit not in out:
+                out.append(hit)
+        return out[:cap]
+    j['claim_types'] = pick(j.get('claim_types'), CLAIMS, 3)
+    j['data_types'] = pick(j.get('data_types'), DATA, 4)
+    for k, cap in (('benchmarks_datasets', 10), ('methods_models', 10), ('keywords', 8)):
+        j[k] = [str(x).strip() for x in (j.get(k) or []) if str(x).strip()][:cap]
+    j['task'] = str(j.get('task') or '').strip()
+    return bool(j['claim_types']) and bool(j['data_types'])
+
+
 SYSTEM = 'You extract structured facts from research papers. Use only what the text states. Never invent names.'
 PROMPT = '''Read this computer science paper excerpt and fill the JSON fields.
 - claim_types: what kind of contribution and evidence the paper offers (1-3), from: {claims}
@@ -130,7 +154,7 @@ def extract(rows, db, budget):
     tok = llm.get_tokenizer()
     try:
         from vllm.sampling_params import GuidedDecodingParams
-        guided = GuidedDecodingParams(json=SCHEMA)
+        guided = GuidedDecodingParams(json=SCHEMA_FAST, backend='xgrammar')
     except Exception:  # noqa: BLE001  older vLLM: free JSON, validated below
         guided = None
     sp = SamplingParams(temperature=0.0, max_tokens=500, seed=SEED, **({'guided_decoding': guided} if guided else {}))
@@ -158,8 +182,8 @@ def extract(rows, db, budget):
             raw = o.outputs[0].text
             try:
                 j = json.loads(raw[raw.index('{'):raw.rindex('}') + 1])
-                ok = all(k in j for k in SCHEMA['required'])
-                recs.append((p, y, json.dumps(j), int(ok), '' if ok else 'missing_fields'))
+                ok = all(k in j for k in SCHEMA['required']) and normalise(j)
+                recs.append((p, y, json.dumps(j), int(ok), '' if ok else 'missing_or_invalid_fields'))
             except Exception:  # noqa: BLE001
                 recs.append((p, y, raw[:2000], 0, 'not_json'))
         db.executemany('insert or replace into feats values (?,?,?,?,?)', recs); db.commit()
