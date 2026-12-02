@@ -1,0 +1,2019 @@
+{
+ "schema": 1,
+ "scope_hold_schema": 1,
+ "school": "ethz",
+ "drawn_at": "2026-12-02T03:42:19Z",
+ "drawn_by": "claude-ethz-students-1201",
+ "seed": 3914016452,
+ "binds": {
+  "students.json": "cbebb8533c623b1d5bb6c4ff16325d36d4ff2155bbb96dfeb94ec00a662686a8",
+  "pis.json": "52a110b220c5997bdf4fd5aff1e587b412b76a73b25a2596acc357b5bf408ffd"
+ },
+ "current_from_year": 2025,
+ "sizes": {
+  "0": 53,
+  "1-2": 20,
+  "3+": 137
+ },
+ "picked": {
+  "0": 10,
+  "1-2": 10,
+  "3+": 10
+ },
+ "how": "tools/student_recall.py draw: seeded stratified sample by recorded student rows (0 / 1-2 / 3+); the checker fills `verdict`, `page` and `listed`",
+ "sample": [
+  {
+   "pi": "Christopher Onder",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "No candidate URLs; no group or member page of his own found."
+  },
+  {
+   "pi": "Dirk Helbing",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "http://www.coss.ethz.ch/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.alumni.ethz.ch/en/",
+     "source": "audit lab_page.alumni_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20250117162034id_/https://www.alumni.ethz.ch/en/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20260215212358id_/https://www.alumni.ethz.ch/en/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20261116104337id_/https://www.alumni.ethz.ch/en/",
+     "source": "audit students.pages"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://coss.ethz.ch/people.html",
+    "sha256": "67a43ec3fa96caf8d32a3fdc4cd2ce550055365a581e7486d144d3c862973d12",
+    "quote": "Senior Researchers",
+    "fetched_at": "2026-12-01T22:43:39"
+   },
+   "listed": [
+    {
+     "name": "Dirk Helbing",
+     "role": "Professor",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi",
+     "exclude_note": "page labels this person \"Professor\" (the PI)"
+    },
+    {
+     "name": "Agnieszka Hamburger-Nowakowska",
+     "role": "Office Manager",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Office Manager\""
+    },
+    {
+     "name": "Javier Argota Sánchez-Vaquerizo",
+     "role": "Senior Researchers",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Senior Researchers\""
+    },
+    {
+     "name": "Fynn Simmias Bachmann",
+     "role": "Senior Researchers",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Senior Researchers\""
+    },
+    {
+     "name": "Dino Carpentras",
+     "role": "Senior Researchers",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Senior Researchers\""
+    },
+    {
+     "name": "Sachit Mahajan",
+     "role": "Senior Researchers",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Senior Researchers\""
+    },
+    {
+     "name": "Alexander Eggerth",
+     "role": "PostDocs",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"PostDocs\""
+    },
+    {
+     "name": "Kevin Maurice Flechtner",
+     "role": "PostDocs",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"PostDocs\""
+    },
+    {
+     "name": "Amin, Aristaios",
+     "role": "Teaching Assistants",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Croso Cunha da Silva, Bruno",
+     "role": "Teaching Assistants",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Heinrich Nax",
+     "role": "Private lecturers",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Private lecturers\""
+    }
+   ],
+   "notes": "Own COSS people page; lists are JSON-loaded (personlist/table captured as extra_pages). Roles are the page headings; Scientific/Teaching Assistants have no student/non-student statement and stay listed.",
+   "extra_pages": [
+    {
+     "url": "https://coss.ethz.ch/people/_jcr_content/par/personlist.list.json?language=en",
+     "sha256": "71bf516564f172c059ef07a7b583397b919dbb397676835345550d00d2e4286a"
+    },
+    {
+     "url": "https://coss.ethz.ch/people/_jcr_content/par/personlist_1371896634.list.json?language=en",
+     "sha256": "c9c534f5d0595a01e12f44290c739099c8a5a2746fb1fc14c6b0e82a6713898e"
+    },
+    {
+     "url": "https://coss.ethz.ch/people/_jcr_content/par/personlist_668911857.list.json?language=en",
+     "sha256": "18694848b812a96818e090732d57cdb8743a8975e6ca4b137f1091f94a773e79"
+    },
+    {
+     "url": "https://coss.ethz.ch/people/_jcr_content/par/personlist_2014027141.list.json?language=en",
+     "sha256": "568e46edb660b894c6fbc37b132792d453246a265871dfd5f4a9ba439ba2b1c0"
+    },
+    {
+     "url": "https://coss.ethz.ch/people/_jcr_content/par/table_839888831.tableComp.json",
+     "sha256": "8cd0fffa7703b518d840653afde46f46164d71626020a5c0fec51208df620081"
+    },
+    {
+     "url": "https://coss.ethz.ch/people/_jcr_content/par/table_839888831_copy.tableComp.json",
+     "sha256": "5dfafc67132b861be603df5c39cc084f097bfd8847f69d6f748af469bd1240bc"
+    },
+    {
+     "url": "https://coss.ethz.ch/people/_jcr_content/par/table_839888831_copy_1486586428.tableComp.json",
+     "sha256": "d48ac78c27142cccfaadd1bc37430bd4292f89311e4488e241406f3245ab3371"
+    }
+   ]
+  },
+  {
+   "pi": "Fisher Yu",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://vision.ee.ethz.ch/",
+     "source": "audit lab_page.lab_site"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "vision.ee.ethz.ch/people.html (captured) is the Computer Vision Lab institute page (headings Professor/Postdocs/PhD Students, lists JSON-loaded), not Fisher Yu's own group page; no own group page found."
+  },
+  {
+   "pi": "Juan Carrasquilla Alvarez",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "robots_disallowed",
+   "page": null,
+   "listed": [],
+   "notes": "No candidate URL; the guessed group host qml.ethz.ch is disallowed by robots for the tool."
+  },
+  {
+   "pi": "Lorenz Hurni",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "http://www.karto.ethz.ch",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.alumni.ethz.ch/",
+     "source": "audit lab_page.alumni_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20160113163512id_/http://www.alumni.ethz.ch/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20220619085357id_/https://www.alumni.ethz.ch/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20261009040230id_/https://www.alumni.ethz.ch/",
+     "source": "audit students.pages"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "karto.ethz.ch (captured, German professorship home) links no people page; guessed people pages return 404."
+  },
+  {
+   "pi": "Maryam Kamgarpour",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "http://control.ee.ethz.ch/",
+     "source": "audit lab_page.lab_site"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "control.ee.ethz.ch/people.html (captured) is the Automatic Control Laboratory institute page (professors, doctoral candidates), not her own group page."
+  },
+  {
+   "pi": "Mennatallah El-Assady",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://ai.ethz.ch/about-us/people/menna-elassady.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "js_not_renderable",
+   "page": null,
+   "listed": [],
+   "notes": "ai.ethz.ch person page has no member list; ivia.ethz.ch (her IVIA Lab) is a JavaScript app whose captured text is only the title."
+  },
+  {
+   "pi": "Mohsen Ghaffari",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://inf.ethz.ch/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.alumni.ethz.ch/en/",
+     "source": "audit lab_page.alumni_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20220410094753id_/https://www.alumni.ethz.ch/en/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20261116104337id_/https://www.alumni.ethz.ch/en/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://www.inf.ethz.ch/people/person-detail.ghaffari.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "inf.ethz.ch person-detail page (captured) is a directory record; no own group page found (people.inf.ethz.ch/ghaffari is 404)."
+  },
+  {
+   "pi": "Thomas C. Schulthess",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "No candidate URLs; no ETH group member page found."
+  },
+  {
+   "pi": "Walter Karlen",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "robots_disallowed",
+   "page": null,
+   "listed": [],
+   "notes": "Group host mhsl.ethz.ch is disallowed by robots for the tool."
+  },
+  {
+   "pi": "April Yi Wang",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://aprilwang.me/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://lre.inf.ethz.ch/team",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "js_not_renderable",
+   "page": null,
+   "listed": [],
+   "notes": "aprilwang.me (captured) renders only its title in the allowed fetch; the page content is JavaScript-built. lre.inf.ethz.ch/team is Mrinmaya Sachan's lab, not hers."
+  },
+  {
+   "pi": "Bernhard Schölkopf",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://lre.inf.ethz.ch/team",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ethz.ch/de/die-eth-zuerich/organisation/who-is-who/infk/details.MTkyMjY0.TGlzdC8xOTA5LDg5MTA1NjU2NQ==.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "lre.inf.ethz.ch/team is another PI's lab page; his ETH directory record is not a member list; no own ETH group page found."
+  },
+  {
+   "pi": "Celestine Mendler-Dünner",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://celestine.ai/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://celestine.ai/#publications",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20260115051801id_/https://celestine.ai/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20260711210212id_/https://celestine.ai/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://dia.inf.ethz.ch/",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://dia.inf.ethz.ch/",
+    "sha256": "c067b8d302ec609a5eb52325489325b2f7cea3318d293f1905110bf1c5da08be",
+    "quote": "Administrative Assistant",
+    "fetched_at": "2026-12-01T22:49:47"
+   },
+   "listed": [
+    {
+     "name": "Celestine Mendler-Dünner",
+     "role": "Group Lead, Associate Professor",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi",
+     "exclude_note": "page labels this person \"Group Lead, Associate Professor\" (the PI)"
+    },
+    {
+     "name": "Patrizia Napoli",
+     "role": "Administrative Assistant",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Administrative Assistant\""
+    },
+    {
+     "name": "Stefanie Ackermann",
+     "role": "Administrative Assistant",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Administrative Assistant\""
+    },
+    {
+     "name": "Patrik Wolf",
+     "role": "PhD Student, CLS Fellow",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Giovanni De Toni",
+     "role": "Postdoctoral Researcher, ETH AI Center Fellow",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Postdoctoral Researcher, ETH AI Center Fellow\""
+    }
+   ],
+   "notes": "Own group page (Dynamics in AI), People section; no dates."
+  },
+  {
+   "pi": "David Basin",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www2.inf.ethz.ch/~basin/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://people.inf.ethz.ch/basin/pubs/pubs.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://www.systems.ethz.ch/people/alumni.html",
+     "source": "student row source"
+    },
+    {
+     "url": "http://www.inf.ethz.ch/personal/basin/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://infsec.ethz.ch/people.html",
+    "sha256": "1a76d7687b9c9d31fa98f551839af69cb0d853c97746eb5e5da34c0a524f7144",
+    "quote": "Information Security Group",
+    "fetched_at": "2026-12-01T15:27:17"
+   },
+   "listed": [
+    {
+     "name": "David Basin",
+     "role": "Information Security Group",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi",
+     "exclude_note": "page labels this person \"Information Security Group\" (the PI)"
+    },
+    {
+     "name": "Ahmed Bouhoula",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Matthias Brun",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Daniel Galán Pascual",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Shabnam Ghasemirad",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Xenia Hofmeier",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "François Hublet",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Vivien Nadine Klomp",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Felix Emanuel Linker",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Mihael Liskij",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Matthias Lott",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Dhruv Nevatia",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Abhiroop Sarkar",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jesus Alberto Solano Gomez",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Christoph Sprenger",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Saskia Wolf",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zijing Yin",
+     "role": "member",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Own InfSec group people page; one JSON-loaded list (extra_pages) under the heading \"Information Security Group\"; no per-person roles stated.",
+   "extra_pages": [
+    {
+     "url": "https://infsec.ethz.ch/people/_jcr_content/par/personlist.list.json?language=en",
+     "sha256": "8d02cf86c2af359217296dbb5562bd0be2f6dad3f5540063d3eae78ff230c066"
+    }
+   ]
+  },
+  {
+   "pi": "Giacomo Indiveri",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://www.ini.uzh.ch/en/research/groups/ncs.html",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.ini.uzh.ch/en/research/groups/ncs/people.html",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://www.ini.uzh.ch/en/research/groups/ncs/publications.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://services.ini.uzh.ch/admin/modules/uzh/group/giacomo",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.ini.uzh.ch/en/institute/people?uname=giacomo",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "js_not_renderable",
+   "page": null,
+   "listed": [],
+   "notes": "ini.uzh.ch/en/research/groups/ncs/people.html (captured) shows only site navigation; the member list is built by JavaScript."
+  },
+  {
+   "pi": "Jules Jacobs",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://julesjacobs.com/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://julesjacobs.com/#students",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://julesjacobs.com/#publications-heading",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20260102043325id_/https://julesjacobs.com/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20260413113327id_/https://julesjacobs.com/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20261107043743id_/https://julesjacobs.com/",
+     "source": "audit students.pages"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://julesjacobs.com/",
+    "sha256": "c0eac07cb7d4ab18dccccef622555d9e605fe1b63b01afe9b70d910ecaded705",
+    "quote": "Current PhD students",
+    "fetched_at": "2026-12-01T14:08:17"
+   },
+   "listed": [
+    {
+     "name": "Fabian Lukas Grubmüller",
+     "role": "Current PhD students",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Own page, Students section: \"Current PhD students. Fabian Lukas Grubmüller.\""
+  },
+  {
+   "pi": "Margarita Chli",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.v4rl.com",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://v4rl.com/# ",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://v4rl.com/publications  ",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://v4rl.com/article/mr-david-hug",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://v4rl.com/team",
+    "sha256": "892674b1c6f47193f651328d7e08e7ae165564a962150a796f0d7874865d501a",
+    "quote": "PhD students",
+    "fetched_at": "2026-12-01T22:49:06"
+   },
+   "listed": [
+    {
+     "name": "Margarita Chli",
+     "role": "Lab Director",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi",
+     "exclude_note": "page labels this person \"Lab Director\" (the PI)"
+    },
+    {
+     "name": "Marco Karrer",
+     "role": "Postdoctoral Fellow",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Postdoctoral Fellow\""
+    },
+    {
+     "name": "Rowan Border",
+     "role": "Postdoctoral Fellow",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Postdoctoral Fellow\""
+    },
+    {
+     "name": "Ruben Mascaro",
+     "role": "Postdoctoral Fellow",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Postdoctoral Fellow\""
+    },
+    {
+     "name": "Lucas Teixeira",
+     "role": "Lab Deputy Director & Postdoctoral Fellow",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Lab Deputy Director & Postdoctoral Fellow\""
+    },
+    {
+     "name": "Xiangyu (Mike) Liu",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "David Hug",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Xinyi (Mia) Li",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Antrea Avraamidou",
+     "role": "Administration support of V4RL at UCY",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Administration support of V4RL at UCY\""
+    },
+    {
+     "name": "Cornelia Della Casa",
+     "role": "member",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Own lab Lab-members page; Xinyi Li and Cornelia Della Casa carry no role on the page (kept as member)."
+  },
+  {
+   "pi": "Melika Payvand",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://www.ini.uzh.ch/en/research/groups/EIS.html",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.ini.uzh.ch/en/research/groups/EIS/people.html",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://www.ini.uzh.ch/en/research/groups/EIS/publications.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://services.ini.uzh.ch/admin/modules/uzh/group/melika",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.ini.uzh.ch/en.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "js_not_renderable",
+   "page": null,
+   "listed": [],
+   "notes": "ini.uzh.ch/en/research/groups/EIS/people.html (captured) shows only site navigation; the member list is built by JavaScript."
+  },
+  {
+   "pi": "Rima Alaifari",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.alaifari.com/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.alaifari.com/publications/",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20160126095553id_/http://www.alaifari.com:80/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20220525061359id_/http://www.alaifari.com",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20251113163747id_/https://www.alaifari.com/",
+     "source": "audit students.pages"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "alaifari.com (captured) is her RWTH Aachen page (she moved there 08/2025); it names new RWTH group members and thesis news but has no member list, and no ETH group page was found."
+  },
+  {
+   "pi": "Theodoros Rekatsinas",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://thodrek.github.io/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://thodrek.github.io/students/",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://thodrek.github.io/papers/",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20220125113308id_/https://thodrek.github.io/students/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20240724153927id_/https://thodrek.github.io/students/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20260916173344id_/https://thodrek.github.io/students/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://www.systems.ethz.ch/people/alumni.html",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://thodrek.github.io/students/",
+    "sha256": "6930719fe2ad31d7f95d306663d9fcb9c11953cfe9ac3545661fb37b1a66db73",
+    "quote": "Current PhD Students",
+    "fetched_at": "2026-12-01T14:08:31"
+   },
+   "listed": [
+    {
+     "name": "Jason Mohoney",
+     "role": "Current PhD Students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zifan Liu",
+     "role": "Current PhD Students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Roger Waleffe",
+     "role": "Current PhD Students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yunjia Zhang",
+     "role": "Current PhD Students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Akshata Bhat",
+     "role": "alumni (MS)",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Ankur Goswami",
+     "role": "alumni (MS)",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Hadar Odana",
+     "role": "alumni (BS)",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Joshua McGrath",
+     "role": "alumni (BS)",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Sidharth Mudgal",
+     "role": "alumni (MS)",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Sherine Zhang",
+     "role": "alumni (BS)",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    }
+   ],
+   "notes": "Own students page under his Wisconsin-era site (contact now an apple.com address); the \"Current PhD Students\" section is undated."
+  },
+  {
+   "pi": "Andreas M. Kunz",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://icvr.ethz.ch/en/the-group/people.html",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://icvr.ethz.ch/en/the-group/people.html",
+    "sha256": "7d25f07925c865124c9b05e976fc8492bff2fb58fcfe6150db628a8e2cf6caa9",
+    "quote": "Doctoral Candidates",
+    "fetched_at": "2026-12-01T22:46:14"
+   },
+   "listed": [
+    {
+     "name": "Andreas M. Kunz",
+     "role": "Professor of Virtual Reality Lab",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi",
+     "exclude_note": "page labels this person \"Professor of Virtual Reality Lab\" (the PI)"
+    },
+    {
+     "name": "Long Cheng",
+     "role": "Doctoral Candidates",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Joy Gisler",
+     "role": "Doctoral Candidates",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Valentina Gorobets",
+     "role": "Doctoral Candidates",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Mathieu Lutfallah",
+     "role": "Doctoral Candidates",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Own group people page; undated, only the doctoral candidates heading."
+  },
+  {
+   "pi": "Angelika Steger",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://inf.ethz.ch/people/person-detail.steger.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "robots_disallowed",
+   "page": null,
+   "listed": [],
+   "notes": "Her group host as.inf.ethz.ch is disallowed by robots for the tool; the inf.ethz.ch person page is a directory record."
+  },
+  {
+   "pi": "Bernd Gärtner",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://people.inf.ethz.ch/gaertner/index.html",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://people.inf.ethz.ch/gaertner/subdir/students/students.html",
+     "source": "audit lab_page.alumni_page"
+    },
+    {
+     "url": "https://people.inf.ethz.ch/gaertner/subdir/teaching/teaching_prev.html",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20161002053052id_/http://people.inf.ethz.ch:80/gaertner/subdir/students/students.html",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20210413180715id_/https://people.inf.ethz.ch/gaertner/subdir/students/students.html",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://inf.ethz.ch/people/person-detail.gaertner.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://people.inf.ethz.ch/gaertner/subdir/students/students.html",
+    "sha256": "030bf430d7e32edf5a33ba432439ec16f63d56a270079c07022e28da6d394342",
+    "quote": "Former PhD Students",
+    "fetched_at": "2026-12-01T15:23:25"
+   },
+   "listed": [
+    {
+     "name": "Sebastian Haslebacher",
+     "role": "Students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Simon Weber",
+     "role": "Students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Nicolas El Maalouly",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Phuc Hung Hoang",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Ahad Zehmakan",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Malte Milatz",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Antonis Thomas",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "May Szedlák",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Hemant Tyagi",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Sebastian Stich",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Yves Brise",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Martin Jaggi",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Leo Rüst",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Kaspar Fischer",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Falk Tschirschnitz",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Sven Schönherr",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "Christoph Ambühl",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    }
+   ],
+   "notes": "Own Students page: \"Students\" (current) and \"Former PhD Students\" with thesis years."
+  },
+  {
+   "pi": "Bruno Sudret",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://ethz.ch/content/dam/ethz/special-interest/baug/ibk/risk-safety-and-uncertainty-dam/people/sudret/cvsudretfull.pdf",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "robots_disallowed",
+   "page": null,
+   "listed": [],
+   "notes": "His group host rsuq.ibk.ethz.ch is disallowed by robots for the tool; the only candidate is a CV PDF."
+  },
+  {
+   "pi": "Dennis Hofheinz",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://foc.ethz.ch",
+     "source": "student row source"
+    },
+    {
+     "url": "https://inf.ethz.ch/people/person-detail.MjY4MTEw.TGlzdC8zMDQsLTg3NDc3NjI0MQ==.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "foc.ethz.ch (captured) is his group site; it carries news items only and no member list; guessed people pages return 404."
+  },
+  {
+   "pi": "Gabriela Hug",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://www.eeh.ee.ethz.ch/en/power/power-systems-laboratory.html",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://web.archive.org/web/20160303182648id_/http://www.eeh.ee.ethz.ch/en/power/power-systems-laboratory.html",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20161103233409id_/http://www.eeh.ee.ethz.ch/en/power/power-systems-laboratory.html",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20170118130140id_/http://www.eeh.ee.ethz.ch:80/en/power/power-systems-laboratory.html",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://psl.ee.ethz.ch/people/person-detail/_jcr_content/listinfo.person-info.MjU1Nzc0.json",
+     "source": "student row source"
+    },
+    {
+     "url": "https://psl.ee.ethz.ch/people/person-detail/_jcr_content/listinfo.person-info.Mjk2NTAz.json",
+     "source": "student row source"
+    },
+    {
+     "url": "https://psl.ee.ethz.ch/people/person-detail/_jcr_content/listinfo.person-info.MzE1MzIz.json",
+     "source": "student row source"
+    },
+    {
+     "url": "https://psl.ee.ethz.ch/people/person-detail/_jcr_content/listinfo.person-info.MzM0NjQ0.json",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://psl.ee.ethz.ch/people.html",
+    "sha256": "3c0a4ebd2f438ccdfdc2322b47e8b83b18f679095758a0a3f53ee8d192c76616",
+    "quote": "People A-Z",
+    "fetched_at": "2026-12-01T15:27:12"
+   },
+   "listed": [
+    {
+     "name": "Innocent Akor",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jan Brändle",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Clea Bürgel",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jiaqi Chen",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Maitraya Desai",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Judith Eberle",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Francisco Escobar Prado",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Nicolas Joël Greber",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Thomas Hübner",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gabriela Hug",
+     "role": "People A-Z",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi",
+     "exclude_note": "page labels this person \"People A-Z\" (the PI)"
+    },
+    {
+     "name": "Katharina Kaiser",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jovan Krajacic",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Pulkit Nahata",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sven Neubauer",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Verena Pennig-Häberle",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Elena Raycheva",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jara Späte",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Carlo Tajoli",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Claudia Valero De la Flor",
+     "role": "member",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gustavo Valverde Mora",
+     "role": "member (title Prof. Dr.)",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page shows the title \"Prof. Dr.\" for this person (another professor)"
+    },
+    {
+     "name": "Hanshuo Wu",
+     "role": "member",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Own PSL people page; one JSON-loaded alphabetical list (extra_pages) without per-person roles; the \"Prof. Dr.\" title is the only stated rank.",
+   "extra_pages": [
+    {
+     "url": "https://psl.ee.ethz.ch/people/_jcr_content/par/personlist_489497562.list.json?language=en",
+     "sha256": "23f0a06c39a46d5b670e755698f1729b8d403cae04f85fc8a48291aedc754d58"
+    }
+   ]
+  },
+  {
+   "pi": "Jonas Buchli",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://dfab.ch/people/prof-dr-jonas-buchli",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://web.archive.org/web/20200922081723id_/https://dfab.ch/people/prof-dr-jonas-buchli",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20230928213552id_/https://dfab.ch/people/prof-dr-jonas-buchli",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20260717024109id_/https://dfab.ch/people/prof-dr-jonas-buchli",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20170208151229id_/http://www.adrl.ethz.ch:80/doku.php/adrl:people",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "dfab.ch (captured) is the NCCR-wide people site, not his group page; his former group host adrl.ethz.ch no longer serves a member list."
+  },
+  {
+   "pi": "Klaas Enno Stephan",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://www.tnu.ethz.ch/de/team/faculty-and-scientific-staff/stephan.html",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.tnu.ethz.ch/de/team.html",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://www.tnu.ethz.ch/de/team/tnu-alumni.html",
+     "source": "audit lab_page.alumni_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20170402050520id_/https://www.tnu.ethz.ch/de/team.html",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20190721042127id_/https://www.tnu.ethz.ch/de/team/tnu-alumni.html",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20191017184123id_/https://www.tnu.ethz.ch/de/team.html",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20191211120055id_/https://www.tnu.ethz.ch/de/team.html",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://www.tnu.ethz.ch/en/team",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.tnu.ethz.ch/en/team",
+    "sha256": "b25af2fdf849cd898b6f7f9dd8f33c68249a4a8d856d17ce23805f1a1b137ddb",
+    "quote": "TNU Director",
+    "fetched_at": "2026-12-01T22:47:29"
+   },
+   "listed": [
+    {
+     "name": "Klaas Enno Stephan",
+     "role": "Professor, TNU Director",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi",
+     "exclude_note": "page labels this person \"Professor, TNU Director\" (the PI)"
+    },
+    {
+     "name": "Natalie Araya",
+     "role": "Study Nurse / Clinical Monitor",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Study Nurse / Clinical Monitor\""
+    },
+    {
+     "name": "Chiara Bassi",
+     "role": "Research Assistant",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Katja Brand",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Heidi Brunner",
+     "role": "Administration",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Administration\""
+    },
+    {
+     "name": "László Demkó",
+     "role": "Technical Head of OPM Lab",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Technical Head of OPM Lab\""
+    },
+    {
+     "name": "Réka Enz",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Dominik Firisz",
+     "role": "BSc Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Herman Galioulline",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jakob Heinzle",
+     "role": "Head of TNU Laboratories",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Head of TNU Laboratories\""
+    },
+    {
+     "name": "Sandra Iglesias",
+     "role": "Head of Clincal Research Management",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Head of Clincal Research Management\""
+    },
+    {
+     "name": "Alexandra Kalberer",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Imre Kertesz",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Laura Köchli",
+     "role": "Research Assistant",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jonathan Ehrenreich Laursen",
+     "role": "MSc Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Stephanie Marino",
+     "role": "Research Assistant",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Stephanie Mellor",
+     "role": "Established Researcher",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Established Researcher\""
+    },
+    {
+     "name": "Samuel William Nehrer",
+     "role": "MSc Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Christian Ohlendorf",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Florian Schönleitner",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jakob Siemerkus",
+     "role": "Medical Head",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Medical Head\""
+    },
+    {
+     "name": "Patrizia Sting",
+     "role": "Research Assistant",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Peter Thestrup Waade",
+     "role": "Postdoctoral Fellow",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Postdoctoral Fellow\""
+    },
+    {
+     "name": "Dina von Werder",
+     "role": "Postdoctoral Fellow",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Postdoctoral Fellow\""
+    },
+    {
+     "name": "Nicolas Welti",
+     "role": "IT Manager",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"IT Manager\""
+    }
+   ],
+   "notes": "Own TNU Team page (current team, undated); alumni are on a separate list not captured."
+  },
+  {
+   "pi": "Laurent Vanbever",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://nsg.ee.ethz.ch",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://nsg.ee.ethz.ch/people/",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://nsg.ee.ethz.ch/publications/",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20171211211542id_/https://nsg.ee.ethz.ch/people/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20240521223714id_/https://nsg.ee.ethz.ch/people/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20261014001326id_/https://nsg.ee.ethz.ch/people/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "http://www.tik.ee.ethz.ch/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://nsg.ee.ethz.ch/people/",
+    "sha256": "0624176ab61e9ebe086aa9c20baf157cb0ee1dcec590119ea36131600e0435f4",
+    "quote": "Our Group",
+    "fetched_at": "2026-12-01T22:47:31"
+   },
+   "listed": [
+    {
+     "name": "Laurent Vanbever",
+     "role": "Group Leader",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi",
+     "exclude_note": "page labels this person \"Group Leader\" (the PI)"
+    },
+    {
+     "name": "Romain Jacob",
+     "role": "Senior Scientist",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Senior Scientist\""
+    },
+    {
+     "name": "Ayush Mishra",
+     "role": "Post-doc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Post-doc\""
+    },
+    {
+     "name": "Sushovan Das",
+     "role": "Post-doc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Post-doc\""
+    },
+    {
+     "name": "Bas Niekel",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Benjamin Hoffman",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ioannis Protogeros",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jean Mégret",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Laurin Brandner",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lukas Röllin",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Pascal Emmenegger",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Pietro Ronchetti",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tim Distel",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Valerio Torsiello",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ege Cem Kırcı",
+     "role": "PhD Alumni",
+     "section": "alumni",
+     "years": [
+      2020,
+      2026
+     ]
+    },
+    {
+     "name": "Tibor Schneider",
+     "role": "PhD Alumni",
+     "section": "alumni",
+     "years": [
+      2021,
+      2026
+     ]
+    },
+    {
+     "name": "Roland Schmid",
+     "role": "PhD Alumni",
+     "section": "alumni",
+     "years": [
+      2020,
+      2025
+     ]
+    },
+    {
+     "name": "Albert Gran Alcoz",
+     "role": "PhD Alumni",
+     "section": "alumni",
+     "years": [
+      2019,
+      2024
+     ]
+    },
+    {
+     "name": "Alexander Dietmüller",
+     "role": "PhD Alumni",
+     "section": "alumni",
+     "years": [
+      2018,
+      2024
+     ]
+    },
+    {
+     "name": "Edgar Costa Molero",
+     "role": "PhD Alumni",
+     "section": "alumni",
+     "years": [
+      2017,
+      2024
+     ]
+    },
+    {
+     "name": "Tobias Bühler",
+     "role": "PhD Alumni",
+     "section": "alumni",
+     "years": [
+      2016,
+      2023
+     ]
+    },
+    {
+     "name": "Roland Meier",
+     "role": "PhD Alumni",
+     "section": "alumni",
+     "years": [
+      2017,
+      2022
+     ]
+    },
+    {
+     "name": "Maria Apostolaki",
+     "role": "PhD Alumni",
+     "section": "alumni",
+     "years": [
+      2015,
+      2021
+     ]
+    },
+    {
+     "name": "Rüdiger Birkner",
+     "role": "PhD Alumni",
+     "section": "alumni",
+     "years": [
+      2016,
+      2021
+     ]
+    },
+    {
+     "name": "Thomas Holterbach",
+     "role": "PhD Alumni",
+     "section": "alumni",
+     "years": [
+      2016,
+      2021
+     ]
+    },
+    {
+     "name": "Ahmed El-Hassany",
+     "role": "PhD Alumni",
+     "section": "alumni",
+     "years": [
+      2015,
+      2019
+     ]
+    },
+    {
+     "name": "Georgia Fragkouli",
+     "role": "Post-doc Alumni",
+     "section": "alumni",
+     "years": [
+      2022,
+      2026
+     ],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Post-doc Alumni\""
+    },
+    {
+     "name": "Muoi Tran",
+     "role": "Post-doc Alumni",
+     "section": "alumni",
+     "years": [
+      2022,
+      2025
+     ],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Post-doc Alumni\""
+    },
+    {
+     "name": "Mirja Kühlewind",
+     "role": "Post-doc Alumni",
+     "section": "alumni",
+     "years": [
+      2015,
+      2019
+     ],
+     "exclude": "not_a_student",
+     "exclude_note": "page labels this person \"Post-doc Alumni\""
+    },
+    {
+     "name": "Weiran Wang",
+     "role": "Researcher Alumni",
+     "section": "alumni",
+     "years": [
+      2024,
+      2026
+     ]
+    },
+    {
+     "name": "Coralie Busse-Grawitz",
+     "role": "Researcher Alumni",
+     "section": "alumni",
+     "years": [
+      2020,
+      2024
+     ]
+    },
+    {
+     "name": "Yu Chen",
+     "role": "Researcher Alumni",
+     "section": "alumni",
+     "years": [
+      2022,
+      2024
+     ]
+    },
+    {
+     "name": "Theo von Arx",
+     "role": "Researcher Alumni",
+     "section": "alumni",
+     "years": [
+      2023,
+      2024
+     ]
+    },
+    {
+     "name": "Rui Yang",
+     "role": "Researcher Alumni",
+     "section": "alumni",
+     "years": [
+      2020,
+      2022
+     ]
+    },
+    {
+     "name": "Brian Trammell",
+     "role": "Researcher Alumni",
+     "section": "alumni",
+     "years": [
+      2016,
+      2018
+     ]
+    }
+   ],
+   "notes": "Own NSG People page: current group with roles, PhD Alumni with years."
+  },
+  {
+   "pi": "Timothy Roscoe",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://people.inf.ethz.ch/troscoe/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://people.inf.ethz.ch/troscoe/#publications",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://www.systems.ethz.ch/people/alumni.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://inf.ethz.ch/people/person-detail.roscoe.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "people.inf.ethz.ch/troscoe is a personal page with no member list; systems.ethz.ch/people.html (captured) is the Systems Group institute page covering several professors, not his own group page."
+  }
+ ],
+ "filled_by": "ethz-recall-filler3-1201",
+ "signoff": {
+  "reviewer": "",
+  "date": "",
+  "note": "a fresh reviewer: not the drawer and not the filler"
+ }
+}
