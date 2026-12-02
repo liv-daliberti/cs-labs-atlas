@@ -102,6 +102,7 @@ def main(argv=None):
     ap.add_argument('--schools-dir', default=str(CODE / 'schools'), help=argparse.SUPPRESS)
     ap.add_argument('--hierarchy-dir', default=None, help=argparse.SUPPRESS)   # tests: a flat scratch tree (default: the working placement)
     ap.add_argument('--stores-dir', default=None, help=argparse.SUPPRESS)
+    ap.add_argument('--reviewed-dir', default=None, help=argparse.SUPPRESS)   # tests: where the tracked reviewed folder lives (default: the main checkout's)
     a = ap.parse_args(argv)
     if not re.fullmatch(r'[a-z0-9]+', a.key):
         ap.error('the key is lower-case letters and digits only')
@@ -120,8 +121,16 @@ def main(argv=None):
         print('dry run: nothing was made')
         return 0
     charter.write_text(text)
+    # reviewed/ is the one permanent link of the school placement: schools/<key>/reviewed -> <main code>/hierarchy/<key>/reviewed, where the
+    # decisions are tracked (docs/DATA-LAYOUT.md). A plain folder there hides every reviewed file landed on main (NJU's live IS roster, 2026-12-02).
+    tracked = Path(a.reviewed_dir) if a.reviewed_dir else (None if a.hierarchy_dir else P.reviewed_path('', a.key))
     for d in SUBDIRS:
-        (hier / d).mkdir(parents=True)
+        if d == 'reviewed' and tracked is not None and tracked.resolve() != (hier / d).resolve():
+            tracked.mkdir(parents=True, exist_ok=True)
+            hier.mkdir(parents=True, exist_ok=True)
+            (hier / d).symlink_to(tracked)
+        else:
+            (hier / d).mkdir(parents=True)
     make_store(stores, a.key, now)
     (hier / 'reports' / 'new-school.json').write_text(json.dumps(dict(school=a.key, name=a.name, at=now, charter=str(charter), store=str(stores), stage=0), indent=1) + '\n')
     probs = S.check(a.key) if schools.resolve() == Path(P.SCHOOL_CONFIGS).resolve() else []

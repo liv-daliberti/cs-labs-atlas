@@ -34,6 +34,12 @@ def test_makes_charter_folders_and_an_empty_store(tmp_path):
     assert (tmp_path / 'h' / 'testu' / 'reports' / 'new-school.json').exists()
 
 
+def test_reviewed_is_a_link_to_the_tracked_folder(tmp_path):
+    rc, _ = run(tmp_path, extra=('--reviewed-dir', str(tmp_path.joinpath('code', 'testu', 'reviewed'))))
+    link = tmp_path.joinpath('h', 'testu', 'reviewed')
+    assert rc == 0 and link.is_symlink() and link.resolve() == tmp_path.joinpath('code', 'testu', 'reviewed').resolve()
+
+
 def test_refuses_an_existing_school_and_dry_run_makes_nothing(tmp_path):
     rc, sd = run(tmp_path, extra=('--dry-run',))
     assert rc == 0 and not (sd / 'testu.toml').exists() and not (tmp_path / 's').exists()
