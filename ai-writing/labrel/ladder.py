@@ -41,8 +41,9 @@ import extras as X  # noqa: E402
 OUT = LR.OUT / 'ladder'
 TEXTS = LR.STUDY / 'work' / 'ai40-20261130' / 'emb'
 K_OWN, K_OTHER, MAX_DF = 5, 10, 0.05
-MIN_ITEMS = dict(words=10, words_rewritten=10, concepts=2, methods=2, benchmarks=1, references=5)
-LAYERS = ['words', 'words_rewritten', 'concepts', 'methods', 'benchmarks', 'references']
+MIN_ITEMS = dict(words=10, words_rewritten=10, concepts=2, concepts_map=2, methods=2, benchmarks=1, references=5)
+LAYERS = ['words', 'words_rewritten', 'concepts', 'concepts_map', 'methods', 'benchmarks', 'references']
+CONCEPT_MAP = 'wiki3'      # concepts_map: our projection of the abstract onto the same concepts (top wiki2.K per paper), instructed Qwen3-Embedding-4B + CSLS
 COMMON = ['words', 'concepts', 'methods', 'references']     # benchmarks are too sparse to require
 POST, PLAC = X.POST, X.PLAC
 WORD = re.compile(r'[a-z][a-z0-9\-]{2,}')
@@ -69,10 +70,16 @@ def _words(db, table='abstracts'):
     return out
 
 
-def item_sets():
+def item_sets(only=None):
     import features as FE
     import wiki2 as W2
     s = {}
+    want = set(only or LAYERS)
+    if 'concepts_map' in want:
+        m = pd.read_parquet(LR.OUT / CONCEPT_MAP / 'match.parquet', columns=['paper_id', 'cid', 'rank'])
+        s['concepts_map'] = W2.concept_sets(m); log(layer='concepts_map', map=CONCEPT_MAP, papers=len(s['concepts_map']))
+    if not want - {'concepts_map'}:
+        return _filter(s)
     s['words'] = _words(TEXTS / 'texts.sqlite'); log(layer='words', papers=len(s['words']))
     s['words_rewritten'] = _words(TEXTS / 'allai' / 'texts_polish.sqlite'); log(layer='words_rewritten', papers=len(s['words_rewritten']))
     s['concepts'] = W2.tag_sets(); log(layer='concepts', papers=len(s['concepts']))
@@ -87,7 +94,11 @@ def item_sets():
     k2p = LR.papers().set_index('k')['paper_id']
     s['references'] = {k2p[k]: set(v.tolist()) for k, v in zip(r['k'], r['refs']) if k in k2p.index}
     log(layer='references', papers=len(s['references']))
-    for name in LAYERS:          # the 5% rule, then the minimum set size
+    return _filter(s)
+
+
+def _filter(s):
+    for name in [x for x in LAYERS if x in s]:          # the 5% rule, then the minimum set size
         sets = s[name]
         n = len(sets)
         cnt = {}
@@ -139,6 +150,19 @@ def other_labs(pl, sets):
     return DD.jaccard_field(sets, sub, ks=(K_OTHER,), cap=10 ** 9)[K_OTHER]
 
 
+def _layer(pl, s):
+    """(fits for one layer's item sets, its standardised columns on the pl rows)."""
+    own = own_lab(pl, s); oth = other_labs(pl, s)
+    d = pl.copy()
+    d['own'] = [own.get((p, l), np.nan) for p, l in zip(d['paper_id'], d['lab'])]
+    d['oth'] = d['paper_id'].map(oth)
+    d['z_own'] = LR.standardise_within_lab(d, 'own', d['pre'] & d['own'].notna(), LR.MIN_PRE)
+    d['z_oth'] = LR.standardise_within_lab(d, 'oth', d['pre'] & d['oth'].notna(), LR.MIN_PRE)
+    out = dict(papers=len(s), rows_post=int(d.loc[d['year'] >= LR.POST_FIRST, 'z_own'].notna().sum()),
+               mean_items=float(np.mean([len(v) for v in s.values()])), own_lab=fits(d, 'z_own'), other_labs=fits(d, 'z_oth'))
+    return out, d[['z_own', 'z_oth']]
+
+
 def fits(d, y):
     return dict(post=X.fit(d, y, POST), topic_fe=X.fit(d, y, POST, fe=('lab', 'topic_id')),
                 no_llm=X.fit(d[~d['llm'].astype(bool)], y, POST), placebo=X.fit(d, y, PLAC))
@@ -147,21 +171,22 @@ def fits(d, y):
 def cmd_run(a):
     OUT.mkdir(parents=True, exist_ok=True)
     pl = X.paper_labs()
+    if a.only:      # add (or redo) these layers in the existing ladder.json; the common sample and the paired words stay as they are
+        res = json.loads((OUT / 'ladder.json').read_text())
+        sets = item_sets(a.only)
+        for name in a.only:
+            res['layers'][name] = _layer(pl, sets[name])[0]
+            log(layer=name, own=X.b(res['layers'][name]['own_lab']['post']), other=X.b(res['layers'][name]['other_labs']['post']),
+                other_topic=X.b(res['layers'][name]['other_labs']['topic_fe']), other_placebo=X.b(res['layers'][name]['other_labs']['placebo']))
+        res.setdefault('added', []).append(dict(layers=a.only, at=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())))
+        res['min_items'] = MIN_ITEMS; res['concept_map'] = CONCEPT_MAP
+        (OUT / 'ladder.json').write_text(json.dumps(res, indent=1, default=float))
+        log(wrote=str(OUT / 'ladder.json'), added=a.only); return
     sets = item_sets()
     res = dict(generated=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), k_own=K_OWN, k_other=K_OTHER, max_df=MAX_DF, min_items=MIN_ITEMS, layers={})
     cols = {}
     for name in LAYERS:
-        s = sets[name]
-        own = own_lab(pl, s); oth = other_labs(pl, s)
-        d = pl.copy()
-        d['own'] = [own.get((p, l), np.nan) for p, l in zip(d['paper_id'], d['lab'])]
-        d['oth'] = d['paper_id'].map(oth)
-        d['z_own'] = LR.standardise_within_lab(d, 'own', d['pre'] & d['own'].notna(), LR.MIN_PRE)
-        d['z_oth'] = LR.standardise_within_lab(d, 'oth', d['pre'] & d['oth'].notna(), LR.MIN_PRE)
-        cols[name] = d[['z_own', 'z_oth']]
-        res['layers'][name] = dict(papers=len(s), rows_post=int(d.loc[d['year'] >= LR.POST_FIRST, 'z_own'].notna().sum()),
-                                   mean_items=float(np.mean([len(v) for v in s.values()])),
-                                   own_lab=fits(d, 'z_own'), other_labs=fits(d, 'z_oth'))
+        res['layers'][name], cols[name] = _layer(pl, sets[name])
         log(layer=name, own=X.b(res['layers'][name]['own_lab']['post']), other=X.b(res['layers'][name]['other_labs']['post']),
             other_topic=X.b(res['layers'][name]['other_labs']['topic_fe']), other_placebo=X.b(res['layers'][name]['other_labs']['placebo']))
     # common sample: paper-lab rows with every COMMON layer measured
@@ -292,6 +317,7 @@ def cmd_novelty(a):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('cmd', choices=['run', 'pool', 'novelty'])
+    ap.add_argument('--only', nargs='+', choices=LAYERS, help='run: add these layers to the existing ladder.json')
     a = ap.parse_args()
     globals()['cmd_' + a.cmd](a)
 
