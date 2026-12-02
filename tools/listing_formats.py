@@ -4616,3 +4616,44 @@ def mpg_inf_departments_2017(h):
 
 
 FORMATS['mpg_inf_departments_2017'] = (mpg_inf_departments_2017, re.compile(r'class="box_header department_overview"'))
+
+
+def mpg_inf_departments_2022(h):
+    """MPI for Informatics /departments page from the 2022 TYPO3 redesign (live 2026): `div.department-header` with `__number`, `__title` and
+    `__director` (plain text), followed by a `table.contenttable` whose rows are a group title cell and a leader cell (links, or plain text for
+    a group the page does not link). Same output as mpg_inf_departments_2017; a department whose groups are not in a table gets its director only."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    clean = lambda s: ' '.join(s.replace('\xa0', ' ').split())
+    heads = soup.select('div.department-header')
+    for head in heads:
+        num, title, dire = (head.select_one(f'.department-header__{k}') for k in ('number', 'title', 'director'))
+        if not title:
+            continue
+        dept = clean((num.get_text(' ') if num else '') + ' ' + title.get_text(' '))
+        if dire:
+            full = clean(dire.get_text(' '))
+            nm, role = _mpg_name(full)
+            if nm:
+                out.append(dict(name_listed=nm, titles=[dept] + ([f'({role})'] if role else []), homepage=None, division='Director', profile=None,
+                                quote=f'{dept} {full}'))
+        table = head.find_next('table', class_='contenttable')
+        nxt = head.find_next('div', class_='department-header')
+        if table is None or (nxt is not None and table.sourceline and nxt.sourceline and table.sourceline > nxt.sourceline):
+            continue
+        for tr in table.select('tr'):
+            tds = tr.find_all('td')
+            if len(tds) < 2:
+                continue
+            group = clean(tds[0].get_text(' '))
+            cell = clean(tds[1].get_text(' '))
+            for a in tds[1].select('a[href]'):
+                full = clean(a.get_text(' '))
+                nm, role = _mpg_name(full)
+                if nm and group and full in cell:
+                    out.append(dict(name_listed=nm, titles=[group], homepage=a['href'], division='Research group leader', profile=None,
+                                    quote=f'{group} {cell}'.split(full)[0] + full))
+    return out
+
+
+FORMATS['mpg_inf_departments_2022'] = (mpg_inf_departments_2022, re.compile(r'class="department-header__number"'))

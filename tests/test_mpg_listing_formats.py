@@ -39,3 +39,26 @@ def test_mpg_name_strips_honorifics_and_keeps_the_printed_role():
     assert F._mpg_name('Prof. Anja Feldmann, Ph.D. (Acting Director)') == ('Anja Feldmann', 'Acting Director')
     assert F._mpg_name('Prof. Dr.\xa0Kurt Mehlhorn') == ('Kurt Mehlhorn', None)
     assert F._mpg_name('Dr.-Ing. Tobias Fiebig') == ('Tobias Fiebig', None)
+
+
+# Trimmed from the live capture of www.mpi-inf.mpg.de/departments stored in school-captures.sqlite (2026-12-02).
+INF_2022 = '''<div class="department-header department-header--d1"><div class="department-header__number">
+    D1
+  </div><h2 class="department-header__title">
+    Algorithms and Complexity
+  </h2><div class="department-header__director">
+    Prof. Danupon Na Nongkai, Ph.D.
+  </div></div>
+<div class="table-resp-ct"><table class="contenttable"><tbody><tr><td><a href="/departments/algorithms-complexity/research/algorithmic-game-theory" title="x">Algorithmic Game Theory</a></td><td><a href="https://people.mpi-inf.mpg.de/~mehlhorn/" target="_blank" rel="noreferrer">Prof.&nbsp;Dr.&nbsp;Kurt Mehlhorn</a></td></tr><tr><td><a href="/departments/algorithms-complexity/research/approximation-algorithms">Approximation Algorithms</a></td><td><a href="/departments/algorithms-complexity/people/current-members/evangelos-kipouridis" target="_blank">Evangelos Kipouridis, PhD</a></td></tr></tbody></table></div>
+<div class="department-header department-header--d2"><div class="department-header__number">D2</div><h2 class="department-header__title">Computer Vision and Machine Learning</h2><div class="department-header__director">Prof. Dr. Bernt Schiele</div></div>'''
+
+
+def test_mpg_inf_departments_2022_headers_and_tables():
+    fmt, rows = F.parse(INF_2022)
+    assert fmt == 'mpg_inf_departments_2022'
+    assert [(r['name_listed'], r['division'], r['titles'][0]) for r in rows] == [
+        ('Danupon Na Nongkai', 'Director', 'D1 Algorithms and Complexity'),
+        ('Kurt Mehlhorn', 'Research group leader', 'Algorithmic Game Theory'),
+        ('Evangelos Kipouridis', 'Research group leader', 'Approximation Algorithms'),
+        ('Bernt Schiele', 'Director', 'D2 Computer Vision and Machine Learning')]
+    assert rows[0]['quote'] == 'D1 Algorithms and Complexity Prof. Danupon Na Nongkai, Ph.D.'
