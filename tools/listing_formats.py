@@ -4715,3 +4715,7 @@ def mpg_sp_faculty_bios(h):
 
 
 FORMATS['mpg_sp_faculty_bios'] = (mpg_sp_faculty_bios, re.compile(r'<p[^>]*><strong><a class="external" href="[^"]*"[^>]*>[^<]+</a></strong>\s*(?:&nbsp;|\xa0)?\s*is a\b'))
+
+
+mpg_inf_departments_any = _first_parse(mpg_inf_departments_2022, mpg_inf_departments_2017)   # one slot spans both site eras
+FORMATS['mpg_inf_departments_any'] = (mpg_inf_departments_any, re.compile(r'(?!)'))

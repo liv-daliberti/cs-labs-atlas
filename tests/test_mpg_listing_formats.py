@@ -100,3 +100,8 @@ def test_mpg_sp_faculty_bios_first_sentence_is_the_title():
         ('Gilles Barthe', 'is a founding director of MPI-SP'),
         ('Asia J. Biega', 'is a tenure-track faculty member at MPI-SP leading the Responsible Computing group')]
     assert rows[0]['quote'] == 'Gilles Barthe is a founding director of MPI-SP'
+
+
+def test_mpg_inf_departments_any_reads_both_site_eras():
+    assert [r['name_listed'] for r in F.mpg_inf_departments_any(INF_2017)][:1] == ['Kurt Mehlhorn']
+    assert [r['name_listed'] for r in F.mpg_inf_departments_any(INF_2022)][:1] == ['Danupon Na Nongkai']
