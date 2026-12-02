@@ -145,14 +145,45 @@ name = "Institute of Computing Technology (计算技术研究所)"
 unit = "Chinese Academy of Sciences"
 title_match = '研究员|副研究员|正高级工程师|高级工程师|计算技术研究所'
 coverage = "full"
-url = "https://www.ict.ac.cn/yjdw/yjy2020/"
+url = "https://www.ict.cas.cn/yjdw/yjy2020/"
+  [[departments.listings]]
+  slot = "ICT researchers 2016-2020"
+  kind = "main"
+  url = "www.ict.cas.cn/rcjy/zgjgwry/"
+  from = "20160101"
+  to = "20200930"
+  format = ""
+  [[departments.listings]]
+  slot = "ICT associate researchers 2016-2020"
+  kind = "research"
+  url = "www.ict.cas.cn/rcjy/fgjgwry/"
+  from = "20160101"
+  to = "20200930"
+  format = ""
   [[departments.listings]]
   slot = "ICT researchers"
   kind = "main"
-  url = "www.ict.ac.cn/yjdw/yjy2020/"
-  from = "20160101"
+  url = "www.ict.cas.cn/yjdw/yjy2020/"
+  from = "20201001"
   to = "20261231"
-
+  format = ""
+  [[departments.listings]]
+  slot = "ICT associate researchers"
+  kind = "research"
+  url = "www.ict.cas.cn/yjdw/fyjy2020/"
+  from = "20201001"
+  to = "20261231"
+  format = ""
+  [[departments.listing_groups]]
+  name = "ICT researchers and associate researchers (2016-2020)"
+  from = "20160101"
+  to = "20200930"
+  slots = ["ICT researchers 2016-2020", "ICT associate researchers 2016-2020"]
+  [[departments.listing_groups]]
+  name = "ICT researchers and associate researchers"
+  from = "20201001"
+  to = "20261231"
+  slots = ["ICT researchers", "ICT associate researchers"]
 
 [[departments]]
 code = "ISCAS"
@@ -160,13 +191,46 @@ name = "Institute of Software (软件研究所)"
 unit = "Chinese Academy of Sciences"
 title_match = '研究员|副研究员|正高级工程师|高级工程师|软件研究所'
 coverage = "full"
-url = "https://www.iscas.ac.cn/rcdw/yjy/"
+url = "https://www.is.cas.cn/rcdw/yjy/"
+listing_gaps = {2022 = "exact-URL CDX 2026-12-02 of www.is.cas.cn/rcdw2016/yjyzgjgcs2016/ shows no 200 capture in 2022H2; the new rcdw/yjy page is archived only from 2026-08. Stage-1 search of is.cas.cn without www pending."}
+  [[departments.listings]]
+  slot = "ISCAS researchers 2016-2026"
+  kind = "main"
+  url = "www.is.cas.cn/rcdw2016/yjyzgjgcs2016/"
+  from = "20160101"
+  to = "20260731"
+  format = "cas_text_names"
+  [[departments.listings]]
+  slot = "ISCAS associate researchers 2016-2026"
+  kind = "research"
+  url = "www.is.cas.cn/rcdw2016/fyjygjgcs2016/"
+  from = "20160101"
+  to = "20260731"
+  format = "cas_text_names"
   [[departments.listings]]
   slot = "ISCAS researchers"
   kind = "main"
-  url = "www.iscas.ac.cn/rcdw/yjy/"
-  from = "20160101"
+  url = "www.is.cas.cn/rcdw/yjy/"
+  from = "20260801"
   to = "20261231"
+  format = ""
+  [[departments.listings]]
+  slot = "ISCAS associate researchers"
+  kind = "research"
+  url = "www.is.cas.cn/rcdw/fyjy/"
+  from = "20260801"
+  to = "20261231"
+  format = ""
+  [[departments.listing_groups]]
+  name = "ISCAS researchers and associate researchers (2016-2026H1)"
+  from = "20160101"
+  to = "20260731"
+  slots = ["ISCAS researchers 2016-2026", "ISCAS associate researchers 2016-2026"]
+  [[departments.listing_groups]]
+  name = "ISCAS researchers and associate researchers"
+  from = "20260801"
+  to = "20261231"
+  slots = ["ISCAS researchers", "ISCAS associate researchers"]
 
 [[departments]]
 code = "CASIA"
@@ -175,12 +239,45 @@ unit = "Chinese Academy of Sciences"
 title_match = '研究员|副研究员|正高级工程师|高级工程师|自动化研究所'
 coverage = "full"
 url = "https://ia.cas.cn/rcdw/yjy/"
+listing_gaps = {2023 = "exact-URL CDX 2026-12-02: www.ia.cas.cn/rcjy/fgjgwry/ has no 200 capture after 2023-03 and rcjy/zgjgwry/ none after 2024-01; the successor rcdw/ pages are archived from 2024-07 (2023H2 and 2024H1 associate-researcher rosters open)"}
+  [[departments.listings]]
+  slot = "CASIA researchers 2016-2024"
+  kind = "main"
+  url = "www.ia.cas.cn/rcjy/zgjgwry/"
+  from = "20160101"
+  to = "20240630"
+  format = "cas_thumbs"
+  [[departments.listings]]
+  slot = "CASIA associate researchers 2016-2023"
+  kind = "research"
+  url = "www.ia.cas.cn/rcjy/fgjgwry/"
+  from = "20160101"
+  to = "20240630"
+  format = "cas_thumbs"
   [[departments.listings]]
   slot = "CASIA researchers"
   kind = "main"
-  url = "ia.cas.cn/rcdw/yjy/"
-  from = "20160101"
+  url = "www.ia.cas.cn/rcdw/yjy/"
+  from = "20240701"
   to = "20261231"
+  format = ""
+  [[departments.listings]]
+  slot = "CASIA associate researchers"
+  kind = "research"
+  url = "www.ia.cas.cn/rcdw/fyjy/"
+  from = "20240701"
+  to = "20261231"
+  format = ""
+  [[departments.listing_groups]]
+  name = "CASIA researchers and associate researchers (2016-2024H1)"
+  from = "20160101"
+  to = "20240630"
+  slots = ["CASIA researchers 2016-2024", "CASIA associate researchers 2016-2023"]
+  [[departments.listing_groups]]
+  name = "CASIA researchers and associate researchers"
+  from = "20240701"
+  to = "20261231"
+  slots = ["CASIA researchers", "CASIA associate researchers"]
 
 [[departments]]
 code = "IIE"
@@ -188,13 +285,29 @@ name = "Institute of Information Engineering (信息工程研究所)"
 unit = "Chinese Academy of Sciences"
 title_match = '研究员|副研究员|正高级工程师|高级工程师|信息工程研究所'
 coverage = "full"
-url = "https://iie.cas.cn/xsjy/yjsdsjs/"
+url = "https://www.iie.cas.cn/yjdw2020/zgjkygw/"
+listing_gaps = {2016 = "IIE: semantic and format of every candidate page still to be confirmed against samples (docs: STAGE-1.md); rosters are Han-script names"}
   [[departments.listings]]
-  slot = "IIE graduate supervisors"
+  slot = "IIE senior staff 2016-2020"
   kind = "main"
-  url = "iie.cas.cn/xsjy/yjsdsjs/"
+  url = "www.iie.ac.cn/jggk_101117/zzjg/kybm/dwyjs/"
   from = "20160101"
+  to = "20201231"
+  format = ""
+  [[departments.listings]]
+  slot = "IIE researchers 2021-"
+  kind = "main"
+  url = "www.iie.cas.cn/yjdw2020/zgjkygw/"
+  from = "20210101"
   to = "20261231"
+  format = ""
+  [[departments.listings]]
+  slot = "IIE associate researchers 2021-"
+  kind = "research"
+  url = "www.iie.cas.cn/yjdw2020/fgjkygw2020/"
+  from = "20210101"
+  to = "20261231"
+  format = ""
 
 [[departments]]
 code = "UCASCS"
@@ -203,24 +316,28 @@ unit = "University of Chinese Academy of Sciences"
 title_match = '教授|副教授|讲师|博士后|计算机科学与技术学院|计算机与控制学院'
 coverage = "full"
 url = "https://scce.ucas.ac.cn/index.php/zh-CN/people/professors"
+listing_gaps = {2016 = "exact-URL CDX 2026-12-02: scce.ucas.ac.cn people/professors is archived only from 2022-09 (6 captures), associate-professors from 2022-09; 2016-2022H1 open; earlier URL eras of this Joomla site not yet searched"}
   [[departments.listings]]
   slot = "UCAS CS professors"
   kind = "main"
   url = "scce.ucas.ac.cn/index.php/zh-CN/people/professors"
   from = "20160101"
   to = "20261231"
+  format = ""
   [[departments.listings]]
   slot = "UCAS CS associate professors"
   kind = "main"
   url = "scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors"
   from = "20160101"
   to = "20261231"
+  format = ""
   [[departments.listings]]
   slot = "UCAS CS lecturers"
   kind = "lecturer"
   url = "scce.ucas.ac.cn/index.php/zh-CN/people/lecturers"
   from = "20160101"
   to = "20261231"
+  format = ""
 
 [[hosts]]
 host = "www.ict.ac.cn"
