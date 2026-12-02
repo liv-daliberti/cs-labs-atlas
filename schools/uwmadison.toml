@@ -1,0 +1,374 @@
+# UW-Madison charter. Owner scope D-0099 (2026-12-02): Madison campus only (other UW System campuses, UW System administration and Extension excluded);
+# School of Medicine and Public Health only through the CS-related rule; UW Health hospitals and the Carbone Cancer Center related (regex-only, D-0058/D-0053
+# pattern) and never add a PI; Morgridge Institute for Research and WARF are separate institutions (excluded; Morgridge is an OpenAlex lineage child, flagged).
+# Computing units: Computer Sciences, ECE, Statistics, Industrial and Systems Engineering, Information School; CS-related faculty elsewhere (UCSD/NYU models).
+key = "uwmadison"
+name = "University of Wisconsin-Madison"
+short = "UW-Madison"
+site_uni = "university-of-wisconsin-madison"
+status = "onboarding"
+order = 1102
+stage = 0
+started = "2026-12-02"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I135310074", "I4405263787"]
+openalex_related = ["I2799905417", "I4210132596", "I4210103341", "I4210139783"]
+openalex_excluded = ["I29680605", "I4405264324", "I4405282341", "I4403928430", "I4387155894", "I1304256225", "I138126365", "I4210133531", "I1326158516", "I43579087"]
+ror = "https://ror.org/01y2jtd41"
+ids_note = """Verified 2026-12-02 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'University of Wisconsin' / 'Madison' and lineage I135310074): I135310074 'University of Wisconsin-Madison', ROR 01y2jtd41, US, education, parent University of Wisconsin System I1304256225 (not swept). The ROR id is the snapshot's; the live ROR API was not queried.
+Lineage children kept: Space Science and Engineering Center I4405263787 (campus research centre of the Madison campus; its computing/remote-sensing faculty count only under the usual rules).
+Lineage children excluded: Morgridge Institute for Research I29680605 (D-0099: separate nonprofit institute; it IS an OpenAlex lineage child, flagged for the owner), Cooperative Institute for Meteorological Satellite Studies I4405264324 (UW-Madison/NOAA cooperative institute; chosen conservatively, not covered by D-0099 by name), Wisconsin Electric Machines and Power Electronics Consortium I4405282341 (industry consortium; conservative), Wisconsin Geological and Natural History Survey I4403928430 (state survey; conservative), North Temperate Lakes LTER I4387155894 (multi-site NSF research network; conservative). All five are lineage children, so a sweep of the lineage would otherwise take them; tests keep their names from matching only by the UW-Madison text they carry.
+Related, regex-only (D-0099; UW Health is not part of the university): UW Health University Hospital I2799905417 (a lineage child in OpenAlex), UW Health I4210132596, UW Carbone Cancer Center I4210103341, UW American Family Children's Hospital I4210139783. They credit papers of in-scope PIs and never add a PI.
+Not swept and never adds a PI: Wisconsin Institutes for Discovery I2802999273 (own OpenAlex institution, not a lineage child; WARF/Morgridge-linked, flagged), Wisconsin Alumni Research Foundation I1326158516, UW Foundation I4210133531, Wisconsin Center for Education Research I4405271864, Forest Products Laboratory I4210126421 (USDA), Great Lakes Bioenergy Research Center I2801044051 (DOE multi-institution).
+Other UW System campuses (excluded, other lineages): Milwaukee I43579087, Stout I1921588, Oshkosh, Parkside, Superior, Extension I138126365, Green Bay, La Crosse, Eau Claire, Whitewater, Platteville, River Falls, Stevens Point. Look-alikes: Madison Area Technical College I177405213, James Madison University I11883440."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["wisc.edu"]
+email_domains = ["wisc.edu", "cs.wisc.edu", "ece.wisc.edu", "stat.wisc.edu", "engr.wisc.edu", "ischool.wisc.edu", "discovery.wisc.edu", "ssec.wisc.edu", "wisc.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["uwm.edu", "uwsp.edu", "uwlax.edu", "uwec.edu", "uwgb.edu", "uwosh.edu", "uwplatt.edu", "uwrf.edu", "uwstout.edu", "uwsuper.edu", "uwp.edu", "uww.edu", "wisconsin.edu", "mcw.edu", "marquette.edu", "uw.edu", "washington.edu", "morgridge.org", "warf.org", "uwhealth.org", "madisoncollege.edu", "jmu.edu"]
+
+[affiliation]
+regex = '''\buniv(?:ersity|\.)?\s+of\s+wisconsin\s*(?:[,(\-–—‐]\s*|at\s+)?madison\b|\buw[\s\-–—‐]*madison\b|(?<![\w.-])(?:[\w-]+\.)*wisc\.edu\b|\bwisconsin\s+institutes?\s+for\s+discovery\b|\bwisconsin\s+national\s+primate\s+research\s+center\b|\buw\s+health\b|\buniv(?:ersity|\.)?\s+of\s+wisconsin\s+hospitals?\b|\buniv(?:ersity|\.)?\s+of\s+wisconsin\s+school\s+of\s+medicine\s+and\s+public\s+health\b|\buw\s+school\s+of\s+medicine\s+and\s+public\s+health\b|\bspace\s+science\s+and\s+engineering\s+center\b.{0,60}\bwisconsin\b'''
+excluded_regex = '''\bmorgridge\s+institute\b|\bwisconsin\s+alumni\s+research\s+foundation\b|\bunivers\w*\s+of\s+wisconsin\s*[,(\-–—‐]?\s*(?:milwaukee|stout|oshkosh|parkside|superior|extension|green\s+bay|la\s+crosse|eau\s+claire|whitewater|platteville|river\s+falls|stevens\s+point)\b|\buw[\s\-–—‐]*(?:milwaukee|stout|oshkosh|parkside|superior|green\s+bay|la\s+crosse|eau\s+claire|whitewater|platteville|river\s+falls|stevens\s+point)\b|\bmedical\s+college\s+of\s+wisconsin\b|\bjames\s+madison\s+university\b|\bmadison\s+area\s+technical\s+college\b'''
+loose = '''\buniv(?:ersity|\.)?\s+of\s+wisconsin\b.{0,40}\bmadison\b|\bUW[\s\-–—‐]*Madison\b|\b(?:wisc)\.edu\b|\bmadison,?\s+(?:wi|wisconsin)\b.{0,40}\buniv|\bcomputer\s+sciences?\s+dep\w*,?\s+univ\w*\s+of\s+wisconsin\b'''
+own_units = '''\bwisconsin\s+institutes?\s+for\s+discovery\b|\bwisconsin\s+national\s+primate\s+research\s+center\b|\bspace\s+science\s+and\s+engineering\s+center\b|\bcollege\s+of\s+letters\s+and\s+science\b|\bcollege\s+of\s+engineering\b|\bschool\s+of\s+computer,\s+data\s+(?:and|&)\s+information\s+sciences\b|\bschool\s+of\s+medicine\s+and\s+public\s+health\b|\binformation\s+school\b'''
+must_match = [
+  "University of Wisconsin-Madison",
+  "University of Wisconsin–Madison",
+  "University of Wisconsin Madison",
+  "University of Wisconsin, Madison, WI 53706, USA",
+  "Univ. of Wisconsin, Madison",
+  "University of Wisconsin at Madison",
+  "University of Wisconsin (Madison)",
+  "UW-Madison",
+  "UW–Madison",
+  "UW Madison",
+  "Department of Computer Sciences, University of Wisconsin-Madison",
+  "College of Engineering, University of Wisconsin-Madison",
+  "Wisconsin Institutes for Discovery, Madison, WI",
+  "Wisconsin National Primate Research Center, Madison",
+  "Space Science and Engineering Center, University of Wisconsin, Madison",
+  "School of Medicine and Public Health, University of Wisconsin, Madison, WI",
+  "University of Wisconsin School of Medicine and Public Health, Madison",
+  "UW Health, Madison, WI",
+  "University of Wisconsin Hospital and Clinics, Madison",
+  "faculty@cs.wisc.edu",
+  "faculty@ece.wisc.edu",
+  "https://www.cs.wisc.edu/people/faculty/",
+  "Computer Sciences, University of Wisconsin-Madison (DBLP note)",
+]
+must_not_match = [
+  "University of Wisconsin",
+  "University of Wisconsin System",
+  "University of Wisconsin-Milwaukee",
+  "University of Wisconsin–Milwaukee, Milwaukee, WI",
+  "University of Wisconsin-Stout",
+  "University of Wisconsin-Oshkosh",
+  "University of Wisconsin-Platteville",
+  "University of Wisconsin-La Crosse",
+  "University of Wisconsin-Extension",
+  "UW-Milwaukee",
+  "UW-Stevens Point",
+  "UWM, Milwaukee",
+  "Medical College of Wisconsin, Milwaukee",
+  "Marquette University, Milwaukee, WI",
+  "Morgridge Institute for Research, Madison, WI",
+  "Wisconsin Alumni Research Foundation, Madison, WI",
+  "Madison Area Technical College",
+  "James Madison University",
+  "University of Washington",
+  "UW Medicine, Seattle",
+  "UW Tacoma",
+  "Madison, WI",
+  "Madison, Wisconsin, USA",
+  "Wisconsin Department of Health Services",
+  "Wisconsin Sea Grant",
+  "faculty@uwm.edu",
+  "faculty@uwlax.edu",
+  "faculty@uw.edu",
+  "https://notwisc.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University of Wisconsin-Madison", "University of Wisconsin, Madison", "University of Wisconsin–Madison", "University of Wisconsin Madison", "University of Wisconsin at Madison", "UW-Madison", "UW Madison", "Wisconsin Institutes for Discovery", "Space Science and Engineering Center", "UW Health"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "ECE", "STAT", "ISYE", "INFO"]
+center_units = ["WID", "SSEC"]
+home_units = {}
+rank_words = {}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Sciences", ECE = "Electrical and Computer Engineering", STAT = "Statistics", ISYE = "Industrial and Systems Engineering", INFO = "Information School", MATH = "Mathematics", BMI = "Biostatistics and Medical Informatics", ME = "Mechanical Engineering", BME = "Biomedical Engineering", CBE = "Chemical and Biological Engineering", CEE = "Civil and Environmental Engineering", PHYS = "Physics", ECON = "Economics", GEOG = "Geography", COMMARTS = "Communication Arts", WID = "Wisconsin Institutes for Discovery", SSEC = "Space Science and Engineering Center" }
+full_codes = ["CS", "ECE", "STAT", "ISYE", "INFO"]
+
+[periods]
+school_regex = '''\buniv(?:ersity|\.)?\s+of\s+wisconsin\s*(?:[,(\-–—‐]\s*|at\s+)?madison\b|\buw[\s\-–—‐]*madison\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Computer Sciences"
+unit = "School of Computer, Data & Information Sciences, College of Letters and Science"
+title_match = 'computer science'
+coverage = "full"
+url = "https://www.cs.wisc.edu/people/faculty-2/"
+  [[departments.listings]]
+  slot = "CS faculty 2016-2023 (/people/faculty)"
+  kind = "main"
+  url = "www.cs.wisc.edu/people/faculty/"
+  from = "20160101"
+  to = "20230630"
+  [[departments.listings]]
+  slot = "CS faculty 2023-2026 (/people/faculty-2)"
+  kind = "main"
+  url = "www.cs.wisc.edu/people/faculty-2/"
+  from = "20230701"
+  to = "20261231"
+
+[[departments]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+unit = "College of Engineering"
+title_match = 'electrical|computer engineering'
+coverage = "full"
+url = "https://directory.engr.wisc.edu/ece/"
+  [[departments.listings]]
+  slot = "ECE faculty"
+  kind = "main"
+  url = "directory.engr.wisc.edu/ece/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "STAT"
+name = "Statistics"
+unit = "School of Computer, Data & Information Sciences, College of Letters and Science"
+title_match = 'statistic'
+coverage = "full"
+url = "https://stat.wisc.edu/people-main-faculty/"
+  [[departments.listings]]
+  slot = "STAT faculty"
+  kind = "main"
+  url = "stat.wisc.edu/people-main-faculty/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "ISYE"
+name = "Industrial and Systems Engineering"
+unit = "College of Engineering"
+title_match = 'industrial|systems engineering'
+coverage = "full"
+url = "https://directory.engr.wisc.edu/ie/"
+  [[departments.listings]]
+  slot = "ISYE faculty"
+  kind = "main"
+  url = "directory.engr.wisc.edu/ie/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "INFO"
+name = "Information School"
+unit = "College of Letters and Science"
+title_match = 'information|library'
+coverage = "full"
+url = "https://ischool.wisc.edu/people/faculty-staff-affiliate-emeriti/"
+  [[departments.listings]]
+  slot = "INFO faculty"
+  kind = "main"
+  url = "ischool.wisc.edu/people/faculty-staff-affiliate-emeriti/"
+  from = "20160101"
+  to = "20261231"
+
+[[affiliated_units]]
+code = "MATH"
+name = "Mathematics"
+url = "https://www.math.wisc.edu/people/"
+listings = ["www.math.wisc.edu/people/"]
+
+[[affiliated_units]]
+code = "BMI"
+name = "Biostatistics and Medical Informatics"
+url = "https://biostat.wisc.edu/people/"
+listings = ["biostat.wisc.edu/people/"]
+
+[[affiliated_units]]
+code = "ME"
+name = "Mechanical Engineering"
+url = "https://directory.engr.wisc.edu/me/"
+listings = ["directory.engr.wisc.edu/me/"]
+
+[[affiliated_units]]
+code = "BME"
+name = "Biomedical Engineering"
+url = "https://directory.engr.wisc.edu/bme/"
+listings = ["directory.engr.wisc.edu/bme/"]
+
+[[affiliated_units]]
+code = "CBE"
+name = "Chemical and Biological Engineering"
+url = "https://directory.engr.wisc.edu/cbe/"
+listings = ["directory.engr.wisc.edu/cbe/"]
+
+[[affiliated_units]]
+code = "CEE"
+name = "Civil and Environmental Engineering"
+url = "https://directory.engr.wisc.edu/cee/"
+listings = ["directory.engr.wisc.edu/cee/"]
+
+[[affiliated_units]]
+code = "PHYS"
+name = "Physics"
+url = "https://www.physics.wisc.edu/people/faculty/"
+listings = ["www.physics.wisc.edu/people/faculty/"]
+
+[[affiliated_units]]
+code = "ECON"
+name = "Economics"
+url = "https://econ.wisc.edu/people/faculty/"
+listings = ["econ.wisc.edu/people/faculty/"]
+
+[[affiliated_units]]
+code = "GEOG"
+name = "Geography"
+url = "https://geography.wisc.edu/people/faculty/"
+listings = ["geography.wisc.edu/people/faculty/"]
+
+[[affiliated_units]]
+code = "COMMARTS"
+name = "Communication Arts"
+url = "https://commarts.wisc.edu/people/"
+listings = ["commarts.wisc.edu/people/"]
+
+[thesis]
+kind = "dspace"
+base_url = "https://minds.wisc.edu/"
+endpoints = []
+robots = "allowed"
+note = "MINDS@UW (DSpace, minds.wisc.edu; minds.wisconsin.edu 301-redirects to it). robots.txt (2026-12-02) has no group naming ClaudeBot/anthropic-ai and no Crawl-delay for *; search, admin and facet paths disallowed. No thesis adapter enabled at stage 0; theses with explicit adviser metadata are read only where robots permits, otherwise through OpenAlex and CORE. A student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["MINDS@UW ETD records with explicit adviser metadata (where robots permits; else OpenAlex/CORE)", "PhD defense announcements and alumni lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.cs.wisc.edu/research/", "https://engineering.wisc.edu/research/", "https://stat.wisc.edu/research/"]
+
+[repository]
+name = "MINDS@UW (university DSpace repository; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = 'minds\.wisc(?:onsin)?\.edu|\bMINDS@UW\b|digital\.library\.wisc\.edu|search\.library\.wisc\.edu'
+
+[store]
+path = "stores/uwmadison"
+
+[[hosts]]
+host = "www.cs.wisc.edu"
+use = "live"
+purpose = "Computer Sciences faculty directory"
+probe = "https://www.cs.wisc.edu/people/faculty-2/"
+
+[[hosts]]
+host = "directory.engr.wisc.edu"
+use = "live"
+purpose = "College of Engineering departmental directories (ECE, ISyE, ME, BME, CBE, CEE)"
+probe = "https://directory.engr.wisc.edu/ece/"
+
+[[hosts]]
+host = "engineering.wisc.edu"
+use = "wayback-only"
+purpose = "College of Engineering department pages (ECE, ISyE; lab and research pages)"
+probe = "https://engineering.wisc.edu/departments/electrical-computer-engineering/people/"
+
+[[hosts]]
+host = "stat.wisc.edu"
+use = "wayback-only"
+purpose = "Statistics faculty directory"
+probe = "https://stat.wisc.edu/people-main-faculty/"
+
+[[hosts]]
+host = "ischool.wisc.edu"
+use = "wayback-only"
+purpose = "Information School people directory"
+probe = "https://ischool.wisc.edu/people/faculty-staff-affiliate-emeriti/"
+
+[[hosts]]
+host = "minds.wisc.edu"
+use = "live"
+purpose = "MINDS@UW repository (theses with adviser metadata)"
+probe = "https://minds.wisc.edu/"
+
+[[hosts]]
+host = "wid.wisc.edu"
+use = "live"
+purpose = "Wisconsin Institutes for Discovery (affiliated centre; discovery source)"
+probe = "https://wid.wisc.edu/people/"
+
+[[hosts]]
+host = "www.ssec.wisc.edu"
+use = "live"
+purpose = "Space Science and Engineering Center (discovery source)"
+probe = "https://www.ssec.wisc.edu/"
+
+[[hosts]]
+host = "www.math.wisc.edu"
+use = "wayback-only"
+purpose = "Mathematics (applied mathematics, optimization; discovery): faculty directory (discovery source)"
+probe = "https://www.math.wisc.edu/people/"
+
+[[hosts]]
+host = "biostat.wisc.edu"
+use = "live"
+purpose = "Biostatistics and Medical Informatics (School of Medicine and Public Health; discovery): faculty directory (discovery source)"
+probe = "https://biostat.wisc.edu/people/"
+
+[[hosts]]
+host = "www.physics.wisc.edu"
+use = "live"
+purpose = "Physics (computational physics; discovery): faculty directory (discovery source)"
+probe = "https://www.physics.wisc.edu/people/faculty/"
+
+[[hosts]]
+host = "econ.wisc.edu"
+use = "wayback-only"
+purpose = "Economics (econometrics, computational economics; discovery): faculty directory (discovery source)"
+probe = "https://econ.wisc.edu/people/faculty/"
+
+[[hosts]]
+host = "geography.wisc.edu"
+use = "live"
+purpose = "Geography (GIScience; discovery): faculty directory (discovery source)"
+probe = "https://geography.wisc.edu/people/faculty/"
+
+[[hosts]]
+host = "commarts.wisc.edu"
+use = "live"
+purpose = "Communication Arts (computational social science; discovery): faculty directory (discovery source)"
+probe = "https://commarts.wisc.edu/people/"
+
