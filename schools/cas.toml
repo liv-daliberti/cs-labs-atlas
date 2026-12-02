@@ -267,11 +267,18 @@ unit = "Chinese Academy of Sciences"
 title_match = '研究员|副研究员|正高级工程师|高级工程师|信息工程研究所'
 coverage = "full"
 url = "https://www.iie.cas.cn/yjdw2020/zgjkygw/"
-listing_gaps = {2016 = "IIE: semantic and format of every candidate page still to be confirmed against samples (docs: STAGE-1.md); rosters are Han-script names"}
+listing_gaps = {2016 = "IIE 2016-2020: www.iie.cas.cn/yjdw_101158/yjy/ and fyjy/ (researcher / associate researcher lists, reached from the 研究队伍 redirect to brjh/) store only the table header (姓名, 性别, 专业技术职务, 工作部门...) with no rows in the 2018-06 capture; www.iie.ac.cn/jggk_101117/zzjg/kybm/dwyjs/ is a 208-byte redirect to a research-room description article (第五研究室), not a roster; no other roster page found", 2021 = "IIE 2021-2026: www.iie.cas.cn/yjdw2020/zgjkygw/ and fgjkygw2020/ list nothing in the stored HTML (<ul id=content> holds only a comment, 共1页) in the 2021-06, 2023-01, 2024-06 and 2026-01 captures; the roster is not published as static HTML, so every IIE department-year stays open"}
   [[departments.listings]]
-  slot = "IIE senior staff 2016-2020"
+  slot = "IIE researchers 2016-2020"
   kind = "main"
-  url = "www.iie.ac.cn/jggk_101117/zzjg/kybm/dwyjs/"
+  url = "www.iie.cas.cn/yjdw_101158/yjy/"
+  from = "20160101"
+  to = "20201231"
+  format = ""
+  [[departments.listings]]
+  slot = "IIE associate researchers 2016-2020"
+  kind = "research"
+  url = "www.iie.cas.cn/yjdw_101158/fyjy/"
   from = "20160101"
   to = "20201231"
   format = ""
