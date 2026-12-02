@@ -81,6 +81,13 @@ def main():
             d_ = mod.get('dose')
             h_ = mod.get('hi')
             w.append(f"| {key} | {o} | {cell(r['main'], 'post')} | {nn(r['main'])} | {cell(r['placebo'], 'post')} | {cell(d_, 'post_dose')} | {cell(h_, 'post_hi')} |")
+    w.append('\n### Panel: what the career-year fixed effects do (PhD, headline)\n')
+    w.append('Calendar time drives AI use, and career-year effects are estimated mostly from late-career post papers, so they absorb part of the step (age-period-cohort). Three specifications:\n')
+    w.append('| outcome | student FE only | + linear career | + career-year FE (headline) |')
+    w.append('|---|---|---|---|')
+    for o in ('ai', 'z_lab', 'd_field_zy', 'sa'):
+        r = pp[HEAD][o]['main']
+        w.append(f"| {o} | {cell(r.get('_student_fe_only'), 'post') if r else 'n/a'} | {cell(r.get('_linear_career'), 'post') if r else 'n/a'} | {cell(r, 'post')} |")
     w.append('\n### Wording control, panel (headline sample)\n')
     w.append('| outcome | original post | all-AI rewrite post | gap | placebo gap |')
     w.append('|---|---|---|---|---|')

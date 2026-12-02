@@ -155,11 +155,16 @@ def panel_fit(s, outcome, brk, pre_years, post_years):
     med = ps[ps > 0].median() if (ps > 0).any() else np.nan
     k['hi_student'] = k['unit'].map(ps).ge(med).astype(float) if not np.isnan(med) else 0.0
     k['post_hi'] = k['post'] * k['hi_student']
+    k['career_lin'] = k['career'].clip(1, 12)
     r1 = fit(k, outcome, ['post'], 'unit', dummies=['career_f'])
+    rn = fit(k, outcome, ['post'], 'unit')
+    rl = fit(k, outcome, ['post', 'career_lin'], 'unit')
     r2 = fit(k, outcome, ['post', 'post_dose'], 'unit', dummies=['career_f']) if outcome != 'ai' else None
     r3 = fit(k, outcome, ['post', 'post_hi'], 'unit', dummies=['career_f'])
     if r1 is not None:
         pre = k[(k['post'] == 0) & k[outcome].notna()]
+        r1['_student_fe_only'] = rn
+        r1['_linear_career'] = rl
         r1['_pre_mean'] = float(np.average(pre[outcome], weights=pre['w'])) if len(pre) else None
         r1['_median_post_ai_of_positive'] = None if np.isnan(med) else float(med)
     return r1, dict(dose=r2, hi=r3)
