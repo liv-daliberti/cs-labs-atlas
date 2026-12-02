@@ -6860,8 +6860,8 @@
   {
    "pi": "肖国辉",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.seu.edu.cn/54820/list.htm: ok; school_profile https://cs.seu.edu.cn/guohuixiao/main.htm: ok; dblp_person_url https://dblp.org/pid/55/3586: listed; candidate_site http://www.ghxiao.org/: robots_disallowed; 1 further dated checks retained.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-seu-1201, 2026-12-01): The PI's official SEU profile https://cs.seu.edu.cn/guohuixiao/main.htm was read on 2026-12-01 (stored capture sha256 04d8efaedd6077194e0736f58bea1902c47a2d43214ccb9d1816381e8d87ff0e): the profile links no homepage; DBLP lists http://www.ghxiao.org/ as a candidate own site, whose robots.txt disallows access, so it was recorded by URL only and never fetched. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-02T04:03:11+00:00",
    "checks": [
     {
@@ -6905,6 +6905,14 @@
      "url": "https://orcid.org/0000-0002-5115-4769/person.json",
      "at": "2026-12-02T03:26:34+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cs.seu.edu.cn/guohuixiao/main.htm",
+     "at": "2026-12-02T04:30:00+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "04d8efaedd6077194e0736f58bea1902c47a2d43214ccb9d1816381e8d87ff0e",
+     "quote": "肖国辉"
     }
    ],
    "places_checked": [
@@ -6919,9 +6927,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official SEU profile https://cs.seu.edu.cn/guohuixiao/main.htm was read on 2026-12-01 (stored capture sha256 04d8efaedd6077194e0736f58bea1902c47a2d43214ccb9d1816381e8d87ff0e): the profile links no homepage; DBLP lists http://www.ghxiao.org/ as a candidate own site, whose robots.txt disallows access, so it was recorded by URL only and never fetched. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://cs.seu.edu.cn/guohuixiao/main.htm",
+     "sha256": "04d8efaedd6077194e0736f58bea1902c47a2d43214ccb9d1816381e8d87ff0e",
+     "quote": "肖国辉"
+    }
+   ]
   },
   {
    "pi": "岳立楠",
@@ -7019,8 +7034,8 @@
   {
    "pi": "黎仁蔚",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-seu-1201, 2026-12-01): The PI's official SEU profile https://cs.seu.edu.cn/richardli/main.htm was read on 2026-12-01 (stored capture sha256 279255080f814ab64148b66b9b9de640ec2f891f55c57b953a22d5ecaa88dba8): the profile links only conference and committee pages (IEEE WF-IoT 2025, WiMob, GIIS, NOMS, Globecom, ICCCN), none of them the PI's own page. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-02T04:03:12+00:00",
    "checks": [
     {
@@ -7210,6 +7225,14 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fcse.seu.edu.cn%2FCSE%2FUI%2FTeacher%2FTeacherDepartment.aspx&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-02T03:14:06+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cs.seu.edu.cn/richardli/main.htm",
+     "at": "2026-12-02T04:30:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "279255080f814ab64148b66b9b9de640ec2f891f55c57b953a22d5ecaa88dba8",
+     "quote": "黎仁蔚"
     }
    ],
    "places_checked": [
@@ -7226,35 +7249,18 @@
    "checked_at": "2026-12-02T03:14:06+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://wfiot2025.iot.ieee.org/committees/organizing-committee",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://cs.seu.edu.cn/richardli/main.htm",
-   "sha256": "fd9e3a9ddbaf932bd035a6df7061da9c85e10e7a75fed15e5215d9508e0756b8",
-   "evidence": {
-    "url": "https://wfiot2025.iot.ieee.org/committees/organizing-committee",
-    "sha256": "fd9e3a9ddbaf932bd035a6df7061da9c85e10e7a75fed15e5215d9508e0756b8",
-    "quote": "-IoT 2025 Skip to main content IEEE.org IEEE Xplore Digital Library IEEE Standards IEEE Spectrum Online More IEEE Sites IE"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "https://wfiot2025.iot.ieee.org/committees/organizing-committee",
-     "at": "2026-12-02T03:13:37+00:00",
-     "result": "listed",
-     "anchor": "https://wfiot2025.iot.ieee.org/committees/organizing-committee",
-     "on": "https://cs.seu.edu.cn/richardli/main.htm"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": " iot 2025 skip to main content ieee org ieee xplore digital library ieee standards ieee spectrum online more ieee sites ieee 11th world foru"
+   "rejected_url": "https://wfiot2025.iot.ieee.org/committees/organizing-committee",
+   "rejected_reason": "The PI's official SEU profile https://cs.seu.edu.cn/richardli/main.htm was read on 2026-12-01 (stored capture sha256 279255080f814ab64148b66b9b9de640ec2f891f55c57b953a22d5ecaa88dba8): the profile links only conference and committee pages (IEEE WF-IoT 2025, WiMob, GIIS, NOMS, Globecom, ICCCN), none of them the PI's own page. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://cs.seu.edu.cn/richardli/main.htm",
+     "sha256": "279255080f814ab64148b66b9b9de640ec2f891f55c57b953a22d5ecaa88dba8",
+     "quote": "黎仁蔚"
+    }
+   ]
   },
   {
    "pi": "李幼平",
