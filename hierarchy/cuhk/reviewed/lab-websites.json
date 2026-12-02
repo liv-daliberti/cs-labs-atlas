@@ -20,8 +20,6 @@
   "Chi Wing Fu",
   "Chun Hung Cheng",
   "Dahua Lin",
-  "Daniel Zhuoyu Long",
-  "Darwin Lau",
   "Duan Li",
   "Eric T. Chung",
   "FU Wai Chee Ada",
@@ -32,7 +30,6 @@
   "He Henry Chen",
   "Helen M. Meng",
   "Henry Hong Xu",
-  "Hing-Chiu Chang",
   "Ho Fung Leung",
   "Hoi-To Wai",
   "Hongliang Ren",
@@ -59,7 +56,6 @@
   "LUI Chi Shing John",
   "LYU Rung Tsong Michael",
   "Lauren Pick",
-  "Li Zhang",
   "Lingfei Li",
   "Liwei Wang",
   "MENG Wei",
@@ -78,7 +74,6 @@
   "Qi Dou",
   "Qi Wu",
   "Qiuqiang Kong",
-  "Raymond Kai-Yu Tong",
   "Raymond W. Yeung",
   "Ruxu Du",
   "SHAO Zili",
@@ -118,7 +113,6 @@
   "Xiao-Gang Wang",
   "Xiaodan Fan",
   "Xiaoou Tang",
-  "Xiaoqiang Cai",
   "Xixin Wu",
   "Xuefeng Gao",
   "Xunying Liu",
@@ -144,9 +138,9 @@
   {
    "pi": "Andrej Bogdanov",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cse.cuhk.edu.hk/people/faculty/: ok; department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; school_profile https://www.cse.cuhk.edu.hk/people/faculty/andrej-bogdanov/: ok_wayback; dblp_person_url https://dblp.org/pid/06/5074: no_homepage_url.",
-   "audited_at": "2026-11-25T18:58:34+00:00",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-cuhk-1201, 2026-12-02): His official CSE profile links Personal Homepage https://www.cse.cuhk.edu.hk/~andrejb, a meta-refresh stub to https://andrejb.net, whose page reads 'I am a professor at the University of Ottawa. I moved here from the Chinese University of Hong Kong in 2023.'",
+   "audited_at": "2026-12-02T07:19:44+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -187,6 +181,22 @@
      "url": null,
      "at": "2026-11-25T14:43:21+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cse.cuhk.edu.hk/~andrejb",
+     "at": "2026-12-02T00:00:00+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "aa1d24231cc45841c72443d30016e34f04120e2aa601a05037f452d940241556",
+     "quote": "meta http-equiv=Refresh content=0; url='https://andrejb.net'"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://andrejb.net",
+     "at": "2026-12-02T00:00:00+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "f9a3f5b61f0adcac50b441233ddf6d211654b27dad1dcb91932e8b9c2f9de7b1",
+     "quote": "I moved here from the Chinese University of Hong Kong in 2023"
     }
    ],
    "places_checked": [
@@ -199,9 +209,23 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "His official CSE profile links Personal Homepage https://www.cse.cuhk.edu.hk/~andrejb, a meta-refresh stub to https://andrejb.net, whose page reads 'I am a professor at the University of Ottawa. I moved here from the Chinese University of Hong Kong in 2023.'",
+   "review_sources": [
+    {
+     "url": "https://www.cse.cuhk.edu.hk/~andrejb",
+     "sha256": "aa1d24231cc45841c72443d30016e34f04120e2aa601a05037f452d940241556",
+     "quote": "meta http-equiv=Refresh content=0; url='https://andrejb.net'",
+     "observed": "2023-02-03"
+    },
+    {
+     "url": "https://andrejb.net",
+     "sha256": "f9a3f5b61f0adcac50b441233ddf6d211654b27dad1dcb91932e8b9c2f9de7b1",
+     "quote": "I moved here from the Chinese University of Hong Kong in 2023",
+     "observed": "2026-12-02"
+    }
+   ]
   },
   {
    "pi": "CAI Leizhen",
@@ -495,9 +519,9 @@
   {
    "pi": "CHAN Siu On",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; department_listing https://www.cse.cuhk.edu.hk/en/people/faculty/by-profile: ok; dblp_person_url https://dblp.org/pid/63/1782: no_homepage_url.",
-   "audited_at": "2026-11-25T18:58:34+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:19:44+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -530,6 +554,18 @@
      "url": "https://openalex.org/A5100856892",
      "at": "2026-11-25T14:43:33+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cse.cuhk.edu.hk/~siuon/",
+     "at": "2026-12-02T03:00:00+00:00",
+     "sha256": "c9339b4f4d37987808701544791269c79f3f8fcb918cc6a729ebfd6431a87af0",
+     "name_quote": "Siu On Chan Siu On Chan Assistant Professor, CSE, CUHK",
+     "tie_quote": "Before joining The Chinese University of Hong Kong , I was a postdoc researcher",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "His official CSE profile (https://www.cse.cuhk.edu.hk/people/faculty/siu-on-chan/, live 2026-12-02) links https://www.cse.cuhk.edu.hk/~siuon as his page; the register said no web presence (independent audit class: profile links ignored). Read from the Wayback copy 20230329."
     }
    ],
    "places_checked": [
@@ -539,11 +575,37 @@
    "checked_at": "2026-11-25T14:43:33+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.cse.cuhk.edu.hk/~siuon/",
+   "kind": "pi_homepage",
+   "sha256": "c9339b4f4d37987808701544791269c79f3f8fcb918cc6a729ebfd6431a87af0",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cse.cuhk.edu.hk/~siuon/",
+     "at": "2026-12-02T03:00:00+00:00",
+     "sha256": "c9339b4f4d37987808701544791269c79f3f8fcb918cc6a729ebfd6431a87af0",
+     "name_quote": "Siu On Chan Siu On Chan Assistant Professor, CSE, CUHK",
+     "tie_quote": "Before joining The Chinese University of Hong Kong , I was a postdoc researcher",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "His official CSE profile (https://www.cse.cuhk.edu.hk/people/faculty/siu-on-chan/, live 2026-12-02) links https://www.cse.cuhk.edu.hk/~siuon as his page; the register said no web presence (independent audit class: profile links ignored). Read from the Wayback copy 20230329."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His official CSE profile (https://www.cse.cuhk.edu.hk/people/faculty/siu-on-chan/, live 2026-12-02) links https://www.cse.cuhk.edu.hk/~siuon as his page; the register said no web presence (independent audit class: profile links ignored). Read from the Wayback copy 20230329.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "CHENG James",
@@ -1193,57 +1255,57 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T18:58:37+00:00",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.cse.cuhk.edu.hk/people/faculty/",
-     "at": "2026-11-25T14:43:49+00:00",
+     "at": "2026-12-02T03:02:02+00:00",
      "result": "ok",
      "sha256": "c2d00f143ad29251d939fdd03f8fcbb966c8822ccf8708932180d24ad8369ae6"
     },
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T14:43:49+00:00",
+     "at": "2026-12-02T03:02:03+00:00",
      "result": "ok",
      "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
     },
     {
      "source": "school_profile",
      "url": "https://www.cse.cuhk.edu.hk/people/faculty/jiaya-jia/",
-     "at": "2026-11-25T14:43:53+00:00",
+     "at": "2026-12-02T03:02:13+00:00",
      "result": "ok",
      "sha256": "606476ca52d9bbe0503a424cbce65cd12339e11666d58dc499af69669bbcd316"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/31/5649",
-     "at": "2026-11-25T14:43:53+00:00",
+     "at": "2026-12-02T03:02:14+00:00",
      "result": "no_homepage_url"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T14:43:53+00:00",
+     "at": "2026-12-02T03:02:14+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "earlier_homepage_find",
      "url": "https://www.cse.cuhk.edu.hk/~leojia",
-     "at": "2026-11-25T14:43:53+00:00",
+     "at": "2026-12-02T03:02:14+00:00",
      "result": "listed"
     },
     {
      "source": "earlier_homepage_find",
      "url": "https://www.cse.cuhk.edu.hk/people/faculty/jiaya-jia/",
-     "at": "2026-11-25T14:43:53+00:00",
+     "at": "2026-12-02T03:02:14+00:00",
      "result": "listed"
     },
     {
      "source": "meta_refresh_target",
      "url": "http://jiaya.me/",
-     "at": "2026-11-25T14:43:54+00:00",
+     "at": "2026-12-02T03:02:15+00:00",
      "result": "ok",
      "on": "https://www.cse.cuhk.edu.hk/~leojia",
      "sha256": "dd6ad7e7305c99d7f4477b404fb01ba1085768f6c71cf91cb1867ac438466515"
@@ -1251,7 +1313,7 @@
     {
      "source": "candidate_site",
      "url": "http://jiaya.me/",
-     "at": "2026-11-25T14:43:54+00:00",
+     "at": "2026-12-02T03:02:15+00:00",
      "result": "ok",
      "via": "earlier_homepage_find",
      "sha256": "dd6ad7e7305c99d7f4477b404fb01ba1085768f6c71cf91cb1867ac438466515",
@@ -1260,9 +1322,20 @@
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0002-1246-553X/person.json",
-     "at": "2026-11-25T14:43:54+00:00",
-     "result": "no_urls",
-     "sha256": "22fb202b44abe4d511c7d9e959ff7658c28ec81f95920bc335c1dc5f776fcc43"
+     "at": "2026-12-02T03:02:15+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jiaya.me/",
+     "at": "2026-12-02T01:30:00+00:00",
+     "sha256": "dd6ad7e7305c99d7f4477b404fb01ba1085768f6c71cf91cb1867ac438466515",
+     "name_quote": "Jiaya Jia",
+     "tie_quote": "official CUHK CSE profile https://www.cse.cuhk.edu.hk/people/faculty/jiaya-jia/ links 'Personal Homepage' https://www.cse.cuhk.edu.hk/~leojia, whose page script sets document.location = 'http://jiaya.me/'",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official CSE profile (live 2026-12-02) links Personal Homepage https://www.cse.cuhk.edu.hk/~leojia; that page forwards by script to http://jiaya.me/, whose title and page read 'Jiaya Jia'."
     }
    ],
    "places_checked": [
@@ -1271,10 +1344,10 @@
     "department_listing:ok",
     "earlier_homepage_find:listed",
     "meta_refresh_target:ok",
-    "orcid_researcher_urls:no_urls",
+    "orcid_researcher_urls:never_contact_host",
     "school_profile:ok"
    ],
-   "checked_at": "2026-11-25T14:43:54+00:00",
+   "checked_at": "2026-12-02T03:02:15+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "http://jiaya.me/",
@@ -1282,7 +1355,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "dd6ad7e7305c99d7f4477b404fb01ba1085768f6c71cf91cb1867ac438466515",
    "evidence": {
@@ -1290,12 +1363,32 @@
     "sha256": "dd6ad7e7305c99d7f4477b404fb01ba1085768f6c71cf91cb1867ac438466515",
     "quote": "Jiaya Jia"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jiaya.me/",
+     "at": "2026-12-02T01:30:00+00:00",
+     "sha256": "dd6ad7e7305c99d7f4477b404fb01ba1085768f6c71cf91cb1867ac438466515",
+     "name_quote": "Jiaya Jia",
+     "tie_quote": "official CUHK CSE profile https://www.cse.cuhk.edu.hk/people/faculty/jiaya-jia/ links 'Personal Homepage' https://www.cse.cuhk.edu.hk/~leojia, whose page script sets document.location = 'http://jiaya.me/'",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official CSE profile (live 2026-12-02) links Personal Homepage https://www.cse.cuhk.edu.hk/~leojia; that page forwards by script to http://jiaya.me/, whose title and page read 'Jiaya Jia'."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official CSE profile (live 2026-12-02) links Personal Homepage https://www.cse.cuhk.edu.hk/~leojia; that page forwards by script to http://jiaya.me/, whose title and page read 'Jiaya Jia'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://jiaya.me/",
+    "rejected_url": null
+   },
    "verification_quote": "jiaya jia"
   },
   {
@@ -1470,7 +1563,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T18:58:39+00:00",
+   "audited_at": "2026-12-02T07:19:50+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -1629,8 +1722,9 @@
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The ERG listing links this page as his Personal Website; the stored copy is UTF-16 (a Word export), which the matcher cannot read; decoded it reads 'Jimmy Lee (UPO & CSD)'."
   },
   {
    "pi": "Patrick P.C. Lee",
@@ -2687,7 +2781,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T18:58:46+00:00",
+   "audited_at": "2026-12-02T07:19:56+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -2769,8 +2863,9 @@
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "A frameset whose frames are in the same directory; the main frame khwong.shtml reads \"Dr.K.H. Wong's home page ... Dept. of Computer Science and Engineering ... Kin Hong Wong\"."
   },
   {
    "pi": "Man Hon Wong",
@@ -2916,9 +3011,9 @@
   {
    "pi": "Tien Tsin Wong",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "the address now redirects to https://ttwong12.github.io/ (another institution); the stored page is not the school-era site; the PI left the school",
-   "audited_at": "2026-11-25T18:58:48+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:19:58+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -2995,6 +3090,18 @@
      "result": "ok",
      "on": "https://www.cse.cuhk.edu.hk/~ttwong",
      "sha256": "838ea957f02c74afa25c93f6229181b0602c5a6a81b4c70ebccf8e7b7464ef30"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cse.cuhk.edu.hk/~ttwong",
+     "at": "2026-12-02T03:00:00+00:00",
+     "sha256": "af696f3e15be26f5c6f3d089ef9c1d2179bc61a2f6d699457ae44093d046bd75",
+     "name_quote": "Tien-Tsin Wong's Computer Graphics Page",
+     "tie_quote": "official CSE profile https://www.cse.cuhk.edu.hk/people/faculty/tien-tsin-wong/ lists him and links Personal Homepage https://www.cse.cuhk.edu.hk/~ttwong; page dated Sept. 2026",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The register said he left the school and the site moved, but the CSE profile is live and links this live homepage, last updated Sept. 2026."
     }
    ],
    "places_checked": [
@@ -3008,12 +3115,50 @@
    "checked_at": "2026-11-25T14:44:45+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "url": "https://www.cse.cuhk.edu.hk/~ttwong",
+   "kind": "pi_homepage",
+   "people_page": "https://ttwong12.github.io/students.html",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "af696f3e15be26f5c6f3d089ef9c1d2179bc61a2f6d699457ae44093d046bd75",
+   "evidence": {
+    "url": "https://www.cse.cuhk.edu.hk/~ttwong",
+    "sha256": "af696f3e15be26f5c6f3d089ef9c1d2179bc61a2f6d699457ae44093d046bd75",
+    "quote": "Tien-Tsin Wong's Computer Graphics Page Dusty Computer Graphics Page Welco"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cse.cuhk.edu.hk/~ttwong",
+     "at": "2026-12-02T03:00:00+00:00",
+     "sha256": "af696f3e15be26f5c6f3d089ef9c1d2179bc61a2f6d699457ae44093d046bd75",
+     "name_quote": "Tien-Tsin Wong's Computer Graphics Page",
+     "tie_quote": "official CSE profile https://www.cse.cuhk.edu.hk/people/faculty/tien-tsin-wong/ lists him and links Personal Homepage https://www.cse.cuhk.edu.hk/~ttwong; page dated Sept. 2026",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The register said he left the school and the site moved, but the CSE profile is live and links this live homepage, last updated Sept. 2026."
+    }
+   ],
+   "coverage": "pending",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "rejected_url": "https://www.cse.cuhk.edu.hk/~ttwong",
-   "rejected_reason": "the address now redirects to https://ttwong12.github.io/ (another institution); the stored page is not the school-era site",
-   "reason_type": "other_institution"
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The register said he left the school and the site moved, but the CSE profile is live and links this live homepage, last updated Sept. 2026.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.cse.cuhk.edu.hk/~ttwong",
+    "rejected_url": null
+   },
+   "reason_type": "pending_redirect_review",
+   "unverified_reason": "redirect destination https://ttwong12.github.io/ has no verified school tie; source review required",
+   "evidence_gaps": [
+    "redirect_destination_needs_source_review"
+   ]
   },
   {
    "pi": "XU Lei",
@@ -3334,9 +3479,9 @@
   {
    "pi": "Kevin Yip",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T18:58:52+00:00",
+   "reason_code": "site_at_other_institution",
+   "reason": "reviewed (claude-s3-cuhk-1201, 2026-12-02): The ERG listing's 'Recognitions' link is a faculty news page, not his site. His official CSE profile links Personal Homepage https://www.cse.cuhk.edu.hk/~kevinyip/, a stub that redirects to http://www.sbpdiscovery.org/yip, his Sanford Burnham Prebys profile; no CUHK-hosted own site exists.",
+   "audited_at": "2026-12-02T07:20:02+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -3412,6 +3557,30 @@
      "result": "ok",
      "on": "https://www.erg.cuhk.edu.hk/erg/Recognitions",
      "sha256": "06b3833eb797c5c5a2265fbf85284ebd99e4c61f0aa9ce85828ad46899784695"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cse.cuhk.edu.hk/people/faculty/kevin-yip/",
+     "at": "2026-12-02T00:00:00+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "61f39bf70f71bab5c04b9eecabb108d50cd5f7034efcde20fbcec13969e12df5",
+     "quote": "Personal Homepage"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cse.cuhk.edu.hk/~kevinyip/",
+     "at": "2026-12-02T00:00:00+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "7ef2f4b8ab3904b435d953c5798811949bda40576b343d0fc681ac3e9ff0516b",
+     "quote": "URL=http://www.sbpdiscovery.org/yip"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://www.sbpdiscovery.org/yip",
+     "at": "2026-12-02T00:00:00+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "10ba46306fddb0026cc31aaf76afa183dfed6209bfaf471a5c1d8533eb02478e",
+     "quote": "Yuk-Lap (Kevin) Yip, PhD - Sanford Burnham Prebys"
     }
    ],
    "places_checked": [
@@ -3426,35 +3595,31 @@
    "checked_at": "2026-11-25T14:44:55+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.erg.cuhk.edu.hk/erg/Recognitions",
-   "kind": "pi_homepage",
-   "people_page": "https://www.erg.cuhk.edu.hk/erg/Recognitions",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "earlier_homepage_find",
-   "listed_on": null,
-   "sha256": "06b3833eb797c5c5a2265fbf85284ebd99e4c61f0aa9ce85828ad46899784695",
-   "evidence": {
-    "url": "https://www.erg.cuhk.edu.hk/erg/Recognitions",
-    "sha256": "06b3833eb797c5c5a2265fbf85284ebd99e4c61f0aa9ce85828ad46899784695",
-    "quote": "of. ZHAO Ni (EE) 2020 Prof. YU Xu Jeffrey (SEEM) 2019 Prof. YIP Yuk Lap (CSE) 2019 Prof. BLU Thierry Albert Jean-Louis (EE)"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "https://www.erg.cuhk.edu.hk/erg/Recognitions",
-     "at": "2026-11-25T14:44:55+00:00",
-     "result": "listed",
-     "anchor": "https://www.erg.cuhk.edu.hk/erg/Recognitions",
-     "on": "https://www.cse.cuhk.edu.hk/people/faculty/kevin-yip/"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "2021 prof zhao ni ee 2020 prof yu xu jeffrey seem 2019 prof yip yuk lap cse 2019 prof blu thierry albert jean louis ee 2019 prof xu jianbin "
+   "rejected_url": "https://www.erg.cuhk.edu.hk/erg/Recognitions",
+   "rejected_reason": "The ERG listing's 'Recognitions' link is a faculty news page, not his site. His official CSE profile links Personal Homepage https://www.cse.cuhk.edu.hk/~kevinyip/, a stub that redirects to http://www.sbpdiscovery.org/yip, his Sanford Burnham Prebys profile; no CUHK-hosted own site exists.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://www.cse.cuhk.edu.hk/people/faculty/kevin-yip/",
+     "sha256": "61f39bf70f71bab5c04b9eecabb108d50cd5f7034efcde20fbcec13969e12df5",
+     "quote": "Personal Homepage",
+     "observed": "2026-12-02"
+    },
+    {
+     "url": "https://www.cse.cuhk.edu.hk/~kevinyip/",
+     "sha256": "7ef2f4b8ab3904b435d953c5798811949bda40576b343d0fc681ac3e9ff0516b",
+     "quote": "URL=http://www.sbpdiscovery.org/yip",
+     "observed": "2026-12-02"
+    },
+    {
+     "url": "http://www.sbpdiscovery.org/yip",
+     "sha256": "10ba46306fddb0026cc31aaf76afa183dfed6209bfaf471a5c1d8533eb02478e",
+     "quote": "Yuk-Lap (Kevin) Yip, PhD - Sanford Burnham Prebys",
+     "observed": "2026-12-02"
+    }
+   ]
   },
   {
    "pi": "YOUNG Fung Yu Evangeline",
@@ -3932,7 +4097,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T18:59:07+00:00",
+   "audited_at": "2026-12-02T07:20:16+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -4110,7 +4275,7 @@
    "alumni_page": null,
    "pubs_page": null,
    "found_via": "earlier_homepage_find",
-   "listed_on": "https://www.cse.cuhk.edu.hk/people/faculty/eric-chi-lik-lo/",
+   "listed_on": null,
    "sha256": "e90e160a853fdd5b9ab6ad2105fd1240ca4a9682cf594547a95533117e5e4eb4",
    "evidence": {
     "url": "https://www.cse.cuhk.edu.hk/~ericlo/",
@@ -4135,8 +4300,9 @@
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official CSE profile links this address; it is a meta-refresh stub to https://appsrv.cse.cuhk.edu.hk/~ericlo/index.php, whose robots.txt disallows fetching, so the destination is not read; the address is his own /~ericlo/ directory on the CSE server."
   },
   {
    "pi": "MENG Wei",
@@ -7955,9 +8121,9 @@
   {
    "pi": "Chaoran Huang",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-huang-chaoran: listed; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-huang-chaoran: listed; school_profile http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-huang-chaoran: wayback_only_host; 3 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:24+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:34+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -8019,6 +8185,18 @@
      "at": "2026-11-25T16:19:36+00:00",
      "result": "no_urls",
      "sha256": "595f2e9f0903435f85d4a55c82f639e63140c49a66cbf499f9adba59cf49115a"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.ee.cuhk.edu.hk/~crhuang",
+     "at": "2026-12-02T03:00:00+00:00",
+     "sha256": "6c3f28b636e3515a9e0f0b6156bd7ebdf38fcacd2adb8c0e0f7172710f3ac6ce",
+     "name_quote": "Chaoran Huang INTELLIGENT PHOTONICS GROUP",
+     "tie_quote": "linked from the official EE profile (Wayback 20260813063845) as /~crhuang, a page on the EE department server",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The register recorded a Princeton page (a former postdoc post); his official EE profile links this own page on the EE server (Wayback copy 2022-11-30)."
     }
    ],
    "places_checked": [
@@ -8032,25 +8210,47 @@
    "checked_at": "2026-11-25T16:19:36+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "https://prucnal.princeton.edu/people/chaoran-huang",
-   "kind": "other_institution_site",
+   "url": "http://www.ee.cuhk.edu.hk/~crhuang",
+   "kind": "pi_homepage",
    "people_page": "https://prucnal.princeton.edu/people/chaoran-huang",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "11dd86d2aa075d01b26d95aa689ba62013086b2f15b77e90c562b31c3bba19a1",
+   "sha256": "6c3f28b636e3515a9e0f0b6156bd7ebdf38fcacd2adb8c0e0f7172710f3ac6ce",
    "evidence": {
     "url": "https://prucnal.princeton.edu/people/chaoran-huang",
     "sha256": "11dd86d2aa075d01b26d95aa689ba62013086b2f15b77e90c562b31c3bba19a1",
     "quote": "Chaoran Huang | Lightwave Communications Research Lab Lightwave Communica",
     "capture_url": "https://web.archive.org/web/20250421022723id_/https://prucnal.princeton.edu/people/chaoran-huang"
    },
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.ee.cuhk.edu.hk/~crhuang",
+     "at": "2026-12-02T03:00:00+00:00",
+     "sha256": "6c3f28b636e3515a9e0f0b6156bd7ebdf38fcacd2adb8c0e0f7172710f3ac6ce",
+     "name_quote": "Chaoran Huang INTELLIGENT PHOTONICS GROUP",
+     "tie_quote": "linked from the official EE profile (Wayback 20260813063845) as /~crhuang, a page on the EE department server",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The register recorded a Princeton page (a former postdoc post); his official EE profile links this own page on the EE server (Wayback copy 2022-11-30)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The register recorded a Princeton page (a former postdoc post); his official EE profile links this own page on the EE server (Wayback copy 2022-11-30).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_at_other_institution",
+    "url": "https://prucnal.princeton.edu/people/chaoran-huang",
+    "rejected_url": null
+   }
   },
   {
    "pi": "Charlie C. L. Wang",
@@ -8601,21 +8801,21 @@
   {
    "pi": "Hongliang Ren",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ren-hongliang: listed; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ren-hongliang: listed; school_profile http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ren-hongliang: wayback_only_host; 4 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:25+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:35+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:19:36+00:00",
+     "at": "2026-12-02T03:02:02+00:00",
      "result": "ok",
      "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
     },
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ren-hongliang",
-     "at": "2026-11-25T16:19:37+00:00",
+     "at": "2026-12-02T03:02:05+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -8623,7 +8823,7 @@
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ren-hongliang",
-     "at": "2026-11-25T16:19:39+00:00",
+     "at": "2026-12-02T03:02:07+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -8631,13 +8831,15 @@
     {
      "source": "school_profile",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ren-hongliang",
-     "at": "2026-11-25T16:19:39+00:00",
-     "result": "wayback_only_host"
+     "at": "2026-12-02T03:05:53+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20260813064714id_/https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ren-hongliang",
+     "sha256": "b6324a92bd39db605647d99b7f218f4e4e8f816dad27c8789f61ccc558ab410e"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/44/3343",
-     "at": "2026-11-25T16:19:39+00:00",
+     "at": "2026-12-02T03:05:53+00:00",
      "result": "listed",
      "urls": [
       "https://www.researcherid.com/rid/N-9194-2017"
@@ -8646,59 +8848,84 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T16:19:39+00:00",
+     "at": "2026-12-02T03:05:53+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "https://www.researcherid.com/rid/N-9194-2017",
-     "at": "2026-11-25T16:19:39+00:00",
+     "at": "2026-12-02T03:05:53+00:00",
      "result": "robots_disallowed",
      "via": "dblp_person_url"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0002-6488-1551/person.json",
-     "at": "2026-11-25T16:19:39+00:00",
-     "result": "listed",
-     "sha256": "77e661b82507f26ac35240dddd56c9f3294ca3c064641bd6f0ce73aed301f2d5",
-     "urls": [
-      "https://labren.org/",
-      "https://orcid.org/0000-0002-6488-1551"
-     ]
+     "at": "2026-12-02T03:05:53+00:00",
+     "result": "never_contact_host"
     },
     {
-     "source": "candidate_site",
-     "url": "https://labren.org/",
-     "at": "2026-11-25T16:20:41+00:00",
-     "result": "robots_unknown",
-     "via": "orcid_researcher_url"
+     "source": "web_search_reviewed",
+     "url": "http://www.labren.org/mm/",
+     "at": "2026-12-02T01:30:00+00:00",
+     "sha256": "2d658998982aa1941780c577400ca48811eb4941844e5942d3b5863a652bbf21",
+     "name_quote": "Prof. Hongliang Ren",
+     "tie_quote": "Postdoc/RA (and Visiting Scholar/Prof/Ph.D.) to perform research on Medical Robotics Perception & AI at The Chinese University of Hong Kong (CUHK, Hong Kong)",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official EE profile (Wayback 2026-02-12) links /ren/ = http://www.ee.cuhk.edu.hk/ren/, which redirects to this site (independent audit 2026-11-25)."
     }
    ],
    "places_checked": [
     "candidate_site:robots_disallowed",
-    "candidate_site:robots_unknown",
     "dblp_person_url:listed",
     "department_listing:ok",
     "department_listing_link:listed",
-    "orcid_researcher_urls:listed",
-    "school_profile:wayback_only_host"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok_wayback"
    ],
-   "checked_at": "2026-11-25T16:20:41+00:00",
+   "checked_at": "2026-12-02T03:05:53+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "pending_archive",
+   "coverage": "website",
+   "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.labren.org/mm/",
+   "kind": "pi_homepage",
+   "sha256": "2d658998982aa1941780c577400ca48811eb4941844e5942d3b5863a652bbf21",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.labren.org/mm/",
+     "at": "2026-12-02T01:30:00+00:00",
+     "sha256": "2d658998982aa1941780c577400ca48811eb4941844e5942d3b5863a652bbf21",
+     "name_quote": "Prof. Hongliang Ren",
+     "tie_quote": "Postdoc/RA (and Visiting Scholar/Prof/Ph.D.) to perform research on Medical Robotics Perception & AI at The Chinese University of Hong Kong (CUHK, Hong Kong)",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official EE profile (Wayback 2026-02-12) links /ren/ = http://www.ee.cuhk.edu.hk/ren/, which redirects to this site (independent audit 2026-11-25)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official EE profile (Wayback 2026-02-12) links /ren/ = http://www.ee.cuhk.edu.hk/ren/, which redirects to this site (independent audit 2026-11-25).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Jack Y. B. Lee",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; department_listing_link http://www.ie.cuhk.edu.hk/people/yblee.shtml: listed; department_listing_link http://www.ie.cuhk.edu.hk/people/yblee.shtml: listed; school_profile http://www.ie.cuhk.edu.hk/people/yblee.shtml: ok; 5 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:25+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:35+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -8776,6 +9003,18 @@
      "at": "2026-11-25T15:56:02+00:00",
      "result": "no_urls",
      "sha256": "dc254e5fafe5c0a92c611cbc120890dab3ac1db5000fe24415e92c801b91a531"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.mclab.org",
+     "at": "2026-12-02T03:00:00+00:00",
+     "sha256": "15c4b7e497556f4131bfd50e4369f002f2f7872b588c50ce85051f99ebf39a53",
+     "name_quote": "Multimedia Communications Laboratory",
+     "tie_quote": "The Chinese University of Hong Kong At MCL, we conduct cutting-edge research",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "His official IE profile (http://www.ie.cuhk.edu.hk/people/yblee.shtml) links http://www.mclab.org, the Multimedia Communications Laboratory he directs; the register said profile only."
     }
    ],
    "places_checked": [
@@ -8790,11 +9029,37 @@
    "checked_at": "2026-11-25T15:56:02+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.mclab.org",
+   "kind": "pi_homepage",
+   "sha256": "15c4b7e497556f4131bfd50e4369f002f2f7872b588c50ce85051f99ebf39a53",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.mclab.org",
+     "at": "2026-12-02T03:00:00+00:00",
+     "sha256": "15c4b7e497556f4131bfd50e4369f002f2f7872b588c50ce85051f99ebf39a53",
+     "name_quote": "Multimedia Communications Laboratory",
+     "tie_quote": "The Chinese University of Hong Kong At MCL, we conduct cutting-edge research",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "His official IE profile (http://www.ie.cuhk.edu.hk/people/yblee.shtml) links http://www.mclab.org, the Multimedia Communications Laboratory he directs; the register said profile only."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His official IE profile (http://www.ie.cuhk.edu.hk/people/yblee.shtml) links http://www.mclab.org, the Multimedia Communications Laboratory he directs; the register said profile only.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Janny Leung",
@@ -9474,21 +9739,21 @@
   {
    "pi": "King Ngi Ngan",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers/?: ok; department_listing_link http://www.ee.cuhk.edu.hk/~knngan/: listed; department_listing_link http://www.ee.cuhk.edu.hk/~knngan/: listed; dblp_person_url https://dblp.org/pid/n/KingNgiNgan: listed; 3 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:27+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:38+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers/?",
-     "at": "2026-11-25T16:20:41+00:00",
+     "at": "2026-12-02T03:02:16+00:00",
      "result": "ok",
      "sha256": "5964a87b6258934e9755983f9baab6895d6e7fba5bfca34b375685a97ce0a17c"
     },
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/~knngan/",
-     "at": "2026-11-25T16:20:42+00:00",
+     "at": "2026-12-02T03:02:18+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers/?"
@@ -9496,7 +9761,7 @@
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/~knngan/",
-     "at": "2026-11-25T16:20:44+00:00",
+     "at": "2026-12-02T03:02:24+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -9504,7 +9769,7 @@
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/n/KingNgiNgan",
-     "at": "2026-11-25T16:20:44+00:00",
+     "at": "2026-12-02T03:02:24+00:00",
      "result": "listed",
      "urls": [
       "http://www.ee.cuhk.edu.hk/~knngan/",
@@ -9514,70 +9779,113 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T16:20:44+00:00",
+     "at": "2026-12-02T03:02:24+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "https://www.researcherid.com/rid/E-8240-2014",
-     "at": "2026-11-25T16:20:44+00:00",
-     "result": "robots_disallowed",
-     "via": "dblp_person_url"
+     "at": "2026-12-02T03:07:07+00:00",
+     "result": "ok_wayback",
+     "via": "dblp_person_url",
+     "capture_url": "https://web.archive.org/web/20180109225758id_/http://www.researcherid.com:80/rid/E-8240-2014",
+     "sha256": "1bde78fb1e8a4e94de1b0a13ec3ac5dcefbfdcdeb6d6747325b839e9f806ecbd",
+     "final_url": "https://web.archive.org/web/20180109225758id_/http://www.researcherid.com:80/rid/E-8240-2014"
     },
     {
      "source": "candidate_site",
      "url": "http://www.ee.cuhk.edu.hk/~knngan/",
-     "at": "2026-11-25T16:20:44+00:00",
-     "result": "wayback_only_host",
-     "via": "department_listing_link"
+     "at": "2026-12-02T03:14:08+00:00",
+     "result": "ok_wayback",
+     "via": "department_listing_link",
+     "capture_url": "https://web.archive.org/web/20240222233708id_/http://www.ee.cuhk.edu.hk/~knngan/",
+     "sha256": "000e113ec0e77f33c0bf67ffd41e2907e7c2eb80f61bb77266948cb4626fe6ae",
+     "final_url": "https://web.archive.org/web/20240222233708id_/http://www.ee.cuhk.edu.hk/~knngan/"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0003-1946-3235/person.json",
-     "at": "2026-11-25T16:20:44+00:00",
-     "result": "listed",
-     "sha256": "d8fec8407a8eaf469850fffba244bd41df05be92bfd64ac5c09d8fc19b84e88c",
-     "urls": [
-      "http://www.ee.cuhk.edu.hk/~knngan/",
-      "https://orcid.org/0000-0003-1946-3235"
-     ]
+     "at": "2026-12-02T03:14:08+00:00",
+     "result": "never_contact_host"
     }
    ],
    "places_checked": [
-    "candidate_site:robots_disallowed",
-    "candidate_site:wayback_only_host",
+    "candidate_site:ok_wayback",
     "dblp_person_url:listed",
     "department_listing:ok",
     "department_listing_link:listed",
-    "orcid_researcher_urls:listed"
+    "orcid_researcher_urls:never_contact_host"
    ],
-   "checked_at": "2026-11-25T16:20:44+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "checked_at": "2026-12-02T03:14:08+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "no_pubs_page",
+   "url": "http://www.ee.cuhk.edu.hk/~knngan/",
+   "kind": "pi_homepage",
+   "people_page": "http://www.ee.cuhk.edu.hk/~knngan/",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "department_listing_link",
+   "listed_on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers/?",
+   "sha256": "000e113ec0e77f33c0bf67ffd41e2907e7c2eb80f61bb77266948cb4626fe6ae",
+   "evidence": {
+    "url": "http://www.ee.cuhk.edu.hk/~knngan/",
+    "sha256": "000e113ec0e77f33c0bf67ffd41e2907e7c2eb80f61bb77266948cb4626fe6ae",
+    "quote": "King Ngi Ngan, Professor of Electronic Engineering NGAN, King Ngi 顔 慶義 Em",
+    "capture_url": "https://web.archive.org/web/20240222233708id_/http://www.ee.cuhk.edu.hk/~knngan/"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "department_listing_link",
+     "url": "http://www.ee.cuhk.edu.hk/~knngan/",
+     "at": "2026-12-02T03:02:18+00:00",
+     "result": "listed",
+     "anchor": "Personal Website",
+     "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers/?"
+    },
+    {
+     "source": "department_listing_link",
+     "url": "http://www.ee.cuhk.edu.hk/~knngan/",
+     "at": "2026-12-02T03:02:24+00:00",
+     "result": "listed",
+     "anchor": "Personal Website",
+     "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/n/KingNgiNgan",
+     "at": "2026-12-02T03:02:24+00:00",
+     "result": "listed",
+     "urls": [
+      "http://www.ee.cuhk.edu.hk/~knngan/",
+      "https://www.researcherid.com/rid/E-8240-2014"
+     ]
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "king ngi ngan professor of electronic engineering ngan king ngi emeritus professor ph d l"
   },
   {
    "pi": "Kong-Pang Pun",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-pang-pun: listed; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-pang-pun: listed; school_profile http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-pang-pun: wayback_only_host; 3 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:27+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:38+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:20:44+00:00",
+     "at": "2026-12-02T03:14:08+00:00",
      "result": "ok",
      "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
     },
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-pang-pun",
-     "at": "2026-11-25T16:20:45+00:00",
+     "at": "2026-12-02T03:14:09+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -9585,7 +9893,7 @@
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-pang-pun",
-     "at": "2026-11-25T16:20:46+00:00",
+     "at": "2026-12-02T03:14:11+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -9593,13 +9901,23 @@
     {
      "source": "school_profile",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-pang-pun",
-     "at": "2026-11-25T16:20:46+00:00",
-     "result": "wayback_only_host"
+     "at": "2026-12-02T03:19:53+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20260521203537id_/https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-pang-pun",
+     "sha256": "ee6b4191205165b6ccb12a36c8d38c767b46ddbe1a0ebed35cc346826143593a"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.ee.cuhk.edu.hk/~kppun/",
+     "at": "2026-12-02T03:19:53+00:00",
+     "result": "listed",
+     "anchor": "http://www.ee.cuhk.edu.hk/~kppun/",
+     "on": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-pang-pun"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/05/1897",
-     "at": "2026-11-25T16:20:46+00:00",
+     "at": "2026-12-02T03:19:53+00:00",
      "result": "listed",
      "urls": [
       "http://www.ee.cuhk.edu.hk/~kppun/"
@@ -9608,237 +9926,106 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T16:20:46+00:00",
+     "at": "2026-12-02T03:19:53+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "http://www.ee.cuhk.edu.hk/~kppun/",
-     "at": "2026-11-25T16:20:46+00:00",
-     "result": "wayback_only_host",
-     "via": "dblp_person_url"
+     "at": "2026-12-02T03:25:08+00:00",
+     "result": "ok_wayback",
+     "via": "dblp_person_url",
+     "capture_url": "https://web.archive.org/web/20240621134211id_/http://www.ee.cuhk.edu.hk/~kppun/",
+     "sha256": "8f4003e836e15ed3575876089cb1afbf78a8db2ad75c5409e12d84cc58991bc3",
+     "final_url": "https://web.archive.org/web/20240621134211id_/http://www.ee.cuhk.edu.hk/~kppun/"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.ee.cuhk.edu.hk/~kppun/",
+     "at": "2026-12-02T03:29:08+00:00",
+     "result": "ok_wayback",
+     "via": "school_profile_link",
+     "capture_url": "https://web.archive.org/web/20240621134211id_/http://www.ee.cuhk.edu.hk/~kppun/",
+     "sha256": "8f4003e836e15ed3575876089cb1afbf78a8db2ad75c5409e12d84cc58991bc3",
+     "final_url": "https://web.archive.org/web/20240621134211id_/http://www.ee.cuhk.edu.hk/~kppun/"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0001-7736-0811/person.json",
-     "at": "2026-11-25T16:20:46+00:00",
-     "result": "no_urls",
-     "sha256": "b4d238d2ec63d2898a3b6a74585fb54165e841e78c62c0ca431af5b3b252c201"
+     "at": "2026-12-02T03:29:08+00:00",
+     "result": "never_contact_host"
     }
    ],
    "places_checked": [
-    "candidate_site:wayback_only_host",
+    "candidate_site:ok_wayback",
     "dblp_person_url:listed",
     "department_listing:ok",
     "department_listing_link:listed",
-    "orcid_researcher_urls:no_urls",
-    "school_profile:wayback_only_host"
-   ],
-   "checked_at": "2026-11-25T16:20:46+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
-  },
-  {
-   "pi": "Li Zhang",
-   "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-25T18:59:29+00:00",
-   "checks": [
-    {
-     "source": "lab_websites_register",
-     "url": "https://www4.mae.cuhk.edu.hk/peoples/zhang-li/",
-     "at": "2026-11-25T16:08:24+00:00",
-     "result": "registered"
-    },
-    {
-     "source": "department_listing",
-     "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:08:24+00:00",
-     "result": "ok",
-     "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www4.mae.cuhk.edu.hk/peoples/zhang-li/",
-     "at": "2026-11-25T16:08:25+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www4.mae.cuhk.edu.hk/peoples/zhang-li/",
-     "at": "2026-11-25T16:08:26+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
-    },
-    {
-     "source": "school_profile",
-     "url": "https://www4.mae.cuhk.edu.hk/peoples/zhang-li/",
-     "at": "2026-11-25T16:08:26+00:00",
-     "result": "ok",
-     "sha256": "e1ed2525f3c25acd8ce887b53767b29c7b51c860eb984e788055f95f1b4cc396"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://microbot.mae.cuhk.edu.hk/",
-     "at": "2026-11-25T16:08:26+00:00",
-     "result": "listed",
-     "anchor": "http://microbot.mae.cuhk.edu.hk/",
-     "on": "https://www4.mae.cuhk.edu.hk/peoples/zhang-li/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://microbot.mae.cuhk.edu.hk/publications/",
-     "at": "2026-11-25T16:08:26+00:00",
-     "result": "listed",
-     "anchor": "http://microbot.mae.cuhk.edu.hk/publications/",
-     "on": "https://www4.mae.cuhk.edu.hk/peoples/zhang-li/"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": "https://dblp.org/pid/89/5992-10",
-     "at": "2026-11-25T16:08:26+00:00",
-     "result": "listed",
-     "urls": [
-      "https://www.researcherid.com/rid/G-7384-2012"
-     ]
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-11-25T16:08:26+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://www.researcherid.com/rid/G-7384-2012",
-     "at": "2026-11-25T16:08:26+00:00",
-     "result": "robots_disallowed",
-     "via": "dblp_person_url"
-    },
-    {
-     "source": "candidate_site",
-     "url": "http://microbot.mae.cuhk.edu.hk/",
-     "at": "2026-11-25T16:08:31+00:00",
-     "result": "ok",
-     "via": "school_profile_link",
-     "sha256": "c5fe8140333da269e39a53f9075b4d68178a9580e4c49f2e360453a81631e695",
-     "final_url": "https://microbot.mae.cuhk.edu.hk/"
-    },
-    {
-     "source": "candidate_site",
-     "url": "http://microbot.mae.cuhk.edu.hk/publications/",
-     "at": "2026-11-25T16:08:31+00:00",
-     "result": "ok",
-     "via": "school_profile_link",
-     "sha256": "39efefa04eb95fe3a168c69149a43e722a8c253a94587cbdd3f70fa13411767a",
-     "final_url": "https://microbot.mae.cuhk.edu.hk/publications/"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": "https://orcid.org/0000-0003-1152-8962/person.json",
-     "at": "2026-11-25T16:08:31+00:00",
-     "result": "no_urls",
-     "sha256": "f9f99f44b8bea9db09c819df441d10e7e8f7f8a7398cfa7f50cf9b8b57eebabe"
-    },
-    {
-     "source": "people_link",
-     "url": "https://microbot.mae.cuhk.edu.hk/people/",
-     "at": "2026-11-25T16:08:37+00:00",
-     "result": "ok",
-     "on": "http://microbot.mae.cuhk.edu.hk/",
-     "sha256": "8704fde891e1ebe76eb21c4d4a7838aee58db53ee3c5c48d36c074dd178d96b1"
-    },
-    {
-     "source": "pubs_link",
-     "url": "https://microbot.mae.cuhk.edu.hk/publications/",
-     "at": "2026-11-25T16:08:39+00:00",
-     "result": "ok",
-     "on": "http://microbot.mae.cuhk.edu.hk/",
-     "sha256": "6cad78eba9043c2ec11c70a2ab52e3fa8814dc77be9a28e1f96e9b118557d7db"
-    },
-    {
-     "source": "registered_people_page",
-     "url": "https://www4.mae.cuhk.edu.hk/peoples/zhang-li/",
-     "at": "2026-11-25T16:08:39+00:00",
-     "result": "ok",
-     "on": "http://microbot.mae.cuhk.edu.hk/",
-     "sha256": "e1ed2525f3c25acd8ce887b53767b29c7b51c860eb984e788055f95f1b4cc396"
-    }
-   ],
-   "places_checked": [
-    "candidate_site:ok",
-    "candidate_site:robots_disallowed",
-    "dblp_person_url:listed",
-    "department_listing:ok",
-    "department_listing_link:listed",
-    "lab_websites_register:registered",
-    "orcid_researcher_urls:no_urls",
-    "people_link:ok",
-    "pubs_link:ok",
-    "registered_people_page:ok",
-    "school_profile:ok",
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok_wayback",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-25T16:08:39+00:00",
+   "checked_at": "2026-12-02T03:29:08+00:00",
    "students_page_status": "no_people_section",
-   "papers_page_status": "audited",
-   "url": "http://microbot.mae.cuhk.edu.hk/",
-   "kind": "lab_site",
-   "people_page": "https://www4.mae.cuhk.edu.hk/peoples/zhang-li/",
+   "papers_page_status": "no_pubs_page",
+   "url": "http://www.ee.cuhk.edu.hk/~kppun/",
+   "kind": "pi_homepage",
+   "people_page": null,
    "alumni_page": null,
-   "pubs_page": "https://microbot.mae.cuhk.edu.hk/publications/",
-   "found_via": "school_profile_link",
-   "listed_on": "https://www4.mae.cuhk.edu.hk/peoples/zhang-li/",
-   "sha256": "c5fe8140333da269e39a53f9075b4d68178a9580e4c49f2e360453a81631e695",
+   "pubs_page": null,
+   "found_via": "dblp_person_url",
+   "listed_on": null,
+   "sha256": "8f4003e836e15ed3575876089cb1afbf78a8db2ad75c5409e12d84cc58991bc3",
    "evidence": {
-    "url": "http://microbot.mae.cuhk.edu.hk/",
-    "sha256": "c5fe8140333da269e39a53f9075b4d68178a9580e4c49f2e360453a81631e695",
-    "quote": "Zhang Research Lab Skip to Content Zhang Research Lab Home People"
+    "url": "http://www.ee.cuhk.edu.hk/~kppun/",
+    "sha256": "8f4003e836e15ed3575876089cb1afbf78a8db2ad75c5409e12d84cc58991bc3",
+    "quote": "Pun Pun, Kong-Pang BEng, MPhil, PhD, SrMIEEE , FHKIE Professor",
+    "capture_url": "https://web.archive.org/web/20240621134211id_/http://www.ee.cuhk.edu.hk/~kppun/"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "school_profile_link",
-     "url": "http://microbot.mae.cuhk.edu.hk/",
-     "at": "2026-11-25T16:08:26+00:00",
+     "url": "https://www.ee.cuhk.edu.hk/~kppun/",
+     "at": "2026-12-02T03:19:53+00:00",
      "result": "listed",
-     "anchor": "http://microbot.mae.cuhk.edu.hk/",
-     "on": "https://www4.mae.cuhk.edu.hk/peoples/zhang-li/"
+     "anchor": "http://www.ee.cuhk.edu.hk/~kppun/",
+     "on": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-pang-pun"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/05/1897",
+     "at": "2026-12-02T03:19:53+00:00",
+     "result": "listed",
+     "urls": [
+      "http://www.ee.cuhk.edu.hk/~kppun/"
+     ]
     }
    ],
    "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "zhang research lab skip to content zhang research lab home people research grant"
+   "verification_quote": "pun pun kong pang beng mphil phd srmieee fhkie professor tel 852 3943 8293 fax 8"
   },
   {
    "pi": "Max Q.-H. Meng",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; department_listing_link https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-qing-hu-max-meng: listed; department_listing_link https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-qing-hu-max-meng: listed; dblp_person_url https://dblp.org/pid/m/MaxQHMeng: listed; 3 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:29+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:38+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:20:46+00:00",
+     "at": "2026-12-02T03:02:03+00:00",
      "result": "ok",
      "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
     },
     {
      "source": "department_listing_link",
      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-qing-hu-max-meng",
-     "at": "2026-11-25T16:20:48+00:00",
+     "at": "2026-12-02T03:02:06+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -9846,7 +10033,7 @@
     {
      "source": "department_listing_link",
      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-qing-hu-max-meng",
-     "at": "2026-11-25T16:20:51+00:00",
+     "at": "2026-12-02T03:02:10+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -9854,7 +10041,7 @@
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/m/MaxQHMeng",
-     "at": "2026-11-25T16:20:51+00:00",
+     "at": "2026-12-02T03:02:10+00:00",
      "result": "listed",
      "urls": [
       "http://www.ee.cuhk.edu.hk/~qhmeng/"
@@ -9863,65 +10050,91 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T16:20:51+00:00",
+     "at": "2026-12-02T03:02:10+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "http://www.ee.cuhk.edu.hk/~qhmeng/",
-     "at": "2026-11-25T16:20:51+00:00",
-     "result": "wayback_only_host",
-     "via": "dblp_person_url"
+     "at": "2026-12-02T03:06:38+00:00",
+     "result": "ok_wayback",
+     "via": "dblp_person_url",
+     "capture_url": "https://web.archive.org/web/20181128163552id_/http://www.ee.cuhk.edu.hk:80/~qhmeng/",
+     "sha256": "3c26362f40f4a6881c7d8d228e168041562077202e13bd12a16b57c1323907c7",
+     "final_url": "https://web.archive.org/web/20181128163552id_/http://www.ee.cuhk.edu.hk:80/~qhmeng/"
     },
     {
      "source": "candidate_site",
      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-qing-hu-max-meng",
-     "at": "2026-11-25T16:20:51+00:00",
-     "result": "wayback_only_host",
-     "via": "department_listing_link"
+     "at": "2026-12-02T03:11:38+00:00",
+     "result": "ok_wayback",
+     "via": "department_listing_link",
+     "capture_url": "https://web.archive.org/web/20260814062644id_/https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-qing-hu-max-meng",
+     "sha256": "420483ea8024e953abfae92dbae747946ee0ad96b1b618069c68b3b0de2a43a4",
+     "final_url": "https://web.archive.org/web/20260814062644id_/https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-qing-hu-max-meng"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0002-5255-5898/person.json",
-     "at": "2026-11-25T16:20:51+00:00",
-     "result": "no_urls",
-     "sha256": "51a086648cb944e3eb59ffe30eb461abf242374967ce0be1c0958774ba49571a"
+     "at": "2026-12-02T03:11:38+00:00",
+     "result": "never_contact_host"
     }
    ],
    "places_checked": [
-    "candidate_site:wayback_only_host",
+    "candidate_site:ok_wayback",
     "dblp_person_url:listed",
     "department_listing:ok",
     "department_listing_link:listed",
-    "orcid_researcher_urls:no_urls"
+    "orcid_researcher_urls:never_contact_host"
    ],
-   "checked_at": "2026-11-25T16:20:51+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "checked_at": "2026-12-02T03:11:38+00:00",
+   "students_page_status": "no_people_section",
+   "papers_page_status": "no_pubs_page",
+   "url": "http://www.ee.cuhk.edu.hk/~qhmeng/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "dblp_person_url",
+   "listed_on": null,
+   "sha256": "3c26362f40f4a6881c7d8d228e168041562077202e13bd12a16b57c1323907c7",
+   "evidence": {},
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/m/MaxQHMeng",
+     "at": "2026-12-02T03:02:10+00:00",
+     "result": "listed",
+     "urls": [
+      "http://www.ee.cuhk.edu.hk/~qhmeng/"
+     ]
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "s research teaching links this website is maintained by max meng copyright 2018 max meng all rights reserved department of electronic engine"
   },
   {
    "pi": "Ming Yu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; dblp_person_url https://dblp.org/pid/42/1562-8: listed; candidate_site http://www.ee.cuhk.edu.hk/~mingyu/: wayback_only_host; orcid_researcher_urls https://orcid.org/0000-0002-9678-2347/person.json: no_urls.",
-   "audited_at": "2026-11-25T18:59:29+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:39+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:20:51+00:00",
+     "at": "2026-12-02T03:05:53+00:00",
      "result": "ok",
      "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/42/1562-8",
-     "at": "2026-11-25T16:20:53+00:00",
+     "at": "2026-12-02T03:05:57+00:00",
      "result": "listed",
      "urls": [
       "http://www.ee.cuhk.edu.hk/~mingyu/"
@@ -9930,38 +10143,77 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T16:20:53+00:00",
+     "at": "2026-12-02T03:05:57+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "http://www.ee.cuhk.edu.hk/~mingyu/",
-     "at": "2026-11-25T16:20:53+00:00",
-     "result": "wayback_only_host",
-     "via": "dblp_person_url"
+     "at": "2026-12-02T03:10:53+00:00",
+     "result": "ok_wayback",
+     "via": "dblp_person_url",
+     "capture_url": "https://web.archive.org/web/20200706122137id_/http://www.ee.cuhk.edu.hk:80/~mingyu/",
+     "sha256": "5bd66861d4a10322b67244c1e972c500ee8857451876bbf4536a8488cbfac82f",
+     "final_url": "https://web.archive.org/web/20200706122137id_/http://www.ee.cuhk.edu.hk:80/~mingyu/"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0002-9678-2347/person.json",
-     "at": "2026-11-25T16:20:53+00:00",
-     "result": "no_urls",
-     "sha256": "2546ccd3f1dbe7b24d50a233fc9b00c101a259b04d14dd44b83825551657bd16"
+     "at": "2026-12-02T03:10:53+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "people_link",
+     "url": "http://www.ee.cuhk.edu.hk:80/~mingyu/Team.html",
+     "at": "2026-12-02T03:14:37+00:00",
+     "result": "wayback_only_host",
+     "on": "http://www.ee.cuhk.edu.hk/~mingyu/"
+    },
+    {
+     "source": "pubs_link",
+     "url": "http://www.ee.cuhk.edu.hk:80/~mingyu/Publications.html",
+     "at": "2026-12-02T03:18:07+00:00",
+     "result": "wayback_only_host",
+     "on": "http://www.ee.cuhk.edu.hk/~mingyu/"
     }
    ],
    "places_checked": [
-    "candidate_site:wayback_only_host",
+    "candidate_site:ok_wayback",
     "dblp_person_url:listed",
     "department_listing:ok",
-    "orcid_researcher_urls:no_urls"
+    "orcid_researcher_urls:never_contact_host",
+    "people_link:wayback_only_host",
+    "pubs_link:wayback_only_host"
    ],
-   "checked_at": "2026-11-25T16:20:53+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "checked_at": "2026-12-02T03:18:07+00:00",
+   "students_page_status": "page_not_captured",
+   "papers_page_status": "no_pubs_page",
+   "url": "http://www.ee.cuhk.edu.hk/~mingyu/",
+   "kind": "pi_homepage",
+   "people_page": "http://www.ee.cuhk.edu.hk/~mingyu/",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "dblp_person_url",
+   "listed_on": null,
+   "sha256": "5bd66861d4a10322b67244c1e972c500ee8857451876bbf4536a8488cbfac82f",
+   "evidence": {},
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/42/1562-8",
+     "at": "2026-12-02T03:05:57+00:00",
+     "result": "listed",
+     "urls": [
+      "http://www.ee.cuhk.edu.hk/~mingyu/"
+     ]
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "professor yu ming professor yu ming ieee fellow fellow of canadian academy of engineering "
   },
   {
    "pi": "Minghua Chen",
@@ -10086,21 +10338,21 @@
   {
    "pi": "Oliver Chiu-sing Choy",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; dblp_person_url https://dblp.org/pid/c/OliverChiusingChoy: listed; candidate_site http://www.ee.cuhk.edu.hk/~cschoy/: wayback_only_host; orcid_researcher_urls https://orcid.org/0000-0002-8370-3144/person.json: no_urls.",
-   "audited_at": "2026-11-25T18:59:29+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:39+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:20:53+00:00",
+     "at": "2026-12-02T03:29:09+00:00",
      "result": "ok",
      "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/c/OliverChiusingChoy",
-     "at": "2026-11-25T16:20:58+00:00",
+     "at": "2026-12-02T03:29:15+00:00",
      "result": "listed",
      "urls": [
       "http://www.ee.cuhk.edu.hk/~cschoy/"
@@ -10109,45 +10361,68 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T16:20:58+00:00",
+     "at": "2026-12-02T03:29:15+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "http://www.ee.cuhk.edu.hk/~cschoy/",
-     "at": "2026-11-25T16:20:58+00:00",
-     "result": "wayback_only_host",
-     "via": "dblp_person_url"
+     "at": "2026-12-02T03:36:53+00:00",
+     "result": "ok_wayback",
+     "via": "dblp_person_url",
+     "capture_url": "https://web.archive.org/web/20130303102819id_/http://www.ee.cuhk.edu.hk:80/~cschoy/",
+     "sha256": "0b9cdca5f3e2daf9111ac817abba2698d6a206ab04054b988559cbf7d5e89b17",
+     "final_url": "https://web.archive.org/web/20130303102819id_/http://www.ee.cuhk.edu.hk:80/~cschoy/"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0002-8370-3144/person.json",
-     "at": "2026-11-25T16:20:58+00:00",
-     "result": "no_urls",
-     "sha256": "e677d975c793979860cb45af8b4687d1fc61780dc7f415974601510272d4c0ce"
+     "at": "2026-12-02T03:36:53+00:00",
+     "result": "never_contact_host"
     }
    ],
    "places_checked": [
-    "candidate_site:wayback_only_host",
+    "candidate_site:ok_wayback",
     "dblp_person_url:listed",
     "department_listing:ok",
-    "orcid_researcher_urls:no_urls"
+    "orcid_researcher_urls:never_contact_host"
    ],
-   "checked_at": "2026-11-25T16:20:58+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "checked_at": "2026-12-02T03:36:53+00:00",
+   "students_page_status": "no_people_section",
+   "papers_page_status": "no_pubs_page",
+   "url": "http://www.ee.cuhk.edu.hk/~cschoy/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "dblp_person_url",
+   "listed_on": null,
+   "sha256": "0b9cdca5f3e2daf9111ac817abba2698d6a206ab04054b988559cbf7d5e89b17",
+   "evidence": {},
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/c/OliverChiusingChoy",
+     "at": "2026-12-02T03:29:15+00:00",
+     "result": "listed",
+     "urls": [
+      "http://www.ee.cuhk.edu.hk/~cschoy/"
+     ]
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "professor choy chiu sing oliver choy chiu sing oliver professor b sc m sc ph d manchester "
   },
   {
    "pi": "Pak-Chung Ching",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T18:59:29+00:00",
+   "audited_at": "2026-12-02T07:20:39+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -10210,6 +10485,18 @@
       "dblp_person_url",
       "orcid_researcher_url"
      ]
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.ee.cuhk.edu.hk/~pcching/",
+     "at": "2026-12-02T01:30:00+00:00",
+     "sha256": "04b22e84a38650340585de0b89d3eecd6969796f574ae4371d0265b5cf2ee58a",
+     "name_quote": "CHING Pak-chung, Research Professor, Dept. of Electronic Engineering",
+     "tie_quote": "Research Professor Director, Shun Hing Institute of Advanced Engineering The Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The register row wrongly carried Patrick P. C. Lee's page (http://www.cse.cuhk.edu.hk/~pclee/www/index.html): the ERG listing's neighbouring Personal Website link was attached to him. His own CUHK EE page is the one DBLP lists (https://dblp.org/pid/69/6105); the Wayback capture 20250908151048 reads as quoted."
     }
    ],
    "places_checked": [
@@ -10223,14 +10510,14 @@
    "checked_at": "2026-11-25T16:21:01+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.cse.cuhk.edu.hk/~pclee/www/index.html",
+   "url": "http://www.ee.cuhk.edu.hk/~pcching/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "e43770672f805eafd3f08235e2e1d178734ec82195f2ae2dc23246baa2c6702b",
+   "sha256": "04b22e84a38650340585de0b89d3eecd6969796f574ae4371d0265b5cf2ee58a",
    "evidence": {
     "url": "http://www.cse.cuhk.edu.hk/~pclee/www/index.html",
     "sha256": "e43770672f805eafd3f08235e2e1d178734ec82195f2ae2dc23246baa2c6702b",
@@ -10239,27 +10526,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "http://www.cse.cuhk.edu.hk/~pclee/www/index.html",
-     "at": "2026-11-25T16:21:00+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers/?"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "http://www.cse.cuhk.edu.hk/~pclee/www/index.html",
-     "at": "2026-11-25T16:21:01+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
+     "source": "web_search_reviewed",
+     "url": "http://www.ee.cuhk.edu.hk/~pcching/",
+     "at": "2026-12-02T01:30:00+00:00",
+     "sha256": "04b22e84a38650340585de0b89d3eecd6969796f574ae4371d0265b5cf2ee58a",
+     "name_quote": "CHING Pak-chung, Research Professor, Dept. of Electronic Engineering",
+     "tie_quote": "Research Professor Director, Shun Hing Institute of Advanced Engineering The Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The register row wrongly carried Patrick P. C. Lee's page (http://www.cse.cuhk.edu.hk/~pclee/www/index.html): the ERG listing's neighbouring Personal Website link was attached to him. His own CUHK EE page is the one DBLP lists (https://dblp.org/pid/69/6105); the Wayback capture 20250908151048 reads as quoted."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "patrick p c lee patrick pak ching lee"
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The register row wrongly carried Patrick P. C. Lee's page (http://www.cse.cuhk.edu.hk/~pclee/www/index.html): the ERG listing's neighbouring Personal Website link was attached to him. His own CUHK EE page is the one DBLP lists (https://dblp.org/pid/69/6105); the Wayback capture 20250908151048 reads as quoted.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.cse.cuhk.edu.hk/~pclee/www/index.html",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Pascal O. Vontobel",
@@ -10560,152 +10850,6 @@
    "evidence_gaps": []
   },
   {
-   "pi": "Raymond Kai-Yu Tong",
-   "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-25T18:59:30+00:00",
-   "checks": [
-    {
-     "source": "lab_websites_register",
-     "url": "http://www.bme.cuhk.edu.hk/kytong",
-     "at": "2026-11-25T16:09:52+00:00",
-     "result": "registered"
-    },
-    {
-     "source": "department_listing",
-     "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:09:53+00:00",
-     "result": "ok",
-     "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "http://www.bme.cuhk.edu.hk/kytong/",
-     "at": "2026-11-25T16:09:55+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "http://www.bme.cuhk.edu.hk/kytong/",
-     "at": "2026-11-25T16:09:57+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": "https://dblp.org/pid/97/9209",
-     "at": "2026-11-25T16:09:57+00:00",
-     "result": "listed",
-     "urls": [
-      "https://www.researcherid.com/rid/C-3546-2009"
-     ]
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-11-25T16:09:57+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "candidate_site",
-     "url": "http://www.bme.cuhk.edu.hk/kytong",
-     "at": "2026-11-25T16:09:57+00:00",
-     "result": "ok",
-     "via": "earlier_homepage_find",
-     "sha256": "91d705d3aa4d6ed3346079add75f1f7dee198123386af8a68e0dc4eace33f6e7",
-     "final_url": "https://www.bme.cuhk.edu.hk/kytong/"
-    },
-    {
-     "source": "later_sources_skipped",
-     "url": "http://www.bme.cuhk.edu.hk/kytong",
-     "at": "2026-11-25T16:09:57+00:00",
-     "result": "site_proven_by_earlier_homepage_find",
-     "skipped": [
-      "dblp_person_url",
-      "department_listing_link",
-      "orcid_researcher_url"
-     ]
-    },
-    {
-     "source": "alumni_link",
-     "url": "https://www.bme.cuhk.edu.hk/kytong/images/2017 Jan 27 BME Alumni Sharing Talk.jpg",
-     "at": "2026-11-25T16:09:57+00:00",
-     "result": "ok",
-     "on": "http://www.bme.cuhk.edu.hk/kytong",
-     "sha256": "9013cb3decc046c958c25a40df738ba5b3772f7e5e627ba7c7550fd961af26fd"
-    },
-    {
-     "source": "pubs_link",
-     "url": "https://www.bme.cuhk.edu.hk/kytong/Publications.html",
-     "at": "2026-11-25T16:09:57+00:00",
-     "result": "ok",
-     "on": "http://www.bme.cuhk.edu.hk/kytong",
-     "sha256": "0643ef2cb6d60b6940ccdfdc5e668a81a71659687b13b5aac8579b1a21d041f7"
-    },
-    {
-     "source": "alumni_subpages",
-     "url": "https://www.bme.cuhk.edu.hk/kytong/images/2017 Jan 27 BME Alumni Sharing Talk.jpg",
-     "at": "2026-11-25T16:09:57+00:00",
-     "result": "0 of 0 alumni sub-pages fetched"
-    }
-   ],
-   "places_checked": [
-    "alumni_link:ok",
-    "alumni_subpages:0 of 0 alumni sub-pages fetched",
-    "candidate_site:ok",
-    "dblp_person_url:listed",
-    "department_listing:ok",
-    "department_listing_link:listed",
-    "lab_websites_register:registered",
-    "later_sources_skipped:site_proven_by_earlier_homepage_find",
-    "pubs_link:ok"
-   ],
-   "checked_at": "2026-11-25T16:09:57+00:00",
-   "students_page_status": "no_people_section",
-   "papers_page_status": "page_unparseable",
-   "url": "http://www.bme.cuhk.edu.hk/kytong",
-   "kind": "lab_site",
-   "people_page": null,
-   "alumni_page": "https://www.bme.cuhk.edu.hk/kytong/images/2017 Jan 27 BME Alumni Sharing Talk.jpg",
-   "pubs_page": "https://www.bme.cuhk.edu.hk/kytong/Publications.html",
-   "found_via": "earlier_homepage_find",
-   "listed_on": null,
-   "sha256": "91d705d3aa4d6ed3346079add75f1f7dee198123386af8a68e0dc4eace33f6e7",
-   "evidence": {
-    "url": "http://www.bme.cuhk.edu.hk/kytong",
-    "sha256": "91d705d3aa4d6ed3346079add75f1f7dee198123386af8a68e0dc4eace33f6e7",
-    "quote": "Professor Raymond Kai-Yu TONG Research Team Prof. Raymond Kai Yu TONG Research Team Profe"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://www.bme.cuhk.edu.hk/kytong/",
-     "at": "2026-11-25T16:09:55+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "http://www.bme.cuhk.edu.hk/kytong/",
-     "at": "2026-11-25T16:09:57+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
-    }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "professor raymond kai yu tong research team prof raymond kai yu tong research team googleanalytics tracki"
-  },
-  {
    "pi": "Raymond W. Yeung",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
@@ -10759,21 +10903,21 @@
   {
    "pi": "Ruxu Du",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers/?: ok; dblp_person_url https://dblp.org/pid/94/3837: listed; candidate_site http://spring.mae.cuhk.edu.hk/~rdu/: wayback_only_host; candidate_site http://www.ipe.cuhk.edu.hk/CV.html: wayback_only_host.",
-   "audited_at": "2026-11-25T18:59:30+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:40+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers/?",
-     "at": "2026-11-25T16:21:01+00:00",
+     "at": "2026-12-02T04:01:25+00:00",
      "result": "ok",
      "sha256": "5964a87b6258934e9755983f9baab6895d6e7fba5bfca34b375685a97ce0a17c"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/94/3837",
-     "at": "2026-11-25T16:21:03+00:00",
+     "at": "2026-12-02T04:01:28+00:00",
      "result": "listed",
      "urls": [
       "http://spring.mae.cuhk.edu.hk/~rdu/",
@@ -10783,43 +10927,69 @@
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-11-25T16:21:03+00:00",
+     "at": "2026-12-02T04:01:28+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T16:21:03+00:00",
+     "at": "2026-12-02T04:01:28+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "http://spring.mae.cuhk.edu.hk/~rdu/",
-     "at": "2026-11-25T16:21:03+00:00",
+     "at": "2026-12-02T04:01:29+00:00",
      "result": "wayback_only_host",
      "via": "dblp_person_url"
     },
     {
      "source": "candidate_site",
      "url": "http://www.ipe.cuhk.edu.hk/CV.html",
-     "at": "2026-11-25T16:21:04+00:00",
-     "result": "wayback_only_host",
-     "via": "dblp_person_url"
+     "at": "2026-12-02T04:31:08+00:00",
+     "result": "ok_wayback",
+     "via": "dblp_person_url",
+     "capture_url": "https://web.archive.org/web/20120525203832id_/http://www.ipe.cuhk.edu.hk:80/CV.html",
+     "sha256": "b1c9b2fc4e4b2b9393e5203fdb4ffdf3dbe9938ed9c253b73616861aa17c891d",
+     "final_url": "https://web.archive.org/web/20120525203832id_/http://www.ipe.cuhk.edu.hk:80/CV.html"
     }
    ],
    "places_checked": [
+    "candidate_site:ok_wayback",
     "candidate_site:wayback_only_host",
     "dblp_person_url:listed",
     "department_listing:ok"
    ],
-   "checked_at": "2026-11-25T16:21:04+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "checked_at": "2026-12-02T04:31:08+00:00",
+   "students_page_status": "page_not_captured",
+   "papers_page_status": "no_pubs_page",
+   "url": "http://www.ipe.cuhk.edu.hk/CV.html",
+   "kind": "lab_site",
+   "people_page": "http://www.ipe.cuhk.edu.hk/CV.html",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "dblp_person_url",
+   "listed_on": null,
+   "sha256": "b1c9b2fc4e4b2b9393e5203fdb4ffdf3dbe9938ed9c253b73616861aa17c891d",
+   "evidence": {},
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/94/3837",
+     "at": "2026-12-02T04:01:28+00:00",
+     "result": "listed",
+     "urls": [
+      "http://spring.mae.cuhk.edu.hk/~rdu/",
+      "http://www.ipe.cuhk.edu.hk/CV.html"
+     ]
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "curriculum vita curriculum vita ruxu du ph d director institute of precision engineering professor dept of mechanical"
   },
   {
    "pi": "Sherman S. M. Chow",
@@ -11073,21 +11243,21 @@
   {
    "pi": "Tan Lee",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; dblp_person_url https://dblp.org/pid/57/5024: listed; candidate_site https://www.ee.cuhk.edu.hk/~tanlee/: wayback_only_host; orcid_researcher_urls https://orcid.org/0000-0002-7089-3436/person.json: no_urls.",
-   "audited_at": "2026-11-25T18:59:32+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:42+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:21:04+00:00",
+     "at": "2026-12-02T03:02:02+00:00",
      "result": "ok",
      "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/57/5024",
-     "at": "2026-11-25T16:21:06+00:00",
+     "at": "2026-12-02T03:02:07+00:00",
      "result": "listed",
      "urls": [
       "https://www.ee.cuhk.edu.hk/~tanlee/",
@@ -11097,38 +11267,67 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T16:21:06+00:00",
+     "at": "2026-12-02T03:02:07+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "https://www.ee.cuhk.edu.hk/~tanlee/",
-     "at": "2026-11-25T16:21:06+00:00",
-     "result": "wayback_only_host",
-     "via": "dblp_person_url"
+     "at": "2026-12-02T03:04:23+00:00",
+     "result": "ok_wayback",
+     "via": "dblp_person_url",
+     "capture_url": "https://web.archive.org/web/20230321074644id_/https://www.ee.cuhk.edu.hk/~tanlee/",
+     "sha256": "07a7f666ba2b83364e4400b4696afd41ca8329662742a0572a5462901d967e2b",
+     "final_url": "https://web.archive.org/web/20230321074644id_/https://www.ee.cuhk.edu.hk/~tanlee/"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0002-7089-3436/person.json",
-     "at": "2026-11-25T16:21:06+00:00",
-     "result": "no_urls",
-     "sha256": "2df1525496a096d9beb54b512b662d79fa8d4d05186e826d4916453b22d51b49"
+     "at": "2026-12-02T03:04:23+00:00",
+     "result": "never_contact_host"
     }
    ],
    "places_checked": [
-    "candidate_site:wayback_only_host",
+    "candidate_site:ok_wayback",
     "dblp_person_url:listed",
     "department_listing:ok",
-    "orcid_researcher_urls:no_urls"
+    "orcid_researcher_urls:never_contact_host"
    ],
-   "checked_at": "2026-11-25T16:21:06+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "checked_at": "2026-12-02T03:04:23+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "no_pubs_page",
+   "url": "https://www.ee.cuhk.edu.hk/~tanlee/",
+   "kind": "pi_homepage",
+   "people_page": "https://www.ee.cuhk.edu.hk/~tanlee/",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "dblp_person_url",
+   "listed_on": null,
+   "sha256": "07a7f666ba2b83364e4400b4696afd41ca8329662742a0572a5462901d967e2b",
+   "evidence": {
+    "url": "https://www.ee.cuhk.edu.hk/~tanlee/",
+    "sha256": "07a7f666ba2b83364e4400b4696afd41ca8329662742a0572a5462901d967e2b",
+    "quote": "Tan LEE, Professor in Electronic Engineering About Me Research Teac",
+    "capture_url": "https://web.archive.org/web/20230321074644id_/https://www.ee.cuhk.edu.hk/~tanlee/"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/57/5024",
+     "at": "2026-12-02T03:02:07+00:00",
+     "result": "listed",
+     "urls": [
+      "https://www.ee.cuhk.edu.hk/~tanlee/",
+      "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-tan-lee"
+     ]
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "tan lee professor in electronic engineering about me research teaching recent activi"
   },
   {
    "pi": "Tat-Ming Lok",
@@ -11224,22 +11423,22 @@
   },
   {
    "pi": "Thierry Blu",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; dblp_person_url https://dblp.org/pid/b/ThierryBlu: listed; candidate_site http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/: wayback_only_host; meta_refresh_target http://www.ee.cuhk.edu.hk/~tblu/monsite/: wayback_only_host; 2 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:32+00:00",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:45+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:21:06+00:00",
+     "at": "2026-12-02T04:34:34+00:00",
      "result": "ok",
      "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/b/ThierryBlu",
-     "at": "2026-11-25T16:21:08+00:00",
+     "at": "2026-12-02T04:34:36+00:00",
      "result": "listed",
      "urls": [
       "http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/",
@@ -11249,75 +11448,126 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T16:21:08+00:00",
+     "at": "2026-12-02T04:34:36+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/",
-     "at": "2026-11-25T16:21:08+00:00",
-     "result": "wayback_only_host",
-     "via": "dblp_person_url"
+     "at": "2026-12-02T04:50:25+00:00",
+     "result": "ok_wayback",
+     "via": "dblp_person_url",
+     "capture_url": "https://web.archive.org/web/20260312041639id_/http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/",
+     "sha256": "27aaceea6e4ae294167ea9512cc59888e393c62351122741ab3959bc41a871c6",
+     "final_url": "https://web.archive.org/web/20260312041639id_/http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/"
     },
     {
      "source": "meta_refresh_target",
      "url": "http://www.ee.cuhk.edu.hk/~tblu/monsite/",
-     "at": "2026-11-25T16:21:08+00:00",
-     "result": "wayback_only_host",
-     "on": "http://bigwww.epfl.ch/blu/index.html"
+     "at": "2026-12-02T05:00:54+00:00",
+     "result": "ok_wayback",
+     "on": "http://bigwww.epfl.ch/blu/index.html",
+     "sha256": "1a91ce27d66777b20f6b274fd20171b0004edcc70c757c5f45842c7d8a89957a"
     },
     {
      "source": "candidate_site",
-     "url": "http://bigwww.epfl.ch/blu/index.html",
-     "at": "2026-11-25T16:21:08+00:00",
+     "url": "http://www.ee.cuhk.edu.hk/~tblu/monsite/",
+     "at": "2026-12-02T05:00:54+00:00",
      "result": "does_not_name_pi_kept_strong_source",
      "via": "dblp_person_url",
-     "sha256": "c02716114c0904b0ac24c8783572264cdf84f028bdef232af14ecc4cad3e8e78",
-     "final_url": "https://bigwww.epfl.ch/blu/index.html"
+     "capture_url": "https://web.archive.org/web/20091031042647id_/http://www.ee.cuhk.edu.hk:80/~tblu/monsite/",
+     "sha256": "1a91ce27d66777b20f6b274fd20171b0004edcc70c757c5f45842c7d8a89957a",
+     "final_url": "https://web.archive.org/web/20091031042647id_/http://www.ee.cuhk.edu.hk:80/~tblu/monsite/"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0001-5759-0011/person.json",
-     "at": "2026-11-25T16:21:08+00:00",
-     "result": "no_urls",
-     "sha256": "42b3433c2ab0a986c2cc07f86d63c52884dc1efc2c23ca91df22ddf665294dbb"
+     "at": "2026-12-02T05:00:54+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "people_link",
+     "url": "http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/people.php",
+     "at": "2026-12-02T05:09:38+00:00",
+     "result": "ok_wayback",
+     "on": "http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/",
+     "capture_url": "https://web.archive.org/web/20260521204522id_/http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/people.php",
+     "sha256": "03188ed4a93fda3cda1aeb1ca89991b6e8af7f4551b7c85b8e8d05afc7a842b3"
+    },
+    {
+     "source": "pubs_link",
+     "url": "http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/publications.php",
+     "at": "2026-12-02T05:20:23+00:00",
+     "result": "ok_wayback",
+     "on": "http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/",
+     "capture_url": "https://web.archive.org/web/20240909224128id_/http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/publications.php",
+     "sha256": "1e536820d488af77cd02dea999a78919fb8e499420acaf93229036fbf7a117ea"
     }
    ],
    "places_checked": [
     "candidate_site:does_not_name_pi_kept_strong_source",
-    "candidate_site:wayback_only_host",
+    "candidate_site:ok_wayback",
     "dblp_person_url:listed",
     "department_listing:ok",
-    "meta_refresh_target:wayback_only_host",
-    "orcid_researcher_urls:no_urls"
+    "meta_refresh_target:ok_wayback",
+    "orcid_researcher_urls:never_contact_host",
+    "people_link:ok_wayback",
+    "pubs_link:ok_wayback"
    ],
-   "checked_at": "2026-11-25T16:21:08+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "checked_at": "2026-12-02T05:20:23+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "audited",
+   "url": "http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/",
+   "kind": "lab_site",
+   "people_page": "http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/people.php",
+   "alumni_page": null,
+   "pubs_page": "http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/publications.php",
+   "found_via": "dblp_person_url",
+   "listed_on": null,
+   "sha256": "27aaceea6e4ae294167ea9512cc59888e393c62351122741ab3959bc41a871c6",
+   "evidence": {
+    "url": "http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/",
+    "sha256": "27aaceea6e4ae294167ea9512cc59888e393c62351122741ab3959bc41a871c6",
+    "quote": "Thierry Blu's website Prof. Thierry Blu FIEEE, FHKIE About Me People Re",
+    "capture_url": "https://web.archive.org/web/20260312041639id_/http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/b/ThierryBlu",
+     "at": "2026-12-02T04:34:36+00:00",
+     "result": "listed",
+     "urls": [
+      "http://www.ee.cuhk.edu.hk/~tblu/monsite/phps/",
+      "http://bigwww.epfl.ch/blu/index.html"
+     ]
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "thierry blu s website prof thierry blu fieee fhkie about me people research publications"
   },
   {
    "pi": "Wai-kuen Cham",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers/?: ok; dblp_person_url https://dblp.org/pid/c/WaikuenCham: listed; candidate_site http://www.ee.cuhk.edu.hk/~wkcham/: wayback_only_host.",
-   "audited_at": "2026-11-25T18:59:32+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:45+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers/?",
-     "at": "2026-11-25T16:21:08+00:00",
+     "at": "2026-12-02T03:18:08+00:00",
      "result": "ok",
      "sha256": "5964a87b6258934e9755983f9baab6895d6e7fba5bfca34b375685a97ce0a17c"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/c/WaikuenCham",
-     "at": "2026-11-25T16:21:11+00:00",
+     "at": "2026-12-02T03:18:12+00:00",
      "result": "listed",
      "urls": [
       "http://www.ee.cuhk.edu.hk/~wkcham/"
@@ -11326,36 +11576,60 @@
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-11-25T16:21:11+00:00",
+     "at": "2026-12-02T03:18:12+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T16:21:11+00:00",
+     "at": "2026-12-02T03:18:12+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "http://www.ee.cuhk.edu.hk/~wkcham/",
-     "at": "2026-11-25T16:21:11+00:00",
-     "result": "wayback_only_host",
-     "via": "dblp_person_url"
+     "at": "2026-12-02T03:23:08+00:00",
+     "result": "ok_wayback",
+     "via": "dblp_person_url",
+     "capture_url": "https://web.archive.org/web/20150307081932id_/http://www.ee.cuhk.edu.hk:80/~wkcham/",
+     "sha256": "c60e351e0050b702c5b4fd0281bb576f99e00f57420628b82991bb1e49069021",
+     "final_url": "https://web.archive.org/web/20150307081932id_/http://www.ee.cuhk.edu.hk:80/~wkcham/"
     }
    ],
    "places_checked": [
-    "candidate_site:wayback_only_host",
+    "candidate_site:ok_wayback",
     "dblp_person_url:listed",
     "department_listing:ok"
    ],
-   "checked_at": "2026-11-25T16:21:11+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "checked_at": "2026-12-02T03:23:08+00:00",
+   "students_page_status": "page_not_captured",
+   "papers_page_status": "no_pubs_page",
+   "url": "http://www.ee.cuhk.edu.hk/~wkcham/",
+   "kind": "pi_homepage",
+   "people_page": "http://www.ee.cuhk.edu.hk/~wkcham/",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "dblp_person_url",
+   "listed_on": null,
+   "sha256": "c60e351e0050b702c5b4fd0281bb576f99e00f57420628b82991bb1e49069021",
+   "evidence": {},
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/c/WaikuenCham",
+     "at": "2026-12-02T03:18:12+00:00",
+     "result": "listed",
+     "urls": [
+      "http://www.ee.cuhk.edu.hk/~wkcham/"
+     ]
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "welcome cham wai kuen professor b sc cuhk m sc ph d loughborough ceng mhkie srmieee emai"
   },
   {
    "pi": "Wing Cheong Lau",
@@ -11880,27 +12154,21 @@
   {
    "pi": "Yeung Yam",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): lab_websites_register https://www4.mae.cuhk.edu.hk/peoples/yam-yeung/: registered; department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers/?: ok; department_listing_link https://www4.mae.cuhk.edu.hk/peoples/yam-yeung/: listed; department_listing_link https://www4.mae.cuhk.edu.hk/peoples/yam-yeung/: listed; 6 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:38+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:52+00:00",
    "checks": [
-    {
-     "source": "lab_websites_register",
-     "url": "https://www4.mae.cuhk.edu.hk/peoples/yam-yeung/",
-     "at": "2026-11-25T16:10:23+00:00",
-     "result": "registered"
-    },
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers/?",
-     "at": "2026-11-25T16:10:23+00:00",
+     "at": "2026-12-02T03:23:08+00:00",
      "result": "ok",
      "sha256": "5964a87b6258934e9755983f9baab6895d6e7fba5bfca34b375685a97ce0a17c"
     },
     {
      "source": "department_listing_link",
      "url": "https://www4.mae.cuhk.edu.hk/peoples/yam-yeung/",
-     "at": "2026-11-25T16:10:24+00:00",
+     "at": "2026-12-02T03:23:09+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers/?"
@@ -11908,7 +12176,7 @@
     {
      "source": "department_listing_link",
      "url": "https://www4.mae.cuhk.edu.hk/peoples/yam-yeung/",
-     "at": "2026-11-25T16:10:25+00:00",
+     "at": "2026-12-02T03:23:11+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -11916,14 +12184,14 @@
     {
      "source": "school_profile",
      "url": "https://www4.mae.cuhk.edu.hk/peoples/yam-yeung/",
-     "at": "2026-11-25T16:10:25+00:00",
+     "at": "2026-12-02T03:23:12+00:00",
      "result": "ok",
      "sha256": "6a21d6bf912188953aacd5f4b98ae3cbf9a25682b660cd2088ec4197f63b7c17"
     },
     {
      "source": "school_profile_link",
      "url": "http://www.mae.cuhk.edu.hk/~yyam",
-     "at": "2026-11-25T16:10:25+00:00",
+     "at": "2026-12-02T03:23:12+00:00",
      "result": "listed",
      "anchor": "http://www.mae.cuhk.edu.hk/~yyam",
      "on": "https://www4.mae.cuhk.edu.hk/peoples/yam-yeung/"
@@ -11931,7 +12199,7 @@
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/y/YeungYam",
-     "at": "2026-11-25T16:10:25+00:00",
+     "at": "2026-12-02T03:23:12+00:00",
      "result": "listed",
      "urls": [
       "http://www2.acae.cuhk.edu.hk/~yyam/"
@@ -11940,51 +12208,74 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T16:10:25+00:00",
+     "at": "2026-12-02T03:23:12+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "http://www2.acae.cuhk.edu.hk/~yyam/",
-     "at": "2026-11-25T16:10:25+00:00",
-     "result": "wayback_only_host",
-     "via": "dblp_person_url"
+     "at": "2026-12-02T03:42:38+00:00",
+     "result": "ok_wayback",
+     "via": "dblp_person_url",
+     "capture_url": "https://web.archive.org/web/20041229090807id_/http://www2.acae.cuhk.edu.hk:80/~yyam/",
+     "sha256": "73f37c7edee1bb079c287fe12c58f6966258593c984cb8375e2b5ee02cac500e",
+     "final_url": "https://web.archive.org/web/20041229090807id_/http://www2.acae.cuhk.edu.hk:80/~yyam/"
     },
     {
      "source": "candidate_site",
      "url": "http://www.mae.cuhk.edu.hk/~yyam",
-     "at": "2026-11-25T16:10:46+00:00",
-     "result": "http_502",
+     "at": "2026-12-02T03:42:41+00:00",
+     "result": "ok",
      "via": "school_profile_link",
-     "sha256": "b334a90fca5db71b9af3b6b4059d16d5c6db27437ed4c1799349ec1a59aaaa5b"
+     "sha256": "73f37c7edee1bb079c287fe12c58f6966258593c984cb8375e2b5ee02cac500e",
+     "final_url": "http://www.mae.cuhk.edu.hk/~yyam/"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0001-9950-5794/person.json",
-     "at": "2026-11-25T16:10:46+00:00",
-     "result": "no_urls",
-     "sha256": "4adce27bc4dc7942c3acbf8d72f5e7786e87efc48e22d4a06ad1b2eaf15353bd"
+     "at": "2026-12-02T03:42:41+00:00",
+     "result": "never_contact_host"
     }
    ],
    "places_checked": [
-    "candidate_site:http_502",
-    "candidate_site:wayback_only_host",
+    "candidate_site:ok",
+    "candidate_site:ok_wayback",
     "dblp_person_url:listed",
     "department_listing:ok",
     "department_listing_link:listed",
-    "lab_websites_register:registered",
-    "orcid_researcher_urls:no_urls",
+    "orcid_researcher_urls:never_contact_host",
     "school_profile:ok",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-25T16:10:46+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "pending_archive",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "checked_at": "2026-12-02T03:42:41+00:00",
+   "students_page_status": "no_people_section",
+   "papers_page_status": "no_pubs_page",
+   "url": "http://www2.acae.cuhk.edu.hk/~yyam/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "dblp_person_url",
+   "listed_on": null,
+   "sha256": "73f37c7edee1bb079c287fe12c58f6966258593c984cb8375e2b5ee02cac500e",
+   "evidence": {},
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/y/YeungYam",
+     "at": "2026-12-02T03:23:12+00:00",
+     "result": "listed",
+     "urls": [
+      "http://www2.acae.cuhk.edu.hk/~yyam/"
+     ]
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "prof yam yeung prof yeung yam professor and chairman education bsc chinese university"
   },
   {
    "pi": "Ying-Jun Angela Zhang",
@@ -12563,22 +12854,22 @@
   },
   {
    "pi": "Yixuan Yuan",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan: listed; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan: listed; school_profile http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan: wayback_only_host; 2 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:41+00:00",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:57+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:21:11+00:00",
+     "at": "2026-12-02T03:04:23+00:00",
      "result": "ok",
      "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
     },
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan",
-     "at": "2026-11-25T16:21:14+00:00",
+     "at": "2026-12-02T03:04:26+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -12586,7 +12877,7 @@
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan",
-     "at": "2026-11-25T16:21:16+00:00",
+     "at": "2026-12-02T03:04:29+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -12594,44 +12885,113 @@
     {
      "source": "school_profile",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan",
-     "at": "2026-11-25T16:21:16+00:00",
-     "result": "wayback_only_host"
+     "at": "2026-12-02T03:08:53+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20260814063632id_/https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan",
+     "sha256": "e0c9646d955c2de2fa3d2ab2deafdd18789e94735f423086747e00ef98c14338"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.ee.cuhk.edu.hk/~yxyuan/",
+     "at": "2026-12-02T03:08:53+00:00",
+     "result": "listed",
+     "anchor": "http://www.ee.cuhk.edu.hk/~yxyuan/",
+     "on": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/05/4612-2",
-     "at": "2026-11-25T16:21:16+00:00",
+     "at": "2026-12-02T03:08:53+00:00",
      "result": "no_homepage_url"
     },
     {
      "source": "openalex_author",
      "url": "https://openalex.org/A5073968803",
-     "at": "2026-11-25T16:21:16+00:00",
+     "at": "2026-12-02T03:08:53+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "orcid_researcher_urls",
-     "url": "https://orcid.org/0000-0001-7275-5398/person.json",
-     "at": "2026-11-25T16:21:16+00:00",
-     "result": "no_urls",
-     "sha256": "366d328b71c14046c09c9877063026e6d5d8eb6cd4eb1824b801978db8eff607"
+     "source": "candidate_site",
+     "url": "https://www.ee.cuhk.edu.hk/~yxyuan/",
+     "at": "2026-12-02T03:16:53+00:00",
+     "result": "ok_wayback",
+     "via": "school_profile_link",
+     "capture_url": "https://web.archive.org/web/20261028210258id_/http://www.ee.cuhk.edu.hk/~yxyuan/",
+     "sha256": "befc6da88585885ec065cde8cc6ba80b9f3b445cae664aabb0da61a07fecdb07",
+     "final_url": "https://web.archive.org/web/20261028210258id_/http://www.ee.cuhk.edu.hk/~yxyuan/"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://www.ee.cuhk.edu.hk/~yxyuan/",
+     "at": "2026-12-02T03:16:53+00:00",
+     "result": "site_proven_by_school_profile_link",
+     "skipped": [
+      "orcid_researcher_url"
+     ]
+    },
+    {
+     "source": "people_link",
+     "url": "http://www.ee.cuhk.edu.hk/~yxyuan/people/people.htm",
+     "at": "2026-12-02T03:21:53+00:00",
+     "result": "ok_wayback",
+     "on": "https://www.ee.cuhk.edu.hk/~yxyuan/",
+     "capture_url": "https://web.archive.org/web/20260814094510id_/https://www.ee.cuhk.edu.hk/~yxyuan/people/people.htm",
+     "sha256": "d22b2740efebbd55d6724e2736c7fe77406151ef5ddc495d37442915c86ef46f"
+    },
+    {
+     "source": "pubs_link",
+     "url": "http://www.ee.cuhk.edu.hk/~yxyuan/publications/publications.htm",
+     "at": "2026-12-02T03:27:38+00:00",
+     "result": "ok_wayback",
+     "on": "https://www.ee.cuhk.edu.hk/~yxyuan/",
+     "capture_url": "https://web.archive.org/web/20260116181410id_/http://www.ee.cuhk.edu.hk/~yxyuan/publications/publications.htm",
+     "sha256": "bee7825a19fcec2af967c990a0ba250a2f1a94b8930482251a9bc9aff5c53fd3"
     }
    ],
    "places_checked": [
+    "candidate_site:ok_wayback",
     "dblp_person_url:no_homepage_url",
     "department_listing:ok",
     "department_listing_link:listed",
-    "orcid_researcher_urls:no_urls",
-    "school_profile:wayback_only_host"
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "people_link:ok_wayback",
+    "pubs_link:ok_wayback",
+    "school_profile:ok_wayback",
+    "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-25T16:21:16+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "checked_at": "2026-12-02T03:27:38+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "audited",
+   "url": "https://www.ee.cuhk.edu.hk/~yxyuan/",
+   "kind": "lab_site",
+   "people_page": "http://www.ee.cuhk.edu.hk/~yxyuan/people/people.htm",
+   "alumni_page": null,
+   "pubs_page": "http://www.ee.cuhk.edu.hk/~yxyuan/publications/publications.htm",
+   "found_via": "school_profile_link",
+   "listed_on": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan",
+   "sha256": "befc6da88585885ec065cde8cc6ba80b9f3b445cae664aabb0da61a07fecdb07",
+   "evidence": {
+    "url": "http://www.ee.cuhk.edu.hk/~yxyuan/",
+    "sha256": "befc6da88585885ec065cde8cc6ba80b9f3b445cae664aabb0da61a07fecdb07",
+    "quote": "UHK Home Highlights News People Publications Join Us Yixuan Yuan Associate Professor Department of Electronic Engineering Th",
+    "capture_url": "https://web.archive.org/web/20261028210258id_/http://www.ee.cuhk.edu.hk/~yxyuan/"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://www.ee.cuhk.edu.hk/~yxyuan/",
+     "at": "2026-12-02T03:08:53+00:00",
+     "result": "listed",
+     "anchor": "http://www.ee.cuhk.edu.hk/~yxyuan/",
+     "on": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "uhk home highlights news people publications join us yixuan yuan associate professor department of electronic engineering the chinese univer"
   },
   {
    "pi": "Xunying Liu",
@@ -13006,21 +13366,21 @@
   {
    "pi": "Wing-Kin Ma",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people-4/academic-staff/professors/692-prof-wing-kin-ken-ma: listed; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people-4/academic-staff/professors/692-prof-wing-kin-ken-ma: listed; school_profile http://www.ee.cuhk.edu.hk/en-gb/people-4/academic-staff/professors/692-prof-wing-kin-ken-ma: wayback_only_host; 2 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:42+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:59+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:21:16+00:00",
+     "at": "2026-12-02T03:27:39+00:00",
      "result": "ok",
      "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
     },
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people-4/academic-staff/professors/692-prof-wing-kin-ken-ma",
-     "at": "2026-11-25T16:21:18+00:00",
+     "at": "2026-12-02T03:27:41+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -13028,7 +13388,7 @@
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people-4/academic-staff/professors/692-prof-wing-kin-ken-ma",
-     "at": "2026-11-25T16:21:19+00:00",
+     "at": "2026-12-02T03:27:43+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -13036,44 +13396,83 @@
     {
      "source": "school_profile",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people-4/academic-staff/professors/692-prof-wing-kin-ken-ma",
-     "at": "2026-11-25T16:21:19+00:00",
-     "result": "wayback_only_host"
+     "at": "2026-12-02T03:35:24+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20260614200541id_/http://www.ee.cuhk.edu.hk/en-gb/people-4/academic-staff/professors/692-prof-wing-kin-ken-ma",
+     "sha256": "1ced0783f18dfd65fa6b95c12c336e2c2531919362b735fc2dbce2b0298b2fa7"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/16/5768",
-     "at": "2026-11-25T16:21:19+00:00",
+     "at": "2026-12-02T03:35:24+00:00",
      "result": "no_homepage_url"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T16:21:19+00:00",
+     "at": "2026-12-02T03:35:24+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0001-7314-3537/person.json",
-     "at": "2026-11-25T16:21:19+00:00",
-     "result": "no_urls",
-     "sha256": "0bda7aad52935a2c91eed3fa133da9a5ae1fd5a5a3bfdcdb278e0454a8b8d5f8"
+     "at": "2026-12-02T03:35:24+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.ee.cuhk.edu.hk/~wkma/",
+     "at": "2026-12-02T01:30:00+00:00",
+     "sha256": "7b2003429d3352214b814855f98348ae76ab0293bc2dffdfd5eb5d7fb0beb70c",
+     "name_quote": "Ken's (Wing-Kin Ma) Homepage",
+     "tie_quote": "linked from the official EE profile (Wayback 20260614200541) as http://www.ee.cuhk.edu.hk/~wkma/, a page on the EE department server",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official EE profile's link /~wkma/ (Wayback 2026-06-14) is his homepage, a frameset titled with his name; the Wayback copy read is 2016."
     }
    ],
    "places_checked": [
     "dblp_person_url:no_homepage_url",
     "department_listing:ok",
     "department_listing_link:listed",
-    "orcid_researcher_urls:no_urls",
-    "school_profile:wayback_only_host"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok_wayback"
    ],
-   "checked_at": "2026-11-25T16:21:19+00:00",
+   "checked_at": "2026-12-02T03:35:24+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "coverage": "website",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.ee.cuhk.edu.hk/~wkma/",
+   "kind": "pi_homepage",
+   "sha256": "7b2003429d3352214b814855f98348ae76ab0293bc2dffdfd5eb5d7fb0beb70c",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.ee.cuhk.edu.hk/~wkma/",
+     "at": "2026-12-02T01:30:00+00:00",
+     "sha256": "7b2003429d3352214b814855f98348ae76ab0293bc2dffdfd5eb5d7fb0beb70c",
+     "name_quote": "Ken's (Wing-Kin Ma) Homepage",
+     "tie_quote": "linked from the official EE profile (Wayback 20260614200541) as http://www.ee.cuhk.edu.hk/~wkma/, a page on the EE department server",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official EE profile's link /~wkma/ (Wayback 2026-06-14) is his homepage, a frameset titled with his name; the Wayback copy read is 2016."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official EE profile's link /~wkma/ (Wayback 2026-06-14) is his homepage, a frameset titled with his name; the Wayback copy read is 2016.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Hoi-To Wai",
@@ -13914,21 +14313,21 @@
   {
    "pi": "Ka Nang Leung",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/81-prof-ka-nang-alex-leung: listed; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/81-prof-ka-nang-alex-leung: listed; school_profile http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/81-prof-ka-nang-alex-leung: wayback_only_host; 2 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:53+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:21:09+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:21:19+00:00",
+     "at": "2026-12-02T04:34:36+00:00",
      "result": "ok",
      "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
     },
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/81-prof-ka-nang-alex-leung",
-     "at": "2026-11-25T16:21:21+00:00",
+     "at": "2026-12-02T04:34:38+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -13936,7 +14335,7 @@
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/81-prof-ka-nang-alex-leung",
-     "at": "2026-11-25T16:21:22+00:00",
+     "at": "2026-12-02T04:34:41+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -13944,44 +14343,85 @@
     {
      "source": "school_profile",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/81-prof-ka-nang-alex-leung",
-     "at": "2026-11-25T16:21:22+00:00",
-     "result": "wayback_only_host"
+     "at": "2026-12-02T04:51:08+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20190324180645id_/http://www.ee.cuhk.edu.hk:80/en-gb/people/academic-staff/professors/81-prof-ka-nang-alex-leung",
+     "sha256": "5f6ac7673d7ce6f77380a3d7217ec1281585bb7a5f159065abc917e696a11a02"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://www.ee.cuhk.edu.hk:80/~knleung/",
+     "at": "2026-12-02T04:51:08+00:00",
+     "result": "listed",
+     "anchor": "http://www.ee.cuhk.edu.hk/~knleung/",
+     "on": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/81-prof-ka-nang-alex-leung"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/62/5953",
-     "at": "2026-11-25T16:21:22+00:00",
+     "at": "2026-12-02T04:51:08+00:00",
      "result": "no_homepage_url"
     },
     {
      "source": "openalex_author",
-     "url": null,
-     "at": "2026-11-25T16:21:22+00:00",
+     "url": "https://openalex.org/A5010016181",
+     "at": "2026-12-02T04:51:08+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://www.ee.cuhk.edu.hk:80/~knleung/",
+     "at": "2026-12-02T05:02:08+00:00",
+     "result": "ok_wayback",
+     "via": "school_profile_link",
+     "capture_url": "https://web.archive.org/web/20260521200930id_/https://www.ee.cuhk.edu.hk/~knleung/",
+     "sha256": "0babf96ec747a9ce1a6c0840d1550b61562fba6db28f721610cc73d80a622e4b",
+     "final_url": "https://web.archive.org/web/20260521200930id_/https://www.ee.cuhk.edu.hk/~knleung/"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0002-9921-3211/person.json",
-     "at": "2026-11-25T16:21:22+00:00",
-     "result": "no_urls",
-     "sha256": "eb046f2b07a1f9e7926e4e2f101f465bf43d52c2ac06e7176ce37bb31773b3d5"
+     "at": "2026-12-02T05:02:08+00:00",
+     "result": "never_contact_host"
     }
    ],
    "places_checked": [
+    "candidate_site:ok_wayback",
     "dblp_person_url:no_homepage_url",
     "department_listing:ok",
     "department_listing_link:listed",
-    "orcid_researcher_urls:no_urls",
-    "school_profile:wayback_only_host"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok_wayback",
+    "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-25T16:21:22+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "checked_at": "2026-12-02T05:02:08+00:00",
+   "students_page_status": "page_not_captured",
+   "papers_page_status": "no_pubs_page",
+   "url": "http://www.ee.cuhk.edu.hk:80/~knleung/",
+   "kind": "pi_homepage",
+   "people_page": "http://www.ee.cuhk.edu.hk:80/~knleung/",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "school_profile_link",
+   "listed_on": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/81-prof-ka-nang-alex-leung",
+   "sha256": "0babf96ec747a9ce1a6c0840d1550b61562fba6db28f721610cc73d80a622e4b",
+   "evidence": {},
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://www.ee.cuhk.edu.hk:80/~knleung/",
+     "at": "2026-12-02T04:51:08+00:00",
+     "result": "listed",
+     "anchor": "http://www.ee.cuhk.edu.hk/~knleung/",
+     "on": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/81-prof-ka-nang-alex-leung"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "professor ka nang alex leung professor ka nang alex leung the great pleasure in life is doing what peop"
   },
   {
    "pi": "Changhong Zhao",
@@ -14323,118 +14763,23 @@
    "verification_quote": "viet anh nguyen viet anh nguyen viet anh nguyen assistant professor systems engineering a"
   },
   {
-   "pi": "Darwin Lau",
-   "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): lab_websites_register https://www4.mae.cuhk.edu.hk/peoples/lau-darwin-tat-ming/: registered; department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; department_listing_link https://www4.mae.cuhk.edu.hk/peoples/lau-darwin-tat-ming/: listed; department_listing_link https://www4.mae.cuhk.edu.hk/peoples/lau-darwin-tat-ming/: listed; 4 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:55+00:00",
-   "checks": [
-    {
-     "source": "lab_websites_register",
-     "url": "https://www4.mae.cuhk.edu.hk/peoples/lau-darwin-tat-ming/",
-     "at": "2026-11-25T16:13:39+00:00",
-     "result": "registered"
-    },
-    {
-     "source": "department_listing",
-     "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:13:39+00:00",
-     "result": "ok",
-     "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www4.mae.cuhk.edu.hk/peoples/lau-darwin-tat-ming/",
-     "at": "2026-11-25T16:13:41+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www4.mae.cuhk.edu.hk/peoples/lau-darwin-tat-ming/",
-     "at": "2026-11-25T16:13:43+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
-    },
-    {
-     "source": "school_profile",
-     "url": "https://www4.mae.cuhk.edu.hk/peoples/lau-darwin-tat-ming/",
-     "at": "2026-11-25T16:13:43+00:00",
-     "result": "ok",
-     "sha256": "6608d7c8ac36006640d0472d9ef5ce3f3b4d65a2fc6a3ff129d062757e8b998b"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://c3robolab.mae.cuhk.edu.hk/",
-     "at": "2026-11-25T16:13:43+00:00",
-     "result": "listed",
-     "anchor": "C3 Robotics Laboratory",
-     "on": "https://www4.mae.cuhk.edu.hk/peoples/lau-darwin-tat-ming/"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": "https://dblp.org/pid/117/3222",
-     "at": "2026-11-25T16:13:43+00:00",
-     "result": "no_homepage_url"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-11-25T16:13:43+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": "https://openalex.org/A5053416112",
-     "at": "2026-11-25T16:13:43+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "candidate_site",
-     "url": "http://c3robolab.mae.cuhk.edu.hk/",
-     "at": "2026-11-25T16:13:43+00:00",
-     "result": "robots_disallowed",
-     "via": "school_profile_link"
-    }
-   ],
-   "places_checked": [
-    "candidate_site:robots_disallowed",
-    "dblp_person_url:no_homepage_url",
-    "department_listing:ok",
-    "department_listing_link:listed",
-    "lab_websites_register:registered",
-    "school_profile:ok",
-    "school_profile_link:listed"
-   ],
-   "checked_at": "2026-11-25T16:13:43+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
-  },
-  {
    "pi": "Poh Chiang Loh",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/83-prof-poh-chiang-loh: listed; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/83-prof-poh-chiang-loh: listed; school_profile http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/83-prof-poh-chiang-loh: wayback_only_host; 1 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:55+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/83-prof-poh-chiang-loh: listed; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/83-prof-poh-chiang-loh: listed; school_profile http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/83-prof-poh-chiang-loh: ok_wayback; 1 further dated checks retained.",
+   "audited_at": "2026-12-02T07:21:11+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:21:22+00:00",
+     "at": "2026-12-02T03:35:28+00:00",
      "result": "ok",
      "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
     },
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/83-prof-poh-chiang-loh",
-     "at": "2026-11-25T16:21:24+00:00",
+     "at": "2026-12-02T03:35:29+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -14442,7 +14787,7 @@
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/83-prof-poh-chiang-loh",
-     "at": "2026-11-25T16:21:25+00:00",
+     "at": "2026-12-02T03:35:35+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -14450,25 +14795,27 @@
     {
      "source": "school_profile",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/83-prof-poh-chiang-loh",
-     "at": "2026-11-25T16:21:25+00:00",
-     "result": "wayback_only_host"
+     "at": "2026-12-02T03:44:23+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20190329234904id_/http://www.ee.cuhk.edu.hk:80/en-gb/people/academic-staff/professors/83-prof-poh-chiang-loh",
+     "sha256": "749334566e79819e3910207d22f06894dfbb648a5ea4c80e728635849b9cd399"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/65/10729",
-     "at": "2026-11-25T16:21:25+00:00",
+     "at": "2026-12-02T03:44:23+00:00",
      "result": "no_homepage_url"
     },
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-11-25T16:21:25+00:00",
+     "at": "2026-12-02T03:44:23+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T16:21:25+00:00",
+     "at": "2026-12-02T03:44:23+00:00",
      "result": "no_homepage_field_in_schema"
     }
    ],
@@ -14476,35 +14823,35 @@
     "dblp_person_url:no_homepage_url",
     "department_listing:ok",
     "department_listing_link:listed",
-    "school_profile:wayback_only_host"
+    "school_profile:ok_wayback"
    ],
-   "checked_at": "2026-11-25T16:21:25+00:00",
+   "checked_at": "2026-12-02T03:44:23+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
   },
   {
    "pi": "Qiuqiang Kong",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; department_listing_link https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-qiuqiang: listed; department_listing_link https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-qiuqiang: listed; school_profile https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-qiuqiang: wayback_only_host; 2 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:55+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:21:11+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:21:25+00:00",
+     "at": "2026-12-02T03:42:41+00:00",
      "result": "ok",
      "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
     },
     {
      "source": "department_listing_link",
      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-qiuqiang",
-     "at": "2026-11-25T16:21:26+00:00",
+     "at": "2026-12-02T03:42:43+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -14512,7 +14859,7 @@
     {
      "source": "department_listing_link",
      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-qiuqiang",
-     "at": "2026-11-25T16:21:28+00:00",
+     "at": "2026-12-02T03:42:46+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -14520,114 +14867,83 @@
     {
      "source": "school_profile",
      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-qiuqiang",
-     "at": "2026-11-25T16:21:28+00:00",
-     "result": "wayback_only_host"
+     "at": "2026-12-02T03:50:23+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20260813064248id_/https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-qiuqiang",
+     "sha256": "250b926f67d41d79ff43d56be7e489eaff038fee2a7bc01f500efe1b424a0a96"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/188/6451",
-     "at": "2026-11-25T16:21:28+00:00",
+     "at": "2026-12-02T03:50:23+00:00",
      "result": "no_homepage_url"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T16:21:28+00:00",
+     "at": "2026-12-02T03:50:23+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0003-2864-0475/person.json",
-     "at": "2026-11-25T16:21:28+00:00",
-     "result": "no_urls",
-     "sha256": "c28f494ed3ffc6fd8f24e106b73e2c4302b84db466ccba147580d48295b5ce11"
+     "at": "2026-12-02T03:50:23+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://qiuqiangkong.github.io",
+     "at": "2026-12-02T01:30:00+00:00",
+     "sha256": "eb199507141cd47ca79d713fa254010a40b8f1896d59fc7f442568955a5a1c9d",
+     "name_quote": "Qiuqiang Kong Assistant Professor",
+     "tie_quote": "Department of Electronic Engineering (EE) The Chinese University of Hong Kong (CUHK)",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "His own site states the appointment; the archived EE profile gives no homepage link, so the tie rests on the page itself (independent audit 2026-11-25 found it)."
     }
    ],
    "places_checked": [
     "dblp_person_url:no_homepage_url",
     "department_listing:ok",
     "department_listing_link:listed",
-    "orcid_researcher_urls:no_urls",
-    "school_profile:wayback_only_host"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok_wayback"
    ],
-   "checked_at": "2026-11-25T16:21:28+00:00",
+   "checked_at": "2026-12-02T03:50:23+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "coverage": "website",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
-  },
-  {
-   "pi": "Xiaoqiang Cai",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; department_listing_link http://www.se.cuhk.edu.hk/people/xqcai.html: listed; department_listing_link http://www.se.cuhk.edu.hk/people/xqcai.html: listed; school_profile http://www.se.cuhk.edu.hk/people/xqcai.html: http_404.",
-   "audited_at": "2026-11-25T18:59:55+00:00",
-   "checks": [
+   "url": "https://qiuqiangkong.github.io",
+   "kind": "pi_homepage",
+   "sha256": "eb199507141cd47ca79d713fa254010a40b8f1896d59fc7f442568955a5a1c9d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "source": "department_listing",
-     "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:13:43+00:00",
-     "result": "ok",
-     "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "http://www.se.cuhk.edu.hk/people/xqcai.html",
-     "at": "2026-11-25T16:13:45+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "http://www.se.cuhk.edu.hk/people/xqcai.html",
-     "at": "2026-11-25T16:13:46+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
-    },
-    {
-     "source": "school_profile",
-     "url": "http://www.se.cuhk.edu.hk/people/xqcai.html",
-     "at": "2026-11-25T16:13:50+00:00",
-     "result": "http_404",
-     "sha256": "cb55f3bd8b0384f4e0dbe028e29323972b9cb5f9eaa3befd53d9df418186a2f2"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-11-25T16:13:50+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-11-25T16:13:50+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": "https://openalex.org/A5033102139",
-     "at": "2026-11-25T16:13:50+00:00",
-     "result": "no_homepage_field_in_schema"
+     "source": "web_search_reviewed",
+     "url": "https://qiuqiangkong.github.io",
+     "at": "2026-12-02T01:30:00+00:00",
+     "sha256": "eb199507141cd47ca79d713fa254010a40b8f1896d59fc7f442568955a5a1c9d",
+     "name_quote": "Qiuqiang Kong Assistant Professor",
+     "tie_quote": "Department of Electronic Engineering (EE) The Chinese University of Hong Kong (CUHK)",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "His own site states the appointment; the archived EE profile gives no homepage link, so the tie rests on the page itself (independent audit 2026-11-25 found it)."
     }
    ],
-   "places_checked": [
-    "department_listing:ok",
-    "department_listing_link:listed",
-    "school_profile:http_404"
-   ],
-   "checked_at": "2026-11-25T16:13:50+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own site states the appointment; the archived EE profile gives no homepage link, so the tie rests on the page itself (independent audit 2026-11-25 found it).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Ka-Wai Kwok",
@@ -14882,287 +15198,6 @@
    "evidence_gaps": [],
    "verified": true,
    "verification_quote": "xuefeng gao professor department of systems engineering and engineering management the c"
-  },
-  {
-   "pi": "Daniel Zhuoyu Long",
-   "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T18:59:57+00:00",
-   "checks": [
-    {
-     "source": "lab_websites_register",
-     "url": "https://www.se.cuhk.edu.hk/~zylong",
-     "at": "2026-11-25T16:14:01+00:00",
-     "result": "registered"
-    },
-    {
-     "source": "department_listing",
-     "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:14:01+00:00",
-     "result": "ok",
-     "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "http://www.se.cuhk.edu.hk/people/zylong.html",
-     "at": "2026-11-25T16:14:02+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "http://www.se.cuhk.edu.hk/people/zylong.html",
-     "at": "2026-11-25T16:14:04+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
-    },
-    {
-     "source": "school_profile",
-     "url": "http://www.se.cuhk.edu.hk/people/zylong.html",
-     "at": "2026-11-25T16:14:04+00:00",
-     "result": "ok",
-     "sha256": "44e82b7770d66907cac4b133e2d88a5e27524c9f02c390e654eeb957d92bb9ab"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://www.se.cuhk.edu.hk/~zylong",
-     "at": "2026-11-25T16:14:04+00:00",
-     "result": "listed",
-     "anchor": "[ Personal Homepage ]",
-     "on": "http://www.se.cuhk.edu.hk/people/zylong.html"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://www1.se.cuhk.edu.hk/~zylong/",
-     "at": "2026-11-25T16:14:04+00:00",
-     "result": "listed",
-     "anchor": "Personal Homepage",
-     "on": "http://www.se.cuhk.edu.hk/people/zylong.html"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-11-25T16:14:04+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-11-25T16:14:04+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": "https://openalex.org/A5001458258",
-     "at": "2026-11-25T16:14:04+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://www.se.cuhk.edu.hk/~zylong",
-     "at": "2026-11-25T16:14:04+00:00",
-     "result": "ok",
-     "via": "earlier_homepage_find",
-     "sha256": "3575e09fa0149ef71ea8450a5b17d65ac888b7f4e54f9aecd140356d9783df0d",
-     "final_url": "https://www1.se.cuhk.edu.hk/~zylong/"
-    },
-    {
-     "source": "later_sources_skipped",
-     "url": "https://www.se.cuhk.edu.hk/~zylong",
-     "at": "2026-11-25T16:14:04+00:00",
-     "result": "site_proven_by_earlier_homepage_find",
-     "skipped": [
-      "school_profile_link"
-     ]
-    },
-    {
-     "source": "pubs_link",
-     "url": "https://www1.se.cuhk.edu.hk/~zylong/#publications",
-     "at": "2026-11-25T16:14:04+00:00",
-     "result": "ok",
-     "on": "https://www.se.cuhk.edu.hk/~zylong",
-     "sha256": "3575e09fa0149ef71ea8450a5b17d65ac888b7f4e54f9aecd140356d9783df0d"
-    },
-    {
-     "source": "registered_people_page",
-     "url": "https://www.se.cuhk.edu.hk/~zylong",
-     "at": "2026-11-25T16:14:04+00:00",
-     "result": "ok",
-     "on": "https://www.se.cuhk.edu.hk/~zylong",
-     "sha256": "3575e09fa0149ef71ea8450a5b17d65ac888b7f4e54f9aecd140356d9783df0d"
-    }
-   ],
-   "places_checked": [
-    "candidate_site:ok",
-    "department_listing:ok",
-    "department_listing_link:listed",
-    "lab_websites_register:registered",
-    "later_sources_skipped:site_proven_by_earlier_homepage_find",
-    "pubs_link:ok",
-    "registered_people_page:ok",
-    "school_profile:ok",
-    "school_profile_link:listed"
-   ],
-   "checked_at": "2026-11-25T16:14:04+00:00",
-   "students_page_status": "audited",
-   "papers_page_status": "audited",
-   "url": "https://www.se.cuhk.edu.hk/~zylong",
-   "kind": "pi_homepage",
-   "people_page": "https://www.se.cuhk.edu.hk/~zylong",
-   "alumni_page": null,
-   "pubs_page": "https://www1.se.cuhk.edu.hk/~zylong/#publications",
-   "found_via": "earlier_homepage_find",
-   "listed_on": null,
-   "sha256": "3575e09fa0149ef71ea8450a5b17d65ac888b7f4e54f9aecd140356d9783df0d",
-   "evidence": {
-    "url": "https://www.se.cuhk.edu.hk/~zylong",
-    "sha256": "3575e09fa0149ef71ea8450a5b17d65ac888b7f4e54f9aecd140356d9783df0d",
-    "quote": "Zhuoyu Long, Daniel | SEEM CUHK Back to Top Zhuoyu Long, Daniel Profess"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "https://www.se.cuhk.edu.hk/~zylong",
-     "at": "2026-11-25T16:14:04+00:00",
-     "result": "listed",
-     "anchor": "[ Personal Homepage ]",
-     "on": "http://www.se.cuhk.edu.hk/people/zylong.html"
-    }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "zhuoyu long daniel seem cuhk back to top zhuoyu long daniel professor department of sys"
-  },
-  {
-   "pi": "Hing-Chiu Chang",
-   "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T18:59:57+00:00",
-   "checks": [
-    {
-     "source": "lab_websites_register",
-     "url": "http://www.bme.cuhk.edu.hk/new/changp.php",
-     "at": "2026-11-25T16:14:04+00:00",
-     "result": "registered"
-    },
-    {
-     "source": "department_listing",
-     "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
-     "at": "2026-11-25T16:14:04+00:00",
-     "result": "ok",
-     "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "http://www.bme.cuhk.edu.hk/new/changp.php",
-     "at": "2026-11-25T16:14:06+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "http://www.bme.cuhk.edu.hk/new/changp.php",
-     "at": "2026-11-25T16:14:08+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": "https://dblp.org/pid/138/2224",
-     "at": "2026-11-25T16:14:08+00:00",
-     "result": "no_homepage_url"
-    },
-    {
-     "source": "openalex_author",
-     "url": "https://openalex.org/A5016400905",
-     "at": "2026-11-25T16:14:08+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "candidate_site",
-     "url": "http://www.bme.cuhk.edu.hk/new/changp.php",
-     "at": "2026-11-25T16:14:09+00:00",
-     "result": "ok",
-     "via": "earlier_homepage_find",
-     "sha256": "ccd20051c4cc4231e83b10755d8e58fec3fd66289c50b13c9a0989850ee6ac52",
-     "final_url": "https://www.bme.cuhk.edu.hk/new/changp.php"
-    },
-    {
-     "source": "later_sources_skipped",
-     "url": "http://www.bme.cuhk.edu.hk/new/changp.php",
-     "at": "2026-11-25T16:14:09+00:00",
-     "result": "site_proven_by_earlier_homepage_find",
-     "skipped": [
-      "orcid_researcher_url"
-     ]
-    },
-    {
-     "source": "registered_people_page",
-     "url": "http://www.bme.cuhk.edu.hk/new/changp.php",
-     "at": "2026-11-25T16:14:09+00:00",
-     "result": "ok",
-     "on": "http://www.bme.cuhk.edu.hk/new/changp.php",
-     "sha256": "ccd20051c4cc4231e83b10755d8e58fec3fd66289c50b13c9a0989850ee6ac52"
-    }
-   ],
-   "places_checked": [
-    "candidate_site:ok",
-    "dblp_person_url:no_homepage_url",
-    "department_listing:ok",
-    "department_listing_link:listed",
-    "lab_websites_register:registered",
-    "later_sources_skipped:site_proven_by_earlier_homepage_find",
-    "registered_people_page:ok"
-   ],
-   "checked_at": "2026-11-25T16:14:09+00:00",
-   "students_page_status": "audited",
-   "papers_page_status": "no_pubs_page",
-   "url": "http://www.bme.cuhk.edu.hk/new/changp.php",
-   "kind": "pi_homepage",
-   "people_page": "http://www.bme.cuhk.edu.hk/new/changp.php",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "earlier_homepage_find",
-   "listed_on": null,
-   "sha256": "ccd20051c4cc4231e83b10755d8e58fec3fd66289c50b13c9a0989850ee6ac52",
-   "evidence": {
-    "url": "http://www.bme.cuhk.edu.hk/new/changp.php",
-    "sha256": "ccd20051c4cc4231e83b10755d8e58fec3fd66289c50b13c9a0989850ee6ac52",
-    "quote": "uitment Faculty Recruitment Research Post Recruitment Prof. CHANG Hing-Chiu Charles 曾慶昭教授 Assistant Professor, Department of"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://www.bme.cuhk.edu.hk/new/changp.php",
-     "at": "2026-11-25T16:14:06+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "http://www.bme.cuhk.edu.hk/new/changp.php",
-     "at": "2026-11-25T16:14:08+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
-    }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "t research post recruitment hkpfs summer workshop 2022 prof chang hing chiu charles assistant professor department of biomedical engineering"
   },
   {
    "pi": "Lingfei Li",
@@ -15619,9 +15654,9 @@
   {
    "pi": "Ben M. Chen",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; dblp_person_url https://dblp.org/pid/55/4291: no_homepage_url.",
-   "audited_at": "2026-11-25T18:59:58+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:21:12+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -15647,6 +15682,18 @@
      "url": null,
      "at": "2026-11-25T16:14:27+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.mae.cuhk.edu.hk/~bmchen",
+     "at": "2026-12-02T03:00:00+00:00",
+     "sha256": "f7b3be97a1884b493eddc51fc69f160083d2b662d87c008ab42bbe57fab891bf",
+     "name_quote": "Ben M. Chen's Homepage",
+     "tie_quote": "official MAE profile https://www4.mae.cuhk.edu.hk/peoples/chen-benmei/ links http://www.mae.cuhk.edu.hk/~bmchen as his page",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The register said no web presence; the MAE profile links this homepage on the MAE server."
     }
    ],
    "places_checked": [
@@ -15656,18 +15703,44 @@
    "checked_at": "2026-11-25T16:14:27+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.mae.cuhk.edu.hk/~bmchen",
+   "kind": "pi_homepage",
+   "sha256": "f7b3be97a1884b493eddc51fc69f160083d2b662d87c008ab42bbe57fab891bf",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.mae.cuhk.edu.hk/~bmchen",
+     "at": "2026-12-02T03:00:00+00:00",
+     "sha256": "f7b3be97a1884b493eddc51fc69f160083d2b662d87c008ab42bbe57fab891bf",
+     "name_quote": "Ben M. Chen's Homepage",
+     "tie_quote": "official MAE profile https://www4.mae.cuhk.edu.hk/peoples/chen-benmei/ links http://www.mae.cuhk.edu.hk/~bmchen as his page",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The register said no web presence; the MAE profile links this homepage on the MAE server."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The register said no web presence; the MAE profile links this homepage on the MAE server.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Eric T. Chung",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.math.cuhk.edu.hk/people/academic-staff: ok; department_listing_link https://www.cse.cuhk.edu.hk/people/faculty/colin-s-c-tsang/: listed; department_listing_link https://www.cse.cuhk.edu.hk/people/faculty/colin-s-c-tsang/: listed; school_profile https://www.cse.cuhk.edu.hk/people/faculty/colin-s-c-tsang/: ok; 1 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:58+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:21:12+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -15716,6 +15789,18 @@
      "url": "https://openalex.org/A5078042062",
      "at": "2026-11-25T16:14:30+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.math.cuhk.edu.hk/~tschung/",
+     "at": "2026-12-02T03:00:00+00:00",
+     "sha256": "b7895d63ce25598f2e462166daf8d4ad090f26dfd560e5ed13ac90ee0014e827",
+     "name_quote": "Eric T. Chung Eric Chung's web page",
+     "tie_quote": "Eric T. Chung is a Professor in the Department of Mathematics in The Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The math department profile https://www.math.cuhk.edu.hk/people/academic-staff/tschung links this page; the register had no row source for him."
     }
    ],
    "places_checked": [
@@ -15727,11 +15812,37 @@
    "checked_at": "2026-11-25T16:14:30+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.math.cuhk.edu.hk/~tschung/",
+   "kind": "pi_homepage",
+   "sha256": "b7895d63ce25598f2e462166daf8d4ad090f26dfd560e5ed13ac90ee0014e827",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.math.cuhk.edu.hk/~tschung/",
+     "at": "2026-12-02T03:00:00+00:00",
+     "sha256": "b7895d63ce25598f2e462166daf8d4ad090f26dfd560e5ed13ac90ee0014e827",
+     "name_quote": "Eric T. Chung Eric Chung's web page",
+     "tie_quote": "Eric T. Chung is a Professor in the Department of Mathematics in The Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The math department profile https://www.math.cuhk.edu.hk/people/academic-staff/tschung links this page; the register had no row source for him."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The math department profile https://www.math.cuhk.edu.hk/people/academic-staff/tschung links this page; the register had no row source for him.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Bangti Jin",
@@ -16208,21 +16319,14 @@
   {
    "pi": "Hongsheng Li",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.cse.cuhk.edu.hk/people/faculty/: ok; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/82-prof-hongsheng-li: listed; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/82-prof-hongsheng-li: listed; school_profile https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hongsheng-li: wayback_only_host; 3 further dated checks retained.",
-   "audited_at": "2026-11-25T19:00:07+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:21:19+00:00",
    "checks": [
-    {
-     "source": "department_listing",
-     "url": "https://www.cse.cuhk.edu.hk/people/faculty/",
-     "at": "2026-11-25T16:21:28+00:00",
-     "result": "ok",
-     "sha256": "c2d00f143ad29251d939fdd03f8fcbb966c8822ccf8708932180d24ad8369ae6"
-    },
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/82-prof-hongsheng-li",
-     "at": "2026-11-25T16:21:30+00:00",
+     "at": "2026-12-02T03:50:26+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -16230,63 +16334,96 @@
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/82-prof-hongsheng-li",
-     "at": "2026-11-25T16:21:31+00:00",
+     "at": "2026-12-02T03:50:28+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
     },
     {
      "source": "school_profile",
-     "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hongsheng-li",
-     "at": "2026-11-25T16:21:31+00:00",
-     "result": "wayback_only_host"
-    },
-    {
-     "source": "school_profile",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/82-prof-hongsheng-li",
-     "at": "2026-11-25T16:21:31+00:00",
-     "result": "wayback_only_host"
+     "at": "2026-12-02T03:58:53+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20190329154012id_/http://www.ee.cuhk.edu.hk:80/en-gb/people/academic-staff/professors/82-prof-hongsheng-li",
+     "sha256": "f5996c6b85e6fbcba65b3ce888d68be799daf9de7d1919e53f95231a11145934"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/27/7402-1",
-     "at": "2026-11-25T16:21:31+00:00",
+     "at": "2026-12-02T03:58:54+00:00",
      "result": "person_not_in_dump_extract"
     },
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-11-25T16:21:31+00:00",
+     "at": "2026-12-02T03:58:54+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": "https://openalex.org/A5100732450",
-     "at": "2026-11-25T16:21:31+00:00",
+     "at": "2026-12-02T03:58:54+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "earlier_homepage_find",
      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hongsheng-li",
-     "at": "2026-11-25T16:21:31+00:00",
+     "at": "2026-12-02T03:58:54+00:00",
      "result": "listed"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.ee.cuhk.edu.hk/~hsli/",
+     "at": "2026-12-02T01:30:00+00:00",
+     "sha256": "6dcee101fcba2f3711abfb2fca2f51b4fdd35b5fed2d31c8e9da9449611e2742",
+     "name_quote": "Hongsheng Li 李鴻升 Professor",
+     "tie_quote": "Multimedia Laboratory & Department of Electronic Engineering The Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official EE profile (Wayback 2026-01-07) links /~hsli/; ee.cuhk.edu.hk is wayback-only for the toolkit, so the page is the Wayback copy read 2026-12-02."
     }
    ],
    "places_checked": [
     "dblp_person_url:person_not_in_dump_extract",
-    "department_listing:ok",
     "department_listing_link:listed",
     "earlier_homepage_find:listed",
-    "school_profile:wayback_only_host"
+    "school_profile:ok_wayback"
    ],
-   "checked_at": "2026-11-25T16:21:31+00:00",
+   "checked_at": "2026-12-02T03:58:54+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "coverage": "website",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.ee.cuhk.edu.hk/~hsli/",
+   "kind": "pi_homepage",
+   "sha256": "6dcee101fcba2f3711abfb2fca2f51b4fdd35b5fed2d31c8e9da9449611e2742",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.ee.cuhk.edu.hk/~hsli/",
+     "at": "2026-12-02T01:30:00+00:00",
+     "sha256": "6dcee101fcba2f3711abfb2fca2f51b4fdd35b5fed2d31c8e9da9449611e2742",
+     "name_quote": "Hongsheng Li 李鴻升 Professor",
+     "tie_quote": "Multimedia Laboratory & Department of Electronic Engineering The Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official EE profile (Wayback 2026-01-07) links /~hsli/; ee.cuhk.edu.hk is wayback-only for the toolkit, so the page is the Wayback copy read 2026-12-02."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official EE profile (Wayback 2026-01-07) links /~hsli/; ee.cuhk.edu.hk is wayback-only for the toolkit, so the page is the Wayback copy read 2026-12-02.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Sibo Wang",
@@ -16507,21 +16644,23 @@
   },
   {
    "pi": "Xiao-Gang Wang",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.ee.cuhk.edu.hk/~xgwang/group.htm: wayback_only_host; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/94-prof-xiaogang-wang: listed; department_listing_link http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/94-prof-xiaogang-wang: listed; school_profile http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/94-prof-xiaogang-wang: wayback_only_host; 6 further dated checks retained.",
-   "audited_at": "2026-11-25T19:00:08+00:00",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:21:22+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://www.ee.cuhk.edu.hk/~xgwang/group.htm",
-     "at": "2026-11-25T16:21:31+00:00",
-     "result": "wayback_only_host"
+     "at": "2026-12-02T04:50:08+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20160302202101id_/http://www.ee.cuhk.edu.hk:80/~xgwang/group.htm",
+     "sha256": "d0671978f85c4eb2566f62d3a800f2a762f524ed055cc33d5c202e8f99d64a08"
     },
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/94-prof-xiaogang-wang",
-     "at": "2026-11-25T16:21:33+00:00",
+     "at": "2026-12-02T04:50:11+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers"
@@ -16529,85 +16668,197 @@
     {
      "source": "department_listing_link",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/94-prof-xiaogang-wang",
-     "at": "2026-11-25T16:21:35+00:00",
+     "at": "2026-12-02T04:50:13+00:00",
      "result": "listed",
      "anchor": "Personal Website",
      "on": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers"
     },
     {
      "source": "school_profile",
+     "url": "http://www.ee.cuhk.edu.hk/~xgwang/",
+     "at": "2026-12-02T05:00:39+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20160528193509id_/http://www.ee.cuhk.edu.hk:80/~xgwang/",
+     "sha256": "4097c6ffd446f042b45d9d6edc372e802635ec267084d2b1512353c312640b0e"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://www.ee.cuhk.edu.hk:80/~xgwang/group.htm",
+     "at": "2026-12-02T05:00:39+00:00",
+     "result": "listed",
+     "anchor": "Group",
+     "on": "http://www.ee.cuhk.edu.hk/~xgwang/"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://piazza.com/cuhk.edu.hk/spring2015/eleg5040/home",
+     "at": "2026-12-02T05:00:39+00:00",
+     "result": "listed",
+     "anchor": "course website",
+     "on": "http://www.ee.cuhk.edu.hk/~xgwang/"
+    },
+    {
+     "source": "school_profile",
      "url": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/94-prof-xiaogang-wang",
-     "at": "2026-11-25T16:21:35+00:00",
-     "result": "wayback_only_host"
+     "at": "2026-12-02T05:09:23+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20190323141008id_/http://www.ee.cuhk.edu.hk:80/en-gb/people/academic-staff/professors/94-prof-xiaogang-wang",
+     "sha256": "810524b44064d90c0b99a4904043d48798d55c699a848582ce6df2817a027637"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://www.ee.cuhk.edu.hk:80/~xgwang/",
+     "at": "2026-12-02T05:09:24+00:00",
+     "result": "listed",
+     "anchor": "http://www.ee.cuhk.edu.hk/~xgwang/",
+     "on": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/94-prof-xiaogang-wang"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/91/6236-1",
-     "at": "2026-11-25T16:21:35+00:00",
+     "at": "2026-12-02T05:09:24+00:00",
      "result": "person_not_in_dump_extract"
     },
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-11-25T16:21:35+00:00",
+     "at": "2026-12-02T05:09:24+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": "https://openalex.org/A5100444820",
-     "at": "2026-11-25T16:21:35+00:00",
+     "at": "2026-12-02T05:09:24+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "earlier_homepage_find",
      "url": "https://www.ee.cuhk.edu.hk/~xgwang/group.htm",
-     "at": "2026-11-25T16:21:35+00:00",
+     "at": "2026-12-02T05:09:24+00:00",
      "result": "listed"
     },
     {
      "source": "pi_evidence_url",
      "url": "http://www.ee.cuhk.edu.hk/~xgwang/",
-     "at": "2026-11-25T16:21:35+00:00",
+     "at": "2026-12-02T05:09:24+00:00",
      "result": "listed"
     },
     {
      "source": "pi_evidence_url",
      "url": "http://www.ee.cuhk.edu.hk/~xgwang/",
-     "at": "2026-11-25T16:21:35+00:00",
+     "at": "2026-12-02T05:09:24+00:00",
      "result": "listed"
     },
     {
      "source": "candidate_site",
      "url": "https://www.ee.cuhk.edu.hk/~xgwang/group.htm",
-     "at": "2026-11-25T16:21:35+00:00",
-     "result": "wayback_only_host",
-     "via": "earlier_homepage_find"
+     "at": "2026-12-02T05:09:24+00:00",
+     "result": "ok_wayback",
+     "via": "earlier_homepage_find",
+     "capture_url": "https://web.archive.org/web/20160302202101id_/http://www.ee.cuhk.edu.hk:80/~xgwang/group.htm",
+     "sha256": "d0671978f85c4eb2566f62d3a800f2a762f524ed055cc33d5c202e8f99d64a08",
+     "final_url": "https://web.archive.org/web/20160302202101id_/http://www.ee.cuhk.edu.hk:80/~xgwang/group.htm"
     },
     {
      "source": "candidate_site",
      "url": "http://www.ee.cuhk.edu.hk/~xgwang/",
-     "at": "2026-11-25T16:21:35+00:00",
-     "result": "wayback_only_host",
-     "via": "pi_evidence_url"
+     "at": "2026-12-02T05:09:24+00:00",
+     "result": "ok_wayback",
+     "via": "pi_evidence_url",
+     "capture_url": "https://web.archive.org/web/20160528193509id_/http://www.ee.cuhk.edu.hk:80/~xgwang/",
+     "sha256": "4097c6ffd446f042b45d9d6edc372e802635ec267084d2b1512353c312640b0e",
+     "final_url": "https://web.archive.org/web/20160528193509id_/http://www.ee.cuhk.edu.hk:80/~xgwang/"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://www.ee.cuhk.edu.hk:80/~xgwang/group.htm",
+     "at": "2026-12-02T05:13:22+00:00",
+     "result": "ok_wayback",
+     "via": "school_profile_link",
+     "capture_url": "https://web.archive.org/web/20160302202101id_/http://www.ee.cuhk.edu.hk:80/~xgwang/group.htm",
+     "sha256": "d0671978f85c4eb2566f62d3a800f2a762f524ed055cc33d5c202e8f99d64a08",
+     "final_url": "https://web.archive.org/web/20160302202101id_/http://www.ee.cuhk.edu.hk:80/~xgwang/group.htm"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://piazza.com/cuhk.edu.hk/spring2015/eleg5040/home",
+     "at": "2026-12-02T05:13:26+00:00",
+     "result": "does_not_name_pi_kept_strong_source",
+     "via": "school_profile_link",
+     "sha256": "2e492ce255d18f3137711198bb79a918295deec70cff2fcefde9a50676fcaca9",
+     "final_url": "https://piazza.com/cuhk.edu.hk/spring2015/eleg5040/home"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://www.ee.cuhk.edu.hk:80/~xgwang/",
+     "at": "2026-12-02T05:19:38+00:00",
+     "result": "ok_wayback",
+     "via": "school_profile_link",
+     "capture_url": "https://web.archive.org/web/20160528193509id_/http://www.ee.cuhk.edu.hk:80/~xgwang/",
+     "sha256": "4097c6ffd446f042b45d9d6edc372e802635ec267084d2b1512353c312640b0e",
+     "final_url": "https://web.archive.org/web/20160528193509id_/http://www.ee.cuhk.edu.hk:80/~xgwang/"
+    },
+    {
+     "source": "people_link",
+     "url": "http://www.ee.cuhk.edu.hk:80/~xgwang/group.htm",
+     "at": "2026-12-02T05:19:38+00:00",
+     "result": "ok_wayback",
+     "on": "http://www.ee.cuhk.edu.hk/~xgwang/",
+     "capture_url": "https://web.archive.org/web/20160302202101id_/http://www.ee.cuhk.edu.hk:80/~xgwang/group.htm",
+     "sha256": "d0671978f85c4eb2566f62d3a800f2a762f524ed055cc33d5c202e8f99d64a08"
+    },
+    {
+     "source": "pubs_link",
+     "url": "http://www.ee.cuhk.edu.hk:80/~xgwang/publications_topic.html",
+     "at": "2026-12-02T05:24:38+00:00",
+     "result": "ok_wayback",
+     "on": "http://www.ee.cuhk.edu.hk/~xgwang/",
+     "capture_url": "https://web.archive.org/web/20170502034422id_/http://www.ee.cuhk.edu.hk:80/~xgwang/publications_topic.html",
+     "sha256": "576dcc7333d147bcb5d8dfbd34b443df219d14f1430a3ae2b3fd206893025748"
     }
    ],
    "places_checked": [
-    "candidate_site:wayback_only_host",
+    "candidate_site:does_not_name_pi_kept_strong_source",
+    "candidate_site:ok_wayback",
     "dblp_person_url:person_not_in_dump_extract",
-    "department_listing:wayback_only_host",
+    "department_listing:ok_wayback",
     "department_listing_link:listed",
     "earlier_homepage_find:listed",
+    "people_link:ok_wayback",
     "pi_evidence_url:listed",
-    "school_profile:wayback_only_host"
+    "pubs_link:ok_wayback",
+    "school_profile:ok_wayback",
+    "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-25T16:21:35+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "checked_at": "2026-12-02T05:24:38+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "audited",
+   "url": "http://www.ee.cuhk.edu.hk/~xgwang/",
+   "kind": "lab_site",
+   "people_page": "http://www.ee.cuhk.edu.hk:80/~xgwang/group.htm",
+   "alumni_page": null,
+   "pubs_page": "http://www.ee.cuhk.edu.hk:80/~xgwang/publications_topic.html",
+   "found_via": "pi_evidence_url",
+   "listed_on": null,
+   "sha256": "4097c6ffd446f042b45d9d6edc372e802635ec267084d2b1512353c312640b0e",
+   "evidence": {},
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://www.ee.cuhk.edu.hk:80/~xgwang/",
+     "at": "2026-12-02T05:09:24+00:00",
+     "result": "listed",
+     "anchor": "http://www.ee.cuhk.edu.hk/~xgwang/",
+     "on": "http://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/94-prof-xiaogang-wang"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His home page on the EE department server (Wayback 2016-05-28) reads \"Welcome to Xiaogang Wang's Home Page!\" and gives xgwang at ee dot cuhk dot edu dot hk; the registry spelling is Xiao-Gang."
   },
   {
    "pi": "Yun Hui Liu",

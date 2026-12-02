@@ -1,0 +1,321 @@
+{
+ "school": "cuhk",
+ "tool": "tools/lab_websites.py",
+ "decisions": 0,
+ "rows": [
+  {
+   "person": "JIA Jiaya",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://jiaya.me/",
+   "decision": "website_found",
+   "sha256": "dd6ad7e7305c99d7f4477b404fb01ba1085768f6c71cf91cb1867ac438466515",
+   "at": "2026-12-02T01:30:00+00:00",
+   "name_quote": "Jiaya Jia",
+   "tie_quote": "official CUHK CSE profile https://www.cse.cuhk.edu.hk/people/faculty/jiaya-jia/ links 'Personal Homepage' https://www.cse.cuhk.edu.hk/~leojia, whose page script sets document.location = 'http://jiaya.me/'",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "The official CSE profile (live 2026-12-02) links Personal Homepage https://www.cse.cuhk.edu.hk/~leojia; that page forwards by script to http://jiaya.me/, whose title and page read 'Jiaya Jia'."
+  },
+  {
+   "person": "Pak-Chung Ching",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://www.ee.cuhk.edu.hk/~pcching/",
+   "decision": "website_found",
+   "sha256": "04b22e84a38650340585de0b89d3eecd6969796f574ae4371d0265b5cf2ee58a",
+   "at": "2026-12-02T01:30:00+00:00",
+   "name_quote": "CHING Pak-chung, Research Professor, Dept. of Electronic Engineering",
+   "tie_quote": "Research Professor Director, Shun Hing Institute of Advanced Engineering The Chinese University of Hong Kong",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "The register row wrongly carried Patrick P. C. Lee's page (http://www.cse.cuhk.edu.hk/~pclee/www/index.html): the ERG listing's neighbouring Personal Website link was attached to him. His own CUHK EE page is the one DBLP lists (https://dblp.org/pid/69/6105); the Wayback capture 20250908151048 reads as quoted."
+  },
+  {
+   "person": "Qiuqiang Kong",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://qiuqiangkong.github.io",
+   "decision": "website_found",
+   "sha256": "eb199507141cd47ca79d713fa254010a40b8f1896d59fc7f442568955a5a1c9d",
+   "at": "2026-12-02T01:30:00+00:00",
+   "name_quote": "Qiuqiang Kong Assistant Professor",
+   "tie_quote": "Department of Electronic Engineering (EE) The Chinese University of Hong Kong (CUHK)",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "His own site states the appointment; the archived EE profile gives no homepage link, so the tie rests on the page itself (independent audit 2026-11-25 found it)."
+  },
+  {
+   "person": "Hongsheng Li",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://www.ee.cuhk.edu.hk/~hsli/",
+   "decision": "website_found",
+   "sha256": "6dcee101fcba2f3711abfb2fca2f51b4fdd35b5fed2d31c8e9da9449611e2742",
+   "at": "2026-12-02T01:30:00+00:00",
+   "name_quote": "Hongsheng Li 李鴻升 Professor",
+   "tie_quote": "Multimedia Laboratory & Department of Electronic Engineering The Chinese University of Hong Kong",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "The official EE profile (Wayback 2026-01-07) links /~hsli/; ee.cuhk.edu.hk is wayback-only for the toolkit, so the page is the Wayback copy read 2026-12-02."
+  },
+  {
+   "person": "Wing-Kin Ma",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://www.ee.cuhk.edu.hk/~wkma/",
+   "decision": "website_found",
+   "sha256": "7b2003429d3352214b814855f98348ae76ab0293bc2dffdfd5eb5d7fb0beb70c",
+   "at": "2026-12-02T01:30:00+00:00",
+   "name_quote": "Ken's (Wing-Kin Ma) Homepage",
+   "tie_quote": "linked from the official EE profile (Wayback 20260614200541) as http://www.ee.cuhk.edu.hk/~wkma/, a page on the EE department server",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "The official EE profile's link /~wkma/ (Wayback 2026-06-14) is his homepage, a frameset titled with his name; the Wayback copy read is 2016."
+  },
+  {
+   "person": "Hongliang Ren",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://www.labren.org/mm/",
+   "decision": "website_found",
+   "sha256": "2d658998982aa1941780c577400ca48811eb4941844e5942d3b5863a652bbf21",
+   "at": "2026-12-02T01:30:00+00:00",
+   "name_quote": "Prof. Hongliang Ren",
+   "tie_quote": "Postdoc/RA (and Visiting Scholar/Prof/Ph.D.) to perform research on Medical Robotics Perception & AI at The Chinese University of Hong Kong (CUHK, Hong Kong)",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "The official EE profile (Wayback 2026-02-12) links /ren/ = http://www.ee.cuhk.edu.hk/ren/, which redirects to this site (independent audit 2026-11-25)."
+  },
+  {
+   "person": "Kevin Yip",
+   "role": "pi",
+   "decision": "absence",
+   "reason_code": "site_at_other_institution",
+   "url": "http://www.sbpdiscovery.org/yip",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "The ERG listing's 'Recognitions' link is a faculty news page, not his site. His official CSE profile links Personal Homepage https://www.cse.cuhk.edu.hk/~kevinyip/, a stub that redirects to http://www.sbpdiscovery.org/yip, his Sanford Burnham Prebys profile; no CUHK-hosted own site exists.",
+   "sources": [
+    {
+     "url": "https://www.cse.cuhk.edu.hk/people/faculty/kevin-yip/",
+     "sha256": "61f39bf70f71bab5c04b9eecabb108d50cd5f7034efcde20fbcec13969e12df5",
+     "quote": "Personal Homepage",
+     "observed": "2026-12-02"
+    },
+    {
+     "url": "https://www.cse.cuhk.edu.hk/~kevinyip/",
+     "sha256": "7ef2f4b8ab3904b435d953c5798811949bda40576b343d0fc681ac3e9ff0516b",
+     "quote": "URL=http://www.sbpdiscovery.org/yip",
+     "observed": "2026-12-02"
+    },
+    {
+     "url": "http://www.sbpdiscovery.org/yip",
+     "sha256": "10ba46306fddb0026cc31aaf76afa183dfed6209bfaf471a5c1d8533eb02478e",
+     "quote": "Yuk-Lap (Kevin) Yip, PhD - Sanford Burnham Prebys",
+     "observed": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "person": "Hing-Chiu Chang",
+   "role": "pi",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "url": "http://www.bme.cuhk.edu.hk/new/changp.php",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "The ERG listing's Personal Website link is the BME department's own profile card (page title 'Core Faculty Members | Department of Biomedical Engineering'), not a personal or lab site; the card carries only the department's social-media links.",
+   "sources": [
+    {
+     "url": "https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
+     "sha256": "c8dcfdbe950253ee94af172d81492719ed838b7b4243d979517c4c32a40d56f2",
+     "quote": "Personal Website",
+     "observed": "2026-12-02"
+    },
+    {
+     "url": "http://www.bme.cuhk.edu.hk/new/changp.php",
+     "sha256": "ccd20051c4cc4231e83b10755d8e58fec3fd66289c50b13c9a0989850ee6ac52",
+     "quote": "Prof. CHANG Hing-Chiu Charles",
+     "observed": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "person": "LEE Ho Man Jimmy",
+   "role": "pi",
+   "url": "https://www.cse.cuhk.edu.hk/~jlee/",
+   "decision": "verified",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "The ERG listing links this page as his Personal Website; the stored copy is UTF-16 (a Word export), which the matcher cannot read; decoded it reads 'Jimmy Lee (UPO & CSD)'.",
+   "sources": [
+    {
+     "url": "https://www.cse.cuhk.edu.hk/~jlee/",
+     "sha256": "1167df1f7f1318bbb1d22501ca9f5d8d3af843d75589f88c2d9531ba0215fa65",
+     "quote": "Jimmy Lee (UPO & CSD)",
+     "observed": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "person": "WONG Kin Hong",
+   "role": "pi",
+   "url": "http://www.cse.cuhk.edu.hk/~khwong/",
+   "decision": "verified",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "A frameset whose frames are in the same directory; the main frame khwong.shtml reads \"Dr.K.H. Wong's home page ... Dept. of Computer Science and Engineering ... Kin Hong Wong\".",
+   "sources": [
+    {
+     "url": "http://www.cse.cuhk.edu.hk/~khwong/khwong.shtml",
+     "sha256": "6a284192b54adffdf47ea7850ee13559b321fb36120fe85c0a14085e6d8b4d88",
+     "quote": "Dr.K.H. Wong's home page Dept. of Computer Science and Engineering",
+     "observed": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "person": "LO Chi Lik Eric",
+   "role": "pi",
+   "url": "https://www.cse.cuhk.edu.hk/~ericlo/",
+   "decision": "verified",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "The official CSE profile links this address; it is a meta-refresh stub to https://appsrv.cse.cuhk.edu.hk/~ericlo/index.php, whose robots.txt disallows fetching, so the destination is not read; the address is his own /~ericlo/ directory on the CSE server.",
+   "sources": [
+    {
+     "url": "https://www.cse.cuhk.edu.hk/~ericlo/",
+     "sha256": "e90e160a853fdd5b9ab6ad2105fd1240ca4a9682cf594547a95533117e5e4eb4",
+     "quote": "meta http-equiv=\"refresh\" content=\"0; url=https://appsrv.cse.cuhk.edu.hk/~ericlo/index.php\"",
+     "observed": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "person": "Xiao-Gang Wang",
+   "role": "pi",
+   "url": "http://www.ee.cuhk.edu.hk/~xgwang/",
+   "decision": "verified",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "His home page on the EE department server (Wayback 2016-05-28) reads \"Welcome to Xiaogang Wang's Home Page!\" and gives xgwang at ee dot cuhk dot edu dot hk; the registry spelling is Xiao-Gang.",
+   "sources": [
+    {
+     "url": "http://www.ee.cuhk.edu.hk/~xgwang/",
+     "sha256": "4097c6ffd446f042b45d9d6edc372e802635ec267084d2b1512353c312640b0e",
+     "quote": "Welcome to Xiaogang Wang's Home Page!",
+     "observed": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "person": "CHAN Siu On",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://www.cse.cuhk.edu.hk/~siuon/",
+   "decision": "website_found",
+   "sha256": "c9339b4f4d37987808701544791269c79f3f8fcb918cc6a729ebfd6431a87af0",
+   "at": "2026-12-02T03:00:00+00:00",
+   "name_quote": "Siu On Chan Siu On Chan Assistant Professor, CSE, CUHK",
+   "tie_quote": "Before joining The Chinese University of Hong Kong , I was a postdoc researcher",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "His official CSE profile (https://www.cse.cuhk.edu.hk/people/faculty/siu-on-chan/, live 2026-12-02) links https://www.cse.cuhk.edu.hk/~siuon as his page; the register said no web presence (independent audit class: profile links ignored). Read from the Wayback copy 20230329."
+  },
+  {
+   "person": "Tien Tsin Wong",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://www.cse.cuhk.edu.hk/~ttwong",
+   "decision": "website_found",
+   "sha256": "af696f3e15be26f5c6f3d089ef9c1d2179bc61a2f6d699457ae44093d046bd75",
+   "at": "2026-12-02T03:00:00+00:00",
+   "name_quote": "Tien-Tsin Wong's Computer Graphics Page",
+   "tie_quote": "official CSE profile https://www.cse.cuhk.edu.hk/people/faculty/tien-tsin-wong/ lists him and links Personal Homepage https://www.cse.cuhk.edu.hk/~ttwong; page dated Sept. 2026",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "The register said he left the school and the site moved, but the CSE profile is live and links this live homepage, last updated Sept. 2026."
+  },
+  {
+   "person": "Chaoran Huang",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://www.ee.cuhk.edu.hk/~crhuang",
+   "decision": "website_found",
+   "sha256": "6c3f28b636e3515a9e0f0b6156bd7ebdf38fcacd2adb8c0e0f7172710f3ac6ce",
+   "at": "2026-12-02T03:00:00+00:00",
+   "name_quote": "Chaoran Huang INTELLIGENT PHOTONICS GROUP",
+   "tie_quote": "linked from the official EE profile (Wayback 20260813063845) as /~crhuang, a page on the EE department server",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "The register recorded a Princeton page (a former postdoc post); his official EE profile links this own page on the EE server (Wayback copy 2022-11-30)."
+  },
+  {
+   "person": "Jack Y. B. Lee",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://www.mclab.org",
+   "decision": "website_found",
+   "sha256": "15c4b7e497556f4131bfd50e4369f002f2f7872b588c50ce85051f99ebf39a53",
+   "at": "2026-12-02T03:00:00+00:00",
+   "name_quote": "Multimedia Communications Laboratory",
+   "tie_quote": "The Chinese University of Hong Kong At MCL, we conduct cutting-edge research",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "His official IE profile (http://www.ie.cuhk.edu.hk/people/yblee.shtml) links http://www.mclab.org, the Multimedia Communications Laboratory he directs; the register said profile only."
+  },
+  {
+   "person": "Eric T. Chung",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://www.math.cuhk.edu.hk/~tschung/",
+   "decision": "website_found",
+   "sha256": "b7895d63ce25598f2e462166daf8d4ad090f26dfd560e5ed13ac90ee0014e827",
+   "at": "2026-12-02T03:00:00+00:00",
+   "name_quote": "Eric T. Chung Eric Chung's web page",
+   "tie_quote": "Eric T. Chung is a Professor in the Department of Mathematics in The Chinese University of Hong Kong",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "The math department profile https://www.math.cuhk.edu.hk/people/academic-staff/tschung links this page; the register had no row source for him."
+  },
+  {
+   "person": "Ben M. Chen",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://www.mae.cuhk.edu.hk/~bmchen",
+   "decision": "website_found",
+   "sha256": "f7b3be97a1884b493eddc51fc69f160083d2b662d87c008ab42bbe57fab891bf",
+   "at": "2026-12-02T03:00:00+00:00",
+   "name_quote": "Ben M. Chen's Homepage",
+   "tie_quote": "official MAE profile https://www4.mae.cuhk.edu.hk/peoples/chen-benmei/ links http://www.mae.cuhk.edu.hk/~bmchen as his page",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "The register said no web presence; the MAE profile links this homepage on the MAE server."
+  },
+  {
+   "person": "Andrej Bogdanov",
+   "role": "pi",
+   "decision": "absence",
+   "reason_code": "pi_left_school_site_moved",
+   "url": "https://andrejb.net",
+   "reviewer": "claude-s3-cuhk-1201",
+   "reviewed_on": "2026-12-02",
+   "reason": "His official CSE profile links Personal Homepage https://www.cse.cuhk.edu.hk/~andrejb, a meta-refresh stub to https://andrejb.net, whose page reads 'I am a professor at the University of Ottawa. I moved here from the Chinese University of Hong Kong in 2023.'",
+   "sources": [
+    {
+     "url": "https://www.cse.cuhk.edu.hk/~andrejb",
+     "sha256": "aa1d24231cc45841c72443d30016e34f04120e2aa601a05037f452d940241556",
+     "quote": "meta http-equiv=Refresh content=0; url='https://andrejb.net'",
+     "observed": "2023-02-03"
+    },
+    {
+     "url": "https://andrejb.net",
+     "sha256": "f9a3f5b61f0adcac50b441233ddf6d211654b27dad1dcb91932e8b9c2f9de7b1",
+     "quote": "I moved here from the Chinese University of Hong Kong in 2023",
+     "observed": "2026-12-02"
+    }
+   ]
+  }
+ ]
+}
