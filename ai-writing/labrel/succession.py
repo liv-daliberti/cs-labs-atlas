@@ -326,6 +326,7 @@ def start_tables(df, labmem, PI):
 
     def ent(topics, m=8, reps=200):
         t = np.asarray(topics)
+        t = t[t >= 0]
         if len(t) < m:
             return np.nan
         e = []
