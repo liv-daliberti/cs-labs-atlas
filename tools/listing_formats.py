@@ -4159,3 +4159,42 @@ def uwmadison_slis_paragraphs(h):
 
 
 FORMATS['uwmadison_slis_paragraphs'] = (uwmadison_slis_paragraphs, re.compile(r'<h1>Faculty and Teaching Staff</h1>'))
+
+
+def uwmadison_ischool_members(h):
+    """UW-Madison Information School WordPress 2017-2026 (ischool.wisc.edu/faculty-staff-directory/, from 2023 /people/faculty-staff-affiliate-emeriti/): div.faculty-member cards grouped under h2 headings
+    ('Faculty & Teaching Staff', 'Affiliate Faculty', 'Part-time Instructors', ...); the name is the h3 link (the profile), the first <p> (p.position-title from 2023) the printed title(s).
+    The heading is kept as `division`; only faculty, instructor, emeritus and teaching groups are returned (administrative and continuing-education staff and PhD
+    students share the page); from 2023 the Emeritus Faculty accordion lists <p><strong>name</strong><br>title</p> lines instead of cards; the e-mail paragraph is dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.faculty-member'):
+        a = card.select_one('h3 a') or card.select_one('h3')
+        p = card.select_one('p.position-title') or card.find('p')
+        if a is None or p is None:
+            continue
+        for sr in p.select('.screen-reader-text'):
+            sr.extract()
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        title = ' '.join(p.get_text(' ', strip=True).split())
+        head = card.find_previous('h2')
+        group = ' '.join(head.get_text(' ', strip=True).split()) if head else None
+        if name and title and '@' not in title and group and re.search(r'faculty|instructor|emerit|teaching|lecturer', group, re.I):
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=group, profile=a.get('href')))
+    for head in soup.select('h2.uw-accordion-header'):
+        group = ' '.join(head.get_text(' ', strip=True).split())
+        panel = head.find_next_sibling('div')
+        if panel is None or not re.search(r'emerit', group, re.I):
+            continue
+        for para in panel.find_all('p'):
+            st = para.find('strong')
+            lines = [' '.join(x.split()) for x in para.get_text('\n').split('\n')]
+            lines = [x for x in lines if x]
+            name = ' '.join(st.get_text(' ', strip=True).split()) if st else ''
+            title = ' '.join(lines[1:]) if len(lines) > 1 and lines[0] == name else ''
+            if name and title:
+                out.append(dict(name_listed=name, titles=[title], homepage=None, division=group))
+    return out
+
+
+FORMATS['uwmadison_ischool_members'] = (uwmadison_ischool_members, re.compile(r'class="faculty-member '))

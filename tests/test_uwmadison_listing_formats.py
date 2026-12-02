@@ -69,3 +69,48 @@ def test_slis_paragraphs_stop_at_next_section_and_drop_contacts():
         ('Michele Besant', ['Senior Special Librarian / Associate Director']), ('Kyung-Sun "Sunny" Kim', ['Professor'])]
     assert 'wisc.edu' not in str(rows) and '263-2963' not in str(rows)
     assert F.parse(SLIS)[0] == 'uwmadison_slis_paragraphs'
+
+
+ISCHOOL = '''
+<div class="uw-column uw-row-header"><h2>Faculty &amp; Teaching Staff</h2></div>
+<div class="faculty-member column small-12 medium-4"><div class="faculty-member-content">
+<h3><a href="https://ischool.wisc.edu/blog/staff/arnott-smith-catherine/"> Catherine Arnott Smith </a></h3>
+<p>Professor; Discovery Fellow, Wisconsin Institutes for Discovery</p><p><a href="mailto:c@wisc.edu">c@wisc.edu</a></p></div></div>
+<h2>Affiliate Faculty</h2>
+<div class="faculty-member column"><div class="faculty-member-content"><h3><a href="/blog/staff/desai-anuj/"> Anuj Desai </a></h3><p>Professor, Law School</p></div></div>
+<h2>Administrative Staff</h2>
+<div class="faculty-member column"><div class="faculty-member-content"><h3><a href="/blog/staff/x/"> Some Admin </a></h3><p>Business Manager</p></div></div>
+<h2>PhD Students &amp; Candidates</h2>
+<div class="faculty-member column"><div class="faculty-member-content"><h3><a href="/blog/staff/y/"> A Student </a></h3><p>PhD Candidate</p></div></div>
+'''
+
+
+def test_ischool_members_keep_only_faculty_groups():
+    rows = F.uwmadison_ischool_members(ISCHOOL)
+    assert [(r['name_listed'], r['division']) for r in rows] == [
+        ('Catherine Arnott Smith', 'Faculty & Teaching Staff'), ('Anuj Desai', 'Affiliate Faculty')]
+    assert 'wisc.edu"' not in str(rows) and 'c@wisc.edu' not in str(rows)
+    assert F.parse(ISCHOOL)[0] == 'uwmadison_ischool_members'
+
+
+ISCHOOL_2025 = '''
+<h2>Faculty &amp; Teaching Staff</h2>
+<div class="faculty-member column small-12 medium-3"><div class="faculty-member-content">
+<h3 class="faculty-name"><a href="https://ischool.wisc.edu/staff/rader-emilee/"> Emilee Rader </a></h3>
+<p class="position-title"><span class="screen-reader-text">Position title: </span>Associate Professor</p>
+<p><span class="screen-reader-text">Email: </span><a href="mailto:r@wisc.edu">r@wisc.edu</a></p></div></div>
+<h2 class="uw-accordion-header">
+ Emeritus Faculty </h2>
+<div class="uw-accordion-panel"><div class="uw-accordion-panel-inner"><p><strong>John Boll</strong><br />
+Professor Emeritus</p>
+<p style="font-weight: 400"><strong>Allison Kaplan<br />
+</strong>Distinguished Faculty Associate Emeritus</p></div></div>
+'''
+
+
+def test_ischool_2023_cards_use_position_title_and_emeritus_accordion():
+    rows = F.uwmadison_ischool_members(ISCHOOL_2025)
+    assert [(r['name_listed'], r['titles'], r['division']) for r in rows] == [
+        ('Emilee Rader', ['Associate Professor'], 'Faculty & Teaching Staff'),
+        ('John Boll', ['Professor Emeritus'], 'Emeritus Faculty'),
+        ('Allison Kaplan', ['Distinguished Faculty Associate Emeritus'], 'Emeritus Faculty')]
