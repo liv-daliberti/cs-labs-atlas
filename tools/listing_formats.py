@@ -4563,12 +4563,23 @@ FORMATS['snu_gsds_any'] = (snu_gsds_any, re.compile(r'(?!)'))
 
 
 # ---- Max Planck computing institutes (MPG onboarding, 2026-12-02) ----
+def _mpg_name(printed):
+    """(name, parenthetical role or None) from a printed MPI name: leading Prof./Dr./Dr.-Ing./habil. and a trailing ', Ph.D.' are dropped."""
+    s = ' '.join(printed.replace('\xa0', ' ').split())
+    role = re.search(r'\(([^)]*)\)\s*$', s)
+    if role:
+        s = s[:role.start()].strip()
+    s = re.sub(r'^(?:(?:Prof|Dr|Ing|habil|Priv)\.?[\s-]*)+', '', s)
+    s = re.sub(r',?\s*Ph\.?\s*D\.?$', '', s).strip()
+    return s, (role.group(1) if role else None)
+
+
 def mpg_inf_departments_2017(h):
     """MPI for Informatics /departments page 2016-2021 (TYPO3, one `div.department_overview` header per department, then a
     `table.contenttable` of research groups). The header prints the director after the h1 department title ('D1 Algorithms and Complexity
-    Prof. Dr. Kurt Mehlhorn'); each table row is a group title cell and a cell with one or more leader links ('Dr. He Sun').
-    Directors get division 'Director', group leaders 'Research group leader'. The printed honorifics are not kept in name_listed; the quote
-    runs from the department or group title through the printed name, which is the only place the role is printed."""
+    Prof. Dr. Kurt Mehlhorn'; 2020: 'Anja Feldmann, Ph.D. (Acting Director)'); each table row is a group title cell and a cell with one or
+    more leader links ('Dr. He Sun'). Directors get division 'Director', group leaders 'Research group leader'. Honorifics are not kept in
+    name_listed; the quote runs from the department or group title through the printed name, which is the only place the role is printed."""
     soup = BeautifulSoup(h, 'html.parser')
     out = []
     clean = lambda s: ' '.join(s.replace('\xa0', ' ').split())
@@ -4579,25 +4590,28 @@ def mpg_inf_departments_2017(h):
             continue
         dept = clean((num.get_text(' ') if num else '') + ' ' + title.get_text(' '))
         for a in head.select('div.department_title > a[href]'):
-            nm = clean(re.sub(r'^(?:(?:Prof|Dr)\.?\s*)+(?:\(?(?:habil|h\.c\.)\.?\)?\s*)?', '', clean(a.get_text(' '))))
             full = clean(a.get_text(' '))
+            nm, role = _mpg_name(full)
             if nm:
-                out.append(dict(name_listed=nm, titles=[dept], homepage=a['href'], division='Director', profile=None, quote=f'{dept} {full}'))
+                out.append(dict(name_listed=nm, titles=[dept] + ([f'({role})'] if role else []), homepage=a['href'], division='Director',
+                                profile=None, quote=f'{dept} {full}'))
         table = head.find_next('table', class_='contenttable')
         nxt = head.find_next('div', class_='department_overview')
-        if table is None or (nxt is not None and table.sourceline is not None and nxt.sourceline is not None and table.sourceline > nxt.sourceline):
+        if table is None or (nxt is not None and table.sourceline and nxt.sourceline and table.sourceline > nxt.sourceline):
             continue
         for tr in table.select('tr'):
             tds = tr.find_all('td')
             if len(tds) < 2:
                 continue
             group = clean(tds[0].get_text(' '))
+            cell = clean(tds[1].get_text(' '))
             for a in tds[1].select('a[href]'):
-                nm = clean(a.get_text(' '))
-                if not nm or not group:
+                full = clean(a.get_text(' '))
+                nm, role = _mpg_name(full)
+                if not nm or not group or full not in cell:
                     continue
                 out.append(dict(name_listed=nm, titles=[group], homepage=a['href'], division='Research group leader', profile=None,
-                                quote=f'{group} {clean(tds[1].get_text(" "))}'.split(nm)[0] + nm))
+                                quote=f'{group} {cell}'.split(full)[0] + full))
     return out
 
 

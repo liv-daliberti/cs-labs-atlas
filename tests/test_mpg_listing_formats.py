@@ -32,3 +32,10 @@ def test_mpg_inf_departments_2017_directors_and_group_leaders():
     ]
     assert rows[0]['quote'] == 'D1 Algorithms and Complexity Prof. Dr. Kurt Mehlhorn'
     assert rows[1]['quote'] == 'Combinatorics, Computing, and Randomness Dr. He Sun'
+
+
+def test_mpg_name_strips_honorifics_and_keeps_the_printed_role():
+    # 2020-08-04 capture of www.mpi-inf.mpg.de/departments
+    assert F._mpg_name('Prof. Anja Feldmann, Ph.D. (Acting Director)') == ('Anja Feldmann', 'Acting Director')
+    assert F._mpg_name('Prof. Dr.\xa0Kurt Mehlhorn') == ('Kurt Mehlhorn', None)
+    assert F._mpg_name('Dr.-Ing. Tobias Fiebig') == ('Tobias Fiebig', None)
