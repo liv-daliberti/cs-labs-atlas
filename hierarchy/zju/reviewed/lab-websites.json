@@ -7420,9 +7420,9 @@
     {
       "pi": "史治国",
       "status": "none_found",
-      "reason_code": "lab_site",
-      "reason": "stored page does not name 史治国 (no surname on the page, none in the address) and the URL is not linked from an official page; a new search is needed",
-      "audited_at": "2026-12-02T08:50:24+00:00",
+      "reason_code": "no_web_presence_found",
+      "reason": "reviewed (claude-s3-zju-1201, 2026-12-02): His person.zju.edu.cn card (Wayback 2026-09-06) links only the shared group site 网络传感与控制研究组 (nesc.zju.edu.cn), which the charter forbids fetching live (host use none) and whose Wayback capture is a script-rendered shell with no text; it cannot be shown to name him and is a shared group, not his own site. The card itself is not a website.",
+      "audited_at": "2026-12-02T09:11:10+00:00",
       "checks": [
         {
           "source": "department_listing",
@@ -7460,6 +7460,14 @@
           "url": "https://orcid.org/0000-0001-9160-048X/person.json",
           "at": "2026-12-02T08:38:44+00:00",
           "result": "never_contact_host"
+        },
+        {
+          "source": "reviewed_absence_source",
+          "url": "https://web.archive.org/web/20260906045240id_/https://person.zju.edu.cn/shizg",
+          "at": "2026-12-02T11:00:00+00:00",
+          "result": "reviewed_no_web_presence_found",
+          "sha256": "7acc4af295bce7dcc5725aac06752b6da1299b17c2e5ca78e45fe72ab8f9a5d9",
+          "quote": "网络传感与控制研究组"
         }
       ],
       "places_checked": [
@@ -7471,13 +7479,18 @@
       "checked_at": "2026-12-02T08:38:44+00:00",
       "students_page_status": "no_people_section",
       "papers_page_status": "no_pubs_page",
-      "coverage": "pending",
+      "coverage": "reason",
       "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-      "evidence_gaps": [
-        "website_rejected_page_does_not_name_pi"
-      ],
       "rejected_url": "https://person.zju.edu.cn/en/shizg",
-      "rejected_reason": "stored page does not name 史治国 (no surname on the page, none in the address) and the URL is not linked from an official page"
+      "rejected_reason": "His person.zju.edu.cn card (Wayback 2026-09-06) links only the shared group site 网络传感与控制研究组 (nesc.zju.edu.cn), which the charter forbids fetching live (host use none) and whose Wayback capture is a script-rendered shell with no text; it cannot be shown to name him and is a shared group, not his own site. The card itself is not a website.",
+      "reason_type": "search_no_eligible_site",
+      "review_sources": [
+        {
+          "url": "https://web.archive.org/web/20260906045240id_/https://person.zju.edu.cn/shizg",
+          "sha256": "7acc4af295bce7dcc5725aac06752b6da1299b17c2e5ca78e45fe72ab8f9a5d9",
+          "quote": "网络传感与控制研究组"
+        }
+      ]
     },
     {
       "pi": "胡冰",
@@ -8069,9 +8082,9 @@
     {
       "pi": "张仲非",
       "status": "none_found",
-      "reason_code": "host_blocked_by_robots",
-      "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.isee.zju.edu.cn/21034/list6.psp: off_limits; dblp_person_url https://dblp.org/pid/z/ZhongfeiMarkZhang: listed; candidate_site http://www.cs.binghamton.edu/~zhongfei/: robots_disallowed; orcid_researcher_urls https://orcid.org/0000-0001-5098-2506/person.json: never_contact_host; 1 further dated checks retained.",
-      "audited_at": "2026-12-02T08:50:24+00:00",
+      "reason_code": "profile_only_no_homepage",
+      "reason": "reviewed (claude-s3-zju-1201, 2026-12-02): The official ISEE faculty list (Wayback 2019-05-02; no later capture exists) lists him with title, department, research interests, email and office and no homepage or lab link; person.zju.edu.cn/zhongfei has no capture; the Binghamton site found by discovery is robots-disallowed and is not a ZJU page. Official ISEE faculty list (Wayback 2019-05-02) names him Professor, Dept of Information and Communication Engineering, email zhongfei@zju.edu.cn, office 信电楼417; the row has no homepage or lab link. W",
+      "audited_at": "2026-12-02T09:11:10+00:00",
       "checks": [
         {
           "source": "department_listing",
@@ -8112,6 +8125,14 @@
           "url": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.cs.binghamton.edu%2F~zhongfei%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
           "at": "2026-12-02T07:55:30+00:00",
           "result": "wayback_deferred"
+        },
+        {
+          "source": "reviewed_absence_source",
+          "url": "https://web.archive.org/web/20190502112856id_/http://www.isee.zju.edu.cn:80/21034/list6.psp",
+          "at": "2026-12-02T11:00:00+00:00",
+          "result": "reviewed_profile_only_no_homepage",
+          "sha256": "3d23991d86d06057091a888eb1b99180b939f6f1b8df6c09d21479bf98012661",
+          "quote": "张仲非 教授 信息与通信工程系 多媒体信息检索与挖掘、数据挖掘与知识发现、计算机视觉、模式识别、生物信息学"
         }
       ],
       "places_checked": [
@@ -8126,9 +8147,16 @@
       "papers_page_status": "no_lab_page",
       "coverage": "reason",
       "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-      "reason_type": "pending_archive",
+      "reason_type": "search_no_eligible_site",
       "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-      "evidence_gaps": []
+      "rejected_reason": "The official ISEE faculty list (Wayback 2019-05-02; no later capture exists) lists him with title, department, research interests, email and office and no homepage or lab link; person.zju.edu.cn/zhongfei has no capture; the Binghamton site found by discovery is robots-disallowed and is not a ZJU page. Official ISEE faculty list (Wayback 2019-05-02) names him Professor, Dept of Information and Communication Engineering, email zhongfei@zju.edu.cn, office 信电楼417; the row has no homepage or lab link. W",
+      "review_sources": [
+        {
+          "url": "https://web.archive.org/web/20190502112856id_/http://www.isee.zju.edu.cn:80/21034/list6.psp",
+          "sha256": "3d23991d86d06057091a888eb1b99180b939f6f1b8df6c09d21479bf98012661",
+          "quote": "张仲非 教授 信息与通信工程系 多媒体信息检索与挖掘、数据挖掘与知识发现、计算机视觉、模式识别、生物信息学"
+        }
+      ]
     },
     {
       "pi": "蔡云龙",
@@ -12156,9 +12184,9 @@
     {
       "pi": "陈铭",
       "status": "none_found",
-      "reason_code": "site_dead_no_wayback",
-      "reason": "No eligible website established for this school from the recorded checks (pending_archive): dblp_person_url https://dblp.org/pid/99/311-5: listed; candidate_site http://www.cls.zju.edu.cn/binfo/members/ming_chen.htm: http_404; orcid_researcher_urls https://orcid.org/0000-0002-9677-1699/person.json: never_contact_host; wayback_pending https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.cls.zju.edu.cn%2Fbinfo%2Fmembers%2Fming_chen.htm&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred.",
-      "audited_at": "2026-12-02T08:50:25+00:00",
+      "reason_code": "lab_site",
+      "reason": "Captured lab/group website.",
+      "audited_at": "2026-12-02T09:11:11+00:00",
       "checks": [
         {
           "source": "dblp_person_url",
@@ -12194,6 +12222,18 @@
           "url": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.cls.zju.edu.cn%2Fbinfo%2Fmembers%2Fming_chen.htm&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
           "at": "2026-12-02T08:09:58+00:00",
           "result": "wayback_deferred"
+        },
+        {
+          "source": "web_search_reviewed",
+          "url": "http://www.cls.zju.edu.cn/binfo/members/ming_chen.htm",
+          "at": "2026-12-02T11:00:00+00:00",
+          "sha256": "1d920a4f50431f3f936a507e487e6dc548fe79d0f7b6e69de9150689d285f04c",
+          "name_quote": "Prof. Dr. Ming Chen - Bioinformatics, Zhejiang University",
+          "tie_quote": "Professor Department of Bioinformatics College of Life Sciences Zhejiang University",
+          "reviewer": "claude-s3-zju-1201",
+          "result": "primary_page_names_pi_and_uw",
+          "reviewed_on": "2026-12-02",
+          "note": "His Bioinformatics group website Members page (Wayback id_ capture 2019-10-18; the live URL now answers 404) names him Group Leader and Professor, Zhejiang University. The Wayback id_ capture (2019-10-18) of the page that is now 404 is itself the bioinformatics group site's Members page (/binfo/: nav Home/Events/Research/Members/Lectures/Publications), Group Leader Ming Chen, mchen(at)zju.edu.cn. Live URL: CDX shows 302 in 2020-2021 then 404 from 2023-04, so the s"
         }
       ],
       "places_checked": [
@@ -12205,11 +12245,37 @@
       "checked_at": "2026-12-02T08:09:58+00:00",
       "students_page_status": "no_lab_page",
       "papers_page_status": "no_lab_page",
-      "coverage": "reason",
+      "coverage": "website",
       "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
-      "reason_type": "pending_archive",
       "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-      "evidence_gaps": []
+      "url": "http://www.cls.zju.edu.cn/binfo/members/ming_chen.htm",
+      "kind": "lab_site",
+      "sha256": "1d920a4f50431f3f936a507e487e6dc548fe79d0f7b6e69de9150689d285f04c",
+      "found_via": "web_search_reviewed",
+      "official_link_status": "recorded",
+      "official_link_evidence": [
+        {
+          "source": "web_search_reviewed",
+          "url": "http://www.cls.zju.edu.cn/binfo/members/ming_chen.htm",
+          "at": "2026-12-02T11:00:00+00:00",
+          "sha256": "1d920a4f50431f3f936a507e487e6dc548fe79d0f7b6e69de9150689d285f04c",
+          "name_quote": "Prof. Dr. Ming Chen - Bioinformatics, Zhejiang University",
+          "tie_quote": "Professor Department of Bioinformatics College of Life Sciences Zhejiang University",
+          "reviewer": "claude-s3-zju-1201",
+          "result": "primary_page_names_pi_and_uw",
+          "reviewed_on": "2026-12-02",
+          "note": "His Bioinformatics group website Members page (Wayback id_ capture 2019-10-18; the live URL now answers 404) names him Group Leader and Professor, Zhejiang University. The Wayback id_ capture (2019-10-18) of the page that is now 404 is itself the bioinformatics group site's Members page (/binfo/: nav Home/Events/Research/Members/Lectures/Publications), Group Leader Ming Chen, mchen(at)zju.edu.cn. Live URL: CDX shows 302 in 2020-2021 then 404 from 2023-04, so the s"
+        }
+      ],
+      "verified": true,
+      "verified_by": "hand_review",
+      "verification_reason": "His Bioinformatics group website Members page (Wayback id_ capture 2019-10-18; the live URL now answers 404) names him Group Leader and Professor, Zhejiang University. The Wayback id_ capture (2019-10-18) of the page that is now 404 is itself the bioinformatics group site's Members page (/binfo/: nav Home/Events/Research/Members/Lectures/Publications), Group Leader Ming Chen, mchen(at)zju.edu.cn. Live URL: CDX shows 302 in 2020-2021 then 404 from 2023-04, so the s",
+      "review_prior": {
+        "coverage": "reason",
+        "reason_code": "site_dead_no_wayback",
+        "url": null,
+        "rejected_url": null
+      }
     },
     {
       "pi": "陈刚",
@@ -14706,9 +14772,9 @@
     {
       "pi": "吴朝晖",
       "status": "none_found",
-      "reason_code": "pi_homepage_only_no_lab_site",
-      "reason": "Captured PI homepage used as the lab-page fallback.",
-      "audited_at": "2026-12-02T07:46:08+00:00",
+      "reason_code": "no_web_presence_found",
+      "reason": "reviewed (claude-s3-zju-1201, 2026-12-02): The only page found for him is his entry in the TWAS (The World Academy of Sciences) member directory, a third-party directory card, not his own website and not a ZJU page; the two official CS listing pages are off-limits to automated reading and no ZJU page links a homepage for him.",
+      "audited_at": "2026-12-02T09:11:18+00:00",
       "checks": [
         {
           "source": "department_listing",
@@ -14750,6 +14816,14 @@
           "result": "ok",
           "via": "dblp_person_url",
           "sha256": "d29dee32f7268d408fe7fda58a533179f025820054261d8c04b1d0d34048c5c7"
+        },
+        {
+          "source": "reviewed_absence_source",
+          "url": "https://twas.org/directory/wu-zhaohui",
+          "at": "2026-12-02T12:00:00+00:00",
+          "result": "reviewed_no_web_presence_found",
+          "sha256": "d29dee32f7268d408fe7fda58a533179f025820054261d8c04b1d0d34048c5c7",
+          "quote": "Wu, Zhaohui | TWAS"
         }
       ],
       "places_checked": [
@@ -14760,26 +14834,18 @@
       "checked_at": "2026-12-02T07:08:21+00:00",
       "students_page_status": "no_people_section",
       "papers_page_status": "no_pubs_page",
-      "url": "https://twas.org/directory/wu-zhaohui",
-      "kind": "pi_homepage",
-      "people_page": null,
-      "alumni_page": null,
-      "pubs_page": null,
-      "found_via": "dblp_person_url",
-      "listed_on": null,
-      "sha256": "d29dee32f7268d408fe7fda58a533179f025820054261d8c04b1d0d34048c5c7",
-      "evidence": {
-        "url": "https://twas.org/directory/wu-zhaohui",
-        "sha256": "d29dee32f7268d408fe7fda58a533179f025820054261d8c04b1d0d34048c5c7",
-        "quote": "Wu, Zhaohui | TWAS Skip to main content User login Username Pa"
-      },
-      "official_link_status": "not_recorded",
-      "official_link_evidence": [],
-      "coverage": "website",
+      "coverage": "reason",
       "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-      "evidence_gaps": [],
-      "verified": true,
-      "verification_quote": "wu zhaohui twas skip to main content user login username password request new pa"
+      "rejected_url": "https://twas.org/directory/wu-zhaohui",
+      "rejected_reason": "The only page found for him is his entry in the TWAS (The World Academy of Sciences) member directory, a third-party directory card, not his own website and not a ZJU page; the two official CS listing pages are off-limits to automated reading and no ZJU page links a homepage for him.",
+      "reason_type": "search_no_eligible_site",
+      "review_sources": [
+        {
+          "url": "https://twas.org/directory/wu-zhaohui",
+          "sha256": "d29dee32f7268d408fe7fda58a533179f025820054261d8c04b1d0d34048c5c7",
+          "quote": "Wu, Zhaohui | TWAS"
+        }
+      ]
     },
     {
       "pi": "赵子鸣",
