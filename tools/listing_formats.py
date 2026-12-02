@@ -3079,9 +3079,9 @@ def parse(h, fmt=None):
 
 
 def _cas_pager_total(html):
-    """CAS TRS pager (`<div id="pager">共9页 ... index_1.html`): total pages when the capture is one of several, else 0 (CASIA rank pages)."""
-    m = re.search(r'id="pager"[^>]*>\s*<span[^>]*>共\s*(\d+)\s*页', html)
-    return int(m.group(1)) if m and int(m.group(1)) > 1 and re.search(r"href='?\"?index_\d+\.html", html) else 0
+    """CAS TRS pager ('共9页' beside index_N.html links): total pages when the capture is one of several, else 0 (CASIA, ICT rank pages)."""
+    m = re.search(r'共\s*(\d+)\s*页', html) or re.search(r'data-pagecount="(\d+)"', html)
+    return int(m.group(1)) if m and int(m.group(1)) > 1 and re.search(r"href=['\"]?index_\d+\.html", html) else 0
 
 
 def is_paged(html):
@@ -4261,7 +4261,7 @@ def _cas_rank_title(soup):
     """The rank the page is about: its <h2> (CASIA) or <title> (ISCAS), e.g. '研究员(正高级工程师）' -> kept whole; rank words are read from it."""
     for node in (soup.select_one('.wrap-main h2'), soup.title):
         text = ' '.join(node.get_text(' ', strip=True).split()) if node else ''
-        text = text.split('----')[0].strip()
+        text = re.split(r'-{2,}', text)[0].strip()
         if text:
             return text
     return ''
@@ -4311,5 +4311,48 @@ def cas_text_names(h):
     return out
 
 
+def cas_ict_table(h):
+    """ICT 2016-2020 rank pages (ict.cas.cn/rcjy/zgjgwry/, fgjgwry/): table cells whose second link (text) goes to sourcedb.ict.cas.cn/cn/jssrck/ is one person; <title> is the rank."""
+    soup = BeautifulSoup(h, 'html.parser')
+    title = _cas_rank_title(soup)
+    out, seen = [], set()
+    for link in soup.select('a[href*="sourcedb.ict.cas.cn/cn/jssrck/"]'):
+        name = ''.join(link.get_text('', strip=True).split())
+        if name and title and link['href'] not in seen:
+            seen.add(link['href'])
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+    return out
+
+
+def cas_ict_avatars(h):
+    """ICT 2020-2026 rank pages (ict.cas.cn/yjdw/yjy2020/, fyjy2020/): `li.avatar-box` cards, the text link is the name; paged (index_N.html)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    title = _cas_rank_title(soup)
+    out = []
+    for card in soup.select('li.avatar-box'):
+        for link in card.select('a[href]'):
+            name = ''.join(link.get_text('', strip=True).split())
+            if name and title:
+                out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+                break
+    return out
+
+
+def cas_name_cards(h):
+    """CASIA 2024-2026 rank pages (ia.cas.cn/rcdw/yjy/, fyjy/): `li > a.db[title]` cards with `div.name`; <title> is the rank; paged (data-pagecount, index_N.html)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    title = _cas_rank_title(soup)
+    out = []
+    for link in soup.select('li a.db[href]'):
+        node = link.select_one('div.name')
+        name = ''.join((node.get_text('', strip=True) if node else link.get('title', '')).split())
+        if name and title:
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+    return out
+
+
+FORMATS['cas_name_cards'] = (cas_name_cards, re.compile(r'class="img-boxs"'))
+FORMATS['cas_ict_table'] = (cas_ict_table, re.compile(r'(?!)'))
+FORMATS['cas_ict_avatars'] = (cas_ict_avatars, re.compile(r'class="[^"]*avatar-box'))
 FORMATS['cas_thumbs'] = (cas_thumbs, re.compile(r'class="thumbnail"'))
 FORMATS['cas_text_names'] = (cas_text_names, re.compile(r'(?!)'))

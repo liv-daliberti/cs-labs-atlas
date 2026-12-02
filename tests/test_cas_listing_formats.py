@@ -44,3 +44,39 @@ def test_casia_trs_pager_is_paged_and_lists_every_page():
     assert sorted(links) == list(range(1, 9)) and links[1] == 'http://www.ia.cas.cn/rcjy/zgjgwry/index_1.html'
     assert links[8].endswith('/index_8.html')
     assert F.page_links(PAGER, 'http://www.ia.cas.cn/rcjy/zgjgwry/index_3.html')[2] == 'http://www.ia.cas.cn/rcjy/zgjgwry/index_2.html'
+
+
+ICT_OLD = ("<html><head><title>研究员----中国科学院计算技术研究所</title></head><body><table><tr>"
+           "<td><a href='http://sourcedb.ict.cas.cn/cn/jssrck/200909/t20090917_2496639.html'><img src='p.jpg'/></a></td></tr>"
+           "<tr><td><a href=\"http://sourcedb.ict.cas.cn/cn/jssrck/200909/t20090917_2496639.html\">胡瑜</a></td>"
+           "<td><a href=\"http://sourcedb.ict.cas.cn/cn/jssrck/201011/t20101123_3028148.html\">纪雯</a></td></tr></table>"
+           "共3页&nbsp;<span>1</span><a href='index_1.html'>2</a><a href='index_2.html'>3</a></body></html>")
+
+ICT_NEW = ("<html><head><title>研究员（正高级工程师）--中国科学院计算技术研究所</title></head><body><ul>"
+           "<li class=\"col-md-2 avatar-box clearfix\"><div><h5><a class=\"imaboxh5a\" href=\"../../sourcedb/cn/jssrck/201709/t1.html\">"
+           "<img src=\"p.jpg\" /><a href=\"../../sourcedb/cn/jssrck/201709/t1.html\">冯洋</a></a></h5></div></li>"
+           "<li class=\"avatar-box\"><h5><a class=\"imaboxh5a\" href=\"t2.html\"><img src=\"q.jpg\" /><a href=\"t2.html\">高林</a></a></h5></li></ul>"
+           "<div id=\"pager\"><span class=\"temp02-page\">共4页</span><a href='index_1.html'>2</a></div></body></html>")
+
+
+def test_ict_old_table_and_new_avatars():
+    old = F.FORMATS['cas_ict_table'][0](ICT_OLD)
+    assert [r['name_listed'] for r in old] == ['胡瑜', '纪雯'] and old[0]['titles'] == ['研究员']
+    new = F.FORMATS['cas_ict_avatars'][0](ICT_NEW)
+    assert [r['name_listed'] for r in new] == ['冯洋', '高林'] and new[0]['titles'] == ['研究员（正高级工程师）']
+    assert F.FORMATS['cas_ict_avatars'][1].search(ICT_NEW)
+    assert F.is_paged(ICT_OLD) and F.is_paged(ICT_NEW)
+    assert sorted(F.page_links(ICT_NEW, 'http://www.ict.cas.cn/yjdw/yjy2020/')) == [1, 2, 3]
+
+
+CASIA_NEW = ("<html><head><title>研究员(正高级工程师)----中国科学院自动化研究所</title></head><body><ul>"
+             "<li class=\"col-25\"><a class=\"db\" href=\"./202404/t20240422_7129799.html\" title=\"范国梁\"><div class=\"img-boxs\"><img src=\"a.jpg\"/></div><div class=\"name\">范国梁</div></a></li>"
+             "<li class=\"col-25\"><a class=\"db\" href=\"./202404/t20240425_7131796.html\" title=\"高晋\"><div class=\"name\">高晋</div></a></li></ul>"
+             "<div id=\"pages\"><div class=\"pages\"><span>1</span><a href='index_1.html'>2</a></div>"
+             "<span id=\"more\" data-page=\"0\" data-pagecount=\"7\">查看更多</span></div></body></html>")
+
+
+def test_casia_new_name_cards_and_pager():
+    rows = F.FORMATS['cas_name_cards'][0](CASIA_NEW)
+    assert [r['name_listed'] for r in rows] == ['范国梁', '高晋'] and rows[0]['titles'] == ['研究员(正高级工程师)']
+    assert F.is_paged(CASIA_NEW) and sorted(F.page_links(CASIA_NEW, 'https://ia.cas.cn/rcdw/yjy/')) == [1, 2, 3, 4, 5, 6]
