@@ -96,8 +96,16 @@ def surname_ok(at, bt):
     return False
 
 
+_CJK = re.compile(r"[\u3400-\u9fff]")
+
+
 def match_one(name, held):
     """Kind of match between a found name and one held name: 'exact' | 'variant' | None."""
+    # Han names (SEU 2026-12-01): parse() keeps Latin tokens only, so a Chinese name never matched itself and SEU's
+    # discovery followed no listing link of its Han-keyed PIs. Two names written in CJK characters match exactly when they
+    # are equal with all whitespace (incl. &nbsp; padding such as '祁   磊') removed.
+    if _CJK.search(name or "") and _CJK.search(held or ""):
+        return "exact" if re.sub(r"[\s\u00a0\u3000]+", "", name) == re.sub(r"[\s\u00a0\u3000]+", "", held) else None
     p, q = parse(name), parse(held)
     pt, qt = p["tokens"], q["tokens"]
     if not pt or not qt:
