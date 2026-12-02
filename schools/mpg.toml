@@ -121,7 +121,7 @@ computing_departments = ["MPI-INF", "MPI-SWS", "MPI-IS", "MPI-SP"]
 center_units = []
 profile_id_pattern = ''
 home_units = { "MPI for Informatics" = 'informati[ck]|\bmpi-inf\b|\bmpii\b|saarbr', "MPI for Software Systems" = 'software\s+systems|softwaresysteme|\bmpi-sws\b', "MPI for Intelligent Systems" = 'intelligent\s+systems|intelligente\s+systeme|\bmpi-is\b|\bperceiving\b|\bempirical\s+inference\b|\bhaptic\b|\bmodern\s+magnetic\b|\bphysical\s+intelligence\b|\bsocial\s+foundations\b|\brobot\s+learning\b', "MPI for Security and Privacy" = 'security\s+and\s+privacy|\bmpi-sp\b|\bmpi-csp\b' }
-rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bscientific\s+member\s+emerit|\bdirector\s+emerit|\bformer\s+director', research = '\bresearch\s+(?:group\s+)?(?:leader|head)|\bgroup\s+leader|\bindependent\s+research|\bsenior\s+research(?:er)?\b|\bscientist\b|\bpostdoc', adjunct = '\badjunct\b|\bexternal\s+scientific\s+member|\bhonorary\s+professor|\baffiliate', visiting = '\bvisiting\b|\bguest\b', ladder = '\b(?:managing\s+|founding\s+)?director\b|\bscientific\s+member\b|\bprofessor\b|\bprof\.|\bpi\b|\bhead\s+of\s+(?:the\s+)?(?:department|institute)' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|(?:^|\s)em\.(?:$|\s)|\bscientific\s+member\s+emerit|\bdirector\s+emerit|\bformer\s+director', research = '\bresearch\s+(?:group\s+)?(?:leader|head)|\bgroup\s+leader|\bindependent\s+research|\bsenior\s+research(?:er)?\b|\bscientist\b|\bpostdoc', adjunct = '\badjunct\b|\bexternal\s+scientific\s+member|\bhonorary\s+professor|\baffiliate', visiting = '\bvisiting\b|\bguest\b', ladder = '\b(?:managing\s+|founding\s+)?directors?\b|\bscientific\s+member\b|\bprofessor\b|\bprof\.|\bpi\b|\bhead\s+of\s+(?:the\s+)?(?:department|institute)' }
 
 [sweep_check]
 exceptions = []
@@ -174,8 +174,32 @@ name = "Max Planck Institute for Intelligent Systems"
 unit = "Max Planck Institute for Intelligent Systems (Tübingen and Stuttgart)"
 title_match = 'director|professor|prof\.|group\s+leader|research\s+group|emerit|intelligent\s+systems'
 coverage = "full"
-url = "https://is.mpg.de/person"
-  # No listing slot: is.mpg.de disallows ClaudeBot/anthropic-ai in robots.txt and serves a bot challenge (host use = none); Wayback captures of it are not used either. See STAGE-1.md.
+url = "https://www.mpg.de/1342929/intelligent-systems-tuebingen"
+  # is.mpg.de stays `none` (robots.txt names ClaudeBot / anthropic-ai, bot challenge). D-0107: the MPI-IS roster is the Max Planck Society's own
+  # institute pages on www.mpg.de (robots allow AI agents), directors only; one slot per site, both required (listing_groups) in the era both exist.
+  [[departments.listings]]
+  slot = "MPG.de Tuebingen directors"
+  kind = "main"
+  url = "www.mpg.de/1342929/intelligent-systems-tuebingen"
+  from = "20160101"
+  to = "20261231"
+  format = "mpg_mpgde_institute_directors"
+  min_entries = 1
+
+  [[departments.listings]]
+  slot = "MPG.de Stuttgart directors"
+  kind = "main"
+  url = "www.mpg.de/154324/intelligent-systems-stuttgart"
+  from = "20160101"
+  to = "20261231"
+  format = "mpg_mpgde_institute_directors"
+  min_entries = 1
+
+  [[departments.listing_groups]]
+  name = "MPI-IS directors, both sites"
+  from = "20160101"
+  to = "20261231"
+  slots = ["MPG.de Tuebingen directors", "MPG.de Stuttgart directors"]
 
 [[departments]]
 code = "MPI-SP"
@@ -246,3 +270,9 @@ host = "is.mpg.de"
 use = "none"
 purpose = "MPI-IS site: robots.txt names ClaudeBot/anthropic-ai with Disallow: / and serves a bot challenge"
 probe = "https://is.mpg.de/person"
+
+[[hosts]]
+host = "www.mpg.de"
+use = "live"
+purpose = "Max Planck Society institute pages: the MPI-IS directors roster (D-0107); robots.txt allows AI agents; Wayback captures for the dated eras"
+probe = "https://www.mpg.de/1342929/intelligent-systems-tuebingen"
