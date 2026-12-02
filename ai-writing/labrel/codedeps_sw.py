@@ -47,7 +47,8 @@ CI = {
 }
 CS = {'ray': r'\bRay\b', 'sage': r'\bSageMath\b', 'R': r'\bR (?:package|language|software|v?\d)|R Core Team|RStudio', 'c++': r'C\+\+(?:1\d|2\d)?\b', 'java': r'\bJava(?!Script)\b|\bMaven\b|\bGradle\b|\bSpring Boot\b',
       'js': r'JavaScript|TypeScript', 'python': r'\bPython\b'}
-BUDGET = 38 * 60
+BUDGET = 20 * 60
+WORKERS = 32
 RX = {k: re.compile(v, re.I) for k, v in CI.items()}
 RX.update({k: re.compile(v) for k, v in CS.items()})
 
@@ -76,12 +77,12 @@ def cmd_scan():
     done = {r[0] for r in db.execute('select path from sw_done')}
     files = [f for r in ROUNDS for f in sorted(glob.glob(str(W / r / 'sections' / 'sections-*.sqlite'))) if f not in done]
     t0 = time.time()
-    with ProcessPoolExecutor(16) as ex:
-        for i in range(0, len(files), 16):
+    with ProcessPoolExecutor(WORKERS) as ex:
+        for i in range(0, len(files), WORKERS):
             if time.time() - t0 > BUDGET:
                 print('budget reached; rerun to continue', flush=True)
                 return
-            for path, rows in ex.map(one_file, files[i:i + 16]):
+            for path, rows in ex.map(one_file, files[i:i + WORKERS]):
                 db.executemany('insert into sw values (?,?)', rows)
                 db.execute('insert into sw_done values (?)', (path,)); db.commit()
                 print(path.split('/')[-3], path.split('/')[-1], len(rows), flush=True)
