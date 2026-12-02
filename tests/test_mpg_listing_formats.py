@@ -62,3 +62,26 @@ def test_mpg_inf_departments_2022_headers_and_tables():
         ('Evangelos Kipouridis', 'Research group leader', 'Approximation Algorithms'),
         ('Bernt Schiele', 'Director', 'D2 Computer Vision and Machine Learning')]
     assert rows[0]['quote'] == 'D1 Algorithms and Complexity Prof. Danupon Na Nongkai, Ph.D.'
+
+
+# Trimmed from the Wayback capture www.mpi-sws.org/people/, 2019-07-20.
+SWS_2019 = '''<h2 class="page__section-hd">Faculty</h2>
+<section class="section"><header class="section__hd"><h3 class="section__ttl"></h3></header><div class="section__bd"><div class="people__lst">
+<div class="people__itm"><a href="https://www.mpi-sws.org/people/dreyer/" class="people__ct people__lnk"><article class="person"><header class="person__hd">
+<h4 class="person__name">Derek Dreyer</h4></header></article></a></div></div></div></section>
+<section class="section"><header class="section__hd"><h3 class="section__ttl">Research Group Leaders</h3></header><div class="section__bd"><div class="people__lst">
+<div class="people__itm"><a href="https://www.mpi-sws.org/people/cikenmey/" class="people__ct people__lnk"><article class="person"><header class="person__hd">
+<h4 class="person__name">Christian Ikenmeyer</h4></header></article></a></div></div></div></section>
+<section class="section"><header class="section__hd"><h3 class="section__ttl">Visiting Researchers</h3></header><div class="section__bd">
+<div class="people__itm"><a href="https://x/" class="people__lnk"><article class="person"><h4 class="person__name">A Visitor</h4></article></a></div></div></section>
+<h2 class="page__section-hd">Doctoral Students and Interns</h2>
+<section class="section"><header class="section__hd"><h3 class="section__ttl">Doctoral Students</h3></header><div class="section__bd">
+<div class="people__itm"><a href="https://x/s" class="people__lnk"><article class="person"><h4 class="person__name">A Student</h4></article></a></div></div></section>'''
+
+
+def test_mpg_sws_people_cards_keep_only_faculty_sections():
+    fmt, rows = F.parse(SWS_2019)
+    assert fmt == 'mpg_sws_people_cards'
+    assert [(r['name_listed'], r['titles'], r['quote_parts'], r['profile']) for r in rows] == [
+        ('Derek Dreyer', ['Faculty'], ['Derek Dreyer', 'Faculty'], 'https://www.mpi-sws.org/people/dreyer/'),
+        ('Christian Ikenmeyer', ['Research Group Leaders'], ['Christian Ikenmeyer', 'Research Group Leaders'], 'https://www.mpi-sws.org/people/cikenmey/')]
