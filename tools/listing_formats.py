@@ -4077,3 +4077,57 @@ def nju_software_joomla_faculty(h):
 
 
 FORMATS['nju_software_joomla_faculty'] = (nju_software_joomla_faculty, re.compile(r'(?!)'))
+
+
+UWM_STAT_GROUPS = {'department': 'Faculty', 'emeritus': 'Emeritus', 'affiliate': 'Affiliate', 'teaching staff': 'Teaching Staff'}
+
+
+def uwmadison_stat_directory(h):
+    """UW-Madison Statistics Drupal 7 'Faculty Directory' 2016-2018 (www.stat.wisc.edu/faculty-directory): one table per group under h2.pane-title
+    (Department, Emeritus, Affiliate, Teaching Staff), a row per person with last name, first name, phone, room, e-mail id and a home-page link.
+    The page prints no rank, so the group is the title; phone, room and e-mail are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for table in soup.select('table.views-table'):
+        pane = table.find_previous('h2', class_='pane-title')
+        group = UWM_STAT_GROUPS.get(' '.join(pane.get_text(' ', strip=True).split()).lower()) if pane else None
+        if group is None:
+            continue
+        for tr in table.select('tbody tr'):
+            last, first = tr.select_one('td.views-field-field-lastname'), tr.select_one('td.views-field-field-firstname')
+            if last is None or first is None:
+                continue
+            ln, fn = ' '.join(last.get_text(' ', strip=True).split()), ' '.join(first.get_text(' ', strip=True).split())
+            if not ln:
+                continue
+            a = tr.select_one('td.views-field-field-link a[href]')
+            out.append(dict(name_listed=f'{ln}, {fn}' if fn else ln, titles=[group], homepage=a['href'].strip() if a else None, division=group))
+    return out
+
+
+FORMATS['uwmadison_stat_directory'] = (uwmadison_stat_directory, re.compile(r'views-field-field-lastname'))
+
+
+def uwmadison_engr_directory(h):
+    """UW-Madison College of Engineering departmental directory 2016-2026 (directory.engr.wisc.edu/<dept>/, /<dept>/faculty/): h3.listing group
+    headings (Department Chair, Faculty, Adjunct/Affiliate, Emeritus Faculty, Faculty Affiliates from Outside the College of Engineering, ...), a
+    div.profileDisplay per person with the name in h3.display > a and the printed title(s) in p.title. The group is kept as `division` and, when a
+    card has no printed title, as the title; contact lines, interests and courses are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.profileDisplay'):
+        a = card.select_one('h3.display a')
+        if a is None:
+            continue
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        t = card.select_one('p.title')
+        title = ' '.join(t.get_text(' ', strip=True).split()) if t else ''
+        head = card.find_previous('h3', class_='listing')
+        group = ' '.join(head.get_text(' ', strip=True).split()) if head else None
+        if not name or not (title or group):
+            continue
+        out.append(dict(name_listed=name, titles=[title or group], homepage=None, division=group, profile=a.get('href')))
+    return out
+
+
+FORMATS['uwmadison_engr_directory'] = (uwmadison_engr_directory, re.compile(r'class="profileDisplay"'))

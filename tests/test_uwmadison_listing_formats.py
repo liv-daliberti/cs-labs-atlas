@@ -1,0 +1,48 @@
+import listing_formats as F
+
+
+STAT = '''
+<h2 class="pane-title"> Department </h2>
+<table class="views-table cols-7"><thead><tr><th class="views-field views-field-field-lastname">Last Name</th></tr></thead>
+<tbody>
+<tr class="odd"><td class="views-field views-field-field-lastname"> Wahba </td><td class="views-field views-field-field-firstname"> Grace </td>
+<td class="views-field views-field-field-phone"> 2-3620 </td><td class="views-field views-field-field-room"> 1235B </td>
+<td class="views-field views-field-field-link"><a href="http://www.stat.wisc.edu/%7Ewahba/" rel="nofollow">link</a></td></tr>
+</tbody></table>
+<h2 class="pane-title"> Emeritus </h2>
+<table class="views-table cols-7"><thead><tr><th class="views-field views-field-field-lastname">Last Name</th></tr></thead>
+<tbody>
+<tr class="odd"><td class="views-field views-field-field-lastname"> Box </td><td class="views-field views-field-field-firstname"> George </td>
+<td class="views-field views-field-field-link"></td></tr>
+</tbody></table>
+<h2 class="pane-title"> Events </h2>
+<table class="views-table"><tbody><tr><td class="views-field views-field-field-lastname"> Nobody </td></tr></tbody></table>
+'''
+
+ENGR = '''
+<h3 class="listing">Department Chair</h3><div class="profileDisplay">
+<a href="/ece/Faculty/Booske_John/"><img class="profilePicture" src="x.jpg" /></a>
+<div class="profileText"><h3 class="display"><a class="display" href="/ece/Faculty/Booske_John/">John Booske</a></h3><br>
+<p class="title">Bluemke Professor, Vilas Distinguished Achievement Professor</p>
+<div class="profileSubText"><p><b>Contact:</b> <a href="mailto:x@wisc.edu">x@wisc.edu</a>, (608) 262-3618</p></div></div></div>
+<h3 class="listing">Emeritus Faculty</h3><div class="profileDisplay">
+<div class="profileText"><h3 class="display"><a class="display" href="/ece/Faculty/Old_Person/">Old Person</a></h3><br><p class="title"></p></div></div>
+'''
+
+
+def test_stat_directory_uses_group_as_title_and_drops_contacts():
+    rows = F.uwmadison_stat_directory(STAT)
+    assert [(r['name_listed'], r['titles'], r['division']) for r in rows] == [
+        ('Wahba, Grace', ['Faculty'], 'Faculty'), ('Box, George', ['Emeritus'], 'Emeritus')]
+    assert rows[0]['homepage'] == 'http://www.stat.wisc.edu/%7Ewahba/'
+    assert 'phone' not in str(rows) and '1235B' not in str(rows)
+    assert F.parse(STAT)[0] == 'uwmadison_stat_directory'
+
+
+def test_engr_directory_keeps_title_group_and_profile():
+    rows = F.uwmadison_engr_directory(ENGR)
+    assert [(r['name_listed'], r['titles'], r['division']) for r in rows] == [
+        ('John Booske', ['Bluemke Professor, Vilas Distinguished Achievement Professor'], 'Department Chair'),
+        ('Old Person', ['Emeritus Faculty'], 'Emeritus Faculty')]
+    assert rows[0]['profile'] == '/ece/Faculty/Booske_John/'
+    assert 'wisc.edu' not in str(rows) and '262-3618' not in str(rows)
