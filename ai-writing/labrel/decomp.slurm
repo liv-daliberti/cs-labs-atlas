@@ -5,7 +5,7 @@
 #SBATCH --account=mltheory
 #SBATCH --exclude=node302,node014,node805,node808
 #SBATCH --cpus-per-task=8
-#SBATCH --mem=24G
+#SBATCH --mem=40G
 #SBATCH --time=02:00:00
 #SBATCH --output=ai-writing/logs/labrel-decomp-%j.out
 set -euo pipefail

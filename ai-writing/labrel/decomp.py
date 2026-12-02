@@ -432,6 +432,100 @@ def cmd_t2(a):
     log(wrote='t2', end_total=pf['end_total'], ci=ci['end_total'])
 
 
+# ------------------------------------------------------------------ T2 density-matched (coordinator follow-up 2026-12-01)
+def fixed_pool_dfield(sub, V, N, rng):
+    """d_field with every year's candidate pool cut to N randomly drawn papers of that year (the same rule as labrel.field_and_novelty otherwise:
+    mean distance to the 10 nearest candidates sharing no lab with the query; queries are every paper of the year)."""
+    labsets = sub['labs'].map(frozenset).to_numpy()
+    years = sub['year'].to_numpy()
+    rows = sub['r'].to_numpy()
+    out = np.full(len(sub), np.nan, np.float32)
+    for y in range(LR.FIRST, LR.LAST + 1):
+        iy = np.nonzero(years == y)[0]
+        pool = rng.choice(iy, size=N, replace=False) if len(iy) > N else iy
+        Q, B = V[rows[iy]], V[rows[pool]]
+        lq, lb = labsets[iy], labsets[pool]
+
+        def excl(qi, cand, lq=lq, lb=lb):
+            return np.array([bool(lq[qi] & lb[c]) for c in cand])
+        out[iy] = 1.0 - LR.topk_mean_sim(Q, B, LR.K_FIELD, exclude=excl)
+    return out
+
+
+def t2_split(pl, d):
+    """Shift-share (end years and windows) of the weighted mean of d over the rows of pl (lab x subfield cells, weights 1/n_labs)."""
+    lab_c = pd.factorize(pl['lab'])[0]
+    sub_c = pd.factorize(pl['subfield'])[0]
+    cu, cell_c = np.unique(lab_c.astype(np.int64) * (sub_c.max() + 1) + sub_c, return_inverse=True)
+    lab_of_cell = (cu // (sub_c.max() + 1)).astype(int)
+    ncell, nlab = len(cu), lab_c.max() + 1
+    yr, w = pl['year'].to_numpy(), pl['w'].to_numpy(float)
+    ok = np.isfinite(d)
+    res = {}
+    for name, sets in (('end', {0: [2016], 1: [2025]}), ('window', {0: [2016, 2017, 2018], 1: [2023, 2024, 2025]})):
+        W, S = {}, {}
+        for t, ys in sets.items():
+            m = np.isin(yr, ys) & ok
+            W[t] = np.bincount(cell_c[m], weights=w[m], minlength=ncell)
+            S[t] = np.bincount(cell_c[m], weights=w[m] * d[m], minlength=ncell)
+        res[name] = shift_share(None, lab_of_cell, W, S, (0, 1), ncell, nlab)
+    return res
+
+
+_DD = {}
+
+
+def _density_draw(seed):
+    sub, V, N, pl, lp = _DD['sub'], _DD['V'], _DD['N'], _DD['pl'], _DD['lp']
+    rng = np.random.default_rng(seed)
+    d = fixed_pool_dfield(sub, V, N, rng)
+    dk = pd.Series(d, index=sub['k'].to_numpy())
+    dk = dk[~dk.index.duplicated()]
+    pl2 = pl
+    t2 = t2_split(pl2, pl2['k'].map(dk).to_numpy(float))
+    x = lp[['k', 'lab', 'year', 'ai_share_main', 'w', 'pre']].copy()
+    x['d_field'] = x['k'].map(dk).to_numpy(float)
+    x['z_field_lab'] = LR.standardise_within_lab(x, 'd_field', x['pre'], LR.MIN_PRE)
+    fit = LR.dose_fit(x, 'z_field_lab', POST)
+    raw = LR.dose_fit(x, 'd_field', POST)
+    yrmean = {int(y): float(np.average(g['d_field'][g['d_field'].notna()], weights=g['w'][g['d_field'].notna()])) for y, g in x.groupby('year')}
+    return dict(t2=t2, dose_z=fit['ai_per_10pts']['b'], dose_z_n=fit['n'], dose_raw=raw['ai_per_10pts']['b'], yearly_mean_measure_rows=yrmean)
+
+
+def cmd_t2density(a):
+    df = LR.papers()
+    idx, V = LR.space('abs:specter2_proximity', df)
+    sub = df.iloc[idx].reset_index(drop=True)
+    sub['r'] = np.arange(len(sub))
+    counts = sub.groupby('year').size()
+    N = int(counts.min())
+    log(pool_by_year=counts.to_dict(), N=N, draws=a.boot)
+    pl = t2_data()
+    lp = pd.read_parquet(LR.OUT / 'measures_abs_specter2_proximity.parquet', columns=['k', 'lab', 'year', 'ai_share_main', 'w', 'pre'])
+    _DD.update(sub=sub, V=V, N=N, pl=pl, lp=lp)
+    draws = []
+    with mp.get_context('fork').Pool(a.procs) as pool:
+        for i, r in enumerate(pool.imap(_density_draw, [SEED + 1000 + i for i in range(a.boot)], chunksize=1)):
+            draws.append(r)
+            log(draw=i + 1)
+    def agg(get):
+        v = np.array([get(r) for r in draws], float)
+        return dict(mean=float(v.mean()), sd=float(v.std(ddof=1)), lo=float(np.percentile(v, 2.5)), hi=float(np.percentile(v, 97.5)))
+    out = dict(generated=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), draws=a.boot, pool_size=N, pool_by_year={str(k): int(v) for k, v in counts.items()},
+               note='candidate pool of each year cut to N papers (the smallest year); queries stay every paper; draw spread only (labs not resampled)',
+               t2={nm: {k: agg(lambda r, nm=nm, k=k: r['t2'][nm][k]) for k in ('total', 'within', 'lab_composition', 'topic_composition', 'D0', 'D1', 'fixed_panel_change')}
+                   for nm in ('end', 'window')},
+               dose_z=agg(lambda r: r['dose_z']), dose_raw=agg(lambda r: r['dose_raw']), dose_z_n=draws[0]['dose_z_n'],
+               yearly_mean=agg_years(draws))
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / 't2_density.json').write_text(json.dumps(out, indent=1, default=float))
+    log(wrote='t2_density', end_total=out['t2']['end']['total'], dose=out['dose_z'])
+
+
+def agg_years(draws):
+    return {str(y): float(np.mean([r['yearly_mean_measure_rows'][y] for r in draws])) for y in draws[0]['yearly_mean_measure_rows']}
+
+
 def cmd_merge(a):
     out = dict(generated=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), t1={}, t2=None)
     for sp in ('abs:specter2_proximity', 'ft_specter2', 'cites'):
@@ -440,13 +534,15 @@ def cmd_merge(a):
             out['t1'][sp] = json.loads(f.read_text())
     if (OUT / 't2.json').exists():
         out['t2'] = json.loads((OUT / 't2.json').read_text())
+    if (OUT / 't2_density.json').exists():
+        out['t2_density'] = json.loads((OUT / 't2_density.json').read_text())
     (OUT / 'decomp.json').write_text(json.dumps(out, indent=1))
     log(wrote=str(OUT / 'decomp.json'), spaces=list(out['t1']))
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['t1', 't2', 'merge'])
+    ap.add_argument('cmd', choices=['t1', 't2', 't2density', 'merge'])
     ap.add_argument('--space', default='abs:specter2_proximity')
     ap.add_argument('--boot', type=int, default=200)
     ap.add_argument('--procs', type=int, default=8)
