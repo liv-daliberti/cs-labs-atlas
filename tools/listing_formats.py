@@ -4220,3 +4220,12 @@ def uwmadison_cs_people_list(h):
 
 
 FORMATS['uwmadison_cs_people_list'] = (uwmadison_cs_people_list, re.compile(r'views-field-field-full-name'))
+
+
+def uwmadison_cs_any(h):
+    """UW-Madison Computer Sciences /people/faculty across its platform change: the Drupal 7 list (2016 to the 2019-20 migration) or the WordPress faculty-card
+    page (2020-2023, one 'all faculty' list holding every category), whichever the capture is."""
+    return uwmadison_cs_people_list(h) or uwmadison_ischool_members(h)
+
+
+FORMATS['uwmadison_cs_any'] = (uwmadison_cs_any, re.compile(r'views-field-field-full-name|class="faculty-member '))

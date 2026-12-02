@@ -134,3 +134,9 @@ def test_cs_people_list_keeps_name_title_and_drops_contacts():
     assert [(r['name_listed'], r['titles'], r['division']) for r in rows] == [('Aditya Akella', ['Professor'], 'Full-Time Faculty')]
     assert 'wisc.edu' not in str(rows) and '890-0122' not in str(rows)
     assert F.parse(CS_OLD)[0] == 'uwmadison_cs_people_list'
+
+
+def test_cs_any_reads_both_platforms():
+    wp = ISCHOOL.replace('Faculty &amp; Teaching Staff', 'all faculty')
+    assert [r['name_listed'] for r in F.uwmadison_cs_any(CS_OLD)] == ['Aditya Akella']
+    assert [r['name_listed'] for r in F.uwmadison_cs_any(wp)][0] == 'Catherine Arnott Smith'
