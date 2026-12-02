@@ -765,9 +765,9 @@
   {
    "pi": "陈旭",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://jszy.whu.edu.cn/chenxu1/zh_cn: ok; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/83/6331-42: no_homepage_url.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -801,6 +801,18 @@
      "url": null,
      "at": "2026-11-25T05:13:37+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/chenxu1/zh_cn",
+     "at": "2026-12-02T08:19:44+00:00",
+     "sha256": "7116186227aae01c55c78081cf80522abb429fb5785406de460d3d7a8abe9f48",
+     "name_quote": "ation Student Information My Album Blog 陈旭 Professor&nbsp;&nbsp; Supervisor of Doctorate Candidates&nbsp;&nbsp; Supervisor of Master's Candi",
+     "tie_quote": "Wuhan University Chen Xu--Home--Home News Official network 中文 Home Scientific Research Research Fiel",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'."
     }
    ],
    "places_checked": [
@@ -811,11 +823,38 @@
    "checked_at": "2026-11-25T05:13:37+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/chenxu1/zh_cn",
+   "kind": "lab_site",
+   "sha256": "7116186227aae01c55c78081cf80522abb429fb5785406de460d3d7a8abe9f48",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/chenxu1/zh_cn",
+     "at": "2026-12-02T08:19:44+00:00",
+     "sha256": "7116186227aae01c55c78081cf80522abb429fb5785406de460d3d7a8abe9f48",
+     "name_quote": "ation Student Information My Album Blog 陈旭 Professor&nbsp;&nbsp; Supervisor of Doctorate Candidates&nbsp;&nbsp; Supervisor of Master's Candi",
+     "tie_quote": "Wuhan University Chen Xu--Home--Home News Official network 中文 Home Scientific Research Research Fiel",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/chenxu1/zh_cn",
+    "rejected_url": null
+   },
+   "verification_quote": "formationMyAlbumBlog陈旭ProfessorSupervisoro"
   },
   {
    "pi": "陈震中",
@@ -1353,9 +1392,9 @@
   {
    "pi": "高建华",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://jszy.whu.edu.cn/gaojianhua/zh_CN/article/180994/list/index.htm: ok; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -1389,6 +1428,18 @@
      "url": null,
      "at": "2026-11-25T05:42:07+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jszy.whu.edu.cn/gaojianhua/zh_CN/index.htm",
+     "at": "2026-12-02T08:21:45+00:00",
+     "sha256": "316cbf904a6e9e9d620c1e5c3a9010c071189b5e4729f3dfd6080eebd6010861",
+     "name_quote": "武汉大学 高建华--中文主页--首页 English &nbsp; 高建华 ( 副教授 ) 性别： 男 学历： 博士研究生毕业 所在单位： 计算机学院 出生日期： 1973-10-01 在职信息： 在职 入职时",
+     "tie_quote": "武汉大学 高建华--中文主页--首页 English &nbsp; 高建华 ( 副教授 ) 性别： 男 学历： 博士研究生毕业 所在单位： 计算机学院 出生日期： 1973-10-01 在职信息： 在",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'. (the PI's faculty-space home page, not the listing page https://jszy.whu.edu.cn/gaojianhua/zh_CN/article/180994/list/index.htm, is recorded as the website)"
     }
    ],
    "places_checked": [
@@ -1398,11 +1449,38 @@
    "checked_at": "2026-11-25T05:42:07+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://jszy.whu.edu.cn/gaojianhua/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "316cbf904a6e9e9d620c1e5c3a9010c071189b5e4729f3dfd6080eebd6010861",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jszy.whu.edu.cn/gaojianhua/zh_CN/index.htm",
+     "at": "2026-12-02T08:21:45+00:00",
+     "sha256": "316cbf904a6e9e9d620c1e5c3a9010c071189b5e4729f3dfd6080eebd6010861",
+     "name_quote": "武汉大学 高建华--中文主页--首页 English &nbsp; 高建华 ( 副教授 ) 性别： 男 学历： 博士研究生毕业 所在单位： 计算机学院 出生日期： 1973-10-01 在职信息： 在职 入职时",
+     "tie_quote": "武汉大学 高建华--中文主页--首页 English &nbsp; 高建华 ( 副教授 ) 性别： 男 学历： 博士研究生毕业 所在单位： 计算机学院 出生日期： 1973-10-01 在职信息： 在",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'. (the PI's faculty-space home page, not the listing page https://jszy.whu.edu.cn/gaojianhua/zh_CN/article/180994/list/index.htm, is recorded as the website)"
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'. (the PI's faculty-space home page, not the listing page https://jszy.whu.edu.cn/gaojianhua/zh_CN/article/180994/list/index.htm, is recorded as the website)",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://jszy.whu.edu.cn/gaojianhua/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "龚奕利",
@@ -1462,9 +1540,9 @@
   {
    "pi": "关焕梅",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/04/7025: no_homepage_url.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -1499,6 +1577,18 @@
      "url": null,
      "at": "2026-11-25T05:51:49+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/guanhuanmei/zh_CN/index.htm",
+     "at": "2026-12-02T07:55:50+00:00",
+     "sha256": "6c0e80aac1a01cf0d985d44fccc2f8e5d17688500be2fe4e3576c47e76f870d6",
+     "name_quote": "武汉大学 关焕梅--中文主页--首页 访问量： 最后更新时间： - - | 新闻网 | 中文官网 | 手机版 | X 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 ",
+     "tie_quote": "关焕梅 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/guanhuanmei/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 关焕梅's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -1508,11 +1598,38 @@
    "checked_at": "2026-11-25T05:51:49+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/guanhuanmei/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "6c0e80aac1a01cf0d985d44fccc2f8e5d17688500be2fe4e3576c47e76f870d6",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/guanhuanmei/zh_CN/index.htm",
+     "at": "2026-12-02T07:55:50+00:00",
+     "sha256": "6c0e80aac1a01cf0d985d44fccc2f8e5d17688500be2fe4e3576c47e76f870d6",
+     "name_quote": "武汉大学 关焕梅--中文主页--首页 访问量： 最后更新时间： - - | 新闻网 | 中文官网 | 手机版 | X 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 ",
+     "tie_quote": "关焕梅 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/guanhuanmei/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 关焕梅's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 关焕梅's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/guanhuanmei/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "韩镇",
@@ -1628,9 +1745,9 @@
   {
    "pi": "何德彪",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://jszy.whu.edu.cn/hedebiao/zh_cn: ok; department_listing https://cs.whu.edu.cn/plus/list.php?tid=36: ok_wayback; dblp_person_url https://dblp.org/pid/87/7765: no_homepage_url.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -1664,6 +1781,18 @@
      "url": null,
      "at": "2026-11-25T05:14:38+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/hedebiao/zh_cn",
+     "at": "2026-12-02T08:19:53+00:00",
+     "sha256": "32db697f123762fd1e43d5d8b6a390e319dc75ae310e75df22522e914d505c51",
+     "name_quote": "武汉大学 何德彪--中文主页--首页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客 其他栏目 ",
+     "tie_quote": "武汉大学 何德彪--中文主页--首页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客 ",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'."
     }
    ],
    "places_checked": [
@@ -1674,11 +1803,38 @@
    "checked_at": "2026-11-25T05:14:38+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/hedebiao/zh_cn",
+   "kind": "lab_site",
+   "sha256": "32db697f123762fd1e43d5d8b6a390e319dc75ae310e75df22522e914d505c51",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/hedebiao/zh_cn",
+     "at": "2026-12-02T08:19:53+00:00",
+     "sha256": "32db697f123762fd1e43d5d8b6a390e319dc75ae310e75df22522e914d505c51",
+     "name_quote": "武汉大学 何德彪--中文主页--首页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客 其他栏目 ",
+     "tie_quote": "武汉大学 何德彪--中文主页--首页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客 ",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/hedebiao/zh_cn",
+    "rejected_url": null
+   },
+   "verification_quote": "武汉大学何德彪--中文主页--首页首页科学研究研究领域"
   },
   {
    "pi": "何发智",
@@ -2009,9 +2165,9 @@
   {
    "pi": "何政",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E8%AE%B2%E5%B8%88: ok_wayback; dblp_person_url https://dblp.org/pid/61/678-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-7700-0901/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -2047,6 +2203,18 @@
      "at": "2026-11-25T06:05:19+00:00",
      "result": "no_urls",
      "sha256": "aadd5d89d054d1c8f4d98ed8d2bbec253ff992d755e1f065a4ed85f99eb4b198"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/hezheng/zh_CN/index.htm",
+     "at": "2026-12-02T07:55:53+00:00",
+     "sha256": "962f5f4fe791f91f13d8c4db702d9aa7cd4ba9a25e72fd326e060ffbdd3887a0",
+     "name_quote": "武汉大学 何政--何政主页--首页 教师个人主页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客",
+     "tie_quote": "何政 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/hezheng/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 何政's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -2057,11 +2225,38 @@
    "checked_at": "2026-11-25T06:05:19+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/hezheng/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "962f5f4fe791f91f13d8c4db702d9aa7cd4ba9a25e72fd326e060ffbdd3887a0",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/hezheng/zh_CN/index.htm",
+     "at": "2026-12-02T07:55:53+00:00",
+     "sha256": "962f5f4fe791f91f13d8c4db702d9aa7cd4ba9a25e72fd326e060ffbdd3887a0",
+     "name_quote": "武汉大学 何政--何政主页--首页 教师个人主页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客",
+     "tie_quote": "何政 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/hezheng/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 何政's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 何政's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/hezheng/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "贺莲",
@@ -2341,9 +2536,9 @@
   {
    "pi": "黄浩",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/04/5616-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-3777-1488/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -2379,6 +2574,18 @@
      "at": "2026-11-25T05:42:50+00:00",
      "result": "no_urls",
      "sha256": "8bb164451cce926d033196c4bda5a066ba6883743111e00e18714f703f031df0"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/hh/zh_CN/index.htm",
+     "at": "2026-12-02T08:15:06+00:00",
+     "sha256": "06dcb9e6f6cabf4d854f501397f7b4d1d2fcf05779b3d3ce58ad6469762ab624",
+     "name_quote": "武汉大学 黄浩--中文主页--首页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客 其他栏目 语",
+     "tie_quote": "黄浩 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/hh/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 黄浩's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -2389,11 +2596,38 @@
    "checked_at": "2026-11-25T05:42:50+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/hh/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "06dcb9e6f6cabf4d854f501397f7b4d1d2fcf05779b3d3ce58ad6469762ab624",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/hh/zh_CN/index.htm",
+     "at": "2026-12-02T08:15:06+00:00",
+     "sha256": "06dcb9e6f6cabf4d854f501397f7b4d1d2fcf05779b3d3ce58ad6469762ab624",
+     "name_quote": "武汉大学 黄浩--中文主页--首页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客 其他栏目 语",
+     "tie_quote": "黄浩 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/hh/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 黄浩's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 黄浩's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/hh/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "黄竞伟",
@@ -3027,9 +3261,9 @@
   {
    "pi": "李晶",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/181/2820-55: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-8181-0886/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -3065,6 +3299,18 @@
      "at": "2026-11-25T05:45:34+00:00",
      "result": "no_urls",
      "sha256": "136d1bcb3c1876fd434130d5f33a0a89d749a9c8e4cabc696075c8739a730994"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/~3maiuq/zh_CN/index.htm",
+     "at": "2026-12-02T08:04:07+00:00",
+     "sha256": "358c16ea38396c927d2d0abb5d8df5901b01e64b7637e9d293078c385ba25bf0",
+     "name_quote": "武汉大学 李晶--中文主页--首页 English 中文 新闻网 中文官网 手机版 李晶 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息",
+     "tie_quote": "李晶 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/~3maiuq/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 李晶's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -3075,11 +3321,38 @@
    "checked_at": "2026-11-25T05:45:34+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/~3maiuq/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "358c16ea38396c927d2d0abb5d8df5901b01e64b7637e9d293078c385ba25bf0",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/~3maiuq/zh_CN/index.htm",
+     "at": "2026-12-02T08:04:07+00:00",
+     "sha256": "358c16ea38396c927d2d0abb5d8df5901b01e64b7637e9d293078c385ba25bf0",
+     "name_quote": "武汉大学 李晶--中文主页--首页 English 中文 新闻网 中文官网 手机版 李晶 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息",
+     "tie_quote": "李晶 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/~3maiuq/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 李晶's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 李晶's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://jszy.whu.edu.cn/~3maiuq/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "李俊娥",
@@ -3194,9 +3467,9 @@
   {
    "pi": "李清安",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/63/8378: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-0110-5405/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -3232,6 +3505,18 @@
      "at": "2026-11-25T05:45:11+00:00",
      "result": "no_urls",
      "sha256": "61f2e05f94b71150ce312cefdea18d1426a976a1f6ce78807273baddf3729f8e"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://liqingan.cn/",
+     "at": "2026-12-02T08:19:58+00:00",
+     "sha256": "dfeca34d6390ad250193f132978943c4df0e5bef532c191d71223ed32de0ca2d",
+     "name_quote": "李清安，博士，武汉大学计算机学院教授",
+     "tie_quote": "李清安 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://liqingan.cn/)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy) links 李清安's name to liqingan.cn, the ComSoft@WHU group site; its own /liqingan page reads '李清安，博士，武汉大学计算机学院教授' and /people lists him as faculty."
     }
    ],
    "places_checked": [
@@ -3242,11 +3527,38 @@
    "checked_at": "2026-11-25T05:45:11+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://liqingan.cn/",
+   "kind": "pi_homepage",
+   "sha256": "dfeca34d6390ad250193f132978943c4df0e5bef532c191d71223ed32de0ca2d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://liqingan.cn/",
+     "at": "2026-12-02T08:19:58+00:00",
+     "sha256": "dfeca34d6390ad250193f132978943c4df0e5bef532c191d71223ed32de0ca2d",
+     "name_quote": "李清安，博士，武汉大学计算机学院教授",
+     "tie_quote": "李清安 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://liqingan.cn/)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy) links 李清安's name to liqingan.cn, the ComSoft@WHU group site; its own /liqingan page reads '李清安，博士，武汉大学计算机学院教授' and /people lists him as faculty."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy) links 李清安's name to liqingan.cn, the ComSoft@WHU group site; its own /liqingan page reads '李清安，博士，武汉大学计算机学院教授' and /people lists him as faculty.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://liqingan.cn/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "李石君",
@@ -3555,9 +3867,9 @@
   {
    "pi": "李雪飞",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/16/6448-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-8572-3272/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -3593,6 +3905,18 @@
      "at": "2026-11-25T05:45:37+00:00",
      "result": "no_urls",
      "sha256": "19a3193ac09fce4ed43389fc391aeeb2696ceb186a34f2e730ca286635fdc894"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/lixuefei/zh_CN/index/252557/list/index.htm",
+     "at": "2026-12-02T08:03:55+00:00",
+     "sha256": "aa6104a713e6cf2026d0c488f729f4633373962d3d4603cb9fe612f71d1a03e7",
+     "name_quote": "武汉大学 李雪飞--中文主页--首页 教师个人主页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博",
+     "tie_quote": "李雪飞 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/lixuefei/zh_CN/index/252557/list/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 李雪飞's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -3603,11 +3927,38 @@
    "checked_at": "2026-11-25T05:45:37+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/lixuefei/zh_CN/index/252557/list/index.htm",
+   "kind": "lab_site",
+   "sha256": "aa6104a713e6cf2026d0c488f729f4633373962d3d4603cb9fe612f71d1a03e7",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/lixuefei/zh_CN/index/252557/list/index.htm",
+     "at": "2026-12-02T08:03:55+00:00",
+     "sha256": "aa6104a713e6cf2026d0c488f729f4633373962d3d4603cb9fe612f71d1a03e7",
+     "name_quote": "武汉大学 李雪飞--中文主页--首页 教师个人主页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博",
+     "tie_quote": "李雪飞 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/lixuefei/zh_CN/index/252557/list/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 李雪飞's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 李雪飞's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/lixuefei/zh_CN/index/252557/list/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "李艳",
@@ -3843,9 +4194,9 @@
   {
    "pi": "梁鹏",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/57/3505-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-2056-5346/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -3881,6 +4232,18 @@
      "at": "2026-11-25T05:46:16+00:00",
      "result": "no_urls",
      "sha256": "2bf8e7096e9229fb95c3f7df9605eb63848b675457904e9cb7dff102d7da704b"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/liangpeng/zh_CN/index.htm",
+     "at": "2026-12-02T08:15:46+00:00",
+     "sha256": "f85e2170564b4ca7daa7f8e5d881f4cc284fd766158528deb686226fb32b07c3",
+     "name_quote": "武汉大学 梁鹏--中文主页--首页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 其他栏目 语种 English ",
+     "tie_quote": "梁鹏 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/liangpeng/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 梁鹏's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -3891,11 +4254,38 @@
    "checked_at": "2026-11-25T05:46:16+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/liangpeng/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "f85e2170564b4ca7daa7f8e5d881f4cc284fd766158528deb686226fb32b07c3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/liangpeng/zh_CN/index.htm",
+     "at": "2026-12-02T08:15:46+00:00",
+     "sha256": "f85e2170564b4ca7daa7f8e5d881f4cc284fd766158528deb686226fb32b07c3",
+     "name_quote": "武汉大学 梁鹏--中文主页--首页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 其他栏目 语种 English ",
+     "tie_quote": "梁鹏 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/liangpeng/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 梁鹏's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 梁鹏's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/liangpeng/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "梁意文",
@@ -4613,9 +5003,9 @@
   {
    "pi": "罗飞",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E8%AE%B2%E5%B8%88: ok_wayback; dblp_person_url https://dblp.org/pid/83/1192-4: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-7320-5144/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -4651,6 +5041,18 @@
      "at": "2026-11-25T06:19:23+00:00",
      "result": "no_urls",
      "sha256": "ae0d1e21e2ca33e5754ea3622ab08c3945d68612f2d4a2ed64e5991c9811fa73"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/luofei/zh_CN/index.htm",
+     "at": "2026-12-02T08:11:48+00:00",
+     "sha256": "904816090cb5e36e9b18fcc8ec9beef07ef37066203900637c033d17e09b638b",
+     "name_quote": "武汉大学 罗飞--中文主页--首页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 教学研究 授课信息 获奖信息 招生信息 学生信息 我的相册 其他栏目 语种 English 罗飞 副教授 硕士生",
+     "tie_quote": "罗飞 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/luofei/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 罗飞's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -4661,11 +5063,38 @@
    "checked_at": "2026-11-25T06:19:23+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/luofei/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "904816090cb5e36e9b18fcc8ec9beef07ef37066203900637c033d17e09b638b",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/luofei/zh_CN/index.htm",
+     "at": "2026-12-02T08:11:48+00:00",
+     "sha256": "904816090cb5e36e9b18fcc8ec9beef07ef37066203900637c033d17e09b638b",
+     "name_quote": "武汉大学 罗飞--中文主页--首页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 教学研究 授课信息 获奖信息 招生信息 学生信息 我的相册 其他栏目 语种 English 罗飞 副教授 硕士生",
+     "tie_quote": "罗飞 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/luofei/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 罗飞's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 罗飞's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/luofei/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "罗敏",
@@ -5030,9 +5459,9 @@
   {
    "pi": "彭敏",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/57/495-2: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-8766-1105/person.json: no_urls; 1 further dated checks retained.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -5075,6 +5504,18 @@
      "at": "2026-11-25T06:10:10+00:00",
      "result": "no_urls",
      "sha256": "13feaab1794fa0e3dd5c4544c4f2ef07fd8234e8c77cc7c4be165ceec6891098"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/pengmin/zh_CN/index.htm",
+     "at": "2026-12-02T08:01:52+00:00",
+     "sha256": "2f2321e05351aa03b6847b934b5176e17809c04d42ee6375210b8467c952b7b6",
+     "name_quote": "武汉大学 彭敏--中文主页--首页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客 更多 ` 中",
+     "tie_quote": "彭敏 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/pengmin/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 彭敏's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -5085,11 +5526,38 @@
    "checked_at": "2026-11-25T06:10:10+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/pengmin/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "2f2321e05351aa03b6847b934b5176e17809c04d42ee6375210b8467c952b7b6",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/pengmin/zh_CN/index.htm",
+     "at": "2026-12-02T08:01:52+00:00",
+     "sha256": "2f2321e05351aa03b6847b934b5176e17809c04d42ee6375210b8467c952b7b6",
+     "name_quote": "武汉大学 彭敏--中文主页--首页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客 更多 ` 中",
+     "tie_quote": "彭敏 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/pengmin/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 彭敏's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 彭敏's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/pengmin/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "彭蓉",
@@ -5436,9 +5904,9 @@
   {
    "pi": "宋伟",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/62/1539-6: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-9218-6361/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -5474,6 +5942,18 @@
      "at": "2026-11-25T06:17:06+00:00",
      "result": "no_urls",
      "sha256": "b9344ba8851bfe01fda9ef7fb080efe98de93d7297e1d70ec398b75bab649fa3"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/songwei/zh_CN/index.htm",
+     "at": "2026-12-02T08:00:34+00:00",
+     "sha256": "e3ff228c44453cc964bf392577facb073c7d9df79df270c20570b78950b4a6a2",
+     "name_quote": "武汉大学 宋伟--中文主页--首页 教师个人主页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客",
+     "tie_quote": "宋伟 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/songwei/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 宋伟's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -5484,11 +5964,38 @@
    "checked_at": "2026-11-25T06:17:06+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/songwei/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "e3ff228c44453cc964bf392577facb073c7d9df79df270c20570b78950b4a6a2",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/songwei/zh_CN/index.htm",
+     "at": "2026-12-02T08:00:34+00:00",
+     "sha256": "e3ff228c44453cc964bf392577facb073c7d9df79df270c20570b78950b4a6a2",
+     "name_quote": "武汉大学 宋伟--中文主页--首页 教师个人主页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客",
+     "tie_quote": "宋伟 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/songwei/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 宋伟's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 宋伟's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/songwei/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "苏科华",
@@ -5613,9 +6120,9 @@
   {
    "pi": "谭成予",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://jszy.whu.edu.cn/tanchengyu/zh_CN/article/313492/list/index.htm: ok; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/09/11326: no_homepage_url.",
-   "audited_at": "2026-11-25T13:40:43+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:49+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -5649,6 +6156,18 @@
      "url": null,
      "at": "2026-11-25T06:10:13+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jszy.whu.edu.cn/tanchengyu/zh_CN/index.htm",
+     "at": "2026-12-02T08:21:42+00:00",
+     "sha256": "c4d18130be516a08d35febd48f17a70142944ead523676bddae41b781233d572",
+     "name_quote": "武汉大学 谭成予--中文主页--首页 English 新闻网 中文官网 手机版 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息",
+     "tie_quote": "武汉大学 谭成予--中文主页--首页 English 新闻网 中文官网 手机版 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'. (the PI's faculty-space home page, not the listing page https://jszy.whu.edu.cn/tanchengyu/zh_CN/article/313492/list/index.htm, is recorded as the website)"
     }
    ],
    "places_checked": [
@@ -5659,11 +6178,38 @@
    "checked_at": "2026-11-25T06:10:13+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://jszy.whu.edu.cn/tanchengyu/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "c4d18130be516a08d35febd48f17a70142944ead523676bddae41b781233d572",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jszy.whu.edu.cn/tanchengyu/zh_CN/index.htm",
+     "at": "2026-12-02T08:21:42+00:00",
+     "sha256": "c4d18130be516a08d35febd48f17a70142944ead523676bddae41b781233d572",
+     "name_quote": "武汉大学 谭成予--中文主页--首页 English 新闻网 中文官网 手机版 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息",
+     "tie_quote": "武汉大学 谭成予--中文主页--首页 English 新闻网 中文官网 手机版 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'. (the PI's faculty-space home page, not the listing page https://jszy.whu.edu.cn/tanchengyu/zh_CN/article/313492/list/index.htm, is recorded as the website)"
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'. (the PI's faculty-space home page, not the listing page https://jszy.whu.edu.cn/tanchengyu/zh_CN/article/313492/list/index.htm, is recorded as the website)",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://jszy.whu.edu.cn/tanchengyu/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "唐明",
@@ -5935,9 +6481,9 @@
   {
    "pi": "涂卫平",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/119/0299: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-6933-3298/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:43+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:49+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -5973,6 +6519,18 @@
      "at": "2026-11-25T05:53:27+00:00",
      "result": "no_urls",
      "sha256": "6e487b2c41487f784932f702f9ff4eba1bd1a2a75fdeb78626cf6c846150fb0d"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/tuweiping/zh_CN/index.htm",
+     "at": "2026-12-02T08:06:28+00:00",
+     "sha256": "7c13909bef24741224a5da13665878faeb100e28474ef0e7902c9d1e52f32366",
+     "name_quote": "武汉大学 涂卫平--中文主页--科学研究 科学研究 个人简介 研究方向 科研项目 论文成果 科研团队 成果展示 其他栏目 语种 English 涂卫平 教授 博士生导师 硕士生导师 主要任职：教授 所在单位：计",
+     "tie_quote": "涂卫平 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/tuweiping/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 涂卫平's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -5983,11 +6541,38 @@
    "checked_at": "2026-11-25T05:53:27+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/tuweiping/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "7c13909bef24741224a5da13665878faeb100e28474ef0e7902c9d1e52f32366",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/tuweiping/zh_CN/index.htm",
+     "at": "2026-12-02T08:06:28+00:00",
+     "sha256": "7c13909bef24741224a5da13665878faeb100e28474ef0e7902c9d1e52f32366",
+     "name_quote": "武汉大学 涂卫平--中文主页--科学研究 科学研究 个人简介 研究方向 科研项目 论文成果 科研团队 成果展示 其他栏目 语种 English 涂卫平 教授 博士生导师 硕士生导师 主要任职：教授 所在单位：计",
+     "tie_quote": "涂卫平 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/tuweiping/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 涂卫平's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 涂卫平's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/tuweiping/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "汪同庆",
@@ -6291,9 +6876,9 @@
   {
    "pi": "王健",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E8%AE%B2%E5%B8%88: ok_wayback; dblp_person_url https://dblp.org/pid/39/449-18: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-1559-9314/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:43+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:49+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -6329,6 +6914,18 @@
      "at": "2026-11-25T06:10:14+00:00",
      "result": "no_urls",
      "sha256": "d2a1c809a580af8a028967ff92b7a1322613b2ff61541a319d05d6ef2aea027d"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/wangjian4/zh_CN/index.htm",
+     "at": "2026-12-02T08:08:41+00:00",
+     "sha256": "7c17d772a7260eeeba1fe0b0b6ae50cefa4ce260d1777991c3271383764b7f66",
+     "name_quote": "武汉大学 王健--中文主页--首页 教师个人主页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客",
+     "tie_quote": "王健 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/wangjian4/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 王健's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -6339,11 +6936,38 @@
    "checked_at": "2026-11-25T06:10:14+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/wangjian4/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "7c17d772a7260eeeba1fe0b0b6ae50cefa4ce260d1777991c3271383764b7f66",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/wangjian4/zh_CN/index.htm",
+     "at": "2026-12-02T08:08:41+00:00",
+     "sha256": "7c17d772a7260eeeba1fe0b0b6ae50cefa4ce260d1777991c3271383764b7f66",
+     "name_quote": "武汉大学 王健--中文主页--首页 教师个人主页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客",
+     "tie_quote": "王健 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/wangjian4/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 王健's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 王健's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/wangjian4/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "王鹃",
@@ -6668,9 +7292,9 @@
   {
    "pi": "文卫东",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/16/943: no_homepage_url.",
-   "audited_at": "2026-11-25T13:40:43+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:49+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -6705,6 +7329,18 @@
      "url": null,
      "at": "2026-11-25T06:19:39+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/wenweidong/zh_CN/index.htm",
+     "at": "2026-12-02T08:06:28+00:00",
+     "sha256": "fb644cd9eceb85c490aa4a67514dccdfd0bd761bad3820581f3bbe938a2214d9",
+     "name_quote": "武汉大学 文卫东--中文主页--首页 教师个人主页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博",
+     "tie_quote": "文卫东 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/wenweidong/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 文卫东's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -6714,11 +7350,38 @@
    "checked_at": "2026-11-25T06:19:39+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/wenweidong/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "fb644cd9eceb85c490aa4a67514dccdfd0bd761bad3820581f3bbe938a2214d9",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/wenweidong/zh_CN/index.htm",
+     "at": "2026-12-02T08:06:28+00:00",
+     "sha256": "fb644cd9eceb85c490aa4a67514dccdfd0bd761bad3820581f3bbe938a2214d9",
+     "name_quote": "武汉大学 文卫东--中文主页--首页 教师个人主页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博",
+     "tie_quote": "文卫东 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/wenweidong/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 文卫东's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 文卫东's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/wenweidong/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "毋国庆",
@@ -8532,9 +9195,9 @@
   {
    "pi": "应时",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback.",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -8569,6 +9232,18 @@
      "url": null,
      "at": "2026-11-25T06:23:25+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/yingshi/zh_CN/more/157357/jsjjgd/index.htm",
+     "at": "2026-12-02T07:58:25+00:00",
+     "sha256": "94afffb8018514fd3eb17cb6a9d108ecd02771de52e1b03bbcdd6585ad76e340",
+     "name_quote": "武汉大学 应时--中文主页--首页 English 新闻网 中文官网 手机版 首页 科学研究 研究领域 论文成果 专利 科研项目 教学研究 获奖信息 招生信息 学生信息 我的相册 教师博客 当前位置: 中文主页",
+     "tie_quote": "应时 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/yingshi/zh_CN/more/157357/jsjjgd/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 应时's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -8577,11 +9252,38 @@
    "checked_at": "2026-11-25T06:23:25+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/yingshi/zh_CN/more/157357/jsjjgd/index.htm",
+   "kind": "lab_site",
+   "sha256": "94afffb8018514fd3eb17cb6a9d108ecd02771de52e1b03bbcdd6585ad76e340",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/yingshi/zh_CN/more/157357/jsjjgd/index.htm",
+     "at": "2026-12-02T07:58:25+00:00",
+     "sha256": "94afffb8018514fd3eb17cb6a9d108ecd02771de52e1b03bbcdd6585ad76e340",
+     "name_quote": "武汉大学 应时--中文主页--首页 English 新闻网 中文官网 手机版 首页 科学研究 研究领域 论文成果 专利 科研项目 教学研究 获奖信息 招生信息 学生信息 我的相册 教师博客 当前位置: 中文主页",
+     "tie_quote": "应时 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/yingshi/zh_CN/more/157357/jsjjgd/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 应时's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 应时's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/yingshi/zh_CN/more/157357/jsjjgd/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "余纯武",
@@ -9285,9 +9987,9 @@
   {
    "pi": "张乐飞",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/28/10770: no_homepage_url.",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -9322,6 +10024,18 @@
      "url": "https://openalex.org/A5024278302",
      "at": "2026-11-25T05:46:34+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jszy.whu.edu.cn/zhanglefei/zh_CN/index.htm",
+     "at": "2026-12-02T08:01:32+00:00",
+     "sha256": "93dacf96bba6cd5d30398a8ac9cc3e19ea77120f53542cc0eaaf53ee7de4d486",
+     "name_quote": "武汉大学 张乐飞--中文主页--首页 English 中文 新闻网 中文官网 手机版 张乐飞 首页 科学研究 教学研究 微信扫描 个人信息 1 博士生导师 硕士生导师 电子邮箱： a4093762f07b7ec",
+     "tie_quote": "张乐飞 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> https://jszy.whu.edu.cn/zhanglefei/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 张乐飞's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -9331,11 +10045,38 @@
    "checked_at": "2026-11-25T05:46:34+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://jszy.whu.edu.cn/zhanglefei/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "93dacf96bba6cd5d30398a8ac9cc3e19ea77120f53542cc0eaaf53ee7de4d486",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jszy.whu.edu.cn/zhanglefei/zh_CN/index.htm",
+     "at": "2026-12-02T08:01:32+00:00",
+     "sha256": "93dacf96bba6cd5d30398a8ac9cc3e19ea77120f53542cc0eaaf53ee7de4d486",
+     "name_quote": "武汉大学 张乐飞--中文主页--首页 English 中文 新闻网 中文官网 手机版 张乐飞 首页 科学研究 教学研究 微信扫描 个人信息 1 博士生导师 硕士生导师 电子邮箱： a4093762f07b7ec",
+     "tie_quote": "张乐飞 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> https://jszy.whu.edu.cn/zhanglefei/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 张乐飞's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 张乐飞's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://jszy.whu.edu.cn/zhanglefei/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "张锡宁",
@@ -9546,9 +10287,9 @@
   {
    "pi": "赵俭辉",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://jszy.whu.edu.cn/zhaojianhui/zh_cn/index/232701/list: ok; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/12/2484-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-5803-2564/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -9583,6 +10324,18 @@
      "at": "2026-11-25T06:17:12+00:00",
      "result": "no_urls",
      "sha256": "a21298d30f47f3065ec07b2dd46fc7ca8f9cceeb2d948c601a4a57a0e4b1a6dc"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/zhaojianhui/zh_cn/index/232701/list",
+     "at": "2026-12-02T08:20:03+00:00",
+     "sha256": "5d763572710d94a4c2f4e1503154be1e1944a58c71646ec41d952c414d127c80",
+     "name_quote": "中文 News Official network MOBILE Version 赵俭辉 + Recommended Ph.D.Supervisor Recommended MA Supervisor Click:&nbsp;&nbsp; The Last Update Time:",
+     "tie_quote": "Wuhan University Zhao Jianhui--Home--首页 English 中文 News Official network MOBILE Version 赵俭辉 + Recomm",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'."
     }
    ],
    "places_checked": [
@@ -9594,11 +10347,38 @@
    "checked_at": "2026-11-25T06:17:12+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/zhaojianhui/zh_cn/index/232701/list",
+   "kind": "lab_site",
+   "sha256": "5d763572710d94a4c2f4e1503154be1e1944a58c71646ec41d952c414d127c80",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/zhaojianhui/zh_cn/index/232701/list",
+     "at": "2026-12-02T08:20:03+00:00",
+     "sha256": "5d763572710d94a4c2f4e1503154be1e1944a58c71646ec41d952c414d127c80",
+     "name_quote": "中文 News Official network MOBILE Version 赵俭辉 + Recommended Ph.D.Supervisor Recommended MA Supervisor Click:&nbsp;&nbsp; The Last Update Time:",
+     "tie_quote": "Wuhan University Zhao Jianhui--Home--首页 English 中文 News Official network MOBILE Version 赵俭辉 + Recomm",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/zhaojianhui/zh_cn/index/232701/list",
+    "rejected_url": null
+   },
+   "verification_quote": "networkMOBILEVersion赵俭辉+RecommendedPh.D.Sup"
   },
   {
    "pi": "郑鹏",
@@ -9898,9 +10678,9 @@
   {
    "pi": "祝园园",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/14/10147-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-3422-8017/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -9936,6 +10716,18 @@
      "at": "2026-11-25T06:19:42+00:00",
      "result": "no_urls",
      "sha256": "cb34ca7063cedc3e688781c9f354c5bae1d3b1cee3e9cdefe32b2ddd130fd7d5"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/zhuyuanyuan/zh_CN/",
+     "at": "2026-12-02T08:15:23+00:00",
+     "sha256": "f6a4bda50f8d4fbd6ab3657f038a992ead06fadecf20f7f6e95157bd309243cf",
+     "name_quote": "武汉大学 祝园园--中文主页--首页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客 其他栏目 ",
+     "tie_quote": "祝园园 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/zhuyuanyuan/zh_CN/)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 祝园园's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -9946,11 +10738,38 @@
    "checked_at": "2026-11-25T06:19:42+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/zhuyuanyuan/zh_CN/",
+   "kind": "lab_site",
+   "sha256": "f6a4bda50f8d4fbd6ab3657f038a992ead06fadecf20f7f6e95157bd309243cf",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/zhuyuanyuan/zh_CN/",
+     "at": "2026-12-02T08:15:23+00:00",
+     "sha256": "f6a4bda50f8d4fbd6ab3657f038a992ead06fadecf20f7f6e95157bd309243cf",
+     "name_quote": "武汉大学 祝园园--中文主页--首页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客 其他栏目 ",
+     "tie_quote": "祝园园 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/zhuyuanyuan/zh_CN/)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 祝园园's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 祝园园's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/zhuyuanyuan/zh_CN/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "邹华",
@@ -10071,9 +10890,9 @@
   {
    "pi": "邹勤",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/45/8496: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-7955-0782/person.json: no_urls; 1 further dated checks retained.",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -10116,6 +10935,18 @@
      "at": "2026-11-25T06:17:18+00:00",
      "result": "no_urls",
      "sha256": "4090cb5026afc643b08809a990bd9527b365f2d29957d991aec0b97eec57dc23"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/zouqin/zh_CN/more/419895/jsjjgd/index.htm",
+     "at": "2026-12-02T08:16:37+00:00",
+     "sha256": "8e11f0f2e881a9a32d791243342fb04d6fbcc7c470523579d1df2583b95ffe57",
+     "name_quote": "武汉大学 邹勤--中文主页--首页 教师个人主页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客",
+     "tie_quote": "邹勤 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/zouqin/zh_CN/more/419895/jsjjgd/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 邹勤's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -10126,11 +10957,38 @@
    "checked_at": "2026-11-25T06:17:18+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/zouqin/zh_CN/more/419895/jsjjgd/index.htm",
+   "kind": "lab_site",
+   "sha256": "8e11f0f2e881a9a32d791243342fb04d6fbcc7c470523579d1df2583b95ffe57",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/zouqin/zh_CN/more/419895/jsjjgd/index.htm",
+     "at": "2026-12-02T08:16:37+00:00",
+     "sha256": "8e11f0f2e881a9a32d791243342fb04d6fbcc7c470523579d1df2583b95ffe57",
+     "name_quote": "武汉大学 邹勤--中文主页--首页 教师个人主页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客",
+     "tie_quote": "邹勤 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/zouqin/zh_CN/more/419895/jsjjgd/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 邹勤's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 邹勤's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/zouqin/zh_CN/more/419895/jsjjgd/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "陈艳姣",
@@ -10287,9 +11145,9 @@
   {
    "pi": "刘华俊",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/53/1352: no_homepage_url.",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -10324,6 +11182,18 @@
      "url": null,
      "at": "2026-11-25T05:53:52+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/liuhuajun/zh_CN/index.htm",
+     "at": "2026-12-02T07:58:18+00:00",
+     "sha256": "932d0921f63098a02230b5dacc30dae016589cace23b19511d078fbcd419fb02",
+     "name_quote": "武汉大学 刘华俊--中文主页--首页 访问量： 最后更新时间： - - English | 新闻网 | 中文官网 | 手机版 | X 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学",
+     "tie_quote": "刘华俊 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/liuhuajun/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 刘华俊's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -10333,11 +11203,38 @@
    "checked_at": "2026-11-25T05:53:52+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/liuhuajun/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "932d0921f63098a02230b5dacc30dae016589cace23b19511d078fbcd419fb02",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/liuhuajun/zh_CN/index.htm",
+     "at": "2026-12-02T07:58:18+00:00",
+     "sha256": "932d0921f63098a02230b5dacc30dae016589cace23b19511d078fbcd419fb02",
+     "name_quote": "武汉大学 刘华俊--中文主页--首页 访问量： 最后更新时间： - - English | 新闻网 | 中文官网 | 手机版 | X 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学",
+     "tie_quote": "刘华俊 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/liuhuajun/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 刘华俊's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 刘华俊's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/liuhuajun/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "赵磊",
@@ -10557,9 +11454,9 @@
   {
    "pi": "刘峰",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88: ok_wayback.",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -10594,6 +11491,18 @@
      "url": null,
      "at": "2026-11-25T05:46:02+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/liufeng/zh_CN/index/247083/list/index.htm",
+     "at": "2026-12-02T07:56:45+00:00",
+     "sha256": "3ebc06ff9be5f8815eb61bf24367f490235c34b7a19ed307c39e18352673bed3",
+     "name_quote": "武汉大学 刘峰--中文主页--首页 访问量： 最后更新时间： - - English | 新闻网 | 中文官网 | 手机版 | X 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研",
+     "tie_quote": "刘峰 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/liufeng/zh_CN/index/247083/list/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 刘峰's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -10602,11 +11511,38 @@
    "checked_at": "2026-11-25T05:46:02+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/liufeng/zh_CN/index/247083/list/index.htm",
+   "kind": "lab_site",
+   "sha256": "3ebc06ff9be5f8815eb61bf24367f490235c34b7a19ed307c39e18352673bed3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/liufeng/zh_CN/index/247083/list/index.htm",
+     "at": "2026-12-02T07:56:45+00:00",
+     "sha256": "3ebc06ff9be5f8815eb61bf24367f490235c34b7a19ed307c39e18352673bed3",
+     "name_quote": "武汉大学 刘峰--中文主页--首页 访问量： 最后更新时间： - - English | 新闻网 | 中文官网 | 手机版 | X 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研",
+     "tie_quote": "刘峰 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/liufeng/zh_CN/index/247083/list/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 刘峰's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 刘峰's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/liufeng/zh_CN/index/247083/list/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "王玉林",
@@ -11384,9 +12320,9 @@
   {
    "pi": "刘浩文",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E8%AE%B2%E5%B8%88: ok_wayback; dblp_person_url https://dblp.org/pid/70/3303: no_homepage_url.",
-   "audited_at": "2026-11-25T13:41:03+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:10+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -11421,6 +12357,18 @@
      "url": null,
      "at": "2026-11-25T06:06:29+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jszy.whu.edu.cn/liuhaowen/zh_CN/index.htm",
+     "at": "2026-12-02T07:59:13+00:00",
+     "sha256": "63c306a994d94869dacdc439a8551e7a4c05cfdbcb636daa4155832d1031adb7",
+     "name_quote": "武汉大学 刘浩文--中文主页--首页 访问量： 最后更新时间： - - English | 新闻网 | 中文官网 | 手机版 | X 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学",
+     "tie_quote": "刘浩文 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> https://jszy.whu.edu.cn/liuhaowen/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 刘浩文's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -11430,11 +12378,38 @@
    "checked_at": "2026-11-25T06:06:29+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://jszy.whu.edu.cn/liuhaowen/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "63c306a994d94869dacdc439a8551e7a4c05cfdbcb636daa4155832d1031adb7",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jszy.whu.edu.cn/liuhaowen/zh_CN/index.htm",
+     "at": "2026-12-02T07:59:13+00:00",
+     "sha256": "63c306a994d94869dacdc439a8551e7a4c05cfdbcb636daa4155832d1031adb7",
+     "name_quote": "武汉大学 刘浩文--中文主页--首页 访问量： 最后更新时间： - - English | 新闻网 | 中文官网 | 手机版 | X 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学",
+     "tie_quote": "刘浩文 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> https://jszy.whu.edu.cn/liuhaowen/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 刘浩文's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 刘浩文's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://jszy.whu.edu.cn/liuhaowen/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "王晓晨",
@@ -11831,9 +12806,9 @@
   {
    "pi": "余伟",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/82/2790-9: no_homepage_url.",
-   "audited_at": "2026-11-25T13:41:03+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:10+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -11868,6 +12843,18 @@
      "url": null,
      "at": "2026-11-25T06:21:33+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/ai",
+     "at": "2026-12-02T07:55:53+00:00",
+     "sha256": "f6a40f02562aef469288e96abbb9098ab3ab9bc03836303783456bbf1c0ed27e",
+     "name_quote": "武汉大学 余伟--中文主页--首页 English 访问量： &nbsp;&nbsp; 最后更新时间： - - 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信",
+     "tie_quote": "余伟 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/ai)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 余伟's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -11877,11 +12864,38 @@
    "checked_at": "2026-11-25T06:21:33+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/ai",
+   "kind": "lab_site",
+   "sha256": "f6a40f02562aef469288e96abbb9098ab3ab9bc03836303783456bbf1c0ed27e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/ai",
+     "at": "2026-12-02T07:55:53+00:00",
+     "sha256": "f6a40f02562aef469288e96abbb9098ab3ab9bc03836303783456bbf1c0ed27e",
+     "name_quote": "武汉大学 余伟--中文主页--首页 English 访问量： &nbsp;&nbsp; 最后更新时间： - - 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信",
+     "tie_quote": "余伟 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/ai)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 余伟's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 余伟's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/ai",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "冯晶",
@@ -12014,9 +13028,9 @@
   {
    "pi": "肖晶",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/207/2614: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-9794-0119/person.json: no_urls; 1 further dated checks retained.",
-   "audited_at": "2026-11-25T13:41:03+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:10+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -12059,6 +13073,18 @@
      "at": "2026-11-25T06:17:48+00:00",
      "result": "no_urls",
      "sha256": "e5df216629f1547d35b43a7b5ed0e7797ee7944e1d8c896751f926540de25b79"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/xiaojing2/zh_CN/index/427783/list/index.htm",
+     "at": "2026-12-02T08:08:51+00:00",
+     "sha256": "d8a146f2ea114e9390570d1e728e3451082042fc0741e1ff62b6d220733725d4",
+     "name_quote": "武汉大学 肖晶--中文主页--首页 English 中文 新闻网 中文官网 手机版 肖晶 首页 科学研究 论文成果 专利 著作成果 科研项目 获奖信息 招生信息 我的相册 学生信息 教学研究 教学资源 授课信息",
+     "tie_quote": "肖晶 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/xiaojing2/zh_CN/index/427783/list/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 肖晶's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -12069,11 +13095,38 @@
    "checked_at": "2026-11-25T06:17:48+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/xiaojing2/zh_CN/index/427783/list/index.htm",
+   "kind": "lab_site",
+   "sha256": "d8a146f2ea114e9390570d1e728e3451082042fc0741e1ff62b6d220733725d4",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/xiaojing2/zh_CN/index/427783/list/index.htm",
+     "at": "2026-12-02T08:08:51+00:00",
+     "sha256": "d8a146f2ea114e9390570d1e728e3451082042fc0741e1ff62b6d220733725d4",
+     "name_quote": "武汉大学 肖晶--中文主页--首页 English 中文 新闻网 中文官网 手机版 肖晶 首页 科学研究 论文成果 专利 著作成果 科研项目 获奖信息 招生信息 我的相册 学生信息 教学研究 教学资源 授课信息",
+     "tie_quote": "肖晶 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/xiaojing2/zh_CN/index/427783/list/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 肖晶's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 肖晶's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/xiaojing2/zh_CN/index/427783/list/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "邓娟",
@@ -12410,9 +13463,9 @@
   {
    "pi": "王胜",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/85/1868-7: listed; candidate_site http://sheng.whu.edu.cn/: robots_disallowed; 1 further dated checks retained.",
-   "audited_at": "2026-11-25T13:41:03+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:10+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -12464,6 +13517,18 @@
       "https://orcid.org/0000-0002-5461-4281",
       "https://scholar.google.com.au/citations?user=4VwsT3QAAAAJ&hl"
      ]
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/swang/zh_CN/index.htm",
+     "at": "2026-12-02T08:20:12+00:00",
+     "sha256": "d7a2862289d602736f6f5226cedc99d938d38b67139e3bc5bae0f43ad687c435",
+     "name_quote": "武汉大学 王胜--中文主页--首页 English 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博",
+     "tie_quote": "武汉大学 王胜--中文主页--首页 English 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'."
     }
    ],
    "places_checked": [
@@ -12475,18 +13540,45 @@
    "checked_at": "2026-11-25T06:12:49+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/swang/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "d7a2862289d602736f6f5226cedc99d938d38b67139e3bc5bae0f43ad687c435",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/swang/zh_CN/index.htm",
+     "at": "2026-12-02T08:20:12+00:00",
+     "sha256": "d7a2862289d602736f6f5226cedc99d938d38b67139e3bc5bae0f43ad687c435",
+     "name_quote": "武汉大学 王胜--中文主页--首页 English 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博",
+     "tie_quote": "武汉大学 王胜--中文主页--首页 English 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/swang/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "罗勇",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/57/5272-2: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-2296-6370/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:41:03+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:10+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -12522,6 +13614,18 @@
      "at": "2026-11-25T05:46:04+00:00",
      "result": "no_urls",
      "sha256": "f089f04ceccc1ae84106806d8f3b3227df54c4dc4342c1458a839d15f2f6d132"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/luoyong6/zh_CN/index.htm",
+     "at": "2026-12-02T08:17:36+00:00",
+     "sha256": "af138615330afa431d00b672b1138c6d9b31ab4140c9b05f965d5e3ddf4f9862",
+     "name_quote": "武汉大学 罗勇--中文主页--首页 教师个人主页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客",
+     "tie_quote": "罗勇 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/luoyong6/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 罗勇's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -12532,11 +13636,38 @@
    "checked_at": "2026-11-25T05:46:04+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/luoyong6/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "af138615330afa431d00b672b1138c6d9b31ab4140c9b05f965d5e3ddf4f9862",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/luoyong6/zh_CN/index.htm",
+     "at": "2026-12-02T08:17:36+00:00",
+     "sha256": "af138615330afa431d00b672b1138c6d9b31ab4140c9b05f965d5e3ddf4f9862",
+     "name_quote": "武汉大学 罗勇--中文主页--首页 教师个人主页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客",
+     "tie_quote": "罗勇 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/luoyong6/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 罗勇's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 罗勇's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/luoyong6/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "叶茫",
@@ -12821,9 +13952,9 @@
   {
    "pi": "王增茂",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/168/4719: no_homepage_url.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:11+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -12858,6 +13989,18 @@
      "url": null,
      "at": "2026-11-25T06:06:47+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/wangzengmao",
+     "at": "2026-12-02T08:06:25+00:00",
+     "sha256": "0a30a37868781dad2a8bb838a0414bb42cb482e798f0808e3774e6106d3650f0",
+     "name_quote": "武汉大学 王增茂--中文主页--首页 English 访问量： &nbsp;&nbsp; 最后更新时间： - - 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课",
+     "tie_quote": "王增茂 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/wangzengmao)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 王增茂's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -12867,18 +14010,45 @@
    "checked_at": "2026-11-25T06:06:47+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/wangzengmao",
+   "kind": "lab_site",
+   "sha256": "0a30a37868781dad2a8bb838a0414bb42cb482e798f0808e3774e6106d3650f0",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/wangzengmao",
+     "at": "2026-12-02T08:06:25+00:00",
+     "sha256": "0a30a37868781dad2a8bb838a0414bb42cb482e798f0808e3774e6106d3650f0",
+     "name_quote": "武汉大学 王增茂--中文主页--首页 English 访问量： &nbsp;&nbsp; 最后更新时间： - - 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课",
+     "tie_quote": "王增茂 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/wangzengmao)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 王增茂's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 王增茂's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/wangzengmao",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "辛奇",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://jszy.whu.edu.cn/xinqi/zh_CN/article/1400690/list/index.htm: ok; department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; dblp_person_url https://dblp.org/pid/77/2901-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-0543-4935/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:11+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -12913,6 +14083,18 @@
      "at": "2026-11-25T06:06:50+00:00",
      "result": "no_urls",
      "sha256": "5fbcdc38b5fb92a84f3255e1c026510c9b09ffb219271992c2680be8d9e291e7"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://qixin5.github.io",
+     "at": "2026-12-02T08:13:56+00:00",
+     "sha256": "e5f8885029547e4260af49203ed95b756b077a721eedf9e10e0ba2f099eea246",
+     "name_quote": "About me - Qi Xin You are using an outdated browser. Please upgrade your browser to improve your experience. Qi",
+     "tie_quote": "profile links personal homepage: Personal Webpage -> https://qixin5.github.io",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official unit profile (http) links this page as their personal homepage; the page names the PI."
     }
    ],
    "places_checked": [
@@ -12924,18 +14106,45 @@
    "checked_at": "2026-11-25T06:06:50+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://qixin5.github.io",
+   "kind": "pi_homepage",
+   "sha256": "e5f8885029547e4260af49203ed95b756b077a721eedf9e10e0ba2f099eea246",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://qixin5.github.io",
+     "at": "2026-12-02T08:13:56+00:00",
+     "sha256": "e5f8885029547e4260af49203ed95b756b077a721eedf9e10e0ba2f099eea246",
+     "name_quote": "About me - Qi Xin You are using an outdated browser. Please upgrade your browser to improve your experience. Qi",
+     "tie_quote": "profile links personal homepage: Personal Webpage -> https://qixin5.github.io",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official unit profile (http) links this page as their personal homepage; the page names the PI."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official unit profile (http) links this page as their personal homepage; the page names the PI.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://qixin5.github.io",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "瞿涛",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/87/8180: no_homepage_url.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:11+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -12962,6 +14171,18 @@
      "url": null,
      "at": "2026-11-25T06:21:34+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/qutao_cs/zh_CN/index.htm",
+     "at": "2026-12-02T08:17:30+00:00",
+     "sha256": "c55fc9dc8deeb350ce983bdc303dcd73d338119f5f4ba4c0dca2780e2ff020f7",
+     "name_quote": "武汉大学 瞿涛--中文主页--首页 English 访问量： &nbsp;&nbsp; 最后更新时间： - - 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信",
+     "tie_quote": "瞿涛 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/qutao_cs/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 瞿涛's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -12971,11 +14192,38 @@
    "checked_at": "2026-11-25T06:21:34+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/qutao_cs/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "c55fc9dc8deeb350ce983bdc303dcd73d338119f5f4ba4c0dca2780e2ff020f7",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/qutao_cs/zh_CN/index.htm",
+     "at": "2026-12-02T08:17:30+00:00",
+     "sha256": "c55fc9dc8deeb350ce983bdc303dcd73d338119f5f4ba4c0dca2780e2ff020f7",
+     "name_quote": "武汉大学 瞿涛--中文主页--首页 English 访问量： &nbsp;&nbsp; 最后更新时间： - - 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信",
+     "tie_quote": "瞿涛 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/qutao_cs/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 瞿涛's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 瞿涛's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/qutao_cs/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "王皓",
@@ -13106,9 +14354,9 @@
   {
    "pi": "武宇",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/22/0-11: no_homepage_url.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:11+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -13143,6 +14391,18 @@
      "url": null,
      "at": "2026-11-25T05:46:10+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/wuyu7/zh_CN/index.htm",
+     "at": "2026-12-02T08:11:52+00:00",
+     "sha256": "97189e2d8c2568ca81caec7002499121894d11f069b7603226c67ee5664384de",
+     "name_quote": "武汉大学 武宇--中文主页--首页 English 中文 新闻网 中文官网 手机版 武宇 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息",
+     "tie_quote": "武宇 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/wuyu7/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 武宇's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -13152,11 +14412,38 @@
    "checked_at": "2026-11-25T05:46:10+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/wuyu7/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "97189e2d8c2568ca81caec7002499121894d11f069b7603226c67ee5664384de",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/wuyu7/zh_CN/index.htm",
+     "at": "2026-12-02T08:11:52+00:00",
+     "sha256": "97189e2d8c2568ca81caec7002499121894d11f069b7603226c67ee5664384de",
+     "name_quote": "武汉大学 武宇--中文主页--首页 English 中文 新闻网 中文官网 手机版 武宇 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息",
+     "tie_quote": "武宇 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/wuyu7/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 武宇's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 武宇's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/wuyu7/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "张丽华",
@@ -13485,9 +14772,9 @@
   {
    "pi": "刘菊华",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/122/1682: no_homepage_url.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:12+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -13514,6 +14801,18 @@
      "url": null,
      "at": "2026-11-25T06:12:50+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/liujuhua1/zh_CN/index/435297/list/index.htm",
+     "at": "2026-12-02T07:56:50+00:00",
+     "sha256": "af7a36a9a2c5d325515b187fea6196f9504129f40a5af09e31d824a14a2458db",
+     "name_quote": "武汉大学 刘菊华--中文主页--首页 English 中文 新闻网 中文官网 手机版 刘菊华 同专业博导 同专业硕导 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 ",
+     "tie_quote": "刘菊华 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/liujuhua1/zh_CN/index/435297/list/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 刘菊华's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -13523,18 +14822,45 @@
    "checked_at": "2026-11-25T06:12:50+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/liujuhua1/zh_CN/index/435297/list/index.htm",
+   "kind": "lab_site",
+   "sha256": "af7a36a9a2c5d325515b187fea6196f9504129f40a5af09e31d824a14a2458db",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/liujuhua1/zh_CN/index/435297/list/index.htm",
+     "at": "2026-12-02T07:56:50+00:00",
+     "sha256": "af7a36a9a2c5d325515b187fea6196f9504129f40a5af09e31d824a14a2458db",
+     "name_quote": "武汉大学 刘菊华--中文主页--首页 English 中文 新闻网 中文官网 手机版 刘菊华 同专业博导 同专业硕导 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 ",
+     "tie_quote": "刘菊华 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/liujuhua1/zh_CN/index/435297/list/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 刘菊华's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 刘菊华's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/liujuhua1/zh_CN/index/435297/list/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "魏子恒",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://zihengwei-data.github.io/: ok; department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; dblp_person_url https://dblp.org/pid/153/8034: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-0973-3759/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:12+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -13569,6 +14895,18 @@
      "at": "2026-11-25T06:21:37+00:00",
      "result": "no_urls",
      "sha256": "65f0bed38ae3414ef92a3118ed868554ab2eceffb75e940a71e449e2da4af4db"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/weiziheng/zh_CN/index.htm",
+     "at": "2026-12-02T08:17:04+00:00",
+     "sha256": "d7cfe3e1e4699b357c0028e47ab23f0d575851df8d0645be7182f14775faa5c5",
+     "name_quote": "武汉大学 魏子恒--中文主页--首页 English 中文 新闻网 中文官网 手机版 魏子恒 首页 招生信息 微信扫描 个人信息 1 博士生导师 硕士生导师 电子邮箱： 1f6513ab2a13cd411563",
+     "tie_quote": "魏子恒 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/weiziheng/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 魏子恒's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -13580,11 +14918,38 @@
    "checked_at": "2026-11-25T06:21:37+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/weiziheng/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "d7cfe3e1e4699b357c0028e47ab23f0d575851df8d0645be7182f14775faa5c5",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/weiziheng/zh_CN/index.htm",
+     "at": "2026-12-02T08:17:04+00:00",
+     "sha256": "d7cfe3e1e4699b357c0028e47ab23f0d575851df8d0645be7182f14775faa5c5",
+     "name_quote": "武汉大学 魏子恒--中文主页--首页 English 中文 新闻网 中文官网 手机版 魏子恒 首页 招生信息 微信扫描 个人信息 1 博士生导师 硕士生导师 电子邮箱： 1f6513ab2a13cd411563",
+     "tie_quote": "魏子恒 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/weiziheng/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 魏子恒's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 魏子恒's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/weiziheng/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "田天",
@@ -13643,9 +15008,9 @@
   {
    "pi": "冯山山",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/149/1281-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-6161-9232/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:12+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -13673,6 +15038,18 @@
      "at": "2026-11-25T06:21:40+00:00",
      "result": "no_urls",
      "sha256": "592141a46388f7f5edadde88ec26d1c8f27c1b438f5d3caf04190babef08a8e8"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jszy.whu.edu.cn/fengshanshan12/zh_CN/index.htm",
+     "at": "2026-12-02T07:59:45+00:00",
+     "sha256": "1465e152e56cf3ca143985ff97b635a2d0795d637df489bda06389e5300b98e6",
+     "name_quote": "武汉大学 冯山山--中文主页--首页 English 中文 新闻网 中文官网 手机版 冯山山 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖",
+     "tie_quote": "冯山山 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> https://jszy.whu.edu.cn/fengshanshan12/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 冯山山's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -13683,18 +15060,45 @@
    "checked_at": "2026-11-25T06:21:40+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://jszy.whu.edu.cn/fengshanshan12/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "1465e152e56cf3ca143985ff97b635a2d0795d637df489bda06389e5300b98e6",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jszy.whu.edu.cn/fengshanshan12/zh_CN/index.htm",
+     "at": "2026-12-02T07:59:45+00:00",
+     "sha256": "1465e152e56cf3ca143985ff97b635a2d0795d637df489bda06389e5300b98e6",
+     "name_quote": "武汉大学 冯山山--中文主页--首页 English 中文 新闻网 中文官网 手机版 冯山山 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖",
+     "tie_quote": "冯山山 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> https://jszy.whu.edu.cn/fengshanshan12/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 冯山山's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 冯山山's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://jszy.whu.edu.cn/fengshanshan12/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "戴行",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/116/9867: no_homepage_url.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:12+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -13721,6 +15125,18 @@
      "url": null,
      "at": "2026-11-25T06:21:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/daihang/zh_CN/index/1640354/list/",
+     "at": "2026-12-02T08:12:58+00:00",
+     "sha256": "7096a2157fabf2d7a280696aac6f3e5c34be885ed543a388b1f6ea4aa2aac163",
+     "name_quote": "武汉大学 戴行--中文主页--首页 English 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博",
+     "tie_quote": "戴行 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/daihang/zh_CN/index/1640354/list/)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 戴行's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -13730,11 +15146,38 @@
    "checked_at": "2026-11-25T06:21:40+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/daihang/zh_CN/index/1640354/list/",
+   "kind": "lab_site",
+   "sha256": "7096a2157fabf2d7a280696aac6f3e5c34be885ed543a388b1f6ea4aa2aac163",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/daihang/zh_CN/index/1640354/list/",
+     "at": "2026-12-02T08:12:58+00:00",
+     "sha256": "7096a2157fabf2d7a280696aac6f3e5c34be885ed543a388b1f6ea4aa2aac163",
+     "name_quote": "武汉大学 戴行--中文主页--首页 English 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博",
+     "tie_quote": "戴行 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/daihang/zh_CN/index/1640354/list/)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 戴行's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 戴行's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/daihang/zh_CN/index/1640354/list/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "张敬",
@@ -13869,9 +15312,9 @@
   {
    "pi": "赵煌旋",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://news.whu.edu.cn/info/1013/504817.htm: ok; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/248/4468: no_homepage_url.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:12+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -13905,6 +15348,18 @@
      "url": null,
      "at": "2026-11-25T05:46:22+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/zhaohuangxuan/zh_CN/index.htm",
+     "at": "2026-12-02T08:10:55+00:00",
+     "sha256": "a559521cc7502e22761292b27a69f7b2629d2c0a1f42ad2924506769ac8aa637",
+     "name_quote": "武汉大学 赵煌旋--赵煌旋-武汉大学计算机学院--首页 English 中文 新闻网 中文官网 手机版 赵煌旋 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信",
+     "tie_quote": "赵煌旋 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/zhaohuangxuan/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 赵煌旋's name to this page, which names the PI as owner."
     }
    ],
    "places_checked": [
@@ -13915,11 +15370,38 @@
    "checked_at": "2026-11-25T05:46:22+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/zhaohuangxuan/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "a559521cc7502e22761292b27a69f7b2629d2c0a1f42ad2924506769ac8aa637",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/zhaohuangxuan/zh_CN/index.htm",
+     "at": "2026-12-02T08:10:55+00:00",
+     "sha256": "a559521cc7502e22761292b27a69f7b2629d2c0a1f42ad2924506769ac8aa637",
+     "name_quote": "武汉大学 赵煌旋--赵煌旋-武汉大学计算机学院--首页 English 中文 新闻网 中文官网 手机版 赵煌旋 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信",
+     "tie_quote": "赵煌旋 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://jszy.whu.edu.cn/zhaohuangxuan/zh_CN/index.htm)",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 赵煌旋's name to this page, which names the PI as owner."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official School of Computer Science faculty list (Wayback copy, https://cs.whu.edu.cn/szdw/zrjs.htm) links 赵煌旋's name to this page, which names the PI as owner.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/zhaohuangxuan/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "王巍",
@@ -14078,9 +15560,9 @@
   {
    "pi": "Yansheng Li",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/133/4525-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-8203-1246/person.json: no_urls; orcid_researcher_urls https://orcid.org/0000-0001-8985-3541/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:12+00:00",
    "checks": [
     {
      "source": "dblp_person_url",
@@ -14107,6 +15589,18 @@
      "at": "2026-11-25T06:23:14+00:00",
      "result": "no_urls",
      "sha256": "0dfad3f8c5c88fcb2182114dfb0665c5519b6d79d31b8abaf1adc658e0a28413"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/liyansheng/zh_cn",
+     "at": "2026-12-02T08:20:15+00:00",
+     "sha256": "5a5e09109fa03eeb82d95097020183b78ffd60fd414fe072f069c8e6d6657a04",
+     "name_quote": "Wuhan University Yansheng Li--Home--Home 中文 Home Scientific Research Research Field Paper Publications Patents Publis",
+     "tie_quote": "Wuhan University Yansheng Li--Home--Home 中文 Home Scientific Research Research Field Paper Publicatio",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'."
     }
    ],
    "places_checked": [
@@ -14116,11 +15610,38 @@
    "checked_at": "2026-11-25T06:23:14+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/liyansheng/zh_cn",
+   "kind": "lab_site",
+   "sha256": "5a5e09109fa03eeb82d95097020183b78ffd60fd414fe072f069c8e6d6657a04",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/liyansheng/zh_cn",
+     "at": "2026-12-02T08:20:15+00:00",
+     "sha256": "5a5e09109fa03eeb82d95097020183b78ffd60fd414fe072f069c8e6d6657a04",
+     "name_quote": "Wuhan University Yansheng Li--Home--Home 中文 Home Scientific Research Research Field Paper Publications Patents Publis",
+     "tie_quote": "Wuhan University Yansheng Li--Home--Home 中文 Home Scientific Research Research Field Paper Publicatio",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/liyansheng/zh_cn",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Yue Cao",
@@ -14244,9 +15765,9 @@
   {
    "pi": "金芝",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://jszy.whu.edu.cn/jinzhi/zh_cn: ok; dblp_person_url https://dblp.org/pid/22/3510-1: no_homepage_url.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:12+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -14272,6 +15793,18 @@
      "url": null,
      "at": "2026-11-25T06:10:32+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/jinzhi/zh_cn",
+     "at": "2026-12-02T08:20:17+00:00",
+     "sha256": "530c2d2bf9d142f448ccf5142313b60c4a560a3fdde632fdf94aaf19a9b3dd5f",
+     "name_quote": "武汉大学 金芝--中文主页--首页 English 首页 研究领域 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相",
+     "tie_quote": "武汉大学 金芝--中文主页--首页 English 首页 研究领域 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'."
     }
    ],
    "places_checked": [
@@ -14281,11 +15814,38 @@
    "checked_at": "2026-11-25T06:10:32+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/jinzhi/zh_cn",
+   "kind": "lab_site",
+   "sha256": "530c2d2bf9d142f448ccf5142313b60c4a560a3fdde632fdf94aaf19a9b3dd5f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/jinzhi/zh_cn",
+     "at": "2026-12-02T08:20:17+00:00",
+     "sha256": "530c2d2bf9d142f448ccf5142313b60c4a560a3fdde632fdf94aaf19a9b3dd5f",
+     "name_quote": "武汉大学 金芝--中文主页--首页 English 首页 研究领域 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相",
+     "tie_quote": "武汉大学 金芝--中文主页--首页 English 首页 研究领域 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/jinzhi/zh_cn",
+    "rejected_url": null
+   },
+   "verification_quote": "武汉大学金芝--中文主页--首页English首页研"
   },
   {
    "pi": "Jianting Ning",
@@ -14557,9 +16117,9 @@
   {
    "pi": "Qian-Nan Hu",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/58/1956: no_homepage_url.",
-   "audited_at": "2026-11-25T13:41:05+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:13+00:00",
    "checks": [
     {
      "source": "dblp_person_url",
@@ -14578,6 +16138,18 @@
      "url": "https://openalex.org/A5091867249",
      "at": "2026-11-25T06:23:33+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/huqiannan/en/index/270373/list",
+     "at": "2026-12-02T08:20:27+00:00",
+     "sha256": "b15785e1f6050187d924cb9454043e8eeadbbe0632b264d3e6e134ec05619fa2",
+     "name_quote": "Wuhan University Qian-Nan Hu--Home--首页 News Official network Home Scientific Research Research Field Paper Publicatio",
+     "tie_quote": "Wuhan University Qian-Nan Hu--Home--首页 News Official network Home Scientific Research Research Field",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'."
     }
    ],
    "places_checked": [
@@ -14586,11 +16158,38 @@
    "checked_at": "2026-11-25T06:23:33+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/huqiannan/en/index/270373/list",
+   "kind": "lab_site",
+   "sha256": "b15785e1f6050187d924cb9454043e8eeadbbe0632b264d3e6e134ec05619fa2",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/huqiannan/en/index/270373/list",
+     "at": "2026-12-02T08:20:27+00:00",
+     "sha256": "b15785e1f6050187d924cb9454043e8eeadbbe0632b264d3e6e134ec05619fa2",
+     "name_quote": "Wuhan University Qian-Nan Hu--Home--首页 News Official network Home Scientific Research Research Field Paper Publicatio",
+     "tie_quote": "Wuhan University Qian-Nan Hu--Home--首页 News Official network Home Scientific Research Research Field",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/huqiannan/en/index/270373/list",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Qianqian Xie",
@@ -14940,9 +16539,9 @@
   {
    "pi": "静永程",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ycjing.github.io/: ok; dblp_person_url https://dblp.org/pid/196/3616: no_homepage_url.",
-   "audited_at": "2026-11-25T13:41:05+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:13+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -14968,6 +16567,18 @@
      "url": "https://openalex.org/A5151881410",
      "at": "2026-11-25T06:10:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jszy.whu.edu.cn/jingyongcheng/",
+     "at": "2026-12-02T08:20:33+00:00",
+     "sha256": "6120bee3172e2eea0943eb405bbee632bf4b75d0da844722ca6f847ff864ef9c",
+     "name_quote": "武汉大学 静永程--中文主页--首页 English 中文 新闻网 中文官网 手机版 静永程 同专业博导 同专业硕导 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 ",
+     "tie_quote": "武汉大学 静永程--中文主页--首页 English 中文 新闻网 中文官网 手机版 静永程 同专业博导 同专业硕导 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 ",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'."
     }
    ],
    "places_checked": [
@@ -14977,11 +16588,38 @@
    "checked_at": "2026-11-25T06:10:40+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://jszy.whu.edu.cn/jingyongcheng/",
+   "kind": "lab_site",
+   "sha256": "6120bee3172e2eea0943eb405bbee632bf4b75d0da844722ca6f847ff864ef9c",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jszy.whu.edu.cn/jingyongcheng/",
+     "at": "2026-12-02T08:20:33+00:00",
+     "sha256": "6120bee3172e2eea0943eb405bbee632bf4b75d0da844722ca6f847ff864ef9c",
+     "name_quote": "武汉大学 静永程--中文主页--首页 English 中文 新闻网 中文官网 手机版 静永程 同专业博导 同专业硕导 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 ",
+     "tie_quote": "武汉大学 静永程--中文主页--首页 English 中文 新闻网 中文官网 手机版 静永程 同专业博导 同专业硕导 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 ",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service) that the census listed the PI from; the page is titled with the PI's name under 'Wuhan University'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://jszy.whu.edu.cn/jingyongcheng/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   }
  ]
 }

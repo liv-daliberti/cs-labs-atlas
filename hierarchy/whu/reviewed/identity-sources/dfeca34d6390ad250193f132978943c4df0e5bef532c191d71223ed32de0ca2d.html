@@ -1,0 +1,261 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>comsoft@WHU</title>
+        
+      <!-- Global site tag (gtag.js) - Google Analytics -->
+      <script async src="https://www.googletagmanager.com/gtag/js?id=UA-169739839-1"></script>
+      <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'UA-169739839-1');
+      </script>
+
+      <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+
+    </head>
+    <body>
+        <nav>
+    
+      <a href="/" style="color: red;" style="text-decoration: none">
+          主页  
+          &emsp;
+      </a>
+    
+      <a href="/join"  style="text-decoration: none">
+          加入实验室  
+          &emsp;
+      </a>
+    
+      <a href="/people"  style="text-decoration: none">
+          团队成员  
+          &emsp;
+      </a>
+    
+      <a href="/liqingan"  style="text-decoration: none">
+          教师信息  
+          &emsp;
+      </a>
+    
+      <a href="/blog"  style="text-decoration: none">
+          学术活动  
+          &emsp;
+      </a>
+    
+  </nav>
+        
+           
+        <style>
+.imageList{
+        align: center;
+        overflow-x: auto;
+        overflow-y: hidden;
+        height:100px;
+        width:auto;
+        white-space: nowrap;
+      .img{
+        height: 80px;
+        width: auto;
+        margin-right:10px;
+      }
+ }
+</style>
+
+<h1 id="实验室介绍加入实验室">实验室介绍（<a href="./join">加入实验室</a>）</h1>
+
+<p>ComSoft实验室的主要成员来自武汉大学计算机学院，实验室长期专注于程序分析和系统级优化，具体包括：系统层软件优化（内存管理、虚拟机、垃圾回收器）、AI系统优化等。</p>
+
+<p>实验室积极为硕士生、博士生积极创造良好的科研条件：</p>
+<ul>
+  <li>科研津贴</li>
+  <li>资助参加国内外学术交流</li>
+  <li>与国际知名高校联合培养</li>
+  <li>赴国际知名高校交流访问</li>
+  <li>推荐头部企业实习</li>
+</ul>
+
+<p>招生说明：</p>
+<ul>
+  <li>有学习底层技术的热情、编程能力和英语能力。</li>
+  <li>有自我驱动力，不畏挑战，有良好的自我时间管理(实验室不打卡，每周一次meeting)。</li>
+  <li>有分享精神，团队成员之间友爱互助，共同成长（愿意分享专业知识、技能和生活经验的同学，往往能够在专业技能、人生阅历、心胸开阔方面，有更好的成长）。因此，实验室虽然能包容独行侠式的风格和选择，但是不提倡。</li>
+</ul>
+
+<h2 id="学生就业及深造">学生就业及深造</h2>
+<p>实验室的研究方向大多都涉及编译优化、系统层软件优化、内存管理等领域，因此在科研训练过程中，有一定的门槛和挑战；但是，同时，该方向也能建立一定的壁垒，适合长期沉淀积累，该方向的研究或工程人员供不应求，薪资待遇普遍高于多数开发岗位。实验室会尽量尊重学生对于科学研究或工程技术的意愿，对于研究生毕业后的研究发展没有限制，乐于为同学们工作或继续深造提供建议和帮助。</p>
+
+<ul>
+  <li>
+    <h3 id="科学研究方面">科学研究方面</h3>
+    <ul>
+      <li>实验室通过提供学术指导、学术交流、实验环境等平台，让学生潜心科学研究。</li>
+      <li>实验室多名学生以1作发表在CCF A类（包括TACO、TCAD、ASPLOS等）、CCF B类（包括CGO、DATE、EMNLP、ESE等）。</li>
+      <li>实验室已推荐多名学生前往美国Georgia Institute of Technology、加拿大University of British Columbia、澳洲UNSW、香港城市大学、国防科技大学等高校深造。有意向攻读博士学位的同学也能提前了解学习。</li>
+    </ul>
+  </li>
+  <li>
+    <h3 id="工程技术方面">工程技术方面</h3>
+    <ul>
+      <li>实验室通过提供技术成长指导、校企合作项目、建设技术知识库、业界技术交流等平台，让学生更快地成长。</li>
+      <li>实验室跟相关领域头部企业（包括华为、OPPO、百度、平头哥、国产芯片企业等）有良好的沟通与项目合作，可以为同学们就业提供指导和帮助。</li>
+      <li>实验室已有多名学生在毕业后加入华为、腾讯、平头哥等知名企业就业。</li>
+    </ul>
+  </li>
+</ul>
+
+<p><a href="/join">加入实验室</a></p>
+
+<h1 id="科研方向">科研方向</h1>
+<h2 id="编译与程序优化">编译与程序优化</h2>
+<ul>
+  <li>
+    <p>研究内容：面向移动应用开展AOT编译优化、二进制代码尺寸精简、冗余指令消除、SO文件瘦身及代码外联等编译器优化技术研究，有效降低应用体积与内存占用。</p>
+  </li>
+  <li>
+    <p>相关项目</p>
+    <ul>
+      <li>面向嵌入式系统的内存占用优化</li>
+      <li>面向移动应用的代码体积优化</li>
+      <li>面向共享库的代码体积优化</li>
+      <li>面向OS内核的代码体积优化</li>
+      <li>面向移动应用的重编译优化</li>
+    </ul>
+  </li>
+</ul>
+
+<h2 id="内存与运行时系统">内存与运行时系统</h2>
+<ul>
+  <li>
+    <p>研究内容：聚焦垃圾回收优化、内存分配器设计、动态链接优化、虚拟机故障检测及JNI安全防护等运行时系统关键技术，致力于提升移动设备的系统流畅度与稳定性。</p>
+  </li>
+  <li>
+    <p>相关项目</p>
+    <ul>
+      <li>面向移动系统的堆内存管理</li>
+      <li>面向移动系统的共享库链接优化</li>
+      <li>面向移动系统的内存错误检测</li>
+    </ul>
+  </li>
+</ul>
+
+<h2 id="端侧ai高效推理">端侧AI高效推理</h2>
+<ul>
+  <li>
+    <p>研究内容：探索KV缓存压缩（基于检索的量化编码）、多级权重量化、激活稀疏化以及NPU后端适配等方法，在低资源设备上实现深度神经网络的高效部署与推理加速。</p>
+  </li>
+  <li>
+    <p>相关项目</p>
+    <ul>
+      <li>面向低资源设备的DNN推理优化（基金）</li>
+      <li>面向深度神经网络的内存分配与优化方法研究（基金）</li>
+      <li>面向国产NPU的深度学习框架适配与优化（CCF-飞腾基金）</li>
+      <li>面向DNN计算图替换优化的DSL设计（CCF-百度基金）</li>
+    </ul>
+  </li>
+</ul>
+
+<h2 id="其他感兴趣待进一步探索的方向">其他感兴趣（待进一步探索）的方向</h2>
+<ul>
+  <li>面向类脑计算的编程框架</li>
+  <li>面向量子计算的编程框架</li>
+  <li>面向隐私计算的编程框架</li>
+</ul>
+
+<h1 id="代表性论文">代表性论文</h1>
+<h2 id="编译优化">编译优化</h2>
+<ul>
+  <li>Hongtao Wu, Yu Chen, Mengfei Xie, Futeng Yang, Jun Yan, Jiang Ma, Jianming Fu, Chun Jason Xue, Qingan Li: <em>Accelerating App Recompilation across Android System Updates by Code Reusing</em>. CGO 2026: 577-588 <strong>(CCF B)</strong>
+    <ul>
+      <li>加速Android应用的重编译过程</li>
+      <li><a href="https://ieeexplore.ieee.org/document/11395212/">pdf</a></li>
+    </ul>
+  </li>
+  <li>Shuo Jiang, Zhanhao Liang, Hanming Sun, Wenhan Shang, Bifeng Tong, Mengting Yuan, Chun Jason Xue, Jiang Ma, Qingan Li: <em>Lightweight Code Outlining for Android Applications</em>. ACM Transactions on Architecture and Code Optimization, 22(4), 163:1-23 (2025) <strong>(CCF A)</strong>
+    <ul>
+      <li>在Android手机上实现轻量级的代码外联（code outlining）优化方法</li>
+      <li><a href="https://dl.acm.org/doi/10.1145/3776753">pdf</a></li>
+    </ul>
+  </li>
+  <li>Zhanhao Liang, Hanming Sun, Wenhan Shang, Mengting Yuan, Jingqin Fu, Jiang Ma, Chun Jason Xue, Qingan Li: <em>Calibro: Compilation-Assisted Linking-Time Binary Code Outlining for Code Size Reduction in Android Applications</em>. CGO 2025: 150-162 <strong>(CCF B)</strong>
+    <ul>
+      <li>利用代码外联（code outlining）方法缩减Android应用的软件尺寸，以提升系统内存性能。</li>
+      <li><a href="/doc/cgo25-codesize.pdf">pdf</a></li>
+    </ul>
+  </li>
+  <li>Jifeng Wu, Wei Li, Libing Wu, Mengting Yuan, Chun Jason Xue, Jingling Xue, Qingan Li: <em>Effective Stack Wear Leveling for NVM</em>. IEEE Trans. Comput. Aided Des. Integr. Circuits Syst. 42(10): 3250-3263 (2023) <strong>(CCF A)</strong>
+    <ul>
+      <li>一种改善NVM上栈内存的磨损均衡的编译方法</li>
+      <li><a href="/doc/tcad2023.pdf">pdf</a>  <a href="https://github.com/abbaswu/loop2recursion">Source code</a></li>
+    </ul>
+  </li>
+  <li>Qingan Li, Yanxiang He, Jianhua Li, Liang Shi, Yiran Chen, Chun Jason Xue:
+<em>Compiler-Assisted Refresh Minimization for Volatile STT-RAM Cache</em>. IEEE Trans. Computers 64(8): 2169-2181 (2015)  <strong>（CCF A）</strong>
+    <ul>
+      <li><a href="/doc/Toc2015.pdf">pdf</a>  <a href="https://github.com/li-qingan/VolatileCacheRefreshOpti">Source code</a>.</li>
+    </ul>
+  </li>
+  <li>Qingan Li, Mengying Zhao, Jingtong Hu, Yongpan Liu, Yanxiang He, Chun Jason Xue:
+<em>Compiler directed automatic stack trimming for efficient non-volatile processors</em>. DAC 2015: 183:1-183:6 <strong>（CCF A）</strong>
+    <ul>
+      <li><a href="/doc/DAC2015.pdf">pdf</a></li>
+    </ul>
+  </li>
+</ul>
+
+<h2 id="运行时优化">运行时优化</h2>
+<ul>
+  <li>Jiacheng Huang, Yunmo Zhang, Qingan Li, Qiu Junqiao, Chun Jason Xue: <em>LifeLine: An Object-Page Lifetime Alignment GC Enabling Minimal Memory Copying for Mobile Devices</em>. OSDI 2026.<strong>(Accepted. CCF A)</strong>
+    <ul>
+      <li>由于copying GC 对 UI 线程的阻塞太严重（带宽 + read barrier时间），Android 从 CC 转向 CMC，因为 CMC大幅减少了copy操作以及read barrier。但是，CMC 引入的page fault带来的不可控的尾延迟（tail latency），虽然改善了平均情况，却没有彻底解决甚至有可能恶化UI卡顿问题。我们的工作预测对象的生命期，并据此将相似生命期的对象分配到同一个内存页；这样GC时物理页面中的对象要么高存活率，要么低存活率，从而大幅降低了CMC导致的page fault，降低了尾延迟（P90 帧时间降低29%）。</li>
+    </ul>
+  </li>
+  <li>Huinan Chen, Jiang Ma, Chun Jason Xue, Qingan Li: <em>MTE4JNI: A Memory Tagging Method to Protect Java Heap Memory from Illicit Native Code Access</em>. CGO 2025: 377-389 <strong>(CCF B)</strong>
+    <ul>
+      <li>利用ARM平台的内存标签扩展（MTE），提出轻量级的方法来检测Java堆内存越界访问</li>
+      <li><a href="/doc/cgo25-mte.pdf">pdf</a></li>
+    </ul>
+  </li>
+  <li>Jiacheng Huang, Yunmo Zhang, Junqiao Qiu, Yu Liang, Rachata Ausavarungnirun, Qingan Li, Chun Jason Xue: <em>More Apps, Faster Hot-Launch on Mobile Devices via Fore/Background-aware GC-Swap Co-design</em>. ASPLOS (3) 2024: 654-670 <strong>(CCF A)</strong>
+    <ul>
+      <li>根据前后台手机应用的特性，提出垃圾回收和OS页面交换协同设计方法，减少手机应用的内存占用，提升智能手机的体验。</li>
+      <li><a href="/doc/asplos24.pdf">pdf</a>  <a href="https://github.com/jiachengh/Fleet">Source code</a></li>
+    </ul>
+  </li>
+  <li>Wei Li, Ziqi Shuai, Chun Jason Xue, Mengting Yuan, Qingan Li: A Wear Leveling Aware Memory Allocator for Both Stack and Heap Management in PCM-based Main Memory Systems*. DATE 2019: 228-233 <strong>(CCF B)</strong>
+    <ul>
+      <li>设计了一个内存分配器统一管理栈和堆内存，来提升PCM内存的磨损均衡</li>
+      <li><a href="/doc/DATE2019.pdf">pdf</a></li>
+    </ul>
+  </li>
+</ul>
+
+<h2 id="ai系统优化">AI系统优化</h2>
+<ul>
+  <li>Junhui He, Junna Xing, Nan Wang, Rui Xu, Shangyu Wu, Peng Zhou, Qiang Liu, Chun Jason Xue, Qingan Li: <em>A²ATS: Retrieval-Based KV Cache Reduction via Windowed Rotary Position Embedding and Query-Aware Vector Quantization</em>. ACL (Findings) 2025: 12451-12463
+    <ul>
+      <li>通过对KV缓存的编码和量化，优化KV缓存处理的计算和内存性能</li>
+      <li><a href="https://aclanthology.org/2025.findings-acl.644">pdf</a>  <a href="https://anonymous.4open.science/r/4987d19d-f5cd-4f14-910d-c7141ce37f13/README.md">source code</a></li>
+    </ul>
+  </li>
+  <li>Chun Hu, Junhui He, Shangyu Wu, Yuxin He, Chun Jason Xue, Qingan Li: <em>MLWQ: Efficient Small Language Model Deployment via Multi-Level Weight Quantization</em>. EMNLP 2025 <strong>(CCF B)</strong>
+    <ul>
+      <li>基于多级权重量化的高效小型语言模型部署</li>
+      <li><a href="https://aclanthology.org/2025.emnlp-main.408.pdf">pdf</a></li>
+    </ul>
+  </li>
+  <li>Junhui He, Shangyu Wu, Weidong Wu, Chun Jason Xue, Qingan Li: <em>CHESS: Optimizing LLM Inference via Channel-Wise Thresholding and Selective Sparsification</em>. EMNLP 2024 <strong>(CCF B)</strong>
+    <ul>
+      <li>通过激活稀疏优化，提升大模型的推理性能。</li>
+      <li><a href="https://aclanthology.org/2024.emnlp-main.1038.pdf">pdf</a> <a href="https://github.com/ZeonfaiHo/CHESS">source code</a></li>
+    </ul>
+  </li>
+</ul>
+
+<p><a href="https://beian.miit.gov.cn/" target="_blank">鄂ICP备18027762号-3</a></p>
+
+    </body>
+</html>
