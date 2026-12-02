@@ -11,7 +11,7 @@ kept) when remaining <= RESERVE and the reset is more than MAX_WAIT s away, so a
 import argparse
 import base64
 import json
-import os
+import ssl
 import random
 import re
 import sqlite3
@@ -28,6 +28,7 @@ from codedeps_parse import parse_manifest, MANIFEST_RX  # noqa: E402
 OUT = Path('/n/fs/resemble/homogenizing-science/studies/homogenization/work/ai40-20261130/labrel/codedeps')
 DATES = Path('/n/fs/resemble/homogenizing-science/studies/homogenization/work/ai40-20261130/labrel/k1/dates.parquet')
 RESERVE, MAXMAN = 6, 8
+CTX = ssl.create_default_context(cafile=next((p for p in ('/etc/pki/tls/certs/ca-bundle.crt', '/etc/ssl/certs/ca-certificates.crt') if Path(p).exists()), None))
 UA = 'academic-software-dependency-survey/1.0 (research; rate-limited)'
 STATE = {'remaining': None, 'reset': 0}
 
@@ -60,7 +61,7 @@ def api(path, max_wait):
     req = urllib.request.Request('https://api.github.com' + path, headers=h)
     time.sleep(1.0)
     try:
-        with urllib.request.urlopen(req, timeout=30) as r:
+        with urllib.request.urlopen(req, timeout=30, context=CTX) as r:
             hd, body, code = r.headers, r.read(), r.status
     except urllib.error.HTTPError as e:
         hd, body, code = e.headers, e.read(), e.code
