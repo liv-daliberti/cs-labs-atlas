@@ -199,14 +199,14 @@ listing_gaps = {2022 = "exact-URL CDX 2026-12-02 of www.is.cas.cn/rcdw2016/yjyzg
   url = "www.is.cas.cn/rcdw2016/yjyzgjgcs2016/"
   from = "20160101"
   to = "20261231"
-  format = "cas_text_names"
+  format = "cas_iscas_names"
   [[departments.listings]]
   slot = "ISCAS associate researchers 2016-2026"
   kind = "research"
   url = "www.is.cas.cn/rcdw2016/fyjygjgcs2016/"
   from = "20160101"
   to = "20261231"
-  format = "cas_text_names"
+  format = "cas_iscas_names"
   [[departments.listing_groups]]
   name = "ISCAS researchers and associate researchers (2016-2026H1)"
   from = "20160101"
@@ -227,14 +227,14 @@ listing_gaps = {2023 = "exact-URL CDX 2026-12-02: www.ia.cas.cn/rcjy/fgjgwry/ ha
   url = "www.ia.cas.cn/rcjy/zgjgwry/"
   from = "20160101"
   to = "20240630"
-  format = "cas_thumbs"
+  format = "cas_casia_old"
   [[departments.listings]]
   slot = "CASIA associate researchers 2016-2023"
   kind = "research"
   url = "www.ia.cas.cn/rcjy/fgjgwry/"
   from = "20160101"
   to = "20240630"
-  format = "cas_thumbs"
+  format = "cas_casia_old"
   [[departments.listings]]
   slot = "CASIA researchers"
   kind = "main"
@@ -304,21 +304,26 @@ listing_gaps = {2016 = "exact-URL CDX 2026-12-02: scce.ucas.ac.cn people/profess
   url = "scce.ucas.ac.cn/index.php/zh-CN/people/professors"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "cas_ucas_joomla"
   [[departments.listings]]
   slot = "UCAS CS associate professors"
   kind = "main"
   url = "scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "cas_ucas_joomla"
   [[departments.listings]]
   slot = "UCAS CS lecturers"
   kind = "lecturer"
   url = "scce.ucas.ac.cn/index.php/zh-CN/people/lecturers"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "cas_ucas_joomla"
+  [[departments.listing_groups]]
+  name = "UCAS CS professors, associate professors and lecturers"
+  from = "20160101"
+  to = "20261231"
+  slots = ["UCAS CS professors", "UCAS CS associate professors", "UCAS CS lecturers"]
 
 [[hosts]]
 host = "www.ict.ac.cn"
