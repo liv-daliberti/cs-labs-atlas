@@ -1,0 +1,280 @@
+# schools/cas.toml: Chinese Academy of Sciences, computing institutes only (owner decision D-0099, 2026-12-02).
+# Scope: Institute of Computing Technology (ICT), Institute of Software (ISCAS), Institute of Automation (CASIA), Institute of Information Engineering (IIE),
+# plus the School of Computer Science and Technology of the University of Chinese Academy of Sciences (UCAS) as their teaching arm.
+# Each institute is a 'department' (full coverage). The CAS parent id I19820366 is NEVER in the lineage: it would pull every CAS institute (USTC is one).
+# Chinese official pages are the primary source; quotes stay in Han script, pinyin-only rosters are coverage evidence only (as ZJU/SJTU).
+# Facts here are decisions about where to look, not evidence. 'order' is provisional; the coordinator sets it at landing.
+
+key = "cas"
+name = "Chinese Academy of Sciences"
+short = "CAS"
+site_uni = ""
+status = "onboarding"
+order = 1001
+stage = 0
+started = "2026-12-01"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I4210090176", "I4210128818", "I4210112150", "I4210156404"]
+openalex_related = ["I4210165038"]
+openalex_excluded = ["I19820366", "I142078773", "I4210108135", "I4210120842", "I4210151021"]
+ror = "https://ror.org/034t30j35"
+ids_note = """OpenAlex institutions table of the 2026-10-14 snapshot (no API credits; checked 2026-12-01 with tools/oa_institutions.py search/lineage). Lineage = exactly the four institutes (each lineage is [I19820366, own id]):
+Institute of Computing Technology I4210090176 (ROR 0090r4d87; child State Key Laboratory of Computer Architecture I4391767888), Institute of Software I4210128818 (ROR 033dfsn42; child State Key Laboratory of Computer Science I4391767820),
+Institute of Automation I4210112150 (ROR 022c3hy66; children State Key Laboratory of Complex System Management and Control I4391767837 and of Pattern Recognition I4391768261),
+Institute of Information Engineering I4210156404 (ROR 04r53se39; children State Key Laboratory of Information Security I4391768012 and Data Assurance and Communication Security I4210126530): all children are the institutes' own key laboratories, swept with their parents.
+The CAS PARENT I19820366 (ROR 034t30j35, the charter's school ROR; government) is excluded from the lineage: a sweep on it takes every one of its ~100 institutes (USTC I126520041 and the Shenyang Institute of Automation I142078773 among them).
+University of Chinese Academy of Sciences I4210165038 (ROR 05qbk4x57, education; lineage [I19820366, I4210165038]; children Kavli Institute for Theoretical Sciences, ICTP-AP, Ningbo No. 2 Hospital) is the whole university, not only its computer-science school: it is 'related' (regex-only: an authorship tagged
+only with it counts when the raw string names the School of Computer Science and Technology, an institute above, or their domains). Whether to sweep the whole UCAS id is an OWNER question (docs/ in the stage-0 report). Excluded same-name or look-alike ids: Shenyang Institute of Automation I142078773 (a CAS institute outside scope),
+Guangzhou Institute of Applied Software Technology I4210108135, Shenyang Institute of Computing Technology I4210120842 and Shanghai Institute of Computing Technology I4210151021 (different institutions with the same words)."""
+
+[web]
+domains = ["ict.ac.cn", "ict.cas.cn", "iscas.ac.cn", "is.cas.cn", "ia.cas.cn", "ia.ac.cn", "iie.ac.cn", "iie.cas.cn", "ucas.ac.cn", "ucas.edu.cn"]
+email_domains = ["ict.ac.cn", "iscas.ac.cn", "ia.ac.cn", "iie.ac.cn", "ucas.ac.cn", "ucas.edu.cn"]
+wayback_only_suffixes = []
+excluded_hosts = ["sia.cn", "sia.ac.cn"]
+
+[affiliation]
+regex = '''(?<!shenyang\s)(?<!shanghai\s)(?<!guangzhou\s)\binstitute\s+of\s+(?:computing\s+technology|software|automation|information\s+engineering)\b(?!\s+(?:engineering|science|technology))[^;|]{0,80}?(?:chinese\s+academy\s+of\s+sciences|\bcas\b|\bucas\b|\b100(?:190|093|049|080)\b)|(?<!shenyang\s)\bstate\s+key\s+laborator(?:y|ies)\s+of\s+(?:computer\s+architecture|computer\s+science|pattern\s+recognition|information\s+security|complex\s+system\s+management\s+and\s+control)\b[^;|]{0,60}?chinese\s+academy\s+of\s+sciences|\bschool\s+of\s+computer\s+science\s+and\s+technology[^;|]{0,40}?univ(?:ersity|\.)?\s+of\s+(?:the\s+)?chinese\s+academy\s+of\s+sciences|univ(?:ersity|\.)?\s+of\s+(?:the\s+)?chinese\s+academy\s+of\s+sciences[^;|]{0,60}?school\s+of\s+computer\s+science|\b(?:ict|iscas|ia|iie)\.ac\.cn\b|\b(?:ict|is|ia|iie)\.cas\.cn\b|\bscce\.ucas\.ac\.cn\b|\bschool\s+of\s+computer\s+and\s+control\s+engineering[^;|]{0,40}?univ(?:ersity|\.)?\s+of\s+(?:the\s+)?chinese\s+academy\s+of\s+sciences|中国科学院(?:计算技术|软件|自动化|信息工程)研究所|中科院(?:计算所|软件所|自动化所|信息工程所)|(?:中国科学院大学|国科大)[^;|]{0,6}计算机(?:科学与技术|与控制)学院'''
+excluded_regex = '''shenyang\s+institute\s+of\s+(?:automation|computing\s+technology)|shanghai\s+institute\s+of\s+computing\s+technology|guangzhou\s+institute\s+of\s+applied\s+software|沈阳自动化研究所|沈阳计算技术研究所'''
+loose = '''institute\s+of\s+(?:computing\s+technology|software|automation|information\s+engineering)|\b(?:ict|iscas|casia|iie)\b[^;|]{0,20}\bcas\b|chinese\s+academy\s+of\s+sciences[^;|]{0,40}(?:computing|software|automation|information\s+engineering)|\bcasia\b|\b(?:ict|iscas|ia|iie)\.ac\.cn\b|\b(?:ict|is|ia|iie)\.cas\.cn\b|中国科学院(?:计算技术|软件|自动化|信息工程)研究所|中科院(?:计算所|软件所|自动化所|信息工程所)|(?:中国科学院大学|国科大)[^;|]{0,6}计算机'''
+own_units = '''\b(?:institute\s+of\s+(?:computing\s+technology|software|automation|information\s+engineering))\b'''
+must_match = [
+  "Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, China",
+  "Institute of Software, Chinese Academy of Sciences, Beijing, China",
+  "Institute of Software, CAS",
+  "Institute of Automation, Chinese Academy of Sciences, Beijing",
+  "Institute of Information Engineering, Chinese Academy of Sciences, Beijing 100093",
+  "State Key Laboratory of Computer Architecture, Institute of Computing Technology, Chinese Academy of Sciences",
+  "School of Computer Science and Technology, University of Chinese Academy of Sciences, Beijing, China",
+  "University of Chinese Academy of Sciences, School of Computer Science and Technology",
+  "National Laboratory of Pattern Recognition, Institute of Automation, Chinese Academy of Sciences",
+  "jdoe@ict.ac.cn",
+  "jdoe@iie.ac.cn",
+  "中国科学院大学计算机与控制学院",
+  "School of Computer and Control Engineering, University of Chinese Academy of Sciences",
+  "中国科学院计算技术研究所",
+  "中国科学院软件研究所",
+  "中国科学院大学计算机科学与技术学院",
+]
+must_not_match = [
+  "Shenyang Institute of Automation, Chinese Academy of Sciences",
+  "Shenyang Institute of Computing Technology, Chinese Academy of Sciences",
+  "Shanghai Institute of Computing Technology",
+  "Guangzhou Institute of Applied Software Technology, Chinese Academy of Sciences",
+  "Institute of Software Engineering, Fudan University",
+  "Institute of Automation Science and Engineering, Tsinghua University",
+  "Institute of Software, Peking University, Beijing, China",
+  "University of Chinese Academy of Sciences, Beijing, China",
+  "University of Chinese Academy of Sciences, School of Physical Sciences",
+  "School of Computer Science and Technology, University of Science and Technology of China",
+  "Chinese Academy of Sciences, Beijing",
+  "Institute of Physics, Chinese Academy of Sciences",
+  "Institute of Computing Technology, Zhejiang University",
+  "Institute of Automation, Shandong Academy of Sciences",
+  "沈阳自动化研究所",
+  "jdoe@sia.cn",
+  "jdoe@ustc.edu.cn",
+]
+
+[dblp]
+affiliation_strings = ["Institute of Computing Technology, Chinese Academy of Sciences", "Institute of Software, Chinese Academy of Sciences", "Institute of Automation, Chinese Academy of Sciences", "Institute of Information Engineering, Chinese Academy of Sciences", "School of Computer Science and Technology, University of Chinese Academy of Sciences", "Institute of Computing Technology", "Chinese Academy of Sciences, Institute of Computing Technology, Beijing", "Chinese Academy of Sciences, Institute of Software, Beijing", "Chinese Academy of Sciences, Institute of Automation, Beijing", "Chinese Academy of Sciences, Institute of Information Engineering, Beijing", "CASIA", "ISCAS"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["ICT", "ISCAS", "CASIA", "IIE", "UCASCS"]
+center_units = []
+home_units = {"Institute of Computing Technology (计算技术研究所)" = '计算技术研究所|计算所|^Institute of Computing Technology', "Institute of Software (软件研究所)" = '软件研究所|软件所|^Institute of Software', "Institute of Automation (自动化研究所)" = '自动化研究所|自动化所|^Institute of Automation', "Institute of Information Engineering (信息工程研究所)" = '信息工程研究所|信工所|^Institute of Information Engineering', "School of Computer Science and Technology, UCAS (国科大计算机科学与技术学院)" = '计算机科学与技术学院|^School of Computer Science and Technology'}
+rank_words = {research = '研究员|副研究员|助理研究员|正高级工程师|高级工程师|\bresearch\s+(?:fellow|professor|associate)', ladder = '教授', courtesy = '兼职|\bjoint\b', lecturer = '讲师'}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = {ICT = "Institute of Computing Technology", ISCAS = "Institute of Software", CASIA = "Institute of Automation", IIE = "Institute of Information Engineering", UCASCS = "School of Computer Science and Technology, University of Chinese Academy of Sciences"}
+full_codes = ["ICT", "ISCAS", "CASIA", "IIE", "UCASCS"]
+
+[periods]
+school_regex = ''
+profile_patterns = []
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[thesis]
+kind = "none"
+base_url = ""
+endpoints = []
+robots = "unreachable"
+note = "No thesis repository chosen at stage 0 (CAS degree theses are held by the CAS Institutional Repositories Grid and CNKI; neither is queried). Students follow the PI-and-paper phase."
+
+[students]
+rosters = []
+directories = []
+sources = ["lab member pages and PI homepages (live where robots allows, else Wayback)"]
+
+[labpages]
+hints = ["<lab>.ict.ac.cn", "people.ucas.ac.cn/~<name>", "<name>.github.io", "personal homepages linked from the institutes' faculty lists"]
+
+[collector]
+channels = ["oa_arxiv", "openalex", "proceedings", "arxiv_title", "dblp_ee", "s2", "core", "core_bulk", "labpages", "pihomes"]
+
+[repository]
+name = "CAS institutional repositories (not chosen; never asked)"
+pattern = '''(?:ict|iscas|ia|iie)\.(?:ac|cas)\.cn/.*(?:thesis|repository)|ir\.(?:ict|iscas|ia|iie)\.ac\.cn'''
+
+[store]
+path = "/n/fs/resemble/homogenizing-science/stores/cas"
+
+[[departments]]
+code = "ICT"
+name = "Institute of Computing Technology (计算技术研究所)"
+unit = "Chinese Academy of Sciences"
+title_match = '研究员|副研究员|正高级工程师|高级工程师|计算技术研究所'
+coverage = "full"
+url = "https://www.ict.ac.cn/yjdw/yjy2020/"
+  [[departments.listings]]
+  slot = "ICT researchers"
+  kind = "main"
+  url = "www.ict.ac.cn/yjdw/yjy2020/"
+  from = "20160101"
+  to = "20261231"
+
+
+[[departments]]
+code = "ISCAS"
+name = "Institute of Software (软件研究所)"
+unit = "Chinese Academy of Sciences"
+title_match = '研究员|副研究员|正高级工程师|高级工程师|软件研究所'
+coverage = "full"
+url = "https://www.iscas.ac.cn/rcdw/yjy/"
+  [[departments.listings]]
+  slot = "ISCAS researchers"
+  kind = "main"
+  url = "www.iscas.ac.cn/rcdw/yjy/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "CASIA"
+name = "Institute of Automation (自动化研究所)"
+unit = "Chinese Academy of Sciences"
+title_match = '研究员|副研究员|正高级工程师|高级工程师|自动化研究所'
+coverage = "full"
+url = "https://ia.cas.cn/rcdw/yjy/"
+  [[departments.listings]]
+  slot = "CASIA researchers"
+  kind = "main"
+  url = "ia.cas.cn/rcdw/yjy/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "IIE"
+name = "Institute of Information Engineering (信息工程研究所)"
+unit = "Chinese Academy of Sciences"
+title_match = '研究员|副研究员|正高级工程师|高级工程师|信息工程研究所'
+coverage = "full"
+url = "https://iie.cas.cn/xsjy/yjsdsjs/"
+  [[departments.listings]]
+  slot = "IIE graduate supervisors"
+  kind = "main"
+  url = "iie.cas.cn/xsjy/yjsdsjs/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "UCASCS"
+name = "School of Computer Science and Technology, UCAS (计算机科学与技术学院; formerly 计算机与控制学院)"
+unit = "University of Chinese Academy of Sciences"
+title_match = '教授|副教授|讲师|博士后|计算机科学与技术学院|计算机与控制学院'
+coverage = "full"
+url = "https://scce.ucas.ac.cn/index.php/zh-CN/people/professors"
+  [[departments.listings]]
+  slot = "UCAS CS professors"
+  kind = "main"
+  url = "scce.ucas.ac.cn/index.php/zh-CN/people/professors"
+  from = "20160101"
+  to = "20261231"
+  [[departments.listings]]
+  slot = "UCAS CS associate professors"
+  kind = "main"
+  url = "scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors"
+  from = "20160101"
+  to = "20261231"
+  [[departments.listings]]
+  slot = "UCAS CS lecturers"
+  kind = "lecturer"
+  url = "scce.ucas.ac.cn/index.php/zh-CN/people/lecturers"
+  from = "20160101"
+  to = "20261231"
+
+[[hosts]]
+host = "www.ict.ac.cn"
+use = "live"
+purpose = "Institute of Computing Technology (researchers by rank)"
+probe = "https://www.ict.ac.cn/yjdw/yjy2020/"
+
+[[hosts]]
+host = "ict.cas.cn"
+use = "live"
+purpose = "ICT mirror domain (people profiles)"
+probe = "https://ict.cas.cn/"
+
+[[hosts]]
+host = "www.iscas.ac.cn"
+use = "live"
+purpose = "Institute of Software (researchers by rank)"
+probe = "https://www.iscas.ac.cn/rcdw/yjy/"
+
+[[hosts]]
+host = "is.cas.cn"
+use = "live"
+purpose = "Institute of Software new domain"
+probe = "https://is.cas.cn/rcdw/yjy/"
+
+[[hosts]]
+host = "ia.cas.cn"
+use = "live"
+purpose = "Institute of Automation (researchers by rank)"
+probe = "https://ia.cas.cn/rcdw/yjy/"
+
+[[hosts]]
+host = "iie.cas.cn"
+use = "live"
+purpose = "Institute of Information Engineering"
+probe = "https://iie.cas.cn/xsjy/yjsdsjs/01mmllyjsyjs/"
+
+[[hosts]]
+host = "www.iie.ac.cn"
+use = "live"
+purpose = "Institute of Information Engineering legacy domain"
+probe = "https://www.iie.ac.cn/"
+
+[[hosts]]
+host = "scce.ucas.ac.cn"
+use = "live"
+purpose = "UCAS School of Computer Science and Technology (faculty by rank)"
+probe = "https://scce.ucas.ac.cn/index.php/zh-CN/people/professors"
+
+[[hosts]]
+host = "web.archive.org"
+use = "live"
+purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages)"
+probe = "https://web.archive.org/web/20240202093604id_/http://www.ict.ac.cn/yjdw/yjy2020/"
+
+[[hosts]]
+host = "api.openalex.org"
+use = "live"
+purpose = "OpenAlex (local snapshot first; the shared 10k/day key needs coordinator approval)"
+
+[[hosts]]
+host = "api.ror.org"
+use = "none"
+purpose = "ROR not queried at stage 0: the local OpenAlex snapshot supplies the recorded ROR ids"
