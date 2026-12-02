@@ -418,18 +418,32 @@ def lineage_fits(D, tag):
     s['post_x_hi'] = s['post'] * s['hiai']
     s = s[s['hiai'].notna()]
     R['post_by_child_ai_sa_orig'] = est(s, 'sa_orig', ['post', 'post_x_hi'], ['pair'], 'pair')
-    # difference-in-differences against the unrelated control parent
-    c = pre_post.dropna(subset=['ctrl_sa_orig']).copy()
+    # linear-trend-adjusted break: sa ~ calendar trend + post (pair FE), 2017-2025: is there a level shift beyond the drift of the early years
+    t = D.copy()
+    t['trend'] = t['year'] - 2017.0
+    R['trend_break_sa_orig'] = est(t, 'sa_orig', ['trend', 'post'], ['pair'], 'pair', jk='parent')
+    R['trend_break_sa_allai'] = est(t, 'sa_allai', ['trend', 'post'], ['pair'], 'pair')
+    # difference-in-differences against the unrelated control parent (same child papers, a same-school parent lab that is not theirs)
+    c = D.dropna(subset=['ctrl_sa_orig']).copy()
     if len(c) > 100:
         A = c.assign(ent=c['pair'] + '|real', y=c['sa_orig'], real=1.0)
         B = c.assign(ent=c['pair'] + '|ctrl', y=c['ctrl_sa_orig'], real=0.0)
         S = pd.concat([A, B], ignore_index=True)
         S['post_x_real'] = S['post'] * S['real']
-        R['did_vs_control_sa_orig'] = est(S, 'y', ['post', 'post_x_real'], ['ent'], 'pair')
+        S['trend'] = S['year'] - 2017.0
+        S['trend_x_real'] = S['trend'] * S['real']
+        w = S[S['year'].between(2019, 2025)]
+        R['did_vs_control_sa_orig'] = est(w, 'y', ['post', 'post_x_real'], ['ent'], 'pair', jk='parent')
+        R['did_trend_vs_control_sa_orig'] = est(S, 'y', ['trend', 'trend_x_real', 'post', 'post_x_real'], ['ent'], 'pair')
         for b in (2019, 2020, 2021):
             s2 = S[S['year'].between(2017, 2022)].copy()
             s2['brk'] = (s2['year'] >= b).astype(float); s2['brk_x_real'] = s2['brk'] * s2['real']
             R[f'did_placebo_{b}'] = est(s2, 'y', ['brk', 'brk_x_real'], ['ent'], 'pair')
+        R['n_control_rows'] = len(c)
+    # dose on the wording gap itself
+    s = D[D['year'] >= 2023].dropna(subset=['ai10', 'gap_wording']).copy()
+    yd = pd.get_dummies(s['year'], prefix='y', drop_first=True, dtype=float)
+    R['dose_post_gap_wording'] = est(pd.concat([s, yd], axis=1), 'gap_wording', ['ai10'] + list(yd.columns), ['pair'], 'pair')
     return R
 
 
@@ -496,6 +510,7 @@ def cmd_fit(a):
     strong = D['basis'].isin(['paper', 'coauthor'])
     samples = {'strong_students_postdocs': D[strong], 'strong_students_only': D[strong & (D['kind'] == 'student')],
                'strong_postdocs_or_both': D[strong & (D['kind'] != 'student')], 'any_basis': D,
+               'strong_established_children': D[strong & D['child'].isin(set(D.loc[D['year'].between(2017, 2018), 'child']))],
                'strong_no_movers': D[strong & ~D['mover_child'].astype(bool)], 'paper_basis_only': D[D['basis'] == 'paper']}
     res['lineage'] = {}
     for nm, s in samples.items():
