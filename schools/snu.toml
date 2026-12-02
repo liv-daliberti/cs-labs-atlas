@@ -135,23 +135,21 @@ url = "https://cse.snu.ac.kr/en/people/faculty"
   url = "cse.snu.ac.kr/en/people/faculty"
   from = "20160101"
   to = "20261231"
-
-
-
-
-[[departments]]
-code = "CSE"
-name = "Department of Computer Science and Engineering"
-unit = "College of Engineering"
-title_match = 'computer science|computer engineering|컴퓨터공학'
-coverage = "full"
-url = "https://cse.snu.ac.kr/en/people/faculty"
+  format = "snu_cse_any"
   [[departments.listings]]
-  slot = "CSE faculty"
+  slot = "CSE faculty (ko)"
   kind = "main"
-  url = "cse.snu.ac.kr/en/people/faculty"
+  url = "cse.snu.ac.kr/people/faculty"
+  from = "20190101"
+  to = "20190630"
+  format = "snu_cse_any"
+  [[departments.listings]]
+  slot = "CSE emeritus"
+  kind = "emeritus"
+  url = "cse.snu.ac.kr/people/emeritus-faculty"
   from = "20160101"
   to = "20261231"
+  format = "snu_cse_any"
 
 [[departments]]
 code = "ECE"
@@ -163,9 +161,31 @@ url = "https://ece.snu.ac.kr/research-faculty/faculty/full-time"
   [[departments.listings]]
   slot = "ECE faculty"
   kind = "main"
-  url = "ece.snu.ac.kr/research-faculty/faculty/full-time"
+  url = "ee.snu.ac.kr/faculty/professor"
   from = "20160101"
+  to = "20231231"
+  format = "snu_ece_any"
+  [[departments.listings]]
+  slot = "ECE faculty"
+  kind = "main"
+  url = "ece.snu.ac.kr/research-faculty/faculty/full-time"
+  from = "20240101"
   to = "20261231"
+  format = "snu_ece_any"
+  [[departments.listings]]
+  slot = "ECE emeritus"
+  kind = "emeritus"
+  url = "ee.snu.ac.kr/faculty/emeritus-professor"
+  from = "20160101"
+  to = "20231231"
+  format = "snu_ece_any"
+  [[departments.listings]]
+  slot = "ECE emeritus"
+  kind = "emeritus"
+  url = "ece.snu.ac.kr/research-faculty/faculty/emeritus"
+  from = "20240101"
+  to = "20261231"
+  format = "snu_ece_any"
 
 [[departments]]
 code = "GSDS"
@@ -177,9 +197,17 @@ url = "https://gsds.snu.ac.kr/people/faculty/"
   [[departments.listings]]
   slot = "GSDS faculty"
   kind = "main"
+  url = "gsds.snu.ac.kr/ko/faculty"
+  from = "20190901"
+  to = "20221231"
+  format = "snu_gsds_any"
+  [[departments.listings]]
+  slot = "GSDS faculty"
+  kind = "main"
   url = "gsds.snu.ac.kr/people/faculty/"
-  from = "20160101"
+  from = "20230101"
   to = "20261231"
+  format = "snu_gsds_any"
 
 [[departments]]
 code = "AIP"
@@ -191,9 +219,10 @@ url = "https://gsai.snu.ac.kr/"
   [[departments.listings]]
   slot = "AIP faculty"
   kind = "main"
-  url = "gsai.snu.ac.kr/"
-  from = "20160101"
+  url = "gsai.snu.ac.kr/%ea%b5%90%ec%88%98%ec%a7%84-%eb%aa%a9%eb%a1%9d/"
+  from = "20220101"
   to = "20261231"
+  format = "snu_gsai_cards"
 
 [thesis]
 kind = "dspace"
