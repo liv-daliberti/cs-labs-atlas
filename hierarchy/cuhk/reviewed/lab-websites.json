@@ -138,8 +138,8 @@
   {
    "pi": "Andrej Bogdanov",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-s3-cuhk-1201, 2026-12-02): His official CSE profile links Personal Homepage https://www.cse.cuhk.edu.hk/~andrejb, a meta-refresh stub to https://andrejb.net, whose page reads 'I am a professor at the University of Ottawa. I moved here from the Chinese University of Hong Kong in 2023.'",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T07:19:44+00:00",
    "checks": [
     {
@@ -183,20 +183,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.cse.cuhk.edu.hk/~andrejb",
-     "at": "2026-12-02T00:00:00+00:00",
-     "result": "reviewed_pi_left_school_site_moved",
-     "sha256": "aa1d24231cc45841c72443d30016e34f04120e2aa601a05037f452d940241556",
-     "quote": "meta http-equiv=Refresh content=0; url='https://andrejb.net'"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://andrejb.net",
-     "at": "2026-12-02T00:00:00+00:00",
-     "result": "reviewed_pi_left_school_site_moved",
-     "sha256": "f9a3f5b61f0adcac50b441233ddf6d211654b27dad1dcb91932e8b9c2f9de7b1",
-     "quote": "I moved here from the Chinese University of Hong Kong in 2023"
+     "source": "web_search_reviewed",
+     "url": "http://www.cse.cuhk.edu.hk/~andrejb/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "21ca788d7c34d2bd30dea71ccdd0b0ec33f8d61ec2dcc4c3d0352234dad08339",
+     "name_quote": "Andrej Bogdanov Andrej Bogdanov Associate professor, Department of Computer Science and Engineering",
+     "tie_quote": "Ho Sin-Hang 926, The Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "D-0104: his own CUHK-era page. The official CSE profile (Wayback 2022-01-21) links Personal Homepage https://www.cse.cuhk.edu.hk/~andrejb; the Wayback capture of 2019-06-17 shows his own CUHK page. He moved to Ottawa in 2023 (andrejb.net), so the CUHK-era page, not the later site, is the one recorded."
     }
    ],
    "places_checked": [
@@ -207,25 +203,37 @@
    "checked_at": "2026-11-25T14:43:21+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "His official CSE profile links Personal Homepage https://www.cse.cuhk.edu.hk/~andrejb, a meta-refresh stub to https://andrejb.net, whose page reads 'I am a professor at the University of Ottawa. I moved here from the Chinese University of Hong Kong in 2023.'",
-   "review_sources": [
+   "url": "http://www.cse.cuhk.edu.hk/~andrejb/",
+   "kind": "pi_homepage",
+   "sha256": "21ca788d7c34d2bd30dea71ccdd0b0ec33f8d61ec2dcc4c3d0352234dad08339",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.cse.cuhk.edu.hk/~andrejb",
-     "sha256": "aa1d24231cc45841c72443d30016e34f04120e2aa601a05037f452d940241556",
-     "quote": "meta http-equiv=Refresh content=0; url='https://andrejb.net'",
-     "observed": "2023-02-03"
-    },
-    {
-     "url": "https://andrejb.net",
-     "sha256": "f9a3f5b61f0adcac50b441233ddf6d211654b27dad1dcb91932e8b9c2f9de7b1",
-     "quote": "I moved here from the Chinese University of Hong Kong in 2023",
-     "observed": "2026-12-02"
+     "source": "web_search_reviewed",
+     "url": "http://www.cse.cuhk.edu.hk/~andrejb/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "21ca788d7c34d2bd30dea71ccdd0b0ec33f8d61ec2dcc4c3d0352234dad08339",
+     "name_quote": "Andrej Bogdanov Andrej Bogdanov Associate professor, Department of Computer Science and Engineering",
+     "tie_quote": "Ho Sin-Hang 926, The Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "D-0104: his own CUHK-era page. The official CSE profile (Wayback 2022-01-21) links Personal Homepage https://www.cse.cuhk.edu.hk/~andrejb; the Wayback capture of 2019-06-17 shows his own CUHK page. He moved to Ottawa in 2023 (andrejb.net), so the CUHK-era page, not the later site, is the one recorded."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "D-0104: his own CUHK-era page. The official CSE profile (Wayback 2022-01-21) links Personal Homepage https://www.cse.cuhk.edu.hk/~andrejb; the Wayback capture of 2019-06-17 shows his own CUHK page. He moved to Ottawa in 2023 (andrejb.net), so the CUHK-era page, not the later site, is the one recorded.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "CAI Leizhen",
@@ -2581,9 +2589,9 @@
   {
    "pi": "SUN Hanqiu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cse.cuhk.edu.hk/en/people/faculty/by-profile: ok; department_listing https://www3.erg.cuhk.edu.hk/erg/FacultyMembers: ok; dblp_person_url https://dblp.org/pid/24/5075: no_homepage_url.",
-   "audited_at": "2026-11-25T18:58:46+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:19:56+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -2616,6 +2624,18 @@
      "url": null,
      "at": "2026-11-25T14:44:25+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.cse.cuhk.edu.hk/~hanqiu/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "e0a7488f7ee3cfb97bfbdf5dd1e1b81ffe3313dc3b88e6c1510b2e9d6d9a9380",
+     "name_quote": "Sun Han-qiu Home Page",
+     "tie_quote": "Department of Computer Science & Engineering The Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Her own CSE page, read live 2026-12-02; the register recorded no web presence."
     }
    ],
    "places_checked": [
@@ -2625,11 +2645,37 @@
    "checked_at": "2026-11-25T14:44:25+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.cse.cuhk.edu.hk/~hanqiu/",
+   "kind": "pi_homepage",
+   "sha256": "e0a7488f7ee3cfb97bfbdf5dd1e1b81ffe3313dc3b88e6c1510b2e9d6d9a9380",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.cse.cuhk.edu.hk/~hanqiu/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "e0a7488f7ee3cfb97bfbdf5dd1e1b81ffe3313dc3b88e6c1510b2e9d6d9a9380",
+     "name_quote": "Sun Han-qiu Home Page",
+     "tie_quote": "Department of Computer Science & Engineering The Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Her own CSE page, read live 2026-12-02; the register recorded no web presence."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Her own CSE page, read live 2026-12-02; the register recorded no web presence.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "WAH Wan Sang Benjamin",
@@ -9268,8 +9314,8 @@
    "pi": "Jun Wang",
    "status": "none_found",
    "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; dblp_person_url https://dblp.org/pid/w/JunWang2: listed; candidate_site https://www.cs.cityu.edu.hk/~jwang358/: ok; candidate_site https://www.cityu.edu.hk/stfprofile/jwang.cs.htm: bot_challenge; 3 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:26+00:00",
+   "reason": "reviewed (claude-s3-cuhk-1202, 2026-12-02): D-0104: he left CUHK. His own site is now at City University of Hong Kong; no CUHK-era page of his own was found (the CUHK MAE and CSE pages tried do not exist in the captures).",
+   "audited_at": "2026-12-02T07:20:36+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -9332,6 +9378,14 @@
      "at": "2026-11-25T16:08:04+00:00",
      "result": "no_urls",
      "sha256": "a6727ede299d8ffce8188ef687c369c35a5e516fe9528cd2fb0bd471e83cb441"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cs.cityu.edu.hk/~jwang358/",
+     "at": "2026-12-02T00:00:00+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "2e22a391ff74f5e78647a265022b96e9aa5b01bf98fdc9f25df92add811c685e",
+     "quote": "Welcome to Jun Wang's Home Page Jun Wang Chair Professor of Computational Intelligence"
     }
    ],
    "places_checked": [
@@ -9345,24 +9399,20 @@
    "checked_at": "2026-11-25T16:08:04+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "https://www.cs.cityu.edu.hk/~jwang358/",
-   "kind": "other_institution_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "dblp_person_url",
-   "listed_on": null,
-   "sha256": "2e22a391ff74f5e78647a265022b96e9aa5b01bf98fdc9f25df92add811c685e",
-   "evidence": {
-    "url": "https://www.cs.cityu.edu.hk/~jwang358/",
-    "sha256": "2e22a391ff74f5e78647a265022b96e9aa5b01bf98fdc9f25df92add811c685e",
-    "quote": "Welcome to Jun Wang's Home Page Jun Wang Chair Professor of Computational Intel"
-   },
    "coverage": "reason",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
    "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_url": "https://www.cs.cityu.edu.hk/~jwang358/",
+   "rejected_reason": "D-0104: he left CUHK. His own site is now at City University of Hong Kong; no CUHK-era page of his own was found (the CUHK MAE and CSE pages tried do not exist in the captures).",
+   "review_sources": [
+    {
+     "url": "https://www.cs.cityu.edu.hk/~jwang358/",
+     "sha256": "2e22a391ff74f5e78647a265022b96e9aa5b01bf98fdc9f25df92add811c685e",
+     "quote": "Welcome to Jun Wang's Home Page Jun Wang Chair Professor of Computational Intelligence",
+     "observed": "2026-12-02"
+    }
+   ]
   },
   {
    "pi": "K. W. Samuel Au",
@@ -9512,9 +9562,9 @@
   {
    "pi": "Kam-Fai Wong",
    "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (site_unavailable): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers/?: ok; department_listing_link http://www.se.cuhk.edu.hk/people/kfwong.html: listed; department_listing_link http://www.se.cuhk.edu.hk/people/kfwong.html: listed; school_profile http://www.se.cuhk.edu.hk/people/kfwong.html: ok; 3 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:27+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:37+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -9575,6 +9625,18 @@
      "at": "2026-11-25T16:08:21+00:00",
      "result": "no_urls",
      "sha256": "16fea12a64d15bc0cabe5bc509c8dc09b81c48b551cc185312063217ee4c64bd"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.se.cuhk.edu.hk/~kfwong/profile.html",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "d861eadaf661249cc40a615febd7dbd2d09b43f86d905abc6c7a99ae8b944baa",
+     "name_quote": "Kam-Fai Wong, the best paper award at ACL SIGHAN-10",
+     "tie_quote": "Department of Systems Engineering and Engineering Management - The Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "His own site (http://www.se.cuhk.edu.hk/~kfwong/ resolves to kf.cintec.cuhk.edu.hk, listed by the SEEM profile as kfwong); the register recorded site_dead_no_wayback."
     }
    ],
    "places_checked": [
@@ -9588,11 +9650,37 @@
    "checked_at": "2026-11-25T16:08:21+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
-   "reason_type": "site_unavailable",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.se.cuhk.edu.hk/~kfwong/profile.html",
+   "kind": "pi_homepage",
+   "sha256": "d861eadaf661249cc40a615febd7dbd2d09b43f86d905abc6c7a99ae8b944baa",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.se.cuhk.edu.hk/~kfwong/profile.html",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "d861eadaf661249cc40a615febd7dbd2d09b43f86d905abc6c7a99ae8b944baa",
+     "name_quote": "Kam-Fai Wong, the best paper award at ACL SIGHAN-10",
+     "tie_quote": "Department of Systems Engineering and Engineering Management - The Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "His own site (http://www.se.cuhk.edu.hk/~kfwong/ resolves to kf.cintec.cuhk.edu.hk, listed by the SEEM profile as kfwong); the register recorded site_dead_no_wayback."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own site (http://www.se.cuhk.edu.hk/~kfwong/ resolves to kf.cintec.cuhk.edu.hk, listed by the SEEM profile as kfwong); the register recorded site_dead_no_wayback.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_dead_no_wayback",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Kehuan Zhang",
@@ -10219,8 +10307,8 @@
    "pi": "Minghua Chen",
    "status": "none_found",
    "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; dblp_person_url https://dblp.org/pid/12/4395-1: listed; candidate_site https://www.mhchen.com/: ok; candidate_site https://sds.cuhk.edu.cn/en/teacher/2234: robots_unknown; 5 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:29+00:00",
+   "reason": "reviewed (claude-s3-cuhk-1202, 2026-12-02): D-0104: the IE profile (https://www.ie.cuhk.edu.hk/faculty/chen-minghua/) forwards to https://www.mhchen.com/, now the page of a City University of Hong Kong professor (CUHK-Shenzhen on leave). The Wayback captures of 2017 at that address belong to another site (title mianhong-chen), so no CUHK-era page of his own exists.",
+   "audited_at": "2026-12-02T07:20:39+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -10301,6 +10389,22 @@
      "result": "ok",
      "on": "https://www.mhchen.com/",
      "sha256": "469f6e3db6e50ac4a9695ac6886ccc6ac0804950b8731634c5407751f5adcc34"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.ie.cuhk.edu.hk/faculty/chen-minghua/",
+     "at": "2026-12-02T00:00:00+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "0251d6b46c28b4d2fa2bb671b7000761dd6bde334a7bf2c261355129fc8b2ab1",
+     "quote": "If you are not redirected to Minghua's personal website in five seconds"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.mhchen.com/",
+     "at": "2026-12-02T00:00:00+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "543057c846bc480b1f66b81769b92d9a7932d7f6ad3e16dc53b6b4178aaf23b1",
+     "quote": "Department of Data Science , City University of Hong Kong"
     }
    ],
    "places_checked": [
@@ -10316,24 +10420,26 @@
    "checked_at": "2026-11-25T16:09:46+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "https://www.mhchen.com/",
-   "kind": "other_institution_site",
-   "people_page": "https://www.mhchen.com/team.html",
-   "alumni_page": null,
-   "pubs_page": "https://www.mhchen.com/publications.html",
-   "found_via": "dblp_person_url",
-   "listed_on": null,
-   "sha256": "543057c846bc480b1f66b81769b92d9a7932d7f6ad3e16dc53b6b4178aaf23b1",
-   "evidence": {
-    "url": "https://www.mhchen.com/",
-    "sha256": "543057c846bc480b1f66b81769b92d9a7932d7f6ad3e16dc53b6b4178aaf23b1",
-    "quote": "Minghua Chen Minghua Chen Home Teaching Biography Research Projects Publ"
-   },
    "coverage": "reason",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
    "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_url": "https://www.mhchen.com/",
+   "rejected_reason": "D-0104: the IE profile (https://www.ie.cuhk.edu.hk/faculty/chen-minghua/) forwards to https://www.mhchen.com/, now the page of a City University of Hong Kong professor (CUHK-Shenzhen on leave). The Wayback captures of 2017 at that address belong to another site (title mianhong-chen), so no CUHK-era page of his own exists.",
+   "review_sources": [
+    {
+     "url": "https://www.ie.cuhk.edu.hk/faculty/chen-minghua/",
+     "sha256": "0251d6b46c28b4d2fa2bb671b7000761dd6bde334a7bf2c261355129fc8b2ab1",
+     "quote": "If you are not redirected to Minghua's personal website in five seconds",
+     "observed": "2026-12-02"
+    },
+    {
+     "url": "https://www.mhchen.com/",
+     "sha256": "543057c846bc480b1f66b81769b92d9a7932d7f6ad3e16dc53b6b4178aaf23b1",
+     "quote": "Department of Data Science , City University of Hong Kong",
+     "observed": "2026-11-25"
+    }
+   ]
   },
   {
    "pi": "Oliver Chiu-sing Choy",
@@ -14054,9 +14160,9 @@
   {
    "pi": "Sidharth Jaggi",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok.",
-   "audited_at": "2026-11-25T18:59:47+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:21:04+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -14082,6 +14188,18 @@
      "url": "https://openalex.org/A5108615688",
      "at": "2026-11-25T16:11:38+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://staff.ie.cuhk.edu.hk/~sjaggi/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "99bacd882d99f0ca9f65e112dc07db07bdc851f68fe45d3840effd29018fbbc8",
+     "name_quote": "Sidharth (Sid) Jaggi",
+     "tie_quote": "The Chinese University of Hong Kong Associate Professor, Department of Information Engineering",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "D-0104: his own CUHK-era page, linked as Website by the IE profile (http://www.ie.cuhk.edu.hk/people/jaggi.shtml); Wayback capture of 2020-09-18."
     }
    ],
    "places_checked": [
@@ -14090,11 +14208,37 @@
    "checked_at": "2026-11-25T16:11:34+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://staff.ie.cuhk.edu.hk/~sjaggi/",
+   "kind": "pi_homepage",
+   "sha256": "99bacd882d99f0ca9f65e112dc07db07bdc851f68fe45d3840effd29018fbbc8",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://staff.ie.cuhk.edu.hk/~sjaggi/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "99bacd882d99f0ca9f65e112dc07db07bdc851f68fe45d3840effd29018fbbc8",
+     "name_quote": "Sidharth (Sid) Jaggi",
+     "tie_quote": "The Chinese University of Hong Kong Associate Professor, Department of Information Engineering",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "D-0104: his own CUHK-era page, linked as Website by the IE profile (http://www.ie.cuhk.edu.hk/people/jaggi.shtml); Wayback capture of 2020-09-18."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "D-0104: his own CUHK-era page, linked as Website by the IE profile (http://www.ie.cuhk.edu.hk/people/jaggi.shtml); Wayback capture of 2020-09-18.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Yunjian Xu",
@@ -14948,9 +15092,9 @@
   {
    "pi": "Ka-Wai Kwok",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; department_listing_link https://www4.mae.cuhk.edu.hk/peoples/kwok-ka-wai-%e9%83%ad%e5%98%89%e5%a8%81/: listed; department_listing_link https://www4.mae.cuhk.edu.hk/peoples/kwok-ka-wai-%e9%83%ad%e5%98%89%e5%a8%81/: listed; school_profile https://www4.mae.cuhk.edu.hk/peoples/kwok-ka-wai-%e9%83%ad%e5%98%89%e5%a8%81/: http_404; 2 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:55+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:21:11+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -15000,6 +15144,18 @@
      "at": "2026-11-25T16:13:54+00:00",
      "result": "no_urls",
      "sha256": "5b2646ac0074695130733284318c363db467cef1d0d1cc365cd18f33ef9b4ef7"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://group-iris.com/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "20b31a884be33a65687667cb2728198143da414ccffacb5ed4751c3a134a480c",
+     "name_quote": "Prof. Kwok, together with Prof. Peter Chiu",
+     "tie_quote": "Professor at Department of Mechanical and Automation Engineering, The Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official MAE profile (Wayback 2025-08-08, sha f0de2aa4) links https://group-iris.com/ as his group, IRIS (Interventional Robotic and Imaging Systems), of which he is principal investigator."
     }
    ],
    "places_checked": [
@@ -15012,11 +15168,37 @@
    "checked_at": "2026-11-25T16:13:54+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "coverage": "website",
+   "upstream_audit_reason": "joined in 2025; no school lab site yet",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://group-iris.com/",
+   "kind": "pi_homepage",
+   "sha256": "20b31a884be33a65687667cb2728198143da414ccffacb5ed4751c3a134a480c",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://group-iris.com/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "20b31a884be33a65687667cb2728198143da414ccffacb5ed4751c3a134a480c",
+     "name_quote": "Prof. Kwok, together with Prof. Peter Chiu",
+     "tie_quote": "Professor at Department of Mechanical and Automation Engineering, The Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The official MAE profile (Wayback 2025-08-08, sha f0de2aa4) links https://group-iris.com/ as his group, IRIS (Interventional Robotic and Imaging Systems), of which he is principal investigator."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official MAE profile (Wayback 2025-08-08, sha f0de2aa4) links https://group-iris.com/ as his group, IRIS (Interventional Robotic and Imaging Systems), of which he is principal investigator.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Sze Yiu Chau",
@@ -16863,9 +17045,9 @@
   {
    "pi": "Yun Hui Liu",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.mae.cuhk.edu.hk/~yhliu/: robots_unknown; department_listing_link https://www4.mae.cuhk.edu.hk/peoples/liu-yun-hui/: listed; department_listing_link https://www4.mae.cuhk.edu.hk/peoples/liu-yun-hui/: listed; school_profile https://www.mae.cuhk.edu.hk/~yhliu/: robots_unknown; 6 further dated checks retained.",
-   "audited_at": "2026-11-25T19:00:08+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:21:22+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -16944,6 +17126,18 @@
      "at": "2026-11-25T16:19:09+00:00",
      "result": "robots_unknown",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.mae.cuhk.edu.hk/~yhliu/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "c1ea4d426a8991e9cead7eb5bb260c7020bf2b59ce3fa37bae6f60381a39f272",
+     "name_quote": "Yunhui Liu received his B. Eng. degree",
+     "tie_quote": "Chinese University of Hong Kong since 1995 and is currently a Professor",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "His own page on the MAE server, read live 2026-12-02 (robots permit a single page under D-0106); the register recorded host_access_blocked."
     }
    ],
    "places_checked": [
@@ -16959,11 +17153,37 @@
    "checked_at": "2026-11-25T16:19:09+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.mae.cuhk.edu.hk/~yhliu/",
+   "kind": "pi_homepage",
+   "sha256": "c1ea4d426a8991e9cead7eb5bb260c7020bf2b59ce3fa37bae6f60381a39f272",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.mae.cuhk.edu.hk/~yhliu/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "c1ea4d426a8991e9cead7eb5bb260c7020bf2b59ce3fa37bae6f60381a39f272",
+     "name_quote": "Yunhui Liu received his B. Eng. degree",
+     "tie_quote": "Chinese University of Hong Kong since 1995 and is currently a Professor",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "His own page on the MAE server, read live 2026-12-02 (robots permit a single page under D-0106); the register recorded host_access_blocked."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own page on the MAE server, read live 2026-12-02 (robots permit a single page under D-0106); the register recorded host_access_blocked.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Jeffrey Xu Yu",
