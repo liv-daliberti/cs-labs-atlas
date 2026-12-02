@@ -240,6 +240,15 @@ def cmd_fit(a):
 
 
 # ------------------------------------------------------------------ (d) LLM proposals
+def ctrl_fit(d, y, controls, fe):
+    """2025 rows: y ~ AI share (per 10 pts) + controls, fixed effects fe, weights w, lab-clustered SE."""
+    x = d.dropna(subset=[y, 'ai_share_main'] + controls).copy()
+    x['ai10'] = x['ai_share_main'] * 10
+    x = LR.within(x, [y, 'ai10'] + controls, list(fe) if len(fe) > 1 else fe[0])
+    res, n = LR.ols_cluster(x, y, ['ai10'] + controls, 'lab', 'w')
+    return dict(ai_per_10pts=res['ai10'], control_coef=res[controls[0]]['b'], n=n)
+
+
 def cmd_llm(a):
     df = LR.papers()
     idx, V, mean = space_raw(a.space, df)
@@ -252,6 +261,10 @@ def cmd_llm(a):
     lp['row'] = lp['paper_id'].map(row)
     lp = lp.dropna(subset=['row', 'ai_share_main'])
     Q = V[lp['row'].astype(int).to_numpy()]
+    y25 = np.nonzero(sub['year'].to_numpy() == 2025)[0]
+    c25 = V[y25].mean(0); c25 /= np.linalg.norm(c25)
+    lp['cent25'] = Q @ c25
+    rngb = np.random.default_rng(SEED + 2)
     res = dict(space=a.space, generated=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), rows=int(len(lp)), labs=int(lp['lab'].nunique()), modes={})
     for mode in ('cond', 'generic'):
         f = T / f'emb_props_{mode}.npz'
@@ -263,11 +276,14 @@ def cmd_llm(a):
         ukeys = sorted(set(pk))
         S = Q @ P.T
         Mx = np.full((len(Q), len(ukeys)), np.nan, np.float32)
+        Mr = np.full((len(Q), len(ukeys)), np.nan, np.float32)   # same-size random sets of real 2025 papers
         for j, uk in enumerate(ukeys):
             cols = np.nonzero(pk == uk)[0]
             sj = S[:, cols]
             kk = min(3, sj.shape[1])
             Mx[:, j] = np.partition(-sj, kk - 1, axis=1)[:, :kk].mean(1) * -1 if kk > 0 else np.nan
+            sr = Q @ V[rngb.choice(y25, size=len(cols), replace=False)].T
+            Mr[:, j] = np.partition(-sr, kk - 1, axis=1)[:, :kk].mean(1) * -1
         kpos = {k: j for j, k in enumerate(ukeys)}
         lab_key = {lab: (lab if mode == 'cond' else f"{v['subfield']} || {v['topic']}") for lab, v in inputs.items() if (mode == 'cond' or (v['subfield'] and v['topic']))}
         ok = lp['lab'].map(lab_key).map(kpos)
@@ -285,13 +301,18 @@ def cmd_llm(a):
         d = lp.iloc[ii].copy()
         d['own'], d['other_mean'], d['mismatch'] = own[ii], oth[ii], mis[ii]
         d['spec'] = d['own'] - d['other_mean']; d['spec_mis'] = d['own'] - d['mismatch']
-        for c in ('own', 'other_mean', 'spec', 'spec_mis'):
+        ro = np.nansum(Mr[ii], axis=1)
+        d['other_excess'] = d['other_mean'] - (ro - Mr[ii, j]) / (Mr.shape[1] - 1)   # net of a random set of real 2025 papers of the same size
+        d['own_excess'] = d['own'] - Mr[ii, j]
+        d['cent_z'] = (d['cent25'] - d['cent25'].mean()) / d['cent25'].std()
+        for c in ('own', 'other_mean', 'spec', 'spec_mis', 'other_excess', 'own_excess'):
             d['z_' + c] = (d[c] - d[c].mean()) / d[c].std()
         out = dict(n_keys=len(ukeys), n_props=int(len(keys)), rows=int(len(d)), labs=int(d['lab'].nunique()), fits={})
-        for c in ('own', 'other_mean', 'spec', 'spec_mis'):
+        for c in ('own', 'other_mean', 'spec', 'spec_mis', 'other_excess', 'own_excess'):
             o = 'z_' + c
             out['fits'][o] = dict(lab_fe=LR.dose_fit(d, o, [2025]), lab_topic_fe=LR.dose_fit(d, o, [2025], fe=('lab', 'topic')),
-                                  lab_fe_no_llm=LR.dose_fit(d, o, [2025], drop_llm=True), raw_sd=float(d[c].std()), raw_mean=float(d[c].mean()))
+                                  lab_fe_no_llm=LR.dose_fit(d, o, [2025], drop_llm=True), raw_sd=float(d[c].std()), raw_mean=float(d[c].mean()),
+                                  net_of_centroid=ctrl_fit(d, o, ['cent_z'], ('lab',)), net_of_centroid_topic=ctrl_fit(d, o, ['cent_z'], ('lab', 'topic')))
             # permutation null: AI share shuffled within lab
             rg = np.random.default_rng(SEED + 1)
             b0 = out['fits'][o]['lab_fe']['ai_per_10pts']['b']

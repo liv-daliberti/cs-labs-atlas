@@ -9,8 +9,8 @@ import labrel as LR  # noqa: E402
 
 T = LR.OUT / 'target'
 SPACES = [('abs:specter2_proximity__allai', 'abstract, all AI-rewritten'), ('abs:specter2_proximity', 'abstract, original wording'), ('ft_specter2', 'whole paper')]
-NAMES = {'top10': 'GRAS top-10 schools', 'topcite': 'top-decile cited labs', 'ind': 'industry (all company)', 'big5': 'big five (OpenAI, Google/DeepMind, Meta, Microsoft, Anthropic)',
-         'indlead': 'industry-led (company first/last author)'}
+NAMES = {'top10': 'GRAS top-10 schools', 'topcite': 'top-decile cited labs', 'ind': 'company-affiliated collaborations (all)', 'big5': 'big five (OpenAI, Google/DeepMind, Meta, Microsoft, Anthropic)',
+         'indlead': 'company-led (company first/last author)'}
 
 
 def c(x, d=3):
@@ -54,10 +54,10 @@ def main():
             continue
         r = json.loads(f.read_text()); out.setdefault(sp, {})['llm'] = r
         md.append(f"\n### (d) LLM proposals, 2025 only, {label}: {r['rows']} paper-lab rows, {r['labs']} labs\n")
-        md.append('| proposals | outcome | lab FE | lab + topic FE | lab FE, no LLM titles | permutation p |\n|---|---|---|---|---|---|')
+        md.append('| proposals | outcome | lab FE | lab + topic FE | lab FE, no LLM titles | lab FE net of year centroid | lab+topic FE net of centroid | permutation p |\n|---|---|---|---|---|---|---|---|')
         for mode, v in r['modes'].items():
             for o, ff in v['fits'].items():
-                md.append(f"| {mode} ({v['n_keys']} sets, {v['n_props']} proposals) | {o} | {c(ff['lab_fe'])} | {c(ff['lab_topic_fe'])} | {c(ff['lab_fe_no_llm'])} | {ff['perm_p']:.3f} |")
+                md.append(f"| {mode} ({v['n_keys']} sets, {v['n_props']} proposals) | {o} | {c(ff['lab_fe'])} | {c(ff['lab_topic_fe'])} | {c(ff['lab_fe_no_llm'])} | {c(ff.get('net_of_centroid'))} | {c(ff.get('net_of_centroid_topic'))} | {ff['perm_p']:.3f} |")
     (T / 'target.json').write_text(json.dumps(out, indent=1))
     (T / 'tables.md').write_text('\n'.join(md))
     print('\n'.join(md))
