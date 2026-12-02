@@ -38,7 +38,7 @@ def embed_rows(rows, out, tag):
         print(tag, c + len(ix), len(rows), round(time.time() - t0), flush=True)
     tmp = out.with_name('.tmp-' + out.name)
     np.savez(tmp, keys=np.array([r[0] for r in rows]), X=X)
-    Path(str(tmp) + '.npz').replace(out)   # np.savez appends .npz
+    tmp.replace(out)
 
 
 def main(what):
