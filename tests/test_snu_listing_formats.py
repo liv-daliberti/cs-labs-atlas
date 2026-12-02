@@ -34,3 +34,46 @@ def test_snu_ee_dl_rows_keep_hangul_name_rank_profile_and_lab_link_only():
     assert rows == [dict(name_listed='김용권', titles=['교수'], homepage='http://misa.snu.ac.kr/', division=None, profile='/faculty/professor?mode=view&profid=p007'),
                     dict(name_listed='김재하', titles=['부교수'], homepage=None, division=None, profile='/faculty/professor?mode=view&profid=p071')]
     assert '880' not in str(rows) and 'yongkkim' not in str(rows)
+
+
+def test_snu_ece_prof_wrap_keeps_rank_role_and_lab_link():
+    def wrap(n, r, extra='', home=''):
+        return (f'<div class="prof-wrap align-items-center"><div class="pto"><a href="/x?profid=p1"></a></div><div class="cont">'
+                f'<h3><a href="/research-faculty/faculty/full-time?md=view&amp;profid=p834">{n}<span class="nocolor">{r}</span></a>{extra}</h3>'
+                f'<div class="info"><div class="research">퀀텀닷</div><div class="dept">02-880-1781</div><div class="dept">a@snu.ac.kr</div>{home}</div></div></div>')
+    html = (wrap('곽정훈', '부교수', '<span class="nocolor">(연구부학부장)</span>',
+                 '<div class="homepage ellipsis"><a href="http://aone.snu.ac.kr">http://aone.snu.ac.kr</a></div>') + wrap('고형석', '교수'))
+    fmt, rows = parse(html)
+    assert fmt == 'snu_ece_prof_wrap'
+    assert rows == [dict(name_listed='곽정훈', titles=['부교수', '(연구부학부장)'], homepage='http://aone.snu.ac.kr', division=None,
+                         profile='/research-faculty/faculty/full-time?md=view&profid=p834'),
+                    dict(name_listed='고형석', titles=['교수'], homepage=None, division=None, profile='/research-faculty/faculty/full-time?md=view&profid=p834')]
+    assert '880' not in str(rows) and 'a@snu' not in str(rows)
+
+
+def test_snu_any_formats_pick_the_markup_of_each_era():
+    drupal = '<li class="views-row"><div class="views-field views-field-title"><a href="/p">A B</a></div><div class="views-field views-field-field-title">Professor</div></li>'
+    nxt = '<h3>교수진</h3><article><a href="/en/people/faculty/1"><span>C D</span><p><span>Professor</span></p></a></article>'
+    dl = '<dl><dd><p><span class="name"><a href="/q">김</a></span> / 교수</p></dd></dl>'
+    wrap = '<div class="prof-wrap"><h3><a href="/r">이<span>교수</span></a></h3></div>'
+    assert [r['name_listed'] for r in parse(drupal, 'snu_cse_any')[1]] == ['A B']
+    assert [r['name_listed'] for r in parse(nxt, 'snu_cse_any')[1]] == ['C D']
+    assert [r['name_listed'] for r in parse(dl, 'snu_ece_any')[1]] == ['김']
+    assert [r['name_listed'] for r in parse(wrap, 'snu_ece_any')[1]] == ['이']
+
+
+def test_snu_gsds_people_uses_the_group_heading_as_the_only_title():
+    html = ('<h4>전임 교수</h4><div class="name"><h3><a href="https://gsds.snu.ac.kr/people-post/x/"> 김태섭 </a>'
+            '<span class="title_secondary"><a href="https://gsds.snu.ac.kr/people-post/x/">Taesup Kim</a></span></h3></div>'
+            '<h3>Footer heading</h3>')
+    fmt, rows = parse(html, 'snu_gsds_people')
+    assert rows == [dict(name_listed='김태섭 Taesup Kim', titles=['전임 교수'], homepage=None, division='전임 교수', profile='https://gsds.snu.ac.kr/people-post/x/')]
+
+
+def test_snu_gsai_cards_take_hangul_name_and_title_labels():
+    def card(n, t, latin):
+        return (f'<article><div><h2 class="jet-headline"><span class="jet-headline__part"><span class="jet-headline__label">{n}</span></span>'
+                f'<span class="jet-headline__part"><span class="jet-headline__label">{t}</span></span></h2></div><h4>{latin}</h4><p>연락처 02-880-4111</p></article>')
+    fmt, rows = parse(card('강유', '전공주임, 교수', 'Kang, U') + card('최준원', '부교수', 'Choi') + '<article><h2>no labels</h2></article>', 'snu_gsai_cards')
+    assert [(r['name_listed'], r['titles']) for r in rows] == [('강유', ['전공주임, 교수']), ('최준원', ['부교수'])]
+    assert '880' not in str(rows)

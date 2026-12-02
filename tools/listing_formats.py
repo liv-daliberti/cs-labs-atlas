@@ -4410,3 +4410,81 @@ def snu_ee_dl_rows(h):
 
 
 FORMATS['snu_ee_dl_rows'] = (snu_ee_dl_rows, re.compile(r'<span class="name"><a href="/faculty/professor\?mode=view'))
+
+
+def snu_ece_prof_wrap(h):
+    """SNU Electrical and Computer Engineering (ece.snu.ac.kr/research-faculty/faculty/full-time, 2024-): div.prof-wrap per person, the Hangul name in
+    the h3 link and the rank in its span.nocolor; a role in parentheses after the link ('(학부장)') is kept as a second title line; the lab link is
+    the homepage; research keywords, telephone and e-mail are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for w in soup.select('div.prof-wrap'):
+        h3 = w.find('h3')
+        a = h3.find('a', href=True) if h3 else None
+        if not a:
+            continue
+        rank_el = a.find('span')
+        rank = ' '.join(rank_el.get_text(' ', strip=True).split()) if rank_el else ''
+        if rank_el:
+            rank_el.extract()
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        role = ' '.join(' '.join(s.get_text(' ', strip=True) for s in h3.find_all('span', recursive=False)).split())
+        home = next((x['href'].strip() for x in w.select('.homepage a[href^="http"]')), None)
+        if name and rank:
+            out.append(dict(name_listed=name, titles=[x for x in (rank, role) if x], homepage=home, division=None, profile=a['href'].strip()))
+    return out
+
+
+FORMATS['snu_ece_prof_wrap'] = (snu_ece_prof_wrap, re.compile(r'class="prof-wrap'))
+
+
+def snu_cse_any(h):
+    """One format for every SNU CSE era (a slot's eras share the first era's format): the Drupal list (2016-) or the Next.js card grid (2024-)."""
+    return snu_cse_drupal_rows(h) if 'views-field-field-title' in h else snu_cse_next_cards(h)
+
+
+def snu_ece_any(h):
+    """One format for every SNU ECE era: the <dl> list on ee/ece.snu.ac.kr/faculty/professor (-2023) or the prof-wrap cards (2024-)."""
+    return snu_ece_prof_wrap(h) if 'class="prof-wrap' in h else snu_ee_dl_rows(h)
+
+
+FORMATS['snu_cse_any'] = (snu_cse_any, re.compile(r'(?!)'))
+FORMATS['snu_ece_any'] = (snu_ece_any, re.compile(r'(?!)'))
+
+
+def snu_gsds_people(h):
+    """SNU Graduate School of Data Science faculty (gsds.snu.ac.kr/people/faculty/, 2023-): an <h4> group heading ('전임 교수') over <h3> person names
+    ('김태섭 Taesup Kim': Hangul name and a secondary Latin name in one heading). The page prints NO rank: the group heading is the title line,
+    so a rank must come from the person's home unit later. The person page is `profile`; contact details are not on the page."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, group = [], None
+    for el in soup.find_all(['h4', 'h3']):
+        if el.name == 'h4':
+            group = ' '.join(el.get_text(' ', strip=True).split()) or None
+            continue
+        a = el.find('a', href=True)
+        name = ' '.join(el.get_text(' ', strip=True).split())
+        if name and group and a and '/people-post/' in a['href']:
+            out.append(dict(name_listed=name, titles=[group], homepage=None, division=group, profile=a['href'].strip()))
+    return out
+
+
+FORMATS['snu_gsds_people'] = (snu_gsds_people, re.compile(r'(?!)'))
+
+
+def snu_gsai_cards(h):
+    """SNU Interdisciplinary Program in Artificial Intelligence faculty (gsai.snu.ac.kr, the Elementor 교수진 목록 page, 2022-): one <article> per person
+    whose jet-headline <h2> holds the Hangul name (first label) and the rank or role (second label: '교수', '전공주임, 교수'); the Latin name, areas,
+    telephone and e-mail in the card are dropped. The Hangul name and the title are adjacent in the page text, so the quote runs name-through-title."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for art in soup.find_all('article'):
+        h2 = art.find('h2')
+        labels = [' '.join(x.get_text(' ', strip=True).split()) for x in h2.select('.jet-headline__label')] if h2 else []
+        if len(labels) >= 2 and labels[0] and labels[1]:
+            a = art.find('a', href=True)
+            out.append(dict(name_listed=labels[0], titles=[labels[1]], homepage=a['href'].strip() if a and a['href'].startswith('http') else None, division=None))
+    return out
+
+
+FORMATS['snu_gsai_cards'] = (snu_gsai_cards, re.compile(r'(?!)'))
