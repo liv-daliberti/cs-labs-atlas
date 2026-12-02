@@ -102,6 +102,10 @@ def pis_of(key):
         if any((ov.get(m['name']) or {}).get('exclude') for m in group):
             continue
         x = dict(group[0])
+        shown = (ov.get(x['name']) or {}).get('display_name')   # the build's pis.json `pi` (pihier.census.pi_records): a reviewed display_name replaces the census key (SEU 2026-12-02: 祁磊 [main])
+        if shown and shown != x['name']:
+            x['aliases'] = list(x.get('aliases') or []) + [x['name']]
+            x['name'] = shown
         x['aliases'] = list(dict.fromkeys(list(x.get('aliases') or []) + [m['name'] for m in group[1:]]
                                           + [a for m in group[1:] for a in m.get('aliases') or []]))
         for field in ('dblp', 'orcid', 'openalex'):   # the build unions a merged person's identifiers (pihier.census.pi_records); stage 5 reads them here
