@@ -40,6 +40,7 @@ def space_raw(name, df):
         sys.path.insert(0, str(LR.HERE.parent / 'embeddings'))
         import emb_load as L
         ids, M, _ = L.vectors(name.split(':', 1)[1], 'abstract')
+        assert len(ids) > 150000, f'abstract store has {len(ids)} papers: CS_ATLAS_EMBEDDINGS must be the 40-school store (ai40-20261130/emb)'
         pos = {p: i for i, p in enumerate(ids)}
         rows = df['paper_id'].map(pos)
         m = rows.notna().to_numpy()
