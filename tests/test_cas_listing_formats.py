@@ -80,3 +80,30 @@ def test_casia_new_name_cards_and_pager():
     rows = F.FORMATS['cas_name_cards'][0](CASIA_NEW)
     assert [r['name_listed'] for r in rows] == ['范国梁', '高晋'] and rows[0]['titles'] == ['研究员(正高级工程师)']
     assert F.is_paged(CASIA_NEW) and sorted(F.page_links(CASIA_NEW, 'https://ia.cas.cn/rcdw/yjy/')) == [1, 2, 3, 4, 5, 6]
+
+
+ISCAS_TABLE = ('<html><head><title>研究员（正高级工程师）----中国科学院软件研究所</title></head><body><div id="xlmain"><div class="text nrhei"><div class=TRS_Editor>'
+               '<font size="3">研究员(正高级工程师)（排名不分先后）</font><br /><table><tbody><tr>'
+               '<td><font>陈&nbsp; 峰</font></td><td><font>邓小明</font></td><td><font>Georgios&nbsp;Barmpalias</font></td><td>&nbsp;</td></tr>'
+               '</tbody></table></div></div></div></body></html>')
+
+CASIA_2016 = ('<html><head><title>研究员----自动化研究所</title></head><body><table><tr><td class="blue14b"><script>var title = "研究队伍"; document.write(title);</script></td></tr>'
+              '<tr><td class="blue14b">研究员(正高级工程师）</td></tr><tr>'
+              '<td><table><tr><td><a href="http://sourcedb.ia.cas.cn/cn/iaexpert/200908/t1.html"><img src="p.jpg"/></a></td></tr>'
+              '<tr><td><a href="http://sourcedb.ia.cas.cn/cn/iaexpert/200908/t1.html">常红星</a></td></tr></table></td>'
+              '<td><a href="http://sourcedb.ia.cas.cn/cn/iaexpert/200908/t2.html">程健</a></td></tr></table></body></html>')
+
+
+def test_iscas_table_era_reads_one_name_per_cell():
+    rows = F.FORMATS['cas_td_names'][0](ISCAS_TABLE)
+    assert [r['name_listed'] for r in rows] == ['陈峰', '邓小明', 'Georgios Barmpalias']
+    assert rows[0]['titles'] == ['研究员（正高级工程师）']
+    assert [r['name_listed'] for r in F.FORMATS['cas_iscas_names'][0](ISCAS_TABLE)] == ['陈峰', '邓小明', 'Georgios Barmpalias']
+    assert len(F.FORMATS['cas_iscas_names'][0](ISCAS)) == 11
+
+
+def test_casia_2016_table_reads_sourcedb_text_links_only():
+    rows = F.FORMATS['cas_sourcedb_cards'][0](CASIA_2016)
+    assert [r['name_listed'] for r in rows] == ['常红星', '程健']
+    assert rows[0]['titles'] == ['研究员(正高级工程师）'] and rows[0]['profile'].endswith('t1.html')
+    assert len(F.FORMATS['cas_casia_old'][0](CASIA)) == 2 and len(F.FORMATS['cas_casia_old'][0](CASIA_2016)) == 2

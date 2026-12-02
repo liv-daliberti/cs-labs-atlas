@@ -4311,6 +4311,45 @@ def cas_text_names(h):
     return out
 
 
+def cas_td_names(h):
+    """ISCAS 2023-2024 rank pages (is.cas.cn/rcdw2016/yjyzgjgcs2016/, fyjygjgcs2016/): the names sit one per <td> of an Excel-pasted table in `#xlmain .text`
+    (the 2016-2022 and 2025 pages use free-text paragraphs instead, see cas_text_names); '&nbsp;' pads two-character names. The <title> is the rank."""
+    soup = BeautifulSoup(h, 'html.parser')
+    body = soup.select_one('#xlmain .text')
+    title = _cas_rank_title(soup)
+    out = []
+    for cell in (body.find_all('td') if body else []):
+        name = ' '.join(_CAS_SPACE.sub(' ', cell.get_text(' ')).split())
+        if re.fullmatch(r'[一-鿿](?: ?[一-鿿]){1,3}', name):
+            name = name.replace(' ', '')
+        elif not re.fullmatch(r"[A-Za-z][A-Za-z .'-]{3,40}", name):
+            continue
+        if title:
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=None))
+    return out
+
+
+def cas_sourcedb_cards(h):
+    """CASIA 2016 rank pages (ia.cas.cn/rcjy/zgjgwry/, fgjgwry/, table cells of photo + name): the text link to sourcedb.ia.cas.cn/cn/iaexpert/ is one person;
+    the photo link carries no text. The heading is the rank."""
+    soup = BeautifulSoup(h, 'html.parser')
+    title = ''
+    for node in soup.select('td.blue14b'):
+        text = ' '.join(node.get_text(' ', strip=True).split())
+        if '研究员' in text and 'document.write' not in text and len(text) < 40:
+            title = text
+            break
+    if not title:
+        title = _cas_rank_title(soup)
+    out = []
+    for link in soup.find_all('a', href=re.compile(r'sourcedb\.ia\.cas\.cn/cn/iaexpert/')):
+        name = ''.join(link.get_text('', strip=True).split())
+        if title and re.fullmatch(r'[一-鿿]{2,4}', name):
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+    return out
+
+
+
 def cas_ict_table(h):
     """ICT 2016-2020 rank pages (ict.cas.cn/rcjy/zgjgwry/, fgjgwry/): table cells whose second link (text) goes to sourcedb.ict.cas.cn/cn/jssrck/ is one person; <title> is the rank."""
     soup = BeautifulSoup(h, 'html.parser')
@@ -4356,3 +4395,19 @@ FORMATS['cas_ict_table'] = (cas_ict_table, re.compile(r'(?!)'))
 FORMATS['cas_ict_avatars'] = (cas_ict_avatars, re.compile(r'class="[^"]*avatar-box'))
 FORMATS['cas_thumbs'] = (cas_thumbs, re.compile(r'class="thumbnail"'))
 FORMATS['cas_text_names'] = (cas_text_names, re.compile(r'(?!)'))
+FORMATS['cas_td_names'] = (cas_td_names, re.compile(r'(?!)'))
+FORMATS['cas_sourcedb_cards'] = (cas_sourcedb_cards, re.compile(r'(?!)'))
+
+
+def cas_iscas_names(h):
+    """ISCAS rank pages of every era: free-text paragraphs (2016-2022, 2025) or the Excel-pasted table (2023-2024)."""
+    return cas_text_names(h) or cas_td_names(h)
+
+
+def cas_casia_old(h):
+    """CASIA rank pages before 2024: Bootstrap thumbnails (2017-2024) or the 2016 photo-and-name table."""
+    return cas_thumbs(h) or cas_sourcedb_cards(h)
+
+
+FORMATS['cas_iscas_names'] = (cas_iscas_names, re.compile(r'(?!)'))
+FORMATS['cas_casia_old'] = (cas_casia_old, re.compile(r'(?!)'))
