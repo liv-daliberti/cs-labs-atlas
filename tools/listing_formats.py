@@ -4876,3 +4876,70 @@ def edinburgh_inf_any(h):
 
 
 FORMATS['edinburgh_inf_any'] = (edinburgh_inf_any, re.compile(r'(?!)'))
+
+
+# University of Waterloo (Cheriton School of Computer Science, Drupal 7 'staff-contact' directory, 2016-2024).
+_UW_FACULTY_TITLE = re.compile(r'professor|lecturer|instructor|\bfaculty\b|emerit|\bchair\b|\bdirector\b|\bdean\b', re.I)
+
+
+def _uw_contacts(h, title_sel):
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for div in soup.select('div.staff-contact'):
+        a = div.select_one('div.entry h2 a')
+        if a is None:
+            continue
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        t = div.select_one(title_sel)
+        title = ' '.join(t.get_text(' ', strip=True).split()) if t is not None else ''
+        g = div.select_one('.field-name-field-contact-group [rel="schema:affiliation"]')
+        group = ' '.join(g.get_text(' ', strip=True).split()) if g is not None else None
+        if not name or not (_UW_FACULTY_TITLE.search(title) or (group and _UW_FACULTY_TITLE.search(group))):
+            continue
+        if re.search(r'post[\s-]*doc|visitor|technical|administrative', title + ' ' + (group or ''), re.I) and not re.search(r'professor|lecturer', title, re.I):
+            continue
+        out.append(dict(name_listed=name, titles=[title or group], homepage=None, division=group, profile=a.get('href')))
+    return out
+
+
+def uwaterloo_cs_staff_contact(h):
+    """Waterloo CS people directory, Drupal 7 (cs.uwaterloo.ca/about/people/faculty, 2016-2019): ONE page holds every contact (faculty, adjuncts, sessionals,
+    staff, postdocs, visitors) as div.staff-contact with h2 name, a schema:jobTitle title and a taxonomy 'Group' (Faculty, Professors, Cross Appointments,
+    Adjunct Professors, Emeritus, ...). Kept: contacts whose title or group is an academic appointment (professor, lecturer, instructor, emeritus, chair,
+    director); staff, technical, administrative, postdoc and visitor rows are dropped. The Group is kept as `division`; e-mail, phone and office fields are dropped."""
+    return _uw_contacts(h, '[property="schema:jobTitle"], .field-name-field-contact-title .field-item')
+
+
+def uwaterloo_cs_contacts_list(h):
+    """Waterloo CS 'Contacts' list (cs.uwaterloo.ca/about/people, 2017-2024): the same div.staff-contact cards, but the printed title sits in
+    field-contact-title (no schema:jobTitle, no Group). One page lists every contact; the same academic-appointment filter applies."""
+    return _uw_contacts(h, '.field-name-field-contact-title .field-item, [property="schema:jobTitle"]')
+
+
+FORMATS['uwaterloo_cs_staff_contact'] = (uwaterloo_cs_staff_contact, re.compile(r'class="staff-contact clearfix"(?s:.){0,1500}schema:jobTitle'))
+FORMATS['uwaterloo_cs_contacts_list'] = (uwaterloo_cs_contacts_list, re.compile(r'class="staff-contact clearfix"'))
+
+
+def uwaterloo_contacts_cards(h):
+    """University of Waterloo Drupal 10 'Contacts' view (uwaterloo.ca/<unit>/contacts, 2024-2026; CS, C&O, STAT, SYDE, ECE, IQC share it): one
+    div.uw-contact per person with the name link in h2.uw-contact__h2 and the printed appointment in span.uw-contact__position. With no group filter one
+    page lists every contact of the unit (faculty, adjuncts, staff, postdocs); the academic-appointment filter of the 2016-2024 CS formats keeps professors,
+    lecturers, instructors and emeriti. E-mail, phone, office, degrees and interests are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for div in soup.select('div.uw-contact'):
+        a = div.select_one('h2.uw-contact__h2 a')
+        p = div.select_one('.uw-contact__position')
+        if a is None:
+            continue
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        title = ' '.join(p.get_text(' ', strip=True).split()) if p is not None else ''
+        if not name or not title or not _UW_FACULTY_TITLE.search(title):
+            continue
+        if re.search(r'post[\s-]*doc|visitor|technical|administrative', title, re.I) and not re.search(r'professor|lecturer', title, re.I):
+            continue
+        out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=a.get('href')))
+    return out
+
+
+FORMATS['uwaterloo_contacts_cards'] = (uwaterloo_contacts_cards, re.compile(r'class="uw-contact__h2"'))
