@@ -108,6 +108,16 @@ def blocks(body):
             return []
     if isinstance(data, dict) and "teacherData" in data:
         return dpi_json_blocks(data)
+    if isinstance(data, dict) and isinstance(data.get("data"), list) and data["data"] and all(isinstance(x, dict) and "exField2" in x for x in data["data"]):
+        # Nanjing University WebPlus teacher service (is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome): title = name, exField2 = rank
+        out = []
+        for x in data["data"]:
+            name, rank = " ".join(str(x.get("title") or "").split()), " ".join(str(x.get("exField2") or "").split())
+            if name:
+                out.append(["b", name])
+                if rank:
+                    out.append(["b", rank])
+        return out
     if isinstance(data, dict) and isinstance(data.get("content"), str) and "rc-item" in data["content"]:
         return _rc_item_blocks(data["content"])
     recs = []

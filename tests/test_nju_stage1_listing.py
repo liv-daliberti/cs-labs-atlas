@@ -59,7 +59,10 @@ def test_is_teacher_json_rank_and_quote():
     doc = '{"total":2,"data":[{"columnId":1,"siteId":786,"exField2":"教授","title":"谭铁牛"},{"columnId":2,"siteId":786,"exField2":"行政管理人员","title":"某某"}]}'
     got = L.nju_is_teacher_json(doc)
     assert [(r['name_listed'], r['titles']) for r in got] == [('谭铁牛', ['教授']), ('某某', ['行政管理人员'])]
-    assert got[0]['quote'] == '{"columnId":1,"siteId":786,"exField2":"教授","title":"谭铁牛"}'
+    import sys
+    sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1] / 'listings' / 'scripts'))
+    import json_people
+    assert json_people.blocks(doc.encode()) == [['b', '谭铁牛'], ['b', '教授'], ['b', '某某'], ['b', '行政管理人员']]
     assert L.nju_is_teacher_json('<html>not json</html>') == []
 
 
