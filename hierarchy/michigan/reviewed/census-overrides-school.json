@@ -160,7 +160,56 @@
     "observed": "2024-02-20",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/michigan/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_michigan_sophia_brueckner",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-01-29",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20200618100833id_/https://robotics.umich.edu/people/faculty/",
+      "sha256": "556f87b238b7726b7d1e8a4286b962f3d59ef0b2e858eb058f8120817331c466",
+      "quote": "Sophia Brueckner Assistant Professor",
+      "observed": "2020-06-18",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20230110172439id_/https://www.si.umich.edu/people/sophia-brueckner",
+      "sha256": "fe5bade21868fb60dac39fafd0871a23f83d249537505187be34680c3cd2f38b",
+      "quote": "Sophia Brueckner Back To Directory Sophia Brueckner Associate Professor of Art and Design, Penny W Stamps School of Art and Design, Associate Professor of I",
+      "observed": "2023-01-10",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20240222145924id_/https://robotics.umich.edu/profile/sophia-brueckner/",
+      "sha256": "31596a854499b4818dc66647e21502e74f44481986842251b7a1b3bcde52ffc3",
+      "quote": "Sophia Brueckner Assistant Professor",
+      "observed": "2024-02-22",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20250729235557id_/https://www.si.umich.edu/people/directory/faculty",
+      "sha256": "e10f12e955b32fc352f50358d3be2ae19f9800e3b60f2366f4b5869f53d39e47",
+      "quote": "Sophia Brueckner Associate Professor of Art and Design, Penny W Stamps School of Art and Design, Associate Professor of I",
+      "observed": "2025-07-29",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260129025423id_/https://www.si.umich.edu/people/directory/faculty",
+      "sha256": "317d2f54d04f792ed98c927df5ae7dc2d7e49bbe989d30853687d90d7428188a",
+      "quote": "Sophia Brueckner Associate Professor of Art and Design, Penny W Stamps School of Art and Design, Associate",
+      "observed": "2026-01-29",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2020-2026: listings (2020-2022, 2026), and for the gap years [2023, 2024, 2025] dated Wayback captures of the UMSI profile, the Robotics profile and the UMSI faculty directory naming her with a professor title (hierarchy/michigan/reviewed/gap-year-evidence.json). Start is a lower bound (first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261202"
+   }
+  ],
+  "why_periods": "Gap years 2023-2025 closed by dated captures (tools/periods_school.py gaps; evidence from the unfinished GATEFIX-MNW-1125 session, quotes re-checked against the stored captures 2026-12-02)."
  },
  "Matthew Bui": {
   "openalex": [
