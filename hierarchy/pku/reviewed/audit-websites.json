@@ -240,6 +240,458 @@
   "黄舟"
  ],
  "sample_hash": "621edfb272345937",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "pku-websites-reviewer-s3-1201",
+ "verdicts": [
+  {
+   "name": "代亚非",
+   "verdict": "pass",
+   "evidence": "no_web_presence_found: recorded checks only; no linked own site found in the listing pages I could read; pass of recorded evidence",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "余肇飞",
+   "verdict": "fail",
+   "evidence": "https://yuzhaofei.github.io/ returns HTTP 404 (stored capture 2026-11-29 and my fetch 2026-12-02, sha 70d613e3...); the cited capture sha 94a946bc... is in no capture store, so no readable page names the PI | FIXED 2026-12-02: the cited Wayback capture web.archive.org/web/20240413201818id_/https://yuzhaofei.github.io/ is now stored (sha 94a946bc, same hash as recorded) and names him: \"Zhaofei Yu Assistant Professor School of Artificial Intelligence ... Peking University\".",
+   "fixed": true,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "刘古月",
+   "verdict": "pass",
+   "evidence": "https://grace-liu.github.io/ capture 2d7190bf read via ctx; names the PI / is their own page",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "刘志红",
+   "verdict": "pass",
+   "evidence": "no_web_presence_found: recorded checks only; no linked own site found in the listing pages I could read; pass of recorded evidence",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "刘扬",
+   "verdict": "pass",
+   "evidence": "https://cs.pku.edu.cn/info/1071/1692.htm fetched 200: official profile lists title/institute/email, no personal homepage or lab link (any 个人主页 label has an empty or javascript:; link)",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "周嘉欢",
+   "verdict": "pass",
+   "evidence": "https://zhoujiahuan1991.github.io capture 1a7710e4 read via ctx; names the PI / is their own page",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "唐浩",
+   "verdict": "pass",
+   "evidence": "https://ha0tang.github.io/ capture 756d247c read via ctx; names the PI / is their own page",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "姜少峰",
+   "verdict": "fail",
+   "evidence": "https://shaofengjiang.cn fetched 200 on 2026-12-02 (sha 9bbf9734...) and reads \"Shaofeng Jiang 姜少峰 ... I am an assistant professor at Peking University\"; the row says robots-disallowed/unread with url null, so the reason is out of date and a readable own site exists | FIXED 2026-12-02: website_found https://shaofengjiang.cn (sha 9bbf9734), register row regenerated.",
+   "fixed": true,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "孙仲",
+   "verdict": "pass",
+   "evidence": "recorded reason is that the named host was unreadable/robots-closed; no source I read contradicts it",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "孙俊",
+   "verdict": "pass",
+   "evidence": "no_web_presence_found: recorded checks only; no linked own site found in the listing pages I could read; pass of recorded evidence",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "孙斌",
+   "verdict": "pass",
+   "evidence": "https://cs.pku.edu.cn/info/1078/1675.htm fetched 200: official profile lists title/institute/email, no personal homepage or lab link (any 个人主页 label has an empty or javascript:; link)",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "张伟",
+   "verdict": "pass",
+   "evidence": "recorded reason is that the named host was unreadable/robots-closed; no source I read contradicts it",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "张史梁",
+   "verdict": "pass",
+   "evidence": "capture 169b1306 (www.pkuvmc.com) reads \"Welcome to Shiliang Zhang's Homepage\" (body otherwise empty)",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "张岩",
+   "verdict": "pass",
+   "evidence": "no_web_presence_found: recorded checks only; no linked own site found in the listing pages I could read; pass of recorded evidence",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "张牧涵",
+   "verdict": "pass",
+   "evidence": "no_web_presence_found: recorded checks only; no linked own site found in the listing pages I could read; pass of recorded evidence",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "施柏鑫",
+   "verdict": "pass",
+   "evidence": "recorded sha f243c509... not found; stored 2026-11-29 capture of http://camera.pku.edu.cn/team (sha f101ed23...) reads \"Principal Investigator Boxin Shi / 施柏鑫 Associate Professor with Tenure\"",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "曲天书",
+   "verdict": "pass",
+   "evidence": "no_web_presence_found: recorded checks only; no linked own site found in the listing pages I could read; pass of recorded evidence",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "杨耀东",
+   "verdict": "pass",
+   "evidence": "recorded reason is that the named host was unreadable/robots-closed; no source I read contradicts it",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "楚梦渝",
+   "verdict": "pass",
+   "evidence": "no_web_presence_found: recorded checks only; no linked own site found in the listing pages I could read; pass of recorded evidence",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "汤帜",
+   "verdict": "pass",
+   "evidence": "no_web_presence_found: recorded checks only; no linked own site found in the listing pages I could read; pass of recorded evidence",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "汪小林",
+   "verdict": "pass",
+   "evidence": "https://cs.pku.edu.cn/info/1083/1703.htm fetched 200: official profile lists title/institute/email, no personal homepage or lab link (any 个人主页 label has an empty or javascript:; link)",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "潘亮铭",
+   "verdict": "pass",
+   "evidence": "https://liangmingpan.bio/ capture 8ea1f2a6 read via ctx; names the PI / is their own page",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "熊瑞勤",
+   "verdict": "pass",
+   "evidence": "https://cs.pku.edu.cn/info/1084/1715.htm fetched 200: official profile lists title/institute/email, no personal homepage or lab link (any 个人主页 label has an empty or javascript:; link)",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "王亦洲",
+   "verdict": "pass",
+   "evidence": "capture f4d20ca5 of https://cfcs.pku.edu.cn/wangyizhou/ reads \"Home > People > Faculty > Yizhou Wang\"; PKU CFCS page naming him",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "王腾蛟",
+   "verdict": "pass",
+   "evidence": "https://cs.pku.edu.cn/info/1083/1702.htm fetched 200: official profile lists title/institute/email, no personal homepage or lab link (any 个人主页 label has an empty or javascript:; link)",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "王迪",
+   "verdict": "pass",
+   "evidence": "https://stonebuddha.github.io/ capture fb50f2f6 read via ctx; names the PI / is their own page",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "王韬",
+   "verdict": "pass",
+   "evidence": "recorded reason is that the named host was unreadable/robots-closed; no source I read contradicts it",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "程宽",
+   "verdict": "pass",
+   "evidence": "recorded sha fe61ead2... not found; live https://sites.google.com/site/ckkcdh/home reads \"Website of Kuan Cheng ... Assistant Professor at Peking University\" (says it moved to ckkcdh.github.io in 2023); his own page",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "程旭",
+   "verdict": "pass",
+   "evidence": "https://cs.pku.edu.cn/info/1062/1607.htm fetched 200: official profile lists title/institute/email, no personal homepage or lab link (any 个人主页 label has an empty or javascript:; link)",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "童云海",
+   "verdict": "pass",
+   "evidence": "no_web_presence_found: recorded checks only; no linked own site found in the listing pages I could read; pass of recorded evidence",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "罗国杰",
+   "verdict": "pass",
+   "evidence": "capture 0f60543a (ceca.pku.edu.cn) reads \"罗国杰 Guojie Luo 北京大学 计算机科学技术系 长聘副教授\"",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "罗定生",
+   "verdict": "pass",
+   "evidence": "no_web_presence_found: recorded checks only; no linked own site found in the listing pages I could read; pass of recorded evidence",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "苏祺",
+   "verdict": "pass",
+   "evidence": "https://www.ai.pku.edu.cn/info/1386/2122.htm fetched 200: \"个人主页：\" label with no link text or URL; no homepage listed",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "董豪",
+   "verdict": "pass",
+   "evidence": "https://zsdonghao.github.io/ capture 15ce6eb4 read via ctx; names the PI / is their own page",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "袁晓如",
+   "verdict": "pass",
+   "evidence": "recorded reason is that the named host was unreadable/robots-closed; no source I read contradicts it",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "詹乃军",
+   "verdict": "pass",
+   "evidence": "https://lcs.ios.ac.cn/~znj/ capture 81314d45 read via ctx; names the PI / is their own page",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "谢冰",
+   "verdict": "pass",
+   "evidence": "https://cs.pku.edu.cn/info/1084/1712.htm fetched 200: official profile lists title/institute/email, no personal homepage or lab link (any 个人主页 label has an empty or javascript:; link)",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "谢广明",
+   "verdict": "pass",
+   "evidence": "recorded sha ba99fd1a... not found in any store and host is robots-disallowed to the helper; unreadable, so no proof it is wrong (pass of recorded evidence only)",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "谢涛",
+   "verdict": "pass",
+   "evidence": "https://taoxiease.github.io/ capture d46b32c8 read via ctx; names the PI / is their own page",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "连宙辉",
+   "verdict": "pass",
+   "evidence": "no_web_presence_found: recorded checks only; no linked own site found in the listing pages I could read; pass of recorded evidence",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "金鑫",
+   "verdict": "pass",
+   "evidence": "https://xinjin.github.io capture 67684c6b read via ctx; names the PI / is their own page",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "陈向群",
+   "verdict": "pass",
+   "evidence": "https://cs.pku.edu.cn/info/1062/1604.htm fetched 200: official profile lists title/institute/email, no personal homepage or lab link (any 个人主页 label has an empty or javascript:; link)",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "陈康",
+   "verdict": "pass",
+   "evidence": "https://kangchenpku.github.io/ capture 0a6aab8c read via ctx; names the PI / is their own page",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "陈晓鸥",
+   "verdict": "pass",
+   "evidence": "no_web_presence_found: recorded checks only; no linked own site found in the listing pages I could read; pass of recorded evidence",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "陈毅松",
+   "verdict": "pass",
+   "evidence": "recorded reason is that the named host was unreadable/robots-closed; no source I read contradicts it",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "陈翔",
+   "verdict": "pass",
+   "evidence": "https://if-lab-pku.github.io/ capture 96d3aaf4 read via ctx; names the PI / is their own page",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "陶耀宇",
+   "verdict": "pass",
+   "evidence": "http://taoyaoyu.me capture 9ae31d96 read via ctx; names the PI / is their own page",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "高良才",
+   "verdict": "pass",
+   "evidence": "no_web_presence_found: recorded checks only; no linked own site found in the listing pages I could read; pass of recorded evidence",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "黄群",
+   "verdict": "pass",
+   "evidence": "http://huangqundl.github.io/ capture 453335bb read via ctx; names the PI / is their own page",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  },
+  {
+   "name": "黄舟",
+   "verdict": "pass",
+   "evidence": "recorded sha f7afd854... not found in any store and https://faculty.pku.edu.cn/huangzhou is robots-disallowed to the helper; unreadable, so no proof it is wrong (pass of recorded evidence only)",
+   "fixed": false,
+   "reviewed_by": "pku-websites-reviewer-s3-1201",
+   "seed": "pku-websites-s3-20261201",
+   "sample_hash": "621edfb272345937"
+  }
+ ],
+ "reviewed_at": "2026-12-02T04:33:01Z"
 }

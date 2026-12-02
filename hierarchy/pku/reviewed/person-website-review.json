@@ -2103,30 +2103,6 @@
    "at": "2026-11-25T12:00:00+00:00"
   },
   {
-   "person": "姜少峰",
-   "role": "pi",
-   "kind": "pi_home",
-   "url": null,
-   "decision": "absence",
-   "reason_code": "host_access_blocked",
-   "reviewer": "claude-pku-s03-1124",
-   "reviewed_on": "2026-11-25",
-   "reason": "the official CS profile prints his homepage https://shaofengjiang.cn under the 个人主页 label (the recorded CFCS profile is a unit page, not a lab site); the polite fetcher's result for it on 2026-11-25 was 'robots-disallowed' (the host answers robots.txt with a redirect), so the page was not read; not proof no site exists",
-   "sources": [
-    {
-     "url": "https://cs.pku.edu.cn/info/1069/1633.htm",
-     "sha256": "3a853d138895dacf19555896d1665794d13f344b446663bb534dc64921a0189a",
-     "quote": "du.cn 个人主页： https://shaofengjiang.cn 简介 姜少峰博士，现任北京大学前沿计算研究中心"
-    },
-    {
-     "url": "https://shaofengjiang.cn/",
-     "sha256": null,
-     "quote": null
-    }
-   ],
-   "at": "2026-11-25T12:00:00+00:00"
-  },
-  {
    "person": "董豪",
    "role": "pi",
    "kind": "pi_home",
@@ -2207,12 +2183,50 @@
    "url": "https://yuzhaofei.github.io/",
    "decision": "website_found",
    "reviewer": "claude-pku-s03-1124",
-   "reviewed_on": "2026-11-25",
+   "reviewed_on": "2026-12-02",
    "at": "2026-11-25T15:00:00",
    "sha256": "94a946bc2ad92daaa9e61ffa9333e9278c5c4b0d2c9d634caa08e3688fe6c5c8",
    "name_quote": "Zhaofei Yu",
    "tie_quote": "Peking University",
-   "reason": "his official ai.pku profile (https://www.ai.pku.edu.cn/info/1139/1252.htm) prints 个人主页： https://yuzhaofei.github.io; the live address returns 404 on 2026-11-25 (GitHub Pages 'Site not found'); the Wayback capture of 2024-04-13 (web.archive.org/web/20240413201818id_/https://yuzhaofei.github.io/) names him, his Peking University School of Artificial Intelligence post and his Brain-inspired Vision Lab; the site is recorded from that archived copy"
+   "reason": "his official ai.pku profile (https://www.ai.pku.edu.cn/info/1139/1252.htm) prints 个人主页： https://yuzhaofei.github.io; the live address returns 404 on 2026-11-25 (GitHub Pages 'Site not found'); the Wayback capture of 2024-04-13 (web.archive.org/web/20240413201818id_/https://yuzhaofei.github.io/) names him, his Peking University School of Artificial Intelligence post and his Brain-inspired Vision Lab; the site is recorded from that archived copy | 2026-12-02 (claude-stage3-1201, websites audit fix): the live address is a GitHub Pages 404; the archived page (web.archive.org/web/20240413201818id_/https://yuzhaofei.github.io/, sha 94a946bc..., the hash recorded here) is now stored and names him: 'Zhaofei Yu Assistant Professor School of Artificial Intelligence ... Peking University'.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20240413201818id_/https://yuzhaofei.github.io/",
+     "sha256": "94a946bc2ad92daaa9e61ffa9333e9278c5c4b0d2c9d634caa08e3688fe6c5c8",
+     "quote": "Zhaofei Yu Assistant Professor School of Artificial Intelligence National Engineering Research Center of Visual Technology Peking University"
+    }
+   ]
+  },
+  {
+   "person": "姜少峰",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://shaofengjiang.cn",
+   "decision": "website_found",
+   "sha256": "9bbf9734f93f1e4cfaaf874156c94077c513f4b2049ba42c74ef5a332fe63ef8",
+   "name_quote": "Shaofeng Jiang 姜少峰 Center on Frontiers of Computing Studies School of Computer Science Peking University",
+   "tie_quote": "Shaofeng Jiang 姜少峰 Center on Frontiers of Computing Studies School of Computer Science Peking University",
+   "reason": "websites audit 2026-12-01 fix (claude-stage3-1201): the official CS profile prints 个人主页 https://shaofengjiang.cn (earlier review, robots then blocked the fetch); the site was readable on 2026-12-02 and names him at the PKU School of Computer Science.",
+   "reviewer": "claude-stage3-1201",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T00:00:00+00:00",
+   "sources": [
+    {
+     "url": "https://shaofengjiang.cn",
+     "sha256": "9bbf9734f93f1e4cfaaf874156c94077c513f4b2049ba42c74ef5a332fe63ef8",
+     "quote": "Shaofeng Jiang 姜少峰 Center on Frontiers of Computing Studies School of Computer Science Peking University"
+    },
+    {
+     "url": "https://cs.pku.edu.cn/info/1069/1633.htm",
+     "sha256": "3a853d138895dacf19555896d1665794d13f344b446663bb534dc64921a0189a",
+     "quote": "du.cn 个人主页： https://shaofengjiang.cn 简介 姜少峰博士，现任北京大学前沿计算研究中心"
+    },
+    {
+     "url": "https://shaofengjiang.cn/",
+     "sha256": null,
+     "quote": null
+    }
+   ]
   }
  ]
 }
