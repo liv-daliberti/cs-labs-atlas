@@ -50,11 +50,11 @@ def main():
       'and that drift is as large before ChatGPT as after.')
     w(f"- **Does it track the child's AI share?** Within pair and year, 10 more points of AI share goes with {fmt(d, 'ai10')} in sa (jk {fmt(d, 'ai10', True)}). The same on the all-AI rewritten abstracts is "
       f"{fmt(A['dose_post_sa_allai'], 'ai10')}, and the wording gap (original minus rewrite) is {fmt(A['post_gap_wording'], 'post')}: the link is not word choice; papers with more AI-written text "
-      f"are also papers that sit further from the parent's topics. The pre-2023 dose (false-alarm floor, AI share near 0) is {fmt(A['dose_pre_sa_orig'], 'ai10')}, too wide to say anything.")
+      f"are also papers that sit further from the parent's topics, and only from the parent's: against an unrelated same-school parent the dose is {fmt(A['dose_post_ctrl_sa_orig'], 'ai10')}, so the real-parent part is {fmt(A['dose_post_sa_minus_ctrl'], 'ai10')}. The pre-2023 dose (false-alarm floor, AI share near 0) is {fmt(A['dose_pre_sa_orig'], 'ai10')}, too wide to say anything.")
     w(f"- **Against an unrelated parent.** Child papers against a same-school parent lab that is not theirs: after 2023 the real parent pulls away relative to the control by {fmt(did, 'post_x_real')}; "
       f"but the same difference at the 2019 placebo break is {fmt(A['did_placebo_2019'], 'brk_x_real')} and, with a calendar trend, the post-2023 term is {fmt(A['did_trend_vs_control_sa_orig'], 'post_x_real')}: "
       'the relative fall is the continuation of the early-years drift, not a new break. '
-      f"A high-AI paper is also further from the unrelated control parent (dose {fmt(A['dose_post_ctrl_sa_orig'], 'ai10')}); the part specific to the real parent is {fmt(A['dose_post_sa_minus_ctrl'], 'ai10')}.")
+      'The AI-share dose, by contrast, is specific to the real parent (previous bullet).')
     s1 = ST['dfield_orig']
     w(f"- **New PIs' start position (question 1).** {ST['sample']['labs_early']} PIs starting 2017-21 and {ST['sample']['labs_late']} starting 2023-25 (dated appointment, papers in the first three PI years). "
       f"Distance to the field (year-standardised): 2023-25 starters minus 2017-21 starters {fmt(s1, 'late')} with school FE: no difference; with topic FE {fmt(ST['dfield_orig_topicfe'], 'late')} "
