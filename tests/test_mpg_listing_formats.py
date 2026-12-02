@@ -85,3 +85,18 @@ def test_mpg_sws_people_cards_keep_only_faculty_sections():
     assert [(r['name_listed'], r['titles'], r['quote_parts'], r['profile']) for r in rows] == [
         ('Derek Dreyer', ['Faculty'], ['Derek Dreyer', 'Faculty'], 'https://www.mpi-sws.org/people/dreyer/'),
         ('Christian Ikenmeyer', ['Research Group Leaders'], ['Christian Ikenmeyer', 'Research Group Leaders'], 'https://www.mpi-sws.org/people/cikenmey/')]
+
+
+# Trimmed from the Wayback capture www.mpi-sp.org/4245/faculty, 2022-05-21.
+SP_2022 = '''<p><strong><a class="external" href="https://www.mpi-sp.org/person/105992/4671">Gilles Barthe</a></strong>&nbsp;is a founding director of MPI-SP. His research interests lie in programming languages.</p>
+<p><strong><a class="external" href="https://asiabiega.github.io" target="_blank">Asia J. Biega</a></strong> is a tenure-track faculty member at MPI-SP leading the Responsible Computing group. Her research centers on privacy.</p>
+<p><strong><a class="external" href="https://example.org/x">Someone</a></strong> works on cryptography.</p>'''
+
+
+def test_mpg_sp_faculty_bios_first_sentence_is_the_title():
+    fmt, rows = F.parse(SP_2022)
+    assert fmt == 'mpg_sp_faculty_bios'
+    assert [(r['name_listed'], r['titles'][0]) for r in rows] == [
+        ('Gilles Barthe', 'is a founding director of MPI-SP'),
+        ('Asia J. Biega', 'is a tenure-track faculty member at MPI-SP leading the Responsible Computing group')]
+    assert rows[0]['quote'] == 'Gilles Barthe is a founding director of MPI-SP'

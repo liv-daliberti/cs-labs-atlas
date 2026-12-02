@@ -4690,3 +4690,28 @@ def mpg_sws_people_cards(h):
 
 
 FORMATS['mpg_sws_people_cards'] = (mpg_sws_people_cards, re.compile(r'class="person__name"'))
+
+
+def mpg_sp_faculty_bios(h):
+    """MPI for Security and Privacy /4245/faculty (Faculty & RGLs; CMS page 2020-): one `<p><strong><a href=".../person/N/...">Name</a></strong> is a
+    founding director of MPI-SP. ...` paragraph per person. The first sentence of the bio is the printed role ('is a tenure-track faculty member at
+    MPI-SP leading the Responsible Computing group'): it is the title and the quote runs from the name through that sentence."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for a in soup.select('p > strong > a.external'):
+        p = a.find_parent('p')
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        text = ' '.join(p.get_text(' ', strip=True).split())
+        if not name or not text.startswith(name):
+            continue
+        rest = text[len(name):].strip()
+        if not re.match(r'(?:is|was)\s+(?:a|an|the)\b', rest):
+            continue
+        m = re.search(r'(?<=[A-Za-z]{2})\.(?=\s+[A-Z]|$)', rest)
+        sentence = (rest[:m.start()] if m else rest).strip()
+        if sentence:
+            out.append(dict(name_listed=name, titles=[sentence], homepage=None, division=None, profile=a.get('href'), quote=f'{name} {sentence}'))
+    return out
+
+
+FORMATS['mpg_sp_faculty_bios'] = (mpg_sp_faculty_bios, re.compile(r'<p[^>]*><strong><a class="external" href="[^"]*"[^>]*>[^<]+</a></strong>\s*(?:&nbsp;|\xa0)?\s*is a\b'))
