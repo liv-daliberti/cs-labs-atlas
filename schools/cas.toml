@@ -152,28 +152,28 @@ url = "https://www.ict.cas.cn/yjdw/yjy2020/"
   url = "www.ict.cas.cn/rcjy/zgjgwry/"
   from = "20160101"
   to = "20200930"
-  format = ""
+  format = "cas_ict_table"
   [[departments.listings]]
   slot = "ICT associate researchers 2016-2020"
   kind = "research"
   url = "www.ict.cas.cn/rcjy/fgjgwry/"
   from = "20160101"
   to = "20200930"
-  format = ""
+  format = "cas_ict_table"
   [[departments.listings]]
   slot = "ICT researchers"
   kind = "main"
   url = "www.ict.cas.cn/yjdw/yjy2020/"
   from = "20201001"
   to = "20261231"
-  format = ""
+  format = "cas_ict_avatars"
   [[departments.listings]]
   slot = "ICT associate researchers"
   kind = "research"
   url = "www.ict.cas.cn/yjdw/fyjy2020/"
   from = "20201001"
   to = "20261231"
-  format = ""
+  format = "cas_ict_avatars"
   [[departments.listing_groups]]
   name = "ICT researchers and associate researchers (2016-2020)"
   from = "20160101"
@@ -192,45 +192,26 @@ unit = "Chinese Academy of Sciences"
 title_match = '研究员|副研究员|正高级工程师|高级工程师|软件研究所'
 coverage = "full"
 url = "https://www.is.cas.cn/rcdw/yjy/"
-listing_gaps = {2022 = "exact-URL CDX 2026-12-02 of www.is.cas.cn/rcdw2016/yjyzgjgcs2016/ shows no 200 capture in 2022H2; the new rcdw/yjy page is archived only from 2026-08. Stage-1 search of is.cas.cn without www pending."}
+listing_gaps = {2022 = "exact-URL CDX 2026-12-02 of www.is.cas.cn/rcdw2016/yjyzgjgcs2016/ shows no 200 capture in 2022H2", 2026 = "from 2026-08 the roster moved to is.cas.cn/rcdw/yjy/, a 318-byte JS redirect stub to a dated article page (sample 2026-08-05), so 2026H2 has no roster capture and stays open; is.cas.cn without www not searched."}
   [[departments.listings]]
   slot = "ISCAS researchers 2016-2026"
   kind = "main"
   url = "www.is.cas.cn/rcdw2016/yjyzgjgcs2016/"
   from = "20160101"
-  to = "20260731"
+  to = "20261231"
   format = "cas_text_names"
   [[departments.listings]]
   slot = "ISCAS associate researchers 2016-2026"
   kind = "research"
   url = "www.is.cas.cn/rcdw2016/fyjygjgcs2016/"
   from = "20160101"
-  to = "20260731"
+  to = "20261231"
   format = "cas_text_names"
-  [[departments.listings]]
-  slot = "ISCAS researchers"
-  kind = "main"
-  url = "www.is.cas.cn/rcdw/yjy/"
-  from = "20260801"
-  to = "20261231"
-  format = ""
-  [[departments.listings]]
-  slot = "ISCAS associate researchers"
-  kind = "research"
-  url = "www.is.cas.cn/rcdw/fyjy/"
-  from = "20260801"
-  to = "20261231"
-  format = ""
   [[departments.listing_groups]]
   name = "ISCAS researchers and associate researchers (2016-2026H1)"
   from = "20160101"
-  to = "20260731"
-  slots = ["ISCAS researchers 2016-2026", "ISCAS associate researchers 2016-2026"]
-  [[departments.listing_groups]]
-  name = "ISCAS researchers and associate researchers"
-  from = "20260801"
   to = "20261231"
-  slots = ["ISCAS researchers", "ISCAS associate researchers"]
+  slots = ["ISCAS researchers 2016-2026", "ISCAS associate researchers 2016-2026"]
 
 [[departments]]
 code = "CASIA"
@@ -260,14 +241,14 @@ listing_gaps = {2023 = "exact-URL CDX 2026-12-02: www.ia.cas.cn/rcjy/fgjgwry/ ha
   url = "www.ia.cas.cn/rcdw/yjy/"
   from = "20240701"
   to = "20261231"
-  format = ""
+  format = "cas_name_cards"
   [[departments.listings]]
   slot = "CASIA associate researchers"
   kind = "research"
   url = "www.ia.cas.cn/rcdw/fyjy/"
   from = "20240701"
   to = "20261231"
-  format = ""
+  format = "cas_name_cards"
   [[departments.listing_groups]]
   name = "CASIA researchers and associate researchers (2016-2024H1)"
   from = "20160101"
