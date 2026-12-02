@@ -283,10 +283,18 @@ def cmd_pairs(a):
     D['since_start'] = D['year'] - D['child_start']
     D.to_parquet(OUT / 'pairs.parquet', index=False)
     log(done='pairs', rows=len(D), pairs=D['pair'].nunique())
-    start_tables(df, labmem, PI, L, ctrl, bl)
 
 
-def start_tables(df, labmem, PI, L, ctrl, bl):
+def cmd_start(a):
+    df = LR.papers()
+    labmem = {}
+    for r in df[['paper_id', 'year', 'labs']].itertuples(index=False):
+        for lab in r.labs:
+            labmem.setdefault(lab, []).append((r.paper_id, r.year))
+    start_tables(df, labmem, pd.read_parquet(OUT / 'pis.parquet').set_index('lab'))
+
+
+def start_tables(df, labmem, PI):
     """New-PI start position inputs: per paper of a lab in its first three PI years: d_field_zy (orig and rewrite), topic; per lab: entropy; parent distance."""
     from sklearn.cluster import MiniBatchKMeans
     res = {}
@@ -310,7 +318,7 @@ def start_tables(df, labmem, PI, L, ctrl, bl):
         S[f'd_field_{v}'] = S['paper_id'].map(res[v]['d_field'])
         S[f'd_field_zy_{v}'] = S['paper_id'].map(res[v]['d_field_zy'])
     S['ai_share_main'] = S['paper_id'].map(dict(zip(df['paper_id'], df['ai_share_main'])))
-    S['w'] = 1.0 / S['paper_id'].map(dict(zip(df['paper_id'], df['n_labs']))).clip(lower=1)
+    S['w'] = 1.0 / S['paper_id'].map(dict(zip(df['paper_id'], df['labs'].map(len)))).clip(lower=1)
     S.to_parquet(OUT / 'start_papers.parquet', index=False)
     # topic entropy per lab-window (size-matched: 8 papers, 200 draws) and the established benchmark: labs with start <= 2014, same school, same calendar window
     rng = np.random.default_rng(20261203)
@@ -505,10 +513,10 @@ def cmd_fit(a):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['links', 'pairs', 'fit'])
+    ap.add_argument('cmd', choices=['links', 'pairs', 'start', 'fit'])
     a = ap.parse_args()
     t0 = time.time()
-    {'links': cmd_links, 'pairs': cmd_pairs, 'fit': cmd_fit}[a.cmd](a)
+    {'links': cmd_links, 'pairs': cmd_pairs, 'start': cmd_start, 'fit': cmd_fit}[a.cmd](a)
     log(secs=round(time.time() - t0))
 
 
