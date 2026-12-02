@@ -440,6 +440,13 @@ def lineage_fits(D, tag):
             s2['brk'] = (s2['year'] >= b).astype(float); s2['brk_x_real'] = s2['brk'] * s2['real']
             R[f'did_placebo_{b}'] = est(s2, 'y', ['brk', 'brk_x_real'], ['ent'], 'pair')
         R['n_control_rows'] = len(c)
+    # dose against the unrelated control parent: is a high-AI paper further from every lab, or from its own parent in particular
+    s = D[D['year'] >= 2023].dropna(subset=['ai10', 'ctrl_sa_orig']).copy()
+    s['sa_minus_ctrl'] = s['sa_orig'] - s['ctrl_sa_orig']
+    yd = pd.get_dummies(s['year'], prefix='y', drop_first=True, dtype=float)
+    s = pd.concat([s, yd], axis=1)
+    for y in ('ctrl_sa_orig', 'sa_minus_ctrl'):
+        R[f'dose_post_{y}'] = est(s, y, ['ai10'] + list(yd.columns), ['pair'], 'pair')
     # dose on the wording gap itself
     s = D[D['year'] >= 2023].dropna(subset=['ai10', 'gap_wording']).copy()
     yd = pd.get_dummies(s['year'], prefix='y', drop_first=True, dtype=float)
