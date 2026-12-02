@@ -942,6 +942,458 @@
   "马永奎"
  ],
  "sample_hash": "4fa70b4846fead57",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "hit-websites-reviewer-s3r4-1201",
+ "verdicts": [
+  {
+   "name": "丁宇新",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=350ff9bd082a4fa8a209fd8f5fe92240&versionId=onlineVersion (sha 305a8d8d); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "于海宁",
+   "verdict": "pass",
+   "evidence": "Stored/fetched HIT personal-homepage shell https://homepage.hit.edu.cn/yuhaining names PI ('于海宁 - 哈尔滨工业大学教师个人主页') and shows only the HIT platform address, no own/lab site link; real profile body id not recoverable from stores, so only the shell and dept list (cs.hit.edu.cn/22195/list.htm, sha e398eab8) were read. No linked own site found.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "刘永坦",
+   "verdict": "pass",
+   "evidence": "Stored profile https://homepage.hit.edu.cn/liuyongtan (sha 6686da56) is the HIT teacher-homepage platform page itself; its only '主页地址' is http://homepage.hit.edu.cn/liuyongtan; no other own/lab site link. Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "刘洋（交通科学与工程学院）",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1221 (sha 680dbf28); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "史小平",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=250&versionId=onlineVersion (sha 2897f170); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "吕为工",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=ce2b2fe9804e4046842cfec7a537aeda&versionId=onlineVersion (sha 5ec7e25b); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds. (profile body lacks the name string but is bound to the PI by personId and the department/self-description; no links).",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "周广禄",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=15be5e5458cf4a13859e6eb92339c26d&versionId=onlineVersion (sha 880ab8fd); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "周彬",
+   "verdict": "pass",
+   "evidence": "Stored/fetched HIT personal-homepage shell https://homepage.hit.edu.cn/binzhou names PI ('周彬 - 哈尔滨工业大学教师个人主页') and shows only the HIT platform address, no own/lab site link; teacherBody profile fetched (no external URLs beyond DOIs). No linked own site found.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "姚辰",
+   "verdict": "pass",
+   "evidence": "Site https://crankler.github.io/ (sha 253b72d3): 'Chen Yao (姚 辰) Robotics ... master's degree ... Harbin Institute of Technology, Shenzhen'; official HIT profile (sha d64d9efe) links it: '学术主页链接： https://crankler.github.io/' (个人主页); SUSTech PhD matches profile education. Own page naming PI.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "宋杰",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=2301&versionId=onlineVersion (sha 99e86df4); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "岳程斐",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=38db1a6547574d7fa1dcf62b037f7061&versionId=onlineVersion (sha b1f1529f); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "崔智全",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=b91e848fa95a4109801a17e9989413aa&versionId=onlineVersion (sha f003f0cd); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "张淼（信息学部/计算机科学与技术学院（深圳））",
+   "verdict": "pass",
+   "evidence": "Site https://miaozhang0525.github.io/ (sha 6c486302): 'Miao Zhang ... Professor at School of Computer Science and Technology, Harbin Institute of Technology (Shenzhen)'; HIT profile (sha 432303e4) says '个人主页：https://miaozhang0525.github.io/index.html'.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "张赫（电气工程及自动化学院）",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=2177&versionId=onlineVersion (sha 084f86b7); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "徐勇",
+   "verdict": "pass",
+   "evidence": "Stored/fetched HIT personal-homepage shell https://homepage.hit.edu.cn/xuyong names PI ('徐勇 - 哈尔滨工业大学教师个人主页') and shows only the HIT platform address, no own/lab site link; teacherBody profile fetched (no external URLs beyond DOIs). No linked own site found.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "徐永东",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=731a68a3f51a45a98ae366b1d95f49a2&versionId=onlineVersion (sha 91e6e808); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "朱延河",
+   "verdict": "pass",
+   "evidence": "Stored profile https://homepage.hit.edu.cn/zhuyanhe (sha 01cc2f9b) is the HIT teacher-homepage platform page itself; its only '主页地址' is http://homepage.hit.edu.cn/zhuyanhe; no other own/lab site link. Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "李中伟",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=616&versionId=onlineVersion (sha 3b855c8b); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "李志强",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=bc2913d16f6949fb8f421406a3cdfedb&versionId=onlineVersion (sha 9e8f1687); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "李爻",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=9f16b80122df4a7cb51abf04f76a6939&versionId=onlineVersion (sha 49556084); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds. (profile body lacks the name string but is bound to the PI by personId and the department/self-description; no links).",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "李瑞峰",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=115&versionId=onlineVersion (sha ce2dd340); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "李鸿志",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=2077&versionId=onlineVersion (sha 2abacac7); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "梁慧",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=277e7a72ba4c4e1a8e51eff5fc29192b&versionId=onlineVersion (sha 4d95b2cf); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "武小荷",
+   "verdict": "pass",
+   "evidence": "Site https://csxhwu.github.io/wuxiaohe/ (sha 66a752c0): 'Xiaohe Wu Associate Professor, HIT Faculty of Computing, Harbin Institute of Technology'; matches HIT homepage.hit.edu.cn/wuxiaohe (计算学部 副教授, sha 1372c8c3).",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "段广仁",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=245&versionId=onlineVersion (sha 7af769b4); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "焦健",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=78fc0b09ba434ec2b5fd9e8f2b4a00d7&versionId=onlineVersion (sha d3c8ed56); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "王卫",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=487&versionId=onlineVersion (sha caca4e63); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "王同",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=e579c8c3d04346f6a74450fb5c66e8ed&versionId=onlineVersion (sha f515a6c4); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "王启松",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1896&versionId=onlineVersion (sha ec7ebe6d); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "王治乐",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=979&versionId=onlineVersion (sha 0d2166b5); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "王琦",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=bddbe7283c5b47c9b2060469c16374e2&versionId=onlineVersion (sha dbfdcea8); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "王莘",
+   "verdict": "pass",
+   "evidence": "Stored/fetched HIT personal-homepage shell https://homepage.hit.edu.cn/Wangshen names PI ('王莘 - 哈尔滨工业大学教师个人主页') and shows only the HIT platform address, no own/lab site link; real profile body id not recoverable from stores, so only the shell and dept list (cs.hit.edu.cn/22195/list.htm, sha e398eab8) were read. No linked own site found.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "王鸿鹏",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=3741bbece4f645b1803c388418a19202&versionId=onlineVersion (sha 0410cc53); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "程亚楠",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=9d666e7cb73c4e7b8b383c254013b528&versionId=onlineVersion (sha 30295acf); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "肖岩",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=67049ee179bd4e15a807ed14a125755c&versionId=onlineVersion (sha c588778a); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds. (profile body lacks the name string but is bound to the PI by personId and the department/self-description; no links).",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "袁帅",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=a62913ded9ad40f9b8122346b264b871&versionId=onlineVersion (sha 76f60520); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "赵晨阳",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=368bd2beb5a843a182f4234af3f939bc&versionId=onlineVersion (sha 67b9e935); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "赵琛",
+   "verdict": "pass",
+   "evidence": "HIT profile (sha 6589a26d) links '英文主页（English personal website）：www.zhao-chen.com'; stored audit captures: http://www.zhao-chen.com/robots.txt 301 then http://www.zhao-chen.com 'robots-disallowed'; my robots-checked fetch of https://www.zhao-chen.com/ also returned robots-disallowed. Reason true (access outcome).",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "赵立军（机电工程学院）",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1205&versionId=onlineVersion (sha 92759589); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "邹斌",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1043&versionId=onlineVersion (sha e9cee78c); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "郑铁然",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=65f00ce6f9c5474982a456a0233155e7&versionId=onlineVersion (sha 69b368f5); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "闫纪朋",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=aa150b0bd4b348079befe1d9450cf588&versionId=onlineVersion (sha d22aa965); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "陈磊（材料科学与工程学院）",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1641643d84434479a0cc65173ac39883&versionId=onlineVersion (sha c52aad33); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "陈科海",
+   "verdict": "pass",
+   "evidence": "Site https://chenkehai.github.io (sha b6c044ac): '陈科海 (Chen, Kehai) ... professor ... Harbin Institute of Technology, Shenzhen'; HIT profile (sha ff858489) 'Homepage： https://chenkehai.github.io/'.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "韩俊伟",
+   "verdict": "pass",
+   "evidence": "Stored profile https://homepage.hit.edu.cn/hanjunwei (sha de56b2a9) is the HIT teacher-homepage platform page itself; its only '主页地址' is http://homepage.hit.edu.cn/hanjunwei; no other own/lab site link. Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "韩培义",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=bfd97f440f7b4045b9d957f0dfa24c52&versionId=onlineVersion (sha 312ac150); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "韩帅",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=1397&versionId=onlineVersion (sha d48f0a6a); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "马婷",
+   "verdict": "pass",
+   "evidence": "Site https://nit-hit.github.io/ (sha 6d1bf1cb): '马婷 哈尔滨工业大学（深圳）电子信息工程学院教授、博士生导师'; HIT profile (sha 94f68e0d) has '个人主页：' link to it.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "马杰",
+   "verdict": "pass",
+   "evidence": "Stored profile https://homepage.hit.edu.cn/majie (sha a0a8e579) is the HIT teacher-homepage platform page itself; its only '主页地址' is http://homepage.hit.edu.cn/majie; no other own/lab site link. Reason holds.",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  },
+  {
+   "name": "马永奎",
+   "verdict": "pass",
+   "evidence": "Decoded stored official profile https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=765e800cc9fa4f2ba310b0744598a519&versionId=onlineVersion (sha fd1244cf); scanned for 个人主页/团队主页/实验室网站/Homepage/Website labels and all http hrefs: no link to an own/lab page (only publication/DOI/news/ResearchGate-type or HIT-platform links). Reason holds. (profile body lacks the name string but is bound to the PI by personId and the department/self-description; no links).",
+   "fixed": false,
+   "reviewed_by": "hit-websites-reviewer-s3r4-1201",
+   "seed": "hit-websites-s3-r4-20261202",
+   "sample_hash": "4fa70b4846fead57"
+  }
+ ],
+ "reviewed_at": "2026-12-02T14:36:58Z"
 }
