@@ -24,6 +24,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # python -I leaves the script's directory off sys.path (docs/CONTRIBUTING.md, Imports and sys.path)
 import atlas_paths as P  # noqa: E402
+import robots_d0106 as D0106  # noqa: E402  (owner decision D-0106, opt-in: ATLAS_ROBOTS_D0106=1)
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'listings' / 'scripts'))  # this checkout's code: the data root is the main checkout, whose older wb.py a worktree or snapshot job then imported (Georgia Tech friction 17)
 import wb  # noqa: E402
@@ -399,7 +400,16 @@ def robots_ok(c, url, same_origin=False, min_delay=0):
     host = parts.netloc
     st, body = robots_row(c, host, scheme=parts.scheme, min_delay=min_delay) if same_origin else robots_row(c, host)
     ours, ai, delay = robots_decision(st, body, url)
+    if D0106.enabled():
+        # D-0106: only a group naming an AI crawler (AI_AGENTS and the wider D0106 list) that disallows the path refuses; any other refusal is lifted
+        allowed = D0106.decide(st, body, url)
+        if allowed and not (ours and ai):
+            _d0106_urls[url] = st   # allowed only by D-0106 (live() stores the note with the capture row)
+        return allowed, delay
     return ours and ai, delay
+
+
+_d0106_urls = {}   # url -> robots status, for pages robots_ok allowed only under D-0106 in this process
 
 
 def block(c, host, why):
@@ -448,6 +458,9 @@ def live(c, url, refresh=False, same_origin=False, min_delay=0):
         c.execute('create table if not exists live_transport (url text primary key, http_status int, classified_status int, sha256 text)')
         c.execute('insert or replace into live_transport values (?,?,?,?)', (url, transport_status, st, sha))
         c.execute('insert or replace into live values (?,?,?,?,?,?,?)', (url, time.strftime('%Y-%m-%dT%H:%M:%S'), st, sha, ct, zlib.compress(body, 6), None)); c.commit()
+        if url in _d0106_urls:   # fetched under D-0106: the audit can see which pages relied on the relaxed robots check
+            c.execute('create table if not exists live_robots_note (url text primary key, noted_at text, robots_status int, note text)')
+            c.execute('insert or replace into live_robots_note values (?,?,?,?)', (url, time.strftime('%Y-%m-%dT%H:%M:%S'), _d0106_urls.pop(url), D0106.NOTE)); c.commit()
         row = (st, sha, zlib.compress(body, 6), ct)
     st, sha, raw, ct = row
     b = extract.blocks(zlib.decompress(raw), ct, url) if raw and st == 200 else []

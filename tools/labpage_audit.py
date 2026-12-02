@@ -54,6 +54,7 @@ from urllib.parse import parse_qs, urljoin, urlsplit
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import atlas_paths as P  # noqa: E402
 import census_overrides as CO  # noqa: E402
+import robots_d0106 as ROBOTS_D0106  # noqa: E402  (owner decision D-0106, opt-in: ATLAS_ROBOTS_D0106=1)
 import student_decisions as SD  # noqa: E402
 from pihier.common import AFF  # noqa: E402
 import visiting as VIS  # noqa: E402
@@ -1060,11 +1061,7 @@ class Kit:
         self.robots_log = {}
 
         def robots_allowed(url, school_):
-            ok = orig(url, school_)
-            if ok:
-                ok = self._ai_allowed(url)
-            self.robots_log[urlsplit(url).netloc] = ok
-            return ok
+            return self._robots_gate(orig, url, school_)
         lpcap.robots_allowed = robots_allowed
         con = lpcap.connect(school)  # create the store
         con.close()
@@ -1137,6 +1134,74 @@ class Kit:
         lp._robots.pop(base, None)
         lp._robots_unknown.discard(base)
         return dict(host=host, robots_url=base + '/robots.txt', status=st, final_url=final, bytes=len(body or b''), refreshed_at=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'))
+
+    def _robots_gate(self, orig, url, school_):
+        """The toolkit's robots check plus the AI-agent check; under D-0106 (ATLAS_ROBOTS_D0106=1) a refusal that is not an AI-named Disallow is lifted for this
+        one page and noted in table d0106_robots of the write store. Everything else (spacing, charter use, challenges) is outside this gate."""
+        ok = orig(url, school_)
+        if ok:
+            ok = self._ai_allowed(url)
+        if ROBOTS_D0106.enabled():
+            if ok:
+                _, st, body = self._stored_robots(url)
+                ok = ROBOTS_D0106.decide(st, body, url)   # the wider D-0106 list of AI crawlers (GPTBot, CCBot, ...) also refuses
+            else:
+                ok = self._d0106_allowed(url)
+        self.robots_log[urlsplit(url).netloc] = ok
+        return ok
+
+    def _stored_robots(self, url):
+        """(recorded, status, body) of the newest stored robots.txt row for the URL's host (own scheme first), as _ai_allowed reads it."""
+        sp = urlsplit(url)
+        other = 'https' if sp.scheme == 'http' else 'http'
+        own, oth = f'{sp.scheme}://{sp.netloc}/robots.txt', f'{other}://{sp.netloc}/robots.txt'
+        sel = 'SELECT status, content FROM captures WHERE url=? AND capture_url IS NULL '
+        clean = 'AND error IS NULL AND status NOT IN (301,302,303,307,308) '
+        for path in [str(self.store), self.lpcap.DBS[self.school]]:
+            if not os.path.exists(path):
+                continue
+            c = sqlite3.connect(f'file:{path}?mode=ro', uri=True, timeout=60)
+            row = c.execute(sel + clean + 'ORDER BY id DESC LIMIT 1', (own,)).fetchone()
+            if not row:
+                own_any = c.execute(sel + 'ORDER BY id DESC LIMIT 1', (own,)).fetchone()
+                row = (c.execute(sel + clean + 'ORDER BY id DESC LIMIT 1', (oth,)).fetchone() if own_any else None) or own_any \
+                    or c.execute(sel + 'ORDER BY id DESC LIMIT 1', (oth,)).fetchone()
+            c.close()
+            if row:
+                return True, row[0], (zlib.decompress(row[1]).decode('utf-8', 'replace') if row[1] else '')
+        return False, None, ''
+
+    def _d0106_allowed(self, url):
+        """D-0106: only a robots group that names an AI crawler and disallows the path refuses. A host the owner ruled to read its ARCHIVED robots.txt
+        (D-0041) still has that archived file checked for AI-named groups. Records the decision when the strict check would have refused."""
+        recorded, st, body = self._stored_robots(url)
+        if not ROBOTS_D0106.decide(st, body, url):
+            return False
+        sp = urlsplit(url)
+        if os.environ.get('CS_ATLAS_LABPAGE_LIVE_ONLY') == '1' and st == 200 and names_project_agents(body or ''):
+            return False  # the top-25/source policy excludes hosts naming these agents entirely; D-0106 does not lift it
+        import school_web as SW
+        if (st != 200 or '<html' in (body or '')[:500].lower()) and st not in (404, 410) and (sp.hostname or '').lower() in SW.archived_robots_rulings():
+            self._archived_robots_allow(url)   # fills self.archived_robots[host]
+            d = self.archived_robots.get((sp.hostname or '').lower()) or {}
+            if d.get('state') == 'archived' and not ROBOTS_D0106.decide(200, d.get('body'), url):
+                return False
+        con = self.lpcap.connect(self.school)
+        con.execute('CREATE TABLE IF NOT EXISTS d0106_robots (url TEXT, fetched_at TEXT, robots_status INT, note TEXT)')
+        con.execute('INSERT INTO d0106_robots VALUES (?,?,?,?)', (url, datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'), st, ROBOTS_D0106.NOTE))
+        con.commit()
+        con.close()
+        return True
+
+    def d0106_note(self, url):
+        """'d0106' when this URL was allowed under D-0106 in the write store, else None."""
+        con = self.lpcap.connect(self.school)
+        try:
+            r = con.execute('SELECT note FROM d0106_robots WHERE url=? ORDER BY rowid DESC LIMIT 1', (url,)).fetchone()
+        except sqlite3.OperationalError:
+            r = None
+        con.close()
+        return r[0] if r else None
 
     def _ai_allowed(self, url):
         import urllib.robotparser
