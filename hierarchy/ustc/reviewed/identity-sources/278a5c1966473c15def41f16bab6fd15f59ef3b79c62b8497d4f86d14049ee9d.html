@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>张午阳 | 个人主页</title>
+  <style>
+    :root{
+      --blue:#1a66cc;
+      --text:#111;
+      --muted:#333;
+      --maxw: 1100px;
+    }
+    *{ box-sizing: border-box; }
+    body{
+      margin:0;
+      background:#fff;
+      color:var(--text);
+      /* 接近学术主页的“宋体/衬线”观感 */
+      font-family: "Times New Roman", "Noto Serif CJK SC", "Songti SC", "SimSun", serif;
+      line-height: 1.55;
+    }
+    a{ color:var(--blue); text-decoration: none; }
+    a:hover{ text-decoration: underline; }
+
+    .container{
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 28px 22px 60px;
+    }
+
+    .name{
+      text-align:center;
+      font-size: 22px;
+      font-weight: 600;
+      margin: 4px 0 18px;
+      letter-spacing: 1px;
+    }
+
+    .top{
+      display:flex;
+      align-items:flex-start;
+      gap: 26px;
+    }
+    .left{
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+    .right{
+      flex: 0 0 260px;
+      display:flex;
+      justify-content:flex-end;
+    }
+
+    .info{
+      font-size: 18px;
+      color: var(--text);   /* 改成黑色 */
+      margin-top: 2px;
+    }
+    
+    /* Email 链接仍保持蓝色（可选：更像传统主页） */
+    .info a{
+      color: var(--blue);
+      text-decoration: none;
+    }
+    .info a:hover{ text-decoration: underline; }
+    
+    /* 会议/期刊高亮（“闪亮”但不刺眼） */
+    .venue{
+      display: inline-block;
+      padding: 1px 8px;
+      margin-left: 6px;
+      border-radius: 999px;
+      font-weight: 800;
+      color: #fff;
+      background: #b00020;
+      line-height: 1.2;
+    }
+    .info .row{
+      margin: 6px 0;
+    }
+    .info strong{
+      font-weight: 700;
+    }
+    .lab{
+      color: var(--text);
+      margin-top: 8px;
+      font-size: 18px;
+    }
+
+    .photo{
+      width: 240px;
+      height: 300px;
+      object-fit: cover;
+      border: 1px solid #222;
+      background: #f5f5f5;
+    }
+
+    .bio{
+      margin-top: 26px;
+      font-size: 19px;
+      color: var(--text);
+      text-align: justify;
+    }
+
+    .section-title{
+      margin-top: 28px;
+      font-size: 18px;
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    /* 论文列表：学术风格的悬挂缩进 */
+    ol.pubs-numbered{
+    margin: 10px 0 0 0;
+    padding-left: 28px;
+    font-size: 18px;
+    color: var(--text);
+  }
+  ol.pubs-numbered li{
+    margin: 16px 0;
+    padding-left: 6px;
+  }
+
+  /* ===== Publications (scholar-like) ===== */
+  .publist{
+    margin-top: 10px;
+    font-family: Arial, Helvetica, "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  .pubitem{
+    display: grid;
+    grid-template-columns: 1fr 84px; /* right year column */
+    column-gap: 18px;
+    padding: 16px 0;
+    border-bottom: 1px solid #e6e6e6;
+  }
+  .pubtitle{
+    display: inline-block;
+    font-size: 28px;
+    line-height: 1.15;
+    color: #1a0dab; /* scholar-like link blue */
+    text-decoration: underline;
+    font-weight: 500;
+  }
+  .pubauthors{
+    margin-top: 6px;
+    font-size: 22px;
+    color: #5f6368;
+  }
+  .pubvenue{
+    margin-top: 2px;
+    font-size: 22px;
+    color: #5f6368;
+  }
+  .pubyear{
+    font-size: 22px;
+    color: #202124;
+    text-align: right;
+    white-space: nowrap;
+    padding-top: 4px;
+  }
+
+  @media (max-width: 820px){
+    .pubtitle{ font-size: 22px; }
+    .pubauthors, .pubvenue{ font-size: 18px; }
+    .pubitem{ grid-template-columns: 1fr 64px; }
+  }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="name">张午阳</div>
+
+    <div class="top">
+      <div class="left">
+        <div class="info">
+          <div class="row">邮件：<a href="mailto:wuyangz@ustc.edu.cn">wuyangz@ustc.edu.cn</a></div>
+          <div class="row">主要研究方向：大模型训练推理优化、机器学习系统、具身智能</div>
+          <div class="row">地址：中科大高新校区3号学科楼G3-118，中科大苏州高等研究院唯真楼410</div>
+          <div class="row">
+            实验室介绍：我们在具身智能与自动驾驶前沿突破大模型核心技术，推动大模型在数据、模型、系统与硬件层的协同优化，
+            打通智能系统从理论到场景落地的最后一公里。
+            课题组常年招收本科实习生、硕士与博士研究生，提供稳定充足的算力与实验平台支持；并与多家互联网大厂保持长期合作，可提供高质量实习与就业推荐。
+            同时，我们也为同学申请美国博士与博士后岗位提供科研训练、合作交流与推荐指导支持。
+            欢迎对大模型、智能系统充满热情的你加入，共同探索智能边界，打造面向未来的智能基础设施。
+          </div>
+        </div>
+      </div>
+
+      <div class="right">
+        <!-- 把你的证件照放到同目录下，命名为 profile.jpg；或改 src 指向你的图片 -->
+        <img class="photo" src="profile.jpg" alt="个人照片" />
+      </div>
+    </div>
+
+    <div class="bio">
+      中国科学技术大学人工智能与数据科学学院特任教授。国家级青年人才、国家重点研发课题负责人、江苏省具身智能标准化技术委员、姑苏领军人才。2020年获美国罗格斯大学计算机博士学位。
+      曾任美国Meta Staff Research Scientist（2020-2025），负责领导研发大规模机器学习训练管理系统，在异构计算资源调度及大模型产品化应用等方向取得突破性成果。
+      曾任日本东京大学访问学者，曾在字节跳动人工智能实验室、三星美国研究院实习。荣获2020年IEEE Communications Society Phoenix ISS Award。
+    </div>
+
+    <div class="section-title">代表性论文著：</div>
+    <ol class="pubs">
+      <li><span class="pub">Xiang Xia, Cheng Yan, Yiming Zhang, Jiazheng Liu, Hongyu Zhang, Wuyang Zhang. "REFLEX: Rethinking MoE Inference as Refinement-Aware Compute Allocation in Diffusion Language Models." <span class="venue">AAAI27</span></span></li>
+
+      <li><span class="pub">Hongyu Zhang, Cheng Yan, Xiang Xia, Wuyang Zhang. "Beyond Global Routing Aggregation: Phase-Aware Expert Merging for MoE Vision-Language Models." <span class="venue">AAAI27</span></span></li>
+
+      <li><span class="pub">Cheng Yan, Guangyang Ye, Zhijun Fan, Fan Xu, Xiang Xia, Yawei Wang, Wuyang Zhang. "UPAIR: Diagnosing Reasoning States via Uncertainty–Progress Alignment for Selective Intervention." <span class="venue">AAAI27</span></span></li>
+      
+      <li><span class="pub">Yao Li, Peiyuan Tang, Wuyang Zhang, Chengyang Zhu, Yifan Duan, Weikai Shi, Xiaodong Zhang, Zijiang Yang, Jianmin Ji, Yanyong Zhang. "FAVLA: A Force-Adaptive Fast-Slow VLA Model for Contact-Rich Robotic Manipulation." <span class="venue">NeurIPS26</span></span></li>
+  
+      <li><span class="pub">Shuo Liu, Minxin Lai, Wuyang Zhang, Yu Zhang, et al. "From Sample to Subset Construction: Coverage-Aware Curation of Robot Demonstrations." <span class="venue">NeurIPS26</span></span></li>
+
+      <li><span class="pub">Peiyuan Tang, Yao Li, Xiaodong Zhang, Wuyang Zhang, Qin Xia, Yanyong Zhang, Zijiang James Yang. "ForceLDM: A Force-aware Latent Dynamics Model for Contact-Rich Manipulation." <span class="venue">NeurIPS26</span></span></li>
+      
+      <li><span class="pub">Cheng Yan, Wuyang Zhang, Zhiyuan Ning, Fan Xu, Ziyang Tao, Lu Zhang, Bing Yin, Yanyong Zhang. "Breaking Model Lock-in: Zero-Shot Difficulty-Aware Routing for Cost-Efficient LLM Services." <span class="venue">AAAI26</span></span></li>
+    
+      <li><span class="pub">Hanqi Zhu, Wuyang Zhang, Xinran Zhang, Yu Zhang, Jianmin Ji, Yanyong Zhang. "UrgenGo: Urgency-Aware Transparent GPU Kernel Launching for Autonomous Driving." <span class="venue">MobiCom25</span></span></li>
+    
+      <li><span class="pub">Xinran Zhang, Wuyang Zhang, Hanqi Zhu, Yifan Duan, Jianmin Ji, Yanyong Zhang. "PocketMap: An Interaction-Centric 3D Map Serving System for Spatial Understanding on Mobile Devices." <span class="venue">UbiCom25</span></span></li>
+    
+      <li><span class="pub">Xingchen Li, Wuyang Zhang, Guoliang You, Xiaomeng Chu, Wenhao Yu, Yifan Duan, Yuxuan Xiao, Yanyong Zhang. "CalibWorkflow: A General MLLM-Guided Workflow for Centimeter-Level Cross-Sensor Calibration." <span class="venue">ACM MM25</span></span></li>
+    
+      <li><span class="pub">Haojie Ren, Wuyang Zhang, Shuyao Shi, Xinran Zhang, Lu Zhang, and Yanyong Zhang. "UniSense: Spatial-Uncertainty-Aware Collaborative Sensing for Autonomous Driving." <span class="venue">MobiSys25</span></span></li>
+    
+      <li><span class="pub">Xinran Zhang, Hanqi Zhu, Yifan Duan, Wuyang Zhang, Longfei Shangguan, Yu Zhang, Jianmin Ji, and Yanyong Zhang. "Map++: Towards user-participatory visual SLAM systems with efficient map expansion and sharing." <span class="venue">MobiCom24</span></span></li>
+    
+      <li><span class="pub">Yang Xu, Yunming Liao, Lun Wang, Hongli Xu, Zhida Jiang, and Wuyang Zhang. "Overcoming noisy labels and non-iid data in edge federated learning." <span class="venue">TMC24</span></span></li>
+    
+      <li><span class="pub">Lun Wang, Yang Xu, Hongli Xu, Zhida Jiang, Min Chen, Wuyang Zhang, and Chen Qian. "BOSE: Block-wise federated learning in heterogeneous edge computing." <span class="venue">TON24</span></span></li>
+    
+      <li><span class="pub">Wuyang Zhang, Zhezhi He, Luyang Liu, Zhenhua Jia, Yunxin Liu, Marco Gruteser, Dipankar Raychaudhuri, and Yanyong Zhang. "Elf: accelerate high-resolution mobile deep vision with content-aware parallel offloading." <span class="venue">MobiCom21</span></span></li>
+    
+      <li><span class="pub">Wuyang Zhang, Sugang Li, Luyang Liu, Zhenhua Jia, Yanyong Zhang, and Dipankar Raychaudhuri. "Hetero-edge: Orchestration of real-time vision applications on heterogeneous edge clouds." <span class="venue">INFOCOM19</span></span></li>
+    </ol>
+
+    
+  </div>
+</body>
+</html>
+
