@@ -30,7 +30,7 @@ import labrel as LR  # noqa: E402
 STUDY = Path(P.HOMOGENIZATION_STUDY)
 W40 = STUDY / 'work' / 'ai40-20261130' / 'labrel'
 OUT = W40 / 'students'
-SCHOOLS_TREE = Path(P.SCHOOLS_TREE)
+SCHOOLS_TREE = Path(P.schools_base())  # per-school tree via atlas_paths (follows the data layout)
 SA_SPACE = 'abs:specter2_proximity'
 HIST, M_POOL, K_NN, REPS = 3, 6, 3, 20
 
