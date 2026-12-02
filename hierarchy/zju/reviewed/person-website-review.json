@@ -1,0 +1,860 @@
+{
+ "school": "zju",
+ "tool": "claude-s3-zju-1201 hand review (4 sonnet shards)",
+ "rows": [
+  {
+   "person": "张宏纲",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://sites.google.com/site/honggangzhanglabs/",
+   "decision": "website_found",
+   "sha256": "a498193b3250082027e9d1ae9f19d83d8cad3ff5bacf7d7c6da3fcb69e7eef67",
+   "name_quote": "Honggang ZHANG （張宏綱）, Professor, IEEE Fellow",
+   "tie_quote": "Cognitive Radio Oriented Wireless Networks Laboratory (CROWN Lab) - ZHEJIANG UNIVERSITY ... College of Information Science & Electronic Engineering, Zhejiang University",
+   "reason": "Own lab site CROWN Lab (Google Sites), linked from the official person.zju.edu.cn profile as \"My Google Website\" (anchor http://sites.google.com/site/honggangzhanglabs/); the site names the PI and ZJU. person.zju.edu.cn profile found by slug guess honggangzhang (name+ISEE matched), not from the college listing.",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260721141536id_/https://person.zju.edu.cn/honggangzhang",
+     "sha256": "9120e369397b8a9d07795a7e8835a9ed0e8a5db0230ae491ac58e756655ae162",
+     "quote": "个人简介 老和山人诗词选集 6G是长什么样的 - 我们的6G观 发表论文 出版著作 奖励荣誉 Internet of Intelligence and 6G: When Mobile Networks are Coupled with Artificial Intelligence 类脑共识主动学习、神经形态计算、群体智能、多模态智能涌现、脑脑通信与语义通信 网络切片技术的起源及其智能化 IEEE802.15超宽带无线网络(UWB-WPAN)国际标准提案及UWB相关论文 随机"
+    },
+    {
+     "url": "https://sites.google.com/site/honggangzhanglabs/ (live fetch 2026-12-02; sites.google.com robots.txt allows)",
+     "sha256": "a498193b3250082027e9d1ae9f19d83d8cad3ff5bacf7d7c6da3fcb69e7eef67",
+     "quote": "Honggang ZHANG （張宏綱）, Professor, IEEE Fellow"
+    }
+   ]
+  },
+  {
+   "person": "徐政",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://ee.zju.edu.cn/index.php?s=/Index/teacher_detail/catid/17/id/185645.html",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "EE college profile (2019 capture) lists 个人主页 https://person.zju.edu.cn/xuzheng, but its Wayback capture (20260117125532id_) is a stub alert \"该教师个人中文主页暂未开放\" (Chinese homepage not opened); no own site found. Could recheck person.zju.edu.cn/en/xuzheng. Official profile read: 个人主页： https://person.zju.edu.cn/xuzheng",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20190820081505id_/http://ee.zju.edu.cn/index.php?s=/Index/teacher_detail/catid/17/id/185645.html",
+     "sha256": "709965660d8ccfae4b66d5bc7c4b331dbc671b998acb64e4d3384d27dc8165eb",
+     "quote": "个人主页： https://person.zju.edu.cn/xuzheng"
+    }
+   ]
+  },
+  {
+   "person": "许超",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/xu",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Official person.zju.edu.cn page is a bare profile: bio/service/awards tabs only (个人简介 学术服务 奖励荣誉); no research, publication, lab or homepage link. School (CSE) profile page lists 个人主页 -> this person.zju.edu.cn/mypage URL (capture 2026-04/08). Official profile read: 个人简介 学术服务 奖励荣誉",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260610003820id_/https://person.zju.edu.cn/xu",
+     "sha256": "433d67245a76993eda4162935f18d88025d5eb1a885f7c8eb1c4eadd5a71b3bd",
+     "quote": "个人简介 学术服务 奖励荣誉"
+    }
+   ]
+  },
+  {
+   "person": "王则可",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://wangzeke.github.io/",
+   "decision": "website_found",
+   "sha256": "7d2e7657e9e74c31954cb59a7e9190e9ca092953b0f7bdc6c77823b0c7a79aff",
+   "name_quote": "Zeke Wang (王则可)",
+   "tie_quote": "I am a ZJU100 Young Professor at Zhejiang University in Computer Science.",
+   "reason": "Own personal site is the discovery pi_basis_url. The official person.zju.edu.cn/wangzeke profile (found by slug guess; name + 计算机科学与技术学院 matched) shows tab RC4ML实验室 but does not link wangzeke.github.io in the capture, so the profile->site link is not shown; site self-identifies. Coordinator may prefer to accept on self-identification.",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250910014309id_/https://person.zju.edu.cn/wangzeke",
+     "sha256": "174d34c83f76e9dc483b967f73048917a69b8195bdbaa945929f99a911e493e7",
+     "quote": "个人简介 RC4ML实验室 教学与课程 研究与成果"
+    },
+    {
+     "url": "https://wangzeke.github.io/ (live fetch 2026-12-02; robots.txt absent/404)",
+     "sha256": "7d2e7657e9e74c31954cb59a7e9190e9ca092953b0f7bdc6c77823b0c7a79aff",
+     "quote": "Zeke Wang (王则可)"
+    }
+   ]
+  },
+  {
+   "person": "孙奇",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://qisunchn.top/",
+   "decision": "website_found",
+   "sha256": "944fae63cc56d4d4656f2a14dd07e38a48ec68b4dffc9a9c47f0746ec3e5912c",
+   "name_quote": "Qi SUN (孙奇)",
+   "tie_quote": "ZJU100 Young Professor (百人计划研究员)、博士生导师 ... College of Integrated Circuits , Zhejiang University",
+   "reason": "Official profile 链接 field: http://qisunchn.top/ . Site names Qi SUN, ZJU100 Young Professor, College of Integrated Circuits, Zhejiang University, and links the lab site https://zju-idea.github.io/ (ZJU-IDEA, PI Qi Sun; live fetch ok, robots allow).",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260716193723id_/https://person.zju.edu.cn/qisunchn",
+     "sha256": "54759b98f56cb9a89323c5ce48b52326b25738e26e8448ef6ea6b3c292ec7243",
+     "quote": "链接 http://qisunchn.top/ 个人简介 研究与成果 招聘信息 教学与课程 ​实验室新闻"
+    },
+    {
+     "url": "https://qisunchn.top/ (live fetch 2026-12-02; robots.txt absent/404)",
+     "sha256": "944fae63cc56d4d4656f2a14dd07e38a48ec68b4dffc9a9c47f0746ec3e5912c",
+     "quote": "Qi SUN (孙奇)"
+    }
+   ]
+  },
+  {
+   "person": "陈纯",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://mypage.zju.edu.cn/chenc",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Official person.zju.edu.cn page is a bare profile: only a 个人简介 tab; no research, publication, lab or homepage link. Official profile read: 个人简介",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20240414211640id_/https://mypage.zju.edu.cn/chenc",
+     "sha256": "856414a96cdba7a215692fddc9b711fda1b4a53af83e213761461d789f102f34",
+     "quote": "个人简介"
+    }
+   ]
+  },
+  {
+   "person": "余官定",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/yuguanding",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Static 相关链接 list (link-content ul) is empty; no 主页/Homepage/课题组 link. Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 相关链接",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20240720213734id_/https://person.zju.edu.cn/yuguanding",
+     "sha256": "8c2e30e27bbe41dfabaec1e188f80b334ce80bb4171825cbff451cb43db2b3a2",
+     "quote": "相关链接"
+    }
+   ]
+  },
+  {
+   "person": "吴建华",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://ee.zju.edu.cn/index.php?s=/Index/teacher_detail/catid/17/id/185680.html",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "EE college faculty detail page (2019 capture) gives 个人主页 = https://person.zju.edu.cn/jhwu (ZJU platform page, not an own site). Its Wayback captures (2024/2025) answer 该教师个人中文主页暂未开放 (page not open), sha256 7d914166402cb00b9a908138292e29a97ec3b1d6993b5c8ab5ff21992668785f (https://web.archive.org/web/20240725130030id_/https://person.zju.edu.cn/jhwu). No other link. Official profile read: https://person.zju.edu.cn/jhwu",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20190820083402id_id_/http://ee.zju.edu.cn/index.php?s=/Index/teacher_detail/catid/17/id/185680.html",
+     "sha256": "eb2a71e889a60d2513f9e12ee4c2343f2fc5cb7b943987ad6ea1e63bc92927af",
+     "quote": "https://person.zju.edu.cn/jhwu"
+    }
+   ]
+  },
+  {
+   "person": "李旻",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/limin",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Profile header lists no 链接/主页 anchor (only platform nav). Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 李旻-浙江大学个人主页",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260219025528id_/https://person.zju.edu.cn/limin",
+     "sha256": "3f169af2f5d7d7b6ff1814ff1c3937b2ab3b0603b82ea78b2405cdaef0521522",
+     "quote": "李旻-浙江大学个人主页"
+    }
+   ]
+  },
+  {
+   "person": "刘英",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://person.zju.edu.cn/yliu",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The only 链接 on the profile points to http://person.zju.edu.cn/cgli, another person (李春光) own profile; not her site. Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 链接 李春光教授的个人主页",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20240719204428id_/https://person.zju.edu.cn/yliu",
+     "sha256": "636e47e00c62aea547f48fa00ccd4d04d938d7df48d5254d1be0f989ec134eb9",
+     "quote": "链接 李春光教授的个人主页"
+    }
+   ]
+  },
+  {
+   "person": "杨建义",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/yjy",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Only department/institute links (isee.edu.cn, ic/ institute); title shown is generic \"信电人\"; no personal or lab site. Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 浙江大学微电子与光电子研究所",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250620160142id_/https://person.zju.edu.cn/yjy",
+     "sha256": "23c453e05688b0498f78a5c8d37d69bbd199530951f58a6b2874f2ca70f91cc0",
+     "quote": "浙江大学微电子与光电子研究所"
+    }
+   ]
+  },
+  {
+   "person": "章献民",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/zhangxm",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Only link is the school site; no personal/lab link. Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 章献民教授-浙江大学个人主页",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20240719111108id_/https://person.zju.edu.cn/zhangxm",
+     "sha256": "9dfe0007ad2ef1900b920314a8e4d139a9003ed2134c8424712cd91e50c19b15",
+     "quote": "章献民教授-浙江大学个人主页"
+    }
+   ]
+  },
+  {
+   "person": "项志宇",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://mypage.zju.edu.cn/xiangzy",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "ISEE listing links mypage.zju.edu.cn/xiangzy (the ZJU platform profile); no external link. Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 项志宇(zhiyu xiang)-浙江大学个人主页",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260516235032id_/https://mypage.zju.edu.cn/xiangzy",
+     "sha256": "b0f0e98ce9605b8fc394759c7a1a826cc4fe869a84634e9bcaf05fb1b16fe6c2",
+     "quote": "项志宇(zhiyu xiang)-浙江大学个人主页"
+    }
+   ]
+  },
+  {
+   "person": "陈惠芳",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/chenhuifang",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Profile's only link is mypage.zju.edu.cn/0097068 (Xie Lei's homepage), a different person; not hers. Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: Xie Lei's homepage",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20240723081010id_/https://person.zju.edu.cn/chenhuifang",
+     "sha256": "43879ea30bf5c3bb5d8af797ae8380eafa4e750ab3c9d11f60995f0cdbfe81b3",
+     "quote": "Xie Lei's homepage"
+    }
+   ]
+  },
+  {
+   "person": "沈继忠",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/0085439",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "ISEE listing (2025-05-23 capture) links mypage.zju.edu.cn/0085439; the ZJU platform page answers 该教师个人中文主页暂未开放 (alert text in the page script; quote is the Chinese alert). Page not opened, so no homepage link. Official profile read: 该教师个人中文主页暂未开放",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250317113357id_/https://person.zju.edu.cn/0085439",
+     "sha256": "7d914166402cb00b9a908138292e29a97ec3b1d6993b5c8ab5ff21992668785f",
+     "quote": "该教师个人中文主页暂未开放"
+    }
+   ]
+  },
+  {
+   "person": "祝长生",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://ee.zju.edu.cn/index.php?s=/Index/teacher_detail/catid/17/id/185699.html",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "EE college faculty detail page (2019 capture) gives 个人主页 = http://person.zju.edu.cn/0092421 (ZJU platform page, not an own site). Its Wayback captures (2024/2025) answer 该教师个人中文主页暂未开放 (page not open), sha256 7d914166402cb00b9a908138292e29a97ec3b1d6993b5c8ab5ff21992668785f (https://web.archive.org/web/20251215230853id_/https://person.zju.edu.cn/0092421). No other link. Official profile read: http://person.zju.edu.cn/0092421",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20190820073229id_id_/http://ee.zju.edu.cn/index.php?s=/Index/teacher_detail/catid/17/id/185699.html",
+     "sha256": "9fc465cf59d472dbe60316ba71388b6fa76699e0a55158b7610d07b2007ac2f3",
+     "quote": "http://person.zju.edu.cn/0092421"
+    }
+   ]
+  },
+  {
+   "person": "张培勇",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/zhangpy",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Profile found by the email prefix on the 2019 ISEE listing (zhangpy@), unit 集成电路学院, name matches. No link in header. Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 张培勇-浙江大学个人主页",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260421165826id_/https://person.zju.edu.cn/zhangpy",
+     "sha256": "a01081d3e5749360f34b1e46d965736fef551ede876704b0eb8133e9030a89c4",
+     "quote": "张培勇-浙江大学个人主页"
+    }
+   ]
+  },
+  {
+   "person": "赵博",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/zhaobo",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Found by email prefix zhaobo@ (2019 ISEE listing: 微电子学院 研究员, 老生仪楼402); profile unit 集成电路学院, research 脑机接口芯片/微型化射频, matches. No link in header. DBLP lists several Bo Zhao; only the ZJU one assumed. Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 赵博-浙江大学个人主页",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260808004548id_/https://person.zju.edu.cn/zhaobo",
+     "sha256": "f566f1e14ae187a890de2ccdc0912acec70533d166a6711e6ed553ca5c2f3619",
+     "quote": "赵博-浙江大学个人主页"
+    }
+   ]
+  },
+  {
+   "person": "张鹿",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/luzhang",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No 链接/主页 anchor in header. Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 张鹿-个人主页-Zhejiang University Personal homepage",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250708141159id_/https://person.zju.edu.cn/luzhang",
+     "sha256": "4ae02f9289c5424fc5d618bfceeed09cc77c4de05e601539fbd4caff1b1c8898",
+     "quote": "张鹿-个人主页-Zhejiang University Personal homepage"
+    }
+   ]
+  },
+  {
+   "person": "王玮",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/wangw",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "ISEE listing links mypage.zju.edu.cn/wangw (redirects to person.zju.edu.cn/wangw); no external link. Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 浙江大学信息与电子工程学院 王玮 个人主页-浙江大学个人主页",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20240720122643id_/https://person.zju.edu.cn/wangw",
+     "sha256": "bd0bd8725a9994dbedc776cb04d7d8842337c4725662acbade416d1c204b658e",
+     "quote": "浙江大学信息与电子工程学院 王玮 个人主页-浙江大学个人主页"
+    }
+   ]
+  },
+  {
+   "person": "黄崇文",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/chongwenhuang",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Profile lists only a ResearchGate link (not fetched; not a website). Title names a lab (智能-通信-感知-计算理论与方法实验室) but links no lab site. Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: Researchgate主页",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260906045131id_/https://person.zju.edu.cn/chongwenhuang",
+     "sha256": "7b672e6d1cd6eebeb21370cae135a3022222cd483e3e8e3b536779b23d3fd768",
+     "quote": "Researchgate主页"
+    }
+   ]
+  },
+  {
+   "person": "徐敬华",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://me.zju.edu.cn/mecn/jswyjy/list.htm",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Official ME college faculty list (2025-04-19 capture) lists name, institute, e-mail, research; no homepage/link field. No person.zju.edu.cn page located (guessed ID returned no capture), so only the college listing was read. Official profile read: 徐敬华 （副所长） 设计工程研究所 教授、博导 电 话：87951273 E-mail: xujh@zju.edu.cn",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250419112340id_/http://me.zju.edu.cn/mecn/jswyjy/list.htm",
+     "sha256": "f5edf74cb3c8d32461fd95fe3f05663f7b26400b89cc5c253a2792d9a638165c",
+     "quote": "徐敬华 （副所长） 设计工程研究所 教授、博导 电 话：87951273 E-mail: xujh@zju.edu.cn"
+    }
+   ]
+  },
+  {
+   "person": "朱世强",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://me.zju.edu.cn/mecn/jswyjy/list.htm",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Official ME college faculty list (2025-04-19 capture) lists name, institute, e-mail, research; no homepage/link field. No person.zju.edu.cn page located (guessed ID returned no capture), so only the college listing was read. Official profile read: 朱世强 机电控制技术与工程研究所 教授、博导 E-mail：sqzhu@zju.edu.cn",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250419112340id_/http://me.zju.edu.cn/mecn/jswyjy/list.htm",
+     "sha256": "f5edf74cb3c8d32461fd95fe3f05663f7b26400b89cc5c253a2792d9a638165c",
+     "quote": "朱世强 机电控制技术与工程研究所 教授、博导 E-mail：sqzhu@zju.edu.cn"
+    }
+   ]
+  },
+  {
+   "person": "曹衍龙",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/sdcaoyl",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Found by email prefix sdcaoyl@ on the ME college list (2025-04-19 capture, 机械工程学院, 制造所副所长, matches listing). No link in header. ME list row has no homepage field. Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 曹衍龙-浙江大学个人主页",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260608053014id_/https://person.zju.edu.cn/sdcaoyl",
+     "sha256": "fe22a5144c51380111555b709c936c8ce7a3006d631c5c33dba6c52b4356b42d",
+     "quote": "曹衍龙-浙江大学个人主页"
+    }
+   ]
+  },
+  {
+   "person": "吴维敏",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/wmwu",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "College page (cse.zju.edu.cn, 2026-06-10 capture, sha in notes) lists 个人主页: https://person.zju.edu.cn/wmwu = the ZJU platform profile only. No external link. College page capture sha256 fe28c655a10f02f3783af53c96564eff3d193751f2d723f82c215c15020bfbc6 at https://web.archive.org/web/20260610160525id_/http://www.cse.zju.edu.cn/2023/0106/c72509a2707100/page.htm. Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 欢迎访问吴维敏的个人主页-浙江大学个人主页",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260215232650id_/https://person.zju.edu.cn/wmwu",
+     "sha256": "91c854b0f1d66a4e95bff3c04d9f2cab61427a166330f761189af4d6270bd343",
+     "quote": "欢迎访问吴维敏的个人主页-浙江大学个人主页"
+    }
+   ]
+  },
+  {
+   "person": "张宇",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/zhangyu",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "College page (cse.zju.edu.cn) 个人主页 field points to http://person.zju.edu.cn/zhangyu/ = the ZJU platform profile only; only school/library links on it. College page sha256 30082155ea8148b4d270ca0cd1c92de628abb97e30990cfe9ad24b9b9069dada at https://web.archive.org/web/20260307113042id_/http://www.cse.zju.edu.cn/2015/1010/c72511a2660298/page.htm. Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 张宇-浙江大学个人主页",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260215230630id_/https://person.zju.edu.cn/zhangyu",
+     "sha256": "c53511ff08f8431e3d1485246867a7f10767be365aa43d064abda780f1f826ea",
+     "quote": "张宇-浙江大学个人主页"
+    }
+   ]
+  },
+  {
+   "person": "杨易",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/yiyang",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No 链接/主页/Homepage/Lab anchor in the static header (only platform navigation). Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 杨易-浙江大学个人主页",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20261027020035id_/https://person.zju.edu.cn/yiyang",
+     "sha256": "dd6db6ec3748df95218e96971e69fb9534752751aad63bb9145c806afcbb0bd4",
+     "quote": "杨易-浙江大学个人主页"
+    }
+   ]
+  },
+  {
+   "person": "Guanghua Song",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/en/0092100",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No 链接/主页/Homepage/Lab anchor in the static header (only platform navigation). Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: SONGGUANGHUA-Zhejiang University Personal homepage",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260421162424id_/https://person.zju.edu.cn/en/0092100",
+     "sha256": "2a54ecd0250703be39098a26bbd250c284dd63402509a03fe16418ff421d466c",
+     "quote": "SONGGUANGHUA-Zhejiang University Personal homepage"
+    }
+   ]
+  },
+  {
+   "person": "周凡",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/fanzhou",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No 链接/主页/Homepage/Lab anchor in the static header (only platform navigation). Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Tab 实验室介绍 exists but its content is not in the capture. Official profile read: 周凡-浙江大学个人主页",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260608045615id_/https://person.zju.edu.cn/fanzhou",
+     "sha256": "ba3f29c7686525cef1d0dbaeb0677eee09e91659d0bd4f268091972aa270bad3",
+     "quote": "周凡-浙江大学个人主页"
+    }
+   ]
+  },
+  {
+   "person": "田雨",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/tianyu",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No 链接/主页/Homepage/Lab anchor in the static header (only platform navigation). Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 田雨-浙江大学个人主页",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260722101230id_/https://person.zju.edu.cn/tianyu",
+     "sha256": "282087d63934a884c84dfb8b51798acc5cf84d1006a1c002713316a16641b60b",
+     "quote": "田雨-浙江大学个人主页"
+    }
+   ]
+  },
+  {
+   "person": "王智",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://www.cpszju.net/",
+   "decision": "website_found",
+   "sha256": "7629a1f5390ffc18b56141e774e51dd2080e5837c061f7dc8e38f57407bab96e",
+   "name_quote": "王智 , 浙江大学，控制科学与工程学院，工业控制技术国家重点实验室，副教授，博士生导师，物理信息系统组",
+   "tie_quote": "物理信息系统组 ( http://www.cpszju.net/ )负责人",
+   "reason": "Profile link 移动感知与定位研究组 -> http://www.cpszju.net/ . Site is the lab site (移动定位感知实验室 CPS MSL Lab, 物理信息系统组). The live domain was later taken over (2024-25 Wayback captures are redirect/spam pages); the 2019 capture is genuine.",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260808012407id_/https://person.zju.edu.cn/wangzhi",
+     "sha256": "d6905677a0d707b8bafe4084e12f70e4a069bfc2d05d38098a2d295f36ed121f",
+     "quote": "链接 移动感知与定位研究组"
+    },
+    {
+     "url": "https://web.archive.org/web/20191221151927id_/http://www.cpszju.net/?page_id=18",
+     "sha256": "7629a1f5390ffc18b56141e774e51dd2080e5837c061f7dc8e38f57407bab96e",
+     "quote": "王智 , 浙江大学，控制科学与工程学院，工业控制技术国家重点实验室，副教授，博士生导师，物理信息系统组"
+    }
+   ]
+  },
+  {
+   "person": "Wen Zhang",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/en/wenzhang",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No 链接/主页/Homepage/Lab anchor in the static header (only platform navigation). Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: Wen Zhang-Zhejiang University Personal homepage",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260617040029id_/https://person.zju.edu.cn/en/wenzhang",
+     "sha256": "1f869ca33c273ac35a4e7c58dae3585dcd8e33fb2a879b55b5b7ed8aeb1b7fc2",
+     "quote": "Wen Zhang-Zhejiang University Personal homepage"
+    }
+   ]
+  },
+  {
+   "person": "吴均峰",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://sensornet.cn/junfengwu/",
+   "decision": "website_found",
+   "sha256": "dfcb638040fd99b4ca3a48b46884840c3a160ec1f5e13624866c843d1ae4bf1b",
+   "name_quote": "吴均峰 个人主页",
+   "tie_quote": "浙江大学控制科学与工程学院",
+   "reason": "Profile (2018 capture, only captures of this page are 2018) says \"更多信息欢迎点击永久个人主页 http://sensornet.cn/junfengwu/\". Site capture 2019-06-20 is his own homepage (吴均峰 个人主页). He later left ZJU (not checked here); site not fetched live.",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20180313171843id_/http://person.zju.edu.cn:80/junfengwu",
+     "sha256": "93d30232f32057c0bb7aec88c26328f64871264b1ce0cd92e20816d61ae98a57",
+     "quote": "更多信息欢迎点击永久个人主页&nbsp; http://sensornet.cn/junfengwu/"
+    },
+    {
+     "url": "https://web.archive.org/web/20190620064042id_/http://sensornet.cn/junfengwu/",
+     "sha256": "dfcb638040fd99b4ca3a48b46884840c3a160ec1f5e13624866c843d1ae4bf1b",
+     "quote": "吴均峰 个人主页"
+    }
+   ]
+  },
+  {
+   "person": "邓达臻",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://dengdazhen.github.io/",
+   "decision": "website_found",
+   "sha256": "ddad64d46ca08e8693d7bd07651f2778cad269e221bf55b8eee9f66b357ad4cf",
+   "name_quote": "Dazhen Deng Tenure-Track Assistant Professor Interactive Data Group (ZJUIDG)",
+   "tie_quote": "School of Software Technology, Zhejiang University",
+   "reason": "Link comes from the State Key Lab of CAD&CG innovation-team page (official ZJU lab page, anchor 邓达臻), not from his person.zju.edu.cn profile (https://person.zju.edu.cn/en/dengdazhen, no link: capture 20260214172231). Site bytes are gzip as served by the archive (sha is of those bytes). Site names his group ZJUIDG.",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250526192238id_/http://www.cad.zju.edu.cn/innovationteam",
+     "sha256": "88cea9bba7fc66e40df85a1d696c58ffef14dcefb8276f59995d8781ecc0625f",
+     "quote": "<a href=\"https://dengdazhen.github.io/\" target=\"_blank\" rel=\"noopener\"><span style=\"color: #003f88;\">邓达臻</span></a>"
+    },
+    {
+     "url": "https://web.archive.org/web/20250804082014id_/https://dengdazhen.github.io/",
+     "sha256": "ddad64d46ca08e8693d7bd07651f2778cad269e221bf55b8eee9f66b357ad4cf",
+     "quote": "Dazhen Deng Tenure-Track Assistant Professor Interactive Data Group (ZJUIDG)"
+    }
+   ]
+  },
+  {
+   "person": "李俊成",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/juncheng",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No 链接/主页/Homepage/Lab anchor in the static header (only platform navigation). Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 李俊成-浙江大学个人主页",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260903125341id_/https://person.zju.edu.cn/juncheng",
+     "sha256": "f7ba78c807bcd45920b4a3aeaef770e923b96effb5b3163b5ee42bd3acb41747",
+     "quote": "李俊成-浙江大学个人主页"
+    }
+   ]
+  },
+  {
+   "person": "赵子鸣",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://person.zju.edu.cn/zhaoziming",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No 链接/主页/Homepage/Lab anchor in the static header (only platform navigation). Profile body tabs (个人简介 etc.) are loaded by script and are not in the static capture, so only the static header/link area could be read. Official profile read: 赵子鸣-浙江大学个人主页",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260116132329id_/https://person.zju.edu.cn/zhaoziming",
+     "sha256": "d519edb9f13d3094c85ff58dd1b4b080f22c8745f9d6cd20cef6ceb42a6b092f",
+     "quote": "赵子鸣-浙江大学个人主页"
+    }
+   ]
+  },
+  {
+   "person": "颜钢锋",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://ee.zju.edu.cn/index.php?s=/Index/teacher_detail/catid/17/id/185604.html",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "EE faculty profile (2019 capture) lists 个人主页 https://person.zju.edu.cn/ygf; the 2024-06-06 Wayback capture of that page is only the platform alert \"该教师个人中文主页暂未开放\" (the Chinese personal homepage is not opened). No other own site found. Official profile read: 颜钢锋 6 教授  ... 个人主页： https://person.zju.edu.cn/ygf",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20190820083913id_/http://ee.zju.edu.cn/index.php?s=/Index/teacher_detail/catid/17/id/185604.html",
+     "sha256": "e7aea548c856b8504aba803d1923baf9984d6188af6977287a721dae09f07dac",
+     "quote": "颜钢锋 6 教授  ... 个人主页： https://person.zju.edu.cn/ygf"
+    }
+   ]
+  },
+  {
+   "person": "徐文",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://www.isee.zju.edu.cn/2018/1113/c21590a892064/page.htm",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "ISEE entry links only the ZJU personal-page platform URL (wxu). The 2025-02-19 Wayback capture of person.zju.edu.cn/wxu is the alert \"该教师个人中文主页暂未开放\" (homepage not open). A 2018-07-17 capture (https://web.archive.org/web/20180717191220id_/http://person.zju.edu.cn/wxu) showed a personal page (徐文 教授, 海洋学院副院长), later closed; he is Ocean College now. No other own site found. Coordinator may prefer to treat the 2018 capture as a historical person.zju.edu.cn page (not used). Official profile read: 徐文 http://mypage.zju.edu.cn/wxu (ISEE 师资介绍 教授/研究员 entry, 2018-11-13)",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250612062859id_/http://www.isee.zju.edu.cn/2018/1113/c21590a892064/page.htm",
+     "sha256": "742f791d1b2a9e546f013801e56665074d23a7a808b5d79e80258c75c27fed18",
+     "quote": "徐文 http://mypage.zju.edu.cn/wxu (ISEE 师资介绍 教授/研究员 entry, 2018-11-13)"
+    }
+   ]
+  },
+  {
+   "person": "吴浩",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://ee.zju.edu.cn/index.php?s=/Index/teacher_detail/catid/17/id/185661.html",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "EE college profile (2019 capture) has no 个人主页 line; the same template shows that line for peers who have one. Profile is 2019; a later homepage is not excluded. Official profile read: 研究领域 ： 电力系统稳定与控制 ... 个人简介 ： 吴浩，博士，浙江大学副教授 ... (no 个人主页 field, unlike peers)",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20190820080252id_/http://ee.zju.edu.cn/index.php?s=/Index/teacher_detail/catid/17/id/185661.html",
+     "sha256": "f3f4b127aa8056c290612c78fb70d79a7773afcddd7768bfa56b3604f97d1acf",
+     "quote": "研究领域 ： 电力系统稳定与控制 ... 个人简介 ： 吴浩，博士，浙江大学副教授 ... (no 个人主页 field, unlike peers)"
+    }
+   ]
+  },
+  {
+   "person": "宋永华",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://ee.zju.edu.cn/index.php?s=/Index/teacher_detail/catid/17/id/186831.html",
+   "decision": "absence",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "Profile says he is now Rector of University of Macau; no 个人主页 field. Official profile read: 现任澳门大学校长，原浙江大学党委常委、常务副校长。",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20190818231349id_/http://ee.zju.edu.cn/index.php?s=/Index/teacher_detail/catid/17/id/186831.html",
+     "sha256": "a7dfa0b7f3248c5615281a1a619310395ba6eb9dcf197d499e4cac7106601763",
+     "quote": "现任澳门大学校长，原浙江大学党委常委、常务副校长。"
+    }
+   ]
+  },
+  {
+   "person": "彭群生",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://www.cad.zju.edu.cn/home/peng/",
+   "decision": "website_found",
+   "sha256": "379f0cf667a307dc21819a0cef908a56f14bc8aa964a22360b734b5b6082aced",
+   "name_quote": "Welcome to Peng Qunsheng",
+   "tie_quote": "Return to CAD&CG Home Page (State Key Lab of CAD&CG, Zhejiang University host cad.zju.edu.cn)",
+   "reason": "own personal page on the lab host cad.zju.edu.cn (2026 capture, short page); profile is the CAD&CG team page.",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20200218032309id_/http://www.cad.zju.edu.cn:80/Agencyteam/Innovationteam/130.html",
+     "sha256": "49efadfb6eacd2315aebdcc547f64036112060648974578f838c9c81ed83fc0b",
+     "quote": "彭群生 教授 计算机图形学 博士生导师(1993年) 邮箱：peng@cad.zju.edu.cn 主页：http://www.cad.zju.edu.cn/home/peng/"
+    },
+    {
+     "url": "https://web.archive.org/web/20260519103312id_/http://www.cad.zju.edu.cn/home/peng/",
+     "sha256": "379f0cf667a307dc21819a0cef908a56f14bc8aa964a22360b734b5b6082aced",
+     "quote": "Welcome to Peng Qunsheng"
+    }
+   ]
+  },
+  {
+   "person": "刘勇",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://www.csc.zju.edu.cn/yliu/",
+   "decision": "website_found",
+   "sha256": "3f902766e372a067b69bb0712a8243b3b0e3cd8b8d62391fd723cfd720332c22",
+   "name_quote": "Yong Liu",
+   "tie_quote": " Professer of College of Control Science and Engineering at Zhejiang Univerisity . I'm leading the Visual Perception Group in Robotics Lab of the Institute of Cyber-Systems and Con",
+   "reason": "own site on ZJU CSE host; 2018 capture (live not read). Also has person.zju.edu.cn page. Verify page body names ZJU.",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T09:00:00+00:00",
+   "reviewer": "claude-s3-zju-1201",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260511173909id_/https://person.zju.edu.cn/en/yongliu",
+     "sha256": "c42caa6565a9809b7c267cb1a38fb7dcb9203314c6063de1746276de1f11d8b7",
+     "quote": "<a href=\"http://www.csc.zju.edu.cn/yliu/\">Extend Homepage</a> (on person.zju.edu.cn/en/yongliu, College of Control Science and Engineering)"
+    },
+    {
+     "url": "https://web.archive.org/web/20180818030252id_/http://www.csc.zju.edu.cn:80/yliu/",
+     "sha256": "3f902766e372a067b69bb0712a8243b3b0e3cd8b8d62391fd723cfd720332c22",
+     "quote": "Yong Liu"
+    }
+   ]
+  }
+ ]
+}
