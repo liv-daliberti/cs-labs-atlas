@@ -126,3 +126,20 @@ def test_mpg_mpgde_institute_directors_keeps_department_and_emeritus_marker():
         ('Michael J. Black', 'Perceiving Systems', ['Department Perceiving Systems', 'Directors', 'em.'])]
     assert rows[1]['quote_parts'] == ['Michael J. Black, em.', 'Department Perceiving Systems', 'Directors']
     assert 'tel:' not in str(rows) and '@' not in str(rows)
+
+
+# Trimmed from the Wayback capture www.cis.mpg.de/is/, 2016-04-27.
+CIS_IS_2016 = '''<h3>Directors in the Area of Computer Science</h3>
+<p><span style="color: #6e9dbf"><a href="http://ps.is.tuebingen.mpg.de/person/black" target="_blank">Michael J. Black</a></span><br />
+Perceiving Systems</p>
+<p><span style="color: #6e9dbf"><a href="http://ei.is.tuebingen.mpg.de/person/bs" target="_blank">Bernhard Schölkopf</a></span><br />
+Empirical Inference</p>
+<h3>Imprint</h3><p><a href="x">Not a director</a><br />Nothing</p>'''
+
+
+def test_mpg_cis_institute_directors_heading_and_department():
+    fmt, rows = F.parse(CIS_IS_2016)
+    assert fmt == 'mpg_cis_institute_directors'
+    assert [(r['name_listed'], r['division'], r['titles'][0]) for r in rows] == [
+        ('Michael J. Black', 'Perceiving Systems', 'Directors in the Area of Computer Science'),
+        ('Bernhard Schölkopf', 'Empirical Inference', 'Directors in the Area of Computer Science')]

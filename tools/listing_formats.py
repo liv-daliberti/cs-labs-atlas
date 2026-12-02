@@ -4745,3 +4745,30 @@ def mpg_mpgde_institute_directors(h):
 
 
 FORMATS['mpg_mpgde_institute_directors'] = (mpg_mpgde_institute_directors, re.compile(r'id="members-list"'))
+
+
+def mpg_cis_institute_directors(h):
+    """Computer Science Research at Max Planck Institutes portal (www.cis.mpg.de/<institute>/, 2016-): an `h3` 'Directors in the Area of Computer
+    Science' followed by `<p><a>Name</a><br />Department</p>` paragraphs. Title is the printed heading, the department is the division and the
+    second line of the paragraph. Only directors are listed; contact details are not on the page."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for head in soup.find_all(['h2', 'h3', 'h4']):
+        label = ' '.join(head.get_text(' ', strip=True).split())
+        if not re.search(r'\bdirectors?\b', label, re.I):
+            continue
+        for sib in head.find_next_siblings():
+            if sib.name != 'p':
+                break
+            a = sib.find('a')
+            if not a:
+                continue
+            name = ' '.join(a.get_text(' ', strip=True).split())
+            lines = [' '.join(x.split()) for x in sib.get_text('\n', strip=True).split('\n') if x.strip()]
+            dept = lines[1] if len(lines) > 1 and lines[0] == name else ''
+            if name and dept:
+                out.append(dict(name_listed=name, titles=[label, dept], homepage=None, division=dept, profile=a.get('href'), quote_parts=[name, dept, label]))
+    return out
+
+
+FORMATS['mpg_cis_institute_directors'] = (mpg_cis_institute_directors, re.compile(r'<h[234][^>]*>\s*Directors[^<]*</h[234]>'))

@@ -195,9 +195,18 @@ url = "https://www.mpg.de/1342929/intelligent-systems-tuebingen"
   format = "mpg_mpgde_institute_directors"
   min_entries = 1
 
-  [[departments.listing_groups]]
-  name = "MPI-IS directors, both sites"
+  [[departments.listings]]
+  slot = "CIS portal directors"
+  kind = "main"
+  url = "www.cis.mpg.de/is/"
   from = "20160101"
+  to = "20261231"
+  format = "mpg_cis_institute_directors"
+  min_entries = 1
+
+  [[departments.listing_groups]]
+  name = "MPI-IS directors, both mpg.de sites"
+  from = "20210101"
   to = "20261231"
   slots = ["MPG.de Tuebingen directors", "MPG.de Stuttgart directors"]
 
@@ -270,6 +279,12 @@ host = "is.mpg.de"
 use = "none"
 purpose = "MPI-IS site: robots.txt names ClaudeBot/anthropic-ai with Disallow: / and serves a bot challenge"
 probe = "https://is.mpg.de/person"
+
+[[hosts]]
+host = "www.cis.mpg.de"
+use = "live"
+purpose = "Computer Science Research at Max Planck Institutes portal: the MPI-IS directors in computer science, 2016-2020 roster source (D-0107 spirit); no robots.txt (404)"
+probe = "https://www.cis.mpg.de/is/"
 
 [[hosts]]
 host = "www.mpg.de"
