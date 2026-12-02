@@ -163,7 +163,7 @@ url = "https://www.mpi-sws.org/people/"
   slot = "SWS people"
   kind = "main"
   url = "www.mpi-sws.org/people/"
-  from = "20160101"
+  from = "20180101"
   to = "20261231"
   format = ""
 
@@ -174,13 +174,7 @@ unit = "Max Planck Institute for Intelligent Systems (Tübingen and Stuttgart)"
 title_match = 'director|professor|prof\.|group\s+leader|research\s+group|emerit|intelligent\s+systems'
 coverage = "full"
 url = "https://is.mpg.de/person"
-  [[departments.listings]]
-  slot = "IS people"
-  kind = "main"
-  url = "is.mpg.de/person"
-  from = "20160101"
-  to = "20261231"
-  format = ""
+  # No listing slot: is.mpg.de disallows ClaudeBot/anthropic-ai in robots.txt and serves a bot challenge (host use = none); Wayback captures of it are not used either. See STAGE-1.md.
 
 [[departments]]
 code = "MPI-SP"
@@ -188,12 +182,12 @@ name = "Max Planck Institute for Security and Privacy"
 unit = "Max Planck Institute for Security and Privacy (Bochum)"
 title_match = 'director|professor|prof\.|group\s+leader|research\s+group|faculty|emerit|security'
 coverage = "full"
-url = "https://www.mpi-sp.org/people"
+url = "https://www.mpi-sp.org/4245/faculty"
   [[departments.listings]]
-  slot = "SP people"
+  slot = "SP faculty"
   kind = "main"
-  url = "www.mpi-sp.org/people"
-  from = "20160101"
+  url = "www.mpi-sp.org/4245/faculty"
+  from = "20190101"
   to = "20261231"
   format = ""
 
