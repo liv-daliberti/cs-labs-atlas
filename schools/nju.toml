@@ -1,0 +1,238 @@
+# schools/nju.toml: Nanjing University charter (docs/SCHOOL-PROCESS.md, stage 0). Owner scope D-0099 (2026-12-02): main campuses only.
+# Facts here are decisions about where to look, not evidence (evidence lives in captures and stage outputs).
+
+key = "nju"
+name = "Nanjing University"
+short = "NJU"
+site_uni = "nanjing-university"
+status = "onboarding"
+order = 1002
+stage = 0
+started = "2026-12-02"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I881766915"]
+openalex_related = ["I4210111013", "I2799773085", "I4210124018"]
+openalex_excluded = ["I4405282118", "I4210162165"]
+ror = "https://ror.org/01rxvg760"
+ids_note = """Verified 2026-12-02 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'Nanjing University' --country CN and lineage I881766915): I881766915 'Nanjing University', ROR 01rxvg760, CN, education, no parent; lineage = itself plus 10 children. The ROR id is the snapshot's; the live ROR API was not queried. Owner scope D-0099: main campuses only.
+Kept (lineage children that are NJU's own research units): State Key Laboratory of New Technology of Computer Software I4391768078 (the computing lab), National Laboratory of Solid State Microstructures I4391768004, Collaborative Innovation Center of Advanced Microstructures I4210140493, State Key Laboratory of Pollution Control and Resource Reuse I4210090489, State Key Laboratories of Pharmaceutical Biotechnology I4391768045, Analytical Chemistry for Life Science I4391768173, Modern Coordination Chemistry I4391768193 and Metallogenic Mechanism of Endogenous Metal Deposits I4391767641. They credit NJU; only computing-related faculty enter through the CS-related rule.
+Lineage children excluded (owner question Q1 in the stage report; conservative choice meanwhile): Nanjing University Jinling College I4405282118 (a separately incorporated college, its own ROR 05bvnbj77) and Johns Hopkins University - Nanjing University Center for Chinese and American Studies I4210162165 (the joint HNC center, lineage also names JHU I145311948). A person at either who also names NJU in their own byline is admitted only through the regex.
+Related, regex-only (OpenAlex 'related' associations, not children; the snapshot filter sweeps them and the affiliation regex gates their authorships): Nanjing Drum Tower Hospital I4210111013 (NJU Medical School's affiliated hospital), Nanjing General Hospital of Nanjing Military Command I2799773085 (Jinling Hospital, an NJU affiliated teaching hospital), Traditional Chinese Medicine Hospital of Kunshan I4210124018. They credit papers of in-scope PIs and never add a PI.
+Suzhou campus: NJU's Suzhou Campus (opened 2022; School of Intelligence Science and Technology and School of Intelligent Software and Engineering sit there) is part of the same university under the same name and regex, and OpenAlex holds no separate institution for it, so it is in scope (owner question Q2).
+Look-alikes that must not match (other lineages): Nanjing University of Aeronautics and Astronautics, of Science and Technology, of Posts and Telecommunications, of Information Science and Technology, of Chinese Medicine, of Finance and Economics, of the Arts, Nanjing Normal / Medical / Agricultural / Forestry University, Nanjing Tech University, Southeast University."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["nju.edu.cn"]
+email_domains = ["nju.edu.cn", "smail.nju.edu.cn"]
+wayback_only_suffixes = []
+excluded_hosts = ["nuaa.edu.cn", "njust.edu.cn", "njupt.edu.cn", "nuist.edu.cn", "njnu.edu.cn", "njmu.edu.cn", "seu.edu.cn", "njtech.edu.cn", "njau.edu.cn", "njfu.edu.cn", "nju.edu.cn.example.org"]
+
+[affiliation]
+regex = '\bnanjing\s+university\b(?!\s+(?:of|jinling|press)\b)|南京大学(?!金陵学院|出版社)|(?<![a-z0-9.-])(?:[a-z0-9-]+\.)*nju\.edu\.cn(?![a-z0-9.-])'
+excluded_regex = '\bnanjing\s+university\s+jinling\s+college\b|南京大学金陵学院|\bjohns\s+hopkins\s+university\s*[-–—]?\s*nanjing\s+university\s+center\b|霍普金斯大学[-—–]?南京大学'
+loose = '\bnanjing\s+univ(?:ersity|\.)?(?!\s+of\b)|南京大学|(?<![a-z0-9.-])(?:[a-z0-9-]+\.)*nju\.edu\.cn(?![a-z0-9.-])|\bNJU\b'
+own_units = ''
+must_match = ["Nanjing University", "Department of Computer Science and Technology, Nanjing University", "National Key Laboratory for Novel Software Technology, Nanjing University, Nanjing 210023, China", "School of Artificial Intelligence, Nanjing University", "Software Institute, Nanjing University", "Nanjing University, Suzhou Campus", "Nanjing University (Suzhou)", "南京大学计算机学院", "南京大学苏州校区", "南京大学医学院附属鼓楼医院", "person@nju.edu.cn", "person@smail.nju.edu.cn", "https://cs.nju.edu.cn", "https://lamda.nju.edu.cn/zhouzh/"]
+must_not_match = ["Nanjing University of Aeronautics and Astronautics", "Nanjing University of Science and Technology", "Nanjing University of Posts and Telecommunications", "Nanjing University of Information Science and Technology", "Nanjing University of Chinese Medicine", "Nanjing University of Finance and Economics", "Nanjing University of the Arts", "Nanjing Normal University", "Nanjing Medical University", "Nanjing Tech University", "Nanjing Agricultural University", "Southeast University, Nanjing", "南京航空航天大学", "南京理工大学", "南京邮电大学", "南京师范大学", "东南大学", "南京信息工程大学", "Nanjing University Jinling College", "南京大学金陵学院", "person@nuaa.edu.cn", "person@njust.edu.cn", "person@not-nju.edu.cn", "person@fakenju.edu.cn", "person@nju.edu.cn.example.org"]
+
+[dblp]
+affiliation_strings = ["Nanjing University"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "AI", "SE", "IS"]
+center_units = []
+home_units = {}
+rank_words = {}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "School of Computer Science and Technology", AI = "School of Artificial Intelligence", SE = "Software Institute", IS = "School of Intelligence Science and Technology" }
+full_codes = ["CS", "AI", "SE", "IS"]
+
+[periods]
+school_regex = '\bnanjing\s+university\b(?!\s+(?:of|jinling)\b)|南京大学(?!金陵学院)'
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "School of Computer Science and Technology"
+unit = "Nanjing University"
+title_match = '计算机学院|Computer Science'
+coverage = "full"
+url = "https://cs.nju.edu.cn/"
+listing_gaps = {}
+  [[departments.listings]]
+  slot = "CS professors"
+  kind = "main"
+  url = "cs.nju.edu.cn/2639/list.htm"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[departments]]
+code = "AI"
+name = "School of Artificial Intelligence"
+unit = "Nanjing University"
+title_match = '人工智能学院|Artificial Intelligence'
+coverage = "full"
+url = "https://ai.nju.edu.cn/"
+listing_gaps = {}
+  [[departments.listings]]
+  slot = "AI people"
+  kind = "main"
+  url = "ai.nju.edu.cn/people/list.htm"
+  from = "20180101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[departments]]
+code = "SE"
+name = "Software Institute"
+unit = "Nanjing University"
+title_match = '软件学院|Software'
+coverage = "full"
+url = "https://software.nju.edu.cn/"
+listing_gaps = {}
+  [[departments.listings]]
+  slot = "SE faculty"
+  kind = "main"
+  url = "software.nju.edu.cn/szll/szdw/index.html"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[departments]]
+code = "IS"
+name = "School of Intelligence Science and Technology"
+unit = "Nanjing University (Suzhou Campus)"
+title_match = '智能科学与技术学院|Intelligence Science'
+coverage = "full"
+url = "https://is.nju.edu.cn/"
+listing_gaps = {}
+  [[departments.listings]]
+  slot = "IS faculty"
+  kind = "main"
+  url = "is.nju.edu.cn/57159/list.htm"
+  from = "20210101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[affiliated_units]]
+code = "ISE"
+name = "School of Intelligent Software and Engineering (Suzhou Campus)"
+url = "https://ise.nju.edu.cn/"
+listings = []
+
+[[affiliated_units]]
+code = "ESE"
+name = "School of Electronic Science and Engineering"
+url = "https://eng.nju.edu.cn/"
+listings = []
+
+[thesis]
+kind = "none"
+base_url = ""
+endpoints = []
+robots = "unreachable"
+note = "NJU theses are on campus or CNKI/Wanfang (paywalled): not used. Reached only through OpenAlex and CORE metadata."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["lab member pages and PI homepages (live where robots allows, else Wayback)", "OpenAlex / CORE thesis metadata only (CNKI and Wanfang are paywalled; never used)"]
+
+[labpages]
+skip_pages = []
+hints = ["<lab>.nju.edu.cn", "lamda.nju.edu.cn/<name>", "<name>.github.io", "cs.nju.edu.cn/<name>"]
+
+[repository]
+name = "NJU institutional repository (none public); reached through OpenAlex and CORE"
+pattern = '''nju\.edu\.cn|Nanjing University Library|cnki\.net'''
+
+[store]
+path = "stores/nju"
+
+[[hosts]]
+host = "web.archive.org"
+use = "live"
+purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages)"
+probe = "https://web.archive.org/web/20200101000000id_/https://cs.nju.edu.cn/"
+
+[[hosts]]
+host = "cs.nju.edu.cn"
+use = "live"
+purpose = "School of Computer Science and Technology faculty (robots 404)"
+probe = "https://cs.nju.edu.cn/2639/list.htm"
+
+[[hosts]]
+host = "ai.nju.edu.cn"
+use = "live"
+purpose = "School of Artificial Intelligence faculty (robots 404)"
+probe = "https://ai.nju.edu.cn/people/list.htm"
+
+[[hosts]]
+host = "software.nju.edu.cn"
+use = "wayback-only"
+purpose = "Software Institute faculty. robots.txt answers 302 to the home page (the ordinary policy checker reads that as disallowed, as for cs.sjtu.edu.cn), so no live fetch: Wayback captures only."
+probe = ""
+
+[[hosts]]
+host = "is.nju.edu.cn"
+use = "live"
+purpose = "School of Intelligence Science and Technology faculty (robots 404)"
+probe = "https://is.nju.edu.cn/57159/list.htm"
+
+[[hosts]]
+host = "ise.nju.edu.cn"
+use = "live"
+purpose = "School of Intelligent Software and Engineering faculty, searched for computing faculty (robots 404)"
+probe = "https://ise.nju.edu.cn/szll/zjzjs.htm"
+
+[[hosts]]
+host = "www.nju.edu.cn"
+use = "live"
+purpose = "University site: faculty profile pages linked from unit lists"
+probe = "https://www.nju.edu.cn/"
+
+[[hosts]]
+host = "api.openalex.org"
+use = "live"
+purpose = "OpenAlex (snapshot first; the shared 10k/day key)"
+
+[[hosts]]
+host = "api.ror.org"
+use = "none"
+purpose = "ROR lookup held: not queried; local OpenAlex snapshot supplies the recorded ROR ID"
