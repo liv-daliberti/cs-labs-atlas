@@ -255,6 +255,24 @@ def shard_db(shard, tag=''):
     return db
 
 
+_LLM = {}
+
+
+def get_llm():
+    """The vLLM engine, built once per process (runmany walks several shards on one load). -> (llm, tokenizer, snapshot path, vllm module)"""
+    if not _LLM:
+        os.environ.setdefault('VLLM_USE_V1', '0')   # V0 unless SUM_V1=1 (the slurm scripts export it)
+        from vllm import LLM
+        import vllm
+        path = snapshot_dir()
+        kw = dict(quantization='awq_marlin') if 'AWQ' in GEN else {}
+        llm = LLM(path, tensor_parallel_size=TP, dtype='bfloat16' if not kw else 'float16', max_model_len=MAX_MODEL_LEN, gpu_memory_utilization=0.92,
+                  seed=SEED, kv_cache_dtype=KV_DTYPE, enable_chunked_prefill=True, max_num_batched_tokens=8192, max_num_seqs=64,
+                  disable_custom_all_reduce=True, enable_prefix_caching=True, **kw)
+        _LLM.update(llm=llm, tok=llm.get_tokenizer(), path=path, vllm=vllm)
+    return _LLM['llm'], _LLM['tok'], _LLM['path'], _LLM['vllm']
+
+
 def run(a):
     t0 = time.time()
     db = shard_db(a.shard, a.tag)
@@ -270,15 +288,8 @@ def run(a):
         if a.ids is None and not a.limit:
             db.execute("insert or replace into meta values ('complete', '1')"); db.commit()
         return
-    os.environ.setdefault('VLLM_USE_V1', '0')   # V0 unless SUM_V1=1 (the slurm scripts export it)
-    from vllm import LLM, SamplingParams
-    import vllm
-    path = snapshot_dir()
-    kw = dict(quantization='awq_marlin') if 'AWQ' in GEN else {}
-    llm = LLM(path, tensor_parallel_size=TP, dtype='bfloat16' if not kw else 'float16', max_model_len=MAX_MODEL_LEN, gpu_memory_utilization=0.92,
-              seed=SEED, kv_cache_dtype=KV_DTYPE, enable_chunked_prefill=True, max_num_batched_tokens=8192, max_num_seqs=64,
-              disable_custom_all_reduce=True, enable_prefix_caching=True, **kw)
-    tok = llm.get_tokenizer()
+    llm, tok, path, vllm = get_llm()
+    from vllm import SamplingParams
     db.executemany('insert or replace into meta values (?,?)', [
         ('model', GEN), ('tp', str(TP)), ('vllm_v1', os.environ.get('VLLM_USE_V1', '')), ('kv_cache_dtype', KV_DTYPE), ('revise', json.dumps(REVISE)), ('revision', Path(path).name), ('vllm', vllm.__version__), ('system', SYSTEM), ('style', STYLE), ('direct', DIRECT),
         ('from_notes', FROM_NOTES), ('notes', NOTES), ('sampling', json.dumps(SAMPLING)), ('direct_max', str(DIRECT_MAX)),
@@ -443,6 +454,19 @@ def ground(llm, tok, chat, jobs):
         j.update(ok=ok, why=why if why != 'too_short' else 'too_short_after_grounding', bad_numbers=bad)
 
 
+def runmany(a):
+    """x5: --ids FILE-PATTERN with {s} -> every shard that has an id file, one engine load, one shared time budget (exit 75 when it runs out)."""
+    t0 = time.time()
+    for sh in a.shards:
+        f = Path(a.ids.format(s=sh))
+        if not f.exists():
+            continue
+        b = argparse.Namespace(**vars(a)); b.shard, b.ids, b.budget = sh, str(f), a.budget - (time.time() - t0)
+        if b.budget < 600:
+            log(stopped_for_budget=True, shard=sh); sys.exit(75)
+        run(b)
+
+
 def pilot_ids(a):
     """n papers from shard 0 and 1, stratified: mostly by main length quartile, plus every long (>DIRECT_MAX-ish, >21k words) paper up to 8."""
     out = []
@@ -486,12 +510,13 @@ def merge(a):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['run', 'pilot-ids', 'merge', 'status'])
+    ap.add_argument('cmd', choices=['run', 'runmany', 'pilot-ids', 'merge', 'status'])
     ap.add_argument('--shard', type=int, default=0)
+    ap.add_argument('--shards', type=int, nargs='*', default=[])
     ap.add_argument('--limit', type=int)
     ap.add_argument('--ids')
     ap.add_argument('--tag', default='')
     ap.add_argument('--n', type=int, default=120)
     ap.add_argument('--budget', type=int, default=int(os.environ.get('SUM_BUDGET', 10 ** 9)))
     a = ap.parse_args()
-    {'run': run, 'pilot-ids': pilot_ids, 'merge': merge, 'status': status}[a.cmd](a)
+    {'run': run, 'runmany': runmany, 'pilot-ids': pilot_ids, 'merge': merge, 'status': status}[a.cmd](a)
