@@ -61,3 +61,16 @@ def test_is_teacher_json_rank_and_quote():
     assert [(r['name_listed'], r['titles']) for r in got] == [('谭铁牛', ['教授']), ('某某', ['行政管理人员'])]
     assert got[0]['quote'] == '{"columnId":1,"siteId":786,"exField2":"教授","title":"谭铁牛"}'
     assert L.nju_is_teacher_json('<html>not json</html>') == []
+
+
+JOOMLA = '''<div class="article-content"><p style="text-align: center"><strong>应用软件工程专业博士生导师</strong></p>
+<table><tbody><tr><td>陈道蓄（教授）</td><td><a href="/luobin/">骆　斌</a>（教授）</td><td>&nbsp;</td></tr></tbody></table>
+<p><strong>其他校内任课教师</strong></p><table><tbody><tr><td>王金庆（高工）</td><td>丁二玉</td></tr></tbody></table></div>'''
+
+
+def test_software_joomla_article_cells():
+    got = L.nju_software_joomla_faculty(JOOMLA)
+    assert [(r['name_listed'], r['titles']) for r in got] == [
+        ('陈道蓄', ['应用软件工程专业博士生导师', '教授']), ('骆斌', ['应用软件工程专业博士生导师', '教授']),
+        ('王金庆', ['其他校内任课教师', '高工']), ('丁二玉', ['其他校内任课教师'])]
+    assert got[1]['profile'] == '/luobin/'

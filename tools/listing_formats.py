@@ -3945,7 +3945,7 @@ FORMATS['nyu_cs_affiliated'] = (nyu_cs_affiliated, re.compile(r'(?!)'))
 
 _NJU_TAG = re.compile(r'\s*[(（]([^()（）]*)[)）]\s*$')
 _NJU_TAG_DROP = {'博导', '博士', '院士', '硕导'}
-_NJU_RANK_WORDS = re.compile(r'教授|讲师|研究员|工程师|博士后|副研|助理|兼职|馆员|会计|教师|青年')
+_NJU_RANK_WORDS = re.compile(r'教授|高工|讲师|研究员|工程师|博士后|副研|助理|兼职|馆员|会计|教师|青年')
 
 
 def _nju_split_name(printed):
@@ -4048,3 +4048,33 @@ def nju_is_teacher_json(h):
 
 
 FORMATS['nju_is_teacher_json'] = (nju_is_teacher_json, re.compile(r'(?!)'))
+
+
+def nju_software_joomla_faculty(h):
+    """Nanjing University Software Institute 师资队伍 on the Joomla site 2016-2019 (software.nju.edu.cn/index.php?option=com_content&view=article&id=8&catid=4&Itemid=3,
+    then /index.php/filing-materials/8): `div.article-content` holds bold headings (`p > strong`: 应用软件工程专业博士生导师, 其他校内任课教师, 外聘教师) each followed by a
+    table of cells 'name（rank）' (the name sometimes a link, sometimes with full-width spaces). The heading is the first title line and the bracketed rank the
+    second; an empty cell is skipped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    body = soup.select_one('div.article-content')
+    if not body:
+        return []
+    out, heading = [], ''
+    for el in body.find_all(['p', 'table']):
+        if el.name == 'p':
+            strong = el.find('strong')
+            if strong and strong.get_text(strip=True):
+                heading = ' '.join(strong.get_text(' ', strip=True).split())
+            continue
+        for td in el.find_all('td'):
+            text = ' '.join(td.get_text(' ', strip=True).replace('\xa0', ' ').split())
+            name, tags = _nju_split_name(text)
+            if not name or not re.search(r'[一-鿿A-Za-z]', name):
+                continue
+            a = td.find('a', href=True)
+            out.append(dict(name_listed=name, quote_name=text, titles=[t for t in [heading] + tags if t],
+                            profile=a['href'].strip() if a else None, homepage=None, division=None))
+    return out
+
+
+FORMATS['nju_software_joomla_faculty'] = (nju_software_joomla_faculty, re.compile(r'(?!)'))
