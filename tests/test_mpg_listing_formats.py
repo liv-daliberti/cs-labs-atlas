@@ -1,0 +1,34 @@
+import importlib.util
+from pathlib import Path
+
+_spec = importlib.util.spec_from_file_location('listing_formats', Path(__file__).resolve().parents[1].joinpath('tools', 'listing_formats.py'))
+F = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(F)
+
+# Trimmed from the Wayback capture www.mpi-inf.mpg.de/departments, 2017-06-05.
+INF_2017 = '''<div class="box_header department_overview" style="background-color:rgba(165, 11, 15, 1);">
+<div class="department_number">D1</div><div class="department_title">
+<h1><a class="department_header" href="/departments/algorithms-complexity/" title="Department D1: Algorithms and Complexity">Algorithms and Complexity</a></h1>
+<a href="http://people.mpi-inf.mpg.de/~mehlhorn" style="text-decoration:none;">Prof. Dr. Kurt Mehlhorn</a></div></div>
+<div class="box_content"><table class="contenttable"><tbody><tr> <td> <a href="departments/algorithms-complexity/research/combinatorics-computing-and-randomness/">Combinatorics, Computing, and Randomness</a> </td>
+<td> Dr.&nbsp;<a href="http://people.mpi-inf.mpg.de/%7Ehsun/" target="_blank">He Sun</a> </td> </tr>
+<tr> <td> <a href="departments/algorithms-complexity/research/combinatorial-optimization/">Combinatorial Optimization</a> </td>
+<td> Dr.&nbsp;<a href="http://people.mpi-inf.mpg.de/%7Ekarrenba/">Andreas Karrenbauer</a><br />Prof. Dr.&nbsp;<a href="http://people.mpi-inf.mpg.de/~mehlhorn/">Kurt Mehlhorn</a></td> </tr></tbody></table></div>
+<div class="box_header department_overview"><div class="department_number">D2</div><div class="department_title">
+<h1><a href="/departments/computer-vision-and-multimodal-computing/">Computer Vision and Multimodal Computing</a></h1>
+<a href="http://www.mpi-inf.mpg.de/~schiele">Prof. Dr. Bernt Schiele</a></div></div>'''
+
+
+def test_mpg_inf_departments_2017_directors_and_group_leaders():
+    fmt, rows = F.parse(INF_2017)
+    assert fmt == 'mpg_inf_departments_2017'
+    got = [(r['name_listed'], r['division'], r['titles'][0]) for r in rows]
+    assert got == [
+        ('Kurt Mehlhorn', 'Director', 'D1 Algorithms and Complexity'),
+        ('He Sun', 'Research group leader', 'Combinatorics, Computing, and Randomness'),
+        ('Andreas Karrenbauer', 'Research group leader', 'Combinatorial Optimization'),
+        ('Kurt Mehlhorn', 'Research group leader', 'Combinatorial Optimization'),
+        ('Bernt Schiele', 'Director', 'D2 Computer Vision and Multimodal Computing'),
+    ]
+    assert rows[0]['quote'] == 'D1 Algorithms and Complexity Prof. Dr. Kurt Mehlhorn'
+    assert rows[1]['quote'] == 'Combinatorics, Computing, and Randomness Dr. He Sun'

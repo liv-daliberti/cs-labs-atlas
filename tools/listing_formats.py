@@ -4560,3 +4560,45 @@ def snu_gsds_any(h):
 
 FORMATS['snu_gsds_ko_h3'] = (snu_gsds_ko_h3, re.compile(r'(?!)'))
 FORMATS['snu_gsds_any'] = (snu_gsds_any, re.compile(r'(?!)'))
+
+
+# ---- Max Planck computing institutes (MPG onboarding, 2026-12-02) ----
+def mpg_inf_departments_2017(h):
+    """MPI for Informatics /departments page 2016-2021 (TYPO3, one `div.department_overview` header per department, then a
+    `table.contenttable` of research groups). The header prints the director after the h1 department title ('D1 Algorithms and Complexity
+    Prof. Dr. Kurt Mehlhorn'); each table row is a group title cell and a cell with one or more leader links ('Dr. He Sun').
+    Directors get division 'Director', group leaders 'Research group leader'. The printed honorifics are not kept in name_listed; the quote
+    runs from the department or group title through the printed name, which is the only place the role is printed."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    clean = lambda s: ' '.join(s.replace('\xa0', ' ').split())
+    for head in soup.select('div.department_overview'):
+        num = head.select_one('div.department_number')
+        title = head.select_one('div.department_title h1')
+        if not title:
+            continue
+        dept = clean((num.get_text(' ') if num else '') + ' ' + title.get_text(' '))
+        for a in head.select('div.department_title > a[href]'):
+            nm = clean(re.sub(r'^(?:(?:Prof|Dr)\.?\s*)+(?:\(?(?:habil|h\.c\.)\.?\)?\s*)?', '', clean(a.get_text(' '))))
+            full = clean(a.get_text(' '))
+            if nm:
+                out.append(dict(name_listed=nm, titles=[dept], homepage=a['href'], division='Director', profile=None, quote=f'{dept} {full}'))
+        table = head.find_next('table', class_='contenttable')
+        nxt = head.find_next('div', class_='department_overview')
+        if table is None or (nxt is not None and table.sourceline is not None and nxt.sourceline is not None and table.sourceline > nxt.sourceline):
+            continue
+        for tr in table.select('tr'):
+            tds = tr.find_all('td')
+            if len(tds) < 2:
+                continue
+            group = clean(tds[0].get_text(' '))
+            for a in tds[1].select('a[href]'):
+                nm = clean(a.get_text(' '))
+                if not nm or not group:
+                    continue
+                out.append(dict(name_listed=nm, titles=[group], homepage=a['href'], division='Research group leader', profile=None,
+                                quote=f'{group} {clean(tds[1].get_text(" "))}'.split(nm)[0] + nm))
+    return out
+
+
+FORMATS['mpg_inf_departments_2017'] = (mpg_inf_departments_2017, re.compile(r'class="box_header department_overview"'))
