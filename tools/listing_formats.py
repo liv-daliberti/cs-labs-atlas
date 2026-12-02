@@ -3078,6 +3078,12 @@ def parse(h, fmt=None):
     return None, []
 
 
+def _cas_pager_total(html):
+    """CAS TRS pager (`<div id="pager">共9页 ... index_1.html`): total pages when the capture is one of several, else 0 (CASIA rank pages)."""
+    m = re.search(r'id="pager"[^>]*>\s*<span[^>]*>共\s*(\d+)\s*页', html)
+    return int(m.group(1)) if m and int(m.group(1)) > 1 and re.search(r"href='?\"?index_\d+\.html", html) else 0
+
+
 def is_paged(html):
     """A capture of one page of a paged directory (pager markers and a ?page=N or ?pg=N link): it parses to a few people while the rest sit on pages
     the archive may not hold (UChicago CS 2017: 5 of about 45). listing_rows.py reports it and plan_fetch.charter_usable rejects it."""
@@ -3088,7 +3094,7 @@ def is_paged(html):
     uestc = re.search(r'\bPAGENUM=([2-9]|[1-9]\d+)\b', html)
     sitebuilder = 'class="p_pages"' in html and bool(re.search(r'class="p_no"><a href="[^"]+/\d+\.htm"', html))   # Webplus p_pages pager (PKU CS)
     onethink = bool(re.search(r'class="onethink pagination[^"]*"[^>]*>(?:(?!</div>).)*?<a class="num" href="index\d+\.htm"', html, re.S))   # PKU WICT cards (indexN.htm)
-    return query_pager or bool(uestc) or sitebuilder or onethink or bool('class="wp_paging' in html and wp and int(wp.group(1)) > 1)
+    return query_pager or bool(uestc) or sitebuilder or onethink or bool(_cas_pager_total(html)) or bool('class="wp_paging' in html and wp and int(wp.group(1)) > 1)
 
 
 def page_links(html, base_url):
@@ -3098,6 +3104,11 @@ def page_links(html, base_url):
     import urllib.parse
     base_url = re.sub(r'^(https?://[^/]+?):(?:80|443)(?=/|$)', r'\1', base_url)   # Wayback keeps ':80' in the original of old captures; its CDX does not match it
     base = urllib.parse.urlsplit(base_url)
+    # CAS TRS pager: page 1 is the directory, page N+1 is index_N.html (CASIA researcher lists)
+    cas_total = _cas_pager_total(html)
+    if cas_total:
+        root = re.sub(r'index(?:_\d+)?\.html$', '', base_url)
+        return {n: urllib.parse.urljoin(root, f'index_{n}.html') for n in range(1, cas_total)}
     # Visual SiteBuilder's college directory uses one-based PAGENUM; page 1
     # is the base URL and its last-page link gives the required page count.
     if 'urltype=tsites.CollegeTeacherList' in html:
@@ -4243,3 +4254,62 @@ def uwmadison_stat_any(h):
 
 FORMATS['uwmadison_info_any'] = (uwmadison_info_any, re.compile(r'Faculty and Teaching Staff|class="faculty-member '))
 FORMATS['uwmadison_stat_any'] = (uwmadison_stat_any, re.compile(r'views-field-field-lastname|class="faculty-member '))
+
+
+# ---- CAS computing institutes (D-0099): Han-script rank pages of the CAS TRS sites --------------------------------------------------------
+def _cas_rank_title(soup):
+    """The rank the page is about: its <h2> (CASIA) or <title> (ISCAS), e.g. '研究员(正高级工程师）' -> kept whole; rank words are read from it."""
+    for node in (soup.select_one('.wrap-main h2'), soup.title):
+        text = ' '.join(node.get_text(' ', strip=True).split()) if node else ''
+        text = text.split('----')[0].strip()
+        if text:
+            return text
+    return ''
+
+
+def cas_thumbs(h):
+    """CASIA 2016-2024 rank pages (ia.cas.cn/rcjy/zgjgwry/, fgjgwry/): `div.thumbnail h5 a` is one researcher (Han name), the page heading is the rank."""
+    soup = BeautifulSoup(h, 'html.parser')
+    title = _cas_rank_title(soup)
+    out = []
+    for card in soup.select('div.thumbnail'):
+        link = card.select_one('h5 a[href]')
+        name = ''.join(link.get_text('', strip=True).split()) if link else ''
+        if name and title:
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+    return out
+
+
+_CAS_SPACE = re.compile(r'[\xa0　]+')
+
+
+def cas_text_names(h):
+    """ISCAS 2016-2026 rank pages (is.cas.cn/rcdw2016/yjyzgjgcs2016/, fyjygjgcs2016/): the names are free text in `#xlmain .text` paragraphs,
+    separated by no-break spaces; a two-character name is written with a space inside ('王\xa0 青'), so consecutive one-character Han pieces pair up.
+    The first paragraph is the rank heading ('研究员（排名不分先后）')."""
+    soup = BeautifulSoup(h, 'html.parser')
+    body = soup.select_one('#xlmain .text')
+    if not body:
+        return []
+    for st in body.find_all('style'):
+        st.decompose()
+    title = _cas_rank_title(soup)
+    out = []
+    for para in body.find_all('p'):
+        text = para.get_text(' ')
+        if '排名不分先后' in text or not text.strip():
+            continue
+        pieces = [p.strip() for p in _CAS_SPACE.split(text) if p.strip()]
+        i = 0
+        while i < len(pieces):
+            piece = pieces[i]
+            if re.fullmatch(r'[一-鿿]', piece) and i + 1 < len(pieces) and re.fullmatch(r'[一-鿿]', pieces[i + 1]):
+                piece, i = piece + pieces[i + 1], i + 1
+            i += 1
+            if re.search(r'[一-鿿]{2,4}|[A-Za-z]', piece) and title:
+                out.append(dict(name_listed=' '.join(piece.split()), titles=[title], homepage=None, division=None, profile=None))
+    return out
+
+
+FORMATS['cas_thumbs'] = (cas_thumbs, re.compile(r'class="thumbnail"'))
+FORMATS['cas_text_names'] = (cas_text_names, re.compile(r'(?!)'))
