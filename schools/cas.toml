@@ -18,13 +18,13 @@ window = [2016, 2026]
 [ids]
 openalex = ["I4210090176", "I4210128818", "I4210112150", "I4210156404"]
 openalex_related = ["I4210165038"]
-openalex_excluded = ["I19820366", "I142078773", "I4210108135", "I4210120842", "I4210151021"]
+openalex_excluded = ["I142078773", "I4210108135", "I4210120842", "I4210151021"]
 ror = "https://ror.org/034t30j35"
 ids_note = """OpenAlex institutions table of the 2026-10-14 snapshot (no API credits; checked 2026-12-01 with tools/oa_institutions.py search/lineage). Lineage = exactly the four institutes (each lineage is [I19820366, own id]):
 Institute of Computing Technology I4210090176 (ROR 0090r4d87; child State Key Laboratory of Computer Architecture I4391767888), Institute of Software I4210128818 (ROR 033dfsn42; child State Key Laboratory of Computer Science I4391767820),
 Institute of Automation I4210112150 (ROR 022c3hy66; children State Key Laboratory of Complex System Management and Control I4391767837 and of Pattern Recognition I4391768261),
 Institute of Information Engineering I4210156404 (ROR 04r53se39; children State Key Laboratory of Information Security I4391768012 and Data Assurance and Communication Security I4210126530): all children are the institutes' own key laboratories, swept with their parents.
-The CAS PARENT I19820366 (ROR 034t30j35, the charter's school ROR; government) is excluded from the lineage: a sweep on it takes every one of its ~100 institutes (USTC I126520041 and the Shenyang Institute of Automation I142078773 among them).
+The CAS PARENT I19820366 (ROR 034t30j35, the charter's school ROR; government) is NOT in the lineage and NOT in openalex_excluded either (every institute's lineage holds it, so excluding it drops every work: the first snapshot extension kept 0 works for that reason, 2026-12-02): a sweep on it takes every one of its ~100 institutes (USTC I126520041 and the Shenyang Institute of Automation I142078773 among them).
 University of Chinese Academy of Sciences I4210165038 (ROR 05qbk4x57, education; lineage [I19820366, I4210165038]; children Kavli Institute for Theoretical Sciences, ICTP-AP, Ningbo No. 2 Hospital) is the whole university, not only its computer-science school: it is 'related' (regex-only: an authorship tagged
 only with it counts when the raw string names the School of Computer Science and Technology, an institute above, or their domains). Whether to sweep the whole UCAS id is an OWNER question (docs/ in the stage-0 report). Excluded same-name or look-alike ids: Shenyang Institute of Automation I142078773 (a CAS institute outside scope),
 Guangzhou Institute of Applied Software Technology I4210108135, Shenyang Institute of Computing Technology I4210120842 and Shanghai Institute of Computing Technology I4210151021 (different institutions with the same words)."""
