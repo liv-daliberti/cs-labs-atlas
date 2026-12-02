@@ -31,7 +31,7 @@ wayback_only_suffixes = []
 excluded_hosts = ["tc.columbia.edu", "barnard.edu", "globalcenters.columbia.edu", "nyp.org", "newyorkpresbyterian.org", "nasa.gov", "giss.nasa.gov", "chanzuckerberg.com", "biohub.org", "utsnyc.edu", "ubc.ca", "columbiacollege.edu", "ciu.edu", "missouri.edu", "cup.columbia.edu"]
 
 [affiliation]
-regex = '''(?<!teachers college, )(?<!teachers college )(?<!barnard college, )(?<!barnard college )(?<!barnard, )(?<!columbia global centers, )\bcolumbia\s+univ(?:ersity|\.|(?=\W|$))(?!\s+press\b)(?!\s+(?:in|of)\s+missouri)|(?<![\w.-])(?!(?:[\w-]+\.)*(?:tc|globalcenters|cup)\.columbia\.edu)(?:[\w-]+\.)*columbia\.edu\b(?!\.\w)|\bfu\s+foundation\s+school\s+of\s+engineering\b|\bcolumbia\s+engineering\b|\blamont[-\s–]doherty\b|\bnevis\s+laborator|\bmailman\s+school\s+of\s+public\s+health\b|\bvagelos\s+college\s+of\s+physicians\b|\bzuckerman\s+mind\s+brain\s+behavior\b|\bcolumbia\s+business\s+school\b|\bcolumbia\s+data\s+science\s+institute\b'''
+regex = '''(?<!teachers college, )(?<!teachers college )(?<!barnard college, )(?<!barnard college )(?<!barnard, )(?<!columbia global centers, )\bcolumbia\s+univ(?:ersity|\.|(?=\W|$))(?!\s+press\b)(?!\s+(?:in|of)\s+missouri)(?!\s*[,(–-]\s*(?:teachers\s+college|barnard))|(?<![\w.-])(?!(?:[\w-]+\.)*(?:tc|globalcenters|cup)\.columbia\.edu)(?:[\w-]+\.)*columbia\.edu\b(?!\.\w)|\bfu\s+foundation\s+school\s+of\s+engineering\b|\bcolumbia\s+engineering\b|\blamont[-\s–]doherty\b|\bnevis\s+laborator|\bmailman\s+school\s+of\s+public\s+health\b|\bvagelos\s+college\s+of\s+physicians\b|\bzuckerman\s+mind\s+brain\s+behavior\b|\bcolumbia\s+business\s+school\b|\bcolumbia\s+data\s+science\s+institute\b'''
 excluded_regex = '''\bteachers\s+college\b|\bbarnard\s+college\b|\bbarnard\b.{0,6}\bcolumbia\b|\bcolumbia\s+global\s+centers?\b|\bcolumbia\s+university\s+press\b|\bglobalcenters\.columbia\.edu\b|\btc\.columbia\.edu\b|\bgoddard\s+institute\s+for\s+space\s+studies\b|\bchan\s+zuckerberg\s+biohub\b'''
 loose = '''\bcolumbia\s+univ(?:ersity|\.|(?=\W|$))|\bcolumbia\.edu\b|\bfu\s+foundation\b|\blamont[-\s–]doherty\b|\b(?:morningside\s+heights|520\s+west\s+120th)\b.{0,40}\bnew\s+york\b|\b(?:new\s+york|ny)\b.{0,20}\b10027\b'''
 own_units = '''\bfu\s+foundation\s+school\s+of\s+engineering\s+and\s+applied\s+science\b|\bdata\s+science\s+institute\b|\blamont[-\s–]doherty\s+earth\s+observatory\b|\bearth\s+institute\b|\bzuckerman\s+(?:mind\s+brain\s+behavior\s+)?institute\b|\bnevis\s+laboratories?\b|\bmailman\s+school\b|\bvagelos\s+college\b'''
@@ -72,6 +72,9 @@ must_not_match = [
   "Teachers College Columbia University, New York",
   "Barnard College, Columbia University",
   "Barnard College",
+  "Columbia University, Teachers College, New York, NY, USA",
+  "Columbia University, Teachers College",
+  "Columbia University, Barnard College",
   "Barnard College, New York",
   "tc.columbia.edu",
   "faculty@tc.columbia.edu",
