@@ -1,0 +1,294 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "upenn"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "University of Pennsylvania"                 # full official name ("University of Michigan")
+short = "Pennsylvania"                # display name ("Michigan")
+site_uni = "university-of-pennsylvania"             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1103                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-02"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I79576946"]
+openalex_related = ["I4210143392", "I2799810409", "I14334203", "I2800191209", "I2801219303", "I4390039297", "I1335321130"]
+openalex_excluded = ["I4394709250"]
+ror = "https://ror.org/00b30xv10"
+ids_note = """Verified 2026-12-02 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'University of Pennsylvania' --country US and lineage I79576946): I79576946 'University of Pennsylvania', ROR 00b30xv10, US, education, no parent; lineage = itself plus one child, Penn Center for AIDS Research I4210127693 (a facility whose own lineage also names CHOP; kept as a lineage child, its works carry the Penn id; children-counts shows 0 works for both ids, a property of the snapshot's per-institution counts, not evidence of no works). Scope D-0099 (NYU/UCSD default): the main campus in Philadelphia; the Perelman School of Medicine counts only through the CS-related rule; no OpenAlex institution of its own exists for SEAS, Wharton, Annenberg or Perelman (their authorships carry I79576946 or only the raw string), so the regex names them.
+Related, regex-only (OpenAlex 'related' associations, not Penn lineage children: the snapshot filter sweeps them and gates their authorships by the affiliation regex; they never add a PI): University of Pennsylvania Health System I4210143392 and its children Hospital of the University of Pennsylvania I2799810409, Penn Presbyterian Medical Center I14334203, Pennsylvania Hospital I2800191209, Graduate Hospital I2801219303, Abramson Cancer Center I4390039297; Children's Hospital of Philadelphia I1335321130 (separate nonprofit, owner note: related, regex-only).
+Excluded: University of Pennsylvania Press I4394709250 (publisher; its string is in excluded_regex, as NYU Press D-0058).
+Not Penn and never swept: Philadelphia VA Medical Center I4210133394 and American Research Institute in Turkey I4210156946 (OpenAlex 'related' associations of the university, other institutions), Good Shepherd Penn Partners I4210097608 (a UPHS joint venture with Good Shepherd Rehabilitation; child of UPHS in OpenAlex; left unswept as a separately incorporated joint entity; flagged to the owner). Wistar Institute, Fox Chase Cancer Center, Monell Chemical Senses Center and Drexel, Temple, Thomas Jefferson are separate institutions.
+Look-alikes that must not match (other lineages): Pennsylvania State University I130769515 and its campuses, Indiana University of Pennsylvania I200885203, California University of Pennsylvania I36788626 (Pennsylvania Western), Cheyney University of Pennsylvania I49631817, and the other Pennsylvania State System universities (Millersville, Bloomsburg, Kutztown, Shippensburg, West Chester, East Stroudsburg, Slippery Rock, Clarion, Edinboro, Lock Haven, Mansfield) and the Pennsylvania State System of Higher Education I29957033; University of Pittsburgh.
+The live ROR API was not queried in this run; the ROR id is the snapshot's."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["upenn.edu", "pennmedicine.org"]
+email_domains = ["upenn.edu", "seas.upenn.edu", "cis.upenn.edu", "sas.upenn.edu", "wharton.upenn.edu", "pennmedicine.upenn.edu", "pennmedicine.org", "mail.med.upenn.edu", "nursing.upenn.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["upenn.edu.cn", "psu.edu", "iup.edu", "calu.edu", "pitt.edu", "drexel.edu", "temple.edu", "jefferson.edu", "chop.edu", "wistar.org", "foxchase.org", "monell.org", "pasystem.edu", "upenn.edu/press"]
+
+[affiliation]
+regex = '''(?<!indiana )(?<!california )(?<!cheyney )(?<!lincoln )(?<!millersville )(?<!bloomsburg )(?<!kutztown )(?<!shippensburg )(?<!clarion )(?<!edinboro )(?<!mansfield )(?<!lock haven )(?<!west chester )(?<!east stroudsburg )(?<!slippery rock )\buniv(?:ersity|\.)?\s+(?:of\s+)?pennsylvania\b(?!\s+press\b)|\bUPenn\b(?!\.edu)|\bU(?:\.\s*|\s+)Penn\b(?!\s*State)|\bpenn\s+(?:engineering|medicine)\b|\bperelman\s+school\s+of\s+medicine\b|\bpenn\s+(?:grasp|precise)\b|\bwharton\s+school\b(?!\s+(?:of\s+)?(?:county))|(?<![\w.-])(?:[\w-]+\.)*upenn\.edu\b(?!\.cn)|(?<![\w.-])(?:[\w-]+\.)*pennmedicine\.org\b|\bschool\s+of\s+engineering\s+(?:and|&)\s+applied\s+science\b.{0,80}\b(?:philadelphia|pennsylvania|upenn)\b|\bannenberg\s+school\s+for\s+communication\b.{0,60}\b(?:philadelphia|pennsylvania|upenn)\b'''
+excluded_regex = '''\buniv(?:ersity|\.)?\s+of\s+pennsylvania\s+press\b|\bupenn\.edu\.cn\b|\b(?:indiana|california|cheyney|millersville|bloomsburg|kutztown|shippensburg|clarion|edinboro|mansfield|lock\s+haven|west\s+chester|east\s+stroudsburg|slippery\s+rock)\s+univ(?:ersity|\.)?\s+of\s+pennsylvania\b|\bpenn(?:sylvania)?\s+state\b'''
+loose = '''\buniv(?:ersity|\.)?\s+of\s+pennsylvania\b|\bUPenn\b|\bU(?:\.\s*|\s+)Penn\b(?!\s*State)|\bupenn\.edu\b|\bpennmedicine\.org\b|\bpenn\s+(?:engineering|medicine)\b|\bphiladelphia\b.{0,40}\b19104\b|\b3401\s+walnut\b|\b3330\s+walnut\b|\b3600\s+market\b'''
+own_units = '''\bschool\s+of\s+engineering\s+(?:and|&)\s+applied\s+science\b|\bgeneral\s+robotics,?\s+automation,?\s+sensing\s+(?:and|&)\s+perception\b|\bgrasp\s+laboratory\b|\bwarren\s+center\s+for\s+network\s+(?:and|&)\s+data\s+sciences\b|\bperelman\s+school\s+of\s+medicine\b|\bwharton\s+school\b|\bannenberg\s+school\s+for\s+communication\b|\bpenn\s+institute\s+for\s+computational\s+science\b|\bpenn\s+center\s+for\s+genetics\s+and\s+complex\s+traits\b'''
+must_match = [
+  "University of Pennsylvania",
+  "The University of Pennsylvania, Philadelphia, PA 19104, USA",
+  "University of Pennsylvania, Philadelphia",
+  "Univ. of Pennsylvania",
+  "Univ Pennsylvania",
+  "UPenn",
+  "U Penn",
+  "Penn Engineering",
+  "Penn Medicine",
+  "Department of Computer and Information Science, University of Pennsylvania",
+  "School of Engineering and Applied Science, University of Pennsylvania",
+  "School of Engineering and Applied Science, Philadelphia, Pennsylvania",
+  "Department of Electrical and Systems Engineering, University of Pennsylvania",
+  "GRASP Laboratory, University of Pennsylvania",
+  "Perelman School of Medicine, University of Pennsylvania",
+  "Perelman School of Medicine",
+  "Wharton School, University of Pennsylvania",
+  "The Wharton School",
+  "Annenberg School for Communication, University of Pennsylvania",
+  "Warren Center for Network and Data Sciences, University of Pennsylvania",
+  "Hospital of the University of Pennsylvania",
+  "Children's Hospital of Philadelphia and the University of Pennsylvania",
+  "faculty@cis.upenn.edu",
+  "seas.upenn.edu",
+  "https://www.cis.upenn.edu/people/faculty/",
+  "https://www.med.upenn.edu/",
+  "pennmedicine.org",
+  "Computer and Information Science (DBLP note: University of Pennsylvania, Philadelphia, PA, USA)",
+]
+must_not_match = [
+  "University of Pennsylvania Press",
+  "Pennsylvania State University",
+  "Pennsylvania State University, University Park, PA",
+  "The Pennsylvania State University",
+  "Penn State",
+  "Penn State University",
+  "Penn State Hershey",
+  "Indiana University of Pennsylvania",
+  "California University of Pennsylvania",
+  "Cheyney University of Pennsylvania",
+  "Millersville University of Pennsylvania",
+  "Slippery Rock University of Pennsylvania",
+  "West Chester University of Pennsylvania",
+  "Bloomsburg University of Pennsylvania",
+  "East Stroudsburg University of Pennsylvania",
+  "Kutztown University of Pennsylvania",
+  "Shippensburg University of Pennsylvania",
+  "Edinboro University of Pennsylvania",
+  "Lock Haven University of Pennsylvania",
+  "Mansfield University of Pennsylvania",
+  "Clarion University of Pennsylvania",
+  "Lincoln University of Pennsylvania",
+  "University of Pittsburgh, Pittsburgh, Pennsylvania",
+  "Carnegie Mellon University, Pittsburgh, Pennsylvania",
+  "Drexel University, Philadelphia, Pennsylvania",
+  "Temple University, Philadelphia, PA",
+  "Thomas Jefferson University",
+  "Children's Hospital of Philadelphia",
+  "Wistar Institute, Philadelphia",
+  "Fox Chase Cancer Center",
+  "Wharton County Junior College",
+  "University of Pennsylvania Press",
+  "faculty@psu.edu",
+  "https://www.cse.psu.edu/",
+  "https://notupenn.edu.example.org/",
+  "faculty@upenn.edu.cn",
+  "Pennsylvania Institute of Technology",
+]
+
+[dblp]
+affiliation_strings = ["University of Pennsylvania", "Univ. of Pennsylvania", "UPenn", "Penn Engineering", "School of Engineering and Applied Science", "Perelman School of Medicine", "Penn Medicine", "Wharton School", "GRASP Laboratory"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CIS"]
+center_units = ["GRASP", "WARREN", "PRECISE", "PENNAI"]
+home_units = { "Computer and Information Science" = 'computer (?:and|&) information science|\bcis\b', "Electrical and Systems Engineering" = 'electrical (?:and|&) systems engineering|\bese\b', "Statistics and Data Science" = 'statistics (?:and|&) data science|^statistics', "Bioengineering" = 'bioengineering', "Mechanical Engineering and Applied Mechanics" = 'mechanical engineering', "Materials Science and Engineering" = 'materials science', "Chemical and Biomolecular Engineering" = 'chemical (?:and|&) biomolecular', "Mathematics" = '^mathematics', "Physics and Astronomy" = 'physics', "Linguistics" = '^linguistics', "Philosophy" = '^philosophy', "Psychology" = '^psychology', "Economics" = '^economics', "Operations, Information and Decisions" = 'operations,? information', "Genetics" = '^genetics', "Biostatistics" = 'biostatistics|biostat', "Radiology" = '^radiology', "Neuroscience" = '^neuroscience' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', teaching = '\bpractice\s+professor|\bprofessor\s+of\s+practice|\bprofessor\s+of\s+instruction|\blecturer\b|\bclinical\s+(?:assistant\s+|associate\s+)?professor|\bindustry\s+(?:assistant\s+|associate\s+)?professor', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bassociate\s+research\b', adjunct = '\badjunct\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|adjunct|visiting|affiliated|affiliate|clinical|industry|practice|instruction)\b', ladder = '\b(?:assistant\s+|associate\s+)?professor\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CIS = "Computer and Information Science (SEAS)", ESE = "Electrical and Systems Engineering (SEAS)", STAT = "Statistics and Data Science (Wharton)" }
+full_codes = ["CIS"]
+
+[periods]
+school_regex = '''(?<!indiana )(?<!california )\buniv(?:ersity|\.)?\s+of\s+pennsylvania\b(?!\s+press\b)|\bUPenn\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CIS"
+name = "Computer and Information Science"
+unit = "School of Engineering and Applied Science"
+title_match = 'computer (?:and|&) information science|computer science|\bcis\b'
+coverage = "full"
+url = "https://www.cis.upenn.edu/people/faculty/"
+  [[departments.listings]]
+  slot = "CIS faculty"
+  kind = "main"
+  url = "www.cis.upenn.edu/people/faculty/"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[affiliated_units]]
+code = "ESE"
+name = "Electrical and Systems Engineering"
+url = "https://www.ese.upenn.edu/people/faculty/"
+listings = ["www.ese.upenn.edu/people/faculty/"]
+
+[[affiliated_units]]
+code = "STAT"
+name = "Statistics and Data Science (Wharton)"
+url = "https://statistics.wharton.upenn.edu/people/faculty/"
+listings = ["statistics.wharton.upenn.edu/people/faculty/"]
+
+[[affiliated_units]]
+code = "GRASP"
+name = "GRASP Laboratory"
+url = "https://www.grasp.upenn.edu/people/"
+listings = ["www.grasp.upenn.edu/people/"]
+
+[[affiliated_units]]
+code = "WARREN"
+name = "Warren Center for Network and Data Sciences"
+url = "https://warrencenter.upenn.edu/people/"
+listings = ["warrencenter.upenn.edu/people/"]
+
+[[affiliated_units]]
+code = "PRECISE"
+name = "PRECISE Center"
+url = "https://precise.seas.upenn.edu/people/"
+listings = ["precise.seas.upenn.edu/people/"]
+
+[thesis]
+kind = "none"
+base_url = ""
+endpoints = []
+robots = "unreachable"
+note = "No Penn thesis repository adapter at stage 0. Penn dissertations are in ScholarlyCommons (repository.upenn.edu) and ProQuest; the host gate has not been run for them. Theses are read through OpenAlex and CORE only; a student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["thesis records with explicit adviser metadata (OpenAlex/CORE only)", "PhD defense announcements and alumni lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.cis.upenn.edu/research/", "https://www.grasp.upenn.edu/research/"]
+
+[repository]
+name = "ScholarlyCommons (repository.upenn.edu; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = 'repository\.upenn\.edu|\bScholarlyCommons\b|\bPenn\s+Libraries\b'
+
+[store]
+path = "stores/upenn"
+
+[[hosts]]
+host = "www.cis.upenn.edu"
+use = "live"
+purpose = "CIS faculty directory"
+probe = "https://www.cis.upenn.edu/faculty/"
+
+[[hosts]]
+host = "www.engineering.upenn.edu"
+use = "live"
+purpose = "SEAS school pages (discovery source)"
+probe = "https://www.engineering.upenn.edu/"
+
+[[hosts]]
+host = "www.ese.upenn.edu"
+use = "live"
+purpose = "Electrical and Systems Engineering faculty directory"
+probe = "https://www.ese.upenn.edu/"
+
+[[hosts]]
+host = "statistics.wharton.upenn.edu"
+use = "live"
+purpose = "Wharton Statistics and Data Science faculty directory"
+probe = "https://statistics.wharton.upenn.edu/faculty/"
+
+[[hosts]]
+host = "www.grasp.upenn.edu"
+use = "live"
+purpose = "GRASP Laboratory people (discovery source)"
+probe = "https://www.grasp.upenn.edu/people/"
+
+[[hosts]]
+host = "warrencenter.upenn.edu"
+use = "live"
+purpose = "Warren Center people (discovery source)"
+probe = "https://warrencenter.upenn.edu/people/"
+
+[[hosts]]
+host = "precise.seas.upenn.edu"
+use = "live"
+purpose = "PRECISE Center people (discovery source)"
+probe = "https://precise.seas.upenn.edu/"
+
+[[hosts]]
+host = "www.upenn.edu"
+use = "live"
+purpose = "Penn central pages (discovery source)"
+probe = "https://www.upenn.edu/"
+
+[[hosts]]
+host = "www.med.upenn.edu"
+use = "live"
+purpose = "Perelman School of Medicine departmental pages (discovery source, CS-related route only)"
+probe = "https://www.med.upenn.edu/"
+
+[[hosts]]
+host = "directory.engineering.upenn.edu"
+use = "live"
+purpose = "SEAS faculty directory (CIS and ESE department pages; current roster source; directory.seas.upenn.edu redirects here)"
+probe = "https://directory.engineering.upenn.edu/computer-and-information-science/"
+
+[[hosts]]
+host = "directory.seas.upenn.edu"
+use = "wayback-only"
+purpose = "Former SEAS directory host (redirects to directory.engineering.upenn.edu; Wayback keys only)"
+probe = "https://directory.seas.upenn.edu/computer-and-information-science/"
+
+[[hosts]]
+host = "seas.upenn.edu"
+use = "wayback-only"
+purpose = "Former SEAS domain (www.seas.upenn.edu now redirects to www.engineering.upenn.edu; Wayback keys only)"
+probe = "https://www.seas.upenn.edu/"
+
+[[hosts]]
+host = "www.wharton.upenn.edu"
+use = "live"
+purpose = "Wharton faculty directory (discovery source; Wharton beyond Statistics and Data Science is out of scope unless a person passes the CS-related rule)"
+probe = "https://www.wharton.upenn.edu/faculty-directory/"
