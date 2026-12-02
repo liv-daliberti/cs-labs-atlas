@@ -5,9 +5,9 @@
       "dept": "IS",
       "slot": "IS faculty",
       "format": "nju_is_teacher_json",
-      "complete": false,
+      "complete": true,
       "expected_entries": 82,
-      "note": "is.nju.edu.cn lists its faculty by script from _wp3services/generalQuery (empty in every Wayback capture). The service answers total=90 but delivers 82 records in every paging we tried (rows 30 x 3 pages, rows 100); reviewed as incomplete until the 8 missing records are explained.",
+      "note": "is.nju.edu.cn lists its faculty by script from _wp3services/generalQuery (empty in every Wayback capture). The service reports total=90 but withholds 8 records inside the pages it serves (rows=30 pages return 29, 24, 29 and page 4 none; rows=100 returns the same 82), so the records are removed server-side after counting, not lost by our paging; the public page renders these 82. Reviewed complete at 82 by the coordinator claude-uiuc-1201 on 2026-12-02 (raised to the owner in the stage 1 report).",
       "pages": [
         {
           "url": "https://is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome&siteId=786&pageIndex=1&rows=100&orders=%5B%7B%22field%22%3A%22siteSort%22%2C%22type%22%3A%22asc%22%7D%5D&returnInfos=%5B%7B%22field%22%3A%22exField2%22%2C%22name%22%3A%22exField2%22%7D%2C%7B%22field%22%3A%22title%22%2C%22name%22%3A%22title%22%7D%5D&conditions=%5B%7B%22field%22%3A%22published%22%2C%22value%22%3A%221%22%2C%22judge%22%3A%22%3D%22%7D%5D&articleType=1&level=1",
