@@ -364,7 +364,7 @@ def g3(key):
         b = x.get('pi_basis') or {}
         if not (b.get('url') and b.get('sha256') and b.get('quote')):
             bad.append(f"{x['name']}: PI basis without url/sha256/quote")
-        h = homes.get(x['name'])
+        h = homes.get(x['name']) or next((homes[a] for a in x.get('aliases') or [] if a in homes), None)   # a home keyed by the census name a reviewed display_name replaced (Northeastern 2026-12-02: Liu Yang -> Yang (Emily) Liu), as website_expected does
         if not h or h.get('status') != 'accepted' or not h.get('home_department'):
             bad.append(f"{x['name']}: no accepted home department")
         elif known_homes(key) and h['home_department'] not in known_homes(key):   # R8: a home must be a department, a searched unit or a charter home_units name
@@ -383,7 +383,9 @@ def g3(key):
         website_doc = read(register, {})
         if website_doc.get('pi_keys') is not None:
             _ov = CO.section(key)   # a register built before a reviewed exclusion still lists the excluded PI: that key is not a mismatch
-            if [k for k in website_doc['pi_keys'] if not (_ov.get(k) or {}).get('exclude')] != sorted(x['name'] for x in pis_of(key)):
+            _keys = set(website_doc['pi_keys'])   # a key under the census name a reviewed display_name replaced counts (as website_expected)
+            _want = sorted(x['name'] if x['name'] in _keys else next((a for a in x.get('aliases') or [] if a in _keys), x['name']) for x in pis_of(key))
+            if sorted(k for k in website_doc['pi_keys'] if not (_ov.get(k) or {}).get('exclude')) != _want:
                 bad.append('website register PI keys differ from pis.json (refresh lab_websites.py build)')
         elif pis_f.exists() and register.stat().st_mtime + 1 < pis_f.stat().st_mtime:
             bad.append('website register is older than pis.json (refresh lab_websites.py build)')
