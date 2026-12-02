@@ -4467,9 +4467,9 @@
   {
    "pi": "Xiangnan He",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): dblp_person_url https://dblp.org/pid/59/1007: listed; candidate_site http://www.comp.nus.edu.sg/~xiangnan/: ok_wayback; orcid_researcher_urls https://orcid.org/0000-0001-7231-594X/person.json: no_urls; orcid_researcher_urls https://orcid.org/0000-0001-8472-7992/person.json: no_urls.",
-   "audited_at": "2026-11-25T14:15:25+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:19:50+00:00",
    "checks": [
     {
      "source": "dblp_person_url",
@@ -4509,6 +4509,18 @@
      "at": "2026-11-25T05:18:23+00:00",
      "result": "no_urls",
      "sha256": "b6e43acf334c2be24a988e57638811de7870b0151afcf97680f7f214ac4a5005"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://staff.ustc.edu.cn/~hexn/",
+     "at": "2026-12-02T17:00:00+00:00",
+     "sha256": "c97f541af39bfcfaed74b5bd092faadddd73566a93225ff06864fcd6a6aa6506",
+     "name_quote": "Xiangnan He's Homepage",
+     "tie_quote": "full papers from my USTC group are accepted by SIGIR ,",
+     "reviewer": "claude-s3-ustc-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "His own page in the USTC staff space (staff.ustc.edu.cn/~hexn, titled Xiangnan He's Homepage, fetched 2026-12-02, robots allow). His former NUS page says 'Moved to new homepage at USTC: http://staff.ustc.edu.cn/~hexn', so the NUS page is the old site, not his current one."
     }
    ],
    "places_checked": [
@@ -4519,25 +4531,48 @@
    "checked_at": "2026-11-25T05:18:23+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "http://www.comp.nus.edu.sg/~xiangnan/",
-   "kind": "other_institution_site",
+   "url": "http://staff.ustc.edu.cn/~hexn/",
+   "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "9b8f038f5292d422532d127a8d55839417f6b52504729565d8dad19bb65998ec",
+   "sha256": "c97f541af39bfcfaed74b5bd092faadddd73566a93225ff06864fcd6a6aa6506",
    "evidence": {
     "url": "https://www.comp.nus.edu.sg/~xiangnan/",
     "sha256": "9b8f038f5292d422532d127a8d55839417f6b52504729565d8dad19bb65998ec",
     "quote": "Xiangnan He's Homepage Moved to new homepage at the University of Scien",
     "capture_url": "https://web.archive.org/web/20201022174016id_/https://www.comp.nus.edu.sg/~xiangnan/"
    },
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://staff.ustc.edu.cn/~hexn/",
+     "at": "2026-12-02T17:00:00+00:00",
+     "sha256": "c97f541af39bfcfaed74b5bd092faadddd73566a93225ff06864fcd6a6aa6506",
+     "name_quote": "Xiangnan He's Homepage",
+     "tie_quote": "full papers from my USTC group are accepted by SIGIR ,",
+     "reviewer": "claude-s3-ustc-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "His own page in the USTC staff space (staff.ustc.edu.cn/~hexn, titled Xiangnan He's Homepage, fetched 2026-12-02, robots allow). His former NUS page says 'Moved to new homepage at USTC: http://staff.ustc.edu.cn/~hexn', so the NUS page is the old site, not his current one."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "His own page in the USTC staff space (staff.ustc.edu.cn/~hexn, titled Xiangnan He's Homepage, fetched 2026-12-02, robots allow). His former NUS page says 'Moved to new homepage at USTC: http://staff.ustc.edu.cn/~hexn', so the NUS page is the old site, not his current one.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://staff.ustc.edu.cn/~hexn/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Xinmei Tian",
