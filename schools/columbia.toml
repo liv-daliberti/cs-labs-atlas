@@ -1,0 +1,274 @@
+# schools/columbia.toml: Columbia University charter (stage 0, onboarding 2026-12-02, D-0099 scope).
+key = "columbia"
+name = "Columbia University"
+short = "Columbia"
+site_uni = "columbia-university"
+status = "onboarding"
+order = 1103
+stage = 0
+started = "2026-12-02"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I78577930", "I152304114"]
+openalex_related = ["I2799503643", "I1340179700", "I4387154024"]
+openalex_excluded = ["I116578957", "I4396570641", "I4405260999", "I98540497"]
+ror = "https://ror.org/00hj8s172"
+ids_note = """Verified 2026-12-02 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'Columbia University' and lineage I78577930) and the live ROR record api.ror.org/v2/organizations/00hj8s172 (relationships read, no key): I78577930 'Columbia University', ROR 00hj8s172, US, education, no parent; lineage = itself plus 5 children. Owner scope D-0099 (2026-12-02): the NYU/UCSD default, main campus (Morningside Heights, New York) only.
+Kept: I78577930 (Fu Foundation School of Engineering and Applied Science, Computer Science, Electrical Engineering, IEOR, Statistics, Data Science Institute, Columbia Business School and the rest of the university) and its lineage child Lamont-Doherty Earth Observatory I152304114 (Columbia's own research unit; discovery only: a Lamont scientist enters the census only through the CS-related rule). Nevis Laboratories has no OpenAlex institution of its own (its authorships carry I78577930 or the raw string; the regex names it).
+Lineage children excluded: Goddard Institute for Space Studies I116578957 (NASA; a government laboratory hosted at Columbia, D-0099 'national labs excluded'), Chan Zuckerberg Biohub New York I4396570641 (separately incorporated institute), Global Centroid-Moment-Tensor (CMT) Project I4405260999 (a nonprofit-typed Lamont-era catalogue project; its works are catalogue records, not research papers). ICAP Global Health I4387154024 is a Columbia Mailman centre but a global-health programme with overseas sites: swept as related (regex-only), never adds a PI.
+Related, regex-only (OpenAlex 'related' associations, not children; their authorships count only when the raw string matches the regex, they credit papers of in-scope PIs and never add a PI): Columbia University Irving Medical Center I2799503643 (the medical campus; medicine faculty count only under the CS-related rule, D-0099/D-0039), NewYork-Presbyterian Hospital I1340179700, ICAP Global Health I4387154024.
+Not Columbia and never swept: Barnard College I98540497 (separately incorporated; excluded id, regex-excluded), Teachers College (separately incorporated; no OpenAlex id of its own: its authorships carry 'Teachers College, Columbia University', so the regex refuses the string and excluded_regex names it), Union Theological Seminary I94444458, Harlem Hospital Center I2802987467, Manhattan Eye Ear and Throat I2800970057, Helen Hayes I4210120848, St. Francis I4210094963, Nyack I4210131038, Bassett I4210155413 / I4210156573, Holy Name I1281614193, Greenwich I1305782762, Stamford I2802195419 (hospital 'related' associations of Columbia, not Columbia), United States Science Support Program I4387152893. Columbia Global Centers abroad are out (excluded host and excluded_regex). Look-alikes that must not match: University of British Columbia, District of Columbia, University of Missouri-Columbia, Columbia College Chicago, Columbia International University, Columbia University Press.
+children-counts returns 0 works for every child (checked 2026-12-02 with oa_institutions.py children-counts); that is a property of the snapshot's per-institution works_count, not evidence of no works."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["columbia.edu"]
+email_domains = ["columbia.edu", "cs.columbia.edu", "ee.columbia.edu", "ieor.columbia.edu", "stat.columbia.edu", "cumc.columbia.edu", "ldeo.columbia.edu", "nevis.columbia.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["tc.columbia.edu", "barnard.edu", "globalcenters.columbia.edu", "nyp.org", "newyorkpresbyterian.org", "nasa.gov", "giss.nasa.gov", "chanzuckerberg.com", "biohub.org", "utsnyc.edu", "ubc.ca", "columbiacollege.edu", "ciu.edu", "missouri.edu", "cup.columbia.edu"]
+
+[affiliation]
+regex = '''(?<!teachers college, )(?<!teachers college )(?<!barnard college, )(?<!barnard college )(?<!barnard, )(?<!columbia global centers, )\bcolumbia\s+univ(?:ersity|\.|(?=\W|$))(?!\s+press\b)(?!\s+(?:in|of)\s+missouri)|(?<![\w.-])(?!(?:[\w-]+\.)*(?:tc|globalcenters|cup)\.columbia\.edu)(?:[\w-]+\.)*columbia\.edu\b(?!\.\w)|\bfu\s+foundation\s+school\s+of\s+engineering\b|\bcolumbia\s+engineering\b|\blamont[-\s–]doherty\b|\bnevis\s+laborator|\bmailman\s+school\s+of\s+public\s+health\b|\bvagelos\s+college\s+of\s+physicians\b|\bzuckerman\s+mind\s+brain\s+behavior\b|\bcolumbia\s+business\s+school\b|\bcolumbia\s+data\s+science\s+institute\b'''
+excluded_regex = '''\bteachers\s+college\b|\bbarnard\s+college\b|\bbarnard\b.{0,6}\bcolumbia\b|\bcolumbia\s+global\s+centers?\b|\bcolumbia\s+university\s+press\b|\bglobalcenters\.columbia\.edu\b|\btc\.columbia\.edu\b|\bgoddard\s+institute\s+for\s+space\s+studies\b|\bchan\s+zuckerberg\s+biohub\b'''
+loose = '''\bcolumbia\s+univ(?:ersity|\.|(?=\W|$))|\bcolumbia\.edu\b|\bfu\s+foundation\b|\blamont[-\s–]doherty\b|\b(?:morningside\s+heights|520\s+west\s+120th)\b.{0,40}\bnew\s+york\b|\b(?:new\s+york|ny)\b.{0,20}\b10027\b'''
+own_units = '''\bfu\s+foundation\s+school\s+of\s+engineering\s+and\s+applied\s+science\b|\bdata\s+science\s+institute\b|\blamont[-\s–]doherty\s+earth\s+observatory\b|\bearth\s+institute\b|\bzuckerman\s+(?:mind\s+brain\s+behavior\s+)?institute\b|\bnevis\s+laboratories?\b|\bmailman\s+school\b|\bvagelos\s+college\b'''
+must_match = [
+  "Columbia University",
+  "Columbia University, New York, NY 10027, USA",
+  "Columbia Univ., New York, NY",
+  "Department of Computer Science, Columbia University",
+  "Columbia University in the City of New York",
+  "Fu Foundation School of Engineering and Applied Science",
+  "Fu Foundation School of Engineering and Applied Science, Columbia University",
+  "Columbia Engineering",
+  "Data Science Institute, Columbia University",
+  "Columbia Data Science Institute",
+  "Department of Electrical Engineering, Columbia University",
+  "Department of Industrial Engineering and Operations Research, Columbia University",
+  "Department of Statistics, Columbia University, New York",
+  "Columbia Business School, Columbia University",
+  "Columbia University Irving Medical Center",
+  "Vagelos College of Physicians and Surgeons, Columbia University",
+  "Mailman School of Public Health, Columbia University",
+  "Zuckerman Mind Brain Behavior Institute, Columbia University",
+  "Lamont-Doherty Earth Observatory, Columbia University, Palisades, NY",
+  "Lamont-Doherty Earth Observatory",
+  "Nevis Laboratories, Columbia University, Irvington, NY",
+  "cs.columbia.edu",
+  "faculty@cs.columbia.edu",
+  "https://www.cs.columbia.edu/people/faculty/",
+  "https://www.ee.columbia.edu/",
+  "ieor.columbia.edu",
+  "stat.columbia.edu",
+  "datascience.columbia.edu",
+  "jane@cs.columbia.edu",
+  "NewYork-Presbyterian/Columbia University Irving Medical Center",
+]
+must_not_match = [
+  "Teachers College, Columbia University",
+  "Teachers College Columbia University, New York",
+  "Barnard College, Columbia University",
+  "Barnard College",
+  "Barnard College, New York",
+  "tc.columbia.edu",
+  "faculty@tc.columbia.edu",
+  "https://www.tc.columbia.edu/faculty/",
+  "globalcenters.columbia.edu",
+  "Columbia Global Centers, Beijing",
+  "Columbia University Press",
+  "Columbia University Press, New York",
+  "University of British Columbia",
+  "The University of British Columbia, Vancouver",
+  "British Columbia Institute of Technology",
+  "District of Columbia",
+  "University of the District of Columbia",
+  "George Washington University, Washington, District of Columbia",
+  "University of Missouri-Columbia",
+  "University of Missouri, Columbia, MO",
+  "Columbia University in Missouri",
+  "University of South Carolina, Columbia",
+  "Columbia College Chicago",
+  "Columbia International University",
+  "Columbia Basin College",
+  "NASA Goddard Institute for Space Studies, New York",
+  "Chan Zuckerberg Biohub New York",
+  "NewYork-Presbyterian Hospital",
+  "Weill Cornell Medicine, New York",
+  "New York University",
+  "Union Theological Seminary",
+  "faculty@barnard.edu",
+  "https://notcolumbia.edu.example.org/",
+  "faculty@columbia.edu.cn",
+  "Columbia, MO 65211",
+]
+
+[dblp]
+affiliation_strings = ["Columbia University", "Columbia Univ", "Columbia Engineering", "Fu Foundation School", "Data Science Institute", "Lamont-Doherty", "Nevis Laboratories", "Columbia Business School", "Columbia University Irving Medical Center"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS"]
+center_units = ["DSI"]
+home_units = { "Computer Science" = '^computer science$|^department of computer science$', "Electrical Engineering" = '^electrical engineering$|^department of electrical engineering$', "Industrial Engineering and Operations Research" = 'industrial engineering|operations research|ieor', "Statistics" = '^statistics$|^department of statistics$', "Data Science Institute" = 'data science institute', "Applied Physics and Applied Mathematics" = 'applied physics|applied mathematics', "Mechanical Engineering" = '^mechanical engineering', "Biomedical Engineering" = 'biomedical engineering', "Civil Engineering and Engineering Mechanics" = 'civil engineering', "Earth and Environmental Engineering" = 'earth and environmental engineering', "Chemical Engineering" = '^chemical engineering', "Mathematics" = '^mathematics$', "Physics" = '^physics$', "Psychology" = '^psychology$', "Biomedical Informatics" = 'biomedical informatics', "Biostatistics" = '^biostatistics$', "Neuroscience" = 'neuroscience', "Economics" = '^economics$', "Business" = 'business school|^management|^finance|decision, risk', "Linguistics" = '^linguistics$', "Political Science" = 'political science', "Earth and Environmental Sciences" = 'earth and environmental sciences|lamont' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', teaching = '\bprofessor\s+of\s+professional\s+practice|\bsenior\s+lecturer|\blecturer\b|\bprofessor\s+of\s+(?:discipline|practice)|\bclinical\s+(?:assistant\s+|associate\s+)?professor|\bprofessor\s+of\s+teaching', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bassociate\s+research\b|\bsenior\s+research\s+scientist', adjunct = '\badjunct\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|adjunct|visiting|affiliated|affiliate|clinical|industry|practice|discipline)\b', ladder = '\b(?:assistant\s+|associate\s+)?professor\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science", EE = "Electrical Engineering", IEOR = "Industrial Engineering and Operations Research", STAT = "Statistics", DSI = "Data Science Institute" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''(?<!teachers college, )(?<!barnard college, )\bcolumbia\s+univ(?:ersity|\.|(?=\W|$))(?!\s+press\b)'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "Fu Foundation School of Engineering and Applied Science"
+title_match = 'computer science'
+coverage = "full"
+url = "https://www.cs.columbia.edu/people/faculty/"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "www.cs.columbia.edu/people/faculty/"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[affiliated_units]]
+code = "EE"
+name = "Electrical Engineering"
+url = "https://www.ee.columbia.edu/faculty"
+listings = ["www.ee.columbia.edu/faculty"]
+
+[[affiliated_units]]
+code = "IEOR"
+name = "Industrial Engineering and Operations Research"
+url = "https://www.ieor.columbia.edu/faculty"
+listings = ["www.ieor.columbia.edu/faculty"]
+
+[[affiliated_units]]
+code = "STAT"
+name = "Statistics"
+url = "https://stat.columbia.edu/department-directory/faculty/"
+listings = ["stat.columbia.edu/department-directory/faculty/"]
+
+[[affiliated_units]]
+code = "DSI"
+name = "Data Science Institute"
+url = "https://datascience.columbia.edu/people/"
+listings = ["datascience.columbia.edu/people/"]
+
+[thesis]
+kind = "none"
+base_url = ""
+endpoints = []
+robots = "disallowed-for-ai-agents"
+note = "Columbia theses are deposited in Columbia Academic Commons (academiccommons.columbia.edu), whose robots.txt names AI agents and disallows them (host gate 2026-12-02): never asked, live or through Wayback. ProQuest holds the rest. Theses are read through OpenAlex and CORE only; a student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["thesis records with explicit adviser metadata (OpenAlex/CORE only)", "PhD defense announcements and alumni lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.cs.columbia.edu/research/", "https://engineering.columbia.edu/research"]
+
+[repository]
+name = "Columbia Academic Commons (academiccommons.columbia.edu; through OpenAlex and CORE only, never asked: robots disallows AI agents)"
+pattern = 'academiccommons\.columbia\.edu|Academic\s+Commons|doi\.org/10\.7916'
+
+[store]
+path = "stores/columbia"
+
+[[hosts]]
+host = "www.cs.columbia.edu"
+use = "wayback-only"
+purpose = "Computer Science faculty directory"
+probe = "https://www.cs.columbia.edu/people/faculty/"
+
+[[hosts]]
+host = "cs.columbia.edu"
+use = "wayback-only"
+purpose = "CS short host (redirects to www.cs.columbia.edu; Wayback keys keep it)"
+probe = "https://www.cs.columbia.edu/people/faculty/"
+
+[[hosts]]
+host = "www.ee.columbia.edu"
+use = "wayback-only"
+purpose = "Electrical Engineering faculty directory (D-0099 candidate department)"
+probe = "https://www.ee.columbia.edu/faculty"
+
+[[hosts]]
+host = "www.ieor.columbia.edu"
+use = "wayback-only"
+purpose = "IEOR faculty directory (D-0099 candidate department)"
+probe = "https://www.ieor.columbia.edu/faculty"
+
+[[hosts]]
+host = "stat.columbia.edu"
+use = "wayback-only"
+purpose = "Statistics faculty directory (D-0099 candidate department)"
+probe = "https://stat.columbia.edu/department-directory/faculty/"
+
+[[hosts]]
+host = "datascience.columbia.edu"
+use = "wayback-only"
+purpose = "Data Science Institute people (affiliated unit, discovery)"
+probe = "https://datascience.columbia.edu/people/"
+
+[[hosts]]
+host = "engineering.columbia.edu"
+use = "wayback-only"
+purpose = "Columbia Engineering school-level pages (discovery)"
+probe = "https://engineering.columbia.edu/"
+
+[[hosts]]
+host = "www.columbia.edu"
+use = "wayback-only"
+purpose = "University pages and personal sites under ~uni (discovery)"
+probe = "https://www.columbia.edu/"
+
+[[hosts]]
+host = "ldeo.columbia.edu"
+use = "wayback-only"
+purpose = "Lamont-Doherty Earth Observatory (research unit, discovery only, conservative)"
+probe = "https://ldeo.columbia.edu/"
+
+[[hosts]]
+host = "www.nevis.columbia.edu"
+use = "none"
+purpose = "Nevis Laboratories (research unit, discovery only, conservative)"
+probe = "https://www.nevis.columbia.edu/"
+
+[[hosts]]
+host = "www.cuimc.columbia.edu"
+use = "live"
+purpose = "Irving Medical Center (CS-related rule only; related, regex-only)"
+probe = "https://www.cuimc.columbia.edu/"
+
+[[hosts]]
+host = "academiccommons.columbia.edu"
+use = "none"
+purpose = "Columbia Academic Commons (thesis and repository host)"
+probe = "https://academiccommons.columbia.edu/"
