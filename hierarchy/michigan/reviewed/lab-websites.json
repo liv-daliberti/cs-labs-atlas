@@ -9372,7 +9372,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-10-31T12:21:36+00:00",
+   "audited_at": "2026-12-02T10:58:09+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -9471,18 +9471,29 @@
      "sha256": "6319b4b99c04e709e8ca1625bf76a156d23875bc545a66da047ca4453e05dd2b"
     },
     {
-     "source": "department_listing_link",
+     "source": "school_profile_link",
      "url": "https://web.eecs.umich.edu/~kevinfu/",
      "on": "https://ece.engin.umich.edu/people/directory/faculty/",
-     "at": "2026-10-30T12:21:41",
+     "at": "20230206091721",
      "result": "listed",
      "anchor": "Website",
      "linked_url": "http://web.eecs.umich.edu/~kevinfu/",
+     "href": "http://web.eecs.umich.edu/~kevinfu/",
      "source_sha256": "08082c12052c191099197c415053a4d8dfb04aa63d70416b02535430c26276ea",
      "source_capture_url": "https://web.archive.org/web/20230206091721id_/https://ece.engin.umich.edu/people/directory/faculty/",
-     "source_quote": "Fu, Kevin Adjunct Associate Professor, Electrical Engineering and Computer Science Research Interests: Computer system security; ultra-low power computing; healthcare safety. Website Email: Office: 4628 Beyster Bldg.",
-     "provenance": "stored_listing_capture_scan",
-     "capture_timestamp": "20230206091721"
+     "provenance": "recovered_from_archived_official_profile"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20210411001023id_/http://web.eecs.umich.edu/~kevinfu/",
+     "at": "2026-12-02T22:10:00Z",
+     "sha256": "fdbaf1b1c8dadd665738767c05dc03e01a68e1ab3270400da63b8a00312e2439",
+     "name_quote": "Kevin Fu",
+     "tie_quote": "Electrical Engineering and Computer Science University of Michigan",
+     "reviewer": "claude-s3-d0104-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Decision D-0104 (2026-12-02): the PI has left Michigan, so only his own site from his Michigan time counts; the Wayback capture below is dated inside his appointment window and names Michigan. The current page of this site presents him at another institution and is not the school lab website. (2021 capture of his Michigan EECS page; the live page now names Northeastern University.)"
     }
    ],
    "places_checked": [
@@ -9497,42 +9508,47 @@
    "checked_at": "2026-10-31T12:21:36+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://web.eecs.umich.edu/~kevinfu/",
+   "url": "https://web.archive.org/web/20210411001023id_/http://web.eecs.umich.edu/~kevinfu/",
    "kind": "pi_homepage",
    "people_page": "https://web.eecs.umich.edu/~kevinfu/students.html",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ece.engin.umich.edu/people/directory/faculty/",
-   "sha256": "6b18587f8c85e22906a0cbb879feb4c7de2e507705903658dc372a7420a0ef42",
+   "sha256": "fdbaf1b1c8dadd665738767c05dc03e01a68e1ab3270400da63b8a00312e2439",
    "evidence": {
-    "url": "https://web.eecs.umich.edu/~kevinfu/",
-    "sha256": "6b18587f8c85e22906a0cbb879feb4c7de2e507705903658dc372a7420a0ef42",
-    "quote": "Kevin Fu Kevin Fu 傅佳偉 Professor ACM Fellow , IEEE Fellow , Sloan Res",
-    "capture_url": "https://web.archive.org/web/20261012110243id_/https://web.eecs.umich.edu/~kevinfu/"
+    "url": "https://web.archive.org/web/20210411001023id_/http://web.eecs.umich.edu/~kevinfu/",
+    "sha256": "fdbaf1b1c8dadd665738767c05dc03e01a68e1ab3270400da63b8a00312e2439",
+    "quote": "Electrical Engineering and Computer Science University of Michigan",
+    "capture_url": "https://web.archive.org/web/20210411001023id_/http://web.eecs.umich.edu/~kevinfu/"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://web.eecs.umich.edu/~kevinfu/",
-     "on": "https://ece.engin.umich.edu/people/directory/faculty/",
-     "at": "2026-10-30T12:21:41",
-     "result": "listed",
-     "anchor": "Website",
-     "linked_url": "http://web.eecs.umich.edu/~kevinfu/",
-     "source_sha256": "08082c12052c191099197c415053a4d8dfb04aa63d70416b02535430c26276ea",
-     "source_capture_url": "https://web.archive.org/web/20230206091721id_/https://ece.engin.umich.edu/people/directory/faculty/",
-     "source_quote": "Fu, Kevin Adjunct Associate Professor, Electrical Engineering and Computer Science Research Interests: Computer system security; ultra-low power computing; healthcare safety. Website Email: Office: 4628 Beyster Bldg.",
-     "provenance": "stored_listing_capture_scan",
-     "capture_timestamp": "20230206091721"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20210411001023id_/http://web.eecs.umich.edu/~kevinfu/",
+     "at": "2026-12-02T22:10:00Z",
+     "sha256": "fdbaf1b1c8dadd665738767c05dc03e01a68e1ab3270400da63b8a00312e2439",
+     "name_quote": "Kevin Fu",
+     "tie_quote": "Electrical Engineering and Computer Science University of Michigan",
+     "reviewer": "claude-s3-d0104-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Decision D-0104 (2026-12-02): the PI has left Michigan, so only his own site from his Michigan time counts; the Wayback capture below is dated inside his appointment window and names Michigan. The current page of this site presents him at another institution and is not the school lab website. (2021 capture of his Michigan EECS page; the live page now names Northeastern University.)"
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "kevin fu kevin fu professor acm fellow ieee fellow sloan research fellow dr dwight e h"
+   "verified_by": "hand_review",
+   "verification_reason": "Decision D-0104 (2026-12-02): the PI has left Michigan, so only his own site from his Michigan time counts; the Wayback capture below is dated inside his appointment window and names Michigan. The current page of this site presents him at another institution and is not the school lab website. (2021 capture of his Michigan EECS page; the live page now names Northeastern University.)",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20210411001023id_/http://web.eecs.umich.edu/~kevinfu/",
+    "rejected_url": null
+   },
+   "verification_quote": "kevin fu kevin fu associate professor ieee fellow dr dwight e harken memorial lecturer"
   },
   {
    "pi": "Yuanfang Guan",
@@ -15989,15 +16005,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://sites.google.com/view/shuhengz/home/bio",
-     "at": "2026-12-02T15:23:02Z",
-     "sha256": "c6c8bbd89c75881159d21526a56dec7433ebbe28fa5565003d124d5b4d66594c",
-     "name_quote": "Shuheng Zhou",
-     "tie_quote": "she served on the faculty at the University of Michigan (2010–2017)",
-     "reviewer": "claude-s3-michigan-1201",
+     "url": "https://web.archive.org/web/20160824210624id_/http://www-personal.umich.edu:80/~shuhengz/",
+     "at": "2026-12-02T22:20:00Z",
+     "sha256": "80d59aee0b83211cf86c22248711f59db4cc772d0e42b0912e312a5f6cdb1f22",
+     "name_quote": "Shuheng Zhou's Home Page",
+     "tie_quote": "I am an assistant professor of Statistics, and EECS (by courtesy), at the University of Michigan",
+     "reviewer": "claude-s3-d0104-1202",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-02",
-     "note": "Her own Google Sites homepage (now UC Riverside) found by web search; the bio page states her Michigan faculty years 2010-2017."
+     "note": "Decision D-0104 (2026-12-02): the PI has left Michigan, so only her own site from her Michigan time counts; this Wayback capture (2016) of her umich.edu personal page is dated inside her appointment window and names Michigan. Her later Google Sites page presents her at the University of California, Riverside and is not the school lab website."
     }
    ],
    "places_checked": [
@@ -16010,35 +16026,41 @@
    "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://sites.google.com/view/shuhengz/home/bio",
+   "url": "https://web.archive.org/web/20160824210624id_/http://www-personal.umich.edu:80/~shuhengz/",
    "kind": "pi_homepage",
-   "sha256": "c6c8bbd89c75881159d21526a56dec7433ebbe28fa5565003d124d5b4d66594c",
+   "sha256": "80d59aee0b83211cf86c22248711f59db4cc772d0e42b0912e312a5f6cdb1f22",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://sites.google.com/view/shuhengz/home/bio",
-     "at": "2026-12-02T15:23:02Z",
-     "sha256": "c6c8bbd89c75881159d21526a56dec7433ebbe28fa5565003d124d5b4d66594c",
-     "name_quote": "Shuheng Zhou",
-     "tie_quote": "she served on the faculty at the University of Michigan (2010–2017)",
-     "reviewer": "claude-s3-michigan-1201",
+     "url": "https://web.archive.org/web/20160824210624id_/http://www-personal.umich.edu:80/~shuhengz/",
+     "at": "2026-12-02T22:20:00Z",
+     "sha256": "80d59aee0b83211cf86c22248711f59db4cc772d0e42b0912e312a5f6cdb1f22",
+     "name_quote": "Shuheng Zhou's Home Page",
+     "tie_quote": "I am an assistant professor of Statistics, and EECS (by courtesy), at the University of Michigan",
+     "reviewer": "claude-s3-d0104-1202",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-02",
-     "note": "Her own Google Sites homepage (now UC Riverside) found by web search; the bio page states her Michigan faculty years 2010-2017."
+     "note": "Decision D-0104 (2026-12-02): the PI has left Michigan, so only her own site from her Michigan time counts; this Wayback capture (2016) of her umich.edu personal page is dated inside her appointment window and names Michigan. Her later Google Sites page presents her at the University of California, Riverside and is not the school lab website."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Her own Google Sites homepage (now UC Riverside) found by web search; the bio page states her Michigan faculty years 2010-2017.",
+   "verification_reason": "Decision D-0104 (2026-12-02): the PI has left Michigan, so only her own site from her Michigan time counts; this Wayback capture (2016) of her umich.edu personal page is dated inside her appointment window and names Michigan. Her later Google Sites page presents her at the University of California, Riverside and is not the school lab website.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://sites.google.com/view/shuhengz/home/bio",
+    "url": "https://web.archive.org/web/20160824210624id_/http://www-personal.umich.edu:80/~shuhengz/",
     "rejected_url": null
    },
-   "verification_quote": "shuheng zhou s homepage bio search this site embedded files skip to main content skip to"
+   "verification_quote": "shuheng zhou s home page shuheng zhou contact info phone 734 764 7732 office 445b west h",
+   "evidence": {
+    "url": "https://web.archive.org/web/20160824210624id_/http://www-personal.umich.edu:80/~shuhengz/",
+    "sha256": "80d59aee0b83211cf86c22248711f59db4cc772d0e42b0912e312a5f6cdb1f22",
+    "quote": "I am an assistant professor of Statistics, and EECS (by courtesy), at the University of Michigan",
+    "capture_url": "https://web.archive.org/web/20160824210624id_/http://www-personal.umich.edu:80/~shuhengz/"
+   }
   },
   {
    "pi": "Ehsan Afshari",
@@ -16465,9 +16487,9 @@
   {
    "pi": "Baris Kasikci",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
-   "audited_at": "2026-10-31T12:40:38+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T11:01:48+00:00",
    "checks": [
     {
      "source": "prior_labpage_pass_2026-10-22",
@@ -16589,17 +16611,16 @@
      "capture_url": null
     },
     {
-     "source": "department_listing_link",
-     "url": "http://www.bariskasikci.org/",
-     "on": "https://www.eecs.umich.edu/eecs/faculty/csefaculty.html",
-     "at": "2026-10-31T12:40:26+00:00",
-     "result": "listed",
-     "anchor": "Kasikci, Baris",
-     "linked_url": "http://www.bariskasikci.org/",
-     "source_sha256": "c3341d0b10b5d810236a65507cd3680ea24aa306e2b4bc7ccf06d44ebcf3982e",
-     "source_capture_url": "https://web.archive.org/web/20190724044614id_/https://www.eecs.umich.edu/eecs/faculty/csefaculty.html",
-     "provenance": "recovered_from_cached_listing_card",
-     "source_quote": "Kasikci, Baris"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20170928183111id_/http://www.bariskasikci.org/",
+     "at": "2026-12-02T22:10:00Z",
+     "sha256": "179c9616348e844c22feda0f60de7fd4c179bcc971357de16605057dcb7873e6",
+     "name_quote": "Baris Kasikci's Home Page",
+     "tie_quote": "I am an assistant professor in the Electrical Engineering and Computer Science Department at the University of Michigan",
+     "reviewer": "claude-s3-d0104-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Decision D-0104 (2026-12-02): the PI has left Michigan, so only his own site from his Michigan time counts; the Wayback capture below is dated inside his appointment window and names Michigan. The current page of this site presents him at another institution and is not the school lab website. (2017 capture; the live page now names the University of Washington.)"
     }
    ],
    "places_checked": [
@@ -16618,40 +16639,54 @@
    "checked_at": "2026-10-31T12:40:51+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "http://www.bariskasikci.org/",
-   "kind": "lab_site",
-   "people_page": "https://www.microsoft.com/en-us/research/group/cambridge-systems-and-networking/",
-   "alumni_page": null,
-   "pubs_page": "https://homes.cs.washington.edu/~baris/publications",
-   "found_via": "prior_labpage_pass_2026-10-22",
-   "listed_on": "https://www.eecs.umich.edu/eecs/faculty/csefaculty.html",
-   "sha256": "2a364832fdec2a7ac726a9dc5d6effac73702ff9a5551415282cfb8e37fc1a81",
+   "url": "https://web.archive.org/web/20170928183111id_/http://www.bariskasikci.org/",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "listed_on": "http://www.bariskasikci.org/",
+   "sha256": "179c9616348e844c22feda0f60de7fd4c179bcc971357de16605057dcb7873e6",
    "evidence": {
-    "url": "http://www.bariskasikci.org/",
-    "sha256": "2a364832fdec2a7ac726a9dc5d6effac73702ff9a5551415282cfb8e37fc1a81",
-    "quote": "Baris Kasikci's Home Page Baris Kasikci (~Buh-rish) How to pronounce my n"
+    "url": "https://web.archive.org/web/20170928183111id_/http://www.bariskasikci.org/",
+    "sha256": "179c9616348e844c22feda0f60de7fd4c179bcc971357de16605057dcb7873e6",
+    "quote": "I am an assistant professor in the Electrical Engineering and Computer Science Department at the University of Michigan",
+    "capture_url": "https://web.archive.org/web/20170928183111id_/http://www.bariskasikci.org/"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "http://www.bariskasikci.org/",
-     "on": "https://www.eecs.umich.edu/eecs/faculty/csefaculty.html",
-     "at": "2026-10-31T12:40:26+00:00",
-     "result": "listed",
-     "anchor": "Kasikci, Baris",
-     "linked_url": "http://www.bariskasikci.org/",
-     "source_sha256": "c3341d0b10b5d810236a65507cd3680ea24aa306e2b4bc7ccf06d44ebcf3982e",
-     "source_capture_url": "https://web.archive.org/web/20190724044614id_/https://www.eecs.umich.edu/eecs/faculty/csefaculty.html",
-     "provenance": "recovered_from_cached_listing_card",
-     "source_quote": "Kasikci, Baris"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20170928183111id_/http://www.bariskasikci.org/",
+     "at": "2026-12-02T22:10:00Z",
+     "sha256": "179c9616348e844c22feda0f60de7fd4c179bcc971357de16605057dcb7873e6",
+     "name_quote": "Baris Kasikci's Home Page",
+     "tie_quote": "I am an assistant professor in the Electrical Engineering and Computer Science Department at the University of Michigan",
+     "reviewer": "claude-s3-d0104-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Decision D-0104 (2026-12-02): the PI has left Michigan, so only his own site from his Michigan time counts; the Wayback capture below is dated inside his appointment window and names Michigan. The current page of this site presents him at another institution and is not the school lab website. (2017 capture; the live page now names the University of Washington.)"
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
+   "website_note": {
+    "replaced_url": "http://www.bariskasikci.org/",
+    "replaced_sha256": "2a364832fdec2a7ac726a9dc5d6effac73702ff9a5551415282cfb8e37fc1a81",
+    "replaced_kind": "lab_site",
+    "found_via": "prior_labpage_pass_2026-10-22",
+    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
+    "people_page": "https://www.microsoft.com/en-us/research/group/cambridge-systems-and-networking/",
+    "alumni_page": null,
+    "pubs_page": "https://homes.cs.washington.edu/~baris/publications"
+   },
    "verified": true,
-   "verification_quote": "baris kasikci s home page baris kasikci buh reesh buh rish how to pronounce my name i "
+   "verified_by": "hand_review",
+   "verification_reason": "Decision D-0104 (2026-12-02): the PI has left Michigan, so only his own site from his Michigan time counts; the Wayback capture below is dated inside his appointment window and names Michigan. The current page of this site presents him at another institution and is not the school lab website. (2017 capture; the live page now names the University of Washington.)",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20170928183111id_/http://www.bariskasikci.org/",
+    "rejected_url": null
+   },
+   "verification_quote": "baris kasikci s home page baris kasikci i am interested in making computer systems mor"
   },
   {
    "pi": "Hessam Mahdavifar",
@@ -21253,7 +21288,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-10-31T12:48:24+00:00",
+   "audited_at": "2026-12-02T11:05:56+00:00",
    "checks": [
     {
      "source": "prior_labpage_pass_2026-10-22",
@@ -21294,18 +21329,29 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "department_listing_link",
+     "source": "school_profile_link",
      "url": "http://andrewowens.com/",
-     "on": "https://ece.engin.umich.edu/people/directory/faculty/",
-     "at": "2026-10-30T12:21:59",
+     "on": "http://web.eecs.umich.edu/~fouhey//",
+     "at": "20250211060247",
      "result": "listed",
-     "anchor": "Website",
+     "anchor": "Andrew Owens",
      "linked_url": "http://andrewowens.com/",
-     "source_sha256": "2be4c4dfec96632eb5a4e372c652620a5fe381bdb8f93b8994f0d1c1a1e96626",
-     "source_capture_url": "https://web.archive.org/web/20231003095406id_/https://ece.engin.umich.edu/people/directory/faculty/",
-     "source_quote": "Owens, Andrew Assistant Professor, Electrical Engineering and Computer Science Research Interests: Computer vision Website Email: Phone: 734-615-7130 Office: 4231 EECS",
-     "provenance": "stored_listing_capture_scan",
-     "capture_timestamp": "20231003095406"
+     "href": "http://andrewowens.com/",
+     "source_sha256": "2b74757569a4ae28e39b1f5dbafbaa7277276358a0e1872ea51d918d3b7932ca",
+     "source_capture_url": "https://web.archive.org/web/20250211060247id_/http://web.eecs.umich.edu/~fouhey//",
+     "provenance": "recovered_from_archived_official_profile"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20210419003714id_/http://andrewowens.com/",
+     "at": "2026-12-02T22:10:00Z",
+     "sha256": "c1823b4b8d4685c1f2c63132f98b5f4d8d6fdcccd74243ab8d40006d1f833ec6",
+     "name_quote": "Andrew Owens",
+     "tie_quote": "I'm an assistant professor at The University of Michigan in the EECS department",
+     "reviewer": "claude-s3-d0104-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Decision D-0104 (2026-12-02): the PI has left Michigan, so only his own site from his Michigan time counts; the Wayback capture below is dated inside his appointment window and names Michigan. The current page of this site presents him at another institution and is not the school lab website. (2021 capture; the live page now names Cornell Tech.)"
     }
    ],
    "places_checked": [
@@ -21317,41 +21363,47 @@
    "checked_at": "2026-10-31T12:48:24+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "http://andrewowens.com/",
+   "url": "https://web.archive.org/web/20210419003714id_/http://andrewowens.com/",
    "kind": "pi_homepage",
    "people_page": "http://andrewowens.com/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "prior_labpage_pass_2026-10-22",
-   "listed_on": "https://ece.engin.umich.edu/people/directory/faculty/",
-   "sha256": "a7d02b9c4af0e70a594ff233ea487e4c7f8298220660ea85b30312ddd20824bc",
+   "found_via": "web_search_reviewed",
+   "listed_on": "http://web.eecs.umich.edu/~fouhey//",
+   "sha256": "c1823b4b8d4685c1f2c63132f98b5f4d8d6fdcccd74243ab8d40006d1f833ec6",
    "evidence": {
-    "url": "http://andrewowens.com/",
-    "sha256": "a7d02b9c4af0e70a594ff233ea487e4c7f8298220660ea85b30312ddd20824bc",
-    "quote": "Andrew Owens Andrew Owens Associate Professor of Computer Science Cornel"
+    "url": "https://web.archive.org/web/20210419003714id_/http://andrewowens.com/",
+    "sha256": "c1823b4b8d4685c1f2c63132f98b5f4d8d6fdcccd74243ab8d40006d1f833ec6",
+    "quote": "I'm an assistant professor at The University of Michigan in the EECS department",
+    "capture_url": "https://web.archive.org/web/20210419003714id_/http://andrewowens.com/"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "http://andrewowens.com/",
-     "on": "https://ece.engin.umich.edu/people/directory/faculty/",
-     "at": "2026-10-30T12:21:59",
-     "result": "listed",
-     "anchor": "Website",
-     "linked_url": "http://andrewowens.com/",
-     "source_sha256": "2be4c4dfec96632eb5a4e372c652620a5fe381bdb8f93b8994f0d1c1a1e96626",
-     "source_capture_url": "https://web.archive.org/web/20231003095406id_/https://ece.engin.umich.edu/people/directory/faculty/",
-     "source_quote": "Owens, Andrew Assistant Professor, Electrical Engineering and Computer Science Research Interests: Computer vision Website Email: Phone: 734-615-7130 Office: 4231 EECS",
-     "provenance": "stored_listing_capture_scan",
-     "capture_timestamp": "20231003095406"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20210419003714id_/http://andrewowens.com/",
+     "at": "2026-12-02T22:10:00Z",
+     "sha256": "c1823b4b8d4685c1f2c63132f98b5f4d8d6fdcccd74243ab8d40006d1f833ec6",
+     "name_quote": "Andrew Owens",
+     "tie_quote": "I'm an assistant professor at The University of Michigan in the EECS department",
+     "reviewer": "claude-s3-d0104-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Decision D-0104 (2026-12-02): the PI has left Michigan, so only his own site from his Michigan time counts; the Wayback capture below is dated inside his appointment window and names Michigan. The current page of this site presents him at another institution and is not the school lab website. (2021 capture; the live page now names Cornell Tech.)"
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "andrew owens andrew owens associate professor of computer science cornell tech email pl"
+   "verified_by": "hand_review",
+   "verification_reason": "Decision D-0104 (2026-12-02): the PI has left Michigan, so only his own site from his Michigan time counts; the Wayback capture below is dated inside his appointment window and names Michigan. The current page of this site presents him at another institution and is not the school lab website. (2021 capture; the live page now names Cornell Tech.)",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20210419003714id_/http://andrewowens.com/",
+    "rejected_url": null
+   },
+   "verification_quote": "andrew owens andrew owens please turn on javascript to view email address office eecs 4"
   },
   {
    "pi": "Qing Qu",
@@ -40939,15 +40991,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://congshi-research.github.io/",
-     "at": "2026-12-02T15:37:10Z",
-     "sha256": "f443236c196df0fbdababbe6200a9356b190bc90cb0a06060a3b578e5a778026",
+     "url": "https://web.archive.org/web/20190606174417id_/http://www-personal.umich.edu:80/~shicong/",
+     "at": "2026-12-02T22:10:00Z",
+     "sha256": "60352eb5dc0c7238f86a7bf588c70d31b830e95ce9552b43d590e25de165b21d",
      "name_quote": "Cong Shi",
-     "tie_quote": "Department of Industrial and Operations Engineering at the University of Michigan, Ann Arbor, from 2012 to 2023",
-     "reviewer": "claude-s3-michigan-1201",
+     "tie_quote": "Associate Professor Department of Industrial & Operations Engineering University of Michigan",
+     "reviewer": "claude-s3-d0104-1202",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-02",
-     "note": "Own site congshi-research.github.io found via web search and the register CV link; he has since moved to Miami and the page records his Michigan IOE years 2012-2023."
+     "note": "Decision D-0104 (2026-12-02): the PI has left Michigan, so only his own site from his Michigan time counts; the Wayback capture below is dated inside his appointment window and names Michigan. The current page of this site presents him at another institution and is not the school lab website. (2019 capture of his umich.edu personal page, the one his 2021 IOE profile links; his later congshi-research.github.io page presents him at the University of Miami.)"
     }
    ],
    "places_checked": [
@@ -40959,35 +41011,41 @@
    "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://congshi-research.github.io/",
+   "url": "https://web.archive.org/web/20190606174417id_/http://www-personal.umich.edu:80/~shicong/",
    "kind": "pi_homepage",
-   "sha256": "f443236c196df0fbdababbe6200a9356b190bc90cb0a06060a3b578e5a778026",
+   "sha256": "60352eb5dc0c7238f86a7bf588c70d31b830e95ce9552b43d590e25de165b21d",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://congshi-research.github.io/",
-     "at": "2026-12-02T15:37:10Z",
-     "sha256": "f443236c196df0fbdababbe6200a9356b190bc90cb0a06060a3b578e5a778026",
+     "url": "https://web.archive.org/web/20190606174417id_/http://www-personal.umich.edu:80/~shicong/",
+     "at": "2026-12-02T22:10:00Z",
+     "sha256": "60352eb5dc0c7238f86a7bf588c70d31b830e95ce9552b43d590e25de165b21d",
      "name_quote": "Cong Shi",
-     "tie_quote": "Department of Industrial and Operations Engineering at the University of Michigan, Ann Arbor, from 2012 to 2023",
-     "reviewer": "claude-s3-michigan-1201",
+     "tie_quote": "Associate Professor Department of Industrial & Operations Engineering University of Michigan",
+     "reviewer": "claude-s3-d0104-1202",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-02",
-     "note": "Own site congshi-research.github.io found via web search and the register CV link; he has since moved to Miami and the page records his Michigan IOE years 2012-2023."
+     "note": "Decision D-0104 (2026-12-02): the PI has left Michigan, so only his own site from his Michigan time counts; the Wayback capture below is dated inside his appointment window and names Michigan. The current page of this site presents him at another institution and is not the school lab website. (2019 capture of his umich.edu personal page, the one his 2021 IOE profile links; his later congshi-research.github.io page presents him at the University of Miami.)"
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Own site congshi-research.github.io found via web search and the register CV link; he has since moved to Miami and the page records his Michigan IOE years 2012-2023.",
+   "verification_reason": "Decision D-0104 (2026-12-02): the PI has left Michigan, so only his own site from his Michigan time counts; the Wayback capture below is dated inside his appointment window and names Michigan. The current page of this site presents him at another institution and is not the school lab website. (2019 capture of his umich.edu personal page, the one his 2021 IOE profile links; his later congshi-research.github.io page presents him at the University of Miami.)",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://congshi-research.github.io/",
+    "url": "https://web.archive.org/web/20190606174417id_/http://www-personal.umich.edu:80/~shicong/",
     "rejected_url": null
    },
-   "verification_quote": "cong shi cong shi home research curriculum vitae cong shi cong alex shi professor of "
+   "verification_quote": "cong shi cong shi home research curriculum vitae cong shi cong shi associate professo",
+   "evidence": {
+    "url": "https://web.archive.org/web/20190606174417id_/http://www-personal.umich.edu:80/~shicong/",
+    "sha256": "60352eb5dc0c7238f86a7bf588c70d31b830e95ce9552b43d590e25de165b21d",
+    "quote": "Associate Professor Department of Industrial & Operations Engineering University of Michigan",
+    "capture_url": "https://web.archive.org/web/20190606174417id_/http://www-personal.umich.edu:80/~shicong/"
+   }
   },
   {
    "pi": "Daniel Bruder",
