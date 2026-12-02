@@ -361,22 +361,26 @@ def lab_stats(lp, V, p0, p1, ref_years, seed_year, rng, B_perm, minn=5):
         # direction: the seed year's far papers (z_lab top quartile) and AI-heavy papers (ai share top quartile), offsets from the p0 centroid
         isd = np.flatnonzero(y == seed_year)
         if len(isd) >= 4 and np.linalg.norm(u) > 0:
-            k = int(np.ceil(len(isd) / 4))
             z = g['z_lab'].to_numpy()[isd]
             a_ = ai[isd]
             for nm, key in (('far', z), ('ai', a_)):
                 ok = ~np.isnan(key)
                 if ok.sum() < 4:
                     continue
+                k = int(np.ceil(ok.sum() / 4))
                 top = isd[ok][np.argsort(-key[ok], kind='stable')[:k]]
-                v = X[top].mean(0) - m0
-                r['cos_' + nm] = float(u @ v / (np.linalg.norm(u) * np.linalg.norm(v)))
-                perm = np.empty(B_perm)
-                for b in range(B_perm):
-                    pick = rng.choice(isd[ok], size=k, replace=False)
-                    w_ = X[pick].mean(0) - m0
-                    perm[b] = u @ w_ / (np.linalg.norm(u) * np.linalg.norm(w_))
-                cosd.append((nm, lab, perm))
+                allm = X[isd[ok]].mean(0)
+                for rel in (False, True):      # rel: the offset of the subset from the seed year's own mean (removes the common 2023 direction)
+                    ref0 = allm if rel else m0
+                    v = X[top].mean(0) - ref0
+                    name = nm + ('_rel' if rel else '')
+                    r['cos_' + name] = float(u @ v / (np.linalg.norm(u) * np.linalg.norm(v)))
+                    perm = np.empty(B_perm)
+                    for b in range(B_perm):
+                        pick = rng.choice(isd[ok], size=k, replace=False)
+                        w_ = X[pick].mean(0) - ref0
+                        perm[b] = u @ w_ / (np.linalg.norm(u) * np.linalg.norm(w_))
+                    cosd.append((name, lab, perm))
         rows.append(r)
     return pd.DataFrame(rows), cosd
 
@@ -423,7 +427,7 @@ def analyse(lt, cosd, B, rng, tag):
                              for k, g in lt.groupby('tert', observed=True)}
     # direction test: mean over labs of cos(displacement, offset of the seed-year far papers) vs the same under random same-size subsets of that year's papers
     dr = {}
-    for nm in ('far', 'ai'):
+    for nm in ('far', 'ai', 'far_rel', 'ai_rel'):
         col = 'cos_' + nm
         if col not in lt:
             continue
