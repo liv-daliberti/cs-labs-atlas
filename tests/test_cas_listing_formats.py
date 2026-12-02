@@ -107,3 +107,18 @@ def test_casia_2016_table_reads_sourcedb_text_links_only():
     assert [r['name_listed'] for r in rows] == ['常红星', '程健']
     assert rows[0]['titles'] == ['研究员(正高级工程师）'] and rows[0]['profile'].endswith('t1.html')
     assert len(F.FORMATS['cas_casia_old'][0](CASIA)) == 2 and len(F.FORMATS['cas_casia_old'][0](CASIA_2016)) == 2
+
+
+UCAS = ('<html><body><form><div class="b-pagecontent "><ul class="b-listphoto b-listimg" ><!-- comment -->'
+        '<li><a class="bl-photo" href="/index.php/zh-CN/people/2283-huang-qingming2"><img src="a.jpg"/></a>'
+        '<div class="bl-bar"><a class="bl-link" href="/index.php/zh-CN/people/2283-huang-qingming2"> HUANG Qingming </a></div>'
+        '<div class="bl-info">Post: Executive Dean, Professor</div><div class="bl-info">Research Area: Computer Vision</div></li>'
+        '<li><div class="bl-bar"><a class="bl-link" href="/index.php/zh-CN/people/2282-zhang-yuqing">ZHANG Yuqing</a></div>'
+        '<div class="bl-info">Post: Vice Dean, Professor</div></li></ul></div></form></body></html>')
+
+
+def test_ucas_joomla_list_reads_name_and_post():
+    rows = F.FORMATS['cas_ucas_joomla'][0](UCAS)
+    assert [r['name_listed'] for r in rows] == ['HUANG Qingming', 'ZHANG Yuqing']
+    assert rows[0]['titles'] == ['Executive Dean, Professor'] and rows[1]['profile'].endswith('2282-zhang-yuqing')
+    assert F.FORMATS['cas_ucas_joomla'][1].search(UCAS)

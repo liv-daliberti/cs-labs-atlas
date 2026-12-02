@@ -4411,3 +4411,24 @@ def cas_casia_old(h):
 
 FORMATS['cas_iscas_names'] = (cas_iscas_names, re.compile(r'(?!)'))
 FORMATS['cas_casia_old'] = (cas_casia_old, re.compile(r'(?!)'))
+
+
+def cas_ucas_joomla(h):
+    """UCAS School of Computer Science and Technology (scce.ucas.ac.cn/index.php/zh-CN/people/professors, associate-professors, 2022H2-2026): a Joomla
+    `ul.b-listphoto`; each `li` has `a.bl-link` (Latin name, family name first) and `div.bl-info` lines 'Post: ...' (title) and 'Research Area: ...'."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for li in soup.select('ul.b-listphoto > li'):
+        link = li.select_one('a.bl-link')
+        name = ' '.join(link.get_text(' ', strip=True).split()) if link else ''
+        post = ''
+        for info in li.select('div.bl-info'):
+            text = ' '.join(info.get_text(' ', strip=True).split())
+            if text.startswith('Post:'):
+                post = text[5:].strip()
+        if name:
+            out.append(dict(name_listed=name, titles=[post] if post else [], homepage=None, division=None, profile=link['href']))
+    return out
+
+
+FORMATS['cas_ucas_joomla'] = (cas_ucas_joomla, re.compile(r'class="b-listphoto'))
