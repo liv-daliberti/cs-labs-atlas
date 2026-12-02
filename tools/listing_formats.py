@@ -4443,8 +4443,30 @@ def snu_cse_any(h):
     return snu_cse_drupal_rows(h) if 'views-field-field-title' in h else snu_cse_next_cards(h)
 
 
+def snu_ee_emeritus(h):
+    """SNU Electrical and Computer Engineering emeritus and former faculty (ee.snu.ac.kr/faculty/emeritus-professor, -2023): ul.img-list-col5 cards,
+    p.name '이승원 <span>명예교수</span>' and p.tit '재직기간 1948.9~1988.8' (service years, kept as the second title line); photos are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for box in soup.select('ul.img-list-col5 div.box'):
+        nm = box.select_one('p.name')
+        if not nm:
+            continue
+        rank_el = nm.find('span')
+        rank = ' '.join(rank_el.get_text(' ', strip=True).split()) if rank_el else ''
+        full = ' '.join(nm.get_text(' ', strip=True).split())
+        name = full[:full.rfind(rank)].strip() if rank and full.endswith(rank) else full
+        tit = box.select_one('p.tit')
+        tenure = ' '.join(tit.get_text(' ', strip=True).split()) if tit else ''
+        if name and rank:
+            out.append(dict(name_listed=name, titles=[x for x in (rank, tenure) if x], homepage=None, division=None))
+    return out
+
+
 def snu_ece_any(h):
-    """One format for every SNU ECE era: the <dl> list on ee/ece.snu.ac.kr/faculty/professor (-2023) or the prof-wrap cards (2024-)."""
+    """One format for every SNU ECE era and list: the <dl> list on ee/ece.snu.ac.kr/faculty/professor (-2023), the emeritus cards, or the prof-wrap cards (2024-)."""
+    if 'class="img-list-col5' in h:
+        return snu_ee_emeritus(h)
     return snu_ece_prof_wrap(h) if 'class="prof-wrap' in h else snu_ee_dl_rows(h)
 
 
@@ -4488,3 +4510,29 @@ def snu_gsai_cards(h):
 
 
 FORMATS['snu_gsai_cards'] = (snu_gsai_cards, re.compile(r'(?!)'))
+
+
+def snu_gsds_ko_h3(h):
+    """SNU Graduate School of Data Science faculty, Drupal era (gsds.snu.ac.kr/ko/faculty, 2019-2022): '<h3>name <span>/ rank (role)</span></h3>' per person
+    inside the page body, each followed by a table (photo, Homepage link, research line, career, office and e-mail: only the Homepage link is kept)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for h3 in soup.find_all('h3'):
+        text = ' '.join(h3.get_text(' ', strip=True).split())
+        if ' / ' not in text and '/' not in text:
+            continue
+        name, title = (x.strip() for x in text.split('/', 1))
+        tbl = h3.find_next_sibling('table')
+        home = next((a['href'].strip() for a in (tbl.find_all('a', href=True) if tbl else []) if a['href'].startswith('http') and 'mailto' not in a['href']), None)
+        if name and title:
+            out.append(dict(name_listed=name, titles=[title], homepage=home, division=None))
+    return out
+
+
+def snu_gsds_any(h):
+    """One format for every SNU GSDS era: the 2023- people cards or the 2019-2022 Drupal h3 list."""
+    return snu_gsds_people(h) if '/people-post/' in h else snu_gsds_ko_h3(h)
+
+
+FORMATS['snu_gsds_ko_h3'] = (snu_gsds_ko_h3, re.compile(r'(?!)'))
+FORMATS['snu_gsds_any'] = (snu_gsds_any, re.compile(r'(?!)'))

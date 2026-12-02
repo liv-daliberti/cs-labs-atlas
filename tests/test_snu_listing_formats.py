@@ -77,3 +77,19 @@ def test_snu_gsai_cards_take_hangul_name_and_title_labels():
     fmt, rows = parse(card('강유', '전공주임, 교수', 'Kang, U') + card('최준원', '부교수', 'Choi') + '<article><h2>no labels</h2></article>', 'snu_gsai_cards')
     assert [(r['name_listed'], r['titles']) for r in rows] == [('강유', ['전공주임, 교수']), ('최준원', ['부교수'])]
     assert '880' not in str(rows)
+
+
+def test_snu_gsds_ko_h3_reads_name_slash_rank_and_the_homepage_link():
+    html = ('<div><h3>차상균 <span style="font-size: 14px;">/ 교수 (원장) </span></h3><table><tr><td><p><a href="http://kdb.snu.ac.kr/chask/">Homepage</a></p>'
+            '<p>942동 413호 / <a href="mailto:chask@snu.ac.kr">chask@snu.ac.kr</a></p></td></tr></table>'
+            '<h3>Wen-Syan Li <span>/ 교수 </span></h3><h3>수정요청</h3></div>')
+    fmt, rows = parse(html, 'snu_gsds_any')
+    assert rows == [dict(name_listed='차상균', titles=['교수 (원장)'], homepage='http://kdb.snu.ac.kr/chask/', division=None),
+                    dict(name_listed='Wen-Syan Li', titles=['교수'], homepage=None, division=None)]
+
+
+def test_snu_ee_emeritus_keeps_rank_and_service_years():
+    html = ('<ul class="img-list-col5"><li><div class="box"><img alt="이승원"/><p class="name">이승원 <span>명예교수</span></p>'
+            '<p class="tit">재직기간 <span>1948.9~1988.8</span></p></div></li></ul>')
+    fmt, rows = parse(html, 'snu_ece_any')
+    assert rows == [dict(name_listed='이승원', titles=['명예교수', '재직기간 1948.9~1988.8'], homepage=None, division=None)]
