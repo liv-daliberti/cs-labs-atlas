@@ -4345,3 +4345,68 @@ def upenn_seas_directory_php(h):
 
 
 FORMATS['upenn_seas_directory_php'] = (upenn_seas_directory_php, re.compile(r'(?!)'))
+
+
+# ---- Seoul National University (snu, 2026-12): the CSE Drupal list (2016-) and the Next.js card grid (2024-).
+def snu_cse_drupal_rows(h):
+    """SNU CSE faculty (cse.snu.ac.kr/people/faculty and /en/people/faculty, Drupal era): li.views-row, name in .views-field-title, rank in
+    .views-field-field-title, the person page as `profile`; lab, telephone and the spam-spanned e-mail are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for li in soup.select('li.views-row'):
+        n = li.select_one('.views-field-title')
+        t = li.select_one('.views-field-field-title')
+        name = ' '.join(n.get_text(' ', strip=True).split()) if n else ''
+        title = ' '.join(t.get_text(' ', strip=True).split()) if t else ''
+        a = n.find('a', href=True) if n else None
+        if name and title:
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=a['href'].strip() if a else None))
+    return out
+
+
+def snu_cse_next_cards(h):
+    """SNU CSE faculty (cse.snu.ac.kr/en/people/faculty, 2024-): one <article> per person under an <h2>/<h3> group heading (교수진 / 객원교수) (Faculty / Adjunct ...); the name is
+    the bold span of the card's text link, the rank the <p><span> under it; lab, telephone and e-mail are dropped. The group heading is kept as a title line."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, group = [], None
+    for el in soup.find_all(['h2', 'h3', 'article']):
+        if el.name != 'article':
+            group = ' '.join(el.get_text(' ', strip=True).split()) or None
+            continue
+        link = next((a for a in el.find_all('a', href=True) if a.find('span') and not a.find('img')), None)
+        if not link:
+            continue
+        name = ' '.join(link.find('span').get_text(' ', strip=True).split())
+        p = link.find('p')
+        rank = ' '.join(p.get_text(' ', strip=True).split()) if p else ''
+        if name and (rank or group):   # a visiting entry may print no rank: the group heading is its title line
+            out.append(dict(name_listed=name, titles=[x for x in (rank, group) if x], homepage=None, division=group, profile=link['href'].strip()))
+    return out
+
+
+FORMATS['snu_cse_drupal_rows'] = (snu_cse_drupal_rows, re.compile(r'class="views-field views-field-field-title"'))
+FORMATS['snu_cse_next_cards'] = (snu_cse_next_cards, re.compile(r'href="/(?:en/)?people/faculty/\d+"'))
+
+
+def snu_ee_dl_rows(h):
+    """SNU Electrical and Computer Engineering (ee.snu.ac.kr / ece.snu.ac.kr /faculty/professor, 2016-2023): one <dl> per person, the Hangul name in
+    span.name and the rank after the slash in the same <p> ('김용권 / 교수'); the person page (profid) is `profile` and the lab link under the list
+    is the homepage; telephone, e-mail and research keywords are dropped. The page prints Hangul names only. Every person is on one page (no pager)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for dl in soup.find_all('dl'):
+        nm = dl.select_one('dd span.name')
+        if not nm:
+            continue
+        name = ' '.join(nm.get_text(' ', strip=True).split())
+        p = nm.find_parent('p')
+        title = ' '.join(p.get_text(' ', strip=True).split()) if p else ''
+        title = title.split('/', 1)[1].strip() if '/' in title else ''
+        a = nm.find('a', href=True)
+        home = next((x['href'].strip() for x in dl.select('ul a[href^="http"]')), None)
+        if name and title:
+            out.append(dict(name_listed=name, titles=[title], homepage=home, division=None, profile=a['href'].strip() if a else None))
+    return out
+
+
+FORMATS['snu_ee_dl_rows'] = (snu_ee_dl_rows, re.compile(r'<span class="name"><a href="/faculty/professor\?mode=view'))
