@@ -4719,3 +4719,29 @@ FORMATS['mpg_sp_faculty_bios'] = (mpg_sp_faculty_bios, re.compile(r'<p[^>]*><str
 
 mpg_inf_departments_any = _first_parse(mpg_inf_departments_2022, mpg_inf_departments_2017)   # one slot spans both site eras
 FORMATS['mpg_inf_departments_any'] = (mpg_inf_departments_any, re.compile(r'(?!)'))
+
+
+def mpg_mpgde_institute_directors(h):
+    """A Max Planck Society institute page on www.mpg.de (e.g. /1342929/intelligent-systems-tuebingen), 'Directors' tab: `#members-list` holds one
+    `div.teaser` per director, name link `a.h2` (a retired director prints ', em.') and `p.topic` ('Department Perceiving Systems'). Contact lines are
+    never kept. Title 'Directors' is the tab's own label; the department is the division; 'em.' becomes an emeritus title. A site with one or two
+    directors is normal, so its slot names `min_entries`."""
+    soup = BeautifulSoup(h, 'html.parser')
+    box = soup.select_one('#members-list')
+    out = []
+    for t in (box.select('div.teaser') if box else []):
+        link = t.select_one('a.h2')
+        topic = t.select_one('p.topic')
+        if not link or not topic:
+            continue
+        printed = ' '.join(link.get_text(' ', strip=True).split())
+        dept = ' '.join(topic.get_text(' ', strip=True).split())
+        em = bool(re.search(r',\s*em\.?$', printed))
+        name = re.sub(r',\s*em\.?$', '', printed).strip()
+        if name and dept:
+            out.append(dict(name_listed=name, titles=[dept, 'Directors'] + (['em.'] if em else []), homepage=None, division=re.sub(r'^Department\s+', '', dept),
+                            profile=link.get('href'), quote_parts=[printed, dept, 'Directors']))
+    return out
+
+
+FORMATS['mpg_mpgde_institute_directors'] = (mpg_mpgde_institute_directors, re.compile(r'id="members-list"'))

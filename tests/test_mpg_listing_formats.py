@@ -105,3 +105,24 @@ def test_mpg_sp_faculty_bios_first_sentence_is_the_title():
 def test_mpg_inf_departments_any_reads_both_site_eras():
     assert [r['name_listed'] for r in F.mpg_inf_departments_any(INF_2017)][:1] == ['Kurt Mehlhorn']
     assert [r['name_listed'] for r in F.mpg_inf_departments_any(INF_2022)][:1] == ['Danupon Na Nongkai']
+
+
+# Trimmed from the live capture of www.mpg.de/1342929/intelligent-systems-tuebingen stored in school-captures.sqlite (2026-12-02).
+MPGDE_TUE = '''<div class="teaser-list tab-pane active collapse" id="leitung"><div id="members-list">
+<div class="teaser teaser-horizontal"><div class="row"><div class="col-sm-8"><div class="text-box"><div class="meta-information">
+<a class="h2 green" href="/17065604/intelligent-systems-tuebingen-hardt">Moritz Hardt</a></div><div>
+<p class="topic">Department Social Foundations of Computation</p><div class="phone"><a href="tel:+497071601-1788">+49 7071 601-1788</a></div>
+<div class="email"><a href="mailto:x">kloehr@...</a></div></div></div></div></div></div>
+<div class="teaser teaser-horizontal"><div class="row"><div class="col-sm-8"><div class="text-box"><div class="meta-information">
+<a class="h2 green" href="/x/black">Michael J. Black, em.</a></div><div><p class="topic">Department Perceiving Systems</p></div></div></div></div></div>
+</div></div>'''
+
+
+def test_mpg_mpgde_institute_directors_keeps_department_and_emeritus_marker():
+    fmt, rows = F.parse(MPGDE_TUE)
+    assert fmt == 'mpg_mpgde_institute_directors'
+    assert [(r['name_listed'], r['division'], r['titles']) for r in rows] == [
+        ('Moritz Hardt', 'Social Foundations of Computation', ['Department Social Foundations of Computation', 'Directors']),
+        ('Michael J. Black', 'Perceiving Systems', ['Department Perceiving Systems', 'Directors', 'em.'])]
+    assert rows[1]['quote_parts'] == ['Michael J. Black, em.', 'Department Perceiving Systems', 'Directors']
+    assert 'tel:' not in str(rows) and '@' not in str(rows)
