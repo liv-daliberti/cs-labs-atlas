@@ -4772,3 +4772,48 @@ def mpg_cis_institute_directors(h):
 
 
 FORMATS['mpg_cis_institute_directors'] = (mpg_cis_institute_directors, re.compile(r'<h[234][^>]*>\s*Directors[^<]*</h[234]>'))
+
+
+def columbia_cs_table(h):
+    """Columbia CS faculty page 2016-2017 (www.cs.columbia.edu/people/faculty): two table.listPersons (Faculty, then 'Faculty Emeritus and Former Faculty');
+    per person td[id$=-bio-N] holding the name link ('Aho, Alfred&nbsp;V.'), the title(s) as <font size=2> text ('<br>'-separated lines) and, after it,
+    Office/Phone/E-mail/Research Interests (all dropped). The table order gives `division`."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for k, table in enumerate(soup.select('table.listPersons')):
+        group = 'Faculty' if k == 0 else 'Faculty Emeritus and Former Faculty'
+        for td in table.select('td[id*="-bio-"]'):
+            a = td.find('a')
+            f = td.find('font')
+            if a is None:
+                continue
+            name = ' '.join(a.get_text(' ', strip=True).split())
+            titles = [' '.join(x.split()) for x in (f.get_text('\n').split('\n') if f else []) if x.strip()]
+            if name and titles:
+                out.append(dict(name_listed=name, titles=titles, homepage=a.get('href'), division=group, profile=None))
+    return out
+
+
+FORMATS['columbia_cs_table'] = (columbia_cs_table, re.compile(r'class="listPersons"'))
+
+
+def columbia_cs_wp_rows(h):
+    """Columbia CS WordPress faculty page 2018- (www.cs.columbia.edu/people/faculty/): div.faculty-row, name in span.faculty-name > a ('Allen, Peter Kirby'),
+    the title(s) in div.faculty-title > small; the page holds the Faculty section and, after <a id=emeritus>, 'Faculty Emeritus and Former Professors' (kept
+    as `division`). The contact-info block (office, phone, e-mail) and interests are dropped."""
+    cut = h.find('id="emeritus"')
+    out = []
+    for part, group in ((h if cut < 0 else h[:cut], 'Faculty'), ('' if cut < 0 else h[cut:], 'Faculty Emeritus and Former Professors')):
+        for row in BeautifulSoup(part, 'html.parser').select('div.faculty-row'):
+            a = row.select_one('span.faculty-name a')
+            t = row.select_one('div.faculty-title small')
+            if a is None or t is None:
+                continue
+            name = ' '.join(a.get_text(' ', strip=True).split())
+            titles = [' '.join(x.split()) for x in t.get_text('\n').split('\n') if x.strip()]
+            if name and titles:
+                out.append(dict(name_listed=name, titles=titles, homepage=a.get('href'), division=group, profile=None))
+    return out
+
+
+FORMATS['columbia_cs_wp_rows'] = (columbia_cs_wp_rows, re.compile(r'class="faculty-name-and-title"|faculty-row'))
