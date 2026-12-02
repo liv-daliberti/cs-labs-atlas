@@ -13,7 +13,7 @@ set -euo pipefail
 export SNAPSHOT_REPO="${SNAPSHOT_REPO:-${SLURM_SUBMIT_DIR:?}}"
 . "$CS_ATLAS_CODE/tools/job_code_snapshot.sh" || exit 1
 export LD_LIBRARY_PATH="$CS_ATLAS_ENV_LIB${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
-export CS_ATLAS_EMBEDDINGS=${CS_ATLAS_EMBEDDINGS:-/n/fs/resemble/homogenizing-science/studies/homogenization/work/ai40-20261130/emb} CS_ATLAS_AI_SCHOOLS=all
+export CS_ATLAS_EMBEDDINGS=/n/fs/resemble/homogenizing-science/studies/homogenization/work/ai40-20261130/emb CS_ATLAS_AI_SCHOOLS=all   # forced: paths.sh may have exported the old 9-school store
 export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 MKL_NUM_THREADS=4
 cd "$CS_ATLAS_AI_WRITING/labrel"
 case "${1:-run}" in

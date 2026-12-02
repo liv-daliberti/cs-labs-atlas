@@ -107,6 +107,8 @@ def load(space):
     idx, V = LR.space(space, df)
     sub = df.iloc[idx].reset_index(drop=True)
     sub['r'] = np.arange(len(sub))
+    if space.startswith('abs:'):
+        assert len(sub) > 200000, f'{space}: only {len(sub)} papers; CS_ATLAS_EMBEDDINGS points at the old 9-school store'
     lp = pd.read_parquet(LR.OUT / f'measures_{LR.safe(space)}.parquet')
     lp = lp[lp['z_lab'].notna()].copy()
     # the measures were written from the same df/space call: r must line up with this sub
