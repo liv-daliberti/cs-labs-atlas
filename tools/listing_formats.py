@@ -4463,10 +4463,34 @@ def snu_ee_emeritus(h):
     return out
 
 
+def snu_ece_emeritus_cards(h):
+    """SNU ECE emeritus and former faculty, new site (ece.snu.ac.kr/research-faculty/faculty/emeritus, 2024-): div.portfolio-desc.ece with
+    '<h3>故 양흥석 <em>명예교수</em></h3><span>1948.09 ~ 1989.02</span>'. The deceased marker 故 stays in `quote_name` only."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for d in soup.select('div.portfolio-desc.ece'):
+        h3 = d.find('h3')
+        em = h3.find('em') if h3 else None
+        if not em:
+            continue
+        rank = ' '.join(em.get_text(' ', strip=True).split())
+        em.extract()
+        printed = ' '.join(h3.get_text(' ', strip=True).split())
+        name = printed.lstrip('故').strip()
+        sp = d.find('span')
+        tenure = ' '.join(sp.get_text(' ', strip=True).split()) if sp else ''
+        if name and rank:
+            out.append(dict(name_listed=name, titles=[x for x in (rank, tenure) if x], homepage=None, division=None,
+                            **({'quote_name': printed} if printed != name else {})))
+    return out
+
+
 def snu_ece_any(h):
     """One format for every SNU ECE era and list: the <dl> list on ee/ece.snu.ac.kr/faculty/professor (-2023), the emeritus cards, or the prof-wrap cards (2024-)."""
     if 'class="img-list-col5' in h:
         return snu_ee_emeritus(h)
+    if 'portfolio-desc ece' in h:
+        return snu_ece_emeritus_cards(h)
     return snu_ece_prof_wrap(h) if 'class="prof-wrap' in h else snu_ee_dl_rows(h)
 
 

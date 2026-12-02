@@ -93,3 +93,11 @@ def test_snu_ee_emeritus_keeps_rank_and_service_years():
             '<p class="tit">재직기간 <span>1948.9~1988.8</span></p></div></li></ul>')
     fmt, rows = parse(html, 'snu_ece_any')
     assert rows == [dict(name_listed='이승원', titles=['명예교수', '재직기간 1948.9~1988.8'], homepage=None, division=None)]
+
+
+def test_snu_ece_emeritus_cards_keep_deceased_marker_in_the_quote_only():
+    html = ('<div class="portfolio-desc ece"><h3> 故 양흥석 <em>명예교수</em></h3><span>1948.09 ~ 1989.02</span></div>'
+            '<div class="portfolio-desc ece"><h3> 박영문 <em>명예교수</em></h3><span>1963.08 ~ 1998.02</span></div>')
+    rows = parse(html, 'snu_ece_any')[1]
+    assert rows == [dict(name_listed='양흥석', titles=['명예교수', '1948.09 ~ 1989.02'], homepage=None, division=None, quote_name='故 양흥석'),
+                    dict(name_listed='박영문', titles=['명예교수', '1963.08 ~ 1998.02'], homepage=None, division=None)]
