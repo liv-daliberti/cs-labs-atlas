@@ -32,11 +32,12 @@ from types import SimpleNamespace
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent))
+sys.path.insert(0, str(HERE.parent / 'diversity'))      # fieldft.main does the same: `common.passages`
 import e32  # noqa: E402
 import fieldft  # noqa: E402
 
 RUN_ID = 'iclr-or-20261201'
-W = Path(e32.P.HOMOGENIZATION_STUDY) / 'work' / RUN_ID
+W = Path(os.environ.get('ICLR_OR_W') or Path(e32.P.HOMOGENIZATION_STUDY) / 'work' / RUN_ID)   # ICLR_OR_W: a scratch run dir for tests
 OLD = Path(e32.P.HOMOGENIZATION_STUDY) / 'work' / 'entropy32-20261123-field'      # the D-0047 run (listing cache, held papers)
 CHUNK = fieldft.OR_CHUNK
 PILOT_N = 20
