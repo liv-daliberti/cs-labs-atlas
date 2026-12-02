@@ -3941,3 +3941,88 @@ for _name, _groups in (('nyu_tandon_main', ('Core Faculty', 'Research Faculty', 
                        ('nyu_tandon_courtesy', ('Associated Faculty', 'Affiliated Faculty'))):
     FORMATS[_name] = (_nyu_tandon_group(_groups), re.compile(r'(?!)'))
 FORMATS['nyu_cs_affiliated'] = (nyu_cs_affiliated, re.compile(r'(?!)'))
+
+
+_NJU_TAG = re.compile(r'\s*[(（]([^()（）]*)[)）]\s*$')
+_NJU_TAG_DROP = {'博导', '博士', '院士', '硕导'}
+_NJU_RANK_WORDS = re.compile(r'教授|讲师|研究员|工程师|博士后|副研|助理|兼职|馆员|会计|教师|青年')
+
+
+def _nju_split_name(printed):
+    """'吴 楠 (博士)' -> ('吴楠', []); '周志华（教授）' -> ('周志华', ['教授']); '左志强（长聘副教授、博导）' -> ('左志强', ['长聘副教授']).
+    The trailing bracket on Nanjing University pages mixes doctoral-supervisor tags (博导, 博士, 院士: dropped) with a title (kept as a title line).
+    Chinese names lose their inner spaces; a Latin name keeps single spaces."""
+    printed = ' '.join(H.unescape(printed).replace('​', '').replace('　', ' ').split())
+    titles = []
+    while True:
+        m = _NJU_TAG.search(printed)
+        if not m:
+            break
+        for tok in re.split(r'[、,，;；]', m.group(1)):
+            tok = tok.strip()
+            if tok and tok not in _NJU_TAG_DROP and _NJU_RANK_WORDS.search(tok):
+                titles.append(tok)
+        printed = printed[:m.start()].strip()
+    name = printed
+    if re.fullmatch(r'[一-鿿 ]+', name):
+        name = name.replace(' ', '')
+    return name, titles
+
+
+def nju_webplus_lists(h):
+    """Nanjing University WebPlus (博达) unit sites (cs/ai/is.nju.edu.cn list pages), one function for every era:
+    `h3.sublist_title` is a rank/category heading (教授, 副教授, 准长聘 ...) and each `span.Article_Title a` / `span.news_title a` after it is a person,
+    the printed text carrying a bracketed tag ('(博导)', '(院士、博导)': dropped; '（教授）', '（准聘助理教授、博导）': kept as a title). A category page with no
+    sublist headings (cs.nju.edu.cn/2640/list.htm) takes its category from the column title (`li.col_title h2`, else <title>). Person links are the
+    unit profile pages (`profile`); no homepage is listed."""
+    soup = BeautifulSoup(h, 'html.parser')
+    for t in soup(['script', 'style']):
+        t.decompose()
+    col = soup.select_one('li.col_title h2') or soup.find('title')
+    category = ' '.join(col.get_text(' ', strip=True).split()) if col else ''
+    heading, out = None, []
+    for el in soup.select('h3.sublist_title, span.Article_Title, span.news_title'):
+        if el.name == 'h3':
+            a = el.find('a', title=True)
+            heading = (a['title'] if a else el.get_text(' ', strip=True)).strip()
+            continue
+        a = el.find('a', href=True)
+        if not a:
+            continue
+        printed = a.get('title') or a.get_text(' ', strip=True)
+        name, tags = _nju_split_name(printed)
+        if not name or re.fullmatch(r'[\d\s]+', name):
+            continue
+        titles = [heading or category] + [t for t in tags if t != (heading or category)]
+        out.append(dict(name_listed=name, quote_name=' '.join(printed.split()), titles=[t for t in titles if t],
+                        profile=a['href'].strip(), homepage=None, division=None))
+    return out
+
+
+FORMATS['nju_webplus_lists'] = (nju_webplus_lists, re.compile(r'(?!)'))
+
+
+def nju_software_szdw(h):
+    """Nanjing University Software Institute 专业教师 (software.nju.edu.cn/szll/szdw/index.html, wayback only): `div.con_title` headings
+    ('教授（按姓氏笔画排序）', '副教授、高级工程师', '准聘助理教授', '专职科研人员') each followed by a table of name links; a bracketed '（兼职）' or
+    '（兼职博导）' after a name marks an adjunct and is kept as a title line. The sort-order note in a heading is dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for head in soup.select('div.con_title'):
+        rank = re.sub(r'[(（][^()（）]*[)）]', '', head.get_text(' ', strip=True)).strip()
+        tbl = head.find_next_sibling('table')
+        if not tbl:
+            continue
+        for a in tbl.select('td a[href]'):
+            printed = a.get_text(' ', strip=True)
+            nxt = a.parent.get_text(' ', strip=True)
+            full = nxt if nxt.startswith(printed) else printed
+            name, tags = _nju_split_name(full)
+            if not name:
+                continue
+            out.append(dict(name_listed=name, quote_name=' '.join(full.split()), titles=[rank] + tags,
+                            profile=a['href'].strip(), homepage=None, division=None))
+    return out
+
+
+FORMATS['nju_software_szdw'] = (nju_software_szdw, re.compile(r'class="con_title"'))
