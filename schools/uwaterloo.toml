@@ -1,0 +1,192 @@
+# University of Waterloo charter. Owner scope D-0099 (2026-12-02, NYU/UCSD default): the main campus only (Waterloo, Ontario), plus its own internal institutes
+# (IQC, CPI, WIN, Waterloo AI Institute are UW units); medical-type bodies are related and regex-only; separately incorporated institutes (Perimeter Institute, Vector Institute)
+# and the federated/affiliated colleges (St. Jerome's, Renison, Conrad Grebel, United) are excluded conservatively (owner questions Q1-Q2 in hierarchy/uwaterloo/reports/STAGE-0.md).
+# Computing faculty only: the Cheriton School of Computer Science in full; ECE, C&O, STAT, SYDE, Applied Mathematics, IQC and CPI through the CS-related-faculty rule.
+key = "uwaterloo"
+name = "University of Waterloo"
+short = "Waterloo"
+site_uni = "university-of-waterloo"
+status = "onboarding"
+order = 1103
+stage = 0
+started = "2026-12-02"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I151746483", "I4405254419"]
+openalex_related = ["I2800091341"]
+openalex_excluded = []
+ror = "https://ror.org/01aff2v68"
+ids_note = """Verified 2026-12-02 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'University of Waterloo' and lineage I151746483): I151746483 'University of Waterloo', ROR 01aff2v68, CA, education, no parent. Lineage children: Future Cities Institute I4405254419 (a University of Waterloo institute; kept). IQC, CPI, WIN and the Waterloo AI Institute have no OpenAlex institution of their own: their authorships carry I151746483 or only the raw string, so the regex names IQC and CPI explicitly.
+Related, regex-only (D-0099; an OpenAlex 'related' association, not a child; it credits papers of in-scope PIs and never adds a PI): Grand River Hospital I2800091341.
+Associated but NOT swept and never adding a PI (conservative, D-0099 'separately incorporated institutes excluded'; owner question Q1): St. Jerome's University I118702644 (federated college, 'related' in OpenAlex). Conrad Grebel, Renison and United have no OpenAlex institution record in the snapshot. Perimeter Institute I183974707 (a separate institution; joint appointments count only through a Waterloo appointment and a paper credits only where the author's own byline names Waterloo, R-PAP-40) and the Vector Institute are not swept. Ontario Advanced Manufacturing Consortium I4405279725 and Canadian Association for Leisure Studies I4210119706 are 'related' associations that are not Waterloo bodies: not swept.
+Look-alikes that must not match: Wilfrid Laurier University (also in Waterloo, ON), Conestoga College, Regional Municipality of Waterloo I2802246343, Waterloo Institute for Disaster Management I4210146669 and Waterloo CFD Engineering Consulting I4210135547 (other institutions), Waterloo in Belgium/Iowa.
+Live ROR API not queried in this run; the ROR id is the snapshot's."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["uwaterloo.ca"]
+email_domains = ["uwaterloo.ca", "cs.uwaterloo.ca", "math.uwaterloo.ca", "ece.uwaterloo.ca", "student.cs.uwaterloo.ca", "iqc.uwaterloo.ca", "engmail.uwaterloo.ca", "edu.uwaterloo.ca"]
+wayback_only_suffixes = []
+excluded_hosts = ["perimeterinstitute.ca", "vectorinstitute.ai", "wlu.ca", "conestogac.on.ca", "uwindsor.ca", "grebel.ca", "sju.ca", "renison.ca"]
+
+[affiliation]
+regex = '''\b(?:the\s+)?(?:univ(?:ersity|\.)?\s+of\s+waterloo|universit[ée]\s+de\s+waterloo|waterloo\s+univ(?:ersity|\.)?)\b|(?<![\w.@-])U\s*Waterloo\b|\bUWaterloo\b|(?<![\w.-])(?:[\w-]+\.)*uwaterloo\.ca\b|\bcheriton\s+school\s+of\s+computer\s+science\b|\binstitute\s+for\s+quantum\s+computing\b|\bcybersecurity\s+(?:and|&)\s+privacy\s+institute\b|\bwaterloo\s+(?:artificial\s+intelligence|ai)\s+institute\b|\bwaterloo\s+institute\s+for\s+nanotechnology\b'''
+excluded_regex = '''\bperimeter\s+institute\b|\bvector\s+institute\b|\bwilfrid\s+laurier\b|\bconestoga\b|\bconrad\s+grebel\b|\brenison\b|\bst\.?\s+jerome\W?s\b|\bunited\s+college\b'''
+loose = '''\bwaterloo\b|\buwaterloo\b|\bperimeter\s+institute\b'''
+own_units = '''\binstitute\s+for\s+quantum\s+computing\b|\bcybersecurity\s+(?:and|&)\s+privacy\s+institute\b|\bwaterloo\s+(?:artificial\s+intelligence|ai)\s+institute\b|\bwaterloo\s+institute\s+for\s+nanotechnology\b|\bfuture\s+cities\s+institute\b'''
+must_match = [
+  "University of Waterloo",
+  "University of Waterloo, Waterloo, ON, Canada",
+  "Univ. of Waterloo",
+  "The University of Waterloo, Ontario N2L 3G1",
+  "David R. Cheriton School of Computer Science, University of Waterloo",
+  "Cheriton School of Computer Science",
+  "School of Computer Science, Univ. of Waterloo, Waterloo, Canada",
+  "Faculty of Mathematics, University of Waterloo",
+  "Department of Combinatorics and Optimization, University of Waterloo",
+  "Systems Design Engineering, University of Waterloo",
+  "UWaterloo",
+  "Institute for Quantum Computing, Waterloo",
+  "Cybersecurity and Privacy Institute, Waterloo, ON",
+  "Perimeter Institute for Theoretical Physics and University of Waterloo",
+  "Renison University College, University of Waterloo",
+  "jdoe@uwaterloo.ca",
+  "jdoe@cs.uwaterloo.ca",
+  "https://cs.uwaterloo.ca/about/people/jdoe",
+  "Cheriton School of Computer Science, University of Waterloo (DBLP note)",
+]
+must_not_match = [
+  "Wilfrid Laurier University, Waterloo, ON",
+  "Perimeter Institute for Theoretical Physics, Waterloo, Ontario",
+  "Vector Institute, Toronto, ON",
+  "Conestoga College, Kitchener, Ontario",
+  "Conrad Grebel University College, Waterloo",
+  "Renison University College, Waterloo, Ontario",
+  "St. Jerome's University, Waterloo, ON",
+  "Grand River Hospital, Kitchener, ON",
+  "Regional Municipality of Waterloo",
+  "Waterloo, Belgium",
+  "Perimeter Institute, Theoretical Physics, Waterloo, Canada",
+  "Borealis AI, Waterloo, ON, Canada",
+  "National Research Council Canada, Waterloo, ON, Canada",
+  "Luminand Imaging Science, Waterloo, ON, Canada",
+  "Waterloo, Iowa",
+  "University of Toronto",
+  "McMaster University, Hamilton, ON",
+  "University of Windsor, Ontario",
+  "Waterloo CFD Engineering Consulting",
+  "faculty@wlu.ca",
+  "https://notuwaterloo.ca.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University of Waterloo", "Univ. of Waterloo", "Cheriton School of Computer Science", "Institute for Quantum Computing", "Cybersecurity and Privacy Institute"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "ECE", "CO", "STAT", "SYDE", "AMATH", "IQC", "CPI"]
+center_units = ["IQC", "CPI"]
+home_units = { "Computer Science" = 'computer\s+science|cheriton', "Electrical and Computer Engineering" = 'electrical\s+(?:and|&)\s+computer\s+engineering|\bece\b', "Combinatorics and Optimization" = 'combinatorics\s+(?:and|&)\s+optimization|\bc\s*&\s*o\b', "Statistics and Actuarial Science" = 'statistics\s+(?:and|&)\s+actuarial\s+science|^statistics', "Systems Design Engineering" = 'systems\s+design\s+engineering|\bsyde\b', "Applied Mathematics" = 'applied\s+mathematics', "Pure Mathematics" = 'pure\s+mathematics', "Physics and Astronomy" = 'physics\s+(?:and|&)\s+astronomy', "Mechanical and Mechatronics Engineering" = 'mechanical\s+(?:and|&)\s+mechatronics', "Management Science and Engineering" = 'management\s+sciences?\s+(?:and|&)\s+engineering', "Chemical Engineering" = 'chemical\s+engineering', "Psychology" = '^psychology', "Kinesiology and Health Sciences" = 'kinesiology', "Geography and Environmental Management" = 'geography', "Economics" = '^economics', "Architecture" = '^architecture', "School of Public Health Sciences" = 'public\s+health', "School of Optometry and Vision Science" = 'optometry' }
+not_pi = []
+rank_words = { teaching = '\bprofessor,?\s+teaching\s+stream\b|\bteaching\s+professor\b|\blecturer\b', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor\s+emerit', adjunct = '\badjunct\b|\bcross[-\s]?appointed\b', research = '\bresearch\s+(?:assistant\s+|associate\s+)?professor|\bresearch\s+associate\b', visiting = '\bvisiting\b', courtesy = '\bcourtesy\b|\bstatus[-\s]only\b|\bsessional\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|adjunct|visiting|courtesy|sessional)\b', ladder = '\b(?:assistant\s+|associate\s+)?prof(?:essor)?\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Cheriton School of Computer Science", ECE = "Electrical and Computer Engineering", CO = "Combinatorics and Optimization", STAT = "Statistics and Actuarial Science", SYDE = "Systems Design Engineering", AMATH = "Applied Mathematics", IQC = "Institute for Quantum Computing", CPI = "Cybersecurity and Privacy Institute" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''\b(?:the\s+)?(?:univ(?:ersity|\.)?\s+of\s+waterloo|waterloo\s+univ(?:ersity|\.)?)\b|\buwaterloo\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Cheriton School of Computer Science"
+unit = "Faculty of Mathematics"
+title_match = 'computer\s+science|cheriton|\bcs\b'
+coverage = "full"
+url = "https://uwaterloo.ca/computer-science/about/our-people"
+  [[departments.listings]]
+  slot = "CS faculty (stub)"
+  kind = "main"
+  url = "uwaterloo.ca/computer-science/about/our-people"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[thesis]
+kind = "dspace"
+base_url = "https://uwspace.uwaterloo.ca/"
+endpoints = []
+robots = "unreachable"
+note = "UWSpace (DSpace) serves an Anubis 'Making sure you're not a bot' proof-of-work challenge to a plain request on 2026-12-02 (robots.txt answered HTTP 307 to the challenge page): by the 2026-11-05 owner rule the host is wayback-only and no live request is made. UWaterloo theses are read through OpenAlex and CORE, and from Wayback captures only where they hold adviser metadata. No thesis adapter is enabled at stage 0. A student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["UWSpace thesis records with explicit supervisor metadata", "PI-owned lab member and alumni pages", "student-owned pages naming their supervisor"]
+
+[labpages]
+skip_pages = []
+hints = ["https://cs.uwaterloo.ca/research", "https://uwaterloo.ca/computer-science/research"]
+
+[repository]
+name = "UWSpace (University of Waterloo's DSpace repository; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = 'uwspace\.uwaterloo\.ca|\buwspace\b|hdl\.handle\.net/10012/'
+
+[store]
+path = "stores/uwaterloo"
+
+[[hosts]]
+host = "cs.uwaterloo.ca"
+use = "live"
+purpose = "Cheriton School of Computer Science: legacy and current site (people pages)"
+probe = "https://cs.uwaterloo.ca/"
+
+[[hosts]]
+host = "uwaterloo.ca"
+use = "live"
+purpose = "University of Waterloo Drupal sites (CS, ECE, C&O, STAT, SYDE, AMATH, IQC, CPI profiles and contacts)"
+probe = "https://uwaterloo.ca/computer-science/about/our-people"
+
+[[hosts]]
+host = "ece.uwaterloo.ca"
+use = "live"
+purpose = "Electrical and Computer Engineering: legacy site (faculty directory; discovery source)"
+probe = "https://ece.uwaterloo.ca/"
+
+[[hosts]]
+host = "math.uwaterloo.ca"
+use = "wayback-only"
+purpose = "Faculty of Mathematics legacy host (C&O, STAT, AMATH, PMATH departments before the 2018+ Drupal move; redirects to uwaterloo.ca/math)"
+probe = "https://math.uwaterloo.ca/"
+
+[[hosts]]
+host = "iqc.uwaterloo.ca"
+use = "wayback-only"
+purpose = "Institute for Quantum Computing legacy host (no live answer on 2026-12-02); historical captures"
+probe = "https://iqc.uwaterloo.ca/"
+
+[[hosts]]
+host = "uwspace.uwaterloo.ca"
+use = "wayback-only"
+purpose = "UWSpace DSpace repository (theses with supervisor metadata); Anubis bot challenge on live requests"
+probe = "https://uwspace.uwaterloo.ca/"
