@@ -5802,8 +5802,8 @@
   {
    "pi": "Yannai A. Gonczarowski",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://seas.harvard.edu/computer-science/people?role%5B46%5D=46&page=%2C1: ok; department_listing https://seas.harvard.edu/faculty?page=%2C2: ok; school_profile https://seas.harvard.edu/person/yannai-gonczarowski: ok; dblp_person_url https://dblp.org/pid/36/9509: no_homepage_url; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T07:40:57+00:00",
    "checks": [
     {
@@ -5844,6 +5844,18 @@
      "url": "https://orcid.org/0000-0002-7887-0490/person.json",
      "at": "2026-12-02T03:36:28+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yannai.gonch.name/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "72c661c9fcb78f633b7193677145adc5654a51d5b43e001e8dc30be3a2c70952",
+     "name_quote": "Yannai A. Gonczarowski's Home Page",
+     "tie_quote": "Assistant Professor of Economics and of Computer Science",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Own homepage titled \"Yannai A. Gonczarowski's Home Page\". Official SEAS profile https://seas.harvard.edu/person/yannai-gonczarowski lists under Websites the link text \"yannai.gonch.name\" and gives title \"Assistant Professor of Economics and of Computer Science\" (tie_quote is from the SEAS profile). Earlier row recorded profile_only_no_homepage wrongly."
     }
    ],
    "places_checked": [
@@ -5855,11 +5867,38 @@
    "checked_at": "2026-12-02T03:36:28+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://yannai.gonch.name/",
+   "kind": "pi_homepage",
+   "sha256": "72c661c9fcb78f633b7193677145adc5654a51d5b43e001e8dc30be3a2c70952",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yannai.gonch.name/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "72c661c9fcb78f633b7193677145adc5654a51d5b43e001e8dc30be3a2c70952",
+     "name_quote": "Yannai A. Gonczarowski's Home Page",
+     "tie_quote": "Assistant Professor of Economics and of Computer Science",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Own homepage titled \"Yannai A. Gonczarowski's Home Page\". Official SEAS profile https://seas.harvard.edu/person/yannai-gonczarowski lists under Websites the link text \"yannai.gonch.name\" and gives title \"Assistant Professor of Economics and of Computer Science\" (tie_quote is from the SEAS profile). Earlier row recorded profile_only_no_homepage wrongly."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Own homepage titled \"Yannai A. Gonczarowski's Home Page\". Official SEAS profile https://seas.harvard.edu/person/yannai-gonczarowski lists under Websites the link text \"yannai.gonch.name\" and gives title \"Assistant Professor of Economics and of Computer Science\" (tie_quote is from the SEAS profile). Earlier row recorded profile_only_no_homepage wrongly.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://yannai.gonch.name/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Sham Kakade",
@@ -6612,8 +6651,8 @@
   {
    "pi": "Melanie Weber",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://seas.harvard.edu/faculty?page=%2C8: ok; school_profile https://seas.harvard.edu/person/melanie-weber: ok; school_profile_link http://melanie-weber.com/: listed; dblp_person_url https://dblp.org/pid/153/5523: listed; 7 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T07:41:37+00:00",
    "checks": [
     {
@@ -6703,6 +6742,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.seas.harvard.edu%2Ffaculty%3Fsearch%3D%26sort_by%3Dfield_last_name%26page%3D%252C1&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-02T03:03:18+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://melanie-weber.com/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "9ed22beb41b882036b321ced39fcd3056d6446a086c3b203aa1c117c1ec3188e",
+     "name_quote": "Melanie Weber Assistant Professor of Applied Mathematics and of Computer Science",
+     "tie_quote": "APPLIED MATHEMATICS · HARVARD UNIVERSITY",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Own personal/research site. Official SEAS profile https://seas.harvard.edu/person/melanie-weber has a 'Websites' field whose link text is 'melanie-weber.com'; the site names her as Assistant Professor at Harvard."
     }
    ],
    "places_checked": [
@@ -6719,30 +6770,53 @@
    "checked_at": "2026-12-02T03:03:18+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "https://web.math.princeton.edu/~mw25/",
-   "kind": "other_institution_site",
+   "url": "http://melanie-weber.com/",
+   "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://web.math.princeton.edu/~mw25/#publications_selected",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "f6236ca2dcd852642c6472a1e4aba1f8400f29fd3b0bdb38f57d41767e36fa40",
+   "sha256": "9ed22beb41b882036b321ced39fcd3056d6446a086c3b203aa1c117c1ec3188e",
    "evidence": {
     "url": "https://web.math.princeton.edu/~mw25/",
     "sha256": "f6236ca2dcd852642c6472a1e4aba1f8400f29fd3b0bdb38f57d41767e36fa40",
     "quote": "Melanie Weber Toggle navigation Melanie Weber About Publications Projects"
    },
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://melanie-weber.com/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "9ed22beb41b882036b321ced39fcd3056d6446a086c3b203aa1c117c1ec3188e",
+     "name_quote": "Melanie Weber Assistant Professor of Applied Mathematics and of Computer Science",
+     "tie_quote": "APPLIED MATHEMATICS · HARVARD UNIVERSITY",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Own personal/research site. Official SEAS profile https://seas.harvard.edu/person/melanie-weber has a 'Websites' field whose link text is 'melanie-weber.com'; the site names her as Assistant Professor at Harvard."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Own personal/research site. Official SEAS profile https://seas.harvard.edu/person/melanie-weber has a 'Websites' field whose link text is 'melanie-weber.com'; the site names her as Assistant Professor at Harvard.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://melanie-weber.com/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Kianté Brantley",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://seas.harvard.edu/computer-science/people?role%5B46%5D=46: ok; department_listing https://seas.harvard.edu/faculty: ok; school_profile https://seas.harvard.edu/person/kiante-brantley: ok; dblp_person_url https://dblp.org/pid/205/2760: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T07:41:37+00:00",
    "checks": [
     {
@@ -6783,6 +6857,18 @@
      "url": null,
      "at": "2026-12-02T03:29:48+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://xkianteb.github.io/",
+     "at": "2026-12-02T08:40:00Z",
+     "sha256": "39914587268abd01abb8dae95827cafee479b86fbdb034954c6f306902dc0cad",
+     "name_quote": "Kianté Brantley (He/Him/His) Assistant Professor Kempner Institute and SEAS , Harvard University",
+     "tie_quote": "Kianté Brantley (He/Him/His) Assistant Professor Kempner Institute and SEAS , Harvard University",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "First-pass absence was wrong: the official SEAS profile (https://seas.harvard.edu/person/kiante-brantley) has a 'Websites' section listing xkianteb.github.io (and his Kempner page). The site is his own homepage, titled with his name and listing him as Assistant Professor at Kempner Institute and SEAS, Harvard University; tie quote is from the site itself."
     }
    ],
    "places_checked": [
@@ -6793,11 +6879,38 @@
    "checked_at": "2026-12-02T03:29:48+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://xkianteb.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "39914587268abd01abb8dae95827cafee479b86fbdb034954c6f306902dc0cad",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://xkianteb.github.io/",
+     "at": "2026-12-02T08:40:00Z",
+     "sha256": "39914587268abd01abb8dae95827cafee479b86fbdb034954c6f306902dc0cad",
+     "name_quote": "Kianté Brantley (He/Him/His) Assistant Professor Kempner Institute and SEAS , Harvard University",
+     "tie_quote": "Kianté Brantley (He/Him/His) Assistant Professor Kempner Institute and SEAS , Harvard University",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "First-pass absence was wrong: the official SEAS profile (https://seas.harvard.edu/person/kiante-brantley) has a 'Websites' section listing xkianteb.github.io (and his Kempner page). The site is his own homepage, titled with his name and listing him as Assistant Professor at Kempner Institute and SEAS, Harvard University; tie quote is from the site itself."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "First-pass absence was wrong: the official SEAS profile (https://seas.harvard.edu/person/kiante-brantley) has a 'Websites' section listing xkianteb.github.io (and his Kempner page). The site is his own homepage, titled with his name and listing him as Assistant Professor at Kempner Institute and SEAS, Harvard University; tie quote is from the site itself.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://xkianteb.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "kiante brantley kiante brantley he him his assistant professor kempner institute and se"
   },
   {
    "pi": "Yilun Du",
@@ -7432,8 +7545,8 @@
   {
    "pi": "Na Li",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://seas.harvard.edu/person/na-li: ok; school_profile https://seas.harvard.edu/person/na-li#main-content: ok; school_profile https://seas.harvard.edu/person/na-li: ok; dblp_person_url https://dblp.org/pid/18/3173-2: no_homepage_url; 1 further dated checks retained.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-harvard-1201, 2026-12-02): Official SEAS profile lists a Websites link nali.seas.harvard.edu (a lab/personal site, Harvard-hosted). Fetching https://nali.seas.harvard.edu/ and its /robots.txt returned HTTP 403 Forbidden on two attempts, so the page could not be read or hashed; not a robots disallow. First-pass 'profile_only_no_homepage' was wrong: a website exists but is access-blocked to this fetcher.",
    "audited_at": "2026-12-02T07:42:24+00:00",
    "checks": [
     {
@@ -7474,6 +7587,22 @@
      "url": "https://orcid.org/0000-0001-9545-3050/person.json",
      "at": "2026-12-02T03:54:35+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://seas.harvard.edu/person/na-li",
+     "at": "2026-12-02T12:00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "03e644018e7a3d63b77c04cbc38cfb05bad2ab435f77529eb8f80cc6a72345b7",
+     "quote": "Winokur Family Professor of Electrical Engineering and Applied Mathematics"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://seas.harvard.edu/person/na-li",
+     "at": "2026-12-02T12:00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "03e644018e7a3d63b77c04cbc38cfb05bad2ab435f77529eb8f80cc6a72345b7",
+     "quote": "nali.seas.harvard.edu"
     }
    ],
    "places_checked": [
@@ -7489,7 +7618,23 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Official SEAS profile lists a Websites link nali.seas.harvard.edu (a lab/personal site, Harvard-hosted). Fetching https://nali.seas.harvard.edu/ and its /robots.txt returned HTTP 403 Forbidden on two attempts, so the page could not be read or hashed; not a robots disallow. First-pass 'profile_only_no_homepage' was wrong: a website exists but is access-blocked to this fetcher.",
+   "review_sources": [
+    {
+     "url": "https://seas.harvard.edu/person/na-li",
+     "sha256": "03e644018e7a3d63b77c04cbc38cfb05bad2ab435f77529eb8f80cc6a72345b7",
+     "status": 200,
+     "captured": "2026-12-02T12:00:00",
+     "quote": "Winokur Family Professor of Electrical Engineering and Applied Mathematics"
+    },
+    {
+     "url": "https://seas.harvard.edu/person/na-li",
+     "sha256": "03e644018e7a3d63b77c04cbc38cfb05bad2ab435f77529eb8f80cc6a72345b7",
+     "status": 200,
+     "captured": "2026-12-02T12:00:00",
+     "quote": "nali.seas.harvard.edu"
+    }
+   ]
   },
   {
    "pi": "Vijay Janapa Reddi",
@@ -7700,8 +7845,8 @@
   {
    "pi": "Robert J. Wood",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://seas.harvard.edu/person/robert-wood: ok; school_profile https://seas.harvard.edu/person/robert-wood: ok; dblp_person_url https://dblp.org/pid/45/996: no_homepage_url; pi_evidence_url https://www.seas.harvard.edu/person/robert-wood: listed; 7 further dated checks retained.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T07:42:26+00:00",
    "checks": [
     {
@@ -7783,6 +7928,18 @@
      "url": "https://seas.harvard.edu/person/robert-wood",
      "at": "2026-12-02T03:40:50+00:00",
      "result": "listed"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://micro.seas.harvard.edu/people",
+     "at": "2026-12-02T23:30:00+00:00",
+     "sha256": "6f50e2668d0fd105308cd3c44d8832304a9e3be17008327efaa75e5195f96d5f",
+     "name_quote": "PI Professor Robert Wood",
+     "tie_quote": "Harvard Microrobotics Laboratory",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Official SEAS profile lists 'Websites micro.seas.harvard.edu' (Harvard Microrobotics Laboratory, site root fetched 200); its people page names 'PI Professor Robert Wood'. Own lab site."
     }
    ],
    "places_checked": [
@@ -7794,17 +7951,44 @@
    "checked_at": "2026-12-02T03:40:50+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://micro.seas.harvard.edu/people",
+   "kind": "lab_site",
+   "sha256": "6f50e2668d0fd105308cd3c44d8832304a9e3be17008327efaa75e5195f96d5f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://micro.seas.harvard.edu/people",
+     "at": "2026-12-02T23:30:00+00:00",
+     "sha256": "6f50e2668d0fd105308cd3c44d8832304a9e3be17008327efaa75e5195f96d5f",
+     "name_quote": "PI Professor Robert Wood",
+     "tie_quote": "Harvard Microrobotics Laboratory",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Official SEAS profile lists 'Websites micro.seas.harvard.edu' (Harvard Microrobotics Laboratory, site root fetched 200); its people page names 'PI Professor Robert Wood'. Own lab site."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Official SEAS profile lists 'Websites micro.seas.harvard.edu' (Harvard Microrobotics Laboratory, site root fetched 200); its people page names 'PI Professor Robert Wood'. Own lab site.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://micro.seas.harvard.edu/people",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Conor James Walsh",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://seas.harvard.edu/person/conor-walsh: ok; school_profile https://seas.harvard.edu/person/conor-walsh: ok; dblp_person_url https://dblp.org/pid/37/6735: listed; pi_evidence_url https://www.seas.harvard.edu/person/conor-walsh: listed; 9 further dated checks retained.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-harvard-1201, 2026-12-02): Changed from profile_only_no_homepage: official SEAS profile lists Lab 'Walsh Biodesign Lab' and Websites biodesign.seas.harvard.edu. Fetching https://biodesign.seas.harvard.edu/ and http:// returned HTTP 403 Forbidden to the robots-checking helper; not bypassed, so the site could not be read to verify it names the PI.",
    "audited_at": "2026-12-02T07:42:26+00:00",
    "checks": [
     {
@@ -7899,6 +8083,14 @@
      "url": "https://orcid.org/0000-0002-2744-917X/person.json",
      "at": "2026-12-02T04:02:43+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://seas.harvard.edu/person/conor-walsh",
+     "at": "2026-12-02T12:00:00Z",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "7fad1f081a0664c020e7d2ebc11b5320d2b7d1d07a98abf289174947763d7a96",
+     "quote": "Lab Walsh Biodesign Lab"
     }
    ],
    "places_checked": [
@@ -7916,7 +8108,16 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Changed from profile_only_no_homepage: official SEAS profile lists Lab 'Walsh Biodesign Lab' and Websites biodesign.seas.harvard.edu. Fetching https://biodesign.seas.harvard.edu/ and http:// returned HTTP 403 Forbidden to the robots-checking helper; not bypassed, so the site could not be read to verify it names the PI.",
+   "review_sources": [
+    {
+     "url": "https://seas.harvard.edu/person/conor-walsh",
+     "sha256": "7fad1f081a0664c020e7d2ebc11b5320d2b7d1d07a98abf289174947763d7a96",
+     "status": 200,
+     "captured": "2026-12-02T12:00:00Z",
+     "quote": "Lab Walsh Biodesign Lab"
+    }
+   ]
   },
   {
    "pi": "Isaac S. Kohane",
@@ -10668,8 +10869,8 @@
   {
    "pi": "Robert D. Howe",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://seas.harvard.edu/person/robert-howe: ok; school_profile https://seas.harvard.edu/person/robert-howe: ok; dblp_person_url https://dblp.org/pid/19/426: no_homepage_url; pi_evidence_url https://www.seas.harvard.edu/person/robert-howe: listed; 7 further dated checks retained.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T07:42:38+00:00",
    "checks": [
     {
@@ -10751,6 +10952,18 @@
      "url": "https://seas.harvard.edu/person/robert-howe",
      "at": "2026-12-02T03:40:42+00:00",
      "result": "listed"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://biorobotics.harvard.edu/people/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "d00908617e7c5a8af084d14cc2f2cc76d8e681380d74c9c6e055fbf31854eba2",
+     "name_quote": "Robert D. Howe Director of the Harvard Biorobotics Lab",
+     "tie_quote": "Abbott and James Lawrence Professor of Engineering at the Harvard Paulson School of Engineering and Applied Sciences",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The SEAS profile https://seas.harvard.edu/person/robert-howe lists 'Lab BioRobotics Lab' and 'Websites ... biorobotics.harvard.edu'; the lab site's People page names Howe as Principal Investigator and Director and ties him to SEAS. Host robots.txt (read) only disallows /wp-admin/ for *; ClaudeBot not blocked. Home page sha c2a47cdecf4c0044ac6045e2312de91ae105a298b8fdad6cbf651331dbb9c725."
     }
    ],
    "places_checked": [
@@ -10762,11 +10975,38 @@
    "checked_at": "2026-12-02T03:40:42+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://biorobotics.harvard.edu/people/",
+   "kind": "lab_site",
+   "sha256": "d00908617e7c5a8af084d14cc2f2cc76d8e681380d74c9c6e055fbf31854eba2",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://biorobotics.harvard.edu/people/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "d00908617e7c5a8af084d14cc2f2cc76d8e681380d74c9c6e055fbf31854eba2",
+     "name_quote": "Robert D. Howe Director of the Harvard Biorobotics Lab",
+     "tie_quote": "Abbott and James Lawrence Professor of Engineering at the Harvard Paulson School of Engineering and Applied Sciences",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The SEAS profile https://seas.harvard.edu/person/robert-howe lists 'Lab BioRobotics Lab' and 'Websites ... biorobotics.harvard.edu'; the lab site's People page names Howe as Principal Investigator and Director and ties him to SEAS. Host robots.txt (read) only disallows /wp-admin/ for *; ClaudeBot not blocked. Home page sha c2a47cdecf4c0044ac6045e2312de91ae105a298b8fdad6cbf651331dbb9c725."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The SEAS profile https://seas.harvard.edu/person/robert-howe lists 'Lab BioRobotics Lab' and 'Websites ... biorobotics.harvard.edu'; the lab site's People page names Howe as Principal Investigator and Director and ties him to SEAS. Host robots.txt (read) only disallows /wp-admin/ for *; ClaudeBot not blocked. Home page sha c2a47cdecf4c0044ac6045e2312de91ae105a298b8fdad6cbf651331dbb9c725.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://biorobotics.harvard.edu/people/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Donhee Ham",
@@ -10900,8 +11140,8 @@
   {
    "pi": "Yue M. Lu",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://seas.harvard.edu/faculty?page=%2C4: ok; school_profile https://seas.harvard.edu/person/yue-lu: ok; dblp_person_url https://dblp.org/pid/39/6975: no_homepage_url.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T07:42:43+00:00",
    "checks": [
     {
@@ -10935,6 +11175,18 @@
      "url": "https://openalex.org/A5038111389",
      "at": "2026-12-02T03:29:49+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lu.seas.harvard.edu/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "1b1b26f8d76d8dc3f108dfbb6127d2cec406f03d65437971ba3153e064a9ec29",
+     "name_quote": "Yue M. Lu",
+     "tie_quote": "I am the Gordon McKay Professor of Electrical Engineering and of Applied Mathematics",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Own homepage on the Harvard SEAS host (title \"Yue M. Lu - Mathematical Foundations of High-Dimensional Learning and Inference\", address Maxwell Dworkin 343). Official SEAS profile https://seas.harvard.edu/person/yue-lu lists Websites link text \"lu.seas.harvard.edu\". tie_quote is from the site itself. Earlier row recorded profile_only_no_homepage wrongly."
     }
    ],
    "places_checked": [
@@ -10945,11 +11197,38 @@
    "checked_at": "2026-12-02T03:29:49+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://lu.seas.harvard.edu/",
+   "kind": "lab_site",
+   "sha256": "1b1b26f8d76d8dc3f108dfbb6127d2cec406f03d65437971ba3153e064a9ec29",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lu.seas.harvard.edu/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "1b1b26f8d76d8dc3f108dfbb6127d2cec406f03d65437971ba3153e064a9ec29",
+     "name_quote": "Yue M. Lu",
+     "tie_quote": "I am the Gordon McKay Professor of Electrical Engineering and of Applied Mathematics",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Own homepage on the Harvard SEAS host (title \"Yue M. Lu - Mathematical Foundations of High-Dimensional Learning and Inference\", address Maxwell Dworkin 343). Official SEAS profile https://seas.harvard.edu/person/yue-lu lists Websites link text \"lu.seas.harvard.edu\". tie_quote is from the site itself. Earlier row recorded profile_only_no_homepage wrongly."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Own homepage on the Harvard SEAS host (title \"Yue M. Lu - Mathematical Foundations of High-Dimensional Learning and Inference\", address Maxwell Dworkin 343). Official SEAS profile https://seas.harvard.edu/person/yue-lu lists Websites link text \"lu.seas.harvard.edu\". tie_quote is from the site itself. Earlier row recorded profile_only_no_homepage wrongly.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://lu.seas.harvard.edu/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Heng Yang",
@@ -14064,8 +14343,8 @@
   {
    "pi": "Gabriel Kreiman",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://mbb.harvard.edu/people/gabriel-kreiman: ok; department_listing_link http://klab.tch.harvard.edu/: listed; school_profile https://mbb.harvard.edu/people/gabriel-kreiman: ok; school_profile_link http://klab.tch.harvard.edu/: listed; 8 further dated checks retained.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T07:44:39+00:00",
    "checks": [
     {
@@ -14155,6 +14434,18 @@
      "url": "https://orcid.org/0000-0003-3505-8475/person.json",
      "at": "2026-12-02T03:47:32+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://klab.tch.harvard.edu/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "cc1fbb6b1b2f36e4317db28afa651b1d105626e368f511e17c3b1845da0903f1",
+     "name_quote": "Gabriel Kreiman. Cambridge University Press (2021)",
+     "tie_quote": "Professor of Ophthalmology, HMS",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Lab site klab.tch.harvard.edu (Kreiman Lab). Official CBS profile http://cbs.fas.harvard.edu/community/people/gabriel-kreiman links it with link text \"Kreiman Lab\" and gives title \"Professor of Ophthalmology, HMS\" (tie_quote from that profile). CAVEAT: the live host does not resolve in DNS from here today (earlier recorded host_access_blocked was really NXDOMAIN, not a block); the hashed content is the Internet Archive capture of 2026-07-01 of https://klab.tch.harvard.edu/ (archive.org shows 287 captures to 28 Jul 2026), whose page shows the KREIMAN LAB header and his 2021 book. Owner may prefer to treat as site_dead."
     }
    ],
    "places_checked": [
@@ -14170,11 +14461,38 @@
    "checked_at": "2026-12-02T03:47:32+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://klab.tch.harvard.edu/",
+   "kind": "lab_site",
+   "sha256": "cc1fbb6b1b2f36e4317db28afa651b1d105626e368f511e17c3b1845da0903f1",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://klab.tch.harvard.edu/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "cc1fbb6b1b2f36e4317db28afa651b1d105626e368f511e17c3b1845da0903f1",
+     "name_quote": "Gabriel Kreiman. Cambridge University Press (2021)",
+     "tie_quote": "Professor of Ophthalmology, HMS",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Lab site klab.tch.harvard.edu (Kreiman Lab). Official CBS profile http://cbs.fas.harvard.edu/community/people/gabriel-kreiman links it with link text \"Kreiman Lab\" and gives title \"Professor of Ophthalmology, HMS\" (tie_quote from that profile). CAVEAT: the live host does not resolve in DNS from here today (earlier recorded host_access_blocked was really NXDOMAIN, not a block); the hashed content is the Internet Archive capture of 2026-07-01 of https://klab.tch.harvard.edu/ (archive.org shows 287 captures to 28 Jul 2026), whose page shows the KREIMAN LAB header and his 2021 book. Owner may prefer to treat as site_dead."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Lab site klab.tch.harvard.edu (Kreiman Lab). Official CBS profile http://cbs.fas.harvard.edu/community/people/gabriel-kreiman links it with link text \"Kreiman Lab\" and gives title \"Professor of Ophthalmology, HMS\" (tie_quote from that profile). CAVEAT: the live host does not resolve in DNS from here today (earlier recorded host_access_blocked was really NXDOMAIN, not a block); the hashed content is the Internet Archive capture of 2026-07-01 of https://klab.tch.harvard.edu/ (archive.org shows 287 captures to 28 Jul 2026), whose page shows the KREIMAN LAB header and his 2021 book. Owner may prefer to treat as site_dead.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://klab.tch.harvard.edu/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Marco A. Zenati",
@@ -15980,8 +16298,8 @@
   {
    "pi": "Randy L. Gollub",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): dblp_person_url https://dblp.org/pid/90/9678: no_homepage_url; pi_evidence_url https://hst.mit.edu/faculty-research/faculty/hirschtick-gollub-randy: listed; pi_evidence_url https://hst.mit.edu/faculty-research/faculty/hirschtick-gollub-randy: listed; pi_evidence_url https://hst.mit.edu/faculty-research/faculty/hirschtick-gollub-randy: listed; 4 further dated checks retained.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-harvard-1201, 2026-12-02): Her HST faculty page states she is Professor, Psychiatry, Massachusetts General Hospital and Harvard Medical School (not another institution) and lists the Martinos mi2b2 research lab; the mi2b2 page never names her. No own homepage was established. Replaces the earlier site_at_other_institution label. Bounded outcome, not proof no site exists.",
    "audited_at": "2026-12-02T07:46:23+00:00",
    "checks": [
     {
@@ -16039,6 +16357,22 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.seas.harvard.edu%2Ffaculty%3Fsearch%3D%26sort_by%3Dfield_last_name%26page%3D%252C1&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-02T03:06:12+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://hst.mit.edu/faculty-research/faculty/hirschtick-gollub-randy",
+     "at": "2026-12-02T23:30:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "059a037c4a63a019997562e43f721d7c87fed15c3d623fa123ce1930aa58d0a3",
+     "quote": "Professor, Psychiatry, Massachusetts General Hospital and Harvard Medical School"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.nmr.mgh.harvard.edu/lab/mi2b2",
+     "at": "2026-12-02T23:30:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e2757fc228160482511c7e6af45269e9829468695d159dea35f230c274a855ed",
+     "quote": "Medical Imaging Informatics Bench to Bedside"
     }
    ],
    "places_checked": [
@@ -16051,24 +16385,28 @@
    "checked_at": "2026-12-02T03:06:12+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "https://hst.mit.edu/faculty-research/faculty/hirschtick-gollub-randy",
-   "kind": "other_institution_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "pi_evidence_url",
-   "listed_on": null,
-   "sha256": "f5686c9b4261ec980e747e031c57a893dfc813a187c20cb4976b9b73a4b222dc",
-   "evidence": {
-    "url": "https://hst.mit.edu/faculty-research/faculty/hirschtick-gollub-randy",
-    "sha256": "f5686c9b4261ec980e747e031c57a893dfc813a187c20cb4976b9b73a4b222dc",
-    "quote": "Randy L. Hirschtick (Gollub) | Harvard-MIT Health Sciences and Technology Skip to main"
-   },
    "coverage": "reason",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "other_institution",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_url": "https://hst.mit.edu/faculty-research/faculty/hirschtick-gollub-randy",
+   "rejected_reason": "Her HST faculty page states she is Professor, Psychiatry, Massachusetts General Hospital and Harvard Medical School (not another institution) and lists the Martinos mi2b2 research lab; the mi2b2 page never names her. No own homepage was established. Replaces the earlier site_at_other_institution label. Bounded outcome, not proof no site exists.",
+   "review_sources": [
+    {
+     "url": "https://hst.mit.edu/faculty-research/faculty/hirschtick-gollub-randy",
+     "sha256": "059a037c4a63a019997562e43f721d7c87fed15c3d623fa123ce1930aa58d0a3",
+     "status": 200,
+     "captured": "2026-12-02T23:30:00+00:00",
+     "quote": "Professor, Psychiatry, Massachusetts General Hospital and Harvard Medical School"
+    },
+    {
+     "url": "https://www.nmr.mgh.harvard.edu/lab/mi2b2",
+     "sha256": "e2757fc228160482511c7e6af45269e9829468695d159dea35f230c274a855ed",
+     "status": 200,
+     "captured": "2026-12-02T23:30:00+00:00",
+     "quote": "Medical Imaging Informatics Bench to Bedside"
+    }
+   ]
   },
   {
    "pi": "Mert R. Sabuncu",
@@ -16682,8 +17020,8 @@
   {
    "pi": "Caterina Mainero",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://advances.massgeneral.org/contributors/contributor.aspx?id=1905: ok; dblp_person_url https://dblp.org/pid/165/6990: no_homepage_url.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-harvard-1201, 2026-12-02): new_arrival_no_site_yet is wrong; established Associate Professor and Director of MS Research at Martinos (Catalyst/MGH Advances Q&A in search). Correct code profile_only_no_homepage: Martinos profile lists no own site. Replacement code suggested: profile_only_no_homepage.",
    "audited_at": "2026-12-02T07:46:28+00:00",
    "checks": [
     {
@@ -16710,6 +17048,14 @@
      "url": null,
      "at": "2026-12-02T03:49:11+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.martinos.org/faculty/mainero-caterina/",
+     "at": "2026-12-02T23:45:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "8053c20a00339eb54cc7829eb9e6d49d6916b03a838fdfc661ede0f5ac409f01",
+     "quote": "Associate Professor of Radiology"
     }
    ],
    "places_checked": [
@@ -16723,7 +17069,16 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "new_arrival_no_site_yet is wrong; established Associate Professor and Director of MS Research at Martinos (Catalyst/MGH Advances Q&A in search). Correct code profile_only_no_homepage: Martinos profile lists no own site. Replacement code suggested: profile_only_no_homepage.",
+   "review_sources": [
+    {
+     "url": "https://www.martinos.org/faculty/mainero-caterina/",
+     "sha256": "8053c20a00339eb54cc7829eb9e6d49d6916b03a838fdfc661ede0f5ac409f01",
+     "status": 200,
+     "captured": "2026-12-02T23:45:00+00:00",
+     "quote": "Associate Professor of Radiology"
+    }
+   ]
   },
   {
    "pi": "Gang Luo",
@@ -19790,8 +20145,8 @@
   {
    "pi": "Raúl San José Estépar",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/00/1943: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-3677-1996/person.json: never_contact_host.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-harvard-1201, 2026-12-02): CHANGED from no_web_presence_found. The BWH LMI faculty page names him 'Co-Director, Applied Chest Imaging Laboratory' and links the lab; the lab site acil.bwh.harvard.edu (also acil.med.harvard.edu) is his own lab site but every fetch, including robots.txt, returns an HTTP 403 'Server Error Forbidden' page (access block, not a robots Disallow), not bypassed. Content of the site not read; bounded outcome.",
    "audited_at": "2026-12-02T07:47:06+00:00",
    "checks": [
     {
@@ -19811,6 +20166,14 @@
      "url": "https://orcid.org/0000-0002-3677-1996/person.json",
      "at": "2026-12-02T03:49:27+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://lmi.bwh.harvard.edu/people/126",
+     "at": "2026-12-02T12:00:00Z",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "259544d33bb18708f2e1acbc1039d302948f8afb127a098680a4b00ba913953a",
+     "quote": "Co-Director, Applied Chest Imaging Laboratory Lead Investigator, Brigham and Women's Hospital Associate Professor of Radiology, Harvard Medical School"
     }
    ],
    "places_checked": [
@@ -19824,7 +20187,16 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "CHANGED from no_web_presence_found. The BWH LMI faculty page names him 'Co-Director, Applied Chest Imaging Laboratory' and links the lab; the lab site acil.bwh.harvard.edu (also acil.med.harvard.edu) is his own lab site but every fetch, including robots.txt, returns an HTTP 403 'Server Error Forbidden' page (access block, not a robots Disallow), not bypassed. Content of the site not read; bounded outcome.",
+   "review_sources": [
+    {
+     "url": "https://lmi.bwh.harvard.edu/people/126",
+     "sha256": "259544d33bb18708f2e1acbc1039d302948f8afb127a098680a4b00ba913953a",
+     "status": 200,
+     "captured": "2026-12-02T12:00:00Z",
+     "quote": "Co-Director, Applied Chest Imaging Laboratory Lead Investigator, Brigham and Women's Hospital Associate Professor of Radiology, Harvard Medical School"
+    }
+   ]
   },
   {
    "pi": "Kenneth D. Mandl",
@@ -20089,8 +20461,8 @@
   {
    "pi": "Bertrand Schneider",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/20/10166: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-0922-2593/person.json: never_contact_host.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T07:47:06+00:00",
    "checks": [
     {
@@ -20110,6 +20482,18 @@
      "url": "https://orcid.org/0000-0003-0922-2593/person.json",
      "at": "2026-12-02T05:20:46+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lit.gse.harvard.edu/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "5ebae8e92290a4503a6192f430fa5ec09debf8d7daa8c3fcf4ba0a46eb1b77e4",
+     "name_quote": "Personal Site LIT Lab",
+     "tie_quote": "Associate Professor of Education",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Official HGSE profile https://gse.harvard.edu/directory/faculty/bertrand-schneider has a field headed \"Personal Site\" whose link text is \"LIT Lab\" pointing to https://lit.gse.harvard.edu. WEAKNESS: the fetched site text (a Jekyll template served identically for every subpath, incl. /litlab-jekyll/people) does not itself contain his name (page URL source hgse-schneider.github.io only); so name_quote and tie_quote are both from the HGSE profile, not the site. Profile-designated personal site on a harvard.edu host."
     }
    ],
    "places_checked": [
@@ -20119,11 +20503,38 @@
    "checked_at": "2026-12-02T05:20:46+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://lit.gse.harvard.edu/",
+   "kind": "lab_site",
+   "sha256": "5ebae8e92290a4503a6192f430fa5ec09debf8d7daa8c3fcf4ba0a46eb1b77e4",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lit.gse.harvard.edu/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "5ebae8e92290a4503a6192f430fa5ec09debf8d7daa8c3fcf4ba0a46eb1b77e4",
+     "name_quote": "Personal Site LIT Lab",
+     "tie_quote": "Associate Professor of Education",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Official HGSE profile https://gse.harvard.edu/directory/faculty/bertrand-schneider has a field headed \"Personal Site\" whose link text is \"LIT Lab\" pointing to https://lit.gse.harvard.edu. WEAKNESS: the fetched site text (a Jekyll template served identically for every subpath, incl. /litlab-jekyll/people) does not itself contain his name (page URL source hgse-schneider.github.io only); so name_quote and tie_quote are both from the HGSE profile, not the site. Profile-designated personal site on a harvard.edu host."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Official HGSE profile https://gse.harvard.edu/directory/faculty/bertrand-schneider has a field headed \"Personal Site\" whose link text is \"LIT Lab\" pointing to https://lit.gse.harvard.edu. WEAKNESS: the fetched site text (a Jekyll template served identically for every subpath, incl. /litlab-jekyll/people) does not itself contain his name (page URL source hgse-schneider.github.io only); so name_quote and tie_quote are both from the HGSE profile, not the site. Profile-designated personal site on a harvard.edu host.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://lit.gse.harvard.edu/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Onur Afacan",
@@ -21481,8 +21892,8 @@
   {
    "pi": "Simon K. Warfield",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://spl.harvard.edu/files/spl/files/documents/2025-10-24-kikinis-cv.pdf: ok; dblp_person_url https://dblp.org/pid/68/2602: no_homepage_url; pi_evidence_url https://www.vanderbilt.edu/vise/vise-guest-speaker-dr-simon-warfield-to-present-thursday-april-17-1150-sc-5326-refreshments-provided/: listed; pi_evidence_url https://www.vanderbilt.edu/vise/vise-guest-speaker-dr-simon-warfield-to-present-thursday-april-17-1150-sc-5326-refreshments-provided/: listed; 3 further dated checks retained.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T07:49:49+00:00",
    "checks": [
     {
@@ -21535,6 +21946,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.seas.harvard.edu%2Ffaculty%3Fsearch%3D%26sort_by%3Dfield_last_name%26page%3D%252C1&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-02T03:05:27+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://crl.med.harvard.edu/about/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "8478c767ad4781e9fbcd34d7f0900e5c149dba69bd1059e197294c485253201a",
+     "name_quote": "The Computational Radiology Laboratory was founded in 2001 by Dr. Simon K. Warfield.",
+     "tie_quote": "Director of Radiology Research Thorne Griscom Professor of Radiology, Harvard Medical School",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Changed from site_at_other_institution (he is still at Boston Children's/HMS; Vanderbilt was only a visiting talk). Boston Children's research profile research.childrenshospital.org/directory/simon-warfield (tie_quote from there) says 'More about Dr. Warfield's research can be found here: http://crl.med.harvard.edu' (link text http://crl.med.harvard.edu). Site (Hugo) is the Computational Radiology Laboratory at Boston Children's Hospital, founded by him; /about/ page names him. Home page itself does not name him."
     }
    ],
    "places_checked": [
@@ -21548,24 +21971,47 @@
    "checked_at": "2026-12-02T03:05:27+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "https://www.vanderbilt.edu/vise/vise-guest-speaker-dr-simon-warfield-to-present-thursday-april-17-1150-sc-5326-refreshments-provided/",
-   "kind": "other_institution_site",
+   "url": "http://crl.med.harvard.edu/about/",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "f81189792b3e94b3c7b2cb0f1ee5d07ef412fa0fc280a461c205925f62083ce1",
+   "sha256": "8478c767ad4781e9fbcd34d7f0900e5c149dba69bd1059e197294c485253201a",
    "evidence": {
     "url": "https://www.vanderbilt.edu/vise/vise-guest-speaker-dr-simon-warfield-to-present-thursday-april-17-1150-sc-5326-refreshments-provided/",
     "sha256": "f81189792b3e94b3c7b2cb0f1ee5d07ef412fa0fc280a461c205925f62083ce1",
     "quote": "ViSE Guest Speaker Dr. Simon Warfield to present Thursday April 17, 11:50, SC 5326. Refreshments"
    },
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://crl.med.harvard.edu/about/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "8478c767ad4781e9fbcd34d7f0900e5c149dba69bd1059e197294c485253201a",
+     "name_quote": "The Computational Radiology Laboratory was founded in 2001 by Dr. Simon K. Warfield.",
+     "tie_quote": "Director of Radiology Research Thorne Griscom Professor of Radiology, Harvard Medical School",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Changed from site_at_other_institution (he is still at Boston Children's/HMS; Vanderbilt was only a visiting talk). Boston Children's research profile research.childrenshospital.org/directory/simon-warfield (tie_quote from there) says 'More about Dr. Warfield's research can be found here: http://crl.med.harvard.edu' (link text http://crl.med.harvard.edu). Site (Hugo) is the Computational Radiology Laboratory at Boston Children's Hospital, founded by him; /about/ page names him. Home page itself does not name him."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Changed from site_at_other_institution (he is still at Boston Children's/HMS; Vanderbilt was only a visiting talk). Boston Children's research profile research.childrenshospital.org/directory/simon-warfield (tie_quote from there) says 'More about Dr. Warfield's research can be found here: http://crl.med.harvard.edu' (link text http://crl.med.harvard.edu). Site (Hugo) is the Computational Radiology Laboratory at Boston Children's Hospital, founded by him; /about/ page names him. Home page itself does not name him.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://crl.med.harvard.edu/about/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Jeff W. Lichtman",
@@ -21700,8 +22146,8 @@
   {
    "pi": "Lipeng Ning",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://public.era.nih.gov/pubroster/preSepIndex.era?AGENDA=572767&CID=101323: ok; dblp_person_url https://dblp.org/pid/44/9182: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-4992-459X/person.json: never_contact_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-harvard-1201, 2026-12-02): not a new arrival (HMS instructor 2015 per his 2018 CV listing; BWH faculty since). Replace new_arrival_no_site_yet with profile_only_no_homepage. LMI profile 'Websites' lists only Google Scholar and PubMed; he is an affiliated member of the Laboratory of Mathematics in Imaging (lab directed by another PI), no own site found.",
    "audited_at": "2026-12-02T07:49:52+00:00",
    "checks": [
     {
@@ -21728,6 +22174,14 @@
      "url": "https://orcid.org/0000-0003-4992-459X/person.json",
      "at": "2026-12-02T04:40:21+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://lmi.bwh.harvard.edu/people/lipeng-ning-phd",
+     "at": "2026-12-02T23:45:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "fe2da3b43f2ff9d52de2bb031683b7a7dd09346d97574bee5f4a4f2276fd6428",
+     "quote": "Assistant Professor of Psychiatry, Harvard Medical School"
     }
    ],
    "places_checked": [
@@ -21742,7 +22196,16 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "not a new arrival (HMS instructor 2015 per his 2018 CV listing; BWH faculty since). Replace new_arrival_no_site_yet with profile_only_no_homepage. LMI profile 'Websites' lists only Google Scholar and PubMed; he is an affiliated member of the Laboratory of Mathematics in Imaging (lab directed by another PI), no own site found.",
+   "review_sources": [
+    {
+     "url": "https://lmi.bwh.harvard.edu/people/lipeng-ning-phd",
+     "sha256": "fe2da3b43f2ff9d52de2bb031683b7a7dd09346d97574bee5f4a4f2276fd6428",
+     "status": 200,
+     "captured": "2026-12-02T23:45:00+00:00",
+     "quote": "Assistant Professor of Psychiatry, Harvard Medical School"
+    }
+   ]
   },
   {
    "pi": "Quanzheng Li",
@@ -22243,8 +22706,8 @@
   {
    "pi": "Ronilda C. Lacson",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://orcid.org/0000-0003-3300-1176/affiliationGroups.json: ok; dblp_person_url https://dblp.org/pid/31/956: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-3300-1176/person.json: never_contact_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-harvard-1201, 2026-12-02): new_arrival_no_site_yet was wrong: she is established (HMS BIRT fellowship, current Assistant Professor of Radiology at HMS per the HMS Library of Evidence profile; PubMed 2022 affiliation also HMS/Brigham). The profile page shows no personal or lab website link (only site-navigation links). Web search found only HMS/Catalyst profile pages and PubMed; Harvard Catalyst is robots-blocked for ClaudeBot so not fetched. Bounded to this profile and one search.",
    "audited_at": "2026-12-02T07:49:52+00:00",
    "checks": [
     {
@@ -22271,6 +22734,14 @@
      "url": "https://orcid.org/0000-0003-3300-1176/person.json",
      "at": "2026-12-02T03:35:15+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://libraryofevidence.hms.harvard.edu/faculty-staff/ronilda-lacson-md-phd",
+     "at": "2026-12-02T08:40:00Z",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "3eba615aad9be0e81e3dff175da0264a3a43363b9477c14ef67186a44313dd71",
+     "quote": "She is currently an Assistant Professor of Radiology at HMS and Faculty at the Center for Evidence-Based Imaging"
     }
    ],
    "places_checked": [
@@ -22285,7 +22756,16 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "new_arrival_no_site_yet was wrong: she is established (HMS BIRT fellowship, current Assistant Professor of Radiology at HMS per the HMS Library of Evidence profile; PubMed 2022 affiliation also HMS/Brigham). The profile page shows no personal or lab website link (only site-navigation links). Web search found only HMS/Catalyst profile pages and PubMed; Harvard Catalyst is robots-blocked for ClaudeBot so not fetched. Bounded to this profile and one search.",
+   "review_sources": [
+    {
+     "url": "https://libraryofevidence.hms.harvard.edu/faculty-staff/ronilda-lacson-md-phd",
+     "sha256": "3eba615aad9be0e81e3dff175da0264a3a43363b9477c14ef67186a44313dd71",
+     "status": 200,
+     "captured": "2026-12-02T08:40:00Z",
+     "quote": "She is currently an Assistant Professor of Radiology at HMS and Faculty at the Center for Evidence-Based Imaging"
+    }
+   ]
   },
   {
    "pi": "Elisabeth Paulson",
@@ -22892,8 +23372,8 @@
   {
    "pi": "Kyungsang Kim",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://datathon.kr/overview/mentors/: ok; dblp_person_url https://dblp.org/pid/117/1945: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-9860-072X/person.json: never_contact_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-harvard-1201, 2026-12-02): not a new arrival (CAMCA faculty, assistant professor in radiology at MGH/HMS since ~2022, earlier at MGH). Replace with profile_only_no_homepage. CAMCA faculty card and MGH profile list no own site; projects.iq.harvard.edu profile 403; web search found only GitHub code repo and aggregator profiles. massgeneral.org researcher page returned a generic page without person text.",
    "audited_at": "2026-12-02T07:49:57+00:00",
    "checks": [
     {
@@ -22920,6 +23400,14 @@
      "url": "https://orcid.org/0000-0002-9860-072X/person.json",
      "at": "2026-12-02T04:41:09+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://camca.mgh.harvard.edu/people/faculty/",
+     "at": "2026-12-02T23:45:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e639030c86546e31e4b4016f560eedf96673ea30f759d1eec555f9e74c898778",
+     "quote": "Kyungsang Kim Ph.D. Assistant Professor in Radiology"
     }
    ],
    "places_checked": [
@@ -22934,7 +23422,16 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "not a new arrival (CAMCA faculty, assistant professor in radiology at MGH/HMS since ~2022, earlier at MGH). Replace with profile_only_no_homepage. CAMCA faculty card and MGH profile list no own site; projects.iq.harvard.edu profile 403; web search found only GitHub code repo and aggregator profiles. massgeneral.org researcher page returned a generic page without person text.",
+   "review_sources": [
+    {
+     "url": "https://camca.mgh.harvard.edu/people/faculty/",
+     "sha256": "e639030c86546e31e4b4016f560eedf96673ea30f759d1eec555f9e74c898778",
+     "status": 200,
+     "captured": "2026-12-02T23:45:00+00:00",
+     "quote": "Kyungsang Kim Ph.D. Assistant Professor in Radiology"
+    }
+   ]
   },
   {
    "pi": "Adam Wright",
@@ -23374,8 +23871,8 @@
   {
    "pi": "Jun Lu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://campuspress.yale.edu/xliu/people/: ok; school_profile https://www.bidmc.org/research/research-by-department/neurology/laboratories/jun-lu-laboratory: robots_disallowed; dblp_person_url https://dblp.org/pid/55/666-2: no_homepage_url.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-harvard-1201, 2026-12-02): The BIDMC Jun Lu Laboratory page exists as a recorded candidate. bidmc.org/robots.txt (read as text, HTTP 200) has 'User-agent: ClaudeBot' followed by a blanket Disallow: / rule (ClaudeBot block), so the lab page is refused to ClaudeBot and was not fetched. The HMS sleep faculty profile (sleep.hms.harvard.edu/faculty-staff/jun-lu) returned 403. Replaces no_web_presence_found. Note the earlier cited campuspress.yale.edu/xliu page is a different person.",
    "audited_at": "2026-12-02T07:50:06+00:00",
    "checks": [
     {
@@ -23420,9 +23917,10 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The BIDMC Jun Lu Laboratory page exists as a recorded candidate. bidmc.org/robots.txt (read as text, HTTP 200) has 'User-agent: ClaudeBot' followed by a blanket Disallow: / rule (ClaudeBot block), so the lab page is refused to ClaudeBot and was not fetched. The HMS sleep faculty profile (sleep.hms.harvard.edu/faculty-staff/jun-lu) returned 403. Replaces no_web_presence_found. Note the earlier cited campuspress.yale.edu/xliu page is a different person.",
+   "review_sources": []
   },
   {
    "pi": "Patrick L. Purdon",
@@ -24371,8 +24869,8 @@
   {
    "pi": "Pierre E. Dupont",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://robotics.tch.harvard.edu/team/: ok; orcid_researcher_urls https://orcid.org/0000-0001-7294-640X/person.json: never_contact_host.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T07:50:14+00:00",
    "checks": [
     {
@@ -24399,6 +24897,18 @@
      "url": "https://orcid.org/0000-0001-7294-640X/person.json",
      "at": "2026-12-02T04:41:54+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://robotics.tch.harvard.edu/team/",
+     "at": "2026-12-02T23:30:00+00:00",
+     "sha256": "d78965c756b95990207c167e29bdb068f2135d8990d6af57e8a737115f432383",
+     "name_quote": "Director Pierre E. Dupont, Ph. D.",
+     "tie_quote": "We are part of Boston Children's Hospital and Harvard Medical School",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Dupont Lab (Pediatric Cardiac Bioengineering) team page naming him Director; the register's own department_listing check recorded this page. Own lab site."
     }
    ],
    "places_checked": [
@@ -24408,17 +24918,44 @@
    "checked_at": "2026-12-02T04:41:54+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://robotics.tch.harvard.edu/team/",
+   "kind": "lab_site",
+   "sha256": "d78965c756b95990207c167e29bdb068f2135d8990d6af57e8a737115f432383",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://robotics.tch.harvard.edu/team/",
+     "at": "2026-12-02T23:30:00+00:00",
+     "sha256": "d78965c756b95990207c167e29bdb068f2135d8990d6af57e8a737115f432383",
+     "name_quote": "Director Pierre E. Dupont, Ph. D.",
+     "tie_quote": "We are part of Boston Children's Hospital and Harvard Medical School",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Dupont Lab (Pediatric Cardiac Bioengineering) team page naming him Director; the register's own department_listing check recorded this page. Own lab site."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Dupont Lab (Pediatric Cardiac Bioengineering) team page naming him Director; the register's own department_listing check recorded this page. Own lab site.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://robotics.tch.harvard.edu/team/",
+    "rejected_url": null
+   },
+   "verification_quote": "dupont lab team function i s o g r a m i googleanalyticsobject r i r i r functio"
   },
   {
    "pi": "Douglas N. Greve",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.zuehlke.com/en/case-studies/freesurfer-supports-collaborative-research-into-neurological-diseases: ok; dblp_person_url https://dblp.org/pid/58/6040: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-0610-0155/person.json: never_contact_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-harvard-1201, 2026-12-02): not a new arrival (FreeSurfer core developer since 1999, Martinos faculty, Associate Professor of Radiology). Replace with profile_only_no_homepage. Martinos profile links only Harvard Catalyst. A lab-group page lcn.martinos.org/people/dgreve/ exists but its robots.txt disallows ClaudeBot (Disallow: /), and it is a group member page, not his own site; recorded only.",
    "audited_at": "2026-12-02T07:50:14+00:00",
    "checks": [
     {
@@ -24445,6 +24982,14 @@
      "url": "https://orcid.org/0000-0002-0610-0155/person.json",
      "at": "2026-12-02T03:35:46+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.martinos.org/faculty/greve-doug/",
+     "at": "2026-12-02T23:45:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e7f2fefcd639a87b41a661e53a33210d26f9c2c7f2ccffea4daea17517ad6809",
+     "quote": "Doug Greve Associate Professor of Radiology"
     }
    ],
    "places_checked": [
@@ -24459,7 +25004,16 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "not a new arrival (FreeSurfer core developer since 1999, Martinos faculty, Associate Professor of Radiology). Replace with profile_only_no_homepage. Martinos profile links only Harvard Catalyst. A lab-group page lcn.martinos.org/people/dgreve/ exists but its robots.txt disallows ClaudeBot (Disallow: /), and it is a group member page, not his own site; recorded only.",
+   "review_sources": [
+    {
+     "url": "https://www.martinos.org/faculty/greve-doug/",
+     "sha256": "e7f2fefcd639a87b41a661e53a33210d26f9c2c7f2ccffea4daea17517ad6809",
+     "status": 200,
+     "captured": "2026-12-02T23:45:00+00:00",
+     "quote": "Doug Greve Associate Professor of Radiology"
+    }
+   ]
   },
   {
    "pi": "Nazim Haouchine",
@@ -24795,8 +25349,8 @@
   {
    "pi": "Latanya Sweeney",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.govinfo.gov/content/pkg/CHRG-116hhrg36795/pdf/CHRG-116hhrg36795.pdf: ok; dblp_person_url https://dblp.org/pid/s/LatanyaSweeney: listed; candidate_site http://latanyasweeney.org/: robots_disallowed; orcid_researcher_urls https://orcid.org/0000-0003-3610-8892/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T07:50:15+00:00",
    "checks": [
     {
@@ -24833,6 +25387,18 @@
      "url": "https://orcid.org/0000-0003-3610-8892/person.json",
      "at": "2026-12-02T03:44:32+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://dataprivacylab.org/people/sweeney/index.html",
+     "at": "2026-12-02T23:30:00+00:00",
+     "sha256": "0009c77cea6dd2e1148bf15d6c9aa679e302d07d9af462d0027fddbd72cfafbe",
+     "name_quote": "Dr. Latanya Sweeney's Home Page Latanya Sweeney, Ph.D.",
+     "tie_quote": "Professor of Government and Technology in Residence at Harvard University",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Her own home page, hosted by the Data Privacy Lab she directs at Harvard; names her and her Harvard post. The HKS profile returned 403 so the profile link was not read."
     }
    ],
    "places_checked": [
@@ -24844,11 +25410,38 @@
    "checked_at": "2026-12-02T03:44:32+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://dataprivacylab.org/people/sweeney/index.html",
+   "kind": "pi_homepage",
+   "sha256": "0009c77cea6dd2e1148bf15d6c9aa679e302d07d9af462d0027fddbd72cfafbe",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://dataprivacylab.org/people/sweeney/index.html",
+     "at": "2026-12-02T23:30:00+00:00",
+     "sha256": "0009c77cea6dd2e1148bf15d6c9aa679e302d07d9af462d0027fddbd72cfafbe",
+     "name_quote": "Dr. Latanya Sweeney's Home Page Latanya Sweeney, Ph.D.",
+     "tie_quote": "Professor of Government and Technology in Residence at Harvard University",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Her own home page, hosted by the Data Privacy Lab she directs at Harvard; names her and her Harvard post. The HKS profile returned 403 so the profile link was not read."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Her own home page, hosted by the Data Privacy Lab she directs at Harvard; names her and her Harvard post. The HKS profile returned 403 so the profile link was not read.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://dataprivacylab.org/people/sweeney/index.html",
+    "rejected_url": null
+   },
+   "verification_quote": "dr latanya sweeney s home page latanya sweeney ph d as professor of government and technolo"
   },
   {
    "pi": "Shawn N. Murphy",
@@ -26743,8 +27336,8 @@
   {
    "pi": "Elie Ofek",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://aiinstitute.hbs.edu/d3-associates-spotlight-series-elie-ofek-and-julian-de-freitas/: ok; department_listing https://api.repository.cam.ac.uk/server/api/core/bitstreams/de48bb64-4ceb-4abe-bb91-c422edae4884/content: ok; school_profile https://aiinstitute.hbs.edu/d3-associates-spotlight-series-elie-ofek-and-julian-de-freitas/: ok; school_profile_link https://hbr.org/2024/09/how-ai-can-power-brand-management: listed; 9 further dated checks retained.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-harvard-1201, 2026-12-02): CHANGED from site_at_other_institution: Ofek is a current HBS professor (Malcolm P. McNair Professor of Marketing, Feb 2026 HBS AI Institute page). HBS profile (facId=13407) fetched as empty JS shell, so no own-site link visible; web search found no personal site (only an old NYU Stern page from his prior institution). Bounded outcome.",
    "audited_at": "2026-12-02T07:50:18+00:00",
    "checks": [
     {
@@ -26847,6 +27440,14 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.seas.harvard.edu%2Ffaculty%3Fsearch%3D%26sort_by%3Dfield_last_name%26page%3D%252C1&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-02T03:06:22+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://aiinstitute.hbs.edu/d3-associates-spotlight-series-elie-ofek-and-julian-de-freitas/",
+     "at": "2026-12-02T12:00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "5c2ae669ebcdf8078035aae42e5d0e627e8d70c8cbdff6d11f562c615903ceaa",
+     "quote": "Malcolm P. McNair Professor of Marketing, Harvard Business School"
     }
    ],
    "places_checked": [
@@ -26863,24 +27464,21 @@
    "checked_at": "2026-12-02T03:06:22+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "https://aiinstitute.hbs.edu/d3-associates-spotlight-series-elie-ofek-and-julian-de-freitas/",
-   "kind": "other_institution_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "pi_evidence_url",
-   "listed_on": null,
-   "sha256": "ca505fc8823b53e4737020e7572172a35c0befbcaa6250cca63cd7268b28978e",
-   "evidence": {
-    "url": "https://aiinstitute.hbs.edu/d3-associates-spotlight-series-elie-ofek-and-julian-de-freitas/",
-    "sha256": "ca505fc8823b53e4737020e7572172a35c0befbcaa6250cca63cd7268b28978e",
-    "quote": "HBS AI Institute Associates Spotlight Series: Elie Ofek and Julian De Freitas | Harvard Business School AI Institut"
-   },
    "coverage": "reason",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "other_institution",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_url": "https://aiinstitute.hbs.edu/d3-associates-spotlight-series-elie-ofek-and-julian-de-freitas/",
+   "rejected_reason": "CHANGED from site_at_other_institution: Ofek is a current HBS professor (Malcolm P. McNair Professor of Marketing, Feb 2026 HBS AI Institute page). HBS profile (facId=13407) fetched as empty JS shell, so no own-site link visible; web search found no personal site (only an old NYU Stern page from his prior institution). Bounded outcome.",
+   "review_sources": [
+    {
+     "url": "https://aiinstitute.hbs.edu/d3-associates-spotlight-series-elie-ofek-and-julian-de-freitas/",
+     "sha256": "5c2ae669ebcdf8078035aae42e5d0e627e8d70c8cbdff6d11f562c615903ceaa",
+     "status": 200,
+     "captured": "2026-12-02T12:00:00",
+     "quote": "Malcolm P. McNair Professor of Marketing, Harvard Business School"
+    }
+   ]
   },
   {
    "pi": "Adam B. Landman",
@@ -27051,8 +27649,8 @@
   {
    "pi": "Keith J. Dreyer",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (harvard_stage2_mri, 2026-11-24): Exact retained DBLP person supplies only an institutional researcher profile; it has no independent own lab/homepage URL. Original SMART meeting programme and Health Evolution speaker biography establish research identity, but are documents/conference profiles. Recorded scoped current searches establish institutional profiles, collective CCDS and an old imaging staff biography; no eligible own PI/lab research homepage was established. This is a bounded search outcome, not proof that no site exists.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T07:50:18+00:00",
    "checks": [
     {
@@ -27087,12 +27685,16 @@
      "result": "wayback_deferred"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.healthevolution.com/bios/speaker/keith-dreyer-do/",
-     "at": "2026-11-24T00:00:00+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "078f8539380672b7cffa676255e2a95bc2f310026750eee4274db28fc3970b59",
-     "quote": "Associate Professor of Radiology at Harvard Medical School."
+     "source": "web_search_reviewed",
+     "url": "http://keithdreyer.com/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "17e193298c2759dbe3ce2504d25d468d3f42a16a9ad1df242dbe2113af1e118a",
+     "name_quote": "DR. KEITH J. DREYER",
+     "tie_quote": "Associate Professor of Radiology, Harvard Medical School",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "First-pass row missed keithdreyer.com, a personal site titled 'Dr. Keith J. Dreyer' (bio: Vice Chairman of Radiology, MGH; Associate Professor of Radiology, HMS). It is not linked from the MGB leadership page I read (https://www.massgeneralbrigham.org/.../leadership-team lists him as Chief Data Science Officer) and surfaced via web search. The live domain no longer resolves (DNS error 2026-12-02); the sha256 is of the Wayback snapshot http://web.archive.org/web/20251008190033/http://keithdreyer.com/ (captured 2025-10-08, 169 captures since 2001). Owner may prefer to record as site_dead with wayback; the page is his own and names him."
     }
    ],
    "places_checked": [
@@ -27103,21 +27705,38 @@
    "checked_at": "2026-12-02T03:05:57+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Exact retained DBLP person supplies only an institutional researcher profile; it has no independent own lab/homepage URL. Original SMART meeting programme and Health Evolution speaker biography establish research identity, but are documents/conference profiles. Recorded scoped current searches establish institutional profiles, collective CCDS and an old imaging staff biography; no eligible own PI/lab research homepage was established. This is a bounded search outcome, not proof that no site exists.",
-   "review_sources": [
+   "url": "http://keithdreyer.com/",
+   "kind": "pi_homepage",
+   "sha256": "17e193298c2759dbe3ce2504d25d468d3f42a16a9ad1df242dbe2113af1e118a",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.healthevolution.com/bios/speaker/keith-dreyer-do/",
-     "sha256": "078f8539380672b7cffa676255e2a95bc2f310026750eee4274db28fc3970b59",
-     "quote": "Associate Professor of Radiology at Harvard Medical School.",
-     "captured": "2026-11-24T22:59:01+00:00",
-     "http_status": 200,
-     "artifact": "stores/harvard/metadata/stage3-1124/078f8539380672b7cffa676255e2a95bc2f310026750eee4274db28fc3970b59.html"
+     "source": "web_search_reviewed",
+     "url": "http://keithdreyer.com/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "17e193298c2759dbe3ce2504d25d468d3f42a16a9ad1df242dbe2113af1e118a",
+     "name_quote": "DR. KEITH J. DREYER",
+     "tie_quote": "Associate Professor of Radiology, Harvard Medical School",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "First-pass row missed keithdreyer.com, a personal site titled 'Dr. Keith J. Dreyer' (bio: Vice Chairman of Radiology, MGH; Associate Professor of Radiology, HMS). It is not linked from the MGB leadership page I read (https://www.massgeneralbrigham.org/.../leadership-team lists him as Chief Data Science Officer) and surfaced via web search. The live domain no longer resolves (DNS error 2026-12-02); the sha256 is of the Wayback snapshot http://web.archive.org/web/20251008190033/http://keithdreyer.com/ (captured 2025-10-08, 169 captures since 2001). Owner may prefer to record as site_dead with wayback; the page is his own and names him."
     }
-   ]
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "First-pass row missed keithdreyer.com, a personal site titled 'Dr. Keith J. Dreyer' (bio: Vice Chairman of Radiology, MGH; Associate Professor of Radiology, HMS). It is not linked from the MGB leadership page I read (https://www.massgeneralbrigham.org/.../leadership-team lists him as Chief Data Science Officer) and surfaced via web search. The live domain no longer resolves (DNS error 2026-12-02); the sha256 is of the Wayback snapshot http://web.archive.org/web/20251008190033/http://keithdreyer.com/ (captured 2025-10-08, 169 captures since 2001). Owner may prefer to record as site_dead with wayback; the page is his own and names him.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://keithdreyer.com/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Jonathan D. Hron",
@@ -27394,8 +28013,8 @@
   {
    "pi": "Antonio Moreno",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.mcgill.ca/bensadoun-school/channels/event/reshaping-future-retail-conference-365250: ok; orcid_researcher_urls https://orcid.org/0000-0002-7497-6220/person.json: never_contact_host.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-harvard-1201, 2026-12-02): new_arrival_no_site_yet was wrong: Moreno (HBS Technology and Operations Management) has been at HBS since 2017 per his HBS CV (appointments dating to 2017; previously Kellogg 2011-2017). Official HBS profile (facId=1029325; old facId=59979) returns a CloudFront WAF challenge (HTTP 202, empty body), so it could not be read and was not bypassed; Wayback attempts refused. Web search (restricted to hbs.edu, github.io, sites.google.com, kellogg) found only HBS pages, HBS digital profile and CV, and no personal homepage. Bounded: profile links unseen, so this is a weak absence.",
    "audited_at": "2026-12-02T07:50:18+00:00",
    "checks": [
     {
@@ -27422,6 +28041,14 @@
      "url": "https://orcid.org/0000-0002-7497-6220/person.json",
      "at": "2026-12-02T04:30:02+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.hks.harvard.edu/about/antonio-moreno",
+     "at": "2026-12-02T08:40:00Z",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "74788ebb477a34a6cecea495d977f225e5d3915a355d95d788a73e6a1f578e33",
+     "quote": "Home About Antonio Moreno Profile 79 John F. Kennedy Street Cambridge, MA 02138"
     }
    ],
    "places_checked": [
@@ -27435,7 +28062,16 @@
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "new_arrival_no_site_yet was wrong: Moreno (HBS Technology and Operations Management) has been at HBS since 2017 per his HBS CV (appointments dating to 2017; previously Kellogg 2011-2017). Official HBS profile (facId=1029325; old facId=59979) returns a CloudFront WAF challenge (HTTP 202, empty body), so it could not be read and was not bypassed; Wayback attempts refused. Web search (restricted to hbs.edu, github.io, sites.google.com, kellogg) found only HBS pages, HBS digital profile and CV, and no personal homepage. Bounded: profile links unseen, so this is a weak absence.",
+   "review_sources": [
+    {
+     "url": "https://www.hks.harvard.edu/about/antonio-moreno",
+     "sha256": "74788ebb477a34a6cecea495d977f225e5d3915a355d95d788a73e6a1f578e33",
+     "status": 200,
+     "captured": "2026-12-02T08:40:00Z",
+     "quote": "Home About Antonio Moreno Profile 79 John F. Kennedy Street Cambridge, MA 02138"
+    }
+   ]
   },
   {
    "pi": "Doug J. Chung",
@@ -27815,8 +28451,8 @@
   {
    "pi": "Ana Trisovic",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://anatrisovic.com/docs/slides/202206_Dataverse_github_action.pdf: ok; orcid_researcher_urls https://orcid.org/0000-0003-1991-0533/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T07:50:21+00:00",
    "checks": [
     {
@@ -27843,6 +28479,18 @@
      "url": "https://orcid.org/0000-0003-1991-0533/person.json",
      "at": "2026-12-02T03:45:03+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://anatrisovic.com/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "302bef55f54564cfae39249dddd94ac29f193df33d9484be33ce725c99566554",
+     "name_quote": "Ana Trišović is a Research Scientist at MIT's FutureTech Lab",
+     "tie_quote": "Harvard University's Institute for Quantitative Social Science",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Her own personal domain anatrisovic.com (home page names her, MIT FutureTech Lab research scientist, affiliated with Harvard IQSS; ex-Harvard IQSS postdoc per search results). Official Harvard IQSS profile projects.iq.harvard.edu/dcm2022/people/ana-trisovic returned 403, so the tie rests on the site's own statement; she is mostly MIT-based now (owner decides eligibility). Not at another institution's host."
     }
    ],
    "places_checked": [
@@ -27852,11 +28500,38 @@
    "checked_at": "2026-12-02T03:45:03+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://anatrisovic.com/",
+   "kind": "pi_homepage",
+   "sha256": "302bef55f54564cfae39249dddd94ac29f193df33d9484be33ce725c99566554",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://anatrisovic.com/",
+     "at": "2026-12-02T12:00:00Z",
+     "sha256": "302bef55f54564cfae39249dddd94ac29f193df33d9484be33ce725c99566554",
+     "name_quote": "Ana Trišović is a Research Scientist at MIT's FutureTech Lab",
+     "tie_quote": "Harvard University's Institute for Quantitative Social Science",
+     "reviewer": "claude-s3-harvard-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "Her own personal domain anatrisovic.com (home page names her, MIT FutureTech Lab research scientist, affiliated with Harvard IQSS; ex-Harvard IQSS postdoc per search results). Official Harvard IQSS profile projects.iq.harvard.edu/dcm2022/people/ana-trisovic returned 403, so the tie rests on the site's own statement; she is mostly MIT-based now (owner decides eligibility). Not at another institution's host."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Her own personal domain anatrisovic.com (home page names her, MIT FutureTech Lab research scientist, affiliated with Harvard IQSS; ex-Harvard IQSS postdoc per search results). Official Harvard IQSS profile projects.iq.harvard.edu/dcm2022/people/ana-trisovic returned 403, so the tie rests on the site's own statement; she is mostly MIT-based now (owner decides eligibility). Not at another institution's host.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://anatrisovic.com/",
+    "rejected_url": null
+   },
+   "verification_quote": "ana trisovic home ana trisovic about research activities bio cv ana trisovic researc"
   },
   {
    "pi": "Oliver Knill",
@@ -28108,8 +28783,8 @@
   {
    "pi": "Francisco Marmolejo-Cossío",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ciep.unison.mx/wp-content/uploads/2025/09/Marmolejo-CV.pdf: ok; orcid_researcher_urls https://orcid.org/0000-0003-3219-7963/person.json: never_contact_host.",
+   "reason_code": "site_at_other_institution",
+   "reason": "reviewed (claude-s3-harvard-1201, 2026-12-02): DEPARTED/other institution: not a new SEAS arrival. The Berkman Klein Center profile (Harvard) lists him as Faculty Associate with 'Website https://www.fmarmolejo.com/'; that personal site (sha 4583a325...) is headed 'Assistant Professor of Computer Science, Boston College' and says he is currently also a BKC Faculty Associate. His primary appointment and site are at Boston College; the Harvard tie is a faculty-associate role. Owner may instead record fmarmolejo.com as a website_found since BKC links it.",
    "audited_at": "2026-12-02T07:50:21+00:00",
    "checks": [
     {
@@ -28136,6 +28811,22 @@
      "url": "https://orcid.org/0000-0003-3219-7963/person.json",
      "at": "2026-12-02T04:33:08+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cyber.harvard.edu/people/francisco-marmolejo-cossio",
+     "at": "2026-12-02T08:40:00Z",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "10209c2459623f383e8f580561d4020e1e6c15c9622ac6e04a92e0f16a8718bc",
+     "quote": "Faculty Associate Share To icon--facebook icon--twitter Ethics and Governance of AI Justice, Equity, & Inclusion Governance of Technology & the Internet Email marmolf@bc.edu Website https://www.fmarmolejo.com/"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.fmarmolejo.com/",
+     "at": "2026-12-02T08:40:00Z",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "4583a3259c03d9ea8637ac2a04e30b34994c9389dfb42794e0055197d0c8bc4a",
+     "quote": "Assistant Professor of Computer Science, Boston College"
     }
    ],
    "places_checked": [
@@ -28147,15 +28838,31 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "DEPARTED/other institution: not a new SEAS arrival. The Berkman Klein Center profile (Harvard) lists him as Faculty Associate with 'Website https://www.fmarmolejo.com/'; that personal site (sha 4583a325...) is headed 'Assistant Professor of Computer Science, Boston College' and says he is currently also a BKC Faculty Associate. His primary appointment and site are at Boston College; the Harvard tie is a faculty-associate role. Owner may instead record fmarmolejo.com as a website_found since BKC links it.",
+   "review_sources": [
+    {
+     "url": "https://cyber.harvard.edu/people/francisco-marmolejo-cossio",
+     "sha256": "10209c2459623f383e8f580561d4020e1e6c15c9622ac6e04a92e0f16a8718bc",
+     "status": 200,
+     "captured": "2026-12-02T08:40:00Z",
+     "quote": "Faculty Associate Share To icon--facebook icon--twitter Ethics and Governance of AI Justice, Equity, & Inclusion Governance of Technology & the Internet Email marmolf@bc.edu Website https://www.fmarmolejo.com/"
+    },
+    {
+     "url": "https://www.fmarmolejo.com/",
+     "sha256": "4583a3259c03d9ea8637ac2a04e30b34994c9389dfb42794e0055197d0c8bc4a",
+     "status": 200,
+     "captured": "2026-12-02T08:40:00Z",
+     "quote": "Assistant Professor of Computer Science, Boston College"
+    }
+   ]
   },
   {
    "pi": "Benjamin M. Gyori",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://hits.harvard.edu/wp-content/uploads/2019/10/hits_symp_2019_program_book_electronic.pdf: ok; orcid_researcher_urls https://orcid.org/0000-0001-9439-5346/person.json: never_contact_host.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-harvard-1201, 2026-12-02): DEPARTED. CHANGED from no_web_presence_found to pi_left_school_site_moved: Gyori Lab site exists but is at Northeastern since Aug 2023. Harvard profile scholar.harvard.edu/bgyori 403.",
    "audited_at": "2026-12-02T07:50:21+00:00",
    "checks": [
     {
@@ -28182,6 +28889,14 @@
      "url": "https://orcid.org/0000-0001-9439-5346/person.json",
      "at": "2026-12-02T03:45:05+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://gyorilab.github.io/",
+     "at": "2026-12-02T23:45:00+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "60c987cda265a52feeb1bc16e952f016a1db0bcb2d566e7068d613d0bd3fd54d",
+     "quote": "Before August 2023, the team was part of the Laboratory of Systems Pharmacology at Harvard Medical School"
     }
    ],
    "places_checked": [
@@ -28193,9 +28908,18 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "DEPARTED. CHANGED from no_web_presence_found to pi_left_school_site_moved: Gyori Lab site exists but is at Northeastern since Aug 2023. Harvard profile scholar.harvard.edu/bgyori 403.",
+   "review_sources": [
+    {
+     "url": "https://gyorilab.github.io/",
+     "sha256": "60c987cda265a52feeb1bc16e952f016a1db0bcb2d566e7068d613d0bd3fd54d",
+     "status": 200,
+     "captured": "2026-12-02T23:45:00+00:00",
+     "quote": "Before August 2023, the team was part of the Laboratory of Systems Pharmacology at Harvard Medical School"
+    }
+   ]
   },
   {
    "pi": "Panagiotis Michalatos",
