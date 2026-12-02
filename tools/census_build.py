@@ -227,8 +227,11 @@ def reviewed_source_names(key, rows, doc):
                     entries = [dict(e, profile=urllib.parse.urljoin(ev['url'], e['profile'])) if e.get('profile') else e for e in entries]
                 else:   # a Wayback capture resolves relative profile links against its ORIGINAL url, as listing_rows does (UMD links '/people/hal3')
                     entries = [dict(e, profile=urllib.parse.urljoin(wayback_original(ev['url']), e['profile'])) if e.get('profile') else e for e in entries]
+                ev_profile = ev.get('profile')   # reviewed evidence may store the page-relative link as listed (ZJU redir.php): resolve it like the entries; absolute links are unchanged
+                if ev_profile:
+                    ev_profile = urllib.parse.urljoin(wayback_original(ev['url']), ev_profile)
                 matches = [e for e in entries if e['name_listed'] == ev['name_listed']
-                           and pointer(e.get('profile')) == pointer(ev.get('profile'))
+                           and pointer(e.get('profile')) == pointer(ev_profile)
                            and quote_of(flat, e, html) == ev['quote']]
                 if len({(e['name_listed'], pointer(e.get('profile')), quote_of(flat, e, html)) for e in matches}) != 1:
                     raise ValueError('source-name heading mismatch: ' + ev['url'])
