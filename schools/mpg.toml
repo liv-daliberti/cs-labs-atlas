@@ -1,0 +1,251 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "mpg"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "Max Planck Society"                 # full official name ("University of Michigan")
+short = "Max Planck (computing)"                # display name ("Michigan")
+site_uni = ""             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1001                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-02"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I4210109712", "I4210121786", "I4210135521", "I4210096592"]
+openalex_related = []
+openalex_excluded = ["I4401726832"]
+ror = "https://ror.org/01w19ak89"
+ids_note = """Verified 2026-12-02 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search/lineage). Owner scope D-0099: the 'school' is the four computing Max Planck Institutes ONLY, so
+openalex lists the four institute ids (primary first): MPI for Informatics I4210109712 (ROR 01w19ak89, Saarbruecken), MPI for Software Systems I4210121786 (ROR 02pe2kf23, Saarbruecken + Kaiserslautern), MPI for Intelligent Systems
+I4210135521 (ROR 04fq9j139, Tuebingen + Stuttgart), MPI for Security and Privacy I4210096592 (ROR 00bj0r217, Bochum). Each has lineage [I149899117 (Max Planck Society), own id]. The parent Max Planck Society I149899117 is in the lineage array of EVERY
+Max Planck institute (about 80), so it must NEVER be an id here or in openalex_excluded: as openalex it would pull in every MPI, as excluded it would drop all four institutes' own works (the sweep matches lineage ids and exclusion tests lineage ids).
+Children read from the snapshot (lineage I4210135521): Tuebingen AI Center I4401726832 (type education, lineage [I149899117, I4210135521, I4401726832, I8087733]: a joint unit of the University of Tuebingen and MPI-IS) is EXCLUDED, per affiliation, as a
+joint unit with a separate university (D-0099 conservative option; owner question); an author who also carries a direct MPI-IS affiliation keeps that hit. 'Max Planck Institutes for Intelligent Systems & Solid State Research Library' I4210099286 is the shared library of two MPIs, kept as an MPI-IS child.
+MPI-INF, MPI-SWS and MPI-SP have no children. openalex_related is empty: no hospital or related id applies. Not in scope and not swept: every other MPI (looked up: Biological Cybernetics I4210112925, the pre-2011 Tuebingen institute folded into MPI-IS, is a separate ended institute, not swept; ask the owner if wanted), ELLIS Institute Tuebingen I4405263145, Max Planck ETH / IMPRS / Max Planck Schools, CISPA (Helmholtz centre, no OpenAlex lineage under MPI), Saarland University, University of Tuebingen I8087733, University of Stuttgart, Ruhr-University Bochum. ROR: the school-level ror is MPI-INF's; the other three RORs are above."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["mpi-inf.mpg.de", "mpi-klsb.mpg.de", "mpi-sws.org", "mpi-sws.mpg.de", "mpi-sp.org", "is.mpg.de", "is.tue.mpg.de", "is.tuebingen.mpg.de"]
+email_domains = ["mpi-inf.mpg.de", "mpi-sws.org", "mpi-sws.mpg.de", "tuebingen.mpg.de", "tue.mpg.de", "is.mpg.de", "mpi-sp.org"]
+wayback_only_suffixes = []
+excluded_hosts = ["uni-saarland.de", "cs.uni-saarland.de", "uni-tuebingen.de", "uni-stuttgart.de", "rub.de", "cispa.de", "cispa.saarland", "mpg.de", "ellis.eu", "ellis.tuebingen.ai", "tuebingen.ai"]
+
+[affiliation]
+regex = '''\bMax[\s-]+Planck[\s-]+Institut(?:e|es)?[\s,]+(?:for|of|f(?:ü|u|ue))r?\s+(?:Informatics?|Informatik|Software\s+Systems?|Software[\s-]*systeme|Intelligent\s+Systems?|Intelligente\s+Systeme|(?:Cyber[\s-]*)?Security\s+and\s+Privacy|Sicherheit\s+und\s+Privatsph(?:ä|a|ae)re|Computer\s+Science)|\bMax[\s-]+Planck[\s-]+Institut(?:e|es)?\s+(?:Informatik|Informatics)\b|\bMPI[\s-]*(?:INF|SWS|SP|IS|CSP|KLSB)\b|\bMPII\b|\bMPI\s+(?:for|f(?:ü|u|ue)r)\s+(?:Informatics?|Informatik|Software\s+Systems?|Intelligent\s+Systems?|(?:Cyber[\s-]*)?Security\s+and\s+Privacy)|\bMax[\s-]+Planck[\s-]+Institute?\s+for\s+(?:Intelligent\s+Systems?|Informatics)\b|\bMax[\s-]+Planck\s+Institute[,\s]+(?:Saarbr(?:ü|u|ue)cken|Saarland)\b|\bMax[\s-]+Planck\s+Institute\s+(?:Tübingen|Tuebingen|Stuttgart|Bochum|Kaiserslautern)\b.{0,40}\b(?:Intelligent|Software|Security)|(?<![\w.-])(?:[\w-]+\.)*(?:mpi-inf\.mpg\.de|mpi-klsb\.mpg\.de|mpi-sws\.(?:org|mpg\.de)|mpi-sp\.org|is\.(?:tue\.|tuebingen\.)?mpg\.de)\b(?!\.[a-z])'''
+excluded_regex = '''\bCISPA\b|\bHelmholtz\b|\bSaarland\s+Informatics\s+Campus\b(?!.*Max[\s-]+Planck)|\bTübingen\s+AI\s+Cent(?:er|re)\b(?!.*Max[\s-]+Planck)|\bELLIS\s+Institute\b(?!.*Max[\s-]+Planck)'''
+loose = '''\bMax[\s-]+Planck[\s-]+Institut\w*\b.{0,60}\b(?:Informati\w+|Software|Intelligent|Intelligente|Security|Sicherheit)|\bMPI[\s-]*(?:INF|SWS|SP|IS|CSP)\b|\b(?:mpi-inf\.mpg|mpi-sws\.org|mpi-sp\.org|is\.mpg|is\.tue\.mpg)'''
+own_units = '''\bSaarland\s+Informatics\s+Campus\b.{0,80}Max[\s-]+Planck|\bMax[\s-]+Planck\s+ETH\s+Center\s+for\s+Learning\s+Systems'''
+must_match = [
+  "Max Planck Institute for Informatics",
+  "Max Planck Institute for Informatics, Saarland Informatics Campus, Saarbrücken, Germany",
+  "Max-Planck-Institut für Informatik",
+  "Max-Planck-Institut für Informatik, Saarbrücken",
+  "Max Planck Institute for Software Systems",
+  "Max Planck Institute for Software Systems, Kaiserslautern, Germany",
+  "Max-Planck-Institut für Softwaresysteme",
+  "Max Planck Institute for Intelligent Systems",
+  "Max Planck Institute for Intelligent Systems, Tübingen, Germany",
+  "Max Planck Institute for Intelligent Systems, Stuttgart",
+  "Max-Planck-Institut für Intelligente Systeme",
+  "Max Planck Institute for Security and Privacy",
+  "Max Planck Institute for Security and Privacy, Bochum, Germany",
+  "Max Planck Institute for Cyber Security and Privacy",
+  "MPI-INF",
+  "MPI-SWS",
+  "MPI-IS, Tübingen",
+  "MPI-SP",
+  "MPI for Informatics",
+  "MPI for Software Systems",
+  "MPI for Intelligent Systems",
+  "Max Planck Institute, Saarbrücken",
+  "Saarland University and Max Planck Institute for Informatics",
+  "Tübingen AI Center and Max Planck Institute for Intelligent Systems",
+  "Computer Science, Max Planck Institute for Informatics (DBLP note)",
+  "Max Planck Institute for Informatics, Saarland Informatics Campus (DBLP note)",
+  "https://people.mpi-inf.mpg.de/~weikum/",
+  "https://www.mpi-sws.org/people/",
+  "https://ps.is.mpg.de/",
+  "https://www.mpi-sp.org/",
+]
+must_not_match = [
+  "Max Planck Society",
+  "Max Planck Institute for Mathematics in the Sciences",
+  "Max Planck Institute for Solid State Research, Stuttgart",
+  "Max Planck Institute for Human Development",
+  "Max Planck Institute for Psycholinguistics",
+  "Max Planck Institute for Biophysical Chemistry",
+  "Max Planck Institute for Biological Cybernetics",
+  "Max Planck Institute for Brain Research",
+  "Max Planck Institute for Evolutionary Anthropology",
+  "Max Planck Institute for Plasma Physics",
+  "Max Planck Institute for the Science of Light",
+  "Max Planck Institute for Mathematics",
+  "Max Planck Institute for Molecular Genetics",
+  "Max-Planck-Institut für Metallforschung",
+  "Max Planck Computing and Data Facility",
+  "Max Planck Digital Library",
+  "Saarland University",
+  "Universität des Saarlandes, Saarbrücken",
+  "Saarland Informatics Campus",
+  "University of Tübingen",
+  "University of Stuttgart",
+  "Ruhr University Bochum",
+  "Ruhr-Universität Bochum",
+  "CISPA Helmholtz Center for Information Security",
+  "CISPA Helmholtz Center for Information Security, Saarbrücken",
+  "Tübingen AI Center",
+  "ELLIS Institute Tübingen",
+  "Technical University of Kaiserslautern",
+  "RPTU Kaiserslautern",
+  "Max Planck",
+  "https://www.mpg.de/",
+  "https://www.uni-saarland.de/",
+  "https://www.cispa.de/",
+]
+
+[dblp]
+affiliation_strings = ["Max Planck Institute for Informatics", "Max-Planck-Institut für Informatik", "Max Planck Institute for Software Systems", "Max-Planck-Institut für Softwaresysteme", "Max Planck Institute for Intelligent Systems", "Max Planck Institute for Security and Privacy", "Max Planck Institute for Cyber Security and Privacy", "MPI-INF", "MPI-SWS", "MPI-IS"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["MPI-INF", "MPI-SWS", "MPI-IS", "MPI-SP"]
+center_units = []
+profile_id_pattern = ''
+home_units = { "MPI for Informatics" = 'informati[ck]|\bmpi-inf\b|\bmpii\b|saarbr', "MPI for Software Systems" = 'software\s+systems|softwaresysteme|\bmpi-sws\b', "MPI for Intelligent Systems" = 'intelligent\s+systems|intelligente\s+systeme|\bmpi-is\b|\bperceiving\b|\bempirical\s+inference\b|\bhaptic\b|\bmodern\s+magnetic\b|\bphysical\s+intelligence\b|\bsocial\s+foundations\b|\brobot\s+learning\b', "MPI for Security and Privacy" = 'security\s+and\s+privacy|\bmpi-sp\b|\bmpi-csp\b' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bscientific\s+member\s+emerit|\bdirector\s+emerit|\bformer\s+director', research = '\bresearch\s+(?:group\s+)?(?:leader|head)|\bgroup\s+leader|\bindependent\s+research|\bsenior\s+research(?:er)?\b|\bscientist\b|\bpostdoc', adjunct = '\badjunct\b|\bexternal\s+scientific\s+member|\bhonorary\s+professor|\baffiliate', visiting = '\bvisiting\b|\bguest\b', ladder = '\b(?:managing\s+|founding\s+)?director\b|\bscientific\s+member\b|\bprofessor\b|\bprof\.|\bpi\b|\bhead\s+of\s+(?:the\s+)?(?:department|institute)' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { "MPI-INF" = "Max Planck Institute for Informatics", "MPI-SWS" = "Max Planck Institute for Software Systems", "MPI-IS" = "Max Planck Institute for Intelligent Systems", "MPI-SP" = "Max Planck Institute for Security and Privacy" }
+full_codes = ["MPI-INF", "MPI-SWS", "MPI-IS", "MPI-SP"]
+
+[periods]
+school_regex = ''
+
+[[departments]]
+code = "MPI-INF"
+name = "Max Planck Institute for Informatics"
+unit = "Max Planck Institute for Informatics (Saarbrücken)"
+title_match = 'director|professor|prof\.|group\s+leader|research\s+group|department|emerit|informatics|informatik'
+coverage = "full"
+url = "https://www.mpi-inf.mpg.de/departments"
+  [[departments.listings]]
+  slot = "Departments"
+  kind = "main"
+  url = "www.mpi-inf.mpg.de/departments"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "MPI-SWS"
+name = "Max Planck Institute for Software Systems"
+unit = "Max Planck Institute for Software Systems (Saarbrücken and Kaiserslautern)"
+title_match = 'director|professor|prof\.|faculty|tenure|group\s+leader|research\s+group|emerit|software\s+systems'
+coverage = "full"
+url = "https://www.mpi-sws.org/people/"
+  [[departments.listings]]
+  slot = "SWS people"
+  kind = "main"
+  url = "www.mpi-sws.org/people/"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "MPI-IS"
+name = "Max Planck Institute for Intelligent Systems"
+unit = "Max Planck Institute for Intelligent Systems (Tübingen and Stuttgart)"
+title_match = 'director|professor|prof\.|group\s+leader|research\s+group|emerit|intelligent\s+systems'
+coverage = "full"
+url = "https://is.mpg.de/person"
+  [[departments.listings]]
+  slot = "IS people"
+  kind = "main"
+  url = "is.mpg.de/person"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "MPI-SP"
+name = "Max Planck Institute for Security and Privacy"
+unit = "Max Planck Institute for Security and Privacy (Bochum)"
+title_match = 'director|professor|prof\.|group\s+leader|research\s+group|faculty|emerit|security'
+coverage = "full"
+url = "https://www.mpi-sp.org/people"
+  [[departments.listings]]
+  slot = "SP people"
+  kind = "main"
+  url = "www.mpi-sp.org/people"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[thesis]
+kind = "none"
+base_url = ""
+endpoints = []
+robots = "allowed"
+note = "Doctoral degrees of the four institutes are awarded by partner universities (Saarland, Kaiserslautern RPTU, Tübingen, Stuttgart, Bochum); no institute-level thesis repository. MPG PuRe (pure.mpg.de) holds institute publications, robots allowed for general agents; see the stage 1 report."
+
+[collector]
+channels = []
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = []
+
+[labpages]
+skip_pages = []
+hints = ["<x>.mpi-inf.mpg.de", "people.mpi-inf.mpg.de/~<user>", "www.mpi-sws.org/people/<name>", "<x>.is.mpg.de"]
+
+[repository]
+name = "MPG.PuRe (pure.mpg.de), reached through OpenAlex and CORE; never fetched directly in stage 0"
+pattern = 'pure\.mpg\.de|pure\.mpg|publikationen\.sulb\.uni-saarland|scidok\.sulb\.uni-saarland'
+
+[store]
+path = "stores/mpg"
+
+[[hosts]]
+host = "www.mpi-inf.mpg.de"
+use = "live"
+purpose = "MPI-INF departments and people pages"
+probe = "https://www.mpi-inf.mpg.de/departments"
+
+[[hosts]]
+host = "www.mpi-sws.org"
+use = "live"
+purpose = "MPI-SWS people pages"
+probe = "https://www.mpi-sws.org/people/"
+
+[[hosts]]
+host = "www.mpi-sp.org"
+use = "wayback-only"
+purpose = "MPI-SP people pages: a plain request returns 406 (web-application firewall) on every page tried, so the site is read from Wayback only"
+probe = "https://www.mpi-sp.org/people"
+
+[[hosts]]
+host = "is.mpg.de"
+use = "none"
+purpose = "MPI-IS site: robots.txt names ClaudeBot/anthropic-ai with Disallow: / and serves a bot challenge"
+probe = "https://is.mpg.de/person"
