@@ -4026,3 +4026,25 @@ def nju_software_szdw(h):
 
 
 FORMATS['nju_software_szdw'] = (nju_software_szdw, re.compile(r'class="con_title"'))
+
+
+def nju_is_teacher_json(h):
+    """Nanjing University School of Intelligence Science and Technology faculty (is.nju.edu.cn): the 师资力量 pages are empty in every archived capture because
+    the lists are loaded by script from `/_wp3services/generalQuery?queryObj=teacherHome` (JSON `{"total": N, "data": [{"exField2": rank, "title": name}]}`).
+    The saved live JSON (a GET with `returnInfos` exField2 and title, rows >= total) is the roster: `title` is the person, `exField2` the rank. `quote`
+    is the item's own JSON text; an administrator (行政管理人员) is kept with that title so the stage-2 title filter can drop it."""
+    try:
+        doc = json.loads(h)
+    except ValueError:
+        return []
+    out = []
+    for item in doc.get('data') or []:
+        name = ' '.join(str(item.get('title') or '').split())
+        rank = ' '.join(str(item.get('exField2') or '').split())
+        if name:
+            out.append(dict(name_listed=name, titles=[rank] if rank else [], profile=None, homepage=None, division=None,
+                            quote=json.dumps(item, ensure_ascii=False, separators=(',', ':'))))
+    return out
+
+
+FORMATS['nju_is_teacher_json'] = (nju_is_teacher_json, re.compile(r'(?!)'))

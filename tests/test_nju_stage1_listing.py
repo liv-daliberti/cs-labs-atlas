@@ -53,3 +53,11 @@ def test_ai_keeps_administrators_under_their_own_heading():
 def test_software_table_headings_and_adjunct_tags():
     assert rows(L.nju_software_szdw, SOFT) == [
         ('张贺', ['教授']), ('马晓星', ['教授', '兼职博导']), ('王慧妍', ['准聘助理教授'])]
+
+
+def test_is_teacher_json_rank_and_quote():
+    doc = '{"total":2,"data":[{"columnId":1,"siteId":786,"exField2":"教授","title":"谭铁牛"},{"columnId":2,"siteId":786,"exField2":"行政管理人员","title":"某某"}]}'
+    got = L.nju_is_teacher_json(doc)
+    assert [(r['name_listed'], r['titles']) for r in got] == [('谭铁牛', ['教授']), ('某某', ['行政管理人员'])]
+    assert got[0]['quote'] == '{"columnId":1,"siteId":786,"exField2":"教授","title":"谭铁牛"}'
+    assert L.nju_is_teacher_json('<html>not json</html>') == []
