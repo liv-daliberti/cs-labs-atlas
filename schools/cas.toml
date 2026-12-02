@@ -30,13 +30,13 @@ only with it counts when the raw string names the School of Computer Science and
 Guangzhou Institute of Applied Software Technology I4210108135, Shenyang Institute of Computing Technology I4210120842 and Shanghai Institute of Computing Technology I4210151021 (different institutions with the same words)."""
 
 [web]
-domains = ["ict.ac.cn", "ict.cas.cn", "iscas.ac.cn", "is.cas.cn", "ia.cas.cn", "ia.ac.cn", "iie.ac.cn", "iie.cas.cn", "ucas.ac.cn", "ucas.edu.cn"]
-email_domains = ["ict.ac.cn", "iscas.ac.cn", "ia.ac.cn", "iie.ac.cn", "ucas.ac.cn", "ucas.edu.cn"]
+domains = ["ict.ac.cn", "ict.cas.cn", "iscas.ac.cn", "is.cas.cn", "ia.cas.cn", "ia.ac.cn", "iie.ac.cn", "iie.cas.cn", "scce.ucas.ac.cn"]
+email_domains = ["ict.ac.cn", "iscas.ac.cn", "ia.ac.cn", "iie.ac.cn"]
 wayback_only_suffixes = []
 excluded_hosts = ["sia.cn", "sia.ac.cn"]
 
 [affiliation]
-regex = '''(?<!shenyang\s)(?<!shanghai\s)(?<!guangzhou\s)\binstitute\s+of\s+(?:computing\s+technology|software|automation|information\s+engineering)\b(?!\s+(?:engineering|science|technology))[^;|]{0,80}?(?:chinese\s+academy\s+of\s+sciences|\bcas\b|\bucas\b|\b100(?:190|093|049|080)\b)|(?<!shenyang\s)\bstate\s+key\s+laborator(?:y|ies)\s+of\s+(?:computer\s+architecture|computer\s+science|pattern\s+recognition|information\s+security|complex\s+system\s+management\s+and\s+control)\b[^;|]{0,60}?chinese\s+academy\s+of\s+sciences|\bschool\s+of\s+computer\s+science\s+and\s+technology[^;|]{0,40}?univ(?:ersity|\.)?\s+of\s+(?:the\s+)?chinese\s+academy\s+of\s+sciences|univ(?:ersity|\.)?\s+of\s+(?:the\s+)?chinese\s+academy\s+of\s+sciences[^;|]{0,60}?school\s+of\s+computer\s+science|\b(?:ict|iscas|ia|iie)\.ac\.cn\b|\b(?:ict|is|ia|iie)\.cas\.cn\b|\bscce\.ucas\.ac\.cn\b|\bschool\s+of\s+computer\s+and\s+control\s+engineering[^;|]{0,40}?univ(?:ersity|\.)?\s+of\s+(?:the\s+)?chinese\s+academy\s+of\s+sciences|中国科学院(?:计算技术|软件|自动化|信息工程)研究所|中科院(?:计算所|软件所|自动化所|信息工程所)|(?:中国科学院大学|国科大)[^;|]{0,6}计算机(?:科学与技术|与控制)学院'''
+regex = '''(?<!shenyang\s)(?<!shanghai\s)(?<!guangzhou\s)\binstitute\s+of\s+(?:computing\s+technology|software|automation|information\s+engineering)\b(?!\s+(?:engineering|science|technology))[^;|]{0,80}?(?:chinese\s+academy\s+of\s+sciences|\bcas\b|\bucas\b|\b100(?:190|093|049|080)\b)|chinese\s+academy\s+of\s+sciences[^;|]{0,60}?(?<!shenyang\s)(?<!shanghai\s)(?<!guangzhou\s)\binstitute\s+of\s+(?:computing\s+technology|software|automation|information\s+engineering)\b(?!\s+(?:engineering|science|technology))|(?<!shenyang\s)\bstate\s+key\s+laborator(?:y|ies)\s+of\s+(?:computer\s+architecture|computer\s+science|pattern\s+recognition|information\s+security|complex\s+system\s+management\s+and\s+control)\b[^;|]{0,60}?chinese\s+academy\s+of\s+sciences|\bschool\s+of\s+computer\s+science\s+and\s+technology[^;|]{0,40}?univ(?:ersity|\.)?\s+of\s+(?:the\s+)?chinese\s+academy\s+of\s+sciences|univ(?:ersity|\.)?\s+of\s+(?:the\s+)?chinese\s+academy\s+of\s+sciences[^;|]{0,60}?school\s+of\s+computer\s+science|\b(?:ict|iscas|ia|iie)\.ac\.cn\b|\b(?:ict|is|ia|iie)\.cas\.cn\b|\bscce\.ucas\.ac\.cn\b|\bschool\s+of\s+computer\s+and\s+control\s+engineering[^;|]{0,40}?univ(?:ersity|\.)?\s+of\s+(?:the\s+)?chinese\s+academy\s+of\s+sciences|中国科学院(?:计算技术|软件|自动化|信息工程)研究所|中科院(?:计算所|软件所|自动化所|信息工程所)|(?:中国科学院大学|国科大)[^;|]{0,6}计算机(?:科学与技术|与控制)学院'''
 excluded_regex = '''shenyang\s+institute\s+of\s+(?:automation|computing\s+technology)|shanghai\s+institute\s+of\s+computing\s+technology|guangzhou\s+institute\s+of\s+applied\s+software|沈阳自动化研究所|沈阳计算技术研究所'''
 loose = '''institute\s+of\s+(?:computing\s+technology|software|automation|information\s+engineering)|\b(?:ict|iscas|casia|iie)\b[^;|]{0,20}\bcas\b|chinese\s+academy\s+of\s+sciences[^;|]{0,40}(?:computing|software|automation|information\s+engineering)|\bcasia\b|\b(?:ict|iscas|ia|iie)\.ac\.cn\b|\b(?:ict|is|ia|iie)\.cas\.cn\b|中国科学院(?:计算技术|软件|自动化|信息工程)研究所|中科院(?:计算所|软件所|自动化所|信息工程所)|(?:中国科学院大学|国科大)[^;|]{0,6}计算机'''
 own_units = '''\b(?:institute\s+of\s+(?:computing\s+technology|software|automation|information\s+engineering))\b'''
@@ -50,6 +50,8 @@ must_match = [
   "School of Computer Science and Technology, University of Chinese Academy of Sciences, Beijing, China",
   "University of Chinese Academy of Sciences, School of Computer Science and Technology",
   "National Laboratory of Pattern Recognition, Institute of Automation, Chinese Academy of Sciences",
+  "Chinese Academy of Sciences, Institute of Computing Technology, Beijing, China",
+  "Chinese Academy of Sciences, Institute of Automation, National Laboratory of Pattern Recognition, Beijing, China",
   "jdoe@ict.ac.cn",
   "jdoe@iie.ac.cn",
   "中国科学院大学计算机与控制学院",
@@ -60,6 +62,9 @@ must_match = [
 ]
 must_not_match = [
   "Shenyang Institute of Automation, Chinese Academy of Sciences",
+  "Chinese Academy of Sciences, Shenyang Institute of Automation, Shenyang, China",
+  "Chinese Academy of Sciences, Computer Network Information Center, Beijing, China",
+  "Chinese Academy of Sciences, Institute of Acoustics, Beijing, China",
   "Shenyang Institute of Computing Technology, Chinese Academy of Sciences",
   "Shanghai Institute of Computing Technology",
   "Guangzhou Institute of Applied Software Technology, Chinese Academy of Sciences",
