@@ -441,9 +441,9 @@
   {
    "pi": "Anand BHOJAN",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/bhojan: ok; school_profile https://www.comp.nus.edu.sg/cs/people/bhojan: ok; 1 further dated checks retained.",
-   "audited_at": "2026-11-18T02:57:53+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:18+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -491,6 +491,18 @@
      "url": null,
      "at": "2026-11-18T02:57:53+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~bhojan",
+     "at": "2026-12-02T14:37:41+00:00",
+     "sha256": "50ceda62b11d87d32da39970d17f7d8073b433ee08b5214ac810ffd8472057a3",
+     "name_quote": "Singapore Dr. Anand Bhojan Publications Keynote/Invited Talks/Media Conference Committees",
+     "tie_quote": "School of Computing - National University of Singapore Untitled Document School of Computing - National University of Singapore",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210226223126id_/https://www.comp.nus.edu.sg/~bhojan/"
     }
    ],
    "places_checked": [
@@ -502,11 +514,37 @@
    "checked_at": "2026-11-18T02:57:53+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.comp.nus.edu.sg/~bhojan",
+   "kind": "pi_homepage",
+   "sha256": "50ceda62b11d87d32da39970d17f7d8073b433ee08b5214ac810ffd8472057a3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~bhojan",
+     "at": "2026-12-02T14:37:41+00:00",
+     "sha256": "50ceda62b11d87d32da39970d17f7d8073b433ee08b5214ac810ffd8472057a3",
+     "name_quote": "Singapore Dr. Anand Bhojan Publications Keynote/Invited Talks/Media Conference Committees",
+     "tie_quote": "School of Computing - National University of Singapore Untitled Document School of Computing - National University of Singapore",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210226223126id_/https://www.comp.nus.edu.sg/~bhojan/"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210226223126id_/https://www.comp.nus.edu.sg/~bhojan/",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Anandha GOPALAN",
@@ -945,9 +983,9 @@
   {
    "pi": "Aquinas Adam HOBOR",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/hobor: http_404; school_profile https://www.comp.nus.edu.sg/www.comp.nus.edu.sg/cs/people/hobor: http_404; 1 further dated checks retained.",
-   "audited_at": "2026-11-18T03:03:12+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:22+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -995,6 +1033,18 @@
      "url": null,
      "at": "2026-11-18T03:03:12+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~hobor",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "bac739333ade058ef33cb51c55ed3bebe4a9bf9172bae8dc7c44ed6317d52c8c",
+     "name_quote": "Aquinas Hobor ~ Home Aquinas Hobor ~ Home Home Publications Teaching Curriculum Vitae Dr.",
+     "tie_quote": "Professor NUS School of Computing and Yale-NUS College Work address: NUS School of Computing Computing 2 #03-12 13 Computing",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210308141410id_/https://www.comp.nus.edu.sg/~hobor/"
     }
    ],
    "places_checked": [
@@ -1006,11 +1056,37 @@
    "checked_at": "2026-11-18T03:03:12+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.comp.nus.edu.sg/~hobor",
+   "kind": "pi_homepage",
+   "sha256": "bac739333ade058ef33cb51c55ed3bebe4a9bf9172bae8dc7c44ed6317d52c8c",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~hobor",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "bac739333ade058ef33cb51c55ed3bebe4a9bf9172bae8dc7c44ed6317d52c8c",
+     "name_quote": "Aquinas Hobor ~ Home Aquinas Hobor ~ Home Home Publications Teaching Curriculum Vitae Dr.",
+     "tie_quote": "Professor NUS School of Computing and Yale-NUS College Work address: NUS School of Computing Computing 2 #03-12 13 Computing",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210308141410id_/https://www.comp.nus.edu.sg/~hobor/"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210308141410id_/https://www.comp.nus.edu.sg/~hobor/",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Arnab BHATTACHARYYA",
@@ -1247,9 +1323,9 @@
   {
    "pi": "Ben LEONG",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/bleong: bot_challenge; school_profile https://www.comp.nus.edu.sg/cs/people/bleong: bot_challenge; 3 further dated checks retained.",
-   "audited_at": "2026-11-18T03:11:18+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:27+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -1307,6 +1383,18 @@
      "at": "2026-11-18T03:11:18+00:00",
      "result": "bot_challenge",
      "via": "orcid_researcher_url"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~bleong",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "369f7bf1593321782346c9cfe5bdfafd8bcaa228bb50fd6c4f7d13ff0f6dbc3d",
+     "name_quote": "Home Home BEN LEONG Associate Professor School of Computing National University of",
+     "tie_quote": "Professor School of Computing National University of Singapore 15 Computing Drive, COM2 Building, #03-20, S(117418) Tel: (+65)",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210228221048id_/https://www.comp.nus.edu.sg/~bleong/"
     }
    ],
    "places_checked": [
@@ -1320,11 +1408,37 @@
    "checked_at": "2026-11-18T03:11:18+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.comp.nus.edu.sg/~bleong",
+   "kind": "pi_homepage",
+   "sha256": "369f7bf1593321782346c9cfe5bdfafd8bcaa228bb50fd6c4f7d13ff0f6dbc3d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~bleong",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "369f7bf1593321782346c9cfe5bdfafd8bcaa228bb50fd6c4f7d13ff0f6dbc3d",
+     "name_quote": "Home Home BEN LEONG Associate Professor School of Computing National University of",
+     "tie_quote": "Professor School of Computing National University of Singapore 15 Computing Drive, COM2 Building, #03-20, S(117418) Tel: (+65)",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210228221048id_/https://www.comp.nus.edu.sg/~bleong/"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210228221048id_/https://www.comp.nus.edu.sg/~bleong/",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_challenge_no_wayback",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Bharadwaj Veeravalli",
@@ -1405,9 +1519,9 @@
   {
    "pi": "Bimlesh WADHWA",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/bimlesh: bot_challenge; school_profile https://www.comp.nus.edu.sg/cs/people/bimlesh: bot_challenge; 2 further dated checks retained.",
-   "audited_at": "2026-11-18T03:11:39+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:38+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -1454,6 +1568,18 @@
      "at": "2026-11-18T03:11:39+00:00",
      "result": "no_urls",
      "sha256": "a71c4fe7fb4622d2a9f22f9077bcd640fbcee4f75882979e1359d372617637c2"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.comp.nus.edu.sg/~bimlesh",
+     "at": "2026-12-02T09:50:21+00:00",
+     "sha256": "5ebd29728ce8cd74164c39dc04481d375a0633502e7fb64ae2c7cfe050d4dbaa",
+     "name_quote": "bimlesh Normal Bimlesh Wadhwa 9 74 2013-07-06T13:47:00Z 2017-08-08T09:10:00Z 2 616 3515",
+     "tie_quote": "Science School of Computing, National University of Singapore Office : COM2 02-62 Phone : +65 65162973 Email : bimlesh@nus.edu.sg",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 5ebd29728ce8)"
     }
    ],
    "places_checked": [
@@ -1466,11 +1592,37 @@
    "checked_at": "2026-11-18T03:11:39+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.comp.nus.edu.sg/~bimlesh",
+   "kind": "pi_homepage",
+   "sha256": "5ebd29728ce8cd74164c39dc04481d375a0633502e7fb64ae2c7cfe050d4dbaa",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.comp.nus.edu.sg/~bimlesh",
+     "at": "2026-12-02T09:50:21+00:00",
+     "sha256": "5ebd29728ce8cd74164c39dc04481d375a0633502e7fb64ae2c7cfe050d4dbaa",
+     "name_quote": "bimlesh Normal Bimlesh Wadhwa 9 74 2013-07-06T13:47:00Z 2017-08-08T09:10:00Z 2 616 3515",
+     "tie_quote": "Science School of Computing, National University of Singapore Office : COM2 02-62 Phone : +65 65162973 Email : bimlesh@nus.edu.sg",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 5ebd29728ce8)"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 5ebd29728ce8)",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Biplab Sikdar",
@@ -2231,9 +2383,9 @@
   {
    "pi": "CHANG Ee-Chien",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): lab_websites_register https://www.comp.nus.edu.sg/~changec: registered; department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/changec: bot_challenge; 2 further dated checks retained.",
-   "audited_at": "2026-11-18T03:10:58+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:21+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -2292,6 +2444,18 @@
      "at": "2026-11-18T03:10:58+00:00",
      "result": "bot_challenge",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~changec",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "2d024864207426424d4c486309b5bf898e62976f90f6b5ac88f3c46d19d44b8e",
+     "name_quote": "Chang Ee-Chien's Home Page Chang Ee-Chien's Home Page Chang Ee-Chien Office, Mailing",
+     "tie_quote": "Science, School of Computing , NUS. Research interests Topics in Security. Recently has been working on Machine Learning",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210507123425id_/https://www.comp.nus.edu.sg/~changec/"
     }
    ],
    "places_checked": [
@@ -2304,11 +2468,37 @@
    "checked_at": "2026-11-18T03:10:58+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.comp.nus.edu.sg/~changec",
+   "kind": "pi_homepage",
+   "sha256": "2d024864207426424d4c486309b5bf898e62976f90f6b5ac88f3c46d19d44b8e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~changec",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "2d024864207426424d4c486309b5bf898e62976f90f6b5ac88f3c46d19d44b8e",
+     "name_quote": "Chang Ee-Chien's Home Page Chang Ee-Chien's Home Page Chang Ee-Chien Office, Mailing",
+     "tie_quote": "Science, School of Computing , NUS. Research interests Topics in Security. Recently has been working on Machine Learning",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210507123425id_/https://www.comp.nus.edu.sg/~changec/"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210507123425id_/https://www.comp.nus.edu.sg/~changec/",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_challenge_no_wayback",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "CHANG Yi-Jun",
@@ -3019,9 +3209,9 @@
   {
    "pi": "DONG Jin Song",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): lab_websites_register https://www.comp.nus.edu.sg/~dongjs: registered; department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/dongjs: bot_challenge; 2 further dated checks retained.",
-   "audited_at": "2026-11-18T03:10:59+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:21+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -3080,6 +3270,18 @@
      "at": "2026-11-18T03:10:59+00:00",
      "result": "bot_challenge",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~dongjs",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "30bfc9fa42694ec6410121dc1eeb5565cf6d8a14276fd18b5b0247bda9556264",
+     "name_quote": "Singapore Dr. DONG, Jin Song Professor, Computer Science Department, School of Computing,",
+     "tie_quote": "NUS School of Computing - Dr. Jin Song DONG NUS School of Computing - Dr. Jin Song DONG National University of Singapore Dr.",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210413092809id_/https://www.comp.nus.edu.sg/~dongjs/"
     }
    ],
    "places_checked": [
@@ -3092,11 +3294,37 @@
    "checked_at": "2026-11-18T03:10:59+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.comp.nus.edu.sg/~dongjs",
+   "kind": "pi_homepage",
+   "sha256": "30bfc9fa42694ec6410121dc1eeb5565cf6d8a14276fd18b5b0247bda9556264",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~dongjs",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "30bfc9fa42694ec6410121dc1eeb5565cf6d8a14276fd18b5b0247bda9556264",
+     "name_quote": "Singapore Dr. DONG, Jin Song Professor, Computer Science Department, School of Computing,",
+     "tie_quote": "NUS School of Computing - Dr. Jin Song DONG NUS School of Computing - Dr. Jin Song DONG National University of Singapore Dr.",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210413092809id_/https://www.comp.nus.edu.sg/~dongjs/"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210413092809id_/https://www.comp.nus.edu.sg/~dongjs/",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_challenge_no_wayback",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "DUAN Jiafei",
@@ -3537,9 +3765,9 @@
   {
    "pi": "David S. ROSENBLUM",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/david: bot_challenge; dblp_person_url https://dblp.org/pid/r/DSRosenblum: person_not_in_dump_extract; orcid_researcher_urls https://orcid.org/0000-0003-1685-4206/person.json: listed.",
-   "audited_at": "2026-11-18T03:11:03+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:31+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -3577,6 +3805,18 @@
       "https://orcid.org/0000-0003-1685-4206",
       "https://www.linkedin.com/in/dsrosenblum/"
      ]
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~david",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "fbdaa67222f53ac5674565be14ce6422639b294efebd8896a1ab33550b4d2a3d",
+     "name_quote": "David S. Rosenblum David S. Rosenblum is Professor of Computer Science and Dean of the",
+     "tie_quote": "Dean of the School of Computing at the National University of Singapore. David S. Rosenblum David S. Rosenblum David S. Rosenblum",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210122162917id_/https://www.comp.nus.edu.sg/~david/"
     }
    ],
    "places_checked": [
@@ -3588,11 +3828,37 @@
    "checked_at": "2026-11-18T03:11:03+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.comp.nus.edu.sg/~david",
+   "kind": "pi_homepage",
+   "sha256": "fbdaa67222f53ac5674565be14ce6422639b294efebd8896a1ab33550b4d2a3d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~david",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "fbdaa67222f53ac5674565be14ce6422639b294efebd8896a1ab33550b4d2a3d",
+     "name_quote": "David S. Rosenblum David S. Rosenblum is Professor of Computer Science and Dean of the",
+     "tie_quote": "Dean of the School of Computing at the National University of Singapore. David S. Rosenblum David S. Rosenblum David S. Rosenblum",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210122162917id_/https://www.comp.nus.edu.sg/~david/"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210122162917id_/https://www.comp.nus.edu.sg/~david/",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Diptarka CHAKRABORTY",
@@ -4183,9 +4449,9 @@
   {
    "pi": "Frank Christian STEPHAN",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/fstephan: bot_challenge; school_profile https://www.comp.nus.edu.sg/cs/people/fstephan: bot_challenge; 3 further dated checks retained.",
-   "audited_at": "2026-11-18T03:11:24+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:34+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -4245,6 +4511,18 @@
      "at": "2026-11-18T03:11:24+00:00",
      "result": "bot_challenge",
      "via": "orcid_researcher_url"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.comp.nus.edu.sg/~fstephan",
+     "at": "2026-12-02T09:50:21+00:00",
+     "sha256": "c662ff71af5cd6badac76c2a19030ab4917a9b26a2cbb6a023127f4be42f712a",
+     "name_quote": "Frank Stephan's Home Page Frank Stephan's Home Page Frank Stephan's Home Page Frank",
+     "tie_quote": "(2) School of Computing, National University of Singpore Block COM2, 13 Computing Drive, Singapore 117417 Secondary office is",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 c662ff71af5c)"
     }
    ],
    "places_checked": [
@@ -4258,11 +4536,37 @@
    "checked_at": "2026-11-18T03:11:24+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.comp.nus.edu.sg/~fstephan",
+   "kind": "pi_homepage",
+   "sha256": "c662ff71af5cd6badac76c2a19030ab4917a9b26a2cbb6a023127f4be42f712a",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.comp.nus.edu.sg/~fstephan",
+     "at": "2026-12-02T09:50:21+00:00",
+     "sha256": "c662ff71af5cd6badac76c2a19030ab4917a9b26a2cbb6a023127f4be42f712a",
+     "name_quote": "Frank Stephan's Home Page Frank Stephan's Home Page Frank Stephan's Home Page Frank",
+     "tie_quote": "(2) School of Computing, National University of Singpore Block COM2, 13 Computing Drive, Singapore 117417 Secondary office is",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 c662ff71af5c)"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 c662ff71af5c)",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_challenge_no_wayback",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "GUO Charng Rang",
@@ -4313,9 +4617,9 @@
   {
    "pi": "Gary TAN",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/gtan: bot_challenge; school_profile https://www.comp.nus.edu.sg/cs/people/gtan: bot_challenge; 2 further dated checks retained.",
-   "audited_at": "2026-11-18T03:11:36+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:34+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -4362,6 +4666,18 @@
      "at": "2026-11-18T03:11:36+00:00",
      "result": "no_urls",
      "sha256": "146b2ea87605159a351e585c334f7cd49b90281757d9978271f4896f2fbb1809"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.comp.nus.edu.sg/~gtan",
+     "at": "2026-12-02T09:50:21+00:00",
+     "sha256": "59a8702583fc7eef4e7d678dc83d4d48660db7c760b7ade788f1a9f1109c8895",
+     "name_quote": "Gary S.H. Tan Associate Professor and Master, College of Alice & Peter Tan email:",
+     "tie_quote": "at the School of Computing , National University of Singapore since 1990, and was the recipient of Teaching Awards of the Faculty",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 59a8702583fc)"
     }
    ],
    "places_checked": [
@@ -4374,11 +4690,37 @@
    "checked_at": "2026-11-18T03:11:36+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.comp.nus.edu.sg/~gtan",
+   "kind": "pi_homepage",
+   "sha256": "59a8702583fc7eef4e7d678dc83d4d48660db7c760b7ade788f1a9f1109c8895",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.comp.nus.edu.sg/~gtan",
+     "at": "2026-12-02T09:50:21+00:00",
+     "sha256": "59a8702583fc7eef4e7d678dc83d4d48660db7c760b7ade788f1a9f1109c8895",
+     "name_quote": "Gary S.H. Tan Associate Professor and Master, College of Alice & Peter Tan email:",
+     "tie_quote": "at the School of Computing , National University of Singapore since 1990, and was the recipient of Teaching Awards of the Faculty",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 59a8702583fc)"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 59a8702583fc)",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Gurusamy Mohan",
@@ -5490,9 +5832,9 @@
   {
    "pi": "Janice LEE",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback.",
-   "audited_at": "2026-11-18T02:58:08+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:27+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -5519,6 +5861,18 @@
      "url": null,
      "at": "2026-11-18T02:58:08+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~leeml",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "9702fccb0a5d854223a4fd31bec528c3f4b8877cdb4e20d59bc3b06c2b5bd0c4",
+     "name_quote": "Lee Mong Li Janice's Home Page Lee Mong Li Janice's Home Page Lee Mong Li Janice School",
+     "tie_quote": "Li Janice School of Computing National University of Singapore Computing 1, 13 Computing Drive Singapore 117417 Email:",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210226221427id_/https://www.comp.nus.edu.sg/~leeml/"
     }
    ],
    "places_checked": [
@@ -5527,11 +5881,37 @@
    "checked_at": "2026-11-18T02:58:08+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.comp.nus.edu.sg/~leeml",
+   "kind": "pi_homepage",
+   "sha256": "9702fccb0a5d854223a4fd31bec528c3f4b8877cdb4e20d59bc3b06c2b5bd0c4",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~leeml",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "9702fccb0a5d854223a4fd31bec528c3f4b8877cdb4e20d59bc3b06c2b5bd0c4",
+     "name_quote": "Lee Mong Li Janice's Home Page Lee Mong Li Janice's Home Page Lee Mong Li Janice School",
+     "tie_quote": "Li Janice School of Computing National University of Singapore Computing 1, 13 Computing Drive Singapore 117417 Email:",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210226221427id_/https://www.comp.nus.edu.sg/~leeml/"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210226221427id_/https://www.comp.nus.edu.sg/~leeml/",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Jingxian WANG",
@@ -6608,9 +6988,9 @@
   {
    "pi": "Ken SUNG",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/ksung: bot_challenge; school_profile https://www.comp.nus.edu.sg/www.comp.nus.edu.sg/cs/people/ksung: bot_challenge; 2 further dated checks retained.",
-   "audited_at": "2026-11-18T03:11:33+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:34+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -6657,6 +7037,18 @@
      "at": "2026-11-18T03:11:33+00:00",
      "result": "no_urls",
      "sha256": "f9975b38da4413747a54bb65c42ce947e3e43247805dfa352e0745100b7618e7"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.comp.nus.edu.sg/~ksung",
+     "at": "2026-12-02T09:50:21+00:00",
+     "sha256": "531efd6ab74b82084ca8fbc9e6ed6aabc31f298917cd0a18ba9a688d889ea70d",
+     "name_quote": "Wing-Kin Sung's homepage Wing-Kin Sung's homepage Sung Wing Kin, Ken I have moved to the",
+     "tie_quote": "Professor, School of Computing, National University of Singapore, Computing 1, 13 Computing Drive, Singapore 117417 Senior Group",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 531efd6ab74b)"
     }
    ],
    "places_checked": [
@@ -6669,11 +7061,37 @@
    "checked_at": "2026-11-18T03:11:33+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.comp.nus.edu.sg/~ksung",
+   "kind": "pi_homepage",
+   "sha256": "531efd6ab74b82084ca8fbc9e6ed6aabc31f298917cd0a18ba9a688d889ea70d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.comp.nus.edu.sg/~ksung",
+     "at": "2026-12-02T09:50:21+00:00",
+     "sha256": "531efd6ab74b82084ca8fbc9e6ed6aabc31f298917cd0a18ba9a688d889ea70d",
+     "name_quote": "Wing-Kin Sung's homepage Wing-Kin Sung's homepage Sung Wing Kin, Ken I have moved to the",
+     "tie_quote": "Professor, School of Computing, National University of Singapore, Computing 1, 13 Computing Drive, Singapore 117417 Senior Group",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 531efd6ab74b)"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 531efd6ab74b)",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Kenji KAWAGUCHI",
@@ -7289,9 +7707,9 @@
   {
    "pi": "LEONG Hon Wai",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/leonghw: bot_challenge; school_profile https://www.comp.nus.edu.sg/www.comp.nus.edu.sg/cs/people/leonghw: bot_challenge.",
-   "audited_at": "2026-11-18T03:11:13+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:27+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -7337,6 +7755,18 @@
      "url": null,
      "at": "2026-11-18T03:11:13+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.comp.nus.edu.sg/~leonghw",
+     "at": "2026-12-02T09:50:21+00:00",
+     "sha256": "6890ed64d07b8b71f23fa0adf9f0422d945acd8a1230eb23b38e95cfc0be3e10",
+     "name_quote": "Homepage of Leong Hon Wai (",
+     "tie_quote": "Hon Wai, School of Computing, NUS This is the home page of Assoc. Prof. Leong Hon Wai of the Department of Computer Science,",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 3210a3d8329a) (page is UTF-16; stored transcoded to UTF-8)"
     }
    ],
    "places_checked": [
@@ -7347,11 +7777,37 @@
    "checked_at": "2026-11-18T03:11:13+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.comp.nus.edu.sg/~leonghw",
+   "kind": "pi_homepage",
+   "sha256": "6890ed64d07b8b71f23fa0adf9f0422d945acd8a1230eb23b38e95cfc0be3e10",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.comp.nus.edu.sg/~leonghw",
+     "at": "2026-12-02T09:50:21+00:00",
+     "sha256": "6890ed64d07b8b71f23fa0adf9f0422d945acd8a1230eb23b38e95cfc0be3e10",
+     "name_quote": "Homepage of Leong Hon Wai (",
+     "tie_quote": "Hon Wai, School of Computing, NUS This is the home page of Assoc. Prof. Leong Hon Wai of the Department of Computer Science,",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 3210a3d8329a) (page is UTF-16; stored transcoded to UTF-8)"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 3210a3d8329a) (page is UTF-16; stored transcoded to UTF-8)",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "LEONG Tze Yun",
@@ -8850,9 +9306,9 @@
   {
    "pi": "Michael Scott BROWN",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback.",
-   "audited_at": "2026-11-18T02:57:04+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:18+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -8879,6 +9335,18 @@
      "url": null,
      "at": "2026-11-18T02:57:04+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.comp.nus.edu.sg/~brown",
+     "at": "2026-12-02T09:50:21+00:00",
+     "sha256": "82301be433df902856d948d9def07633746884855a3cb9854026a701f6dc39e9",
+     "name_quote": "Dr. Michael S. Brown, Associate Professor, School of Computing (SoC), National University",
+     "tie_quote": "Professor, School of Computing (SoC), National University of Singapore (NUS) Michael S. Brown, Associate, Professor, School of",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 82301be433df)"
     }
    ],
    "places_checked": [
@@ -8887,11 +9355,37 @@
    "checked_at": "2026-11-18T02:57:03+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.comp.nus.edu.sg/~brown",
+   "kind": "pi_homepage",
+   "sha256": "82301be433df902856d948d9def07633746884855a3cb9854026a701f6dc39e9",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.comp.nus.edu.sg/~brown",
+     "at": "2026-12-02T09:50:21+00:00",
+     "sha256": "82301be433df902856d948d9def07633746884855a3cb9854026a701f6dc39e9",
+     "name_quote": "Dr. Michael S. Brown, Associate Professor, School of Computing (SoC), National University",
+     "tie_quote": "Professor, School of Computing (SoC), National University of Singapore (NUS) Michael S. Brown, Associate, Professor, School of",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 82301be433df)"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 82301be433df)",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Mike SHOU Zheng",
@@ -9295,9 +9789,9 @@
   {
    "pi": "NG Teck Khim",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/ngtk: bot_challenge; school_profile https://www.comp.nus.edu.sg/cs/people/ngtk: bot_challenge.",
-   "audited_at": "2026-11-18T03:11:28+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:30+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -9343,6 +9837,18 @@
      "url": null,
      "at": "2026-11-18T03:11:28+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~ngtk",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "59f958be5a942a5f58ef5c6cc1201ff8b831552bf0fcb30601ca2bf99ff503ba",
+     "name_quote": "NG Teck Khim NG Teck Khim Welcome to NG Teck Khim's Home Page About Myself Publications",
+     "tie_quote": "Professor School of Computing, NUS Deputy Director NUS Artificial Intelligence Centre at Suzhou About Myself I am an associate",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210514015203id_/https://www.comp.nus.edu.sg/~ngtk/"
     }
    ],
    "places_checked": [
@@ -9353,11 +9859,37 @@
    "checked_at": "2026-11-18T03:11:28+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.comp.nus.edu.sg/~ngtk",
+   "kind": "pi_homepage",
+   "sha256": "59f958be5a942a5f58ef5c6cc1201ff8b831552bf0fcb30601ca2bf99ff503ba",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~ngtk",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "59f958be5a942a5f58ef5c6cc1201ff8b831552bf0fcb30601ca2bf99ff503ba",
+     "name_quote": "NG Teck Khim NG Teck Khim Welcome to NG Teck Khim's Home Page About Myself Publications",
+     "tie_quote": "Professor School of Computing, NUS Deputy Director NUS Artificial Intelligence Centre at Suzhou About Myself I am an associate",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210514015203id_/https://www.comp.nus.edu.sg/~ngtk/"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210514015203id_/https://www.comp.nus.edu.sg/~ngtk/",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Nan Chen",
@@ -9477,9 +10009,9 @@
   {
    "pi": "OOI Beng Chin",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/ooibc: http_404; school_profile https://www.comp.nus.edu.sg/cs/people/ooibc: http_404.",
-   "audited_at": "2026-11-18T03:04:50+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:31+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -9527,6 +10059,18 @@
      "url": null,
      "at": "2026-11-18T03:04:50+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~ooibc",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "1bccf4a02ff646ac14afb3be7a779a2a17715dcbeb6c7b4e55690b9996fac0ba",
+     "name_quote": "Beng Chin Ooi Beng Chin Ooi Beng Chin OOI Distinguished Professor Department of Computer",
+     "tie_quote": "Science School of Computing National University of Singapore Computing 1, Computing Drive, Singapore 117417 ooibc AT",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210226224507id_/https://www.comp.nus.edu.sg/~ooibc/"
     }
    ],
    "places_checked": [
@@ -9537,11 +10081,37 @@
    "checked_at": "2026-11-18T03:04:50+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.comp.nus.edu.sg/~ooibc",
+   "kind": "pi_homepage",
+   "sha256": "1bccf4a02ff646ac14afb3be7a779a2a17715dcbeb6c7b4e55690b9996fac0ba",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~ooibc",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "1bccf4a02ff646ac14afb3be7a779a2a17715dcbeb6c7b4e55690b9996fac0ba",
+     "name_quote": "Beng Chin Ooi Beng Chin Ooi Beng Chin OOI Distinguished Professor Department of Computer",
+     "tie_quote": "Science School of Computing National University of Singapore Computing 1, Computing Drive, Singapore 117417 ooibc AT",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210226224507id_/https://www.comp.nus.edu.sg/~ooibc/"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210226224507id_/https://www.comp.nus.edu.sg/~ooibc/",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "OOI Wei Tsang",
@@ -10240,9 +10810,9 @@
   {
    "pi": "Rahul JAIN",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): lab_websites_register https://www.comp.nus.edu.sg/~rahul: registered; department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/rahul: bot_challenge; 4 further dated checks retained.",
-   "audited_at": "2026-11-18T03:11:12+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:22+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -10302,6 +10872,18 @@
      "at": "2026-11-18T03:11:12+00:00",
      "result": "no_urls",
      "sha256": "249ace84edf5133a1f9ceda41b5eda84657bc48eda748db30dac03e3eb496bd9"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~rahul",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "daf2b11d5b4856235cbfc73deb7c05150c3e3917d216c8124eeb8a04f70031ee",
+     "name_quote": "Rahul Jain Normal Rahul Jain 4 191 2020-12-01T02:19:00Z 2020-12-01T02:19:00Z 1 750 4278",
+     "tie_quote": "Award, School of Computing, NUS, 2017. 3. Priyanka Mukhopadhyay (2013-2018). Research fellow at Institute for Quantum Computing",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210118044908id_/https://www.comp.nus.edu.sg/~rahul/"
     }
    ],
    "places_checked": [
@@ -10316,11 +10898,37 @@
    "checked_at": "2026-11-18T03:11:12+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.comp.nus.edu.sg/~rahul",
+   "kind": "pi_homepage",
+   "sha256": "daf2b11d5b4856235cbfc73deb7c05150c3e3917d216c8124eeb8a04f70031ee",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~rahul",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "daf2b11d5b4856235cbfc73deb7c05150c3e3917d216c8124eeb8a04f70031ee",
+     "name_quote": "Rahul Jain Normal Rahul Jain 4 191 2020-12-01T02:19:00Z 2020-12-01T02:19:00Z 1 750 4278",
+     "tie_quote": "Award, School of Computing, NUS, 2017. 3. Priyanka Mukhopadhyay (2013-2018). Research fellow at Institute for Quantum Computing",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210118044908id_/https://www.comp.nus.edu.sg/~rahul/"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210118044908id_/https://www.comp.nus.edu.sg/~rahul/",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_challenge_no_wayback",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Renwen Zhang",
@@ -11124,9 +11732,9 @@
   {
    "pi": "SOO Yuen Jien",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/sooyj: bot_challenge; school_profile https://www.comp.nus.edu.sg/cs/people/sooyj: bot_challenge.",
-   "audited_at": "2026-11-18T03:11:29+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:34+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -11172,6 +11780,18 @@
      "url": null,
      "at": "2026-11-18T03:11:29+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~sooyj",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "b7ae85ab8083bb708b45404806210880106a9116e84c7803ae7a91c8df50c706",
+     "name_quote": "Home Page Soo Yuen Jien Hello! Welcome to my homepage. This page is primarily used as a",
+     "tie_quote": "Lecturer in School of Computing, National University of Singapore. My current research interest includes Parallel Programming and",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210211065039id_/https://www.comp.nus.edu.sg/~sooyj/"
     }
    ],
    "places_checked": [
@@ -11182,18 +11802,44 @@
    "checked_at": "2026-11-18T03:11:29+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.comp.nus.edu.sg/~sooyj",
+   "kind": "pi_homepage",
+   "sha256": "b7ae85ab8083bb708b45404806210880106a9116e84c7803ae7a91c8df50c706",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~sooyj",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "b7ae85ab8083bb708b45404806210880106a9116e84c7803ae7a91c8df50c706",
+     "name_quote": "Home Page Soo Yuen Jien Hello! Welcome to my homepage. This page is primarily used as a",
+     "tie_quote": "Lecturer in School of Computing, National University of Singapore. My current research interest includes Parallel Programming and",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210211065039id_/https://www.comp.nus.edu.sg/~sooyj/"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210211065039id_/https://www.comp.nus.edu.sg/~sooyj/",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Sanjay JAIN",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/sanjay: bot_challenge; school_profile https://www.comp.nus.edu.sg/cs/people/sanjay: bot_challenge; 3 further dated checks retained.",
-   "audited_at": "2026-11-18T03:11:00+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:22+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -11251,6 +11897,18 @@
      "at": "2026-11-18T03:11:00+00:00",
      "result": "bot_challenge",
      "via": "orcid_researcher_url"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~sanjay",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "b4dedb00b831235424cc1f4c2d9d47c9aa6ad1f10eacfc7ea3befa654737e73e",
+     "name_quote": "Sanjay Jain Email: sanjay@comp.nus.edu.sg Tel: (+65) 6516-7842 Fax: (+65) 6779-4580",
+     "tie_quote": "he joined School of Computing in 1994, he was an associate research staff at the Institute of System Sciences (1992-94) and",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210413104942id_/https://www.comp.nus.edu.sg/~sanjay/"
     }
    ],
    "places_checked": [
@@ -11264,11 +11922,37 @@
    "checked_at": "2026-11-18T03:11:00+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.comp.nus.edu.sg/~sanjay",
+   "kind": "pi_homepage",
+   "sha256": "b4dedb00b831235424cc1f4c2d9d47c9aa6ad1f10eacfc7ea3befa654737e73e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~sanjay",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "b4dedb00b831235424cc1f4c2d9d47c9aa6ad1f10eacfc7ea3befa654737e73e",
+     "name_quote": "Sanjay Jain Email: sanjay@comp.nus.edu.sg Tel: (+65) 6516-7842 Fax: (+65) 6779-4580",
+     "tie_quote": "he joined School of Computing in 1994, he was an associate research staff at the Institute of System Sciences (1992-94) and",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210413104942id_/https://www.comp.nus.edu.sg/~sanjay/"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210413104942id_/https://www.comp.nus.edu.sg/~sanjay/",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_challenge_no_wayback",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Seth Lewis GILBERT",
@@ -11580,9 +12264,9 @@
   {
    "pi": "Stephane BRESSAN",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/steph: ok; school_profile https://www.comp.nus.edu.sg/cs/people/steph: ok; 2 further dated checks retained.",
-   "audited_at": "2026-11-18T03:09:45+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:18+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -11631,6 +12315,18 @@
      "at": "2026-11-18T03:09:45+00:00",
      "result": "no_urls",
      "sha256": "135b28ed9e983007670d03954c686dbd8341cff28140133a98c8f94296657597"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.comp.nus.edu.sg/~steph",
+     "at": "2026-12-02T09:50:21+00:00",
+     "sha256": "9319d28e57a5926db66380d150504d42c81c7a24e7380ef56bc7de3721a75ce2",
+     "name_quote": "homepage of stephane bressan St",
+     "tie_quote": "of the School of Computing at the National University of Singapore . Read More Dedomenology Late Peter Naur coined the Danish and",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 9319d28e57a5)"
     }
    ],
    "places_checked": [
@@ -11643,11 +12339,37 @@
    "checked_at": "2026-11-18T03:09:45+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.comp.nus.edu.sg/~steph",
+   "kind": "pi_homepage",
+   "sha256": "9319d28e57a5926db66380d150504d42c81c7a24e7380ef56bc7de3721a75ce2",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.comp.nus.edu.sg/~steph",
+     "at": "2026-12-02T09:50:21+00:00",
+     "sha256": "9319d28e57a5926db66380d150504d42c81c7a24e7380ef56bc7de3721a75ce2",
+     "name_quote": "homepage of stephane bressan St",
+     "tie_quote": "of the School of Computing at the National University of Singapore . Read More Dedomenology Late Peter Naur coined the Danish and",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 9319d28e57a5)"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 9319d28e57a5)",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Steven HALIM",
@@ -11899,9 +12621,9 @@
   {
    "pi": "TAN Chew Lim",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback.",
-   "audited_at": "2026-11-18T03:02:56+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:34+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -11928,6 +12650,18 @@
      "url": null,
      "at": "2026-11-18T03:02:56+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~tancl",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "9f3740fecf1f816135b511105b38b9ad19fa157b9aa233ac85f7680ab6f99c18",
+     "name_quote": "Tan Chew Lim's Homepage Tan Chew Lim's Homepage Chew Lim TAN Home Resume Publications",
+     "tie_quote": "Science, School of Computing, National University of Singapore, Computing 1, 13 Computing Drive, Singapore 117417 View my H-index",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20170324165114id_/https://www.comp.nus.edu.sg/~tancl/"
     }
    ],
    "places_checked": [
@@ -11936,11 +12670,37 @@
    "checked_at": "2026-11-18T03:02:56+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.comp.nus.edu.sg/~tancl",
+   "kind": "pi_homepage",
+   "sha256": "9f3740fecf1f816135b511105b38b9ad19fa157b9aa233ac85f7680ab6f99c18",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~tancl",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "9f3740fecf1f816135b511105b38b9ad19fa157b9aa233ac85f7680ab6f99c18",
+     "name_quote": "Tan Chew Lim's Homepage Tan Chew Lim's Homepage Chew Lim TAN Home Resume Publications",
+     "tie_quote": "Science, School of Computing, National University of Singapore, Computing 1, 13 Computing Drive, Singapore 117417 View my H-index",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20170324165114id_/https://www.comp.nus.edu.sg/~tancl/"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20170324165114id_/https://www.comp.nus.edu.sg/~tancl/",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "TAN Kian Lee",
@@ -12098,9 +12858,9 @@
   {
    "pi": "TAN Tiow Seng",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): lab_websites_register https://www.comp.nus.edu.sg/~tants: registered; department_listing https://www.comp.nus.edu.sg/cs/people/: ok; department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback; school_profile https://www.comp.nus.edu.sg/cs/bio/tants: bot_challenge; 2 further dated checks retained.",
-   "audited_at": "2026-11-18T03:11:35+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:34+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -12159,6 +12919,18 @@
      "at": "2026-11-18T03:11:35+00:00",
      "result": "bot_challenge",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~tants",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "9aa526bec24a5b0fcfe2744693a038bd17b2195c8663fa7b6c90301a5c258a24",
+     "name_quote": "Tan Tiow Seng's Home Page Tan Tiow Seng's Home Page gradmin dcstants 9 19",
+     "tie_quote": "Ong Contact: School of Computing (see location map ) National University of Singapore (see campus map) Computing 1 13 Computing",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210412030149id_/https://www.comp.nus.edu.sg/~tants/"
     }
    ],
    "places_checked": [
@@ -12171,11 +12943,37 @@
    "checked_at": "2026-11-18T03:11:35+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.comp.nus.edu.sg/~tants",
+   "kind": "pi_homepage",
+   "sha256": "9aa526bec24a5b0fcfe2744693a038bd17b2195c8663fa7b6c90301a5c258a24",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~tants",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "9aa526bec24a5b0fcfe2744693a038bd17b2195c8663fa7b6c90301a5c258a24",
+     "name_quote": "Tan Tiow Seng's Home Page Tan Tiow Seng's Home Page gradmin dcstants 9 19",
+     "tie_quote": "Ong Contact: School of Computing (see location map ) National University of Singapore (see campus map) Computing 1 13 Computing",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210412030149id_/https://www.comp.nus.edu.sg/~tants/"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20210412030149id_/https://www.comp.nus.edu.sg/~tants/",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_challenge_no_wayback",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "TAN Zhi Xuan",
@@ -13322,9 +14120,9 @@
   {
    "pi": "WANG Wei",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback.",
-   "audited_at": "2026-11-18T03:04:59+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:49+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -13351,6 +14149,18 @@
      "url": null,
      "at": "2026-11-18T03:04:59+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.comp.nus.edu.sg/~wangwei",
+     "at": "2026-12-02T09:50:21+00:00",
+     "sha256": "06bcc363bf3f9daeb797136e177b8a0102987a8bf6da58a373184549155b6b3f",
+     "name_quote": "Wei WANG | Wei WANG Assistant ProfessorComputer ScienceSchool of ComputingNational",
+     "tie_quote": "Science, National University of Singapore (NUS). I got my B.S. from Renmin University of China in 2011 and PhD from NUS in 2017.",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 06bcc363bf3f)"
     }
    ],
    "places_checked": [
@@ -13359,11 +14169,37 @@
    "checked_at": "2026-11-18T03:04:59+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.comp.nus.edu.sg/~wangwei",
+   "kind": "pi_homepage",
+   "sha256": "06bcc363bf3f9daeb797136e177b8a0102987a8bf6da58a373184549155b6b3f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.comp.nus.edu.sg/~wangwei",
+     "at": "2026-12-02T09:50:21+00:00",
+     "sha256": "06bcc363bf3f9daeb797136e177b8a0102987a8bf6da58a373184549155b6b3f",
+     "name_quote": "Wei WANG | Wei WANG Assistant ProfessorComputer ScienceSchool of ComputingNational",
+     "tie_quote": "Science, National University of Singapore (NUS). I got my B.S. from Renmin University of China in 2011 and PhD from NUS in 2017.",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 06bcc363bf3f)"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the official School profile/faculty listing; the live host serves a bot challenge, so the page is read from a Wayback copy (independent reviewer capture, raw sha256 06bcc363bf3f)",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "WANG Ye",
@@ -14597,9 +15433,9 @@
   {
    "pi": "YIN Kang Kang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.comp.nus.edu.sg/about/depts/cs/faculty/: ok_wayback.",
-   "audited_at": "2026-11-18T03:11:40+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T08:17:39+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -14626,6 +15462,18 @@
      "url": null,
      "at": "2026-11-18T03:11:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~kkyin",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "28080796902c256c9ec4629d2900b4b06931f3f998f90be6f6b275342b9d7401",
+     "name_quote": "KangKang Yin KangKang Yin KangKang Yin Associate Professor, NUS School of Computing,",
+     "tie_quote": "NUS School of Computing, Department of Computer Science, Computing 1, 13 Computing Drive, Singapore 117417 Telephone: +65",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20170101164838id_/http://www.comp.nus.edu.sg:80/~kkyin/"
     }
    ],
    "places_checked": [
@@ -14634,11 +15482,37 @@
    "checked_at": "2026-11-18T03:11:39+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.comp.nus.edu.sg/~kkyin",
+   "kind": "pi_homepage",
+   "sha256": "28080796902c256c9ec4629d2900b4b06931f3f998f90be6f6b275342b9d7401",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.comp.nus.edu.sg/~kkyin",
+     "at": "2026-12-02T14:37:42+00:00",
+     "sha256": "28080796902c256c9ec4629d2900b4b06931f3f998f90be6f6b275342b9d7401",
+     "name_quote": "KangKang Yin KangKang Yin KangKang Yin Associate Professor, NUS School of Computing,",
+     "tie_quote": "NUS School of Computing, Department of Computer Science, Computing 1, 13 Computing Drive, Singapore 117417 Telephone: +65",
+     "reviewer": "claude-s3-nus-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20170101164838id_/http://www.comp.nus.edu.sg:80/~kkyin/"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "the PI's own homepage linked from the School's faculty listing; the live host serves a bot challenge, so the page is read from the Wayback copy https://web.archive.org/web/20170101164838id_/http://www.comp.nus.edu.sg:80/~kkyin/",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "YOU Yang",
