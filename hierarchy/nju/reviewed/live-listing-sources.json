@@ -1,0 +1,20 @@
+{
+  "school": "nju",
+  "sources": [
+    {
+      "dept": "IS",
+      "slot": "IS faculty",
+      "format": "nju_is_teacher_json",
+      "complete": false,
+      "expected_entries": 82,
+      "note": "is.nju.edu.cn lists its faculty by script from _wp3services/generalQuery (empty in every Wayback capture). The service answers total=90 but delivers 82 records in every paging we tried (rows 30 x 3 pages, rows 100); reviewed as incomplete until the 8 missing records are explained.",
+      "pages": [
+        {
+          "url": "https://is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome&siteId=786&pageIndex=1&rows=100&orders=%5B%7B%22field%22%3A%22siteSort%22%2C%22type%22%3A%22asc%22%7D%5D&returnInfos=%5B%7B%22field%22%3A%22exField2%22%2C%22name%22%3A%22exField2%22%7D%2C%7B%22field%22%3A%22title%22%2C%22name%22%3A%22title%22%7D%5D&conditions=%5B%7B%22field%22%3A%22published%22%2C%22value%22%3A%221%22%2C%22judge%22%3A%22%3D%22%7D%5D&articleType=1&level=1",
+          "sha256": "aa1ff4e9ebeab14a5f13f21f725617395d34686aee52bbf0a8caa2de40c6948e",
+          "fetched_at": "2026-12-02T02:23:59"
+        }
+      ]
+    }
+  ]
+}
