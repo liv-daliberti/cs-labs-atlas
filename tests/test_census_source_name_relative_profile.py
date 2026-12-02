@@ -1,11 +1,8 @@
 """A reviewed source-name binding may store a page-relative profile link as listed (ZJU redir.php); the builder resolves
 entries against the page's original URL, so the evidence profile must resolve identically (2026-12-01 regression)."""
-import sys
 import urllib.parse
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
-import census_build as C  # noqa: E402
+import census_build as C
 
 
 def test_wayback_relative_profile_resolves_like_entries():
