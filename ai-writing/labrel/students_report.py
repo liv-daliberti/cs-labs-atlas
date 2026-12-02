@@ -52,6 +52,12 @@ def main():
         pl = pp[HEAD][o]['placebo']
         w.append(f"- **Same students, {NAMES[o]}.** Post (2023-25) minus pre (2019-22), student and career-year fixed effects: {cell(pm, 'post')} "
                  f"({nn(pm)} students/labs); placebo break 2020 {cell(pl, 'post')}." if pm else f'- {NAMES[o]}: not estimable.')
+    w.append('\n**Reading (hand-written from the numbers above; re-check after a re-run).** (1) Yes on AI share: PhD students who entered in 2023-24 write papers with about 14 points more detected AI text in career years 1-3 than 2019-20 entrants in the same lab (placebo about 0). '
+             'But at a fixed career year this is the calendar step of 2023-25 itself: cohort and period cannot be separated, and the calendar-FE version (incumbent cohorts in the same years) shows a much smaller native-specific excess of about 1.7 points. '
+             '(2) Positioning: own-lab drift (E1) is +0.4 SD for the new cohort but the same contrast already reads +0.12 between earlier cohorts, so about +0.28 SD is beyond pre-trend, and it is the same on the all-AI rewrites (wording gap about 0): content, not wording. '
+             'Distance to other labs (E2) rises by about 0.05 SD with an interval touching zero, not clearly beyond its placebo. Student-advisor similarity falls by 0.008 cosine (interval just below zero, placebo includes zero); with roster-only starts it is zero. '
+             '(3) The same students after 2023: with student and career-year FE the AI-share step is +1.2 points (student FE only: +7.0; career-year effects absorb part of a calendar step, see the table); own-lab drift is -0.06 SD (students move back toward the lab, not away), E2 and sa unchanged. '
+             'Students whose papers carry more AI text move further from the lab centroid (post x dose on z_lab +0.044 SD per 10 points) and slightly closer to the field (E2 -0.018), consistent with AI-written text being generic relative to the lab but the dose is outcome-adjacent.\n')
     w.append('\nHeadline sample = PhD students, linked papers of any author position (cohorts) and first/second-author papers (panel), links verified or candidate. '
              'Read the sign and the interval, not the star: where the cohort estimate and its placebo overlap, the cohort difference is not distinguishable from drift that was already under way. '
              'Cohort and calendar period are the same thing at fixed career stage (see Identification).\n')
