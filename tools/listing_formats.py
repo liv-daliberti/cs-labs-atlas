@@ -2979,7 +2979,7 @@ FORMATS = {
     'wu_teaser': (wu_teaser, re.compile(r'class="faculty-directory__teaser"')),
     'isye_card': (isye_card, re.compile(r'class="w-100 px-0 pt-0 person-name"')),
     'uw_allen_cards': (uw_allen_cards, re.compile(r'aria-label="Read the bio for')),
-    'uw_stat_people': (uw_stat_people, re.compile(r'(?s)(?=.*stat\.uw\.edu)(?=.*class="field-content person-name").*views-field-field-position')),
+    'uw_stat_people': (uw_stat_people, re.compile(r'(?s)\A(?=.*stat\.uw\.edu)(?=.*class="field-content person-name").*views-field-field-position')),
     'uw_ee_mainlist': (uw_ee_mainlist, re.compile(r'<table class="mainlist">')),
     'uw_allen_directory': (uw_allen_directory, re.compile(r"(?s)class=['\"](?:directory-name|people-short-listing-name)['\"]>\s*<a href=['\"][^'\"]*cs\.washington\.edu")),
     'uw_ece_staff': (uw_ece_staff, re.compile(r'class="stafftemplate--entry"')),
