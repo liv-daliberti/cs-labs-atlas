@@ -79,7 +79,7 @@ def parse(raw):
     return [(int(i), t.strip().strip('*"'), re.sub(r'\s+', ' ', a).strip()) for i, t, a in PAPER_RX.findall(raw)]
 
 
-def run(mode, pilot, budget):
+def run(mode, pilot, budget, shard=0, of=1):
     t0 = time.time()
     inputs = json.loads((T / 'proposal_inputs.json').read_text())
     keys = {}
@@ -89,15 +89,16 @@ def run(mode, pilot, budget):
                 keys[lab] = lab
         elif v['subfield'] and v['topic']:
             keys.setdefault(f"{v['subfield']} || {v['topic']}", lab)
-    order = sorted(keys, key=lambda k: h(SEED, k))
+    order = [k for k in sorted(keys, key=lambda k: h(SEED, k)) if h('shard', k) % of == shard]
     if pilot:
         order = order[:pilot]
-    db = sqlite3.connect(T / ('proposals_pilot.sqlite' if pilot else 'proposals.sqlite'), timeout=600)
+    db = sqlite3.connect(T / ('proposals_pilot.sqlite' if pilot else f'proposals_{mode}_{shard}of{of}.sqlite'), timeout=600)
     db.execute('create table if not exists calls (mode text, key text, attempt int, raw text, n_parsed int, finish text, primary key (mode, key))')
     db.execute('create table if not exists props (mode text, key text, idx int, title text, abstract text, primary key (mode, key, idx))')
     db.execute('create table if not exists meta (key text primary key, value text)')
-    done = {r[0] for r in db.execute('select key from calls where mode=?', (mode,))}
-    todo = [k for k in order if k not in done]
+    # a call that parsed fewer than 6 papers gets one more attempt (another seed); the better of the two is kept
+    prev = {r[0]: (r[1], r[2]) for r in db.execute('select key, attempt, n_parsed from calls where mode=?', (mode,))}
+    todo = [k for k in order if k not in prev or (prev[k][1] < 6 and prev[k][0] < 2)]
     log(mode=mode, keys=len(order), todo=len(todo))
     if not todo:
         return
@@ -110,7 +111,7 @@ def run(mode, pilot, budget):
     tok = llm.get_tokenizer()
     db.executemany('insert or replace into meta values (?,?)', [('model', GEN), ('revision', Path(path).name), ('vllm', vllm.__version__), ('mode', mode),
                    ('cond_prompt', COND), ('generic_prompt', GEN_P), ('system', SYSTEM), ('temperature', '0.7'), ('top_p', '0.95'), ('seed', str(SEED))])
-    CH = 96
+    CH = 48
     for c0 in range(0, len(todo), CH):
         if time.time() - t0 > budget:
             log(stopped_for_budget=True, remaining=len(todo) - c0); break
@@ -124,12 +125,16 @@ def run(mode, pilot, budget):
             else:
                 u = GEN_P.format(subfield=v['subfield'], topic=v['topic'], n=N_PROP)
             prompts.append(tok.apply_chat_template([{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': u}], tokenize=False, add_generation_prompt=True))
-        sp = [SamplingParams(temperature=0.7, top_p=0.95, max_tokens=3600, seed=SEED + h(k) % 1000) for k in ks]
+        sp = [SamplingParams(temperature=0.7, top_p=0.95, max_tokens=3600, seed=SEED + h(k) % 1000 + 7919 * prev.get(k, (0, 0))[0]) for k in ks]
         outs = llm.generate(prompts, sp, use_tqdm=False)
         for k, o in zip(ks, outs):
             raw, fin = o.outputs[0].text, o.outputs[0].finish_reason
             ps = parse(raw)
-            db.execute('insert or replace into calls values (?,?,?,?,?,?)', (mode, k, 1, raw, len(ps), fin))
+            att = prev.get(k, (0, 0))[0] + 1
+            if k in prev and len(ps) <= prev[k][1]:
+                db.execute('update calls set attempt=? where mode=? and key=?', (att, mode, k)); continue
+            db.execute('insert or replace into calls values (?,?,?,?,?,?)', (mode, k, att, raw, len(ps), fin))
+            db.execute('delete from props where mode=? and key=?', (mode, k))
             db.executemany('insert or replace into props values (?,?,?,?,?)', [(mode, k, i, t, a) for i, t, a in ps])
         db.commit()
         log(chunk=c0 // CH, done=c0 + len(ks), of=len(todo), elapsed=round(time.time() - t0))
@@ -141,5 +146,7 @@ if __name__ == '__main__':
     ap.add_argument('--mode', default='cond', choices=['cond', 'generic'])
     ap.add_argument('--pilot', type=int, default=0)
     ap.add_argument('--budget', type=int, default=3000)
+    ap.add_argument('--shard', type=int, default=0)
+    ap.add_argument('--of', type=int, default=1)
     a = ap.parse_args()
-    cmd_labs() if a.cmd == 'labs' else run(a.mode, a.pilot, a.budget)
+    cmd_labs() if a.cmd == 'labs' else run(a.mode, a.pilot, a.budget, a.shard, a.of)

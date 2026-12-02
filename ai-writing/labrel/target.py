@@ -170,7 +170,7 @@ def build_lp(space):
         lp[f'{A}_pull_prev'] = lp[f'{A}_knn_prev'] - lp[f'{A}_rknn_prev']
         lp[f'{A}_pullc'] = lp[f'{A}_cent'] - lp[f'{A}_rcent']
         lp[f'{A}_rand'] = lp[f'{A}_rknn']                      # the size-matched random set's own similarity: the mechanical benchmark
-        outs += [f'{A}_pull', f'{A}_pull_prev', f'{A}_pullc', f'{A}_rand']
+        outs += [f'{A}_pull', f'{A}_pull_prev', f'{A}_pullc', f'{A}_rand', f'{A}_knn', f'{A}_knn_prev', f'{A}_cent']
     outs += ['field_cent']
     for c in outs:
         lp['z_' + c] = LR.standardise_within_lab(lp, c, lp['pre'], LR.MIN_PRE)
@@ -220,13 +220,13 @@ def cmd_fit(a):
                                     placebo_topic_fe=LR.dose_fit(lp, z, plac, fe=('lab', 'topic')), placebo=LR.dose_fit(lp, z, plac))
         log(fit=z, topic_fe=(res['attractors'][z]['post_topic_fe'] or {}).get('ai_per_10pts', {}).get('b'))
     # mediation of E2 (z_field_lab); the random-set similarity is the mechanical benchmark
-    names = sorted({z[2:].rsplit('_', 1)[0] if z.endswith(('_pull', '_pullc', '_rand')) else z[2:] for z in zs})
     groups = {}
     for A in ('top10', 'topcite', 'ind', 'big5', 'indlead'):
         if f'z_{A}_pull' in zs:
             groups[A] = [f'z_{A}_pull']
             groups[A + '_cent'] = [f'z_{A}_pullc']
             groups[A + '_rand_benchmark'] = [f'z_{A}_rand']
+            groups[A + '_raw_knn'] = [f'z_{A}_knn']
     groups['field_centroid'] = ['z_field_cent']
     allp = [f'z_{A}_pull' for A in ('top10', 'topcite', 'ind') if f'z_{A}_pull' in zs]
     groups['all_pulls_jointly'] = allp + ['z_field_cent']

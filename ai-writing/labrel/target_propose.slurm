@@ -1,5 +1,5 @@
 #!/bin/bash
-# X3 (d): Qwen2.5-14B-Instruct proposals on one A6000 (checks as sum_gpu.slurm). MODE=cond|generic [PILOT=50] sbatch target_propose.slurm. Resumable; exit 75 not used.
+# X3 (d): Qwen2.5-14B-Instruct proposals on one A6000 (checks as sum_gpu.slurm). MODE=cond|generic [PILOT=50] SHARD=i OF=n sbatch target_propose.slurm. Resumable; exit 75 not used.
 #SBATCH --job-name=x3-prop
 #SBATCH --partition=all
 #SBATCH --account=mltheory
@@ -19,4 +19,4 @@ cd /n/fs/resemble/homogenizing-science/worktrees/x3-target-1201/ai-writing/labre
 nvidia-smi --query-gpu=name,memory.total,memory.used --format=csv,noheader
 used=$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits | sort -n | tail -1)
 [ "${used:-0}" -lt 2000 ] || { echo "{\"refused_gpu\": \"$(hostname)\", \"used_mib\": $used}"; exit 3; }
-$CS_ATLAS_ENV_PY -u target_propose.py run --mode "${MODE:-cond}" ${PILOT:+--pilot $PILOT} --budget "${PROP_BUDGET:-2900}"
+$CS_ATLAS_ENV_PY -u target_propose.py run --mode "${MODE:-cond}" ${PILOT:+--pilot $PILOT} --budget "${PROP_BUDGET:-2300}" --shard "${SHARD:-0}" --of "${OF:-1}"
