@@ -14,10 +14,10 @@
   "ECE"
  ],
  "counts": {
-  "pending_source_coverage": 880,
-  "accepted": 10,
+  "pending_source_coverage": 875,
+  "accepted": 16,
   "pending_identity_collision": 56,
-  "census_alias": 13
+  "census_alias": 12
  },
  "decisions": [
   {
@@ -2230,8 +2230,8 @@
    "name": "Bharadwaj Veeravalli",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DISA, ECE; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (ECE listing, professor rank) with 117 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/58/3541"
@@ -2246,10 +2246,92 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "National University of Singapore"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5070594442"
+     ],
+     "school_works": 124,
+     "dblp_indexed": 89,
+     "share": 0.718,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5070594442",
+       "basis": "full name: Bharadwaj Veeravalli",
+       "works": 124,
+       "dblp_indexed": 89,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Bharadwaj Veeravalli",
+        "Veeravalli, Bharadwaj",
+        "B. Veeravalli"
+       ],
+       "orcids": [
+        "0000-0001-9000-1813"
+       ],
+       "venues": [
+        "Embedded systems",
+        "IEEE Transactions on Parallel and Distributed Systems",
+        "Journal of Parallel and Distributed Computing"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2283260142",
+         "year": 2016,
+         "title": "Operational cost-aware resource provisioning for continuous write applications in cloud-of-clouds",
+         "venue": "Cluster Computing"
+        },
+        {
+         "oa": "https://openalex.org/W2346555444",
+         "year": 2016,
+         "title": "Design and Evaluation of Reliability-oriented Task Re-Mapping in MPSoCs using Time-Series Analysis of Intermittent Faults",
+         "venue": "Design, Automation, and Test in Europe"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2587067507",
+         "year": 2016,
+         "title": "ProcGen - a framework for learning computer architecture",
+         "venue": "IEEE Region 10 Conference (TENCON)"
+        },
+        {
+         "oa": "https://openalex.org/W2765249965",
+         "year": 2017,
+         "title": "Run-Time Adaptations for Lifetime Improvement",
+         "venue": "Embedded systems"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "ECE",
+     "url": "https://www.ece.nus.edu.sg/stfpage/elebv/",
+     "sha256": "75de3f8dd144b92fe57b2602a3ce6e2a21a796fff6cedfec43f61ec72488f1e5",
+     "observed": "20261201",
+     "quote": "January 2005 onwards: Associate Professor (Tenured) in the Department of Electrical and Computer Engineering",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DISA",
     "ECE"
@@ -2268,14 +2350,7 @@
      "affiliation_note",
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DISA",
-    "ECE"
-   ],
-   "converted_on": "2026-12-01"
+   }
   },
   {
    "name": "Bharath Ramesh",
@@ -2647,8 +2722,8 @@
    "name": "Biplab Sikdar",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DISA, ECE; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (ECE listing, professor rank) with 297 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/s/BiplabSikdar"
@@ -2664,10 +2739,141 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "National University of Singapore, Department of Electrical and Computer Engineering, Singapore"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5041189303",
+      "https://openalex.org/A5123033632"
+     ],
+     "school_works": 328,
+     "dblp_indexed": 251,
+     "share": 0.765,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5041189303",
+       "basis": "full name: Biplab Sikdar",
+       "works": 318,
+       "dblp_indexed": 248,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Biplab Sikdar",
+        "Sikdar, Biplab",
+        "B. Sikdar"
+       ],
+       "orcids": [
+        "0000-0002-0084-4647"
+       ],
+       "venues": [
+        "IEEE Internet of Things Journal",
+        "IEEE Transactions on Smart Grid",
+        "Globecom"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2344421944",
+         "year": 2016,
+         "title": "An Energy and Delay Aware Downlink Power Control Strategy for Solar Powered Base Stations",
+         "venue": "IEEE Communications Letters"
+        },
+        {
+         "oa": "https://openalex.org/W2401147713",
+         "year": 2016,
+         "title": "Solar powered cellular base stations: current scenario, issues and proposed solutions",
+         "venue": "IEEE Communications Magazine"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2889299535",
+         "year": 2018,
+         "title": "An Intrusion Detection System for Detecting Compromised Gateways in Clustered IoT Networks",
+         "venue": "IEEE International Workshop Technical Committee on Communications Quality and Reliability (CQR)"
+        },
+        {
+         "oa": "https://openalex.org/W2893452878",
+         "year": 2018,
+         "title": "Detecting Data Tampering In Synchrophasors Using Power Flow Entropy",
+         "venue": "IEEE Innovative Smart Grid Technologies-Asia"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5123033632",
+       "basis": "full name: Sikdar, Biplab",
+       "works": 10,
+       "dblp_indexed": 3,
+       "years": [
+        2024,
+        2026
+       ],
+       "names": [
+        "Sikdar, Biplab",
+        "Biplab Sikdar"
+       ],
+       "orcids": [
+        "0000-0002-0084-4647"
+       ],
+       "venues": [
+        "IEEE Wireless Communications"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4404450456",
+         "year": 2024,
+         "title": "Laplace Transform Interpretation of Differential Privacy",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W7139924941",
+         "year": 2026,
+         "title": "Quantifying Memory Cells Vulnerability for DRAM Security",
+         "venue": null
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7119980337",
+         "year": 2026,
+         "title": "Unified Framework for Qualifying Security Boundary of PUFs Against Machine Learning Attacks",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W7133325387",
+         "year": 2026,
+         "title": "Fed-GAME: Personalized Federated Learning with Graph Attention Mixture-of-Experts For Time-Series Forecasting",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "ECE",
+     "url": "https://www.ece.nus.edu.sg/stfpage/bsikdar/",
+     "sha256": "6bd304e45cb211bbf0b1b08b6c9b8680ea0d67cc173c094bfc4caf48a3a31b81",
+     "observed": "20261201",
+     "quote": "Biplab Sikdar Professor Department of ECE",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DISA",
     "ECE"
@@ -2687,14 +2893,7 @@
      "affiliation_note",
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DISA",
-    "ECE"
-   ],
-   "converted_on": "2026-12-01"
+   }
   },
   {
    "name": "Bo Ai",
@@ -4196,8 +4395,8 @@
    "name": "Chen-Khong Tham",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DISA, ECE; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (ECE listing, professor rank) with 48 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/08/45"
@@ -4212,10 +4411,92 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "National University of Singapore"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5076502653"
+     ],
+     "school_works": 54,
+     "dblp_indexed": 48,
+     "share": 0.889,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5076502653",
+       "basis": "full name: Chen-Khong Tham",
+       "works": 54,
+       "dblp_indexed": 48,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Chen-Khong Tham",
+        "Tham Chen Khong",
+        "Chen‐Khong Tham"
+       ],
+       "orcids": [
+        "0000-0002-6005-1198"
+       ],
+       "venues": [
+        "IEEE Vehicular Technology Conference",
+        "Globecom",
+        "IEEE International Conference on Sensing, Communication, and Networking (SECON)"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2283260142",
+         "year": 2016,
+         "title": "Operational cost-aware resource provisioning for continuous write applications in cloud-of-clouds",
+         "venue": "Cluster Computing"
+        },
+        {
+         "oa": "https://openalex.org/W2517024200",
+         "year": 2016,
+         "title": "A Spatio-temporal incentive scheme with consumer demand awareness for participatory sensing",
+         "venue": "Computer Networks"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W4253090856",
+         "year": 2017,
+         "title": "Smart Manufacturing",
+         "venue": "Procedia Manufacturing"
+        },
+        {
+         "oa": "https://openalex.org/W3176929032",
+         "year": 2021,
+         "title": "Transfer Learning-Based Artificial Intelligence-Integrated Physical Modeling to Enable Failure Analysis for 3 Nanometer and Smaller Silicon-Based CMOS",
+         "venue": "ACS Applied Nano Materials"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "ECE",
+     "url": "https://www.ece.nus.edu.sg/stfpage/eletck/",
+     "sha256": "ec52033f619ac46e09f9edfba4efb6a2ea33ba8806517bddb2123f813e8c45c7",
+     "observed": "20261201",
+     "quote": "I am an Associate Professor in the Communications & Networks",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DISA",
     "ECE"
@@ -4233,14 +4514,7 @@
     "matched_by": [
      "affiliation_note"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DISA",
-    "ECE"
-   ],
-   "converted_on": "2026-12-01"
+   }
   },
   {
    "name": "Chenchen Ye",
@@ -8061,8 +8335,8 @@
     "Mohan Gurusamy"
    ],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DISA, ECE; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (ECE listing, professor rank) with 132 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/m/GMohan"
@@ -8078,10 +8352,92 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "National University of Singapore"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5080394785"
+     ],
+     "school_works": 144,
+     "dblp_indexed": 110,
+     "share": 0.764,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5080394785",
+       "basis": "full name: Mohan Gurusamy",
+       "works": 144,
+       "dblp_indexed": 110,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Mohan Gurusamy",
+        "Gurusamy, Mohan",
+        "Gurusamy Mohan"
+       ],
+       "orcids": [
+        "0000-0001-6764-268X"
+       ],
+       "venues": [
+        "IEEE Vehicular Technology Conference",
+        "IEEE Transactions on Network and Service Management",
+        "IEEE Internet of Things Journal"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2258848657",
+         "year": 2016,
+         "title": "Mapping workflow resource requests for bandwidth efficiency in data centers",
+         "venue": "International Conference on Distributed Computing and Networking (ICDCN)"
+        },
+        {
+         "oa": "https://openalex.org/W2498464326",
+         "year": 2016,
+         "title": "Proportional bandwidth sharing using Bayesian inference in SDN-based data centers",
+         "venue": "International Conference on Communications"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2323248484",
+         "year": 2016,
+         "title": "25-Gb/s OOK and 4-PAM Transmission over >35-km SSMF Using Directly Modulated 1.5-µm VCSEL",
+         "venue": "Optical Fiber Communication Conference"
+        },
+        {
+         "oa": "https://openalex.org/W2466245545",
+         "year": 2016,
+         "title": "25-Gb/s OOK Transmission Using 1.5- $\\mu{\\rm m}$ 10G-Class VCSEL for Optical Access Network",
+         "venue": "Journal of Lightwave Technology"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "ECE",
+     "url": "https://www.ece.nus.edu.sg/stfpage/elegm/",
+     "sha256": "47274c92d62a0efafae49e868cfe04822216a825460e3240710562c175acd408",
+     "observed": "20261201",
+     "quote": "Dr.Mohan Gurusamy Associate Professor Electrical and Computer Engineering",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DISA",
     "ECE"
@@ -8103,14 +8459,7 @@
      "affiliation_note",
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DISA",
-    "ECE"
-   ],
-   "converted_on": "2026-12-01"
+   }
   },
   {
    "name": "Hafizur Rahaman",
@@ -16244,17 +16593,20 @@
   },
   {
    "name": "Lawrence Wai-Choong Wong",
-   "aliases": [],
+   "aliases": [
+    "Wai-Choong Wong",
+    "Wai Choong Wong",
+    "Lawrence W. C. Wong",
+    "W. C. Wong"
+   ],
    "source": "dblp_affiliation",
    "decision": "census_alias",
-   "census_name": "Weng-Fai WONG",
-   "source_id": "https://dblp.org/pid/10/3679",
-   "reason": "the census person Weng-Fai WONG (source identity reconciled with the census)",
+   "census_name": "WONG Weng Fai",
+   "reason": "the census person WONG Weng Fai (a DBLP name form of a listed faculty member)",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/10/3679"
-    ],
-    "openalex": []
+    ]
    }
   },
   {
@@ -17825,8 +18177,8 @@
     "Loong-Fah Cheong"
    ],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DISA, ECE; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (ECE listing, professor rank) with 49 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/c/LoongFahCheong"
@@ -17841,10 +18193,101 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "National University of Singapore"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5110259948"
+     ],
+     "school_works": 10,
+     "dblp_indexed": 6,
+     "share": 0.6,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [
+      {
+       "author": "https://openalex.org/A5030078173",
+       "why": "works end 2021, before the first listing (2026)",
+       "n": 32,
+       "raw": [
+        "Loong-Fah Cheong",
+        "Cheong, Loong-Fah"
+       ]
+      }
+     ],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5110259948",
+       "basis": "full name: Loong Fah Cheong",
+       "works": 10,
+       "dblp_indexed": 6,
+       "years": [
+        2018,
+        2026
+       ],
+       "names": [
+        "Loong Fah Cheong",
+        "Loong-Fah Cheong"
+       ],
+       "orcids": [
+        "0009-0005-4734-2133"
+       ],
+       "venues": [
+        "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+        "Plant Ecology",
+        "Fragmenta Entomologica"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2963035446",
+         "year": 2018,
+         "title": "Motion Segmentation by Exploiting Complementary Geometric Models",
+         "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings"
+        },
+        {
+         "oa": "https://openalex.org/W2918486204",
+         "year": 2019,
+         "title": "Robust Video Background Identification by Dominant Rigid Motion Estimation",
+         "venue": "Lecture notes in computer science"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2782831884",
+         "year": 2018,
+         "title": "Pitcher plant facilitates prey capture in a sympatric congener",
+         "venue": "Plant Ecology"
+        },
+        {
+         "oa": "https://openalex.org/W2831775738",
+         "year": 2018,
+         "title": "Description of two new species of Calodromus Guérin-Méneville, 1832 from Peninsular Malaysia (Coleoptera: Brentidae, Cyphagoginae)",
+         "venue": "Fragmenta Entomologica"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "ECE",
+     "url": "https://www.ece.nus.edu.sg/stfpage/eleclf/",
+     "sha256": "5172c63a1f90e25d8752ac7b158988b08a7dc89bd84b2981aac5823893d5363b",
+     "observed": "20261201",
+     "quote": "Cheong Loong Fah Associate Professor E-mail",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DISA",
     "ECE"
@@ -17866,14 +18309,7 @@
      "affiliation_note",
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DISA",
-    "ECE"
-   ],
-   "converted_on": "2026-12-01"
+   }
   },
   {
    "name": "Lu Sun",
@@ -31387,8 +31823,8 @@
    "name": "Xudong Chen",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DISA, ECE; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (ECE listing, professor rank) with 10 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/24/2948-1"
@@ -31404,10 +31840,93 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "National University of Singapore, Department of Electrical and Computer Engineering, Singapore"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "not_computing",
+     "ids": [
+      "https://openalex.org/A5100326722"
+     ],
+     "school_works": 83,
+     "dblp_indexed": 11,
+     "share": 0.133,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5100326722",
+       "basis": "full name: Xudong Chen",
+       "works": 83,
+       "dblp_indexed": 11,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Xudong Chen",
+        "X. Chen",
+        "Chen Xudong"
+       ],
+       "orcids": [
+        "0000-0002-2773-2741"
+       ],
+       "venues": [
+        "IEEE Transactions on Antennas and Propagation",
+        "IEEE Transactions on Microwave Theory and Techniques",
+        "IEEE Transactions on Geoscience and Remote Sensing"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2803588580",
+         "year": 2018,
+         "title": "Nonlinear Reconstruction of Multilayer Media in Scanning Microwave Microscopy",
+         "venue": "IEEE Transactions on Instrumentation and Measurement"
+        },
+        {
+         "oa": "https://openalex.org/W2894120608",
+         "year": 2018,
+         "title": "Deep-Learning Schemes for Full-Wave Nonlinear Inverse Scattering Problems",
+         "venue": "IEEE Transactions on Geoscience and Remote Sensing"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2307575536",
+         "year": 2016,
+         "title": "A New Integral Equation Method to Solve Highly Nonlinear Inverse Scattering Problems",
+         "venue": "IEEE Transactions on Antennas and Propagation"
+        },
+        {
+         "oa": "https://openalex.org/W2334341544",
+         "year": 2016,
+         "title": "Quantitative Theory for Probe-Sample Interaction With Inhomogeneous Perturbation in Near-Field Scanning Microwave Microscopy",
+         "venue": "IEEE Transactions on Microwave Theory and Techniques"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "share_flag": "the computing-share test fails; the DBLP decision stands (owner to decide)"
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "ECE",
+     "url": "https://www.ece.nus.edu.sg/stfpage/elechenx/",
+     "sha256": "04e2d86c5ef126266e1e9376c6eb059b32553379a9fb173a7ecccd6943505420",
+     "observed": "20261201",
+     "quote": "Dr. Xudong CHEN Professor Department of Electrical",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DISA",
     "ECE"
@@ -31426,14 +31945,7 @@
     "matched_by": [
      "affiliation_note"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DISA",
-    "ECE"
-   ],
-   "converted_on": "2026-12-01"
+   }
   },
   {
    "name": "Xudong Li",
