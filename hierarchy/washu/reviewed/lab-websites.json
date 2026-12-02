@@ -7348,8 +7348,8 @@
   {
    "pi": "Jeffrey M. Zacks",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://psychweb.wustl.edu/people/faculty: robots_unknown; dblp_person_url https://dblp.org/pid/44/271: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-1171-3690/person.json: never_contact_host.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T04:25:04+00:00",
    "checks": [
     {
@@ -7375,6 +7375,18 @@
      "url": "https://orcid.org/0000-0003-1171-3690/person.json",
      "at": "2026-12-02T03:03:44+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dcl.wustl.edu/",
+     "at": "2026-12-02T00:00:00+00:00",
+     "sha256": "f12ae0d10b119a71738c87938d366eea5146f6ac493d4df66e98719e93f42dd0",
+     "name_quote": "The Dynamic Cognition Laboratory is directed by Dr. Jeff Zacks in the Department of Psychological and Brain Sciences at Washington University in St. Louis",
+     "tie_quote": "The Dynamic Cognition Laboratory is directed by Dr. Jeff Zacks in the Department of Psychological and Brain Sciences at Washington University in St. Louis",
+     "reviewer": "claude-stage3-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "websites audit 2026-12-02 fix (claude-stage3-1201; reviewer washu-websites-reviewer-s3-1201): his Dynamic Cognition Laboratory site names him as director in Psychological and Brain Sciences at WashU; the no_web_presence_found reason was false."
     }
    ],
    "places_checked": [
@@ -7385,11 +7397,38 @@
    "checked_at": "2026-12-02T03:03:44+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://dcl.wustl.edu/",
+   "kind": "lab_site",
+   "sha256": "f12ae0d10b119a71738c87938d366eea5146f6ac493d4df66e98719e93f42dd0",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dcl.wustl.edu/",
+     "at": "2026-12-02T00:00:00+00:00",
+     "sha256": "f12ae0d10b119a71738c87938d366eea5146f6ac493d4df66e98719e93f42dd0",
+     "name_quote": "The Dynamic Cognition Laboratory is directed by Dr. Jeff Zacks in the Department of Psychological and Brain Sciences at Washington University in St. Louis",
+     "tie_quote": "The Dynamic Cognition Laboratory is directed by Dr. Jeff Zacks in the Department of Psychological and Brain Sciences at Washington University in St. Louis",
+     "reviewer": "claude-stage3-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "websites audit 2026-12-02 fix (claude-stage3-1201; reviewer washu-websites-reviewer-s3-1201): his Dynamic Cognition Laboratory site names him as director in Psychological and Brain Sciences at WashU; the no_web_presence_found reason was false."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "websites audit 2026-12-02 fix (claude-stage3-1201; reviewer washu-websites-reviewer-s3-1201): his Dynamic Cognition Laboratory site names him as director in Psychological and Brain Sciences at WashU; the no_web_presence_found reason was false.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://dcl.wustl.edu/",
+    "rejected_url": null
+   },
+   "unverified_reason": "stored page does not carry the PI full name (surname present)"
   },
   {
    "pi": "Thomas Kannampallil",
