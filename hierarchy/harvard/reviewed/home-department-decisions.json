@@ -285,12 +285,19 @@
  },
  "Griffin M. Weber": {
   "home_department": "Medicine",
-  "primary_stated": false,
+  "primary_stated": true,
   "primary_unresolved": [],
   "also_home_departments": [
    "Biomedical Informatics"
   ],
   "home_department_evidence": [
+   {
+    "url": "https://dbmi.hms.harvard.edu/people/griffin-weber",
+    "sha256": "119534376b876bab76b6532da6bdbdda25ab17c0939002fecf5d241578d80cc0",
+    "observed": "2026-12-01",
+    "quote": "Associate Professor of Medicine, Beth Israel Deaconess Medical Center Associate Professor of Biomedical Informatics, Harvard Medical School (Secondary)",
+    "kind": "primary_faculty_profile"
+   },
    {
     "url": "https://weber.hms.harvard.edu/",
     "sha256": "a93b3c66839bb90bd073d4435fa985cc902d7b9d304488d2f833970ea5449f40",
@@ -316,8 +323,7 @@
     }
    }
   ],
-  "why_home_department": "Owner D-0048/R-HOME-02: select the first academic unit in this named faculty appointment or authored affiliation description. Retain all previous affiliations; this is a reporting choice rather than a formally stated primary.",
-  "home_selection_basis": "first_listed_site"
+  "why_home_department": "The official HMS DBMI profile lists the BIDMC Medicine professorship first and labels the Biomedical Informatics appointment '(Secondary)': Medicine is the stated primary; Biomedical Informatics is retained as secondary. Reviewed 2026-12-01 (claude-s3-harvard-1201)."
  },
  "Martin Reuter": {
   "home_department": "Radiology",
