@@ -4131,3 +4131,31 @@ def uwmadison_engr_directory(h):
 
 
 FORMATS['uwmadison_engr_directory'] = (uwmadison_engr_directory, re.compile(r'class="profileDisplay"'))
+
+
+def uwmadison_slis_paragraphs(h):
+    """UW-Madison School of Library and Information Studies, 2016 (slis.wisc.edu/faculty-staff.htm): under the h1 'Faculty and Teaching Staff' one <p> per
+    person, the name in <strong> (often inside the profile link), then <br>-separated lines: the printed title first, then office, phone and e-mail,
+    which are dropped. Reading stops at the next h1 (Administrative Staff, Continuing Education Staff)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, on = [], False
+    for el in soup.find_all(['h1', 'p']):
+        if el.name == 'h1':
+            on = ' '.join(el.get_text(' ', strip=True).split()).lower().startswith('faculty and teaching staff')
+            continue
+        st = el.find('strong')
+        if not on or st is None:
+            continue
+        name = ' '.join(el.find(['strong']).get_text(' ', strip=True).split()) or ''
+        link = el.find('a', href=True)
+        if not name and link:
+            name = ' '.join(link.get_text(' ', strip=True).split())
+        lines = [' '.join(x.split()) for x in el.get_text('\n').split('\n')]
+        lines = [x for x in lines if x]
+        title = lines[1] if len(lines) > 1 and lines[0] == name else ''
+        if name and title:
+            out.append(dict(name_listed=name, titles=[title], homepage=None, profile=link['href'] if link else None))
+    return out
+
+
+FORMATS['uwmadison_slis_paragraphs'] = (uwmadison_slis_paragraphs, re.compile(r'<h1>Faculty and Teaching Staff</h1>'))

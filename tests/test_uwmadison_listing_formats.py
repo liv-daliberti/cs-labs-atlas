@@ -46,3 +46,26 @@ def test_engr_directory_keeps_title_group_and_profile():
         ('Old Person', ['Emeritus Faculty'], 'Emeritus Faculty')]
     assert rows[0]['profile'] == '/ece/Faculty/Booske_John/'
     assert 'wisc.edu' not in str(rows) and '262-3618' not in str(rows)
+
+
+SLIS = '''
+<h1>Faculty and Teaching Staff</h1>
+<p><a href="faculty-besant.htm"><strong>Michele Besant</strong></a><br />
+Senior Special Librarian / Associate Director<br />
+4191A, Helen C. White Hall<br />
+(608) 263-2963<br />
+mbesant at library.wisc.edu</p>
+<p><strong></strong><a href="faculty-skim.htm"><strong>Kyung-Sun "Sunny" Kim</strong> </a><br />
+Professor<br />
+4232 Helen C. White Hall</p>
+<h1>Administrative Staff</h1>
+<p><strong>Some Staff</strong><br />Administrator<br />Office</p>
+'''
+
+
+def test_slis_paragraphs_stop_at_next_section_and_drop_contacts():
+    rows = F.uwmadison_slis_paragraphs(SLIS)
+    assert [(r['name_listed'], r['titles']) for r in rows] == [
+        ('Michele Besant', ['Senior Special Librarian / Associate Director']), ('Kyung-Sun "Sunny" Kim', ['Professor'])]
+    assert 'wisc.edu' not in str(rows) and '263-2963' not in str(rows)
+    assert F.parse(SLIS)[0] == 'uwmadison_slis_paragraphs'
