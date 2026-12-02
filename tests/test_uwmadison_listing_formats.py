@@ -114,3 +114,23 @@ def test_ischool_2023_cards_use_position_title_and_emeritus_accordion():
         ('Emilee Rader', ['Associate Professor'], 'Faculty & Teaching Staff'),
         ('John Boll', ['Professor Emeritus'], 'Emeritus Faculty'),
         ('Allison Kaplan', ['Distinguished Faculty Associate Emeritus'], 'Emeritus Faculty')]
+
+
+CS_OLD = '''
+<h1 id="page-title"> Full-Time Faculty </h1>
+<div class="people-list"> <ul> <li class="views-row views-row-1"> 
+<div class="views-field views-field-picture"><a href="/people/akella"><img src="x.jpg" /></a></div>
+<div class="views-field views-field-field-full-name"> <div class="field-content"><a href="/people/akella">Aditya Akella</a></div> </div>
+<div class="views-field views-field-field-title"> <div class="field-content">Professor</div> </div>
+<div class="views-field views-field-mail"> <span class="field-content"><a href="mailto:akella@cs.wisc.edu">akella@cs.wisc.edu</a></span> </div>
+<div class="views-field views-field-field-office-phone"> <div class="field-content">Phone: (608) 890-0122</div> </div></li>
+<li class="views-row views-row-2"><div class="views-field views-field-field-full-name"><div class="field-content"><a href="/people/x">No Title</a></div></div></li>
+</ul></div>
+'''
+
+
+def test_cs_people_list_keeps_name_title_and_drops_contacts():
+    rows = F.uwmadison_cs_people_list(CS_OLD)
+    assert [(r['name_listed'], r['titles'], r['division']) for r in rows] == [('Aditya Akella', ['Professor'], 'Full-Time Faculty')]
+    assert 'wisc.edu' not in str(rows) and '890-0122' not in str(rows)
+    assert F.parse(CS_OLD)[0] == 'uwmadison_cs_people_list'

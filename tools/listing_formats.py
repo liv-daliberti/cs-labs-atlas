@@ -4198,3 +4198,25 @@ def uwmadison_ischool_members(h):
 
 
 FORMATS['uwmadison_ischool_members'] = (uwmadison_ischool_members, re.compile(r'class="faculty-member '))
+
+
+def uwmadison_cs_people_list(h):
+    """UW-Madison Computer Sciences Drupal 7 people lists 2016-2023 (www.cs.wisc.edu/people/faculty, /affiliate-faculty, /emeritus-faculty): one
+    li.views-row per person with the name link in views-field-field-full-name and the printed title in views-field-field-title; the page heading
+    (h1#page-title: 'Full-Time Faculty', ...) is kept as `division`. E-mail, phone and office fields are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    head = soup.select_one('h1#page-title')
+    group = ' '.join(head.get_text(' ', strip=True).split()) if head else None
+    out = []
+    for li in soup.select('div.people-list li.views-row'):
+        a = li.select_one('.views-field-field-full-name a')
+        t = li.select_one('.views-field-field-title')
+        if a is None or t is None:
+            continue
+        name, title = ' '.join(a.get_text(' ', strip=True).split()), ' '.join(t.get_text(' ', strip=True).split())
+        if name and title:
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=group, profile=a.get('href')))
+    return out
+
+
+FORMATS['uwmadison_cs_people_list'] = (uwmadison_cs_people_list, re.compile(r'views-field-field-full-name'))
