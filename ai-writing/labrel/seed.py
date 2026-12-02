@@ -20,6 +20,7 @@ the lab's papers dated BEFORE p (>= 8 of them), so a paper's farness never depen
 """
 import argparse
 import json
+import os
 import re
 import sys
 import time
@@ -122,6 +123,9 @@ def load(space):
     sd = lp[lp['pre']].groupby('lab')['d_lab'].std()
     lp['sd_lab'] = lp['lab'].map(sd)
     lp = lp[lp['sd_lab'] > 0].copy()
+    if os.environ.get('SEED_MAX_LABS'):          # smoke test only
+        keep = lp.groupby('lab').size().sort_values(ascending=False).index[:int(os.environ['SEED_MAX_LABS'])]
+        lp = lp[lp['lab'].isin(keep)].copy()
     return sub, V, lp
 
 
