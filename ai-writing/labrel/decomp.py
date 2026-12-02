@@ -495,6 +495,8 @@ def _density_draw(seed):
 def cmd_t2density(a):
     df = LR.papers()
     idx, V = LR.space('abs:specter2_proximity', df)
+    if len(idx) < 240000:
+        raise SystemExit(f'abstract space covers only {len(idx)} papers (expected ~256k): school containers missing')
     sub = df.iloc[idx].reset_index(drop=True)
     sub['r'] = np.arange(len(sub))
     counts = sub.groupby('year').size()
