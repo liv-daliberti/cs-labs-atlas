@@ -506,19 +506,19 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://jszy.whu.edu.cn/chendan1/zh_CN/article/435984/list/index.htm",
-     "at": "2026-11-25T04:39:23+00:00",
+     "at": "2026-12-02T04:05:26+00:00",
      "result": "ok",
      "sha256": "d7d8680f73aeb71c82326ebda196549bdb1084728d82d1021853457624207365"
     },
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
-     "at": "2026-11-25T05:11:34+00:00",
+     "at": "2026-12-02T04:05:26+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916103828id_/https://cs.whu.edu.cn/szdw/gccrc.htm",
      "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
@@ -526,7 +526,7 @@
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/80/1035-1",
-     "at": "2026-11-25T05:11:34+00:00",
+     "at": "2026-12-02T04:05:27+00:00",
      "result": "listed",
      "urls": [
       "http://cs.whu.edu.cn/en/Faculty/Full_Professor/20151216/6180.html",
@@ -536,23 +536,13 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T05:11:34+00:00",
+     "at": "2026-12-02T04:05:27+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
-     "url": "http://cs.whu.edu.cn/en/Faculty/Full_Professor/20151216/6180.html",
-     "at": "2026-11-25T05:44:19+00:00",
-     "result": "ok_wayback",
-     "via": "dblp_person_url",
-     "capture_url": "https://web.archive.org/web/20180410111446id_/http://cs.whu.edu.cn:80/en/Faculty/Full_Professor/20151216/6180.html",
-     "sha256": "d2c5a2d7062023c328245d45cc010ef5760d9e7db2de9f9c3d36121cd757c3b7",
-     "final_url": "https://web.archive.org/web/20180410111446id_/http://cs.whu.edu.cn:80/en/Faculty/Full_Professor/20151216/6180.html"
-    },
-    {
-     "source": "candidate_site",
      "url": "https://www.scholarmate.com/P/jm2Ij2",
-     "at": "2026-11-25T05:44:24+00:00",
+     "at": "2026-12-02T04:05:27+00:00",
      "result": "ok",
      "via": "dblp_person_url",
      "sha256": "7dfa7a16a4dff401a9d417e0b6fe496a1281801dc653a8d193fb6336a95f2cac"
@@ -560,45 +550,113 @@
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0001-8118-4443/person.json",
-     "at": "2026-11-25T05:44:24+00:00",
-     "result": "no_urls",
-     "sha256": "561f4122b755b29bc9cfb7434fdd6977e1202452ed84b0465acd0e31db0e73f2"
+     "at": "2026-12-02T04:05:27+00:00",
+     "result": "never_contact_host"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0002-7055-141X/person.json",
-     "at": "2026-11-25T05:44:27+00:00",
-     "result": "no_urls",
-     "sha256": "04d61fb598b23dd11a35e70c33df46119a3d27b84da30b90a47c5941bcfbb5eb"
+     "at": "2026-12-02T04:05:27+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://www.scholarmate.com/P/jm2Ij2/publications",
+     "at": "2026-12-02T04:10:53+00:00",
+     "result": "unreachable",
+     "on": "https://www.scholarmate.com/P/jm2Ij2"
+    },
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "https://www.scholarmate.com/P/jm2Ij2",
+     "at": "2026-12-02T07:21:44+00:00",
+     "result": "no_link_on_official_pages",
+     "pages_read": [
+      {
+       "url": "https://jszy.whu.edu.cn/chendan1/zh_CN/article/435984/list/index.htm",
+       "at": "2026-12-02T07:21:44+00:00",
+       "sha256": "d7d8680f73aeb71c82326ebda196549bdb1084728d82d1021853457624207365"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
+       "at": "2026-12-02T07:21:44+00:00",
+       "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
+      },
+      {
+       "url": "http://cs.whu.edu.cn/plus/list.php?tid=36",
+       "at": "2026-12-02T07:21:44+00:00",
+       "sha256": "f6ba96999fc9362ed33cc5e5434fd77e675001cd2090c7be6ae79748562af4ef"
+      },
+      {
+       "url": "http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88",
+       "at": "2026-12-02T07:21:44+00:00",
+       "sha256": "82b4f0f98a15d4b1ef45087d61ae78ced7a7d03019315d855b07f5da5f213b7c"
+      }
+     ],
+     "reason": "no official page links it; found via DBLP/ORCID (dblp_person_url); 4 official page(s) of the PI's unit read 2026-12-02 and none links this address"
     }
    ],
    "places_checked": [
     "candidate_site:ok",
-    "candidate_site:ok_wayback",
     "dblp_person_url:listed",
     "department_listing:ok",
     "department_listing:ok_wayback",
-    "orcid_researcher_urls:no_urls"
+    "orcid_researcher_urls:never_contact_host",
+    "pubs_link:unreachable"
    ],
-   "checked_at": "2026-11-25T05:44:27+00:00",
+   "checked_at": "2026-12-02T04:10:53+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://cs.whu.edu.cn/en/Faculty/Full_Professor/20151216/6180.html",
+   "url": "https://www.scholarmate.com/P/jm2Ij2",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
    "found_via": "dblp_person_url",
    "listed_on": null,
-   "sha256": "d2c5a2d7062023c328245d45cc010ef5760d9e7db2de9f9c3d36121cd757c3b7",
-   "evidence": {},
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "sha256": "7dfa7a16a4dff401a9d417e0b6fe496a1281801dc653a8d193fb6336a95f2cac",
+   "evidence": {
+    "url": "https://www.scholarmate.com/P/jm2Ij2",
+    "sha256": "7dfa7a16a4dff401a9d417e0b6fe496a1281801dc653a8d193fb6336a95f2cac",
+    "quote": "陈丹-Wuhan University - ScholarMate 科研之友 English 简体中文 繁體中文 客服热线："
+   },
+   "official_link_status": "absent_reviewed",
+   "official_link_evidence": [
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "https://www.scholarmate.com/P/jm2Ij2",
+     "at": "2026-12-02T07:21:44+00:00",
+     "result": "no_link_on_official_pages",
+     "pages_read": [
+      {
+       "url": "https://jszy.whu.edu.cn/chendan1/zh_CN/article/435984/list/index.htm",
+       "at": "2026-12-02T07:21:44+00:00",
+       "sha256": "d7d8680f73aeb71c82326ebda196549bdb1084728d82d1021853457624207365"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
+       "at": "2026-12-02T07:21:44+00:00",
+       "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
+      },
+      {
+       "url": "http://cs.whu.edu.cn/plus/list.php?tid=36",
+       "at": "2026-12-02T07:21:44+00:00",
+       "sha256": "f6ba96999fc9362ed33cc5e5434fd77e675001cd2090c7be6ae79748562af4ef"
+      },
+      {
+       "url": "http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88",
+       "at": "2026-12-02T07:21:44+00:00",
+       "sha256": "82b4f0f98a15d4b1ef45087d61ae78ced7a7d03019315d855b07f5da5f213b7c"
+      }
+     ],
+     "reason": "no official page links it; found via DBLP/ORCID (dblp_person_url); 4 official page(s) of the PI's unit read 2026-12-02 and none links this address"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "dan chen chinese english faculty login home about cs overview administration org"
+   "verification_quote": "陈丹-WuhanUniversity-Sch"
   },
   {
    "pi": "陈晶",
@@ -3194,13 +3252,13 @@
    "pi": "李石君",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 李石君 (no surname on the page, none in the address) and the URL is not linked from an official page; a new search is needed",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/rxjs.htm",
-     "at": "2026-11-25T05:54:04+00:00",
+     "at": "2026-12-02T04:10:53+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250718012149id_/https://cs.whu.edu.cn/szdw/rxjs.htm",
      "sha256": "7d9edd3fa8941649b29afd0486ab6fe1f098b01aaaf9881281a6f8550d9e0788"
@@ -3208,15 +3266,22 @@
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
-     "at": "2026-11-25T05:54:04+00:00",
+     "at": "2026-12-02T04:10:53+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
      "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
     },
     {
+     "source": "school_profile",
+     "url": "https://jszy-whu-edu-cn-s.vpn.whu.edu.cn/lsj/",
+     "at": "2026-12-02T04:10:54+00:00",
+     "result": "ok",
+     "sha256": "380fd90bedd7c411e1f5c21a78b8649d8b4158471b6debaea3416b4f649371b6"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/15/4924-1",
-     "at": "2026-11-25T05:54:04+00:00",
+     "at": "2026-12-02T04:10:54+00:00",
      "result": "listed",
      "urls": [
       "https://jszy.whu.edu.cn/lishijun1/en/index.htm",
@@ -3226,13 +3291,13 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T05:54:04+00:00",
+     "at": "2026-12-02T04:10:54+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "https://jszy.whu.edu.cn/lishijun1/en/index.htm",
-     "at": "2026-11-25T05:54:06+00:00",
+     "at": "2026-12-02T04:10:54+00:00",
      "result": "ok",
      "via": "dblp_person_url",
      "sha256": "bde5cad5f10530b7131bbe5a556bd18185b2139e8707b48b2ca66e8fb1e8686c"
@@ -3240,7 +3305,7 @@
     {
      "source": "candidate_site",
      "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=286",
-     "at": "2026-11-25T06:11:19+00:00",
+     "at": "2026-12-02T04:10:54+00:00",
      "result": "ok_wayback",
      "via": "dblp_person_url",
      "capture_url": "https://web.archive.org/web/20220926223729id_/http://cs.whu.edu.cn/teacherinfo.aspx?id=286",
@@ -3250,16 +3315,26 @@
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0002-3243-3025/person.json",
-     "at": "2026-11-25T06:11:19+00:00",
-     "result": "no_urls",
-     "sha256": "9443ddaeaba3c6c4e15f646c06fcdacfe0b585cc496cadc78adfc57584e5c64a"
+     "at": "2026-12-02T04:10:54+00:00",
+     "result": "never_contact_host"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0003-3422-2798/person.json",
-     "at": "2026-11-25T06:11:22+00:00",
-     "result": "no_urls",
-     "sha256": "c95468d9c07aab33e5bd1f08ea1d72d2addd1c83254decdf9d3e41ed622999a3"
+     "at": "2026-12-02T04:10:54+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=286",
+     "on": "https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88",
+     "at": "2026-12-02T07:25:26+00:00",
+     "result": "listed",
+     "anchor": "李石君",
+     "linked_url": "https://cs.whu.edu.cn/teacherinfo.aspx?id=286",
+     "source_sha256": "82b4f0f98a15d4b1ef45087d61ae78ced7a7d03019315d855b07f5da5f213b7c",
+     "source_capture_url": "https://web.archive.org/web/20220926230519id_/http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%e6%95%99%e6%8e%88",
+     "provenance": "recorded_from_profile_links_json"
     }
    ],
    "places_checked": [
@@ -3267,18 +3342,46 @@
     "candidate_site:ok_wayback",
     "dblp_person_url:listed",
     "department_listing:ok_wayback",
-    "orcid_researcher_urls:no_urls"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok"
    ],
-   "checked_at": "2026-11-25T06:11:22+00:00",
+   "checked_at": "2026-12-02T04:10:54+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=286",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "dblp_person_url",
+   "listed_on": "https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88",
+   "sha256": "089370ee55d122672b7dd3ee6456116cea4b5a63781fdfd49278d6979ccdfa02",
+   "evidence": {
+    "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=286",
+    "sha256": "089370ee55d122672b7dd3ee6456116cea4b5a63781fdfd49278d6979ccdfa02",
+    "quote": "李石君 - 教师简历 CV- 武汉大学计算机学院 教师名录 | English 教师登录 首页 学院概况 学院简介 现任领导",
+    "capture_url": "https://web.archive.org/web/20220926223729id_/http://cs.whu.edu.cn/teacherinfo.aspx?id=286"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=286",
+     "on": "https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88",
+     "at": "2026-12-02T07:25:26+00:00",
+     "result": "listed",
+     "anchor": "李石君",
+     "linked_url": "https://cs.whu.edu.cn/teacherinfo.aspx?id=286",
+     "source_sha256": "82b4f0f98a15d4b1ef45087d61ae78ced7a7d03019315d855b07f5da5f213b7c",
+     "source_capture_url": "https://web.archive.org/web/20220926230519id_/http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%e6%95%99%e6%8e%88",
+     "provenance": "recorded_from_profile_links_json"
+    }
    ],
-   "rejected_url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=286",
-   "rejected_reason": "stored page does not name 李石君 (no surname on the page, none in the address) and the URL is not linked from an official page"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "李石君-教师简历CV-武汉大学计算机学院教师名"
   },
   {
    "pi": "李文海",
@@ -3395,22 +3498,28 @@
   {
    "pi": "李旭晖",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "no_web_presence_found",
+   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.whu.edu.cn/plus/list.php?tid=36: ok_wayback; school_profile http://www.cs.whu.edu.cn:80/plus/view.php?aid=1700: robots_unknown; dblp_person_url https://dblp.org/pid/74/4330-1: listed.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/plus/list.php?tid=36",
-     "at": "2026-11-25T06:05:29+00:00",
+     "at": "2026-12-02T04:05:26+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20180707041023id_/http://www.cs.whu.edu.cn:80/plus/list.php?tid=36",
      "sha256": "f6ba96999fc9362ed33cc5e5434fd77e675001cd2090c7be6ae79748562af4ef"
     },
     {
+     "source": "school_profile",
+     "url": "http://www.cs.whu.edu.cn:80/plus/view.php?aid=1700",
+     "at": "2026-12-02T04:06:29+00:00",
+     "result": "robots_unknown"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/74/4330-1",
-     "at": "2026-11-25T06:05:30+00:00",
+     "at": "2026-12-02T04:06:29+00:00",
      "result": "listed",
      "urls": [
       "http://sim.whu.edu.cn/info/1130/4547.htm"
@@ -3419,50 +3528,29 @@
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-11-25T06:05:30+00:00",
+     "at": "2026-12-02T04:06:29+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T06:05:30+00:00",
+     "at": "2026-12-02T04:06:29+00:00",
      "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "candidate_site",
-     "url": "http://sim.whu.edu.cn/info/1130/4547.htm",
-     "at": "2026-11-25T06:19:19+00:00",
-     "result": "ok_wayback",
-     "via": "dblp_person_url",
-     "capture_url": "https://web.archive.org/web/20181019035243id_/http://sim.whu.edu.cn:80/info/1130/4547.htm",
-     "sha256": "1da02ad75b209ee0adf79d4afe815b33a37fa3636db3efb2b3e2bf4bd3e5c8d1",
-     "final_url": "https://web.archive.org/web/20181019035243id_/http://sim.whu.edu.cn:80/info/1130/4547.htm"
     }
    ],
    "places_checked": [
-    "candidate_site:ok_wayback",
     "dblp_person_url:listed",
-    "department_listing:ok_wayback"
+    "department_listing:ok_wayback",
+    "school_profile:robots_unknown"
    ],
-   "checked_at": "2026-11-25T06:19:19+00:00",
-   "students_page_status": "page_not_captured",
-   "papers_page_status": "no_pubs_page",
-   "url": "http://sim.whu.edu.cn/info/1130/4547.htm",
-   "kind": "pi_homepage",
-   "people_page": "http://sim.whu.edu.cn/info/1130/4547.htm",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "dblp_person_url",
-   "listed_on": null,
-   "sha256": "1da02ad75b209ee0adf79d4afe815b33a37fa3636db3efb2b3e2bf4bd3e5c8d1",
-   "evidence": {},
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "li xuhui sitemap contact us home about us people research programs international"
+   "checked_at": "2026-12-02T04:06:29+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "no homepage or lab site at any source checked",
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
   },
   {
    "pi": "李雪飞",
@@ -4258,12 +4346,12 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88",
-     "at": "2026-11-25T05:42:54+00:00",
+     "at": "2026-12-02T04:06:29+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20220926213426id_/http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88",
      "sha256": "82b4f0f98a15d4b1ef45087d61ae78ced7a7d03019315d855b07f5da5f213b7c"
@@ -4271,15 +4359,29 @@
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/plus/list.php?tid=36",
-     "at": "2026-11-25T05:42:54+00:00",
+     "at": "2026-12-02T04:06:30+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20180707041023id_/http://www.cs.whu.edu.cn:80/plus/list.php?tid=36",
      "sha256": "f6ba96999fc9362ed33cc5e5434fd77e675001cd2090c7be6ae79748562af4ef"
     },
     {
+     "source": "school_profile",
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=377",
+     "at": "2026-12-02T04:22:08+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20221128114500id_/http://cs.whu.edu.cn/teacherinfo.aspx?id=377",
+     "sha256": "89abe9eb4746c1336c58b68c876d4939dfcf62ca642c5a343a8a2e3607f88edf"
+    },
+    {
+     "source": "school_profile",
+     "url": "http://www.cs.whu.edu.cn:80/plus/view.php?aid=1599",
+     "at": "2026-12-02T04:23:08+00:00",
+     "result": "robots_unknown"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/l/MengchiLiu",
-     "at": "2026-11-25T05:42:54+00:00",
+     "at": "2026-12-02T04:23:08+00:00",
      "result": "listed",
      "urls": [
       "http://www.scs.carleton.ca/~mengchi/"
@@ -4288,19 +4390,19 @@
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-11-25T05:42:54+00:00",
+     "at": "2026-12-02T04:23:08+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T05:42:54+00:00",
+     "at": "2026-12-02T04:23:08+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "http://www.scs.carleton.ca/~mengchi/",
-     "at": "2026-11-25T06:01:50+00:00",
+     "at": "2026-12-02T04:23:09+00:00",
      "result": "ok_wayback",
      "via": "dblp_person_url",
      "capture_url": "https://web.archive.org/web/20090203064348id_/http://www.scs.carleton.ca:80/~mengchi/",
@@ -4310,20 +4412,51 @@
     {
      "source": "pubs_link",
      "url": "http://www.scs.carleton.ca:80/~mengchi/publications.html",
-     "at": "2026-11-25T06:17:04+00:00",
+     "at": "2026-12-02T04:23:12+00:00",
      "result": "ok_wayback",
      "on": "http://www.scs.carleton.ca/~mengchi/",
      "capture_url": "https://web.archive.org/web/20050802100839id_/http://www.scs.carleton.ca:80/~mengchi/publications.html",
      "sha256": "2059fc6f89fbf23beef2b1d07b5fbb933e017900065e0f8e768bc4ab1afada9a"
+    },
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "http://www.scs.carleton.ca/~mengchi/",
+     "at": "2026-12-02T07:25:35+00:00",
+     "result": "no_link_on_official_pages",
+     "pages_read": [
+      {
+       "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=377",
+       "at": "2026-12-02T07:25:35+00:00",
+       "sha256": "89abe9eb4746c1336c58b68c876d4939dfcf62ca642c5a343a8a2e3607f88edf"
+      },
+      {
+       "url": "http://www.cs.whu.edu.cn/plus/view.php?aid=1599",
+       "at": "2026-12-02T07:25:35+00:00",
+       "sha256": "c69c52576b6a6bf4c04e1fd7b09778a0682e807641fd637f8064da5eb8b0cc51"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88",
+       "at": "2026-12-02T07:25:35+00:00",
+       "sha256": "82b4f0f98a15d4b1ef45087d61ae78ced7a7d03019315d855b07f5da5f213b7c"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/plus/list.php?tid=36",
+       "at": "2026-12-02T07:25:35+00:00",
+       "sha256": "f6ba96999fc9362ed33cc5e5434fd77e675001cd2090c7be6ae79748562af4ef"
+      }
+     ],
+     "reason": "no official page links it; found via DBLP/ORCID (dblp_person_url); 4 official page(s) of the PI's unit read 2026-12-02 and none links this address"
     }
    ],
    "places_checked": [
     "candidate_site:ok_wayback",
     "dblp_person_url:listed",
     "department_listing:ok_wayback",
-    "pubs_link:ok_wayback"
+    "pubs_link:ok_wayback",
+    "school_profile:ok_wayback",
+    "school_profile:robots_unknown"
    ],
-   "checked_at": "2026-11-25T06:17:04+00:00",
+   "checked_at": "2026-12-02T04:23:12+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
    "url": "http://www.scs.carleton.ca/~mengchi/",
@@ -4335,8 +4468,38 @@
    "listed_on": null,
    "sha256": "6b68b6bb806fb348e35a7e4fab79f87d53f758d404a9d26b6dbb66f277992293",
    "evidence": {},
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "absent_reviewed",
+   "official_link_evidence": [
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "http://www.scs.carleton.ca/~mengchi/",
+     "at": "2026-12-02T07:25:35+00:00",
+     "result": "no_link_on_official_pages",
+     "pages_read": [
+      {
+       "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=377",
+       "at": "2026-12-02T07:25:35+00:00",
+       "sha256": "89abe9eb4746c1336c58b68c876d4939dfcf62ca642c5a343a8a2e3607f88edf"
+      },
+      {
+       "url": "http://www.cs.whu.edu.cn/plus/view.php?aid=1599",
+       "at": "2026-12-02T07:25:35+00:00",
+       "sha256": "c69c52576b6a6bf4c04e1fd7b09778a0682e807641fd637f8064da5eb8b0cc51"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88",
+       "at": "2026-12-02T07:25:35+00:00",
+       "sha256": "82b4f0f98a15d4b1ef45087d61ae78ced7a7d03019315d855b07f5da5f213b7c"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/plus/list.php?tid=36",
+       "at": "2026-12-02T07:25:35+00:00",
+       "sha256": "f6ba96999fc9362ed33cc5e5434fd77e675001cd2090c7be6ae79748562af4ef"
+      }
+     ],
+     "reason": "no official page links it; found via DBLP/ORCID (dblp_person_url); 4 official page(s) of the PI's unit read 2026-12-02 and none links this address"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
@@ -5098,21 +5261,21 @@
   {
    "pi": "钱铁云",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "stored page does not name 钱铁云 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://nlpgm.github.io/people.html",
-     "at": "2026-11-25T05:45:40+00:00",
+     "at": "2026-12-02T04:10:54+00:00",
      "result": "ok",
      "sha256": "7f86d2ac70eb1f528bb40230b622d0012cdc05d5bf19e598598ade3915ac641a"
     },
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
-     "at": "2026-11-25T05:45:41+00:00",
+     "at": "2026-12-02T04:10:54+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
      "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
@@ -5120,34 +5283,41 @@
     {
      "source": "school_profile",
      "url": "http://jszy.whu.edu.cn/qiantieyun/zh_CN/more/236169/jsjjgd/index.htm",
-     "at": "2026-11-25T05:45:45+00:00",
+     "at": "2026-12-02T04:10:55+00:00",
      "result": "ok",
      "sha256": "81161b522a82e4fa686e047f0dba8f8e9c997f5500b14aac6659a027632af2fd"
     },
     {
      "source": "school_profile_link",
      "url": "https://nlpgm.github.io/index.html",
-     "at": "2026-11-25T05:45:45+00:00",
+     "at": "2026-12-02T04:10:55+00:00",
      "result": "listed",
      "anchor": "https://nlpgm.github.io/index.html",
      "on": "http://jszy.whu.edu.cn/qiantieyun/zh_CN/more/236169/jsjjgd/index.htm"
     },
     {
+     "source": "school_profile",
+     "url": "http://jszy.whu.edu.cn/qiantieyun/zh_CN/index.htm",
+     "at": "2026-12-02T04:10:55+00:00",
+     "result": "ok",
+     "sha256": "b13b1b09eb2896b1d88b4fa6f6da9e0cb60b3ea7d07d3cc0d109fcf63417f1f1"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/17/5583",
-     "at": "2026-11-25T05:45:45+00:00",
+     "at": "2026-12-02T04:10:55+00:00",
      "result": "no_homepage_url"
     },
     {
      "source": "openalex_author",
      "url": "https://openalex.org/A5040759280",
-     "at": "2026-11-25T05:45:45+00:00",
+     "at": "2026-12-02T04:10:55+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "https://nlpgm.github.io/index.html",
-     "at": "2026-11-25T05:45:45+00:00",
+     "at": "2026-12-02T04:10:55+00:00",
      "result": "does_not_name_pi_kept_strong_source",
      "via": "school_profile_link",
      "sha256": "aeca4a004fced408a1e94c34fd78db53fe531d429e5a5d4066683c71077aae19"
@@ -5155,9 +5325,20 @@
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0003-4667-5794/person.json",
-     "at": "2026-11-25T05:45:45+00:00",
-     "result": "no_urls",
-     "sha256": "abce5e42a5706f57337ed6b7b21417eb16470aecbf8929779d65b6592b909662"
+     "at": "2026-12-02T04:10:55+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://nlpgm.github.io/index.html",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "aeca4a004fced408a1e94c34fd78db53fe531d429e5a5d4066683c71077aae19",
+     "name_quote": "People Faculty Tieyun Qian (钱铁云) Full Professor",
+     "tie_quote": "英文版主页(English Version): https://nlpgm.github.io/index.html",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official Wuhan University faculty-space profile (jszy.whu.edu.cn/qiantieyun) links https://nlpgm.github.io/index.html as her '英文版主页(English Version)'. The site is the NLPGM Lab @ WHU; its People page (same site, sha 7f86d2ac70eb) lists 'Tieyun Qian (钱铁云) Full Professor'. The front page itself names the lab, not the PI."
     }
    ],
    "places_checked": [
@@ -5165,20 +5346,43 @@
     "dblp_person_url:no_homepage_url",
     "department_listing:ok",
     "department_listing:ok_wayback",
-    "orcid_researcher_urls:no_urls",
+    "orcid_researcher_urls:never_contact_host",
     "school_profile:ok",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-25T05:45:45+00:00",
+   "checked_at": "2026-12-02T04:10:55+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official Wuhan University faculty-space profile (jszy.whu.edu.cn/qiantieyun) links https://nlpgm.github.io/index.html as her '英文版主页(English Version)'. The site is the NLPGM Lab @ WHU; its People page (same site, sha 7f86d2ac70eb) lists 'Tieyun Qian (钱铁云) Full Professor'. The front page itself names the lab, not the PI.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": null,
+    "rejected_url": "https://nlpgm.github.io/index.html"
+   },
+   "url": "https://nlpgm.github.io/index.html",
+   "kind": "pi_homepage",
+   "sha256": "aeca4a004fced408a1e94c34fd78db53fe531d429e5a5d4066683c71077aae19",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://nlpgm.github.io/index.html",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "aeca4a004fced408a1e94c34fd78db53fe531d429e5a5d4066683c71077aae19",
+     "name_quote": "People Faculty Tieyun Qian (钱铁云) Full Professor",
+     "tie_quote": "英文版主页(English Version): https://nlpgm.github.io/index.html",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official Wuhan University faculty-space profile (jszy.whu.edu.cn/qiantieyun) links https://nlpgm.github.io/index.html as her '英文版主页(English Version)'. The site is the NLPGM Lab @ WHU; its People page (same site, sha 7f86d2ac70eb) lists 'Tieyun Qian (钱铁云) Full Professor'. The front page itself names the lab, not the PI."
+    }
    ],
-   "rejected_url": "https://nlpgm.github.io/index.html",
-   "rejected_reason": "stored page does not name 钱铁云 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "verified": true
   },
   {
    "pi": "任延珍",
@@ -5289,41 +5493,122 @@
   {
    "pi": "苏科华",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "audited_at": "2026-11-25T13:40:43+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:49+00:00",
    "checks": [
     {
-     "source": "discovery_error",
+     "source": "prior_labpage_pass_2026-10-22",
+     "url": "https://jszy.whu.edu.cn/sukehua/zh_CN/index.htm",
+     "at": "2026-12-02T04:05:26+00:00",
+     "result": "recorded_lab_site"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "at": "2026-12-02T04:05:27+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88",
+     "at": "2026-12-02T04:05:27+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20220308171643id_/http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88",
+     "sha256": "b07369b773318efead0ce5801332445291e5c3963c7c64a7031acc7b84be68eb"
+    },
+    {
+     "source": "school_profile",
+     "url": "http://jszy.whu.edu.cn/sukehua/zh_CN/index.htm",
+     "at": "2026-12-02T04:05:28+00:00",
+     "result": "ok",
+     "sha256": "764ec8efe1dbc0f63628ac9ee1a06869c9bf2a8a4792d9e54db4cd8cc18630e0"
+    },
+    {
+     "source": "school_profile",
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=235",
+     "at": "2026-12-02T04:17:53+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20220302211101id_/http://cs.whu.edu.cn/teacherinfo.aspx?id=235",
+     "sha256": "b651d75e1fae7aa04d3e44c365fe1c580589cc90695af82fccc587f8da8140fe"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/78/8499",
+     "at": "2026-12-02T04:17:53+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-11-25T05:53:23+00:00",
-     "result": "TypeError(\"string indices must be integers, not 'str'\")"
+     "at": "2026-12-02T04:17:53+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T04:17:53+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://jszy.whu.edu.cn/sukehua/zh_CN/index.htm",
+     "on": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "at": "2026-12-02T07:25:40+00:00",
+     "result": "listed",
+     "anchor": "苏科华",
+     "linked_url": "http://jszy.whu.edu.cn/sukehua/zh_CN/index.htm",
+     "source_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+     "source_capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "provenance": "recorded_from_profile_links_json"
     }
    ],
-   "places_checked": [],
-   "checked_at": null,
+   "places_checked": [
+    "dblp_person_url:no_homepage_url",
+    "department_listing:ok_wayback",
+    "prior_labpage_pass_2026-10-22:recorded_lab_site",
+    "school_profile:ok",
+    "school_profile:ok_wayback"
+   ],
+   "checked_at": "2026-12-02T04:17:53+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "page_not_captured",
    "url": "https://jszy.whu.edu.cn/sukehua/zh_CN/index.htm",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://jszy.whu.edu.cn/sukehua/zh_CN/lwcg/268812/list/index.htm",
    "found_via": "prior_labpage_pass_2026-10-22",
-   "listed_on": null,
+   "listed_on": "https://cs.whu.edu.cn/szdw/zrjs.htm",
    "sha256": "764ec8efe1dbc0f63628ac9ee1a06869c9bf2a8a4792d9e54db4cd8cc18630e0",
    "evidence": {
     "url": "https://jszy.whu.edu.cn/sukehua/zh_CN/index.htm",
     "sha256": "764ec8efe1dbc0f63628ac9ee1a06869c9bf2a8a4792d9e54db4cd8cc18630e0",
     "quote": "武汉大学 苏科华--中文主页--首页 教师个人主页 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
-   "coverage": "pending",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://jszy.whu.edu.cn/sukehua/zh_CN/index.htm",
+     "on": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "at": "2026-12-02T07:25:40+00:00",
+     "result": "listed",
+     "anchor": "苏科华",
+     "linked_url": "http://jszy.whu.edu.cn/sukehua/zh_CN/index.htm",
+     "source_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+     "source_capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "provenance": "recorded_from_profile_links_json"
+    }
+   ],
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "no_dated_source_check"
-   ]
+   "evidence_gaps": [],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The exact retained official Wuhan faculty-space homepage names 苏科华 in its original Chinese title/header and identifies the computer-science unit. Ownership is checked in the original script; the automatic pinyin-only matcher lacks the full Latin name here. This verifies website ownership only, not current appointment or final independent approval."
   },
   {
    "pi": "谭成予",
@@ -5820,12 +6105,12 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:40:43+00:00",
+   "audited_at": "2026-12-02T07:19:49+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
-     "at": "2026-11-25T06:19:32+00:00",
+     "at": "2026-12-02T04:23:12+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
      "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
@@ -5833,15 +6118,47 @@
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88",
-     "at": "2026-11-25T06:19:32+00:00",
+     "at": "2026-12-02T04:23:12+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20220308171643id_/http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88",
      "sha256": "b07369b773318efead0ce5801332445291e5c3963c7c64a7031acc7b84be68eb"
     },
     {
+     "source": "school_profile",
+     "url": "https://cs.whu.edu.cn/info/1019/2940.htm",
+     "at": "2026-12-02T04:39:53+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20250412010633id_/https://cs.whu.edu.cn/info/1019/2940.htm",
+     "sha256": "1dea3b5217a3623778fc403d10735c24e22831c4652b2294cfdcd4265b1ce368"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://fengwangwhu.github.io/",
+     "at": "2026-12-02T04:39:53+00:00",
+     "result": "listed",
+     "anchor": "https://fengwangwhu.github.io/",
+     "on": "https://cs.whu.edu.cn/info/1019/2940.htm"
+    },
+    {
+     "source": "school_profile",
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=204",
+     "at": "2026-12-02T04:53:01+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20221128124352id_/http://cs.whu.edu.cn/teacherinfo.aspx?id=204",
+     "sha256": "bced39384de625a9fc2fdc9491ab20572571b376524116db36fa0be2159dc616"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://fengwangwhu.github.io/",
+     "at": "2026-12-02T04:53:01+00:00",
+     "result": "listed",
+     "anchor": "https://fengwangwhu.github.io/",
+     "on": "http://cs.whu.edu.cn/teacherinfo.aspx?id=204"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/90/4225-48",
-     "at": "2026-11-25T06:19:32+00:00",
+     "at": "2026-12-02T04:53:01+00:00",
      "result": "listed",
      "urls": [
       "https://fengwangwhu.github.io/"
@@ -5850,32 +6167,33 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T06:19:32+00:00",
+     "at": "2026-12-02T04:53:01+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "https://fengwangwhu.github.io/",
-     "at": "2026-11-25T06:19:35+00:00",
+     "at": "2026-12-02T04:53:01+00:00",
      "result": "ok",
-     "via": "dblp_person_url",
+     "via": "school_profile_link",
      "sha256": "8be36a3e5c909e5699ea1017f41c2f820a3b95d2a6bab4f4123e882896af9699"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0003-2109-9719/person.json",
-     "at": "2026-11-25T06:19:36+00:00",
-     "result": "no_urls",
-     "sha256": "d00cd71627d42dd43e5d697436d8f475bd0bd0bf1beab8343b70259937548f4e"
+     "at": "2026-12-02T04:53:01+00:00",
+     "result": "never_contact_host"
     }
    ],
    "places_checked": [
     "candidate_site:ok",
     "dblp_person_url:listed",
     "department_listing:ok_wayback",
-    "orcid_researcher_urls:no_urls"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok_wayback",
+    "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-25T06:19:36+00:00",
+   "checked_at": "2026-12-02T04:53:01+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "https://fengwangwhu.github.io/",
@@ -5883,16 +6201,33 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
-   "listed_on": null,
+   "found_via": "school_profile_link",
+   "listed_on": "https://cs.whu.edu.cn/info/1019/2940.htm",
    "sha256": "8be36a3e5c909e5699ea1017f41c2f820a3b95d2a6bab4f4123e882896af9699",
    "evidence": {
     "url": "https://fengwangwhu.github.io/",
     "sha256": "8be36a3e5c909e5699ea1017f41c2f820a3b95d2a6bab4f4123e882896af9699",
     "quote": "Feng Wang's homepage Feng Wang Ph. D, MIEEE, MACM, SMCCF, Associate P"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://fengwangwhu.github.io/",
+     "at": "2026-12-02T04:39:53+00:00",
+     "result": "listed",
+     "anchor": "https://fengwangwhu.github.io/",
+     "on": "https://cs.whu.edu.cn/info/1019/2940.htm"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://fengwangwhu.github.io/",
+     "at": "2026-12-02T04:53:01+00:00",
+     "result": "listed",
+     "anchor": "https://fengwangwhu.github.io/",
+     "on": "http://cs.whu.edu.cn/teacherinfo.aspx?id=204"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
@@ -6818,14 +7153,14 @@
   {
    "pi": "肖春霞",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:40:55+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:02+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
-     "at": "2026-11-25T05:45:52+00:00",
+     "at": "2026-12-02T04:10:55+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916103828id_/https://cs.whu.edu.cn/szdw/gccrc.htm",
      "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
@@ -6833,15 +7168,55 @@
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
-     "at": "2026-11-25T05:45:52+00:00",
+     "at": "2026-12-02T04:10:56+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
      "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
     },
     {
+     "source": "school_profile",
+     "url": "https://cs.whu.edu.cn/info/1019/2499.htm",
+     "at": "2026-12-02T04:26:08+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20250412003657id_/https://cs.whu.edu.cn/info/1019/2499.htm",
+     "sha256": "8a39522363478ebf4700aee1dbc597d91cce6a7c35ea5033e5538a1b396b3e05"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://graphvision.whu.edu.cn/",
+     "at": "2026-12-02T04:26:08+00:00",
+     "result": "listed",
+     "anchor": "http://graphvision.whu.edu.cn/",
+     "on": "https://cs.whu.edu.cn/info/1019/2499.htm"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://graphvision.whu.edu.cn/",
+     "at": "2026-12-02T04:26:08+00:00",
+     "result": "listed",
+     "anchor": "http://graphvision.whu.edu.cn/",
+     "on": "https://cs.whu.edu.cn/info/1019/2499.htm"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://graphvision.whu.edu.cn/",
+     "at": "2026-12-02T04:26:08+00:00",
+     "result": "listed",
+     "anchor": "http://graphvision.whu.edu.cn/",
+     "on": "https://cs.whu.edu.cn/info/1019/2499.htm"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://graphvision.whu.edu.cn/",
+     "at": "2026-12-02T04:26:08+00:00",
+     "result": "listed",
+     "anchor": "http://graphvision.whu.edu.cn/",
+     "on": "https://cs.whu.edu.cn/info/1019/2499.htm"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/83/1718",
-     "at": "2026-11-25T05:45:52+00:00",
+     "at": "2026-12-02T04:26:08+00:00",
      "result": "listed",
      "urls": [
       "https://graphvision.whu.edu.cn/",
@@ -6851,13 +7226,13 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T05:45:52+00:00",
+     "at": "2026-12-02T04:26:08+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "https://graphvision.whu.edu.cn/",
-     "at": "2026-11-25T05:45:56+00:00",
+     "at": "2026-12-02T04:26:09+00:00",
      "result": "ok",
      "via": "dblp_person_url",
      "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2"
@@ -6865,30 +7240,40 @@
     {
      "source": "candidate_site",
      "url": "https://jszy.whu.edu.cn/xiaochunxia/en/index.htm",
-     "at": "2026-11-25T05:45:58+00:00",
+     "at": "2026-12-02T04:26:09+00:00",
      "result": "ok",
      "via": "dblp_person_url",
      "sha256": "5bbb60ecba99494c99524f70ec7a0607d1639ad21a850999ba3336fe4be63461"
     },
     {
+     "source": "candidate_site",
+     "url": "http://graphvision.whu.edu.cn/",
+     "at": "2026-12-02T04:26:14+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+     "final_url": "https://graphvision.whu.edu.cn/"
+    },
+    {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0002-4526-6297/person.json",
-     "at": "2026-11-25T05:45:58+00:00",
-     "result": "no_urls",
-     "sha256": "e8d893706cbe7dbf85b69c22ecc7ad922c056f522547ac501f6beb3752c98e5b"
+     "at": "2026-12-02T04:26:14+00:00",
+     "result": "never_contact_host"
     }
    ],
    "places_checked": [
     "candidate_site:ok",
     "dblp_person_url:listed",
     "department_listing:ok_wayback",
-    "orcid_researcher_urls:no_urls"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok_wayback",
+    "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-25T05:45:58+00:00",
+   "checked_at": "2026-12-02T04:26:14+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://graphvision.whu.edu.cn/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://graphvision.whu.edu.cn/",
    "alumni_page": null,
    "pubs_page": null,
@@ -6900,13 +7285,46 @@
     "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
     "quote": "计算机学院图形视觉实验室 Dr. Chunxia Xiao 肖春霞 Professor School of Computer Science, Wuhan University Wuha"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://graphvision.whu.edu.cn/",
+     "at": "2026-12-02T04:26:08+00:00",
+     "result": "listed",
+     "anchor": "http://graphvision.whu.edu.cn/",
+     "on": "https://cs.whu.edu.cn/info/1019/2499.htm"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://graphvision.whu.edu.cn/",
+     "at": "2026-12-02T04:26:08+00:00",
+     "result": "listed",
+     "anchor": "http://graphvision.whu.edu.cn/",
+     "on": "https://cs.whu.edu.cn/info/1019/2499.htm"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://graphvision.whu.edu.cn/",
+     "at": "2026-12-02T04:26:08+00:00",
+     "result": "listed",
+     "anchor": "http://graphvision.whu.edu.cn/",
+     "on": "https://cs.whu.edu.cn/info/1019/2499.htm"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://graphvision.whu.edu.cn/",
+     "at": "2026-12-02T04:26:08+00:00",
+     "result": "listed",
+     "anchor": "http://graphvision.whu.edu.cn/",
+     "on": "https://cs.whu.edu.cn/info/1019/2499.htm"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "dr chunxia xiao professor school of computer science wuhan university wuhan hubei c"
+   "verification_quote": "形视觉实验室Dr.ChunxiaXiao肖春霞ProfessorSchoolofCom"
   },
   {
    "pi": "肖忠付",
@@ -7038,6 +7456,35 @@
      "result": "ok",
      "on": "https://xiaoyuanxie.github.io/",
      "sha256": "e3355e7980e924ab13b2123e7503338b73fca958a4d75aca30dd8fc1b389cd55"
+    },
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "https://xiaoyuanxie.github.io/",
+     "at": "2026-11-25T19:29:05+00:00",
+     "result": "no_link_on_official_pages",
+     "pages_read": [
+      {
+       "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
+       "at": "2026-11-25T19:29:05+00:00",
+       "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+       "at": "2026-11-25T19:29:05+00:00",
+       "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
+      },
+      {
+       "url": "http://cs.whu.edu.cn/plus/list.php?tid=36",
+       "at": "2026-11-25T19:29:05+00:00",
+       "sha256": "f6ba96999fc9362ed33cc5e5434fd77e675001cd2090c7be6ae79748562af4ef"
+      },
+      {
+       "url": "http://www.cs.whu.edu.cn/plus/list.php?tid=36",
+       "at": "2026-11-25T19:29:05+00:00",
+       "sha256": "f6ba96999fc9362ed33cc5e5434fd77e675001cd2090c7be6ae79748562af4ef"
+      }
+     ],
+     "reason": "no official page links it; found via DBLP/ORCID (earlier_homepage_find); 4 official page(s) of the PI's unit read 2026-11-25 and none links this address"
     }
    ],
    "places_checked": [
@@ -7065,8 +7512,38 @@
     "sha256": "e3355e7980e924ab13b2123e7503338b73fca958a4d75aca30dd8fc1b389cd55",
     "quote": "Xiaoyuan Xie's personal homepage Xiaoyuan Xie | News Interest Awards Pub"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "absent_reviewed",
+   "official_link_evidence": [
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "https://xiaoyuanxie.github.io/",
+     "at": "2026-11-25T19:29:05+00:00",
+     "result": "no_link_on_official_pages",
+     "pages_read": [
+      {
+       "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
+       "at": "2026-11-25T19:29:05+00:00",
+       "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+       "at": "2026-11-25T19:29:05+00:00",
+       "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
+      },
+      {
+       "url": "http://cs.whu.edu.cn/plus/list.php?tid=36",
+       "at": "2026-11-25T19:29:05+00:00",
+       "sha256": "f6ba96999fc9362ed33cc5e5434fd77e675001cd2090c7be6ae79748562af4ef"
+      },
+      {
+       "url": "http://www.cs.whu.edu.cn/plus/list.php?tid=36",
+       "at": "2026-11-25T19:29:05+00:00",
+       "sha256": "f6ba96999fc9362ed33cc5e5434fd77e675001cd2090c7be6ae79748562af4ef"
+      }
+     ],
+     "reason": "no official page links it; found via DBLP/ORCID (earlier_homepage_find); 4 official page(s) of the PI's unit read 2026-11-25 and none links this address"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
@@ -7390,12 +7867,12 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
-     "at": "2026-11-25T05:53:30+00:00",
+     "at": "2026-12-02T04:17:53+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916103828id_/https://cs.whu.edu.cn/szdw/gccrc.htm",
      "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
@@ -7403,57 +7880,75 @@
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
-     "at": "2026-11-25T05:53:30+00:00",
+     "at": "2026-12-02T04:17:53+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
      "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
     },
     {
+     "source": "school_profile",
+     "url": "https://cs.whu.edu.cn/info/1019/2947.htm",
+     "at": "2026-12-02T04:33:23+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20250412004541id_/https://cs.whu.edu.cn/info/1019/2947.htm",
+     "sha256": "047c6ff6a31fc4773e8a4def41e52056cf3e7ebfaca3f5314a014b1029f41e21"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://jifeng-xuan.com/",
+     "at": "2026-12-02T04:33:23+00:00",
+     "result": "listed",
+     "anchor": "http://jifeng-xuan.com/",
+     "on": "https://cs.whu.edu.cn/info/1019/2947.htm"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://jifeng-xuan.com/",
+     "at": "2026-12-02T04:33:23+00:00",
+     "result": "listed",
+     "anchor": "http://jifeng-xuan.com/",
+     "on": "https://cs.whu.edu.cn/info/1019/2947.htm"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/86/4142",
-     "at": "2026-11-25T05:53:30+00:00",
+     "at": "2026-12-02T04:33:24+00:00",
      "result": "no_homepage_url"
     },
     {
      "source": "openalex_author",
      "url": "https://openalex.org/A5002360773",
-     "at": "2026-11-25T05:53:30+00:00",
+     "at": "2026-12-02T04:33:24+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://jifeng-xuan.com/",
+     "at": "2026-12-02T04:33:27+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "79eb775697d34acc2b60d0f72ae1607033e0a1a6a7d501c045a894f8717a8486"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0002-2968-3496/person.json",
-     "at": "2026-11-25T05:53:33+00:00",
-     "result": "listed",
-     "sha256": "9cd89f154b50763485b65cbf0625283927654736683318cc51f26d931fd3f719",
-     "urls": [
-      "http://jifeng-xuan.com",
-      "https://orcid.org/0000-0002-2968-3496"
-     ]
-    },
-    {
-     "source": "candidate_site",
-     "url": "http://jifeng-xuan.com",
-     "at": "2026-11-25T05:53:37+00:00",
-     "result": "ok",
-     "via": "orcid_researcher_url",
-     "sha256": "79eb775697d34acc2b60d0f72ae1607033e0a1a6a7d501c045a894f8717a8486",
-     "final_url": "http://jifeng-xuan.com/"
+     "at": "2026-12-02T04:33:27+00:00",
+     "result": "never_contact_host"
     },
     {
      "source": "pubs_link",
      "url": "http://jifeng-xuan.com/#Publication",
-     "at": "2026-11-25T05:53:39+00:00",
+     "at": "2026-12-02T04:33:28+00:00",
      "result": "ok",
-     "on": "http://jifeng-xuan.com",
+     "on": "http://jifeng-xuan.com/",
      "sha256": "79eb775697d34acc2b60d0f72ae1607033e0a1a6a7d501c045a894f8717a8486"
     },
     {
      "source": "pubs_link",
      "url": "http://jifeng-xuan.com/#collapseOne",
-     "at": "2026-11-25T05:53:42+00:00",
+     "at": "2026-12-02T04:33:28+00:00",
      "result": "ok",
-     "on": "http://jifeng-xuan.com",
+     "on": "http://jifeng-xuan.com/",
      "sha256": "79eb775697d34acc2b60d0f72ae1607033e0a1a6a7d501c045a894f8717a8486"
     }
    ],
@@ -7461,32 +7956,51 @@
     "candidate_site:ok",
     "dblp_person_url:no_homepage_url",
     "department_listing:ok_wayback",
-    "orcid_researcher_urls:listed",
-    "pubs_link:ok"
+    "orcid_researcher_urls:never_contact_host",
+    "pubs_link:ok",
+    "school_profile:ok_wayback",
+    "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-25T05:53:42+00:00",
+   "checked_at": "2026-12-02T04:33:28+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "http://jifeng-xuan.com",
+   "url": "http://jifeng-xuan.com/",
    "kind": "pi_homepage",
-   "people_page": "http://jifeng-xuan.com",
+   "people_page": "http://jifeng-xuan.com/",
    "alumni_page": null,
    "pubs_page": "http://jifeng-xuan.com/#Publication",
-   "found_via": "orcid_researcher_url",
-   "listed_on": null,
+   "found_via": "school_profile_link",
+   "listed_on": "https://cs.whu.edu.cn/info/1019/2947.htm",
    "sha256": "79eb775697d34acc2b60d0f72ae1607033e0a1a6a7d501c045a894f8717a8486",
    "evidence": {
-    "url": "http://jifeng-xuan.com",
+    "url": "http://jifeng-xuan.com/",
     "sha256": "79eb775697d34acc2b60d0f72ae1607033e0a1a6a7d501c045a894f8717a8486",
     "quote": "Jifeng Xuan's Homepage Toggle navigation Jifeng Xuan Biography Publicat"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://jifeng-xuan.com/",
+     "at": "2026-12-02T04:33:23+00:00",
+     "result": "listed",
+     "anchor": "http://jifeng-xuan.com/",
+     "on": "https://cs.whu.edu.cn/info/1019/2947.htm"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://jifeng-xuan.com/",
+     "at": "2026-12-02T04:33:23+00:00",
+     "result": "listed",
+     "anchor": "http://jifeng-xuan.com/",
+     "on": "https://cs.whu.edu.cn/info/1019/2947.htm"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "jifeng xuan s homepage toggle navigation jifeng xuan biography publications serv"
+   "verification_quote": ">Contact中文English-->玄跻峰-->JifengXuan,Profes"
   },
   {
    "pi": "严飞",
@@ -8228,29 +8742,37 @@
   {
    "pi": "袁梦霆",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 袁梦霆 (no surname on the page, none in the address) and the URL is not linked from an official page; a new search is needed",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://jszy.whu.edu.cn/yuanmengting/zh_CN/article/314478/list/index.htm: ok; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; school_profile https://cs.whu.edu.cn/info/1019/2500.htm: ok_wayback; dblp_person_url https://dblp.org/pid/06/10596-1: listed; 1 further dated checks retained.",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://jszy.whu.edu.cn/yuanmengting/zh_CN/article/314478/list/index.htm",
-     "at": "2026-11-25T05:56:00+00:00",
+     "at": "2026-12-02T04:05:35+00:00",
      "result": "ok",
      "sha256": "60fb36bc60824d8963c5c06d155df8349b942db848fd28e771aa9405a1ef8866"
     },
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
-     "at": "2026-11-25T05:56:00+00:00",
+     "at": "2026-12-02T04:05:35+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
      "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
     },
     {
+     "source": "school_profile",
+     "url": "https://cs.whu.edu.cn/info/1019/2500.htm",
+     "at": "2026-12-02T04:05:37+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20250716165215id_/https://cs.whu.edu.cn/info/1019/2500.htm",
+     "sha256": "f3be22a39cf8278593ddda6f82dbcc26e80b0fb766113c67711f721b4070a49c"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/06/10596-1",
-     "at": "2026-11-25T05:56:00+00:00",
+     "at": "2026-12-02T04:05:37+00:00",
      "result": "listed",
      "urls": [
       "https://cs.whu.edu.cn/info/1019/2500.htm"
@@ -8259,65 +8781,128 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T05:56:00+00:00",
+     "at": "2026-12-02T04:05:37+00:00",
      "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://cs.whu.edu.cn/info/1019/2500.htm",
-     "at": "2026-11-25T06:12:19+00:00",
-     "result": "ok_wayback",
-     "via": "dblp_person_url",
-     "capture_url": "https://web.archive.org/web/20250716165215id_/https://cs.whu.edu.cn/info/1019/2500.htm",
-     "sha256": "f3be22a39cf8278593ddda6f82dbcc26e80b0fb766113c67711f721b4070a49c",
-     "final_url": "https://web.archive.org/web/20250716165215id_/https://cs.whu.edu.cn/info/1019/2500.htm"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0001-8758-8668/person.json",
-     "at": "2026-11-25T06:12:19+00:00",
-     "result": "no_urls",
-     "sha256": "7663aa07c0ab06d6cf52f1298438b2ad7d31a297d0aa2be445cbfdc0c4d1db3b"
+     "at": "2026-12-02T04:05:37+00:00",
+     "result": "never_contact_host"
     }
    ],
    "places_checked": [
-    "candidate_site:ok_wayback",
     "dblp_person_url:listed",
     "department_listing:ok",
     "department_listing:ok_wayback",
-    "orcid_researcher_urls:no_urls"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok_wayback"
    ],
-   "checked_at": "2026-11-25T06:12:19+00:00",
-   "students_page_status": "no_people_section",
-   "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
-   "rejected_url": "https://cs.whu.edu.cn/info/1019/2500.htm",
-   "rejected_reason": "stored page does not name 袁梦霆 (no surname on the page, none in the address) and the URL is not linked from an official page"
+   "checked_at": "2026-12-02T04:05:37+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
   },
   {
    "pi": "袁志勇",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
-     "source": "discovery_error",
+     "source": "prior_labpage_pass_2026-10-22",
+     "url": "https://jszy.whu.edu.cn/yuanzhiyong/zh_CN/index.htm",
+     "at": "2026-12-02T04:26:14+00:00",
+     "result": "recorded_lab_site"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://cs.whu.edu.cn/szdw/rxjs.htm",
+     "at": "2026-12-02T04:26:15+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20250718012149id_/https://cs.whu.edu.cn/szdw/rxjs.htm",
+     "sha256": "7d9edd3fa8941649b29afd0486ab6fe1f098b01aaaf9881281a6f8550d9e0788"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "at": "2026-12-02T04:26:16+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cs.whu.edu.cn/info/1022/4290.htm",
+     "at": "2026-12-02T04:41:35+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20251028022719id_/https://cs.whu.edu.cn/info/1022/4290.htm",
+     "sha256": "6d8c96799c15838936eb2cea1f745d82763bcc47d4b5841f8fa9fba7dbc66e22"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/58/10731",
+     "at": "2026-12-02T04:41:35+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-11-25T06:23:28+00:00",
-     "result": "TypeError(\"string indices must be integers, not 'str'\")"
+     "at": "2026-12-02T04:41:35+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5101999635",
+     "at": "2026-12-02T04:41:35+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "https://jszy.whu.edu.cn/yuanzhiyong/zh_CN/index.htm",
+     "at": "2026-12-02T07:25:45+00:00",
+     "result": "no_link_on_official_pages",
+     "pages_read": [
+      {
+       "url": "https://cs.whu.edu.cn/info/1022/4290.htm",
+       "at": "2026-12-02T07:25:45+00:00",
+       "sha256": "6d8c96799c15838936eb2cea1f745d82763bcc47d4b5841f8fa9fba7dbc66e22"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/rxjs.htm",
+       "at": "2026-12-02T07:25:45+00:00",
+       "sha256": "7d9edd3fa8941649b29afd0486ab6fe1f098b01aaaf9881281a6f8550d9e0788"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+       "at": "2026-12-02T07:25:45+00:00",
+       "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
+      },
+      {
+       "url": "http://cs.whu.edu.cn/plus/list.php?tid=36",
+       "at": "2026-12-02T07:25:45+00:00",
+       "sha256": "f6ba96999fc9362ed33cc5e5434fd77e675001cd2090c7be6ae79748562af4ef"
+      }
+     ],
+     "reason": "no official page links it; found via DBLP/ORCID (prior_labpage_pass_2026-10-22); 4 official page(s) of the PI's unit read 2026-12-02 and none links this address"
     }
    ],
-   "places_checked": [],
-   "checked_at": null,
+   "places_checked": [
+    "dblp_person_url:no_homepage_url",
+    "department_listing:ok_wayback",
+    "prior_labpage_pass_2026-10-22:recorded_lab_site",
+    "school_profile:ok_wayback"
+   ],
+   "checked_at": "2026-12-02T04:41:35+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "page_not_captured",
    "url": "https://jszy.whu.edu.cn/yuanzhiyong/zh_CN/index.htm",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://jszy.whu.edu.cn/yuanzhiyong/zh_CN/lwcg/480758/list/index.htm",
@@ -8329,13 +8914,44 @@
     "sha256": "5652756a525215eac44494597ec58d9b7567b1de499ca91c4ef355acd103a376",
     "quote": "武汉大学 袁志勇--中文主页--首页 袁志勇 教授 硕士生导师 博士生导师 个人信息 性别：男 学历：研究生毕业 所在单位：计算机学院"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
-   "coverage": "pending",
+   "official_link_status": "absent_reviewed",
+   "official_link_evidence": [
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "https://jszy.whu.edu.cn/yuanzhiyong/zh_CN/index.htm",
+     "at": "2026-12-02T07:25:45+00:00",
+     "result": "no_link_on_official_pages",
+     "pages_read": [
+      {
+       "url": "https://cs.whu.edu.cn/info/1022/4290.htm",
+       "at": "2026-12-02T07:25:45+00:00",
+       "sha256": "6d8c96799c15838936eb2cea1f745d82763bcc47d4b5841f8fa9fba7dbc66e22"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/rxjs.htm",
+       "at": "2026-12-02T07:25:45+00:00",
+       "sha256": "7d9edd3fa8941649b29afd0486ab6fe1f098b01aaaf9881281a6f8550d9e0788"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+       "at": "2026-12-02T07:25:45+00:00",
+       "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
+      },
+      {
+       "url": "http://cs.whu.edu.cn/plus/list.php?tid=36",
+       "at": "2026-12-02T07:25:45+00:00",
+       "sha256": "f6ba96999fc9362ed33cc5e5434fd77e675001cd2090c7be6ae79748562af4ef"
+      }
+     ],
+     "reason": "no official page links it; found via DBLP/ORCID (prior_labpage_pass_2026-10-22); 4 official page(s) of the PI's unit read 2026-12-02 and none links this address"
+    }
+   ],
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "no_dated_source_check"
-   ]
+   "evidence_gaps": [],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The exact retained official Wuhan faculty-space homepage names 袁志勇 in its original Chinese title/header and identifies the computer-science unit. Ownership is checked in the original script; the automatic pinyin-only matcher lacks the full Latin name here. This verifies website ownership only, not current appointment or final independent approval."
   },
   {
    "pi": "曾承",
@@ -9041,14 +9657,14 @@
   {
    "pi": "钟鸣",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; school_profile https://cs.whu.edu.cn/info/1019/2764.htm: ok_wayback; school_profile http://cs.whu.edu.cn/teacherinfo.aspx?id=198: ok_wayback; 2 further dated checks retained.",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
-     "at": "2026-11-25T05:46:34+00:00",
+     "at": "2026-12-02T04:05:38+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
      "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
@@ -9056,15 +9672,31 @@
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88",
-     "at": "2026-11-25T05:46:34+00:00",
+     "at": "2026-12-02T04:05:38+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20220308171643id_/http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88",
      "sha256": "b07369b773318efead0ce5801332445291e5c3963c7c64a7031acc7b84be68eb"
     },
     {
+     "source": "school_profile",
+     "url": "https://cs.whu.edu.cn/info/1019/2764.htm",
+     "at": "2026-12-02T04:05:38+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20250412021359id_/https://cs.whu.edu.cn/info/1019/2764.htm",
+     "sha256": "4d4b048f04878ecc9c5372dd2b05828a03ef1ed20c8542ae4fd7c813678e783d"
+    },
+    {
+     "source": "school_profile",
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=198",
+     "at": "2026-12-02T04:18:23+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20220308171302id_/http://cs.whu.edu.cn/teacherinfo.aspx?id=198",
+     "sha256": "09b5d3c582d7ff7b1e2cca683aba710b02778890935529e2ca28667bf2cac67b"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/23/7268",
-     "at": "2026-11-25T05:46:34+00:00",
+     "at": "2026-12-02T04:18:23+00:00",
      "result": "listed",
      "urls": [
       "https://cs.whu.edu.cn/info/1019/2764.htm"
@@ -9073,57 +9705,30 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T05:46:34+00:00",
+     "at": "2026-12-02T04:18:23+00:00",
      "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://cs.whu.edu.cn/info/1019/2764.htm",
-     "at": "2026-11-25T06:06:19+00:00",
-     "result": "ok_wayback",
-     "via": "dblp_person_url",
-     "capture_url": "https://web.archive.org/web/20250412021359id_/https://cs.whu.edu.cn/info/1019/2764.htm",
-     "sha256": "4d4b048f04878ecc9c5372dd2b05828a03ef1ed20c8542ae4fd7c813678e783d",
-     "final_url": "https://web.archive.org/web/20250412021359id_/https://cs.whu.edu.cn/info/1019/2764.htm"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0001-9376-818X/person.json",
-     "at": "2026-11-25T06:06:19+00:00",
-     "result": "no_urls",
-     "sha256": "dfc21d63036a00abcaf872eb5bc69f495eddf79ee0e77e120f1f004a189d139d"
+     "at": "2026-12-02T04:18:23+00:00",
+     "result": "never_contact_host"
     }
    ],
    "places_checked": [
-    "candidate_site:ok_wayback",
     "dblp_person_url:listed",
     "department_listing:ok_wayback",
-    "orcid_researcher_urls:no_urls"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok_wayback"
    ],
-   "checked_at": "2026-11-25T06:06:19+00:00",
-   "students_page_status": "no_people_section",
-   "papers_page_status": "no_pubs_page",
-   "url": "https://cs.whu.edu.cn/info/1019/2764.htm",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "dblp_person_url",
-   "listed_on": null,
-   "sha256": "4d4b048f04878ecc9c5372dd2b05828a03ef1ed20c8542ae4fd7c813678e783d",
-   "evidence": {
-    "url": "https://cs.whu.edu.cn/info/1019/2764.htm",
-    "sha256": "4d4b048f04878ecc9c5372dd2b05828a03ef1ed20c8542ae4fd7c813678e783d",
-    "quote": "钟鸣-武汉大学计算机学院 EN 旧版 武大主页 首页 学院概况 学院简介 历史沿革 现任领导 组织机构 联系我们 计科映像",
-    "capture_url": "https://web.archive.org/web/20250412021359id_/https://cs.whu.edu.cn/info/1019/2764.htm"
-   },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "y 2015 9 2016 9 state university of new york at stony brook ming zhong yingyi zheng guotong xue mengchi liu reliable keyword query interpret"
+   "checked_at": "2026-12-02T04:18:23+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
   },
   {
    "pi": "周国富",
@@ -9350,29 +9955,36 @@
   {
    "pi": "邹华",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://jszy.whu.edu.cn/zouhua/zh_CN/xsxx/265185/list/index.htm",
-     "at": "2026-11-25T06:23:29+00:00",
+     "at": "2026-12-02T04:41:35+00:00",
      "result": "ok",
      "sha256": "fc371a51a2097d4dc234cc8d065ab6cbb1e4968b16195fc9f04fbcaad9b7aa0a"
     },
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
-     "at": "2026-11-25T06:23:29+00:00",
+     "at": "2026-12-02T04:41:35+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
      "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
     },
     {
+     "source": "school_profile",
+     "url": "http://jszy.whu.edu.cn/zouhua/zh_CN/index.htm",
+     "at": "2026-12-02T04:41:36+00:00",
+     "result": "ok",
+     "sha256": "88000457a4e1f0e7499d092ccacd5fe503cb1c413cfbc4956faeef273f0b4499"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/66/3384-2",
-     "at": "2026-11-25T06:23:29+00:00",
+     "at": "2026-12-02T04:41:36+00:00",
      "result": "listed",
      "urls": [
       "https://jszy.whu.edu.cn/zouhua/en/index.htm"
@@ -9381,13 +9993,13 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T06:23:29+00:00",
+     "at": "2026-12-02T04:41:36+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "https://jszy.whu.edu.cn/zouhua/en/index.htm",
-     "at": "2026-11-25T06:23:32+00:00",
+     "at": "2026-12-02T04:41:36+00:00",
      "result": "ok",
      "via": "dblp_person_url",
      "sha256": "bffee0ff6c3207fc4f2c9582893bf0fcb9bd8a808ba8eaefb975d840a1a3e769"
@@ -9395,9 +10007,20 @@
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0002-3641-2686/person.json",
-     "at": "2026-11-25T06:23:33+00:00",
-     "result": "no_urls",
-     "sha256": "9054f603cc6581a61f68fcd9f5d9d35b22511129ff580bae9745cd7114a47fd6"
+     "at": "2026-12-02T04:41:36+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://jszy.whu.edu.cn/zouhua/en/index.htm",
+     "on": "https://jszy.whu.edu.cn/zouhua/zh_CN/xsxx/265185/list/index.htm",
+     "at": "2026-11-25T18:58:25+00:00",
+     "result": "listed",
+     "anchor": "English",
+     "linked_url": "http://jszy.whu.edu.cn/zouhua/en/index.htm",
+     "source_sha256": "fc371a51a2097d4dc234cc8d065ab6cbb1e4968b16195fc9f04fbcaad9b7aa0a",
+     "source_capture_url": null,
+     "provenance": "recorded_from_profile_links_json"
     }
    ],
    "places_checked": [
@@ -9405,31 +10028,45 @@
     "dblp_person_url:listed",
     "department_listing:ok",
     "department_listing:ok_wayback",
-    "orcid_researcher_urls:no_urls"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok"
    ],
-   "checked_at": "2026-11-25T06:23:33+00:00",
+   "checked_at": "2026-12-02T04:41:36+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "https://jszy.whu.edu.cn/zouhua/en/index.htm",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
    "found_via": "dblp_person_url",
-   "listed_on": null,
+   "listed_on": "https://jszy.whu.edu.cn/zouhua/zh_CN/xsxx/265185/list/index.htm",
    "sha256": "bffee0ff6c3207fc4f2c9582893bf0fcb9bd8a808ba8eaefb975d840a1a3e769",
    "evidence": {
     "url": "https://jszy.whu.edu.cn/zouhua/en/index.htm",
     "sha256": "bffee0ff6c3207fc4f2c9582893bf0fcb9bd8a808ba8eaefb975d840a1a3e769",
     "quote": "rs Enrollment Information Student Information My Album Blog 邹华 Professor Supervisor of Doctorate Candidates Supervisor of"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://jszy.whu.edu.cn/zouhua/en/index.htm",
+     "on": "https://jszy.whu.edu.cn/zouhua/zh_CN/xsxx/265185/list/index.htm",
+     "at": "2026-11-25T18:58:25+00:00",
+     "result": "listed",
+     "anchor": "English",
+     "linked_url": "http://jszy.whu.edu.cn/zouhua/en/index.htm",
+     "source_sha256": "fc371a51a2097d4dc234cc8d065ab6cbb1e4968b16195fc9f04fbcaad9b7aa0a",
+     "source_capture_url": null,
+     "provenance": "recorded_from_profile_links_json"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "wuhan university zou hua home home news official network home scientific research research field "
+   "verification_quote": "formationMyAlbumBlog邹华ProfessorSupervisoro"
   },
   {
    "pi": "邹勤",
@@ -10145,12 +10782,12 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:41:03+00:00",
+   "audited_at": "2026-12-02T07:20:10+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
-     "at": "2026-11-25T06:19:42+00:00",
+     "at": "2026-12-02T04:00:13+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916103828id_/https://cs.whu.edu.cn/szdw/gccrc.htm",
      "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
@@ -10158,15 +10795,21 @@
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
-     "at": "2026-11-25T06:19:42+00:00",
+     "at": "2026-12-02T04:00:18+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
      "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
     },
     {
+     "source": "school_profile",
+     "url": "https://cs.whu.edu.cn/info/1019/2502.htm",
+     "at": "2026-12-02T04:00:30+00:00",
+     "result": "wayback_only_host"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/54/6677-3",
-     "at": "2026-11-25T06:19:42+00:00",
+     "at": "2026-12-02T04:00:30+00:00",
      "result": "listed",
      "urls": [
       "https://sites.google.com/site/weiweiliuhomepage/",
@@ -10176,13 +10819,13 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T06:19:42+00:00",
+     "at": "2026-12-02T04:00:30+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "https://sites.google.com/site/weiweiliuhomepage/",
-     "at": "2026-11-25T06:19:45+00:00",
+     "at": "2026-12-02T04:00:36+00:00",
      "result": "ok",
      "via": "dblp_person_url",
      "sha256": "b560ff4f70d0d1096ca5bac443cf1dbfdbf47e56c3df9279692770fbff89b379"
@@ -10190,16 +10833,50 @@
     {
      "source": "candidate_site",
      "url": "http://www.escience.cn/people/weiweiliu/index.html",
-     "at": "2026-11-25T06:21:26+00:00",
+     "at": "2026-12-02T04:02:32+00:00",
      "result": "robots_unknown",
      "via": "dblp_person_url"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0003-2450-3369/person.json",
-     "at": "2026-11-25T06:21:27+00:00",
-     "result": "no_urls",
-     "sha256": "1f1bbf0c21f3b4b3f0a72151de52fdff4b1604731e1ae4ffa2eef35a4aa22f67"
+     "at": "2026-12-02T04:02:32+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "wayback_pending",
+     "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fcs.whu.edu.cn%2Finfo%2F1019%2F2502.htm&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-02T04:02:40+00:00",
+     "result": "wayback_deferred"
+    },
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "https://sites.google.com/site/weiweiliuhomepage/",
+     "at": "2026-12-02T07:25:55+00:00",
+     "result": "no_link_on_official_pages",
+     "pages_read": [
+      {
+       "url": "https://cs.whu.edu.cn/info/1019/2502.htm",
+       "at": "2026-12-02T07:25:55+00:00",
+       "sha256": "5d97cf845869c33d80e07d6459d1767dbdf99e420c0d629c241ccca11001ee66"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
+       "at": "2026-12-02T07:25:55+00:00",
+       "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+       "at": "2026-12-02T07:25:55+00:00",
+       "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
+      },
+      {
+       "url": "http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88",
+       "at": "2026-12-02T07:25:55+00:00",
+       "sha256": "82b4f0f98a15d4b1ef45087d61ae78ced7a7d03019315d855b07f5da5f213b7c"
+      }
+     ],
+     "reason": "no official page links it; found via DBLP/ORCID (dblp_person_url); 4 official page(s) of the PI's unit read 2026-12-02 and none links this address"
     }
    ],
    "places_checked": [
@@ -10207,9 +10884,11 @@
     "candidate_site:robots_unknown",
     "dblp_person_url:listed",
     "department_listing:ok_wayback",
-    "orcid_researcher_urls:no_urls"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:wayback_only_host",
+    "wayback_pending:wayback_deferred"
    ],
-   "checked_at": "2026-11-25T06:21:27+00:00",
+   "checked_at": "2026-12-02T04:02:40+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://sites.google.com/site/weiweiliuhomepage/",
@@ -10225,13 +10904,43 @@
     "sha256": "b560ff4f70d0d1096ca5bac443cf1dbfdbf47e56c3df9279692770fbff89b379",
     "quote": "Liu, Professor Email: liuweiwei863 AT gmail.com Weiwei Liu (刘威威) Since May 20 26 , I join the Institute of Big Data, Fudan"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "absent_reviewed",
+   "official_link_evidence": [
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "https://sites.google.com/site/weiweiliuhomepage/",
+     "at": "2026-12-02T07:25:55+00:00",
+     "result": "no_link_on_official_pages",
+     "pages_read": [
+      {
+       "url": "https://cs.whu.edu.cn/info/1019/2502.htm",
+       "at": "2026-12-02T07:25:55+00:00",
+       "sha256": "5d97cf845869c33d80e07d6459d1767dbdf99e420c0d629c241ccca11001ee66"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
+       "at": "2026-12-02T07:25:55+00:00",
+       "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+       "at": "2026-12-02T07:25:55+00:00",
+       "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
+      },
+      {
+       "url": "http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88",
+       "at": "2026-12-02T07:25:55+00:00",
+       "sha256": "82b4f0f98a15d4b1ef45087d61ae78ced7a7d03019315d855b07f5da5f213b7c"
+      }
+     ],
+     "reason": "no official page links it; found via DBLP/ORCID (dblp_person_url); 4 official page(s) of the PI's unit read 2026-12-02 and none links this address"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "weiwei liu s homepage search this site embedded files skip to main content skip "
+   "verification_quote": "Tgmail.comWeiweiLiu(刘威威)SinceMay2026,Ijoint"
   },
   {
    "pi": "陈曦",
@@ -11177,14 +11886,14 @@
   {
    "pi": "冯晶",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:41:03+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; school_profile http://jszy.whu.edu.cn/fengjing/zh_CN/index.htm: ok; school_profile http://cs.whu.edu.cn/teacherinfo.aspx?id=369: ok_wayback; 2 further dated checks retained.",
+   "audited_at": "2026-12-02T07:20:10+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
-     "at": "2026-11-25T06:11:04+00:00",
+     "at": "2026-12-02T04:33:28+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
      "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
@@ -11192,72 +11901,60 @@
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88",
-     "at": "2026-11-25T06:11:04+00:00",
+     "at": "2026-12-02T04:33:29+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20220308171643id_/http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88",
      "sha256": "b07369b773318efead0ce5801332445291e5c3963c7c64a7031acc7b84be68eb"
     },
     {
+     "source": "school_profile",
+     "url": "http://jszy.whu.edu.cn/fengjing/zh_CN/index.htm",
+     "at": "2026-12-02T04:33:29+00:00",
+     "result": "ok",
+     "sha256": "8ddc89ea3d432ac00ae0f2ce1d3b5fccbfb673efbd5a43d641ee6579537cf017"
+    },
+    {
+     "source": "school_profile",
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=369",
+     "at": "2026-12-02T04:49:19+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20220302100314id_/http://cs.whu.edu.cn/teacherinfo.aspx?id=369",
+     "sha256": "3a4e5fc7f2df8bad619e8297c8cad2ab26a27d3cb6d9254938e1fcda80cadfa4"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/69/6320-5",
-     "at": "2026-11-25T06:11:04+00:00",
+     "at": "2026-12-02T04:49:19+00:00",
      "result": "no_homepage_url"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T06:11:04+00:00",
+     "at": "2026-12-02T04:49:19+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0002-3915-4926/person.json",
-     "at": "2026-11-25T06:11:04+00:00",
-     "result": "listed",
-     "sha256": "f9da76d238f0dc0fdb0f772eca6cffc7d4b0e406675000b762615d95e38460f1",
-     "urls": [
-      "https://jszy.whu.edu.cn/fengjing",
-      "https://orcid.org/0000-0002-3915-4926"
-     ]
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://jszy.whu.edu.cn/fengjing",
-     "at": "2026-11-25T06:11:07+00:00",
-     "result": "ok",
-     "via": "orcid_researcher_url",
-     "sha256": "8ddc89ea3d432ac00ae0f2ce1d3b5fccbfb673efbd5a43d641ee6579537cf017"
+     "at": "2026-12-02T04:49:19+00:00",
+     "result": "never_contact_host"
     }
    ],
    "places_checked": [
-    "candidate_site:ok",
     "dblp_person_url:no_homepage_url",
     "department_listing:ok_wayback",
-    "orcid_researcher_urls:listed"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok",
+    "school_profile:ok_wayback"
    ],
-   "checked_at": "2026-11-25T06:11:07+00:00",
-   "students_page_status": "no_people_section",
-   "papers_page_status": "no_pubs_page",
-   "url": "https://jszy.whu.edu.cn/fengjing",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "orcid_researcher_url",
-   "listed_on": null,
-   "sha256": "8ddc89ea3d432ac00ae0f2ce1d3b5fccbfb673efbd5a43d641ee6579537cf017",
-   "evidence": {
-    "url": "https://jszy.whu.edu.cn/fengjing",
-    "sha256": "8ddc89ea3d432ac00ae0f2ce1d3b5fccbfb673efbd5a43d641ee6579537cf017",
-    "quote": "武汉大学 冯晶--中文主页--首页 教师个人主页 首页 科学研究 论文成果 专利 著作成果 科研项目 科研团队 教学研究 授课信息 获"
-   },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "english feng jing feng jing 1978 11 29 25b4319627dbda30a930058621e71b6fb507c19f371837e3a"
+   "checked_at": "2026-12-02T04:49:19+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
   },
   {
    "pi": "汪鼎文",
@@ -11846,12 +12543,18 @@
    "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "audited_at": "2026-12-02T07:20:11+00:00",
    "checks": [
+    {
+     "source": "lab_websites_register",
+     "url": "https://marswhu.github.io/",
+     "at": "2026-12-02T04:18:23+00:00",
+     "result": "registered"
+    },
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
-     "at": "2026-11-25T06:06:34+00:00",
+     "at": "2026-12-02T04:18:23+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916103828id_/https://cs.whu.edu.cn/szdw/gccrc.htm",
      "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
@@ -11859,46 +12562,59 @@
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
-     "at": "2026-11-25T06:06:35+00:00",
+     "at": "2026-12-02T04:18:23+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
      "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
     },
     {
+     "source": "school_profile",
+     "url": "http://jszy.whu.edu.cn/yemang/zh_CN/index.htm",
+     "at": "2026-12-02T04:18:24+00:00",
+     "result": "ok",
+     "sha256": "2958e32c76ef24b2131df78f6b4ff10abb0e43b1c2b018b13acaf400e55857f1"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://marswhu.github.io/",
+     "at": "2026-12-02T04:18:24+00:00",
+     "result": "listed",
+     "anchor": "https://marswhu.github.io/",
+     "on": "http://jszy.whu.edu.cn/yemang/zh_CN/index.htm"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/156/0610",
-     "at": "2026-11-25T06:06:35+00:00",
+     "at": "2026-12-02T04:18:24+00:00",
      "result": "no_homepage_url"
     },
     {
      "source": "openalex_author",
      "url": "https://openalex.org/A5008999954",
-     "at": "2026-11-25T06:06:35+00:00",
+     "at": "2026-12-02T04:18:24+00:00",
      "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": "https://orcid.org/0000-0003-3989-7655/person.json",
-     "at": "2026-11-25T06:06:37+00:00",
-     "result": "listed",
-     "sha256": "97a537ff8e288e17d4bfae5735630de065c26a8ca061b55aef428f1eb086ca1e",
-     "urls": [
-      "https://marswhu.github.io/",
-      "https://orcid.org/0000-0003-3989-7655"
-     ]
     },
     {
      "source": "candidate_site",
      "url": "https://marswhu.github.io/",
-     "at": "2026-11-25T06:06:41+00:00",
+     "at": "2026-12-02T04:18:24+00:00",
      "result": "ok",
-     "via": "orcid_researcher_url",
+     "via": "earlier_homepage_find",
      "sha256": "192c835e5627c8e8eb9e239ca31ff3d08b96b1130748f104bf7149e7f2766009"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://marswhu.github.io/",
+     "at": "2026-12-02T04:18:24+00:00",
+     "result": "site_proven_by_earlier_homepage_find",
+     "skipped": [
+      "orcid_researcher_url"
+     ]
     },
     {
      "source": "people_link",
      "url": "https://marswhu.github.io/team/index.htm",
-     "at": "2026-11-25T06:06:44+00:00",
+     "at": "2026-12-02T04:18:24+00:00",
      "result": "ok",
      "on": "https://marswhu.github.io/",
      "sha256": "9a0bdcc8ddc4b974728ff2970bdd1494514647ea60657c01b50b974b703606c1"
@@ -11906,7 +12622,7 @@
     {
      "source": "pubs_link",
      "url": "https://marswhu.github.io/publications/index.htm",
-     "at": "2026-11-25T06:06:47+00:00",
+     "at": "2026-12-02T04:18:24+00:00",
      "result": "ok",
      "on": "https://marswhu.github.io/",
      "sha256": "7e519d6ad102ccf6a97bfe08b16266e3b150af8da4ec29b5e3a9c1f7393f82e3"
@@ -11916,11 +12632,14 @@
     "candidate_site:ok",
     "dblp_person_url:no_homepage_url",
     "department_listing:ok_wayback",
-    "orcid_researcher_urls:listed",
+    "lab_websites_register:registered",
+    "later_sources_skipped:site_proven_by_earlier_homepage_find",
     "people_link:ok",
-    "pubs_link:ok"
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-25T06:06:47+00:00",
+   "checked_at": "2026-12-02T04:18:24+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://marswhu.github.io/",
@@ -11928,7 +12647,7 @@
    "people_page": "https://marswhu.github.io/team/index.htm",
    "alumni_page": null,
    "pubs_page": "https://marswhu.github.io/publications/index.htm",
-   "found_via": "orcid_researcher_url",
+   "found_via": "earlier_homepage_find",
    "listed_on": null,
    "sha256": "192c835e5627c8e8eb9e239ca31ff3d08b96b1130748f104bf7149e7f2766009",
    "evidence": {
@@ -11936,8 +12655,17 @@
     "sha256": "192c835e5627c8e8eb9e239ca31ff3d08b96b1130748f104bf7149e7f2766009",
     "quote": "Mang Ye - Wuhan University MARS Home Publications Projects Team Tea"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://marswhu.github.io/",
+     "at": "2026-12-02T04:18:24+00:00",
+     "result": "listed",
+     "anchor": "https://marswhu.github.io/",
+     "on": "http://jszy.whu.edu.cn/yemang/zh_CN/index.htm"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
@@ -11949,12 +12677,12 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "audited_at": "2026-12-02T07:20:11+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
-     "at": "2026-11-25T06:17:48+00:00",
+     "at": "2026-12-02T04:02:44+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916103828id_/https://cs.whu.edu.cn/szdw/gccrc.htm",
      "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
@@ -11962,15 +12690,21 @@
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
-     "at": "2026-11-25T06:17:48+00:00",
+     "at": "2026-12-02T04:02:48+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
      "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
     },
     {
+     "source": "school_profile",
+     "url": "https://cs.whu.edu.cn/info/1019/2854.htm",
+     "at": "2026-12-02T04:02:58+00:00",
+     "result": "wayback_only_host"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/w/ZhengWang7",
-     "at": "2026-11-25T06:17:48+00:00",
+     "at": "2026-12-02T04:02:58+00:00",
      "result": "listed",
      "urls": [
       "https://wangzwhu.github.io/home/"
@@ -11979,13 +12713,13 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T06:17:48+00:00",
+     "at": "2026-12-02T04:02:58+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "https://wangzwhu.github.io/home/",
-     "at": "2026-11-25T06:17:51+00:00",
+     "at": "2026-12-02T04:03:04+00:00",
      "result": "ok",
      "via": "dblp_person_url",
      "sha256": "95fe72abc98e13740a5099eda1a53ae722d050db4c5b70833b9bdcd88ca3fc6c"
@@ -11993,22 +12727,49 @@
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0003-3846-9157/person.json",
-     "at": "2026-11-25T06:17:57+00:00",
-     "result": "listed",
-     "sha256": "bc7a71bb7737936590b91aff86fadd42b5c27142bc7cc4ccb1ba20584d2f22bf",
-     "urls": [
-      "https://orcid.org/0000-0003-3846-9157",
-      "https://wangzwhu.github.io/home/"
-     ]
+     "at": "2026-12-02T04:03:04+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "wayback_pending",
+     "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fcs.whu.edu.cn%2Finfo%2F1019%2F2854.htm&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-02T04:03:10+00:00",
+     "result": "wayback_deferred"
+    },
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "https://wangzwhu.github.io/home/",
+     "at": "2026-12-02T07:26:05+00:00",
+     "result": "no_link_on_official_pages",
+     "pages_read": [
+      {
+       "url": "https://cs.whu.edu.cn/info/1019/2854.htm",
+       "at": "2026-12-02T07:26:05+00:00",
+       "sha256": "834fe3499f433b21e8dd67897a58b9832180dee4e62fe2d034879d6b6c81deb0"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
+       "at": "2026-12-02T07:26:05+00:00",
+       "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+       "at": "2026-12-02T07:26:05+00:00",
+       "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
+      }
+     ],
+     "reason": "no official page links it; found via DBLP/ORCID (dblp_person_url); 3 official page(s) of the PI's unit read 2026-12-02 and none links this address"
     }
    ],
    "places_checked": [
     "candidate_site:ok",
     "dblp_person_url:listed",
     "department_listing:ok_wayback",
-    "orcid_researcher_urls:listed"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:wayback_only_host",
+    "wayback_pending:wayback_deferred"
    ],
-   "checked_at": "2026-11-25T06:17:57+00:00",
+   "checked_at": "2026-12-02T04:03:10+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://wangzwhu.github.io/home/",
@@ -12024,13 +12785,38 @@
     "sha256": "95fe72abc98e13740a5099eda1a53ae722d050db4c5b70833b9bdcd88ca3fc6c",
     "quote": "Zheng Wang's Homepage Zheng Wang (王正) Professor, National Engineering Research Center for Multim"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "absent_reviewed",
+   "official_link_evidence": [
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "https://wangzwhu.github.io/home/",
+     "at": "2026-12-02T07:26:05+00:00",
+     "result": "no_link_on_official_pages",
+     "pages_read": [
+      {
+       "url": "https://cs.whu.edu.cn/info/1019/2854.htm",
+       "at": "2026-12-02T07:26:05+00:00",
+       "sha256": "834fe3499f433b21e8dd67897a58b9832180dee4e62fe2d034879d6b6c81deb0"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
+       "at": "2026-12-02T07:26:05+00:00",
+       "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+       "at": "2026-12-02T07:26:05+00:00",
+       "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
+      }
+     ],
+     "reason": "no official page links it; found via DBLP/ORCID (dblp_person_url); 3 official page(s) of the PI's unit read 2026-12-02 and none links this address"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "zheng wang s homepage zheng wang professor national engineering research center "
+   "verification_quote": "'sHomepageZhengWang(王正)Professor,NationalE"
   },
   {
    "pi": "王增茂",
@@ -12194,14 +12980,14 @@
   {
    "pi": "王皓",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:11+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
-     "at": "2026-11-25T05:46:04+00:00",
+     "at": "2026-12-02T04:41:36+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916103828id_/https://cs.whu.edu.cn/szdw/gccrc.htm",
      "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
@@ -12209,15 +12995,22 @@
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
-     "at": "2026-11-25T05:46:04+00:00",
+     "at": "2026-12-02T04:41:36+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
      "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
     },
     {
+     "source": "school_profile",
+     "url": "http://jszy.whu.edu.cn/wanghao6/zh_CN/index.htm",
+     "at": "2026-12-02T04:41:36+00:00",
+     "result": "ok",
+     "sha256": "d2f50e7c512db45fde3b559b59b331532ac20dd1842de0d9e33c003bc8d65417"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/w/HaoWang-13",
-     "at": "2026-11-25T05:46:04+00:00",
+     "at": "2026-12-02T04:41:36+00:00",
      "result": "listed",
      "urls": [
       "https://jszy.whu.edu.cn/wanghao6/en/index.htm",
@@ -12227,13 +13020,13 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T05:46:04+00:00",
+     "at": "2026-12-02T04:41:36+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "https://jszy.whu.edu.cn/wanghao6/en/index.htm",
-     "at": "2026-11-25T05:46:05+00:00",
+     "at": "2026-12-02T04:41:36+00:00",
      "result": "ok",
      "via": "dblp_person_url",
      "sha256": "aac157014a84c5d517086c00c2d00de51782a80c1ca3078793f118ce69f53efb"
@@ -12241,7 +13034,7 @@
     {
      "source": "candidate_site",
      "url": "http://cs.nju.edu.cn/rl/people/wangh/",
-     "at": "2026-11-25T05:46:10+00:00",
+     "at": "2026-12-02T04:41:37+00:00",
      "result": "ok",
      "via": "dblp_person_url",
      "sha256": "29f670f78f8b4a356b58811ac850c7819b2a4f25019995e270e99bcd375c68ac",
@@ -12250,35 +13043,60 @@
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0003-2129-2148/person.json",
-     "at": "2026-11-25T05:46:10+00:00",
-     "result": "no_urls",
-     "sha256": "4b474f01cfb450c0e08d300259370270b32c7c1d84bc7ee0da2ffca5a77e50a2"
+     "at": "2026-12-02T04:41:37+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://jszy.whu.edu.cn/wanghao6/en/index.htm",
+     "on": "http://jszy.whu.edu.cn/wanghao6/zh_CN/index/1469830/list/",
+     "at": "2026-11-25T18:58:27+00:00",
+     "result": "listed",
+     "anchor": "English",
+     "linked_url": "http://jszy.whu.edu.cn/wanghao6/en/index.htm",
+     "source_sha256": "d2f50e7c512db45fde3b559b59b331532ac20dd1842de0d9e33c003bc8d65417",
+     "source_capture_url": null,
+     "provenance": "recorded_from_profile_links_json"
     }
    ],
    "places_checked": [
     "candidate_site:ok",
     "dblp_person_url:listed",
     "department_listing:ok_wayback",
-    "orcid_researcher_urls:no_urls"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok"
    ],
-   "checked_at": "2026-11-25T05:46:10+00:00",
+   "checked_at": "2026-12-02T04:41:37+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "https://jszy.whu.edu.cn/wanghao6/en/index.htm",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
    "found_via": "dblp_person_url",
-   "listed_on": null,
+   "listed_on": "http://jszy.whu.edu.cn/wanghao6/zh_CN/index/1469830/list/",
    "sha256": "aac157014a84c5d517086c00c2d00de51782a80c1ca3078793f118ce69f53efb",
    "evidence": {
     "url": "https://jszy.whu.edu.cn/wanghao6/en/index.htm",
     "sha256": "aac157014a84c5d517086c00c2d00de51782a80c1ca3078793f118ce69f53efb",
     "quote": "Wuhan University Hao Wang--Home--Home News Official network 中文 Home Scientific Resear"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://jszy.whu.edu.cn/wanghao6/en/index.htm",
+     "on": "http://jszy.whu.edu.cn/wanghao6/zh_CN/index/1469830/list/",
+     "at": "2026-11-25T18:58:27+00:00",
+     "result": "listed",
+     "anchor": "English",
+     "linked_url": "http://jszy.whu.edu.cn/wanghao6/en/index.htm",
+     "source_sha256": "d2f50e7c512db45fde3b559b59b331532ac20dd1842de0d9e33c003bc8d65417",
+     "source_capture_url": null,
+     "provenance": "recorded_from_profile_links_json"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
@@ -12400,20 +13218,28 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "audited_at": "2026-12-02T07:20:12+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
-     "at": "2026-11-25T06:10:23+00:00",
+     "at": "2026-12-02T04:49:19+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
      "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
     },
     {
+     "source": "school_profile",
+     "url": "https://cs.whu.edu.cn/info/1019/3521.htm",
+     "at": "2026-12-02T05:00:23+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20240724030415id_/https://cs.whu.edu.cn/info/1019/3521.htm",
+     "sha256": "dbe4adf5d58d85ed736fa7a3818daa8e0c61960647bd5d85d4310a90beb6e071"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/54/4698-2",
-     "at": "2026-11-25T06:10:23+00:00",
+     "at": "2026-12-02T05:00:23+00:00",
      "result": "listed",
      "urls": [
       "https://jinfuchen.github.io/jinfu/"
@@ -12422,13 +13248,13 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T06:10:23+00:00",
+     "at": "2026-12-02T05:00:23+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "https://jinfuchen.github.io/jinfu/",
-     "at": "2026-11-25T06:10:27+00:00",
+     "at": "2026-12-02T05:00:23+00:00",
      "result": "ok",
      "via": "dblp_person_url",
      "sha256": "78328287b7dfe4b46a280109e99bd061117f36b845e8ef54cb14bfcbf2f77ab6"
@@ -12436,18 +13262,37 @@
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0001-7410-9146/person.json",
-     "at": "2026-11-25T06:10:27+00:00",
-     "result": "no_urls",
-     "sha256": "8c1772d27472527f668532f2d88ed67bbf1c5a05fd468d3d144830c996e5b1c9"
+     "at": "2026-12-02T05:00:23+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "https://jinfuchen.github.io/jinfu/",
+     "at": "2026-12-02T07:26:17+00:00",
+     "result": "no_link_on_official_pages",
+     "pages_read": [
+      {
+       "url": "https://cs.whu.edu.cn/info/1019/3521.htm",
+       "at": "2026-12-02T07:26:17+00:00",
+       "sha256": "dbe4adf5d58d85ed736fa7a3818daa8e0c61960647bd5d85d4310a90beb6e071"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+       "at": "2026-12-02T07:26:17+00:00",
+       "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
+      }
+     ],
+     "reason": "no official page links it; found via DBLP/ORCID (dblp_person_url); 2 official page(s) of the PI's unit read 2026-12-02 and none links this address"
     }
    ],
    "places_checked": [
     "candidate_site:ok",
     "dblp_person_url:listed",
     "department_listing:ok_wayback",
-    "orcid_researcher_urls:no_urls"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok_wayback"
    ],
-   "checked_at": "2026-11-25T06:10:27+00:00",
+   "checked_at": "2026-12-02T05:00:23+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "https://jinfuchen.github.io/jinfu/",
@@ -12463,8 +13308,28 @@
     "sha256": "78328287b7dfe4b46a280109e99bd061117f36b845e8ef54cb14bfcbf2f77ab6",
     "quote": "jinfuchen Jinfu Chen 299 Bayi Road 430072 Wuhan, Hubei China homepage"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "absent_reviewed",
+   "official_link_evidence": [
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "https://jinfuchen.github.io/jinfu/",
+     "at": "2026-12-02T07:26:17+00:00",
+     "result": "no_link_on_official_pages",
+     "pages_read": [
+      {
+       "url": "https://cs.whu.edu.cn/info/1019/3521.htm",
+       "at": "2026-12-02T07:26:17+00:00",
+       "sha256": "dbe4adf5d58d85ed736fa7a3818daa8e0c61960647bd5d85d4310a90beb6e071"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+       "at": "2026-12-02T07:26:17+00:00",
+       "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
+      }
+     ],
+     "reason": "no official page links it; found via DBLP/ORCID (dblp_person_url); 2 official page(s) of the PI's unit read 2026-12-02 and none links this address"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
@@ -12475,18 +13340,95 @@
    "pi": "董性平",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:12+00:00",
    "checks": [
     {
-     "source": "discovery_error",
+     "source": "prior_labpage_pass_2026-10-22",
+     "url": "https://xingpingdong.github.io/",
+     "at": "2026-12-02T04:41:37+00:00",
+     "result": "recorded_lab_site"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://jszy.whu.edu.cn/dongxingping/zh_cn/index/1531352/list",
+     "at": "2026-12-02T04:41:37+00:00",
+     "result": "ok",
+     "sha256": "a1535b4a3e13579b4c95593fae3e541b144d20968fc090fc694fffd069b82533"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
+     "at": "2026-12-02T04:41:37+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20250916103828id_/https://cs.whu.edu.cn/szdw/gccrc.htm",
+     "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/156/3020",
+     "at": "2026-12-02T04:41:38+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T05:46:19+00:00",
-     "result": "TypeError(\"string indices must be integers, not 'str'\")"
+     "at": "2026-12-02T04:41:38+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": "https://orcid.org/0000-0003-1613-9288/person.json",
+     "at": "2026-12-02T04:41:38+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "pubs_link_not_used_by_prior_pass",
+     "url": "https://xingpingdong.github.io/#-publications",
+     "at": "2026-12-02T04:41:38+00:00",
+     "result": "ok",
+     "sha256": "cb6bd0129b0139021284d4f746311cbc22f56f974a59ba3d145e9d7512f55c18",
+     "capture_url": null
+    },
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "https://xingpingdong.github.io/",
+     "at": "2026-12-02T07:26:25+00:00",
+     "result": "no_link_on_official_pages",
+     "pages_read": [
+      {
+       "url": "https://jszy.whu.edu.cn/dongxingping/zh_cn/index/1531352/list",
+       "at": "2026-12-02T07:26:25+00:00",
+       "sha256": "a1535b4a3e13579b4c95593fae3e541b144d20968fc090fc694fffd069b82533"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
+       "at": "2026-12-02T07:26:25+00:00",
+       "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
+      },
+      {
+       "url": "http://jszy.whu.edu.cn/dongxingping/zh_CN/index/1531352/list/index.htm",
+       "at": "2026-12-02T07:26:25+00:00",
+       "sha256": "b86684837b42c8a915640f6ca92a2127426879be1e3b6e2adcafd2eafbb5978d"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+       "at": "2026-12-02T07:26:25+00:00",
+       "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
+      }
+     ],
+     "reason": "no official page links it; found via DBLP/ORCID (prior_labpage_pass_2026-10-22); 4 official page(s) of the PI's unit read 2026-12-02 and none links this address"
     }
    ],
-   "places_checked": [],
-   "checked_at": null,
+   "places_checked": [
+    "dblp_person_url:no_homepage_url",
+    "department_listing:ok",
+    "department_listing:ok_wayback",
+    "orcid_researcher_urls:never_contact_host",
+    "prior_labpage_pass_2026-10-22:recorded_lab_site",
+    "pubs_link_not_used_by_prior_pass:ok"
+   ],
+   "checked_at": "2026-12-02T04:41:38+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
    "url": "https://xingpingdong.github.io/",
@@ -12502,13 +13444,43 @@
     "sha256": "cb6bd0129b0139021284d4f746311cbc22f56f974a59ba3d145e9d7512f55c18",
     "quote": "Xingping Dong - Homepage Homepage About Me News Publications Honors and A"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
-   "coverage": "pending",
+   "official_link_status": "absent_reviewed",
+   "official_link_evidence": [
+    {
+     "source": "official_link_absent_reviewed",
+     "url": "https://xingpingdong.github.io/",
+     "at": "2026-12-02T07:26:25+00:00",
+     "result": "no_link_on_official_pages",
+     "pages_read": [
+      {
+       "url": "https://jszy.whu.edu.cn/dongxingping/zh_cn/index/1531352/list",
+       "at": "2026-12-02T07:26:25+00:00",
+       "sha256": "a1535b4a3e13579b4c95593fae3e541b144d20968fc090fc694fffd069b82533"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
+       "at": "2026-12-02T07:26:25+00:00",
+       "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
+      },
+      {
+       "url": "http://jszy.whu.edu.cn/dongxingping/zh_CN/index/1531352/list/index.htm",
+       "at": "2026-12-02T07:26:25+00:00",
+       "sha256": "b86684837b42c8a915640f6ca92a2127426879be1e3b6e2adcafd2eafbb5978d"
+      },
+      {
+       "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+       "at": "2026-12-02T07:26:25+00:00",
+       "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
+      }
+     ],
+     "reason": "no official page links it; found via DBLP/ORCID (prior_labpage_pass_2026-10-22); 4 official page(s) of the PI's unit read 2026-12-02 and none links this address"
+    }
+   ],
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "no_dated_source_check"
-   ]
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "xingping dong homepage you are using an outdated browser please upgrade your bro"
   },
   {
    "pi": "刘菊华",
@@ -12766,23 +13738,52 @@
   },
   {
    "pi": "张敬",
-   "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:12+00:00",
    "checks": [
+    {
+     "source": "lab_websites_register",
+     "url": "https://mililab.github.io/",
+     "at": "2026-12-02T05:00:23+00:00",
+     "result": "registered"
+    },
     {
      "source": "department_listing",
      "url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
-     "at": "2026-11-25T06:11:07+00:00",
+     "at": "2026-12-02T05:00:23+00:00",
      "result": "ok_wayback",
      "capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
      "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba"
     },
     {
+     "source": "school_profile",
+     "url": "https://jszy.whu.edu.cn/zhangjing123456/zh_CN/index.htm",
+     "at": "2026-12-02T05:00:24+00:00",
+     "result": "ok",
+     "sha256": "a31632206a5ad0bfdff0c079d20fc622757ecfae59db9e445a1ff84db158cfb5"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://rsb.whu.edu.cn/info/2531/35121.htm",
+     "at": "2026-12-02T05:00:24+00:00",
+     "result": "listed",
+     "anchor": "https://rsb.whu.edu.cn/info/2531/35121.htm",
+     "on": "https://jszy.whu.edu.cn/zhangjing123456/zh_CN/index.htm"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://mililab.github.io/",
+     "at": "2026-12-02T05:00:24+00:00",
+     "result": "listed",
+     "anchor": "https://mililab.github.io/",
+     "on": "https://jszy.whu.edu.cn/zhangjing123456/zh_CN/index.htm"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/05/3499-37",
-     "at": "2026-11-25T06:11:07+00:00",
+     "at": "2026-12-02T05:00:24+00:00",
      "result": "listed",
      "urls": [
       "https://chaimi2013.github.io/"
@@ -12791,57 +13792,79 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T06:11:07+00:00",
+     "at": "2026-12-02T05:00:24+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
-     "url": "https://chaimi2013.github.io/",
-     "at": "2026-11-25T06:23:05+00:00",
-     "result": "ok_wayback",
-     "via": "dblp_person_url",
-     "capture_url": "https://web.archive.org/web/20201111055548id_/https://chaimi2013.github.io/",
-     "sha256": "3379b247f451414095d55efb9cc231093e3bd8b675ffc958f40022b838fbfb3b",
-     "final_url": "https://web.archive.org/web/20201111055548id_/https://chaimi2013.github.io/"
+     "url": "https://mililab.github.io/",
+     "at": "2026-12-02T05:00:25+00:00",
+     "result": "ok",
+     "via": "earlier_homepage_find",
+     "sha256": "87623212dc0fa5bdc4b63f1a1e377e1664a04360305e802d6e829ffcae9af9a0"
     },
     {
-     "source": "orcid_researcher_urls",
-     "url": "https://orcid.org/0000-0001-6595-7661/person.json",
-     "at": "2026-11-25T06:23:05+00:00",
-     "result": "no_urls",
-     "sha256": "666991ad888eead33c8dc5cd6147c66c15a24d7816bd05fe7d98a6767282f373"
+     "source": "later_sources_skipped",
+     "url": "https://mililab.github.io/",
+     "at": "2026-12-02T05:00:25+00:00",
+     "result": "site_proven_by_earlier_homepage_find",
+     "skipped": [
+      "dblp_person_url",
+      "orcid_researcher_url",
+      "school_profile_link"
+     ]
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://mililab.github.io/publications.html",
+     "at": "2026-12-02T05:00:27+00:00",
+     "result": "ok",
+     "on": "https://mililab.github.io/",
+     "sha256": "4197bc79d2fd8619f4e5e3f1475067040abf68b77fbd9cc9aa0bbc0d280c2b9e"
     }
    ],
    "places_checked": [
-    "candidate_site:ok_wayback",
+    "candidate_site:ok",
     "dblp_person_url:listed",
     "department_listing:ok_wayback",
-    "orcid_researcher_urls:no_urls"
+    "lab_websites_register:registered",
+    "later_sources_skipped:site_proven_by_earlier_homepage_find",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-25T06:23:05+00:00",
-   "students_page_status": "no_people_section",
-   "papers_page_status": "no_pubs_page",
-   "url": "https://chaimi2013.github.io/",
-   "kind": "pi_homepage",
-   "people_page": null,
+   "checked_at": "2026-12-02T05:00:27+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "audited",
+   "url": "https://mililab.github.io/",
+   "kind": "lab_site",
+   "people_page": "https://mililab.github.io/",
    "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "pubs_page": "https://mililab.github.io/publications.html",
+   "found_via": "earlier_homepage_find",
    "listed_on": null,
-   "sha256": "3379b247f451414095d55efb9cc231093e3bd8b675ffc958f40022b838fbfb3b",
+   "sha256": "87623212dc0fa5bdc4b63f1a1e377e1664a04360305e802d6e829ffcae9af9a0",
    "evidence": {
-    "url": "https://chaimi2013.github.io/",
-    "sha256": "3379b247f451414095d55efb9cc231093e3bd8b675ffc958f40022b838fbfb3b",
-    "quote": "trial Electronics ( ISIE 2018 ), Cairns, Australia. 20, 田婧， 张敬# ，马雪，徐晓滨，文成林；基于卷积神经网络的ECG信号识别方法，杭州电子科技大学学报，2018 2017: 19, Y",
-    "capture_url": "https://web.archive.org/web/20201111055548id_/https://chaimi2013.github.io/"
+    "url": "https://mililab.github.io/",
+    "sha256": "87623212dc0fa5bdc4b63f1a1e377e1664a04360305e802d6e829ffcae9af9a0",
+    "quote": "ications Projects Teaching Service Talks About 🌓 Jing Zhang 张敬 Professor, PhD & Master Advisor Deputy Director · Departmen"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://mililab.github.io/",
+     "at": "2026-12-02T05:00:24+00:00",
+     "result": "listed",
+     "anchor": "https://mililab.github.io/",
+     "on": "https://jszy.whu.edu.cn/zhangjing123456/zh_CN/index.htm"
+    }
+   ],
    "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "zhang jing email zj winner at 163 com ph d ieee member working experience 2019 0"
+   "verification_quote": "TalksAbout🌓JingZhang张敬Professor,PhD&Master"
   },
   {
    "pi": "赵煌旋",
@@ -12947,38 +13970,38 @@
   {
    "pi": "Liang Hong",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:12+00:00",
    "checks": [
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/92/399-1",
-     "at": "2026-11-25T06:10:27+00:00",
+     "at": "2026-12-02T05:00:28+00:00",
      "result": "no_homepage_url"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T06:10:27+00:00",
+     "at": "2026-12-02T05:00:28+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "pi_evidence_url",
      "url": "http://jszy.whu.edu.cn/hongliang/en/index/262757/list",
-     "at": "2026-11-25T06:10:27+00:00",
+     "at": "2026-12-02T05:00:28+00:00",
      "result": "listed"
     },
     {
      "source": "pi_evidence_url",
      "url": "http://jszy.whu.edu.cn/hongliang/en/index/262757/list",
-     "at": "2026-11-25T06:10:27+00:00",
+     "at": "2026-12-02T05:00:28+00:00",
      "result": "listed"
     },
     {
      "source": "candidate_site",
      "url": "http://jszy.whu.edu.cn/hongliang/en/index/262757/list",
-     "at": "2026-11-25T06:10:28+00:00",
+     "at": "2026-12-02T05:00:28+00:00",
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "c8c7bc6fe16eea576ec2483633cfca1b25dd7789aad4b8a58cba0943c6fa7873"
@@ -12986,26 +14009,37 @@
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0002-1466-9843/person.json",
-     "at": "2026-11-25T06:10:30+00:00",
-     "result": "no_urls",
-     "sha256": "2d2cf59f57debf9891ea281912d06b880eeb9aaf0b38afbc553dff3e9fc930ca"
+     "at": "2026-12-02T05:00:28+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/hongliang/en/index/262757/list",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "c8c7bc6fe16eea576ec2483633cfca1b25dd7789aad4b8a58cba0943c6fa7873",
+     "name_quote": "Wuhan University Hong Liang--Home--首页",
+     "tie_quote": "Hong Liang--Home Official network Scientific Research Research Field Paper Publications Patents Published Books Research Projects Research Team",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service), which is also the page the census listed the PI from. No separate unit profile links it; the faculty space is itself the official personal page, titled with the PI's name under 'Wuhan University'."
     }
    ],
    "places_checked": [
     "candidate_site:ok",
     "dblp_person_url:no_homepage_url",
-    "orcid_researcher_urls:no_urls",
+    "orcid_researcher_urls:never_contact_host",
     "pi_evidence_url:listed"
    ],
-   "checked_at": "2026-11-25T06:10:30+00:00",
+   "checked_at": "2026-12-02T05:00:28+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "http://jszy.whu.edu.cn/hongliang/en/index/262757/list",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "c8c7bc6fe16eea576ec2483633cfca1b25dd7789aad4b8a58cba0943c6fa7873",
    "evidence": {
@@ -13013,12 +14047,32 @@
     "sha256": "c8c7bc6fe16eea576ec2483633cfca1b25dd7789aad4b8a58cba0943c6fa7873",
     "quote": "Wuhan University Hong Liang--Home--首页 News Official network 中文 Home Scientific Re"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/hongliang/en/index/262757/list",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "c8c7bc6fe16eea576ec2483633cfca1b25dd7789aad4b8a58cba0943c6fa7873",
+     "name_quote": "Wuhan University Hong Liang--Home--首页",
+     "tie_quote": "Hong Liang--Home Official network Scientific Research Research Field Paper Publications Patents Published Books Research Projects Research Team",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service), which is also the page the census listed the PI from. No separate unit profile links it; the faculty space is itself the official personal page, titled with the PI's name under 'Wuhan University'."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service), which is also the page the census listed the PI from. No separate unit profile links it; the faculty space is itself the official personal page, titled with the PI's name under 'Wuhan University'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/hongliang/en/index/262757/list",
+    "rejected_url": null
+   },
    "verification_quote": "wuhan university hong liang home news official network home scientific research research field pa"
   },
   {
@@ -13071,14 +14125,14 @@
   {
    "pi": "Yue Cao",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:12+00:00",
    "checks": [
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/74/5570-2",
-     "at": "2026-11-25T06:17:57+00:00",
+     "at": "2026-12-02T04:03:23+00:00",
      "result": "listed",
      "urls": [
       "https://yuecaowix.wixsite.com/yuecao"
@@ -13087,25 +14141,25 @@
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-25T06:17:57+00:00",
+     "at": "2026-12-02T04:03:23+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "pi_evidence_url",
      "url": "http://jszy.whu.edu.cn/caoyue2/zh_cn",
-     "at": "2026-11-25T06:17:57+00:00",
+     "at": "2026-12-02T04:03:23+00:00",
      "result": "listed"
     },
     {
      "source": "pi_evidence_url",
      "url": "http://jszy.whu.edu.cn/caoyue2/zh_cn",
-     "at": "2026-11-25T06:17:57+00:00",
+     "at": "2026-12-02T04:03:23+00:00",
      "result": "listed"
     },
     {
      "source": "candidate_site",
      "url": "http://jszy.whu.edu.cn/caoyue2/zh_cn",
-     "at": "2026-11-25T06:17:58+00:00",
+     "at": "2026-12-02T04:03:28+00:00",
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "4e26caabf0a08d8388fabc8c1467b89286079fe66d7b127b6b7aa8ee0f73ecc9"
@@ -13113,7 +14167,7 @@
     {
      "source": "candidate_site",
      "url": "https://yuecaowix.wixsite.com/yuecao",
-     "at": "2026-11-25T06:18:01+00:00",
+     "at": "2026-12-02T04:03:35+00:00",
      "result": "ok",
      "via": "dblp_person_url",
      "sha256": "c9f88548444998e7f440c233a5f826385a5c7550899d61f4324780c78917eb1a"
@@ -13121,31 +14175,37 @@
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0002-2098-7637/person.json",
-     "at": "2026-11-25T06:18:02+00:00",
-     "result": "listed",
-     "sha256": "6ddb2975dd65d56d683df53d7287eeb5fb0886006522d06b55174a518468277c",
-     "urls": [
-      "http://scholar.google.co.uk/citations?user=lckgBe4AAAAJ",
-      "https://orcid.org/0000-0002-2098-7637",
-      "https://www.linkedin.com/profile/view?id=ADEAAA1P5dkBq1ESFrQRuV6eVhhquwHkcdOPPSM&authType=NAME_SEARCH&authToken=R9q4&locale=en_US&srchid=2233399931442680174044&srchindex=1&srchtotal=7&trk=vsrp_people_res_name&trkInfo=VSRPsearchId%3A2233399931442680174044%2CVSRPtargetId%3A223339993%2CVSRPcmpt%3Aprimary%2CVSRPnm%3Atrue%2CauthType%3ANAME_SEARCH"
-     ]
+     "at": "2026-12-02T04:03:35+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/caoyue2/zh_cn",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "4e26caabf0a08d8388fabc8c1467b89286079fe66d7b127b6b7aa8ee0f73ecc9",
+     "name_quote": "Wuhan University Yue Cao--Home--Home",
+     "tie_quote": "Yue Cao Personal Homepage Home Scientific Research Research Field Paper Publications Patents",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service), which is also the page the census listed the PI from. No separate unit profile links it; the faculty space is itself the official personal page, titled with the PI's name under 'Wuhan University'."
     }
    ],
    "places_checked": [
     "candidate_site:ok",
     "dblp_person_url:listed",
-    "orcid_researcher_urls:listed",
+    "orcid_researcher_urls:never_contact_host",
     "pi_evidence_url:listed"
    ],
-   "checked_at": "2026-11-25T06:18:02+00:00",
+   "checked_at": "2026-12-02T04:03:35+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "http://jszy.whu.edu.cn/caoyue2/zh_cn",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "4e26caabf0a08d8388fabc8c1467b89286079fe66d7b127b6b7aa8ee0f73ecc9",
    "evidence": {
@@ -13153,12 +14213,32 @@
     "sha256": "4e26caabf0a08d8388fabc8c1467b89286079fe66d7b127b6b7aa8ee0f73ecc9",
     "quote": "Wuhan University Yue Cao--Home--Home 中文 | Official network | News Yue Cao Personal H"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/caoyue2/zh_cn",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "4e26caabf0a08d8388fabc8c1467b89286079fe66d7b127b6b7aa8ee0f73ecc9",
+     "name_quote": "Wuhan University Yue Cao--Home--Home",
+     "tie_quote": "Yue Cao Personal Homepage Home Scientific Research Research Field Paper Publications Patents",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service), which is also the page the census listed the PI from. No separate unit profile links it; the faculty space is itself the official personal page, titled with the PI's name under 'Wuhan University'."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service), which is also the page the census listed the PI from. No separate unit profile links it; the faculty space is itself the official personal page, titled with the PI's name under 'Wuhan University'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/caoyue2/zh_cn",
+    "rejected_url": null
+   },
    "verification_quote": "wuhan university yue cao home home official network news yue cao personal homepage home scientific re"
   },
   {
@@ -13210,38 +14290,38 @@
   {
    "pi": "Jianting Ning",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:12+00:00",
    "checks": [
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/09/10764",
-     "at": "2026-11-25T06:12:50+00:00",
+     "at": "2026-12-02T04:18:25+00:00",
      "result": "no_homepage_url"
     },
     {
      "source": "openalex_author",
      "url": "https://openalex.org/A5081596329",
-     "at": "2026-11-25T06:12:50+00:00",
+     "at": "2026-12-02T04:18:25+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "pi_evidence_url",
      "url": "http://jszy.whu.edu.cn/ningjianting/zh_cn/index/1603854/list",
-     "at": "2026-11-25T06:12:50+00:00",
+     "at": "2026-12-02T04:18:25+00:00",
      "result": "listed"
     },
     {
      "source": "pi_evidence_url",
      "url": "http://jszy.whu.edu.cn/ningjianting/zh_cn/index/1603854/list",
-     "at": "2026-11-25T06:12:50+00:00",
+     "at": "2026-12-02T04:18:25+00:00",
      "result": "listed"
     },
     {
      "source": "candidate_site",
      "url": "http://jszy.whu.edu.cn/ningjianting/zh_cn/index/1603854/list",
-     "at": "2026-11-25T06:12:51+00:00",
+     "at": "2026-12-02T04:18:25+00:00",
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "ea1dc475eb2a465febe0611ffb746e12ea69120a9f1af2c8e39aa3fa561a1aab"
@@ -13249,26 +14329,37 @@
     {
      "source": "orcid_researcher_urls",
      "url": "https://orcid.org/0000-0001-7165-398X/person.json",
-     "at": "2026-11-25T06:12:55+00:00",
-     "result": "no_urls",
-     "sha256": "500ea4ed80f7efdd615668c3656823091c9e9c6f28dcb46b2ce9991049181645"
+     "at": "2026-12-02T04:18:25+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/ningjianting/zh_cn/index/1603854/list",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "ea1dc475eb2a465febe0611ffb746e12ea69120a9f1af2c8e39aa3fa561a1aab",
+     "name_quote": "Wuhan University Ning Jianting--Home--首页",
+     "tie_quote": "宁建廷 + Recommended Ph.D.Supervisor Recommended MA Supervisor",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service), which is also the page the census listed the PI from. No separate unit profile links it; the faculty space is itself the official personal page, titled with the PI's name under 'Wuhan University'."
     }
    ],
    "places_checked": [
     "candidate_site:ok",
     "dblp_person_url:no_homepage_url",
-    "orcid_researcher_urls:no_urls",
+    "orcid_researcher_urls:never_contact_host",
     "pi_evidence_url:listed"
    ],
-   "checked_at": "2026-11-25T06:12:55+00:00",
+   "checked_at": "2026-12-02T04:18:25+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "http://jszy.whu.edu.cn/ningjianting/zh_cn/index/1603854/list",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "ea1dc475eb2a465febe0611ffb746e12ea69120a9f1af2c8e39aa3fa561a1aab",
    "evidence": {
@@ -13276,58 +14367,90 @@
     "sha256": "ea1dc475eb2a465febe0611ffb746e12ea69120a9f1af2c8e39aa3fa561a1aab",
     "quote": "Wuhan University Ning Jianting--Home--首页 English 中文 News Official network MOBILE"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/ningjianting/zh_cn/index/1603854/list",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "ea1dc475eb2a465febe0611ffb746e12ea69120a9f1af2c8e39aa3fa561a1aab",
+     "name_quote": "Wuhan University Ning Jianting--Home--首页",
+     "tie_quote": "宁建廷 + Recommended Ph.D.Supervisor Recommended MA Supervisor",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service), which is also the page the census listed the PI from. No separate unit profile links it; the faculty space is itself the official personal page, titled with the PI's name under 'Wuhan University'."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service), which is also the page the census listed the PI from. No separate unit profile links it; the faculty space is itself the official personal page, titled with the PI's name under 'Wuhan University'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/ningjianting/zh_cn/index/1603854/list",
+    "rejected_url": null
+   },
    "verification_quote": "wuhan university ning jianting home english news official network mobile version recommended ph d"
   },
   {
    "pi": "Juhua Liu",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:41:05+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:13+00:00",
    "checks": [
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/122/1682",
-     "at": "2026-11-25T06:23:14+00:00",
+     "at": "2026-12-02T05:00:29+00:00",
      "result": "no_homepage_url"
     },
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-11-25T06:23:14+00:00",
+     "at": "2026-12-02T05:00:29+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": "https://openalex.org/A5026501335",
-     "at": "2026-11-25T06:23:14+00:00",
+     "at": "2026-12-02T05:00:29+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "pi_evidence_url",
      "url": "http://jszy.whu.edu.cn/liujuhua1/zh_cn/index/435297/list",
-     "at": "2026-11-25T06:23:14+00:00",
+     "at": "2026-12-02T05:00:29+00:00",
      "result": "listed"
     },
     {
      "source": "pi_evidence_url",
      "url": "http://jszy.whu.edu.cn/liujuhua1/zh_cn/index/435297/list",
-     "at": "2026-11-25T06:23:14+00:00",
+     "at": "2026-12-02T05:00:29+00:00",
      "result": "listed"
     },
     {
      "source": "candidate_site",
      "url": "http://jszy.whu.edu.cn/liujuhua1/zh_cn/index/435297/list",
-     "at": "2026-11-25T06:23:16+00:00",
+     "at": "2026-12-02T05:00:29+00:00",
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "c9164701b2e6b0ad95fcd9dc291d87d2ff96dd9288de8ce185abfdaa6103e33b"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://jszy.whu.edu.cn/liujuhua1/zh_cn/index/435297/list",
+     "on": "http://jszy.whu.edu.cn/liujuhua1/zh_CN/index/435297/list/index.htm",
+     "at": "2026-11-25T19:29:19+00:00",
+     "result": "listed",
+     "anchor": "English",
+     "linked_url": "http://jszy.whu.edu.cn/liujuhua1/en/index.htm",
+     "source_sha256": "af7a36a9a2c5d325515b187fea6196f9504129f40a5af09e31d824a14a2458db",
+     "source_capture_url": null,
+     "provenance": "recorded_from_profile_links_json"
     }
    ],
    "places_checked": [
@@ -13335,24 +14458,37 @@
     "dblp_person_url:no_homepage_url",
     "pi_evidence_url:listed"
    ],
-   "checked_at": "2026-11-25T06:23:16+00:00",
+   "checked_at": "2026-12-02T05:00:29+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "http://jszy.whu.edu.cn/liujuhua1/zh_cn/index/435297/list",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
    "found_via": "pi_evidence_url",
-   "listed_on": null,
+   "listed_on": "http://jszy.whu.edu.cn/liujuhua1/zh_CN/index/435297/list/index.htm",
    "sha256": "c9164701b2e6b0ad95fcd9dc291d87d2ff96dd9288de8ce185abfdaa6103e33b",
    "evidence": {
     "url": "http://jszy.whu.edu.cn/liujuhua1/zh_cn/index/435297/list",
     "sha256": "c9164701b2e6b0ad95fcd9dc291d87d2ff96dd9288de8ce185abfdaa6103e33b",
     "quote": "Wuhan University Liu Juhua--Home--首页 News Official network Home Scientific Resea"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://jszy.whu.edu.cn/liujuhua1/zh_cn/index/435297/list",
+     "on": "http://jszy.whu.edu.cn/liujuhua1/zh_CN/index/435297/list/index.htm",
+     "at": "2026-11-25T19:29:19+00:00",
+     "result": "listed",
+     "anchor": "English",
+     "linked_url": "http://jszy.whu.edu.cn/liujuhua1/en/index.htm",
+     "source_sha256": "af7a36a9a2c5d325515b187fea6196f9504129f40a5af09e31d824a14a2458db",
+     "source_capture_url": null,
+     "provenance": "recorded_from_profile_links_json"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
@@ -13459,47 +14595,59 @@
   {
    "pi": "Qianqian Xie",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:41:05+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:13+00:00",
    "checks": [
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/180/5011",
-     "at": "2026-11-25T06:10:32+00:00",
+     "at": "2026-12-02T05:00:30+00:00",
      "result": "no_homepage_url"
     },
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-11-25T06:10:32+00:00",
+     "at": "2026-12-02T05:00:30+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": "https://openalex.org/A5101868563",
-     "at": "2026-11-25T06:10:32+00:00",
+     "at": "2026-12-02T05:00:30+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "pi_evidence_url",
      "url": "http://jszy.whu.edu.cn/xieqianqian/en",
-     "at": "2026-11-25T06:10:32+00:00",
+     "at": "2026-12-02T05:00:30+00:00",
      "result": "listed"
     },
     {
      "source": "pi_evidence_url",
      "url": "http://jszy.whu.edu.cn/xieqianqian/en",
-     "at": "2026-11-25T06:10:32+00:00",
+     "at": "2026-12-02T05:00:30+00:00",
      "result": "listed"
     },
     {
      "source": "candidate_site",
      "url": "http://jszy.whu.edu.cn/xieqianqian/en",
-     "at": "2026-11-25T06:10:34+00:00",
+     "at": "2026-12-02T05:00:31+00:00",
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "289acfb77a7f306d0479b1b8602c1266a8c451480a1f68f98b4f5e8c4bc0f7df"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/xieqianqian/en",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "289acfb77a7f306d0479b1b8602c1266a8c451480a1f68f98b4f5e8c4bc0f7df",
+     "name_quote": "Wuhan University Qianqian Xie--Home--Home",
+     "tie_quote": "Qianqian Xie Personal Homepage Home Scientific Research Research Field Paper Publications Patents",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service), which is also the page the census listed the PI from. No separate unit profile links it; the faculty space is itself the official personal page, titled with the PI's name under 'Wuhan University'."
     }
    ],
    "places_checked": [
@@ -13507,15 +14655,15 @@
     "dblp_person_url:no_homepage_url",
     "pi_evidence_url:listed"
    ],
-   "checked_at": "2026-11-25T06:10:34+00:00",
+   "checked_at": "2026-12-02T05:00:31+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "http://jszy.whu.edu.cn/xieqianqian/en",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "289acfb77a7f306d0479b1b8602c1266a8c451480a1f68f98b4f5e8c4bc0f7df",
    "evidence": {
@@ -13523,12 +14671,32 @@
     "sha256": "289acfb77a7f306d0479b1b8602c1266a8c451480a1f68f98b4f5e8c4bc0f7df",
     "quote": "Wuhan University Qianqian Xie--Home--Home 中文 | Official network | News Qianqian Xie Perso"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/xieqianqian/en",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "289acfb77a7f306d0479b1b8602c1266a8c451480a1f68f98b4f5e8c4bc0f7df",
+     "name_quote": "Wuhan University Qianqian Xie--Home--Home",
+     "tie_quote": "Qianqian Xie Personal Homepage Home Scientific Research Research Field Paper Publications Patents",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service), which is also the page the census listed the PI from. No separate unit profile links it; the faculty space is itself the official personal page, titled with the PI's name under 'Wuhan University'."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own Wuhan University faculty-space homepage (jszy.whu.edu.cn, the university's personal-homepage service), which is also the page the census listed the PI from. No separate unit profile links it; the faculty space is itself the official personal page, titled with the PI's name under 'Wuhan University'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/xieqianqian/en",
+    "rejected_url": null
+   },
    "verification_quote": "wuhan university qianqian xie home home official network news qianqian xie personal homepage home scientif"
   },
   {
@@ -13572,47 +14740,59 @@
   {
    "pi": "Yutian Lin",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:41:05+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:13+00:00",
    "checks": [
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/198/1146",
-     "at": "2026-11-25T06:12:55+00:00",
+     "at": "2026-12-02T04:18:25+00:00",
      "result": "no_homepage_url"
     },
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-11-25T06:12:55+00:00",
+     "at": "2026-12-02T04:18:25+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": "https://openalex.org/A5045116626",
-     "at": "2026-11-25T06:12:55+00:00",
+     "at": "2026-12-02T04:18:25+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "pi_evidence_url",
      "url": "http://jszy.whu.edu.cn/linyutian/en/more/1314060/jsjjgd",
-     "at": "2026-11-25T06:12:55+00:00",
+     "at": "2026-12-02T04:18:25+00:00",
      "result": "listed"
     },
     {
      "source": "pi_evidence_url",
      "url": "http://jszy.whu.edu.cn/linyutian/en/more/1314060/jsjjgd",
-     "at": "2026-11-25T06:12:55+00:00",
+     "at": "2026-12-02T04:18:25+00:00",
      "result": "listed"
     },
     {
      "source": "candidate_site",
      "url": "http://jszy.whu.edu.cn/linyutian/en/more/1314060/jsjjgd",
-     "at": "2026-11-25T06:12:56+00:00",
+     "at": "2026-12-02T04:18:25+00:00",
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "c4fedaf048a71480fd18faa0d47f9de991090c2be71f7a0c59acfa9b0bcd4b07"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://jszy.whu.edu.cn/linyutian/en/more/1314060/jsjjgd",
+     "on": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "at": "2026-11-25T19:29:20+00:00",
+     "result": "listed",
+     "anchor": "林雨恬",
+     "linked_url": "http://jszy.whu.edu.cn/linyutian/zh_CN/index.htm",
+     "source_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+     "source_capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "provenance": "recorded_from_profile_links_json"
     }
    ],
    "places_checked": [
@@ -13620,24 +14800,37 @@
     "dblp_person_url:no_homepage_url",
     "pi_evidence_url:listed"
    ],
-   "checked_at": "2026-11-25T06:12:56+00:00",
+   "checked_at": "2026-12-02T04:18:25+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "http://jszy.whu.edu.cn/linyutian/en/more/1314060/jsjjgd",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
    "found_via": "pi_evidence_url",
-   "listed_on": null,
+   "listed_on": "https://cs.whu.edu.cn/szdw/zrjs.htm",
    "sha256": "c4fedaf048a71480fd18faa0d47f9de991090c2be71f7a0c59acfa9b0bcd4b07",
    "evidence": {
     "url": "http://jszy.whu.edu.cn/linyutian/en/more/1314060/jsjjgd",
     "sha256": "c4fedaf048a71480fd18faa0d47f9de991090c2be71f7a0c59acfa9b0bcd4b07",
     "quote": "Wuhan University Lin Yutian--Home--Home Home Scientific Research Research Field"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://jszy.whu.edu.cn/linyutian/en/more/1314060/jsjjgd",
+     "on": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "at": "2026-11-25T19:29:20+00:00",
+     "result": "listed",
+     "anchor": "林雨恬",
+     "linked_url": "http://jszy.whu.edu.cn/linyutian/zh_CN/index.htm",
+     "source_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+     "source_capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "provenance": "recorded_from_profile_links_json"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
@@ -13647,47 +14840,59 @@
   {
    "pi": "Zengmao Wang",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T13:41:05+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:13+00:00",
    "checks": [
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/168/4719",
-     "at": "2026-11-25T06:10:34+00:00",
+     "at": "2026-12-02T05:00:31+00:00",
      "result": "no_homepage_url"
     },
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-11-25T06:10:34+00:00",
+     "at": "2026-12-02T05:00:31+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": "https://openalex.org/A5086625735",
-     "at": "2026-11-25T06:10:34+00:00",
+     "at": "2026-12-02T05:00:31+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "pi_evidence_url",
      "url": "http://jszy.whu.edu.cn/wangzengmao/en",
-     "at": "2026-11-25T06:10:34+00:00",
+     "at": "2026-12-02T05:00:31+00:00",
      "result": "listed"
     },
     {
      "source": "pi_evidence_url",
      "url": "http://jszy.whu.edu.cn/wangzengmao/en",
-     "at": "2026-11-25T06:10:34+00:00",
+     "at": "2026-12-02T05:00:31+00:00",
      "result": "listed"
     },
     {
      "source": "candidate_site",
      "url": "http://jszy.whu.edu.cn/wangzengmao/en",
-     "at": "2026-11-25T06:10:36+00:00",
+     "at": "2026-12-02T05:00:32+00:00",
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "1ad65e82596f5e0041421267e7c69a45a902ec8b1d2321e81275ba835af3322b"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://jszy.whu.edu.cn/wangzengmao/en",
+     "on": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "at": "2026-11-25T19:29:20+00:00",
+     "result": "listed",
+     "anchor": "王增茂",
+     "linked_url": "http://jszy.whu.edu.cn/wangzengmao",
+     "source_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+     "source_capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "provenance": "recorded_from_profile_links_json"
     }
    ],
    "places_checked": [
@@ -13695,24 +14900,37 @@
     "dblp_person_url:no_homepage_url",
     "pi_evidence_url:listed"
    ],
-   "checked_at": "2026-11-25T06:10:36+00:00",
+   "checked_at": "2026-12-02T05:00:32+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "http://jszy.whu.edu.cn/wangzengmao/en",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
    "found_via": "pi_evidence_url",
-   "listed_on": null,
+   "listed_on": "https://cs.whu.edu.cn/szdw/zrjs.htm",
    "sha256": "1ad65e82596f5e0041421267e7c69a45a902ec8b1d2321e81275ba835af3322b",
    "evidence": {
     "url": "http://jszy.whu.edu.cn/wangzengmao/en",
     "sha256": "1ad65e82596f5e0041421267e7c69a45a902ec8b1d2321e81275ba835af3322b",
     "quote": "Wuhan University Wang Zengmao--Home--Home Personal Homepage Languages 中文 News Off"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://jszy.whu.edu.cn/wangzengmao/en",
+     "on": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "at": "2026-11-25T19:29:20+00:00",
+     "result": "listed",
+     "anchor": "王增茂",
+     "linked_url": "http://jszy.whu.edu.cn/wangzengmao",
+     "source_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+     "source_capture_url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "provenance": "recorded_from_profile_links_json"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
