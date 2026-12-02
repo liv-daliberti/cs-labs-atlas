@@ -2,7 +2,7 @@
  "school": "washu",
  "tool": "tools/lab_websites.py",
  "source": "labpage-audit.jsonl.gz",
- "source_exists": false,
+ "source_exists": true,
  "refreshed_from_cached_discovery": true,
  "review_status": "generated; student admissions require separate review",
  "labs": [
@@ -379,9 +379,9 @@
   {
    "pi": "Michael Brent",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cse.washu.edu/faculty-research/directory.html: ok; department_listing https://cse.wustl.edu/faculty-research/directory.html: ok.",
-   "audited_at": "2026-11-07T20:31:23+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T04:24:18+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -414,19 +414,58 @@
      "url": "https://openalex.org/A5010345611",
      "at": "2026-11-07T20:31:23+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://mblab.wustl.edu/people.html",
+     "at": "2026-12-02T03:30:00+00:00",
+     "sha256": "5639d40972666a822e4ebcebf33452baf5a6e2ab3f09e31d9d2283d2d7cb6bff",
+     "name_quote": "Current Prinicpal Investigator Michael Brent",
+     "tie_quote": "Ph.D. student (Computer Science), 2016-2022 Now: Lecturer, WUSTL",
+     "reviewer": "claude-s3-washu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "His WashU engineering profile (fetched 2026-11-07) links 'Lab website' http://mblab.wustl.edu/; the Brent Lab people page names Michael Brent as principal investigator and lists WUSTL students and alumni (the home page names only the lab). The earlier register row 'no_web_presence_found' was wrong."
     }
    ],
    "places_checked": [
     "department_listing:ok"
    ],
    "checked_at": "2026-11-07T20:31:23+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://mblab.wustl.edu/people.html",
+   "kind": "lab_site",
+   "sha256": "5639d40972666a822e4ebcebf33452baf5a6e2ab3f09e31d9d2283d2d7cb6bff",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://mblab.wustl.edu/people.html",
+     "at": "2026-12-02T03:30:00+00:00",
+     "sha256": "5639d40972666a822e4ebcebf33452baf5a6e2ab3f09e31d9d2283d2d7cb6bff",
+     "name_quote": "Current Prinicpal Investigator Michael Brent",
+     "tie_quote": "Ph.D. student (Computer Science), 2016-2022 Now: Lecturer, WUSTL",
+     "reviewer": "claude-s3-washu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "His WashU engineering profile (fetched 2026-11-07) links 'Lab website' http://mblab.wustl.edu/; the Brent Lab people page names Michael Brent as principal investigator and lists WUSTL students and alumni (the home page names only the lab). The earlier register row 'no_web_presence_found' was wrong."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His WashU engineering profile (fetched 2026-11-07) links 'Lab website' http://mblab.wustl.edu/; the Brent Lab people page names Michael Brent as principal investigator and lists WUSTL students and alumni (the home page names only the lab). The earlier register row 'no_web_presence_found' was wrong.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://mblab.wustl.edu/people.html",
+    "rejected_url": null
+   },
+   "verification_quote": "the brent lab people home people research publications news events software collabor"
   },
   {
    "pi": "Jeremy Buhler",
@@ -970,74 +1009,123 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-07T20:32:28+00:00",
+   "audited_at": "2026-12-02T04:24:24+00:00",
    "checks": [
     {
      "source": "department_listing",
-     "url": "https://cse.wustl.edu/faculty-research/directory.html",
-     "at": "2026-11-07T20:32:25+00:00",
+     "url": "https://cse.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:07:03+00:00",
      "result": "ok",
      "sha256": "dd0a906666b1fa6120e89c287608f2c0a7b273319e3ea2ce1f30c2a07cfd6e48"
     },
     {
+     "source": "department_listing",
+     "url": "https://cse.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:07:03+00:00",
+     "result": "ok",
+     "sha256": "dd0a906666b1fa6120e89c287608f2c0a7b273319e3ea2ce1f30c2a07cfd6e48"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/Ron-Cytron.html",
+     "at": "2026-12-02T03:13:23+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20260810233019id_/https://engineering.washu.edu/faculty/Ron-Cytron.html",
+     "sha256": "878f350c3ab87feb57f350ef15da02f1fae42192e9d7273e43ce75c7ac8d1153"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://www.cse.wustl.edu/~cytron/",
+     "at": "2026-12-02T03:13:23+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Ron-Cytron.html"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/c/RCytron",
-     "at": "2026-11-07T20:32:25+00:00",
+     "at": "2026-12-02T03:13:23+00:00",
      "result": "listed",
      "urls": [
       "http://www.cs.wustl.edu/~cytron/"
      ]
     },
     {
-     "source": "orcid_researcher_urls",
-     "url": "https://orcid.org/0009-0009-5915-602X/person.json",
-     "at": "2026-11-07T20:32:25+00:00",
-     "result": "no_urls",
-     "sha256": "9c62da59acacb1f45ecf45ada12553466815a6dccc727cc1a4bb89c8e9765062"
-    },
-    {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-07T20:32:25+00:00",
+     "at": "2026-12-02T03:13:23+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "http://www.cs.wustl.edu/~cytron/",
-     "at": "2026-11-07T20:32:28+00:00",
+     "at": "2026-12-02T03:13:24+00:00",
      "result": "ok",
      "via": "dblp_person_url",
      "sha256": "8118324f59db1f7785215ce83bd96b562a8c6f40b5da6ce282f1fe982d612b2e",
      "final_url": "https://www.cs.wustl.edu/~cytron/"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://www.cse.wustl.edu/~cytron/",
+     "at": "2026-12-02T03:13:25+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "8118324f59db1f7785215ce83bd96b562a8c6f40b5da6ce282f1fe982d612b2e",
+     "final_url": "https://www.cse.wustl.edu/~cytron/"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": "https://orcid.org/0009-0009-5915-602X/person.json",
+     "at": "2026-12-02T03:13:25+00:00",
+     "result": "never_contact_host"
     }
    ],
    "places_checked": [
     "candidate_site:ok",
     "dblp_person_url:listed",
     "department_listing:ok",
-    "orcid_researcher_urls:no_urls"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok_wayback",
+    "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-07T20:32:28+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
-   "url": "http://www.cs.wustl.edu/~cytron/",
+   "checked_at": "2026-12-02T03:13:25+00:00",
+   "students_page_status": "no_people_section",
+   "papers_page_status": "no_pubs_page",
+   "url": "http://www.cse.wustl.edu/~cytron/",
    "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "dblp_person_url",
-   "listed_on": null,
+   "found_via": "school_profile_link",
+   "listed_on": "https://engineering.washu.edu/faculty/Ron-Cytron.html",
    "sha256": "8118324f59db1f7785215ce83bd96b562a8c6f40b5da6ce282f1fe982d612b2e",
    "evidence": {
-    "url": "http://www.cs.wustl.edu/~cytron/",
+    "url": "http://www.cse.wustl.edu/~cytron/",
     "sha256": "8118324f59db1f7785215ce83bd96b562a8c6f40b5da6ce282f1fe982d612b2e",
-    "quote": "Ron K. Cytron's Home Page Ron K. Cytron Professor, Computer Science and E"
+    "quote": null
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://www.cse.wustl.edu/~cytron/",
+     "at": "2026-12-02T03:13:23+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Ron-Cytron.html"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
+   "website_note": {
+    "replaced_url": "http://www.cs.wustl.edu/~cytron/",
+    "replaced_sha256": "8118324f59db1f7785215ce83bd96b562a8c6f40b5da6ce282f1fe982d612b2e",
+    "replaced_kind": "pi_homepage",
+    "found_via": "dblp_person_url",
+    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
+    "people_page": null,
+    "alumni_page": null,
+    "pubs_page": null
+   },
    "verified": true,
    "verification_quote": "ron k cytron s home page ron k cytron professor computer science and engineering 304b "
   },
@@ -2066,50 +2154,60 @@
   },
   {
    "pi": "Ulugbek Kamilov",
-   "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-07T20:39:46+00:00",
+   "status": "none_found",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cse.washu.edu/faculty-research/directory.html: ok; department_listing https://cse.wustl.edu/faculty-research/directory.html: ok; school_profile https://engineering.washu.edu/faculty/Ulugbek-Kamilov.html: ok_wayback; school_profile_link https://sites.wustl.edu/cigwww/: listed; 4 further dated checks retained.",
+   "audited_at": "2026-12-02T04:24:42+00:00",
    "checks": [
     {
      "source": "department_listing",
-     "url": "https://cse.wustl.edu/faculty-research/directory.html",
-     "at": "2026-11-07T20:39:14+00:00",
+     "url": "https://cse.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:13:25+00:00",
      "result": "ok",
      "sha256": "dd0a906666b1fa6120e89c287608f2c0a7b273319e3ea2ce1f30c2a07cfd6e48"
     },
     {
+     "source": "department_listing",
+     "url": "https://cse.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:13:26+00:00",
+     "result": "ok",
+     "sha256": "dd0a906666b1fa6120e89c287608f2c0a7b273319e3ea2ce1f30c2a07cfd6e48"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/Ulugbek-Kamilov.html",
+     "at": "2026-12-02T03:19:38+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20250907172003id_/https://engineering.washu.edu/faculty/Ulugbek-Kamilov.html",
+     "sha256": "1b4edb9d20f46c51ccfd396038b6e6be6adfab85faa98524c9e2b89717b514bf"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://sites.wustl.edu/cigwww/",
+     "at": "2026-12-02T03:19:38+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Ulugbek-Kamilov.html"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/73/9223",
-     "at": "2026-11-07T20:39:14+00:00",
+     "at": "2026-12-02T03:19:38+00:00",
      "result": "listed",
      "urls": [
       "https://www.researcherid.com/rid/F-9609-2014"
      ]
     },
     {
-     "source": "orcid_researcher_urls",
-     "url": "https://orcid.org/0000-0001-6770-3278/person.json",
-     "at": "2026-11-07T20:39:15+00:00",
-     "result": "listed",
-     "sha256": "99eccda7daa163e848ae9e9d242bd2665eab23fb2003b25213c27ac34f98b5b5",
-     "urls": [
-      "https://orcid.org/0000-0001-6770-3278",
-      "https://ukmlv.github.io",
-      "https://uw-cig.github.io",
-      "https://x.com/prof_kamilov"
-     ]
-    },
-    {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-07T20:39:15+00:00",
+     "at": "2026-12-02T03:19:38+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "https://www.researcherid.com/rid/F-9609-2014",
-     "at": "2026-11-07T20:39:15+00:00",
+     "at": "2026-12-02T03:19:39+00:00",
      "result": "does_not_name_pi_kept_strong_source",
      "via": "dblp_person_url",
      "sha256": "f38db2f0e23f92546064ea1d2976e081bf9611de7a9951f04e32e518808b25aa",
@@ -2117,79 +2215,36 @@
     },
     {
      "source": "candidate_site",
-     "url": "https://ukmlv.github.io",
-     "at": "2026-11-07T20:39:19+00:00",
-     "result": "ok",
-     "via": "orcid_researcher_url",
-     "sha256": "bda87eb66ec78a3f77d2dc7c47ec5b05e82ba43ab22ca6e21c7e4abe2cfdd5e9",
-     "final_url": "https://kamilov.io/"
+     "url": "https://sites.wustl.edu/cigwww/",
+     "at": "2026-12-02T03:22:08+00:00",
+     "result": "http_410",
+     "via": "school_profile_link",
+     "sha256": "710d07a19a4b7bd10efc89861ec25c4cb25ef574d8036576fd7850b88d943eb6"
     },
     {
-     "source": "candidate_site",
-     "url": "https://uw-cig.github.io",
-     "at": "2026-11-07T20:39:22+00:00",
-     "result": "ok",
-     "via": "orcid_researcher_url",
-     "sha256": "34a82042b13d77eb2692f200b520d9b2c139f5c0db9978ff063f6e7c7b95206e",
-     "final_url": "https://cig.ece.wisc.edu/"
-    },
-    {
-     "source": "people_link",
-     "url": "https://kamilov.io/team/",
-     "at": "2026-11-07T20:39:25+00:00",
-     "result": "ok",
-     "on": "https://ukmlv.github.io",
-     "sha256": "928d51b792a5faef2107caca58c1ca87849a9f3f4acc567b07c4624b735a9481"
-    },
-    {
-     "source": "pubs_link",
-     "url": "https://kamilov.io/publications/",
-     "at": "2026-11-07T20:39:28+00:00",
-     "result": "ok",
-     "on": "https://ukmlv.github.io",
-     "sha256": "914d08b57707b746a4906bc519d44cd3255925b4b644356d3c616bec5fb8e2a4"
-    },
-    {
-     "source": "wayback_cdx",
-     "url": "https://kamilov.io/team/",
-     "at": "2026-11-07T20:39:46+00:00",
-     "result": "0 captures",
-     "frm": 2020
+     "source": "orcid_researcher_urls",
+     "url": "https://orcid.org/0000-0001-6770-3278/person.json",
+     "at": "2026-12-02T03:22:08+00:00",
+     "result": "never_contact_host"
     }
    ],
    "places_checked": [
     "candidate_site:does_not_name_pi_kept_strong_source",
-    "candidate_site:ok",
+    "candidate_site:http_410",
     "dblp_person_url:listed",
     "department_listing:ok",
-    "orcid_researcher_urls:listed",
-    "people_link:ok",
-    "pubs_link:ok",
-    "wayback_cdx:0 captures"
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok_wayback",
+    "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-07T20:39:46+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
-   "url": "https://ukmlv.github.io",
-   "kind": "lab_site",
-   "people_page": "https://kamilov.io/team/",
-   "alumni_page": null,
-   "pubs_page": "https://kamilov.io/publications/",
-   "found_via": "orcid_researcher_url",
-   "listed_on": null,
-   "sha256": "bda87eb66ec78a3f77d2dc7c47ec5b05e82ba43ab22ca6e21c7e4abe2cfdd5e9",
-   "evidence": {
-    "url": "https://ukmlv.github.io",
-    "sha256": "bda87eb66ec78a3f77d2dc7c47ec5b05e82ba43ab22ca6e21c7e4abe2cfdd5e9",
-    "quote": "Ulugbek S. Kamilov Toggle navigation about (current) publications team teachin"
-   },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
-   "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "ulugbek s kamilov toggle navigation about current publications team teaching cv ctrl k ulu"
+   "checked_at": "2026-12-02T03:22:08+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
   },
   {
    "pi": "Caitlin Kelleher",
@@ -2669,9 +2724,9 @@
   {
    "pi": "Alvitta Ottley",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cse.washu.edu/faculty-research/directory.html: ok; department_listing https://cse.wustl.edu/faculty-research/directory.html: ok; dblp_person_url https://dblp.org/pid/121/5542: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-9485-276X/person.json: no_urls.",
-   "audited_at": "2026-11-07T20:41:08+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T04:24:38+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -2705,6 +2760,18 @@
      "url": null,
      "at": "2026-11-07T20:41:08+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://visualdata.wustl.edu/",
+     "at": "2026-12-02T03:30:00+00:00",
+     "sha256": "bcdb8973b767b7c19665800fb80301c8fecb623187ec20b427528d1056494bd7",
+     "name_quote": "Dr. Alvitta Ottley Director Assistant Professor of Computer Science and Engineering",
+     "tie_quote": "The Visual Interface and Behavior Exploration (VIBE) Lab at Washington University in St. Louis",
+     "reviewer": "claude-s3-washu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "Her WashU engineering profile (fetched 2026-11-06) links 'Lab website' http://www.cse.wustl.edu/~alvitta/, a one-line page that meta-refreshes to http://visualdata.wustl.edu (the VIBE Lab), which names her as director. The earlier row 'no_web_presence_found' was wrong."
     }
    ],
    "places_checked": [
@@ -2713,39 +2780,66 @@
     "orcid_researcher_urls:no_urls"
    ],
    "checked_at": "2026-11-07T20:41:08+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://visualdata.wustl.edu/",
+   "kind": "lab_site",
+   "sha256": "bcdb8973b767b7c19665800fb80301c8fecb623187ec20b427528d1056494bd7",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://visualdata.wustl.edu/",
+     "at": "2026-12-02T03:30:00+00:00",
+     "sha256": "bcdb8973b767b7c19665800fb80301c8fecb623187ec20b427528d1056494bd7",
+     "name_quote": "Dr. Alvitta Ottley Director Assistant Professor of Computer Science and Engineering",
+     "tie_quote": "The Visual Interface and Behavior Exploration (VIBE) Lab at Washington University in St. Louis",
+     "reviewer": "claude-s3-washu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "Her WashU engineering profile (fetched 2026-11-06) links 'Lab website' http://www.cse.wustl.edu/~alvitta/, a one-line page that meta-refreshes to http://visualdata.wustl.edu (the VIBE Lab), which names her as director. The earlier row 'no_web_presence_found' was wrong."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Her WashU engineering profile (fetched 2026-11-06) links 'Lab website' http://www.cse.wustl.edu/~alvitta/, a one-line page that meta-refreshes to http://visualdata.wustl.edu (the VIBE Lab), which names her as director. The earlier row 'no_web_presence_found' was wrong.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://visualdata.wustl.edu/",
+    "rejected_url": null
+   },
+   "verification_quote": "s trust perception individual differences people dr alvitta ottley director assistant professor of computer science and engineering mia hine"
   },
   {
    "pi": "Neal Patwari",
    "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-07T20:41:18+00:00",
+   "audited_at": "2026-12-02T04:24:48+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://ese.washu.edu/faculty-research/directory.html",
-     "at": "2026-11-07T20:41:11+00:00",
+     "at": "2026-12-02T03:20:08+00:00",
      "result": "ok",
      "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
     },
     {
      "source": "department_listing",
      "url": "https://cse.wustl.edu/faculty-research/directory.html",
-     "at": "2026-11-07T20:41:11+00:00",
+     "at": "2026-12-02T03:20:08+00:00",
      "result": "ok",
      "sha256": "dd0a906666b1fa6120e89c287608f2c0a7b273319e3ea2ce1f30c2a07cfd6e48"
     },
     {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/45/3974",
-     "at": "2026-11-07T20:41:11+00:00",
+     "at": "2026-12-02T03:20:08+00:00",
      "result": "listed",
      "urls": [
       "https://engineering.wustl.edu/faculty/Neal-Patwari.html",
@@ -2753,57 +2847,56 @@
      ]
     },
     {
-     "source": "orcid_researcher_urls",
-     "url": "https://orcid.org/0000-0003-3440-2043/person.json",
-     "at": "2026-11-07T20:41:11+00:00",
-     "result": "listed",
-     "sha256": "d1079efcdef5ddb0ab16daf5016555cef8104a9d7796d370c7943a3e91b8da66",
-     "urls": [
-      "https://orcid.org/0000-0003-3440-2043",
-      "https://patwarilab.com",
-      "https://scholar.google.com/citations?user=g9yhtN8AAAAJ"
-     ]
-    },
-    {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-07T20:41:11+00:00",
+     "at": "2026-12-02T03:20:08+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "https://span.engineering.wustl.edu/people.html",
-     "at": "2026-11-07T20:41:14+00:00",
+     "at": "2026-12-02T03:20:08+00:00",
      "result": "ok",
      "via": "dblp_person_url",
      "sha256": "778fea08d57ae3d53978036b910582731221d94207839d600cc94ff9098338f9"
     },
     {
-     "source": "candidate_site",
-     "url": "https://patwarilab.com",
-     "at": "2026-11-07T20:41:18+00:00",
-     "result": "does_not_name_pi_kept_strong_source",
-     "via": "orcid_researcher_url",
-     "sha256": "45a7c544f6ea812168e40937c83b21d404c2afea702c30945ca68d2f31e6d1ec",
-     "final_url": "https://patwarilab.com/"
+     "source": "later_sources_skipped",
+     "url": "https://span.engineering.wustl.edu/people.html",
+     "at": "2026-12-02T03:20:08+00:00",
+     "result": "site_proven_by_dblp_person_url",
+     "skipped": [
+      "orcid_researcher_url"
+     ]
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://span.engineering.wustl.edu/people.html",
+     "at": "2026-12-02T03:30:00+00:00",
+     "sha256": "778fea08d57ae3d53978036b910582731221d94207839d600cc94ff9098338f9",
+     "name_quote": "Faculty Neal Patwari I direct the research of the Sensing, People and Networks (SPAN) lab",
+     "tie_quote": "with a brief interlude on the faculty at Washington University in St. Louis between 2019-2024",
+     "reviewer": "claude-s3-washu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "He is listed by the WashU ESE directory only as an adjunct with a mailto link (no profile page, fetched 2026-12-01), so no official page links a site. His SPAN lab people page, on the engineering.wustl.edu host, names him as the lab director and states his WashU faculty interlude 2019-2024; it is the only lab site found (DBLP person page homepage)."
     }
    ],
    "places_checked": [
-    "candidate_site:does_not_name_pi_kept_strong_source",
     "candidate_site:ok",
     "dblp_person_url:listed",
     "department_listing:ok",
-    "orcid_researcher_urls:listed"
+    "later_sources_skipped:site_proven_by_dblp_person_url"
    ],
-   "checked_at": "2026-11-07T20:41:18+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
+   "checked_at": "2026-12-02T03:20:08+00:00",
+   "students_page_status": "no_people_section",
+   "papers_page_status": "no_pubs_page",
    "url": "https://span.engineering.wustl.edu/people.html",
    "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "778fea08d57ae3d53978036b910582731221d94207839d600cc94ff9098338f9",
    "evidence": {
@@ -2811,12 +2904,32 @@
     "sha256": "778fea08d57ae3d53978036b910582731221d94207839d600cc94ff9098338f9",
     "quote": "News Papers People Products Projects Teaching Faculty Neal Patwari I direct the research of the Sensing, People and Networks ("
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://span.engineering.wustl.edu/people.html",
+     "at": "2026-12-02T03:30:00+00:00",
+     "sha256": "778fea08d57ae3d53978036b910582731221d94207839d600cc94ff9098338f9",
+     "name_quote": "Faculty Neal Patwari I direct the research of the Sensing, People and Networks (SPAN) lab",
+     "tie_quote": "with a brief interlude on the faculty at Washington University in St. Louis between 2019-2024",
+     "reviewer": "claude-s3-washu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "He is listed by the WashU ESE directory only as an adjunct with a mailto link (no profile page, fetched 2026-12-01), so no official page links a site. His SPAN lab people page, on the engineering.wustl.edu host, names him as the lab director and states his WashU faculty interlude 2019-2024; it is the only lab site found (DBLP person page homepage)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "He is listed by the WashU ESE directory only as an adjunct with a mailto link (no profile page, fetched 2026-12-01), so no official page links a site. His SPAN lab people page, on the engineering.wustl.edu host, names him as the lab director and states his WashU faculty interlude 2019-2024; it is the only lab site found (DBLP person page homepage).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://span.engineering.wustl.edu/people.html",
+    "rejected_url": null
+   },
    "verification_quote": " news papers people products projects teaching faculty neal patwari i direct the research of the sensing people and networks span lab my exp"
   },
   {
@@ -4383,19 +4496,42 @@
    "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-07T20:49:44+00:00",
+   "audited_at": "2026-12-02T04:25:00+00:00",
    "checks": [
     {
      "source": "department_listing",
-     "url": "https://cse.wustl.edu/faculty-research/directory.html",
-     "at": "2026-11-07T20:48:58+00:00",
+     "url": "https://cse.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:28:24+00:00",
      "result": "ok",
      "sha256": "dd0a906666b1fa6120e89c287608f2c0a7b273319e3ea2ce1f30c2a07cfd6e48"
     },
     {
+     "source": "department_listing",
+     "url": "https://cse.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:28:24+00:00",
+     "result": "ok",
+     "sha256": "dd0a906666b1fa6120e89c287608f2c0a7b273319e3ea2ce1f30c2a07cfd6e48"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/Chenguang-Wang.html",
+     "at": "2026-12-02T03:36:08+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20250425093412id_/https://engineering.washu.edu/faculty/Chenguang-Wang.html",
+     "sha256": "d11fb02fa5430590efcb71e99fff075ef5527d618573a4bdb625fdde4cab8ac1"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://cgraywang.github.io/",
+     "at": "2026-12-02T03:36:08+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Chenguang-Wang.html"
+    },
+    {
      "source": "dblp_person_url",
      "url": "https://dblp.org/pid/62/3432-1",
-     "at": "2026-11-07T20:48:58+00:00",
+     "at": "2026-12-02T03:36:08+00:00",
      "result": "listed",
      "urls": [
       "https://cgraywang.github.io/",
@@ -4406,35 +4542,35 @@
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-11-07T20:48:58+00:00",
+     "at": "2026-12-02T03:36:08+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-11-07T20:48:58+00:00",
+     "at": "2026-12-02T03:36:08+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
-     "url": "https://cgraywang.github.io/",
-     "at": "2026-11-07T20:49:01+00:00",
-     "result": "ok",
-     "via": "dblp_person_url",
-     "sha256": "9494826b804fa78a311dd24bcc911b59cd56344e496c42d94666d3146301f27e"
-    },
-    {
-     "source": "candidate_site",
      "url": "https://sites.google.com/site/raychenguangwang",
-     "at": "2026-11-07T20:49:05+00:00",
+     "at": "2026-12-02T03:36:08+00:00",
      "result": "ok",
      "via": "dblp_person_url",
      "sha256": "79ef7f235fa433be0090bbad4d09e5ddba4be7c36ab54bab058b9425da08f470"
     },
     {
+     "source": "candidate_site",
+     "url": "https://cgraywang.github.io/",
+     "at": "2026-12-02T03:36:09+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "9494826b804fa78a311dd24bcc911b59cd56344e496c42d94666d3146301f27e"
+    },
+    {
      "source": "people_link",
      "url": "https://cgraywang.github.io/people/",
-     "at": "2026-11-07T20:49:05+00:00",
+     "at": "2026-12-02T03:36:11+00:00",
      "result": "ok",
      "on": "https://cgraywang.github.io/",
      "sha256": "67163a7c29efbe9cf69da7f65d8eef5652bfa8986e0d8a4365cf7f33432bc0d6"
@@ -4442,31 +4578,10 @@
     {
      "source": "pubs_link",
      "url": "https://cgraywang.github.io/#publications",
-     "at": "2026-11-07T20:49:08+00:00",
+     "at": "2026-12-02T03:36:11+00:00",
      "result": "ok",
      "on": "https://cgraywang.github.io/",
      "sha256": "9494826b804fa78a311dd24bcc911b59cd56344e496c42d94666d3146301f27e"
-    },
-    {
-     "source": "wayback_cdx",
-     "url": "https://cgraywang.github.io/people/",
-     "at": "2026-11-07T20:49:14+00:00",
-     "result": "2 captures",
-     "frm": 2024
-    },
-    {
-     "source": "wayback_capture",
-     "url": "https://web.archive.org/web/20251014041902id_/https://cgraywang.github.io/people/",
-     "at": "2026-11-07T20:49:32+00:00",
-     "result": "ok_wayback",
-     "sha256": "d9dceabdec7f632e1b01d112a87ab3928544d87dad8f608201e7814752c1762d"
-    },
-    {
-     "source": "wayback_capture",
-     "url": "https://web.archive.org/web/20260122164941id_/https://cgraywang.github.io/people/",
-     "at": "2026-11-07T20:49:44+00:00",
-     "result": "ok_wayback",
-     "sha256": "b47e9f3c2678240c47295ba2f5c3fe64e54ae962473e47e4d4f6dfdd04040cf9"
     }
    ],
    "places_checked": [
@@ -4475,27 +4590,36 @@
     "department_listing:ok",
     "people_link:ok",
     "pubs_link:ok",
-    "wayback_capture:ok_wayback",
-    "wayback_cdx:2 captures"
+    "school_profile:ok_wayback",
+    "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-07T20:49:44+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
+   "checked_at": "2026-12-02T03:36:11+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "audited",
    "url": "https://cgraywang.github.io/",
    "kind": "lab_site",
    "people_page": "https://cgraywang.github.io/people/",
    "alumni_page": null,
    "pubs_page": "https://cgraywang.github.io/#publications",
-   "found_via": "dblp_person_url",
-   "listed_on": null,
+   "found_via": "school_profile_link",
+   "listed_on": "https://engineering.washu.edu/faculty/Chenguang-Wang.html",
    "sha256": "9494826b804fa78a311dd24bcc911b59cd56344e496c42d94666d3146301f27e",
    "evidence": {
     "url": "https://cgraywang.github.io/",
     "sha256": "9494826b804fa78a311dd24bcc911b59cd56344e496c42d94666d3146301f27e",
     "quote": "Chenguang Wang Chenguang Wang News Workshops Publications People Awards Pr"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://cgraywang.github.io/",
+     "at": "2026-12-02T03:36:08+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Chenguang-Wang.html"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
@@ -4663,9 +4787,9 @@
   {
    "pi": "Gregory Kehne",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cse.washu.edu/faculty-research/directory.html: ok; dblp_person_url https://dblp.org/pid/228/6865: no_homepage_url.",
-   "audited_at": "2026-11-07T20:51:02+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T04:25:04+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -4691,6 +4815,18 @@
      "url": null,
      "at": "2026-11-07T20:51:02+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://gregorykehne.com/",
+     "at": "2026-12-02T03:30:00+00:00",
+     "sha256": "c689445abc746ac2dc2eaf1ded1637963ea0501be6d858dd44403395548d14b6",
+     "name_quote": "Gregory Kehne",
+     "tie_quote": "an assistant professor in the department of Computer Science and Engineering at Washington University in St. Louis",
+     "reviewer": "claude-s3-washu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "His WashU engineering profile (fetched 2026-11-06) links 'Lab website' https://gregorykehne.com/; the page names him and his WashU post. The earlier row 'new_arrival_no_site_yet' was stale."
     }
    ],
    "places_checked": [
@@ -4698,20 +4834,47 @@
     "department_listing:ok"
    ],
    "checked_at": "2026-11-07T20:51:02+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
-   "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "website",
+   "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://gregorykehne.com/",
+   "kind": "pi_homepage",
+   "sha256": "c689445abc746ac2dc2eaf1ded1637963ea0501be6d858dd44403395548d14b6",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://gregorykehne.com/",
+     "at": "2026-12-02T03:30:00+00:00",
+     "sha256": "c689445abc746ac2dc2eaf1ded1637963ea0501be6d858dd44403395548d14b6",
+     "name_quote": "Gregory Kehne",
+     "tie_quote": "an assistant professor in the department of Computer Science and Engineering at Washington University in St. Louis",
+     "reviewer": "claude-s3-washu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "His WashU engineering profile (fetched 2026-11-06) links 'Lab website' https://gregorykehne.com/; the page names him and his WashU post. The earlier row 'new_arrival_no_site_yet' was stale."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His WashU engineering profile (fetched 2026-11-06) links 'Lab website' https://gregorykehne.com/; the page names him and his WashU post. The earlier row 'new_arrival_no_site_yet' was stale.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://gregorykehne.com/",
+    "rejected_url": null
+   },
+   "verification_quote": "gregory kehne gregory kehne home publications people teaching cv page title email kehne "
   },
   {
    "pi": "Fuhai Li",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cse.washu.edu/faculty-research/directory.html: ok; dblp_person_url https://dblp.org/pid/36/3924-1: listed; orcid_researcher_urls https://orcid.org/0000-0002-3773-146X/person.json: no_urls.",
-   "audited_at": "2026-11-07T21:19:54+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T04:25:04+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -4743,6 +4906,18 @@
      "url": null,
      "at": "2026-11-07T21:19:54+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://fuhailiailab.github.io",
+     "at": "2026-12-02T03:30:00+00:00",
+     "sha256": "6aae34dd616f2d4de583f9d476e14a7473d76715e9e7397140bc09044d86af21",
+     "name_quote": "Fuhai Li Associate Professor @ WashU",
+     "tie_quote": "Dr. Fuhai Li is an Associate Professor in the Institute for Informatics (I2), Department of Pediatrics, and Department of Computer Science & Engineering (CSE) of Washington University in St Louis",
+     "reviewer": "claude-s3-washu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "His WashU engineering profile (fetched 2026-11-06) links 'Lab website' https://fuhailiailab.github.io; the page names him and his WashU posts. The earlier row 'new_arrival_no_site_yet' was stale."
     }
    ],
    "places_checked": [
@@ -4751,13 +4926,3798 @@
     "orcid_researcher_urls:no_urls"
    ],
    "checked_at": "2026-11-07T21:19:54+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "website",
+   "upstream_audit_reason": "joined in 2025; no school lab site yet",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "https://fuhailiailab.github.io",
+   "kind": "pi_homepage",
+   "sha256": "6aae34dd616f2d4de583f9d476e14a7473d76715e9e7397140bc09044d86af21",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://fuhailiailab.github.io",
+     "at": "2026-12-02T03:30:00+00:00",
+     "sha256": "6aae34dd616f2d4de583f9d476e14a7473d76715e9e7397140bc09044d86af21",
+     "name_quote": "Fuhai Li Associate Professor @ WashU",
+     "tie_quote": "Dr. Fuhai Li is an Associate Professor in the Institute for Informatics (I2), Department of Pediatrics, and Department of Computer Science & Engineering (CSE) of Washington University in St Louis",
+     "reviewer": "claude-s3-washu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "His WashU engineering profile (fetched 2026-11-06) links 'Lab website' https://fuhailiailab.github.io; the page names him and his WashU posts. The earlier row 'new_arrival_no_site_yet' was stale."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His WashU engineering profile (fetched 2026-11-06) links 'Lab website' https://fuhailiailab.github.io; the page names him and his WashU posts. The earlier row 'new_arrival_no_site_yet' was stale.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://fuhailiailab.github.io",
+    "rejected_url": null
+   },
+   "verification_quote": "about fuhailiai lab fuhailiailab washu you are using an outdated browser please upgrade you"
+  },
+  {
+   "pi": "Mark A. Anastasio",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T04:24:17+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://ese.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:03+00:00",
+     "result": "ok",
+     "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://bulletin.wustl.edu/about/prior/Bulletin_2018-19_grad_engineering.pdf",
+     "at": "2026-12-02T03:02:10+00:00",
+     "result": "ok",
+     "sha256": "27bc5d8adff264e8566dd8b4fd9dd2f246eaccd014d77ef36c35edc6d548df5b"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/Mark-Anastasio.html",
+     "at": "2026-12-02T03:02:15+00:00",
+     "result": "ok",
+     "sha256": "1267685cc9d2dfe8f0b42069009b76251bffa5d2d5928935d2c8af420f0b9369"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://anastasiolab.wustl.edu",
+     "at": "2026-12-02T03:02:15+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Mark-Anastasio.html"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/00/819",
+     "at": "2026-12-02T03:02:15+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T03:02:15+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "pi_evidence_url",
+     "url": "https://engineering.washu.edu/faculty/Mark-Anastasio.html",
+     "at": "2026-12-02T03:02:15+00:00",
+     "result": "listed"
+    },
+    {
+     "source": "pi_evidence_url",
+     "url": "https://engineering.washu.edu/faculty/Mark-Anastasio.html",
+     "at": "2026-12-02T03:02:15+00:00",
+     "result": "listed"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://anastasiolab.wustl.edu",
+     "at": "2026-12-02T03:02:16+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "a9d5ae7f3a73f7bda2555c9dfbeae95c5fbb0e540e1d23cc6c5f67c0344e2e1f"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://anastasiolab.wustl.edu",
+     "at": "2026-12-02T03:02:16+00:00",
+     "result": "site_proven_by_school_profile_link",
+     "skipped": [
+      "orcid_researcher_url"
+     ]
+    },
+    {
+     "source": "people_link",
+     "url": "https://anastasiolab.wustl.edu/lab-members/",
+     "at": "2026-12-02T03:02:20+00:00",
+     "result": "ok",
+     "on": "https://anastasiolab.wustl.edu",
+     "sha256": "0d2aae45394bdf60e5b074d25f35da95a10e6a0fea7c2770a29635aa1a10d591"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://anastasiolab.wustl.edu/recent-publications/",
+     "at": "2026-12-02T03:02:22+00:00",
+     "result": "ok",
+     "on": "https://anastasiolab.wustl.edu",
+     "sha256": "f541cb8733528b35563239880c80a4e0c6f52a6be35fc8b7be44d7b534edc674"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "dblp_person_url:no_homepage_url",
+    "department_listing:ok",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "people_link:ok",
+    "pi_evidence_url:listed",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:02:22+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "audited",
+   "url": "https://anastasiolab.wustl.edu",
+   "kind": "lab_site",
+   "people_page": "https://anastasiolab.wustl.edu/lab-members/",
+   "alumni_page": null,
+   "pubs_page": "https://anastasiolab.wustl.edu/recent-publications/",
+   "found_via": "school_profile_link",
+   "listed_on": "https://engineering.washu.edu/faculty/Mark-Anastasio.html",
+   "sha256": "a9d5ae7f3a73f7bda2555c9dfbeae95c5fbb0e540e1d23cc6c5f67c0344e2e1f",
+   "evidence": {
+    "url": "https://anastasiolab.wustl.edu",
+    "sha256": "a9d5ae7f3a73f7bda2555c9dfbeae95c5fbb0e540e1d23cc6c5f67c0344e2e1f",
+    "quote": "nd Computer Science. The CISL is directed by Professor Mark Anastasio and funded by the National Institute of Health an the Natio"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://anastasiolab.wustl.edu",
+     "at": "2026-12-02T03:02:15+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Mark-Anastasio.html"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "and computer science the cisl is directed by professor mark anastasio and funded by the national institute of health an the national science"
+  },
+  {
+   "pi": "Barani Raman",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T04:24:18+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://bme.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:07+00:00",
+     "result": "ok",
+     "sha256": "94d010b028d65607746893bb727c8c74379456c3d075c26b073d85611731c436"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://ese.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:07+00:00",
+     "result": "ok",
+     "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/Barani-Raman.html",
+     "at": "2026-12-02T03:02:11+00:00",
+     "result": "ok",
+     "sha256": "285346f7cff57c4bef7b961b2a1bd1ab687b3e09bcd2b11b3a5168bf0f08fd15"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://ramanlab.wustl.edu",
+     "at": "2026-12-02T03:02:11+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Barani-Raman.html"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/56/1641",
+     "at": "2026-12-02T03:02:11+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:02:11+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5002772221",
+     "at": "2026-12-02T03:02:11+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://ramanlab.wustl.edu",
+     "at": "2026-12-02T03:02:12+00:00",
+     "result": "does_not_name_pi_kept_strong_source",
+     "via": "school_profile_link",
+     "sha256": "0c6e25344797a71e974724688a23b0b2b21ba4b7f04511cfdfa6469d720778e5"
+    },
+    {
+     "source": "people_link",
+     "url": "https://ramanlab.wustl.edu/people-page/",
+     "at": "2026-12-02T03:02:17+00:00",
+     "result": "ok",
+     "on": "https://ramanlab.wustl.edu",
+     "sha256": "15c71fcc2f9dddbffbd04fbdd5177b97c00b25fc7fabd7e724729bda06220c7b"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://ramanlab.wustl.edu/publications/",
+     "at": "2026-12-02T03:02:20+00:00",
+     "result": "ok",
+     "on": "https://ramanlab.wustl.edu",
+     "sha256": "5fdf859813f1cd13f79f7db249c8a7eee96e87f9570ee117ea3eb56c391be8a8"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:does_not_name_pi_kept_strong_source",
+    "dblp_person_url:no_homepage_url",
+    "department_listing:ok",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:02:20+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "audited",
+   "url": "https://ramanlab.wustl.edu",
+   "kind": "lab_site",
+   "people_page": "https://ramanlab.wustl.edu/people-page/",
+   "alumni_page": null,
+   "pubs_page": "https://ramanlab.wustl.edu/publications/",
+   "found_via": "school_profile_link",
+   "listed_on": "https://engineering.washu.edu/faculty/Barani-Raman.html",
+   "sha256": "0c6e25344797a71e974724688a23b0b2b21ba4b7f04511cfdfa6469d720778e5",
+   "evidence": {
+    "url": "https://ramanlab.wustl.edu",
+    "sha256": "0c6e25344797a71e974724688a23b0b2b21ba4b7f04511cfdfa6469d720778e5",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://ramanlab.wustl.edu",
+     "at": "2026-12-02T03:02:11+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Barani-Raman.html"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verified_via": {
+    "source": "people_link",
+    "url": "https://ramanlab.wustl.edu/people-page/",
+    "sha256": "15c71fcc2f9dddbffbd04fbdd5177b97c00b25fc7fabd7e724729bda06220c7b"
+   },
+   "verification_quote": "ng people news contact us open search people faculty barani raman professor email barani nospam wustl edu department of biomedical engineeri"
+  },
+  {
+   "pi": "Aaron Bobick",
+   "status": "none_found",
+   "reason_code": "host_access_blocked",
+   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cse.washu.edu/faculty-research/directory.html: ok; department_listing https://cse.wustl.edu/faculty-research/directory.html: ok; school_profile https://engineering.washu.edu/faculty/Aaron-Bobick.html: ok; dblp_person_url https://dblp.org/pid/b/AaronFBobick: listed; 2 further dated checks retained.",
+   "audited_at": "2026-12-02T04:24:18+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://cse.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:07:03+00:00",
+     "result": "ok",
+     "sha256": "dd0a906666b1fa6120e89c287608f2c0a7b273319e3ea2ce1f30c2a07cfd6e48"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://cse.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:07:03+00:00",
+     "result": "ok",
+     "sha256": "dd0a906666b1fa6120e89c287608f2c0a7b273319e3ea2ce1f30c2a07cfd6e48"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/Aaron-Bobick.html",
+     "at": "2026-12-02T03:07:04+00:00",
+     "result": "ok",
+     "sha256": "83011548d22b7ac5191abd037ab150fafc0463d0538a04b5d001a0bb88c435fa"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/b/AaronFBobick",
+     "at": "2026-12-02T03:07:04+00:00",
+     "result": "listed",
+     "urls": [
+      "https://engineering.wustl.edu/Profiles/Pages/Aaron-Bobick.aspx",
+      "http://www-static.cc.gatech.edu/~afb/"
+     ]
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:07:04+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T03:07:04+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://engineering.wustl.edu/Profiles/Pages/Aaron-Bobick.aspx",
+     "at": "2026-12-02T03:07:06+00:00",
+     "result": "redirects_to_school_profile",
+     "via": "dblp_person_url",
+     "final_url": "https://engineering.washu.edu/faculty/Aaron-Bobick.html",
+     "sha256": "83011548d22b7ac5191abd037ab150fafc0463d0538a04b5d001a0bb88c435fa"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://www-static.cc.gatech.edu/~afb/",
+     "at": "2026-12-02T03:08:06+00:00",
+     "result": "robots_unknown",
+     "via": "dblp_person_url"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:redirects_to_school_profile",
+    "candidate_site:robots_unknown",
+    "dblp_person_url:listed",
+    "department_listing:ok",
+    "school_profile:ok"
+   ],
+   "checked_at": "2026-12-02T03:08:06+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
    "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
+   "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Shantanu Chakrabartty",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T04:24:23+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://ese.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:23+00:00",
+     "result": "ok",
+     "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://ese.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:23+00:00",
+     "result": "robots_disallowed"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/Shantanu-Chakrabartty.html",
+     "at": "2026-12-02T03:02:30+00:00",
+     "result": "ok",
+     "sha256": "1775d07579830765dae256c33c793353451392349b5b062b9a9e5b1c402fa13c"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://aimlab.wustl.edu",
+     "at": "2026-12-02T03:02:30+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Shantanu-Chakrabartty.html"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/39/1540",
+     "at": "2026-12-02T03:02:30+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:02:30+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5034498144",
+     "at": "2026-12-02T03:02:30+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://aimlab.wustl.edu",
+     "at": "2026-12-02T03:02:33+00:00",
+     "result": "does_not_name_pi_kept_strong_source",
+     "via": "school_profile_link",
+     "sha256": "537ca4a79e748ae83eb5e6fb73de5b99f94547023e0fb44116100d8504225108"
+    },
+    {
+     "source": "people_link",
+     "url": "https://aimlab.wustl.edu/home-2-2/team/",
+     "at": "2026-12-02T03:02:37+00:00",
+     "result": "ok",
+     "on": "https://aimlab.wustl.edu",
+     "sha256": "48a5b873de64690b82d962b1b60c04b3ff89710c356ddbeb2172e4c7f4519426"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://aimlab.wustl.edu/home-2-2/publications/",
+     "at": "2026-12-02T03:02:40+00:00",
+     "result": "ok",
+     "on": "https://aimlab.wustl.edu",
+     "sha256": "e55b742c444ca9e7fa28d1ca657c4f71ad1b9ec383ef88617127d265f5ccf118"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:does_not_name_pi_kept_strong_source",
+    "dblp_person_url:no_homepage_url",
+    "department_listing:ok",
+    "department_listing:robots_disallowed",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:02:40+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "audited",
+   "url": "https://aimlab.wustl.edu",
+   "kind": "lab_site",
+   "people_page": "https://aimlab.wustl.edu/home-2-2/team/",
+   "alumni_page": null,
+   "pubs_page": "https://aimlab.wustl.edu/home-2-2/publications/",
+   "found_via": "school_profile_link",
+   "listed_on": "https://engineering.washu.edu/faculty/Shantanu-Chakrabartty.html",
+   "sha256": "537ca4a79e748ae83eb5e6fb73de5b99f94547023e0fb44116100d8504225108",
+   "evidence": {
+    "url": "https://aimlab.wustl.edu",
+    "sha256": "537ca4a79e748ae83eb5e6fb73de5b99f94547023e0fb44116100d8504225108",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://aimlab.wustl.edu",
+     "at": "2026-12-02T03:02:30+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Shantanu-Chakrabartty.html"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verified_via": {
+    "source": "people_link",
+    "url": "https://aimlab.wustl.edu/home-2-2/team/",
+    "sha256": "48a5b873de64690b82d962b1b60c04b3ff89710c356ddbeb2172e4c7f4519426"
+   },
+   "verification_quote": "ions news open search about us current lab members shantanu chakrabartty principal investigator and director resume murphey kilgore m s cand"
+  },
+  {
+   "pi": "Robert Pless",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T04:24:35+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://bulletin.wustl.edu/about/prior/Bulletin_2016-17_grad_engineering.pdf",
+     "at": "2026-12-02T03:08:06+00:00",
+     "result": "ok",
+     "sha256": "c0c3071bc84ba93e1008aa667bf44f7ba402f00065503da3d6f08e5658a55f1f"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/76/1967",
+     "at": "2026-12-02T03:08:07+00:00",
+     "result": "listed",
+     "urls": [
+      "http://www.cs.wustl.edu/~pless/"
+     ]
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5051490260",
+     "at": "2026-12-02T03:08:07+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://www.cs.wustl.edu/~pless/",
+     "at": "2026-12-02T03:16:09+00:00",
+     "result": "ok_wayback",
+     "via": "dblp_person_url",
+     "capture_url": "https://web.archive.org/web/20170707142200id_/http://www.cs.wustl.edu/~pless/",
+     "sha256": "be9811f68e75e0a35a9c24e4d0c47a8039a41ac4519d87a563c1c5619ee1b426",
+     "final_url": "https://web.archive.org/web/20170707142200id_/http://www.cs.wustl.edu/~pless/"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": "https://orcid.org/0000-0001-5775-8216/person.json",
+     "at": "2026-12-02T03:16:09+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.cs.wustl.edu/~pless/",
+     "at": "2026-12-02T03:30:00+00:00",
+     "sha256": "be9811f68e75e0a35a9c24e4d0c47a8039a41ac4519d87a563c1c5619ee1b426",
+     "name_quote": "robert pless - washington university - computer vision",
+     "tie_quote": "professor computer science & eng. washington university pless@cse.wustl.edu 404 Jolley Hall",
+     "reviewer": "claude-s3-washu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "He left WashU, so his school profile is gone (404); the Wayback copy of his WashU engineering profile of 2016-01-05 (sha256 1b398ba550c1e56ab3febd90fc9bb4faa161e4c2d683269ff7658e716d1ba9c3) links 'Lab Website' http://www.cse.wustl.edu/~pless/, whose archived page (2017-07-07) names him and his WashU post."
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok_wayback",
+    "dblp_person_url:listed",
+    "department_listing:ok",
+    "orcid_researcher_urls:never_contact_host"
+   ],
+   "checked_at": "2026-12-02T03:16:09+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "no_pubs_page",
+   "url": "http://www.cs.wustl.edu/~pless/",
+   "kind": "pi_homepage",
+   "people_page": "http://www.cs.wustl.edu/~pless/",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "be9811f68e75e0a35a9c24e4d0c47a8039a41ac4519d87a563c1c5619ee1b426",
+   "evidence": {
+    "url": "http://www.cs.wustl.edu/~pless/",
+    "sha256": "be9811f68e75e0a35a9c24e4d0c47a8039a41ac4519d87a563c1c5619ee1b426",
+    "quote": "robert pless - washington university - computer vision robert pless prof",
+    "capture_url": "https://web.archive.org/web/20170707142200id_/http://www.cs.wustl.edu/~pless/"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.cs.wustl.edu/~pless/",
+     "at": "2026-12-02T03:30:00+00:00",
+     "sha256": "be9811f68e75e0a35a9c24e4d0c47a8039a41ac4519d87a563c1c5619ee1b426",
+     "name_quote": "robert pless - washington university - computer vision",
+     "tie_quote": "professor computer science & eng. washington university pless@cse.wustl.edu 404 Jolley Hall",
+     "reviewer": "claude-s3-washu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "He left WashU, so his school profile is gone (404); the Wayback copy of his WashU engineering profile of 2016-01-05 (sha256 1b398ba550c1e56ab3febd90fc9bb4faa161e4c2d683269ff7658e716d1ba9c3) links 'Lab Website' http://www.cse.wustl.edu/~pless/, whose archived page (2017-07-07) names him and his WashU post."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "He left WashU, so his school profile is gone (404); the Wayback copy of his WashU engineering profile of 2016-01-05 (sha256 1b398ba550c1e56ab3febd90fc9bb4faa161e4c2d683269ff7658e716d1ba9c3) links 'Lab Website' http://www.cse.wustl.edu/~pless/, whose archived page (2017-07-07) names him and his WashU post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.cs.wustl.edu/~pless/",
+    "rejected_url": null
+   },
+   "verification_quote": "robert pless washington university computer vision robert pless professor computer scie"
+  },
+  {
+   "pi": "Sanmay Das",
+   "status": "none_found",
+   "reason_code": "no_web_presence_found",
+   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://bulletin.wustl.edu/about/prior/Bulletin_2019-20_grad_engineering.pdf: ok; department_listing https://bulletin.wustl.edu/about/prior/Bulletin_2018-19_grad_engineering.pdf: ok; dblp_person_url https://dblp.org/pid/30/2277: no_homepage_url.",
+   "audited_at": "2026-12-02T04:24:36+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://bulletin.wustl.edu/about/prior/Bulletin_2019-20_grad_engineering.pdf",
+     "at": "2026-12-02T03:02:14+00:00",
+     "result": "ok",
+     "sha256": "a24de264a3637bf48a52e6ed55b7c3ac97c417da68d8c23fee8bcfc04c4a3b4b"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://bulletin.wustl.edu/about/prior/Bulletin_2018-19_grad_engineering.pdf",
+     "at": "2026-12-02T03:02:15+00:00",
+     "result": "ok",
+     "sha256": "27bc5d8adff264e8566dd8b4fd9dd2f246eaccd014d77ef36c35edc6d548df5b"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/30/2277",
+     "at": "2026-12-02T03:02:17+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:02:17+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5046273513",
+     "at": "2026-12-02T03:02:17+00:00",
+     "result": "no_homepage_field_in_schema"
+    }
+   ],
+   "places_checked": [
+    "dblp_person_url:no_homepage_url",
+    "department_listing:ok"
+   ],
+   "checked_at": "2026-12-02T03:02:17+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "evidence_gaps": []
+  },
+  {
+   "pi": "Yasutaka Furukawa",
+   "status": "none_found",
+   "reason_code": "no_web_presence_found",
+   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://bulletin.wustl.edu/about/prior/Bulletin_2016-17_grad_engineering.pdf: ok.",
+   "audited_at": "2026-12-02T04:24:36+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://bulletin.wustl.edu/about/prior/Bulletin_2016-17_grad_engineering.pdf",
+     "at": "2026-12-02T03:02:04+00:00",
+     "result": "ok",
+     "sha256": "c0c3071bc84ba93e1008aa667bf44f7ba402f00065503da3d6f08e5658a55f1f"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-12-02T03:02:09+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:02:09+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5067250964",
+     "at": "2026-12-02T03:02:09+00:00",
+     "result": "no_homepage_field_in_schema"
+    }
+   ],
+   "places_checked": [
+    "department_listing:ok"
+   ],
+   "checked_at": "2026-12-02T03:02:04+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "no homepage or lab site at any source checked",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Benjamin Moseley",
+   "status": "none_found",
+   "reason_code": "site_at_other_institution",
+   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://bulletin.wustl.edu/about/prior/Bulletin_2017-18_grad_engineering.pdf: ok; department_listing https://bulletin.wustl.edu/about/prior/Bulletin_2016-17_grad_engineering.pdf: ok; dblp_person_url https://dblp.org/pid/28/5638: listed; candidate_site https://www.andrew.cmu.edu/user/moseleyb/: ok; 3 further dated checks retained.",
+   "audited_at": "2026-12-02T04:24:38+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://bulletin.wustl.edu/about/prior/Bulletin_2017-18_grad_engineering.pdf",
+     "at": "2026-12-02T03:16:09+00:00",
+     "result": "ok",
+     "sha256": "2ffb7753320ec647246271ccf9aa990e53267551d964c81caecdc478d61e5115"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://bulletin.wustl.edu/about/prior/Bulletin_2016-17_grad_engineering.pdf",
+     "at": "2026-12-02T03:16:10+00:00",
+     "result": "ok",
+     "sha256": "c0c3071bc84ba93e1008aa667bf44f7ba402f00065503da3d6f08e5658a55f1f"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/28/5638",
+     "at": "2026-12-02T03:16:10+00:00",
+     "result": "listed",
+     "urls": [
+      "https://www.andrew.cmu.edu/user/moseleyb/"
+     ]
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T03:16:10+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.andrew.cmu.edu/user/moseleyb/",
+     "at": "2026-12-02T03:16:14+00:00",
+     "result": "ok",
+     "via": "dblp_person_url",
+     "sha256": "9fd05e0abbf8b2f841227475107bf6378711a48748fd9712206c2d09f8eeac86"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": "https://orcid.org/0000-0001-8162-017X/person.json",
+     "at": "2026-12-02T03:16:14+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "alumni_link",
+     "url": "https://www.andrew.cmu.edu/user/moseleyb/research.html#phd-students",
+     "at": "2026-12-02T03:16:17+00:00",
+     "result": "ok",
+     "on": "https://www.andrew.cmu.edu/user/moseleyb/",
+     "sha256": "a950eb3c84409b049c60c33c02d5390e1d943702d8eb68d5501da1e4ca862eac"
+    },
+    {
+     "source": "alumni_subpages",
+     "url": "https://www.andrew.cmu.edu/user/moseleyb/research.html#phd-students",
+     "at": "2026-12-02T03:16:20+00:00",
+     "result": "1 of 1 alumni sub-pages fetched"
+    }
+   ],
+   "places_checked": [
+    "alumni_link:ok",
+    "alumni_subpages:1 of 1 alumni sub-pages fetched",
+    "candidate_site:ok",
+    "dblp_person_url:listed",
+    "department_listing:ok",
+    "orcid_researcher_urls:never_contact_host"
+   ],
+   "checked_at": "2026-12-02T03:16:20+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "url": "https://www.andrew.cmu.edu/user/moseleyb/",
+   "kind": "other_institution_site",
+   "people_page": "https://www.andrew.cmu.edu/user/moseleyb/",
+   "alumni_page": "https://www.andrew.cmu.edu/user/moseleyb/research.html#phd-students",
+   "pubs_page": null,
+   "found_via": "dblp_person_url",
+   "listed_on": null,
+   "sha256": "9fd05e0abbf8b2f841227475107bf6378711a48748fd9712206c2d09f8eeac86",
+   "evidence": {
+    "url": "https://www.andrew.cmu.edu/user/moseleyb/",
+    "sha256": "9fd05e0abbf8b2f841227475107bf6378711a48748fd9712206c2d09f8eeac86",
+    "quote": "Ben Moseley · Carnegie Mellon University Skip to content Menu Home Rese"
+   },
+   "coverage": "reason",
+   "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
+   "reason_type": "other_institution",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Mark A. Franklin",
+   "status": "none_found",
+   "reason_code": "no_web_presence_found",
+   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://bulletin.wustl.edu/about/prior/Bulletin_2018-19_grad_engineering.pdf: ok; department_listing https://bulletin.wustl.edu/about/prior/Bulletin_2017-18_grad_engineering.pdf: ok.",
+   "audited_at": "2026-12-02T04:24:38+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://bulletin.wustl.edu/about/prior/Bulletin_2018-19_grad_engineering.pdf",
+     "at": "2026-12-02T03:02:18+00:00",
+     "result": "ok",
+     "sha256": "27bc5d8adff264e8566dd8b4fd9dd2f246eaccd014d77ef36c35edc6d548df5b"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://bulletin.wustl.edu/about/prior/Bulletin_2017-18_grad_engineering.pdf",
+     "at": "2026-12-02T03:02:21+00:00",
+     "result": "ok",
+     "sha256": "2ffb7753320ec647246271ccf9aa990e53267551d964c81caecdc478d61e5115"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-12-02T03:02:28+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:02:28+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T03:02:28+00:00",
+     "result": "no_homepage_field_in_schema"
+    }
+   ],
+   "places_checked": [
+    "department_listing:ok"
+   ],
+   "checked_at": "2026-12-02T03:02:21+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "no homepage or lab site at any source checked",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Arye Nehorai",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T04:24:38+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://ese.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:15+00:00",
+     "result": "ok",
+     "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://ese.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:15+00:00",
+     "result": "robots_disallowed"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/Arye-Nehorai.html",
+     "at": "2026-12-02T03:02:19+00:00",
+     "result": "ok",
+     "sha256": "898c87cb77313b1165435d850c0ba52b2e5958125d9e7566cb9ddec172e63ef1"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.ese.wustl.edu/~nehorai/research.html",
+     "at": "2026-12-02T03:02:19+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Arye-Nehorai.html"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/n/AryeNehorai",
+     "at": "2026-12-02T03:02:19+00:00",
+     "result": "listed",
+     "urls": [
+      "https://www.ese.wustl.edu/~nehorai/"
+     ]
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5031212309",
+     "at": "2026-12-02T03:02:19+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.ese.wustl.edu/~nehorai/",
+     "at": "2026-12-02T03:02:23+00:00",
+     "result": "ok",
+     "via": "dblp_person_url",
+     "sha256": "6ee635f0164a0c07f977904d99442319d08ba6261f9ea9d2e527fe9c969a1d9b"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.ese.wustl.edu/~nehorai/research.html",
+     "at": "2026-12-02T03:02:23+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "55ed7944800be4cdf80e9abaef6c4c8bd5420ae7cd59d8119e2cca4a3864649e"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": "https://orcid.org/0000-0002-9055-9865/person.json",
+     "at": "2026-12-02T03:02:23+00:00",
+     "result": "never_contact_host"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "dblp_person_url:listed",
+    "department_listing:ok",
+    "department_listing:robots_disallowed",
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:02:23+00:00",
+   "students_page_status": "no_people_section",
+   "papers_page_status": "no_pubs_page",
+   "url": "https://www.ese.wustl.edu/~nehorai/research.html",
+   "kind": "pi_homepage",
+   "found_via": "school_profile_link",
+   "listed_on": "https://engineering.washu.edu/faculty/Arye-Nehorai.html",
+   "sha256": "55ed7944800be4cdf80e9abaef6c4c8bd5420ae7cd59d8119e2cca4a3864649e",
+   "evidence": {
+    "url": "https://www.ese.wustl.edu/~nehorai/research.html",
+    "sha256": "55ed7944800be4cdf80e9abaef6c4c8bd5420ae7cd59d8119e2cca4a3864649e",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://www.ese.wustl.edu/~nehorai/research.html",
+     "at": "2026-12-02T03:02:19+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Arye-Nehorai.html"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "website_note": {
+    "replaced_url": "https://www.ese.wustl.edu/~nehorai/",
+    "replaced_sha256": "6ee635f0164a0c07f977904d99442319d08ba6261f9ea9d2e527fe9c969a1d9b",
+    "replaced_kind": "pi_homepage",
+    "found_via": "dblp_person_url",
+    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
+    "people_page": null,
+    "alumni_page": null,
+    "pubs_page": null
+   },
+   "verified": true,
+   "verification_quote": "professor arye nehorai research home profile research grants muri darpa publications students s"
+  },
+  {
+   "pi": "Joseph O'Sullivan",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T04:24:39+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://ese.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:23+00:00",
+     "result": "ok",
+     "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://ese.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:24+00:00",
+     "result": "robots_disallowed"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/Joseph-OSullivan.html",
+     "at": "2026-12-02T03:02:33+00:00",
+     "result": "ok",
+     "sha256": "3ebdb054454165f6071d6b1b27d3fbfa7950138b3ec7de149fe28ccc3cb57aa7"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.ese.wustl.edu/~jao/",
+     "at": "2026-12-02T03:02:33+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Joseph-OSullivan.html"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/38/2124",
+     "at": "2026-12-02T03:02:33+00:00",
+     "result": "listed",
+     "urls": [
+      "http://www.essrl.wustl.edu/~jao/"
+     ]
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T03:02:33+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://www.essrl.wustl.edu/~jao/",
+     "at": "2026-12-02T03:02:39+00:00",
+     "result": "robots_disallowed",
+     "via": "dblp_person_url"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.ese.wustl.edu/~jao/",
+     "at": "2026-12-02T03:02:39+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "5b2c10da11ed87b9eb999d25993e63ecc2b79195b5117488adb7458fbf4c4b8f"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": "https://orcid.org/0000-0003-1510-4876/person.json",
+     "at": "2026-12-02T03:02:39+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "people_link",
+     "url": "https://www.ese.wustl.edu/~jao/students.html",
+     "at": "2026-12-02T03:02:39+00:00",
+     "result": "ok",
+     "on": "https://www.ese.wustl.edu/~jao/",
+     "sha256": "9deb909dd9edc79556510dfa15cb4bef0e0f562a230cee51a526c415ba44ee18"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://www.ese.wustl.edu/~jao/publications.html",
+     "at": "2026-12-02T03:02:40+00:00",
+     "result": "ok",
+     "on": "https://www.ese.wustl.edu/~jao/",
+     "sha256": "9a84e766806425de89ce24ca63e127fb63b270914b668fbd9f1e3c495723bbec"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "candidate_site:robots_disallowed",
+    "dblp_person_url:listed",
+    "department_listing:ok",
+    "department_listing:robots_disallowed",
+    "orcid_researcher_urls:never_contact_host",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:02:40+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "audited",
+   "url": "https://www.ese.wustl.edu/~jao/",
+   "kind": "pi_homepage",
+   "people_page": "https://www.ese.wustl.edu/~jao/students.html",
+   "alumni_page": null,
+   "pubs_page": "https://www.ese.wustl.edu/~jao/publications.html",
+   "found_via": "school_profile_link",
+   "listed_on": "https://engineering.washu.edu/faculty/Joseph-OSullivan.html",
+   "sha256": "5b2c10da11ed87b9eb999d25993e63ecc2b79195b5117488adb7458fbf4c4b8f",
+   "evidence": {
+    "url": "https://www.ese.wustl.edu/~jao/",
+    "sha256": "5b2c10da11ed87b9eb999d25993e63ecc2b79195b5117488adb7458fbf4c4b8f",
+    "quote": "tems and S ignals R esearch L aboratory Professor Joseph A. O'Sullivan Homepage Joseph A. O'Sullivan Professor of Electrical and S"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://www.ese.wustl.edu/~jao/",
+     "at": "2026-12-02T03:02:33+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Joseph-OSullivan.html"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "ems and s ignals r esearch l aboratory professor joseph a o sullivan homepage center for security technologies joseph a o sullivan professor"
+  },
+  {
+   "pi": "Heinz Schaettler",
+   "status": "none_found",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ese.washu.edu/faculty-research/directory.html: ok; department_listing https://ese.wustl.edu/faculty-research/directory.html: robots_disallowed; school_profile https://engineering.washu.edu/faculty/Heinz-Schaettler.html: ok; dblp_person_url https://dblp.org/pid/12/3364: listed; 2 further dated checks retained.",
+   "audited_at": "2026-12-02T04:24:39+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://ese.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:03:31+00:00",
+     "result": "ok",
+     "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://ese.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:03:31+00:00",
+     "result": "robots_disallowed"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/Heinz-Schaettler.html",
+     "at": "2026-12-02T03:03:32+00:00",
+     "result": "ok",
+     "sha256": "35fb8581dc70ff328cec7c2596322b20a47c3b416b45b25997890595b6758159"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/12/3364",
+     "at": "2026-12-02T03:03:32+00:00",
+     "result": "listed",
+     "urls": [
+      "http://ese.wustl.edu/people/Pages/faculty-bio.aspx?faculty=12"
+     ]
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:03:32+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T03:03:32+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "pi_evidence_url",
+     "url": "https://engineering.washu.edu/faculty/Heinz-Schaettler.html",
+     "at": "2026-12-02T03:03:32+00:00",
+     "result": "listed"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://ese.wustl.edu/people/Pages/faculty-bio.aspx?faculty=12",
+     "at": "2026-12-02T03:03:38+00:00",
+     "result": "robots_disallowed",
+     "via": "dblp_person_url"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:robots_disallowed",
+    "dblp_person_url:listed",
+    "department_listing:ok",
+    "department_listing:robots_disallowed",
+    "pi_evidence_url:listed",
+    "school_profile:ok"
+   ],
+   "checked_at": "2026-12-02T03:03:38+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Jr-Shin Li",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T04:24:39+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://ese.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:29+00:00",
+     "result": "ok",
+     "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://ese.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:29+00:00",
+     "result": "robots_disallowed"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/Jr-Shin-Li.html",
+     "at": "2026-12-02T03:02:30+00:00",
+     "result": "ok",
+     "sha256": "173214b8e18278b750671d67b4aa1ecf9a0a7ee8724dc6642d08cdc78b1b02a0"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://www.ese.wustl.edu/~jsli/AMLab/Home.html",
+     "at": "2026-12-02T03:02:30+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Jr-Shin-Li.html"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/14/8690",
+     "at": "2026-12-02T03:02:30+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T03:02:30+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://www.ese.wustl.edu/~jsli/AMLab/Home.html",
+     "at": "2026-12-02T03:02:30+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "c73265e352229ce4f6a9fafd1eef4e70efce9b3b1544ef5bdf3092c3d22f16d0"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": "https://orcid.org/0000-0001-6693-3979/person.json",
+     "at": "2026-12-02T03:02:30+00:00",
+     "result": "never_contact_host"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "dblp_person_url:no_homepage_url",
+    "department_listing:ok",
+    "department_listing:robots_disallowed",
+    "orcid_researcher_urls:never_contact_host",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:02:30+00:00",
+   "students_page_status": "no_people_section",
+   "papers_page_status": "no_pubs_page",
+   "url": "http://www.ese.wustl.edu/~jsli/AMLab/Home.html",
+   "kind": "pi_homepage",
+   "people_page": "http://www.ese.wustl.edu/~jsli/AMLab/Home.html",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "school_profile_link",
+   "listed_on": "https://engineering.washu.edu/faculty/Jr-Shin-Li.html",
+   "sha256": "c73265e352229ce4f6a9fafd1eef4e70efce9b3b1544ef5bdf3092c3d22f16d0",
+   "evidence": {
+    "url": "http://www.ese.wustl.edu/~jsli/AMLab/Home.html",
+    "sha256": "c73265e352229ce4f6a9fafd1eef4e70efce9b3b1544ef5bdf3092c3d22f16d0",
+    "quote": "arising from emerging physical, biological, and medical applications. Our interests lead to an interdisciplinary research"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://www.ese.wustl.edu/~jsli/AMLab/Home.html",
+     "at": "2026-12-02T03:02:30+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Jr-Shin-Li.html"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "ms arising from emerging physical biological and medical applications our interests lead to an interdisciplinary research program across bou"
+  },
+  {
+   "pi": "ShiNung Ching",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T04:24:40+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://ese.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:03:39+00:00",
+     "result": "ok",
+     "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://ese.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:03:39+00:00",
+     "result": "robots_disallowed"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/ShiNung-Ching.html",
+     "at": "2026-12-02T03:03:40+00:00",
+     "result": "ok",
+     "sha256": "da1caffd25d802b93102179d714948d7ba89e44f782452f743173a0f26e7098c"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://braindynamics.engineering.wustl.edu",
+     "at": "2026-12-02T03:03:40+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/ShiNung-Ching.html"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-12-02T03:03:40+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:03:40+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5057893339",
+     "at": "2026-12-02T03:03:40+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://braindynamics.engineering.wustl.edu",
+     "at": "2026-12-02T03:03:40+00:00",
+     "result": "does_not_name_pi_kept_strong_source",
+     "via": "school_profile_link",
+     "sha256": "9b780a6cce7bf352f41705516abefe15a3165b8b23c2813afd82d3019bb0d9c2"
+    },
+    {
+     "source": "people_link",
+     "url": "https://braindynamics.engineering.wustl.edu#people",
+     "at": "2026-12-02T03:03:43+00:00",
+     "result": "ok",
+     "on": "https://braindynamics.engineering.wustl.edu",
+     "sha256": "9b780a6cce7bf352f41705516abefe15a3165b8b23c2813afd82d3019bb0d9c2"
+    },
+    {
+     "source": "alumni_link",
+     "url": "https://braindynamics.engineering.wustl.edu/alumni.html",
+     "at": "2026-12-02T03:03:43+00:00",
+     "result": "ok",
+     "on": "https://braindynamics.engineering.wustl.edu",
+     "sha256": "e571efb1e25139aab9f91f0e0b51a5d5b6814d79bed4ccb85db841358ccb9811"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://braindynamics.engineering.wustl.edu#publications",
+     "at": "2026-12-02T03:03:46+00:00",
+     "result": "ok",
+     "on": "https://braindynamics.engineering.wustl.edu",
+     "sha256": "9b780a6cce7bf352f41705516abefe15a3165b8b23c2813afd82d3019bb0d9c2"
+    },
+    {
+     "source": "alumni_subpages",
+     "url": "https://braindynamics.engineering.wustl.edu/alumni.html",
+     "at": "2026-12-02T03:03:46+00:00",
+     "result": "0 of 0 alumni sub-pages fetched"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://braindynamics.engineering.wustl.edu",
+     "at": "2026-12-02T03:30:00+00:00",
+     "sha256": "9b780a6cce7bf352f41705516abefe15a3165b8b23c2813afd82d3019bb0d9c2",
+     "name_quote": "ShiNung Ching,Principal Investigator,\"Professor, Electrical & Systems Engineering\"",
+     "tie_quote": "Preston M. Green Department of Electrical & Systems Engineering McKelvey School of Engineering, Washington University in St. Louis",
+     "reviewer": "claude-s3-washu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "His WashU engineering profile (fetched 2026-11-07) links 'Lab website' https://braindynamics.engineering.wustl.edu. The home page's HTML is a shell that JavaScript fills from the site's own files; the quotes come from those files, read with robots-checked plain fetches on 2026-12-02: content/people.csv (sha256 960c706321e5728e6240fc3ff76905052796181fcb25923c66cef9d0405ce0bd, first row ShiNung Ching, Principal Investigator) and config.js (sha256 67a51ea49523bc0df8332802913b1fe13bb6080c679931d7ac82f616338a818d: piName ShiNung Ching, facultyPage his profile, address Washington University in St. Louis)."
+    }
+   ],
+   "places_checked": [
+    "alumni_link:ok",
+    "alumni_subpages:0 of 0 alumni sub-pages fetched",
+    "candidate_site:does_not_name_pi_kept_strong_source",
+    "department_listing:ok",
+    "department_listing:robots_disallowed",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:03:46+00:00",
+   "students_page_status": "no_people_section",
+   "papers_page_status": "page_unparseable",
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "verified_by": "hand_review",
+   "verification_reason": "His WashU engineering profile (fetched 2026-11-07) links 'Lab website' https://braindynamics.engineering.wustl.edu. The home page's HTML is a shell that JavaScript fills from the site's own files; the quotes come from those files, read with robots-checked plain fetches on 2026-12-02: content/people.csv (sha256 960c706321e5728e6240fc3ff76905052796181fcb25923c66cef9d0405ce0bd, first row ShiNung Ching, Principal Investigator) and config.js (sha256 67a51ea49523bc0df8332802913b1fe13bb6080c679931d7ac82f616338a818d: piName ShiNung Ching, facultyPage his profile, address Washington University in St. Louis).",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "lab_site",
+    "url": null,
+    "rejected_url": "https://braindynamics.engineering.wustl.edu"
+   },
+   "url": "https://braindynamics.engineering.wustl.edu",
+   "kind": "lab_site",
+   "sha256": "9b780a6cce7bf352f41705516abefe15a3165b8b23c2813afd82d3019bb0d9c2",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://braindynamics.engineering.wustl.edu",
+     "at": "2026-12-02T03:30:00+00:00",
+     "sha256": "9b780a6cce7bf352f41705516abefe15a3165b8b23c2813afd82d3019bb0d9c2",
+     "name_quote": "ShiNung Ching,Principal Investigator,\"Professor, Electrical & Systems Engineering\"",
+     "tie_quote": "Preston M. Green Department of Electrical & Systems Engineering McKelvey School of Engineering, Washington University in St. Louis",
+     "reviewer": "claude-s3-washu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "His WashU engineering profile (fetched 2026-11-07) links 'Lab website' https://braindynamics.engineering.wustl.edu. The home page's HTML is a shell that JavaScript fills from the site's own files; the quotes come from those files, read with robots-checked plain fetches on 2026-12-02: content/people.csv (sha256 960c706321e5728e6240fc3ff76905052796181fcb25923c66cef9d0405ce0bd, first row ShiNung Ching, Principal Investigator) and config.js (sha256 67a51ea49523bc0df8332802913b1fe13bb6080c679931d7ac82f616338a818d: piName ShiNung Ching, facultyPage his profile, address Washington University in St. Louis)."
+    }
+   ],
+   "verified": true
+  },
+  {
+   "pi": "Zachary Feinstein",
+   "status": "none_found",
+   "reason_code": "no_web_presence_found",
+   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://bulletin.wustl.edu/about/prior/Bulletin_2018-19_grad_engineering.pdf: ok; department_listing https://bulletin.wustl.edu/about/prior/Bulletin_2017-18_grad_engineering.pdf: ok.",
+   "audited_at": "2026-12-02T04:24:40+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://bulletin.wustl.edu/about/prior/Bulletin_2018-19_grad_engineering.pdf",
+     "at": "2026-12-02T03:03:46+00:00",
+     "result": "ok",
+     "sha256": "27bc5d8adff264e8566dd8b4fd9dd2f246eaccd014d77ef36c35edc6d548df5b"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://bulletin.wustl.edu/about/prior/Bulletin_2017-18_grad_engineering.pdf",
+     "at": "2026-12-02T03:03:47+00:00",
+     "result": "ok",
+     "sha256": "2ffb7753320ec647246271ccf9aa990e53267551d964c81caecdc478d61e5115"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-12-02T03:03:48+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:03:48+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5045209801",
+     "at": "2026-12-02T03:03:48+00:00",
+     "result": "no_homepage_field_in_schema"
+    }
+   ],
+   "places_checked": [
+    "department_listing:ok"
+   ],
+   "checked_at": "2026-12-02T03:03:47+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "no homepage or lab site at any source checked",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Xuan 'Silvia' Zhang",
+   "status": "none_found",
+   "reason_code": "no_web_presence_found",
+   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ese.washu.edu/faculty-research/directory.html: ok; department_listing https://ese.wustl.edu/faculty-research/directory.html: robots_disallowed; dblp_person_url https://dblp.org/pid/36/31-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-0482-5435/person.json: never_contact_host.",
+   "audited_at": "2026-12-02T04:24:40+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://ese.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:40+00:00",
+     "result": "ok",
+     "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://ese.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:40+00:00",
+     "result": "robots_disallowed"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/36/31-1",
+     "at": "2026-12-02T03:02:41+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5010392575",
+     "at": "2026-12-02T03:02:41+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": "https://orcid.org/0000-0002-0482-5435/person.json",
+     "at": "2026-12-02T03:02:41+00:00",
+     "result": "never_contact_host"
+    }
+   ],
+   "places_checked": [
+    "dblp_person_url:no_homepage_url",
+    "department_listing:ok",
+    "department_listing:robots_disallowed",
+    "orcid_researcher_urls:never_contact_host"
+   ],
+   "checked_at": "2026-12-02T03:02:41+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "no homepage or lab site at any source checked",
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Brian Kocoloski",
+   "status": "none_found",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://bulletin.wustl.edu/about/prior/Bulletin_2019-20_grad_engineering.pdf: ok; department_listing https://bulletin.wustl.edu/about/prior/Bulletin_2018-19_grad_engineering.pdf: ok; school_profile https://cse.wustl.edu/faculty/Pages/faculty.aspx?bio=115: ok_wayback; school_profile_link https://engineering.wustl.edu/our-school/why-wash-u-engineering/Pages/visit.aspx: listed; 1 further dated checks retained.",
+   "audited_at": "2026-12-02T04:24:42+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://bulletin.wustl.edu/about/prior/Bulletin_2019-20_grad_engineering.pdf",
+     "at": "2026-12-02T03:22:08+00:00",
+     "result": "ok",
+     "sha256": "a24de264a3637bf48a52e6ed55b7c3ac97c417da68d8c23fee8bcfc04c4a3b4b"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://bulletin.wustl.edu/about/prior/Bulletin_2018-19_grad_engineering.pdf",
+     "at": "2026-12-02T03:22:08+00:00",
+     "result": "ok",
+     "sha256": "27bc5d8adff264e8566dd8b4fd9dd2f246eaccd014d77ef36c35edc6d548df5b"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.wustl.edu/faculty/Pages/faculty.aspx?bio=115",
+     "at": "2026-12-02T03:28:23+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20191211103905id_/https://cse.wustl.edu/faculty/Pages/faculty.aspx?bio=115",
+     "sha256": "a859aaa211cbf407508721ec67815b903ffdc8f9a1e9467643860da5a0945612"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://engineering.wustl.edu/our-school/why-wash-u-engineering/Pages/visit.aspx",
+     "at": "2026-12-02T03:28:23+00:00",
+     "result": "listed",
+     "anchor": "Visit",
+     "on": "https://cse.wustl.edu/faculty/Pages/faculty.aspx?bio=115"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-12-02T03:28:23+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:28:23+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5027985463",
+     "at": "2026-12-02T03:28:23+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://engineering.wustl.edu/our-school/why-wash-u-engineering/Pages/visit.aspx",
+     "at": "2026-12-02T03:28:24+00:00",
+     "result": "does_not_name_pi_kept_strong_source",
+     "via": "school_profile_link",
+     "capture_url": "https://web.archive.org/web/20200913072504id_/https://engineering.wustl.edu/our-school/why-wash-u-engineering/Pages/visit.aspx",
+     "sha256": "8d61177b71ff349871a8d8ff73b6239745cf1f4663faf0b993f9ff11439e8591",
+     "final_url": "https://web.archive.org/web/20200913072504id_/https://engineering.wustl.edu/our-school/why-wash-u-engineering/Pages/visit.aspx"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:does_not_name_pi_kept_strong_source",
+    "department_listing:ok",
+    "school_profile:ok_wayback",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:28:24+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Shen Zeng",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T04:24:47+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://ese.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:03:48+00:00",
+     "result": "ok",
+     "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://ese.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:03:49+00:00",
+     "result": "robots_disallowed"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/Shen-Zeng.html",
+     "at": "2026-12-02T03:03:49+00:00",
+     "result": "ok",
+     "sha256": "19731a7adf37067efd91972e4b5956b8bc37ab4f7c985549693e1e577ad94652"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://systemstheorylab.wustl.edu/",
+     "at": "2026-12-02T03:03:49+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Shen-Zeng.html"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/152/6601",
+     "at": "2026-12-02T03:03:49+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:03:49+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5081900408",
+     "at": "2026-12-02T03:03:49+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://systemstheorylab.wustl.edu/",
+     "at": "2026-12-02T03:03:50+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "888472a865b8ee3a582fa896ca46d78c25ec771791c3fb6e901ba6eeb24cad4f"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://systemstheorylab.wustl.edu/",
+     "at": "2026-12-02T03:03:50+00:00",
+     "result": "site_proven_by_school_profile_link"
+    },
+    {
+     "source": "people_link",
+     "url": "https://systemstheorylab.wustl.edu/group/",
+     "at": "2026-12-02T03:03:53+00:00",
+     "result": "ok",
+     "on": "https://systemstheorylab.wustl.edu/",
+     "sha256": "e6ce02d014ab4c6c509795cd04cd5e28d0c81971f9f5997ecb98e9dc9f5038d8"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://systemstheorylab.wustl.edu/publications/",
+     "at": "2026-12-02T03:03:57+00:00",
+     "result": "ok",
+     "on": "https://systemstheorylab.wustl.edu/",
+     "sha256": "14d47266fb80ceddc5accea37062332c27423dab36fd4dffe7cf15143cf8983a"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "dblp_person_url:no_homepage_url",
+    "department_listing:ok",
+    "department_listing:robots_disallowed",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:03:57+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "audited",
+   "url": "https://systemstheorylab.wustl.edu/",
+   "kind": "lab_site",
+   "people_page": "https://systemstheorylab.wustl.edu/group/",
+   "alumni_page": null,
+   "pubs_page": "https://systemstheorylab.wustl.edu/publications/",
+   "found_via": "school_profile_link",
+   "listed_on": "https://engineering.washu.edu/faculty/Shen-Zeng.html",
+   "sha256": "888472a865b8ee3a582fa896ca46d78c25ec771791c3fb6e901ba6eeb24cad4f",
+   "evidence": {
+    "url": "https://systemstheorylab.wustl.edu/",
+    "sha256": "888472a865b8ee3a582fa896ca46d78c25ec771791c3fb6e901ba6eeb24cad4f",
+    "quote": "and controls, at all levels. News and Updates: Oct 2025: S. Zeng, Using Data Snapshots to Analyze and Control Nonlinear Syst"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://systemstheorylab.wustl.edu/",
+     "at": "2026-12-02T03:03:49+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Shen-Zeng.html"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verified_via": {
+    "source": "people_link",
+    "url": "https://systemstheorylab.wustl.edu/group/",
+    "sha256": "e6ce02d014ab4c6c509795cd04cd5e28d0c81971f9f5997ecb98e9dc9f5038d8"
+   },
+   "verification_quote": "open search group members present and past lab members shen zeng assistant professor preston m green department of electrical systems engine"
+  },
+  {
+   "pi": "Miaomiao Zhang",
+   "status": "none_found",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://bulletin.wustl.edu/about/prior/Bulletin_2019-20_grad_engineering.pdf: ok; department_listing https://bulletin.wustl.edu/about/prior/Bulletin_2018-19_grad_engineering.pdf: ok; school_profile https://cse.wustl.edu/faculty/Pages/faculty.aspx?bio=183: ok_wayback; school_profile_link https://engineering.wustl.edu/our-school/why-wash-u-engineering/Pages/visit.aspx: listed; 1 further dated checks retained.",
+   "audited_at": "2026-12-02T04:24:47+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://bulletin.wustl.edu/about/prior/Bulletin_2019-20_grad_engineering.pdf",
+     "at": "2026-12-02T03:07:02+00:00",
+     "result": "ok",
+     "sha256": "a24de264a3637bf48a52e6ed55b7c3ac97c417da68d8c23fee8bcfc04c4a3b4b"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://bulletin.wustl.edu/about/prior/Bulletin_2018-19_grad_engineering.pdf",
+     "at": "2026-12-02T03:07:03+00:00",
+     "result": "ok",
+     "sha256": "27bc5d8adff264e8566dd8b4fd9dd2f246eaccd014d77ef36c35edc6d548df5b"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://cse.wustl.edu/faculty/Pages/faculty.aspx?bio=183",
+     "at": "2026-12-02T03:14:23+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20200811151855id_/https://cse.wustl.edu/faculty/Pages/faculty.aspx?bio=183",
+     "sha256": "f1a23d67246bfb20f2d57291a2e932949e68daff0ad4b494524e25efe838b0f1"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://engineering.wustl.edu/our-school/why-wash-u-engineering/Pages/visit.aspx",
+     "at": "2026-12-02T03:14:23+00:00",
+     "result": "listed",
+     "anchor": "Visit",
+     "on": "https://cse.wustl.edu/faculty/Pages/faculty.aspx?bio=183"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-12-02T03:14:23+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:14:23+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5100357912",
+     "at": "2026-12-02T03:14:23+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://engineering.wustl.edu/our-school/why-wash-u-engineering/Pages/visit.aspx",
+     "at": "2026-12-02T03:20:08+00:00",
+     "result": "does_not_name_pi_kept_strong_source",
+     "via": "school_profile_link",
+     "capture_url": "https://web.archive.org/web/20200913072504id_/https://engineering.wustl.edu/our-school/why-wash-u-engineering/Pages/visit.aspx",
+     "sha256": "8d61177b71ff349871a8d8ff73b6239745cf1f4663faf0b993f9ff11439e8591",
+     "final_url": "https://web.archive.org/web/20200913072504id_/https://engineering.wustl.edu/our-school/why-wash-u-engineering/Pages/visit.aspx"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:does_not_name_pi_kept_strong_source",
+    "department_listing:ok",
+    "school_profile:ok_wayback",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:20:08+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Bruno Sinopoli",
+   "status": "none_found",
+   "reason_code": "site_dead_no_wayback",
+   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ese.washu.edu/faculty-research/directory.html: ok; department_listing https://ese.wustl.edu/faculty-research/directory.html: robots_disallowed; school_profile https://engineering.washu.edu/faculty/Bruno-Sinopoli.html: ok_wayback; school_profile_link https://sites.wustl.edu/sinopolilab/: listed; 2 further dated checks retained.",
+   "audited_at": "2026-12-02T04:24:48+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://ese.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:16:20+00:00",
+     "result": "ok",
+     "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://ese.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:16:20+00:00",
+     "result": "robots_disallowed"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/Bruno-Sinopoli.html",
+     "at": "2026-12-02T03:21:07+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20251204021922id_/https://engineering.washu.edu/faculty/Bruno-Sinopoli.html",
+     "sha256": "d7c39eeb38a32fb12766d672004fe61a6d57df8e1919110be3f4c03c2f800a3b"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://sites.wustl.edu/sinopolilab/",
+     "at": "2026-12-02T03:21:07+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Bruno-Sinopoli.html"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/53/2290",
+     "at": "2026-12-02T03:21:08+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:21:08+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5006051783",
+     "at": "2026-12-02T03:21:08+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://sites.wustl.edu/sinopolilab/",
+     "at": "2026-12-02T03:23:53+00:00",
+     "result": "http_410",
+     "via": "school_profile_link",
+     "sha256": "710d07a19a4b7bd10efc89861ec25c4cb25ef574d8036576fd7850b88d943eb6"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:http_410",
+    "dblp_person_url:no_homepage_url",
+    "department_listing:ok",
+    "department_listing:robots_disallowed",
+    "school_profile:ok_wayback",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:23:53+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Ioannis (Yiannis) Kantaros",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T04:24:49+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://ese.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:04:02+00:00",
+     "result": "ok",
+     "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://ese.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:04:03+00:00",
+     "result": "robots_disallowed"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/Yiannis-Kantaros.html",
+     "at": "2026-12-02T03:04:03+00:00",
+     "result": "ok",
+     "sha256": "542aeadd1d6f32af7b82b0f4aa60afaf2c6816cdd46a9d1085d14e9706935b2b"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://sites.wustl.edu/kantaroslab/",
+     "at": "2026-12-02T03:04:03+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Yiannis-Kantaros.html"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-12-02T03:04:03+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T03:04:03+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://sites.wustl.edu/kantaroslab/",
+     "at": "2026-12-02T03:04:04+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "763cae00f62edabe35fe2ec1e9d489490e302cb8dcaef382d4de7795c0f86a01"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://sites.wustl.edu/kantaroslab/",
+     "at": "2026-12-02T03:04:04+00:00",
+     "result": "site_proven_by_school_profile_link",
+     "skipped": [
+      "orcid_researcher_url"
+     ]
+    },
+    {
+     "source": "people_link",
+     "url": "https://sites.wustl.edu/kantaroslab/people-page/",
+     "at": "2026-12-02T03:04:04+00:00",
+     "result": "ok",
+     "on": "https://sites.wustl.edu/kantaroslab/",
+     "sha256": "9d87835aabb1f77daf5db4579bc75bea64fd8f56ca78650b44a0489f7532c3e7"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://sites.wustl.edu/kantaroslab/publications/",
+     "at": "2026-12-02T03:04:08+00:00",
+     "result": "ok",
+     "on": "https://sites.wustl.edu/kantaroslab/",
+     "sha256": "26f4faac828c5893faf85ac610e0c9d60d3d8045c193227d5aab2ed20af2d9cc"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "department_listing:robots_disallowed",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:04:08+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "audited",
+   "url": "https://sites.wustl.edu/kantaroslab/",
+   "kind": "lab_site",
+   "people_page": "https://sites.wustl.edu/kantaroslab/people-page/",
+   "alumni_page": null,
+   "pubs_page": "https://sites.wustl.edu/kantaroslab/publications/",
+   "found_via": "school_profile_link",
+   "listed_on": "https://engineering.washu.edu/faculty/Yiannis-Kantaros.html",
+   "sha256": "763cae00f62edabe35fe2ec1e9d489490e302cb8dcaef382d4de7795c0f86a01",
+   "evidence": {
+    "url": "https://sites.wustl.edu/kantaroslab/",
+    "sha256": "763cae00f62edabe35fe2ec1e9d489490e302cb8dcaef382d4de7795c0f86a01",
+    "quote": "Kantaros Lab | Kantaros Lab | Washington University in St. Louis Ski"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://sites.wustl.edu/kantaroslab/",
+     "at": "2026-12-02T03:04:03+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Yiannis-Kantaros.html"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verified_via": {
+    "source": "people_link",
+    "url": "https://sites.wustl.edu/kantaroslab/people-page/",
+    "sha256": "9d87835aabb1f77daf5db4579bc75bea64fd8f56ca78650b44a0489f7532c3e7"
+   },
+   "verification_quote": "surname 'Kantaros' on the lab's own people page"
+  },
+  {
+   "pi": "Aravind Nagulu",
+   "status": "none_found",
+   "reason_code": "no_web_presence_found",
+   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ese.washu.edu/faculty-research/directory.html: ok; department_listing https://ese.wustl.edu/faculty-research/directory.html: robots_disallowed; dblp_person_url https://dblp.org/pid/210/0091: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-1481-6137/person.json: never_contact_host.",
+   "audited_at": "2026-12-02T04:24:49+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://ese.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:33+00:00",
+     "result": "ok",
+     "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://ese.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:33+00:00",
+     "result": "robots_disallowed"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/210/0091",
+     "at": "2026-12-02T03:02:34+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5043419254",
+     "at": "2026-12-02T03:02:34+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": "https://orcid.org/0000-0002-1481-6137/person.json",
+     "at": "2026-12-02T03:02:34+00:00",
+     "result": "never_contact_host"
+    }
+   ],
+   "places_checked": [
+    "dblp_person_url:no_homepage_url",
+    "department_listing:ok",
+    "department_listing:robots_disallowed",
+    "orcid_researcher_urls:never_contact_host"
+   ],
+   "checked_at": "2026-12-02T03:02:34+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "no homepage or lab site at any source checked",
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Andrew Clark",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T04:24:50+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://ese.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:19+00:00",
+     "result": "ok",
+     "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://ese.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:19+00:00",
+     "result": "robots_disallowed"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/Andrew-Clark.html",
+     "at": "2026-12-02T03:02:23+00:00",
+     "result": "ok",
+     "sha256": "461ea98ca268a8ef5e3aa88756f13e85512164a274a6b52bea49a7af779e0946"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://awclark587.wixsite.com/mysite",
+     "at": "2026-12-02T03:02:23+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Andrew-Clark.html"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/05/104",
+     "at": "2026-12-02T03:02:23+00:00",
+     "result": "listed",
+     "urls": [
+      "https://engineering.wustl.edu/faculty/Andrew-Clark.html",
+      "https://adapt.ece.uw.edu/people/andrew-clark/"
+     ]
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T03:02:23+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://adapt.ece.uw.edu/people/andrew-clark/",
+     "at": "2026-12-02T03:02:27+00:00",
+     "result": "ok",
+     "via": "dblp_person_url",
+     "sha256": "d7421cb953d7d7f8cd77c11622f75976129369143932a8abef7f00c0a32493ae"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://awclark587.wixsite.com/mysite",
+     "at": "2026-12-02T03:02:32+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "45093ce05f63c678b428be58a0a3b543122fa68cc5f483aa4b87f1b16c819789"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": "https://orcid.org/0000-0002-5868-6186/person.json",
+     "at": "2026-12-02T03:02:32+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "people_link",
+     "url": "https://awclark587.wixsite.com/mysite/research-group",
+     "at": "2026-12-02T03:02:33+00:00",
+     "result": "ok",
+     "on": "https://awclark587.wixsite.com/mysite",
+     "sha256": "67c20965303350923b0976b18adc78c1effeab9fae782bf2f66ffe187a6d55cf"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://awclark587.wixsite.com/mysite/publications",
+     "at": "2026-12-02T03:02:36+00:00",
+     "result": "ok",
+     "on": "https://awclark587.wixsite.com/mysite",
+     "sha256": "ee07baff15ebfb8cfc1a69a662fd5ec7c7bb3b094375d8093d5d47801633742f"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "dblp_person_url:listed",
+    "department_listing:ok",
+    "department_listing:robots_disallowed",
+    "orcid_researcher_urls:never_contact_host",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:02:36+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "audited",
+   "url": "https://awclark587.wixsite.com/mysite",
+   "kind": "pi_homepage",
+   "people_page": "https://awclark587.wixsite.com/mysite/research-group",
+   "alumni_page": null,
+   "pubs_page": "https://awclark587.wixsite.com/mysite/publications",
+   "found_via": "school_profile_link",
+   "listed_on": "https://engineering.washu.edu/faculty/Andrew-Clark.html",
+   "sha256": "45093ce05f63c678b428be58a0a3b543122fa68cc5f483aa4b87f1b16c819789",
+   "evidence": {
+    "url": "https://awclark587.wixsite.com/mysite",
+    "sha256": "45093ce05f63c678b428be58a0a3b543122fa68cc5f483aa4b87f1b16c819789",
+    "quote": "Home | aclark top of page Andrew Clark Home About Research Group Publicat"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://awclark587.wixsite.com/mysite",
+     "at": "2026-12-02T03:02:23+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Andrew-Clark.html"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "home aclark top of page andrew clark home about research group publications teaching m"
+  },
+  {
+   "pi": "Xudong Chen",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T04:25:01+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://ese.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:37+00:00",
+     "result": "ok",
+     "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://ese.wustl.edu/faculty-research/directory.html",
+     "at": "2026-12-02T03:02:37+00:00",
+     "result": "robots_disallowed"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://engineering.washu.edu/faculty/Xudong-Chen.html",
+     "at": "2026-12-02T03:02:39+00:00",
+     "result": "ok",
+     "sha256": "66f309dd3daffd3712de87b1bae9b47656a56b4da3770bce330bca8be53892fd"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://sites.wustl.edu/chen/",
+     "at": "2026-12-02T03:02:39+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Xudong-Chen.html"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-12-02T03:02:39+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:02:39+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5100326717",
+     "at": "2026-12-02T03:02:39+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://sites.wustl.edu/chen/",
+     "at": "2026-12-02T03:02:39+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "54b4f3fc27a62040b7c4b3631497b9d4e208c536c9e5c1d4e836f930cf335f2b"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://sites.wustl.edu/chen/",
+     "at": "2026-12-02T03:02:39+00:00",
+     "result": "site_proven_by_school_profile_link"
+    },
+    {
+     "source": "people_link",
+     "url": "https://sites.wustl.edu/chen/group-members/",
+     "at": "2026-12-02T03:02:40+00:00",
+     "result": "ok",
+     "on": "https://sites.wustl.edu/chen/",
+     "sha256": "f77a4ca1e0f49ff298cd6d7935d76611bae54f888d5d2a96e320eb1a680c6504"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://sites.wustl.edu/chen/publications/",
+     "at": "2026-12-02T03:02:43+00:00",
+     "result": "ok",
+     "on": "https://sites.wustl.edu/chen/",
+     "sha256": "cca676482af0dcc4309de6d5194629e0ca16e88c3ce035d66b1e20e0138d9784"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok",
+    "department_listing:robots_disallowed",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:02:43+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "audited",
+   "url": "https://sites.wustl.edu/chen/",
+   "kind": "lab_site",
+   "people_page": "https://sites.wustl.edu/chen/group-members/",
+   "alumni_page": null,
+   "pubs_page": "https://sites.wustl.edu/chen/publications/",
+   "found_via": "school_profile_link",
+   "listed_on": "https://engineering.washu.edu/faculty/Xudong-Chen.html",
+   "sha256": "54b4f3fc27a62040b7c4b3631497b9d4e208c536c9e5c1d4e836f930cf335f2b",
+   "evidence": {
+    "url": "https://sites.wustl.edu/chen/",
+    "sha256": "54b4f3fc27a62040b7c4b3631497b9d4e208c536c9e5c1d4e836f930cf335f2b",
+    "quote": "Welcome! | Chen's System and Control Lab | Washington University in St. Lou"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://sites.wustl.edu/chen/",
+     "at": "2026-12-02T03:02:39+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "on": "https://engineering.washu.edu/faculty/Xudong-Chen.html"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "welcome chen s system and control lab washington university in st louis skip to content "
+  },
+  {
+   "pi": "David K. Levine",
+   "status": "none_found",
+   "reason_code": "no_web_presence_found",
+   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://economics.wustl.edu/people: robots_disallowed; dblp_person_url https://dblp.org/pid/67/4115: no_homepage_url.",
+   "audited_at": "2026-12-02T04:25:04+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://economics.wustl.edu/people",
+     "at": "2026-12-02T03:04:12+00:00",
+     "result": "robots_disallowed"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/67/4115",
+     "at": "2026-12-02T03:04:15+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:04:15+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T03:04:15+00:00",
+     "result": "no_homepage_field_in_schema"
+    }
+   ],
+   "places_checked": [
+    "dblp_person_url:no_homepage_url",
+    "department_listing:robots_disallowed"
+   ],
+   "checked_at": "2026-12-02T03:04:15+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "no homepage or lab site at any source checked",
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Jeffrey M. Zacks",
+   "status": "none_found",
+   "reason_code": "no_web_presence_found",
+   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://psychweb.wustl.edu/people/faculty: robots_unknown; dblp_person_url https://dblp.org/pid/44/271: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-1171-3690/person.json: never_contact_host.",
+   "audited_at": "2026-12-02T04:25:04+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://psychweb.wustl.edu/people/faculty",
+     "at": "2026-12-02T03:03:43+00:00",
+     "result": "robots_unknown"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/44/271",
+     "at": "2026-12-02T03:03:44+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T03:03:44+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": "https://orcid.org/0000-0003-1171-3690/person.json",
+     "at": "2026-12-02T03:03:44+00:00",
+     "result": "never_contact_host"
+    }
+   ],
+   "places_checked": [
+    "dblp_person_url:no_homepage_url",
+    "department_listing:robots_unknown",
+    "orcid_researcher_urls:never_contact_host"
+   ],
+   "checked_at": "2026-12-02T03:03:44+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "no homepage or lab site at any source checked",
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Thomas Kannampallil",
+   "status": "none_found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T04:25:05+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://i2db.wustl.edu/faculty-staff/",
+     "at": "2026-12-02T03:20:08+00:00",
+     "result": "ok",
+     "sha256": "a740d7438c3957badc4f817d562798d08c34fa3b65339b246856357c8c6c223c"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://i2db.wustl.edu/people/thomas-kannampallil-phd-famia/",
+     "at": "2026-12-02T03:20:12+00:00",
+     "result": "ok",
+     "sha256": "db38a7531bb0ae9130d9bb9c2bf9cbf619225c0b628b36dafb945615fd68ca7b"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://profiles.wustl.edu/en/persons/thomas-kannampallil/",
+     "at": "2026-12-02T03:20:13+00:00",
+     "result": "ok",
+     "sha256": "0b1b1965fd167414dabde93165ccc6f7e15fe8d2d7cd735ea79dabe4a04766f3"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://informatics.wustl.edu/research-lab-thomas-kannampallil/",
+     "at": "2026-12-02T03:20:13+00:00",
+     "result": "listed",
+     "anchor": "Lab Website",
+     "on": "https://profiles.wustl.edu/en/persons/thomas-kannampallil/"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/26/3631",
+     "at": "2026-12-02T03:20:13+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T03:20:13+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://informatics.wustl.edu/research-lab-thomas-kannampallil/",
+     "at": "2026-12-02T03:25:53+00:00",
+     "result": "ok_wayback",
+     "via": "school_profile_link",
+     "capture_url": "https://web.archive.org/web/20230201113618id_/https://informatics.wustl.edu/research-lab-thomas-kannampallil/",
+     "sha256": "3a2263fb4a965528b6f4073a90b832a4c1cbe91cde2daf24fe66ad5d4fc017cc",
+     "final_url": "https://web.archive.org/web/20230201113618id_/https://informatics.wustl.edu/research-lab-thomas-kannampallil/"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": "https://orcid.org/0000-0003-4119-4836/person.json",
+     "at": "2026-12-02T03:25:53+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "people_link",
+     "url": "https://medicine.wustl.edu/info/current-students/",
+     "at": "2026-12-02T03:25:57+00:00",
+     "result": "ok",
+     "on": "https://informatics.wustl.edu/research-lab-thomas-kannampallil/",
+     "sha256": "9ada573500f4f0e0fe4014d5077c11b490807815ca13508b5808693317d1e19a"
+    },
+    {
+     "source": "people_link",
+     "url": "https://medicine.wustl.edu/info/researchers/",
+     "at": "2026-12-02T03:26:02+00:00",
+     "result": "ok",
+     "on": "https://informatics.wustl.edu/research-lab-thomas-kannampallil/",
+     "sha256": "ad6c53baf7d22792e2a9311a931514ba59623e6c0d78f74814a89ea8cdfdf4e4"
+    },
+    {
+     "source": "alumni_link",
+     "url": "https://medicine.wustl.edu/info/alumni-friends/",
+     "at": "2026-12-02T03:26:03+00:00",
+     "result": "ok",
+     "on": "https://informatics.wustl.edu/research-lab-thomas-kannampallil/",
+     "sha256": "38da5f1076ace532b7fa6b4da5ab7446da4c0a7f22c133854cf71778ffcecce2"
+    },
+    {
+     "source": "alumni_subpages",
+     "url": "https://medicine.wustl.edu/info/alumni-friends/",
+     "at": "2026-12-02T03:26:03+00:00",
+     "result": "0 of 0 alumni sub-pages fetched"
+    }
+   ],
+   "places_checked": [
+    "alumni_link:ok",
+    "alumni_subpages:0 of 0 alumni sub-pages fetched",
+    "candidate_site:ok_wayback",
+    "dblp_person_url:no_homepage_url",
+    "department_listing:ok",
+    "orcid_researcher_urls:never_contact_host",
+    "people_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:26:03+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "no_pubs_page",
+   "url": "https://informatics.wustl.edu/research-lab-thomas-kannampallil/",
+   "kind": "lab_site",
+   "people_page": "https://medicine.wustl.edu/info/current-students/",
+   "alumni_page": "https://medicine.wustl.edu/info/alumni-friends/",
+   "pubs_page": null,
+   "found_via": "school_profile_link",
+   "listed_on": "https://profiles.wustl.edu/en/persons/thomas-kannampallil/",
+   "sha256": "3a2263fb4a965528b6f4073a90b832a4c1cbe91cde2daf24fe66ad5d4fc017cc",
+   "evidence": {
+    "url": "https://informatics.wustl.edu/research-lab-thomas-kannampallil/",
+    "sha256": "3a2263fb4a965528b6f4073a90b832a4c1cbe91cde2daf24fe66ad5d4fc017cc",
+    "quote": "Dr. Thomas Kannampallil | Institute for Informatics Skip to content Find a Doctor A",
+    "capture_url": "https://web.archive.org/web/20230201113618id_/https://informatics.wustl.edu/research-lab-thomas-kannampallil/"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://informatics.wustl.edu/research-lab-thomas-kannampallil/",
+     "at": "2026-12-02T03:20:13+00:00",
+     "result": "listed",
+     "anchor": "Lab Website",
+     "on": "https://profiles.wustl.edu/en/persons/thomas-kannampallil/"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "dr thomas kannampallil institute for informatics skip to content find a doctor admissions "
+  },
+  {
+   "pi": "Joanna Abraham",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T04:25:06+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://i2db.wustl.edu/faculty-staff/",
+     "at": "2026-12-02T03:02:44+00:00",
+     "result": "ok",
+     "sha256": "a740d7438c3957badc4f817d562798d08c34fa3b65339b246856357c8c6c223c"
+    },
+    {
+     "source": "department_listing_link",
+     "url": "https://abrahamlab.wustl.edu/",
+     "at": "2026-12-02T03:02:45+00:00",
+     "result": "listed",
+     "anchor": "SAFE-T Lab →",
+     "on": "https://i2db.wustl.edu/faculty-staff/"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://i2db.wustl.edu/people/joanna-abraham-phd-facmi-famia/",
+     "at": "2026-12-02T03:02:47+00:00",
+     "result": "ok",
+     "sha256": "8ef3f05df5fc63380f2675e49effad2634a7004616fa9bbf9b4c4c10c7a17ce6"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://abrahamlab.wustl.edu/",
+     "at": "2026-12-02T03:02:47+00:00",
+     "result": "listed",
+     "anchor": "SAFE-T Lab →",
+     "on": "https://i2db.wustl.edu/people/joanna-abraham-phd-facmi-famia/"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://profiles.wustl.edu/en/persons/joanna-abraham/",
+     "at": "2026-12-02T03:02:47+00:00",
+     "result": "http_403"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/28/5609",
+     "at": "2026-12-02T03:02:47+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:02:47+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T03:02:47+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://abrahamlab.wustl.edu/",
+     "at": "2026-12-02T03:02:50+00:00",
+     "result": "ok",
+     "via": "department_listing_link",
+     "sha256": "8dcf5483a760f6530df52295326ed1e7b8543dc7d647d2437c3e7c4e5a06bf01"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://abrahamlab.wustl.edu/",
+     "at": "2026-12-02T03:02:50+00:00",
+     "result": "site_proven_by_department_listing_link"
+    },
+    {
+     "source": "people_link",
+     "url": "https://abrahamlab.wustl.edu/people-page/",
+     "at": "2026-12-02T03:02:54+00:00",
+     "result": "ok",
+     "on": "https://abrahamlab.wustl.edu/",
+     "sha256": "bfb59a3079b8510ea1fe5b279c09c78e192b81bb3ca0b130d2c946247368184d"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://abrahamlab.wustl.edu/publications/",
+     "at": "2026-12-02T03:02:58+00:00",
+     "result": "ok",
+     "on": "https://abrahamlab.wustl.edu/",
+     "sha256": "865aa4d4e738ed266490776cba1185767f29c81e4efac36271706357ec89ab2b"
+    },
+    {
+     "source": "wayback_pending",
+     "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fprofiles.wustl.edu%2Fen%2Fpersons%2Fjoanna-abraham%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-02T03:02:58+00:00",
+     "result": "wayback_deferred"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "dblp_person_url:no_homepage_url",
+    "department_listing:ok",
+    "department_listing_link:listed",
+    "later_sources_skipped:site_proven_by_department_listing_link",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:http_403",
+    "school_profile:ok",
+    "school_profile_link:listed",
+    "wayback_pending:wayback_deferred"
+   ],
+   "checked_at": "2026-12-02T03:02:58+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "audited",
+   "url": "https://abrahamlab.wustl.edu/",
+   "kind": "lab_site",
+   "people_page": "https://abrahamlab.wustl.edu/people-page/",
+   "alumni_page": null,
+   "pubs_page": "https://abrahamlab.wustl.edu/publications/",
+   "found_via": "department_listing_link",
+   "listed_on": "https://i2db.wustl.edu/faculty-staff/",
+   "sha256": "8dcf5483a760f6530df52295326ed1e7b8543dc7d647d2437c3e7c4e5a06bf01",
+   "evidence": {
+    "url": "https://abrahamlab.wustl.edu/",
+    "sha256": "8dcf5483a760f6530df52295326ed1e7b8543dc7d647d2437c3e7c4e5a06bf01",
+    "quote": "Home | Abraham Lab | Washington University in St. Louis Skip to content Sk"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "department_listing_link",
+     "url": "https://abrahamlab.wustl.edu/",
+     "at": "2026-12-02T03:02:45+00:00",
+     "result": "listed",
+     "anchor": "SAFE-T Lab →",
+     "on": "https://i2db.wustl.edu/faculty-staff/"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://abrahamlab.wustl.edu/",
+     "at": "2026-12-02T03:02:47+00:00",
+     "result": "listed",
+     "anchor": "SAFE-T Lab →",
+     "on": "https://i2db.wustl.edu/people/joanna-abraham-phd-facmi-famia/"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "home abraham lab washington university in st louis skip to content skip to search ski"
+  },
+  {
+   "pi": "Po-Yin Yen",
+   "status": "none_found",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://i2db.wustl.edu/faculty-staff/: ok; department_listing https://medicine.washu.edu/app/uploads/2025/04/Joint-Masters-Programs-Commencement-Ceremony_spring-2025.pdf: ok; school_profile https://profiles.wustl.edu/en/persons/po-yin-yen/: ok.",
+   "audited_at": "2026-12-02T04:25:06+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://i2db.wustl.edu/faculty-staff/",
+     "at": "2026-12-02T03:26:03+00:00",
+     "result": "ok",
+     "sha256": "a740d7438c3957badc4f817d562798d08c34fa3b65339b246856357c8c6c223c"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://medicine.washu.edu/app/uploads/2025/04/Joint-Masters-Programs-Commencement-Ceremony_spring-2025.pdf",
+     "at": "2026-12-02T03:26:04+00:00",
+     "result": "ok",
+     "sha256": "ba13208ebb8a1bb3cf7b4512ee9bec445cb627f091fe5b1ffd8f80a942347f58"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://profiles.wustl.edu/en/persons/po-yin-yen/",
+     "at": "2026-12-02T03:26:05+00:00",
+     "result": "ok",
+     "sha256": "858e73289aa061586e5d2c9776097d20f2bd806a03befe601d93aa2eabcf5de4"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-12-02T03:26:05+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:26:05+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5001087917",
+     "at": "2026-12-02T03:26:05+00:00",
+     "result": "no_homepage_field_in_schema"
+    }
+   ],
+   "places_checked": [
+    "department_listing:ok",
+    "school_profile:ok"
+   ],
+   "checked_at": "2026-12-02T03:26:05+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Ari Stern",
+   "status": "none_found",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-washu-1201, 2026-12-01): His WashU Mathematics profile (https://math.washu.edu/people/ari-stern, fetched 2026-12-01) links 'Personal Website' https://www.math.washu.edu/~astern/, but math.washu.edu's robots.txt disallows that path for automated agents (live fetch refused 2026-12-01), so the page is not read and no site is recorded; no archive copy is used.",
+   "audited_at": "2026-12-02T04:25:06+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://math.wustl.edu/people",
+     "at": "2026-12-02T03:36:13+00:00",
+     "result": "robots_disallowed"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-12-02T03:36:17+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:36:17+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5112708866",
+     "at": "2026-12-02T03:36:17+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "pi_evidence_url",
+     "url": "https://www.math.wustl.edu/~astern/index.html",
+     "at": "2026-12-02T03:36:17+00:00",
+     "result": "listed"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.math.wustl.edu/~astern/index.html",
+     "at": "2026-12-02T03:36:17+00:00",
+     "result": "ok",
+     "via": "pi_evidence_url",
+     "sha256": "57c95b4f4939d1ebcea3d0d215c1e23371f2e1d7df79ee89f87194eed0559170"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://math.washu.edu/people/ari-stern",
+     "at": "2026-12-02T03:30:00+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "c1cd8e2ac91771e930d3d9d214fac7815e932aaac5bed7c1608c043de23f0a5d",
+     "quote": "Personal Website"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:robots_disallowed",
+    "pi_evidence_url:listed"
+   ],
+   "checked_at": "2026-12-02T03:36:17+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "no_pubs_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "rejected_url": "https://www.math.wustl.edu/~astern/index.html",
+   "rejected_reason": "His WashU Mathematics profile (https://math.washu.edu/people/ari-stern, fetched 2026-12-01) links 'Personal Website' https://www.math.washu.edu/~astern/, but math.washu.edu's robots.txt disallows that path for automated agents (live fetch refused 2026-12-01), so the page is not read and no site is recorded; no archive copy is used.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://math.washu.edu/people/ari-stern",
+     "sha256": "c1cd8e2ac91771e930d3d9d214fac7815e932aaac5bed7c1608c043de23f0a5d",
+     "quote": "Personal Website"
+    }
+   ]
+  },
+  {
+   "pi": "Nan Lin",
+   "status": "none_found",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://sds.washu.edu/people?cat=All&page=1: ok; school_profile https://sds.washu.edu/people/nan-lin: ok; school_profile_link https://sites.washu.edu/nanlin/: listed; school_profile_link https://canva.link/s8tvlqf715w2syx: listed; 2 further dated checks retained.",
+   "audited_at": "2026-12-02T04:25:06+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://sds.washu.edu/people?cat=All&page=1",
+     "at": "2026-12-02T03:04:22+00:00",
+     "result": "ok",
+     "sha256": "e55d2d38e8276bcbfbcb3ab3b43bd9fded6e01e8195ba6d9123d93fe55ad5c98"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://sds.washu.edu/people/nan-lin",
+     "at": "2026-12-02T03:04:24+00:00",
+     "result": "ok",
+     "sha256": "6069eedc98dc631a371c34bfa3cc3698ea151b5c12c64d66109868b6aa652881"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://sites.washu.edu/nanlin/",
+     "at": "2026-12-02T03:04:24+00:00",
+     "result": "listed",
+     "anchor": "Personal Website",
+     "on": "https://sds.washu.edu/people/nan-lin"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://canva.link/s8tvlqf715w2syx",
+     "at": "2026-12-02T03:04:24+00:00",
+     "result": "listed",
+     "anchor": "5.4.26 WashU Department of Statistics & Data Science Bi-Annual Newsletter Releas",
+     "on": "https://sds.washu.edu/people/nan-lin"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-12-02T03:04:24+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:04:24+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T03:04:24+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://sites.washu.edu/nanlin/",
+     "at": "2026-12-02T03:04:28+00:00",
+     "result": "robots_disallowed",
+     "via": "school_profile_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://canva.link/s8tvlqf715w2syx",
+     "at": "2026-12-02T03:04:31+00:00",
+     "result": "robots_disallowed",
+     "via": "school_profile_link"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:robots_disallowed",
+    "department_listing:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:04:31+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Albert M. Lai",
+   "status": "none_found",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://i2db.wustl.edu/people/albert-lai/: ok; school_profile https://i2db.wustl.edu/people/albert-lai/: ok; pi_evidence_url https://i2db.wustl.edu/people/albert-lai/: listed; orcid_researcher_urls https://orcid.org/0000-0002-9241-2656/person.json: never_contact_host.",
+   "audited_at": "2026-12-02T04:25:06+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://i2db.wustl.edu/people/albert-lai/",
+     "at": "2026-12-02T03:02:59+00:00",
+     "result": "ok",
+     "sha256": "c88562e94fed9257ee30ca02f2f04fd83c96f9f1158239c55894037807a9f7ae"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://i2db.wustl.edu/people/albert-lai/",
+     "at": "2026-12-02T03:02:59+00:00",
+     "result": "ok",
+     "sha256": "c88562e94fed9257ee30ca02f2f04fd83c96f9f1158239c55894037807a9f7ae"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-12-02T03:02:59+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5052315320",
+     "at": "2026-12-02T03:02:59+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "pi_evidence_url",
+     "url": "https://i2db.wustl.edu/people/albert-lai/",
+     "at": "2026-12-02T03:02:59+00:00",
+     "result": "listed"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": "https://orcid.org/0000-0002-9241-2656/person.json",
+     "at": "2026-12-02T03:02:59+00:00",
+     "result": "never_contact_host"
+    }
+   ],
+   "places_checked": [
+    "department_listing:ok",
+    "orcid_researcher_urls:never_contact_host",
+    "pi_evidence_url:listed",
+    "school_profile:ok"
+   ],
+   "checked_at": "2026-12-02T03:02:59+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "S. Joshua Swamidass",
+   "status": "none_found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T04:25:07+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://pathology.wustl.edu/people/s-joshua-swamidass-md-phd/",
+     "at": "2026-12-02T03:23:53+00:00",
+     "result": "ok",
+     "sha256": "76abda745055c68cef9f83fb745522e0ac9fc0a648d10d37eb3c3d24178ffcbd"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://pathology.wustl.edu/people/s-joshua-swamidass-md-phd/",
+     "at": "2026-12-02T03:23:55+00:00",
+     "result": "ok",
+     "sha256": "76abda745055c68cef9f83fb745522e0ac9fc0a648d10d37eb3c3d24178ffcbd"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://swami.wustl.edu/",
+     "at": "2026-12-02T03:23:55+00:00",
+     "result": "listed",
+     "anchor": "Swamidass Lab",
+     "on": "https://pathology.wustl.edu/people/s-joshua-swamidass-md-phd/"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/79/3967",
+     "at": "2026-12-02T03:23:55+00:00",
+     "result": "no_homepage_url"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5086610385",
+     "at": "2026-12-02T03:23:55+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "pi_evidence_url",
+     "url": "https://pathology.wustl.edu/people/s-joshua-swamidass-md-phd/",
+     "at": "2026-12-02T03:23:55+00:00",
+     "result": "listed"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://swami.wustl.edu/",
+     "at": "2026-12-02T03:23:58+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "fdb53d0c8e2f263e64bfe50bc7245f53d112e1d06a004561f5a24845b3fea705",
+     "final_url": "https://swami.wustl.edu/"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": "https://orcid.org/0000-0003-2191-0778/person.json",
+     "at": "2026-12-02T03:23:58+00:00",
+     "result": "never_contact_host"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://swami.wustl.edu/publications/",
+     "at": "2026-12-02T03:24:02+00:00",
+     "result": "ok",
+     "on": "http://swami.wustl.edu/",
+     "sha256": "afc4cf2f55cad01d8d686bd84c14311ee8d9f12eb1e14af14c53e37ddc0dd3ff"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://swami.wustl.edu/publications/?theme=metabolism",
+     "at": "2026-12-02T03:24:05+00:00",
+     "result": "ok",
+     "on": "http://swami.wustl.edu/",
+     "sha256": "afc4cf2f55cad01d8d686bd84c14311ee8d9f12eb1e14af14c53e37ddc0dd3ff"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "dblp_person_url:no_homepage_url",
+    "department_listing:ok",
+    "orcid_researcher_urls:never_contact_host",
+    "pi_evidence_url:listed",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:24:05+00:00",
+   "students_page_status": "no_people_section",
+   "papers_page_status": "audited",
+   "url": "http://swami.wustl.edu/",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": "https://swami.wustl.edu/publications/",
+   "found_via": "school_profile_link",
+   "listed_on": "https://pathology.wustl.edu/people/s-joshua-swamidass-md-phd/",
+   "sha256": "fdb53d0c8e2f263e64bfe50bc7245f53d112e1d06a004561f5a24845b3fea705",
+   "evidence": {
+    "url": "http://swami.wustl.edu/",
+    "sha256": "fdb53d0c8e2f263e64bfe50bc7245f53d112e1d06a004561f5a24845b3fea705",
+    "quote": "S. Joshua Swamidass, MD PhD Skip to content Skip to footer Pathology & Immunolo"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://swami.wustl.edu/",
+     "at": "2026-12-02T03:23:55+00:00",
+     "result": "listed",
+     "anchor": "Swamidass Lab",
+     "on": "https://pathology.wustl.edu/people/s-joshua-swamidass-md-phd/"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "s joshua swamidass md phd skip to content skip to footer pathology immunology washu medic"
+  },
+  {
+   "pi": "Daniel S. Marcus",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T04:25:07+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://www.mir.wustl.edu/employees/daniel-marcus/",
+     "at": "2026-12-02T03:30:38+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20261105052832id_/https://www.mir.wustl.edu/employees/daniel-marcus/",
+     "sha256": "22d7a6de5158442baa087e0220e969667fe5b8dc685f27c746d02901869c0a5f"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://www.mir.wustl.edu/employees/daniel-marcus/",
+     "at": "2026-12-02T03:30:38+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20261105052832id_/https://www.mir.wustl.edu/employees/daniel-marcus/",
+     "sha256": "22d7a6de5158442baa087e0220e969667fe5b8dc685f27c746d02901869c0a5f"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.mir.wustl.edu/labs/research/research-centers/computational-imaging-research-center-circ/marcus-lab/",
+     "at": "2026-12-02T03:30:38+00:00",
+     "result": "listed",
+     "anchor": "Marcus Lab",
+     "on": "https://www.mir.wustl.edu/employees/daniel-marcus/"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/marcus-lab/",
+     "at": "2026-12-02T03:30:38+00:00",
+     "result": "listed",
+     "anchor": "Neuroinformatics Research Group",
+     "on": "https://www.mir.wustl.edu/employees/daniel-marcus/"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": "https://dblp.org/pid/67/7228",
+     "at": "2026-12-02T03:30:38+00:00",
+     "result": "person_not_in_dump_extract"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:30:38+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T03:30:38+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "pi_evidence_url",
+     "url": "https://www.mir.wustl.edu/employees/daniel-marcus/",
+     "at": "2026-12-02T03:30:38+00:00",
+     "result": "listed"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.mir.wustl.edu/employees/daniel-marcus/",
+     "at": "2026-12-02T03:30:38+00:00",
+     "result": "ok_wayback",
+     "via": "pi_evidence_url",
+     "capture_url": "https://web.archive.org/web/20261105052832id_/https://www.mir.wustl.edu/employees/daniel-marcus/",
+     "sha256": "22d7a6de5158442baa087e0220e969667fe5b8dc685f27c746d02901869c0a5f",
+     "final_url": "https://web.archive.org/web/20261105052832id_/https://www.mir.wustl.edu/employees/daniel-marcus/"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.mir.wustl.edu/labs/research/research-centers/computational-imaging-research-center-circ/marcus-lab/",
+     "at": "2026-12-02T03:34:37+00:00",
+     "result": "wayback_only_host",
+     "via": "school_profile_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/marcus-lab/",
+     "at": "2026-12-02T03:42:53+00:00",
+     "result": "ok_wayback",
+     "via": "school_profile_link",
+     "capture_url": "https://web.archive.org/web/20261029212923id_/https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/marcus-lab",
+     "sha256": "d613a9025e89a838fbaa021506d7a36d2b6bf130dd7cede81cdaca3a68d1e3cb",
+     "final_url": "https://web.archive.org/web/20261029212923id_/https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/marcus-lab"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/marcus-lab/",
+     "at": "2026-12-02T03:42:53+00:00",
+     "result": "site_proven_by_school_profile_link"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok_wayback",
+    "candidate_site:wayback_only_host",
+    "dblp_person_url:person_not_in_dump_extract",
+    "department_listing:ok_wayback",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "pi_evidence_url:listed",
+    "school_profile:ok_wayback",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:42:53+00:00",
+   "students_page_status": "no_people_section",
+   "papers_page_status": "no_pubs_page",
+   "url": "https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/marcus-lab/",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "school_profile_link",
+   "listed_on": "https://www.mir.wustl.edu/employees/daniel-marcus/",
+   "sha256": "d613a9025e89a838fbaa021506d7a36d2b6bf130dd7cede81cdaca3a68d1e3cb",
+   "evidence": {
+    "url": "https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/marcus-lab",
+    "sha256": "d613a9025e89a838fbaa021506d7a36d2b6bf130dd7cede81cdaca3a68d1e3cb",
+    "quote": "Marcus Lab - Mallinckrodt Institute of Radiology - WashU Medicine",
+    "capture_url": "https://web.archive.org/web/20261029212923id_/https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/marcus-lab"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/marcus-lab/",
+     "at": "2026-12-02T03:30:38+00:00",
+     "result": "listed",
+     "anchor": "Neuroinformatics Research Group",
+     "on": "https://www.mir.wustl.edu/employees/daniel-marcus/"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": true,
+   "verification_quote": "marcus lab mallinckrodt institute of radiology washu medicine skip to content mi"
+  },
+  {
+   "pi": "Philip R. O. Payne",
+   "status": "none_found",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://icts.wustl.edu/people/philip-r-payne-phd/: ok; department_listing https://source.washu.edu/2016/03/school-of-medicine-launching-institute-for-informatics/: ok; school_profile https://icts.wustl.edu/people/philip-r-payne-phd/: ok.",
+   "audited_at": "2026-12-02T04:25:07+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://icts.wustl.edu/people/philip-r-payne-phd/",
+     "at": "2026-12-02T03:42:54+00:00",
+     "result": "ok",
+     "sha256": "6c85605d33ff5ccc7e408a6a4edfd5066b2192cdd76a27032a0e63591dc71c6f"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://source.washu.edu/2016/03/school-of-medicine-launching-institute-for-informatics/",
+     "at": "2026-12-02T03:42:54+00:00",
+     "result": "ok",
+     "sha256": "09dfbbe4a20f6228711e505e0ddbf1844281d17a10b4844efda91d253c2d723d"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://icts.wustl.edu/people/philip-r-payne-phd/",
+     "at": "2026-12-02T03:42:54+00:00",
+     "result": "ok",
+     "sha256": "6c85605d33ff5ccc7e408a6a4edfd5066b2192cdd76a27032a0e63591dc71c6f"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-12-02T03:42:55+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:42:55+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5071367198",
+     "at": "2026-12-02T03:42:55+00:00",
+     "result": "no_homepage_field_in_schema"
+    }
+   ],
+   "places_checked": [
+    "department_listing:ok",
+    "school_profile:ok"
+   ],
+   "checked_at": "2026-12-02T03:42:54+00:00",
+   "students_page_status": "no_lab_page",
+   "papers_page_status": "no_lab_page",
+   "coverage": "reason",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "evidence_gaps": []
+  },
+  {
+   "pi": "Hua Li",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T04:25:08+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://radonc.wustl.edu/people/hua-li-phd",
+     "at": "2026-12-02T03:33:53+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20250718051545id_/https://radonc.wustl.edu/people/hua-li-phd/",
+     "sha256": "02be8a77af11783ce2b2a2b10786145045fb977e946239028f995f5690ecd9ae"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://radonc.wustl.edu/people/hua-li-phd",
+     "at": "2026-12-02T03:33:53+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20250718051545id_/https://radonc.wustl.edu/people/hua-li-phd/",
+     "sha256": "02be8a77af11783ce2b2a2b10786145045fb977e946239028f995f5690ecd9ae"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://sites.wustl.edu/huali/",
+     "at": "2026-12-02T03:33:53+00:00",
+     "result": "listed",
+     "anchor": "Li Lab – Medical Imaging and Bioinformatics Lab",
+     "on": "https://radonc.wustl.edu/people/hua-li-phd"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://profiles.wustl.edu/en/persons/hua-li-2",
+     "at": "2026-12-02T03:33:54+00:00",
+     "result": "ok",
+     "sha256": "157d6fff8deabb2fb7b203ba5838f2c7d632bc55aee679e27c765d747ac1cad6"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-12-02T03:33:54+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T03:33:54+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": "https://openalex.org/A5057105337",
+     "at": "2026-12-02T03:33:54+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://sites.wustl.edu/huali/",
+     "at": "2026-12-02T03:33:54+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "831ac11177fc0fab2a293b22460b8e2bc477503f9f1d9ee300160695cfa27821"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://sites.wustl.edu/huali/",
+     "at": "2026-12-02T03:33:54+00:00",
+     "result": "site_proven_by_school_profile_link"
+    },
+    {
+     "source": "people_link",
+     "url": "https://sites.wustl.edu/huali/lab-members/",
+     "at": "2026-12-02T03:33:55+00:00",
+     "result": "ok",
+     "on": "https://sites.wustl.edu/huali/",
+     "sha256": "64766d9bc8034e56fffcdd7e98d9be19478f0d32b90edfd1c00a4742b3e6f0f6"
+    },
+    {
+     "source": "pubs_link",
+     "url": "https://sites.wustl.edu/huali/publications/",
+     "at": "2026-12-02T03:33:58+00:00",
+     "result": "ok",
+     "on": "https://sites.wustl.edu/huali/",
+     "sha256": "3032fd448d14baf3672a3c862cf1188fff655fbbb5c3403ec1c5a80f4045ee8a"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.wustl.edu/huali/",
+     "at": "2026-12-02T03:30:00+00:00",
+     "sha256": "831ac11177fc0fab2a293b22460b8e2bc477503f9f1d9ee300160695cfa27821",
+     "name_quote": "The MIBI is directed by Hua Li, PhD",
+     "tie_quote": "Professor in the Department of Radiation Oncology at WashU School of Medicine",
+     "reviewer": "claude-s3-washu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "Her Department of Radiation Oncology profile (fetched 2026-12-01) links 'Li Lab - Medical Imaging and Bioinformatics Lab' https://sites.wustl.edu/huali/; the page names her and her WashU post."
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "department_listing:ok_wayback",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "people_link:ok",
+    "pubs_link:ok",
+    "school_profile:ok",
+    "school_profile:ok_wayback",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T03:33:58+00:00",
+   "students_page_status": "audited",
+   "papers_page_status": "audited",
+   "url": "https://sites.wustl.edu/huali/",
+   "kind": "pi_homepage",
+   "people_page": "https://sites.wustl.edu/huali/lab-members/",
+   "alumni_page": null,
+   "pubs_page": "https://sites.wustl.edu/huali/publications/",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://radonc.wustl.edu/people/hua-li-phd",
+   "sha256": "831ac11177fc0fab2a293b22460b8e2bc477503f9f1d9ee300160695cfa27821",
+   "evidence": {
+    "url": "https://sites.wustl.edu/huali/",
+    "sha256": "831ac11177fc0fab2a293b22460b8e2bc477503f9f1d9ee300160695cfa27821",
+    "quote": "rch for: Search Close Search Research Lab Members Recent Publications Lab News Join Us Open Search The Medical Imaging and"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.wustl.edu/huali/",
+     "at": "2026-12-02T03:30:00+00:00",
+     "sha256": "831ac11177fc0fab2a293b22460b8e2bc477503f9f1d9ee300160695cfa27821",
+     "name_quote": "The MIBI is directed by Hua Li, PhD",
+     "tie_quote": "Professor in the Department of Radiation Oncology at WashU School of Medicine",
+     "reviewer": "claude-s3-washu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-01",
+     "note": "Her Department of Radiation Oncology profile (fetched 2026-12-01) links 'Li Lab - Medical Imaging and Bioinformatics Lab' https://sites.wustl.edu/huali/; the page names her and her WashU post."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Her Department of Radiation Oncology profile (fetched 2026-12-01) links 'Li Lab - Medical Imaging and Bioinformatics Lab' https://sites.wustl.edu/huali/; the page names her and her WashU post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.wustl.edu/huali/",
+    "rejected_url": null
+   },
+   "verification_quote": "arch for search close search research lab members recent publications lab news join us open search the medical imaging and bioinformatics la"
+  },
+  {
+   "pi": "Aris Sotiras",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T04:25:08+00:00",
+   "checks": [
+    {
+     "source": "department_listing",
+     "url": "https://ese.washu.edu/faculty-research/directory.html",
+     "at": "2026-12-02T04:10:27+00:00",
+     "result": "ok",
+     "sha256": "72e66704090814d8254fb219fdad43a3f6bfcc46b6a1c058e80d4ddfc7034650"
+    },
+    {
+     "source": "department_listing",
+     "url": "https://www.mir.wustl.edu/employees/aristeidis-sotiras/",
+     "at": "2026-12-02T04:10:29+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20251016220753id_/https://www.mir.wustl.edu/employees/aristeidis-sotiras/",
+     "sha256": "efb67ed03dae4007b6fe72fa663b75e3a4dff727050c21b8bf9bbc83735725a8"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://profiles.wustl.edu/en/persons/aris-sotiras/",
+     "at": "2026-12-02T04:10:31+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20251015122338id_/https://profiles.wustl.edu/en/persons/aris-sotiras",
+     "sha256": "e3f80a2f165fd086798ab6644365d8eb6517614ec333de00d02366a2d05f8bc1"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.mir.wustl.edu/sotiras-lab",
+     "at": "2026-12-02T04:10:31+00:00",
+     "result": "listed",
+     "anchor": "Lab Website",
+     "on": "https://profiles.wustl.edu/en/persons/aris-sotiras/"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://www.mir.wustl.edu/employees/aristeidis-sotiras/",
+     "at": "2026-12-02T04:10:32+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20251016220753id_/https://www.mir.wustl.edu/employees/aristeidis-sotiras/",
+     "sha256": "efb67ed03dae4007b6fe72fa663b75e3a4dff727050c21b8bf9bbc83735725a8"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.mir.wustl.edu/labs/research/research-centers/computational-imaging-research-center-circ/sotiras-lab/",
+     "at": "2026-12-02T04:10:32+00:00",
+     "result": "listed",
+     "anchor": "Sotiras Lab",
+     "on": "https://www.mir.wustl.edu/employees/aristeidis-sotiras/"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/sotiras-lab/",
+     "at": "2026-12-02T04:10:32+00:00",
+     "result": "listed",
+     "anchor": "Medical Imaging and Data Science (MINDS) Lab",
+     "on": "https://www.mir.wustl.edu/employees/aristeidis-sotiras/"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://www.mir.wustl.edu/employees/aristeidis-sotiras/#content",
+     "at": "2026-12-02T04:10:32+00:00",
+     "result": "ok_wayback",
+     "capture_url": "https://web.archive.org/web/20251016220753id_/https://www.mir.wustl.edu/employees/aristeidis-sotiras/",
+     "sha256": "efb67ed03dae4007b6fe72fa663b75e3a4dff727050c21b8bf9bbc83735725a8"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.mir.wustl.edu/labs/research/research-centers/computational-imaging-research-center-circ/sotiras-lab/",
+     "at": "2026-12-02T04:10:32+00:00",
+     "result": "listed",
+     "anchor": "Sotiras Lab",
+     "on": "https://www.mir.wustl.edu/employees/aristeidis-sotiras/#content"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/sotiras-lab/",
+     "at": "2026-12-02T04:10:32+00:00",
+     "result": "listed",
+     "anchor": "Medical Imaging and Data Science (MINDS) Lab",
+     "on": "https://www.mir.wustl.edu/employees/aristeidis-sotiras/#content"
+    },
+    {
+     "source": "dblp_person_url",
+     "url": null,
+     "at": "2026-12-02T04:10:32+00:00",
+     "result": "no_dblp_person"
+    },
+    {
+     "source": "orcid_researcher_urls",
+     "url": null,
+     "at": "2026-12-02T04:10:32+00:00",
+     "result": "no_orcid"
+    },
+    {
+     "source": "openalex_author",
+     "url": null,
+     "at": "2026-12-02T04:10:32+00:00",
+     "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "pi_evidence_url",
+     "url": "https://www.mir.wustl.edu/employees/aristeidis-sotiras/",
+     "at": "2026-12-02T04:10:32+00:00",
+     "result": "listed"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.mir.wustl.edu/employees/aristeidis-sotiras/",
+     "at": "2026-12-02T04:10:32+00:00",
+     "result": "ok_wayback",
+     "via": "pi_evidence_url",
+     "capture_url": "https://web.archive.org/web/20251016220753id_/https://www.mir.wustl.edu/employees/aristeidis-sotiras/",
+     "sha256": "efb67ed03dae4007b6fe72fa663b75e3a4dff727050c21b8bf9bbc83735725a8",
+     "final_url": "https://web.archive.org/web/20251016220753id_/https://www.mir.wustl.edu/employees/aristeidis-sotiras/"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.mir.wustl.edu/sotiras-lab",
+     "at": "2026-12-02T04:10:33+00:00",
+     "result": "wayback_only_host",
+     "via": "school_profile_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.mir.wustl.edu/labs/research/research-centers/computational-imaging-research-center-circ/sotiras-lab/",
+     "at": "2026-12-02T04:10:33+00:00",
+     "result": "wayback_only_host",
+     "via": "school_profile_link"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/sotiras-lab/",
+     "at": "2026-12-02T04:23:53+00:00",
+     "result": "ok_wayback",
+     "via": "school_profile_link",
+     "capture_url": "https://web.archive.org/web/20250909034628id_/https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/sotiras-lab/",
+     "sha256": "c8d60536a0e5cc80d146ed6b814b1cbfe41d8fd0f4a477dcc9013f8c4405d754",
+     "final_url": "https://web.archive.org/web/20250909034628id_/https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/sotiras-lab/"
+    },
+    {
+     "source": "later_sources_skipped",
+     "url": "https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/sotiras-lab/",
+     "at": "2026-12-02T04:23:53+00:00",
+     "result": "site_proven_by_school_profile_link"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok_wayback",
+    "candidate_site:wayback_only_host",
+    "department_listing:ok",
+    "department_listing:ok_wayback",
+    "later_sources_skipped:site_proven_by_school_profile_link",
+    "pi_evidence_url:listed",
+    "school_profile:ok_wayback",
+    "school_profile_link:listed"
+   ],
+   "checked_at": "2026-12-02T04:23:53+00:00",
+   "students_page_status": "no_people_section",
+   "papers_page_status": "no_pubs_page",
+   "url": "https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/sotiras-lab/",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "school_profile_link",
+   "listed_on": "https://www.mir.wustl.edu/employees/aristeidis-sotiras/",
+   "sha256": "c8d60536a0e5cc80d146ed6b814b1cbfe41d8fd0f4a477dcc9013f8c4405d754",
+   "evidence": {
+    "url": "https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/sotiras-lab/",
+    "sha256": "c8d60536a0e5cc80d146ed6b814b1cbfe41d8fd0f4a477dcc9013f8c4405d754",
+    "quote": "Sotiras Lab - Mallinckrodt Institute of Radiology - WashU Medicine",
+    "capture_url": "https://web.archive.org/web/20250909034628id_/https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/sotiras-lab/"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/sotiras-lab/",
+     "at": "2026-12-02T04:10:32+00:00",
+     "result": "listed",
+     "anchor": "Medical Imaging and Data Science (MINDS) Lab",
+     "on": "https://www.mir.wustl.edu/employees/aristeidis-sotiras/"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/sotiras-lab/",
+     "at": "2026-12-02T04:10:32+00:00",
+     "result": "listed",
+     "anchor": "Medical Imaging and Data Science (MINDS) Lab",
+     "on": "https://www.mir.wustl.edu/employees/aristeidis-sotiras/#content"
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "evidence_gaps": [],
+   "verified": false,
+   "unverified_reason": "stored page does not carry the PI full name (surname present)"
   }
+ ],
+ "pi_keys": [
+  "Aaron Bobick",
+  "Albert M. Lai",
+  "Alvitta Ottley",
+  "Andrew Clark",
+  "Aravind Nagulu",
+  "Ari Stern",
+  "Aris Sotiras",
+  "Arye Nehorai",
+  "Ayan Chakrabarti",
+  "Barani Raman",
+  "Benjamin Moseley",
+  "Brendan Juba",
+  "Brian Kocoloski",
+  "Bruno Sinopoli",
+  "Caitlin Kelleher",
+  "Chenguang Wang",
+  "Chenyang Lu",
+  "Chien-Ju Ho",
+  "Chongjie Zhang",
+  "Christopher Gill",
+  "Daniel S. Marcus",
+  "David K. Levine",
+  "Fuhai Li",
+  "Gregory Kehne",
+  "Heinz Schaettler",
+  "Hua Li",
+  "Hussein Sibai",
+  "I-Ting Angelina Lee",
+  "Ian Bogost",
+  "Ioannis (Yiannis) Kantaros",
+  "Jeffrey M. Zacks",
+  "Jeremy Buhler",
+  "Jiaxin Huang",
+  "Joanna Abraham",
+  "Jonathan Turner",
+  "Joseph O'Sullivan",
+  "Jr-Shin Li",
+  "Kunal Agrawal",
+  "Mark A. Anastasio",
+  "Mark A. Franklin",
+  "Miaomiao Zhang",
+  "Michael Brent",
+  "Nan Lin",
+  "Nathan Jacobs",
+  "Neal Patwari",
+  "Netanel Raviv",
+  "Ning Zhang",
+  "Patrick Crowley",
+  "Philip R. O. Payne",
+  "Po-Yin Yen",
+  "Raj Jain",
+  "Robert Pless",
+  "Roch Guérin",
+  "Roger Chamberlain",
+  "Roman Garnett",
+  "Ron Cytron",
+  "S. Joshua Swamidass",
+  "Sanjoy Baruah",
+  "Sanmay Das",
+  "Shantanu Chakrabartty",
+  "Shen Zeng",
+  "ShiNung Ching",
+  "Tao Ju",
+  "Thomas Kannampallil",
+  "Ulugbek Kamilov",
+  "Umar Iqbal",
+  "Weixiong Zhang",
+  "William Yeoh",
+  "Xuan 'Silvia' Zhang",
+  "Xudong Chen",
+  "Yasutaka Furukawa",
+  "Yevgeniy Vorobeychik",
+  "Yixin Chen",
+  "Zachary Feinstein"
  ]
 }
