@@ -25,12 +25,12 @@ OWN_CUES = ['our code', 'our implementation', 'our source', 'our repository', 'o
             'we open-source', 'we open source', 'we make', 'we made', 'we provide', 'we share', 'we publish', 'we have released', 'we will release',
             'will be released', 'will be made', 'is available', 'are available', 'available at', 'available on', 'available online', 'publicly available',
             'open-source', 'open source', 'source code', 'code and', 'code is', 'code can be', 'code for', 'implementation is', 'implementation of our',
-            'reproduc', 'artifact', 'supplementary', 'project page', 'code:', 'code available', 'https://github.com/anonymous']
+            'reproduc', 'artifact', 'code', 'implementation', 'software', 'scripts', 'notebooks', 'repository', 'github', 'supplementary', 'project page', 'code:', 'code available', 'https://github.com/anonymous']
 OTHER_CUES = ['baseline', 'official implementation', 'official code', 'provided by', 'we use the', 'we used the', 'we adopt', 'adopted from', 'based on the code',
               'built on', 'builds on', 'forked from', 'extends the', 'following the implementation', 'implementation of [', 'cite', 'et al', 'pretrained',
               'pre-trained', 'checkpoint', 'we download', 'downloaded from', 'obtained from', 'taken from', 'from the repository of', 'compared with', 'compare with',
               'released by', 'proposed by', 'developed by', 'authors of', 'dataset from', 'data from', 'version of', 'the library', 'library of', 'toolkit of',
-              'python package', 'we rely on', 'we employ', 'using the', 'we run', 'run the', 'public implementation']
+              'python package', 'we rely on', 'we employ', 'using the', 'we run', 'run the', 'public implementation', 'their code', 'their implementation', 'code for [', 'code of [', 'image taken from', 'see their', 'taken from']
 
 
 def norm_repo(host, owner, repo):
@@ -141,7 +141,7 @@ def score_group(g, title, surnames):
     return sc, f
 
 
-def cmd_select(threshold=2.0):
+def cmd_select(threshold=1.0):
     import pandas as pd
     db = sqlite3.connect(OUT / 'repos.sqlite')
     meta = {}
