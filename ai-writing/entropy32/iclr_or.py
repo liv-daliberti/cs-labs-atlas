@@ -476,10 +476,10 @@ def cmd_abstracts(a):
     import torch
     out = W / 'abstracts'
     out.mkdir(exist_ok=True)
-    if (out / 'complete').exists():
-        print('abstracts complete'); return
     db = sqlite3.connect(f'file:{W / "listing.sqlite"}?mode=ro', uri=True)
     L = pd.read_sql("select forum, year, title, abstract from submissions where abstract is not null and length(abstract) > 0 order by forum", db)
+    if (out / 'complete').exists() and json.loads((out / 'complete').read_text()).get('n') == len(L):
+        print('abstracts complete'); return
     print(json.dumps(dict(abstracts=len(L), gpu=torch.cuda.get_device_name(0) if torch.cuda.is_available() else None)), flush=True)
     sys.path.insert(0, str(e32.HERE.parent / 'detector_v3'))
     import v3common as V3
