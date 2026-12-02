@@ -139,17 +139,33 @@ title_match = 'computer science'
 coverage = "full"
 url = "https://www.cs.wisc.edu/people/faculty-2/"
   [[departments.listings]]
-  slot = "CS faculty 2016-2023 (/people/faculty)"
+  slot = "CS faculty (Drupal list to 2019-20, WordPress cards to 2023)"
   kind = "main"
   url = "www.cs.wisc.edu/people/faculty/"
   from = "20160101"
   to = "20230630"
+  format = "uwmadison_cs_any"
   [[departments.listings]]
   slot = "CS faculty 2023-2026 (/people/faculty-2)"
   kind = "main"
   url = "www.cs.wisc.edu/people/faculty-2/"
   from = "20230701"
   to = "20261231"
+  format = "uwmadison_cs_any"
+  [[departments.listings]]
+  slot = "CS affiliate faculty (Drupal)"
+  kind = "courtesy"
+  url = "www.cs.wisc.edu/people/affiliate-faculty"
+  from = "20160101"
+  to = "20200630"
+  format = "uwmadison_cs_any"
+  [[departments.listings]]
+  slot = "CS emeritus faculty (Drupal)"
+  kind = "emeritus"
+  url = "www.cs.wisc.edu/people/emeritus-faculty"
+  from = "20160101"
+  to = "20200630"
+  format = "uwmadison_cs_any"
 
 [[departments]]
 code = "ECE"
@@ -161,9 +177,17 @@ url = "https://directory.engr.wisc.edu/ece/"
   [[departments.listings]]
   slot = "ECE faculty"
   kind = "main"
-  url = "directory.engr.wisc.edu/ece/"
+  url = "directory.engr.wisc.edu/ece/faculty/"
   from = "20160101"
+  to = "20170630"
+  format = "uwmadison_engr_directory"
+  [[departments.listings]]
+  slot = "ECE faculty"
+  kind = "main"
+  url = "directory.engr.wisc.edu/ece/"
+  from = "20170701"
   to = "20261231"
+  format = "uwmadison_engr_directory"
 
 [[departments]]
 code = "STAT"
@@ -175,8 +199,15 @@ url = "https://stat.wisc.edu/people-main-faculty/"
   [[departments.listings]]
   slot = "STAT faculty"
   kind = "main"
-  url = "stat.wisc.edu/people-main-faculty/"
+  url = "www.stat.wisc.edu/faculty-directory"
   from = "20160101"
+  to = "20190630"
+  format = "uwmadison_stat_directory"
+  [[departments.listings]]
+  slot = "STAT faculty"
+  kind = "main"
+  url = "stat.wisc.edu/people-main-faculty/"
+  from = "20190701"
   to = "20261231"
 
 [[departments]]
@@ -189,9 +220,17 @@ url = "https://directory.engr.wisc.edu/ie/"
   [[departments.listings]]
   slot = "ISYE faculty"
   kind = "main"
-  url = "directory.engr.wisc.edu/ie/"
+  url = "directory.engr.wisc.edu/ie/faculty"
   from = "20160101"
+  to = "20170630"
+  format = "uwmadison_engr_directory"
+  [[departments.listings]]
+  slot = "ISYE faculty"
+  kind = "main"
+  url = "directory.engr.wisc.edu/ie/"
+  from = "20170701"
   to = "20261231"
+  format = "uwmadison_engr_directory"
 
 [[departments]]
 code = "INFO"
@@ -203,9 +242,24 @@ url = "https://ischool.wisc.edu/people/faculty-staff-affiliate-emeriti/"
   [[departments.listings]]
   slot = "INFO faculty"
   kind = "main"
-  url = "ischool.wisc.edu/people/faculty-staff-affiliate-emeriti/"
+  url = "slis.wisc.edu/faculty-staff.htm"
   from = "20160101"
+  to = "20170630"
+  format = "uwmadison_slis_paragraphs"
+  [[departments.listings]]
+  slot = "INFO faculty"
+  kind = "main"
+  url = "ischool.wisc.edu/faculty-staff-directory/"
+  from = "20170701"
+  to = "20230630"
+  format = "uwmadison_ischool_members"
+  [[departments.listings]]
+  slot = "INFO faculty"
+  kind = "main"
+  url = "ischool.wisc.edu/people/faculty-staff-affiliate-emeriti/"
+  from = "20230701"
   to = "20261231"
+  format = "uwmadison_ischool_members"
 
 [[affiliated_units]]
 code = "MATH"
@@ -325,6 +379,18 @@ host = "ischool.wisc.edu"
 use = "wayback-only"
 purpose = "Information School people directory"
 probe = "https://ischool.wisc.edu/people/faculty-staff-affiliate-emeriti/"
+
+[[hosts]]
+host = "www.stat.wisc.edu"
+use = "wayback-only"
+purpose = "Statistics Faculty Directory 2016-2019 (Drupal 7, historical captures)"
+probe = "https://www.stat.wisc.edu/faculty-directory"
+
+[[hosts]]
+host = "slis.wisc.edu"
+use = "wayback-only"
+purpose = "School of Library and Information Studies faculty page 2016-2017 (site replaced by ischool.wisc.edu)"
+probe = "https://slis.wisc.edu/faculty-staff.htm"
 
 [[hosts]]
 host = "minds.wisc.edu"
