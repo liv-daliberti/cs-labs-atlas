@@ -234,6 +234,36 @@ def lab_abstracts():
     return out
 
 
+NN_SIM, NN_MARGIN, NEAR = 0.95, 0.03, 0.9     # validated on hand-checked samples of 30 + 15 (see STATUS.md)
+
+
+def finalize_links(db):
+    """submission_paper_best: one accepted lab paper per (submission, PI): exact normalised title; else a near-identical title (difflib ratio >= 0.9);
+    else the SPECTER2-proximity nearest neighbour with sim >= 0.95 and a margin over the runner-up >= 0.03. Everything else stays in submission_paper_links."""
+    import difflib
+    best = {}
+    for forum, pi, k, pid, pt, py, basis, sim, s2, hab, nc, rank, st in db.execute(
+            'select l.forum, l.pi_key, l.k, l.paper_id, l.paper_title, l.paper_year, l.basis, l.sim, l.sim_2nd, l.cand_has_abstract, l.n_cands, l.rank, s.title '
+            'from submission_paper_links l join submissions s using (forum) order by l.forum, l.pi_key, l.rank'):
+        ratio = difflib.SequenceMatcher(None, norm_title(st), norm_title(pt)).ratio()
+        if basis == 'title':
+            how = 'title'
+        elif ratio >= NEAR:
+            how = 'title_near'
+        elif sim is not None and sim >= NN_SIM and sim - (s2 or 0) >= NN_MARGIN:
+            how = 'nn_strong'
+        else:
+            continue
+        pri = {'title': 0, 'title_near': 1, 'nn_strong': 2}[how]
+        cur = best.get((forum, pi))
+        if cur is None or pri < cur[0] or (pri == cur[0] and sim > cur[8]):
+            best[(forum, pi)] = (pri, forum, pi, k, pid, pt, py, how, sim, hab, ratio)
+    db.executescript('drop table if exists submission_paper_best; create table submission_paper_best (forum text, pi_key text, k text, paper_id text, '
+                     'paper_title text, paper_year int, basis text, sim real, cand_has_abstract int, title_ratio real)')
+    db.executemany('insert into submission_paper_best values (?,?,?,?,?,?,?,?,?,?)', [(v[1], v[2], v[3], v[4], v[5], v[6], v[7], v[8], v[9], v[10]) for v in best.values()])
+    db.commit()
+
+
 def run_link(W):
     """Lab-paper link of every lab-tied submission: exact normalised title among the tied PI's lab papers, else the nearest neighbour by SPECTER2
     proximity (submission title [SEP] abstract against the lab paper's title [SEP] abstract, title alone where the store holds no abstract).
@@ -294,6 +324,7 @@ def run_link(W):
                         int(has_ab[idx[j]]), len(gg), rank))
     db.executemany('insert into submission_paper_links values (?,?,?,?,?,?,?,?,?,?,?,?)', out)
     db.commit()
+    finalize_links(db)
     print(json.dumps(dict(link_rows=len(out), tied_pairs=len(subs), candidates=len(U), with_abstract=int(has_ab.sum()))))
     (W / 'link_done').write_text(time.strftime('%Y-%m-%dT%H:%M:%S'))
 

@@ -21,9 +21,12 @@ cd "$CS_ATLAS_AI_WRITING/entropy32"
 PYI="$CS_ATLAS_ENV_PY -u iclr_or.py"
 nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 $PYI attribute || exit 1
-$PYI abstracts || exit 1
+$PYI abstracts --no-detector || exit 1         # SPECTER2 proximity vectors of every listing abstract (the link stage needs them)
 $PYI link || exit 1
 if [ -z "${ICLR_PREP_TEST:-}" ]; then
   $PYI plan || exit 1
-  sbatch --export=ALL "$CS_ATLAS_SNAPSHOT/ai-writing/entropy32/iclr_orfetch.slurm"      # the fetch chain, from the same pinned commit
+  [ -n "$(squeue -h -u $USER -n iclr-orfetch -o %i)" ] || sbatch --export=ALL "$CS_ATLAS_SNAPSHOT/ai-writing/entropy32/iclr_orfetch.slurm"   # the fetch chain, same pinned commit
 fi
+$PYI abstracts --budget 2000; rc=$?             # detector v3 on the abstracts, resumable parts
+if [ $rc -eq 75 ]; then sbatch --export=ALL "$CS_ATLAS_SNAPSHOT/ai-writing/entropy32/iclr_prep.slurm"; exit 0; fi
+exit $rc

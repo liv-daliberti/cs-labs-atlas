@@ -252,14 +252,23 @@ def cmd_list(a):
 
 def cmd_attribute(_a=None):
     import iclr_labs
+    d = sqlite3.connect(W / 'listing.sqlite')
+    n = d.execute('select count(*) from submissions').fetchone()[0]
+    if (d.execute("select value from meta where key='attr_n'").fetchone() or [None])[0] == str(n):
+        print('attribution current'); return
+    d.close()
     print(json.dumps(dict(attributed=iclr_labs.run_attribution(str(W / 'listing.sqlite')))))
+    d = sqlite3.connect(W / 'listing.sqlite')
+    d.execute("insert or replace into meta values ('attr_n', ?)", (str(n),)); d.commit(); d.close()
     os.chmod(W / 'listing.sqlite', 0o600)
     for r in iclr_labs.counts(str(W / 'listing.sqlite')):
         print(r)
 
 
-def cmd_link(_a=None):
+def cmd_link(a):
     import iclr_labs
+    if (W / 'link_done').exists() and not a.force:
+        print('links current'); return
     iclr_labs.run_link(W)
 
 
@@ -301,6 +310,8 @@ def held_index():
 
 def cmd_plan(a):
     import pandas as pd
+    if (W / 'papers.parquet').exists() and not a.force:
+        print('plan exists (shards are fixed once fetching starts; --force to rebuild)'); return
     db = sqlite3.connect(f'file:{W / "listing.sqlite"}?mode=ro', uri=True)
     if not db.execute("select value from meta where key='complete'").fetchone() and not a.force:
         print('listing not complete'); sys.exit(2)
@@ -471,16 +482,35 @@ def cmd_status(_a=None):
 
 # ---------------------------------------------------------------- abstracts: detector v3 (one passage each) + SPECTER2 proximity
 def cmd_abstracts(a):
+    """SPECTER2 proximity vectors first (minutes), then detector v3 in resumable parts of 2,000 abstracts (budget --budget s; exit 75 = run again)."""
     import numpy as np
     import pandas as pd
     import torch
     out = W / 'abstracts'
-    out.mkdir(exist_ok=True)
+    (out / 'det').mkdir(parents=True, exist_ok=True)
     db = sqlite3.connect(f'file:{W / "listing.sqlite"}?mode=ro', uri=True)
     L = pd.read_sql("select forum, year, title, abstract from submissions where abstract is not null and length(abstract) > 0 order by forum", db)
     if (out / 'complete').exists() and json.loads((out / 'complete').read_text()).get('n') == len(L):
         print('abstracts complete'); return
+    t0 = time.time()
     print(json.dumps(dict(abstracts=len(L), gpu=torch.cuda.get_device_name(0) if torch.cuda.is_available() else None)), flush=True)
+    npz = out / 'specter2_proximity_abstract.npz'
+    have = set(np.load(npz)['keys']) if npz.exists() else set()
+    if have != set(L.forum):
+        sys.path.insert(0, str(e32.HERE.parent / 'embeddings'))
+        os.environ.setdefault('EMB_BUDGET_SCALE', '2')
+        import embed as EM
+        emb = EM.Embedder('specter2_proximity')
+        seqs = [emb.encode_abstract(r.title or '', r.abstract) for r in L.itertuples()]
+        X, _ = emb.embed(seqs)
+        np.savez(out / 'tmp.npz', keys=np.array(L.forum.tolist(), dtype='U64'), X=X.astype(np.float16))
+        (out / 'tmp.npz').replace(npz)
+        (out / 'specter2_revision.txt').write_text(emb.revision)
+        del emb
+        torch.cuda.empty_cache()
+        print(json.dumps(dict(specter2_done=len(L), seconds=round(time.time() - t0))), flush=True)
+    if a.no_detector:
+        return
     sys.path.insert(0, str(e32.HERE.parent / 'detector_v3'))
     import v3common as V3
     import detector as D2
@@ -490,31 +520,29 @@ def cmd_abstracts(a):
     op = json.load(open(data / 'results' / 'operating_point.json'))
     tok = AutoTokenizer.from_pretrained(data / 'models' / 'all' / 'model')
     model = AutoModelForSequenceClassification.from_pretrained(data / 'models' / 'all' / 'model').cuda().eval()
-    rows = []
-    for i, r in enumerate(L.itertuples()):
-        for j, p in enumerate(V.passages(r.abstract) or [r.abstract]):
-            rows.append((r.forum, j, p))
-    p = D2.predict(model, tok, [V.norm(x[2]) for x in rows], bs=128)
-    z = np.log(np.clip(p, 1e-300, None)) - np.log(np.clip(1 - p, 1e-300, None))
-    recs = []
-    for (k, j, t), zz in zip(rows, z):
-        n_w = len(t.split()); mc = V.quality(t)['midcap']
-        ab = int(n_w < op['abstain_words'] or mc > op['midcap_cut'])
-        recs.append(dict(forum=k, passage=j, words=n_w, midcap=mc, z=float(zz), abstain=ab, flagged=int((not ab) and zz >= op['thr_z'])))
-    pd.DataFrame(recs).to_parquet(out / 'abstract_detector_v3.parquet')
-    del model
-    torch.cuda.empty_cache()
-    sys.path.insert(0, str(e32.HERE.parent / 'embeddings'))
-    os.environ.setdefault('EMB_BUDGET_SCALE', '2')
-    import embed as EM
-    emb = EM.Embedder('specter2_proximity')
-    seqs = [emb.encode_abstract(r.title or '', r.abstract) for r in L.itertuples()]
-    X, _ = emb.embed(seqs)
-    np.savez(out / 'specter2_proximity_abstract.tmp.npz', keys=np.array(L.forum.tolist(), dtype='U64'), X=X.astype(np.float16))
-    (out / 'specter2_proximity_abstract.tmp.npz').replace(out / 'specter2_proximity_abstract.npz')
-    (out / 'complete').write_text(json.dumps(dict(at=time.strftime('%Y-%m-%dT%H:%M:%S'), n=len(L), model='specter2_proximity', revision=emb.revision,
+    done = set()
+    for f in out.glob('det/part-*.parquet'):
+        done |= set(pd.read_parquet(f, columns=['forum']).forum)
+    todo = L[~L.forum.isin(done)]
+    for c0 in range(0, len(todo), 2000):
+        if time.time() - t0 > a.budget:
+            print(json.dumps(dict(detector_remaining=len(todo) - c0))); sys.exit(75)
+        part = todo.iloc[c0:c0 + 2000]
+        rows = [(r.forum, j, p) for r in part.itertuples() for j, p in enumerate(V.passages(r.abstract) or [r.abstract])]
+        p = D2.predict(model, tok, [V.norm(x[2]) for x in rows], bs=128)
+        z = np.log(np.clip(p, 1e-300, None)) - np.log(np.clip(1 - p, 1e-300, None))
+        recs = []
+        for (k, j, t), zz in zip(rows, z):
+            n_w = len(t.split()); mc = V.quality(t)['midcap']
+            ab = int(n_w < op['abstain_words'] or mc > op['midcap_cut'])
+            recs.append(dict(forum=k, passage=j, words=n_w, midcap=mc, z=float(zz), abstain=ab, flagged=int((not ab) and zz >= op['thr_z'])))
+        pd.DataFrame(recs).to_parquet(out / 'det' / f'part-{len(list((out / "det").glob("part-*")))}-{c0}.parquet')
+        print(json.dumps(dict(detector_done=c0 + len(part), of=len(todo), seconds=round(time.time() - t0))), flush=True)
+    D = pd.concat([pd.read_parquet(f) for f in sorted(out.glob('det/part-*.parquet'))])
+    D.to_parquet(out / 'abstract_detector_v3.parquet')
+    (out / 'complete').write_text(json.dumps(dict(at=time.strftime('%Y-%m-%dT%H:%M:%S'), n=len(L), model='specter2_proximity', revision=(out / 'specter2_revision.txt').read_text(),
                                                   detector='v3 all, one passage per abstract (abstain < %d words); calibrated on full-text passages' % op['abstain_words'])))
-    print(json.dumps(dict(done=len(L), flagged=int(sum(r['flagged'] for r in recs)), abstained=int(sum(r['abstain'] for r in recs)))))
+    print(json.dumps(dict(done=len(L), flagged=int(D.flagged.sum()), abstained=int(D.abstain.sum()))))
 
 
 def main():
@@ -525,6 +553,7 @@ def main():
     ap.add_argument('--budget', type=int, default=3000)
     ap.add_argument('--dry', action='store_true', help='list: read the cache only, never request')
     ap.add_argument('--force', action='store_true')
+    ap.add_argument('--no-detector', action='store_true', help='abstracts: SPECTER2 vectors only')
     ap.add_argument('--include-nonlab', action='store_true', help='plan: also fetch PDFs of submissions that are not lab-tied (only when the coordinator says so)')
     a = ap.parse_args()
     globals()['cmd_' + a.cmd.replace('-', '_')](a)
