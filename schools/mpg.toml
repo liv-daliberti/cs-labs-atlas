@@ -183,6 +183,7 @@ unit = "Max Planck Institute for Security and Privacy (Bochum)"
 title_match = 'director|professor|prof\.|group\s+leader|research\s+group|faculty|emerit|security'
 coverage = "full"
 url = "https://www.mpi-sp.org/4245/faculty"
+listing_gaps = {2016 = "institute founded 2019 (first archived capture of www.mpi-sp.org is 2019-11-02); exact-URL CDX of www.mpi-sp.org/people and www.mpi-sp.org/ searched", 2017 = "institute founded 2019; no capture of any MPI-SP page before 2019-11", 2018 = "institute founded 2019; no capture of any MPI-SP page before 2019-11", 2019 = "first Faculty page capture is 2020-08-15 (www.mpi-sp.org/4245/faculty); the 2019 root captures link no roster"}
   [[departments.listings]]
   slot = "SP faculty"
   kind = "main"
@@ -190,6 +191,7 @@ url = "https://www.mpi-sp.org/4245/faculty"
   from = "20190101"
   to = "20261231"
   format = "mpg_sp_faculty_bios"
+  min_entries = 2
 
 [thesis]
 kind = "none"
