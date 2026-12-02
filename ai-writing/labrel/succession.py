@@ -251,7 +251,7 @@ def cmd_pairs(a):
     out = {}
     for variant, sp in (('orig', SPACE), ('allai', SPACE + '__allai')):
         idx, V = LR.space(sp, df)
-        assert len(idx) > 240000, f'only {len(idx)} abstract vectors loaded: wrong CS_ATLAS_EMBEDDINGS?'
+        assert variant != 'orig' or len(idx) > 250000, f'only {len(idx)} abstract vectors loaded: wrong CS_ATLAS_EMBEDDINGS?'  # the rewrite store is smaller
         log(abstract_vectors=len(idx), variant=variant)
         pos = {df['paper_id'].iat[i]: j for j, i in enumerate(idx)}
         rg = np.random.default_rng(20261202)
