@@ -26491,25 +26491,25 @@
    "pi": "曾海金",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "the official profile (stored copy) was read for a personal-homepage, 'Website' or lab link: it lists none to a site that names the PI (links on it, if any, are publications, news, code repositories or course pages), and the department listing card links none; the bounded source search (DBLP, ORCID, OpenAlex, listing, profile) found no eligible academic site. This is a bounded source outcome, not proof that no website exists.",
+   "reason_code": "host_access_blocked",
+   "rejected_reason": "his official HIT profile lists '个人主页' haijin.zeng.harvard.com; a single polite live fetch on 2026-12-02 could not read the host (robots.txt unobtainable: robots-unknown, then no response), so nothing is read from it. Bounded access outcome, not proof that no site exists.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-hit-1201, 2026-12-01): the official profile (stored copy) was read for a personal-homepage, 'Website' or lab link: it lists none to a site that names the PI (links on it, if any, are publications, news, code repositories or course pages), and the department listing card links none; the bounded source search (DBLP, ORCID, OpenAlex, listing, profile) found no eligible academic site. This is a bounded source outcome, not proof that no website exists.",
+   "reason": "reviewed (claude-s3-hit-1201, 2026-12-02): his official HIT profile lists '个人主页' haijin.zeng.harvard.com; a single polite live fetch on 2026-12-02 could not read the host (robots.txt unobtainable: robots-unknown, then no response), so nothing is read from it. Bounded access outcome, not proof that no site exists.",
    "review_sources": [
     {
      "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=2ad292506ba64c10bd7e7ce3b3bb15c2&versionId=onlineVersion",
      "sha256": "8a419eb7e6263281aacd3a82eac5f5b7e9515a201815fefce3d3a0c17a0f05b1",
-     "quote": "目 基本信息 名称 曾海金 / Haijin "
+     "quote": "个人主页： haijin.zeng.harvard.com"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=2ad292506ba64c10bd7e7ce3b3bb15c2&versionId=onlineVersion",
-     "at": "2026-12-02T04:38:00+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "at": "2026-12-02T08:12:44+00:00",
+     "result": "reviewed_host_access_blocked",
      "sha256": "8a419eb7e6263281aacd3a82eac5f5b7e9515a201815fefce3d3a0c17a0f05b1",
-     "quote": "目 基本信息 名称 曾海金 / Haijin "
+     "quote": "个人主页： haijin.zeng.harvard.com"
     }
    ]
   },
