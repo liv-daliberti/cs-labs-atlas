@@ -6,7 +6,6 @@ and the abstracts of the 40-school text store. Writes OUT/repos.sqlite table `li
   codedeps_links.py select       -> choose one own-code repo per paper (score rule), table `own`
 """
 import glob
-import json
 import re
 import sqlite3
 import sys
