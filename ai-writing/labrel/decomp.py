@@ -14,8 +14,9 @@ Components of T1 (an ADJUSTMENT each; the coefficient is re-estimated with every
             not a difference in wording (abstract space only)
   exposure  K1 lab exposure tertile (share of the lab's 2016-22 papers in AI / vision / language subfields; low, middle, high, unknown) x year dummies
   panel     fixed-lab panel: labs with >= 3 rows in 2016-19 and >= 3 in 2023-25 (entry and exit of labs removed)
-Shapley value of component i = average over all subsets S of the other components of v(S) - v(S + i): the part of the coefficient it takes away
-(signed: a negative value means adding it makes the convergence stronger). phi_i + residual = v(empty set), residual = v(all). Shares = phi_i / v(empty).
+Shapley value of component i = average over all subsets S of the other components of v(S) - v(S + i): the part of the (negative) coefficient it
+accounts for. Stored phi is negative when the component removes convergence, so shares phi_i / v(empty) are positive then (and negative when adding
+it makes the convergence stronger). v(empty) = sum of phi_i + residual, residual = v(all).
 Component 5 (detector-selection pattern) is not an adjustment: it is the same spec in 2019-2022 (the placebo); level shift = post - placebo.
 Intervals: lab bootstrap (labs resampled with replacement, the whole decomposition recomputed on each draw). A resampled lab is a row weight on the
 lab's rows (the same as drawing a copy: a copy of a lab has identical data and its own fixed effect). Papers shared by labs are two rows of weight 1/2.
