@@ -6,6 +6,7 @@ and the abstracts of the 40-school text store. Writes OUT/repos.sqlite table `li
   codedeps_links.py select       -> choose one own-code repo per paper (score rule), table `own`
 """
 import glob
+import json
 import re
 import sqlite3
 import sys
@@ -113,5 +114,60 @@ def cmd_extract():
     print('links', db.execute('select count(*), count(distinct k) from links').fetchone(), 'papers', db.execute('select count(*) from paper').fetchone())
 
 
+
+def _surnames(labs):
+    out = set()
+    for l in json.loads(labs) if isinstance(labs, str) else list(labs):
+        nm = l.split('::')[-1].lower()
+        for t in re.split(r'[\s\-.]+', nm)[-1:]:
+            if len(t) >= 4:
+                out.add(t)
+    return out
+
+
+def score_group(g, title, surnames):
+    """g: rows of one (paper, repo). -> (score, features)."""
+    f = dict(n=len(g), abstract=any(r['loc'] == 'abstract' for r in g), main=any(r['loc'] == 'main' for r in g))
+    near = [(r['before'][-130:] + ' ' + r['after'][:70]).lower() for r in g]
+    own = max(sum(c in t for c in OWN_CUES) for t in near)
+    oth = max(sum(c in t for c in OTHER_CUES) for t in near)
+    pos = min(r['pos'] for r in g)
+    toks = {t for t in re.split(r'[^a-z0-9]+', (title or '').lower()) if len(t) >= 4}
+    rn = {t for t in re.split(r'[^a-z0-9]+', g[0]['repo']) if len(t) >= 3}
+    f.update(own=own, oth=oth, pos=round(pos, 3), name_in_title=bool(toks & rn), owner_is_author=any(s in g[0]['owner'] or s in g[0]['repo'] for s in surnames))
+    sc = min(own, 3) * 1.0 - min(oth, 3) * 1.0
+    sc += 3.0 * f['abstract'] + (1.0 if pos < 0.15 else 0) + (0.5 if pos > 0.85 else 0) + (1.0 if len(g) >= 2 else 0)
+    sc += 1.5 * f['name_in_title'] + 3.0 * f['owner_is_author'] - (1.0 if not (f['main'] or f['abstract']) else 0)
+    return sc, f
+
+
+def cmd_select(threshold=2.0):
+    import pandas as pd
+    db = sqlite3.connect(OUT / 'repos.sqlite')
+    meta = {}
+    for r in ROUNDS:
+        p = pd.read_parquet(W / r / 'papers.parquet', columns=['k', 'title', 'labs'])
+        for k, t, l in zip(p['k'], p['title'], p['labs']):
+            meta.setdefault(k, (t, l))
+    db.execute('drop table if exists own')
+    db.execute('create table own (k text, host text, owner text, repo text, score real, feats text, chosen int, n_candidates int)')
+    cur = db.execute('select k, host, owner, repo, loc, pos, before, after from links order by k')
+    from itertools import groupby
+    rows = []
+    for k, grp in groupby(cur, key=lambda r: r[0]):
+        g = [dict(zip(['k', 'host', 'owner', 'repo', 'loc', 'pos', 'before', 'after'], r)) for r in grp]
+        t, l = meta.get(k, ('', '[]'))
+        sur = _surnames(l)
+        by = {}
+        for r in g:
+            by.setdefault((r['host'], r['owner'], r['repo']), []).append(r)
+        sc = sorted(((score_group(v, t, sur), key) for key, v in by.items()), key=lambda x: -x[0][0])
+        for i, ((s, f), key) in enumerate(sc):
+            rows.append((k, *key, s, json.dumps(f), int(i == 0 and s >= threshold), len(sc)))
+    db.executemany('insert into own values (?,?,?,?,?,?,?,?)', rows)
+    db.commit()
+    print('papers with candidates', db.execute('select count(distinct k) from own').fetchone(), 'chosen', db.execute('select count(*) from own where chosen=1').fetchone())
+
+
 if __name__ == '__main__':
-    {'extract': cmd_extract}[sys.argv[1]]()
+    {'extract': cmd_extract, 'select': cmd_select}[sys.argv[1]]()
