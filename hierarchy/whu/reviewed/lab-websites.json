@@ -504,8 +504,8 @@
   {
    "pi": "陈丹",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU faculty profile was captured and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link (the earlier recorded address was a ScholarMate index page, a third-party profile index and not an own site). A bounded source outcome, not proof that no website exists.",
    "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
@@ -594,6 +594,14 @@
       }
      ],
      "reason": "no official page links it; found via DBLP/ORCID (dblp_person_url); 4 official page(s) of the PI's unit read 2026-12-02 and none links this address"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cs.whu.edu.cn/info/1019/2891.htm",
+     "at": "2026-12-02T22:06:40+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b51539cd0d6ea70f375dc1e28cac023ad847006ea8ca6c913ebc91d2224894fc",
+     "quote": "姓名： 陈丹 主页： 性别： 男 职称： 教授"
     }
    ],
    "places_checked": [
@@ -607,63 +615,26 @@
    "checked_at": "2026-12-02T04:10:53+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.scholarmate.com/P/jm2Ij2",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "dblp_person_url",
-   "listed_on": null,
-   "sha256": "7dfa7a16a4dff401a9d417e0b6fe496a1281801dc653a8d193fb6336a95f2cac",
-   "evidence": {
-    "url": "https://www.scholarmate.com/P/jm2Ij2",
-    "sha256": "7dfa7a16a4dff401a9d417e0b6fe496a1281801dc653a8d193fb6336a95f2cac",
-    "quote": "陈丹-Wuhan University - ScholarMate 科研之友 English 简体中文 繁體中文 客服热线："
-   },
-   "official_link_status": "absent_reviewed",
-   "official_link_evidence": [
-    {
-     "source": "official_link_absent_reviewed",
-     "url": "https://www.scholarmate.com/P/jm2Ij2",
-     "at": "2026-12-02T07:21:44+00:00",
-     "result": "no_link_on_official_pages",
-     "pages_read": [
-      {
-       "url": "https://jszy.whu.edu.cn/chendan1/zh_CN/article/435984/list/index.htm",
-       "at": "2026-12-02T07:21:44+00:00",
-       "sha256": "d7d8680f73aeb71c82326ebda196549bdb1084728d82d1021853457624207365"
-      },
-      {
-       "url": "https://cs.whu.edu.cn/szdw/gccrc.htm",
-       "at": "2026-12-02T07:21:44+00:00",
-       "sha256": "506f41f04138a3b84e6d9fa3c0d95719749c111b9b506f36e155d89520eb7395"
-      },
-      {
-       "url": "http://cs.whu.edu.cn/plus/list.php?tid=36",
-       "at": "2026-12-02T07:21:44+00:00",
-       "sha256": "f6ba96999fc9362ed33cc5e5434fd77e675001cd2090c7be6ae79748562af4ef"
-      },
-      {
-       "url": "http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88",
-       "at": "2026-12-02T07:21:44+00:00",
-       "sha256": "82b4f0f98a15d4b1ef45087d61ae78ced7a7d03019315d855b07f5da5f213b7c"
-      }
-     ],
-     "reason": "no official page links it; found via DBLP/ORCID (dblp_person_url); 4 official page(s) of the PI's unit read 2026-12-02 and none links this address"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "陈丹-WuhanUniversity-Sch"
+   "rejected_url": "https://www.scholarmate.com/P/jm2Ij2",
+   "rejected_reason": "The PI's official WHU faculty profile was captured and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link (the earlier recorded address was a ScholarMate index page, a third-party profile index and not an own site). A bounded source outcome, not proof that no website exists.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://cs.whu.edu.cn/info/1019/2891.htm",
+     "sha256": "b51539cd0d6ea70f375dc1e28cac023ad847006ea8ca6c913ebc91d2224894fc",
+     "quote": "姓名： 陈丹 主页： 性别： 男 职称： 教授",
+     "capture_url": "https://web.archive.org/web/20250716165053id_/https://cs.whu.edu.cn/info/1019/2891.htm"
+    }
+   ]
   },
   {
    "pi": "陈晶",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/plus/list.php?tid=36: ok_wayback; dblp_person_url https://dblp.org/pid/27/4364-3: no_homepage_url.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU faculty profile was captured from the Wayback archive and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link, and the department listing name link goes to this profile only. A bounded source outcome, not proof that no website exists.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -690,6 +661,14 @@
      "url": null,
      "at": "2026-11-25T05:14:35+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1723",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "5dfe9bd6c2a3fa5e468596508b5d5df6e0dd95d666a5ecce2cdd963875935781",
+     "quote": "询列表 教师查询列表 学院首页 > 教师查询 > 姓名：陈晶 主页： 性别：男 职称：副教授 学历学位：博士 电话：15997495212 办公地点： E-mail：chenjing"
     }
    ],
    "places_checked": [
@@ -703,7 +682,15 @@
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official WHU faculty profile was captured from the Wayback archive and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link, and the department listing name link goes to this profile only. A bounded source outcome, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1723",
+     "sha256": "5dfe9bd6c2a3fa5e468596508b5d5df6e0dd95d666a5ecce2cdd963875935781",
+     "quote": "询列表 教师查询列表 学院首页 > 教师查询 > 姓名：陈晶 主页： 性别：男 职称：副教授 学历学位：博士 电话：15997495212 办公地点： E-mail：chenjing",
+     "capture_url": "https://web.archive.org/web/20160508091916id_/http://cs.whu.edu.cn/plus/view.php?aid=1723"
+    }
+   ]
   },
   {
    "pi": "陈军",
@@ -859,9 +846,9 @@
   {
    "pi": "陈震中",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/plus/list.php?tid=36: ok_wayback; dblp_person_url https://dblp.org/pid/07/954-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-6854-4053/person.json: no_urls; orcid_researcher_urls https://orcid.org/0000-0002-7882-1066/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU profile links http://iip.whu.edu.cn as the PI's own site, but the site was not fetched: its robots.txt disallows the path; recorded by URL only, nothing read. Captured profile cited.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -896,6 +883,14 @@
      "at": "2026-11-25T05:10:56+00:00",
      "result": "no_urls",
      "sha256": "7c36128479c496216482b49f4913dbf72e8cd8bfec1a2ef8df9435e60acbb920"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1626",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "93fbd4601f8477cb0d6ed100d699d564c65c5c2f860a28b537fff1a4a2448311",
+     "quote": "查询列表 学院首页 > 教师查询 > 姓名：陈震中 主页： iip.whu.edu.cn 性别：男 职称：教授 学历学位：博士 电话：027-687"
     }
    ],
    "places_checked": [
@@ -910,7 +905,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official WHU profile links http://iip.whu.edu.cn as the PI's own site, but the site was not fetched: its robots.txt disallows the path; recorded by URL only, nothing read. Captured profile cited.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1626",
+     "sha256": "93fbd4601f8477cb0d6ed100d699d564c65c5c2f860a28b537fff1a4a2448311",
+     "quote": "查询列表 学院首页 > 教师查询 > 姓名：陈震中 主页： iip.whu.edu.cn 性别：男 职称：教授 学历学位：博士 电话：027-687"
+    }
+   ]
   },
   {
    "pi": "崔竞松",
@@ -1072,9 +1074,9 @@
   {
    "pi": "杜博",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/70/6443-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-8104-3448/person.json: no_urls; 1 further dated checks retained.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -1117,6 +1119,18 @@
      "at": "2026-11-25T05:29:41+00:00",
      "result": "no_urls",
      "sha256": "2565e44c0c70ab2bfe87043d945992fc42e6e3cd4c0a4b2a020d7c7e45d6bbb3"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://sigma.whu.edu.cn/",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "8e72412bac133df6e26678f671aafc5520e6e90c35f6cfd7b70a56f2ff274e43",
+     "name_quote": "6最佳论文奖 国际顶级期刊Nature Medicine接收杜博教授、赵煌旋副教授团队最新医学人工智能研究成果 杜博教授和张良培教授团队获202",
+     "tie_quote": "国空间智能大会（ChinaSI 2026）在武汉举行 8月28日至30日，由中国图象图形学学会主办，武汉大学、CSIG成像探测与感知专业委员会、CSIG虚拟现实专业委员会、CSIG三维视觉专业委员会与CSIG武汉会员活动中心承办",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (团队网址：http://sigma.whu.edu.cn/); the captured page names the PI. Captured 2026-12-02, robots honoured."
     }
    ],
    "places_checked": [
@@ -1127,11 +1141,38 @@
    "checked_at": "2026-11-25T05:29:41+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://sigma.whu.edu.cn/",
+   "kind": "lab_site",
+   "sha256": "8e72412bac133df6e26678f671aafc5520e6e90c35f6cfd7b70a56f2ff274e43",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://sigma.whu.edu.cn/",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "8e72412bac133df6e26678f671aafc5520e6e90c35f6cfd7b70a56f2ff274e43",
+     "name_quote": "6最佳论文奖 国际顶级期刊Nature Medicine接收杜博教授、赵煌旋副教授团队最新医学人工智能研究成果 杜博教授和张良培教授团队获202",
+     "tie_quote": "国空间智能大会（ChinaSI 2026）在武汉举行 8月28日至30日，由中国图象图形学学会主办，武汉大学、CSIG成像探测与感知专业委员会、CSIG虚拟现实专业委员会、CSIG三维视觉专业委员会与CSIG武汉会员活动中心承办",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (团队网址：http://sigma.whu.edu.cn/); the captured page names the PI. Captured 2026-12-02, robots honoured."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile labels this address as the PI's own homepage/team site (团队网址：http://sigma.whu.edu.cn/); the captured page names the PI. Captured 2026-12-02, robots honoured.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://sigma.whu.edu.cn/",
+    "rejected_url": null
+   },
+   "verification_quote": "顶级期刊NatureMedicine接收杜博教授、赵煌旋副教授团队最新医学人工智能研"
   },
   {
    "pi": "杜瑞颖",
@@ -1634,9 +1675,9 @@
   {
    "pi": "韩镇",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/62/302-2: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-1862-4781/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU profile links http://mmap.whu.edu.cn/ as the PI's own site, but the site was not fetched: its robots.txt could not be read (no usable answer), so the host gives no permission; recorded by URL only, nothing read. Captured profile cited.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -1672,6 +1713,14 @@
      "at": "2026-11-25T05:45:05+00:00",
      "result": "no_urls",
      "sha256": "b2e4ac128e07008c875311329243d101ae343c71087f1d59af248a53b92af0a6"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=332",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "b52abd6f474fda6aafb672867f76af383875a7eabddca90e69ce6e0dd2d749b7",
+     "quote": "件工程技术研究中心 ) 姓名： 韩镇 主页： http://mmap.whu.edu.cn/ 性别： 男 职称： 副教授 (硕导) 学历学位： 博士 "
     }
    ],
    "places_checked": [
@@ -1686,7 +1735,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official WHU profile links http://mmap.whu.edu.cn/ as the PI's own site, but the site was not fetched: its robots.txt could not be read (no usable answer), so the host gives no permission; recorded by URL only, nothing read. Captured profile cited.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=332",
+     "sha256": "b52abd6f474fda6aafb672867f76af383875a7eabddca90e69ce6e0dd2d749b7",
+     "quote": "件工程技术研究中心 ) 姓名： 韩镇 主页： http://mmap.whu.edu.cn/ 性别： 男 职称： 副教授 (硕导) 学历学位： 博士 "
+    }
+   ]
   },
   {
    "pi": "杭小庆",
@@ -2315,9 +2371,9 @@
   {
    "pi": "胡继承",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88: ok_wayback.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -2352,6 +2408,18 @@
      "url": "https://openalex.org/A5109200690",
      "at": "2026-11-25T05:53:20+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://github.com/jichenghu/",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "6d3fc9c16abc0e0361bd992d13aa81ce470d00fdc22917798378f5331eb679cc",
+     "name_quote": " jichenghu (Jicheng Hu) · GitHub Skip to content Navigation Me",
+     "tie_quote": " Computer Science 83 followers · 27 following CS, Wuhan University Wuhan, China Achievements Achievements Block or report user",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： https://github.com/jichenghu/); the captured page names the PI. Captured 2026-12-02, robots honoured."
     }
    ],
    "places_checked": [
@@ -2360,11 +2428,38 @@
    "checked_at": "2026-11-25T05:53:20+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://github.com/jichenghu/",
+   "kind": "pi_homepage",
+   "sha256": "6d3fc9c16abc0e0361bd992d13aa81ce470d00fdc22917798378f5331eb679cc",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://github.com/jichenghu/",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "6d3fc9c16abc0e0361bd992d13aa81ce470d00fdc22917798378f5331eb679cc",
+     "name_quote": " jichenghu (Jicheng Hu) · GitHub Skip to content Navigation Me",
+     "tie_quote": " Computer Science 83 followers · 27 following CS, Wuhan University Wuhan, China Achievements Achievements Block or report user",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： https://github.com/jichenghu/); the captured page names the PI. Captured 2026-12-02, robots honoured."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： https://github.com/jichenghu/); the captured page names the PI. Captured 2026-12-02, robots honoured.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://github.com/jichenghu/",
+    "rejected_url": null
+   },
+   "verification_quote": "jichenghu jicheng hu github skip to content navigation menu sign in products pla"
   },
   {
    "pi": "胡瑞敏",
@@ -2424,9 +2519,9 @@
   {
    "pi": "胡文斌",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/19/3768-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-9258-3850/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU profile links http://simulation.whu.edu.cn as the PI's own site, but the site was not fetched: its robots.txt could not be read (no usable answer), so the host gives no permission; recorded by URL only, nothing read. Captured profile cited.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -2462,6 +2557,14 @@
      "at": "2026-11-25T06:05:22+00:00",
      "result": "no_urls",
      "sha256": "1472e5cdb16fc84a011d1ba0d37d842daadf00f5da1e14e9abc7335c01cffe55"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=242",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "d490d481953e20ac29e49dd1aa46f2be2810f30a87e64e6f6d146cfda9b32f0d",
+     "quote": "将提供一切必要的科研和生活条件。 课题组主页：http://simulation.whu.edu.cn 本课题组招收硕士研究生，博士研究生，欢迎计算机、数学、机械"
     }
    ],
    "places_checked": [
@@ -2476,7 +2579,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official WHU profile links http://simulation.whu.edu.cn as the PI's own site, but the site was not fetched: its robots.txt could not be read (no usable answer), so the host gives no permission; recorded by URL only, nothing read. Captured profile cited.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=242",
+     "sha256": "d490d481953e20ac29e49dd1aa46f2be2810f30a87e64e6f6d146cfda9b32f0d",
+     "quote": "将提供一切必要的科研和生活条件。 课题组主页：http://simulation.whu.edu.cn 本课题组招收硕士研究生，博士研究生，欢迎计算机、数学、机械"
+    }
+   ]
   },
   {
    "pi": "黄传河",
@@ -2742,8 +2852,8 @@
    "pi": "姬东鸿",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/plus/list.php?tid=36: ok_wayback; dblp_person_url https://dblp.org/pid/43/42: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-9613-5927/person.json: no_urls; orcid_researcher_urls https://orcid.org/0000-0002-9244-2476/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The official profile gives 实验室主页： http://nlp.whu.edu.cn (the AI-institute NLP lab). Its captured root, 概况, 研究团队, 联系我们, 新闻 and 加入我们 pages never name 姬东鸿 (Donghong Ji), so the site is not shown to be his own page or lab and is not recorded as his website.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -2778,6 +2888,22 @@
      "at": "2026-11-25T05:51:53+00:00",
      "result": "no_urls",
      "sha256": "2ee7d2f9af3c94cfd17d97944b4e05e4ec05a55c78ef25cf7b4767e8228acb70"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1614",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "bada4fdc1a577b4411df84d55daf70e0eff0fefd6d3ee8e8fefb7fccfbdda68e",
+     "quote": "的学生报考博士和博士后（计算机和语言学专业均可）！实验室主页： http://nlp.whu.edu.cn ，欢迎参观！ 1) 春季主讲课程：语言分析与数据挖掘（本科） 2）秋季主讲课程：自然语言"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://nlp.whu.edu.cn/sysgai_kuang.htm",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "468df9f379ae1cefe0d1f4e621adec080d1676aab993734f59fd3422bfd41677",
+     "quote": "自然语言处理实验室"
     }
    ],
    "places_checked": [
@@ -2792,7 +2918,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The official profile gives 实验室主页： http://nlp.whu.edu.cn (the AI-institute NLP lab). Its captured root, 概况, 研究团队, 联系我们, 新闻 and 加入我们 pages never name 姬东鸿 (Donghong Ji), so the site is not shown to be his own page or lab and is not recorded as his website.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1614",
+     "sha256": "bada4fdc1a577b4411df84d55daf70e0eff0fefd6d3ee8e8fefb7fccfbdda68e",
+     "quote": "的学生报考博士和博士后（计算机和语言学专业均可）！实验室主页： http://nlp.whu.edu.cn ，欢迎参观！ 1) 春季主讲课程：语言分析与数据挖掘（本科） 2）秋季主讲课程：自然语言"
+    },
+    {
+     "url": "http://nlp.whu.edu.cn/sysgai_kuang.htm",
+     "sha256": "468df9f379ae1cefe0d1f4e621adec080d1676aab993734f59fd3422bfd41677",
+     "quote": "自然语言处理实验室"
+    }
+   ]
   },
   {
    "pi": "贾小华",
@@ -3049,9 +3187,9 @@
   {
    "pi": "李晨亮",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/plus/list.php?tid=36: ok_wayback; dblp_person_url https://dblp.org/pid/52/9457-5: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-3144-6374/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU profile links http://www.lichenliang.net as the PI's own site, but the site was not fetched: its robots.txt could not be read (no usable answer), so the host gives no permission; recorded by URL only, nothing read. Captured profile cited.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -3079,6 +3217,14 @@
      "at": "2026-11-25T05:42:53+00:00",
      "result": "no_urls",
      "sha256": "10ded7414a2f6d091100935859dfd99e7350843df66a34be5d30b0fee041b828"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1693",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "f424ffa935ff73b4b09ac5d8f003e0f9260858a88742574003df7f8b30b10f25",
+     "quote": "提前参与相关研究工作，为就业或继续深造打好基础 （个人网站：www.lichenliang.net）。 教育经历: 2009/01-2012/12: 新加坡南"
     }
    ],
    "places_checked": [
@@ -3093,7 +3239,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official WHU profile links http://www.lichenliang.net as the PI's own site, but the site was not fetched: its robots.txt could not be read (no usable answer), so the host gives no permission; recorded by URL only, nothing read. Captured profile cited.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1693",
+     "sha256": "f424ffa935ff73b4b09ac5d8f003e0f9260858a88742574003df7f8b30b10f25",
+     "quote": "提前参与相关研究工作，为就业或继续深造打好基础 （个人网站：www.lichenliang.net）。 教育经历: 2009/01-2012/12: 新加坡南"
+    }
+   ]
   },
   {
    "pi": "李春葆",
@@ -3563,8 +3716,8 @@
   {
    "pi": "李石君",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU faculty profile was captured and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link (the earlier recorded address was the department profile card itself, which is never a website). A bounded source outcome, not proof that no website exists.",
    "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
@@ -3647,6 +3800,14 @@
      "source_sha256": "82b4f0f98a15d4b1ef45087d61ae78ced7a7d03019315d855b07f5da5f213b7c",
      "source_capture_url": "https://web.archive.org/web/20220926230519id_/http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%e6%95%99%e6%8e%88",
      "provenance": "recorded_from_profile_links_json"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=286",
+     "at": "2026-12-02T22:06:40+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "089370ee55d122672b7dd3ee6456116cea4b5a63781fdfd49278d6979ccdfa02",
+     "quote": "姓名： 李石君 主页： 性别： 男 职称： 教授"
     }
    ],
    "places_checked": [
@@ -3660,40 +3821,18 @@
    "checked_at": "2026-12-02T04:10:54+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=286",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "dblp_person_url",
-   "listed_on": "https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88",
-   "sha256": "089370ee55d122672b7dd3ee6456116cea4b5a63781fdfd49278d6979ccdfa02",
-   "evidence": {
-    "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=286",
-    "sha256": "089370ee55d122672b7dd3ee6456116cea4b5a63781fdfd49278d6979ccdfa02",
-    "quote": "李石君 - 教师简历 CV- 武汉大学计算机学院 教师名录 | English 教师登录 首页 学院概况 学院简介 现任领导",
-    "capture_url": "https://web.archive.org/web/20220926223729id_/http://cs.whu.edu.cn/teacherinfo.aspx?id=286"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=286",
-     "on": "https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88",
-     "at": "2026-12-02T07:25:26+00:00",
-     "result": "listed",
-     "anchor": "李石君",
-     "linked_url": "https://cs.whu.edu.cn/teacherinfo.aspx?id=286",
-     "source_sha256": "82b4f0f98a15d4b1ef45087d61ae78ced7a7d03019315d855b07f5da5f213b7c",
-     "source_capture_url": "https://web.archive.org/web/20220926230519id_/http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%e6%95%99%e6%8e%88",
-     "provenance": "recorded_from_profile_links_json"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "李石君-教师简历CV-武汉大学计算机学院教师名"
+   "rejected_url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=286",
+   "rejected_reason": "The PI's official WHU faculty profile was captured and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link (the earlier recorded address was the department profile card itself, which is never a website). A bounded source outcome, not proof that no website exists.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=286",
+     "sha256": "089370ee55d122672b7dd3ee6456116cea4b5a63781fdfd49278d6979ccdfa02",
+     "quote": "姓名： 李石君 主页： 性别： 男 职称： 教授"
+    }
+   ]
   },
   {
    "pi": "李文海",
@@ -4677,9 +4816,9 @@
   {
    "pi": "刘娟",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/16/3621-7: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-9344-7415/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -4715,6 +4854,18 @@
      "at": "2026-11-25T06:11:25+00:00",
      "result": "no_urls",
      "sha256": "b39f68fb182f0c211888e8ddeb11818a0bbb955cd412bdfd6f5a9f80b0fd4351"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://biod.whu.edu.cn",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "9694420eda09286785790beffae36a8afa3c898f2bb051c83273339b26f80f87",
+     "name_quote": "EE FG2025 MAVSR比赛二等奖 08-07 实验室刘娟教授主持申报的项目获2023年度湖北省科技进步二等奖 首页 发表论文 知识产权 ",
+     "tie_quote": "﻿ BIOD LAB,CS,WHU - 武汉大学医学人工智能实验室 Language English Chinese 欢迎来到，武汉大学，医学人工智能实验",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： biod.whu.edu.cn); the captured page names the PI. Captured 2026-12-02, robots honoured."
     }
    ],
    "places_checked": [
@@ -4725,11 +4876,38 @@
    "checked_at": "2026-11-25T06:11:25+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://biod.whu.edu.cn",
+   "kind": "lab_site",
+   "sha256": "9694420eda09286785790beffae36a8afa3c898f2bb051c83273339b26f80f87",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://biod.whu.edu.cn",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "9694420eda09286785790beffae36a8afa3c898f2bb051c83273339b26f80f87",
+     "name_quote": "EE FG2025 MAVSR比赛二等奖 08-07 实验室刘娟教授主持申报的项目获2023年度湖北省科技进步二等奖 首页 发表论文 知识产权 ",
+     "tie_quote": "﻿ BIOD LAB,CS,WHU - 武汉大学医学人工智能实验室 Language English Chinese 欢迎来到，武汉大学，医学人工智能实验",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： biod.whu.edu.cn); the captured page names the PI. Captured 2026-12-02, robots honoured."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： biod.whu.edu.cn); the captured page names the PI. Captured 2026-12-02, robots honoured.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://biod.whu.edu.cn",
+    "rejected_url": null
+   },
+   "verification_quote": "25MAVSR比赛二等奖08-07实验室刘娟教授主持申报的项目获2023年度湖北省科"
   },
   {
    "pi": "刘梦赤",
@@ -5202,9 +5380,9 @@
   {
    "pi": "马于涛",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/07/4142: no_homepage_url.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -5239,6 +5417,18 @@
      "url": "https://openalex.org/A5032125778",
      "at": "2026-11-25T05:46:16+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mmyytt2000.github.io/",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "c338cdc79d41fd57319d9eab2b6e7c79dc5f902bc7b5f377823bc8e48318b9b1",
+     "name_quote": " Yutao Ma (马于涛) | Dr. Yutao Ma’s homepage Yutao Ma (马于",
+     "tie_quote": "raphy Yutao Ma ( 马于涛 ) is a Full Professor in the School of Computer Science at Central China Normal University . Dr. Ma was pre",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： https://mmyytt2000.github.io/); the captured page names the PI. Captured 2026-12-02, robots honoured."
     }
    ],
    "places_checked": [
@@ -5248,18 +5438,45 @@
    "checked_at": "2026-11-25T05:46:16+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://mmyytt2000.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "c338cdc79d41fd57319d9eab2b6e7c79dc5f902bc7b5f377823bc8e48318b9b1",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mmyytt2000.github.io/",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "c338cdc79d41fd57319d9eab2b6e7c79dc5f902bc7b5f377823bc8e48318b9b1",
+     "name_quote": " Yutao Ma (马于涛) | Dr. Yutao Ma’s homepage Yutao Ma (马于",
+     "tie_quote": "raphy Yutao Ma ( 马于涛 ) is a Full Professor in the School of Computer Science at Central China Normal University . Dr. Ma was pre",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： https://mmyytt2000.github.io/); the captured page names the PI. Captured 2026-12-02, robots honoured."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： https://mmyytt2000.github.io/); the captured page names the PI. Captured 2026-12-02, robots honoured.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://mmyytt2000.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "YutaoMa(马于涛)|Dr.YutaoMa’shomepa"
   },
   {
    "pi": "麦永浩",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/plus/list.php?tid=36: ok_wayback.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU faculty profile was captured from the Wayback archive and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link, and the department listing name link goes to this profile only. A bounded source outcome, not proof that no website exists.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -5286,6 +5503,14 @@
      "url": null,
      "at": "2026-11-25T06:17:05+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1597",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "53b76456451750810584863ca69f32968a7bf81f31de7c34a836aedd6964b770",
+     "quote": "询列表 教师查询列表 学院首页 > 教师查询 > 姓名：麦永浩 主页： 性别：男 职称：教授 学历学位：博士 电话：13387578309 办公地点： E-mail：myh9999@"
     }
    ],
    "places_checked": [
@@ -5298,14 +5523,22 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official WHU faculty profile was captured from the Wayback archive and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link, and the department listing name link goes to this profile only. A bounded source outcome, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1597",
+     "sha256": "53b76456451750810584863ca69f32968a7bf81f31de7c34a836aedd6964b770",
+     "quote": "询列表 教师查询列表 学院首页 > 教师查询 > 姓名：麦永浩 主页： 性别：男 职称：教授 学历学位：博士 电话：13387578309 办公地点： E-mail：myh9999@",
+     "capture_url": "https://web.archive.org/web/20160508063549id_/http://cs.whu.edu.cn/plus/view.php?aid=1597"
+    }
+   ]
   },
   {
    "pi": "宁闽南",
    "status": "none_found",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/rxjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/plus/list.php?tid=36: ok_wayback.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU faculty profile was captured from the Wayback archive and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link, and the department listing name link goes to this profile only. A bounded source outcome, not proof that no website exists.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -5340,6 +5573,14 @@
      "url": null,
      "at": "2026-11-25T06:17:05+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1682",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "38c35e4a18fcd750225a9e09357e56558a51e1f9785079786c29f87747bf587c",
+     "quote": "询列表 教师查询列表 学院首页 > 教师查询 > 姓名：宁闽南 主页： 性别：男 职称：副教授 学历学位： 电话：027=68771970 办公地点： E-mail：nmn56@163"
     }
    ],
    "places_checked": [
@@ -5352,7 +5593,15 @@
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official WHU faculty profile was captured from the Wayback archive and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link, and the department listing name link goes to this profile only. A bounded source outcome, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1682",
+     "sha256": "38c35e4a18fcd750225a9e09357e56558a51e1f9785079786c29f87747bf587c",
+     "quote": "询列表 教师查询列表 学院首页 > 教师查询 > 姓名：宁闽南 主页： 性别：男 职称：副教授 学历学位： 电话：027=68771970 办公地点： E-mail：nmn56@163",
+     "capture_url": "https://web.archive.org/web/20160508050337id_/http://cs.whu.edu.cn/plus/view.php?aid=1682"
+    }
+   ]
   },
   {
    "pi": "牛晓光",
@@ -5617,9 +5866,9 @@
   {
    "pi": "彭煜玮",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/88/3891: no_homepage_url.",
-   "audited_at": "2026-11-25T13:40:42+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -5654,6 +5903,18 @@
      "url": "https://openalex.org/A5103281193",
      "at": "2026-11-25T06:10:10+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.pengyuwei.net",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "f2619d2286270b24714f0e931d2124cfabf18539c1c7f680be09c5da5a264fa9",
+     "name_quote": " 彭煜玮 You are using an outdated browser. Plea",
+     "tie_quote": "著 论文 开源 学生 获奖 English 彭煜玮 副教授，博士 Follow 计算机大楼E318 武汉大学 网站 电子邮件 Google Scholar ORCID GitHub 武汉大学 珞珈图腾数据库实验室 数据库系统组负",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： http://www.pengyuwei.net); the captured page names the PI. Captured 2026-12-02, robots honoured."
     }
    ],
    "places_checked": [
@@ -5663,11 +5924,38 @@
    "checked_at": "2026-11-25T06:10:10+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.pengyuwei.net",
+   "kind": "pi_homepage",
+   "sha256": "f2619d2286270b24714f0e931d2124cfabf18539c1c7f680be09c5da5a264fa9",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.pengyuwei.net",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "f2619d2286270b24714f0e931d2124cfabf18539c1c7f680be09c5da5a264fa9",
+     "name_quote": " 彭煜玮 You are using an outdated browser. Plea",
+     "tie_quote": "著 论文 开源 学生 获奖 English 彭煜玮 副教授，博士 Follow 计算机大楼E318 武汉大学 网站 电子邮件 Google Scholar ORCID GitHub 武汉大学 珞珈图腾数据库实验室 数据库系统组负",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： http://www.pengyuwei.net); the captured page names the PI. Captured 2026-12-02, robots honoured."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： http://www.pengyuwei.net); the captured page names the PI. Captured 2026-12-02, robots honoured.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.pengyuwei.net",
+    "rejected_url": null
+   },
+   "verification_quote": "彭煜玮Youareusinganoutdate"
   },
   {
    "pi": "彭智勇",
@@ -6263,9 +6551,9 @@
   {
    "pi": "唐学兵",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback.",
-   "audited_at": "2026-11-25T13:40:43+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU faculty profile was captured from the Wayback archive and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link, and the department listing name link goes to this profile only. A bounded source outcome, not proof that no website exists.",
+   "audited_at": "2026-12-02T07:19:49+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -6300,6 +6588,14 @@
      "url": null,
      "at": "2026-11-25T06:10:13+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=252",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "4873c30042507c6f8fbe7ea945de4b37fcc78de358f5825e1a95b42a7d130d77",
+     "quote": "大学计算机学院 计算机科学系 人工智能研究所 ) 姓名： 唐学兵 主页： 性别： 男 职称： 副教授 () 学历学位： 电话： 68775663 办公地点： E-mail： "
     }
    ],
    "places_checked": [
@@ -6312,7 +6608,15 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official WHU faculty profile was captured from the Wayback archive and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link, and the department listing name link goes to this profile only. A bounded source outcome, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=252",
+     "sha256": "4873c30042507c6f8fbe7ea945de4b37fcc78de358f5825e1a95b42a7d130d77",
+     "quote": "大学计算机学院 计算机科学系 人工智能研究所 ) 姓名： 唐学兵 主页： 性别： 男 职称： 副教授 () 学历学位： 电话： 68775663 办公地点： E-mail： ",
+     "capture_url": "https://web.archive.org/web/20220302100339id_/http://cs.whu.edu.cn/teacherinfo.aspx?id=252"
+    }
+   ]
   },
   {
    "pi": "滕冲",
@@ -7076,9 +7380,9 @@
   {
    "pi": "王骞",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/plus/list.php?tid=36: ok_wayback; dblp_person_url https://dblp.org/pid/75/5723-2: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-8967-8525/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:43+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:49+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -7106,6 +7410,18 @@
      "at": "2026-11-25T05:53:30+00:00",
      "result": "no_urls",
      "sha256": "383741bafc04cc711ebd501d2ecd723cada8daa4604e065dca3196a79612a464"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://nisplab.whu.edu.cn/",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "82962ef1d3c570837cd65c0974e99c683a79da167f59e2a209a0226e8bf2544f",
+     "name_quote": "E CONVERSATION etc. Jul. 2017 王骞教授入选湖北省青联联合会第十三届委员会 常务委员 、归国青年与海外华侨界别工作委",
+     "tie_quote": "sor of School of Cyber Science and Engineering at Wuhan University (WHU) ! Congratulations! Apr. 2022 NIS&P lab got one paper ",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： http://nisplab.whu.edu.cn/); the captured page names the PI. Captured 2026-12-02, robots honoured."
     }
    ],
    "places_checked": [
@@ -7116,11 +7432,38 @@
    "checked_at": "2026-11-25T05:53:30+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://nisplab.whu.edu.cn/",
+   "kind": "lab_site",
+   "sha256": "82962ef1d3c570837cd65c0974e99c683a79da167f59e2a209a0226e8bf2544f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://nisplab.whu.edu.cn/",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "82962ef1d3c570837cd65c0974e99c683a79da167f59e2a209a0226e8bf2544f",
+     "name_quote": "E CONVERSATION etc. Jul. 2017 王骞教授入选湖北省青联联合会第十三届委员会 常务委员 、归国青年与海外华侨界别工作委",
+     "tie_quote": "sor of School of Cyber Science and Engineering at Wuhan University (WHU) ! Congratulations! Apr. 2022 NIS&P lab got one paper ",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： http://nisplab.whu.edu.cn/); the captured page names the PI. Captured 2026-12-02, robots honoured."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： http://nisplab.whu.edu.cn/); the captured page names the PI. Captured 2026-12-02, robots honoured.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://nisplab.whu.edu.cn/",
+    "rejected_url": null
+   },
+   "verification_quote": "ERSATIONetc.Jul.2017王骞教授入选湖北省青联联合会第十三届委员会常"
   },
   {
    "pi": "王先兵",
@@ -7180,9 +7523,9 @@
   {
    "pi": "王志波",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/plus/list.php?tid=36: ok_wayback; dblp_person_url https://dblp.org/pid/31/5772-2: no_homepage_url; dblp_person_url https://dblp.org/pid/31/5772-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-5815-6567/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:43+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:19:49+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -7216,6 +7559,18 @@
      "at": "2026-11-25T05:45:51+00:00",
      "result": "no_urls",
      "sha256": "362ab0648b17d2e50c3ce3ed31bcf6bcf8ea979b79b1e38088fd63cb6c7f8178"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://nisplab.whu.edu.cn/",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "82962ef1d3c570837cd65c0974e99c683a79da167f59e2a209a0226e8bf2544f",
+     "name_quote": "ngratulations! Sept. 2017 Dr. Zhibo Wang received the Rising Star Award of ACM W",
+     "tie_quote": "sor of School of Cyber Science and Engineering at Wuhan University (WHU) ! Congratulations! Apr. 2022 NIS&P lab got one paper ",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： http://web.eecs.utk.edu/~zwang32/); the captured page names the PI. Captured 2026-12-02, robots honoured."
     }
    ],
    "places_checked": [
@@ -7226,11 +7581,38 @@
    "checked_at": "2026-11-25T05:45:51+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://nisplab.whu.edu.cn/",
+   "kind": "lab_site",
+   "sha256": "82962ef1d3c570837cd65c0974e99c683a79da167f59e2a209a0226e8bf2544f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://nisplab.whu.edu.cn/",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "82962ef1d3c570837cd65c0974e99c683a79da167f59e2a209a0226e8bf2544f",
+     "name_quote": "ngratulations! Sept. 2017 Dr. Zhibo Wang received the Rising Star Award of ACM W",
+     "tie_quote": "sor of School of Cyber Science and Engineering at Wuhan University (WHU) ! Congratulations! Apr. 2022 NIS&P lab got one paper ",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： http://web.eecs.utk.edu/~zwang32/); the captured page names the PI. Captured 2026-12-02, robots honoured."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： http://web.eecs.utk.edu/~zwang32/); the captured page names the PI. Captured 2026-12-02, robots honoured.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://nisplab.whu.edu.cn/",
+    "rejected_url": null
+   },
+   "verification_quote": "ation differential privacy news and events oct 2026 dr qian wang is invited to serve as the area chair for www 2027 sep 2026 nis p lab got o"
   },
   {
    "pi": "王中元",
@@ -7386,9 +7768,9 @@
   {
    "pi": "毋国庆",
    "status": "none_found",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/rxjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/plus/list.php?tid=36: ok_wayback; dblp_person_url https://dblp.org/pid/30/2912-4: no_homepage_url.",
-   "audited_at": "2026-11-25T13:40:43+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU faculty profile was captured from the Wayback archive and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link, and the department listing name link goes to this profile only. A bounded source outcome, not proof that no website exists.",
+   "audited_at": "2026-12-02T07:19:49+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -7423,6 +7805,14 @@
      "url": null,
      "at": "2026-11-25T06:17:06+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1592",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "5fd5c8d85178d4d56214c818e43ddf1b6f5e9f32109509d045e7e1e1ca33bf3a",
+     "quote": "询列表 教师查询列表 学院首页 > 教师查询 > 姓名：毋国庆 主页： 性别：男 职称：教授 学历学位：博士 电话： 办公地点： E-mail： 硕/博士生导师：博士生导师 研究兴趣"
     }
    ],
    "places_checked": [
@@ -7436,7 +7826,15 @@
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official WHU faculty profile was captured from the Wayback archive and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link, and the department listing name link goes to this profile only. A bounded source outcome, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1592",
+     "sha256": "5fd5c8d85178d4d56214c818e43ddf1b6f5e9f32109509d045e7e1e1ca33bf3a",
+     "quote": "询列表 教师查询列表 学院首页 > 教师查询 > 姓名：毋国庆 主页： 性别：男 职称：教授 学历学位：博士 电话： 办公地点： E-mail： 硕/博士生导师：博士生导师 研究兴趣",
+     "capture_url": "https://web.archive.org/web/20160508064027id_/http://cs.whu.edu.cn/plus/view.php?aid=1592"
+    }
+   ]
   },
   {
    "pi": "吴黎兵",
@@ -7488,9 +7886,9 @@
   {
    "pi": "吴小莹",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/79/1083: no_homepage_url; dblp_person_url https://dblp.org/pid/79/1083-1: no_homepage_url.",
-   "audited_at": "2026-11-25T13:40:43+00:00",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU profile links http://www.wuxiaoying.org as the PI's own site, but the site was not fetched: its robots.txt could not be read (no usable answer), so the host gives no permission; recorded by URL only, nothing read. Captured profile cited.",
+   "audited_at": "2026-12-02T07:19:49+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -7531,6 +7929,14 @@
      "url": null,
      "at": "2026-11-25T05:45:51+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1659",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "f3a7831e28d9103a32f4101b635cfd05b15b3fe4147515101c2d6822de83a1e3",
+     "quote": " 获奖信息 学术服务 欢迎访问我的个人主页： http://www.wuxiaoying.org 主持或参加科研项目情况1、国家青年自然科学基金，61202"
     }
    ],
    "places_checked": [
@@ -7544,7 +7950,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official WHU profile links http://www.wuxiaoying.org as the PI's own site, but the site was not fetched: its robots.txt could not be read (no usable answer), so the host gives no permission; recorded by URL only, nothing read. Captured profile cited.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1659",
+     "sha256": "f3a7831e28d9103a32f4101b635cfd05b15b3fe4147515101c2d6822de83a1e3",
+     "quote": " 获奖信息 学术服务 欢迎访问我的个人主页： http://www.wuxiaoying.org 主持或参加科研项目情况1、国家青年自然科学基金，61202"
+    }
+   ]
   },
   {
    "pi": "吴志健",
@@ -8473,9 +8886,9 @@
   {
    "pi": "许先斌",
    "status": "none_found",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/rxjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/plus/list.php?tid=36: ok_wayback; dblp_person_url https://dblp.org/pid/62/7560: no_homepage_url.",
-   "audited_at": "2026-11-25T13:40:56+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU faculty profile was captured from the Wayback archive and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link, and the department listing name link goes to this profile only. A bounded source outcome, not proof that no website exists.",
+   "audited_at": "2026-12-02T07:20:03+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -8510,6 +8923,14 @@
      "url": null,
      "at": "2026-11-25T05:55:55+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1586",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "0fd949d958b10020db7778b3337a6eb7c0f652d3e52539fb1d394d8a9e38a511",
+     "quote": "询列表 教师查询列表 学院首页 > 教师查询 > 姓名：许先斌 主页： 性别：男 职称：教授 学历学位：博士 电话：027-62625452 办公地点： E-mail：xbxu@wh"
     }
    ],
    "places_checked": [
@@ -8523,7 +8944,15 @@
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official WHU faculty profile was captured from the Wayback archive and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link, and the department listing name link goes to this profile only. A bounded source outcome, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1586",
+     "sha256": "0fd949d958b10020db7778b3337a6eb7c0f652d3e52539fb1d394d8a9e38a511",
+     "quote": "询列表 教师查询列表 学院首页 > 教师查询 > 姓名：许先斌 主页： 性别：男 职称：教授 学历学位：博士 电话：027-62625452 办公地点： E-mail：xbxu@wh",
+     "capture_url": "https://web.archive.org/web/20160508050941id_/http://cs.whu.edu.cn/plus/view.php?aid=1586"
+    }
+   ]
   },
   {
    "pi": "玄跻峰",
@@ -9343,9 +9772,9 @@
   {
    "pi": "余发江",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/plus/list.php?tid=36: ok_wayback; dblp_person_url https://dblp.org/pid/06/3662: no_homepage_url.",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -9372,6 +9801,18 @@
      "url": null,
      "at": "2026-11-25T06:10:20+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.fajiangyu.net",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "160b2abbe251de702d07e02d6d97b1f756e6a524e6bcfa5828d6ba38df241307",
+     "name_quote": "\"> \" rel=\"shortcut icon\"> --> Yu, Fajiang; TrustInt We're sorry but doesn't work ",
+     "tie_quote": " 余发江_武汉大学计算机学院 教师名录 中文版 English 教师登录 学院首页 学院概况 学院简介 现任领导 机构设置 师资队伍 教师",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (个人主页： http://www.fajiangyu.net); the captured page names the PI (the tie to WHU is the official profile that links it). Captured 2026-12-02, robots honoured."
     }
    ],
    "places_checked": [
@@ -9381,11 +9822,38 @@
    "checked_at": "2026-11-25T06:10:20+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.fajiangyu.net",
+   "kind": "pi_homepage",
+   "sha256": "160b2abbe251de702d07e02d6d97b1f756e6a524e6bcfa5828d6ba38df241307",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.fajiangyu.net",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "160b2abbe251de702d07e02d6d97b1f756e6a524e6bcfa5828d6ba38df241307",
+     "name_quote": "\"> \" rel=\"shortcut icon\"> --> Yu, Fajiang; TrustInt We're sorry but doesn't work ",
+     "tie_quote": " 余发江_武汉大学计算机学院 教师名录 中文版 English 教师登录 学院首页 学院概况 学院简介 现任领导 机构设置 师资队伍 教师",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (个人主页： http://www.fajiangyu.net); the captured page names the PI (the tie to WHU is the official profile that links it). Captured 2026-12-02, robots honoured."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile labels this address as the PI's own homepage/team site (个人主页： http://www.fajiangyu.net); the captured page names the PI (the tie to WHU is the official profile that links it). Captured 2026-12-02, robots honoured.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.fajiangyu.net",
+    "rejected_url": null
+   },
+   "verification_quote": "favicon ico rel shortcut icon yu fajiang trustint we re sorry but doesn t work properly without javascript ena"
   },
   {
    "pi": "喻丹丹",
@@ -9933,9 +10401,9 @@
   {
    "pi": "张晋东",
    "status": "none_found",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/rxjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/plus/list.php?tid=36: ok_wayback.",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU faculty profile was captured from the Wayback archive and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link, and the department listing name link goes to this profile only. A bounded source outcome, not proof that no website exists.",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -9970,6 +10438,14 @@
      "url": null,
      "at": "2026-11-25T06:19:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1634",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "bd264c2b01f9b3d3fa9710b96258015ee6b00bca928c3b344494e4dd39dd20c0",
+     "quote": "询列表 教师查询列表 学院首页 > 教师查询 > 姓名：张晋东 主页： 性别：男 职称：副教授 学历学位： 电话： 办公地点： E-mail：zjd6226@tom.com 硕/博士生"
     }
    ],
    "places_checked": [
@@ -9982,7 +10458,15 @@
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official WHU faculty profile was captured from the Wayback archive and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link, and the department listing name link goes to this profile only. A bounded source outcome, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1634",
+     "sha256": "bd264c2b01f9b3d3fa9710b96258015ee6b00bca928c3b344494e4dd39dd20c0",
+     "quote": "询列表 教师查询列表 学院首页 > 教师查询 > 姓名：张晋东 主页： 性别：男 职称：副教授 学历学位： 电话： 办公地点： E-mail：zjd6226@tom.com 硕/博士生",
+     "capture_url": "https://web.archive.org/web/20160508091318id_/http://cs.whu.edu.cn/plus/view.php?aid=1634"
+    }
+   ]
   },
   {
    "pi": "张乐飞",
@@ -10238,9 +10722,9 @@
   {
    "pi": "赵波",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/plus/list.php?tid=36: ok_wayback; dblp_person_url https://dblp.org/pid/94/4810-23: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-4307-9380/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU faculty profile was captured from the Wayback archive and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link, and the department listing name link goes to this profile only. A bounded source outcome, not proof that no website exists.",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -10268,6 +10752,14 @@
      "at": "2026-11-25T06:12:22+00:00",
      "result": "no_urls",
      "sha256": "6fb2774d18d12036a8b8be5a646c820a8d3d581b9195011ebe6d9a6e80054624"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1575",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "4507b618da3dc3be0cc240c6f091ffd77ec2b07f82818e071a8db524d1e9772f",
+     "quote": "询列表 教师查询列表 学院首页 > 教师查询 > 姓名：赵波 主页： 性别：男 职称：教授 学历学位：博士 电话：02768775251 办公地点： E-mail：zhaobo@w"
     }
    ],
    "places_checked": [
@@ -10282,7 +10774,15 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official WHU faculty profile was captured from the Wayback archive and its 主页 (homepage) field is empty; it carries no 团队网址, 课题组, Website or other own-site link, and the department listing name link goes to this profile only. A bounded source outcome, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/plus/view.php?aid=1575",
+     "sha256": "4507b618da3dc3be0cc240c6f091ffd77ec2b07f82818e071a8db524d1e9772f",
+     "quote": "询列表 教师查询列表 学院首页 > 教师查询 > 姓名：赵波 主页： 性别：男 职称：教授 学历学位：博士 电话：02768775251 办公地点： E-mail：zhaobo@w",
+     "capture_url": "https://web.archive.org/web/20160508062543id_/http://cs.whu.edu.cn/plus/view.php?aid=1575"
+    }
+   ]
   },
   {
    "pi": "赵俭辉",
@@ -11088,9 +11588,9 @@
   {
    "pi": "梁超",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/10/3072-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-8287-8655/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU profile links http://mmap.whu.edu.cn/personalpage/cliang_index.htm as the PI's own site, but the site was not fetched: its robots.txt could not be read (no usable answer), so the host gives no permission; recorded by URL only, nothing read. Captured profile cited.",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -11126,6 +11626,14 @@
      "at": "2026-11-25T06:06:22+00:00",
      "result": "no_urls",
      "sha256": "fa04b4f3452d81e8472142605f65c09f640ecef541cac8ac292c0e2f8ad6b153"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=349",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "afd85a6f17160fe5239919a91320427ec8cddd913082292c7e53d5fa18eeb6f6",
+     "quote": "件工程技术研究中心 ) 姓名： 梁超 主页： http://mmap.whu.edu.cn/personalpage/cliang_index.htm"
     }
    ],
    "places_checked": [
@@ -11140,7 +11648,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official WHU profile links http://mmap.whu.edu.cn/personalpage/cliang_index.htm as the PI's own site, but the site was not fetched: its robots.txt could not be read (no usable answer), so the host gives no permission; recorded by URL only, nothing read. Captured profile cited.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=349",
+     "sha256": "afd85a6f17160fe5239919a91320427ec8cddd913082292c7e53d5fa18eeb6f6",
+     "quote": "件工程技术研究中心 ) 姓名： 梁超 主页： http://mmap.whu.edu.cn/personalpage/cliang_index.htm"
+    }
+   ]
   },
   {
    "pi": "刘华俊",
@@ -11343,9 +11858,9 @@
   {
    "pi": "李兵",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/13/2692-10: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-2165-2636/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:40:59+00:00",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU profile links http://libingteam.com as the PI's own site, but the site was not fetched: its robots.txt could not be read (no usable answer), so the host gives no permission; recorded by URL only, nothing read. Captured profile cited.",
+   "audited_at": "2026-12-02T07:20:06+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -11381,6 +11896,14 @@
      "at": "2026-11-25T06:12:28+00:00",
      "result": "no_urls",
      "sha256": "ef89ca5198d03e8eadca077f8f2cde49b44c2d55ff56795e955aa0196b3a1b1a"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=354",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "9dcae9e97050670a0a08b40650e3463ec3e2684cd1234680631d889276746dd5",
+     "quote": "件工程系 智能化软件与服务研究所 ) 姓名： 李兵 主页： libingteam.com 性别： 男 职称： 教授 (博导) 学历学位： 博士 电话"
     }
    ],
    "places_checked": [
@@ -11395,7 +11918,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official WHU profile links http://libingteam.com as the PI's own site, but the site was not fetched: its robots.txt could not be read (no usable answer), so the host gives no permission; recorded by URL only, nothing read. Captured profile cited.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=354",
+     "sha256": "9dcae9e97050670a0a08b40650e3463ec3e2684cd1234680631d889276746dd5",
+     "quote": "件工程系 智能化软件与服务研究所 ) 姓名： 李兵 主页： libingteam.com 性别： 男 职称： 教授 (博导) 学历学位： 博士 电话"
+    }
+   ]
   },
   {
    "pi": "韩波",
@@ -11990,9 +12520,9 @@
   {
    "pi": "孙世磊",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/22/6561: no_homepage_url.",
-   "audited_at": "2026-11-25T13:41:03+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:10+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -12027,6 +12557,18 @@
      "url": "https://openalex.org/A5102167970",
      "at": "2026-11-25T06:10:21+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://cs.whu.edu.cn/IPAI/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84_files/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84-%E5%B0%8F%E7%BB%84%E6%88%90%E5%91%98.html",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "6a3c48465dacced63c57bbac17988ca5256bc3e8039d903977d7f4f2a7280bc6",
+     "name_quote": "理与模式识别；卫星数传分系统智能检测技术研究；专用设备研制 孙世磊 男 教授/博导 嵌入式；机器视觉；表面检测 汪鼎文 男 副教授/博导 图像处理",
+     "tie_quote": " 武汉大学陈曦教授课题组-小组成员 图像处理与人工智能实验室 Image Processing & Artificial Inte",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile gives 主页： http://cs.whu.edu.cn/IPAI/ (the 陈曦 group, Image Processing & AI lab site); the group's own 小组成员 page names the PI. Captured 2026-12-02 robots-checked."
     }
    ],
    "places_checked": [
@@ -12036,18 +12578,45 @@
    "checked_at": "2026-11-25T06:10:21+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://cs.whu.edu.cn/IPAI/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84_files/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84-%E5%B0%8F%E7%BB%84%E6%88%90%E5%91%98.html",
+   "kind": "pi_homepage",
+   "sha256": "6a3c48465dacced63c57bbac17988ca5256bc3e8039d903977d7f4f2a7280bc6",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://cs.whu.edu.cn/IPAI/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84_files/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84-%E5%B0%8F%E7%BB%84%E6%88%90%E5%91%98.html",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "6a3c48465dacced63c57bbac17988ca5256bc3e8039d903977d7f4f2a7280bc6",
+     "name_quote": "理与模式识别；卫星数传分系统智能检测技术研究；专用设备研制 孙世磊 男 教授/博导 嵌入式；机器视觉；表面检测 汪鼎文 男 副教授/博导 图像处理",
+     "tie_quote": " 武汉大学陈曦教授课题组-小组成员 图像处理与人工智能实验室 Image Processing & Artificial Inte",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile gives 主页： http://cs.whu.edu.cn/IPAI/ (the 陈曦 group, Image Processing & AI lab site); the group's own 小组成员 page names the PI. Captured 2026-12-02 robots-checked."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile gives 主页： http://cs.whu.edu.cn/IPAI/ (the 陈曦 group, Image Processing & AI lab site); the group's own 小组成员 page names the PI. Captured 2026-12-02 robots-checked.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://cs.whu.edu.cn/IPAI/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84_files/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84-%E5%B0%8F%E7%BB%84%E6%88%90%E5%91%98.html",
+    "rejected_url": null
+   },
+   "verification_quote": "数传分系统智能检测技术研究；专用设备研制孙世磊男教授/博导嵌入式；机器视觉；表面检测汪"
   },
   {
    "pi": "夏桂松",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/97/594: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-7660-6090/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:41:03+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:10+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -12083,6 +12652,18 @@
      "at": "2026-11-25T06:21:30+00:00",
      "result": "no_urls",
      "sha256": "efdcf3d664dbc4d1393ba7d5352b64c890a305c3e2944b0555ee58fa4a7e888a"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.captain-whu.com/xia.html",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "8eb864648ebbf360ff01b7ff2cfd608fac71242f945372f0a8a61126ca0a09fa",
+     "name_quote": " 夏桂松 | Captain Skip to content Main Navigati",
+     "tie_quote": "科研 成果 简体中文 English 简体中文 English Return to top 夏桂松，武汉大学二级教授、弘毅特聘教授，国家杰出青年基金获得者，现任武汉大学人工智能学院副院长（主持工作）、国家多媒体软件工程技术研究中",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (团队网址： www.captain-whu.com/xia.html); the captured page names the PI. Captured 2026-12-02, robots honoured."
     }
    ],
    "places_checked": [
@@ -12093,11 +12674,38 @@
    "checked_at": "2026-11-25T06:21:30+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.captain-whu.com/xia.html",
+   "kind": "pi_homepage",
+   "sha256": "8eb864648ebbf360ff01b7ff2cfd608fac71242f945372f0a8a61126ca0a09fa",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.captain-whu.com/xia.html",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "8eb864648ebbf360ff01b7ff2cfd608fac71242f945372f0a8a61126ca0a09fa",
+     "name_quote": " 夏桂松 | Captain Skip to content Main Navigati",
+     "tie_quote": "科研 成果 简体中文 English 简体中文 English Return to top 夏桂松，武汉大学二级教授、弘毅特聘教授，国家杰出青年基金获得者，现任武汉大学人工智能学院副院长（主持工作）、国家多媒体软件工程技术研究中",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (团队网址： www.captain-whu.com/xia.html); the captured page names the PI. Captured 2026-12-02, robots honoured."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile labels this address as the PI's own homepage/team site (团队网址： www.captain-whu.com/xia.html); the captured page names the PI. Captured 2026-12-02, robots honoured.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.captain-whu.com/xia.html",
+    "rejected_url": null
+   },
+   "verification_quote": "夏桂松|CaptainSkiptoconten"
   },
   {
    "pi": "薛超英",
@@ -12265,9 +12873,9 @@
   {
    "pi": "赵小刚",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E8%AE%B2%E5%B8%88: ok_wayback; dblp_person_url https://dblp.org/pid/156/1107: no_homepage_url.",
-   "audited_at": "2026-11-25T13:41:03+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:10+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -12302,6 +12910,18 @@
      "url": null,
      "at": "2026-11-25T06:12:29+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://cs.whu.edu.cn/IPAI/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84_files/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84-%E5%B0%8F%E7%BB%84%E6%88%90%E5%91%98.html",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "6a3c48465dacced63c57bbac17988ca5256bc3e8039d903977d7f4f2a7280bc6",
+     "name_quote": " 王峰 女 副教授/硕导 机器学习；金融信息处理；智能优化 赵小刚 男 讲师 绿色计算；云计算；数字图像处理 刘浩文 男 讲师 云计算；大数据 瞿",
+     "tie_quote": " 武汉大学陈曦教授课题组-小组成员 图像处理与人工智能实验室 Image Processing & Artificial Inte",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile gives 主页： http://cs.whu.edu.cn/IPAI/ (the 陈曦 group, Image Processing & AI lab site); the group's own 小组成员 page names the PI. Captured 2026-12-02 robots-checked."
     }
    ],
    "places_checked": [
@@ -12311,11 +12931,38 @@
    "checked_at": "2026-11-25T06:12:29+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://cs.whu.edu.cn/IPAI/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84_files/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84-%E5%B0%8F%E7%BB%84%E6%88%90%E5%91%98.html",
+   "kind": "pi_homepage",
+   "sha256": "6a3c48465dacced63c57bbac17988ca5256bc3e8039d903977d7f4f2a7280bc6",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://cs.whu.edu.cn/IPAI/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84_files/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84-%E5%B0%8F%E7%BB%84%E6%88%90%E5%91%98.html",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "6a3c48465dacced63c57bbac17988ca5256bc3e8039d903977d7f4f2a7280bc6",
+     "name_quote": " 王峰 女 副教授/硕导 机器学习；金融信息处理；智能优化 赵小刚 男 讲师 绿色计算；云计算；数字图像处理 刘浩文 男 讲师 云计算；大数据 瞿",
+     "tie_quote": " 武汉大学陈曦教授课题组-小组成员 图像处理与人工智能实验室 Image Processing & Artificial Inte",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile gives 主页： http://cs.whu.edu.cn/IPAI/ (the 陈曦 group, Image Processing & AI lab site); the group's own 小组成员 page names the PI. Captured 2026-12-02 robots-checked."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile gives 主页： http://cs.whu.edu.cn/IPAI/ (the 陈曦 group, Image Processing & AI lab site); the group's own 小组成员 page names the PI. Captured 2026-12-02 robots-checked.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://cs.whu.edu.cn/IPAI/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84_files/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84-%E5%B0%8F%E7%BB%84%E6%88%90%E5%91%98.html",
+    "rejected_url": null
+   },
+   "verification_quote": "授/硕导机器学习；金融信息处理；智能优化赵小刚男讲师绿色计算；云计算；数字图像处理刘浩"
   },
   {
    "pi": "刘浩文",
@@ -12637,9 +13284,9 @@
   {
    "pi": "朱卫平",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/07/4691-4: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-7714-350X/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:41:03+00:00",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-whu-1201, 2026-12-02): The PI's official WHU profile links http://www.ourclass.org.cn/wpzhu/ as the PI's own site, but the site was not fetched: its robots.txt could not be read (no usable answer), so the host gives no permission; recorded by URL only, nothing read. Captured profile cited.",
+   "audited_at": "2026-12-02T07:20:10+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -12675,6 +13322,14 @@
      "at": "2026-11-25T06:06:31+00:00",
      "result": "no_urls",
      "sha256": "8a2fd18d1605d51974ba4e66902ec4e57e96821136a55311946f397149e58917"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=374",
+     "at": "2026-12-02T21:59:38+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "78c3e51b0c4a15f5f8afca8b045338d3f51c68c0a322cf2a600a3428ce6188b8",
+     "quote": "程系 网络研究所 ) 姓名： 朱卫平 主页： http://www.ourclass.org.cn/wpzhu/ 性别： 男 职称： 副教授 (硕导) 学历学"
     }
    ],
    "places_checked": [
@@ -12689,7 +13344,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official WHU profile links http://www.ourclass.org.cn/wpzhu/ as the PI's own site, but the site was not fetched: its robots.txt could not be read (no usable answer), so the host gives no permission; recorded by URL only, nothing read. Captured profile cited.",
+   "review_sources": [
+    {
+     "url": "http://cs.whu.edu.cn/teacherinfo.aspx?id=374",
+     "sha256": "78c3e51b0c4a15f5f8afca8b045338d3f51c68c0a322cf2a600a3428ce6188b8",
+     "quote": "程系 网络研究所 ) 姓名： 朱卫平 主页： http://www.ourclass.org.cn/wpzhu/ 性别： 男 职称： 副教授 (硕导) 学历学"
+    }
+   ]
   },
   {
    "pi": "桂浩",
@@ -12900,8 +13562,8 @@
   {
    "pi": "冯晶",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; school_profile http://jszy.whu.edu.cn/fengjing/zh_CN/index.htm: ok; school_profile http://cs.whu.edu.cn/teacherinfo.aspx?id=369: ok_wayback; 2 further dated checks retained.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T07:20:10+00:00",
    "checks": [
     {
@@ -12952,6 +13614,18 @@
      "url": "https://orcid.org/0000-0002-3915-4926/person.json",
      "at": "2026-12-02T04:49:19+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/fengjing/zh_CN/index.htm",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "8ddc89ea3d432ac00ae0f2ce1d3b5fccbfb673efbd5a43d641ee6579537cf017",
+     "name_quote": " 武汉大学 冯晶--中文主页--首页 教师个人主页 首页 科学研究 论文成果 专利 著作成果 科",
+     "tie_quote": " 武汉大学 冯晶--中文主页--首页 教师个人主页 首页 科学研究 论文成果 专利 著作成果 科研项目 科研团队 教学研究 授课信",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (department list name link); the captured page names the PI. Captured 2026-12-02, robots honoured."
     }
    ],
    "places_checked": [
@@ -12964,18 +13638,45 @@
    "checked_at": "2026-12-02T04:49:19+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://jszy.whu.edu.cn/fengjing/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "8ddc89ea3d432ac00ae0f2ce1d3b5fccbfb673efbd5a43d641ee6579537cf017",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://jszy.whu.edu.cn/fengjing/zh_CN/index.htm",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "8ddc89ea3d432ac00ae0f2ce1d3b5fccbfb673efbd5a43d641ee6579537cf017",
+     "name_quote": " 武汉大学 冯晶--中文主页--首页 教师个人主页 首页 科学研究 论文成果 专利 著作成果 科",
+     "tie_quote": " 武汉大学 冯晶--中文主页--首页 教师个人主页 首页 科学研究 论文成果 专利 著作成果 科研项目 科研团队 教学研究 授课信",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (department list name link); the captured page names the PI. Captured 2026-12-02, robots honoured."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile labels this address as the PI's own homepage/team site (department list name link); the captured page names the PI. Captured 2026-12-02, robots honoured.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://jszy.whu.edu.cn/fengjing/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "verification_quote": "武汉大学冯晶--中文主页--首页教师个人主页首页科学"
   },
   {
    "pi": "汪鼎文",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; department_listing https://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88: ok_wayback; dblp_person_url https://dblp.org/pid/24/1559: no_homepage_url.",
-   "audited_at": "2026-11-25T13:41:03+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:10+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -13010,6 +13711,18 @@
      "url": null,
      "at": "2026-11-25T06:10:23+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://cs.whu.edu.cn/IPAI/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84_files/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84-%E5%B0%8F%E7%BB%84%E6%88%90%E5%91%98.html",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "6a3c48465dacced63c57bbac17988ca5256bc3e8039d903977d7f4f2a7280bc6",
+     "name_quote": "备研制 孙世磊 男 教授/博导 嵌入式；机器视觉；表面检测 汪鼎文 男 副教授/博导 图像处理；智能计算；软件工程 王峰 女 副教授/硕导 机器学",
+     "tie_quote": " 武汉大学陈曦教授课题组-小组成员 图像处理与人工智能实验室 Image Processing & Artificial Inte",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile gives 主页： http://cs.whu.edu.cn/IPAI/ (the 陈曦 group, Image Processing & AI lab site); the group's own 小组成员 page names the PI. Captured 2026-12-02 robots-checked."
     }
    ],
    "places_checked": [
@@ -13019,11 +13732,38 @@
    "checked_at": "2026-11-25T06:10:23+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://cs.whu.edu.cn/IPAI/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84_files/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84-%E5%B0%8F%E7%BB%84%E6%88%90%E5%91%98.html",
+   "kind": "pi_homepage",
+   "sha256": "6a3c48465dacced63c57bbac17988ca5256bc3e8039d903977d7f4f2a7280bc6",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://cs.whu.edu.cn/IPAI/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84_files/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84-%E5%B0%8F%E7%BB%84%E6%88%90%E5%91%98.html",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "6a3c48465dacced63c57bbac17988ca5256bc3e8039d903977d7f4f2a7280bc6",
+     "name_quote": "备研制 孙世磊 男 教授/博导 嵌入式；机器视觉；表面检测 汪鼎文 男 副教授/博导 图像处理；智能计算；软件工程 王峰 女 副教授/硕导 机器学",
+     "tie_quote": " 武汉大学陈曦教授课题组-小组成员 图像处理与人工智能实验室 Image Processing & Artificial Inte",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile gives 主页： http://cs.whu.edu.cn/IPAI/ (the 陈曦 group, Image Processing & AI lab site); the group's own 小组成员 page names the PI. Captured 2026-12-02 robots-checked."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile gives 主页： http://cs.whu.edu.cn/IPAI/ (the 陈曦 group, Image Processing & AI lab site); the group's own 小组成员 page names the PI. Captured 2026-12-02 robots-checked.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://cs.whu.edu.cn/IPAI/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84_files/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E9%99%88%E6%9B%A6%E6%95%99%E6%8E%88%E8%AF%BE%E9%A2%98%E7%BB%84-%E5%B0%8F%E7%BB%84%E6%88%90%E5%91%98.html",
+    "rejected_url": null
+   },
+   "verification_quote": "磊男教授/博导嵌入式；机器视觉；表面检测汪鼎文男副教授/博导图像处理；智能计算；软件工"
   },
   {
    "pi": "肖晶",
@@ -13294,9 +14034,9 @@
   {
    "pi": "程大钊",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/140/9578: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-2869-7623/person.json: no_urls.",
-   "audited_at": "2026-11-25T13:41:03+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:10+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -13332,6 +14072,18 @@
      "at": "2026-11-25T06:12:40+00:00",
      "result": "no_urls",
      "sha256": "91b5954e73ae3633d7b608a8242036ef8e4aa97b2b79ce34d96ff8c2a432ccc0"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://icslab.whu.edu.cn/about/members.htm",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "34a0b7bb043c1ae0a61e0477cda57ab8814770975de4d336b072401912e872f3",
+     "name_quote": "生 本科生 实习经历 往届校友 实验平台 --> 团队老师 程大钊 教授，博导，计算机学院副院长 武汉大学计算机学院A406 dcheng@whu",
+     "tie_quote": "队老师 博士生 硕士生 本科生 实习经历 往届校友 实验平台 --> 团队老师 程大钊 教授，博导，计算机学院副院长 武汉大学计算机学院A406 dcheng@whu.edu.cn Google scholar Homepage ",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (实验室主页：icslab.whu.edu.cn); the captured page names the PI. Captured 2026-12-02, robots honoured."
     }
    ],
    "places_checked": [
@@ -13342,11 +14094,38 @@
    "checked_at": "2026-11-25T06:12:40+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://icslab.whu.edu.cn/about/members.htm",
+   "kind": "lab_site",
+   "sha256": "34a0b7bb043c1ae0a61e0477cda57ab8814770975de4d336b072401912e872f3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://icslab.whu.edu.cn/about/members.htm",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "34a0b7bb043c1ae0a61e0477cda57ab8814770975de4d336b072401912e872f3",
+     "name_quote": "生 本科生 实习经历 往届校友 实验平台 --> 团队老师 程大钊 教授，博导，计算机学院副院长 武汉大学计算机学院A406 dcheng@whu",
+     "tie_quote": "队老师 博士生 硕士生 本科生 实习经历 往届校友 实验平台 --> 团队老师 程大钊 教授，博导，计算机学院副院长 武汉大学计算机学院A406 dcheng@whu.edu.cn Google scholar Homepage ",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (实验室主页：icslab.whu.edu.cn); the captured page names the PI. Captured 2026-12-02, robots honoured."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile labels this address as the PI's own homepage/team site (实验室主页：icslab.whu.edu.cn); the captured page names the PI. Captured 2026-12-02, robots honoured.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://icslab.whu.edu.cn/about/members.htm",
+    "rejected_url": null
+   },
+   "verification_quote": "生实习经历往届校友实验平台-->团队老师程大钊教授，博导，计算机学院副院长武汉大学计算"
   },
   {
    "pi": "江佳伟",
@@ -14448,9 +15227,9 @@
   {
    "pi": "张丽华",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback; dblp_person_url https://dblp.org/pid/46/1089-8: no_homepage_url.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:11+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -14485,6 +15264,18 @@
      "url": null,
      "at": "2026-11-25T06:12:49+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhanglhbioinfor.github.io/",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "18a494bfe73d551ab9ff94a1f0eb0bcb0421d5c7104f30046e4d69b741a93848",
+     "name_quote": " Contact --> --> Lihua Zhang (张丽华), Ph.D. Professor School of Computer Sc",
+     "tie_quote": " Homepage of Dr. Lihua Zhang @ Wuhan University - Home Homepage of Dr. Lihua Zhang @ Wuhan University Home ",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： https://zhanglhbioinfor.github.io/); the captured page names the PI. Captured 2026-12-02, robots honoured."
     }
    ],
    "places_checked": [
@@ -14494,11 +15285,38 @@
    "checked_at": "2026-11-25T06:12:49+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://zhanglhbioinfor.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "18a494bfe73d551ab9ff94a1f0eb0bcb0421d5c7104f30046e4d69b741a93848",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhanglhbioinfor.github.io/",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "18a494bfe73d551ab9ff94a1f0eb0bcb0421d5c7104f30046e4d69b741a93848",
+     "name_quote": " Contact --> --> Lihua Zhang (张丽华), Ph.D. Professor School of Computer Sc",
+     "tie_quote": " Homepage of Dr. Lihua Zhang @ Wuhan University - Home Homepage of Dr. Lihua Zhang @ Wuhan University Home ",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： https://zhanglhbioinfor.github.io/); the captured page names the PI. Captured 2026-12-02, robots honoured."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile labels this address as the PI's own homepage/team site (主页： https://zhanglhbioinfor.github.io/); the captured page names the PI. Captured 2026-12-02, robots honoured.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://zhanglhbioinfor.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "act-->-->LihuaZhang(张丽华),Ph.D.ProfessorScho"
   },
   {
    "pi": "陈金富",
@@ -14954,9 +15772,9 @@
   {
    "pi": "田天",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/gccrc.htm: ok_wayback; department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:12+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -14991,6 +15809,18 @@
      "url": null,
      "at": "2026-11-25T06:17:57+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jszy.whu.edu.cn/tiantian24/zh_CN/index.htm",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "662a4427b26dcba1fbfa062a06e3d3130d97b9559013273a426d9a831a296666",
+     "name_quote": " 武汉大学 田天--中文主页--首页 English 新闻网 中文官网 手机版 首页 科学研究 ",
+     "tie_quote": " 武汉大学 田天--中文主页--首页 English 新闻网 中文官网 手机版 首页 科学研究 研究领域 论文成果 专利 著作成果",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (department list name link); the captured page names the PI. Captured 2026-12-02, robots honoured."
     }
    ],
    "places_checked": [
@@ -14999,11 +15829,38 @@
    "checked_at": "2026-11-25T06:17:57+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://jszy.whu.edu.cn/tiantian24/zh_CN/index.htm",
+   "kind": "lab_site",
+   "sha256": "662a4427b26dcba1fbfa062a06e3d3130d97b9559013273a426d9a831a296666",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jszy.whu.edu.cn/tiantian24/zh_CN/index.htm",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "662a4427b26dcba1fbfa062a06e3d3130d97b9559013273a426d9a831a296666",
+     "name_quote": " 武汉大学 田天--中文主页--首页 English 新闻网 中文官网 手机版 首页 科学研究 ",
+     "tie_quote": " 武汉大学 田天--中文主页--首页 English 新闻网 中文官网 手机版 首页 科学研究 研究领域 论文成果 专利 著作成果",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (department list name link); the captured page names the PI. Captured 2026-12-02, robots honoured."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile labels this address as the PI's own homepage/team site (department list name link); the captured page names the PI. Captured 2026-12-02, robots honoured.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://jszy.whu.edu.cn/tiantian24/zh_CN/index.htm",
+    "rejected_url": null
+   },
+   "verification_quote": "武汉大学田天--中文主页--首页English新闻网"
   },
   {
    "pi": "冯山山",
@@ -15406,9 +16263,9 @@
   {
    "pi": "王巍",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.whu.edu.cn/szdw/zrjs.htm: ok_wayback.",
-   "audited_at": "2026-11-25T13:41:04+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:12+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -15435,6 +16292,18 @@
      "url": "https://openalex.org/A5100391924",
      "at": "2026-11-25T06:10:27+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://metaiot.group/",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "e6899dfa16995133294668467f04acc5485543e94ca7df85fb5f816cf1fb4132",
+     "name_quote": "by Prof. Qian Zhang and Prof. Wei Wang ( 学校主页 ). We create the next generation",
+     "tie_quote": "﻿ 王巍-武汉大学计算机学院 EN 旧版 武大主页 首页 学院概况 学院简介 历史沿革 现任领导 组织机构 联系我们 计科映像 师资队伍 ",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (团队主页 https://metaiot.group/); the captured page names the PI (the tie to WHU is the official profile that links it). Captured 2026-12-02, robots honoured."
     }
    ],
    "places_checked": [
@@ -15443,11 +16312,38 @@
    "checked_at": "2026-11-25T06:10:27+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://metaiot.group/",
+   "kind": "pi_homepage",
+   "sha256": "e6899dfa16995133294668467f04acc5485543e94ca7df85fb5f816cf1fb4132",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://metaiot.group/",
+     "at": "2026-12-02T21:59:38+00:00",
+     "sha256": "e6899dfa16995133294668467f04acc5485543e94ca7df85fb5f816cf1fb4132",
+     "name_quote": "by Prof. Qian Zhang and Prof. Wei Wang ( 学校主页 ). We create the next generation",
+     "tie_quote": "﻿ 王巍-武汉大学计算机学院 EN 旧版 武大主页 首页 学院概况 学院简介 历史沿革 现任领导 组织机构 联系我们 计科映像 师资队伍 ",
+     "reviewer": "claude-s3-whu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official WHU profile labels this address as the PI's own homepage/team site (团队主页 https://metaiot.group/); the captured page names the PI (the tie to WHU is the official profile that links it). Captured 2026-12-02, robots honoured."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official WHU profile labels this address as the PI's own homepage/team site (团队主页 https://metaiot.group/); the captured page names the PI (the tie to WHU is the official profile that links it). Captured 2026-12-02, robots honoured.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://metaiot.group/",
+    "rejected_url": null
+   },
+   "verification_quote": "ngs lab metaiot which is leaded by prof qian zhang and prof wei wang we create the next generation of intelligent unmanned systems for sensi"
   },
   {
    "pi": "Liang Hong",
