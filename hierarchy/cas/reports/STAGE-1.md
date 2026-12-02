@@ -18,12 +18,16 @@ with intermittent `Connection refused`. Discovery of the 25+ URLs took ~3 h; the
 | UCAS CS | professors / associate | scce.ucas.ac.cn/index.php/zh-CN/people/professors, associate-professors | 2022H2-2026 only (6 each); lecturers query refused, not answered |
 Dead ends: www.ict.ac.cn/yjdw/yjy2020/ only from 2024; www.ict.ac.cn/jssgk/jssdw/ is the "about" page, not a roster; iscas.ac.cn/rcdw/yjy/ never archived; iie.cas.cn/xsjy/yjsdsjs/ no 200 capture.
 
-## Formats (tools/listing_formats.py, tests/test_cas_listing_formats.py, commit c34368319)
-- `cas_thumbs` CASIA 2016-2024: 12 names per page, pager `共N页` with index_N.html (is_paged / page_links extended); 2018 sample: 9 pages.
-- `cas_text_names` ISCAS: 78 researchers in the 2018 sample (free text, pairs of single-character Han pieces joined).
+## Formats (tools/listing_formats.py, tests/test_cas_listing_formats.py, commits c34368319, b7e28b73f; each checked on a real capture)
+- `cas_thumbs` CASIA 2016-2024 (12 names per page, 9 pages in 2018); `cas_name_cards` CASIA 2024-2026 (20 per page, data-pagecount 7).
+- `cas_ict_table` ICT 2016-2020 (25 per page, 3 pages); `cas_ict_avatars` ICT 2020-2026 (24 per page, 4 pages).
+- `cas_text_names` ISCAS 2016-2026 (78 researchers in 2018, free-text names).
+- TRS pager (`共N页` or data-pagecount, index_N.html) added to is_paged / page_links.
+- ISCAS new site: is.cas.cn/rcdw/yjy/ 2026-08-05 is a 318-byte JS redirect stub to a dated article, so the new-site slots were removed and 2026H2 is recorded as an open gap.
 
-## Open for the next worker
-1. ICT formats (old zgjgwry/fgjgwry and yjy2020 pages), CASIA new rcdw pages, ISCAS new rcdw pages: samples not fetched (the sample run was killed).
-2. IIE: the 2018 dwyjs capture is a 184-byte page; the IIE roster source of 2016-2020 and what zgjkygw means must be read from captures (departments.IIE slots are placeholders, flagged in listing_gaps).
-3. UCAS CS: Joomla people pages archived only from 2022-09; earlier URL eras unsearched; lecturers CDX never answered.
-4. Then `listings/scripts/run_school.sh cas` as a Slurm job, `tools/listing_rows.py cas`, `atlas stage-gate cas 1`.
+## Capture chain (2026-12-02, resumable, shared queue)
+Jobs 32694496 -> 32694497 -> ... -> 32694503 (8 x 59 min, `--dependency=afterany`), script scratch/onboard-1202/cas-captures.sbatch (`run_school.sh cas 8`). IIE and UCAS CS slots have no format yet: their captures will be stored `unusable` (replan with `listings/scripts/replan.py cas <slot>` after the formats).
+
+## Still to do
+1. IIE roster source and format (2016-2020 dwyjs capture is a 184-byte stub; 2021+ zgjkygw/fgjkygw2020 unsampled); UCAS CS Joomla format; then `replan.py` and another chain.
+2. After the chain: `tools/listing_rows.py cas`, pager completeness (`is_paged`), `atlas stage-gate cas 1`; unresolved years stay open in listing_gaps (no waivers).
