@@ -4662,11 +4662,11 @@ FORMATS['mpg_inf_departments_2022'] = (mpg_inf_departments_2022, re.compile(r'cl
 def mpg_sws_people_cards(h):
     """MPI for Software Systems /people/ page 2018- (WordPress theme `mpi-sws`): `h2.page__section-hd` groups (Faculty, Postdoctoral Researchers, ...)
     holding `section.section` blocks with an h3 heading (blank under 'Faculty': the faculty block itself) and `div.people__itm` cards (h4.person__name,
-    the card link). The page prints no titles on the cards, so the section heading is the title: Faculty, Research Group Leaders, Affiliated Faculty.
+    the card link). The page prints no titles on the cards, so the section heading is the title: Faculty, Research Group Leaders, Affiliated Faculty, Faculty Emeriti.
     Postdocs, students, interns, visitors, staff and the undated 'Former members' list are not faculty and are skipped. The quote joins the
     printed name and the printed heading as two excerpts."""
     soup = BeautifulSoup(h, 'html.parser')
-    keep = {'faculty': 'Faculty', 'research group leaders': 'Research Group Leaders', 'affiliated faculty': 'Affiliated Faculty'}
+    keep = {'faculty': 'Faculty', 'research group leaders': 'Research Group Leaders', 'affiliated faculty': 'Affiliated Faculty', 'faculty emeriti': 'Faculty Emeriti'}
     out, group = [], ''
     for el in soup.find_all(['h2', 'section']):
         if el.name == 'h2':
