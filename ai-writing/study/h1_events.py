@@ -26,7 +26,8 @@ MEAS = [  # name, label, sign (+1: an increase is narrowing), group
     ('ref_overlap', 'Reference overlap between institutions', 1, 'refs'), ('top1_share', 'Top-1% cited-work share', 1, 'refs'), ('ref_age_med', 'Median reference age (descriptive)', -1, 'refs'),
     ('share_dl', 'Share deep-learning papers', 1, 'method'), ('share_llm', 'Share LLM papers', 1, 'method'),
 ]
-EV = dict(DL=dict(s=2012, pre=list(range(2005, 2012))), LLM=dict(s=2022, pre=list(range(2016, 2022))))
+EV = dict(DL=dict(s=2012, h=3, pre=list(range(2005, 2012))), LLM=dict(s=2022, h=3, pre=list(range(2016, 2022))),
+          DL_ext=dict(s=2012, h=6, pre=list(range(2005, 2012))), DL_late=dict(s=2015, h=3, pre=list(range(2005, 2012))))   # DL_ext, DL_late: sensitivities (the DL share keeps rising to 2018)
 HORIZON = 3
 
 
@@ -40,14 +41,14 @@ def events(R, yrs, sign):
     """R (B+1, years) -> dict(DL=(B+1,) z, LLM=(B+1,) z, raw deltas, sd)."""
     yi = {y: i for i, y in enumerate(yrs)}
     diffs = []
-    for e in EV.values():
-        ix = [yi[y] for y in e['pre']]
+    for k in ('DL', 'LLM'):
+        ix = [yi[y] for y in EV[k]['pre']]
         diffs.append(np.diff(R[0, ix]))
     sd = np.concatenate(diffs).std(ddof=1)
     out = dict(sd=float(sd))
     for k, e in EV.items():
         ix = [yi[y] for y in e['pre']]
-        d = (R[:, yi[e['s'] + HORIZON]] - R[:, yi[e['s']]]) - HORIZON * slope(R[:, ix], e['pre'])
+        d = (R[:, yi[e['s'] + e['h']]] - R[:, yi[e['s']]]) - e['h'] * slope(R[:, ix], e['pre'])
         out[k] = d
         out[k + '_z'] = sign * d / sd
     return out
@@ -63,7 +64,7 @@ def pack(x):
 
 def main():
     sets = {v: np.load(H1 / 'series' / f'{v}.npz') for v in ('main', 'nodl', 'nollm') if (H1 / 'series' / f'{v}.npz').exists()}
-    out = dict(meta=dict(horizon=HORIZON, events={k: dict(shock=e['s'], pre=[e['pre'][0], e['pre'][-1]]) for k, e in EV.items()}), variants={})
+    out = dict(meta=dict(horizon=HORIZON, events={k: dict(shock=e['s'], horizon=e['h'], pre=[e['pre'][0], e['pre'][-1]]) for k, e in EV.items()}), variants={})
     lines = []
     for v, Z in sets.items():
         yrs = list(Z['years'])
@@ -77,13 +78,15 @@ def main():
             res[name] = dict(label=lab, group=grp, sign=sg, sd=ev['sd'], series=[float(x) for x in R[0]], series_lo=[float(x) for x in np.nanpercentile(R[1:], 2.5, 0)],
                              series_hi=[float(x) for x in np.nanpercentile(R[1:], 97.5, 0)],
                              DL_delta=pack(ev['DL']), LLM_delta=pack(ev['LLM']), DL_z=pack(ev['DL_z']), LLM_z=pack(ev['LLM_z']), LLM_minus_DL_z=pack(diff_z),
-                             p_llm_gt_dl=float((diff_z[1:] > 0).mean()))
+                             p_llm_gt_dl=float((diff_z[1:] > 0).mean()),
+                             DL_ext_z=pack(ev['DL_ext_z']), DL_late_z=pack(ev['DL_late_z']), LLM_minus_DLext_z=pack(ev['LLM_z'] - ev['DL_ext_z']), LLM_minus_DLlate_z=pack(ev['LLM_z'] - ev['DL_late_z']))
         out['variants'][v] = dict(years=[int(y) for y in yrs], measures=res)
         lines.append(f'== variant {v}')
+        lines.append('(sensitivity columns after P: DL 2012->2018 z, DL 2015->2018 z)')
         lines.append(f"{'measure':44s} {'DL-wave z':>22s} {'LLM-era z':>22s} {'LLM - DL z':>22s}  P(LLM>DL)")
         for name, r in res.items():
             f = lambda p: f"{p['est']:+6.2f} [{p['lo']:+6.2f},{p['hi']:+6.2f}]"  # noqa: E731
-            lines.append(f"{r['label'][:44]:44s} {f(r['DL_z']):>22s} {f(r['LLM_z']):>22s} {f(r['LLM_minus_DL_z']):>22s}  {r['p_llm_gt_dl']:.2f}")
+            lines.append(f"{r['label'][:44]:44s} {f(r['DL_z']):>22s} {f(r['LLM_z']):>22s} {f(r['LLM_minus_DL_z']):>22s}  {r['p_llm_gt_dl']:.2f}  {f(r['DL_ext_z'])}  {f(r['DL_late_z'])}")
     # density gradient of E2 (pool size)
     dens = {}
     for v in ('main', 'half', 'quarter'):
@@ -100,7 +103,7 @@ def main():
     P['jc'] = P['venue_type'].isin(['journal', 'conference'])
     g = P.groupby('year')
     cov = pd.DataFrame(dict(corpus_papers=g.size(), abstract50_en=g['abs_ok'].sum(), abstract_share=g['abs_ok'].mean(),
-                            jc_with_refs_share=g.apply(lambda x: float(((x['n_refs'] > 0) & x['jc']).sum() / max(1, x['jc'].sum()))), topic_share=g['subfield'].apply(lambda x: x.notna().mean())))
+                            jc_with_refs_share=(P['n_refs'].gt(0) & P['jc']).groupby(P['year']).sum() / P['jc'].groupby(P['year']).sum(), topic_share=g['subfield'].apply(lambda x: x.notna().mean())))
     for v in sets:
         c = pd.read_csv(H1 / 'series' / f'coverage_{v}.csv', index_col='year')
         out['variants'][v]['coverage'] = c.reset_index().to_dict('records')
