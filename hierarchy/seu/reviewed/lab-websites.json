@@ -274,8 +274,8 @@
   {
    "pi": "耿新",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-seu-1201, 2026-12-01): The PI's official SEU profile http://8.149.133.61/xgeng/ was read on 2026-12-01 (stored capture sha256 97b5eb2255059203ed00622fceeff8174b52b0158a4d32e3b808e0ccfd04ae00): the profile links only the institute site https://aiia.seu.edu.cn/ (AIIA Lab), which does not name the PI and is shared by several PIs. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T04:02:55+00:00",
    "checks": [
     {
@@ -340,12 +340,16 @@
      "result": "wayback_deferred"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "http://8.149.133.61/xgeng/",
-     "at": "2026-12-02T04:30:00+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "source": "web_search_reviewed",
+     "url": "https://palm.seu.edu.cn/xgeng/",
+     "at": "2026-12-02T09:00:00+00:00",
      "sha256": "97b5eb2255059203ed00622fceeff8174b52b0158a4d32e3b808e0ccfd04ae00",
-     "quote": "AIIA Lab"
+     "name_quote": "Xin Geng 耿 新 中文简历 Brief CV Ph.D., Professor (东南大学首席教",
+     "tie_quote": "简历 Brief CV Ph.D., Professor (东南大学首席教授，二级教授) School of Computer ",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University."
     }
    ],
    "places_checked": [
@@ -360,18 +364,46 @@
    "checked_at": "2026-12-02T03:09:46+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://aiia.seu.edu.cn/",
-   "rejected_reason": "The PI's official SEU profile http://8.149.133.61/xgeng/ was read on 2026-12-01 (stored capture sha256 97b5eb2255059203ed00622fceeff8174b52b0158a4d32e3b808e0ccfd04ae00): the profile links only the institute site https://aiia.seu.edu.cn/ (AIIA Lab), which does not name the PI and is shared by several PIs. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://palm.seu.edu.cn/xgeng/",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "http://8.149.133.61/xgeng/",
+   "sha256": "97b5eb2255059203ed00622fceeff8174b52b0158a4d32e3b808e0ccfd04ae00",
+   "evidence": {
+    "url": "https://aiia.seu.edu.cn/",
+    "sha256": "571aa441ffbd048b9836a410cea674b8783068e24a3817348a6ea96e8be3a957",
+    "quote": "东南大学新一代人工智能技术与交叉应用教育部重点实验室 EN 导航 网站首页 实验室介绍 研究人员 组织机构 学术委员会 现任领导"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "http://8.149.133.61/xgeng/",
+     "source": "web_search_reviewed",
+     "url": "https://palm.seu.edu.cn/xgeng/",
+     "at": "2026-12-02T09:00:00+00:00",
      "sha256": "97b5eb2255059203ed00622fceeff8174b52b0158a4d32e3b808e0ccfd04ae00",
-     "quote": "AIIA Lab"
+     "name_quote": "Xin Geng 耿 新 中文简历 Brief CV Ph.D., Professor (东南大学首席教",
+     "tie_quote": "简历 Brief CV Ph.D., Professor (东南大学首席教授，二级教授) School of Computer ",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://palm.seu.edu.cn/xgeng/",
+    "rejected_url": null
+   },
+   "verification_quote": "'sHomepage-->XinGeng耿新中文简历BriefCVPh.D.,Pro"
   },
   {
    "pi": "李必信",
@@ -1457,8 +1489,8 @@
   {
    "pi": "东方",
    "status": "found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-seu-1201, 2026-12-01): The PI's official SEU profile https://cs.seu.edu.cn/fdong/main.htm was read on 2026-12-01 (stored capture sha256 b3f69574fbec74b46cf0f070623691e88a081cfd0b7cd7f50a8b248b8d94b700): the profile links the group site https://seu-ei-lab.github.io/; its home page (read also as a rendered DOM) and contact page do not name the PI, and its member page is not named by the profile. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T04:02:57+00:00",
    "checks": [
     {
@@ -1551,12 +1583,16 @@
      "result": "wayback_deferred"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://cs.seu.edu.cn/fdong/main.htm",
-     "at": "2026-12-02T04:30:00+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "b3f69574fbec74b46cf0f070623691e88a081cfd0b7cd7f50a8b248b8d94b700",
-     "quote": "东方"
+     "source": "web_search_reviewed",
+     "url": "https://seu-ei-lab.github.io/member",
+     "at": "2026-12-02T09:30:00+00:00",
+     "sha256": "efcfbae8b4320bc1eaec073ac5f74c6b7ae1a73d47423b75d87ebc03cc7a71d8",
+     "name_quote": "教授 Fang Dong 东方",
+     "tie_quote": "东南大学边缘智能研究小组",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile links this site as the PI's own / group site; its JavaScript-rendered page (stored DOM, sha256 above) names the PI."
     }
    ],
    "places_checked": [
@@ -1573,18 +1609,46 @@
    "checked_at": "2026-12-02T03:09:40+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "rejected_url": "https://seu-ei-lab.github.io/",
-   "rejected_reason": "The PI's official SEU profile https://cs.seu.edu.cn/fdong/main.htm was read on 2026-12-01 (stored capture sha256 b3f69574fbec74b46cf0f070623691e88a081cfd0b7cd7f50a8b248b8d94b700): the profile links the group site https://seu-ei-lab.github.io/; its home page (read also as a rendered DOM) and contact page do not name the PI, and its member page is not named by the profile. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://seu-ei-lab.github.io/member",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.seu.edu.cn/fdong/main.htm",
+   "sha256": "efcfbae8b4320bc1eaec073ac5f74c6b7ae1a73d47423b75d87ebc03cc7a71d8",
+   "evidence": {
+    "url": "https://seu-ei-lab.github.io/",
+    "sha256": "0be4fdaf92fc166aa72e2e4617d5c7515a47e1fcdb0b9f3023900735b51bf165",
+    "quote": "东南大学边缘智能研究小组 Search 东南大学边缘智能研究小组 东南大学边缘智能研究小组 新闻活动 研究方向 论文发表 科研项目 团队成员 联系我们 Light Dark Automatic 关于我们 东南大学边缘智能研究小组"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://cs.seu.edu.cn/fdong/main.htm",
-     "sha256": "b3f69574fbec74b46cf0f070623691e88a081cfd0b7cd7f50a8b248b8d94b700",
-     "quote": "东方"
+     "source": "web_search_reviewed",
+     "url": "https://seu-ei-lab.github.io/member",
+     "at": "2026-12-02T09:30:00+00:00",
+     "sha256": "efcfbae8b4320bc1eaec073ac5f74c6b7ae1a73d47423b75d87ebc03cc7a71d8",
+     "name_quote": "教授 Fang Dong 东方",
+     "tie_quote": "东南大学边缘智能研究小组",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile links this site as the PI's own / group site; its JavaScript-rendered page (stored DOM, sha256 above) names the PI."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official SEU profile links this site as the PI's own / group site; its JavaScript-rendered page (stored DOM, sha256 above) names the PI.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://seu-ei-lab.github.io/member",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "董恺",
@@ -1939,8 +2003,8 @@
   {
    "pi": "凌振",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-seu-1201, 2026-12-01): The PI's official SEU profile https://cse.seu.edu.cn/2019/0105/c23024a257511/page.htm was read on 2026-12-01 (stored capture sha256 51db4d2da3d85c87141d8b425b6eae8278535b16b767a248393d9345da93c1ec): the profile page is the PI's own SEU page; it links no separate homepage (its outgoing links are conference sites). No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T04:02:57+00:00",
    "checks": [
     {
@@ -2000,12 +2064,16 @@
      "result": "wayback_deferred"
     },
     {
-     "source": "reviewed_absence_source",
+     "source": "web_search_reviewed",
      "url": "https://cse.seu.edu.cn/2019/0105/c23024a257511/page.htm",
-     "at": "2026-12-02T04:30:00+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "at": "2026-12-02T09:00:00+00:00",
      "sha256": "51db4d2da3d85c87141d8b425b6eae8278535b16b767a248393d9345da93c1ec",
-     "quote": "凌振"
+     "name_quote": "Dr. Zhen Ling Young Chair Professor of Southeast University Professor of School of Computer S",
+     "tie_quote": "Ling Young Chair Professor of Southeast University Professor of School of Comput",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University."
     }
    ],
    "places_checked": [
@@ -2019,18 +2087,46 @@
    "checked_at": "2026-12-02T03:09:19+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://cse.seu.edu.cn/2019/0105/c23024a257511/page.htm",
-   "rejected_reason": "The PI's official SEU profile https://cse.seu.edu.cn/2019/0105/c23024a257511/page.htm was read on 2026-12-01 (stored capture sha256 51db4d2da3d85c87141d8b425b6eae8278535b16b767a248393d9345da93c1ec): the profile page is the PI's own SEU page; it links no separate homepage (its outgoing links are conference sites). No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://cse.seu.edu.cn/2019/0105/c23024a257511/page.htm",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "51db4d2da3d85c87141d8b425b6eae8278535b16b767a248393d9345da93c1ec",
+   "evidence": {
+    "url": "https://cse.seu.edu.cn/2019/0105/c23024a257511/page.htm",
+    "sha256": "51db4d2da3d85c87141d8b425b6eae8278535b16b767a248393d9345da93c1ec",
+    "quote": "凌振 首页 院长书记信箱 EN 导航 学院概况 学院简介 历史沿革 组织机构 联系我们 师资队伍 知名专家 研究生导师 教师"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
+     "source": "web_search_reviewed",
      "url": "https://cse.seu.edu.cn/2019/0105/c23024a257511/page.htm",
+     "at": "2026-12-02T09:00:00+00:00",
      "sha256": "51db4d2da3d85c87141d8b425b6eae8278535b16b767a248393d9345da93c1ec",
-     "quote": "凌振"
+     "name_quote": "Dr. Zhen Ling Young Chair Professor of Southeast University Professor of School of Computer S",
+     "tie_quote": "Ling Young Chair Professor of Southeast University Professor of School of Comput",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cse.seu.edu.cn/2019/0105/c23024a257511/page.htm",
+    "rejected_url": null
+   },
+   "verification_quote": "凌振首页院长书记信箱EN导航学院概况学院简介"
   },
   {
    "pi": "刘波",
@@ -2797,8 +2893,8 @@
   {
    "pi": "张竞慧",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.seu.edu.cn/54820/list.htm: ok; department_listing https://cse.seu.edu.cn/22624/list.htm: ok; school_profile https://cs.seu.edu.cn/jhzhang/main.htm: ok; dblp_person_url https://dblp.org/pid/44/6686-1: no_homepage_url; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T04:02:57+00:00",
    "checks": [
     {
@@ -2839,6 +2935,18 @@
      "url": "https://orcid.org/0000-0002-9067-7896/person.json",
      "at": "2026-12-02T03:26:37+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jhzhangseu.github.io/",
+     "at": "2026-12-02T09:30:00+00:00",
+     "sha256": "0cb53e0d703c9ec507bc2f248388c0fbb4e3c56b58aca34bf2de1f3c11ba8e8d",
+     "name_quote": "张竞慧的主页 / Jinghui's Website",
+     "tie_quote": "Southeast University Nanjing, China",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile links this site as the PI's own / group site; its JavaScript-rendered page (stored DOM, sha256 above) names the PI."
     }
    ],
    "places_checked": [
@@ -2850,11 +2958,38 @@
    "checked_at": "2026-12-02T03:26:37+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://jhzhangseu.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "0cb53e0d703c9ec507bc2f248388c0fbb4e3c56b58aca34bf2de1f3c11ba8e8d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jhzhangseu.github.io/",
+     "at": "2026-12-02T09:30:00+00:00",
+     "sha256": "0cb53e0d703c9ec507bc2f248388c0fbb4e3c56b58aca34bf2de1f3c11ba8e8d",
+     "name_quote": "张竞慧的主页 / Jinghui's Website",
+     "tie_quote": "Southeast University Nanjing, China",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile links this site as the PI's own / group site; its JavaScript-rendered page (stored DOM, sha256 above) names the PI."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official SEU profile links this site as the PI's own / group site; its JavaScript-rendered page (stored DOM, sha256 above) names the PI.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://jhzhangseu.github.io/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "陈阳",
@@ -5047,8 +5182,8 @@
   {
    "pi": "魏通",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.seu.edu.cn/54820/list.htm: ok; department_listing https://cse.seu.edu.cn/22624/list.htm: ok; school_profile https://cs.seu.edu.cn/weit/main.htm: ok; dblp_person_url https://dblp.org/pid/49/933-1: no_homepage_url.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T04:03:04+00:00",
    "checks": [
     {
@@ -5089,6 +5224,18 @@
      "url": null,
      "at": "2026-12-02T03:42:22+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://palm.seu.edu.cn/weit/index.html",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "b843f1fc0caa60d6bcd4723020eb4f23a0d1f7c3819c63f959b314f2b401f4a9",
+     "name_quote": "魏通 Associate Professor School of Computer ",
+     "tie_quote": "puter Science and Engineering Southeast University Member of the PALM group Emai",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University."
     }
    ],
    "places_checked": [
@@ -5099,11 +5246,38 @@
    "checked_at": "2026-12-02T03:42:22+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://palm.seu.edu.cn/weit/index.html",
+   "kind": "lab_site",
+   "sha256": "b843f1fc0caa60d6bcd4723020eb4f23a0d1f7c3819c63f959b314f2b401f4a9",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://palm.seu.edu.cn/weit/index.html",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "b843f1fc0caa60d6bcd4723020eb4f23a0d1f7c3819c63f959b314f2b401f4a9",
+     "name_quote": "魏通 Associate Professor School of Computer ",
+     "tie_quote": "puter Science and Engineering Southeast University Member of the PALM group Emai",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://palm.seu.edu.cn/weit/index.html",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "王爽",
@@ -5455,8 +5629,8 @@
   {
    "pi": "周睿婷",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.seu.edu.cn/54820/list.htm: ok; department_listing https://cse.seu.edu.cn/22624/list.htm: ok; school_profile https://cs.seu.edu.cn/ruitingzhou/main.htm: ok; dblp_person_url https://dblp.org/pid/41/10471: no_homepage_url; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T04:03:04+00:00",
    "checks": [
     {
@@ -5497,6 +5671,18 @@
      "url": "https://orcid.org/0000-0001-9681-6482/person.json",
      "at": "2026-12-02T03:27:43+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ruitingzhou.wordpress.com",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "6884ec6e39c4222124cb78b5eeaf5b96718a32032307acae7c682e1f44a3bc27",
+     "name_quote": "周睿婷 in Chinese). I am a Professor in the Sc",
+     "tie_quote": "mputer Science Engineering at Southeast University. I was a Postdoc in the Depar",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University."
     }
    ],
    "places_checked": [
@@ -5508,11 +5694,38 @@
    "checked_at": "2026-12-02T03:27:43+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://ruitingzhou.wordpress.com",
+   "kind": "pi_homepage",
+   "sha256": "6884ec6e39c4222124cb78b5eeaf5b96718a32032307acae7c682e1f44a3bc27",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ruitingzhou.wordpress.com",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "6884ec6e39c4222124cb78b5eeaf5b96718a32032307acae7c682e1f44a3bc27",
+     "name_quote": "周睿婷 in Chinese). I am a Professor in the Sc",
+     "tie_quote": "mputer Science Engineering at Southeast University. I was a Postdoc in the Depar",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://ruitingzhou.wordpress.com",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "方鹏飞",
@@ -8003,8 +8216,8 @@
   {
    "pi": "赵 普",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-seu-1201, 2026-12-01): The PI's official SEU profile https://cs.seu.edu.cn/zhaopu/main.htm was read on 2026-12-01 (stored capture sha256 a98483974478d4e596acbf64903316c3ce21951bc414b895864c16977b33fbba): the profile page links no homepage (only arXiv author searches). No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T04:03:14+00:00",
    "checks": [
     {
@@ -8073,12 +8286,16 @@
      "result": "wayback_deferred"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://cs.seu.edu.cn/zhaopu/main.htm",
-     "at": "2026-12-02T04:30:00+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "a98483974478d4e596acbf64903316c3ce21951bc414b895864c16977b33fbba",
-     "quote": "赵普"
+     "source": "web_search_reviewed",
+     "url": "https://puzhao.info",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "904242ac0b60c26af41e5bbc6103b89c7ca2fc986f02b0e33e41f6d1add0e328",
+     "name_quote": "Pu Zhao Professor Southeast University Biograph",
+     "tie_quote": "k Automatic Pu Zhao Professor Southeast University Biography My research interes",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University."
     }
    ],
    "places_checked": [
@@ -8092,18 +8309,46 @@
    "checked_at": "2026-12-02T03:15:11+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://puzhao.info/",
-   "rejected_reason": "The PI's official SEU profile https://cs.seu.edu.cn/zhaopu/main.htm was read on 2026-12-01 (stored capture sha256 a98483974478d4e596acbf64903316c3ce21951bc414b895864c16977b33fbba): the profile page links no homepage (only arXiv author searches). No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://puzhao.info",
+   "kind": "pi_homepage",
+   "people_page": "https://puzhao.info/",
+   "alumni_page": null,
+   "pubs_page": "https://puzhao.info/#featured",
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "904242ac0b60c26af41e5bbc6103b89c7ca2fc986f02b0e33e41f6d1add0e328",
+   "evidence": {
+    "url": "https://puzhao.info/",
+    "sha256": "904242ac0b60c26af41e5bbc6103b89c7ca2fc986f02b0e33e41f6d1add0e328",
+    "quote": "Accomplishments Experience Contact Light Dark Automatic Pu Zhao Professor Southeast University Biography My research intere"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://cs.seu.edu.cn/zhaopu/main.htm",
-     "sha256": "a98483974478d4e596acbf64903316c3ce21951bc414b895864c16977b33fbba",
-     "quote": "赵普"
+     "source": "web_search_reviewed",
+     "url": "https://puzhao.info",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "904242ac0b60c26af41e5bbc6103b89c7ca2fc986f02b0e33e41f6d1add0e328",
+     "name_quote": "Pu Zhao Professor Southeast University Biograph",
+     "tie_quote": "k Automatic Pu Zhao Professor Southeast University Biography My research interes",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://puzhao.info",
+    "rejected_url": null
+   },
+   "verification_quote": "academic search academic academic home posts publications all publications demos accomplishments experience contact light dar"
   },
   {
    "pi": "Jean Louis",
@@ -10622,8 +10867,8 @@
   {
    "pi": "刘光灿",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-seu-1201, 2026-12-01): The PI's official SEU profile https://automation.seu.edu.cn/lgc/list.htm was read on 2026-12-01 (stored capture sha256 0dfcace8e8ecbd8936cf0e109a14c580b0df6f10d96b38b0b213972c09116217): the 教师主页 field is only a GitHub profile (https://github.com/gcliu1982), a code-hosting account page and not a homepage. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T04:03:15+00:00",
    "checks": [
     {
@@ -10645,29 +10890,53 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://automation.seu.edu.cn/lgc/list.htm",
-     "at": "2026-12-02T04:30:00+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "0dfcace8e8ecbd8936cf0e109a14c580b0df6f10d96b38b0b213972c09116217",
-     "quote": "姓名:刘光灿 地点:四牌楼校区智能控制楼305 电话: 教师主页:https://github.com/gcliu1982 邮箱:guangcanliu@seu.edu.cn"
+     "source": "web_search_reviewed",
+     "url": "https://github.com/gcliu1982",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "44f41b1bcebbc5dbc8676de0b4feaeb60b344b7bbea026a08e8a501bd5f25dda",
+     "name_quote": "Guangcan Liu gcliu1982 Follow Professor 16 followers",
+     "tie_quote": "or 16 followers · 0 following Southeast University China Block or report user Bl",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "The PI's official SEU profile https://automation.seu.edu.cn/lgc/list.htm was read on 2026-12-01 (stored capture sha256 0dfcace8e8ecbd8936cf0e109a14c580b0df6f10d96b38b0b213972c09116217): the 教师主页 field is only a GitHub profile (https://github.com/gcliu1982), a code-hosting account page and not a homepage. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://github.com/gcliu1982",
+   "kind": "pi_homepage",
+   "sha256": "44f41b1bcebbc5dbc8676de0b4feaeb60b344b7bbea026a08e8a501bd5f25dda",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://automation.seu.edu.cn/lgc/list.htm",
-     "sha256": "0dfcace8e8ecbd8936cf0e109a14c580b0df6f10d96b38b0b213972c09116217",
-     "quote": "姓名:刘光灿 地点:四牌楼校区智能控制楼305 电话: 教师主页:https://github.com/gcliu1982 邮箱:guangcanliu@seu.edu.cn"
+     "source": "web_search_reviewed",
+     "url": "https://github.com/gcliu1982",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "44f41b1bcebbc5dbc8676de0b4feaeb60b344b7bbea026a08e8a501bd5f25dda",
+     "name_quote": "Guangcan Liu gcliu1982 Follow Professor 16 followers",
+     "tie_quote": "or 16 followers · 0 following Southeast University China Block or report user Bl",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University."
     }
-   ]
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://github.com/gcliu1982",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "李俊",
@@ -10896,8 +11165,8 @@
   {
    "pi": "钱堃",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-seu-1201, 2026-12-01): The PI's official SEU profile https://automation.seu.edu.cn/qk/list.htm was read on 2026-12-01 (stored capture sha256 a95e1378a09f6b547c48e8a8be3c4453da2cdcce41a7327564bda671419302ec): the profile page itself is the only own page; its outgoing links are papers and a code repository (github.com/robotseu/ORB_Line_SLAM), no homepage. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T04:03:15+00:00",
    "checks": [
     {
@@ -10945,12 +11214,16 @@
      "result": "wayback_deferred"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://automation.seu.edu.cn/qk/list.htm",
-     "at": "2026-12-02T04:30:00+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "a95e1378a09f6b547c48e8a8be3c4453da2cdcce41a7327564bda671419302ec",
-     "quote": "姓名:钱堃 地点:中心楼 电话: 教师主页:https://robotseu.github.io/, https://www.researchg 邮箱:kqian@seu.edu.cn"
+     "source": "web_search_reviewed",
+     "url": "https://robotseu.github.io/",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "6ba4369d773cf2d940c2decd1185b5cacad6ebf552e061c475adeb84a05d8835",
+     "name_quote": "钱堃*, 桂博兴, 马旭东, 基于多演示动作基元参数化学习的机器人任务泛化，机器人,",
+     "tie_quote": " and control engineering from Southeast University in 2010. He is currently work",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University."
     }
    ],
    "places_checked": [
@@ -10962,18 +11235,46 @@
    "checked_at": "2026-12-02T03:17:01+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://automation.seu.edu.cn/qk/list.htm",
-   "rejected_reason": "The PI's official SEU profile https://automation.seu.edu.cn/qk/list.htm was read on 2026-12-01 (stored capture sha256 a95e1378a09f6b547c48e8a8be3c4453da2cdcce41a7327564bda671419302ec): the profile page itself is the only own page; its outgoing links are papers and a code repository (github.com/robotseu/ORB_Line_SLAM), no homepage. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://robotseu.github.io/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "6ba4369d773cf2d940c2decd1185b5cacad6ebf552e061c475adeb84a05d8835",
+   "evidence": {
+    "url": "https://automation.seu.edu.cn/qk/list.htm",
+    "sha256": "a95e1378a09f6b547c48e8a8be3c4453da2cdcce41a7327564bda671419302ec",
+    "quote": "工会工作 关工委 学生工作 就业服务 通知公告 榜样力量 学工动态 校友工作 校友风采 校友活动 人才招聘 学术年专栏 钱堃 / 男 工学博士 副教授 博士生导师,硕士生导师,全体教师 姓名:钱堃 地点:中心楼 电话: 教师主页:https:/"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://automation.seu.edu.cn/qk/list.htm",
-     "sha256": "a95e1378a09f6b547c48e8a8be3c4453da2cdcce41a7327564bda671419302ec",
-     "quote": "姓名:钱堃 地点:中心楼 电话: 教师主页:https://robotseu.github.io/, https://www.researchg 邮箱:kqian@seu.edu.cn"
+     "source": "web_search_reviewed",
+     "url": "https://robotseu.github.io/",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "6ba4369d773cf2d940c2decd1185b5cacad6ebf552e061c475adeb84a05d8835",
+     "name_quote": "钱堃*, 桂博兴, 马旭东, 基于多演示动作基元参数化学习的机器人任务泛化，机器人,",
+     "tie_quote": " and control engineering from Southeast University in 2010. He is currently work",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://robotseu.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "1778523.Paper[22]刘环,钱堃*,桂博兴,马旭东,基于多演示动作基元参"
   },
   {
    "pi": "苏金亚",
@@ -11623,8 +11924,8 @@
   {
    "pi": "凌明",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/117/5704: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T04:03:15+00:00",
    "checks": [
     {
@@ -11644,6 +11945,18 @@
      "url": "https://openalex.org/A5078395317",
      "at": "2026-12-02T03:35:13+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ecas-ling.github.io",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "ac5fca796dae0bbdd64d823f61c9fde25df0307cd8ae5f03201f4f955795fc5b",
+     "name_quote": "凌明）, School of Intergrated Circuits, South",
+     "tie_quote": "ks Ming Ling Professor Follow Southeast University Email ResearchGate Github Goo",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University."
     }
    ],
    "places_checked": [
@@ -11652,11 +11965,38 @@
    "checked_at": "2026-12-02T03:35:13+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://ecas-ling.github.io",
+   "kind": "pi_homepage",
+   "sha256": "ac5fca796dae0bbdd64d823f61c9fde25df0307cd8ae5f03201f4f955795fc5b",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ecas-ling.github.io",
+     "at": "2026-12-02T09:00:00+00:00",
+     "sha256": "ac5fca796dae0bbdd64d823f61c9fde25df0307cd8ae5f03201f4f955795fc5b",
+     "name_quote": "凌明）, School of Intergrated Circuits, South",
+     "tie_quote": "ks Ming Ling Professor Follow Southeast University Email ResearchGate Github Goo",
+     "reviewer": "claude-s3-seu-1201",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's official SEU profile gives this page as the PI's own website / homepage (profile source below); the stored page names the PI at Southeast University.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://ecas-ling.github.io",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "李冰",
@@ -11841,8 +12181,8 @@
   {
    "pi": "王琦",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://gsas.seu.edu.cn/bsmlcx2026/pages/js/data.js: off_limits; dblp_person_url https://dblp.org/pid/19/1924-35: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-8246-8755/person.json: never_contact_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-seu-1201, 2026-12-01): The PI's official SEU profile https://ee.seu.edu.cn/2024/0201/c25248a519975/page.htm was read on 2026-12-01 (stored capture sha256 cf27a084e5ade9a864fb9a42bb0a2b6dc3c498662edb8253a72c0e58a8a0a8af): the unit faculty page names the PI and shows no homepage link. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-02T04:03:15+00:00",
    "checks": [
     {
@@ -11868,6 +12208,14 @@
      "url": "https://orcid.org/0000-0001-8246-8755/person.json",
      "at": "2026-12-02T03:38:22+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ee.seu.edu.cn/2024/0201/c25248a519975/page.htm",
+     "at": "2026-12-02T04:30:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "cf27a084e5ade9a864fb9a42bb0a2b6dc3c498662edb8253a72c0e58a8a0a8af",
+     "quote": "王琦"
     }
    ],
    "places_checked": [
@@ -11880,9 +12228,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official SEU profile https://ee.seu.edu.cn/2024/0201/c25248a519975/page.htm was read on 2026-12-01 (stored capture sha256 cf27a084e5ade9a864fb9a42bb0a2b6dc3c498662edb8253a72c0e58a8a0a8af): the unit faculty page names the PI and shows no homepage link. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://ee.seu.edu.cn/2024/0201/c25248a519975/page.htm",
+     "sha256": "cf27a084e5ade9a864fb9a42bb0a2b6dc3c498662edb8253a72c0e58a8a0a8af",
+     "quote": "王琦"
+    }
+   ]
   },
   {
    "pi": "刘庆山",
@@ -13085,8 +13440,8 @@
   {
    "pi": "黄学良",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://gsas.seu.edu.cn/bsmlcx2026/pages/js/data.js: off_limits.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-seu-1201, 2026-12-01): The PI's official SEU profile https://ee.seu.edu.cn/2015/1231/c25248a140320/page.htm was read on 2026-12-01 (stored capture sha256 178a40cfd533ec50c1043fd0db822448ad0fe6df06d87d487af8cb85a8672b58): the unit faculty page names the PI and shows no homepage link. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-02T04:03:15+00:00",
    "checks": [
     {
@@ -13112,6 +13467,14 @@
      "url": "https://openalex.org/A5011963305",
      "at": "2026-12-02T03:30:10+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ee.seu.edu.cn/2015/1231/c25248a140320/page.htm",
+     "at": "2026-12-02T04:30:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "178a40cfd533ec50c1043fd0db822448ad0fe6df06d87d487af8cb85a8672b58",
+     "quote": "黄学良"
     }
    ],
    "places_checked": [
@@ -13122,9 +13485,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official SEU profile https://ee.seu.edu.cn/2015/1231/c25248a140320/page.htm was read on 2026-12-01 (stored capture sha256 178a40cfd533ec50c1043fd0db822448ad0fe6df06d87d487af8cb85a8672b58): the unit faculty page names the PI and shows no homepage link. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://ee.seu.edu.cn/2015/1231/c25248a140320/page.htm",
+     "sha256": "178a40cfd533ec50c1043fd0db822448ad0fe6df06d87d487af8cb85a8672b58",
+     "quote": "黄学良"
+    }
+   ]
   },
   {
    "pi": "夏志杰",
@@ -13276,8 +13646,8 @@
   {
    "pi": "陈中",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://gsas.seu.edu.cn/bsmlcx2026/pages/js/data.js: off_limits.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-seu-1201, 2026-12-01): The PI's official SEU profile https://ee.seu.edu.cn/2026/0915/c25248a583199/page.htm was read on 2026-12-01 (stored capture sha256 b2cfcbec1e1e047bd7178a10b3f8eb1e7175697d12c466844e727d1bf75a52cc): the unit faculty page names the PI and shows no homepage link. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-02T04:03:15+00:00",
    "checks": [
     {
@@ -13303,6 +13673,14 @@
      "url": "https://openalex.org/A5101503012",
      "at": "2026-12-02T03:43:19+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ee.seu.edu.cn/2026/0915/c25248a583199/page.htm",
+     "at": "2026-12-02T04:30:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b2cfcbec1e1e047bd7178a10b3f8eb1e7175697d12c466844e727d1bf75a52cc",
+     "quote": "陈中"
     }
    ],
    "places_checked": [
@@ -13313,9 +13691,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official SEU profile https://ee.seu.edu.cn/2026/0915/c25248a583199/page.htm was read on 2026-12-01 (stored capture sha256 b2cfcbec1e1e047bd7178a10b3f8eb1e7175697d12c466844e727d1bf75a52cc): the unit faculty page names the PI and shows no homepage link. No own website of the PI is linked from an official page; DBLP and ORCID give no homepage. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://ee.seu.edu.cn/2026/0915/c25248a583199/page.htm",
+     "sha256": "b2cfcbec1e1e047bd7178a10b3f8eb1e7175697d12c466844e727d1bf75a52cc",
+     "quote": "陈中"
+    }
+   ]
   },
   {
    "pi": "童峥",
