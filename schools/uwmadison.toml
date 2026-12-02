@@ -34,7 +34,7 @@ wayback_only_suffixes = []
 excluded_hosts = ["uwm.edu", "uwsp.edu", "uwlax.edu", "uwec.edu", "uwgb.edu", "uwosh.edu", "uwplatt.edu", "uwrf.edu", "uwstout.edu", "uwsuper.edu", "uwp.edu", "uww.edu", "wisconsin.edu", "mcw.edu", "marquette.edu", "uw.edu", "washington.edu", "morgridge.org", "warf.org", "uwhealth.org", "madisoncollege.edu", "jmu.edu"]
 
 [affiliation]
-regex = '''\buniv(?:ersity|\.)?\s+of\s+wisconsin\s*(?:[,(\-–—‐]\s*|at\s+)?madison\b|\buw[\s\-–—‐]*madison\b|(?<![\w.-])(?:[\w-]+\.)*wisc\.edu\b|\bwisconsin\s+institutes?\s+for\s+discovery\b|\bwisconsin\s+national\s+primate\s+research\s+center\b|\buw\s+health\b|\buniv(?:ersity|\.)?\s+of\s+wisconsin\s+hospitals?\b|\buniv(?:ersity|\.)?\s+of\s+wisconsin\s+school\s+of\s+medicine\s+and\s+public\s+health\b|\buw\s+school\s+of\s+medicine\s+and\s+public\s+health\b|\bspace\s+science\s+and\s+engineering\s+center\b.{0,60}\bwisconsin\b'''
+regex = '''\buniv(?:ersity|\.)?\s+of\s+wisconsin\s*(?:[,(\-–—‐]\s*|at\s+)?madison\b|\buniv(?:ersity|\.)?\s+wisconsin\s*[,\-–—‐]\s*madison\b|\bwisconsin\s+university,?\s+madison\b|\buw[\s\-–—‐]*madison\b|(?<![\w.-])(?:[\w-]+\.)*wisc\.edu\b|\bwisconsin\s+institutes?\s+for\s+discovery\b|\bwisconsin\s+national\s+primate\s+research\s+center\b|\buw\s+health\b|\buniv(?:ersity|\.)?\s+of\s+wisconsin\s+hospitals?\b|\buniv(?:ersity|\.)?\s+of\s+wisconsin\s+school\s+of\s+medicine\s+and\s+public\s+health\b|\buw\s+school\s+of\s+medicine\s+and\s+public\s+health\b|\bspace\s+science\s+and\s+engineering\s+center\b.{0,60}\bwisconsin\b'''
 excluded_regex = '''\bmorgridge\s+institute\b|\bwisconsin\s+alumni\s+research\s+foundation\b|\bunivers\w*\s+of\s+wisconsin\s*[,(\-–—‐]?\s*(?:milwaukee|stout|oshkosh|parkside|superior|extension|green\s+bay|la\s+crosse|eau\s+claire|whitewater|platteville|river\s+falls|stevens\s+point)\b|\buw[\s\-–—‐]*(?:milwaukee|stout|oshkosh|parkside|superior|green\s+bay|la\s+crosse|eau\s+claire|whitewater|platteville|river\s+falls|stevens\s+point)\b|\bmedical\s+college\s+of\s+wisconsin\b|\bjames\s+madison\s+university\b|\bmadison\s+area\s+technical\s+college\b'''
 loose = '''\buniv(?:ersity|\.)?\s+of\s+wisconsin\b.{0,40}\bmadison\b|\bUW[\s\-–—‐]*Madison\b|\b(?:wisc)\.edu\b|\bmadison,?\s+(?:wi|wisconsin)\b.{0,40}\buniv|\bcomputer\s+sciences?\s+dep\w*,?\s+univ\w*\s+of\s+wisconsin\b'''
 own_units = '''\bwisconsin\s+institutes?\s+for\s+discovery\b|\bwisconsin\s+national\s+primate\s+research\s+center\b|\bspace\s+science\s+and\s+engineering\s+center\b|\bcollege\s+of\s+letters\s+and\s+science\b|\bcollege\s+of\s+engineering\b|\bschool\s+of\s+computer,\s+data\s+(?:and|&)\s+information\s+sciences\b|\bschool\s+of\s+medicine\s+and\s+public\s+health\b|\binformation\s+school\b'''
@@ -47,6 +47,9 @@ must_match = [
   "University of Wisconsin at Madison",
   "University of Wisconsin (Madison)",
   "UW-Madison",
+  "University Wisconsin-Madison, USA (DBLP note)",
+  "Wisconsin University, Madison, WI, USA (DBLP note)",
+  "University of Wisconsin, Wisconsin Institute for Discovery (WID), Madison, WI, USA (DBLP note)",
   "UW–Madison",
   "UW Madison",
   "Department of Computer Sciences, University of Wisconsin-Madison",
@@ -66,6 +69,11 @@ must_match = [
 must_not_match = [
   "University of Wisconsin",
   "University of Wisconsin System",
+  "University of Wisconsin, USA (DBLP note; Madison not named)",
+  "University of Wisconsin-Whitewater, WI, USA (DBLP note)",
+  "University of Wisconsin-Eau Claire, USA (DBLP note)",
+  "University Wisconsin-Milwaukee, Department of Electrical Engineering and Computer Science, WI, USA",
+  "US Geological Survey, Wisconsin Water Science Center, Middleton, WI, USA",
   "University of Wisconsin-Milwaukee",
   "University of Wisconsin–Milwaukee, Milwaukee, WI",
   "University of Wisconsin-Stout",
