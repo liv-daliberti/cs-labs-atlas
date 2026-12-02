@@ -11507,25 +11507,6 @@
    "at": "2026-12-02T04:38:00+00:00"
   },
   {
-   "person": "单丽莉",
-   "role": "pi",
-   "kind": "pi_home",
-   "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=626&versionId=onlineVersion",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "the official profile (stored copy) was read for a personal-homepage, 'Website' or lab link: it lists none to a site that names the PI (links on it, if any, are publications, news, code repositories or course pages), and the department listing card links none; the bounded source search (DBLP, ORCID, OpenAlex, listing, profile) found no eligible academic site. This is a bounded source outcome, not proof that no website exists.",
-   "sources": [
-    {
-     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=626&versionId=onlineVersion",
-     "sha256": "aaf31e1df88ec86d1d437f8518326626671a2ab62e0fcfe51bb64a53d08f8dd7",
-     "quote": "响应预测方法 作者 单丽莉, 林磊, 孙承杰 "
-    }
-   ],
-   "reviewer": "claude-s3-hit-1201",
-   "reviewed_on": "2026-12-01",
-   "at": "2026-12-02T04:38:00+00:00"
-  },
-  {
    "person": "史亚鹏",
    "role": "pi",
    "kind": "pi_home",
@@ -13937,6 +13918,51 @@
    "reviewer": "claude-s3-hit-1201",
    "reviewed_on": "2026-12-01",
    "at": "2026-12-02T04:38:00+00:00"
+  },
+  {
+   "person": "单丽莉",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "http://insun.hit.edu.cn",
+   "decision": "website_found",
+   "sha256": "d29500ac61390104c95dbb296a4d2e30253484fc0f3e45759fb6984995b89fd6",
+   "name_quote": "姓名: 单丽莉 职称: 讲师 硕士生导师 学位: 博士 电话: 0451-864",
+   "tie_quote": "获一等奖 通讯地址：哈尔滨工业大学319信箱，邮编：150001 电话： 0451-86413322",
+   "reason": "her official HIT profile (id 626) gives '实验室主页: http://insun.hit.edu.cn' (the ITNLP lab); the lab's 教师 page (captured live 2026-12-02, robots honoured, sha 07e73e6e...) lists 单丽莉 as 讲师 / 硕士生导师 with a HIT e-mail",
+   "reviewer": "claude-s3-hit-1201",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T08:01:00",
+   "sources": [
+    {
+     "url": "https://homepage.hit.edu.cn/TeacherHome/teacherBody.do?id=626&versionId=onlineVersion",
+     "sha256": "aaf31e1df88ec86d1d437f8518326626671a2ab62e0fcfe51bb64a53d08f8dd7",
+     "quote": "实验室主页： http://insun.hit.edu.cn"
+    },
+    {
+     "url": "http://insun.hit.edu.cn/js/list.htm",
+     "sha256": "07e73e6e68c6ca16cae8de29434bec7e0ec4a166dd22717bf437e547a9413aa5",
+     "quote": "姓名: 单丽莉 职称: 讲师 硕士生导师 学位: 博士 电话: 0451-864"
+    }
+   ]
+  },
+  {
+   "person": "黄志伟",
+   "role": "pi",
+   "kind": "pi_home",
+   "url": "https://cs.hit.edu.cn/22195/list.htm",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "the homepage.hit.edu.cn profile bearing this name belongs to a life-science namesake (生命科学和医学学部, 免疫、基因编辑) and is not this computing PI (CS supervisor list, DBLP 49/508-9), so it is not used; the CS listing card (cited) links no personal or lab site, and the bounded source search (DBLP, ORCID, OpenAlex, listing) found no eligible academic site. Bounded source outcome, not proof that no website exists.",
+   "sources": [
+    {
+     "url": "https://cs.hit.edu.cn/22195/list.htm",
+     "sha256": "e398eab8e05c043d2556c29ed61ddbdc6b9d0897640f1991f3e5b0909d3f746d",
+     "quote": "李惠 黄志伟"
+    }
+   ],
+   "reviewer": "claude-s3-hit-1201",
+   "reviewed_on": "2026-12-02",
+   "at": "2026-12-02T08:01:17+00:00"
   }
  ]
 }
