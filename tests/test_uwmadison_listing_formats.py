@@ -131,12 +131,32 @@ CS_OLD = '''
 
 def test_cs_people_list_keeps_name_title_and_drops_contacts():
     rows = F.uwmadison_cs_people_list(CS_OLD)
-    assert [(r['name_listed'], r['titles'], r['division']) for r in rows] == [('Aditya Akella', ['Professor'], 'Full-Time Faculty')]
+    assert [(r['name_listed'], r['titles'], r['division']) for r in rows] == [('Aditya Akella', ['Professor'], 'Full-Time Faculty'), ('No Title', ['Full-Time Faculty'], 'Full-Time Faculty')]
     assert 'wisc.edu' not in str(rows) and '890-0122' not in str(rows)
     assert F.parse(CS_OLD)[0] == 'uwmadison_cs_people_list'
 
 
 def test_cs_any_reads_both_platforms():
     wp = ISCHOOL.replace('Faculty &amp; Teaching Staff', 'all faculty')
-    assert [r['name_listed'] for r in F.uwmadison_cs_any(CS_OLD)] == ['Aditya Akella']
+    assert [r['name_listed'] for r in F.uwmadison_cs_any(CS_OLD)] == ['Aditya Akella', 'No Title']
     assert [r['name_listed'] for r in F.uwmadison_cs_any(wp)][0] == 'Catherine Arnott Smith'
+
+
+CS_EMERITUS = '''
+<h1 id="page-title"> Emeritus Faculty </h1>
+<div class="people-list"> <ul> <li class="views-row views-row-1">
+<div class="views-field views-field-field-full-name"><div class="field-content"><a href="/people/x">Some Emeritus</a></div></div>
+<div class="views-field views-field-mail"><span class="field-content"><a href="mailto:x@cs.wisc.edu">x@cs.wisc.edu</a></span></div></li></ul></div>
+'''
+
+
+def test_cs_pages_without_titles_use_the_page_heading():
+    rows = F.uwmadison_cs_people_list(CS_EMERITUS)
+    assert [(r['name_listed'], r['titles']) for r in rows] == [('Some Emeritus', ['Emeritus Faculty'])]
+
+
+def test_info_and_stat_readers_cover_both_platforms():
+    assert F.uwmadison_info_any(SLIS)[0]['name_listed'] == 'Michele Besant'
+    assert F.uwmadison_info_any(ISCHOOL)[0]['name_listed'] == 'Catherine Arnott Smith'
+    assert F.uwmadison_stat_any(STAT)[0]['name_listed'] == 'Wahba, Grace'
+    assert F.uwmadison_stat_any(ISCHOOL_2025)[0]['name_listed'] == 'Emilee Rader'

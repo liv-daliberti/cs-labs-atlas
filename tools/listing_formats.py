@@ -4202,7 +4202,7 @@ FORMATS['uwmadison_ischool_members'] = (uwmadison_ischool_members, re.compile(r'
 
 def uwmadison_cs_people_list(h):
     """UW-Madison Computer Sciences Drupal 7 people lists 2016-2023 (www.cs.wisc.edu/people/faculty, /affiliate-faculty, /emeritus-faculty): one
-    li.views-row per person with the name link in views-field-field-full-name and the printed title in views-field-field-title; the page heading
+    li.views-row per person with the name link in views-field-field-full-name and the printed title in views-field-field-title (the Affiliate and Emeritus pages print none, so their page heading is the title); the page heading
     (h1#page-title: 'Full-Time Faculty', ...) is kept as `division`. E-mail, phone and office fields are dropped."""
     soup = BeautifulSoup(h, 'html.parser')
     head = soup.select_one('h1#page-title')
@@ -4211,9 +4211,9 @@ def uwmadison_cs_people_list(h):
     for li in soup.select('div.people-list li.views-row'):
         a = li.select_one('.views-field-field-full-name a')
         t = li.select_one('.views-field-field-title')
-        if a is None or t is None:
+        if a is None:
             continue
-        name, title = ' '.join(a.get_text(' ', strip=True).split()), ' '.join(t.get_text(' ', strip=True).split())
+        name, title = ' '.join(a.get_text(' ', strip=True).split()), ' '.join(t.get_text(' ', strip=True).split()) if t is not None else (group or '')
         if name and title:
             out.append(dict(name_listed=name, titles=[title], homepage=None, division=group, profile=a.get('href')))
     return out
@@ -4229,3 +4229,17 @@ def uwmadison_cs_any(h):
 
 
 FORMATS['uwmadison_cs_any'] = (uwmadison_cs_any, re.compile(r'views-field-field-full-name|class="faculty-member '))
+
+
+def uwmadison_info_any(h):
+    """UW-Madison Information School across its sites: the 2016 SLIS paragraph page or the ischool.wisc.edu WordPress cards (2017-2026)."""
+    return uwmadison_slis_paragraphs(h) or uwmadison_ischool_members(h)
+
+
+def uwmadison_stat_any(h):
+    """UW-Madison Statistics across its sites: the Drupal 7 faculty directory (2016-2019) or the WordPress faculty cards (2019-2026)."""
+    return uwmadison_stat_directory(h) or uwmadison_ischool_members(h)
+
+
+FORMATS['uwmadison_info_any'] = (uwmadison_info_any, re.compile(r'Faculty and Teaching Staff|class="faculty-member '))
+FORMATS['uwmadison_stat_any'] = (uwmadison_stat_any, re.compile(r'views-field-field-lastname|class="faculty-member '))
