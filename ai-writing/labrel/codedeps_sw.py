@@ -73,7 +73,7 @@ def cmd_scan():
     db.execute('create table if not exists sw_done (path text primary key)')
     done = {r[0] for r in db.execute('select path from sw_done')}
     files = [f for r in ROUNDS for f in sorted(glob.glob(str(W / r / 'sections' / 'sections-*.sqlite'))) if f not in done]
-    with ProcessPoolExecutor(6) as ex:
+    with ProcessPoolExecutor(16) as ex:
         for path, rows in ex.map(one_file, files):
             db.executemany('insert into sw values (?,?)', rows)
             db.execute('insert into sw_done values (?)', (path,)); db.commit()
