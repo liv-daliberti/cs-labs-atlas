@@ -1,0 +1,261 @@
+# Seoul National University charter. Scope D-0099 (owner 2026-12-02): the Gwanak (main) campus; SNU Hospital and Bundang Hospital are related, regex-only;
+# the College of Medicine counts only via the CS-related rule. Look-alikes that are separate universities: Seoul National University of Science and Technology
+# (SeoulTech) and Seoul National University of Education. Korean romanized names: the KAIST identity rules (D-0064) apply (names only propose; common surnames bind on an identifier).
+
+key = "snu"
+name = "Seoul National University"
+short = "SNU"
+site_uni = ""
+status = "onboarding"
+order = 1001
+stage = 0
+started = "2026-12-02"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I139264467"]
+openalex_related = ["I2802835388", "I2803058125", "I4405261737", "I4210158657", "I4405260036", "I4210104532", "I4405259007", "I4405258583", "I4210100437", "I4210120602"]
+openalex_excluded = []
+ror = "https://ror.org/04h9pn542"
+ids_note = """Verified 2026-12-02 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'Seoul National University' --country KR and lineage I139264467): I139264467 'Seoul National University', ROR 04h9pn542, KR, education, no parent. SNU has one campus record (Gwanak, Seoul); the colleges (Engineering, Natural Sciences, ...), the Graduate School of Data Science and the Interdisciplinary Program in AI have no OpenAlex institution of their own, so their authorships carry I139264467 or only the raw string.
+Lineage children that are hospitals or hospital units (D-0099: hospitals related, regex-only; they are NOT excluded, because their lineage holds the parent I139264467 and an excluded id would strip the parent from every authorship that cites them, see charter lesson (a)): Seoul National University Hospital I2802835388, SNU Bundang Hospital I2803058125, SNU Cancer Hospital I4405261737, SNU Dental Hospital I4210158657, SNU Gwanak Dental Hospital I4405260036, SNU Children's Hospital I4210104532, SNUH Institute of Convergence Medicine with Innovative Technology I4405259007, SNUH Biomedical Research Institute I4405258583, SNUH SMG-SNU Boramae Medical Center I4210100437 (Seoul Metropolitan Government hospital run by SNUH). They are listed as openalex_related, so the snapshot filter sweeps them and pihier gate_related strips the SNU lineage from an authorship unless its raw string matches the affiliation regex. 'Seoul National University Hospital' matches the regex, so a PI's hospital-credited paper counts and the hospital never adds a PI.
+Owner question (unusual lineage child): Advanced Institute of Convergence Technology I4210120602 (Suwon; SNU's convergence-technology institute, a 'facility' child). It is not the Gwanak campus, so it is held related, regex-only, until the owner decides (D-0099 does not name it).
+Separate universities with similar names, never swept: Seoul National University of Science and Technology I118373667, Seoul National University of Education I158743462 (no lineage link; the regex's lookahead rejects both). The College of Medicine has no OpenAlex id (its authorships carry I139264467 or SNUH ids): medicine faculty count only under the CS-related rule.
+Live ROR API not queried in this run; the ROR id is the snapshot's."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["snu.ac.kr"]
+email_domains = ["snu.ac.kr", "cse.snu.ac.kr", "ee.snu.ac.kr", "gsds.snu.ac.kr", "ece.snu.ac.kr", "snuh.org", "snubh.org"]
+wayback_only_suffixes = []
+excluded_hosts = ["seoultech.ac.kr", "snue.ac.kr", "kaist.ac.kr", "yonsei.ac.kr", "korea.ac.kr", "postech.ac.kr", "skku.edu", "hanyang.ac.kr"]
+
+[affiliation]
+regex = '''\bseoul\s+nat(?:ional|'l|l\.?)\s+univ(?:ersity|\.|(?=\W|$))(?!\.?\s+of\s+(?:sci|tech|educ))|(?<![\w.-])SNU\b(?![\s-]*(?:of\s+)?(?:sci|tech|educ|seoultech))|(?<![\w.-])(?:[\w-]+\.)*snu\.ac\.kr(?![\w-]|\.\w)|서울대학교(?!\s*(?:과학기술|교육))|서울대(?![\w학]*\s*(?:과학기술|교육))'''
+excluded_regex = '''\bseoul\s+nat(?:ional|'l|l\.?)\s+univ\w*\.?\s+of\s+(?:sci|tech|educ)|서울과학기술대학교|서울교육대학교|서울여자대학교|seoultech\b'''
+loose = '''\bseoul\s+nat(?:ional|'l|l\.?)\s+univ|\bSNU\b|\bsnu\.ac\.kr\b|\bgwanak\b.{0,60}\b(?:seoul|snu)\b|서울대학교|서울대'''
+own_units = '''\bgraduate\s+school\s+of\s+data\s+science\b|\binterdisciplinary\s+program\s+in\s+artificial\s+intelligence\b|\binter-?university\s+semiconductor\s+research\s+center\b|\bautomation\s+and\s+systems\s+research\s+institute\b|\bbio-?max\s+institute\b|\bnext-?generation\s+semiconductor\s+convergence\b|\binstitute\s+of\s+computer\s+technology\b|\bartificial\s+intelligence\s+institute\b|\bcollege\s+of\s+medicine\b'''
+must_match = [
+  "Seoul National University",
+  "Seoul National University, Seoul 08826, Republic of Korea",
+  "Seoul National University, Seoul, Korea",
+  "Seoul Natl. Univ., Seoul",
+  "Seoul Nat'l University",
+  "Seoul National Univ.",
+  "Department of Computer Science and Engineering, Seoul National University",
+  "Graduate School of Data Science, Seoul National University",
+  "Interdisciplinary Program in Artificial Intelligence, Seoul National University",
+  "SNU",
+  "SNU, Seoul, Korea",
+  "Dept. of ECE, SNU",
+  "Seoul National University Hospital",
+  "Seoul National University Bundang Hospital",
+  "College of Medicine, Seoul National University",
+  "서울대학교",
+  "서울대학교 컴퓨터공학부",
+  "서울대",
+  "faculty@snu.ac.kr",
+  "faculty@cse.snu.ac.kr",
+  "https://cse.snu.ac.kr/en/people/faculty",
+  "http://ee.snu.ac.kr/",
+]
+must_not_match = [
+  "Seoul National University of Science and Technology",
+  "Seoul National University of Science & Technology, Seoul",
+  "Seoul National Univ. of Science and Technology",
+  "SeoulTech",
+  "Seoul National University of Education",
+  "Seoul National University of Education, Seoul",
+  "서울과학기술대학교",
+  "서울교육대학교",
+  "Seoul Women's University",
+  "Korea University",
+  "Yonsei University, Seoul",
+  "Korea Advanced Institute of Science and Technology",
+  "Sungkyunkwan University",
+  "Hanyang University, Seoul",
+  "Pohang University of Science and Technology",
+  "Incheon National University",
+  "Pusan National University",
+  "Seoul Metropolitan Government",
+  "faculty@seoultech.ac.kr",
+  "faculty@snue.ac.kr",
+  "faculty@kaist.ac.kr",
+  "faculty@yonsei.ac.kr",
+  "https://notsnu.ac.kr.example.org/",
+  "SNUH Seoul National Univ. of Education",
+]
+
+[dblp]
+affiliation_strings = ["Seoul National University", "Seoul National University, Seoul, Korea", "Seoul National University, Department of Computer Science and Engineering", "Seoul National University (SNU)", "SNU"]
+legacy_sweep = ""
+
+[census]
+profile_id_pattern = ''
+computing_departments = ["CSE", "ECE", "GSDS", "AIP"]
+center_units = []
+home_units = {}
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit|명예교수', teaching = '\bteaching\s+professor|\bprofessor of practice|\blecturer\b|\binstructor\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|연구(?:조교수|부교수|교수)', adjunct = '\badjunct\b|\bvisiting\b|겸임|초빙' }
+
+[sweep_check]
+exceptions = []
+
+[identity]
+# D-0064 (owner 2026-11-24, KAIST): Korean identity is strict. Name-only rules only propose; a PI with a common surname binds on an identifier alone (homepage, ORCID, email), never on name + school.
+name_only = "propose"
+common_surnames = ["kim", "lee", "yi", "rhee", "ree", "park", "pak", "bak", "choi", "choe", "jung", "jeong", "chung", "cheong", "kang", "gang", "cho", "jo", "yoon", "yun", "han", "lim", "im", "yim", "shin", "sin", "oh", "o", "jang", "chang", "song", "hwang", "ahn", "an", "seo", "suh", "kwon", "kweon", "yoo", "yu", "you", "ryu", "ryoo", "yoo", "hong", "ko", "koh", "go", "goh", "jeon", "chun", "moon", "mun", "yang", "yang", "bae", "pae", "baek", "paik", "back", "heo", "huh", "hur", "nam", "shim", "sim", "noh", "roh", "no", "ha", "son", "sohn", "kwak", "gwak", "min", "woo", "wu", "jin", "ma", "ji", "chae", "won", "gu", "koo", "ku", "bang", "pang", "byun", "byeon", "cha", "yeo", "yeom", "seong", "sung", "do", "dong", "ban", "tak", "kam", "gam"]
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = {}
+full_codes = []
+
+[periods]
+school_regex = '''\bseoul\s+nat(?:ional|'l|l\.?)\s+univ(?:ersity|\.|(?=\W|$))(?!\.?\s+of\s+(?:sci|tech|educ))|(?<![\w.-])SNU\b(?![\s-]*(?:of\s+)?(?:sci|tech|educ|seoultech))|(?<![\w.-])(?:[\w-]+\.)*snu\.ac\.kr(?![\w-]|\.\w)|서울대학교(?!\s*(?:과학기술|교육))|서울대(?![\w학]*\s*(?:과학기술|교육))'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CSE"
+name = "Department of Computer Science and Engineering"
+unit = "College of Engineering"
+title_match = 'computer science|computer engineering|컴퓨터공학'
+coverage = "full"
+url = "https://cse.snu.ac.kr/en/people/faculty"
+  [[departments.listings]]
+  slot = "CSE faculty"
+  kind = "main"
+  url = "cse.snu.ac.kr/en/people/faculty"
+  from = "20160101"
+  to = "20261231"
+
+
+
+
+[[departments]]
+code = "CSE"
+name = "Department of Computer Science and Engineering"
+unit = "College of Engineering"
+title_match = 'computer science|computer engineering|컴퓨터공학'
+coverage = "full"
+url = "https://cse.snu.ac.kr/en/people/faculty"
+  [[departments.listings]]
+  slot = "CSE faculty"
+  kind = "main"
+  url = "cse.snu.ac.kr/en/people/faculty"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "ECE"
+name = "Department of Electrical and Computer Engineering"
+unit = "College of Engineering"
+title_match = 'electrical and computer engineering|electrical engineering|electrical and information engineering|전기정보공학|전기·정보공학'
+coverage = "full"
+url = "https://ece.snu.ac.kr/research-faculty/faculty/full-time"
+  [[departments.listings]]
+  slot = "ECE faculty"
+  kind = "main"
+  url = "ece.snu.ac.kr/research-faculty/faculty/full-time"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "GSDS"
+name = "Graduate School of Data Science"
+unit = "Seoul National University"
+title_match = 'data science|데이터사이언스'
+coverage = "full"
+url = "https://gsds.snu.ac.kr/people/faculty/"
+  [[departments.listings]]
+  slot = "GSDS faculty"
+  kind = "main"
+  url = "gsds.snu.ac.kr/people/faculty/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "AIP"
+name = "Interdisciplinary Program in Artificial Intelligence"
+unit = "Seoul National University"
+title_match = 'artificial intelligence|인공지능'
+coverage = "full"
+url = "https://gsai.snu.ac.kr/"
+  [[departments.listings]]
+  slot = "AIP faculty"
+  kind = "main"
+  url = "gsai.snu.ac.kr/"
+  from = "20160101"
+  to = "20261231"
+
+[thesis]
+kind = "dspace"
+base_url = "https://s-space.snu.ac.kr/"
+endpoints = []
+robots = "unreachable"
+note = "SNU theses are deposited in S-Space (s-space.snu.ac.kr, DSpace). Stage 0 enables no thesis adapter; the host gate records robots and a probe. Theses with explicit adviser metadata are read only through a host the gate allows, otherwise through OpenAlex and CORE. A student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["S-Space thesis records with explicit adviser metadata (OpenAlex/CORE or checked host only)", "PhD graduation and defense lists named by the department sites", "lab pages"]
+
+[labpages]
+skip_pages = []
+hints = []
+
+[repository]
+name = "S-Space, the SNU institutional repository (through OpenAlex and CORE; direct reads only where robots permits)"
+pattern = 's-space\.snu\.ac\.kr|\bS-Space\b|\bsnu\.ac\.kr/handle'
+
+[store]
+path = "stores/snu"
+
+[[hosts]]
+host = "cse.snu.ac.kr"
+use = "live"
+purpose = "CSE faculty directory"
+probe = "https://cse.snu.ac.kr/en/people/faculty"
+
+[[hosts]]
+host = "ece.snu.ac.kr"
+use = "live"
+purpose = "ECE (School of Electrical and Computer Engineering) faculty directory"
+probe = "https://ece.snu.ac.kr/research-faculty/faculty/full-time"
+
+[[hosts]]
+host = "ee.snu.ac.kr"
+use = "wayback-only"
+purpose = "former ECE site (live host times out from this network; Wayback keys for the pre-ece.snu.ac.kr eras)"
+
+[[hosts]]
+host = "gsds.snu.ac.kr"
+use = "live"
+purpose = "Graduate School of Data Science faculty directory"
+probe = "https://gsds.snu.ac.kr/people/faculty/"
+
+[[hosts]]
+host = "gsai.snu.ac.kr"
+use = "live"
+purpose = "Interdisciplinary Program in Artificial Intelligence (협동과정 인공지능) faculty"
+probe = "https://gsai.snu.ac.kr/"
+
+[[hosts]]
+host = "s-space.snu.ac.kr"
+use = "live"
+purpose = "S-Space thesis repository (DSpace)"
+probe = "https://s-space.snu.ac.kr/"
+
