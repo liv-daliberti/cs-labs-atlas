@@ -93,7 +93,7 @@ affiliation_strings = ["Seoul National University", "Seoul National University, 
 legacy_sweep = ""
 
 [census]
-profile_id_pattern = ''
+profile_id_pattern = '^https?://(?:(?:ee|ece)\.snu\.ac\.kr(?::(?:80|443))?/[^?#]*\?[^#]*profid=|cse\.snu\.ac\.kr(?::(?:80|443))?/professor/)([^&#/?]+)'
 computing_departments = ["CSE", "ECE", "GSDS", "AIP"]
 center_units = []
 home_units = {}
