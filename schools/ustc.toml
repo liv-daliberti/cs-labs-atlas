@@ -252,6 +252,18 @@ use = "live"
 purpose = "OpenAlex (local snapshot first; the shared 10k/day key needs coordinator approval)"
 
 [[hosts]]
+host = "staff.ustc.edu.cn"
+use = "live"
+purpose = "USTC personal faculty homepages (任职/履历 dates for appointment periods)"
+probe = "http://staff.ustc.edu.cn/~tzzhang/"
+
+[[hosts]]
+host = "faculty.ustc.edu.cn"
+use = "live"
+purpose = "USTC personal faculty homepages (任职/履历 dates for appointment periods)"
+probe = "https://faculty.ustc.edu.cn/huangwenchao"
+
+[[hosts]]
 host = "api.ror.org"
 use = "none"
 purpose = "ROR lookup held: robots.txt returned 403 to the project client on 2026-11-11; local OpenAlex snapshot supplies the recorded ROR ID"
