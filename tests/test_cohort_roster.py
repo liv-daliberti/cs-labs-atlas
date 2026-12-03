@@ -22,14 +22,26 @@ def test_cohort_counts_and_ranks():
     assert not any('score' in k for k in rows[0])
 
 
+def owner_additions():
+    """Owner-added schools outside the GRAS university ranking (D-0099: MPG, CAS), each with the decision that added it."""
+    return list(csv.DictReader(open(COHORT / 'owner-additions.tsv'), delimiter='\t'))
+
+
+def test_owner_additions_cite_a_decision_and_are_not_gras_rows():
+    gras = {r['openalex_id'] for r in roster()}
+    for r in owner_additions():
+        assert re.fullmatch(r'D-\d{4}', r['decision']) and re.fullmatch(r'I\d+', r['openalex_id']) and r['openalex_id'] not in gras, r
+
+
 def test_every_charter_school_is_in_the_cohort():
     rows = {r['openalex_id']: r for r in roster() if r['in_cohort'] == 'true'}
+    rows.update({r['openalex_id']: r for r in owner_additions()})
     for charter in sorted((ROOT / 'schools').glob('*.toml')):
         if charter.name == 'TEMPLATE.toml':
             continue
         t = tomllib.loads(charter.read_text())
         oa = t['ids']['openalex'][0] if 'ids' in t else t['openalex'][0]
-        assert oa in rows, (charter.name, 'is not in the GRAS cohort')
+        assert oa in rows, (charter.name, 'is not in the GRAS cohort or docs/cohort/owner-additions.tsv')
 
 
 def test_map_and_roster_agree():
