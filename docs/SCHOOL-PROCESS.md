@@ -309,6 +309,7 @@ atlas stage-gate <key> [n ...]                 # only the gates (0-10), from the
   key. An incomplete group supplies sourced person rows with partial coverage. No historical years or archive
   captures are invented; this works when no archive plan database exists. A supplied optional `fetched_at` must
   match the stored value exactly. Commit the reviewed manifest before building from a code snapshot.
+- **Reviewed rendered live rosters:** a page receipt may add `rendered_at` (the exact saved browser timestamp). Its `sha256` then names the rendered DOM in `school-captures.sqlite` table `js_render`. The importer accepts only a settled `ok` capture with original HTTP 200, verifies the raw original and DOM hashes, and records `source_kind: live_rendered`. All linked pages and the expected parsed count remain required; the observation covers only its actual year/half. Challenges, redirects and unsettled renders cannot establish roster coverage.
 - **Do:**
   - Find each department's faculty listing URL eras. Use exact-URL Wayback CDX queries with `collapse=timestamp:4`. Prefix queries on a large host time out (503/504).
   - Write the eras into the charter as `[[departments.listings]]`. Entries that share a slot name are URL eras of one slot.

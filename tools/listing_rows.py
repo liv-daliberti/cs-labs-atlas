@@ -157,10 +157,22 @@ def live_listing_rows(key, cfg, rw, tm, title_filters, kind_of):
             group_rows, buckets = [], set()
             for page in source['pages']:
                 url = page['url']
-                cached = c.execute('select fetched_at,status,sha256,raw_zlib,content_type from live where url=?', (url,)).fetchone()
-                if not cached or cached[1] != 200 or not cached[3]:
-                    raise ValueError(f'live listing lacks a saved HTTP 200 body: {url}')
-                fetched, _, sha, raw, ct = cached
+                if page.get('rendered_at'):
+                    # An explicitly reviewed browser capture retains both originals. Unsettled DOMs,
+                    # redirects, challenge classifications and mismatched raw bytes never prove a roster.
+                    cached = c.execute('select fetched_at,status,raw_http,raw_sha256,raw_zlib,dom_sha256,dom_zlib '
+                                       'from js_render where url=? and fetched_at=?', (url, page['rendered_at'])).fetchone()
+                    if not cached or cached[1] != 'ok' or cached[2] != 200 or not cached[4] or not cached[6]:
+                        raise ValueError(f'rendered listing lacks a settled HTTP 200 capture: {url}')
+                    fetched, _, _, raw_sha, original, sha, raw = cached
+                    if hashlib.sha256(zlib.decompress(original)).hexdigest() != raw_sha:
+                        raise ValueError(f'rendered listing raw hash mismatch: {url}')
+                    ct = 'text/html'
+                else:
+                    cached = c.execute('select fetched_at,status,sha256,raw_zlib,content_type from live where url=?', (url,)).fetchone()
+                    if not cached or cached[1] != 200 or not cached[3]:
+                        raise ValueError(f'live listing lacks a saved HTTP 200 body: {url}')
+                    fetched, _, sha, raw, ct = cached
                 data = zlib.decompress(raw)
                 if page['sha256'] != sha or hashlib.sha256(data).hexdigest() != sha:
                     raise ValueError(f'live listing hash mismatch: {url}')
@@ -193,7 +205,7 @@ def live_listing_rows(key, cfg, rw, tm, title_filters, kind_of):
                                            titles=titles, dept_title=dt, rank=listing_rank(titles, dt, kind_of[slot], rw, entry.get('appointment_note'), year), division=entry.get('division'),
                                            **({'appointment_note': entry['appointment_note']} if entry.get('appointment_note') else {}),
                                            homepage=links.pop('homepage', None), **links, capture_url=url, sha256=sha, quote=quote,
-                                           source_kind='live', fetched_at=fetched))
+                                           source_kind='live_rendered' if page.get('rendered_at') else 'live', fetched_at=fetched))
             if len(buckets) != 1:
                 raise ValueError(f'live listing pages must belong to one observed half-year: {slot}')
             if expected is not None and len(group_rows) != expected:
