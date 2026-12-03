@@ -147,26 +147,64 @@ name = "Computer and Information Science"
 unit = "School of Engineering and Applied Science"
 title_match = 'computer (?:and|&) information science|computer science|\bcis\b'
 coverage = "full"
-url = "https://www.cis.upenn.edu/people/faculty/"
+url = "https://directory.engineering.upenn.edu/computer-and-information-science/"
   [[departments.listings]]
-  slot = "CIS faculty"
+  slot = "CIS faculty 2016-2019 (about-people)"
   kind = "main"
-  url = "www.cis.upenn.edu/people/faculty/"
+  url = "www.cis.upenn.edu/about-people/index.php"
   from = "20160101"
+  to = "20190930"
+  format = "upenn_about_people"
+
+  [[departments.listings]]
+  slot = "CIS secondary adjunct emeritus 2016-2019"
+  kind = "courtesy"
+  url = "www.cis.upenn.edu/about-people/faculty-affil.php"
+  from = "20160101"
+  to = "20190930"
+  format = "upenn_about_people"
+
+  [[departments.listings]]
+  slot = "CIS SEAS directory 2019-2020 (departments.php)"
+  kind = "main"
+  url = "www.seas.upenn.edu/directory/departments.php?departments=Computer%20and%20Information%20Science%20(CIS)"
+  from = "20191001"
+  to = "20201031"
+  format = "upenn_seas_directory_php"
+
+  [[departments.listings]]
+  slot = "CIS SEAS directory 2020-2026"
+  kind = "main"
+  url = "directory.seas.upenn.edu/computer-and-information-science/"
+  from = "20201101"
+  to = "20260630"
+  format = "upenn_seas_directory"
+
+  [[departments.listings]]
+  slot = "CIS SEAS directory 2026 (engineering host)"
+  kind = "main"
+  url = "directory.engineering.upenn.edu/computer-and-information-science/"
+  from = "20260701"
   to = "20261231"
-  format = ""
+  format = "upenn_seas_directory"
+
+  [[departments.listing_groups]]
+  name = "CIS all faculty categories 2016-2019"
+  from = "20160101"
+  to = "20190930"
+  slots = ["CIS faculty 2016-2019 (about-people)", "CIS secondary adjunct emeritus 2016-2019"]
 
 [[affiliated_units]]
 code = "ESE"
 name = "Electrical and Systems Engineering"
-url = "https://www.ese.upenn.edu/people/faculty/"
-listings = ["www.ese.upenn.edu/people/faculty/"]
+url = "https://directory.engineering.upenn.edu/electrical-and-systems-engineering/"
+listings = ["www.ese.upenn.edu/about-people/index.php", "directory.seas.upenn.edu/electrical-and-systems-engineering/", "directory.engineering.upenn.edu/electrical-and-systems-engineering/"]
 
 [[affiliated_units]]
 code = "STAT"
 name = "Statistics and Data Science (Wharton)"
-url = "https://statistics.wharton.upenn.edu/people/faculty/"
-listings = ["statistics.wharton.upenn.edu/people/faculty/"]
+url = "https://statistics.wharton.upenn.edu/faculty/"
+listings = ["statistics.wharton.upenn.edu/faculty/", "statistics.wharton.upenn.edu/faculty/faculty-list/"]
 
 [[affiliated_units]]
 code = "GRASP"
@@ -282,7 +320,7 @@ purpose = "Former SEAS directory host (redirects to directory.engineering.upenn.
 probe = "https://directory.seas.upenn.edu/computer-and-information-science/"
 
 [[hosts]]
-host = "seas.upenn.edu"
+host = "www.seas.upenn.edu"
 use = "wayback-only"
 purpose = "Former SEAS domain (www.seas.upenn.edu now redirects to www.engineering.upenn.edu; Wayback keys only)"
 probe = "https://www.seas.upenn.edu/"
