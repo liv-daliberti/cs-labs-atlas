@@ -4935,7 +4935,7 @@ def _uwaterloo_name(printed):
     """Separate post-nominal credentials from the source's given-first heading."""
     parts = printed.split(',')
     credentials = r'(?:FIEEE|FCAE|FRSC|PEng|P\.?\s*Eng\.?|Ph\.?D\.?|DSc|FASCE|FEIC)'
-    if len(parts) > 1 and all(re.fullmatch(r'(?:' + credentials + r'\s*)+', p.strip(), re.I) for p in parts[1:]):
+    if len(parts) > 1 and all(re.fullmatch(r'(?:' + credentials + r'(?:\s*\([A-Za-z ]+\))?\s*)+', p.strip(), re.I) for p in parts[1:]):
         return dict(name_listed=parts[0].strip(), quote_name=printed)
     return dict(name_listed=printed)
 
@@ -5015,7 +5015,7 @@ def cas_thumbs(h):
     return out
 
 
-_CAS_SPACE = re.compile(r'[\xa0　]+')
+_CAS_SPACE = re.compile(r'[\xa0\u2000-\u200a\u202f\u205f\u3000]+')
 
 
 def cas_text_names(h):
@@ -5701,7 +5701,7 @@ def tau_phonebook(h):
             if name.endswith(' Retired'):
                 name = name[:-8].strip()
                 category = list(dict.fromkeys(category + ['Retired']))
-            out.append(dict(name_listed=name, titles=[match[1]] + category, profile=link['href'],
+            out.append(dict(name_listed=name, quote_name=printed, titles=[match[1]] + category, profile=link['href'],
                             homepage=None, division=group or None, quote_parts=[printed] + category))
     return out
 

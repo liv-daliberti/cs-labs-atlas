@@ -118,6 +118,8 @@ def test_tau_printed_alias_and_retirement_do_not_become_name_tokens():
     assert row['name_listed'] == 'Dan Halperin'
     assert row['titles'] == ['Prof.', 'Retired']
     assert row['quote_parts'] == ['Prof. Dan[Dan Halperin] Halperin Retired', 'Retired']
+    import listing_rows as R
+    assert R.quote_of('Prof. Dan[Dan Halperin] Halperin Retired', row)
 
 
 def test_northwestern_secondary_appointment_does_not_change_primary_rank():
@@ -135,3 +137,13 @@ def test_ucr_past_visiting_award_does_not_override_current_professorship():
     row, = F.ucr_profile_embed_cards(html)
     assert row['titles'] == ['Professor of Mathematics']
     assert row['quote_parts'][-1] == 'Infosys Visiting Chair Professor, 2019-2023'
+
+
+def test_waterloo_jurisdiction_is_part_of_credential_not_name():
+    assert F._uwaterloo_name('Karim Karim, PEng (British Columbia)')['name_listed'] == 'Karim Karim'
+    assert F._uwaterloo_name('Paul Ward, PEng(New Brunswick)')['name_listed'] == 'Paul Ward'
+
+
+def test_iscas_en_spaces_separate_people_not_whole_lines():
+    html = '<html><head><title>研究员</title></head><body><div id="xlmain"><div class="text"><p>程冬超\u2002程亮\u2002慈轶为</p></div></div></body></html>'
+    assert [r['name_listed'] for r in F.cas_text_names(html)] == ['程冬超', '程亮', '慈轶为']
