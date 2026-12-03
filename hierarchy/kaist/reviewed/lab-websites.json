@@ -200,7 +200,7 @@
  "labs": [
   {
    "pi": "DooHwan Bae",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:13:57+00:00",
@@ -311,7 +311,7 @@
   },
   {
    "pi": "Jongmoon Baik",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:13:57+00:00",
@@ -421,7 +421,7 @@
   },
   {
    "pi": "Sang Kil Cha",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:14:05+00:00",
@@ -517,7 +517,7 @@
   },
   {
    "pi": "Otfried Cheong",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:14:05+00:00",
@@ -1474,7 +1474,7 @@
   },
   {
    "pi": "Sungho Jo",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:22+00:00",
@@ -1703,7 +1703,7 @@
   },
   {
    "pi": "Brent Byunghoon Kang",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:14:22+00:00",
@@ -2112,7 +2112,7 @@
   },
   {
    "pi": "John Dongjun Kim",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:14:24+00:00",
@@ -2519,9 +2519,9 @@
   },
   {
    "pi": "Soontae Kim",
-   "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.kaist.ac.kr/people/faculty: ok; school_profile https://cs.kaist.ac.kr/people/view?idx=375&kind=faculty: ok; school_profile_link http://ecl.kaist.ac.kr: listed; candidate_site http://ecl.kaist.ac.kr: http_301.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:24+00:00",
    "checks": [
     {
@@ -2572,6 +2572,18 @@
      "via": "school_profile_link",
      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
      "final_url": "http://ecl.kaist.ac.kr/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ecl.kaist.ac.kr/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "f1987c0e247954a155383dc3ec36c34adadaf083c2f70d70019ccf05a2d4c1ba",
+     "name_quote": "incheol Kang, Jesung Kim, and Soontae Kim, \"PABLOR: Intra-Block Variation-Aware Refresh for High Performance an",
+     "tie_quote": "16, 2:32 PM Conference schedule 대전광역시 유성구 대학로 291 한국과학기술원 김병호IT융합빌딩 (N1) 922호 (전화: 042-350-7854) N1 Bldg. 922, 291 Da",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://cs.kaist.ac.kr/people/view?idx=375&kind=faculty); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -2583,11 +2595,37 @@
    "checked_at": "2026-12-03T00:58:26+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://ecl.kaist.ac.kr/",
+   "kind": "lab_site",
+   "sha256": "f1987c0e247954a155383dc3ec36c34adadaf083c2f70d70019ccf05a2d4c1ba",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ecl.kaist.ac.kr/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "f1987c0e247954a155383dc3ec36c34adadaf083c2f70d70019ccf05a2d4c1ba",
+     "name_quote": "incheol Kang, Jesung Kim, and Soontae Kim, \"PABLOR: Intra-Block Variation-Aware Refresh for High Performance an",
+     "tie_quote": "16, 2:32 PM Conference schedule 대전광역시 유성구 대학로 291 한국과학기술원 김병호IT융합빌딩 (N1) 922호 (전화: 042-350-7854) N1 Bldg. 922, 291 Da",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://cs.kaist.ac.kr/people/view?idx=375&kind=faculty); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://cs.kaist.ac.kr/people/view?idx=375&kind=faculty); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Min H. Kim",
@@ -2846,7 +2884,7 @@
   },
   {
    "pi": "Yoon Joon Lee",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:14:29+00:00",
@@ -3346,7 +3384,7 @@
   },
   {
    "pi": "Sung-Ju Lee",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:14:38+00:00",
@@ -3543,7 +3581,7 @@
   },
   {
    "pi": "Sue Bok Moon",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:14:38+00:00",
@@ -3728,7 +3766,7 @@
   },
   {
    "pi": "Alice Oh",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:14:38+00:00",
@@ -3946,7 +3984,7 @@
   },
   {
    "pi": "Jinah Park",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:38+00:00",
@@ -4264,7 +4302,7 @@
   },
   {
    "pi": "Seungwon Shin",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:39+00:00",
@@ -4374,9 +4412,9 @@
   },
   {
    "pi": "Junehwa Song",
-   "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.kaist.ac.kr/people/faculty: ok; school_profile https://cs.kaist.ac.kr/people/view?idx=13&kind=faculty: ok; school_profile_link http://nclab.kaist.ac.kr/: listed; candidate_site http://nclab.kaist.ac.kr/: unreachable.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:39+00:00",
    "checks": [
     {
@@ -4425,6 +4463,18 @@
      "at": "2026-12-03T00:59:08+00:00",
      "result": "unreachable",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://nclab.kaist.ac.kr/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "ba883718455831aeb2b65ce33f67018f0617ae2be89a2b7bf3991a15d8ee073f",
+     "name_quote": "lease send an email to: Prof. Junehwa Song (송준화 교수) junesong@nclab.kaist.ac.kr Gyeongju Lee (이경주 석사과정) gjlee@ncl",
+     "tie_quote": "il to: Prof. Junehwa Song (송준화 교수) junesong@nclab.kaist.ac.kr Gyeongju Lee (이경주 석사과정) gjlee@nclab.kaist.ac.kr News",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://cs.kaist.ac.kr/people/view?idx=13&kind=faculty); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -4436,11 +4486,37 @@
    "checked_at": "2026-12-03T00:59:08+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://nclab.kaist.ac.kr/",
+   "kind": "lab_site",
+   "sha256": "ba883718455831aeb2b65ce33f67018f0617ae2be89a2b7bf3991a15d8ee073f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://nclab.kaist.ac.kr/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "ba883718455831aeb2b65ce33f67018f0617ae2be89a2b7bf3991a15d8ee073f",
+     "name_quote": "lease send an email to: Prof. Junehwa Song (송준화 교수) junesong@nclab.kaist.ac.kr Gyeongju Lee (이경주 석사과정) gjlee@ncl",
+     "tie_quote": "il to: Prof. Junehwa Song (송준화 교수) junesong@nclab.kaist.ac.kr Gyeongju Lee (이경주 석사과정) gjlee@nclab.kaist.ac.kr News",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://cs.kaist.ac.kr/people/view?idx=13&kind=faculty); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://cs.kaist.ac.kr/people/view?idx=13&kind=faculty); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_dead_no_wayback",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Kyu-Young Whang",
@@ -4625,7 +4701,7 @@
   },
   {
    "pi": "Shin Yoo",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:14:40+00:00",
@@ -4936,7 +5012,7 @@
   },
   {
    "pi": "Martin Ziegler",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:14:41+00:00",
@@ -5097,7 +5173,7 @@
   },
   {
    "pi": "Juho Kim",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:14:45+00:00",
@@ -5320,8 +5396,8 @@
   {
    "pi": "Eunho Yang",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-kaist-1202, 2026-12-02): The official GSAI people listing gives 'Website : sites.google.com/site/yangeh' for the PI, and the School of Computing profile links the same URL. The site now redirects to a Google sign-in page (accounts.google.com), i.e. it needs a login; no login is used, so nothing on the site was read. Websites r2 audit rework (class C).",
    "audited_at": "2026-12-03T01:14:47+00:00",
    "checks": [
     {
@@ -5372,6 +5448,14 @@
      "via": "school_profile_link",
      "sha256": "dc9bb681d48d74344b7234723eb63eb0418792be2e1b58cd7662f43b3ab2ec76",
      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/yangeh/&followup=https://sites.google.com/site/yangeh/&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-499900605:1796159990634727"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20210123170315/http://gsai.kaist.ac.kr/people/",
+     "at": "2026-12-03T03:45:00+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+     "quote": "Eunho Yang Position : Associate Professor Research Area : Machine Learining, Artificial Intelligence Office : ITC B/D (N1), 802 Email : eunhoy@kaist.ac.kr Website : sites.google.com/site/yangeh"
     }
    ],
    "places_checked": [
@@ -5384,38 +5468,18 @@
    "checked_at": "2026-12-02T23:22:17+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://sites.google.com/site/yangeh/",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://cs.kaist.ac.kr/people/view?idx=537&kind=faculty",
-   "sha256": "dc9bb681d48d74344b7234723eb63eb0418792be2e1b58cd7662f43b3ab2ec76",
-   "evidence": {
-    "url": "https://sites.google.com/site/yangeh/",
-    "sha256": "dc9bb681d48d74344b7234723eb63eb0418792be2e1b58cd7662f43b3ab2ec76",
-    "quote": null
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "https://sites.google.com/site/yangeh/",
-     "at": "2026-12-02T23:22:16+00:00",
-     "result": "listed",
-     "anchor": "https://sites.google.com/site/yangeh/",
-     "on": "https://cs.kaist.ac.kr/people/view?idx=537&kind=faculty"
-    }
-   ],
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "redirect_destination_needs_source_review"
-   ],
-   "verified": false,
-   "reason_type": "pending_redirect_review",
-   "unverified_reason": "redirect destination https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/yangeh/&followup=https://sites.google.com/site/yangeh/&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-499900605:1796159990634727 has no verified school tie; source review required"
+   "rejected_url": "https://sites.google.com/site/yangeh/",
+   "rejected_reason": "The official GSAI people listing gives 'Website : sites.google.com/site/yangeh' for the PI, and the School of Computing profile links the same URL. The site now redirects to a Google sign-in page (accounts.google.com), i.e. it needs a login; no login is used, so nothing on the site was read. Websites r2 audit rework (class C).",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20210123170315/http://gsai.kaist.ac.kr/people/",
+     "sha256": "81d9130739cb134662336a32b163cbb1af58bbdcfd8c80b198413cad0e90f93a",
+     "quote": "Eunho Yang Position : Associate Professor Research Area : Machine Learining, Artificial Intelligence Office : ITC B/D (N1), 802 Email : eunhoy@kaist.ac.kr Website : sites.google.com/site/yangeh"
+    }
+   ]
   },
   {
    "pi": "Meeyoung Cha",
@@ -5675,7 +5739,7 @@
   },
   {
    "pi": "Sooel Son",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:14:50+00:00",
@@ -5779,7 +5843,7 @@
   },
   {
    "pi": "Hongseok Yang",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:14:51+00:00",
@@ -5954,7 +6018,7 @@
   },
   {
    "pi": "Tae-Kyun Kim",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:14:54+00:00",
@@ -6079,7 +6143,7 @@
   },
   {
    "pi": "Seunghoon Hong",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:14:58+00:00",
@@ -6483,7 +6547,7 @@
   },
   {
    "pi": "Uichin Lee",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:03+00:00",
@@ -6594,7 +6658,7 @@
   },
   {
    "pi": "Jae-Gil Lee",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:04+00:00",
@@ -7031,7 +7095,7 @@
   },
   {
    "pi": "Minhyuk Sung",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:15:11+00:00",
@@ -7126,7 +7190,7 @@
   },
   {
    "pi": "Sungjin Ahn",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:11+00:00",
@@ -7237,7 +7301,7 @@
   },
   {
    "pi": "Jun Han",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:15:13+00:00",
@@ -7353,7 +7417,7 @@
   },
   {
    "pi": "Eunjung KIM",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:15:14+00:00",
@@ -7448,7 +7512,7 @@
   },
   {
    "pi": "Noseong Park",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:15:14+00:00",
@@ -7544,7 +7608,7 @@
   },
   {
    "pi": "Joseph Seering",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:15:14+00:00",
@@ -7875,7 +7939,7 @@
   },
   {
    "pi": "Sebastian Wiederrecht",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:15:18+00:00",
@@ -7979,7 +8043,7 @@
   },
   {
    "pi": "한민기",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:15:19+00:00",
@@ -8210,7 +8274,7 @@
   },
   {
    "pi": "김혁",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:15:20+00:00",
@@ -8569,7 +8633,7 @@
   },
   {
    "pi": "Changick Kim",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:25+00:00",
@@ -8722,9 +8786,9 @@
   },
   {
    "pi": "Jinwoo Shin",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://gsai.kaist.ac.kr/people/: ok_wayback.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:25+00:00",
    "checks": [
     {
@@ -8752,6 +8816,18 @@
      "url": null,
      "at": "2026-12-02T21:56:17+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://alinlab.kaist.ac.kr/shin.html",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "e02b36a8b95f8109a3b3009d68268ea602d68fb66a77c86a53b97e12809bf7b9",
+     "name_quote": "ics Service AI602 KCSS (beta) Jinwoo Shin ICT Endowed Chair Professor (since 2025) KAIST Endowed Chair Professo",
+     "tie_quote": "woo Shin ICT Endowed Chair Professor (since 2025) KAIST Endowed Chair Professor (since 2020) Kim Jaechul Graduate S",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20191024022058/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -8760,17 +8836,43 @@
    "checked_at": "2026-12-02T21:56:16+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://alinlab.kaist.ac.kr/shin.html",
+   "kind": "lab_site",
+   "sha256": "e02b36a8b95f8109a3b3009d68268ea602d68fb66a77c86a53b97e12809bf7b9",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://alinlab.kaist.ac.kr/shin.html",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "e02b36a8b95f8109a3b3009d68268ea602d68fb66a77c86a53b97e12809bf7b9",
+     "name_quote": "ics Service AI602 KCSS (beta) Jinwoo Shin ICT Endowed Chair Professor (since 2025) KAIST Endowed Chair Professo",
+     "tie_quote": "woo Shin ICT Endowed Chair Professor (since 2025) KAIST Endowed Chair Professor (since 2020) Kim Jaechul Graduate S",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20191024022058/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20191024022058/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Jaegul Choo",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://gsai.kaist.ac.kr/people/: ok_wayback.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:15:25+00:00",
    "checks": [
     {
@@ -8798,6 +8900,18 @@
      "url": null,
      "at": "2026-12-02T21:55:12+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/jaegulchoo/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "c5a041a231d725517a74a689ab3e192c953279eff97ebac1ae535466ca2ca329",
+     "name_quote": "in content Skip to navigation Jaegul Choo - KAIST Jaegul Choo (주재걸) [Short Bio] [CV] KAIST-Endowed Chair Profes",
+     "tie_quote": "to main content Skip to navigation Jaegul Choo - KAIST Jaegul Choo (주재걸) [Short Bio] [CV] KAIST-Endowed Chair Prof",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20200227195835/http://gsai.kaist.ac.kr:80/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -8806,15 +8920,41 @@
    "checked_at": "2026-12-02T21:55:10+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/site/jaegulchoo/",
+   "kind": "pi_homepage",
+   "sha256": "c5a041a231d725517a74a689ab3e192c953279eff97ebac1ae535466ca2ca329",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/jaegulchoo/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "c5a041a231d725517a74a689ab3e192c953279eff97ebac1ae535466ca2ca329",
+     "name_quote": "in content Skip to navigation Jaegul Choo - KAIST Jaegul Choo (주재걸) [Short Bio] [CV] KAIST-Endowed Chair Profes",
+     "tie_quote": "to main content Skip to navigation Jaegul Choo - KAIST Jaegul Choo (주재걸) [Short Bio] [CV] KAIST-Endowed Chair Prof",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20200227195835/http://gsai.kaist.ac.kr:80/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20200227195835/http://gsai.kaist.ac.kr:80/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Joonhyuk Kang",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:25+00:00",
@@ -9184,9 +9324,9 @@
   },
   {
    "pi": "Jun Kyun Choi",
-   "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ee.kaist.ac.kr/en/professor-s1/: ok; department_listing https://ee.kaist.ac.kr/professor_s2: ok_wayback; school_profile https://ee.kaist.ac.kr/node/12295: ok_wayback; school_profile_link http://medianet.kaist.ac.kr: listed; 1 further dated checks retained.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:15:25+00:00",
    "checks": [
     {
@@ -9244,6 +9384,18 @@
      "at": "2026-12-03T01:01:39+00:00",
      "result": "unreachable",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/mnlabkaist/home",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "8fdc5c424d5c19756edac9c772e07ac8061256b65125892694af16c356422a95",
+     "name_quote": "nology (KAIST), and headed by Jun Kyun Choi. Our research interests are Research and Development on Network Perfo",
+     "tie_quote": "ded Files Skip to main content Skip to navigation KAIST MediaNET Lab. Home Vision Intro. (Korean) Contact People Pr",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website on the EE English profile: https://ee.kaist.ac.kr/en/professor/12295); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -9256,11 +9408,37 @@
    "checked_at": "2026-12-03T01:01:39+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/view/mnlabkaist/home",
+   "kind": "pi_homepage",
+   "sha256": "8fdc5c424d5c19756edac9c772e07ac8061256b65125892694af16c356422a95",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/mnlabkaist/home",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "8fdc5c424d5c19756edac9c772e07ac8061256b65125892694af16c356422a95",
+     "name_quote": "nology (KAIST), and headed by Jun Kyun Choi. Our research interests are Research and Development on Network Perfo",
+     "tie_quote": "ded Files Skip to main content Skip to navigation KAIST MediaNET Lab. Home Vision Intro. (Korean) Contact People Pr",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website on the EE English profile: https://ee.kaist.ac.kr/en/professor/12295); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (Website on the EE English profile: https://ee.kaist.ac.kr/en/professor/12295); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_dead_no_wayback",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Chan-Hyun Youn",
@@ -9913,9 +10091,9 @@
   },
   {
    "pi": "Minjoon Seo",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://gsai.kaist.ac.kr/people/: ok_wayback.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:15:40+00:00",
    "checks": [
     {
@@ -9943,6 +10121,18 @@
      "url": null,
      "at": "2026-12-02T22:12:00+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://seominjoon.github.io/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "0722503bb7aae84487ade13f85d0a69accb3ef1d9aa2c33813a5afee24c59976",
+     "name_quote": "Minjoon Seo (서민준) I am Co-Founder & CEO at Config Intelligence, and an Associate",
+     "tie_quote": "onfig Intelligence, and an Associate Professor at KAIST AI. [Google Scholar] [GitHub] [X] [LinkedIn]",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20210123170315/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -9951,11 +10141,37 @@
    "checked_at": "2026-12-02T22:11:59+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://seominjoon.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "0722503bb7aae84487ade13f85d0a69accb3ef1d9aa2c33813a5afee24c59976",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://seominjoon.github.io/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "0722503bb7aae84487ade13f85d0a69accb3ef1d9aa2c33813a5afee24c59976",
+     "name_quote": "Minjoon Seo (서민준) I am Co-Founder & CEO at Config Intelligence, and an Associate",
+     "tie_quote": "onfig Intelligence, and an Associate Professor at KAIST AI. [Google Scholar] [GitHub] [X] [LinkedIn]",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20210123170315/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20210123170315/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Joon Son Chung",
@@ -10094,7 +10310,7 @@
   },
   {
    "pi": "Jeongseok Ha",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:42+00:00",
@@ -10266,9 +10482,9 @@
   },
   {
    "pi": "Changho Suh",
-   "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:42+00:00",
    "checks": [
     {
@@ -10342,6 +10558,18 @@
      "at": "2026-12-02T23:22:20+00:00",
      "result": "robots_disallowed",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://csuh.kaist.ac.kr",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "19597abfdbb57a3578a95ec6c018486d8dd2f9cde6aef548a0225f881ad67992",
+     "name_quote": "Changho Suh Home Biography Books Service Media News Archive Research Group Journa",
+     "tie_quote": "Standard Talks Teaching Course Course Evaluation KAIST Life Academy Changho Suh Professor, Electrical Engineering,",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://web.archive.org/web/20210123170315/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -10355,14 +10583,14 @@
    "checked_at": "2026-12-02T23:22:20+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://sites.google.com/site/changhosuh",
-   "kind": "pi_homepage",
+   "url": "http://csuh.kaist.ac.kr",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ee.kaist.ac.kr/en/professor/12353/",
-   "sha256": "864a5deee3f867742c51b8ccfd80c15a4fd46ee2cf72af3139a1547977ff2d2d",
+   "sha256": "19597abfdbb57a3578a95ec6c018486d8dd2f9cde6aef548a0225f881ad67992",
    "evidence": {
     "url": "http://sites.google.com/site/changhosuh",
     "sha256": "864a5deee3f867742c51b8ccfd80c15a4fd46ee2cf72af3139a1547977ff2d2d",
@@ -10371,22 +10599,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://sites.google.com/site/changhosuh",
-     "at": "2026-12-02T23:22:20+00:00",
-     "result": "listed",
-     "anchor": "http://sites.google.com/site/changhosuh",
-     "on": "https://ee.kaist.ac.kr/en/professor/12353/"
+     "source": "web_search_reviewed",
+     "url": "http://csuh.kaist.ac.kr",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "19597abfdbb57a3578a95ec6c018486d8dd2f9cde6aef548a0225f881ad67992",
+     "name_quote": "Changho Suh Home Biography Books Service Media News Archive Research Group Journa",
+     "tie_quote": "Standard Talks Teaching Course Course Evaluation KAIST Life Academy Changho Suh Professor, Electrical Engineering,",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://web.archive.org/web/20210123170315/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "redirect_destination_needs_source_review"
-   ],
    "verified": false,
-   "reason_type": "pending_redirect_review",
-   "unverified_reason": "redirect destination https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/changhosuh&followup=https://sites.google.com/site/changhosuh&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1694914885:1796251111055310 has no verified school tie; source review required"
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://web.archive.org/web/20210123170315/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://sites.google.com/site/changhosuh",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Myoungsoo Jung",
@@ -10658,7 +10894,7 @@
   },
   {
    "pi": "Hyun-Sik Kim",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:15:45+00:00",
@@ -11051,9 +11287,9 @@
   },
   {
    "pi": "Jaesik Choi",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://gsai.kaist.ac.kr/people/: ok_wayback.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:45+00:00",
    "checks": [
     {
@@ -11081,6 +11317,18 @@
      "url": null,
      "at": "2026-12-02T21:55:01+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sailab.kaist.ac.kr/en",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "cde2f9d52f0206c1298f5be2ad3e9864eb10e6bf8d233587b25bf3c21a84c1aa",
+     "name_quote": "lysis in Transformers - Junho Choi, Jaesik Choi, TreePII: Efficient Computation of Higher-Order Probabilistic In",
+     "tie_quote": "a বাংলা Statistical Artificial Intelligence Lab · KAIST Intelligence built to explain its reasoning. We study how m",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20200227195835/http://gsai.kaist.ac.kr:80/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -11089,11 +11337,37 @@
    "checked_at": "2026-12-02T21:55:00+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sailab.kaist.ac.kr/en",
+   "kind": "lab_site",
+   "sha256": "cde2f9d52f0206c1298f5be2ad3e9864eb10e6bf8d233587b25bf3c21a84c1aa",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sailab.kaist.ac.kr/en",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "cde2f9d52f0206c1298f5be2ad3e9864eb10e6bf8d233587b25bf3c21a84c1aa",
+     "name_quote": "lysis in Transformers - Junho Choi, Jaesik Choi, TreePII: Efficient Computation of Higher-Order Probabilistic In",
+     "tie_quote": "a বাংলা Statistical Artificial Intelligence Lab · KAIST Intelligence built to explain its reasoning. We study how m",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20200227195835/http://gsai.kaist.ac.kr:80/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20200227195835/http://gsai.kaist.ac.kr:80/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Jinseok Choi",
@@ -11226,7 +11500,7 @@
   },
   {
    "pi": "Dong Eui Chang",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:46+00:00",
@@ -11963,8 +12237,8 @@
   {
    "pi": "Jaehyouk Choi",
    "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ee.kaist.ac.kr/en/professor-s1/: ok; department_listing https://ee.kaist.ac.kr/professor_s2: ok_wayback; school_profile https://ee.kaist.ac.kr/node/16857: ok_wayback; school_profile_link http://icsl.kaist.ac.kr: listed; 1 further dated checks retained.",
+   "reason_code": "site_at_other_institution",
+   "reason": "reviewed (claude-s3-kaist-1202, 2026-12-02): Departed PI (D-0104): his own site is now at Seoul National University (icsl.snu.ac.kr). It says 'Since 2023, he has been a Professor with Seoul National University'; his last KAIST listing is the 2023-05 EE listing. The old KAIST-era site (icsl.kaist.ac.kr) has no readable archive copy in the stores, so no KAIST-era site is claimed. Websites r2 audit rework (class B).",
    "audited_at": "2026-12-03T01:15:53+00:00",
    "checks": [
     {
@@ -12022,6 +12296,14 @@
      "at": "2026-12-03T01:12:56+00:00",
      "result": "unreachable",
      "via": "school_profile_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.icsl.snu.ac.kr/professor-cav0",
+     "at": "2026-12-03T03:30:00+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "50773c60f60f603b0a3984c133a387cc19e5c566a3f139cba693622722abd1fd",
+     "quote": "Since 2023, he has been a Professor with Seoul National University, Seoul, South Korea."
     }
    ],
    "places_checked": [
@@ -12036,13 +12318,20 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
-   "reason_type": "access_blocked",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Departed PI (D-0104): his own site is now at Seoul National University (icsl.snu.ac.kr). It says 'Since 2023, he has been a Professor with Seoul National University'; his last KAIST listing is the 2023-05 EE listing. The old KAIST-era site (icsl.kaist.ac.kr) has no readable archive copy in the stores, so no KAIST-era site is claimed. Websites r2 audit rework (class B).",
+   "review_sources": [
+    {
+     "url": "https://www.icsl.snu.ac.kr/professor-cav0",
+     "sha256": "50773c60f60f603b0a3984c133a387cc19e5c566a3f139cba693622722abd1fd",
+     "quote": "Since 2023, he has been a Professor with Seoul National University, Seoul, South Korea."
+    }
+   ]
   },
   {
    "pi": "Hangjung Zo",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:15:53+00:00",
@@ -12160,9 +12449,9 @@
   },
   {
    "pi": "Ganguk Hwang",
-   "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://mathsci.kaist.ac.kr/home/en/math-people/professor/: ok; school_profile https://sites.google.com/view/probai-lab/home: ok.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:15:53+00:00",
    "checks": [
     {
@@ -12196,6 +12485,18 @@
      "url": null,
      "at": "2026-12-03T01:12:58+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/probai-lab/people",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "57d6c69b3405d6f4746f956f6b79c644bced2fa6cb9a258ee397632654e63185",
+     "name_quote": "ions Teaching Links Professor Ganguk Hwang I received my B.S., M.S., and Ph. D. degrees in Mathematics (Applied",
+     "tie_quote": "degrees in Mathematics (Applied Probability) from Korea Advanced Institute of Science and Technology (KAIST), Daejeon, Republic of Kor",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -12205,11 +12506,37 @@
    "checked_at": "2026-12-03T01:12:58+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/view/probai-lab/people",
+   "kind": "pi_homepage",
+   "sha256": "57d6c69b3405d6f4746f956f6b79c644bced2fa6cb9a258ee397632654e63185",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/probai-lab/people",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "57d6c69b3405d6f4746f956f6b79c644bced2fa6cb9a258ee397632654e63185",
+     "name_quote": "ions Teaching Links Professor Ganguk Hwang I received my B.S., M.S., and Ph. D. degrees in Mathematics (Applied",
+     "tie_quote": "degrees in Mathematics (Applied Probability) from Korea Advanced Institute of Science and Technology (KAIST), Daejeon, Republic of Kor",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (linked from an official KAIST listing); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Wanyeong Jung",
@@ -12706,9 +13033,9 @@
   },
   {
    "pi": "Kwang-Hyun Cho",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://bioeng.kaist.ac.kr/index.php?mid=bio_03_01&category=8951: ok.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:58+00:00",
    "checks": [
     {
@@ -12735,6 +13062,18 @@
      "url": null,
      "at": "2026-12-02T21:56:09+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sbie.kaist.ac.kr/professor/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "dfe786e585f402af09fd39ee39861c265ff4b461f233613002fc316e3509d2ae",
+     "name_quote": "d Open Positions 검색 Professor Kwang-Hyun Cho received B.S., M.S., and Ph.D. degrees in electrical engineering from",
+     "tie_quote": "Ph.D. degrees in electrical engineering from the Korea Advanced Institute of Science and Technology (KAIST) in 1993 (summa cum laude)",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (홈페이지 link on the BioBrain faculty listing: https://bioeng.kaist.ac.kr/index.php?mid=bio_03_01&category=8951); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -12743,11 +13082,37 @@
    "checked_at": "2026-12-02T21:56:08+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sbie.kaist.ac.kr/professor/",
+   "kind": "lab_site",
+   "sha256": "dfe786e585f402af09fd39ee39861c265ff4b461f233613002fc316e3509d2ae",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sbie.kaist.ac.kr/professor/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "dfe786e585f402af09fd39ee39861c265ff4b461f233613002fc316e3509d2ae",
+     "name_quote": "d Open Positions 검색 Professor Kwang-Hyun Cho received B.S., M.S., and Ph.D. degrees in electrical engineering from",
+     "tie_quote": "Ph.D. degrees in electrical engineering from the Korea Advanced Institute of Science and Technology (KAIST) in 1993 (summa cum laude)",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (홈페이지 link on the BioBrain faculty listing: https://bioeng.kaist.ac.kr/index.php?mid=bio_03_01&category=8951); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (홈페이지 link on the BioBrain faculty listing: https://bioeng.kaist.ac.kr/index.php?mid=bio_03_01&category=8951); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Kyeongha Kwon",
@@ -13305,7 +13670,7 @@
   },
   {
    "pi": "Mikyoung Lim",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:03+00:00",
@@ -13510,9 +13875,9 @@
   },
   {
    "pi": "Beomjoon Kim",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.kaist.ac.kr/people/faculty: ok; department_listing https://gsai.kaist.ac.kr/people/: ok_wayback.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:03+00:00",
    "checks": [
     {
@@ -13547,6 +13912,18 @@
      "url": null,
      "at": "2026-12-02T22:12:35+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://beomjoonkim.github.io/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "c93e287a91f44bfb8bf526f4f1dcb281621b695a973513448a07e6d3581aab72",
+     "name_quote": "Beomjoon Kim {firstname}.{lastname} at kaist.ac.kr I am an Associate Professor in",
+     "tie_quote": "Beomjoon Kim {firstname}.{lastname} at kaist.ac.kr I am an Associate Professor in Graduate School of AI",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20210123170315/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -13556,17 +13933,43 @@
    "checked_at": "2026-12-02T22:12:34+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://beomjoonkim.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "c93e287a91f44bfb8bf526f4f1dcb281621b695a973513448a07e6d3581aab72",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://beomjoonkim.github.io/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "c93e287a91f44bfb8bf526f4f1dcb281621b695a973513448a07e6d3581aab72",
+     "name_quote": "Beomjoon Kim {firstname}.{lastname} at kaist.ac.kr I am an Associate Professor in",
+     "tie_quote": "Beomjoon Kim {firstname}.{lastname} at kaist.ac.kr I am an Associate Professor in Graduate School of AI",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20210123170315/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20210123170315/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Ji Oon Lee",
-   "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://mathsci.kaist.ac.kr/home/en/math-people/professor/: ok; school_profile http://mathsci.kaist.ac.kr/~jioon/: ok.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:03+00:00",
    "checks": [
     {
@@ -13600,6 +14003,18 @@
      "url": null,
      "at": "2026-12-03T01:12:59+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mathsci.kaist.ac.kr/~jioon/index.html",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "4dd974a0b37b79cb0268cb231820af115e547a63f981f9d643f735ab752dc8f4",
+     "name_quote": "﻿ Ji Oon Lee Home CV Publication Teaching Ji Oon Lee ( 이지운 , 李智雲 ) Professor, Depa",
+     "tie_quote": ") Professor, Department of Mathematical Sciences, KAIST. Director, Stochastic Analysis and Application Research Cen",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from the Mathematical Sciences listing); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -13609,11 +14024,37 @@
    "checked_at": "2026-12-03T01:12:59+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://mathsci.kaist.ac.kr/~jioon/index.html",
+   "kind": "pi_homepage",
+   "sha256": "4dd974a0b37b79cb0268cb231820af115e547a63f981f9d643f735ab752dc8f4",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mathsci.kaist.ac.kr/~jioon/index.html",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "4dd974a0b37b79cb0268cb231820af115e547a63f981f9d643f735ab752dc8f4",
+     "name_quote": "﻿ Ji Oon Lee Home CV Publication Teaching Ji Oon Lee ( 이지운 , 李智雲 ) Professor, Depa",
+     "tie_quote": ") Professor, Department of Mathematical Sciences, KAIST. Director, Stochastic Analysis and Application Research Cen",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from the Mathematical Sciences listing); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (linked from the Mathematical Sciences listing); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Heejin Ahn",
@@ -14003,9 +14444,9 @@
   },
   {
    "pi": "Doheon Lee",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://bioeng.kaist.ac.kr/index.php?mid=bio_03_01&category=8951: ok.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:05+00:00",
    "checks": [
     {
@@ -14032,6 +14473,18 @@
      "url": null,
      "at": "2026-12-02T21:56:20+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://biosoft.kaist.ac.kr/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "ad7a059414c00f512f71a32f42af85a749af376c72227e827d7bd4c553474f99",
+     "name_quote": "tudents. Please contact Prof. Doheon Lee (dhlee@kaist.ac.kr). Bio-Information System Laboratory Bio-Informatio",
+     "tie_quote": "students. Please contact Prof. Doheon Lee (dhlee@kaist.ac.kr). Bio-Information System Laboratory Bio-Information S",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from the BioBrain faculty listing: https://web.archive.org/web/20180705104322/http://bioeng.kaist.ac.kr:80/index.php?mid=bio_03_01&category=8951); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -14040,11 +14493,37 @@
    "checked_at": "2026-12-02T21:56:19+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://biosoft.kaist.ac.kr/",
+   "kind": "lab_site",
+   "sha256": "ad7a059414c00f512f71a32f42af85a749af376c72227e827d7bd4c553474f99",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://biosoft.kaist.ac.kr/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "ad7a059414c00f512f71a32f42af85a749af376c72227e827d7bd4c553474f99",
+     "name_quote": "tudents. Please contact Prof. Doheon Lee (dhlee@kaist.ac.kr). Bio-Information System Laboratory Bio-Informatio",
+     "tie_quote": "students. Please contact Prof. Doheon Lee (dhlee@kaist.ac.kr). Bio-Information System Laboratory Bio-Information S",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from the BioBrain faculty listing: https://web.archive.org/web/20180705104322/http://bioeng.kaist.ac.kr:80/index.php?mid=bio_03_01&category=8951); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (linked from the BioBrain faculty listing: https://web.archive.org/web/20180705104322/http://bioeng.kaist.ac.kr:80/index.php?mid=bio_03_01&category=8951); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Youngchul Sung",
@@ -14407,9 +14886,9 @@
   },
   {
    "pi": "강형률",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://bioeng.kaist.ac.kr/index.php?mid=bio_03_01&category=8951: ok.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:10+00:00",
    "checks": [
     {
@@ -14436,6 +14915,18 @@
      "url": null,
      "at": "2026-12-02T21:56:47+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yulkanglab.org",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "9d4eaafc671fcc3ca6d076aaf5f1b4e3b83cb15e5abd6d384d69ea89f54430a0",
+     "name_quote": "AI Systems Under Uncertainty Yul HR Kang, MD, PhD Mission | Research | PI | Teaching | Team | Contact News Jun",
+     "tie_quote": "ived a Best Human Rights Professor Award from the KAIST Graduate Student Council. Apr 2025: Our research was presen",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://bioeng.kaist.ac.kr/index.php?mid=bio_03_01&category=8951); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -14444,17 +14935,43 @@
    "checked_at": "2026-12-02T21:56:46+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://yulkanglab.org",
+   "kind": "pi_homepage",
+   "sha256": "9d4eaafc671fcc3ca6d076aaf5f1b4e3b83cb15e5abd6d384d69ea89f54430a0",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yulkanglab.org",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "9d4eaafc671fcc3ca6d076aaf5f1b4e3b83cb15e5abd6d384d69ea89f54430a0",
+     "name_quote": "AI Systems Under Uncertainty Yul HR Kang, MD, PhD Mission | Research | PI | Teaching | Team | Contact News Jun",
+     "tie_quote": "ived a Best Human Rights Professor Award from the KAIST Graduate Student Council. Apr 2025: Our research was presen",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://bioeng.kaist.ac.kr/index.php?mid=bio_03_01&category=8951); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://bioeng.kaist.ac.kr/index.php?mid=bio_03_01&category=8951); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "김우준",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://airs.kaist.ac.kr/: ok.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:10+00:00",
    "checks": [
     {
@@ -14481,6 +14998,18 @@
      "url": null,
      "at": "2026-12-02T21:56:27+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://airs.kaist.ac.kr/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "716a19132bf8280a5b1392149c537e51cde4d12fd5bac4fc84fabacbae122f56",
+     "name_quote": "S) Lab at KAIST, led by Prof. Woojun Kim in the Department of Industrial and Systems Engineering and the Gradu",
+     "tie_quote": "lcome to the AI and Robotic Systems (AIRS) Lab at KAIST, led by Prof. Woojun Kim in the Department of Industrial an",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -14489,11 +15018,37 @@
    "checked_at": "2026-12-02T21:56:26+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://airs.kaist.ac.kr/",
+   "kind": "lab_site",
+   "sha256": "716a19132bf8280a5b1392149c537e51cde4d12fd5bac4fc84fabacbae122f56",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://airs.kaist.ac.kr/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "716a19132bf8280a5b1392149c537e51cde4d12fd5bac4fc84fabacbae122f56",
+     "name_quote": "S) Lab at KAIST, led by Prof. Woojun Kim in the Department of Industrial and Systems Engineering and the Gradu",
+     "tie_quote": "lcome to the AI and Robotic Systems (AIRS) Lab at KAIST, led by Prof. Woojun Kim in the Department of Industrial an",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "김우창",
@@ -14612,9 +15167,9 @@
   },
   {
    "pi": "김일문",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ilmunk.github.io/: ok.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:11+00:00",
    "checks": [
     {
@@ -14641,6 +15196,18 @@
      "url": null,
      "at": "2026-12-02T21:56:49+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ilmunk.github.io/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "0b16f12b4c1ec61ac4e6174dad8e39925e761ee9a4c85763fad2917793c24b48",
+     "name_quote": "Menu Home Research Teaching Ilmun Kim Ilmun Kim Associate Professor Department of Mathematical Sciences Kor",
+     "tie_quote": "ate Professor Department of Mathematical Sciences Korea Advanced Institute of Science & Technology (KAIST) E-mail: ilmunk (AT) kaist (",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -14649,11 +15216,37 @@
    "checked_at": "2026-12-02T21:56:48+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://ilmunk.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "0b16f12b4c1ec61ac4e6174dad8e39925e761ee9a4c85763fad2917793c24b48",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ilmunk.github.io/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "0b16f12b4c1ec61ac4e6174dad8e39925e761ee9a4c85763fad2917793c24b48",
+     "name_quote": "Menu Home Research Teaching Ilmun Kim Ilmun Kim Associate Professor Department of Mathematical Sciences Kor",
+     "tie_quote": "ate Professor Department of Mathematical Sciences Korea Advanced Institute of Science & Technology (KAIST) E-mail: ilmunk (AT) kaist (",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "김재홍",
@@ -14709,9 +15302,9 @@
   },
   {
    "pi": "김준형",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://dhcss.kaist.ac.kr/boards/lists/board_professor: ok; department_listing https://hss.kaist.ac.kr/boards/lists/fulltime_professor: ok.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:11+00:00",
    "checks": [
     {
@@ -14745,6 +15338,18 @@
      "url": null,
      "at": "2026-12-02T21:58:00+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/junhyungkimcv",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "07fb4a8f751adde7bbf04bb76e7ca3e92a95d54c4375b37f62667cceea2db3e1",
+     "name_quote": "in content Skip to navigation Jun Hyung Kim / 김준형 / 金濬熒 I am an assistant professor of Economics at the School of",
+     "tie_quote": "l Humanities and Computational Social Sciences at Korea Advanced Institute of Science and Technology . I have been at KAIST since the",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website on the HSS profile: https://hss.kaist.ac.kr/boards/view/fulltime_professor_en/92); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -14753,11 +15358,37 @@
    "checked_at": "2026-12-02T21:57:59+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/site/junhyungkimcv",
+   "kind": "pi_homepage",
+   "sha256": "07fb4a8f751adde7bbf04bb76e7ca3e92a95d54c4375b37f62667cceea2db3e1",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/junhyungkimcv",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "07fb4a8f751adde7bbf04bb76e7ca3e92a95d54c4375b37f62667cceea2db3e1",
+     "name_quote": "in content Skip to navigation Jun Hyung Kim / 김준형 / 金濬熒 I am an assistant professor of Economics at the School of",
+     "tie_quote": "l Humanities and Computational Social Sciences at Korea Advanced Institute of Science and Technology . I have been at KAIST since the",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website on the HSS profile: https://hss.kaist.ac.kr/boards/view/fulltime_professor_en/92); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (Website on the HSS profile: https://hss.kaist.ac.kr/boards/view/fulltime_professor_en/92); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "김형준",
@@ -14884,9 +15515,9 @@
   },
   {
    "pi": "박찬영",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://dsail.kaist.ac.kr/professor/: ok.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:11+00:00",
    "checks": [
     {
@@ -14913,6 +15544,18 @@
      "url": null,
      "at": "2026-12-02T21:56:50+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dsail.kaist.ac.kr/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "7fab5ca4cafc7d740885d4f703c8eb0226986df67f8a6d9df2f25e5bf47a4b2c",
+     "name_quote": "DSAIL at KAIST, led by Prof. Chanyoung Park. Our research spans graph and relational learning, personalized recom",
+     "tie_quote": ", personalization, and discovery. We are DSAIL at KAIST, led by Prof. Chanyoung Park. Our research spans graph and",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -14921,11 +15564,37 @@
    "checked_at": "2026-12-02T21:56:49+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://dsail.kaist.ac.kr/",
+   "kind": "lab_site",
+   "sha256": "7fab5ca4cafc7d740885d4f703c8eb0226986df67f8a6d9df2f25e5bf47a4b2c",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dsail.kaist.ac.kr/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "7fab5ca4cafc7d740885d4f703c8eb0226986df67f8a6d9df2f25e5bf47a4b2c",
+     "name_quote": "DSAIL at KAIST, led by Prof. Chanyoung Park. Our research spans graph and relational learning, personalized recom",
+     "tie_quote": ", personalization, and discovery. We are DSAIL at KAIST, led by Prof. Chanyoung Park. Our research spans graph and",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "송환준",
@@ -15030,7 +15699,7 @@
   },
   {
    "pi": "양재석",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:13+00:00",
@@ -15103,9 +15772,9 @@
   },
   {
    "pi": "우동현",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://sites.google.com/view/thenlab/people: ok; department_listing https://hss.kaist.ac.kr/boards/lists/fulltime_professor: ok.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:13+00:00",
    "checks": [
     {
@@ -15139,6 +15808,18 @@
      "url": null,
      "at": "2026-12-02T21:57:13+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/thenlab/people",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "68f502b220e2761436acf49946a7cebc8108676a1300704f521b3d13cc4a4bcd",
+     "name_quote": "THEN Lab at KAIST People Dr. Donghyun Woo is a historian of modern Korea and capitalism with academic interests",
+     "tie_quote": "o main content Skip to navigation The THEN Lab at KAIST Home What We Do 지원자 페이지 People Publication Presentation Cou",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (homepage link on the GSDS people listing (site https://sites.google.com/view/thenlab/home): https://gsds.kaist.ac.kr/people?lang=en); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -15147,17 +15828,43 @@
    "checked_at": "2026-12-02T21:57:12+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/view/thenlab/people",
+   "kind": "pi_homepage",
+   "sha256": "68f502b220e2761436acf49946a7cebc8108676a1300704f521b3d13cc4a4bcd",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/thenlab/people",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "68f502b220e2761436acf49946a7cebc8108676a1300704f521b3d13cc4a4bcd",
+     "name_quote": "THEN Lab at KAIST People Dr. Donghyun Woo is a historian of modern Korea and capitalism with academic interests",
+     "tie_quote": "o main content Skip to navigation The THEN Lab at KAIST Home What We Do 지원자 페이지 People Publication Presentation Cou",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (homepage link on the GSDS people listing (site https://sites.google.com/view/thenlab/home): https://gsds.kaist.ac.kr/people?lang=en); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (homepage link on the GSDS people listing (site https://sites.google.com/view/thenlab/home): https://gsds.kaist.ac.kr/people?lang=en); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "이문용",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://kirc.kaist.ac.kr/people_director.html: ok.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:13+00:00",
    "checks": [
     {
@@ -15184,6 +15891,18 @@
      "url": null,
      "at": "2026-12-02T21:56:52+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://kirc.kaist.ac.kr",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "9d228f1b512934307c728c95f20efbd3835449d6e6a111e3f365c0b23360f506",
+     "name_quote": "g Yeub Chu*, Jong Woo Kim*, & Mun Yong Yi. A full paper accepted to EMNLP Findings 2025 “Rethinking LLM-Based R",
+     "tie_quote": "uter science field in Korea. Winning HANKOOK TIRE-KAIST AI Competition Award (2023) Roh Dae-young, a master's degre",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -15192,15 +15911,41 @@
    "checked_at": "2026-12-02T21:56:51+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://kirc.kaist.ac.kr",
+   "kind": "lab_site",
+   "sha256": "9d228f1b512934307c728c95f20efbd3835449d6e6a111e3f365c0b23360f506",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://kirc.kaist.ac.kr",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "9d228f1b512934307c728c95f20efbd3835449d6e6a111e3f365c0b23360f506",
+     "name_quote": "g Yeub Chu*, Jong Woo Kim*, & Mun Yong Yi. A full paper accepted to EMNLP Findings 2025 “Rethinking LLM-Based R",
+     "tie_quote": "uter science field in Korea. Winning HANKOOK TIRE-KAIST AI Competition Award (2023) Roh Dae-young, a master's degre",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "이병욱",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:13+00:00",
@@ -15384,9 +16129,9 @@
   },
   {
    "pi": "이지현",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ibd-lab.kaist.ac.kr/people: ok; department_listing https://ct.kaist.ac.kr/boards/lists/faculty_board: ok.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:13+00:00",
    "checks": [
     {
@@ -15420,6 +16165,18 @@
      "url": null,
      "at": "2026-12-02T21:56:30+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ibd-lab.kaist.ac.kr",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "623a59009e57e1163a154adb48ab0684a5d145c4aad91aebbed120665d63f7b6",
+     "name_quote": "Congratulations to Professor Ji-Hyun Lee on Receiving the KAIST Education Innovation Award Happy Teacher’s Day",
+     "tie_quote": "lations to Professor Ji-Hyun Lee on Receiving the KAIST Education Innovation Award Happy Teacher’s Day 2026 Celebra",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -15428,15 +16185,41 @@
    "checked_at": "2026-12-02T21:56:29+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://ibd-lab.kaist.ac.kr",
+   "kind": "lab_site",
+   "sha256": "623a59009e57e1163a154adb48ab0684a5d145c4aad91aebbed120665d63f7b6",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ibd-lab.kaist.ac.kr",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "623a59009e57e1163a154adb48ab0684a5d145c4aad91aebbed120665d63f7b6",
+     "name_quote": "Congratulations to Professor Ji-Hyun Lee on Receiving the KAIST Education Innovation Award Happy Teacher’s Day",
+     "tie_quote": "lations to Professor Ji-Hyun Lee on Receiving the KAIST Education Innovation Award Happy Teacher’s Day 2026 Celebra",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "전주영",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:13+00:00",
@@ -15509,9 +16292,9 @@
   },
   {
    "pi": "정범석",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://drshrink.github.io/: ok.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:13+00:00",
    "checks": [
     {
@@ -15538,6 +16321,18 @@
      "url": null,
      "at": "2026-12-02T21:57:13+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://drshrink.github.io/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "201c294dc78415e18713e39884b0d8fc727d1fcb80daa1e68342214af22b6d43",
+     "name_quote": "gate Google Scholar Professor Bumseok Jeong is a professor at Graduate School of Medical Science and Engineering,",
+     "tie_quote": "ool of Medical Science and Engineering (GSMSE) of Korea Advanced Institute of Science and Engineering (KAIST) We, human being, observe",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -15546,15 +16341,41 @@
    "checked_at": "2026-12-02T21:57:13+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://drshrink.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "201c294dc78415e18713e39884b0d8fc727d1fcb80daa1e68342214af22b6d43",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://drshrink.github.io/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "201c294dc78415e18713e39884b0d8fc727d1fcb80daa1e68342214af22b6d43",
+     "name_quote": "gate Google Scholar Professor Bumseok Jeong is a professor at Graduate School of Medical Science and Engineering,",
+     "tie_quote": "ool of Medical Science and Engineering (GSMSE) of Korea Advanced Institute of Science and Engineering (KAIST) We, human being, observe",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (linked from an official KAIST listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "하우석",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:13+00:00",
@@ -15627,7 +16448,7 @@
   },
   {
    "pi": "Yongdae Kim",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:14+00:00",
@@ -16199,9 +17020,9 @@
   },
   {
    "pi": "Jihee Kim",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.kaist.ac.kr/people/faculty: ok.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:18+00:00",
    "checks": [
     {
@@ -16228,6 +17049,18 @@
      "url": null,
      "at": "2026-12-02T21:56:25+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jiheekim.net/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "e4b7751351c17cf07c6fab696a8f0a6e4137d58802a3a94e213338d1cfa0c617",
+     "name_quote": "Jihee Kim Home Publications Media Talks and Services econai@kaist Curriculum Vi",
+     "tie_quote": "Home Publications Media Talks and Services econai@kaist Curriculum Vitae Google Scholar Twitter jiheekim@kaist.ac.k",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (homepage link on the GSDS people listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -16236,11 +17069,37 @@
    "checked_at": "2026-12-02T21:56:24+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://jiheekim.net/",
+   "kind": "pi_homepage",
+   "sha256": "e4b7751351c17cf07c6fab696a8f0a6e4137d58802a3a94e213338d1cfa0c617",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jiheekim.net/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "e4b7751351c17cf07c6fab696a8f0a6e4137d58802a3a94e213338d1cfa0c617",
+     "name_quote": "Jihee Kim Home Publications Media Talks and Services econai@kaist Curriculum Vi",
+     "tie_quote": "Home Publications Media Talks and Services econai@kaist Curriculum Vitae Google Scholar Twitter jiheekim@kaist.ac.k",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (homepage link on the GSDS people listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (homepage link on the GSDS people listing: https://gsds.kaist.ac.kr/eng/people); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Andrea Bianchi",
@@ -16719,9 +17578,9 @@
   },
   {
    "pi": "Donghan Kim",
-   "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://sites.google.com/view/donghan-kim: ok; department_listing https://mathsci.kaist.ac.kr/home/en/math-people/professor/: ok; school_profile https://sites.google.com/view/donghan-kim: ok; school_profile https://sites.google.com/view/donghan-kim/home: ok; 1 further dated checks retained.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:22+00:00",
    "checks": [
     {
@@ -16776,6 +17635,18 @@
      "url": null,
      "at": "2026-12-03T01:13:09+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/donghan-kim/home",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "dae57b7c655d4097c5f6e33258a50fa21e5527a26cce204513d5579019c45325",
+     "name_quote": "in content Skip to navigation Donghan Kim Home CV (Short) Research Teaching Donghan Kim Home CV (Short) Researc",
+     "tie_quote": "y member of the Graduate School of AI for Math at KAIST. Before joining KAIST, I served as a Byrne Research Assista",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -16785,11 +17656,37 @@
    "checked_at": "2026-12-03T01:13:09+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/view/donghan-kim/home",
+   "kind": "pi_homepage",
+   "sha256": "dae57b7c655d4097c5f6e33258a50fa21e5527a26cce204513d5579019c45325",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/donghan-kim/home",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "dae57b7c655d4097c5f6e33258a50fa21e5527a26cce204513d5579019c45325",
+     "name_quote": "in content Skip to navigation Donghan Kim Home CV (Short) Research Teaching Donghan Kim Home CV (Short) Researc",
+     "tie_quote": "y member of the Graduate School of AI for Math at KAIST. Before joining KAIST, I served as a Byrne Research Assista",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from an official KAIST listing); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (linked from an official KAIST listing); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Kyung Ryul Park",
@@ -16909,9 +17806,9 @@
   },
   {
    "pi": "정재웅",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ee.kaist.ac.kr/professor-s1/?page=3: ok.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:24+00:00",
    "checks": [
     {
@@ -16938,6 +17835,18 @@
      "url": null,
      "at": "2026-12-02T21:56:30+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.jeongresearch.org/current",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "8d466e7b0a22a85efa9db5214e484648966be06d244461ab0b126654127c769d",
+     "name_quote": "ontact Principal Investigator Jae-Woong Jeong KAIST Endowed Chair Professor Professor of Electrical Engineering Bra",
+     "tie_quote": "be Contact Principal Investigator Jae-Woong Jeong KAIST Endowed Chair Professor Professor of Electrical Engineering",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website on the EE English profile (site https://www.jeongresearch.org/): https://ee.kaist.ac.kr/en/professor/15549/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -16946,17 +17855,43 @@
    "checked_at": "2026-12-02T21:56:28+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.jeongresearch.org/current",
+   "kind": "pi_homepage",
+   "sha256": "8d466e7b0a22a85efa9db5214e484648966be06d244461ab0b126654127c769d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.jeongresearch.org/current",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "8d466e7b0a22a85efa9db5214e484648966be06d244461ab0b126654127c769d",
+     "name_quote": "ontact Principal Investigator Jae-Woong Jeong KAIST Endowed Chair Professor Professor of Electrical Engineering Bra",
+     "tie_quote": "be Contact Principal Investigator Jae-Woong Jeong KAIST Endowed Chair Professor Professor of Electrical Engineering",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website on the EE English profile (site https://www.jeongresearch.org/): https://ee.kaist.ac.kr/en/professor/15549/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (Website on the EE English profile (site https://www.jeongresearch.org/): https://ee.kaist.ac.kr/en/professor/15549/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Kun-Pyo Lee",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.kaist.ac.kr/site/newsen/html/news/?GotoPage=1&mng_no=4790&mode=V&skey=prof&sval=KU: ok; school_profile https://www.kaist.ac.kr/site/newsen/html/news/?skey=prof&sval=Kun-pyo+Lee: ok.",
+   "reason_code": "site_at_other_institution",
+   "reason": "reviewed (claude-s3-kaist-1202, 2026-12-02): Departed PI (D-0104): PolyU announced in 2018 that Professor Kun-Pyo LEE was appointed Chair Professor of Industrial Design at PolyU Design from 27 December 2018, and his PolyU profile lists him as Swire Chair Professor of Design. The only dated KAIST evidence is the 2016-07 KAIST news article; no KAIST-era own site was found.",
    "audited_at": "2026-12-03T01:16:24+00:00",
    "checks": [
     {
@@ -16990,6 +17925,22 @@
      "url": null,
      "at": "2026-12-03T01:01:35+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.polyu.edu.hk/sd/news-and-events/news/2018/appointment-of-chair-professor-of-industrial-design-and-dean-of-school-of-design/",
+     "at": "2026-12-03T03:30:00+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "b12528a21a2f1013e4b80ec28c08f46bfa8d819c85ac127a0b96c148938fd5a0",
+     "quote": "Professor Kun-Pyo LEE has been appointed Chair Professor of Industrial Design at PolyU Design"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.polyu.edu.hk/sd/people/academic-staff/lee-kun-pyo/",
+     "at": "2026-12-03T03:30:00+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "8692f0b9954ff837aef10898d25895b81da9727821c664f293d2c2a29d5eb5b1",
+     "quote": "Kun-Pyo Lee Swire Chair Professor of Design"
     }
    ],
    "places_checked": [
@@ -17001,15 +17952,27 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Departed PI (D-0104): PolyU announced in 2018 that Professor Kun-Pyo LEE was appointed Chair Professor of Industrial Design at PolyU Design from 27 December 2018, and his PolyU profile lists him as Swire Chair Professor of Design. The only dated KAIST evidence is the 2016-07 KAIST news article; no KAIST-era own site was found.",
+   "review_sources": [
+    {
+     "url": "https://www.polyu.edu.hk/sd/news-and-events/news/2018/appointment-of-chair-professor-of-industrial-design-and-dean-of-school-of-design/",
+     "sha256": "b12528a21a2f1013e4b80ec28c08f46bfa8d819c85ac127a0b96c148938fd5a0",
+     "quote": "Professor Kun-Pyo LEE has been appointed Chair Professor of Industrial Design at PolyU Design"
+    },
+    {
+     "url": "https://www.polyu.edu.hk/sd/people/academic-staff/lee-kun-pyo/",
+     "sha256": "8692f0b9954ff837aef10898d25895b81da9727821c664f293d2c2a29d5eb5b1",
+     "quote": "Kun-Pyo Lee Swire Chair Professor of Design"
+    }
+   ]
   },
   {
    "pi": "Hyun Uk Kim",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cbe.kaist.ac.kr/boards/view/faculty/50/1/: ok; department_listing https://cbe.kaist.ac.kr/boards/lists/faculty/sc_category/1/: ok.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:24+00:00",
    "checks": [
     {
@@ -17043,6 +18006,18 @@
      "url": null,
      "at": "2026-12-02T22:12:52+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sbml.kaist.ac.kr/people",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "829fb5932f40e0ec914f7f3980a73f4cfe23078c5584d4e24a384fc0c1179971",
+     "name_quote": "ations Teaching SMESH Gallery Hyun Uk Kim Associate Professor Department of Chemical and Biomolecular Engineeri",
+     "tie_quote": "gineering Biology Department of AX, College of AI Korea Advanced Institute of Science and Technology (KAIST) Dr. Byung Tae Lee Postdoc",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website link on the CBE faculty profile (lab site https://sbml.kaist.ac.kr/): https://cbe.kaist.ac.kr/boards/view/faculty/50/1/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -17051,11 +18026,37 @@
    "checked_at": "2026-12-02T22:12:51+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sbml.kaist.ac.kr/people",
+   "kind": "lab_site",
+   "sha256": "829fb5932f40e0ec914f7f3980a73f4cfe23078c5584d4e24a384fc0c1179971",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sbml.kaist.ac.kr/people",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "829fb5932f40e0ec914f7f3980a73f4cfe23078c5584d4e24a384fc0c1179971",
+     "name_quote": "ations Teaching SMESH Gallery Hyun Uk Kim Associate Professor Department of Chemical and Biomolecular Engineeri",
+     "tie_quote": "gineering Biology Department of AX, College of AI Korea Advanced Institute of Science and Technology (KAIST) Dr. Byung Tae Lee Postdoc",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website link on the CBE faculty profile (lab site https://sbml.kaist.ac.kr/): https://cbe.kaist.ac.kr/boards/view/faculty/50/1/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (Website link on the CBE faculty profile (lab site https://sbml.kaist.ac.kr/): https://cbe.kaist.ac.kr/boards/view/faculty/50/1/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Chang Hee Lee",
@@ -17377,9 +18378,9 @@
   },
   {
    "pi": "Juho Lee",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://gsai.kaist.ac.kr/people/: ok_wayback.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:25+00:00",
    "checks": [
     {
@@ -17407,6 +18408,18 @@
      "url": null,
      "at": "2026-12-02T22:12:53+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://juho-lee.github.io/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "bb969ae47da158bd54baeac1b1e598f51878fb449a3c99082006e207d84eca73",
+     "name_quote": "Juho Lee Associate Professor, Kim Jaechul Graduate School of AI, KAIST Google",
+     "tie_quote": "ate Professor, Kim Jaechul Graduate School of AI, KAIST Google Scholar · GitHub · CV About Publications Activities",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20210123170315/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -17415,17 +18428,43 @@
    "checked_at": "2026-12-02T22:12:52+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://juho-lee.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "bb969ae47da158bd54baeac1b1e598f51878fb449a3c99082006e207d84eca73",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://juho-lee.github.io/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "bb969ae47da158bd54baeac1b1e598f51878fb449a3c99082006e207d84eca73",
+     "name_quote": "Juho Lee Associate Professor, Kim Jaechul Graduate School of AI, KAIST Google",
+     "tie_quote": "ate Professor, Kim Jaechul Graduate School of AI, KAIST Google Scholar · GitHub · CV About Publications Activities",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20210123170315/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20210123170315/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Edward Choi",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://gsai.kaist.ac.kr/people/: ok_wayback.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:25+00:00",
    "checks": [
     {
@@ -17453,6 +18492,18 @@
      "url": null,
      "at": "2026-12-02T21:57:02+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mp2893.com/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "3f6a17ca156e854baaa90a074ad82383b3e14d5402e0d9fa3d57c903d7caa366",
+     "name_quote": "Edward Choi's Lab Home Members Publications Projects Courses Edward Choi Associat",
+     "tie_quote": "ate Professor, Kim Jaechul Graduate School of AI, KAIST Google Scholar HuggingFace GitHub Research Interests: Medic",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20200227195835/http://gsai.kaist.ac.kr:80/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -17461,17 +18512,43 @@
    "checked_at": "2026-12-02T21:57:02+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://mp2893.com/",
+   "kind": "pi_homepage",
+   "sha256": "3f6a17ca156e854baaa90a074ad82383b3e14d5402e0d9fa3d57c903d7caa366",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mp2893.com/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "3f6a17ca156e854baaa90a074ad82383b3e14d5402e0d9fa3d57c903d7caa366",
+     "name_quote": "Edward Choi's Lab Home Members Publications Projects Courses Edward Choi Associat",
+     "tie_quote": "ate Professor, Kim Jaechul Graduate School of AI, KAIST Google Scholar HuggingFace GitHub Research Interests: Medic",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20200227195835/http://gsai.kaist.ac.kr:80/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20200227195835/http://gsai.kaist.ac.kr:80/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Se-Young Yun",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://gsai.kaist.ac.kr/people/: ok_wayback.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:25+00:00",
    "checks": [
     {
@@ -17499,6 +18576,18 @@
      "url": null,
      "at": "2026-12-02T22:12:54+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://fbsqkd.github.io/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "ad8dc7448667a81fe4116a319b800d1c4330b7339b21ea8dfbe6056f5b7b008f",
+     "name_quote": "Top Bio Publication Hi. I'm Se-Young Yun. I'm an associate professor of Graduate School of AI at KAIST and the",
+     "tie_quote": "n associate professor of Graduate School of AI at KAIST and the leader of OSI lab. Kindly visit our group homepage",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20191024022058/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -17507,17 +18596,43 @@
    "checked_at": "2026-12-02T22:12:53+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://fbsqkd.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "ad8dc7448667a81fe4116a319b800d1c4330b7339b21ea8dfbe6056f5b7b008f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://fbsqkd.github.io/",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "ad8dc7448667a81fe4116a319b800d1c4330b7339b21ea8dfbe6056f5b7b008f",
+     "name_quote": "Top Bio Publication Hi. I'm Se-Young Yun. I'm an associate professor of Graduate School of AI at KAIST and the",
+     "tie_quote": "n associate professor of Graduate School of AI at KAIST and the leader of OSI lab. Kindly visit our group homepage",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20191024022058/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20191024022058/http://gsai.kaist.ac.kr/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Steven Euijong Whang",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://gsai.kaist.ac.kr/people/: ok_wayback.",
+   "status": "found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T01:16:25+00:00",
    "checks": [
     {
@@ -17545,6 +18660,18 @@
      "url": null,
      "at": "2026-12-02T21:57:21+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/whanglab/professor",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "7bf68cbcc68e894d4b00653b17e842971cec14e8fbbea0d4652eae4a6a6dbb16",
+     "name_quote": "s Courses Talks Photos Videos Steven Euijong Whang Biography Steven E. Whang is a Tenured Associate Professor at KAIST E",
+     "tie_quote": "ontent Skip to navigation Data Intelligence Lab @ KAIST DI Lab News Professor Students Publications Projects Course",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from the GSAI people listing (http://stevenwhang.com redirects to the Data Intelligence Lab site)); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
     }
    ],
    "places_checked": [
@@ -17553,11 +18680,37 @@
    "checked_at": "2026-12-02T21:57:20+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/view/whanglab/professor",
+   "kind": "pi_homepage",
+   "sha256": "7bf68cbcc68e894d4b00653b17e842971cec14e8fbbea0d4652eae4a6a6dbb16",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/whanglab/professor",
+     "at": "2026-12-03T03:00:00+00:00",
+     "sha256": "7bf68cbcc68e894d4b00653b17e842971cec14e8fbbea0d4652eae4a6a6dbb16",
+     "name_quote": "s Courses Talks Photos Videos Steven Euijong Whang Biography Steven E. Whang is a Tenured Associate Professor at KAIST E",
+     "tie_quote": "ontent Skip to navigation Data Intelligence Lab @ KAIST DI Lab News Professor Students Publications Projects Course",
+     "reviewer": "claude-s3-kaist-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "An official KAIST page lists this site for the PI (linked from the GSAI people listing (http://stevenwhang.com redirects to the Data Intelligence Lab site)); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "An official KAIST page lists this site for the PI (linked from the GSAI people listing (http://stevenwhang.com redirects to the Data Intelligence Lab site)); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   }
  ]
 }
