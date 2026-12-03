@@ -6261,7 +6261,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T18:59:15+00:00",
+   "audited_at": "2026-12-02T07:20:24+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -6337,16 +6337,16 @@
      "sha256": "4cc474a2ef29a40a3faec1a25f446a44e75c36e5033bbef715fdccf65459a3d8"
     },
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "http://www.gujinwei.org",
-     "on": "https://www.cse.cuhk.edu.hk/people/faculty/jinwei-gu/",
-     "at": "2026-11-25T14:45:48+00:00",
-     "result": "listed",
-     "anchor": "",
-     "linked_url": "http://www.gujinwei.org",
-     "source_sha256": "1a3325be3dac3612d7115c8694143e57a4a95c696ab4b555a8f32fcc036eff06",
-     "source_capture_url": null,
-     "provenance": "recovered_from_cached_profile_html"
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "b5aea566a324e1c7285c84e2e61ebdd680a93d14ee461f564c429fc4ba806daf",
+     "name_quote": "JINWEI GU",
+     "tie_quote": "I am an associate professor at the Department of Computer Science and Engineering at the Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "D-0104: the live page presents him at NVIDIA (CUHK adjunct only), so the CUHK-era Wayback capture of 2023 of his own page is the one recorded."
     }
    ],
    "places_checked": [
@@ -6367,9 +6367,9 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "http://www.gujinwei.org/publications.html",
-   "found_via": "earlier_homepage_find",
-   "listed_on": "https://www.cse.cuhk.edu.hk/people/faculty/jinwei-gu/",
-   "sha256": "e1e8caec53b5803793b2506fc3fa2f4cec0bc3073decf0543e84844527e26939",
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "b5aea566a324e1c7285c84e2e61ebdd680a93d14ee461f564c429fc4ba806daf",
    "evidence": {
     "url": "http://www.gujinwei.org",
     "sha256": "e1e8caec53b5803793b2506fc3fa2f4cec0bc3073decf0543e84844527e26939",
@@ -6378,23 +6378,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "http://www.gujinwei.org",
-     "on": "https://www.cse.cuhk.edu.hk/people/faculty/jinwei-gu/",
-     "at": "2026-11-25T14:45:48+00:00",
-     "result": "listed",
-     "anchor": "",
-     "linked_url": "http://www.gujinwei.org",
-     "source_sha256": "1a3325be3dac3612d7115c8694143e57a4a95c696ab4b555a8f32fcc036eff06",
-     "source_capture_url": null,
-     "provenance": "recovered_from_cached_profile_html"
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "b5aea566a324e1c7285c84e2e61ebdd680a93d14ee461f564c429fc4ba806daf",
+     "name_quote": "JINWEI GU",
+     "tie_quote": "I am an associate professor at the Department of Computer Science and Engineering at the Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "D-0104: the live page presents him at NVIDIA (CUHK adjunct only), so the CUHK-era Wayback capture of 2023 of his own page is the one recorded."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "jinwei gu home full publication list jinwei gu principal research scientist senior mana"
+   "verified_by": "hand_review",
+   "verification_reason": "D-0104: the live page presents him at NVIDIA (CUHK adjunct only), so the CUHK-era Wayback capture of 2023 of his own page is the one recorded.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.gujinwei.org",
+    "rejected_url": null
+   },
+   "verification_quote": "JINWEI GU"
   },
   {
    "pi": "Sinno Jialin Pan",
@@ -7099,7 +7106,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-25T18:59:20+00:00",
+   "audited_at": "2026-12-02T07:20:29+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -7168,6 +7175,18 @@
      "result": "ok",
      "on": "https://ych133.github.io/",
      "sha256": "83d4f2af1ecc9c2a21f4110fd7d3a7fc8e08af89f36f071b32378ed4fadee4ec"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ych133.github.io/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "a1575b4b3a718757a062fc6f0b8233a3331c9956a325755bca0b347d71c9ec9c",
+     "name_quote": "Yu Cheng",
+     "tie_quote": "I am an Associate Professor in Computer Science and Engineering at the Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "D-0104: the live page now presents him as a Nanyang Associate Professor (NTU, CUHK adjunct), so the CUHK-era Wayback capture of 2024 of his own page is the one recorded."
     }
    ],
    "places_checked": [
@@ -7188,9 +7207,9 @@
    "people_page": "https://ych133.github.io/sitemap/",
    "alumni_page": null,
    "pubs_page": "https://ych133.github.io/publications/",
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "eb9b62a3bfaacd26f71d5c27c3cf6ba2e5ef3a463b0c3a6cc07a085b351b55b6",
+   "sha256": "a1575b4b3a718757a062fc6f0b8233a3331c9956a325755bca0b347d71c9ec9c",
    "evidence": {
     "url": "https://ych133.github.io/",
     "sha256": "eb9b62a3bfaacd26f71d5c27c3cf6ba2e5ef3a463b0c3a6cc07a085b351b55b6",
@@ -7199,20 +7218,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "dblp_person_url",
-     "url": "https://dblp.org/pid/96/3060-1",
-     "at": "2026-11-25T14:46:03+00:00",
-     "result": "listed",
-     "urls": [
-      "https://ych133.github.io/"
-     ]
+     "source": "web_search_reviewed",
+     "url": "https://ych133.github.io/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "a1575b4b3a718757a062fc6f0b8233a3331c9956a325755bca0b347d71c9ec9c",
+     "name_quote": "Yu Cheng",
+     "tie_quote": "I am an Associate Professor in Computer Science and Engineering at the Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "D-0104: the live page now presents him as a Nanyang Associate Professor (NTU, CUHK adjunct), so the CUHK-era Wayback capture of 2024 of his own page is the one recorded."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "about me yu cheng you are using an outdated browser please upgrade your browser to improve y"
+   "verified_by": "hand_review",
+   "verification_reason": "D-0104: the live page now presents him as a Nanyang Associate Professor (NTU, CUHK adjunct), so the CUHK-era Wayback capture of 2024 of his own page is the one recorded.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://ych133.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "Yu Cheng"
   },
   {
    "pi": "Shaohua Li",
@@ -10958,9 +10987,9 @@
   {
    "pi": "Raymond W. Yeung",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; dblp_person_url https://dblp.org/pid/89/2937: listed; orcid_researcher_urls https://orcid.org/0000-0001-7386-4027/person.json: no_urls.",
-   "audited_at": "2026-11-25T18:59:30+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-02T07:20:40+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -10990,6 +11019,18 @@
      "at": "2026-11-25T16:09:59+00:00",
      "result": "no_urls",
      "sha256": "bbb79dfb3d0583c4b86020def32793b67e6dd7af4b129f162336fd191ef1bba1"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.ie.cuhk.edu.hk/faculty/raymond2/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "f9e7b34efb5eee162d31e96ec91affad79ada5a74db47627065cf966790feade",
+     "name_quote": "YEUNG Wai Ho, Raymond",
+     "tie_quote": "Department of Information Engineering, The Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "His IE profile (http://www.ie.cuhk.edu.hk/people/raymond.shtml) links his own extended page on the department server (CV, publications, galleries); a department-hosted personal page counts."
     }
    ],
    "places_checked": [
@@ -11000,17 +11041,43 @@
    "checked_at": "2026-11-25T16:09:59+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.ie.cuhk.edu.hk/faculty/raymond2/",
+   "kind": "lab_site",
+   "sha256": "f9e7b34efb5eee162d31e96ec91affad79ada5a74db47627065cf966790feade",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.ie.cuhk.edu.hk/faculty/raymond2/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "f9e7b34efb5eee162d31e96ec91affad79ada5a74db47627065cf966790feade",
+     "name_quote": "YEUNG Wai Ho, Raymond",
+     "tie_quote": "Department of Information Engineering, The Chinese University of Hong Kong",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "His IE profile (http://www.ie.cuhk.edu.hk/people/raymond.shtml) links his own extended page on the department server (CV, publications, galleries); a department-hosted personal page counts."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His IE profile (http://www.ie.cuhk.edu.hk/people/raymond.shtml) links his own extended page on the department server (CV, publications, galleries); a department-hosted personal page counts.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Ruxu Du",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T07:20:40+00:00",
    "checks": [
     {
@@ -11070,7 +11137,7 @@
    "students_page_status": "page_not_captured",
    "papers_page_status": "no_pubs_page",
    "url": "http://www.ipe.cuhk.edu.hk/CV.html",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "http://www.ipe.cuhk.edu.hk/CV.html",
    "alumni_page": null,
    "pubs_page": null,
@@ -11438,9 +11505,9 @@
   {
    "pi": "Tat-Ming Lok",
    "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok; department_listing_link http://www.ie.cuhk.edu.hk/people/lok.shtml: listed; department_listing_link http://www.ie.cuhk.edu.hk/people/lok.shtml: listed; school_profile http://www.ie.cuhk.edu.hk/people/lok.shtml: ok; 3 further dated checks retained.",
-   "audited_at": "2026-11-25T18:59:32+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:20:42+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -11508,6 +11575,18 @@
      "result": "http_403",
      "via": "school_profile_link",
      "sha256": "5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://staff.ie.cuhk.edu.hk/~tmlok/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "cc5d5d73969b642194ec3362fb6f95e09ac851dadf5916fd19a315c4ec3f6019",
+     "name_quote": "Prof. Tat M. Lok",
+     "tie_quote": "Associate Professor BSc (CUHK)",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "His own page on the IE staff server, linked by the IE profile; the live host answers 403, so the Wayback capture of 2022-05-16 is read."
     }
    ],
    "places_checked": [
@@ -11521,11 +11600,37 @@
    "checked_at": "2026-11-25T16:10:14+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://staff.ie.cuhk.edu.hk/~tmlok/",
+   "kind": "pi_homepage",
+   "sha256": "cc5d5d73969b642194ec3362fb6f95e09ac851dadf5916fd19a315c4ec3f6019",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://staff.ie.cuhk.edu.hk/~tmlok/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "cc5d5d73969b642194ec3362fb6f95e09ac851dadf5916fd19a315c4ec3f6019",
+     "name_quote": "Prof. Tat M. Lok",
+     "tie_quote": "Associate Professor BSc (CUHK)",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "His own page on the IE staff server, linked by the IE profile; the live host answers 403, so the Wayback capture of 2022-05-16 is read."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own page on the IE staff server, linked by the IE profile; the live host answers 403, so the Wayback capture of 2022-05-16 is read.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_dead_no_wayback",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Thierry Blu",
@@ -15203,9 +15308,9 @@
   {
    "pi": "Sze Yiu Chau",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.erg.cuhk.edu.hk/erg/FacultyMembers: ok.",
-   "audited_at": "2026-11-25T18:59:55+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-02T07:21:11+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -15231,6 +15336,18 @@
      "url": "https://openalex.org/A5062969921",
      "at": "2026-11-25T16:13:57+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://szeyiuchau.github.io/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "563704225c4bd2b3ea75beb80388f1800125522f715a3b00003679236ec110d9",
+     "name_quote": "Sze Yiu Chau",
+     "tie_quote": "I am now an Assistant Professor at the Department of Information Engineering, The Chinese University of Hong Kong (CUHK)",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "D-0104: he has since left CUHK (the IE profile lists him as adjunct; the live page says he moved to Simon Fraser). The Wayback capture of 2021 of the Website linked by the IE profile is his own CUHK-era page."
     }
    ],
    "places_checked": [
@@ -15239,11 +15356,37 @@
    "checked_at": "2026-11-25T16:13:54+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://szeyiuchau.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "563704225c4bd2b3ea75beb80388f1800125522f715a3b00003679236ec110d9",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://szeyiuchau.github.io/",
+     "at": "2026-12-02T20:00:00+00:00",
+     "sha256": "563704225c4bd2b3ea75beb80388f1800125522f715a3b00003679236ec110d9",
+     "name_quote": "Sze Yiu Chau",
+     "tie_quote": "I am now an Assistant Professor at the Department of Information Engineering, The Chinese University of Hong Kong (CUHK)",
+     "reviewer": "claude-s3-cuhk-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "D-0104: he has since left CUHK (the IE profile lists him as adjunct; the live page says he moved to Simon Fraser). The Wayback capture of 2021 of the Website linked by the IE profile is his own CUHK-era page."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "D-0104: he has since left CUHK (the IE profile lists him as adjunct; the live page says he moved to Simon Fraser). The Wayback capture of 2021 of the Website linked by the IE profile is his own CUHK-era page.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Xuefeng Gao",
