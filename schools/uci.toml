@@ -113,22 +113,32 @@ foreign_title_exception = false
 listing_continuity = false
 
 # Departments. ICS (Donald Bren School) holds three departments whose own sites (ics.uci.edu, *.ics.uci.edu) are use = none (ClaudeBot disallowed): their roster is the UCI General
-# Catalogue faculty list (catalogue.uci.edu/faculty/, one dated Wayback capture per year, each entry printed "Rank of Department; Department2"), filtered per department by title.
+# Catalogue. Its school page (catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/, Wayback captures 2016-2026) prints the school's faculty, each entry "Rank of Dept; Dept2",
+# and the all-campus list (catalogue.uci.edu/faculty/, captured 2020H2-2026) fills half-years the school page lacks. One format (uci_catalogue_faculty) reads every era; a slot's
+# title_filter selects the department by its printed name. EECS (a combined department in the Henry Samueli School of Engineering) has its own catalogue department page.
 [[departments]]
 code = "CS"
 name = "Computer Science"
 unit = "Donald Bren School of Information and Computer Sciences"
-title_match = '(?<!engineering and )computer science'
+title_match = '(?<!engineering and )computer science(?!s)'
 coverage = "full"
-url = "https://catalogue.uci.edu/faculty/"
+url = "https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/"
   [[departments.listings]]
-  slot = "CS faculty (catalogue)"
+  slot = "CS faculty (ICS catalogue page)"
+  kind = "main"
+  url = "catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/"
+  from = "20160101"
+  to = "20261231"
+  format = "uci_catalogue_faculty"
+  title_filter = '(?<!engineering and )computer science(?!s)'
+  [[departments.listings]]
+  slot = "CS faculty (all-campus catalogue list)"
   kind = "main"
   url = "catalogue.uci.edu/faculty/"
   from = "20160101"
   to = "20261231"
-  format = ""
-  title_filter = '(?<!engineering and )computer science'
+  format = "uci_catalogue_faculty"
+  title_filter = '(?<!engineering and )computer science(?!s)'
 
 [[departments]]
 code = "INF"
@@ -136,53 +146,96 @@ name = "Informatics"
 unit = "Donald Bren School of Information and Computer Sciences"
 title_match = 'informatics'
 coverage = "full"
-url = "https://catalogue.uci.edu/faculty/"
+url = "https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/"
   [[departments.listings]]
-  slot = "INF faculty (catalogue)"
+  slot = "INF faculty (ICS catalogue page)"
+  kind = "main"
+  url = "catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/"
+  from = "20160101"
+  to = "20261231"
+  format = "uci_catalogue_faculty"
+  title_filter = 'informatics'
+  [[departments.listings]]
+  slot = "INF faculty (all-campus catalogue list)"
   kind = "main"
   url = "catalogue.uci.edu/faculty/"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "uci_catalogue_faculty"
   title_filter = 'informatics'
 
 [[departments]]
 code = "STAT"
 name = "Statistics"
 unit = "Donald Bren School of Information and Computer Sciences"
-title_match = 'statistics'
+title_match = '\bstatistics\b'
 coverage = "full"
-url = "https://catalogue.uci.edu/faculty/"
+url = "https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/"
   [[departments.listings]]
-  slot = "STAT faculty (catalogue)"
+  slot = "STAT faculty (ICS catalogue page)"
+  kind = "main"
+  url = "catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/"
+  from = "20160101"
+  to = "20261231"
+  format = "uci_catalogue_faculty"
+  title_filter = '\bstatistics\b'
+  [[departments.listings]]
+  slot = "STAT faculty (all-campus catalogue list)"
   kind = "main"
   url = "catalogue.uci.edu/faculty/"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "uci_catalogue_faculty"
   title_filter = '\bstatistics\b'
 
 [[departments]]
 code = "EECS"
 name = "Electrical Engineering and Computer Science"
 unit = "Henry Samueli School of Engineering"
-title_match = 'electrical engineering and computer science|electrical engineering|computer engineering'
+title_match = 'electrical engineering and computer science'
 coverage = "full"
 url = "https://engineering.uci.edu/dept/eecs/people/faculty.php"
   [[departments.listings]]
-  slot = "EECS faculty (catalogue)"
+  slot = "EECS faculty (EECS catalogue page)"
+  kind = "main"
+  url = "catalogue.uci.edu/thehenrysamuelischoolofengineering/departmentofelectricalengineeringandcomputerscience/"
+  from = "20160101"
+  to = "20261231"
+  format = "uci_catalogue_faculty"
+  title_filter = 'electrical engineering and computer science'
+  [[departments.listings]]
+  slot = "EECS faculty (all-campus catalogue list)"
   kind = "main"
   url = "catalogue.uci.edu/faculty/"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "uci_catalogue_faculty"
   title_filter = 'electrical engineering and computer science'
 
-[[affiliated_units]]
+# Mathematics (School of Physical Sciences): affiliated, a listed member counts when computing is the object or method of the research (stage 2).
+[[departments]]
 code = "MATH"
 name = "Mathematics"
-url = "https://catalogue.uci.edu/faculty/"
-listings = ["catalogue.uci.edu/faculty/"]
+unit = "School of Physical Sciences"
+title_match = '\bmathematics\b'
+coverage = "affiliated"
+url = "https://catalogue.uci.edu/schoolofphysicalsciences/"
+  [[departments.listings]]
+  slot = "MATH faculty (Physical Sciences catalogue page)"
+  kind = "main"
+  url = "catalogue.uci.edu/schoolofphysicalsciences/"
+  from = "20160101"
+  to = "20261231"
+  format = "uci_catalogue_faculty"
+  title_filter = '\bmathematics\b'
+  [[departments.listings]]
+  slot = "MATH faculty (all-campus catalogue list)"
+  kind = "main"
+  url = "catalogue.uci.edu/faculty/"
+  from = "20160101"
+  to = "20261231"
+  format = "uci_catalogue_faculty"
+  title_filter = '\bmathematics\b'
 
 [thesis]
 kind = "none"
