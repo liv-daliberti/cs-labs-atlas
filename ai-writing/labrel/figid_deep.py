@@ -460,8 +460,51 @@ def cmd_q5(a):
     save('q5', dict(labs=50, papers=int(len(g)), chance_top1=0.02, chance_top5=0.1, spaces=res))
 
 
+def cmd_q6b(a):
+    """The abstract / whole-paper E2 series with FIXED-size yearly pools (N random single-lab papers per year, DRAWS pools), distance to the 10 nearest papers of
+    OTHER labs in the pool, next to the stored growing-pool d_field. Needs the 40-school embedding store (asserted)."""
+    import os
+
+    import labrel as LR
+    assert os.environ.get('CS_ATLAS_EMBEDDINGS', '').endswith('ai40-20261130/emb') and os.environ.get('CS_ATLAS_AI_SCHOOLS') == 'all', 'set the 40-school store'
+    df = LR.papers()
+    df = df[df['labs'].map(len) == 1].reset_index(drop=True)
+    df['lab'] = df['labs'].map(lambda v: v[0])
+    rng = np.random.default_rng(20261214)
+    N, K, DRAWS = 15000, 10, 3
+    res = {}
+    for name in ('abs:specter2_proximity', 'ft_specter2'):
+        idx, V = LR.space(name, df)
+        assert len(idx) > 100000, len(idx)
+        sub = df.iloc[idx].reset_index(drop=True)
+        res[name] = {}
+        for y in range(2016, 2026):
+            g = np.nonzero((sub['year'] == y).to_numpy())[0]
+            if len(g) < N:
+                log(skip=y, n=len(g), space=name)
+                continue
+            vals = []
+            for _ in range(DRAWS):
+                pick = rng.choice(g, N, replace=False)
+                Z = V[pick]
+                labs = pd.factorize(sub.loc[pick, 'lab'])[0]
+                acc = np.empty(N, np.float32)
+                for s0 in range(0, N, 3000):
+                    Sm = Z[s0:s0 + 3000] @ Z.T
+                    Sm[labs[s0:s0 + 3000, None] == labs[None, :]] = -9
+                    top = -np.partition(-Sm, K, axis=1)[:, :K]
+                    acc[s0:s0 + 3000] = 1 - top.mean(1)
+                vals.append(float(acc.mean()))
+            res[name][y] = dict(mean=float(np.mean(vals)), sd=float(np.std(vals)), n_year=int(len(g)))
+            log(space=name, year=y, **res[name][y])
+    d = pd.read_parquet(LR.OUT / 'measures_abs_specter2_proximity.parquet', columns=['year', 'd_field'])
+    res['stored_growing_pool_abs_d_field'] = {int(y): float(v) for y, v in d.groupby('year')['d_field'].mean().items()}
+    res['pool'] = N
+    save('q6b', res)
+
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['q1', 'q23', 'q4', 'q5', 'q6'])
+    ap.add_argument('cmd', choices=['q1', 'q23', 'q4', 'q5', 'q6', 'q6b'])
     a = ap.parse_args()
-    {'q1': cmd_q1, 'q23': cmd_q23, 'q4': cmd_q4, 'q5': cmd_q5, 'q6': cmd_q6}[a.cmd](a)
+    {'q1': cmd_q1, 'q23': cmd_q23, 'q4': cmd_q4, 'q5': cmd_q5, 'q6': cmd_q6, 'q6b': cmd_q6b}[a.cmd](a)

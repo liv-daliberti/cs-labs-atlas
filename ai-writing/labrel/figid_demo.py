@@ -25,7 +25,7 @@ import figid_fig as G  # noqa: E402
 SITE = F.OUT / 'site'
 ND = {'cc-by-nd', 'cc-by-nc-nd'}
 GROUP = 8
-NDEMO_PER_GROUP = 9
+NDEMO_PER_GROUP = 12
 EARLY, LATE = range(2016, 2020), range(2021, 2026)
 
 
@@ -71,19 +71,31 @@ def cv_proba(Z, y, comp, nclass, folds=5, C=10.0, seed=1):
 
 
 def names(labs):
-    out, sch = {}, {}
-    for s in sorted({l.split('::')[0] for l in labs}):
-        d = json.loads((Path(P.school_dir(s)) / 'school.json').read_text())
-        sch[s] = d['name']
+    """lab and school display names as the site shows them (site/atlas/data/cs-pi-labs, read only); school name from school.json when present."""
+    import gzip
+    root = Path(P.SITE_DATA) / 'cs-pi-labs'
+    sch, lab_name = {}, {}
+    for f in sorted(root.glob('*.json.gz')):
+        d = json.loads(gzip.open(f, 'rt').read())
+        nm = ' '.join(w if w in ('of', 'and', 'the', 'at', 'in') else w.capitalize() for w in d['id'].split('-'))
+        for l in d['labs']:
+            s = (l.get('hierarchy') or {}).get('school')
+            if s:
+                sch.setdefault(s, nm)
+                if l.get('pi'):
+                    lab_name.setdefault((s, l['pi'] if isinstance(l['pi'], str) else str(l['pi'])), l['name'])
+    out = {}
     for l in labs:
         s, pi = l.split('::', 1)
-        out[l] = dict(lab_key=l, lab=f'{pi} research group', pi=pi, school=sch[s], school_id=s)
+        sj = Path(P.school_dir(s)) / 'school.json'
+        school = json.loads(sj.read_text())['name'] if sj.exists() else sch.get(s, {'gatech': 'Georgia Institute of Technology'}.get(s, s))
+        out[l] = dict(lab_key=l, lab=lab_name.get((s, pi), f'{pi} research group'), pi=pi, school=school, school_id=s)
     return out
 
 
 def figure_choice(df, E, lab_cent, k, lab, n, rng, prefer_centroid=False):
     """up to n figure rows of paper k: text-free crops with a usable size; largest page share first (demo) or closest to the lab centroid (gallery)."""
-    f = df[(df['k'] == k) & (df['caps'] == 0) & (df['paras'] == 0) & (df['words'] <= 60) & (df['page_share'] >= 0.03)]
+    f = df[(df['k'] == k) & (df['caps'] == 0) & (df['paras'] == 0) & (df['words'] <= 40) & (df['page_share'] >= 0.03) & (df['type'] != 'table_text')]
     if len(f) == 0:
         return []
     if prefer_centroid:
@@ -99,12 +111,14 @@ def cmd_plan(a):
     SITE.mkdir(parents=True, exist_ok=True)
     rng = np.random.default_rng(20261212)
     df, er, ec = G.load_fig()
+    tn = json.loads((F.OUT / 'deep' / 'types.json').read_text())
+    df['type'] = [tn[str(c)] for c in np.load(F.OUT / 'deep' / 'fig_cluster.npy')]
     sub, X = G.base_sub()
     kk, M = G.paper_means(df, ec)
     sub, X2 = G.with_space(sub, X, 'imgc', kk, M, other=())
     Z = X2['imgc']
     sub['comp'] = components(sub)
-    nfig = df[(df['caps'] == 0) & (df['paras'] == 0) & (df['words'] <= 60) & (df['page_share'] >= 0.03)].groupby('k').size()
+    nfig = df[(df['caps'] == 0) & (df['paras'] == 0) & (df['words'] <= 40) & (df['page_share'] >= 0.03) & (df['type'] != 'table_text')].groupby('k').size()
     sub['usable_figs'] = sub['k'].map(nfig).fillna(0).astype(int)
     pdfmap = pd.read_parquet(F.OUT / 'sample.parquet').set_index('k')['pdf'].to_dict()
     sub['pdf'] = sub['k'].map(pdfmap)
@@ -120,26 +134,33 @@ def cmd_plan(a):
     cands = []
     for sf, g in by_sf:
         c = g.groupby('lab').size()
-        labs = c[c >= 12].index
-        lic = g[g['lic_ok'] & g['lab'].isin(labs)].groupby('lab').size()
-        lic = lic[lic >= 3].sort_values(ascending=False)
+        labs = c[c >= 10].index
+        lic = g[g['lic_ok'] & g['lab'].isin(labs)].groupby('lab').size().rename('nl').to_frame().join(c.rename('np')).sort_values('np', ascending=False)['nl']
+        lic = lic[lic >= 2]
         if len(lic) >= 6:
             cands.append((sf, lic))
     cands.sort(key=lambda t: -len(t[1]))
-    for sf, lic in cands[:7]:
-        pick, per_school = [], {}
-        for lab in lic.index:
-            sc_ = lab.split('::')[0]
-            if per_school.get(sc_, 0) < 2:
-                pick.append(lab)
-                per_school[sc_] = per_school.get(sc_, 0) + 1
-            if len(pick) == GROUP:
+    plans = []
+    for sf, lic in cands:
+        rest = list(lic.index)
+        while len(rest) >= 6 and len([p_ for p_ in plans if p_[0] == sf]) < 2:
+            pick, per_school = [], {}
+            for lab in list(rest):
+                sc_ = lab.split('::')[0]
+                if per_school.get(sc_, 0) < 2:
+                    pick.append(lab)
+                    per_school[sc_] = per_school.get(sc_, 0) + 1
+                if len(pick) == GROUP:
+                    break
+            if len(pick) < 6:
                 break
-        if len(pick) < 6:
-            continue
+            plans.append((sf, pick))
+            rest = [x for x in rest if x not in pick]
+    log(planned_groups=len(plans))
+    for sf, pick in plans[:8]:
         g = sub[(sub['subfield'] == sf) & sub['lab'].isin(pick)]
         yv = pd.Categorical(g['lab'], categories=pick).codes
-        pr = cv_proba(Z[g.index.to_numpy()], yv, g['comp'].to_numpy(), len(pick))
+        pr = cv_proba(Z[g.index.to_numpy()], yv, g['comp'].to_numpy(), len(pick), C=100.0)
         acc = float((pr.argmax(1) == yv).mean())
         log(subfield=sf, labs=len(pick), papers=len(g), top1=round(acc, 3), chance=round(1 / len(pick), 3))
         groups.append(dict(subfield=sf, labs=pick, papers=int(len(g)), top1=acc, chance=1 / len(pick)))
@@ -157,20 +178,35 @@ def cmd_plan(a):
             demo.append(dict(k=r.k, group=sf, year=int(r.year), true_lab=r.lab, top5=[dict(lab=pick[i], p=round(float(p[i]), 4)) for i in order],
                              correct=bool(pick[int(order[0])] == r.lab), rank_of_true=int(np.argsort(np.argsort(-p))[pick.index(r.lab)] + 1),
                              license=r.license, source_url=r.source_url, title=r.title_r, pdf=r.pdf, sha256=r.sha256, fig_idx=[int(i) for i in figs['idx']] if len(figs) else []))
-    # ---- gallery: large probe across labs with >= 25 sample papers
+    # ---- gallery: nearest-centroid margin (own lab centroid without papers sharing an author, minus best other lab), labs with >= 10 sample papers
     cnt = sub.groupby('lab').size()
-    big = cnt[cnt >= 25].index
-    g = sub[sub['lab'].isin(big)]
-    yv = pd.Categorical(g['lab'], categories=big).codes
-    pr = cv_proba(Z[g.index.to_numpy()], yv, g['comp'].to_numpy(), len(big), C=10.0)
-    ptrue = pr[np.arange(len(g)), yv]
-    g = g.assign(ptrue=ptrue, top1=(pr.argmax(1) == yv))
-    log(gallery_labs=len(big), top1=round(float(g['top1'].mean()), 3), chance=round(1 / len(big), 3))
-    cand = g[g['lic_ok']]
+    big = cnt[cnt >= 10].index
+    g = sub[sub['lab'].isin(big)].copy()
+    S_ = {l: Z[h.index.to_numpy()].sum(0) for l, h in g.groupby('lab')}
+    labs_ = list(S_)
+    C_ = np.stack([S_[l] / np.linalg.norm(S_[l]) for l in labs_])
+    li = {l: i for i, l in enumerate(labs_)}
+    marg = pd.Series(np.nan, index=g.index)
+    for l, h in g.groupby('lab'):
+        ii = h.index.to_numpy()
+        au = h['authors_x'].tolist()
+        for a_, i in enumerate(ii):
+            sh = [ii[b_] for b_ in range(len(ii)) if b_ == a_ or (au[a_] & au[b_])]
+            own = S_[l] - Z[sh].sum(0)
+            if len(sh) >= len(ii) or np.linalg.norm(own) == 0:
+                continue
+            sims = C_ @ Z[i]
+            sims[li[l]] = -9
+            marg[i] = Z[i] @ (own / np.linalg.norm(own)) - sims.max()
+    g['ptrue'] = marg
+    g['top1'] = marg > 0
+    log(gallery_labs=len(big), margin_top1=round(float(g['top1'].mean()), 3))
+    labtop = g.groupby('lab')['top1'].mean()
+    cand = g[g['lic_ok'] & g['ptrue'].notna() & g['lab'].map(labtop).ge(0.10)]
     gal = []
     for lab, h in cand.groupby('lab'):
         e, l = h[h['year'].isin(list(EARLY))], h[h['year'].isin(list(LATE))]
-        if len(e) >= 3 and len(l) >= 3:
+        if len(e) >= 2 and len(l) >= 2:
             gal.append((lab, float(pd.concat([e.nlargest(4, 'ptrue'), l.nlargest(4, 'ptrue')])['ptrue'].mean()), h))
     gal.sort(key=lambda t: -t[1])
     chosen_labs, used_sf, used_sc = [], {}, {}
@@ -189,11 +225,15 @@ def cmd_plan(a):
         items = []
         for per, yrs in (('early', EARLY), ('late', LATE)):
             hh = h[h['year'].isin(list(yrs))].nlargest(4, 'ptrue')
-            for r in hh.itertuples():
-                f = figure_choice(df, ec, lab_cent, r.k, lab, 1, rng, prefer_centroid=True)
-                if len(f):
-                    items.append(dict(period=per, k=r.k, year=int(r.year), idx=int(f['idx'].iloc[0]), p_true=round(float(r.ptrue), 4), license=r.license, source_url=r.source_url,
-                                      title=r.title_r, pdf=r.pdf, sha256=r.sha256))
+            for rank in (1, 2):
+                for r in hh.itertuples():
+                    if sum(1 for x in items if x['period'] == per) >= 4:
+                        break
+                    f = figure_choice(df, ec, lab_cent, r.k, lab, rank, rng, prefer_centroid=True)
+                    if len(f) >= rank:
+                        idx = int(f['idx'].iloc[rank - 1])
+                        items.append(dict(period=per, k=r.k, year=int(r.year), idx=idx, p_true=round(float(r.ptrue), 4), license=r.license, source_url=r.source_url,
+                                          title=r.title_r, pdf=r.pdf, sha256=r.sha256))
         gallery.append(dict(lab=lab, mean_p_true=sc_, items=items, lab_top1=float(g.loc[g['lab'] == lab, 'top1'].mean())))
     for d in demo:
         for i in d['fig_idx']:
@@ -250,7 +290,7 @@ def cmd_build(a):
             if n in written:
                 its.append(dict(period=it['period'], year=it['year'], file=f'thumbs/{n}.webp', w=written[n]['w'], h=written[n]['h'], p_true=it['p_true'], title=it['title'],
                                 license=it['license'], source_url=it['source_url']))
-        gal.append(dict(**nm[gl['lab']], lab_key=gl['lab'], mean_p_true_selected=gl['mean_p_true'], lab_top1_heldout=gl['lab_top1'], items=its))
+        gal.append(dict(**nm[gl['lab']], mean_p_true_selected=gl['mean_p_true'], lab_top1_heldout=gl['lab_top1'], items=its))
     (SITE / 'gallery.json').write_text(json.dumps(dict(note='Selected by the probe held-out probability of the true lab, not by eye. Same licence rules.', labs=gal), indent=1))
     log(demo=len(demo), gallery=[(g['lab_key'], len(g['items'])) for g in gal])
 
