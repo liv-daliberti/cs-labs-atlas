@@ -99,13 +99,18 @@ def api(path, max_wait):
             STATE['remaining'] = int(hd.get('X-RateLimit-Remaining')); STATE['reset'] = int(hd.get('X-RateLimit-Reset'))
         except (TypeError, ValueError):
             pass
-        if code in (403, 429):        # secondary limit or primary exhausted: honour Retry-After, else back off
+        if code in (403, 429):        # a rate limit (primary or secondary) is backed off; any other 403 (blocked / too-large repository) is a result
+            try:
+                msg = str((json.loads(body) or {}).get('message', '')).lower()
+            except ValueError:
+                msg = ''
             ra = hd.get('Retry-After')
-            if STATE['remaining'] == 0:
-                time.sleep(max(STATE['reset'] - time.time(), 0) + 5); STATE['remaining'] = None
-            else:
-                time.sleep(int(ra) + 5 if ra and ra.isdigit() else 120 * (attempt + 1))
-            continue
+            if STATE['remaining'] == 0 or ra or 'rate limit' in msg or 'abuse' in msg or code == 429:
+                if STATE['remaining'] == 0:
+                    time.sleep(max(STATE['reset'] - time.time(), 0) + 5); STATE['remaining'] = None
+                else:
+                    time.sleep(int(ra) + 5 if ra and ra.isdigit() else 120 * (attempt + 1))
+                continue
         return code, (json.loads(body) if body else None), hd
     raise Stop('repeated rate-limit or network errors')
 
@@ -126,7 +131,7 @@ def one(db, owner, repo, cutoff, max_wait):
     code, js, hd = call(f'{base}/commits?until={cutoff}T23:59:59Z&per_page=1')
     flag = 0
     if code != 200:
-        status = {404: 'gone', 451: 'blocked', 409: 'empty'}.get(code, f'http{code}')
+        status = {404: 'gone', 451: 'blocked', 403: 'blocked', 409: 'empty'}.get(code, f'http{code}')
         db.execute('insert or replace into fetch values (?,?,?,?,?,?,?,?,?,?)', ('github.com', owner, repo, status, None, None, cutoff, 0, '[]', time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())))
         return
     if not js:       # nothing that old: the earliest commit (last page of the one-per-page listing)
