@@ -64,3 +64,9 @@ def test_era_c_people_profiles_keep_academic_titles_only():
     assert [(r['name_listed'], r['titles']) for r in rows] == [
         ('Mark Giesbrecht', ['Professor and Dean, Faculty of Mathematics']), ('Khuzaima Daudjee', ['Professor'])]
     assert F.parse(ERA_C)[0] == 'uwaterloo_people_profiles'
+
+
+def test_lab_instructors_and_coordinators_are_not_faculty():
+    card = ('<div class="custom-listing-page clearfix"><h2 class="anchor-name"><a href="/x">A B</a></h2>'
+            '<div class="field-name-field-profile-title"><div class="field-item even">Lab Instructor/Hardware Specialist</div></div></div>')
+    assert F.uwaterloo_people_profiles(card) == []

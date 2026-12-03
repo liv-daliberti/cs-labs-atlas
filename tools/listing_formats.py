@@ -4896,7 +4896,7 @@ def _uw_contacts(h, title_sel):
         group = ' '.join(g.get_text(' ', strip=True).split()) if g is not None else None
         if not name or not (_UW_FACULTY_TITLE.search(title) or (group and _UW_FACULTY_TITLE.search(group))):
             continue
-        if re.search(r'post[\s-]*doc|visitor|technical|administrative', title + ' ' + (group or ''), re.I) and not re.search(r'professor|lecturer', title, re.I):
+        if re.search(r'post[\s-]*doc|visitor|technical|administrative|specialist|laborator|lab\s+instructor|coordinator', title + ' ' + (group or ''), re.I) and not re.search(r'professor|lecturer', title, re.I):
             continue
         out.append(dict(name_listed=name, titles=[title or group], homepage=None, division=group, profile=a.get('href')))
     return out
@@ -4936,7 +4936,7 @@ def uwaterloo_contacts_cards(h):
         title = ' '.join(p.get_text(' ', strip=True).split()) if p is not None else ''
         if not name or not title or not _UW_FACULTY_TITLE.search(title):
             continue
-        if re.search(r'post[\s-]*doc|visitor|technical|administrative', title, re.I) and not re.search(r'professor|lecturer', title, re.I):
+        if re.search(r'post[\s-]*doc|visitor|technical|administrative|specialist|laborator|lab\s+instructor|coordinator', title, re.I) and not re.search(r'professor|lecturer', title, re.I):
             continue
         out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=a.get('href')))
     return out
@@ -4960,6 +4960,8 @@ def uwaterloo_people_profiles(h):
         name = ' '.join(a.get_text(' ', strip=True).split())
         title = ' '.join(t.get_text(' ', strip=True).split()) if t is not None else ''
         if name and title and _UW_FACULTY_TITLE.search(title):
+            if re.search(r'specialist|laborator|lab\s+instructor|coordinator|technical|administrative', title, re.I) and not re.search(r'professor|lecturer', title, re.I):
+                continue
             out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=a.get('href')))
     return out
 
