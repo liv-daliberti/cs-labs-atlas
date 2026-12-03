@@ -79,6 +79,10 @@ def measure_native(key, gates, out_dir):
     assert not changed, (key, 'native inputs changed during measurement', changed)
     return dict(status='measured', pis=len(pis), pis_with_students=ns, pis_with_papers=np,
                 student_percent=100 * ns / len(pis), paper_percent=100 * np / len(pis),
+                inputs_changed_during_read=changed,
+                pis_student_count_agrees=ns == sum(pi.get('counts', {}).get('students', 0) > 0 for pi in pis),
+                stored_pis_with_students=sum(pi.get('counts', {}).get('students', 0) > 0 for pi in pis),
+                report_pis_with_members=report.get('counts', {}).get('pis_with_students'),
                 student_rows=sum(sum(student_role_ok(student) for student in students.get(pi['pi'], [])) for pi in pis),
                 stage3_done=done, stage3_total=total, copies=copies, unique_papers=unique,
                 pi_paper_rows=len(papers), built_at=report.get('builtAt'),
