@@ -521,6 +521,21 @@ def _washu_bulletin_sections_read(key):
     return out
 
 
+def ucla_catalog_listing_coverage(key):
+    """Verified UCLA General Catalog faculty sections (D-0109): an academic edition establishes a roster for its start year only."""
+    if key != 'ucla':
+        return []
+    import ucla_catalog_listings as UC
+    return [(dept, year, slot, status) for dept, year, slot, status, _, _ in UC.verified_sections(key)]
+
+
+def ucla_catalog_person_rows(key, rw):
+    if key != 'ucla':
+        return []
+    import ucla_catalog_listings as UC
+    return UC.person_rows(key, lambda titles: listing_rank(titles, titles, None, rw))
+
+
 def catalog_person_rows(key):
     """Import full-name graduate catalog role lists after catalog_listing_coverage verified the originals.
 
@@ -682,8 +697,8 @@ def main(key):
     rows.extend(live)
     n.update(live_counts)
     n['rows'] += len(live)
-    catalog_coverage = catalog_listing_coverage(key) + washu_catalog_listing_coverage(key)
-    catalog_rows = catalog_person_rows(key) + washu_bulletin_person_rows(key)
+    catalog_coverage = catalog_listing_coverage(key) + washu_catalog_listing_coverage(key) + ucla_catalog_listing_coverage(key)
+    catalog_rows = catalog_person_rows(key) + washu_bulletin_person_rows(key) + ucla_catalog_person_rows(key, rw)
     rows.extend(catalog_rows)
     n['catalog_rows'] += len(catalog_rows)
     n['rows'] += len(catalog_rows)
