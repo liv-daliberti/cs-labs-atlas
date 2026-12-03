@@ -1,14 +1,20 @@
-# Next wins from the November 30 measurements
+# Next open school batches — December 3, 2026
 
-**Start with WashU Stage 4, then its small Stage 5 identity batch.** UIUC’s Stages 3 and 4, KAIST’s Stage 2 and Purdue’s Stage 5 passed during the all-school refresh; the requested followup also closes Georgia Tech Stage 3 and Tsinghua Stages 3 and 5. Those completed stages are excluded from the unfinished list. These are the smallest concrete remaining tasks in the fresh gate findings. A small finding count is not a guarantee of a short repair: source correctness and independent approval still apply.
+The smallest remaining stage 3–5 batches in the freshly measured [all-school table](table.md) are below. Finding counts measure open workflow items; they do not estimate repair time or establish evidence quality.
 
-| Priority | Task | Current evidence | Work needed |
-| --- | --- | --- | --- |
-| 1 | **WashU: two Stage 4 appointment cases** | The remaining findings name **Philip R. O. Payne** and **Hua Li**, with gaps between dated faculty listings. | Check retained official profiles, CVs and exact-year sources for the actual appointment span. Record supported periods or keep years explicitly unproven. Close the gate only if both cases are resolved. |
-| 2 | **WashU: seven Stage 5 author-identity cases** | Nine findings concern seven people: Weixiong Zhang, Mark A. Franklin, Jr-Shin Li, Chien-Ju Ho, Ian Bogost, Nan Lin and Aris Sotiras. Franklin and Lin also have zero-paper findings, rather than two additional people. | Replay official School profiles and exact DBLP/ORCID identities; check school bylines and qualifying works. Keep namesakes and genuine paperless outcomes explicit. |
-| 3 | **NYU: appointment-source follow-up after Stage 3** | The refreshed canonical NYU package has 19 Stage 4 appointment findings. The source work distinguishes dated ordinary roles, affiliated appointments and foreign-campus roles; Panos Ipeirotis and David Cai now have explicit, sourced bounds. | Use the final refreshed Stage 4 item list in snapshot-ranked.json to select a bounded source batch; do not turn professor titles or current affiliations into continuous periods. |
-| 4 | **Student coverage in NYU, UCSD and ETH Zurich** | Student coverage is low despite substantial verified faculty and website inventories. This offers more coverage upside than another administrative receipt. | Select a small cohort with retained, clearly owned rosters; review each complete eligible roster and PI/adviser attribution, preserve actual dates and roles, then independently check the resulting native rows. |
+| School | Stage | Open items |
+| --- | --- | --- |
+| KAIST | 3: Lab homes and websites | 1 |
+| ZJU | 5: Paper identity and coverage | 3 |
+| NUS | 5: Paper identity and coverage | 11 |
+| WashU | 5: Paper identity and coverage | 11 |
+| Harvard | 5: Paper identity and coverage | 12 |
+| Northeastern | 5: Paper identity and coverage | 16 |
+| NYU | 5: Paper identity and coverage | 22 |
+| CUHK | 4: Appointment evidence | 56 |
+| NTU | 5: Paper identity and coverage | 60 |
+| WHU | 5: Paper identity and coverage | 69 |
 
-These are research and approval tasks, not authority to manufacture a passing receipt. Missing accuracy summaries and stale audit/recall files are not automatic quick wins: they require the actual seeded review and any whole-class repair. For example, CUHK has only two outbound-link findings but also a failed website audit with 15 failures; Michigan's single Stage 2 item is a stale exclusion audit over a much larger class.
+KAIST stage 3 remains open because its website audit failed. A resolved outcome for every PI does not close a school-wide audit finding. Preserve the failed round and complete the source-class correction and independent re-review before recording a pass.
 
-The current score weights remain: students 30%, qualifying lab papers 20%, resolved homes/websites 20%, passed or explicitly waived gates 20%, and local copies 10%. One newly passed gate contributes two points. Home/website resolution does not by itself mean that a live lab website was found. See the [fresh table](table.md), [exact gate findings](snapshot-ranked.json), and [yesterday's local-paper acquisitions](YESTERDAY-LOCAL.md).
+Use the exact findings and observation times in [snapshot-ranked.json](snapshot-ranked.json). Student coverage, availability, accuracy and final validation remain explicit in stages 6–9.
