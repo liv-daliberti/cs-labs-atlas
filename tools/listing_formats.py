@@ -5487,3 +5487,184 @@ def tum_infk_emeriti_any(h):
 
 for _n, _f in (('tum_infk_caption_2016', tum_infk_caption_2016), ('tum_infk_people_2018', tum_infk_people_2018), ('tum_cit_memberlist', tum_cit_memberlist), ('tum_infk_figure_captions', tum_infk_figure_captions), ('tum_infk_professors_any', tum_infk_professors_any), ('tum_math_cards', tum_math_cards), ('tum_math_any', tum_math_any), ('tum_infk_emeriti_any', tum_infk_emeriti_any)):
     FORMATS[_n] = (_f, re.compile(r'(?!)'))
+_TN_KEEP = re.compile(r'^(?:faculty|secondary[- ]appointment faculty|visiting professors|distinguished visiting professors|emeritus faculty)$', re.I)
+
+
+def _tn_section(text):
+    """'Emeritus Faculty (19)' -> 'Emeritus Faculty' (the page's own count and nbsp dropped)."""
+    return ' '.join(re.sub(r'\(\s*\d+\s*\)\s*$', '', ' '.join((text or '').replace('\xa0', ' ').split())).split())
+
+
+def technion_cs_names_list(h):
+    """Taub Faculty of Computer Science /people/faculty/ as a plain name index (www.cs.technion.ac.il, 2016-2021 and again from 2023): ul.peoplelist
+    under h2 section headings ('Faculty (55)', 'Secondary-Appointment Faculty', 'Visiting Professors', 'Distinguished Visiting Professors', 'Emeritus
+    Faculty'); the 2016 page prints no h2 before the first list, whose section is the page's h1 'Faculty'. Each li is `<a class=homelink>` (the
+    person's homepage) and `<a>Family, Given</a>` (the department info page). The page prints no rank: the section is the only title, so the quote
+    is the name and the section heading as two verbatim excerpts. Sections of postdoctoral fellows, research associates, adjunct teachers,
+    volunteers, visitors and 'In Memoriam' are not faculty and are left out."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for ul in soup.select('ul.peoplelist'):
+        head = ul.find_previous('h2')
+        heading = ' '.join(head.get_text(' ', strip=True).split()) if head else ' '.join((soup.find('h1') or soup).get_text(' ', strip=True).split()[:1]) or 'Faculty'
+        section = _tn_section(heading)
+        if not _TN_KEEP.match(section):
+            continue
+        for li in ul.find_all('li', recursive=False):
+            home = li.select_one('a.homelink')
+            link = next((a for a in li.find_all('a') if a is not home), None)
+            if link is None:
+                continue
+            name = ' '.join(link.get_text(' ', strip=True).split())
+            if not name:
+                continue
+            out.append(dict(name_listed=name, titles=[section], homepage=home.get('href') if home else None, division=section,
+                            profile=link.get('href'), quote_parts=[name, heading]))
+    return out
+
+
+def technion_cs_cards(h):
+    """Taub CS faculty cards (2022-: div.fm_card_wrapper under div.fm_position_wrapper > h2): `.fm_name` 'Shaull Almagor' and `.fm_status` the printed rank
+    ('Senior Lecturer', 'Associate Professor', 'Professor', 'Associate Professor (Ret.)'); contact rows, research text and DBLP/Scholar icons are dropped.
+    The section heading is a second title (a 'Professor' under 'Emeritus Faculty' is emeritus): the quote is 'name rank' and the heading."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    section = heading = None
+    for el in soup.select('div.fm_position_wrapper h2, div.fm_card_wrapper'):
+        if el.name == 'h2':
+            heading = ' '.join(el.get_text(' ', strip=True).split())
+            section = _tn_section(heading)
+            continue
+        if section is None or not _TN_KEEP.match(section):
+            continue
+        n = el.select_one('.fm_name')
+        st = el.select_one('.fm_status')
+        name = ' '.join(n.get_text(' ', strip=True).split()) if n else ''
+        rank = ' '.join(st.get_text(' ', strip=True).split()) if st else ''
+        if not name:
+            continue
+        site = next((a.get('href') for a in el.select('.fm_icons a') if a.find('img', alt=re.compile('website', re.I))), None)
+        titles = [t for t in (rank, section) if t]
+        out.append(dict(name_listed=name, titles=titles, homepage=site, division=section, profile=None,
+                        quote_parts=[f'{name} {rank}'.strip(), heading]))
+    return out
+
+
+def technion_cs_directory(h):
+    """Taub CS 'Directory with additional information' (/people/faculty/directory/, 2017-2021): h1/h2 section headings, then one div.personinfo per person:
+    `<span class=personname>Hagit Attiya</span>, Prof.` (also ', Dr.', ', Associate Professor', ', Associate Professor (Ret.)'), a photo link to
+    /people/<id>/, a dl with Homepage/Email/Office/Phone (the contact rows are dropped) and the research text. 'Dr.' under the main 'Faculty' heading is the
+    Israeli senior-lecturer title; the section heading is a second title and the quote is 'name, rank' and the heading."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    section = heading = None
+    for el in soup.select('h1, h2, div.personinfo'):
+        if el.name in ('h1', 'h2'):
+            heading = ' '.join(el.get_text(' ', strip=True).split())
+            section = _tn_section(heading)
+            continue
+        name_el = el.select_one('span.personname')
+        if name_el is None or section is None or not _TN_KEEP.match(section):
+            continue
+        name = ' '.join(name_el.get_text(' ', strip=True).split())
+        para = name_el.find_parent('p')
+        text = ' '.join(para.get_text(' ', strip=True).split()) if para else name
+        rank = text[len(name):].lstrip(' ,').strip() if text.startswith(name) else ''
+        home = next((a.get('href') for dd in el.select('dl dd') for a in dd.find_all('a') if dd.find_previous_sibling('dt') and 'homepage' in dd.find_previous_sibling('dt').get_text().lower()), None)
+        photo = para.find('a') if para else None
+        titles = [t for t in (rank, section) if t]
+        out.append(dict(name_listed=name, titles=titles, homepage=home, division=section,
+                        profile=photo.get('href') if photo is not None else None, quote_parts=[f'{name}, {rank}' if rank else name, heading]))
+    return out
+
+
+def technion_cs_any(h):
+    """The Taub CS faculty page across its template changes: cards (fm_card_wrapper), the 2017-2021 directory (div.personinfo) or the plain name index."""
+    if 'fm_card_wrapper' in h:
+        return technion_cs_cards(h)
+    if 'class="personinfo"' in h:
+        return technion_cs_directory(h)
+    return technion_cs_names_list(h)
+
+
+FORMATS['technion_cs_names_list'] = (technion_cs_names_list, re.compile(r'(?!)'))
+FORMATS['technion_cs_cards'] = (technion_cs_cards, re.compile(r'(?!)'))
+FORMATS['technion_cs_directory'] = (technion_cs_directory, re.compile(r'(?!)'))
+FORMATS['technion_cs_any'] = (technion_cs_any, re.compile(r'(?!)'))
+
+
+def _tn_family_first(printed):
+    """True when a list of printed names ('Adler Robert', 'Atar Rami') is ordered family-name first: the page is alphabetical by family name, so
+    the first tokens have fewer inversions than the last tokens (the Technion ECE pages flipped order between 2021 and 2022)."""
+    def inversions(tokens):
+        return sum(1 for a, b in zip(tokens, tokens[1:]) if a.lower() > b.lower())
+    names = [n.split() for n in printed if len(n.split()) > 1]
+    return inversions([n[0] for n in names]) <= inversions([n[-1] for n in names])
+
+
+def _tn_given_first(printed, family_first):
+    """'Adler Robert' -> 'Robert Adler' (family first: the given name is the last token, with the name before a trailing initial such as 'C.');
+    'Rami Atar' stays. A name with a single token or a comma is returned as printed."""
+    tokens = printed.split()
+    if len(tokens) < 2 or ',' in printed or not family_first:
+        return printed
+    k = len(tokens) - 1
+    while k > 1 and re.fullmatch(r'[A-Z]\.?', tokens[k]):
+        k -= 1
+    return ' '.join(tokens[k:] + tokens[:k])
+
+
+def technion_ee_people(h):
+    """Technion Electrical Engineering portal (webee.technion.ac.il/people/, 2016-2017): h3.title sections ('Faculty - Members', 'Faculty- Emeriti',
+    'Faculty- Visitors'), one li per person with `<h4><a>Adler Robert</a>, <span>Professor</span></h4>` (family name first; emeriti are not linked),
+    then Email/Phone/Office/Research (dropped). The printed rank is the title ('Professor Emeritus', 'Visiting Professor', 'Professor (Secondary
+    Appoint.)'); name_listed is given-first, quote_name the printed order."""
+    soup = BeautifulSoup(h, 'html.parser')
+    raw = []
+    for li in soup.select('li'):
+        h4 = li.find('h4', recursive=False)
+        span = h4.find('span') if h4 else None
+        if h4 is None or span is None:
+            continue
+        a = h4.find('a')
+        printed = ' '.join((a.get_text(' ', strip=True) if a else h4.get_text(' ', strip=True).split(',')[0]).split()).strip(' ,')
+        rank = ' '.join(span.get_text(' ', strip=True).split())
+        if printed and rank:
+            head = li.find_previous('h3', class_='title')
+            raw.append((printed, rank, a.get('href') if a else None, ' '.join(head.get_text(' ', strip=True).split()) if head else None))
+    ff = _tn_family_first([r[0] for r in raw])
+    return [dict(name_listed=_tn_given_first(p, ff), quote_name=p, titles=[rk], homepage=hp, division=sec, profile=None) for p, rk, hp, sec in raw]
+
+
+def technion_ece_phonebook(h):
+    """Technion ECE phone-book table (ece.technion.ac.il/people/ and /people/faculty-members/, 2021-): one `archive-phonebook-item-link` per person with
+    `.sm-name` (given-first in 2021, family-first from 2022), the rank in `span.font-lt.lh-1` ('Professor', 'Associate Professor (Joint Affiliation with The
+    Faculty of Computer Science)', 'Professor Emeritus', 'Retired Associate Professor', 'Incoming Assistant Professor'); h4.sm-name headings ('Secondary
+    Affiliated Faculty', 'Emeriti') only name sections. The 2021-22 captures hold the first ten rows (ajax 'load more'): `is_paged` does not see that,
+    so those half-years stay partial in the stage report. Phone, e-mail, office and research text are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    raw = []
+    section = None
+    for el in soup.select('h4.sm-name, div.archive-phonebook-item-link'):
+        if el.name == 'h4':
+            section = ' '.join(el.get_text(' ', strip=True).split())
+            continue
+        n = el.select_one('button .sm-name') or el.select_one('.sm-name')
+        rk = el.select_one('span.font-lt')
+        printed = ' '.join(n.get_text(' ', strip=True).split()) if n else ''
+        rank = ' '.join(rk.get_text(' ', strip=True).split()) if rk else ''
+        site = next((a.get('href') for a in el.select('a[href^="http"]') if 'ece.technion.ac.il' not in a.get('href', '') and not a.get('href', '').startswith('mailto')), None)
+        if printed and rank:
+            raw.append((printed, rank, site, section))
+    ff = _tn_family_first([r[0] for r in raw])
+    return [dict(name_listed=_tn_given_first(p, ff), quote_name=p, titles=[rk], homepage=hp, division=sec, profile=None, quote_parts=[p, rk]) for p, rk, hp, sec in raw]
+
+
+def technion_ece_any(h):
+    """Technion EE/ECE people pages across the portal change: the 2016-2017 webee list or the 2021- phone-book table."""
+    return technion_ece_phonebook(h) if 'archive-phonebook-item-link' in h else technion_ee_people(h)
+
+
+FORMATS['technion_ee_people'] = (technion_ee_people, re.compile(r'(?!)'))
+FORMATS['technion_ece_phonebook'] = (technion_ece_phonebook, re.compile(r'(?!)'))
+FORMATS['technion_ece_any'] = (technion_ece_any, re.compile(r'(?!)'))
