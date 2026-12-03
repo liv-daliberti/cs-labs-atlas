@@ -9,3 +9,5 @@ CUHK and USTC appointment decisions have passed independent source review after 
 Historical unknowns remain explicit. A stage-4 pass can include searched but unproven appointment years; current titles alone do not establish historical continuity. R-PAP-28 paper bridges still require their separate affiliation and departure checks.
 
 The initial failed and corrected independent source reviews are both retained here. The corrected CUHK derived export withdraws the false 2022 Minghua Chen proof and has a before/after hash guard for promotion. Native input snapshots preserve current unrelated reviewed files as private data; those files are not committed as this task’s work.
+
+KAIST’s final r6 audit has 49 passing rows and one independently verified correction. All 189 other population fingerprints are unchanged. Its candidate now passes gates 0–4 without waivers; canonical integration and the final forty-school measurement remain pending. Original judgments and the separate correction addendum are both retained.
