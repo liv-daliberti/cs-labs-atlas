@@ -1,0 +1,49 @@
+{
+ "school": "kaist",
+ "scope": "Only failed Chang-Ock Lee population row and corresponding person-website decision corrected after actual49PASS1FAIL review; no redraw.",
+ "seed": "kaist-websites-s3-r6-20261203",
+ "sample_hash": "64760e6a73ac7455",
+ "actual_initial_reviewer": "codex-kaist-r6-independent-1203",
+ "initial_audit_preserved": "audit-websites-r6-initial-20261203.json",
+ "selected_professor_source": {
+  "url": "https://parter.kaist.ac.kr/professor.php",
+  "capture_url": null,
+  "observed": "2026-12-03T19:16:03+00:00",
+  "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish8-1203.sqlite",
+  "sha256": "8db74cadf4174cd003b91d1dc640a898b99cf5d3b51d43f5db08b862e5f02e47",
+  "raw_sha_verified": true,
+  "raw_bytes": 4201
+ },
+ "source_packet": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-r6-changock-fix-source-packet.json",
+ "source_packet_sha256": "a6e7031e3468b149d7e68d4c0ded5ff1b09cbdfec1cb314e9c5605782de2d6e8",
+ "population_proof": {
+  "changed": [
+   "Chang-Ock Lee"
+  ],
+  "unchanged": 189,
+  "seed": "kaist-websites-s3-r6-20261203",
+  "before": [
+   "32da0df154be6fdb",
+   {
+    "url": "http://amath.kaist.ac.kr/~colee/right.htm",
+    "status": "found",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "Captured PI homepage used as the lab-page fallback.",
+    "sha256": "8e98bc1a1d8d795963d3c6655ccc8759382a0e24dc406369c328b37406b6b696",
+    "found_via": "web_search_reviewed"
+   }
+  ],
+  "after": [
+   "ceb7fa3cca34ae72",
+   {
+    "url": "https://parter.kaist.ac.kr/professor.php",
+    "status": "found",
+    "reason_code": "lab_site",
+    "reason": "Captured lab/group website.",
+    "sha256": "8db74cadf4174cd003b91d1dc640a898b99cf5d3b51d43f5db08b862e5f02e47",
+    "found_via": "web_search_reviewed"
+   }
+  ]
+ },
+ "independent_fix_recheck_pending": true
+}

@@ -251,6 +251,458 @@
   "이지현"
  ],
  "sample_hash": "64760e6a73ac7455",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "codex-kaist-r6-independent-1203",
+ "verdicts": [
+  {
+   "name": "Alice Oh",
+   "verdict": "pass",
+   "evidence": "https://aliceoh9.github.io/ — independently read original SHA256 fbe1f4d5dd5171f2f5b5d306def53cbda170a2c84771b37892d9f7bba770fbd7: \"Hello, I am a professor at KAIST in the School of Computing\". Personal title and KAIST self-identification support this owned homepage. Its research-group link to uilab.kr is a lead; retained target has only a lab title and no readable group body. No source read proves the fallback reason false; this passes recorded evidence, not exhaustive absence of a lab site.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Chang Hee Lee",
+   "verdict": "pass",
+   "evidence": "https://asc.kaist.ac.kr/ — independently read original SHA256 e8c4b7eec1e217422e5dac7ecd14cb95d0004e34f9513dfe425aae65e9fdc0fc: \"Prof. Chang Hee Lee Director, Associate Professor\". ASC LAB title, named director, KAIST appointment and separate People navigation establish an owned KAIST lab site.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Chang-Ock Lee",
+   "verdict": "fail",
+   "evidence": "http://amath.kaist.ac.kr/~colee/right.htm — independently read original SHA256 8e98bc1a1d8d795963d3c6655ccc8759382a0e24dc406369c328b37406b6b696: \"Prof. Chang-Ock Lee\". FAIL: the recorded no-lab homepage reason is false. The owned homepage links Computational Mathematics and Imaging Lab at http://parter.kaist.ac.kr. Retained readable original https://parter.kaist.ac.kr/ (labpage-audit-captures.sqlite, SHA256 836830d9af2fb6c578f102348f30c06cd0a9c008a44d4f54cb0b1918af13aeec) says Computational Mathematics and Imaging Laboratory (CMI Lab.), supplies Professor/Members/Research navigation and a KAIST Mathematical Sciences address. This independently establishes a KAIST lab site; the personal URL itself belongs to the correct PI.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Dae-Shik Kim",
+   "verdict": "pass",
+   "evidence": "http://brain.kaist.ac.kr — independently read original SHA256 f2feb8cc3c8b3ec0543c196d04e5075debd91b5464aaeb6b6881bde56ead39ca: \"The Brain Reverse Engineering & Imaging Lab (BREIL) is led by Prof. Dae-Shik Kim\". Rendered DOM explicitly identifies PI ownership and KAIST EE; lab title and separate People page support lab_site. Raw HTTP mapping is separately hashed, including its zero-byte raw capture.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Dong Soo Han",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/view/isilab/홈/members — independently read original SHA256 826ced5e9416467c71d166785a49d32018e3e2b6e41ddc489b447fbe1c722732: \"Members Professor Dong-Soo Han E-mail : dshan@kaist.ac.kr\". ISILAB members page names PI and KAIST email alongside students; lab title and separate members page satisfy lab_site.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Ganguk Hwang",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/view/probai-lab/people — independently read original SHA256 57d6c69b3405d6f4746f956f6b79c644bced2fa6cb9a258ee397632654e63185: \"Professor Ganguk Hwang\". ProbAI LAB title, professor biography stating current KAIST Mathematical Sciences appointment, and separate members link establish ownership and lab classification.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Hongseok Yang",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20190920205448id_/https://sites.google.com/view/hongseokyang/home — independently read original SHA256 55d243b274e7b828a00fbd7d95dd5e3b60f289ed897565d77aac2265843011a5: \"I am a full professor at the School of Computing, KAIST, Korea.\". Archived 2019 owned personal homepage names PI and KAIST, discusses his KAIST advisees and group. Title is personal, host path is personal, and no separate members page is supplied; personal-homepage classification is consistent. Historical capture does not assert current availability.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Hyeon-Min Bae",
+   "verdict": "pass",
+   "evidence": "https://nais.kaist.ac.kr/family/professor.php — independently read original SHA256 b96b0dc1cfae1f3809e65538f61cc5046bf3708b51794cebdc289e5535ce0f37: \"Professor Prof. Hyeon-Min Bae\". NAIS lab title and named professor with current KAIST appointment and address prove an owned lab page; UIUC adjunct position does not relocate the KAIST group.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Hyun Myung",
+   "verdict": "pass",
+   "evidence": "https://urobot.kaist.ac.kr/url_teams/prof-hyunmyung/ — independently read original SHA256 7d2f3fce93d0eefc1e2c13a93e0f0c456e931fa9040ea55f45afced1408e21ae: \"Prof. Hyun MYUNG Professor , School of Electrical Engineering\". Urban Robotics Lab title, own professor page, KAIST address and current faculty history establish school ownership.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Hyun Seung Yang",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20240411160631id_/http://mind.kaist.ac.kr/professor.php — independently read original SHA256 e834a98843302d7b3de9f067d4f924c0ed976194b9c6205c0098c69743b0b1a1: \"Professor Hyun Seung Yang\". AI & Media Lab title and explicit career line Director, Artificial Intelligence and Media Lab (AIM lab), KAIST establish owned KAIST lab context in archived 2024 source.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Jae-Gil Lee",
+   "verdict": "pass",
+   "evidence": "http://dm.kaist.ac.kr/jaegil/ — independently read original SHA256 e6c6b7afb649582ebf216ec1b85daceaee3930618bd93ee1ee85738c58dccd3c: \"I am a Professor at School of Computing\". Data Mining Lab page title and self-statement that he leads Data Mining Lab establish ownership; separate Members navigation and KAIST appointment support classification.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Jay H. Lee",
+   "verdict": "pass",
+   "evidence": "https://sites.usc.edu/lense/about/staff/ — independently read original SHA256 3d00c6267ba556c15b485af0b6226028a4ae7c3594f828bf44d69b2cf29f6499: \"Jay H. Lee is the Choon Hoon Cho Chair and Professor at USC.\". Current owned USC group page calls KAIST a prior faculty appointment. The source supports the other-institution reason; it does not establish whether an uncited KAIST-era site exists.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Ji Oon Lee",
+   "verdict": "pass",
+   "evidence": "https://mathsci.kaist.ac.kr/~jioon/index.html — independently read original SHA256 4dd974a0b37b79cb0268cb231820af115e547a63f981f9d643f735ab752dc8f4: \"Ji Oon Lee ( 이지운 , 李智雲 ) Professor\". Personal title, personal KAIST math path and current KAIST appointment support own homepage fallback. Separate Research Center directorship/link does not establish an owned lab website or falsify this reason.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "John Dongjun Kim",
+   "verdict": "pass",
+   "evidence": "https://icn.kaist.ac.kr/~jjk12/ — independently read original SHA256 86532f1ca7ce0e6ffa267c9dcb01cc3ce7036880e2a5b2d3e37fb8f648c21fdf: \"John Kim is currently an associate professor in the School of Computing at\". Correct KAIST person owns this page. Its icn.kaist.ac.kr host is explicitly identified by its own CSNL Lab Page link; lab-host criterion permits lab_site despite the personal title.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Jong Cheol Park",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20260118064254id_/http://nlpcl.kaist.ac.kr/prof/ — independently read original SHA256 20f2dea5b08b53895c6b6af65c988e69a3e8248aa9647775067a114d0ac83c6b: \"Jong C. Park, Ph.D. Professor, School of Computing\". KAIST NLP*CL Lab title, named PI and school address, with separate Members navigation, support owned KAIST lab classification.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Jong Chul Ye",
+   "verdict": "pass",
+   "evidence": "https://bispl-website.github.io/ — independently read original SHA256 dfb8fdee771cfdbc6da4c94d90060a45dd2a860819bf81a048e8e7d536a3bc3c: \"is led by Prof. Jong Chul Ye\". BISPL identifies itself as the Bio Imaging, Signal Processing, and Machine Learning Lab at KAIST AI and names its leader; separate People page supports lab_site.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Joohwan Chun",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20171002105816id_/http://sclab.kaist.ac.kr:80/ — independently read original SHA256 643f3470391bca4ffd83ad0dc92383b51a5eb92cf38d3d04ffcb02d4b3948927: \"The Scientific Computing Laboratory (SCLAB) is under the direction of Prof. Joohwan Chun\". 2017 archived original directly states PI ownership in KAIST Electrical Engineering. Lab title and members sections support school-era lab_site.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Joon Son Chung",
+   "verdict": "pass",
+   "evidence": "http://mm.kaist.ac.kr/members/ — independently read original SHA256 ee06aea4d3fbf57e64c3a9034101275b47d0283b14baf25ecff319723466ecce: \"Members Faculty Joon Son Chung\". Multimodal AI Lab members page explicitly names faculty and KAIST EE address; owned group roster satisfies lab_site.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Joonhyuk Kang",
+   "verdict": "pass",
+   "evidence": "https://artlab.kaist.ac.kr/bbs/board.php?bo_table=sub1_1 — independently read original SHA256 9e204d9f276e02ef41703ae85fc6a67def423cf860c03c5c9fcd74cb9d801df7: \"Professor Joonhyuk Kang, Ph.D.\". Advanced Radio Technology Laboratory title/host, named professor and current KAIST faculty biography establish ownership and school context.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Jun Han",
+   "verdict": "pass",
+   "evidence": "https://www.junhan.org/ — independently read original SHA256 9422de71fa450a445641b83a724dd7d451da71f82f3df0a6a0fc60d6087e5340: \"I am an Associate Professor in the School of Computing at KAIST\". Owned personal title and KAIST self-identification support correct homepage. It names and links CyPhy Lab, but no readable original CyPhy target was found in the declared stores. That link remains a lead; no read source proves the fallback false, and this is not a verified no-site assertion.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Kihong Heo",
+   "verdict": "pass",
+   "evidence": "https://kihongheo.kaist.ac.kr — independently read original SHA256 245724ffec5c238914365bab426bd4150ff714f56a9013d8997bd0848f2e0de1: \"Kihong Heo (허기홍) Associate Professor Programming Systems Laboratory\". The personal-titled landing has an explicit Students more link to a separate Prosys members page. Retained original https://prosys.kaist.ac.kr/members/ (SHA256 14b621864286de188493f0aa3eb11e265f7ae9d0eccde27ebf00b1ebada19e1c) names Professor Kihong Heo and matches the landing roster. The separate-members-page criterion supports lab_site across these directly linked owned pages.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Kun-Pyo Lee",
+   "verdict": "pass",
+   "evidence": "https://www.polyu.edu.hk/sd/people/academic-staff/lee-kun-pyo/ — independently read original SHA256 8692f0b9954ff837aef10898d25895b81da9727821c664f293d2c2a29d5eb5b1: \"Before joining PolyU\". PolyU official profile establishes current PolyU design appointment and prior KAIST career. Its statement of a KAIST Human-Centered Interaction Design Lab directorship is not itself an owned school-era website. No read source falsifies the carefully bounded other-institution reason.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Kwang-Hyun Cho",
+   "verdict": "pass",
+   "evidence": "https://sbie.kaist.ac.kr/professor/ — independently read original SHA256 dfe786e585f402af09fd39ee39861c265ff4b461f233613002fc316e3509d2ae: \"a director of the Laboratory for Systems Biology and Bio-Inspired Engineering\". Own professor page explicitly states current tenured KAIST appointment and lab directorship. Lab host and separate people/student pages satisfy classification.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Kyu-Young Whang",
+   "verdict": "pass",
+   "evidence": "http://dblab.kaist.ac.kr/Prof/main_eng.html — independently read original SHA256 3ec487b8749cb335067825f86ef801c47aa0803397d4ea2bb1dfa95043412f44: \"In 1990, he joined KAIST\". Own dblab professor page explicitly says he currently is KAIST professor emeritus and also visiting DGIST professor. The lab-host criterion and KAIST contact establish an owned KAIST page; the other appointment does not contradict it.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Kyung Ryul Park",
+   "verdict": "pass",
+   "evidence": "https://www.di-lab.kaist.ac.kr/ — independently read original SHA256 993d176a3c2628f387c41af8cff651c26845dd7f1b998b4ce9b3bb1513cfeb7c: \"KAIST 박경렬 교수와 di-Lab\". Lab title and source greeting name Professor Park Kyung Ryul, with KAIST address and professor email. Separate members navigation and group description establish lab_site.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Martin Ziegler",
+   "verdict": "pass",
+   "evidence": "http://theoryofcomputation.asia/members — independently read original SHA256 e74cc100ee91be54e90724210e8794b62316e78220c17af200aba677660d4b0f: \"Professor Dr. Martin Ziegler Associate Professor\". Complexity and Real Computation Laboratory title and members page tie PI to KAIST School of Computing office and email. External domain does not imply another institution.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Min H. Kim",
+   "verdict": "pass",
+   "evidence": "http://vclab.kaist.ac.kr/minhkim/ — independently read original SHA256 5d05abfa93af0d7a962740c37473a7bb2943fb6e9d0e81b14800b3e8b50667b5: \"He heads the Visual Computing Lab (VCLAB).\". Title explicitly names Min H. Kim and KAIST Visual Computing Lab, with current KAIST chair-professor biography and separate People page.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Min Suk Kang",
+   "verdict": "pass",
+   "evidence": "https://netsp.kaist.ac.kr/ — independently read original SHA256 b66505f26e79fb06e02a78e73d3c4ef9a43f11d30d26eee4ed09f0480545b345: \"Min Suk Kang ( School of Computing , KAIST) is leading NetS&P group.\". Named leader, KAIST research-lab description and separate People page prove group ownership and lab-site classification.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Noseong Park",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/view/npark — independently read original SHA256 267124e2a8ceddb091accc0c49409815ee8de6fff688aabc58705068df37ee3f: \"Prof. Noseong Park will serve as editor\". BigDyL describes itself as a laboratory, has a separate Members page, names PI in dated news, and includes explicit KAIST GSDS/AI/AI-math participation context. No read source proves a wrong owner or foreign-school site.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Sang Kil Cha",
+   "verdict": "pass",
+   "evidence": "https://softsec.kaist.ac.kr/~sangkilc/ — independently read original SHA256 b07167327a8c28501c0639803ca66de68a3f9da4527aff6fe8a0c9073ec995c2: \"I am currently leading CSRC and SoftSec Lab at KAIST.\". Personal professor page is on its explicitly linked SoftSec lab host; KAIST self-identification and lab-host criterion support lab_site.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Sebastian Wiederrecht",
+   "verdict": "pass",
+   "evidence": "https://www.wiederrecht.com/ — independently read original SHA256 c3e0e40dafa8c2c2d876fa6b22757477ea1533d001148aa6d56d5129ab31dfa1: \"I'm an Assistant Professor for Theoretical Computer Science at the School of Computing at KAIST\". Personal title and owned-domain homepage explicitly identify PI and KAIST. No separate members page or read contradictory source establishes a false fallback reason.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Seok-Hyung Bae",
+   "verdict": "pass",
+   "evidence": "https://sketch.kaist.ac.kr/people/seokhyungbae — independently read original SHA256 91a241d7c3f693409169620f250528f06835f2ebd4c5ae033a83f9f46f50d559: \"Seok-Hyung Bae Associate Professor\". SketchLab title, own professor bio stating current KAIST Industrial Design appointment, and separate People page establish owned KAIST lab_site.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Seong-Ook Park",
+   "verdict": "pass",
+   "evidence": "http://ma.kaist.ac.kr — independently read original SHA256 a53a9f25ab4344cbe8a08425ec1320550932fa20503760561a1f807d8cdaca36: \"Prof. Seong-Ook, Park elected as the 24th KIEES president\". MALAB Microwave and antenna laboratory title, named professor in lab news and KAIST professor lab announcement establish ownership; separate people pages support lab classification.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "SeongHwan Cho",
+   "verdict": "pass",
+   "evidence": "https://ccs.kaist.ac.kr/ — independently read original SHA256 fbdd69497cb2ec4e30682bc88696e7372c80ca5813acccef3b5319271135bf68: \"Cho's Circuits & Systems Lab\". Named Cho group describes its KAIST EE home and labels 조성환 교수님 / Prof. Cho. Separate Professor and Students pages and ccs lab-host context support lab_site; this source does not prove a person mismatch.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Sukyoung Ryu",
+   "verdict": "pass",
+   "evidence": "https://plrg.kaist.ac.kr/ — independently read original SHA256 3066502a523e3288aaa0a057d8be989666d8227e79b08098f32e7800e2566f78: \"PLRG is the Programming Language Research Group at KAIST School of Computing, led by Professor Sukyoung Ryu\". Explicit group ownership and school context, with separate Members page, support lab_site in rendered DOM.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Sung Ju Hwang",
+   "verdict": "pass",
+   "evidence": "https://www.mlai-kaist.com/people — independently read original SHA256 b3de5c0875bfd668202d01cb592996dbb7edc822ec4f52f0d1ddf0ac4d401590: \"Professor Sung Ju Hwang\". Separate people page explicitly names PI and KAIST AI/Computing appointment alongside student roster, so lab_site is supported.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Sung-Eui Yoon",
+   "verdict": "pass",
+   "evidence": "http://sglab.kaist.ac.kr/~sungeui/ — independently read original SHA256 c72c6a24311b96ab3aab0462b106ba6f5d7e05675409f1508d7dda8678f4b43b: \"I lead the Scalable Graphics, Vision, and\". Own KAIST professor page explicitly leads SGVR lab and sits on its sglab/sgvr lab host. This satisfies lab-host criterion despite a personal title.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Sunghee Choi",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/view/kaist-gclab — independently read original SHA256 a1bef4fef96e5c706163cec105482c2484d590f812bb78f65e40d40893e78a0d: \"Geometric Computing Lab. (GCLab)\". Landing names lab and KAIST but omits PI. Directly linked retained original https://sites.google.com/view/kaist-gclab/members (SHA256 312a1952879e9cd7b2d144ba600b4d5159148c76e2b151b3e8025e5e36aa3b16) explicitly identifies Sunghee Choi, Associate Professor, School of Computing, KAIST. Together they establish ownership and lab classification.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Sungho Jo",
+   "verdict": "pass",
+   "evidence": "http://nmail.kaist.ac.kr/wordpress/ — independently read original SHA256 8a265d1e47e3285bf5ead6988f054860e14cacacba625eb3b696430b37db5fc4: \"Neuro-Machine Augmented Intelligence Lab (NMAIL) in KAIST\". Lab title explicitly names Sungho Jo and KAIST Computer Science; lab description and separate professor/student pages establish school ownership.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Sungwon Kang",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20191229171553id_/http://salab.kaist.ac.kr:80/members/prof — independently read original SHA256 12a8bd9e31f99dc8ee4d46556f8b72f99c9eb8539ed7a5d71b7394aab90d8df5: \"Sungwon Kang Associate Professor, School of Computing, KAIST\". 2019 archived Software Architecture Laboratory professor page explicitly names PI and KAIST; separate students pages and lab title support school-era lab_site.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Taisook Han",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20180416193208id_/http://plus.kaist.ac.kr:80/~han/ — independently read original SHA256 eeb2da756b5d2d80e79be3a91e1408c3b9a083bdf32b939f3115288499595ad3: \"Taisook Han KAIST Department of Computer Science\". 2018 archived personal homepage is owned by named KAIST professor; personal title and absence of separate members page support fallback under literal criteria. Old course/publication dates limit freshness but do not prove wrong ownership or false recorded reason.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Wanyeong Jung",
+   "verdict": "pass",
+   "evidence": "https://seed.kaist.ac.kr — independently read original SHA256 6767ab7ca785d828be45acdc300b4a6b5356fd58abd692d1676f0aa02d2db8a7: \"KAIST SEED Lab. Smart Energy-Efficient Design Lab\". Sparse landing names lab and KAIST. Its directly linked retained professor original https://seed.kaist.ac.kr/people/professor/ (SHA256 da42868322049ea9dc20ddfcd8cec6899a556836f13e383c4aed8a46fc106cd5) identifies Wanyeong Jung and says he leads this KAIST laboratory. Ownership and lab classification are established together.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "Youngnam Han",
+   "verdict": "pass",
+   "evidence": "https://ee.kaist.ac.kr/professor/12302/ — independently read original SHA256 d42b35e758b038cfc3e6b73a5e3a66e8d2f304d208b7893533a13013fbf7f500: \"한영남 Han, Youngnam 직위 명예교수\". Official KAIST EE profile identifies emeritus professor and supplies blank lab and website fields. This supports the bounded emeritus/profile outcome; it does not prove that no historical lab ever existed.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "김우준",
+   "verdict": "pass",
+   "evidence": "https://airs.kaist.ac.kr/ — independently read original SHA256 716a19132bf8280a5b1392149c537e51cde4d12fd5bac4fc84fabacbae122f56: \"led by Prof. Woojun Kim\". AI and Robotic Systems Lab explicitly names owner and KAIST ISE/GSDS home. Named Korean PI is tied by Woojun Kim and lab source context; lab title/People page support classification.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "김현우",
+   "verdict": "pass",
+   "evidence": "https://www.hyunwoojkim.com/people — independently read original SHA256 0c897dcd11a49dc6ba9355d9a30ace2d3fd6f3133b1828e0a844b4eb9eabd29a: \"Hyunwoo J Kim (김현우) Ph.D. Associate Professor Machine Learning and Vision Lab\". Separate owned people page explicitly identifies PI, current KAIST Computing home, and former Korea University lab period ending January 2025. Current KAIST page is supported, not mistaken for his former institution.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "박찬영",
+   "verdict": "pass",
+   "evidence": "https://dsail.kaist.ac.kr/ — independently read original SHA256 7fab5ca4cafc7d740885d4f703c8eb0226986df67f8a6d9df2f25e5bf47a4b2c: \"We are DSAIL at KAIST, led by Prof. Chanyoung Park\". Explicit PI ownership and school context; footer expands Data Science & Artificial Intelligence Lab and separate members page supports lab_site.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "우운택",
+   "verdict": "pass",
+   "evidence": "https://uvrlab.org/members/woontack-woo-91 — independently read original SHA256 a83a9fd7c522d9cc20037871845c29d2f5802c47422f422dd471e0b47742d648: \"Woontack Woo 우운택\". UVR Lab own member page identifies PI in English/Korean, director role, KAIST email and KAIST lab address. Lab title/host and separate members page establish classification.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "이병욱",
+   "verdict": "pass",
+   "evidence": "https://cnnl.kaist.ac.kr/24 — independently read original SHA256 bf999c5937fb5c70bef3a37550a7a00f45bbeb8f7560c79eb8ea0d76259487db: \"Byeongwook Lee Assistant Professor, KAIST\". CNNL site explicitly expands Computational and Network Neuroscience Laboratory, names PI and school; separate People page and lab host satisfy lab classification.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "이상완",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20240515005201id_/https://aibrain.kaist.ac.kr/sang-wan-lee — independently read original SHA256 62968d1142b96f3d01555b6a65f22d83ec4407515ff5cbd3fad5ba75acf3ce98: \"Sang Wan Lee (이상완)\". 2024 archived Brain x Machine Intelligence Lab own PI page explicitly gives current-at-capture KAIST appointments. Lab title, school context and separate People page support school-era lab_site.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  },
+  {
+   "name": "이지현",
+   "verdict": "pass",
+   "evidence": "https://ibd-lab.kaist.ac.kr — independently read original SHA256 623a59009e57e1163a154adb48ab0684a5d145c4aad91aebbed120665d63f7b6: \"Congratulations to Professor Ji-Hyun Lee on Receiving the KAIST Education Innovation Award\". Information-Based Design Lab source names its PI in lab news and social link, supplies KAIST Culture Technology footer, and has separate People navigation. These establish owned KAIST lab context.",
+   "fixed": false,
+   "reviewed_by": "codex-kaist-r6-independent-1203",
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455"
+  }
+ ],
+ "reviewed_at": "2026-12-03T19:15:14Z"
 }
