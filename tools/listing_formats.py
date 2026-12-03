@@ -3078,6 +3078,12 @@ def parse(h, fmt=None):
     return None, []
 
 
+def _cas_pager_total(html):
+    """CAS TRS pager ('共9页' beside index_N.html links): total pages when the capture is one of several, else 0 (CASIA, ICT rank pages)."""
+    m = re.search(r'共\s*(\d+)\s*页', html) or re.search(r'data-pagecount="(\d+)"', html)
+    return int(m.group(1)) if m and int(m.group(1)) > 1 and re.search(r"href=['\"]?index_\d+\.html", html) else 0
+
+
 def is_paged(html):
     """A capture of one page of a paged directory (pager markers and a ?page=N or ?pg=N link): it parses to a few people while the rest sit on pages
     the archive may not hold (UChicago CS 2017: 5 of about 45). listing_rows.py reports it and plan_fetch.charter_usable rejects it."""
@@ -3088,7 +3094,7 @@ def is_paged(html):
     uestc = re.search(r'\bPAGENUM=([2-9]|[1-9]\d+)\b', html)
     sitebuilder = 'class="p_pages"' in html and bool(re.search(r'class="p_no"><a href="[^"]+/\d+\.htm"', html))   # Webplus p_pages pager (PKU CS)
     onethink = bool(re.search(r'class="onethink pagination[^"]*"[^>]*>(?:(?!</div>).)*?<a class="num" href="index\d+\.htm"', html, re.S))   # PKU WICT cards (indexN.htm)
-    return query_pager or bool(uestc) or sitebuilder or onethink or bool('class="wp_paging' in html and wp and int(wp.group(1)) > 1)
+    return query_pager or bool(uestc) or sitebuilder or onethink or bool(_cas_pager_total(html)) or bool('class="wp_paging' in html and wp and int(wp.group(1)) > 1)
 
 
 def page_links(html, base_url):
@@ -3098,6 +3104,11 @@ def page_links(html, base_url):
     import urllib.parse
     base_url = re.sub(r'^(https?://[^/]+?):(?:80|443)(?=/|$)', r'\1', base_url)   # Wayback keeps ':80' in the original of old captures; its CDX does not match it
     base = urllib.parse.urlsplit(base_url)
+    # CAS TRS pager: page 1 is the directory, page N+1 is index_N.html (CASIA researcher lists)
+    cas_total = _cas_pager_total(html)
+    if cas_total:
+        root = re.sub(r'index(?:_\d+)?\.html$', '', base_url)
+        return {n: urllib.parse.urljoin(root, f'index_{n}.html') for n in range(1, cas_total)}
     # Visual SiteBuilder's college directory uses one-based PAGENUM; page 1
     # is the base URL and its last-page link gives the required page count.
     if 'urltype=tsites.CollegeTeacherList' in html:
@@ -4971,3 +4982,225 @@ FORMATS['uwaterloo_people_profiles'] = (uwaterloo_people_profiles, re.compile(r'
 
 uwaterloo_any = _first_parse(uwaterloo_contacts_cards, uwaterloo_cs_staff_contact, uwaterloo_cs_contacts_list, uwaterloo_people_profiles)   # one slot spans the Drupal 7 and Drupal 10 eras
 FORMATS['uwaterloo_any'] = (uwaterloo_any, re.compile(r'(?!)'))
+# ---- CAS computing institutes (D-0099): Han-script rank pages of the CAS TRS sites --------------------------------------------------------
+def _cas_rank_title(soup):
+    """The rank the page is about: its <h2> (CASIA) or <title> (ISCAS), e.g. '研究员(正高级工程师）' -> kept whole; rank words are read from it."""
+    for node in (soup.select_one('.wrap-main h2'), soup.title):
+        text = ' '.join(node.get_text(' ', strip=True).split()) if node else ''
+        text = re.split(r'-{2,}', text)[0].strip()
+        if text:
+            return text
+    return ''
+
+
+def cas_thumbs(h):
+    """CASIA 2016-2024 rank pages (ia.cas.cn/rcjy/zgjgwry/, fgjgwry/): `div.thumbnail h5 a` is one researcher (Han name), the page heading is the rank."""
+    soup = BeautifulSoup(h, 'html.parser')
+    title = _cas_rank_title(soup)
+    out = []
+    for card in soup.select('div.thumbnail'):
+        link = card.select_one('h5 a[href]')
+        name = ''.join(link.get_text('', strip=True).split()) if link else ''
+        if name and title:
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+    return out
+
+
+_CAS_SPACE = re.compile(r'[\xa0　]+')
+
+
+def cas_text_names(h):
+    """ISCAS 2016-2026 rank pages (is.cas.cn/rcdw2016/yjyzgjgcs2016/, fyjygjgcs2016/): the names are free text in `#xlmain .text` paragraphs,
+    separated by no-break spaces; a two-character name is written with a space inside ('王\xa0 青'), so consecutive one-character Han pieces pair up.
+    The first paragraph is the rank heading ('研究员（排名不分先后）')."""
+    soup = BeautifulSoup(h, 'html.parser')
+    body = soup.select_one('#xlmain .text')
+    if not body:
+        return []
+    for st in body.find_all('style'):
+        st.decompose()
+    title = _cas_rank_title(soup)
+    out = []
+    for para in body.find_all('p'):
+        text = para.get_text(' ')
+        if '排名不分先后' in text or not text.strip():
+            continue
+        pieces = [p.strip() for p in _CAS_SPACE.split(text) if p.strip()]
+        i = 0
+        while i < len(pieces):
+            piece = pieces[i]
+            if re.fullmatch(r'[一-鿿]', piece) and i + 1 < len(pieces) and re.fullmatch(r'[一-鿿]', pieces[i + 1]):
+                piece, i = piece + pieces[i + 1], i + 1
+            i += 1
+            if re.search(r'[一-鿿]{2,4}|[A-Za-z]', piece) and title:
+                out.append(dict(name_listed=' '.join(piece.split()), titles=[title], homepage=None, division=None, profile=None))
+    return out
+
+
+def cas_td_names(h):
+    """ISCAS 2023-2024 rank pages (is.cas.cn/rcdw2016/yjyzgjgcs2016/, fyjygjgcs2016/): the names sit one per <td> of an Excel-pasted table in `#xlmain .text`
+    (the 2016-2022 and 2025 pages use free-text paragraphs instead, see cas_text_names); '&nbsp;' pads two-character names. The <title> is the rank."""
+    soup = BeautifulSoup(h, 'html.parser')
+    body = soup.select_one('#xlmain .text')
+    title = _cas_rank_title(soup)
+    out = []
+    for cell in (body.find_all('td') if body else []):
+        name = ' '.join(_CAS_SPACE.sub(' ', cell.get_text(' ')).split())
+        if re.fullmatch(r'[一-鿿](?: ?[一-鿿]){1,3}', name):
+            name = name.replace(' ', '')
+        elif not re.fullmatch(r"[A-Za-z][A-Za-z .'-]{3,40}", name):
+            continue
+        if title:
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=None))
+    return out
+
+
+def cas_sourcedb_cards(h):
+    """CASIA 2016 rank pages (ia.cas.cn/rcjy/zgjgwry/, fgjgwry/, table cells of photo + name): the text link to sourcedb.ia.cas.cn/cn/iaexpert/ is one person;
+    the photo link carries no text. The heading is the rank."""
+    soup = BeautifulSoup(h, 'html.parser')
+    title = ''
+    for node in soup.select('td.blue14b'):
+        text = ' '.join(node.get_text(' ', strip=True).split())
+        if '研究员' in text and 'document.write' not in text and len(text) < 40:
+            title = text
+            break
+    if not title:
+        title = _cas_rank_title(soup)
+    out = []
+    for link in soup.find_all('a', href=re.compile(r'sourcedb\.ia\.cas\.cn/cn/iaexpert/')):
+        name = ''.join(link.get_text('', strip=True).split())
+        if title and re.fullmatch(r'[一-鿿]{2,4}', name):
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+    return out
+
+
+
+def cas_ict_table(h):
+    """ICT 2016-2020 rank pages (ict.cas.cn/rcjy/zgjgwry/, fgjgwry/): table cells whose second link (text) goes to sourcedb.ict.cas.cn/cn/jssrck/ is one person; <title> is the rank."""
+    soup = BeautifulSoup(h, 'html.parser')
+    title = _cas_rank_title(soup)
+    out, seen = [], set()
+    for link in soup.select('a[href*="sourcedb.ict.cas.cn/cn/jssrck/"]'):
+        name = ''.join(link.get_text('', strip=True).split())
+        if name and title and link['href'] not in seen:
+            seen.add(link['href'])
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+    return out
+
+
+def cas_ict_avatars(h):
+    """ICT 2020-2026 rank pages (ict.cas.cn/yjdw/yjy2020/, fyjy2020/): `li.avatar-box` cards, the text link is the name; paged (index_N.html)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    title = _cas_rank_title(soup)
+    out = []
+    for card in soup.select('li.avatar-box'):
+        for link in card.select('a[href]'):
+            name = ''.join(link.get_text('', strip=True).split())
+            if name and title:
+                out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+                break
+    return out
+
+
+def cas_name_cards(h):
+    """CASIA 2024-2026 rank pages (ia.cas.cn/rcdw/yjy/, fyjy/): `li > a.db[title]` cards with `div.name`; <title> is the rank; paged (data-pagecount, index_N.html)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    title = _cas_rank_title(soup)
+    out = []
+    for link in soup.select('li a.db[href]'):
+        node = link.select_one('div.name')
+        name = ''.join((node.get_text('', strip=True) if node else link.get('title', '')).split())
+        if name and title:
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+    return out
+
+
+FORMATS['cas_name_cards'] = (cas_name_cards, re.compile(r'class="img-boxs"'))
+FORMATS['cas_ict_table'] = (cas_ict_table, re.compile(r'(?!)'))
+FORMATS['cas_ict_avatars'] = (cas_ict_avatars, re.compile(r'class="[^"]*avatar-box'))
+FORMATS['cas_thumbs'] = (cas_thumbs, re.compile(r'class="thumbnail"'))
+FORMATS['cas_text_names'] = (cas_text_names, re.compile(r'(?!)'))
+FORMATS['cas_td_names'] = (cas_td_names, re.compile(r'(?!)'))
+FORMATS['cas_sourcedb_cards'] = (cas_sourcedb_cards, re.compile(r'(?!)'))
+
+
+def cas_iscas_names(h):
+    """ISCAS rank pages of every era: free-text paragraphs (2016-2022, 2025) or the Excel-pasted table (2023-2024)."""
+    return cas_text_names(h) or cas_td_names(h)
+
+
+def cas_casia_old(h):
+    """CASIA rank pages before 2024: Bootstrap thumbnails (2017-2024) or the 2016 photo-and-name table."""
+    return cas_thumbs(h) or cas_sourcedb_cards(h)
+
+
+FORMATS['cas_iscas_names'] = (cas_iscas_names, re.compile(r'(?!)'))
+FORMATS['cas_casia_old'] = (cas_casia_old, re.compile(r'(?!)'))
+
+
+def cas_ucas_joomla(h):
+    """UCAS School of Computer Science and Technology (scce.ucas.ac.cn/index.php/zh-CN/people/professors, associate-professors, 2022H2-2026): a Joomla
+    `ul.b-listphoto`; each `li` has `a.bl-link` (Latin name, family name first) and `div.bl-info` lines 'Post: ...' (title) and 'Research Area: ...'."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for li in soup.select('ul.b-listphoto > li'):
+        link = li.select_one('a.bl-link')
+        name = ' '.join(link.get_text(' ', strip=True).split()) if link else ''
+        post = ''
+        for info in li.select('div.bl-info'):
+            text = ' '.join(info.get_text(' ', strip=True).split())
+            if text.startswith('Post:'):
+                post = text[5:].strip()
+        if name:
+            out.append(dict(name_listed=name, titles=[post] if post else [], homepage=None, division=None, profile=link['href']))
+    return out
+
+
+FORMATS['cas_ucas_joomla'] = (cas_ucas_joomla, re.compile(r'class="b-listphoto'))
+
+
+def cas_iie_supervisors(h):
+    """IIE graduate-supervisor list (iie.cas.cn/xsjy2020/dsjs2020/, 2021-2026): one article, per research room a bold room heading, then paragraphs
+    '博导：name、name（共N人）' and '硕导：...'. The supervisor kind (博导 / 硕导) is the title; the room is the division."""
+    soup = BeautifulSoup(h, 'html.parser')
+    body = soup.select_one('#xlmain')
+    out = []
+    room = None
+    for para in (body.find_all('p') if body else []):
+        text = ''.join(para.get_text('', strip=True).split())
+        m = re.match(r'(博导|硕导)[:：](.*)$', text)
+        if not m:
+            if text and para.find('strong') and '招生导师列表' not in text and len(text) < 30:
+                room = text
+            continue
+        names = re.sub(r'[（(][^）)]*人[）)]\s*$', '', m.group(2))
+        for name in re.split(r'[、,，;；]', names):
+            if re.fullmatch(r'[一-鿿·]{2,5}', name):
+                out.append(dict(name_listed=name, titles=[m.group(1)], homepage=None, division=room, profile=None))
+    return out
+
+
+FORMATS['cas_iie_supervisors'] = (cas_iie_supervisors, re.compile(r'(?!)'))
+
+
+def cas_iie_supervisor_table(h):
+    """IIE 导师列表 article (iie.cas.cn/yjsjy_101173/dsyd/201707/t20170712_4832169.html, archived 2018-2020): one table, header 姓名/专业技术职务/导师类别/...;
+    a one-cell row names the research room, every other row is one supervisor. Titles are the rank (研究员, 正高级工程师, 教授) and the supervisor kind."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    room = None
+    for tr in soup.select('#zoom tr, .TRS_Editor tr'):
+        cells = [' '.join(td.get_text(' ', strip=True).split()) for td in tr.find_all(['td', 'th'])]
+        if len(cells) == 1 and cells[0]:
+            room = cells[0]
+            continue
+        if len(cells) < 3 or cells[0] == '姓名':
+            continue
+        name = cells[0].replace(' ', '')
+        if re.fullmatch(r'[一-鿿·]{2,5}', name):
+            out.append(dict(name_listed=name, titles=[t for t in cells[1:3] if t], homepage=None, division=room, profile=None))
+    return out
+
+
+FORMATS['cas_iie_supervisor_table'] = (cas_iie_supervisor_table, re.compile(r'(?!)'))
