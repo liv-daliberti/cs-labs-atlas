@@ -413,7 +413,11 @@
   "why_home_department": "2026-12-01 (claude-umd-1201, from Codex source precheck scratch/umd-stage3-1130 home-recommendations-frozen.json, quotes re-verified against stored bytes): Actual CV professional experience, not doctoral students’ departments, establishes a UMIACS research-scientist appointment. The separate affiliate appointment must remain secondary.",
   "also_home_departments": [
    "College of Information Studies"
-  ]
+  ],
+  "unproven_years": [
+   2017
+  ],
+  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/umd/reviewed/gap-year-evidence.json): for each of [2017] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://www.umiacs.umd.edu:80/people/faculty; https://hcil.umd.edu/wp-content/uploads/2020/02/resume-1.pdf; hcil.umd.edu/catherine-plaisant/. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
  },
  "Cornelia Fermüller": {
   "home_department": "University of Maryland Institute for Advanced Computer Studies",
@@ -575,5 +579,410 @@
    "College of Information"
   ],
   "why_home_department": "2026-12-01 stage-3 homes audit fix (independent reviewer claude-umd-audit-homes-1201, seed bd9d1ec78ed3): the 2019 iSchool listing names him Assistant Professor, but the Department of Geographical Sciences professors page lists him as \"Associate Professor & Associate Chair\" (also in its 2026-01-01 Wayback capture); Geographical Sciences is the primary home, the College of Information appointment is kept as also."
+ },
+ "Anandasivam Gopal": {
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
+  "periods": [
+   {
+    "id": "override_period_gaps_umd_anandasivam_gopal",
+    "start": "2016",
+    "end": null,
+    "asof": "2021-03-02",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160320211600id_/http://www.rhsmith.umd.edu:80/directory?tid=All&title=&filter=&sort_bef_combine=field_directory_last_name_value%20ASC&sort_order=ASC&sort_by=field_directory_last_name_value&page=5",
+      "sha256": "a8477b4a08a9e161473f38447dc9feb6cd983d53a9a378642aa1ee36b0774274",
+      "quote": "Anandasivam Gopal Associate Professor of Information Systems ",
+      "observed": "2016-03-20",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20170815174809id_/https://www.rhsmith.umd.edu/directory/anandasivam-gopal",
+      "sha256": "6a8239a4a8456684dc74e284e79a91d18e4b94299a933bd2183284367cd1a804",
+      "quote": "Anandasivam Gopal Professor of Information Systems Department",
+      "observed": "2017-08-15",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20210302203524id_/https://www.rhsmith.umd.edu/directory?page=5",
+      "sha256": "a599e4db5a94a814fe29ea663388de5ac5f3e5757339513260294d9ba0f020ae",
+      "quote": "Anandasivam Gopal Dean's Professor of Information Systems ",
+      "observed": "2021-03-02",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2021: listings, and for the gap years [2017] dated Wayback captures naming the PI with a professor title (hierarchy/umd/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ]
+ },
+ "Bo Zhou": {
+  "unproven_years": [
+   2017,
+   2019
+  ],
+  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/umd/reviewed/gap-year-evidence.json): for each of [2017, 2019] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://www.rhsmith.umd.edu:80/directory?tid=All&title=&filter=&sort_bef_combine=field_directory_last_name_v...; https://www.rhsmith.umd.edu/directory?page=18; https://www.rhsmith.umd.edu/directory?page=17; https://www.rhsmith.umd.edu/directory?department=All&type=6431&lname=&page=16; https://www.rhsmith.umd.edu/directory?page=16; www.rhsmith.umd.edu/directory/bo-zhou. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+ },
+ "Eric Pacuit": {
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
+  "periods": [
+   {
+    "id": "override_period_gaps_umd_eric_pacuit",
+    "start": "2024",
+    "end": null,
+    "asof": "2026-11-29",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://philosophy.umd.edu/news/faculty-and-graduate-student-news",
+      "sha256": "475f6ae41edc53bdab8547486a57ff40c79e6624c898629c6747ac9a4715e8d1",
+      "quote": "Eric Pacuit: promoted to Full Professor with Tenure",
+      "observed": "2024-07-12",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20251108172754id_/https://philosophy.umd.edu/directory/eric-pacuit",
+      "sha256": "5883276147de41ef6c8ecb956e5392fc2a87661b05eb32fbafcd95c3e725e93d",
+      "quote": "Eric Pacuit Home Directory Professor",
+      "observed": "2025-11-08",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://philosophy.umd.edu/directory/eric-pacuit",
+      "sha256": "d0f20a3240554b0252e2420943de4c344a68f2bba07687923fd9646b3930c13d",
+      "quote": "Eric Pacuit Home Directory Professor, Philosophy",
+      "observed": "2026-11-29T16:07:59",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2024-2026: listings, and for the gap years [2025] dated Wayback captures naming the PI with a professor title (hierarchy/umd/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ]
+ },
+ "Guodong Gordon Gao": {
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
+  "periods": [
+   {
+    "id": "override_period_gaps_umd_guodong_gordon_gao",
+    "start": "2016",
+    "end": null,
+    "asof": "2023-02-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160320211555id_/http://www.rhsmith.umd.edu:80/directory?tid=All&title=&filter=&sort_bef_combine=field_directory_last_name_value%20ASC&sort_order=ASC&sort_by=field_directory_last_name_value&page=4",
+      "sha256": "1c80d10ec379d23b681983333487666be3159fe996925cf9d3e5033103262e4b",
+      "quote": "Guodong \"Gordon\" Gao Associate Professor",
+      "observed": "2016-03-20",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20170310102923id_/http://rhsmith.umd.edu/directory/guodong-gordon-gao/",
+      "sha256": "94c35ae951256be64897ec33be07d5e2eb522ebdaeaa7513f398dd57280c7796",
+      "quote": "Guodong \"Gordon\" Gao Associate Professor",
+      "observed": "2017-03-10",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20230209014922id_/https://www.rhsmith.umd.edu/directory?department=All&type=6431&lname=&page=5",
+      "sha256": "312c477eb713d5ea7b5bdecf71ca5f60aa003e0e0130b76c2864b9e36fba1735",
+      "quote": "Guodong \"Gordon\" Gao Dean’s Professor of AI in Healthcare Co-Director, CHIDS Center for Health and Information Decision Sy",
+      "observed": "2023-02-09",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2023: listings, and for the gap years [2017] dated Wayback captures naming the PI with a professor title (hierarchy/umd/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ]
+ },
+ "Il-Horn Hann": {
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
+  "periods": [
+   {
+    "id": "override_period_gaps_umd_il_horn_hann",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-02-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160320205700id_/http://www.rhsmith.umd.edu:80/directory?tid=All&title=&filter=&sort_bef_combine=field_directory_last_name_value%20ASC&sort_order=ASC&sort_by=field_directory_last_name_value&page=6",
+      "sha256": "d969b52828fee9ec21c909dc671ea81e1ec360f1725cf950408e2922e11b45ad",
+      "quote": "Il-Horn Hann Associate Professor",
+      "observed": "2016-03-20",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20170810174436id_/https://www.rhsmith.umd.edu/directory/il-horn-hann",
+      "sha256": "5181a0bec5e8e3b07ea61422901f8f2798e42864225ccde438b865495a137ce9",
+      "quote": "Il-Horn Hann Associate Professor",
+      "observed": "2017-08-10",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260213133537id_/https://www.rhsmith.umd.edu/directory?page=5",
+      "sha256": "46cc947933daf8de36b559218eeccdd63c2339cef602f19253dfa60b88e98db2",
+      "quote": "Il-Horn Hann Professor of Information Systems DBA Program Faculty Coordinator, IS Decision, Operations and ",
+      "observed": "2026-02-13",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2017] dated Wayback captures naming the PI with a professor title (hierarchy/umd/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ]
+ },
+ "Jui Ramaprasad": {
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
+  "periods": [
+   {
+    "id": "override_period_gaps_umd_jui_ramaprasad",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-11-25",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20201020123139id_/https://www.rhsmith.umd.edu/directory?page=12",
+      "sha256": "d61da245490ec8827cc11f69083a42431d7c95b2ae161fecbe4b18dd8b1c0477",
+      "quote": "Jui Ramaprasad Associate Professor",
+      "observed": "2020-10-20",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20220506175125id_/https://www.rhsmith.umd.edu/directory/jui-ramaprasad",
+      "sha256": "2d3c0ccd2d2d7ed39b95523978f25421280f4ea509f73448cc4dbcae7bcdd205",
+      "quote": "Jui Ramaprasad Directory Page Jui Ramaprasad Associate Professor",
+      "observed": "2022-05-06",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20230129013841id_/https://www.rhsmith.umd.edu/directory/jui-ramaprasad",
+      "sha256": "3c586578f07e963890e7cbc2e07953bdca31fbb6fef9366ad43bee2ab8a824ff",
+      "quote": "Jui Ramaprasad Directory Page Jui Ramaprasad Associate Professor",
+      "observed": "2023-01-29",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20240622020542id_/https://www.rhsmith.umd.edu/directory/jui-ramaprasad",
+      "sha256": "acc72b1e12473137cff1c81945400686275e0475ad863de6b9544aaf9aba3f35",
+      "quote": "Jui Ramaprasad Directory Page Jui Ramaprasad Associate Professor",
+      "observed": "2024-06-22",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20250114184945id_/https://www.rhsmith.umd.edu/directory/jui-ramaprasad",
+      "sha256": "541eb1705aafe233e102d7379a0fee50bbc98717f0c094c8e85f2c973b6ccc43",
+      "quote": "Jui Ramaprasad Directory Page Jui Ramaprasad Associate Professor",
+      "observed": "2025-01-14",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://www.rhsmith.umd.edu/directory?page=11",
+      "sha256": "17c0888567a5826cbf41850d0159d26764693e374180c9cc5e1ea5f46bce6af4",
+      "quote": "Jui Ramaprasad Professor",
+      "observed": "2026-11-25",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2020-2026: listings, and for the gap years [2022, 2023, 2024, 2025] dated Wayback captures naming the PI with a professor title (hierarchy/umd/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ]
+ },
+ "Kunpeng Zhang": {
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
+  "periods": [
+   {
+    "id": "override_period_gaps_umd_kunpeng_zhang",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-11-25",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160320211545id_/http://www.rhsmith.umd.edu:80/directory?tid=All&title=&filter=&sort_bef_combine=field_directory_last_name_value%20ASC&sort_order=ASC&sort_by=field_directory_last_name_value&page=17",
+      "sha256": "2212430abca22a1172decdb5e9347b83b504f765121e2ef6f5b022e8dffbc00c",
+      "quote": "Kunpeng Zhang Assistant Professor",
+      "observed": "2016-03-20",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20170815100537id_/https://www.rhsmith.umd.edu/directory/kunpeng-zhang",
+      "sha256": "3fb2601f0db05982c3b4f74beaff7175924e54cfc27f6d3f45aed7dc1276ab48",
+      "quote": "Kunpeng Zhang Assistant Professor",
+      "observed": "2017-08-15",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20191019140332id_/https://www.rhsmith.umd.edu/directory/kunpeng-zhang",
+      "sha256": "75331e74fce8d6ca18cffa6370319b2a91dce8638041c1deb9361c72a2a70e50",
+      "quote": "Kunpeng Zhang Assistant Professor",
+      "observed": "2019-10-19",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://www.rhsmith.umd.edu/directory?page=16",
+      "sha256": "109f03b3d30877dee349d8bc8f47a76c8d51011fd93931eca20d7bd09ab3d244",
+      "quote": "Kunpeng Zhang Associate Professor",
+      "observed": "2026-11-25",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2017, 2019] dated Wayback captures naming the PI with a professor title (hierarchy/umd/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ]
+ },
+ "Michael C. Fu": {
+  "unproven_years": [
+   2017
+  ],
+  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/umd/reviewed/gap-year-evidence.json): for each of [2017] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://www.ece.umd.edu:80/faculty; http://www.rhsmith.umd.edu:80/directory?tid=All&title=&filter=&sort_bef_combine=field_directory_last_name_v...; www.rhsmith.umd.edu/directory/michael-fu. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+ },
+ "Min Wu": {
+  "unproven_years": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/umd/reviewed/gap-year-evidence.json): for each of [2019, 2020, 2021, 2022, 2023, 2024] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://www.ece.umd.edu/faculty/; http://www.ece.umd.edu/faculty; http://www.ece.umd.edu:80/faculty; https://www.umiacs.umd.edu/people/faculty; https://www.umiacs.umd.edu/our-experts/faculty. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+ },
+ "Peng Huang": {
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
+  "periods": [
+   {
+    "id": "override_period_gaps_umd_peng_huang",
+    "start": "2016",
+    "end": null,
+    "asof": "2025-01-12",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160320205700id_/http://www.rhsmith.umd.edu:80/directory?tid=All&title=&filter=&sort_bef_combine=field_directory_last_name_value%20ASC&sort_order=ASC&sort_by=field_directory_last_name_value&page=6",
+      "sha256": "d969b52828fee9ec21c909dc671ea81e1ec360f1725cf950408e2922e11b45ad",
+      "quote": "Peng Huang Assistant Professor",
+      "observed": "2016-03-20",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20170810174623id_/https://www.rhsmith.umd.edu/directory/peng-huang",
+      "sha256": "398808d0ddb594302045a3a15a961e1dc884706699b91063f43a3c537dd44e05",
+      "quote": "Peng Huang Assistant Professor",
+      "observed": "2017-08-10",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20250112204552id_/https://www.rhsmith.umd.edu/directory?page=6",
+      "sha256": "bae34e78811154e62d165c96589e4ba146d648cf23c4faeef078aab6739d461a",
+      "quote": "Peng Huang Associate Professor",
+      "observed": "2025-01-12",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2025: listings, and for the gap years [2017] dated Wayback captures naming the PI with a professor title (hierarchy/umd/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ]
+ },
+ "Prakash Narayan": {
+  "unproven_years": [
+   2025
+  ],
+  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/umd/reviewed/gap-year-evidence.json): for each of [2025] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://www.ece.umd.edu/faculty/; http://www.ece.umd.edu/faculty; http://www.ece.umd.edu:80/faculty; https://isr.umd.edu/clark/facultydir. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+ },
+ "Wen Wang": {
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
+  "periods": [
+   {
+    "id": "override_period_gaps_umd_wen_wang",
+    "start": "2024",
+    "end": null,
+    "asof": "2026-11-25",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20240912114821id_/https://www.rhsmith.umd.edu/directory?page=16",
+      "sha256": "e2244c9cc6bcbad94f84e752782f3379652c7419cc45c29d42051bd1fbe5f9c1",
+      "quote": "Wen Wang Assistant Professor",
+      "observed": "2024-09-12",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20250418121852id_/https://www.rhsmith.umd.edu/directory/wen-wang",
+      "sha256": "c11fc8364077c999743b2f3563189a1dc4f413c356a1437eb1d6dc850e6e68c2",
+      "quote": "Wen Wang Directory Page Wen Wang Assistant Professor",
+      "observed": "2025-04-18",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://www.rhsmith.umd.edu/directory?page=15",
+      "sha256": "9255fbb28daebeb571d9b9b2075eb31834224477cff10243537b5211fcb56cc2",
+      "quote": "Wen Wang Assistant Professor",
+      "observed": "2026-11-25",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2024-2026: listings, and for the gap years [2025] dated Wayback captures naming the PI with a professor title (hierarchy/umd/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ]
+ },
+ "Zhi-Long Chen": {
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
+  "periods": [
+   {
+    "id": "override_period_gaps_umd_zhi_long_chen",
+    "start": "2016",
+    "end": null,
+    "asof": "2023-02-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160320205655id_/http://www.rhsmith.umd.edu:80/directory?tid=All&title=&filter=&sort_bef_combine=field_directory_last_name_value%20ASC&sort_order=ASC&sort_by=field_directory_last_name_value&page=2",
+      "sha256": "4b597da09c012912248a46c6378f26fc8acf6d3efc352fa2d492e4e581423e90",
+      "quote": "Zhi-Long Chen Professor of Operations Management ",
+      "observed": "2016-03-20",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20170810173205id_/https://www.rhsmith.umd.edu/directory/zhi-long-chen",
+      "sha256": "1bbc9eb742b895a6002bbfafd6dbbb7ea4f6e2afa08263c5a3e5f4768e31e90e",
+      "quote": "Zhi-Long Chen Professor of Operations Management Department",
+      "observed": "2017-08-10",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20220122020311id_/https://www.rhsmith.umd.edu/directory?department=All&type=6431&lname=&page=2",
+      "sha256": "91c0fb0beb1fef6a6f5ea6574da0b036d780358cf3db8f1d52a1d1800f697957",
+      "quote": "Zhi-Long Chen Orkand Corporation Professor of Management Science Decision, Operations and Information Technologies Contact ",
+      "observed": "2022-01-22",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20230209021224id_/https://www.rhsmith.umd.edu/directory?department=All&type=6431&lname=&page=2",
+      "sha256": "d4b313d6f55d773926b29ea7b9436dd2839ba44238e1d436f91c23858c363a64",
+      "quote": "Zhi-Long Chen Orkand Corporation Professor of Management Science Professor of Operations Management Decision, Operations and In",
+      "observed": "2023-02-09",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2023: listings, and for the gap years [2017, 2022] dated Wayback captures naming the PI with a professor title (hierarchy/umd/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ]
+ },
+ "Jessica Clark": {
+  "unproven_years": [
+   2022,
+   2023
+  ],
+  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/umd/reviewed/gap-year-evidence.json): for each of [2022, 2023] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: https://www.rhsmith.umd.edu/directory?page=3; https://www.rhsmith.umd.edu/directory?page=2; www.rhsmith.umd.edu/directory/jessica-clark. Dated captures naming the PI with a ladder title exist for ['2023'] only (recorded in the evidence file), which does not bridge the span. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
  }
 }

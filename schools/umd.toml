@@ -110,6 +110,7 @@ depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", 
 full_codes = ["CS"]
 
 [periods]
+profile_patterns = ["www.rhsmith.umd.edu/directory/{all}", "ischool.umd.edu/people/{all}/", "umiacs.umd.edu/people/{all}", "hcil.umd.edu/{all}/", "ece.umd.edu/clark-school/faculty/{all}"]   # 2026-12-02 stage 4: per-person profile URL eras for the gap-year search
 school_regex = '''\buniv(?:ersity|\.)?\s+(?:of\s+)?maryland\s*(?:[,(\-–—]\s*|at\s+)?college\s+park\b|\bUMIACS\b'''
 
 [rules]
