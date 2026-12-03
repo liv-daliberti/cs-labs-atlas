@@ -5254,3 +5254,26 @@ def usc_cs_people_views(h):
 
 
 FORMATS['usc_cs_people_views'] = (usc_cs_people_views, re.compile(r'class="field-pfl-type"'))
+def uci_catalogue_faculty(h):
+    """UC Irvine General Catalogue school faculty list, 2016-2026 (catalogue.uci.edu/<school>/, tab #facultycontainer; the all-campus /faculty/ page is the same markup).
+
+    One entry per span.name: the name, the degree, the title span(s) ('Professor', 'Associate Professor of Teaching', endowed chairs) and the department span(s)
+    ('of Computer Science', '; Informatics' for a joint appointment). Both kinds of span are kept as separate verbatim titles (a leading 'of ' / ';' dropped from the
+    department spans), so the charter's title_filter selects a department by name and the rank is read from the title spans. The 2016 pages class only the first entry's div
+    ('div.faculty'); the others are bare <div>, so the entry is the name span's parent either way. Research interests are not kept."""
+    soup = BeautifulSoup(h, 'html.parser')
+    root = soup.find(id='facultycontainer') or soup
+    out = []
+    for nm in root.find_all('span', class_='name'):
+        row = nm.parent
+        name = clean(nm.get_text(' ', strip=True))
+        titles = [clean(s.get_text(' ', strip=True)) for s in row.find_all('span', class_='title')]
+        depts = [clean(s.get_text(' ', strip=True)) for s in row.find_all('span', class_='department')]
+        depts = [re.sub(r'^(?:of|;)\s+', '', d) for d in depts]
+        titles = [t for t in titles + depts if t]
+        if name and titles and any(s for s in row.find_all('span', class_='title')):
+            out.append(dict(name_listed=name, titles=titles, homepage=None, profile=None, division=None, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['uci_catalogue_faculty'] = (uci_catalogue_faculty, re.compile(r'id="facultycontainer"'))

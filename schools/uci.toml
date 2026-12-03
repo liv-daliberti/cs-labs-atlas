@@ -1,0 +1,327 @@
+# UC Irvine charter. Scope: owner decision D-0099 (2026-12-02): the NYU/UCSD default, main campus only; UC Irvine Health, the UCI Medical Center and the Chao Family
+# Comprehensive Cancer Center are related (regex-only) and never add a PI by themselves; each UC campus is its own school. Computing core: the Donald Bren School of
+# Information and Computer Sciences (ICS: Computer Science, Informatics, Statistics) and EECS in the Henry Samueli School of Engineering; Mathematics is affiliated.
+# Host decision: every ICS host (ics.uci.edu and its department sites) names ClaudeBot with Disallow: / in robots.txt, so it is use = none, live and Wayback.
+# The roster for the ICS departments is the UCI General Catalogue (catalogue.uci.edu, annual, robots allows /faculty/), the WashU Bulletin / UCLA D-0109 mechanism.
+key = "uci"
+name = "University of California, Irvine"
+short = "UC Irvine"
+site_uni = "university-of-california-irvine"
+status = "onboarding"
+order = 1114
+stage = 0
+started = "2026-12-03"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I204250578"]
+openalex_related = ["I4210096636", "I4210137750", "I4390039238"]
+openalex_excluded = []
+ror = "https://ror.org/04gyf1771"
+ids_note = """Verified 2026-12-03 against the local OpenAlex institutions snapshot (tools/oa_institutions.py search 'Irvine' / 'University of California, Irvine' and lineage I204250578): I204250578 'University of California, Irvine', ROR 04gyf1771, US, education, parent UC System I2803209242 (not swept).
+Lineage children kept: Center for Hydrometeorology and Remote Sensing I4388446383 (UCI research centre, facility). Nothing is excluded: the only other child is the cancer centre (below).
+Related, regex-only (D-0099: medical schools count only through the CS-related rule, hospitals are related): UC Irvine Chao Family Comprehensive Cancer Center I4390039238 (a lineage child in OpenAlex; listing it here makes the snapshot filter gate it by the affiliation regex), University of California, Irvine Medical Center I4210096636 and UC Irvine Health I4210137750 (its parent record).
+Not swept: Beckman Laser Institute and Medical Clinic I4210133819 (UCI-affiliated medical-laser institute, no computing scope; owner may revisit), Center for Statistics and Applications in Forensic Evidence I4400008993 (multi-university NIST centre), Children's Hospital of Orange County I1304278710, Arrowhead Regional Medical Center I2799587377, VA Long Beach I4210154430, Kaweah Delta I4210161575 (independent hospitals). Look-alikes in other lineages: Concordia University Irvine I158376284, Irvine Valley College I156588648, Irvine University I4210140791, Irvine Sensors I4210118701.
+Live ROR API not queried in this run; the ROR id is the snapshot's."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["uci.edu"]
+email_domains = ["uci.edu", "ics.uci.edu", "eng.uci.edu", "uci.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["ucsd.edu", "ucla.edu", "berkeley.edu", "ucdavis.edu", "ucr.edu", "ucsb.edu", "ucsc.edu", "ucmerced.edu", "ucsf.edu", "concordia.edu", "ivc.edu", "cui.edu"]
+
+[affiliation]
+regex = '''\buniv(?:ersity|\.)?\s+of\s+california\s*(?:[,(\-–—]\s*|at\s+)?irvine\b|\buc\s*irvine\b|\bUCI\b(?=[\s,]+(?:Irvine|California|CA\b))|(?<![\w.-])(?:[\w-]+\.)*uci\.edu\b|\bdonald\s+bren\s+school\s+of\s+information\s+and\s+computer\s+sciences\b'''
+excluded_regex = '''\bconcordia\s+university\s+irvine\b|\birvine\s+valley\s+college\b|\buniv(?:ersity|\.)?\s+of\s+california\s*(?:[,(\-–—]\s*|at\s+)?(?:los\s+angeles|san\s+diego|berkeley|davis|riverside|santa\s+barbara|santa\s+cruz|merced|san\s+francisco)\b'''
+loose = '''\buniv(?:ersity|\.)?\s+of\s+california\b.{0,40}\birvine\b|\bUC\s*Irvine\b|\b(?:ics\.)?uci\.edu\b|\bsamueli\s+school\s+of\s+engineering\b.{0,60}\birvine\b|\bcalit2\b.{0,40}\birvine\b'''
+own_units = '''\bdonald\s+bren\s+school\s+of\s+information\s+and\s+computer\s+sciences\b|\bcenter\s+for\s+hydrometeorology\s+and\s+remote\s+sensing\b|\bchao\s+family\s+comprehensive\s+cancer\s+center\b'''
+must_match = [
+  "University of California, Irvine",
+  "University of California Irvine",
+  "University of California, Irvine, CA 92697, USA",
+  "Univ. of California, Irvine",
+  "University of California at Irvine",
+  "University of California (Irvine)",
+  "UC Irvine",
+  "UCI, Irvine, CA",
+  "Department of Computer Science, UCI, California",
+  "Donald Bren School of Information and Computer Sciences",
+  "Donald Bren School of Information and Computer Sciences, University of California, Irvine",
+  "Henry Samueli School of Engineering, University of California, Irvine",
+  "UC Irvine Health",
+  "University of California, Irvine Medical Center, Orange, CA",
+  "Chao Family Comprehensive Cancer Center, UC Irvine",
+  "faculty@ics.uci.edu",
+  "faculty@uci.edu",
+  "https://ics.uci.edu/faculty/",
+  "Computer Science, University of California, Irvine, USA (DBLP note)",
+]
+must_not_match = [
+  "University of California, Los Angeles",
+  "University of California, San Diego",
+  "University of California, Berkeley",
+  "University of California, Davis",
+  "University of California, Riverside",
+  "University of California, Santa Barbara",
+  "University of California San Francisco",
+  "University of California",
+  "University of California System",
+  "Concordia University Irvine",
+  "Irvine Valley College",
+  "Irvine Sensors Corporation, Costa Mesa, CA",
+  "Irvine, California",
+  "Children's Hospital of Orange County, Orange, CA",
+  "Arrowhead Regional Medical Center, Colton, CA",
+  "UCI Machine Learning Repository",
+  "Union Cycliste Internationale (UCI), Aigle",
+  "Henry Samueli School of Engineering and Applied Science, University of California, Los Angeles",
+  "faculty@ucla.edu",
+  "faculty@concordia.edu",
+  "https://notuci.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University of California, Irvine", "University of California Irvine", "University of California at Irvine", "UC Irvine", "UCI, Irvine", "Donald Bren School of Information and Computer Sciences"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "INF", "STAT", "EECS", "MATH"]
+center_units = []
+home_units = { "Computer Science" = '^computer science$', "Informatics" = '^informatics$', "Statistics" = '^statistics$', "Electrical Engineering and Computer Science" = 'electrical engineering and computer science|^eecs$', "Mathematics" = '^mathematics$', "Cognitive Sciences" = 'cognitive sciences?', "Mechanical and Aerospace Engineering" = 'mechanical and aerospace', "Biomedical Engineering" = 'biomedical engineering', "Civil and Environmental Engineering" = 'civil and environmental', "Chemical and Biomolecular Engineering" = 'chemical and biomolecular', "Materials Science and Engineering" = 'materials science', "Physics and Astronomy" = 'physics and astronomy', "Economics" = '^economics$', "Education" = '^education$', "Neurobiology and Behavior" = 'neurobiology and behavior', "Ecology and Evolutionary Biology" = 'ecology and evolutionary', "Linguistics" = '^linguistics$', "Logic and Philosophy of Science" = 'logic and philosophy of science', "Criminology, Law and Society" = 'criminology', "Radiological Sciences" = 'radiological sciences', "Paul Merage School of Business" = 'merage school of business|^business$', "Earth System Science" = 'earth system science' }
+not_pi = []
+rank_words = { courtesy = '\baffiliate(?:d)?\b|\bcourtesy\b', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', lecturer = '\blecturer\b|\bsenior lecturer\b', teaching = '\bteaching\s+professor|\bprofessor of teaching', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bassociate\s+research\b|^researchers?$|^scientist\b', adjunct = '\badjunct\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|adjunct|visiting|affiliated|affiliate|clinical)\b', ladder = '\b(?:assistant\s+|associate\s+)?prof(?:essor)?\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science", INF = "Informatics", STAT = "Statistics", EECS = "Electrical Engineering and Computer Science", MATH = "Mathematics" }
+full_codes = ["CS", "INF", "STAT", "EECS"]
+
+[periods]
+school_regex = '''\buniv(?:ersity|\.)?\s+of\s+california\s*(?:[,(\-–—]\s*|at\s+)?irvine\b|\buc\s*irvine\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# Departments. ICS (Donald Bren School) holds three departments whose own sites (ics.uci.edu, *.ics.uci.edu) are use = none (ClaudeBot disallowed): their roster is the UCI General
+# Catalogue. Its school page (catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/, Wayback captures 2016-2026) prints the school's faculty, each entry "Rank of Dept; Dept2",
+# and the all-campus list (catalogue.uci.edu/faculty/, captured 2020H2-2026) fills half-years the school page lacks. One format (uci_catalogue_faculty) reads every era; a slot's
+# title_filter selects the department by its printed name. EECS (a combined department in the Henry Samueli School of Engineering) has its own catalogue department page.
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "Donald Bren School of Information and Computer Sciences"
+title_match = '(?<!engineering and )computer science(?!s)'
+coverage = "full"
+url = "https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/"
+  [[departments.listings]]
+  slot = "CS faculty (ICS catalogue page)"
+  kind = "main"
+  url = "catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/"
+  from = "20160101"
+  to = "20261231"
+  format = "uci_catalogue_faculty"
+  title_filter = '(?<!engineering and )computer science(?!s)'
+  [[departments.listings]]
+  slot = "CS faculty (all-campus catalogue list)"
+  kind = "main"
+  url = "catalogue.uci.edu/faculty/"
+  from = "20160101"
+  to = "20261231"
+  format = "uci_catalogue_faculty"
+  title_filter = '(?<!engineering and )computer science(?!s)'
+
+[[departments]]
+code = "INF"
+name = "Informatics"
+unit = "Donald Bren School of Information and Computer Sciences"
+title_match = 'informatics'
+coverage = "full"
+url = "https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/"
+  [[departments.listings]]
+  slot = "INF faculty (ICS catalogue page)"
+  kind = "main"
+  url = "catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/"
+  from = "20160101"
+  to = "20261231"
+  format = "uci_catalogue_faculty"
+  title_filter = 'informatics'
+  [[departments.listings]]
+  slot = "INF faculty (all-campus catalogue list)"
+  kind = "main"
+  url = "catalogue.uci.edu/faculty/"
+  from = "20160101"
+  to = "20261231"
+  format = "uci_catalogue_faculty"
+  title_filter = 'informatics'
+
+[[departments]]
+code = "STAT"
+name = "Statistics"
+unit = "Donald Bren School of Information and Computer Sciences"
+title_match = '\bstatistics\b'
+coverage = "full"
+url = "https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/"
+  [[departments.listings]]
+  slot = "STAT faculty (ICS catalogue page)"
+  kind = "main"
+  url = "catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/"
+  from = "20160101"
+  to = "20261231"
+  format = "uci_catalogue_faculty"
+  title_filter = '\bstatistics\b'
+  [[departments.listings]]
+  slot = "STAT faculty (all-campus catalogue list)"
+  kind = "main"
+  url = "catalogue.uci.edu/faculty/"
+  from = "20160101"
+  to = "20261231"
+  format = "uci_catalogue_faculty"
+  title_filter = '\bstatistics\b'
+
+[[departments]]
+code = "EECS"
+name = "Electrical Engineering and Computer Science"
+unit = "Henry Samueli School of Engineering"
+title_match = 'electrical engineering and computer science'
+coverage = "full"
+url = "https://engineering.uci.edu/dept/eecs/people/faculty.php"
+  [[departments.listings]]
+  slot = "EECS faculty (EECS catalogue page)"
+  kind = "main"
+  url = "catalogue.uci.edu/thehenrysamuelischoolofengineering/departmentofelectricalengineeringandcomputerscience/"
+  from = "20160101"
+  to = "20261231"
+  format = "uci_catalogue_faculty"
+  title_filter = 'electrical engineering and computer science'
+  [[departments.listings]]
+  slot = "EECS faculty (all-campus catalogue list)"
+  kind = "main"
+  url = "catalogue.uci.edu/faculty/"
+  from = "20160101"
+  to = "20261231"
+  format = "uci_catalogue_faculty"
+  title_filter = 'electrical engineering and computer science'
+
+# Mathematics (School of Physical Sciences): affiliated, a listed member counts when computing is the object or method of the research (stage 2).
+[[departments]]
+code = "MATH"
+name = "Mathematics"
+unit = "School of Physical Sciences"
+title_match = '\bmathematics\b'
+coverage = "affiliated"
+url = "https://catalogue.uci.edu/schoolofphysicalsciences/"
+  [[departments.listings]]
+  slot = "MATH faculty (Physical Sciences catalogue page)"
+  kind = "main"
+  url = "catalogue.uci.edu/schoolofphysicalsciences/"
+  from = "20160101"
+  to = "20261231"
+  format = "uci_catalogue_faculty"
+  title_filter = '\bmathematics\b'
+  [[departments.listings]]
+  slot = "MATH faculty (all-campus catalogue list)"
+  kind = "main"
+  url = "catalogue.uci.edu/faculty/"
+  from = "20160101"
+  to = "20261231"
+  format = "uci_catalogue_faculty"
+  title_filter = '\bmathematics\b'
+
+[thesis]
+kind = "none"
+base_url = "https://escholarship.org/"
+endpoints = []
+robots = "disallowed"
+note = "UCI ETDs are deposited in eScholarship (UC-wide, escholarship.org/uc/uci_etd). school_hosts 2026-12-03: robots.txt disallows this project's fetcher, so the host is wayback-only under the 2026-11-05 owner rule (no live requests) and no thesis adapter is enabled. A student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["eScholarship ETD records with explicit adviser metadata (Wayback or OpenAlex/CORE only)", "ICS and EECS PhD defense announcements naming advisers where a host is usable", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://engineering.uci.edu/dept/eecs/research", "https://www.math.uci.edu/research"]
+
+[repository]
+name = "eScholarship (UC open-access repository, UCI ETD collection; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = 'escholarship\.org|\bescholarship\b|doi\.org/10\.(?:5070|7280)/|uci\.edu'
+
+[store]
+path = "stores/uci"
+
+[[hosts]]
+host = "catalogue.uci.edu"
+use = "live"
+purpose = "UCI General Catalogue: all-UCI faculty list (annual current edition; robots allows /faculty/, disallows /previouseditions/ and /pdf/)"
+probe = "https://catalogue.uci.edu/faculty/"
+
+[[hosts]]
+host = "engineering.uci.edu"
+use = "live"
+purpose = "Henry Samueli School of Engineering: EECS department faculty directory"
+probe = "https://engineering.uci.edu/dept/eecs/people/faculty.php"
+
+[[hosts]]
+host = "math.uci.edu"
+use = "live"
+purpose = "Mathematics: faculty or research directory (discovery source; Crawl-delay 30)"
+probe = "https://math.uci.edu/"
+
+[[hosts]]
+host = "ics.uci.edu"
+use = "none"
+purpose = "Donald Bren School of ICS: robots.txt names ClaudeBot with Disallow: /; not used in any form"
+probe = "https://ics.uci.edu/faculty/"
+
+[[hosts]]
+host = "www.ics.uci.edu"
+use = "none"
+purpose = "Donald Bren School of ICS legacy host (redirects to ics.uci.edu); same ClaudeBot disallow"
+probe = "https://www.ics.uci.edu/faculty/"
+
+[[hosts]]
+host = "cs.ics.uci.edu"
+use = "none"
+purpose = "Computer Science department site: ClaudeBot disallowed"
+probe = "https://cs.ics.uci.edu/"
+
+[[hosts]]
+host = "informatics.ics.uci.edu"
+use = "none"
+purpose = "Informatics department site: ClaudeBot disallowed"
+probe = "https://informatics.ics.uci.edu/"
+
+[[hosts]]
+host = "stat.ics.uci.edu"
+use = "none"
+purpose = "Statistics department site: ClaudeBot disallowed"
+probe = "https://stat.ics.uci.edu/"
+
+[[hosts]]
+host = "www.stat.uci.edu"
+use = "none"
+purpose = "Legacy Statistics host (redirects to stat.ics.uci.edu): ClaudeBot disallowed"
+probe = "https://www.stat.uci.edu/"
+
+[[hosts]]
+host = "escholarship.org"
+use = "wayback-only"
+purpose = "UC open-access repository, theses with adviser metadata"
+probe = "https://escholarship.org/"
