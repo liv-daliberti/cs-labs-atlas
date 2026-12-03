@@ -112,3 +112,16 @@ def test_figure_captions_emeriti_gallery():
     flat = ' '.join(BeautifulSoup(FIGURES, 'html.parser').get_text(' ', strip=True).split())
     assert quote_of(flat, rows[0]) == 'Prof. F.L. Bauer ♱ Ordinarius 1962 - 1989'
     assert rank_of(rows[0]['titles'], RW) == 'ladder'
+
+
+CIT_2022 = (
+    '<div class="tummemberlist gallery"><h2 class="first" id="ml648p1">Professor*innen</h2><ul class="group"><li>'
+    '<div class="name"><a href="https://campus.tum.de/x" target="_blank"><span class="title">Prof. Dr. rer. nat.</span><br />\n Susanne Albers\n</a></div></li>'
+    '<li><div class="name"><a href="https://campus.tum.de/y"><span class="title">Prof. Dr.</span><br /> Zeynep Akata-Schulz</a></div></li></ul></div>'
+)
+
+
+def test_cit_2022_template_div_name():
+    rows = parse(CIT_2022, 'tum_cit_memberlist')[1]
+    assert [r['name_listed'] for r in rows] == ['Susanne Albers', 'Zeynep Akata-Schulz']
+    assert rank_of(rows[0]['titles'], RW) == 'ladder'

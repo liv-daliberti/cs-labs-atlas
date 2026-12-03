@@ -4374,7 +4374,7 @@ _TUM_CIT_GROUPS = re.compile(r'professor|professorium|zweitmitglied|emerit|ruhes
 
 def tum_cit_memberlist(h):
     """TUM CIT school-wide lists 2022-12- (www.cit.tum.de/cit/school/personen/professuren/ and /en/cit/school/people/professors/): the members of the professorium
-    are div.c-tummemberlist__name (span.title + the name) under 'Professors'; every other category (Affiliated, Adjunct, Honorary, Emeriti of Excellence, Retired,
+    are div.c-tummemberlist__name (span.title + the name; the 2022-12 template wrote div.name inside ul.group of div.tummemberlist) under 'Professors'; every other category (Affiliated, Adjunct, Honorary, Emeriti of Excellence, Retired,
     TUM Distinguished Affiliated; German: Zweitmitglieder, Aussserplanmaessige, Honorarprofessoren, im Ruhestand) is a plain ul > li name under its own h2. The page
     names no department. The TUMonline card link is not kept. The category heading is a second verbatim quote excerpt (it precedes the person)."""
     soup = BeautifulSoup(h, 'html.parser')
@@ -4385,7 +4385,7 @@ def tum_cit_memberlist(h):
         if nm == 'h2':
             group = _tum_t(el)
             continue
-        if nm == 'div' and 'c-tummemberlist__name' in (el.get('class') or []):
+        if nm == 'div' and ('c-tummemberlist__name' in (el.get('class') or []) or ('name' in (el.get('class') or []) and el.find_parent(class_='tummemberlist'))):
             a = el.find('a')
             title = _tum_t(el.select_one('span.title'))
             printed = _tum_t(a if a is not None else el)
