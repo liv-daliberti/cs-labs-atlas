@@ -4827,3 +4827,109 @@ def columbia_cs_any(h):
 
 
 FORMATS['columbia_cs_any'] = (columbia_cs_any, re.compile(r'class="listPersons"|faculty-row'))
+
+
+_TN_KEEP = re.compile(r'^(?:faculty|secondary[- ]appointment faculty|visiting professors|distinguished visiting professors|emeritus faculty)$', re.I)
+
+
+def _tn_section(text):
+    """'Emeritus Faculty (19)' -> 'Emeritus Faculty' (the page's own count and nbsp dropped)."""
+    return ' '.join(re.sub(r'\(\s*\d+\s*\)\s*$', '', ' '.join((text or '').replace('\xa0', ' ').split())).split())
+
+
+def technion_cs_names_list(h):
+    """Taub Faculty of Computer Science /people/faculty/ as a plain name index (www.cs.technion.ac.il, 2016-2021 and again from 2023): ul.peoplelist
+    under h2 section headings ('Faculty (55)', 'Secondary-Appointment Faculty', 'Visiting Professors', 'Distinguished Visiting Professors', 'Emeritus
+    Faculty'); the 2016 page prints no h2 before the first list, whose section is the page's h1 'Faculty'. Each li is `<a class=homelink>` (the
+    person's homepage) and `<a>Family, Given</a>` (the department info page). The page prints no rank: the section is the only title, so the quote
+    is the name and the section heading as two verbatim excerpts. Sections of postdoctoral fellows, research associates, adjunct teachers,
+    volunteers, visitors and 'In Memoriam' are not faculty and are left out."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for ul in soup.select('ul.peoplelist'):
+        head = ul.find_previous('h2')
+        heading = ' '.join(head.get_text(' ', strip=True).split()) if head else ' '.join((soup.find('h1') or soup).get_text(' ', strip=True).split()[:1]) or 'Faculty'
+        section = _tn_section(heading)
+        if not _TN_KEEP.match(section):
+            continue
+        for li in ul.find_all('li', recursive=False):
+            home = li.select_one('a.homelink')
+            link = next((a for a in li.find_all('a') if a is not home), None)
+            if link is None:
+                continue
+            name = ' '.join(link.get_text(' ', strip=True).split())
+            if not name:
+                continue
+            out.append(dict(name_listed=name, titles=[section], homepage=home.get('href') if home else None, division=section,
+                            profile=link.get('href'), quote_parts=[name, heading]))
+    return out
+
+
+def technion_cs_cards(h):
+    """Taub CS faculty cards (2022-: div.fm_card_wrapper under div.fm_position_wrapper > h2): `.fm_name` 'Shaull Almagor' and `.fm_status` the printed rank
+    ('Senior Lecturer', 'Associate Professor', 'Professor', 'Associate Professor (Ret.)'); contact rows, research text and DBLP/Scholar icons are dropped.
+    The section heading is a second title (a 'Professor' under 'Emeritus Faculty' is emeritus): the quote is 'name rank' and the heading."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    section = heading = None
+    for el in soup.select('div.fm_position_wrapper h2, div.fm_card_wrapper'):
+        if el.name == 'h2':
+            heading = ' '.join(el.get_text(' ', strip=True).split())
+            section = _tn_section(heading)
+            continue
+        if section is None or not _TN_KEEP.match(section):
+            continue
+        n = el.select_one('.fm_name')
+        st = el.select_one('.fm_status')
+        name = ' '.join(n.get_text(' ', strip=True).split()) if n else ''
+        rank = ' '.join(st.get_text(' ', strip=True).split()) if st else ''
+        if not name:
+            continue
+        site = next((a.get('href') for a in el.select('.fm_icons a') if a.find('img', alt=re.compile('website', re.I))), None)
+        titles = [t for t in (rank, section) if t]
+        out.append(dict(name_listed=name, titles=titles, homepage=site, division=section, profile=None,
+                        quote_parts=[f'{name} {rank}'.strip(), heading]))
+    return out
+
+
+def technion_cs_directory(h):
+    """Taub CS 'Directory with additional information' (/people/faculty/directory/, 2017-2021): h1/h2 section headings, then one div.personinfo per person:
+    `<span class=personname>Hagit Attiya</span>, Prof.` (also ', Dr.', ', Associate Professor', ', Associate Professor (Ret.)'), a photo link to
+    /people/<id>/, a dl with Homepage/Email/Office/Phone (the contact rows are dropped) and the research text. 'Dr.' under the main 'Faculty' heading is the
+    Israeli senior-lecturer title; the section heading is a second title and the quote is 'name, rank' and the heading."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    section = heading = None
+    for el in soup.select('h1, h2, div.personinfo'):
+        if el.name in ('h1', 'h2'):
+            heading = ' '.join(el.get_text(' ', strip=True).split())
+            section = _tn_section(heading)
+            continue
+        name_el = el.select_one('span.personname')
+        if name_el is None or section is None or not _TN_KEEP.match(section):
+            continue
+        name = ' '.join(name_el.get_text(' ', strip=True).split())
+        para = name_el.find_parent('p')
+        text = ' '.join(para.get_text(' ', strip=True).split()) if para else name
+        rank = text[len(name):].lstrip(' ,').strip() if text.startswith(name) else ''
+        home = next((a.get('href') for dd in el.select('dl dd') for a in dd.find_all('a') if dd.find_previous_sibling('dt') and 'homepage' in dd.find_previous_sibling('dt').get_text().lower()), None)
+        photo = para.find('a') if para else None
+        titles = [t for t in (rank, section) if t]
+        out.append(dict(name_listed=name, titles=titles, homepage=home, division=section,
+                        profile=photo.get('href') if photo is not None else None, quote_parts=[f'{name}, {rank}' if rank else name, heading]))
+    return out
+
+
+def technion_cs_any(h):
+    """The Taub CS faculty page across its template changes: cards (fm_card_wrapper), the 2017-2021 directory (div.personinfo) or the plain name index."""
+    if 'fm_card_wrapper' in h:
+        return technion_cs_cards(h)
+    if 'class="personinfo"' in h:
+        return technion_cs_directory(h)
+    return technion_cs_names_list(h)
+
+
+FORMATS['technion_cs_names_list'] = (technion_cs_names_list, re.compile(r'(?!)'))
+FORMATS['technion_cs_cards'] = (technion_cs_cards, re.compile(r'(?!)'))
+FORMATS['technion_cs_directory'] = (technion_cs_directory, re.compile(r'(?!)'))
+FORMATS['technion_cs_any'] = (technion_cs_any, re.compile(r'(?!)'))
