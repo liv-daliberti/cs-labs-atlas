@@ -46,3 +46,10 @@ def test_stonybrook_preserves_bare_names_under_an_explicit_faculty_category():
     row, = F.stonybrook_department_cards(html)
     assert row['titles'] == ['Adjunct Faculty']
     assert row['quote_parts'] == ['Example Person', 'Adjunct Faculty']
+
+
+def test_ucr_blank_position_field_does_not_drop_a_printed_teaching_appointment():
+    html = '<app-profile-card><div class="header-details"><h5>Example Person</h5><ul><li> </li><li>Assistant Professor of Teaching</li></ul></div></app-profile-card>'
+    row, = F.ucr_profile_embed_cards(html)
+    assert row['titles'] == ['Assistant Professor of Teaching']
+    assert row['quote_parts'] == ['Example Person', 'Assistant Professor of Teaching']

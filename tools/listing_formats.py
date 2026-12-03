@@ -5872,7 +5872,7 @@ def ucr_profile_embed_cards(h):
     out = []
     for card in soup.select('app-profile-card'):
         head = card.select_one('.header-details h5')
-        titles = [' '.join(x.get_text(' ', strip=True).split()) for x in card.select('.header-details > ul > li')]
+        titles = [' '.join(x.get_text(' ', strip=True).split()) for x in card.select('.header-details > ul > li') if x.get_text(strip=True)]
         if head is None or not titles:
             continue
         name = ' '.join(head.get_text(' ', strip=True).split())
