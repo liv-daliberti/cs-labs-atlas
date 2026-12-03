@@ -327,6 +327,458 @@
   "雷霞"
  ],
  "sample_hash": "7ba6c65f7d4697f8",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "uestc-websites-reviewer-s3r2-1202",
+ "verdicts": [
+  {
+   "name": "Chao Xu",
+   "verdict": "fail",
+   "evidence": "FAIL: his own site chaoxuprime.com (f041ee37) is linked via DBLP; its CV http://chaoxuprime.com/files/cv.pdf (fetched, sha e3d2cdae47c8) says 'Jan.2023- Dec.2026 Associate Professor, UESTC, Chengdu, China. School of Computer Science and Engineering' and 'Teaching S 2022 CS @ UESTC'; /pages/academic-family.html lists his advised students. Correct: found, http://chaoxuprime.com/",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "Gao Jianbin",
+   "verdict": "pass",
+   "evidence": "https://faculty.uestc.edu.cn/gaojianbin/en/index.htm sha 45268f9da78b: 'Gao Jianbin Home ... Personal Profile'; Wayback own faculty homepage.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "Xue Ruini",
+   "verdict": "pass",
+   "evidence": "sha 85f47d6f0b1d: 'Xue Ruini Home ... Associate Professor'; own faculty homepage.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "Zheng Chang",
+   "verdict": "pass",
+   "evidence": "sha 934ac545a8cb: 'Zheng Chang Home ... Doctor of Engineering'; own faculty homepage.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "任福继",
+   "verdict": "fail",
+   "evidence": "FAIL: Wayback capture of his faculty-platform homepage exists (sha 486494d9031f, https://faculty.uestc.edu.cn/renfuji/zh_CN/index.htm, 2025-04-21: '教师姓名：NAKAGAWA FUJI ... renfuji@uestc.edu.cn 所属院系：计算机科学与工程学院', email/honours match yjsjy card 20573). Row says no_web_presence_found. Correct: found/pi_homepage_only with that URL.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "位纪伟",
+   "verdict": "pass",
+   "evidence": "yjsjy card 21628 (sha 841201ff6ee1) read: 2025- 研究员; no 个人主页/团队主页 or http link anywhere in it.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "叶娅兰",
+   "verdict": "pass",
+   "evidence": "sha 9c83653054c9 '叶娅兰 中文主页 ... 所在单位：计算机科学与工程学院'; yjsjy card 11413 points only to the scse page info/1081/11042.htm (school profile, not a personal site).",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "吴庆波",
+   "verdict": "pass",
+   "evidence": "yjsjy card 12479 (sha 088b1f79d714) has no homepage link; candidate ivipc.uestc.edu.cn answers 403 (robots table 2026-11-18: 403) and cap tool refuses host as off-limits (r3results.jsonl: off-limits-host); no source read contradicts host_access_blocked.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "吴林隆",
+   "verdict": "pass",
+   "evidence": "yjsjy card 21659 (sha 9d4e22ed9bf7): empty email, no links/homepage text.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "吴立军",
+   "verdict": "pass",
+   "evidence": "sha bf7a2008c972 https://faculty.uestc.edu.cn/wulijun/en/index.htm: '吴立军 Personal Information ... Professor Supervisor of Doctorate Candidates'; own faculty homepage.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "周涛",
+   "verdict": "pass",
+   "evidence": "sha bf91b8420ad4 https://faculty.uestc.edu.cn/zhoutao1/en/index.htm '周涛 ... Doctor of Science'; linked from faculty-en CS listing (sha 1099f81f74b2: '周涛 Professor' -> zhoutao1). Own faculty homepage.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "夏威",
+   "verdict": "pass",
+   "evidence": "yjsjy card 11128 (sha 7ed32a55442e): no homepage link in text or anchors.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "姜文博",
+   "verdict": "pass",
+   "evidence": "https://wenbo-jiang.github.io/ sha c080c0441737: 'Wenbo Jiang (姜文博) ... Associate Professor in the School of Computer Science and Engineering ... UESTC'.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "孙剑飞",
+   "verdict": "pass",
+   "evidence": "yjsjy card 21688 (sha e3f2791381b6): no homepage link.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "孙耀",
+   "verdict": "pass",
+   "evidence": "yjsjy card 21750 (sha 1058515df631): '2026.03-至今，电子科技大学 ... 教授; 2025.08-2026.02 格拉斯哥大学'; no 个人主页/团队主页 or URL in the card. Glasgow page is another institution's, consistent with the row.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "孟凡满",
+   "verdict": "pass",
+   "evidence": "yjsjy card 11772 (sha 55f7a73ede61): empty profile, no links.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "左朝顺",
+   "verdict": "pass",
+   "evidence": "yjsjy card 21730 (sha 99f94c6705e5): no homepage link.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "康昭",
+   "verdict": "pass",
+   "evidence": "https://zhaokang.site/ sha 366253ea25e5: '康昭主页 | Kang Zhao Homepage ... 电子科技大学，计算机科学与工程学院'.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "廖建明",
+   "verdict": "pass",
+   "evidence": "sha d06f5a7a0576 faculty.uestc.edu.cn/liaojianming/en (Wayback 2019): '廖建明 Personal Information: Professor Supervisor of Master's Candidates'.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "张可",
+   "verdict": "fail",
+   "evidence": "FAIL: Wayback capture of his faculty-platform homepage exists in labpage-audit-captures (sha 82272e6d5332, https://faculty.uestc.edu.cn/KeZhang/en/index.htm via web.archive.org 20250514113955: 'Ke Zhang (张可) ... Professor with the School of Computer Science and Engineering, UESTC'). Row says no_web_presence_found. Correct: pi_homepage_only with that URL.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "张晓玲",
+   "verdict": "pass",
+   "evidence": "yjsjy card 10075 (sha 0658f218444a): no homepage link.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "徐国文",
+   "verdict": "pass",
+   "evidence": "yjsjy card 21357 (sha 7f5762b25ed6): no 个人主页/团队主页 link; faculty-platform page is bot-challenge host, worker's CDX query for xuguowen/* returned empty (sha 37517e5f3dc6, empty). I did not re-run CDX; no contrary source found.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "文泉",
+   "verdict": "pass",
+   "evidence": "yjsjy card 10883: no homepage link; faculty.uestc.edu.cn/wenquan CDX empty per worker (sha 37517e5f3dc6); no contrary source read.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "曾伟",
+   "verdict": "pass",
+   "evidence": "sha 8bdc685d1cad faculty.uestc.edu.cn/cengwei/en (Wayback 2024): '曾伟 Personal Homepage'. smilelab.uestc.edu.cn/en/members/zengwei/ candidate was robots_unknown, not read; not proven to be his own site.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "李发根",
+   "verdict": "fail",
+   "evidence": "FAIL: yjsjy card 10882 says '更多信息请访问 http://faculty.uestc.edu.cn/lifagen/' and the stored Wayback capture (sha 2370883b6d1f, https://faculty.uestc.edu.cn/lifagen/, 20250212) reads '李发根 中文主页 ... 李发根 ( 教授 ) 的个人主页 ... fagenli@uestc.edu.cn'; en page sha 4fa7d43f71a4 'Fagen Li Home'. This is the PI's own homepage, so profile_only_no_homepage is false. Correct: pi_homepage_only with https://faculty.uestc.edu.cn/lifagen/zh_CN/index.htm (or /lifagen/).",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "梁菁",
+   "verdict": "pass",
+   "evidence": "yjsjy card 11093 (sha 6216989ab4f5): no homepage link.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "沈复民",
+   "verdict": "pass",
+   "evidence": "sha 45bdd84eaf44 faculty.uestc.edu.cn/shenfumin/en (Wayback 2021): '沈复民 Recommended Ph.D.Supervisor'; external links are CV institutions only.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "熊虎",
+   "verdict": "pass",
+   "evidence": "yjsjy card 11499 (sha 26d79d16945a): no homepage link.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "王军",
+   "verdict": "fail",
+   "evidence": "FAIL: yjsjy card 10811 (sha 4c245e70a627) links his personal site three times: '详见：http://staff.uestc.edu.cn/wangjun/?page_id=2' (also page_id=4, 5). Row says no_web_presence_found. Site is DNS-dead today (cap.py fetch: Name or service not known) and --wb fetch returned nothing; stored Wayback faculty subpages https://faculty.uestc.edu.cn/wangjun3/en/xsxx/156990/list/index.htm (sha 5e943a99f2ec, 'wangjun Professor ... National Key Laboratory') also show his faculty-platform homepage. Correct: site_dead_no_wayback citing staff.uestc.edu.cn/wangjun (or found via faculty.uestc.edu.cn/wangjun3).",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "王卓然",
+   "verdict": "pass",
+   "evidence": "yjsjy card 10962 (sha 78d6a4d58e7a): no homepage link.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "王正宁",
+   "verdict": "fail",
+   "evidence": "FAIL: stored Wayback faculty-platform capture (sha ca2d5a3c90b6, https://faculty.uestc.edu.cn/wangzhengning/zh_CN/xsxx/162278/list/index.htm, 20210515): '王正宁 中文主页 ... zhengning.wang@uestc.edu.cn ... 信息与通信工程学院 ... 副教授'; email matches yjsjy card 11302. Row says no_web_presence_found. Correct: pi_homepage_only, https://faculty.uestc.edu.cn/wangzhengning/zh_CN/index.htm.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "王煜宇",
+   "verdict": "pass",
+   "evidence": "sha 85ae323b93e0 https://faculty.uestc.edu.cn/wangyuyu/zh_CN/index.htm '王煜宇 中文主页 ... 教授'; yjsjy card 20221 says '个人主页：http://faculty.uestc.edu.cn/wangyuyu/zh_CN/index.htm' = recorded URL.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "王雄",
+   "verdict": "pass",
+   "evidence": "yjsjy card 11080 (sha fe2344d65a14): only an email; no homepage link.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "程建",
+   "verdict": "pass",
+   "evidence": "yjsjy card 10124 (sha 9c8290cc2acb): no homepage link.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "程郁凡",
+   "verdict": "pass",
+   "evidence": "yjsjy card 10656 (sha 8daa5c1cad87): no homepage link.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "章小宁",
+   "verdict": "pass",
+   "evidence": "yjsjy card 10862 (sha f19c719fd7e5): no homepage link.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "符红光",
+   "verdict": "pass",
+   "evidence": "sha 8d164fea4485 faculty.uestc.edu.cn/fuhongguang/en (Wayback 2019): slug-named page, 'School/Department: 计算机科学与工程学院'; linked from faculty-en listing anchor '符红光'. Names him only by pinyin slug.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "纪禄平",
+   "verdict": "pass",
+   "evidence": "sha 0b2452d1914f faculty.uestc.edu.cn/jiluping/en has only pinyin slug 'jiluping Home' and no Chinese name, as the row says; listing anchor '纪禄平' links it (sha dc89bad94ba1). Recorded reason is accurate; reviewer notes the pinyin-slug page could be accepted like 符红光's.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "罗亮",
+   "verdict": "pass",
+   "evidence": "sha 5934ecf82a39 https://faculty.uestc.edu.cn/luoliang/zh_CN/index.htm '教师姓名：罗亮 ... 计算机科学与工程学院'.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "胡剑浩",
+   "verdict": "fail",
+   "evidence": "FAIL: row's own check lists Wayback capture sha 142f78dd51a9 (https://faculty.uestc.edu.cn/hujianhao/zh_CN/index.htm, 20241015) which reads '胡剑浩 中文主页 ... 胡剑浩 教授 博士生导师 ... 通信抗干扰全国重点实验室'. Row says no_web_presence_found. Correct: pi_homepage_only with that URL.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "解修蕊",
+   "verdict": "pass",
+   "evidence": "yjsjy card 20389 (sha 79f959137eed): no homepage link.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "费高雷",
+   "verdict": "pass",
+   "evidence": "yjsjy card 11763 (sha 985482efaf8c): no homepage link.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "赵熙乐",
+   "verdict": "pass",
+   "evidence": "https://zhaoxile.github.io/ sha 701f46096eb2 'Xi-Le Zhao (赵熙乐) ... UESTC'; yjsjy card 11958 '更多信息请参考https://zhaoxile.github.io/'.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "邹杰",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/site/jiezou0806 sha fc1f4b8d002e: 'Full Professor, University of Electronic Science and Technology of China'; linked from his faculty page (sha b620eeb38b65 'English Homepage').",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "郑莉华",
+   "verdict": "pass",
+   "evidence": "faculty-platform page is bot-challenge host; worker CDX for zhenglihua/* empty (sha 37517e5f3dc6); no other homepage link read in faculty-en listing (sha 1099f81f74b2). No contrary source found.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "钟婷",
+   "verdict": "pass",
+   "evidence": "yjsjy card 11256 (sha ea3c0512582c): no homepage link.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "陈力思",
+   "verdict": "pass",
+   "evidence": "yjsjy card 20481 (sha 315c9ce98ec2): no homepage link.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "陈智",
+   "verdict": "fail",
+   "evidence": "FAIL: stored Wayback capture (sha 385559163c99, https://faculty.uestc.edu.cn/chenzhi2/zh_CN/xsxx/156737/list/index.htm, 20210515): '陈智 中文主页 ... 陈智 教授 博士生导师 ... 通信抗干扰技术国家级重点实验室' matches yjsjy card 10810 (教授, 通信抗干扰). Row says no_web_presence_found. Correct: pi_homepage_only, https://faculty.uestc.edu.cn/chenzhi2/zh_CN/index.htm.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "陈杰男",
+   "verdict": "pass",
+   "evidence": "yjsjy card 12108 (sha 44c33ef4248c): '团队主页：http://novamind-uestc.com/home'; I confirmed DNS fails for novamind-uestc.com (getent hosts: no answer); worker CDX empty (sha 37517e5f3dc6). site_dead_no_wayback is true.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  },
+  {
+   "name": "雷霞",
+   "verdict": "pass",
+   "evidence": "yjsjy card 10659 (sha stored in uestc-s3): no homepage link.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r2-1202",
+   "seed": "uestc-websites-s3-r2-20261202",
+   "sample_hash": "7ba6c65f7d4697f8"
+  }
+ ],
+ "reviewed_at": "2026-12-03T04:04:40Z"
 }
