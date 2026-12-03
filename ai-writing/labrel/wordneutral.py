@@ -114,7 +114,7 @@ def load_summaries():
     """{k: text} of the accepted x5 summaries (ok = 1; sentences the grounding stage deleted are already out)."""
     import sqlite3
     out = {}
-    for f in sorted(SUMMARIES.glob(f'sum-*-{SUMMARY_TAG}.sqlite')):
+    for f in sorted(SUMMARIES.glob(f'sum-*-{SUMMARY_TAG}*.sqlite')):
         db = sqlite3.connect(f'file:{f}?mode=ro', uri=True, timeout=600)
         out.update({k: t for k, t in db.execute("select k, text from s where ok = 1 and text != ''")})
     return out
@@ -123,7 +123,7 @@ def load_summaries():
 def summary_status():
     import sqlite3
     rows = []
-    for f in sorted(SUMMARIES.glob(f'sum-*-{SUMMARY_TAG}.sqlite')):
+    for f in sorted(SUMMARIES.glob(f'sum-*-{SUMMARY_TAG}*.sqlite')):
         db = sqlite3.connect(f'file:{f}?mode=ro', uri=True, timeout=600)
         rows += list(db.execute('select k, ok, why, words, n_sent, n_flag1, n_deleted, seconds from s'))
     return pd.DataFrame(rows, columns=['k', 'ok', 'why', 'words', 'n_sent', 'n_flag1', 'n_deleted', 'seconds'])
@@ -318,6 +318,31 @@ def cmd_analyze(a):
             log(boot=f'{o}|{spec}')
     (OUT / a.out_name).write_text(json.dumps(res, indent=1))
     log(wrote=str(OUT / a.out_name))
+
+
+def cmd_report(a):
+    """OUT/tables.md: the estimate and ratio tables from wordneutral.json (REPORT.md = hand-written text + these tables)."""
+    r = json.loads((OUT / 'wordneutral.json').read_text())
+    L = [f"Paired set: {r['papers']} papers, {r['labs']} labs.", '']
+    names = {'whole_specter2': 'whole paper, SPECTER2', 'summary_specter2': 'summary, SPECTER2', 'whole_qwen3': 'whole paper, Qwen3-0.6B',
+             'summary_qwen3': 'summary, Qwen3-0.6B', 'abs_specter2': 'abstract original, SPECTER2', 'abs_specter2_allai': 'abstract all-AI, SPECTER2',
+             'abs_qwen3': 'abstract original, Qwen3-0.6B', 'abs_qwen3_allai': 'abstract all-AI, Qwen3-0.6B'}
+    for o, t in (('z_lab', 'E1 own-lab drift (z_lab, per +10 pts AI share)'), ('rel', 'E2 closer to other labs (rel = d_field - d_lab, per +10 pts)'),
+                 ('z_field_lab', 'E2 variant (z_field_lab, per +10 pts)')):
+        for spec in SPECS:
+            B = r['boot'][f'{o}|{spec}']
+            L += [f'**{t}, {spec}**', '', '| representation | estimate | cluster 95% CI | lab-bootstrap 95% CI |', '|---|---|---|---|']
+            for n in names:
+                if n in B:
+                    f = r['fits'][n][o][spec]['ai_per_10pts']
+                    L.append(f"| {names[n]} | {f['b']:+.4f} | [{f['lo']:+.4f}, {f['hi']:+.4f}] | [{B[n]['boot_lo']:+.4f}, {B[n]['boot_hi']:+.4f}] |")
+            L.append('')
+    L += ['**Ratios (paired lab bootstrap, 95% interval)**', '', '| outcome | spec | pair | ratio | interval | difference [interval] |', '|---|---|---|---|---|---|']
+    for k, v in r['ratios'].items():
+        o, spec, pn = k.split('|')
+        L.append(f"| {o} | {spec} | {pn} | {v['ratio']:.2f} | [{v['lo']:.2f}, {v['hi']:.2f}] | {v['diff']:+.4f} [{v['diff_lo']:+.4f}, {v['diff_hi']:+.4f}] |")
+    (OUT / 'tables.md').write_text('\n'.join(L) + '\n')
+    log(wrote=str(OUT / 'tables.md'))
 
 
 def main():

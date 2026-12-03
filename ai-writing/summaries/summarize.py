@@ -462,7 +462,7 @@ def runmany(a):
         if not f.exists():
             continue
         b = argparse.Namespace(**vars(a)); b.shard, b.ids, b.budget = sh, str(f), a.budget - (time.time() - t0)
-        if b.budget < 600:
+        if b.budget < 1500:   # a 59-paper chunk takes ~22 min on a pair; a chunk started later is killed at the time limit and lost
             log(stopped_for_budget=True, shard=sh); sys.exit(75)
         run(b)
 
