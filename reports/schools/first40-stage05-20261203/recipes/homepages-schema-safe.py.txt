@@ -1,0 +1,46 @@
+import datetime as dt
+import json
+import os
+import sqlite3
+from pathlib import Path
+import atlas_paths as P
+import homepage_links_school as H
+import stage_gate as G
+root=P.SCRATCH/'first40-stage05-20261203'
+rows=json.loads((P.CODE/'reports/schools/easy-wins-20261126/snapshot.json').read_text())['rows']
+keys=[r['school'] for r in rows if r['gates']['5']['gate']!='pass']
+key=keys[int(os.environ['SLURM_ARRAY_TASK_ID'])]
+out=root/key
+out.mkdir(exist_ok=True)
+original_write=P.data_w
+allowed={'homepage-identity.json','dblp-ids.json'}
+def private_write(name, school=None, **kwargs):
+    assert name in allowed and school==key,(name,school)
+    return out/name
+P.data_w=private_write
+def read_only_con(school):
+    c=sqlite3.connect(P.data('school-captures.sqlite',school).resolve().as_uri()+'?mode=ro',uri=True,timeout=60)
+    c.execute('PRAGMA temp_store=MEMORY')
+    if not c.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='captures'").fetchone():
+        c.execute('CREATE TEMP TABLE captures(capture_url TEXT, sha256 TEXT, raw_zlib BLOB, page_url TEXT, http_status INTEGER)')
+    return c
+H.W.con=read_only_con
+import lab_websites as L
+original_stores=L.capture_stores
+skipped_stores=[]
+def usable_stores(school):
+    for path in original_stores(school):
+        with sqlite3.connect(Path(path).resolve().as_uri()+'?mode=ro',uri=True) as c:
+            columns={r[1] for r in c.execute('PRAGMA table_info(captures)')}
+        if {'content','sha256'} <= columns:
+            yield path
+        else:
+            skipped_stores.append(dict(path=str(path),reason='Not a lab-page capture store with captures.content and captures.sha256'))
+L.capture_stores=usable_stores
+H.main(key,fetch=False)
+(out/'homepage-skipped-stores.json').write_text(json.dumps(skipped_stores,indent=2)+'\n')
+d=json.loads((out/'homepage-identity.json').read_text())
+gaps=[s.split(': no DBLP id')[0] for s in G.g5(key)[0] if ': no DBLP id' in s]
+matched={n:d[n] for n in gaps if n in d}
+(out/'homepage-gap-candidates.json').write_text(json.dumps(dict(school=key,code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],measured_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),missing_anchor_pis=gaps,candidates=matched,notice='Existing captured pages only. Proposals require source review; no canonical evidence or reviewed decisions were changed.'),ensure_ascii=False,indent=2)+'\n')
+print('MISSING_ANCHOR_CANDIDATES',key,len(gaps),len(matched),flush=True)

@@ -1,0 +1,15 @@
+#!/bin/bash
+#SBATCH --job-name=first40-home-ids
+#SBATCH --partition=all
+#SBATCH --account=mltheory
+#SBATCH --exclude=node302,node014,node805,node808
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=8G
+#SBATCH --time=00:20:00
+#SBATCH --array=4
+#SBATCH --output=/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/homepages-schema-safe-%A_%a.log
+set -euo pipefail
+. /n/fs/resemble/homogenizing-science/code/paths.sh
+. "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
+export PYTHONPATH="$CS_ATLAS_TOOLS${PYTHONPATH:+:$PYTHONPATH}"
+"$CS_ATLAS_PY" -u "$CS_ATLAS_SCRATCH/first40-stage05-20261203/homepages-schema-safe.py"
