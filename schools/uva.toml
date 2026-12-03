@@ -1,0 +1,241 @@
+# Stage 0/1 charter; scope approved in D-0099. Historical roster gaps stay open.
+key = "uva"
+name = "University of Virginia"
+short = "UVA"
+site_uni = ""
+status = "onboarding"
+order = 1114
+stage = 1
+started = "2026-12-03"
+window = [2016, 2026]
+[ids]
+openalex = ["I51556381"]
+openalex_related = ["I2799765794", "I2800468613", "I2800553677", "I2802785207", "I4210107925", "I4210119250", "I4210134211"]
+openalex_excluded = ["I4901143", "I4387154482", "I4405256350"]
+ror = "https://ror.org/0153tk833"
+ids_note = "Verified 2026-12-03 against local OpenAlex institutions snapshot (2026-10-14); primary I51556381 University of Virginia, ROR https://ror.org/0153tk833. Every lineage child and related record inspected; complete receipt scratch/school-stage01-1203/institutions.json. Scope D-0099: domestic main campus(es); medical faculty only via CS-related rule; hospitals related and regex-only; separately incorporated/joint institutions excluded. Included children: []. Other children: [('https://openalex.org/I4405256350', 'NSF-Simons AI Institute for Cosmic Origins'), ('https://openalex.org/I4387154482', 'Virginia Coast Reserve Long Term Ecological Research')]. Snapshot ROR used; live ROR not independently queried."
+[evidence]
+source = "json"
+[web]
+domains = ["virginia.edu"]
+email_domains = ["virginia.edu"]
+wayback_only_suffixes = []
+excluded_hosts = []
+[affiliation]
+regex = '\buniv(?:ersity|\.)?\s+of\s+virginia\b|(?<![\w.-])(?:[\w-]+\.)*virginia\.edu\b'
+excluded_regex = '\b(?:college\s+at\s+wise|uva\s+wise|university\s+of\s+virginia.{0,12}wise|virginia\s+coast\s+reserve|cosmic\s+origins)\b'
+loose = '\buniv(?:ersity|\.)?\s+of\s+virginia\b|(?<![\w.-])(?:[\w-]+\.)*virginia\.edu\b'
+own_units = ''
+must_match = ["University of Virginia", "University of Virginia", "Computer Science, University of Virginia", "faculty@virginia.edu", "https://engineering.virginia.edu/department/computer-science/faculty"]
+must_not_match = ["Virginia Tech", "Virginia Commonwealth University", "West Virginia University"]
+[dblp]
+affiliation_strings = ["University of Virginia"]
+legacy_sweep = ""
+[census]
+computing_departments = ["CS"]
+center_units = []
+profile_id_pattern = ''
+home_units = {}
+[site]
+depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", SYS = "Systems and Information Engineering", DS = "School of Data Science" }
+full_codes = ["CS"]
+[periods]
+school_regex = '\buniv(?:ersity|\.)?\s+of\s+virginia\b|(?<![\w.-])(?:[\w-]+\.)*virginia\.edu\b'
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+listing_gaps = { "2018" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2019" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2020" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2021" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2022" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2023" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2024" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2025" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2026" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred." }
+name = "Computer Science"
+unit = "Computer Science"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "full"
+url = "https://engineering.virginia.edu/department/computer-science/faculty"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "engineering.virginia.edu/department/computer-science/faculty"
+  from = "20180101"
+  to = "20261231"
+  format = ""
+
+
+  [[departments.listings]]
+  slot = "CS legacy faculty 2016-2017"
+  kind = "main"
+  url = "www.cs.virginia.edu/people/faculty/"
+  from = "20160101"
+  to = "20171231"
+  format = "uva_cs_legacy_faculty"
+
+[[departments]]
+code = "ECE"
+listing_gaps = { "2018" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2019" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2020" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2021" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2022" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2023" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2024" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2025" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2026" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred." }
+name = "Electrical and Computer Engineering"
+unit = "Electrical and Computer Engineering"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://engineering.virginia.edu/department/electrical-and-computer-engineering/faculty"
+  [[departments.listings]]
+  slot = "ECE faculty"
+  kind = "main"
+  url = "engineering.virginia.edu/department/electrical-and-computer-engineering/faculty"
+  from = "20180101"
+  to = "20261231"
+  format = ""
+
+
+  [[departments.listings]]
+  slot = "ECE legacy faculty 2016-2017"
+  kind = "main"
+  url = "www.ece.virginia.edu/faculty/"
+  from = "20160101"
+  to = "20171231"
+  format = "uva_ece_legacy_faculty"
+
+[[departments]]
+code = "SYS"
+listing_gaps = { "2018" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2019" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2020" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2021" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2022" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2023" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2024" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2025" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2026" = "2026-12-03 continuation: this year remains open. Reported coverage: nocapture: no archived 200 capture of the listing URL(s) in this half-year. The recovered source eras/current roster do not establish this year; no faculty appointment inferred." }
+name = "Systems and Information Engineering"
+unit = "Systems and Information Engineering"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://engineering.virginia.edu/department/systems-and-information-engineering/faculty"
+  [[departments.listings]]
+  slot = "SYS faculty"
+  kind = "main"
+  url = "engineering.virginia.edu/department/systems-and-information-engineering/faculty"
+  from = "20180101"
+  to = "20261231"
+  format = ""
+
+
+  [[departments.listings]]
+  slot = "SYS legacy faculty 2016-2017"
+  kind = "main"
+  url = "www.sys.virginia.edu/people/faculty.html"
+  from = "20160101"
+  to = "20171231"
+  format = "uva_sys_legacy_faculty"
+
+[[departments]]
+code = "DS"
+listing_gaps = { "2016" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2017" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2018" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2019" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2020" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2021" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2022" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2023" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2024" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2025" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred." }
+name = "School of Data Science"
+unit = "School of Data Science"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://datascience.virginia.edu/people"
+  [[departments.listings]]
+  slot = "DS faculty"
+  kind = "main"
+  url = "datascience.virginia.edu/people"
+  from = "20160101"
+  to = "20261231"
+  format = "uva_datascience_teasers"
+
+[[affiliated_units]]
+code = "STAT"
+name = "Statistics"
+url = "https://statistics.as.virginia.edu/faculty"
+listings = ["statistics.as.virginia.edu/faculty"]
+
+[[affiliated_units]]
+code = "MATH"
+name = "Mathematics"
+url = "https://math.virginia.edu/people/"
+listings = ["math.virginia.edu/people/"]
+
+[[affiliated_units]]
+code = "BIOCOMP"
+name = "Biocomplexity Institute"
+url = "https://biocomplexity.virginia.edu/"
+listings = ["biocomplexity.virginia.edu/"]
+
+[[affiliated_units]]
+code = "MED"
+name = "School of Medicine"
+url = "https://med.virginia.edu/"
+listings = ["med.virginia.edu/"]
+
+[thesis]
+kind = "none"
+base_url = "https://libraetd.lib.virginia.edu/"
+endpoints = []
+robots = "unreachable"
+note = "Repository retained as a later-stage discovery lead; thesis protocol and host access have not yet been verified. No thesis collection in stages 0/1."
+[repository]
+name = "UVA Libra (discovery through OpenAlex/CORE; direct access unverified)"
+pattern = 'libra(?:etd|open)?\.lib\.virginia\.edu'
+[collector]
+channels = []
+[students]
+directories = []
+sources = ["thesis repository", "defence and graduation lists", "lab pages"]
+[labpages]
+skip_pages = []
+hints = []
+[store]
+path = ""
+
+[[hosts]]
+host = "engineering.virginia.edu"
+use = "wayback-only"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://engineering.virginia.edu/department/systems-and-information-engineering/faculty"
+
+[[hosts]]
+host = "datascience.virginia.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://datascience.virginia.edu/people"
+
+[[hosts]]
+host = "statistics.as.virginia.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://statistics.as.virginia.edu/faculty"
+
+[[hosts]]
+host = "math.virginia.edu"
+use = "wayback-only"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://math.virginia.edu/people/"
+
+[[hosts]]
+host = "biocomplexity.virginia.edu"
+use = "wayback-only"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://biocomplexity.virginia.edu/"
+
+[[hosts]]
+host = "med.virginia.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://med.virginia.edu/"
+
+[[hosts]]
+host = "records.ureg.virginia.edu"
+use = "live"
+purpose = "Verified official roster or directory origin"
+probe = "https://records.ureg.virginia.edu/"
+
+[[hosts]]
+host = "www.cs.virginia.edu"
+use = "wayback-only"
+purpose = "Legacy department faculty rosters located from original 2016 homepages"
+probe = "https://www.cs.virginia.edu/"
+
+[[hosts]]
+host = "www.ece.virginia.edu"
+use = "wayback-only"
+purpose = "Legacy department faculty rosters located from original 2016 homepages"
+probe = "https://www.ece.virginia.edu/"
+
+[[hosts]]
+host = "www.sys.virginia.edu"
+use = "wayback-only"
+purpose = "Legacy department faculty rosters located from original 2016 homepages"
+probe = "https://www.sys.virginia.edu/"

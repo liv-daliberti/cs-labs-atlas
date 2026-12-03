@@ -125,3 +125,55 @@ def test_complete_live_group_requires_every_linked_pager_page(live_setup):
     with pytest.raises(ValueError, match='unreviewed linked pages'):
         R.main('test')
     assert not paths['rows.json'].exists()
+
+
+def rendered_source(live_setup, *, status='ok', raw_http=200):
+    paths, cfg, c, source = live_setup
+    manifest = source([card('Alice Example')], expected=1)
+    page = manifest['sources'][0]['pages'][0]
+    dom = card('Alice Example').encode()
+    raw = b'<html><div id="faculty"></div></html>'
+    c.execute('create table js_render (url text, fetched_at text, status text, raw_http int, '
+              'raw_sha256 text, raw_zlib blob, dom_sha256 text, dom_zlib blob)')
+    c.execute('insert into js_render values (?,?,?,?,?,?,?,?)',
+              (page['url'], '2025-11-05T15:02:46', status, raw_http, hashlib.sha256(raw).hexdigest(),
+               zlib.compress(raw), hashlib.sha256(dom).hexdigest(), zlib.compress(dom)))
+    c.commit()
+    page['rendered_at'] = '2025-11-05T15:02:46'
+    paths['live-listing-sources.json'].write_text(json.dumps(manifest))
+    return paths, c
+
+
+def test_reviewed_rendered_roster_retains_dom_hash_observation_and_kind(live_setup):
+    paths, _ = rendered_source(live_setup)
+    R.main('test')
+    row, = json.loads(paths['rows.json'].read_text())
+    assert row['source_kind'] == 'live_rendered'
+    assert row['observed'] == '20251105150246'
+    assert row['quote'] == 'Alice Example Professor of Computer Science'
+    assert row['sha256'] == hashlib.sha256(card('Alice Example').encode()).hexdigest()
+    assert json.loads(paths['coverage.json'].read_text())['CS']['2025']['CS faculty live H2'] == 'ok'
+
+
+@pytest.mark.parametrize(('status', 'raw_http'), [('not_settled', 200), ('challenge', 200), ('ok', 302), ('ok', 403)])
+def test_rendered_rosters_refuse_unsettled_challenged_or_non_200_originals(live_setup, status, raw_http):
+    rendered_source(live_setup, status=status, raw_http=raw_http)
+    with pytest.raises(ValueError, match='settled HTTP 200'):
+        R.main('test')
+
+
+def test_rendered_rosters_verify_raw_original_even_when_dom_matches(live_setup):
+    _, c = rendered_source(live_setup)
+    c.execute('update js_render set raw_zlib=?', (zlib.compress(b'changed original'),))
+    c.commit()
+    with pytest.raises(ValueError, match='raw hash mismatch'):
+        R.main('test')
+
+
+def test_rendered_rosters_require_the_exact_reviewed_capture(live_setup):
+    paths, _ = rendered_source(live_setup)
+    manifest = json.loads(paths['live-listing-sources.json'].read_text())
+    manifest['sources'][0]['pages'][0]['rendered_at'] = '2025-11-06T15:02:46'
+    paths['live-listing-sources.json'].write_text(json.dumps(manifest))
+    with pytest.raises(ValueError, match='settled HTTP 200'):
+        R.main('test')

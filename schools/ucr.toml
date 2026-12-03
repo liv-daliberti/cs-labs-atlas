@@ -1,0 +1,226 @@
+# Stage 0/1 charter; scope approved in D-0099. Historical roster gaps stay open.
+key = "ucr"
+name = "University of California, Riverside"
+short = "UC Riverside"
+site_uni = ""
+status = "onboarding"
+order = 1113
+stage = 1
+started = "2026-12-03"
+window = [2016, 2026]
+[ids]
+openalex = ["I103635307", "I4405278674", "I4405279407", "I4405280266", "I4405281303", "I4405281813", "I4405279711", "I4405278488", "I4405281389", "I4405279388", "I4405279165", "I4405281732", "I4405279729", "I4405279245"]
+openalex_related = []
+openalex_excluded = ["I4210148676", "I4388891755"]
+ror = "https://ror.org/03nawhv43"
+ids_note = "Verified 2026-12-03 against local OpenAlex institutions snapshot (2026-10-14); primary I103635307 University of California, Riverside, ROR https://ror.org/03nawhv43. Every lineage child and related record inspected; complete receipt scratch/school-stage01-1203/institutions.json. Scope D-0099: domestic main campus(es); medical faculty only via CS-related rule; hospitals related and regex-only; separately incorporated/joint institutions excluded. Included children: [('https://openalex.org/I4405278674', 'Institute for Integrative Genome Biology'), ('https://openalex.org/I4405279407', 'Center for Geospatial Sciences'), ('https://openalex.org/I4405280266', 'Center for Conservation Biology'), ('https://openalex.org/I4405281303', 'Center for Environmental Research and Technology'), ('https://openalex.org/I4405281813', 'Alternative Earths Astrobiology Center'), ('https://openalex.org/I4405279711', 'Center for Plant Cell Biology'), ('https://openalex.org/I4405278488', 'Winston Chung Global Energy Center'), ('https://openalex.org/I4405281389', 'Statewide Air Pollution Research Center'), ('https://openalex.org/I4405279388', 'Entomology Research Museum'), ('https://openalex.org/I4405279165', 'Citrus Research Center and Agricultural Experiment Station'), ('https://openalex.org/I4405281732', 'Center for Robotics and Intelligent Systems'), ('https://openalex.org/I4405279729', 'Center for Infectious Disease and Vector Research'), ('https://openalex.org/I4405279245', 'Environmental Dynamics and GeoEcology Institute')]. Other children: []. Snapshot ROR used; live ROR not independently queried. All thirteen named children are internal UCR centres or research units; USDA Salinity Laboratory and the multi-university extreme-environments alliance are not UCR."
+[evidence]
+source = "json"
+[web]
+domains = ["ucr.edu"]
+email_domains = ["ucr.edu"]
+wayback_only_suffixes = []
+excluded_hosts = []
+[affiliation]
+regex = '\buniv(?:ersity|\.)?\s+of\s+california\s*[,; -]?\s*(?:at\s+)?riverside\b|\bUC\s+Riverside\b|(?<![\w.-])(?:[\w-]+\.)*ucr\.edu\b'
+excluded_regex = '\bU\.?S\.?\s+salinity\s+lab'
+loose = '\buniv(?:ersity|\.)?\s+of\s+california\s*[,; -]?\s*(?:at\s+)?riverside\b|\bUC\s+Riverside\b|(?<![\w.-])(?:[\w-]+\.)*ucr\.edu\b'
+own_units = ''
+must_match = ["University of California, Riverside", "University of California, Riverside", "Computer Science and Engineering, University of California, Riverside", "faculty@ucr.edu", "https://www1.cs.ucr.edu/people/faculty"]
+must_not_match = ["University of California, Irvine", "University of California, San Diego", "University of California, Berkeley"]
+[dblp]
+affiliation_strings = ["University of California, Riverside", "University of California at Riverside", "UC Riverside"]
+legacy_sweep = ""
+[census]
+computing_departments = ["CSE"]
+center_units = []
+profile_id_pattern = ''
+home_units = {}
+[site]
+depts = { CSE = "Computer Science and Engineering", ECE = "Electrical and Computer Engineering", STAT = "Statistics", MATH = "Mathematics" }
+full_codes = ["CSE"]
+[periods]
+school_regex = '\buniv(?:ersity|\.)?\s+of\s+california\s*[,; -]?\s*(?:at\s+)?riverside\b|\bUC\s+Riverside\b|(?<![\w.-])(?:[\w-]+\.)*ucr\.edu\b'
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CSE"
+listing_gaps = { "2016" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2017" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2018" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2019" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2020" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2021" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2022" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2023" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2024" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2025" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred." }
+name = "Computer Science and Engineering"
+unit = "Computer Science and Engineering"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "full"
+url = "https://www1.cs.ucr.edu/people/faculty"
+  [[departments.listings]]
+  slot = "CSE faculty"
+  kind = "main"
+  url = "www1.cs.ucr.edu/people/faculty"
+  from = "20160101"
+  to = "20261231"
+  format = "ucr_profile_embed_cards"
+
+[[departments]]
+code = "ECE"
+listing_gaps = { "2016" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2017" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2018" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2019" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2020" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2021" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2022" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2023" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2024" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2025" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred." }
+name = "Electrical and Computer Engineering"
+unit = "Electrical and Computer Engineering"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://www.ece.ucr.edu/Tenure-Track-Faculty"
+  [[departments.listings]]
+  slot = "ECE faculty"
+  kind = "main"
+  url = "www.ece.ucr.edu/Tenure-Track-Faculty"
+  from = "20160101"
+  to = "20261231"
+  format = "ucr_profile_embed_cards"
+
+[[departments]]
+code = "STAT"
+listing_gaps = { "2016" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2017" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2018" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2019" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2020" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2021" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2022" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2023" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2024" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2025" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred." }
+name = "Statistics"
+unit = "Statistics"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://statistics.ucr.edu/people/faculty"
+  [[departments.listings]]
+  slot = "STAT faculty"
+  kind = "main"
+  url = "statistics.ucr.edu/people/faculty"
+  from = "20160101"
+  to = "20261231"
+  format = "ucr_profile_embed_cards"
+
+[[departments]]
+code = "MATH"
+listing_gaps = { "2016" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2017" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2018" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2019" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2020" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2021" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2022" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2023" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2024" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2025" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred." }
+name = "Mathematics"
+unit = "Mathematics"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://mathdept.ucr.edu/faculty/all"
+  [[departments.listings]]
+  slot = "MATH faculty"
+  kind = "main"
+  url = "mathdept.ucr.edu/faculty/all"
+  from = "20160101"
+  to = "20261231"
+  format = "ucr_profile_embed_cards"
+
+[[affiliated_units]]
+code = "ME"
+name = "Mechanical Engineering"
+url = "https://www.me.ucr.edu/people/faculty"
+listings = ["www.me.ucr.edu/people/faculty"]
+
+[[affiliated_units]]
+code = "BENG"
+name = "Bioengineering"
+url = "https://www.bioeng.ucr.edu/people/faculty"
+listings = ["www.bioeng.ucr.edu/people/faculty"]
+
+[[affiliated_units]]
+code = "IIGB"
+name = "Institute for Integrative Genome Biology"
+url = "https://iigb.ucr.edu/"
+listings = ["iigb.ucr.edu/"]
+
+[[affiliated_units]]
+code = "PSYC"
+name = "Psychology"
+url = "https://psychology.ucr.edu/faculty/"
+listings = ["psychology.ucr.edu/faculty/"]
+
+[[affiliated_units]]
+code = "BUS"
+name = "School of Business"
+url = "https://business.ucr.edu/faculty"
+listings = ["business.ucr.edu/faculty"]
+
+[thesis]
+kind = "none"
+base_url = "https://escholarship.org/uc/ucr"
+endpoints = []
+robots = "unreachable"
+note = "Repository retained as a later-stage discovery lead; thesis protocol and host access have not yet been verified. No thesis collection in stages 0/1."
+[repository]
+name = "UC Riverside eScholarship (discovery through OpenAlex/CORE; direct access unverified)"
+pattern = 'escholarship\.org/uc/ucr'
+[collector]
+channels = []
+[students]
+directories = []
+sources = ["thesis repository", "defence and graduation lists", "lab pages"]
+[labpages]
+skip_pages = []
+hints = []
+[store]
+path = ""
+
+[[hosts]]
+host = "www1.cs.ucr.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://www1.cs.ucr.edu/people/faculty"
+
+[[hosts]]
+host = "www.ece.ucr.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://www.ece.ucr.edu/Tenure-Track-Faculty"
+
+[[hosts]]
+host = "statistics.ucr.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://statistics.ucr.edu/people/faculty"
+
+[[hosts]]
+host = "math.ucr.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://math.ucr.edu/"
+
+[[hosts]]
+host = "www.me.ucr.edu"
+use = "wayback-only"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://www.me.ucr.edu/people/faculty"
+
+[[hosts]]
+host = "www.bioeng.ucr.edu"
+use = "wayback-only"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://www.bioeng.ucr.edu/people/faculty"
+
+[[hosts]]
+host = "iigb.ucr.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://iigb.ucr.edu/"
+
+[[hosts]]
+host = "psychology.ucr.edu"
+use = "wayback-only"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://psychology.ucr.edu/faculty/"
+
+[[hosts]]
+host = "business.ucr.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://business.ucr.edu/our-faculty"
+
+[[hosts]]
+host = "mathdept.ucr.edu"
+use = "live"
+purpose = "Verified official roster or directory origin"
+probe = "https://mathdept.ucr.edu/faculty/all"
+
+[[hosts]]
+host = "profiles.ucr.edu"
+use = "live"
+purpose = "Verified official roster or directory origin"
+probe = "https://profiles.ucr.edu/app/embed?groupId=1787&profilePictureMode=always&viewProfileButtonMode=always&showAlphaLinks=true&showFilter=true&showTitle=false&affiliationFilter=All&viewProfilesMode=cards&enableViewModeButton=false&disableSocialLinks=false&excludeStudentEmployees=false&excludeSecondaryDepartmentEmployees=false&customCssUrl=https%3A%2F%2Fcnas.ucr.edu%2Fthemes%2Fcustom%2Fucr_cnas_1%2Fcss%2Fcnas-profiles.css"

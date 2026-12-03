@@ -13,7 +13,7 @@ site_uni = "technion-israel-institute-of-technology"             # the 300-unive
 status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
                           # the release, the tree); flip it at stage 10, never earlier
 order = 1104                 # display and build order (released schools are listed in this order)
-stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+stage = 1                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
 started = "2026-12-02"              # YYYY-MM-DD the onboarding started
 window = [2016, 2026]     # the study window (owner rule; do not change per school)
 
@@ -165,6 +165,7 @@ url = "https://www.cs.technion.ac.il/people/faculty/"
 
 [[departments]]
 code = "ECE"
+listing_gaps = { "2018" = "2026-12-03 capture/parse result: nocapture: no archived 200 capture of the listing URL(s) in this half-year; retained as an open year, no waiver.", "2019" = "2026-12-03 capture/parse result: nocapture: no archived 200 capture of the listing URL(s) in this half-year; retained as an open year, no waiver.", "2020" = "2026-12-03 capture/parse result: nocapture: no archived 200 capture of the listing URL(s) in this half-year; retained as an open year, no waiver." }
 name = "Electrical and Computer Engineering"
 unit = "Andrew and Erna Viterbi Faculty of Electrical and Computer Engineering"
 title_match = 'professor|lecturer|prof\.|dr\.|faculty'

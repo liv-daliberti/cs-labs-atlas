@@ -1,3 +1,28 @@
+# University of Waterloo: stage 1 PASS
+
+Verified 2026-12-03T12:42:34.532573-05:00, code `0f0b354b9ea65274b56bcac03595139e0d52bb02`. Stage 0 and stage 1 both pass with zero blocking items; status remains `onboarding`. Scope is D-0099 and the existing school-specific owner decisions.
+
+6 departments have roster evidence. Parsed roster observations: 7,590; distinct printed names: 1,025. These are source observations, not admitted PI counts. 24 partial/uncovered department-years remain open under the 2026-11-17 correctness gate. No historical appointment or complete year is inferred from a current roster.
+
+| Department | Roster evidence | Partial/uncovered years still open |
+| --- | --- | --- |
+| CS | yes | 2018 |
+| ECE | yes | 2018, 2022 |
+| CO | yes | 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023 |
+| STAT | yes | 2018 |
+| SYDE | yes | 2017, 2018, 2019, 2020, 2021, 2022, 2023 |
+| IQC | yes | 2018, 2019, 2020, 2022, 2023 |
+
+Reviewed manifests: the existing archived roster pipeline.
+
+All current receipts retain actual capture dates, original hashes and literal role quotes. Rendered rosters retain both the raw HTTP-200 original and settled DOM.
+
+Exact gate results, all open-year reasons and source hashes are in `reports/schools/easy-wins-20261126/onboarding-snapshot.json`. Stages 2–9 were not advanced by this continuation.
+
+## Earlier source notes (retained as history)
+
+<!-- retained-before-cohort-closeout-20261203 -->
+
 # University of Waterloo onboarding, stage 1 - 2026-12-03
 
 Status: 66 usable half-year captures (CS 15, ECE 14, CO 5, STAT 18, SYDE 6, IQC 8; 3 CO profile pages stay unusable at 3 entries); `plan_fetch --check` 0 unplanned; `listing_rows.py uwaterloo`: 7,590 rows (CO 68, CS 384, ECE 281, IQC 86, STAT 159, SYDE 125 people); `atlas stage-gate uwaterloo 1`: PASS (6 departments, 24 reviewed gap years, no waiver).

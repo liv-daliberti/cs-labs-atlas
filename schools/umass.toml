@@ -9,7 +9,7 @@ short = "Massachusetts Amherst"
 site_uni = "university-of-massachusetts-amherst"
 status = "onboarding"
 order = 1104
-stage = 0
+stage = 1
 started = "2026-12-03"
 window = [2016, 2026]
 
@@ -57,7 +57,7 @@ must_match = [
   "Department of Computer Science, University of Massachusetts, Amherst (DBLP note)",
   "faculty@cs.umass.edu",
   "faculty@umass.edu",
-  "https://www.cics.umass.edu/about/directory",
+  "https://www.cics.umass.edu/about/directory?s=&field_person__profile_type_ref_target_id%5B351%5D=351",
   "https://ece.umass.edu/people",
 ]
 must_not_match = [
@@ -116,18 +116,19 @@ listing_continuity = false
 
 [[departments]]
 code = "CICS"
+listing_gaps = { "2016" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2017" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2018" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2019" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2020" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2021" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2022" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2023" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2024" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2025" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred." }
 name = "Manning College of Information and Computer Sciences"
 unit = "University of Massachusetts Amherst (formerly the School and, until 2014, Department of Computer Science; renamed College of Information and Computer Sciences 2015, Manning in 2020)"
 title_match = 'computer science|information|informatics|computing|\bcics\b'
 coverage = "full"
-url = "https://www.cics.umass.edu/about/directory"
+url = "https://www.cics.umass.edu/about/directory?s=&field_person__profile_type_ref_target_id%5B351%5D=351"
   [[departments.listings]]
   slot = "CICS faculty"
   kind = "main"
-  url = "www.cics.umass.edu/about/directory"
+  url = "www.cics.umass.edu/about/directory?s=&field_person__profile_type_ref_target_id%5B351%5D=351"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "umass_cics_directory_cards"
 
 [[affiliated_units]]
 code = "ECE"

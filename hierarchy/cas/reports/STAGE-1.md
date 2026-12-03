@@ -1,3 +1,27 @@
+# Chinese Academy of Sciences: stage 1 PASS
+
+Verified 2026-12-03T12:42:34.532573-05:00, code `0f0b354b9ea65274b56bcac03595139e0d52bb02`. Stage 0 and stage 1 both pass with zero blocking items; status remains `onboarding`. Scope is D-0099 and the existing school-specific owner decisions.
+
+5 departments have roster evidence. Parsed roster observations: 7,356; distinct printed names: 1,157. These are source observations, not admitted PI counts. 30 partial/uncovered department-years remain open under the 2026-11-17 correctness gate. No historical appointment or complete year is inferred from a current roster.
+
+| Department | Roster evidence | Partial/uncovered years still open |
+| --- | --- | --- |
+| ICT | yes | 2022, 2023, 2024, 2025, 2026 |
+| ISCAS | yes | none |
+| CASIA | yes | 2019, 2021, 2022, 2023, 2024, 2025, 2026 |
+| IIE | yes | 2016, 2019, 2020, 2021, 2022, 2023, 2026 |
+| UCASCS | yes | 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
+
+Reviewed manifests: the existing archived roster pipeline.
+
+All current receipts retain actual capture dates, original hashes and literal role quotes. Rendered rosters retain both the raw HTTP-200 original and settled DOM.
+
+Exact gate results, all open-year reasons and source hashes are in `reports/schools/easy-wins-20261126/onboarding-snapshot.json`. Stages 2–9 were not advanced by this continuation.
+
+## Earlier source notes (retained as history)
+
+<!-- retained-before-cohort-closeout-20261203 -->
+
 # CAS stage 1: NOT PASSED (2026-12-02, claude-cas-onboard-1202). Stopped after discovery, two formats and the charter eras.
 
 Captures were not started (`run_school.sh cas` would store every ICT/IIE/UCAS capture as `unusable`: no formats yet for those eras).
@@ -59,3 +83,23 @@ IIE roster decision: D-0108 accepts both supervisor lists as IIE's stage-1 roste
 1. When the chains end: `listings/scripts/plan_fetch.py cas --check`; submit more links (chain 3 script) while unplanned rows remain.
 2. `tools/listing_rows.py cas` from this worktree, then `bin/atlas stage-gate cas 1`; add `listing_gaps` years for every department-year the gate lists as open (ICT/CASIA pager gaps, ISCAS 2022H2/2026H2, CASIA associate 2023H2-2024H1, UCAS CS 2016-2022H1 and lecturers, IIE 2016H1-2017H1 and non-supervisor staff).
 3. Update this report with the gate output.
+
+
+## 2026-12-03 continuation: stages 0 and 1 PASS
+
+Completed the capture-to-rows parse from the existing capture store; both current gates pass with zero blocking items. No census, PI count, papers, student coverage or release is inferred from these roster rows.
+
+Stage 0: 11 consistent hosts, 18,136 snapshot works. Stage 1: 5 departments with roster evidence; 30 partial/uncovered department-years remain open under the 2026-11-17 correctness gate.
+
+Planner completion check exit 0:
+```
+cas unplanned slot-halves: 0 []
+```
+
+| Department | Roster source | Partial or uncovered years (still open) |
+| --- | --- | --- |
+| ICT | True | 2022: ICT researchers and associate researchers missing ICT associate researchers; 2023: ICT researchers and associate researchers missing ICT researchers, ICT associate researchers; 2024: ICT researchers and associate researchers missing ICT associate researchers; 2025: ICT researchers and associate researchers missing ICT associate researchers; 2026: ICT researchers and associate researchers missing ICT associate researchers |
+| ISCAS | True |  |
+| CASIA | True | 2019: CASIA researchers and associate researchers (2016-2024H1) missing CASIA associate researchers 2016-2023; 2021: CASIA researchers and associate researchers (2016-2024H1) missing CASIA researchers 2016-2024, CASIA associate researchers 2016-2023; 2022: CASIA researchers and associate researchers (2016-2024H1) missing CASIA researchers 2016-2024, CASIA associate researchers 2016-2023; 2023: CASIA researchers and associate researchers (2016-2024H1) missing CASIA researchers 2016-2024, CASIA associate researchers 2016-2023; 2024: CASIA researchers and associate researchers (2016-2024H1) missing CASIA researchers 2016-2024, CASIA associate researchers 2016-2023; CASIA researchers and associate researchers missing CASIA researchers, CASIA associate researchers; 2025: CASIA researchers and associate researchers missing CASIA associate researchers; 2026: CASIA researchers and associate researchers missing CASIA researchers, CASIA associate researchers |
+| IIE | True | 2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: no listing in the capture (28 text blocks, 0 title lines, no input PI name); 2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: no listing in the capture (28 text blocks, 0 title lines, no input PI name); 2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: no listing in the capture (27 text blocks, 0 title lines, no input PI name); unusable: no listing in the capture (28 text blocks, 0 title lines, no input PI name); 2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: listing format cas_iie_supervisors parses 0 person entries (< 5); unusable: no listing in the capture (75 text blocks, 0 title lines, no input PI name); unusable: no listing in the capture (76 text blocks, 0 title lines, no input PI name); 2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: listing format cas_iie_supervisors parses 0 person entries (< 5); unusable: no listing in the capture (76 text blocks, 0 title lines, no input PI name); 2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: listing format cas_iie_supervisors parses 0 person entries (< 5); unusable: no listing in the capture (76 text blocks, 0 title lines, no input PI name); 2026: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: no listing in the capture (74 text blocks, 0 title lines, no input PI name) |
+| UCASCS | True | 2016: UCAS CS professors, associate professors and lecturers missing UCAS CS professors, UCAS CS associate professors, UCAS CS lecturers; 2017: UCAS CS professors, associate professors and lecturers missing UCAS CS professors, UCAS CS associate professors, UCAS CS lecturers; 2018: UCAS CS professors, associate professors and lecturers missing UCAS CS professors, UCAS CS associate professors, UCAS CS lecturers; 2019: UCAS CS professors, associate professors and lecturers missing UCAS CS professors, UCAS CS associate professors, UCAS CS lecturers; 2020: UCAS CS professors, associate professors and lecturers missing UCAS CS professors, UCAS CS associate professors, UCAS CS lecturers; 2021: UCAS CS professors, associate professors and lecturers missing UCAS CS professors, UCAS CS associate professors, UCAS CS lecturers; 2022: UCAS CS professors, associate professors and lecturers missing UCAS CS associate professors, UCAS CS lecturers; 2023: UCAS CS professors, associate professors and lecturers missing UCAS CS associate professors, UCAS CS lecturers; 2024: UCAS CS professors, associate professors and lecturers missing UCAS CS associate professors, UCAS CS lecturers; 2025: UCAS CS professors, associate professors and lecturers missing UCAS CS associate professors, UCAS CS lecturers; 2026: UCAS CS professors, associate professors and lecturers missing UCAS CS professors, UCAS CS associate professors, UCAS CS lecturers |

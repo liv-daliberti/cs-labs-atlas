@@ -5668,3 +5668,314 @@ def technion_ece_any(h):
 FORMATS['technion_ee_people'] = (technion_ee_people, re.compile(r'(?!)'))
 FORMATS['technion_ece_phonebook'] = (technion_ece_phonebook, re.compile(r'(?!)'))
 FORMATS['technion_ece_any'] = (technion_ece_any, re.compile(r'(?!)'))
+
+
+# Current official rosters of the D-0099 onboarding cohort (December 2026).
+def tau_phonebook(h):
+    """TAU Drupal phonebook: preserve printed honorifics as titles, omit contact cells."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for table in soup.select('table.tau-person-results-table'):
+        for row in table.select('tbody tr'):
+            cell = row.find('td')
+            link = cell.find('a', href=True) if cell else None
+            if link is None:
+                continue
+            printed = ' '.join(link.get_text(' ', strip=True).split())
+            match = re.match(r'^(Prof\.|Dr\.)\s+(.+)$', printed)
+            if not match:
+                continue
+            heading = table.find_previous(['h2', 'h3', 'h4'])
+            group = ' '.join(heading.get_text(' ', strip=True).split()) if heading else ''
+            category = [group] if re.search(r'emerit|retired', group, re.I) else []
+            out.append(dict(name_listed=match[2], titles=[match[1]] + category, profile=link['href'],
+                            homepage=None, division=group or None, quote_parts=[printed] + category))
+    return out
+
+
+FORMATS['tau_phonebook'] = (tau_phonebook, re.compile(r'class="tau-person-results-table'))
+
+
+def tau_researcher_tiles(h):
+    """TAU mathematics' named faculty tiles; no ranks inferred beyond printed honorifics."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for tile in soup.select('.tau-overlay-image-desc'):
+        printed = ' '.join(tile.get_text(' ', strip=True).split())
+        match = re.match(r'^(Prof\.|Dr\.)\s+(.+)$', printed)
+        if not match:
+            continue
+        link = tile.find_parent('a', href=True)
+        out.append(dict(name_listed=match[2], titles=[match[1]], profile=link['href'] if link else None,
+                        homepage=None, division=None, quote_parts=[printed]))
+    return out
+
+
+FORMATS['tau_researcher_tiles'] = (tau_researcher_tiles, re.compile(r'class="tau-overlay-image-desc"'))
+
+
+def stonybrook_department_cards(h):
+    """Stony Brook's department directory cards (CS and AMS); explicit title only."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('article.dept-faculty-directory__card'):
+        head = card.select_one('.dept-faculty-directory__name')
+        titles = [' '.join(x.get_text(' ', strip=True).split()) for x in card.select('.dept-faculty-directory__title')]
+        if head is None:
+            continue
+        name = ' '.join(head.get_text(' ', strip=True).split())
+        panel = card.find_parent('section', class_='dept-faculty-directory__panel')
+        heading = panel.select_one('.dept-faculty-directory__group-title') if panel else None
+        group = ' '.join(heading.get_text(' ', strip=True).split()) if heading else ''
+        if not titles and re.search(r'faculty', group, re.I):
+            titles = [group]
+        if not titles:
+            continue
+        link = card.select_one('a.dept-faculty-directory__profile-link[href]')
+        out.append(dict(name_listed=name, titles=titles, profile=link['href'] if link else None,
+                        homepage=None, division=group or None, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['stonybrook_department_cards'] = (stonybrook_department_cards, re.compile(r'dept-faculty-directory__card'))
+
+
+def northwestern_mccormick_faculty(h):
+    """McCormick department faculty lists: name heading and position paragraphs, no contact paragraph."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.faculty-info'):
+        head = card.find('h3')
+        if head is None:
+            continue
+        name = ' '.join(head.get_text(' ', strip=True).split())
+        titles = [' '.join(x.get_text(' ', strip=True).split()) for x in card.find_all('p', recursive=False)
+                  if not x.select_one('a[href^="mailto:"]') and re.search(r'professor|lecturer|instructor|chair|dean|faculty', x.get_text(), re.I)]
+        if not titles:
+            continue
+        link = head.find('a', href=True)
+        out.append(dict(name_listed=name, titles=titles, profile=link['href'] if link else None,
+                        homepage=None, division=None, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['northwestern_mccormick_faculty'] = (northwestern_mccormick_faculty, re.compile(r'class="faculty-info"'))
+
+
+def northwestern_people_articles(h):
+    """Northwestern Statistics' article.people cards, excluding office and contact details."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('article.people'):
+        head, title = card.select_one('h3'), card.select_one('p.title')
+        if head is None or title is None:
+            continue
+        name, role = (' '.join(x.get_text(' ', strip=True).split()) for x in (head, title))
+        link = head.find('a', href=True)
+        if name and role:
+            out.append(dict(name_listed=name, titles=[role], profile=link['href'] if link else None,
+                            homepage=None, division=None, quote_parts=[name, role]))
+    return out
+
+
+FORMATS['northwestern_people_articles'] = (northwestern_people_articles, re.compile(r'<article class="people"'))
+
+
+def rutgers_joomla_faculty(h):
+    """Rutgers CS/Statistics' Joomla newsinfo cards: textual role fields, not URL/contact fields."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.newsinfo'):
+        head = card.select_one('h2.newstitle')
+        if head is None:
+            continue
+        name = ' '.join(head.get_text(' ', strip=True).split())
+        titles = [' '.join(x.get_text(' ', strip=True).split()) for x in card.select('span.detail_jfield_76 .detail_data, span.detail_jfield_2 .detail_data')
+                  if re.search(r'professor|lecturer|instructor|faculty|emerit|research', x.get_text(), re.I)]
+        if not titles:
+            continue
+        link = head.find('a', href=True)
+        out.append(dict(name_listed=name, titles=titles, profile=link['href'] if link else None,
+                        homepage=None, division=None, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['rutgers_joomla_faculty'] = (rutgers_joomla_faculty, re.compile(r'class="newsinfo"'))
+
+
+def rutgers_engineering_faculty(h):
+    """Rutgers engineering profiles: explicit header names and position metadata."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for header in soup.select('header.title-location'):
+        head = header.find('h3')
+        card = header.parent
+        title = card.select_one('.meta p.title')
+        if head is None or title is None:
+            continue
+        name, role = (' '.join(x.get_text(' ', strip=True).split()) for x in (head, title))
+        if not re.search(r'professor|lecturer|instructor|faculty|emerit|research', role, re.I):
+            continue
+        out.append(dict(name_listed=name, titles=[role], homepage=None, division=None, quote_parts=[name, role]))
+    return out
+
+
+FORMATS['rutgers_engineering_faculty'] = (rutgers_engineering_faculty, re.compile(r'class="title-location"'))
+
+
+def uva_datascience_teasers(h):
+    """UVA Data Science's server-rendered people cards: faculty labels only."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.teaser-text'):
+        label = card.select_one('.teaser-label')
+        head, title = card.select_one('h3.teaser-title'), card.select_one('.field--title')
+        if label is None or label.get_text(' ', strip=True) != 'Faculty' or head is None or title is None:
+            continue
+        name, role = (' '.join(x.get_text(' ', strip=True).split()) for x in (head, title))
+        link = head.find('a', href=True)
+        out.append(dict(name_listed=name, titles=[role], profile=link['href'] if link else None,
+                        homepage=None, division=None, quote_parts=[name, role]))
+    return out
+
+
+FORMATS['uva_datascience_teasers'] = (uva_datascience_teasers, re.compile(r'class="teaser-text"'))
+
+
+
+def umass_cics_directory_cards(h):
+    """CICS Drupal directory: keep explicit faculty roles, exclude staff/postdocs/advisory board."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.person--card-long'):
+        head, position = card.select_one('.person__title'), card.select_one('.person__role')
+        if head is None or position is None:
+            continue
+        name = ' '.join(head.get_text(' ', strip=True).split())
+        titles = [' '.join(t.split()) for t in position.stripped_strings]
+        if not any(re.search(r'professor|lecturer|instructor|teaching faculty|research faculty', t, re.I) for t in titles):
+            continue
+        if any(re.search(r'Advisory Board Member', t, re.I) for t in titles):
+            continue
+        link = card.select_one('a.person__image[href]')
+        out.append(dict(name_listed=name, titles=titles, profile=link['href'] if link else None,
+                        homepage=None, division=None, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['umass_cics_directory_cards'] = (umass_cics_directory_cards, re.compile(r'class="person--card-long"'))
+
+
+def ucr_profile_embed_cards(h):
+    """UCR Profiles' rendered embedded directory: header name and job titles, no contact icons."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('app-profile-card'):
+        head = card.select_one('.header-details h5')
+        titles = [' '.join(x.get_text(' ', strip=True).split()) for x in card.select('.header-details > ul > li') if x.get_text(strip=True)]
+        if head is None or not titles:
+            continue
+        name = ' '.join(head.get_text(' ', strip=True).split())
+        if not any(re.search(r'professor|lecturer|instructor|faculty|emerit', title, re.I) for title in titles):
+            continue
+        out.append(dict(name_listed=name, titles=titles, homepage=None, division=None, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['ucr_profile_embed_cards'] = (ucr_profile_embed_cards, re.compile(r'<app-profile-card'))
+
+
+def uva_cs_legacy_faculty(h):
+    """UVA CS 2016-17 faculty cards; award footnotes are not part of names or ranks."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for head in soup.select('td > h3'):
+        cell = head.parent
+        section = head.find_previous('h2')
+        group = ' '.join(section.get_text(' ', strip=True).split()) if section else ''
+        if 'Research Professionals' in group:
+            continue
+        clean = BeautifulSoup(str(head), 'html.parser')
+        for foot in clean.select('sup,sub'):
+            foot.decompose()
+        name = ' '.join(clean.get_text(' ', strip=True).split())
+        note = re.search(r'\{([^}]+)\}', name)
+        if note:
+            # A listing that still announces an appointment is not evidence that it began.
+            # Keep the announcement in the capture; later appointment review can recover it.
+            continue
+        para = head.find_next_sibling('p')
+        role = para.find('i') if para else None
+        if role is None:
+            continue
+        title = ' '.join(role.get_text(' ', strip=True).split())
+        if not re.search(r'professor|lecturer|instructor', title, re.I):
+            continue
+        titles = [title]
+        links = [a for a in cell.select('a[href]') if not a['href'].startswith(('mailto:', '#'))]
+        row = dict(name_listed=name, titles=titles, profile=links[0]['href'] if links else None,
+                   homepage=None, division=group or None, quote_parts=[name] + titles)
+        out.append(row)
+    return out
+
+
+FORMATS['uva_cs_legacy_faculty'] = (uva_cs_legacy_faculty, re.compile(r'Faculty &amp; Lecturers'))
+
+
+def uva_ece_legacy_faculty(h):
+    """UVA ECE's 2016-17 three-column faculty table; contact and research columns are omitted."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    courtesy = 'Courtesy appointment in Electrical and Computer Engineering'
+    for tr in soup.select('table[cellpadding="6"] tr'):
+        cells = tr.find_all('td', recursive=False)
+        if len(cells) < 3:
+            continue
+        cell = cells[0]
+        head = cell.find('b')
+        if head is None:
+            continue
+        printed = ' '.join(head.get_text(' ', strip=True).split())
+        name = printed.rstrip('*').strip()
+        texts = list(cell.stripped_strings)
+        titles = [' '.join(t.split()) for t in texts if re.search(r'professor|lecturer|instructor', t, re.I)]
+        if not name or not titles:
+            continue
+        if '*' in printed and courtesy in soup.get_text(' ', strip=True):
+            titles.append(courtesy)
+        link = head.find('a', href=True)
+        out.append(dict(name_listed=name, titles=titles, profile=link['href'] if link else None,
+                        homepage=None, division=None, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['uva_ece_legacy_faculty'] = (uva_ece_legacy_faculty, re.compile(r'ECE Engineering, U\.Va\.'))
+
+
+def uva_sys_legacy_faculty(h):
+    """UVA Systems' 2016-17 person cells, stopping before office/phone/email fields."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for cell in soup.select('td'):
+        link = cell.find('a', href=True, recursive=False)
+        if link is None or link.find('img') is not None or link['href'].startswith(('mailto:', '#')):
+            continue
+        name = ' '.join(link.get_text(' ', strip=True).split())
+        pieces = []
+        for text in cell.stripped_strings:
+            if re.match(r'Office:|Phone:|Email:', text):
+                break
+            pieces.append(' '.join(text.split()))
+        titles = [t for t in pieces if t != name and re.search(r'professor|lecturer|instructor', t, re.I)]
+        if not name or not titles:
+            continue
+        heading = cell.find_previous(['h2', 'h3'])
+        group = ' '.join(heading.get_text(' ', strip=True).split()) if heading else ''
+        if 'Courtesy Appointments' in group:
+            titles.append(group)
+        out.append(dict(name_listed=name, titles=titles, profile=link['href'], homepage=None,
+                        division=group or None, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['uva_sys_legacy_faculty'] = (uva_sys_legacy_faculty, re.compile(r'Department of Systems &amp; Information Engineering'))

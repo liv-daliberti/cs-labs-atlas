@@ -48,6 +48,24 @@ for i,r in enumerate(rows,1):
  waived=[s for s,g in gs.items() if g['gate']=='waived']
  if waived:failing+='; waived: '+','.join(waived)
  table.append({'#':i,'School':r['label'],'Score':f"{r['completion_score']:.1f}"+('*' if r['score_provisional'] else ''),'PIs':r['pis'],'PIs w/ students':f"{r['student_percent']:.1f}%",'PIs w/ papers':f"{r['paper_percent']:.1f}%",'Lab homes & websites (PIs done)':f'{round(100*done/total)}% ({done}/{total})' if total else 'Error','Copies':f"{round(cp['local_share']*100)}%" if cp and cp.get('local_share') is not None else 'unmeasured','Live':'✅' if r['published'] else '—','Gates passed':passed,'Gates failing (open items)':failing})
+# Stage-0/1 schools have no native PI package yet. Track their actual gates without
+# inventing denominators or putting unknown scientific coverage into the ranking.
+onboarding_path=D/'onboarding-snapshot.json'
+onboarding=json.loads(onboarding_path.read_text()) if onboarding_path.exists() else None
+if onboarding:
+ measured={r['school'] for r in rows}
+ keys=[r['school'] for r in onboarding['rows']]
+ assert len(keys)==len(set(keys)) and not measured.intersection(keys)
+ for r in onboarding['rows']:
+  gs=r['gates']
+  passed=ranges(sorted(int(stage) for stage,g in gs.items() if g['gate']=='pass'))
+  failed=', '.join(f"{stage} ({len(g.get('unwaived_items',g.get('items',[]))):,})" for stage,g in gs.items() if g['gate']=='fail')
+  missing_stages=[stage for stage in range(10) if str(stage) not in gs]
+  unrun=(ranges(missing_stages)+' not run') if missing_stages else ''
+  errors=[stage for stage,g in gs.items() if g['gate']=='error']
+  if errors:failed+=('; ' if failed else '')+'errors: '+', '.join(errors)
+  table.append({'#':'—','School':r['label'],'Score':'—','PIs':'—','PIs w/ students':'—','PIs w/ papers':'—','Lab homes & websites (PIs done)':'—','Copies':'—','Live':'—','Gates passed':passed,'Gates failing (open items)':'; '.join(value for value in [failed,unrun] if value) or '—'})
+ x['onboarding']=onboarding
 x['rows']=rows
 x['ranking_formula']={'weights_percent':weights,'formula':'30*student_fraction +20*paper_fraction +20*home_website_fraction +20*(resolved_gates_0_to_9/10) +10*local_copy_fraction','gates_resolved':'pass or valid owner-approved waiver','missing_policy':'Unavailable components receive no verified completion credit. Their factual columns remain Error/unmeasured. Provisional scores are marked with an asterisk; upper bound is retained per row.','tie_break':'Unrounded score, then resolved-gate share, student share, home/website share, school label.'}
 x.pop('score_note',None)
@@ -67,12 +85,18 @@ elif x.get('measurement_runs') and x.get('final_gates_code_commit'):
                    f"Final gate checks use `{x['final_gates_code_commit']}`; individual measurement times and code pins are retained in snapshot-ranked.json. {live_note}")
 else:
  measurement_note=f"Measured {x['started_at_utc']} through {x['generated_at_eastern']}. Code: `{x['main_commit']}`. {live_note}"
+if onboarding:
+ measurement_note+=f" Tracking also includes {len(onboarding['rows'])} onboarding schools, checked {onboarding['generated_at_eastern']}; their unranked rows follow the measured schools."
 intro=['# All-school progress refresh','',measurement_note,'']
 notes=['','Score = 30 × student share + 20 × paper share + 20 × resolved home/website share + 20 × resolved gate share + 10 × local-copy share. Shares are fractions from zero to one; gates are stages 0–9.','','Student coverage counts explicit student-role memberships under R-STU-34. Lab homes and websites use the stage-3 process inventory, which can differ from the native PI census; resolved outcomes do not necessarily mean a working lab website. Open school-wide audit findings remain in the gates column.','',('Copy counts retain their individual measurement times; newly measured rows use a fresh native recount of the current unique-paper inventory. ' if scope.get('remeasured_schools') else 'Copy counts use the native quality and identity checks for each current unique-paper inventory and retain their actual measurement times. ')+'Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.','','An asterisk marks a provisional score with an unreadable component; no completion credit is inferred from an unavailable measurement.']
+if onboarding:
+ notes+=['','Onboarding rows are unranked. A dash in their scientific coverage columns means unmeasured; roster observations are not admitted PI counts. Stages without a recorded evaluation remain not run; historical roster gaps remain open even when stage 1 passes. Exact gate results and source receipts are retained in onboarding-snapshot.json.']
 (D/'table.md').write_text('\n'.join(intro+lines+notes)+'\n')
 validation=dict(rows=len(rows),ranked_by_current_score=True,prior_scores_and_ranks_unused=True,all_pis_counted=True,all_student_percentages_recounted=True,all_rows_stable_during_read=not any(r['inputs_changed_during_read'] for r in rows),package_student_count_disagreements=[r['school'] for r in rows if not r['pis_student_count_agrees']],provisional_scores={r['school']:{'score':r['completion_score'],'maximum':r['completion_score_max'],'unknown':r['unmeasured_components']} for r in rows if r['score_provisional']},gate_errors={r['school']:{s:g['error'] for s,g in r['gates'].items() if g['gate']=='error'} for r in rows if any(g['gate']=='error' for g in r['gates'].values())})
 if scope.get('remeasured_schools'):
  validation.update(all_student_percentages_recounted=False,newly_measured_schools=scope['remeasured_schools'],other_school_measurements_retained=True,measurement_note='Stable-read flags refer to each row\'s own recorded measurement. Only the named schools were recounted in this partial update.')
+if onboarding:
+ validation.update(tracked_rows=len(table),measured_rows=len(rows),onboarding_rows=len(onboarding['rows']),onboarding_unranked=True,onboarding_scientific_metrics_unmeasured=True)
 assert validation['all_rows_stable_during_read']
 (D/'validation.json').write_text(json.dumps(validation,ensure_ascii=False,indent=2)+'\n')
 print('DONE',json.dumps(validation),flush=True)

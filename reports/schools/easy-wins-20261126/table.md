@@ -1,6 +1,6 @@
 # All-school progress refresh
 
-All 40 schools remeasured 2026-12-03T11:53:41-05:00 through 2026-12-03T12:03:55.948137-05:00. Final gate checks use `e873518c3d3915567cc5fcca95e9cd6d75ce6874`; individual measurement times and code pins are retained in snapshot-ranked.json. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json.
+All 40 schools remeasured 2026-12-03T11:53:41-05:00 through 2026-12-03T12:03:55.948137-05:00. Final gate checks use `e873518c3d3915567cc5fcca95e9cd6d75ce6874`; individual measurement times and code pins are retained in snapshot-ranked.json. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-03T12:42:34.532573-05:00; their unranked rows follow the measured schools.
 
 | # | School | Score | PIs | PIs w/ students | PIs w/ papers | Lab homes & websites (PIs done) | Copies | Live | Gates passed | Gates failing (open items) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -44,6 +44,27 @@ All 40 schools remeasured 2026-12-03T11:53:41-05:00 through 2026-12-03T12:03:55.
 | 38 | SEU | 47.9 | 202 | 0.0% | 66.3% | 100% (202/202) | 26% | ✅ | 0–4, 8 | 5 (115), 6 (7), 7 (2), 9 (3) |
 | 39 | KAIST | 43.2 | 190 | 0.0% | 45.3% | 100% (190/190) | 42% | ✅ | 0–2, 4, 8 | 3 (1), 5 (209), 6 (7), 7 (2), 9 (4) |
 | 40 | HIT | 38.3 | 881 | 0.0% | 17.0% | 100% (881/881) | 28% | ✅ | 0–4, 8 | 5 (1,461), 6 (7), 7 (2), 9 (8) |
+| — | Nanjing | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | UW-Madison | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | Penn | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | SNU | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | MPG | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | Columbia | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | UCLA | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | Edinburgh | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | Waterloo | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | TUM | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | Technion | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | USC | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | UC Irvine | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | UMass Amherst | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | CAS | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | Tel Aviv | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | Stony Brook | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | Northwestern | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | UC Riverside | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | UVA | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| — | Rutgers | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
 
 Score = 30 × student share + 20 × paper share + 20 × resolved home/website share + 20 × resolved gate share + 10 × local-copy share. Shares are fractions from zero to one; gates are stages 0–9.
 
@@ -52,3 +73,5 @@ Student coverage counts explicit student-role memberships under R-STU-34. Lab ho
 Copy counts use the native quality and identity checks for each current unique-paper inventory and retain their actual measurement times. Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.
 
 An asterisk marks a provisional score with an unreadable component; no completion credit is inferred from an unavailable measurement.
+
+Onboarding rows are unranked. A dash in their scientific coverage columns means unmeasured; roster observations are not admitted PI counts. Stages without a recorded evaluation remain not run; historical roster gaps remain open even when stage 1 passes. Exact gate results and source receipts are retained in onboarding-snapshot.json.
