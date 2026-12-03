@@ -1,0 +1,44 @@
+import datetime as dt
+import gzip
+import hashlib
+import json
+import os
+from pathlib import Path
+import atlas_paths as P
+import dblp_dump_persons as D
+import dblp_dump_pages as R
+root=P.SCRATCH/'first40-stage05-20261203'
+rows=json.loads((P.CODE/'reports/schools/easy-wins-20261126/snapshot.json').read_text())['rows']
+keys=[r['school'] for r in rows if r['gates']['5']['gate']!='pass']
+started=dt.datetime.now(dt.timezone.utc).isoformat()
+targets={key:D.source_targets(key) for key in keys}
+dump_stat=[P.DBLP_DUMP_XML.stat().st_size,P.DBLP_DUMP_XML.stat().st_mtime_ns]
+D.SCHOOLS=keys
+D.OUT=root/'refreshed-dblp-persons.json.gz'
+D.main()
+full=json.load(gzip.open(D.OUT,'rt'))
+selected={}
+for key,(pids,names) in targets.items():
+ ids=pids|{pid for name in names for pid in full['by_name'].get(name,[])}
+ persons={pid:full['persons'][pid] for pid in sorted(ids) if pid in full['persons']}
+ selected[key]=persons
+ path=root/key/'refreshed-dblp-persons-school.json.gz'
+ with gzip.open(path,'wt') as f:json.dump(dict(dump=full['dump'],persons=persons,by_name={n:v for n,v in full['by_name'].items() if n in names}),f,ensure_ascii=False)
+ print('EXTRACTED',key,len(persons),'wanted',len(pids),'found_wanted',len(pids&set(persons)),flush=True)
+want={r['key'] for persons in selected.values() for p in persons.values() for r in p.get('pubs',[])}
+pages={}
+for key,body in R.records(P.DBLP_DUMP_XML):
+ if key in want:
+  m=R.PAGES.search(body)
+  if m:pages[key]=R.html.unescape(m.group(1)).strip()
+summary={}
+for key,persons in selected.items():
+ wanted={r['key'] for p in persons.values() for r in p.get('pubs',[])}
+ subset={k:v for k,v in pages.items() if k in wanted}
+ path=root/key/'refreshed-dblp-pages-school.json.gz'
+ with gzip.open(path,'wt') as f:json.dump(dict(dump=full['dump'],pages=subset),f)
+ summary[key]=dict(persons=len(persons),publication_records=sum(len(p.get('pubs',[])) for p in persons.values()),records_with_page_ranges=len(subset),unchanged_targets=targets[key]==D.source_targets(key))
+ print('PAGES_COMPLETE',key,summary[key],flush=True)
+result=dict(started_at_utc=started,completed_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],dump=str(P.DBLP_DUMP_XML),dump_stat=dump_stat,dump_unchanged=dump_stat==[P.DBLP_DUMP_XML.stat().st_size,P.DBLP_DUMP_XML.stat().st_mtime_ns],schools=summary,notice='Official retained dump re-extracted for existing review targets. Candidate artifacts only; native rebuild and source review are required before promotion.')
+(root/'bibliography-refresh.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+assert result['dump_unchanged'] and all(r['unchanged_targets'] for r in summary.values()), 'Inputs changed; recheck before using candidate extraction'

@@ -1,0 +1,52 @@
+import datetime as dt
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import atlas_paths as P
+import overlay_root as O
+import school_closeout as C
+root=P.SCRATCH/'first40-stage05-20261203'
+rows=json.loads((P.CODE/'reports/schools/easy-wins-20261126/snapshot.json').read_text())['rows']
+keys=[r['school'] for r in rows if r['gates']['5']['gate']!='pass']
+key=keys[int(os.environ['SLURM_ARRAY_TASK_ID'])]
+out=root/key
+refresh=json.loads((root/'bibliography-refresh.json').read_text())
+assert refresh['dump_unchanged'] and refresh['schools'][key]['unchanged_targets']
+specs=C.input_specs(key)
+def state():return {p:C.fingerprint(p,s['content']) for p,s in specs.items()}
+before=state()
+overlay=root/'replays'/(key+'-'+os.environ['SLURM_JOB_ID'])
+O.build(key,overlay,worktree=P.CODE,private=True)
+# Freeze reviewed files too: the overlay normally links these for branch edits.
+for folder in {O.out_part(overlay,key,'reviewed',layout=O.layout_of()), P.data('census-overrides.json',root=overlay).parent}:
+    frozen=folder.with_name(folder.name+'-frozen')
+    shutil.copytree(folder,frozen,symlinks=False)
+    shutil.rmtree(folder)
+    frozen.rename(folder)
+for name,candidate in [('dblp-dump-persons-school.json.gz','refreshed-dblp-persons-school.json.gz'),('dblp-dump-pages-school.json.gz','refreshed-dblp-pages-school.json.gz')]:
+ target=O.out_part(overlay,key,'raw',layout=O.layout_of())/P.data(name,key).name
+ assert overlay.resolve() in target.resolve().parents, str(target)
+ shutil.copy2(out/candidate,target)
+# The only modified replay inputs are mechanical bibliography extractions from
+# the retained official dump. No identity proposal or new review is accepted.
+after_clone=state()
+changed=[p for p in before if before[p]!=after_clone[p]]
+assert not changed, ('Canonical inputs changed during cloning; retry',changed)
+(out/'replay-canonical-inputs.json').write_text(json.dumps(dict(school=key,code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],inputs=before,overlay=str(overlay),bibliography_refresh=refresh['schools'][key]),ensure_ascii=False,indent=2)+'\n')
+env=dict(os.environ,CS_ATLAS_CODE=str(overlay),CS_ATLAS_WORK=str(overlay),
+         CS_ATLAS_HIERARCHY=str(overlay/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(overlay/'school-data'),
+         CS_ATLAS_CENSUS=str(overlay/'census'),CS_ATLAS_LISTINGS=str(overlay/'listings'),
+         CS_ATLAS_PERIODS=str(overlay/'periods'),CS_ATLAS_CAPTURES=str(overlay/'captures'))
+preflight="from pathlib import Path;import atlas_paths as P,sys;root=Path(sys.argv[1]).resolve();key=sys.argv[2];names=['pis.json','students.json','lab_papers.jsonl.gz','report.json','dblp-dump-persons-school.json.gz','dblp-dump-pages-school.json.gz'];assert all(root in P.data(n,key).resolve().parents for n in names),[(n,str(P.data(n,key))) for n in names];print('PRIVATE_PATHS_VERIFIED',key,flush=True)"
+subprocess.run([sys.executable,'-c',preflight,str(overlay),key],env=env,check=True)
+subprocess.run([sys.executable,'-u',str(Path(os.environ['CS_ATLAS_TOOLS'])/'pi_hierarchy.py'),key],env=env,check=True)
+script="""import datetime as dt,json,sys;from pathlib import Path;import stage_gate as G; k=sys.argv[1];out=Path(sys.argv[2]);g={str(i):G.evaluate(k,str(i)) for i in range(6)};r=dict(school=k,measured_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),gates=g,all_0_to_5_pass=all(v['gate']=='pass' for v in g.values()),notice='Isolated candidate only; canonical package unchanged. Promotion requires current input parity and output review.');(out/'bibliography-replay-gates.json').write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\\n');print('REPLAY_GATES',k,{s:len(v.get('unwaived_items',v.get('items',[]))) for s,v in g.items() if v['gate']!='pass'},flush=True)"""
+subprocess.run([sys.executable,'-c',script,key,str(out)],env=env,check=True)
+after=state()
+changed_after=[p for p in before if before[p]!=after[p]]
+(out/'replay-canonical-parity.json').write_text(json.dumps(dict(school=key,unchanged=not changed_after,changed=changed_after),indent=2)+'\n')
+assert not changed_after, ('Canonical evidence changed during replay; candidate requires recheck',changed_after)
+print('BIBLIOGRAPHY_REPLAY_FINISHED',key,flush=True)

@@ -1,0 +1,55 @@
+import collections
+import datetime as dt
+import gzip
+import hashlib
+import json
+import os
+from pathlib import Path
+import traceback
+
+import atlas_paths as P
+import census_overrides as CO
+import oa_identity_candidates as O
+import school_closeout as C
+import stage_gate as G
+
+root = P.SCRATCH / 'first40-stage05-20261203'
+baseline = json.loads((P.CODE / 'reports/schools/easy-wins-20261126/baseline.json').read_text())
+key = baseline['school_order'][int(os.environ['SLURM_ARRAY_TASK_ID'])]
+out = root / key
+out.mkdir(exist_ok=True)
+code = os.environ['CS_ATLAS_SNAPSHOT_COMMIT']
+started = dt.datetime.now(dt.timezone.utc).isoformat()
+specs = C.input_specs(key)
+for name in ['pis.json', 'report.json', 'census-faculty.json', 'census-additions.json', 'dblp-ids.json', 'lab-websites.json']:
+    specs[str(P.data(name, key))] = {'content': True}
+def state():
+    return {name: C.fingerprint(name, spec['content']) for name, spec in specs.items()}
+before = state()
+gates = {}
+for stage in range(6):
+    try:
+        gates[str(stage)] = G.evaluate(key, str(stage))
+    except Exception as exc:
+        gates[str(stage)] = {'gate': 'error', 'items': [f'{type(exc).__name__}: {exc}'], 'traceback': traceback.format_exc()}
+after = state()
+changed = [name for name in before if before[name] != after[name]]
+result = dict(school=key, started_at_utc=started, measured_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(), code_commit=code,
+              gates=gates, all_0_to_5_pass=all(g['gate'] == 'pass' for g in gates.values()),
+              stable_inputs=not changed, changed_inputs=changed, input_fingerprints=before)
+(out / 'gates.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
+print('GATES', key, 'PASS' if result['all_0_to_5_pass'] else {s: g['gate'] for s,g in gates.items() if g['gate'] != 'pass'}, 'stable', not changed, flush=True)
+if gates['5']['gate'] == 'fail':
+    stats_path = P.data('oa-author-stats.json.gz', key)
+    if stats_path.exists():
+        authors = json.load(gzip.open(stats_path, 'rt'))['authors']
+        findings = gates['5'].get('unwaived_items', gates['5'].get('items', []))
+        names = {s.split(': no DBLP id')[0] for s in findings if ': no DBLP id' in s}
+        pis = [p for p in G.pis_of(key) if p['name'] in names]
+        import school_config as S
+        auto, ambiguous, unmatched = O.propose(pis, authors, name_only=(S.get(key).get('identity') or {}).get('name_only', 'bind'))
+        proposals = dict(school=key, code_commit=code, stats_path=str(stats_path), stats_sha256=G.live_sha(stats_path),
+                         source_pis=pis, auto=auto, ambiguous=ambiguous, unmatched=unmatched,
+                         notice='Proposals only; no reviewed decision or canonical data changed. Full source review and build replay required.')
+        (out / 'identity-proposals.json').write_text(json.dumps(proposals, ensure_ascii=False, indent=2) + '\n')
+        print('PROPOSALS', key, len(auto),len(ambiguous),len(unmatched), flush=True)

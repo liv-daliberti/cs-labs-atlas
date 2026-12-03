@@ -1,0 +1,211 @@
+{
+  "session": "codex-stage5-20261203",
+  "code_commit": "b341d957e145ce363f8d45fd71be8a2c263b75ff",
+  "recorded_at_utc": "2026-12-03T23:04:30.094936+00:00",
+  "canonical_gates": {
+    "job": 32719127,
+    "school_count": 40,
+    "through_stage_4": 40,
+    "through_stage_5": 23,
+    "stable_input_guards": 40
+  },
+  "jobs": {
+    "offline_homepage_scan": 32719246,
+    "sjtu_missing_table_retry": 32719358,
+    "official_bibliography_extraction": 32719278,
+    "isolated_native_replays": {
+      "job": 32719437,
+      "schools": 17,
+      "concurrency": 2,
+      "dependency": "afterok:32719278"
+    }
+  },
+  "replaced_jobs": [
+    32719338,
+    32719408
+  ],
+  "recipes": {
+    "audit.py": {
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/audit.py",
+      "retained": "reports/schools/first40-stage05-20261203/recipes/audit.py.txt",
+      "sha256": "bf63e2d32a6f116d36447a25118ffad417338a0076cda89b21fb0966232876a2"
+    },
+    "audit.slurm": {
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/audit.slurm",
+      "retained": "reports/schools/first40-stage05-20261203/recipes/audit.slurm.txt",
+      "sha256": "bd109d60c928880142663418846342d17e591665d3d4b80c0c40389b7321141f"
+    },
+    "homepages.py": {
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/homepages.py",
+      "retained": "reports/schools/first40-stage05-20261203/recipes/homepages.py.txt",
+      "sha256": "ae0532f6d61ccf85789ef145a6ab9ffd3b3da3c6a88741dbb8a9d337e0457753"
+    },
+    "homepages.slurm": {
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/homepages.slurm",
+      "retained": "reports/schools/first40-stage05-20261203/recipes/homepages.slurm.txt",
+      "sha256": "fc5c4d5e64a546b362c2fc7a108a0d33550e2b87c051e2ee424028f2b355510a"
+    },
+    "homepages-retry.py": {
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/homepages-retry.py",
+      "retained": "reports/schools/first40-stage05-20261203/recipes/homepages-retry.py.txt",
+      "sha256": "a2495563773d2af35d61f108d42c95a7fdb0f1dc0d6342fdf9f4f305f8d174a4"
+    },
+    "homepages-retry.slurm": {
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/homepages-retry.slurm",
+      "retained": "reports/schools/first40-stage05-20261203/recipes/homepages-retry.slurm.txt",
+      "sha256": "0bb36e3d1e5acd6a1a13b1ac281acc337893b37732687f7ac35bc5b434931c32"
+    },
+    "bibliography.py": {
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/bibliography.py",
+      "retained": "reports/schools/first40-stage05-20261203/recipes/bibliography.py.txt",
+      "sha256": "8dded72d8078b8fa4a9c56179e2b2a8242aeee47211df4d0e9d88e4cb7f7ecfa"
+    },
+    "bibliography.slurm": {
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/bibliography.slurm",
+      "retained": "reports/schools/first40-stage05-20261203/recipes/bibliography.slurm.txt",
+      "sha256": "a84c0cee002777b60650b72a31f934c9991cb67f76091e1210a1dd9e6825bd51"
+    },
+    "replay-guarded.py": {
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/replay-guarded.py",
+      "retained": "reports/schools/first40-stage05-20261203/recipes/replay-guarded.py.txt",
+      "sha256": "168855d73b2589d6997b6750002c39ced2b237bdbca2b30ff6dc2df365d94d49"
+    },
+    "replay-guarded.slurm": {
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/replay-guarded.slurm",
+      "retained": "reports/schools/first40-stage05-20261203/recipes/replay-guarded.slurm.txt",
+      "sha256": "8a8dbdfc4bccf4379f437f2f00457f5996016a99bd911c41a600fe3e141412c2"
+    }
+  },
+  "candidate_artifacts": {
+    "reports/schools/first40-stage05-20261203/candidates/harvard/homepage-gap-candidates.json": {
+      "sha256": "5c17b324e69dcc9ebef8d70375fe5477bd304b22ce23f662c48732cbc3d9e29e",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/harvard/homepage-gap-candidates.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/hit/identity-proposals.json": {
+      "sha256": "d5ee10967ea84a912bded0dfc6ddb65db7cce3d865633441c1537177ea1132b7",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/hit/identity-proposals.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/hit/homepage-gap-candidates.json": {
+      "sha256": "0c4c150588b9c06a55c956504f355097f550b7e3b4a0de33f2cd1ac23078561f",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/hit/homepage-gap-candidates.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/kaist/identity-proposals.json": {
+      "sha256": "3540de5b9ea75fb0ce828b8978052503b1ab2527ef7b7a672593293ce144784f",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/kaist/identity-proposals.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/kaist/homepage-gap-candidates.json": {
+      "sha256": "404a01344c1c53a0b53cea79493a8c0aaf2ec80325702fcfb3872bfac117134b",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/kaist/homepage-gap-candidates.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/michigan/identity-proposals.json": {
+      "sha256": "577dc02267e3a34e048dfd318e68ca30972f8357c47b79ce5ff7871c7898a8a1",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/michigan/identity-proposals.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/michigan/homepage-gap-candidates.json": {
+      "sha256": "81e7efd7cb9a767f5082de76302e1d9fdacbef02c7237763ad839c3aa64e5dba",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/michigan/homepage-gap-candidates.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/northeastern/identity-proposals.json": {
+      "sha256": "5a030b21717d9dde924afab1652c86eb794915f91a044b20eaa727e748073146",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/northeastern/identity-proposals.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/northeastern/homepage-gap-candidates.json": {
+      "sha256": "f31b4d9acbe5074d3da5cdfea67aaa732dbd13196f3b134a76383f1db8189328",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/northeastern/homepage-gap-candidates.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/ntu/identity-proposals.json": {
+      "sha256": "23a0976c0e14d2da3d11c4b27ef03a6d57f48670429d2e39194f2554e6b7ae23",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu/identity-proposals.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/ntu/homepage-gap-candidates.json": {
+      "sha256": "628664772c55184827aad364cb4b67949e5eb0433cc0a344631a3055df2f11d5",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu/homepage-gap-candidates.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/nus/identity-proposals.json": {
+      "sha256": "f51fefd007c3e3682888a53da4abc2a352a1679385c78ebd838971c9ae77437a",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/nus/identity-proposals.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/nus/homepage-gap-candidates.json": {
+      "sha256": "f4e53d8f0df9faaed619d8024376d4c59a6e7b53df5e62077ecf04a8ed34b481",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/nus/homepage-gap-candidates.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/nyu/identity-proposals.json": {
+      "sha256": "3c8b76d25c3050addecfa422b3944c306807d03acf5e198d7196bc5c16f90ee6",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/nyu/identity-proposals.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/nyu/homepage-gap-candidates.json": {
+      "sha256": "4d64ecd457d929b7ed411a55d43abcd8ad813118fb5335d15176922285b23d29",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/nyu/homepage-gap-candidates.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/pku/identity-proposals.json": {
+      "sha256": "59534869d62348d11eee9e70f614ea3f838defc9d4a79040cff5cf91fd06f41e",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/pku/identity-proposals.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/pku/homepage-gap-candidates.json": {
+      "sha256": "b693a13d3934bde814e813afb44095fb0eee5bed73cd4422175ca66c65f127df",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/pku/homepage-gap-candidates.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/seu/identity-proposals.json": {
+      "sha256": "a6f1962f8b19e0afce5aa2b63334fd199900312db86e3390dab920833bac4535",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/seu/identity-proposals.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/seu/homepage-gap-candidates.json": {
+      "sha256": "978bc843cb14d7502f911c7f9f04a707d899a2e2db525725240acb3a4d7078e4",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/seu/homepage-gap-candidates.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/ucsd/identity-proposals.json": {
+      "sha256": "ed6678ebf997a06e1d7cba9aa64431d2e35525334d70c92b60ecaff1bf115962",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ucsd/identity-proposals.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/ucsd/homepage-gap-candidates.json": {
+      "sha256": "584b52e044dad49eca77b09f9ec3bc5a803e0fd576e0d2646e7c17299545a2ad",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ucsd/homepage-gap-candidates.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/uestc/identity-proposals.json": {
+      "sha256": "8a7063266d2094205dc79c35e6c318a1926705d519472edf23fddba0fed5f8a9",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/uestc/identity-proposals.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/uestc/homepage-gap-candidates.json": {
+      "sha256": "be06793b52e5191aa8566e9f5885119bdae662e674e083cf361f025b5569df5a",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/uestc/homepage-gap-candidates.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/umd/identity-proposals.json": {
+      "sha256": "5835c621074523fc2fc5cab7132e32e533fd12d1bd49dd68c242f933cf8fd2e7",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/umd/identity-proposals.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/umd/homepage-gap-candidates.json": {
+      "sha256": "b6de5d26e78e5da49c725f0a2de5276e0a8c96863c028850a8b5e42d3df01d69",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/umd/homepage-gap-candidates.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/washu/identity-proposals.json": {
+      "sha256": "713e2b12b3da0d58eff8706a69496865ea6a6ba3cab8610f37cc93242e1a9017",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/washu/identity-proposals.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/washu/homepage-gap-candidates.json": {
+      "sha256": "37b534628ebc0657ac7afe464dec4c96d94bce7a3f165f2de7e0bfccc34c0595",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/washu/homepage-gap-candidates.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/whu/identity-proposals.json": {
+      "sha256": "8bc887016255ba461778ab21b5c20d6d08395dca0017c9da62d0dc4e8fb6bc33",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/whu/identity-proposals.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/whu/homepage-gap-candidates.json": {
+      "sha256": "d0f65caa43525158090a8ca36a43eb57bd47bf45ce09cf9a0776992db8a7f989",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/whu/homepage-gap-candidates.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/zju/identity-proposals.json": {
+      "sha256": "f8ccc4ee01e160fd7a1ebede12d5ac46b8459ca3d41daf2288fd3562a01664a5",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/zju/identity-proposals.json"
+    },
+    "reports/schools/first40-stage05-20261203/candidates/zju/homepage-gap-candidates.json": {
+      "sha256": "9c9278ba6af0e5389e7bd1890be8922f8919df51a6cc2f2e44cc22d8acc01074",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/zju/homepage-gap-candidates.json"
+    }
+  },
+  "validation": {
+    "project_lint": "pass",
+    "job_scripts_syntax": "pass",
+    "all_resource_requests_tested_before_submission": true
+  },
+  "completion": "pending; proposals and private native replays never count as a canonical stage pass"
+}
