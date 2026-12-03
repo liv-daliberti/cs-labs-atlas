@@ -1,6 +1,8 @@
-# University of Waterloo onboarding, stage 1 (in progress) - 2026-12-02
+# University of Waterloo onboarding, stage 1 - 2026-12-03
 
-Status: eras, formats and charter slots are done and committed; the Wayback captures are running as a Slurm chain and had not finished when this report was written. `listing_rows.py` and `stage-gate uwaterloo 1` are still to run.
+Status: 66 usable half-year captures (CS 15, ECE 14, CO 5, STAT 18, SYDE 6, IQC 8; 3 CO profile pages stay unusable at 3 entries); `plan_fetch --check` 0 unplanned; `listing_rows.py uwaterloo`: 7,590 rows (CO 68, CS 384, ECE 281, IQC 86, STAT 159, SYDE 125 people); `atlas stage-gate uwaterloo 1`: PASS (6 departments, 24 reviewed gap years, no waiver).
+
+Second-pass fix (coordinator report): every 2023-26 capture was stored `unusable` because slots that share a name use ONE format name and the first era's format (`uwaterloo_people_profiles`, `uwaterloo_cs_staff_contact`) was applied to the Drupal 10 contacts pages. Fix: dispatch format `uwaterloo_any` (tries contacts-cards, staff-contact, contacts-list, people-profiles) on every era, `replan.py` for the six slots, re-extraction chain 32706712-32706714 (the stored captures were re-read, no refetch; link 1 completed the plan). The four era functions keep their fixtures; a dispatch test was added.
 
 ## URL eras (exact-URL CDX, 2026-12-02; half-years with a 200 capture)
 | Dept | Era URL | Captures | Half-years |
@@ -19,9 +21,11 @@ Status: eras, formats and charter slots are done and committed; the Wayback capt
 
 Formats (tools/listing_formats.py, fixtures in tests/test_uwaterloo_listing_formats.py): `uwaterloo_cs_staff_contact`, `uwaterloo_cs_contacts_list` (checked on a 2017-07-27 capture: 170 rows), `uwaterloo_people_profiles` (ECE 2017-01 sample: 126 rows), `uwaterloo_contacts_cards`. Every page is one unpaged list (`is_paged` false). Staff, postdocs, visitors, lab instructors and coordinators are dropped in the format; titles are the printed ones.
 
-## Known gaps (no waiver; years stay open)
-- CS 2018 (both halves), 2016H1 and 2017H1: neither /about/people nor /about/people/faculty has a 2018 capture; the 2018 homepage links were not read (the shared Wayback slot allows about one fetch per 5 minutes). To do: read a 2018 cs.uwaterloo.ca homepage capture for another URL; record in `listing_gaps`.
-- ECE/C&O/STAT/SYDE/IQC before 2023-24 only have the partial 'people-profiles' view (profiled people), so those department-years are partial; STAT 2018 and C&O 2016-2018 have no capture.
+## Known gaps (no waiver; `listing_gaps` in the charter, 24 department-years, all with their searches)
+- CS 2018: no 200 capture of cs.uwaterloo.ca/about/people, /about/people/faculty (3 captures, none in 2018), cs.uwaterloo.ca/contacts (2024+), /faculty-staff/contacts or /about/people-profiles. 2016H1, 2017H1, 2019H1 and 2020H1 are only the other half-year of a covered year.
+- CO 2016-2023: the pre-2024 roster pages (/about/people/faculty, /postdoctorals-visitors, /cross-appointed-adjunct, /people, math.uwaterloo.ca variants, /contacts-faculty) have no archived 200 capture; the people-profiles view and its category/38 'Faculty profiles' page list 3 profiled faculty; /our-people (15 captures) is a navigation page. The roster source is the contacts view from 2024H1 (57-60 people).
+- SYDE 2017-2023 (one 2016H1 profiles capture, contacts from 2024H1), IQC 2018-2020, 2022-2023, ECE 2018 and 2022, STAT 2018: no other roster URL archived (CDX exact-URL searches 2026-12-02/03). Pre-2023 ECE/C&O/STAT/SYDE/IQC rows are the partial people-profiles view (profiled people only).
+- Departments other than CS are `coverage = "affiliated"`: their listing rows are discovery sources for stage 2, not complete rosters.
 
-## Captures
-`listings/scripts/run_school.sh uwaterloo 8` as 59-minute links: 32703461 32703462 32703463 32703464 32703465 32703466 32703467 (afterany chain; script scratch/onboard-1202/uwaterloo-captures.sbatch, logs scratch/onboard-1202/uwaterloo-captures-<id>.out). Rate observed: about one capture per 5 minutes under the shared Wayback slot, so the chain will not cover all ~70 slot-halves; resubmit links until `plan_fetch.py uwaterloo --check` passes.
+## Captures and jobs
+Chain 1: 32703461-32703467 (59-minute afterany links of `listings/scripts/run_school.sh uwaterloo 8`, script scratch/onboard-1202/uwaterloo-captures.sbatch, nodes 302/010/011/013 excluded from link 32706712 on). Chain 2 (re-extraction): 32706712 32706713 32706714.
