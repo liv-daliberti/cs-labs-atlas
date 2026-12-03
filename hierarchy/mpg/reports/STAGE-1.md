@@ -1,5 +1,13 @@
 # Max Planck Society, computing institutes (mpg), stage 1: sources and captures
 
+**Gate (2026-12-03, coordinator claude-uiuc-1201): `atlas stage-gate mpg 1` PASS, 4 departments, 0 open.**
+`listing_rows.py mpg`: 1,685 rows; people MPI-INF 77, MPI-SWS 46, MPI-SP 15, MPI-IS 10 (directors only).
+MPI-IS roster (D-0107): is.mpg.de stays `none` (robots names ClaudeBot/anthropic-ai). Sources are official Max Planck pages:
+www.cis.mpg.de/is/ (computing directors, 2016-2026; 19 captures), www.mpg.de/1342929 (Tübingen) and www.mpg.de/154324 (Stuttgart)
+institute pages (Directors block, 2020-10 onward; 23 captures). Directors only: MPI-IS research-group leaders enter at stage 2 from DBLP
+affiliation notes and OpenAlex. Stuttgart materials directors are named only from 2020-10 (mpg.de) and on cis from 2024.
+Open years (recorded listing_gaps, not waived): MPI-SWS 2016-2017, MPI-SP 2016-2019 (founded 2019).
+
 Date: 2026-12-02. Branch `agent/mpg-onboard` (not landed).
 
 ## Slots and URL eras
