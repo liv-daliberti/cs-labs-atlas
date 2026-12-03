@@ -1,3 +1,4 @@
+from bs4 import BeautifulSoup
 from listing_formats import parse
 from listing_rows import quote_of, rank_of
 
@@ -95,3 +96,19 @@ def test_cit_german_headings_rank_words():
     assert rank_of(['Prof. Dr.', 'Professorinnen und Professoren im Ruhestand'], RW) == 'emeritus'
     assert rank_of(['Zweitmitglieder'], RW) == 'adjunct'
     assert rank_of(['Honorarprofessorinnen und Honorarprofessoren'], RW) == 'adjunct'
+
+
+FIGURES = (
+    '<figure class="image"><img src="/a.jpg" alt="" /><figcaption class="image-caption">Prof. F.L. Bauer ♱<br />\nOrdinarius<br />\n1962 - 1989</figcaption></figure>'
+    '<figure class="image"><a href="https://www.in.tum.de/caps/mitarbeiter/bode/"><img src="/b.jpg" alt="" /></a>'
+    '<figcaption class="image-caption">Prof. A. Bode<br />\nOrdinarius<br />\n1987 - 2012</figcaption></figure>'
+)
+
+
+def test_figure_captions_emeriti_gallery():
+    rows = parse(FIGURES, 'tum_infk_figure_captions')[1]
+    assert [r['name_listed'] for r in rows] == ['F.L. Bauer', 'A. Bode']
+    assert rows[1]['homepage'].endswith('/bode/')
+    flat = ' '.join(BeautifulSoup(FIGURES, 'html.parser').get_text(' ', strip=True).split())
+    assert quote_of(flat, rows[0]) == 'Prof. F.L. Bauer ♱ Ordinarius 1962 - 1989'
+    assert rank_of(rows[0]['titles'], RW) == 'ladder'

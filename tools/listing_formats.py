@@ -4304,6 +4304,30 @@ def tum_infk_caption_2016(h):
     return out
 
 
+def tum_infk_figure_captions(h):
+    """Fakultaet fuer Informatik TYPO3 pages of 2021-2023 that show people as picture galleries (emeriti, former professors, second members):
+    <figure><figcaption>Prof. F.L. Bauer &#9985;<br>Ordinarius<br>1962 - 1989</figcaption></figure>. Line 1 is the printed name, the next lines are the rank word
+    and the years of service; a link around the picture is the homepage. A cross after the name marks a deceased person and is dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for fig in soup.find_all('figure'):
+        cap = fig.find('figcaption')
+        if cap is None:
+            continue
+        lines = [' '.join(x.split()) for x in cap.get_text('\n').split('\n')]
+        lines = [x for x in lines if x]
+        if not lines:
+            continue
+        name, lead = _tum_strip_lead(lines[0].replace('\u2671', '').strip())
+        name = name.strip(' \u2671')
+        if not name or not (lead or len(lines) > 1):
+            continue
+        link = fig.find('a', href=True)
+        titles = ([lead] if lead else []) + lines[1:]
+        out.append(dict(name_listed=name, titles=titles, homepage=link['href'] if link else None, division=None, quote=' '.join(lines)))
+    return out
+
+
 def tum_infk_people_2018(h):
     """Department of Informatics TYPO3 site 2018-2021 (www.in.tum.de/en/the-department/people-services/professors/ and the 2021 /die-fakultaet/ pages): h2.lines per
     person ('Prof. Dr. Susanne Albers') followed by '<p>Full Professor - Chair 14</p>', a chair link and a 'Professor's Profile' link; h2.large names the group
@@ -4379,5 +4403,5 @@ def tum_cit_memberlist(h):
     return out
 
 
-for _n, _f in (('tum_infk_caption_2016', tum_infk_caption_2016), ('tum_infk_people_2018', tum_infk_people_2018), ('tum_cit_memberlist', tum_cit_memberlist)):
+for _n, _f in (('tum_infk_caption_2016', tum_infk_caption_2016), ('tum_infk_people_2018', tum_infk_people_2018), ('tum_cit_memberlist', tum_cit_memberlist), ('tum_infk_figure_captions', tum_infk_figure_captions)):
     FORMATS[_n] = (_f, re.compile(r'(?!)'))
