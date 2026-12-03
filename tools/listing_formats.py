@@ -3078,6 +3078,12 @@ def parse(h, fmt=None):
     return None, []
 
 
+def _cas_pager_total(html):
+    """CAS TRS pager ('共9页' beside index_N.html links): total pages when the capture is one of several, else 0 (CASIA, ICT rank pages)."""
+    m = re.search(r'共\s*(\d+)\s*页', html) or re.search(r'data-pagecount="(\d+)"', html)
+    return int(m.group(1)) if m and int(m.group(1)) > 1 and re.search(r"href=['\"]?index_\d+\.html", html) else 0
+
+
 def is_paged(html):
     """A capture of one page of a paged directory (pager markers and a ?page=N or ?pg=N link): it parses to a few people while the rest sit on pages
     the archive may not hold (UChicago CS 2017: 5 of about 45). listing_rows.py reports it and plan_fetch.charter_usable rejects it."""
@@ -3088,7 +3094,7 @@ def is_paged(html):
     uestc = re.search(r'\bPAGENUM=([2-9]|[1-9]\d+)\b', html)
     sitebuilder = 'class="p_pages"' in html and bool(re.search(r'class="p_no"><a href="[^"]+/\d+\.htm"', html))   # Webplus p_pages pager (PKU CS)
     onethink = bool(re.search(r'class="onethink pagination[^"]*"[^>]*>(?:(?!</div>).)*?<a class="num" href="index\d+\.htm"', html, re.S))   # PKU WICT cards (indexN.htm)
-    return query_pager or bool(uestc) or sitebuilder or onethink or bool('class="wp_paging' in html and wp and int(wp.group(1)) > 1)
+    return query_pager or bool(uestc) or sitebuilder or onethink or bool(_cas_pager_total(html)) or bool('class="wp_paging' in html and wp and int(wp.group(1)) > 1)
 
 
 def page_links(html, base_url):
@@ -3098,6 +3104,11 @@ def page_links(html, base_url):
     import urllib.parse
     base_url = re.sub(r'^(https?://[^/]+?):(?:80|443)(?=/|$)', r'\1', base_url)   # Wayback keeps ':80' in the original of old captures; its CDX does not match it
     base = urllib.parse.urlsplit(base_url)
+    # CAS TRS pager: page 1 is the directory, page N+1 is index_N.html (CASIA researcher lists)
+    cas_total = _cas_pager_total(html)
+    if cas_total:
+        root = re.sub(r'index(?:_\d+)?\.html$', '', base_url)
+        return {n: urllib.parse.urljoin(root, f'index_{n}.html') for n in range(1, cas_total)}
     # Visual SiteBuilder's college directory uses one-based PAGENUM; page 1
     # is the base URL and its last-page link gives the required page count.
     if 'urltype=tsites.CollegeTeacherList' in html:
@@ -4971,3 +4982,689 @@ FORMATS['uwaterloo_people_profiles'] = (uwaterloo_people_profiles, re.compile(r'
 
 uwaterloo_any = _first_parse(uwaterloo_contacts_cards, uwaterloo_cs_staff_contact, uwaterloo_cs_contacts_list, uwaterloo_people_profiles)   # one slot spans the Drupal 7 and Drupal 10 eras
 FORMATS['uwaterloo_any'] = (uwaterloo_any, re.compile(r'(?!)'))
+# ---- CAS computing institutes (D-0099): Han-script rank pages of the CAS TRS sites --------------------------------------------------------
+def _cas_rank_title(soup):
+    """The rank the page is about: its <h2> (CASIA) or <title> (ISCAS), e.g. '研究员(正高级工程师）' -> kept whole; rank words are read from it."""
+    for node in (soup.select_one('.wrap-main h2'), soup.title):
+        text = ' '.join(node.get_text(' ', strip=True).split()) if node else ''
+        text = re.split(r'-{2,}', text)[0].strip()
+        if text:
+            return text
+    return ''
+
+
+def cas_thumbs(h):
+    """CASIA 2016-2024 rank pages (ia.cas.cn/rcjy/zgjgwry/, fgjgwry/): `div.thumbnail h5 a` is one researcher (Han name), the page heading is the rank."""
+    soup = BeautifulSoup(h, 'html.parser')
+    title = _cas_rank_title(soup)
+    out = []
+    for card in soup.select('div.thumbnail'):
+        link = card.select_one('h5 a[href]')
+        name = ''.join(link.get_text('', strip=True).split()) if link else ''
+        if name and title:
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+    return out
+
+
+_CAS_SPACE = re.compile(r'[\xa0　]+')
+
+
+def cas_text_names(h):
+    """ISCAS 2016-2026 rank pages (is.cas.cn/rcdw2016/yjyzgjgcs2016/, fyjygjgcs2016/): the names are free text in `#xlmain .text` paragraphs,
+    separated by no-break spaces; a two-character name is written with a space inside ('王\xa0 青'), so consecutive one-character Han pieces pair up.
+    The first paragraph is the rank heading ('研究员（排名不分先后）')."""
+    soup = BeautifulSoup(h, 'html.parser')
+    body = soup.select_one('#xlmain .text')
+    if not body:
+        return []
+    for st in body.find_all('style'):
+        st.decompose()
+    title = _cas_rank_title(soup)
+    out = []
+    for para in body.find_all('p'):
+        text = para.get_text(' ')
+        if '排名不分先后' in text or not text.strip():
+            continue
+        pieces = [p.strip() for p in _CAS_SPACE.split(text) if p.strip()]
+        i = 0
+        while i < len(pieces):
+            piece = pieces[i]
+            if re.fullmatch(r'[一-鿿]', piece) and i + 1 < len(pieces) and re.fullmatch(r'[一-鿿]', pieces[i + 1]):
+                piece, i = piece + pieces[i + 1], i + 1
+            i += 1
+            if re.search(r'[一-鿿]{2,4}|[A-Za-z]', piece) and title:
+                out.append(dict(name_listed=' '.join(piece.split()), titles=[title], homepage=None, division=None, profile=None))
+    return out
+
+
+def cas_td_names(h):
+    """ISCAS 2023-2024 rank pages (is.cas.cn/rcdw2016/yjyzgjgcs2016/, fyjygjgcs2016/): the names sit one per <td> of an Excel-pasted table in `#xlmain .text`
+    (the 2016-2022 and 2025 pages use free-text paragraphs instead, see cas_text_names); '&nbsp;' pads two-character names. The <title> is the rank."""
+    soup = BeautifulSoup(h, 'html.parser')
+    body = soup.select_one('#xlmain .text')
+    title = _cas_rank_title(soup)
+    out = []
+    for cell in (body.find_all('td') if body else []):
+        name = ' '.join(_CAS_SPACE.sub(' ', cell.get_text(' ')).split())
+        if re.fullmatch(r'[一-鿿](?: ?[一-鿿]){1,3}', name):
+            name = name.replace(' ', '')
+        elif not re.fullmatch(r"[A-Za-z][A-Za-z .'-]{3,40}", name):
+            continue
+        if title:
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=None))
+    return out
+
+
+def cas_sourcedb_cards(h):
+    """CASIA 2016 rank pages (ia.cas.cn/rcjy/zgjgwry/, fgjgwry/, table cells of photo + name): the text link to sourcedb.ia.cas.cn/cn/iaexpert/ is one person;
+    the photo link carries no text. The heading is the rank."""
+    soup = BeautifulSoup(h, 'html.parser')
+    title = ''
+    for node in soup.select('td.blue14b'):
+        text = ' '.join(node.get_text(' ', strip=True).split())
+        if '研究员' in text and 'document.write' not in text and len(text) < 40:
+            title = text
+            break
+    if not title:
+        title = _cas_rank_title(soup)
+    out = []
+    for link in soup.find_all('a', href=re.compile(r'sourcedb\.ia\.cas\.cn/cn/iaexpert/')):
+        name = ''.join(link.get_text('', strip=True).split())
+        if title and re.fullmatch(r'[一-鿿]{2,4}', name):
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+    return out
+
+
+
+def cas_ict_table(h):
+    """ICT 2016-2020 rank pages (ict.cas.cn/rcjy/zgjgwry/, fgjgwry/): table cells whose second link (text) goes to sourcedb.ict.cas.cn/cn/jssrck/ is one person; <title> is the rank."""
+    soup = BeautifulSoup(h, 'html.parser')
+    title = _cas_rank_title(soup)
+    out, seen = [], set()
+    for link in soup.select('a[href*="sourcedb.ict.cas.cn/cn/jssrck/"]'):
+        name = ''.join(link.get_text('', strip=True).split())
+        if name and title and link['href'] not in seen:
+            seen.add(link['href'])
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+    return out
+
+
+def cas_ict_avatars(h):
+    """ICT 2020-2026 rank pages (ict.cas.cn/yjdw/yjy2020/, fyjy2020/): `li.avatar-box` cards, the text link is the name; paged (index_N.html)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    title = _cas_rank_title(soup)
+    out = []
+    for card in soup.select('li.avatar-box'):
+        for link in card.select('a[href]'):
+            name = ''.join(link.get_text('', strip=True).split())
+            if name and title:
+                out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+                break
+    return out
+
+
+def cas_name_cards(h):
+    """CASIA 2024-2026 rank pages (ia.cas.cn/rcdw/yjy/, fyjy/): `li > a.db[title]` cards with `div.name`; <title> is the rank; paged (data-pagecount, index_N.html)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    title = _cas_rank_title(soup)
+    out = []
+    for link in soup.select('li a.db[href]'):
+        node = link.select_one('div.name')
+        name = ''.join((node.get_text('', strip=True) if node else link.get('title', '')).split())
+        if name and title:
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+    return out
+
+
+FORMATS['cas_name_cards'] = (cas_name_cards, re.compile(r'class="img-boxs"'))
+FORMATS['cas_ict_table'] = (cas_ict_table, re.compile(r'(?!)'))
+FORMATS['cas_ict_avatars'] = (cas_ict_avatars, re.compile(r'class="[^"]*avatar-box'))
+FORMATS['cas_thumbs'] = (cas_thumbs, re.compile(r'class="thumbnail"'))
+FORMATS['cas_text_names'] = (cas_text_names, re.compile(r'(?!)'))
+FORMATS['cas_td_names'] = (cas_td_names, re.compile(r'(?!)'))
+FORMATS['cas_sourcedb_cards'] = (cas_sourcedb_cards, re.compile(r'(?!)'))
+
+
+def cas_iscas_names(h):
+    """ISCAS rank pages of every era: free-text paragraphs (2016-2022, 2025) or the Excel-pasted table (2023-2024)."""
+    return cas_text_names(h) or cas_td_names(h)
+
+
+def cas_casia_old(h):
+    """CASIA rank pages before 2024: Bootstrap thumbnails (2017-2024) or the 2016 photo-and-name table."""
+    return cas_thumbs(h) or cas_sourcedb_cards(h)
+
+
+FORMATS['cas_iscas_names'] = (cas_iscas_names, re.compile(r'(?!)'))
+FORMATS['cas_casia_old'] = (cas_casia_old, re.compile(r'(?!)'))
+
+
+def cas_ucas_joomla(h):
+    """UCAS School of Computer Science and Technology (scce.ucas.ac.cn/index.php/zh-CN/people/professors, associate-professors, 2022H2-2026): a Joomla
+    `ul.b-listphoto`; each `li` has `a.bl-link` (Latin name, family name first) and `div.bl-info` lines 'Post: ...' (title) and 'Research Area: ...'."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for li in soup.select('ul.b-listphoto > li'):
+        link = li.select_one('a.bl-link')
+        name = ' '.join(link.get_text(' ', strip=True).split()) if link else ''
+        post = ''
+        for info in li.select('div.bl-info'):
+            text = ' '.join(info.get_text(' ', strip=True).split())
+            if text.startswith('Post:'):
+                post = text[5:].strip()
+        if name:
+            out.append(dict(name_listed=name, titles=[post] if post else [], homepage=None, division=None, profile=link['href']))
+    return out
+
+
+FORMATS['cas_ucas_joomla'] = (cas_ucas_joomla, re.compile(r'class="b-listphoto'))
+
+
+def cas_iie_supervisors(h):
+    """IIE graduate-supervisor list (iie.cas.cn/xsjy2020/dsjs2020/, 2021-2026): one article, per research room a bold room heading, then paragraphs
+    '博导：name、name（共N人）' and '硕导：...'. The supervisor kind (博导 / 硕导) is the title; the room is the division."""
+    soup = BeautifulSoup(h, 'html.parser')
+    body = soup.select_one('#xlmain')
+    out = []
+    room = None
+    for para in (body.find_all('p') if body else []):
+        text = ''.join(para.get_text('', strip=True).split())
+        m = re.match(r'(博导|硕导)[:：](.*)$', text)
+        if not m:
+            if text and para.find('strong') and '招生导师列表' not in text and len(text) < 30:
+                room = text
+            continue
+        names = re.sub(r'[（(][^）)]*人[）)]\s*$', '', m.group(2))
+        for name in re.split(r'[、,，;；]', names):
+            if re.fullmatch(r'[一-鿿·]{2,5}', name):
+                out.append(dict(name_listed=name, titles=[m.group(1)], homepage=None, division=room, profile=None))
+    return out
+
+
+FORMATS['cas_iie_supervisors'] = (cas_iie_supervisors, re.compile(r'(?!)'))
+
+
+def cas_iie_supervisor_table(h):
+    """IIE 导师列表 article (iie.cas.cn/yjsjy_101173/dsyd/201707/t20170712_4832169.html, archived 2018-2020): one table, header 姓名/专业技术职务/导师类别/...;
+    a one-cell row names the research room, every other row is one supervisor. Titles are the rank (研究员, 正高级工程师, 教授) and the supervisor kind."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    room = None
+    for tr in soup.select('#zoom tr, .TRS_Editor tr'):
+        cells = [' '.join(td.get_text(' ', strip=True).split()) for td in tr.find_all(['td', 'th'])]
+        if len(cells) == 1 and cells[0]:
+            room = cells[0]
+            continue
+        if len(cells) < 3 or cells[0] == '姓名':
+            continue
+        name = cells[0].replace(' ', '')
+        if re.fullmatch(r'[一-鿿·]{2,5}', name):
+            out.append(dict(name_listed=name, titles=[t for t in cells[1:3] if t], homepage=None, division=room, profile=None))
+    return out
+
+
+FORMATS['cas_iie_supervisor_table'] = (cas_iie_supervisor_table, re.compile(r'(?!)'))
+def usc_viterbi_directory(h):
+    """USC Viterbi faculty directory as www.cs.usc.edu/directory/faculty/ serves it (2017-2026; viterbi.usc.edu/directory/faculty/ is the same application):
+    div.faculty-member per person, the name in h5.resultName, the title line(s) after it inside div.faculty-text (the 2017-2021 layout puts the link around the
+    heading and the title in a plain div, the 2022- layout wraps the whole card in the link), the profile in the card's link
+    (/directory/faculty/profile/?lname=..&fname=..). The e-mail link of the early layout and the photo are dropped; one page holds every faculty category."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.faculty-member'):
+        head = card.select_one('h5.resultName')
+        text = card.select_one('div.faculty-text')
+        if head is None or text is None:
+            continue
+        link = head.find_parent('a') or card.find_parent('a') or card.find('a', href=re.compile(r'/directory/faculty/profile'))
+        for a in text.select('a[href^="mailto:"]'):
+            a.decompose()
+        name = ' '.join(head.get_text(' ', strip=True).split())
+        head.decompose()
+        titles = [' '.join(x.split()) for x in text.get_text('\n').split('\n') if x.strip()]
+        if name and titles:
+            out.append(dict(name_listed=name, titles=titles, profile=link.get('href') if link else None, homepage=None, division=None))
+    return out
+
+
+FORMATS['usc_viterbi_directory'] = (usc_viterbi_directory, re.compile(r'class="faculty-member"'))
+
+
+def usc_cs_people_views(h):
+    """USC CS people page 2016-2017 (www.cs.usc.edu/people, Drupal 7 views): one page lists every person (faculty, PhD students, staff, postdocs) as li.views-row;
+    the category is div.field-pfl-type ('Tenured & Tenure-Track Faculty', 'Research Faculty', 'Joint Faculty', 'Teaching Faculty', 'Adjunct & Part-Time Faculty'),
+    the name is h2.title > a ('Adamchik, Victor') and the title is div.field-pfl-title. Only the faculty categories are kept (the category goes to `division`);
+    students, staff and postdocs are dropped. Office, phone and e-mail are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for row in soup.select('li.views-row'):
+        kind = row.select_one('div.field-pfl-type')
+        a = row.select_one('h2.title a')
+        title = row.select_one('div.field-pfl-title')
+        if kind is None or a is None or title is None:
+            continue
+        group = ' '.join(kind.get_text(' ', strip=True).split())
+        if 'faculty' not in group.lower():
+            continue
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        titles = [' '.join(x.split()) for x in title.get_text('\n').split('\n') if x.strip()]
+        if name and titles:
+            out.append(dict(name_listed=name, titles=titles, profile=a.get('href'), homepage=None, division=group))
+    return out
+
+
+FORMATS['usc_cs_people_views'] = (usc_cs_people_views, re.compile(r'class="field-pfl-type"'))
+def uci_catalogue_faculty(h):
+    """UC Irvine General Catalogue school faculty list, 2016-2026 (catalogue.uci.edu/<school>/, tab #facultycontainer; the all-campus /faculty/ page is the same markup).
+
+    One entry per span.name: the name, the degree, the title span(s) ('Professor', 'Associate Professor of Teaching', endowed chairs) and the department span(s)
+    ('of Computer Science', '; Informatics' for a joint appointment). Both kinds of span are kept as separate verbatim titles (a leading 'of ' / ';' dropped from the
+    department spans), so the charter's title_filter selects a department by name and the rank is read from the title spans. The 2016 pages class only the first entry's div
+    ('div.faculty'); the others are bare <div>, so the entry is the name span's parent either way. Research interests are not kept."""
+    soup = BeautifulSoup(h, 'html.parser')
+    root = soup.find(id='facultycontainer') or soup
+    out = []
+    for nm in root.find_all('span', class_='name'):
+        row = nm.parent
+        name = clean(nm.get_text(' ', strip=True))
+        titles = [clean(s.get_text(' ', strip=True)) for s in row.find_all('span', class_='title')]
+        depts = [clean(s.get_text(' ', strip=True)) for s in row.find_all('span', class_='department')]
+        depts = [re.sub(r'^(?:of|;)\s+', '', d) for d in depts]
+        titles = [t for t in titles + depts if t]
+        if name and titles and any(s for s in row.find_all('span', class_='title')):
+            out.append(dict(name_listed=name, titles=titles, homepage=None, profile=None, division=None, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['uci_catalogue_faculty'] = (uci_catalogue_faculty, re.compile(r'id="facultycontainer"'))
+# ---- Technical University of Munich (TUM) Informatics and CIT listings (Stage 1, 2026-12-02): one reader per site era ----------------------------------
+# The Fakultaet fuer Informatik site changed template three times before the 2022 reorganisation and the school-wide CIT lists replaced it afterwards.
+# None of these auto-detect (the detector never matches): a page is only read by the era that names it in schools/tum.toml.
+_TUM_LEAD = re.compile(r'^(?:(?:Prof|PD|Dr|Dipl|Hon|apl|Univ)\.?(?:[\s-]*(?:Dr|Ing|rer|nat|pol|habil|h\.c|E\.h|med|phil|techn|sc|ETH|Zürich|Prof|pd|Ph\.D|M\.Sc)\.?)*)(?:\s+|$)', re.I)
+
+
+def _tum_t(node):
+    return ' '.join(node.get_text(' ', strip=True).split()) if node is not None else ''
+
+
+def _tum_strip_lead(printed):
+    """'Prof. Dr.-Ing. habil. Markus Becherer' -> ('Markus Becherer', 'Prof. Dr.-Ing. habil.'); a trailing ', Ph.D.' is a degree, dropped from the name."""
+    s = ' '.join(printed.replace('­', '').split())
+    lead, rest = '', s
+    while True:
+        m = re.match(r'^(Prof\.|PD|Dr\.(?:-Ing\.)?|Dipl\.-\w+\.?|Hon\.-Prof\.|apl\.|pd\.|rer\.\s*nat\.|rer\.\s*pol\.|habil\.?|h\.c\.|E\.h\.|Ing\.|med\.|phil\.|Ph\.D\.|ETH|sc\.|Dr\.sc\.|Zürich|Prof)\s+', rest)
+        if not m:
+            break
+        lead = (lead + ' ' + m.group(1)).strip()
+        rest = rest[m.end():]
+    rest = re.sub(r',\s*(?:Ph\.?D\.?|M\.?Sc\.?)\s*$', '', rest).strip(' ,')
+    return rest, lead
+
+
+def tum_infk_caption_2016(h):
+    """Fakultaet fuer Informatik, TYPO3 site 2016-2017 (www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html): one dl.csc-textpic-image
+    per person, dd.csc-textpic-caption = <p>Prof. S. Albers</p><p>Lehrstuhl XIV</p>&nbsp;Ordinaria; the h1 above names the group (Professorinnen & Professoren,
+    Nachwuchsgruppenleiter, Privatdozenten). The printed name is an initial and a surname; the title lines are the chair and the Ordinarius/Extraordinarius word."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    main_group = next((_tum_t(x) for x in soup.find_all('h1') if re.search(r'professor', _tum_t(x), re.I)), None)
+    for cap in soup.select('dd.csc-textpic-caption'):
+        ps = [_tum_t(p) for p in cap.find_all('p')]
+        ps = [p for p in ps if p]
+        if not ps:
+            continue
+        printed = ps[0]
+        name, lead = _tum_strip_lead(printed)
+        tail = ' '.join(cap.get_text(' ', strip=True).split())
+        for p in ps:
+            tail = tail.replace(p, '', 1)
+        extra = ' '.join(tail.split())
+        if not name or not (lead or extra or len(ps) > 1):
+            continue
+        group = None
+        for prev in cap.find_all_previous(['h1']):
+            group = _tum_t(prev)
+            break
+        titles = ([lead] if lead else []) + ps[1:] + ([extra] if extra else []) + ([group] if group and group != main_group else [])
+        link = cap.find('a', href=True)
+        quote = ' '.join(' '.join(ps + ([extra] if extra else [])).split())
+        entry = dict(name_listed=name, titles=titles, homepage=link['href'] if link else None, division=group, quote=quote)
+        if group and group != main_group:
+            entry.pop('quote')
+            entry['quote_parts'] = [quote, group]   # the group heading precedes the person: a second verbatim excerpt
+        out.append(entry)
+    return out
+
+
+def tum_infk_figure_captions(h):
+    """Fakultaet fuer Informatik TYPO3 pages of 2021-2023 that show people as picture galleries (emeriti, former professors, second members):
+    <figure><figcaption>Prof. F.L. Bauer &#9985;<br>Ordinarius<br>1962 - 1989</figcaption></figure>. Line 1 is the printed name, the next lines are the rank word
+    and the years of service; a link around the picture is the homepage. A cross after the name marks a deceased person and is dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for fig in soup.find_all('figure'):
+        cap = fig.find('figcaption')
+        if cap is None:
+            continue
+        lines = [' '.join(x.split()) for x in cap.get_text('\n').split('\n')]
+        lines = [x for x in lines if x]
+        if not lines:
+            continue
+        name, lead = _tum_strip_lead(lines[0].replace('\u2671', '').strip())
+        name = name.strip(' \u2671')
+        if not name or not (lead or len(lines) > 1):
+            continue
+        link = fig.find('a', href=True)
+        titles = ([lead] if lead else []) + lines[1:]
+        out.append(dict(name_listed=name, titles=titles, homepage=link['href'] if link else None, division=None, quote=' '.join(lines)))
+    return out
+
+
+def tum_infk_people_2018(h):
+    """Department of Informatics TYPO3 site 2018-2021 (www.in.tum.de/en/the-department/people-services/professors/ and the 2021 /die-fakultaet/ pages): h2.lines per
+    person ('Prof. Dr. Susanne Albers') followed by '<p>Full Professor - Chair 14</p>', a chair link and a 'Professor's Profile' link; h2.large names the group
+    (TUM Junior Fellows, Adjunct Teaching Professor). The department's section menu repeats the printed names and is not read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, group, main_group = [], 'Professors', None
+    heads = soup.find_all(['h1', 'h2'])
+    for i, hd in enumerate(heads):
+        cls = hd.get('class') or []
+        if hd.name == 'h1' and _tum_t(hd):
+            group = _tum_t(hd)
+            main_group = main_group or group
+            continue
+        if 'large' in cls:
+            group = _tum_t(hd)
+            continue
+        if hd.name != 'h2' or 'lines' not in cls:
+            continue
+        printed = _tum_t(hd)
+        name, lead = _tum_strip_lead(printed)
+        if not name:
+            continue
+        body = []
+        for el in hd.next_elements:
+            if el is hd:
+                continue
+            if getattr(el, 'name', None) in ('h1', 'h2'):
+                break
+            if getattr(el, 'name', None) == 'p':
+                body.append(el)
+        rank = next((_tum_t(p) for p in body if not p.find('a') and not re.search(r'profil', _tum_t(p), re.I)
+                     and re.search(r'professor|professur|chair|lehrstuhl|fellow|ordinari|vertretung', _tum_t(p), re.I)), '')
+        chair = next((_tum_t(p) for p in body if p.find('a') and not re.search(r'profil\w*\s*$', _tum_t(p), re.I) and _tum_t(p)), '')
+        prof = next((p.find('a', href=True) for p in body if re.search(r'profil', _tum_t(p), re.I) and p.find('a', href=True)), None)
+        titles = [t for t in (lead, rank or chair, group if group != main_group else '') if t]
+        quote = ' '.join(' '.join([printed, rank or chair]).split())
+        parts = [quote] + ([group] if group != main_group else [])   # the group heading precedes the person: a second verbatim excerpt
+        out.append(dict(name_listed=name, titles=titles, homepage=prof['href'] if prof else None, division=group, quote_parts=parts))
+    return out
+
+
+_TUM_CIT_GROUPS = re.compile(r'professor|professorium|zweitmitglied|emerit|ruhestand|honorar|adjunct|affiliated|distinguished|au(?:\u00df|ss)erplanm', re.I)
+
+
+def tum_cit_memberlist(h):
+    """TUM CIT school-wide lists 2022-12- (www.cit.tum.de/cit/school/personen/professuren/ and /en/cit/school/people/professors/): the members of the professorium
+    are div.c-tummemberlist__name (span.title + the name; the 2022-12 template wrote div.name inside ul.group of div.tummemberlist) under 'Professors'; every other category (Affiliated, Adjunct, Honorary, Emeriti of Excellence, Retired,
+    TUM Distinguished Affiliated; German: Zweitmitglieder, Aussserplanmaessige, Honorarprofessoren, im Ruhestand) is a plain ul > li name under its own h2. The page
+    names no department. The TUMonline card link is not kept. The category heading is a second verbatim quote excerpt (it precedes the person)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    root = soup.find('main') or soup
+    out, group = [], ''
+    for el in root.descendants:
+        nm = getattr(el, 'name', None)
+        if nm == 'h2':
+            group = _tum_t(el)
+            continue
+        if nm == 'div' and ('c-tummemberlist__name' in (el.get('class') or []) or ('name' in (el.get('class') or []) and el.find_parent(class_='tummemberlist'))):
+            a = el.find('a')
+            title = _tum_t(el.select_one('span.title'))
+            printed = _tum_t(a if a is not None else el)
+            name = printed[len(title):].strip() if title and printed.startswith(title) else _tum_strip_lead(printed)[0]
+            if name:
+                out.append(dict(name_listed=name, titles=[x for x in (title, group) if x], homepage=None, division=group,
+                                quote_parts=[printed] + ([group] if group else [])))
+        elif nm == 'li' and group and _TUM_CIT_GROUPS.search(group) and not el.find('ul') and el.find_parent(class_=re.compile(r'ce-bodytext|frame-type-textmedia')):
+            printed = _tum_t(el)
+            name = re.sub(r'\s*\([^)]*\)\s*$', '', printed).strip()
+            link = el.find('a', href=True)
+            if 3 <= len(name) <= 70 and not re.search(r'[.:;]\s*$', name):
+                out.append(dict(name_listed=name, titles=[group], homepage=None, division=group, profile=link['href'] if link else None,
+                                quote_parts=[printed, group]))
+    return out
+
+
+def tum_math_cards(h):
+    """Fakultaet fuer Mathematik / Department of Mathematics site 2019-2023 (www.ma.tum.de/de/personen/professoren.html and /en/people/professors.html): c-card
+    blocks, each <p><strong>Prof. Dr. Ulrich Bauer</strong></p><p>Applied Topology and Geometry</p>; the page h1 names the main group and each h2 (Adjunct,
+    Honorary, Emeriti of Excellence, Retired professors; German: Ausserplanmaessige, Honorar, im Ruhestand) starts another category."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, group, main = [], '', ''
+    for el in soup.descendants:
+        nm = getattr(el, 'name', None)
+        if nm == 'h1' and 'c-page__headline' in (el.get('class') or []):
+            main = group = _tum_t(el)
+        elif nm == 'h2':
+            group = _tum_t(el) or group
+        elif nm == 'div' and 'c-card__body' in (el.get('class') or []):
+            ps = [_tum_t(p) for p in el.find_all('p')]
+            strong = el.find('strong')
+            if strong is None:
+                continue
+            printed = _tum_t(strong)
+            name, lead = _tum_strip_lead(printed)
+            area = next((x for x in ps[1:] if x and not re.search(r'\(at\)|^secretariat$|^sekretariat$', x, re.I)), '')
+            if not name:
+                continue
+            link = el.find_previous('a', href=True)
+            link = link if link is not None and link.find('img') is not None else None
+            titles = [x for x in (lead, area, group if group != main else '') if x]
+            quote = ' '.join(x for x in (printed, area) if x)
+            entry = dict(name_listed=name, titles=titles, homepage=link['href'] if link else None, division=group)
+            if group and group != main:
+                entry['quote_parts'] = [quote, group]
+            else:
+                entry['quote'] = quote
+            out.append(entry)
+    return out
+
+
+def tum_math_any(h):
+    """Mathematics slot across the 2019-2023 card pages and the CIT-template department page afterwards."""
+    return tum_math_cards(h) or tum_cit_memberlist(h)
+
+
+def tum_infk_professors_any(h):
+    """One slot spans three Informatics site eras (the plan reads the first era's format for the whole slot): the 2016-2017 captions, else the 2018-2023 h2 cards."""
+    return tum_infk_caption_2016(h) or tum_infk_people_2018(h)
+
+
+def tum_infk_emeriti_any(h):
+    """The emeriti and former-professor slot across the 2016-2017 captions and the 2021-2023 figure galleries."""
+    return tum_infk_caption_2016(h) or tum_infk_figure_captions(h)
+
+
+for _n, _f in (('tum_infk_caption_2016', tum_infk_caption_2016), ('tum_infk_people_2018', tum_infk_people_2018), ('tum_cit_memberlist', tum_cit_memberlist), ('tum_infk_figure_captions', tum_infk_figure_captions), ('tum_infk_professors_any', tum_infk_professors_any), ('tum_math_cards', tum_math_cards), ('tum_math_any', tum_math_any), ('tum_infk_emeriti_any', tum_infk_emeriti_any)):
+    FORMATS[_n] = (_f, re.compile(r'(?!)'))
+_TN_KEEP = re.compile(r'^(?:faculty|secondary[- ]appointment faculty|visiting professors|distinguished visiting professors|emeritus faculty)$', re.I)
+
+
+def _tn_section(text):
+    """'Emeritus Faculty (19)' -> 'Emeritus Faculty' (the page's own count and nbsp dropped)."""
+    return ' '.join(re.sub(r'\(\s*\d+\s*\)\s*$', '', ' '.join((text or '').replace('\xa0', ' ').split())).split())
+
+
+def technion_cs_names_list(h):
+    """Taub Faculty of Computer Science /people/faculty/ as a plain name index (www.cs.technion.ac.il, 2016-2021 and again from 2023): ul.peoplelist
+    under h2 section headings ('Faculty (55)', 'Secondary-Appointment Faculty', 'Visiting Professors', 'Distinguished Visiting Professors', 'Emeritus
+    Faculty'); the 2016 page prints no h2 before the first list, whose section is the page's h1 'Faculty'. Each li is `<a class=homelink>` (the
+    person's homepage) and `<a>Family, Given</a>` (the department info page). The page prints no rank: the section is the only title, so the quote
+    is the name and the section heading as two verbatim excerpts. Sections of postdoctoral fellows, research associates, adjunct teachers,
+    volunteers, visitors and 'In Memoriam' are not faculty and are left out."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for ul in soup.select('ul.peoplelist'):
+        head = ul.find_previous('h2')
+        heading = ' '.join(head.get_text(' ', strip=True).split()) if head else ' '.join((soup.find('h1') or soup).get_text(' ', strip=True).split()[:1]) or 'Faculty'
+        section = _tn_section(heading)
+        if not _TN_KEEP.match(section):
+            continue
+        for li in ul.find_all('li', recursive=False):
+            home = li.select_one('a.homelink')
+            link = next((a for a in li.find_all('a') if a is not home), None)
+            if link is None:
+                continue
+            name = ' '.join(link.get_text(' ', strip=True).split())
+            if not name:
+                continue
+            out.append(dict(name_listed=name, titles=[section], homepage=home.get('href') if home else None, division=section,
+                            profile=link.get('href'), quote_parts=[name, heading]))
+    return out
+
+
+def technion_cs_cards(h):
+    """Taub CS faculty cards (2022-: div.fm_card_wrapper under div.fm_position_wrapper > h2): `.fm_name` 'Shaull Almagor' and `.fm_status` the printed rank
+    ('Senior Lecturer', 'Associate Professor', 'Professor', 'Associate Professor (Ret.)'); contact rows, research text and DBLP/Scholar icons are dropped.
+    The section heading is a second title (a 'Professor' under 'Emeritus Faculty' is emeritus): the quote is 'name rank' and the heading."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    section = heading = None
+    for el in soup.select('div.fm_position_wrapper h2, div.fm_card_wrapper'):
+        if el.name == 'h2':
+            heading = ' '.join(el.get_text(' ', strip=True).split())
+            section = _tn_section(heading)
+            continue
+        if section is None or not _TN_KEEP.match(section):
+            continue
+        n = el.select_one('.fm_name')
+        st = el.select_one('.fm_status')
+        name = ' '.join(n.get_text(' ', strip=True).split()) if n else ''
+        rank = ' '.join(st.get_text(' ', strip=True).split()) if st else ''
+        if not name:
+            continue
+        site = next((a.get('href') for a in el.select('.fm_icons a') if a.find('img', alt=re.compile('website', re.I))), None)
+        titles = [t for t in (rank, section) if t]
+        out.append(dict(name_listed=name, titles=titles, homepage=site, division=section, profile=None,
+                        quote_parts=[f'{name} {rank}'.strip(), heading]))
+    return out
+
+
+def technion_cs_directory(h):
+    """Taub CS 'Directory with additional information' (/people/faculty/directory/, 2017-2021): h1/h2 section headings, then one div.personinfo per person:
+    `<span class=personname>Hagit Attiya</span>, Prof.` (also ', Dr.', ', Associate Professor', ', Associate Professor (Ret.)'), a photo link to
+    /people/<id>/, a dl with Homepage/Email/Office/Phone (the contact rows are dropped) and the research text. 'Dr.' under the main 'Faculty' heading is the
+    Israeli senior-lecturer title; the section heading is a second title and the quote is 'name, rank' and the heading."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    section = heading = None
+    for el in soup.select('h1, h2, div.personinfo'):
+        if el.name in ('h1', 'h2'):
+            heading = ' '.join(el.get_text(' ', strip=True).split())
+            section = _tn_section(heading)
+            continue
+        name_el = el.select_one('span.personname')
+        if name_el is None or section is None or not _TN_KEEP.match(section):
+            continue
+        name = ' '.join(name_el.get_text(' ', strip=True).split())
+        para = name_el.find_parent('p')
+        text = ' '.join(para.get_text(' ', strip=True).split()) if para else name
+        rank = text[len(name):].lstrip(' ,').strip() if text.startswith(name) else ''
+        home = next((a.get('href') for dd in el.select('dl dd') for a in dd.find_all('a') if dd.find_previous_sibling('dt') and 'homepage' in dd.find_previous_sibling('dt').get_text().lower()), None)
+        photo = para.find('a') if para else None
+        titles = [t for t in (rank, section) if t]
+        out.append(dict(name_listed=name, titles=titles, homepage=home, division=section,
+                        profile=photo.get('href') if photo is not None else None, quote_parts=[f'{name}, {rank}' if rank else name, heading]))
+    return out
+
+
+def technion_cs_any(h):
+    """The Taub CS faculty page across its template changes: cards (fm_card_wrapper), the 2017-2021 directory (div.personinfo) or the plain name index."""
+    if 'fm_card_wrapper' in h:
+        return technion_cs_cards(h)
+    if 'class="personinfo"' in h:
+        return technion_cs_directory(h)
+    return technion_cs_names_list(h)
+
+
+FORMATS['technion_cs_names_list'] = (technion_cs_names_list, re.compile(r'(?!)'))
+FORMATS['technion_cs_cards'] = (technion_cs_cards, re.compile(r'(?!)'))
+FORMATS['technion_cs_directory'] = (technion_cs_directory, re.compile(r'(?!)'))
+FORMATS['technion_cs_any'] = (technion_cs_any, re.compile(r'(?!)'))
+
+
+def _tn_family_first(printed):
+    """True when a list of printed names ('Adler Robert', 'Atar Rami') is ordered family-name first: the page is alphabetical by family name, so
+    the first tokens have fewer inversions than the last tokens (the Technion ECE pages flipped order between 2021 and 2022)."""
+    def inversions(tokens):
+        return sum(1 for a, b in zip(tokens, tokens[1:]) if a.lower() > b.lower())
+    names = [n.split() for n in printed if len(n.split()) > 1]
+    return inversions([n[0] for n in names]) <= inversions([n[-1] for n in names])
+
+
+def _tn_given_first(printed, family_first):
+    """'Adler Robert' -> 'Robert Adler' (family first: the given name is the last token, with the name before a trailing initial such as 'C.');
+    'Rami Atar' stays. A name with a single token or a comma is returned as printed."""
+    tokens = printed.split()
+    if len(tokens) < 2 or ',' in printed or not family_first:
+        return printed
+    k = len(tokens) - 1
+    while k > 1 and re.fullmatch(r'[A-Z]\.?', tokens[k]):
+        k -= 1
+    return ' '.join(tokens[k:] + tokens[:k])
+
+
+def technion_ee_people(h):
+    """Technion Electrical Engineering portal (webee.technion.ac.il/people/, 2016-2017): h3.title sections ('Faculty - Members', 'Faculty- Emeriti',
+    'Faculty- Visitors'), one li per person with `<h4><a>Adler Robert</a>, <span>Professor</span></h4>` (family name first; emeriti are not linked),
+    then Email/Phone/Office/Research (dropped). The printed rank is the title ('Professor Emeritus', 'Visiting Professor', 'Professor (Secondary
+    Appoint.)'); name_listed is given-first, quote_name the printed order."""
+    soup = BeautifulSoup(h, 'html.parser')
+    raw = []
+    for li in soup.select('li'):
+        h4 = li.find('h4', recursive=False)
+        span = h4.find('span') if h4 else None
+        if h4 is None or span is None:
+            continue
+        a = h4.find('a')
+        printed = ' '.join((a.get_text(' ', strip=True) if a else h4.get_text(' ', strip=True).split(',')[0]).split()).strip(' ,')
+        rank = ' '.join(span.get_text(' ', strip=True).split())
+        if printed and rank:
+            head = li.find_previous('h3', class_='title')
+            raw.append((printed, rank, a.get('href') if a else None, ' '.join(head.get_text(' ', strip=True).split()) if head else None))
+    ff = _tn_family_first([r[0] for r in raw])
+    return [dict(name_listed=_tn_given_first(p, ff), quote_name=p, titles=[rk], homepage=hp, division=sec, profile=None) for p, rk, hp, sec in raw]
+
+
+def technion_ece_phonebook(h):
+    """Technion ECE phone-book table (ece.technion.ac.il/people/ and /people/faculty-members/, 2021-): one `archive-phonebook-item-link` per person with
+    `.sm-name` (given-first in 2021, family-first from 2022), the rank in `span.font-lt.lh-1` ('Professor', 'Associate Professor (Joint Affiliation with The
+    Faculty of Computer Science)', 'Professor Emeritus', 'Retired Associate Professor', 'Incoming Assistant Professor'); h4.sm-name headings ('Secondary
+    Affiliated Faculty', 'Emeriti') only name sections. The 2021-22 captures hold the first ten rows (ajax 'load more'): `is_paged` does not see that,
+    so those half-years stay partial in the stage report. Phone, e-mail, office and research text are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    raw = []
+    section = None
+    for el in soup.select('h4.sm-name, div.archive-phonebook-item-link'):
+        if el.name == 'h4':
+            section = ' '.join(el.get_text(' ', strip=True).split())
+            continue
+        n = el.select_one('button .sm-name') or el.select_one('.sm-name')
+        rk = el.select_one('span.font-lt')
+        printed = ' '.join(n.get_text(' ', strip=True).split()) if n else ''
+        rank = ' '.join(rk.get_text(' ', strip=True).split()) if rk else ''
+        site = next((a.get('href') for a in el.select('a[href^="http"]') if 'ece.technion.ac.il' not in a.get('href', '') and not a.get('href', '').startswith('mailto')), None)
+        if printed and rank:
+            raw.append((printed, rank, site, section))
+    ff = _tn_family_first([r[0] for r in raw])
+    return [dict(name_listed=_tn_given_first(p, ff), quote_name=p, titles=[rk], homepage=hp, division=sec, profile=None, quote_parts=[p, rk]) for p, rk, hp, sec in raw]
+
+
+def technion_ece_any(h):
+    """Technion EE/ECE people pages across the portal change: the 2016-2017 webee list or the 2021- phone-book table."""
+    return technion_ece_phonebook(h) if 'archive-phonebook-item-link' in h else technion_ee_people(h)
+
+
+FORMATS['technion_ee_people'] = (technion_ee_people, re.compile(r'(?!)'))
+FORMATS['technion_ece_phonebook'] = (technion_ece_phonebook, re.compile(r'(?!)'))
+FORMATS['technion_ece_any'] = (technion_ece_any, re.compile(r'(?!)'))

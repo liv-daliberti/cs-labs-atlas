@@ -94,7 +94,7 @@ def sets_deps():
         for k in kk.get(key, []):
             if k in k2p.index and key in ok:
                 s[k2p[k]] = set(pk)
-    return s, int(sum(flag.values())), len(ok)
+    return s, int(sum(1 for v in flag.values() if v and v & 1)), len(ok)
 
 
 def concentration(sets, pl):
@@ -109,20 +109,65 @@ def concentration(sets, pl):
         pid = ids.index[ids == y].to_numpy()
         if len(pid) < n:
             continue
-        hh, sh = [], {k: [] for k in KEYS}
+        hh, sh, tot = [], {k: [] for k in KEYS}, {}
         for _ in range(DRAWS):
             ch = rng.choice(pid, n, replace=False)
             cnt = {}
             for p in ch:
                 for t in sets[p]:
                     cnt[t] = cnt.get(t, 0) + 1
+            for t, v in cnt.items():
+                tot[t] = tot.get(t, 0) + v / n
             c = np.array(list(cnt.values()), float)
             hh.append(float(((c / c.sum()) ** 2).sum()))
             for k in KEYS:
                 sh[k].append(cnt.get(k, 0) / n)
         out['years'][y] = dict(papers=int(len(pid)), hhi=float(np.mean(hh)), hhi_lo=float(np.percentile(hh, 2.5)), hhi_hi=float(np.percentile(hh, 97.5)),
-                               key_share={k: float(np.mean(v)) for k, v in sh.items() if np.mean(v) > 0})
+                               key_share={k: float(np.mean(v)) for k, v in sh.items() if np.mean(v) > 0},
+                               top={t: float(v / DRAWS) for t, v in sorted(tot.items(), key=lambda x: -x[1])[:15]})
     return out
+
+
+def manifest_coverage(pl):
+    """Who has a dependency manifest at all: among papers whose own repository was fetched (status ok) by year, field, AI band; the dose fit of 'has parsed dependencies'."""
+    con = sqlite3.connect(f'file:{DB}?mode=ro', uri=True)
+    fet = {(o, r): (json.loads(m), f) for o, r, m, f in con.execute("select owner, repo, manifests, earliest_flag from fetch where status='ok'")}
+    gone = {(o, r) for o, r in con.execute("select owner, repo from fetch where status != 'ok'")}
+    has_dep = {(o, r) for (o, r), in [((o, r),) for o, r in con.execute('select distinct owner, repo from deps')]}
+    rows = []
+    for k, o, r in con.execute('select k, owner, repo from own where chosen=1'):
+        if (o, r) in fet:
+            m, f = fet[(o, r)]
+            rows.append(dict(k=k, fetched=1.0, any_manifest=float(bool(m)), has_deps=float((o, r) in has_dep), earliest=float(bool(f and f & 1))))
+        elif (o, r) in gone:
+            rows.append(dict(k=k, fetched=0.0, any_manifest=np.nan, has_deps=np.nan, earliest=np.nan))
+    t = pd.DataFrame(rows)
+    pp = pl.drop_duplicates('k')[['k', 'year', 'ai_share_main', 'field']].merge(t, on='k')
+    pp = pp[pp['fetched'] == 1.0]
+    pp['band'] = pd.cut(pp['ai_share_main'], [-1, 0, 0.1, 0.25, 1.01], labels=['0', '(0,10)', '[10,25)', '>=25'])
+    out = dict(papers_fetched=int(len(pp)), repos_gone_or_blocked=int(len(gone)), has_deps=float(pp['has_deps'].mean()), any_manifest=float(pp['any_manifest'].mean()),
+               earliest_commit_used=float(pp['earliest'].mean()),
+               by_year={int(y): dict(n=int(len(g)), has_deps=float(g['has_deps'].mean())) for y, g in pp.groupby('year')},
+               by_band={str(b): dict(n=int(len(g)), has_deps=float(g['has_deps'].mean())) for b, g in pp.groupby('band', observed=True)},
+               by_field={str(f): dict(n=int(len(g)), has_deps=float(g['has_deps'].mean())) for f, g in pp.groupby('field') if len(g) >= 150})
+    d = pl.merge(pp[['k', 'has_deps']], on='k', how='inner')
+    out['dose_has_deps'] = dict(post=X.fit(d, 'has_deps', X.POST, min_rows=200, min_labs=20), topic_fe=X.fit(d, 'has_deps', X.POST, fe=('lab', 'topic_id'), min_rows=200, min_labs=20),
+                                year_fe_only=X.fit(d, 'has_deps', X.POST, fe=('year',), min_rows=200, min_labs=20))
+    return out
+
+
+def ipw_fits(pl, cols, sets):
+    """Refit the layer's dose estimates with weights x N(own-code papers in the lab-year) / n(papers in the layer sample in the lab-year): reweights to the full own-code population."""
+    con = sqlite3.connect(f'file:{DB}?mode=ro', uri=True)
+    chosen = {r[0] for r in con.execute('select k from own where chosen=1')}
+    con.close()
+    own = pl[pl['k'].isin(chosen)].groupby(['lab', 'year']).size().rename('N')
+    have = pl[pl['paper_id'].isin(sets.keys())].groupby(['lab', 'year']).size().rename('n')
+    ww = pl.join(own, on=['lab', 'year']).join(have, on=['lab', 'year'])
+    ipw = (ww['N'] / ww['n']).fillna(1.0).clip(upper=50)
+    dd = pl.copy(); dd['w'] = dd['w'] * ipw.to_numpy()
+    dd['z_own'] = cols['z_own'].to_numpy(); dd['z_oth'] = cols['z_oth'].to_numpy()
+    return dict(own_lab=L.fits(dd, 'z_own'), other_labs=L.fits(dd, 'z_oth'), note='weights x N(own-code papers)/n(in layer) per lab-year, capped at 50')
 
 
 def run_layer(name, sets, pl, min_items):
@@ -157,6 +202,9 @@ def cmd_run(a):
             res['layers'][name] = dict(skipped=f'only {len(sets)} papers with item sets', **extra); continue
         r, cols[name] = run_layer(name, sets, pl, 2 if name == 'code_deps' else 2)
         r.update(extra); res['layers'][name] = r
+        if name == 'code_deps':
+            r['manifest_coverage'] = manifest_coverage(pl)
+            r['reweighted_to_own_code_population'] = ipw_fits(pl, cols[name], L._filter({name: sets})[name])
         log(layer=name, own=X.b(r['own_lab']['post']), other=X.b(r['other_labs']['post']), other_topic=X.b(r['other_labs']['topic_fe']), placebo=X.b(r['other_labs']['placebo']))
     if a.common and cols:
         # the words layer needs the abstracts of every paper and is the slow one: skipped here, so this common sample is software x concepts x methods x references
@@ -175,6 +223,16 @@ def cmd_run(a):
                 cs['fits'][n] = dict(own_lab=L.fits(dd, 'z_own'), other_labs=L.fits(dd, 'z_oth'))
                 log(common=n, own=X.b(cs['fits'][n]['own_lab']['post']), other=X.b(cs['fits'][n]['other_labs']['post']))
             res['layers'][name]['common_sample'] = cs
+        if len(cols) > 1:      # one sample with every layer built here (software named x manifest dependencies x concepts x methods x references)
+            ok = np.ones(len(pl), bool)
+            allc = dict(base, **cols)
+            for cc in allc.values():
+                ok &= cc['z_own'].notna().to_numpy() & cc['z_oth'].notna().to_numpy()
+            cs = dict(layers=list(allc), rows=int(ok.sum()), papers=int(pl.loc[ok, 'paper_id'].nunique()), fits={})
+            for n, cc in allc.items():
+                dd = pl[ok].copy(); dd['z_own'] = cc['z_own'][ok].to_numpy(); dd['z_oth'] = cc['z_oth'][ok].to_numpy()
+                cs['fits'][n] = dict(own_lab=L.fits(dd, 'z_own'), other_labs=L.fits(dd, 'z_oth'))
+            res['common_all'] = cs
     f.write_text(json.dumps(res, indent=1, default=float))
     log(wrote=str(f))
 

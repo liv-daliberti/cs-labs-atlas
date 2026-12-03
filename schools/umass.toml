@@ -1,0 +1,213 @@
+# UMass Amherst charter. Owner scope D-0099 (2026-12-02): the NYU/UCSD default; main campus only (UMass = Amherst). Boston I33434090, Lowell I133738476,
+# Dartmouth I100633361, Chan Medical School (Worcester) I166722992, Massachusetts College of Liberal Arts I26321052 and the UMass system office I2802841742
+# are other campuses or the parent: excluded, never swept. Medical-school faculty count only through the CS-related rule. Census 2016-2026 incl. departed
+# and retired faculty (as D-0045). Computing faculty only. Trap: a bare "University of Massachusetts" or "UMass" can be any campus, so the regex needs Amherst
+# (or the umass.edu domain, which is Amherst's; the other campuses use umb.edu, uml.edu, umassd.edu, umassmed.edu, umassp.edu).
+key = "umass"
+name = "University of Massachusetts Amherst"
+short = "Massachusetts Amherst"
+site_uni = "university-of-massachusetts-amherst"
+status = "onboarding"
+order = 1104
+stage = 0
+started = "2026-12-03"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I24603500"]
+openalex_related = []
+openalex_excluded = ["I4210126046", "I4405262727", "I2802841742", "I33434090", "I133738476", "I100633361", "I166722992", "I26321052"]
+ror = "https://ror.org/0072zz521"
+ids_note = """Verified 2026-12-03 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'Massachusetts' / 'Amherst' and lineage I24603500, I2802841742): I24603500 'University of Massachusetts Amherst', ROR 0072zz521, US, education; parent = University of Massachusetts System I2802841742 (not swept, and it is not an id carried by Amherst works as the school: the lineage ids of an Amherst work are I24603500 plus, for the two children below, I24603500 as parent). The ROR id is the snapshot's; the live ROR API was not queried in this run.
+Lineage children, read and excluded (D-0099: separately incorporated or multi-institution units are excluded; neither is a computing unit): Northeast Climate Adaptation Science Center I4210126046 (a USGS Climate Adaptation Science Centers consortium node hosted at UMass Amherst; lineage also runs to the national CASC network I4391767675), Massachusetts Geological Survey I4405262727 (a state government survey housed at UMass Amherst). Their authors keep the Amherst id only when a work also names Amherst itself.
+Other campuses and the system office, never swept (D-0099): UMass Boston I33434090, UMass Lowell I133738476, UMass Dartmouth I100633361, UMass Chan Medical School (Worcester) I166722992, Massachusetts College of Liberal Arts I26321052 (all system children), University of Massachusetts System I2802841742 (parent).
+Associated but not children and not related (never swept): Five Colleges I2800028685 (consortium), Center for Hierarchical Manufacturing I4210151422 (an NSF centre, type funder), Central Arizona-Phoenix LTER I4387155030 and Beaufort Lagoon Ecosystems LTER I4387155281 (multi-institution research networks), Massachusetts Green High Performance Computing Center I2803022237 (a five-university data-centre consortium, associated with the system), University of Massachusetts Donahue Institute I4210158860 (system-level), Massachusetts Agricultural Experiment Station I4405272483 (no lineage or association to Amherst in the snapshot).
+No hospital is related: Amherst has no medical school or teaching hospital (UMass Memorial Health is the Chan Medical School's system and stays out).
+Look-alikes that must not match: Amherst College I177605424, Hampshire College, Mount Holyoke, Smith (Five College peers), Massachusetts Institute of Technology, Univ. of Massachusetts Boston/Lowell/Dartmouth/Chan Medical School."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["umass.edu"]
+email_domains = ["umass.edu", "cs.umass.edu", "cics.umass.edu", "ecs.umass.edu", "ece.umass.edu", "math.umass.edu", "ials.umass.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["umb.edu", "uml.edu", "umassd.edu", "umassmed.edu", "umassp.edu", "umassmemorial.org", "amherst.edu", "hampshire.edu", "mtholyoke.edu", "smith.edu", "mit.edu", "umassglobal.edu"]
+
+[affiliation]
+regex = '''\buniv(?:ersity|\.)?\s+of\s+mass(?:achusetts|\.)?[\s,(\-–—]*(?:at\s+)?amherst\b|\bu\.?\s*mass\.?[\s,(\-–—]*amherst\b|(?<![\w.-])(?:[\w-]+\.)*umass\.edu\b|\bmanning\s+college\s+of\s+information\b|\bcollege\s+of\s+information\s+and\s+computer\s+sciences?\b|\bcenter\s+for\s+intelligent\s+information\s+retrieval\b|\bmassachusetts\s+amherst\b'''
+excluded_regex = '''\bu(?:niv(?:ersity|\.)?\s+of\s+mass(?:achusetts|\.)?|\.?\s*mass)\.?[\s,(\-–—]*(?:at\s+)?(?:boston|lowell|dartmouth|worcester|medical|med\.|chan|memorial|system|global)\b|\bumass\s*(?:boston|lowell|dartmouth|chan|med)\b|\bumass\s+memorial\b|(?<![\w.-])(?:[\w-]+\.)*(?:umb|uml|umassd|umassmed|umassp|umassglobal)\.edu\b|\bumassmemorial\.org\b'''
+loose = '''\buniv(?:ersity|\.)?\s+of\s+mass(?:achusetts|\.)?\b.{0,40}\bamherst\b|\bu\.?\s*mass\.?\b.{0,20}\bamherst\b|\bumass\.edu\b|\bamherst,?\s+(?:ma|mass(?:achusetts|\.)?)\b.{0,40}\b01003\b|\b01003\b.{0,30}\bamherst\b|\bcollege\s+of\s+information\s+and\s+computer\s+sciences?\b.{0,60}\b(?:umass|massachusetts)\b'''
+own_units = '''\bmanning\s+college\s+of\s+information\s+(?:and|&)\s+computer\s+sciences\b|\bcollege\s+of\s+information\s+and\s+computer\s+sciences\b|\bcenter\s+for\s+intelligent\s+information\s+retrieval\b|\binstitute\s+for\s+applied\s+life\s+sciences\b|\bcenter\s+for\s+data\s+science\b.{0,40}\bamherst\b|\bcollaborative\s+adaptive\s+sensing\s+of\s+the\s+atmosphere\b'''
+must_match = [
+  "University of Massachusetts Amherst",
+  "University of Massachusetts, Amherst, MA 01003, USA",
+  "University of Massachusetts at Amherst",
+  "Univ. of Massachusetts Amherst",
+  "University of Massachusetts - Amherst",
+  "University of Massachusetts (Amherst)",
+  "UMass Amherst",
+  "UMass-Amherst",
+  "U. Mass. Amherst",
+  "Massachusetts Amherst",
+  "College of Information and Computer Sciences, University of Massachusetts Amherst",
+  "Manning College of Information and Computer Sciences",
+  "College of Information and Computer Sciences, UMass",
+  "Center for Intelligent Information Retrieval, University of Massachusetts",
+  "Department of Computer Science, University of Massachusetts, Amherst (DBLP note)",
+  "faculty@cs.umass.edu",
+  "faculty@umass.edu",
+  "https://www.cics.umass.edu/about/directory",
+  "https://ece.umass.edu/people",
+]
+must_not_match = [
+  "University of Massachusetts Boston",
+  "University of Massachusetts Lowell",
+  "University of Massachusetts Dartmouth",
+  "University of Massachusetts Chan Medical School, Worcester, MA",
+  "University of Massachusetts Medical School",
+  "UMass Boston",
+  "UMass Lowell",
+  "UMass Chan",
+  "UMass Memorial Health",
+  "University of Massachusetts System",
+  "University of Massachusetts",
+  "UMass",
+  "Massachusetts Institute of Technology",
+  "Amherst College",
+  "Hampshire College, Amherst, MA",
+  "Mount Holyoke College",
+  "Smith College, Northampton, MA",
+  "Amherst, MA",
+  "University at Buffalo, Amherst, NY",
+  "faculty@umb.edu",
+  "faculty@uml.edu",
+  "faculty@umassmed.edu",
+  "https://notumass.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University of Massachusetts Amherst", "University of Massachusetts, Amherst", "University of Massachusetts at Amherst", "UMass Amherst", "UMass, Amherst", "University of Massachusetts Amherst, MA", "Manning College of Information"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CICS", "ECE", "MATH"]
+center_units = ["CIIR"]
+home_units = { "Manning College of Information and Computer Sciences" = 'computer science|information and computer|informatics|\bcics\b|information sciences', "Electrical and Computer Engineering" = 'electrical.*computer engineering', "Mathematics and Statistics" = 'mathematics|statistics', "Mechanical and Industrial Engineering" = 'mechanical.*industrial', "Linguistics" = '^linguistics', "Psychological and Brain Sciences" = 'psychological|psychology', "Chemical Engineering" = 'chemical engineering', "Polymer Science and Engineering" = 'polymer', "Physics" = '^physics', "Civil and Environmental Engineering" = 'civil.*environmental', "Biostatistics and Epidemiology" = 'biostatistics|epidemiology', "Geosciences" = 'geosciences' }
+rank_words = { courtesy = '\badjunct\b|\bcourtesy\b|\bsecondary\b', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', lecturer = '\blecturer\b|\bsenior lecturer\b', teaching = '\bprofessor of practice\b|\bteaching professor\b|\bsenior lecturer\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bresearch\s+scientist\b|\bresearch faculty\b', adjunct = '\badjunct\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|practice|adjunct|visiting|affiliated|affiliate|courtesy)\b', ladder = '\b(?:assistant\s+|associate\s+|asst\s+|assoc\s+)?prof(?:essor)?\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CICS = "Manning College of Information and Computer Sciences", ECE = "Electrical and Computer Engineering", MATH = "Mathematics and Statistics", CIIR = "Center for Intelligent Information Retrieval" }
+full_codes = ["CICS"]
+
+[periods]
+school_regex = '''\buniv(?:ersity|\.)?\s+of\s+mass(?:achusetts|\.)?[\s,(\-–—]*(?:at\s+)?amherst\b|\bu\.?\s*mass\.?[\s,(\-–—]*amherst\b|\bumass\s+amherst\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CICS"
+name = "Manning College of Information and Computer Sciences"
+unit = "University of Massachusetts Amherst (formerly the School and, until 2014, Department of Computer Science; renamed College of Information and Computer Sciences 2015, Manning in 2020)"
+title_match = 'computer science|information|informatics|computing|\bcics\b'
+coverage = "full"
+url = "https://www.cics.umass.edu/about/directory"
+  [[departments.listings]]
+  slot = "CICS faculty"
+  kind = "main"
+  url = "www.cics.umass.edu/about/directory"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[affiliated_units]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+url = "https://www.umass.edu/engineering/electrical-and-computer-engineering"
+listings = []
+
+[[affiliated_units]]
+code = "MATH"
+name = "Mathematics and Statistics"
+url = "https://www.umass.edu/mathematics-statistics/"
+listings = []
+
+[thesis]
+kind = "none"
+base_url = "https://scholarworks.umass.edu/"
+endpoints = []
+robots = "unreachable"
+note = "ScholarWorks@UMass Amherst (bepress); robots.txt returned HTTP 403 to this project's fetcher on 2026-12-03: the host is wayback-only under the 2026-11-05 owner rule, no live requests. No thesis adapter is enabled at stage 0."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["ScholarWorks@UMass Amherst doctoral dissertations with adviser metadata", "CICS PhD defense and alumni lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.cics.umass.edu/research", "https://www.cics.umass.edu/research/labs"]
+
+[repository]
+name = "ScholarWorks@UMass Amherst (through OpenAlex and CORE; direct reads only where robots permits)"
+pattern = 'scholarworks\.umass\.edu|doi\.org/10\.7275/'
+
+[store]
+path = "stores/umass"
+
+[[hosts]]
+host = "www.cics.umass.edu"
+use = "live"
+purpose = "Manning College of Information and Computer Sciences: faculty directory and research pages"
+probe = "https://www.cics.umass.edu/about/directory"
+
+[[hosts]]
+host = "www.cs.umass.edu"
+use = "wayback-only"
+purpose = "Legacy Computer Science host (redirects to www.cics.umass.edu); historical captures"
+probe = "https://www.cs.umass.edu/faculty/"
+
+[[hosts]]
+host = "www.umass.edu"
+use = "live"
+purpose = "Campus site; ECE and Mathematics and Statistics now live under it (discovery source; Crawl-delay 5)"
+probe = "https://www.umass.edu/engineering/electrical-and-computer-engineering"
+
+[[hosts]]
+host = "ece.umass.edu"
+use = "wayback-only"
+purpose = "Legacy ECE host (301 to www.umass.edu/engineering/...); historical captures"
+probe = "https://ece.umass.edu/people"
+
+[[hosts]]
+host = "www.ecs.umass.edu"
+use = "wayback-only"
+purpose = "Older ECE host; historical captures"
+probe = "https://www.ecs.umass.edu/ece/people/"
+
+[[hosts]]
+host = "www.math.umass.edu"
+use = "wayback-only"
+purpose = "Legacy Mathematics and Statistics host (301 to www.umass.edu/mathematics-statistics); historical captures"
+probe = "https://www.math.umass.edu/people"
+
+[[hosts]]
+host = "scholarworks.umass.edu"
+use = "wayback-only"
+purpose = "ScholarWorks@UMass Amherst: dissertations and open-access repository"
+probe = "https://scholarworks.umass.edu/"
