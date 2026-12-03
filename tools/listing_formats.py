@@ -5790,7 +5790,7 @@ def rutgers_joomla_faculty(h):
         if head is None:
             continue
         name = ' '.join(head.get_text(' ', strip=True).split())
-        titles = [' '.join(x.get_text(' ', strip=True).split()) for x in card.select('span.detail_jfield_text .detail_data')
+        titles = [' '.join(x.get_text(' ', strip=True).split()) for x in card.select('span.detail_jfield_76 .detail_data, span.detail_jfield_2 .detail_data')
                   if re.search(r'professor|lecturer|instructor|faculty|emerit|research', x.get_text(), re.I)]
         if not titles:
             continue

@@ -72,3 +72,10 @@ def test_uva_award_footnotes_and_future_hire_announcements_are_not_current_names
     row, = F.uva_cs_legacy_faculty(html)
     assert row['name_listed'] == 'Current Example'
     assert row['titles'] == ['Assistant Professor']
+
+
+def test_rutgers_role_fields_do_not_include_a_research_building_contact_field():
+    html = '<div class="newsinfo"><h2 class="newstitle">Example Person</h2><span class="detail_jfield_text detail_jfield_76"><span class="detail_data">Associate Professor</span></span><span class="detail_jfield_text detail_jfield_67"><span class="detail_data">Research Tower 555</span></span></div>'
+    row, = F.rutgers_joomla_faculty(html)
+    assert row['titles'] == ['Associate Professor']
+    assert '555' not in str(row)
