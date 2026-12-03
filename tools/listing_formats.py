@@ -4313,3 +4313,35 @@ def upenn_seas_directory(h):
 
 
 FORMATS['upenn_seas_directory'] = (upenn_seas_directory, re.compile(r'(?!)'))
+
+
+def upenn_seas_directory_php(h):
+    """Penn SEAS directory before the WordPress site, 2019-10..2020-11 (www.seas.upenn.edu/directory/departments.php?departments=<Department>): one
+    <table> per person, the name in the first row's <strong>, then one row per title and a 'Departments' row (kept as a title line); the 'View Profile |
+    Email | Back to the top' row, photos and the inline script's name list are never kept.
+    """
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for tb in soup.find_all('table'):
+        rows = [r for r in tb.find_all('tr', recursive=False)] or tb.find_all('tr')
+        if not rows:
+            continue
+        st = rows[0].find('strong')
+        name = clean(st.get_text(' ', strip=True)) if st else ''
+        if not name:
+            continue
+        titles = []
+        profile = None
+        for r in rows[1:]:
+            text = clean(r.get_text(' ', strip=True))
+            link = r.find('a', href=True, string=re.compile(r'View Profile', re.I))
+            if link is not None:
+                profile = link['href']
+                continue
+            if text:
+                titles.append(text)
+        out.append(dict(name_listed=name, titles=titles, homepage=None, division=None, profile=profile))
+    return out
+
+
+FORMATS['upenn_seas_directory_php'] = (upenn_seas_directory_php, re.compile(r'(?!)'))

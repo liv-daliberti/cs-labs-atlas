@@ -48,3 +48,18 @@ def test_upenn_seas_directory_cards_keep_titles_type_and_profile():
         ('Stella Yu', ['Adjunct Assistant Professor', 'Computer and Information Science'], 'adjunct')]
     assert rows[0]['profile'] == 'https://directory.seas.upenn.edu/shivani-agarwal/'
     assert all('@' not in ' '.join(r['titles']) for r in rows)
+
+
+# Excerpt of the stored 2020-05-27 Wayback capture of www.seas.upenn.edu/directory/departments.php?departments=Computer%20and%20Information%20Science%20(CIS).
+SEAS_PHP_2020 = '''<script>var names = ['Zdancewic- Stephan A. ','No Member'];</script><h2>Computer and Information Science (CIS)</h2><h2 id="A">A</h2><hr />
+<div><div><a href="profile.php?ID=227"><img src="a.jpg" alt="Shivani Agarwal" width="90" height="90"></a></div>
+<table><tr><td><strong>Shivani Agarwal</strong></td></tr><tr><td>Rachleff Family Associate Professor</td></tr><tr><td><!-- Departments -->Computer and Information Science (CIS)</td></tr><tr><td><a href="profile.php?ID=227">View Profile</a> | <a href="mailto:ashivani@seas.upenn.edu">Email</a> | <a href="#TOP">Back to the top</a></td></tr></table></div><hr>
+<div><div><a href="profile.php?ID=2"><img src="b.jpg" alt="Rajeev Alur" width="90" height="90"></a></div>
+<table><tr><td><strong>Rajeev Alur</strong></td></tr><tr><td>Zisman Family Professor</td></tr><tr><td><!-- Departments -->Computer and Information Science (CIS)</td></tr><tr><td><a href="profile.php?ID=2">View Profile</a> | <a href="mailto:alur@cis.upenn.edu">Email</a></td></tr></table></div><hr>'''
+
+
+def test_upenn_seas_directory_php_tables():
+    rows = F.upenn_seas_directory_php(SEAS_PHP_2020)
+    assert [(r['name_listed'], r['titles'], r['profile']) for r in rows] == [
+        ('Shivani Agarwal', ['Rachleff Family Associate Professor', 'Computer and Information Science (CIS)'], 'profile.php?ID=227'),
+        ('Rajeev Alur', ['Zisman Family Professor', 'Computer and Information Science (CIS)'], 'profile.php?ID=2')]
