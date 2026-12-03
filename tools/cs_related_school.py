@@ -56,9 +56,9 @@ hand        reviewed/cs-related-hand.json: faculty evidence from a person's own 
             robots allows, else the latest Wayback capture), requires the name followed by a professor title, and appends the entry; `review` reads the file as
             faculty evidence only when the sha256 is a stored capture whose text holds the quote verbatim. Computing uses the normal share test or the
             existing minimum output of an evidenced, decided DBLP person; undecided namesake counts cannot supply that output.
-research/teaching PIs: a source-checked research/teaching appointment can use an explicit
+non-ladder PIs: a source-checked non-ladder appointment can use an explicit
             pi-basis-evidence.json own_group, advises_phd or advises_students record marked stage2_review=true,
-            with unit, role, observed and appointment_rank (research|teaching). Its group/advising
+            with unit, role, observed and the original non-ladder appointment_rank. Its group/advising
             quote is checked against stored source bytes. Appointment evidence, computing scope,
             and candidate identity remain separate requirements. The appointment hand-review must
             carry the same appointment_rank and unit; the original rank is retained.
@@ -92,7 +92,9 @@ import source_identity_groups as SIG  # noqa: E402
 from pi_hierarchy import Name, toks, nosuffix, nick_ok  # noqa: E402
 from pihier.names import EAST_ASIAN_FAMILY, full_pair, given_conflict, gwords, middle_conflict  # noqa: E402
 from dblp_ids_school import identity_binds  # noqa: E402
-from census_build import slug as census_slug  # noqa: E402
+from census_build import ORDER as CENSUS_RANK_ORDER, slug as census_slug  # noqa: E402
+
+NONLADDER_PI_RANKS = frozenset(CENSUS_RANK_ORDER) - {'ladder', 'other'}
 
 MIN_DBLP = 5
 SHARE_MIN_CS, SHARE_MIN, SHARE_MIN_N = 5, 0.20, 8
@@ -823,8 +825,8 @@ def historical_appointment(key, entry):
         raise SystemExit(f"{entry['name']}: historical appointment cannot end after its source observation")
     if precision == 'month' and (len(observed) < 6 or end.replace('-', '') > observed[:6]):
         raise SystemExit(f"{entry['name']}: historical appointment cannot end after its source observation")
-    if not entry.get('ladder', True) and entry.get('appointment_rank') not in ('research', 'teaching'):
-        raise SystemExit(f"{entry['name']}: historical non-ladder appointment needs its research/teaching rank")
+    if not entry.get('ladder', True) and entry.get('appointment_rank') not in NONLADDER_PI_RANKS:
+        raise SystemExit(f"{entry['name']}: historical non-ladder appointment needs its original non-ladder rank")
     for label, value in (('start', start), ('end', end)):
         literal = bounds.get(f'{label}_quote', value)
         # Transcribe explicit numeric or English month/year source dates.
@@ -1167,13 +1169,13 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
 
 
 def reviewed_pi_basis(key):
-    """Source-checked own-group/advising reviews; never substitute for appointment evidence."""
+    """Source-checked own-group/advising reviews; preserve the original appointment rank."""
     entries = [e for e in read(P.data('pi-basis-evidence.json', key), [])
                if e.get('kind') in ('own_group', 'advises_phd', 'advises_students') and e.get('stage2_review') is True]
     student_proofs = []
     for e in entries:
-        if not e.get('pi') or not e.get('unit') or not e.get('role') or not e.get('observed') or e.get('appointment_rank') not in ('research', 'teaching'):
-            raise SystemExit('pi-basis-evidence.json: a stage-2 own-group/advising review needs pi, unit, role, observed and research/teaching appointment_rank')
+        if not e.get('pi') or not e.get('unit') or not e.get('role') or not e.get('observed') or e.get('appointment_rank') not in NONLADDER_PI_RANKS:
+            raise SystemExit('pi-basis-evidence.json: a stage-2 own-group/advising review needs pi, unit, role, observed and an original non-ladder appointment_rank')
         if e['kind'] == 'advises_students':
             supervisees = e.get('research_student_supervision')
             if not isinstance(supervisees, list) or not supervisees:
@@ -1519,7 +1521,7 @@ def review(key):
         elif undecided:
             d, why = undecided
         elif using_group and c['source'] == 'openalex_rule':
-            d = 'pending_openalex'; why = 'source-verified research/teaching PI basis; computing-share test pending school works'
+            d = 'pending_openalex'; why = 'source-verified non-ladder PI basis; computing-share test pending school works'
         elif c['source'] == 'openalex_rule' and fac:
             d = 'research_or_other_rank'; why = 'listed by a searched unit only with a research, adjunct, clinical or emeritus title'
         elif pi_fac and win >= MIN_DBLP:

@@ -40,7 +40,9 @@ def research_review(monkeypatch, tmp_path, *, own=True, appointment=True, source
 
     name = 'Avery Scientist'
     url = 'https://school.example/avery'
-    title = 'Professor' if rank == 'ladder' else ('Research Professor' if rank == 'research' else 'Teaching Professor')
+    title = {'ladder': 'Professor', 'research': 'Research Professor', 'teaching': 'Teaching Professor',
+             'lecturer': 'Lecturer', 'adjunct': 'Adjunct Professor', 'visiting': 'Visiting Professor',
+             'courtesy': 'Courtesy Professor', 'emeritus': 'Professor Emeritus', 'other': 'Research Assistant'}[rank]
     html = (f'<h1>Avery Scientist</h1><p>{title}</p><p>{period_text}</p><p>I lead the Example Research Group.</p>'
             '<p>I study information policy and digital society.</p><p>First identity publication.</p><p>Second identity publication.</p>').encode()
     sha = hashlib.sha256(html).hexdigest()
@@ -728,3 +730,19 @@ def test_historical_month_cannot_end_after_the_observation_month(monkeypatch, tm
     with pytest.raises(SystemExit, match='cannot end after its source observation'):
         research_review(monkeypatch, tmp_path,
             historical={'start': '2016-01', 'end': '2026-12'})
+
+
+@pytest.mark.parametrize('rank', ['lecturer', 'adjunct', 'visiting', 'courtesy', 'emeritus'])
+def test_existing_nonladder_ranks_require_own_group_proof_and_remain_unchanged(monkeypatch, tmp_path, rank):
+    decision, additions = research_review(monkeypatch, tmp_path, rank=rank)
+    assert decision['decision'] == 'accepted'
+    assert additions[0]['rank'] == rank
+    assert additions[0]['pi_basis']['kind'] == 'own_group'
+    decision, additions = research_review(monkeypatch, tmp_path, rank=rank, own=False)
+    assert decision['decision'] == 'research_or_other_rank'
+    assert additions == []
+
+
+def test_an_unclassified_role_cannot_use_the_nonladder_rank_route(monkeypatch, tmp_path):
+    with pytest.raises(SystemExit, match='original non-ladder appointment_rank'):
+        research_review(monkeypatch, tmp_path, rank='other')
