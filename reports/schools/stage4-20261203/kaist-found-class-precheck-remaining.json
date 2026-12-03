@@ -1,0 +1,3462 @@
+{
+  "school": "kaist",
+  "kind": "full_found_class_preparation_precheck",
+  "reviewer": "codex-kaist-final-review-1203",
+  "task": "KAIST-FOUND66-PRECHECK-1203",
+  "reviewed_at": "2026-12-03T18:25:51.445411+00:00",
+  "source_packet": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-found-class-packet.json",
+  "source_packet_sha256": "3a50a67b9895271013255096f1ecfc87dba6ed5f1356f1f9f74efd673cbea2a2",
+  "split_source": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-found-class-split.json",
+  "assigned_split_key": "prechecker_remaining",
+  "assigned_n": 66,
+  "pass_count": 65,
+  "fail_count": 1,
+  "fail_names": [
+    "Sang-il Oum"
+  ],
+  "primary_original_hash_checks_n": 66,
+  "primary_original_hashes_all_match": true,
+  "prior_r4_artifacts_changed": false,
+  "website_inputs_changed_by_reviewer": false,
+  "not_a_final_seeded_audit": true,
+  "decision_rule": "Fail an original selected URL when its original source establishes wrong PI ownership or a different-institution lab rather than a school-era owned site; lack of proof alone does not establish a fail. Use canonical names only as identity context, not as source evidence. Followup replacements remain separately labeled.",
+  "rows": [
+    {
+      "name": "Minjoon Seo",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://seominjoon.github.io/",
+      "census_names": [
+        "Minjoon Seo",
+        "Seo, Minjoon"
+      ],
+      "evidence": [
+        {
+          "url": "https://seominjoon.github.io/",
+          "sha256": "0722503bb7aae84487ade13f85d0a69accb3ef1d9aa2c33813a5afee24c59976",
+          "quotes": [
+            "Minjoon Seo (서민준)",
+            "an Associate Professor at KAIST AI"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://seominjoon.github.io/",
+            "capture_url": null,
+            "expected_sha256": "0722503bb7aae84487ade13f85d0a69accb3ef1d9aa2c33813a5afee24c59976",
+            "actual_sha256": "0722503bb7aae84487ade13f85d0a69accb3ef1d9aa2c33813a5afee24c59976",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 3108
+          }
+        }
+      ],
+      "reason": "The own personal page gives the correct PI and concurrent current KAIST appointment.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://seominjoon.github.io/",
+          "capture_url": null,
+          "expected_sha256": "0722503bb7aae84487ade13f85d0a69accb3ef1d9aa2c33813a5afee24c59976",
+          "actual_sha256": "0722503bb7aae84487ade13f85d0a69accb3ef1d9aa2c33813a5afee24c59976",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 3108
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Minsoo Hahn",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://web.archive.org/web/20170405011402id_/http://sail.kaist.ac.kr:80/contents/Professor",
+      "census_names": [
+        "Minsoo Hahn",
+        "Minsoo HAHN",
+        "Hahn, Minsoo"
+      ],
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20161110062557id_/http://sail.kaist.ac.kr:80/contents/Professor",
+          "sha256": "585dccd05824f82145110fd5f5f8e3cf4d9021da211da7dd8ae212c0a8be5639",
+          "quotes": [
+            "Professor Minsoo Hahn Electrical Engineering Korea Advanced Institute of Science and Technology (KAIST)"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish-archives2-1203.sqlite",
+            "table": "captures",
+            "url": "https://web.archive.org/web/20170405011402id_/http://sail.kaist.ac.kr:80/contents/Professor",
+            "capture_url": "https://web.archive.org/web/20161110062557id_/http://sail.kaist.ac.kr:80/contents/Professor",
+            "expected_sha256": "585dccd05824f82145110fd5f5f8e3cf4d9021da211da7dd8ae212c0a8be5639",
+            "actual_sha256": "585dccd05824f82145110fd5f5f8e3cf4d9021da211da7dd8ae212c0a8be5639",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 8619
+          }
+        }
+      ],
+      "reason": "The selected 2017 archive is his own school-era lab professor page.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish-archives2-1203.sqlite",
+          "table": "captures",
+          "url": "https://web.archive.org/web/20170405011402id_/http://sail.kaist.ac.kr:80/contents/Professor",
+          "capture_url": "https://web.archive.org/web/20161110062557id_/http://sail.kaist.ac.kr:80/contents/Professor",
+          "expected_sha256": "585dccd05824f82145110fd5f5f8e3cf4d9021da211da7dd8ae212c0a8be5639",
+          "actual_sha256": "585dccd05824f82145110fd5f5f8e3cf4d9021da211da7dd8ae212c0a8be5639",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 8619
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Minsoo Rhu",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://sites.google.com/view/kaist-via",
+      "census_names": [
+        "Minsoo Rhu",
+        "Rhu, Minsoo"
+      ],
+      "evidence": [
+        {
+          "url": "https://sites.google.com/view/kaist-via/people",
+          "sha256": "e589dd1574247d05cfdfb22ff8b4c0fffce3d375f99214682c714bc4fee7e9bd",
+          "quotes": [
+            "VIA Research Group @ KAIST",
+            "Primary Investigator Minsoo Rhu"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "https://sites.google.com/view/kaist-via/people",
+            "capture_url": null,
+            "expected_sha256": "e589dd1574247d05cfdfb22ff8b4c0fffce3d375f99214682c714bc4fee7e9bd",
+            "actual_sha256": "e589dd1574247d05cfdfb22ff8b4c0fffce3d375f99214682c714bc4fee7e9bd",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 176678
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://sites.google.com/view/kaist-via",
+          "capture_url": null,
+          "expected_sha256": "904b978e1c959b7c2094915baa2e54dd3926a5b9d9763c940f796f99bd882f54",
+          "actual_sha256": "904b978e1c959b7c2094915baa2e54dd3926a5b9d9763c940f796f99bd882f54",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 144205
+        }
+      ],
+      "supplemental_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://ee.kaist.ac.kr/en/professor/16046/",
+          "capture_url": null,
+          "expected_sha256": "9dc33a6e04bfbc890b6fc11b807afee03166d40d576410e24ed376ebbc04a99a",
+          "actual_sha256": "9dc33a6e04bfbc890b6fc11b807afee03166d40d576410e24ed376ebbc04a99a",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 368106
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://sites.google.com/view/kaist-via/people",
+          "capture_url": null,
+          "expected_sha256": "e589dd1574247d05cfdfb22ff8b4c0fffce3d375f99214682c714bc4fee7e9bd",
+          "actual_sha256": "e589dd1574247d05cfdfb22ff8b4c0fffce3d375f99214682c714bc4fee7e9bd",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 176678
+        }
+      ],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Moonzoo Kim",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://swtv.kaist.ac.kr/members/mzkim",
+      "census_names": [
+        "Moonzoo Kim",
+        "김문주"
+      ],
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20250215061339id_/https://swtv.kaist.ac.kr/members/mzkim",
+          "sha256": "eec3682eb0a555af911ab58cb3ff9b54ee8fb83a047dc346c8b4abb26b12578d",
+          "quotes": [
+            "Moonzoo Kim (김문주 in Korean, 金文柱 in Chinese)",
+            "Associate professor at School of Computing KAIST , leading Software Testing and Verification Group"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "https://swtv.kaist.ac.kr/members/mzkim",
+            "capture_url": "https://web.archive.org/web/20250215061339id_/https://swtv.kaist.ac.kr/members/mzkim",
+            "expected_sha256": "eec3682eb0a555af911ab58cb3ff9b54ee8fb83a047dc346c8b4abb26b12578d",
+            "actual_sha256": "eec3682eb0a555af911ab58cb3ff9b54ee8fb83a047dc346c8b4abb26b12578d",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 26435
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://swtv.kaist.ac.kr/members/mzkim",
+          "capture_url": "https://web.archive.org/web/20250215061339id_/https://swtv.kaist.ac.kr/members/mzkim",
+          "expected_sha256": "eec3682eb0a555af911ab58cb3ff9b54ee8fb83a047dc346c8b4abb26b12578d",
+          "actual_sha256": "eec3682eb0a555af911ab58cb3ff9b54ee8fb83a047dc346c8b4abb26b12578d",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 26435
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Munchurl Kim",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://www.viclab.kaist.ac.kr/professor",
+      "census_names": [
+        "Munchurl Kim",
+        "Kim, Munchurl"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.viclab.kaist.ac.kr/professor",
+          "sha256": "d25983190c4d984dc1e392592086a3420bd9b1e53351032ff07b9233eb517483",
+          "quotes": [
+            "Professor Munchurl Kim Professor, School of Electrical Engineering Korea Advanced Institute of Science and Technology (KAIST)"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://www.viclab.kaist.ac.kr/professor",
+            "capture_url": null,
+            "expected_sha256": "d25983190c4d984dc1e392592086a3420bd9b1e53351032ff07b9233eb517483",
+            "actual_sha256": "d25983190c4d984dc1e392592086a3420bd9b1e53351032ff07b9233eb517483",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 671074
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://www.viclab.kaist.ac.kr/professor",
+          "capture_url": null,
+          "expected_sha256": "d25983190c4d984dc1e392592086a3420bd9b1e53351032ff07b9233eb517483",
+          "actual_sha256": "d25983190c4d984dc1e392592086a3420bd9b1e53351032ff07b9233eb517483",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 671074
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Myoungsoo Jung",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "http://camelab.org",
+      "census_names": [
+        "Myoungsoo Jung",
+        "Jung, Myoungsoo"
+      ],
+      "evidence": [
+        {
+          "url": "https://camelab.org/pmwiki.php",
+          "sha256": "183de6c581642adf856cfcb4d40fc014833d65a0f98aa134426642fb6da2cd6b",
+          "quotes": [
+            "Myoungsoo Jung 정명수, 鄭溟隨 KAIST Endowed Chair Professor",
+            "Full Professor Korea Advanced Institute of Science and Technology School of Electrical Engineering (Primary)"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish6-1203.sqlite",
+            "table": "captures",
+            "url": "https://camelab.org/pmwiki.php",
+            "capture_url": null,
+            "expected_sha256": "183de6c581642adf856cfcb4d40fc014833d65a0f98aa134426642fb6da2cd6b",
+            "actual_sha256": "183de6c581642adf856cfcb4d40fc014833d65a0f98aa134426642fb6da2cd6b",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 65008
+          }
+        }
+      ],
+      "reason": "The original selected shell has a literal meta-refresh to this exact target. I independently read its newly captured original: it names Myoungsoo Jung and current KAIST appointment. His original official KAIST card links the selected host.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "http://camelab.org",
+          "capture_url": null,
+          "expected_sha256": "d71b0363a546a14f18b50300c7921fd7d38b1991c38d209ecf98747e2140980d",
+          "actual_sha256": "d71b0363a546a14f18b50300c7921fd7d38b1991c38d209ecf98747e2140980d",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 139
+        }
+      ],
+      "supplemental_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://ee.kaist.ac.kr/en/professor/16604/",
+          "capture_url": null,
+          "expected_sha256": "82f22e8cb236089e4b6c0476bb4d11b3c842d4e00080bda6480acce086e02140",
+          "actual_sha256": "82f22e8cb236089e4b6c0476bb4d11b3c842d4e00080bda6480acce086e02140",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 368221
+        }
+      ],
+      "corrected_lead_suggestions": [
+        "https://camelab.org/pmwiki.php"
+      ],
+      "limitations": [],
+      "correction_followup": {
+        "url": "https://camelab.org/pmwiki.php",
+        "sha256": "183de6c581642adf856cfcb4d40fc014833d65a0f98aa134426642fb6da2cd6b",
+        "quotes": [
+          "Myoungsoo Jung 정명수, 鄭溟隨 KAIST Endowed Chair Professor"
+        ],
+        "original_hash_verified": true,
+        "source_check": {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish6-1203.sqlite",
+          "table": "captures",
+          "url": "https://camelab.org/pmwiki.php",
+          "capture_url": null,
+          "expected_sha256": "183de6c581642adf856cfcb4d40fc014833d65a0f98aa134426642fb6da2cd6b",
+          "actual_sha256": "183de6c581642adf856cfcb4d40fc014833d65a0f98aa134426642fb6da2cd6b",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 65008
+        },
+        "scope": "New original source independently read during full-class preparation. This is not a fresh final seeded audit verdict on the changed register."
+      }
+    },
+    {
+      "name": "Noseong Park",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://sites.google.com/view/noseong",
+      "census_names": [
+        "Noseong Park",
+        "박노성"
+      ],
+      "evidence": [
+        {
+          "url": "https://sites.google.com/view/noseong",
+          "sha256": "532725c0792a6e8961ec2eca48d7f042ceb127b50e3d7955d6703916770bb4f3",
+          "quotes": [
+            "Noseong Park is currently a tenured associate professor in the School of Computing",
+            "Korea Advanced Institute of Science and Technology (KAIST)"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "https://sites.google.com/view/noseong",
+            "capture_url": null,
+            "expected_sha256": "532725c0792a6e8961ec2eca48d7f042ceb127b50e3d7955d6703916770bb4f3",
+            "actual_sha256": "532725c0792a6e8961ec2eca48d7f042ceb127b50e3d7955d6703916770bb4f3",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 129512
+          }
+        }
+      ],
+      "reason": "The own current personal page explicitly separates KAIST from prior Yonsei employment.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://sites.google.com/view/noseong",
+          "capture_url": null,
+          "expected_sha256": "532725c0792a6e8961ec2eca48d7f042ceb127b50e3d7955d6703916770bb4f3",
+          "actual_sha256": "532725c0792a6e8961ec2eca48d7f042ceb127b50e3d7955d6703916770bb4f3",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 129512
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Otfried Cheong",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://otfried.org/",
+      "census_names": [
+        "Otfried Cheong"
+      ],
+      "evidence": [
+        {
+          "url": "https://otfried.org/",
+          "sha256": "464d92b1e08270df021d2003fd6d59e3b87e53544d4f70beed5492adc616604f",
+          "quotes": [
+            "Otfried Cheong Professor at the School of Computing at KAIST from March 2005 until July 2022."
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://otfried.org/",
+            "capture_url": null,
+            "expected_sha256": "464d92b1e08270df021d2003fd6d59e3b87e53544d4f70beed5492adc616604f",
+            "actual_sha256": "464d92b1e08270df021d2003fd6d59e3b87e53544d4f70beed5492adc616604f",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 5467
+          }
+        }
+      ],
+      "reason": "The own personal page explicitly describes his KAIST-era research group and courses; no current other-school appointment appears in the original read.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://otfried.org/",
+          "capture_url": null,
+          "expected_sha256": "464d92b1e08270df021d2003fd6d59e3b87e53544d4f70beed5492adc616604f",
+          "actual_sha256": "464d92b1e08270df021d2003fd6d59e3b87e53544d4f70beed5492adc616604f",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 5467
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Sae-Young Chung",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://web.archive.org/web/20160729193748id_/http://itml.kaist.ac.kr:80/",
+      "census_names": [
+        "Sae-Young Chung",
+        "Chung, Sae-Young"
+      ],
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20160729193748id_/http://itml.kaist.ac.kr:80/",
+          "sha256": "5a22d2a0bfc7417d6608e4d98bb8fc272463713112bddd8b84e2c3cca5729813",
+          "quotes": [
+            "The Information Theory & Machine Learning Lab is directed by professor Sae-Young Chung",
+            "Information Theory & Machine Learning Lab, School of EE, KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "captures",
+            "url": "http://itml.kaist.ac.kr",
+            "capture_url": "https://web.archive.org/web/20160729193748id_/http://itml.kaist.ac.kr:80/",
+            "expected_sha256": "5a22d2a0bfc7417d6608e4d98bb8fc272463713112bddd8b84e2c3cca5729813",
+            "actual_sha256": "5a22d2a0bfc7417d6608e4d98bb8fc272463713112bddd8b84e2c3cca5729813",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 3226
+          }
+        }
+      ],
+      "reason": "The exact selected 2016 archive body independently matches the cited hash and names the PI and school.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "captures",
+          "url": "http://itml.kaist.ac.kr",
+          "capture_url": "https://web.archive.org/web/20160729193748id_/http://itml.kaist.ac.kr:80/",
+          "expected_sha256": "5a22d2a0bfc7417d6608e4d98bb8fc272463713112bddd8b84e2c3cca5729813",
+          "actual_sha256": "5a22d2a0bfc7417d6608e4d98bb8fc272463713112bddd8b84e2c3cca5729813",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 3226
+        }
+      ],
+      "supplemental_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "captures",
+          "url": "https://web.archive.org/web/20160729193748id_/http://itml.kaist.ac.kr:80/",
+          "capture_url": "https://web.archive.org/web/20160729193748id_/http://itml.kaist.ac.kr:80/",
+          "expected_sha256": "5a22d2a0bfc7417d6608e4d98bb8fc272463713112bddd8b84e2c3cca5729813",
+          "actual_sha256": "5a22d2a0bfc7417d6608e4d98bb8fc272463713112bddd8b84e2c3cca5729813",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 3226
+        }
+      ],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Sang-il Oum",
+      "verdict": "FAIL",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://sangil.dimag.kr/2026/hiring-2026/",
+      "census_names": [
+        "Sang-il Oum",
+        "Oum, Sang-il",
+        "Sang‐il Oum",
+        "Sang-Il Oum"
+      ],
+      "evidence": [
+        {
+          "url": "https://sangil.dimag.kr/2026/hiring-2026/",
+          "sha256": "5d57748ff34498ab27e0d152df6c7f2884ce536e2d5a944af53a9668b4c2c138",
+          "quotes": [
+            "DIMAG is located at the headquarters of IBS in Daejeon, South Korea",
+            "successful candidates may have the opportunity to teach at KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "https://sangil.dimag.kr/2026/hiring-2026/",
+            "capture_url": null,
+            "expected_sha256": "5d57748ff34498ab27e0d152df6c7f2884ce536e2d5a944af53a9668b4c2c138",
+            "actual_sha256": "5d57748ff34498ab27e0d152df6c7f2884ce536e2d5a944af53a9668b4c2c138",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 356868
+          }
+        }
+      ],
+      "reason": "The selected URL is a current IBS laboratory research-fellowship advertisement, with positions and contact at IBS and only optional teaching at KAIST. The saved author home profile likewise presents an IBS investigator. It is not a KAIST-era own lab/professor page.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://sangil.dimag.kr/2026/hiring-2026/",
+          "capture_url": null,
+          "expected_sha256": "5d57748ff34498ab27e0d152df6c7f2884ce536e2d5a944af53a9668b4c2c138",
+          "actual_sha256": "5d57748ff34498ab27e0d152df6c7f2884ce536e2d5a944af53a9668b4c2c138",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 356868
+        }
+      ],
+      "supplemental_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://dimag.ibs.re.kr/home/sangil/",
+          "capture_url": null,
+          "expected_sha256": "3e461cffa19c5d99caa0de39d8f0a53f41bbcc1995d3cdb0685c29f72f9eddf0",
+          "actual_sha256": "3e461cffa19c5d99caa0de39d8f0a53f41bbcc1995d3cdb0685c29f72f9eddf0",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 376120
+        }
+      ],
+      "corrected_lead_suggestions": [
+        "https://sangil.dimag.kr/profile/"
+      ],
+      "limitations": [
+        "The original selected recruitment page is judged here. The newly captured own /profile/ correction was separately read and hash-verified as a preparation followup; a fresh final audit must judge the changed register."
+      ],
+      "correction_followup": {
+        "url": "https://sangil.dimag.kr/profile/",
+        "sha256": "78725c4bb769de77947b6b0d570998510ae006224f239b350ffeb4862ec1af37",
+        "quotes": [
+          "Sep 2025 – : Adjunct Professor 겸직교수 , Department of Mathematical Sciences, KAIST",
+          "Jan 2008 – July 2024: Department of Mathematical Sciences, KAIST"
+        ],
+        "original_hash_verified": true,
+        "source_check": {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish6-1203.sqlite",
+          "table": "captures",
+          "url": "https://sangil.dimag.kr/profile/",
+          "capture_url": null,
+          "expected_sha256": "78725c4bb769de77947b6b0d570998510ae006224f239b350ffeb4862ec1af37",
+          "actual_sha256": "78725c4bb769de77947b6b0d570998510ae006224f239b350ffeb4862ec1af37",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 362905
+        },
+        "scope": "New original source independently read during full-class preparation. This is not a fresh final seeded audit verdict on the changed register."
+      }
+    },
+    {
+      "name": "Se-Young Yun",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://fbsqkd.github.io/",
+      "census_names": [
+        "Se-Young Yun"
+      ],
+      "evidence": [
+        {
+          "url": "https://fbsqkd.github.io/",
+          "sha256": "ad8dc7448667a81fe4116a319b800d1c4330b7339b21ea8dfbe6056f5b7b008f",
+          "quotes": [
+            "Hi. I'm Se-Young Yun",
+            "I'm an associate professor of Graduate School of AI at KAIST and the leader of OSI lab"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://fbsqkd.github.io/",
+            "capture_url": null,
+            "expected_sha256": "ad8dc7448667a81fe4116a319b800d1c4330b7339b21ea8dfbe6056f5b7b008f",
+            "actual_sha256": "ad8dc7448667a81fe4116a319b800d1c4330b7339b21ea8dfbe6056f5b7b008f",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 3799
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://fbsqkd.github.io/",
+          "capture_url": null,
+          "expected_sha256": "ad8dc7448667a81fe4116a319b800d1c4330b7339b21ea8dfbe6056f5b7b008f",
+          "actual_sha256": "ad8dc7448667a81fe4116a319b800d1c4330b7339b21ea8dfbe6056f5b7b008f",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 3799
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Seong-Ook Park",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "http://ma.kaist.ac.kr",
+      "census_names": [
+        "Seong-Ook Park",
+        "Seong‐Ook Park",
+        "Seong Ook Park",
+        "Seong-OoK Park"
+      ],
+      "evidence": [
+        {
+          "url": "http://ma.kaist.ac.kr",
+          "sha256": "a53a9f25ab4344cbe8a08425ec1320550932fa20503760561a1f807d8cdaca36",
+          "quotes": [
+            "KAIST 박성욱 교수님 연구실",
+            "Prof. Seong-Ook, Park elected as the 24th KIEES president"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "http://ma.kaist.ac.kr",
+            "capture_url": null,
+            "expected_sha256": "a53a9f25ab4344cbe8a08425ec1320550932fa20503760561a1f807d8cdaca36",
+            "actual_sha256": "a53a9f25ab4344cbe8a08425ec1320550932fa20503760561a1f807d8cdaca36",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 24166
+          }
+        }
+      ],
+      "reason": "The own MALAB homepage identifies the PI in Korean and Roman spelling and ties the laboratory to KAIST.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "http://ma.kaist.ac.kr",
+          "capture_url": null,
+          "expected_sha256": "a53a9f25ab4344cbe8a08425ec1320550932fa20503760561a1f807d8cdaca36",
+          "actual_sha256": "a53a9f25ab4344cbe8a08425ec1320550932fa20503760561a1f807d8cdaca36",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 24166
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "SeongHwan Cho",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://ccs.kaist.ac.kr/",
+      "census_names": [
+        "SeongHwan Cho",
+        "Seonghwan Cho",
+        "Seong-Hwan Cho"
+      ],
+      "evidence": [
+        {
+          "url": "https://ccs.kaist.ac.kr/people",
+          "sha256": "048b889d8441d497785e279ee6ebf2d5ce49a4bff4fa8599062ecdd29c67fcef",
+          "quotes": [
+            "Professor Prof. SeongHwan Cho",
+            "Assistant / Associate / Full Professor, KAIST, Daejeon, Korea."
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "https://ccs.kaist.ac.kr/people",
+            "capture_url": null,
+            "expected_sha256": "048b889d8441d497785e279ee6ebf2d5ce49a4bff4fa8599062ecdd29c67fcef",
+            "actual_sha256": "048b889d8441d497785e279ee6ebf2d5ce49a4bff4fa8599062ecdd29c67fcef",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 198287
+          }
+        }
+      ],
+      "reason": "The own linked people page and official school card explicitly identify SeongHwan Cho.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://ccs.kaist.ac.kr/",
+          "capture_url": null,
+          "expected_sha256": "fbdd69497cb2ec4e30682bc88696e7372c80ca5813acccef3b5319271135bf68",
+          "actual_sha256": "fbdd69497cb2ec4e30682bc88696e7372c80ca5813acccef3b5319271135bf68",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 221076
+        }
+      ],
+      "supplemental_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://ee.kaist.ac.kr/en/professor/12287/",
+          "capture_url": null,
+          "expected_sha256": "36ad0f1fa4a71b1f5b2b72b0648744455933c7f80b7d28152ca1d90d477bd542",
+          "actual_sha256": "36ad0f1fa4a71b1f5b2b72b0648744455933c7f80b7d28152ca1d90d477bd542",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 367200
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://ccs.kaist.ac.kr/people",
+          "capture_url": null,
+          "expected_sha256": "048b889d8441d497785e279ee6ebf2d5ce49a4bff4fa8599062ecdd29c67fcef",
+          "actual_sha256": "048b889d8441d497785e279ee6ebf2d5ce49a4bff4fa8599062ecdd29c67fcef",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 198287
+        }
+      ],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Seung-Tak Ryu",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://msicl.kaist.ac.kr/",
+      "census_names": [
+        "Seung-Tak Ryu",
+        "Ryu Seung-Tak",
+        "Seung‐Tak Ryu"
+      ],
+      "evidence": [
+        {
+          "url": "https://msicl.kaist.ac.kr/",
+          "sha256": "c67699cd8019140b905676c72042662f04eede15fd9f9e5bf1bc35a020532a74",
+          "quotes": [
+            "Prof . Seung-Tak Ryu Receives Ministerial Commendation",
+            "the KAIST Mixed-Signal Integrated Circuit Laboratory"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "https://msicl.kaist.ac.kr/",
+            "capture_url": null,
+            "expected_sha256": "c67699cd8019140b905676c72042662f04eede15fd9f9e5bf1bc35a020532a74",
+            "actual_sha256": "c67699cd8019140b905676c72042662f04eede15fd9f9e5bf1bc35a020532a74",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 315625
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://msicl.kaist.ac.kr/",
+          "capture_url": null,
+          "expected_sha256": "c67699cd8019140b905676c72042662f04eede15fd9f9e5bf1bc35a020532a74",
+          "actual_sha256": "c67699cd8019140b905676c72042662f04eede15fd9f9e5bf1bc35a020532a74",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 315625
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Seunghoon Hong",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://maga33.github.io/",
+      "census_names": [
+        "Seunghoon Hong",
+        "홍승훈"
+      ],
+      "evidence": [
+        {
+          "url": "https://maga33.github.io/",
+          "sha256": "db3bc6c9d31183c9c3b2e2d16901fa8a09aeede54f7f7c3d52aa6e5ccc463c4c",
+          "quotes": [
+            "Seunghoon Hong Associate Professor School of Computing, KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://maga33.github.io/",
+            "capture_url": null,
+            "expected_sha256": "db3bc6c9d31183c9c3b2e2d16901fa8a09aeede54f7f7c3d52aa6e5ccc463c4c",
+            "actual_sha256": "db3bc6c9d31183c9c3b2e2d16901fa8a09aeede54f7f7c3d52aa6e5ccc463c4c",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 89695
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://maga33.github.io/",
+          "capture_url": null,
+          "expected_sha256": "db3bc6c9d31183c9c3b2e2d16901fa8a09aeede54f7f7c3d52aa6e5ccc463c4c",
+          "actual_sha256": "db3bc6c9d31183c9c3b2e2d16901fa8a09aeede54f7f7c3d52aa6e5ccc463c4c",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 89695
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Seungryoul Maeng",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://web.archive.org/web/20190525032402id_/http://calab.kaist.ac.kr:8080/~maeng/",
+      "census_names": [
+        "Seungryoul Maeng",
+        "맹승렬"
+      ],
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20190525032402id_/http://calab.kaist.ac.kr:8080/~maeng/",
+          "sha256": "43afb8f17024c18bf72c819212e1708fb14c8a494624c150a4bbefd64d8b4345",
+          "quotes": [
+            "Seungryoul Maeng is a Professor in the Computer Science Department at KAIST."
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish-archives-1203.sqlite",
+            "table": "captures",
+            "url": "https://web.archive.org/web/20190525032402id_/http://calab.kaist.ac.kr:8080/~maeng/",
+            "capture_url": "https://web.archive.org/web/20190525032402id_/http://calab.kaist.ac.kr:8080/~maeng/",
+            "expected_sha256": "43afb8f17024c18bf72c819212e1708fb14c8a494624c150a4bbefd64d8b4345",
+            "actual_sha256": "43afb8f17024c18bf72c819212e1708fb14c8a494624c150a4bbefd64d8b4345",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 16656
+          }
+        }
+      ],
+      "reason": "The selected 2019 archive is the correct PI's own school-era personal page.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish-archives-1203.sqlite",
+          "table": "captures",
+          "url": "https://web.archive.org/web/20190525032402id_/http://calab.kaist.ac.kr:8080/~maeng/",
+          "capture_url": "https://web.archive.org/web/20190525032402id_/http://calab.kaist.ac.kr:8080/~maeng/",
+          "expected_sha256": "43afb8f17024c18bf72c819212e1708fb14c8a494624c150a4bbefd64d8b4345",
+          "actual_sha256": "43afb8f17024c18bf72c819212e1708fb14c8a494624c150a4bbefd64d8b4345",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 16656
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Seungwon Shin",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://nss.kaist.ac.kr/?page_id=29",
+      "census_names": [
+        "Seungwon Shin"
+      ],
+      "evidence": [
+        {
+          "url": "https://nss.kaist.ac.kr/?page_id=29",
+          "sha256": "dcd46de36418d7b4880b4e62dd26b192949af0428f1d96d61a59ca75f2e4c03a",
+          "quotes": [
+            "The Network and System Security (NSS) Laboratory, led by Prof. Seungwon Shin",
+            "KAIST · School of Electrical Engineering"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://nss.kaist.ac.kr/?page_id=29",
+            "capture_url": null,
+            "expected_sha256": "dcd46de36418d7b4880b4e62dd26b192949af0428f1d96d61a59ca75f2e4c03a",
+            "actual_sha256": "dcd46de36418d7b4880b4e62dd26b192949af0428f1d96d61a59ca75f2e4c03a",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 9303
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://nss.kaist.ac.kr/?page_id=29",
+          "capture_url": null,
+          "expected_sha256": "dcd46de36418d7b4880b4e62dd26b192949af0428f1d96d61a59ca75f2e4c03a",
+          "actual_sha256": "dcd46de36418d7b4880b4e62dd26b192949af0428f1d96d61a59ca75f2e4c03a",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 9303
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Shin Yoo",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://coinse.github.io",
+      "census_names": [
+        "Shin Yoo",
+        "유신"
+      ],
+      "evidence": [
+        {
+          "url": "https://coinse.github.io",
+          "sha256": "1c1890122513dde75532d879097e558c52d19771f2af0b1e6e19e44df50eecd7",
+          "quotes": [
+            "Computational Intelligence for Software Engineering Lab School of Computing, Korea Advanced Institute of Science and Technology",
+            "shin.yoo [at] kaist.ac.kr"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://coinse.github.io",
+            "capture_url": null,
+            "expected_sha256": "1c1890122513dde75532d879097e558c52d19771f2af0b1e6e19e44df50eecd7",
+            "actual_sha256": "1c1890122513dde75532d879097e558c52d19771f2af0b1e6e19e44df50eecd7",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 19615
+          }
+        }
+      ],
+      "reason": "The own COINSE homepage names the school and PI email; the independently read official KAIST card names 유신 and links this exact site.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://coinse.github.io",
+          "capture_url": null,
+          "expected_sha256": "1c1890122513dde75532d879097e558c52d19771f2af0b1e6e19e44df50eecd7",
+          "actual_sha256": "1c1890122513dde75532d879097e558c52d19771f2af0b1e6e19e44df50eecd7",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 19615
+        }
+      ],
+      "supplemental_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://cs.kaist.ac.kr/people/view?idx=516&kind=faculty",
+          "capture_url": null,
+          "expected_sha256": "6eefd973fc75ec5f4c234125d17890a6e30408ce47ef8aa9f895e2678cc34cf5",
+          "actual_sha256": "6eefd973fc75ec5f4c234125d17890a6e30408ce47ef8aa9f895e2678cc34cf5",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 99835
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://coinse.github.io/members",
+          "capture_url": null,
+          "expected_sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+          "actual_sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+          "raw_hash_ok": true,
+          "status": 301,
+          "raw_bytes": 162
+        }
+      ],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Si-Hyeon Lee",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://sites.google.com/view/kaist-infolab",
+      "census_names": [
+        "Si-Hyeon Lee",
+        "Lee, Si-Hyeon"
+      ],
+      "evidence": [
+        {
+          "url": "https://sites.google.com/view/kaist-infolab",
+          "sha256": "3b803556824c673e708cb28d5d13b4d47d3082f6c4b0bf37d8c5f15c11f6a281",
+          "quotes": [
+            "InfoLab is a research lab led by Prof. Si-Hyeon Lee in the School of Electrical Engineering, KAIST."
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "https://sites.google.com/view/kaist-infolab",
+            "capture_url": null,
+            "expected_sha256": "3b803556824c673e708cb28d5d13b4d47d3082f6c4b0bf37d8c5f15c11f6a281",
+            "actual_sha256": "3b803556824c673e708cb28d5d13b4d47d3082f6c4b0bf37d8c5f15c11f6a281",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 117765
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://sites.google.com/view/kaist-infolab",
+          "capture_url": null,
+          "expected_sha256": "3b803556824c673e708cb28d5d13b4d47d3082f6c4b0bf37d8c5f15c11f6a281",
+          "actual_sha256": "3b803556824c673e708cb28d5d13b4d47d3082f6c4b0bf37d8c5f15c11f6a281",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 117765
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Song Chong",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://songchong64.github.io/",
+      "census_names": [
+        "Song Chong",
+        "Chong, Song"
+      ],
+      "evidence": [
+        {
+          "url": "https://songchong64.github.io/",
+          "sha256": "be4767b2e2d0a9f756b04caaacfb97938eac92d4d33b4d3eb4b9028ae3a8808f",
+          "quotes": [
+            "Song Chong KAIST ICT Endowed Chair Professor Head, KAIST Kim Jaechul Graduate School of AI"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://songchong64.github.io/",
+            "capture_url": null,
+            "expected_sha256": "be4767b2e2d0a9f756b04caaacfb97938eac92d4d33b4d3eb4b9028ae3a8808f",
+            "actual_sha256": "be4767b2e2d0a9f756b04caaacfb97938eac92d4d33b4d3eb4b9028ae3a8808f",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 122215
+          }
+        }
+      ],
+      "reason": "The own personal page explicitly states current KAIST roles, separately labeling NYU as adjunct.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://songchong64.github.io/",
+          "capture_url": null,
+          "expected_sha256": "be4767b2e2d0a9f756b04caaacfb97938eac92d4d33b4d3eb4b9028ae3a8808f",
+          "actual_sha256": "be4767b2e2d0a9f756b04caaacfb97938eac92d4d33b4d3eb4b9028ae3a8808f",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 122215
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Songcheol Hong",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://weis.kaist.ac.kr/bbs/board.php?bo_table=sub2_1",
+      "census_names": [
+        "Songcheol Hong",
+        "SongCheol Hong"
+      ],
+      "evidence": [
+        {
+          "url": "https://weis.kaist.ac.kr/bbs/board.php?bo_table=sub2_1",
+          "sha256": "bcac16123cba5a722098ede3d12fe9bacbfb15304e6de281afb4265c489e57aa",
+          "quotes": [
+            "홍성철 Songcheol Hong",
+            "Wave Embedded Integrated Systems (WEIS) Lab., School of Electrical Engineeing, Korea Advanced Institute of Science and Technology (KAIST)"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://weis.kaist.ac.kr/bbs/board.php?bo_table=sub2_1",
+            "capture_url": null,
+            "expected_sha256": "bcac16123cba5a722098ede3d12fe9bacbfb15304e6de281afb4265c489e57aa",
+            "actual_sha256": "bcac16123cba5a722098ede3d12fe9bacbfb15304e6de281afb4265c489e57aa",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 20566
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://weis.kaist.ac.kr/bbs/board.php?bo_table=sub2_1",
+          "capture_url": null,
+          "expected_sha256": "bcac16123cba5a722098ede3d12fe9bacbfb15304e6de281afb4265c489e57aa",
+          "actual_sha256": "bcac16123cba5a722098ede3d12fe9bacbfb15304e6de281afb4265c489e57aa",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 20566
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "SooJean Han",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://acss.kaist.ac.kr/team/professor/",
+      "census_names": [
+        "SooJean Han",
+        "Han, SooJean"
+      ],
+      "evidence": [
+        {
+          "url": "https://acss.kaist.ac.kr/team/professor/",
+          "sha256": "bda1fa4f5ebfaa781a70db776a78361cf5697e2e162d36bb4b94b0ee1ff2d528",
+          "quotes": [
+            "Principal Investigator SooJean Han 한수진 · Assistant Professor, School of EE, KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://acss.kaist.ac.kr/team/professor/",
+            "capture_url": null,
+            "expected_sha256": "bda1fa4f5ebfaa781a70db776a78361cf5697e2e162d36bb4b94b0ee1ff2d528",
+            "actual_sha256": "bda1fa4f5ebfaa781a70db776a78361cf5697e2e162d36bb4b94b0ee1ff2d528",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 21540
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://acss.kaist.ac.kr/team/professor/",
+          "capture_url": null,
+          "expected_sha256": "bda1fa4f5ebfaa781a70db776a78361cf5697e2e162d36bb4b94b0ee1ff2d528",
+          "actual_sha256": "bda1fa4f5ebfaa781a70db776a78361cf5697e2e162d36bb4b94b0ee1ff2d528",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 21540
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Sooel Son",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://sites.google.com/site/ssonkaist/",
+      "census_names": [
+        "Sooel Son",
+        "손수엘"
+      ],
+      "evidence": [
+        {
+          "url": "https://sites.google.com/site/ssonkaist/",
+          "sha256": "3b955b261a3cf0c1ccc6d86c847ff5d803605f9e3257c90c1eb1b000af7ff748",
+          "quotes": [
+            "Sooel Son (손수엘) Associate Professor KAIST, School of Computing , Graduate School of Information Security"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "https://sites.google.com/site/ssonkaist/",
+            "capture_url": null,
+            "expected_sha256": "3b955b261a3cf0c1ccc6d86c847ff5d803605f9e3257c90c1eb1b000af7ff748",
+            "actual_sha256": "3b955b261a3cf0c1ccc6d86c847ff5d803605f9e3257c90c1eb1b000af7ff748",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 126638
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://sites.google.com/site/ssonkaist/",
+          "capture_url": null,
+          "expected_sha256": "3b955b261a3cf0c1ccc6d86c847ff5d803605f9e3257c90c1eb1b000af7ff748",
+          "actual_sha256": "3b955b261a3cf0c1ccc6d86c847ff5d803605f9e3257c90c1eb1b000af7ff748",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 126638
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Soon Joo Hyun",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://web.archive.org/web/20180205152411id_/http://idb.kaist.ac.kr:80/index.php?mid=page_Professor",
+      "census_names": [
+        "Soon Joo Hyun",
+        "현순주",
+        "Soon J. Hyun"
+      ],
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20180205152411id_/http://idb.kaist.ac.kr:80/index.php?mid=page_Professor",
+          "sha256": "29d5f13f2affe0534a995cd478a7cd37670ac96b0845f9817299de35c3920c28",
+          "quotes": [
+            "Soon Joo Hyun",
+            "2009.3-Present Professor, Korea Advanced Institute of Science and Technology"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish-archives-1203.sqlite",
+            "table": "captures",
+            "url": "https://web.archive.org/web/20180205152411id_/http://idb.kaist.ac.kr:80/index.php?mid=page_Professor",
+            "capture_url": "https://web.archive.org/web/20180205152411id_/http://idb.kaist.ac.kr:80/index.php?mid=page_Professor",
+            "expected_sha256": "29d5f13f2affe0534a995cd478a7cd37670ac96b0845f9817299de35c3920c28",
+            "actual_sha256": "29d5f13f2affe0534a995cd478a7cd37670ac96b0845f9817299de35c3920c28",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 39096
+          }
+        }
+      ],
+      "reason": "The selected 2018 archive identifies the correct own lab PI and KAIST-era appointment.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish-archives-1203.sqlite",
+          "table": "captures",
+          "url": "https://web.archive.org/web/20180205152411id_/http://idb.kaist.ac.kr:80/index.php?mid=page_Professor",
+          "capture_url": "https://web.archive.org/web/20180205152411id_/http://idb.kaist.ac.kr:80/index.php?mid=page_Professor",
+          "expected_sha256": "29d5f13f2affe0534a995cd478a7cd37670ac96b0845f9817299de35c3920c28",
+          "actual_sha256": "29d5f13f2affe0534a995cd478a7cd37670ac96b0845f9817299de35c3920c28",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 39096
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Soontae Kim",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://ecl.kaist.ac.kr/",
+      "census_names": [
+        "Soontae Kim",
+        "김순태"
+      ],
+      "evidence": [
+        {
+          "url": "https://ecl.kaist.ac.kr/",
+          "sha256": "f1987c0e247954a155383dc3ec36c34adadaf083c2f70d70019ccf05a2d4c1ba",
+          "quotes": [
+            "Soontae Kim",
+            "대전광역시 유성구 대학로 291 한국과학기술원"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://ecl.kaist.ac.kr/",
+            "capture_url": null,
+            "expected_sha256": "f1987c0e247954a155383dc3ec36c34adadaf083c2f70d70019ccf05a2d4c1ba",
+            "actual_sha256": "f1987c0e247954a155383dc3ec36c34adadaf083c2f70d70019ccf05a2d4c1ba",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 142369
+          }
+        }
+      ],
+      "reason": "The own ECL homepage contains Soontae Kim lab publications and the KAIST address. The original official card names 김순태 and links http://ecl.kaist.ac.kr, establishing ownership.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://ecl.kaist.ac.kr/",
+          "capture_url": null,
+          "expected_sha256": "f1987c0e247954a155383dc3ec36c34adadaf083c2f70d70019ccf05a2d4c1ba",
+          "actual_sha256": "f1987c0e247954a155383dc3ec36c34adadaf083c2f70d70019ccf05a2d4c1ba",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 142369
+        }
+      ],
+      "supplemental_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://cs.kaist.ac.kr/people/view?idx=375&kind=faculty",
+          "capture_url": null,
+          "expected_sha256": "aca75c1fab5373fd955a6c915941d54a9a953f95fe705541ea59eba7191eb64a",
+          "actual_sha256": "aca75c1fab5373fd955a6c915941d54a9a953f95fe705541ea59eba7191eb64a",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 99826
+        }
+      ],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Sukyoung Ryu",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://plrg.kaist.ac.kr/",
+      "census_names": [
+        "Sukyoung Ryu",
+        "류석영"
+      ],
+      "evidence": [
+        {
+          "url": "https://plrg.kaist.ac.kr/",
+          "sha256": "3066502a523e3288aaa0a057d8be989666d8227e79b08098f32e7800e2566f78",
+          "quotes": [
+            "PLRG is the Programming Language Research Group at KAIST School of Computing, led by Professor Sukyoung Ryu"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "js_render",
+            "url": "https://plrg.kaist.ac.kr/",
+            "capture_url": null,
+            "expected_sha256": "3066502a523e3288aaa0a057d8be989666d8227e79b08098f32e7800e2566f78",
+            "actual_sha256": "3066502a523e3288aaa0a057d8be989666d8227e79b08098f32e7800e2566f78",
+            "raw_hash_ok": true,
+            "status": "ok",
+            "raw_bytes": 8558,
+            "original_http": 200,
+            "original_raw_sha256": "796c26b4013d23957058dbee26b85e2fc5d79e7a0ceafe457eeb8a5673086589",
+            "original_raw_hash_ok": true
+          }
+        }
+      ],
+      "reason": "The settled own rendered lab page names the PI and school; both DOM and original HTTP response hashes match.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "js_render",
+          "url": "https://plrg.kaist.ac.kr/",
+          "capture_url": null,
+          "expected_sha256": "3066502a523e3288aaa0a057d8be989666d8227e79b08098f32e7800e2566f78",
+          "actual_sha256": "3066502a523e3288aaa0a057d8be989666d8227e79b08098f32e7800e2566f78",
+          "raw_hash_ok": true,
+          "status": "ok",
+          "raw_bytes": 8558,
+          "original_http": 200,
+          "original_raw_sha256": "796c26b4013d23957058dbee26b85e2fc5d79e7a0ceafe457eeb8a5673086589",
+          "original_raw_hash_ok": true
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Sung Hyon Myaeng",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://web.archive.org/web/20240620051831id_/http://ir.kaist.ac.kr/member/professor/",
+      "census_names": [
+        "Sung Hyon Myaeng",
+        "맹성현"
+      ],
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20240620051831id_/http://ir.kaist.ac.kr/member/professor/",
+          "sha256": "f3d83a54395a7af5107998e89f7da9b754d02490eecc1fa9182e70a0e85b5abc",
+          "quotes": [
+            "Prof. Sung-Hyon Myaeng",
+            "School of Computing, KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish-archives2-1203.sqlite",
+            "table": "captures",
+            "url": "https://web.archive.org/web/20240620051831id_/http://ir.kaist.ac.kr/member/professor/",
+            "capture_url": "https://web.archive.org/web/20240620051831id_/http://ir.kaist.ac.kr/member/professor/",
+            "expected_sha256": "f3d83a54395a7af5107998e89f7da9b754d02490eecc1fa9182e70a0e85b5abc",
+            "actual_sha256": "f3d83a54395a7af5107998e89f7da9b754d02490eecc1fa9182e70a0e85b5abc",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 18697
+          }
+        }
+      ],
+      "reason": "The selected 2024 archived own IR/NLP professor page identifies the correct PI and school.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish-archives2-1203.sqlite",
+          "table": "captures",
+          "url": "https://web.archive.org/web/20240620051831id_/http://ir.kaist.ac.kr/member/professor/",
+          "capture_url": "https://web.archive.org/web/20240620051831id_/http://ir.kaist.ac.kr/member/professor/",
+          "expected_sha256": "f3d83a54395a7af5107998e89f7da9b754d02490eecc1fa9182e70a0e85b5abc",
+          "actual_sha256": "f3d83a54395a7af5107998e89f7da9b754d02490eecc1fa9182e70a0e85b5abc",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 18697
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Sung Ju Hwang",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://www.mlai-kaist.com/people",
+      "census_names": [
+        "Sung Ju Hwang",
+        "황성주"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.mlai-kaist.com/people",
+          "sha256": "b3de5c0875bfd668202d01cb592996dbb7edc822ec4f52f0d1ddf0ac4d401590",
+          "quotes": [
+            "Professor Sung Ju Hwang",
+            "Sung Ju Hwang is an associate professor in the Graduate School of Artificial Intelligence and School of Computing at KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://www.mlai-kaist.com/people",
+            "capture_url": null,
+            "expected_sha256": "b3de5c0875bfd668202d01cb592996dbb7edc822ec4f52f0d1ddf0ac4d401590",
+            "actual_sha256": "b3de5c0875bfd668202d01cb592996dbb7edc822ec4f52f0d1ddf0ac4d401590",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 1129031
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://www.mlai-kaist.com/people",
+          "capture_url": null,
+          "expected_sha256": "b3de5c0875bfd668202d01cb592996dbb7edc822ec4f52f0d1ddf0ac4d401590",
+          "actual_sha256": "b3de5c0875bfd668202d01cb592996dbb7edc822ec4f52f0d1ddf0ac4d401590",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 1129031
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Sung-Eui Yoon",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "http://sglab.kaist.ac.kr/~sungeui/",
+      "census_names": [
+        "Sung-Eui Yoon",
+        "Sungeui Yoon",
+        "윤성의"
+      ],
+      "evidence": [
+        {
+          "url": "http://sglab.kaist.ac.kr/~sungeui/",
+          "sha256": "c72c6a24311b96ab3aab0462b106ba6f5d7e05675409f1508d7dda8678f4b43b",
+          "quotes": [
+            "Hi, I am Sung-Eui Yoon (윤성의), a professor at KAIST."
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "http://sglab.kaist.ac.kr/~sungeui/",
+            "capture_url": null,
+            "expected_sha256": "c72c6a24311b96ab3aab0462b106ba6f5d7e05675409f1508d7dda8678f4b43b",
+            "actual_sha256": "c72c6a24311b96ab3aab0462b106ba6f5d7e05675409f1508d7dda8678f4b43b",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 17806
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "http://sglab.kaist.ac.kr/~sungeui/",
+          "capture_url": null,
+          "expected_sha256": "c72c6a24311b96ab3aab0462b106ba6f5d7e05675409f1508d7dda8678f4b43b",
+          "actual_sha256": "c72c6a24311b96ab3aab0462b106ba6f5d7e05675409f1508d7dda8678f4b43b",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 17806
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Sung-Ju Lee",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://sites.google.com/site/wewantsj/",
+      "census_names": [
+        "Sung-Ju Lee",
+        "이성주"
+      ],
+      "evidence": [
+        {
+          "url": "https://sites.google.com/site/wewantsj/",
+          "sha256": "84569dd9515f8c487bd8e5e3b60df418ddd1c0a438020e77ea4f79235a4772d0",
+          "quotes": [
+            "Sung-Ju Lee, Ph.D. School of Electrical Engineering KAIST",
+            "he is a KAIST Endowed Chair Professor and leads the Mobile Intelligence & Interaction Lab"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "https://sites.google.com/site/wewantsj/",
+            "capture_url": null,
+            "expected_sha256": "84569dd9515f8c487bd8e5e3b60df418ddd1c0a438020e77ea4f79235a4772d0",
+            "actual_sha256": "84569dd9515f8c487bd8e5e3b60df418ddd1c0a438020e77ea4f79235a4772d0",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 120899
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://sites.google.com/site/wewantsj/",
+          "capture_url": null,
+          "expected_sha256": "84569dd9515f8c487bd8e5e3b60df418ddd1c0a438020e77ea4f79235a4772d0",
+          "actual_sha256": "84569dd9515f8c487bd8e5e3b60df418ddd1c0a438020e77ea4f79235a4772d0",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 120899
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Sunghee Choi",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://sites.google.com/view/kaist-gclab",
+      "census_names": [
+        "Sunghee Choi",
+        "최성희"
+      ],
+      "evidence": [
+        {
+          "url": "https://sites.google.com/view/kaist-gclab/members",
+          "sha256": "312a1952879e9cd7b2d144ba600b4d5159148c76e2b151b3e8025e5e36aa3b16",
+          "quotes": [
+            "Sunghee Choi Associate Professor, School of Computing, KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "https://sites.google.com/view/kaist-gclab/members",
+            "capture_url": null,
+            "expected_sha256": "312a1952879e9cd7b2d144ba600b4d5159148c76e2b151b3e8025e5e36aa3b16",
+            "actual_sha256": "312a1952879e9cd7b2d144ba600b4d5159148c76e2b151b3e8025e5e36aa3b16",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 134415
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://sites.google.com/view/kaist-gclab",
+          "capture_url": null,
+          "expected_sha256": "a1bef4fef96e5c706163cec105482c2484d590f812bb78f65e40d40893e78a0d",
+          "actual_sha256": "a1bef4fef96e5c706163cec105482c2484d590f812bb78f65e40d40893e78a0d",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 137184
+        }
+      ],
+      "supplemental_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://cs.kaist.ac.kr/people/view?idx=31&kind=faculty",
+          "capture_url": null,
+          "expected_sha256": "341974790ce1aa8732e8c2fe8010dbe77bbb5045fe7760f3bd92e1cb1d2a0199",
+          "actual_sha256": "341974790ce1aa8732e8c2fe8010dbe77bbb5045fe7760f3bd92e1cb1d2a0199",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 99375
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://sites.google.com/view/kaist-gclab/members",
+          "capture_url": null,
+          "expected_sha256": "312a1952879e9cd7b2d144ba600b4d5159148c76e2b151b3e8025e5e36aa3b16",
+          "actual_sha256": "312a1952879e9cd7b2d144ba600b4d5159148c76e2b151b3e8025e5e36aa3b16",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 134415
+        }
+      ],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Sungho Jo",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "http://nmail.kaist.ac.kr/wordpress/",
+      "census_names": [
+        "Sungho Jo",
+        "조성호"
+      ],
+      "evidence": [
+        {
+          "url": "http://nmail.kaist.ac.kr/wordpress/",
+          "sha256": "8a265d1e47e3285bf5ead6988f054860e14cacacba625eb3b696430b37db5fc4",
+          "quotes": [
+            "Sungho Jo, KAIST Computer Science (조성호 교수, 카이스트 전산학부)"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "http://nmail.kaist.ac.kr/wordpress/",
+            "capture_url": null,
+            "expected_sha256": "8a265d1e47e3285bf5ead6988f054860e14cacacba625eb3b696430b37db5fc4",
+            "actual_sha256": "8a265d1e47e3285bf5ead6988f054860e14cacacba625eb3b696430b37db5fc4",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 126676
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "http://nmail.kaist.ac.kr/wordpress/",
+          "capture_url": null,
+          "expected_sha256": "8a265d1e47e3285bf5ead6988f054860e14cacacba625eb3b696430b37db5fc4",
+          "actual_sha256": "8a265d1e47e3285bf5ead6988f054860e14cacacba625eb3b696430b37db5fc4",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 126676
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Sungjin Ahn",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://mlml.kaist.ac.kr/sungjinahn",
+      "census_names": [
+        "Sungjin Ahn",
+        "안성진"
+      ],
+      "evidence": [
+        {
+          "url": "https://mlml.kaist.ac.kr/sungjinahn",
+          "sha256": "088fad3b138272bca124e519fdb6787c84c957a74e0eafbdd7f83407a334e4bf",
+          "quotes": [
+            "Sungjin Ahn KAIST Associate Professor",
+            "I am currently an Associate Professor in the Department of AI Computing and the School of Computing at KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://mlml.kaist.ac.kr/sungjinahn",
+            "capture_url": null,
+            "expected_sha256": "088fad3b138272bca124e519fdb6787c84c957a74e0eafbdd7f83407a334e4bf",
+            "actual_sha256": "088fad3b138272bca124e519fdb6787c84c957a74e0eafbdd7f83407a334e4bf",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 194875
+          }
+        }
+      ],
+      "reason": "The own personal page explicitly retains KAIST despite separately listing a joint NYU appointment and prior Rutgers role.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://mlml.kaist.ac.kr/sungjinahn",
+          "capture_url": null,
+          "expected_sha256": "088fad3b138272bca124e519fdb6787c84c957a74e0eafbdd7f83407a334e4bf",
+          "actual_sha256": "088fad3b138272bca124e519fdb6787c84c957a74e0eafbdd7f83407a334e4bf",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 194875
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Sungwon Kang",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://web.archive.org/web/20191229171553id_/http://salab.kaist.ac.kr:80/members/prof",
+      "census_names": [
+        "Sungwon Kang",
+        "강성원"
+      ],
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20191229171553id_/http://salab.kaist.ac.kr:80/members/prof",
+          "sha256": "12a8bd9e31f99dc8ee4d46556f8b72f99c9eb8539ed7a5d71b7394aab90d8df5",
+          "quotes": [
+            "Sungwon Kang Associate Professor, School of Computing, KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "captures",
+            "url": "http://salab.kaist.ac.kr/members/prof",
+            "capture_url": "https://web.archive.org/web/20191229171553id_/http://salab.kaist.ac.kr:80/members/prof",
+            "expected_sha256": "12a8bd9e31f99dc8ee4d46556f8b72f99c9eb8539ed7a5d71b7394aab90d8df5",
+            "actual_sha256": "12a8bd9e31f99dc8ee4d46556f8b72f99c9eb8539ed7a5d71b7394aab90d8df5",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 7244
+          }
+        }
+      ],
+      "reason": "The selected 2019 archive body independently matches the cited hash and correct own professor identity.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "captures",
+          "url": "http://salab.kaist.ac.kr/members/prof",
+          "capture_url": "https://web.archive.org/web/20191229171553id_/http://salab.kaist.ac.kr:80/members/prof",
+          "expected_sha256": "12a8bd9e31f99dc8ee4d46556f8b72f99c9eb8539ed7a5d71b7394aab90d8df5",
+          "actual_sha256": "12a8bd9e31f99dc8ee4d46556f8b72f99c9eb8539ed7a5d71b7394aab90d8df5",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 7244
+        }
+      ],
+      "supplemental_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "captures",
+          "url": "https://web.archive.org/web/20191229171553id_/http://salab.kaist.ac.kr:80/members/prof",
+          "capture_url": "https://web.archive.org/web/20191229171553id_/http://salab.kaist.ac.kr:80/members/prof",
+          "expected_sha256": "12a8bd9e31f99dc8ee4d46556f8b72f99c9eb8539ed7a5d71b7394aab90d8df5",
+          "actual_sha256": "12a8bd9e31f99dc8ee4d46556f8b72f99c9eb8539ed7a5d71b7394aab90d8df5",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 7244
+        }
+      ],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Tae-Kyun Kim",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://sites.google.com/view/tkkim/",
+      "census_names": [
+        "Tae-Kyun Kim",
+        "김태균"
+      ],
+      "evidence": [
+        {
+          "url": "https://sites.google.com/view/tkkim/",
+          "sha256": "681fe8baeaa9c63ddec12219595391ee05cd7fb349d135a32a4c36bc40379bef",
+          "quotes": [
+            "Tae-Kyun (T-K) Kim, PhD Professor School of Computing, KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "https://sites.google.com/view/tkkim/",
+            "capture_url": null,
+            "expected_sha256": "681fe8baeaa9c63ddec12219595391ee05cd7fb349d135a32a4c36bc40379bef",
+            "actual_sha256": "681fe8baeaa9c63ddec12219595391ee05cd7fb349d135a32a4c36bc40379bef",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 148179
+          }
+        }
+      ],
+      "reason": "The own homepage explicitly names the current KAIST role; Imperial employment is separately dated.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://sites.google.com/view/tkkim/",
+          "capture_url": null,
+          "expected_sha256": "681fe8baeaa9c63ddec12219595391ee05cd7fb349d135a32a4c36bc40379bef",
+          "actual_sha256": "681fe8baeaa9c63ddec12219595391ee05cd7fb349d135a32a4c36bc40379bef",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 148179
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Taisook Han",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://web.archive.org/web/20180416193208id_/http://plus.kaist.ac.kr:80/~han/",
+      "census_names": [
+        "Taisook Han",
+        "한태숙"
+      ],
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20180416193208id_/http://plus.kaist.ac.kr:80/~han/",
+          "sha256": "eeb2da756b5d2d80e79be3a91e1408c3b9a083bdf32b939f3115288499595ad3",
+          "quotes": [
+            "Taisook Han KAIST Department of Computer Science"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "captures",
+            "url": "http://plus.kaist.ac.kr/~han/",
+            "capture_url": "https://web.archive.org/web/20180416193208id_/http://plus.kaist.ac.kr:80/~han/",
+            "expected_sha256": "eeb2da756b5d2d80e79be3a91e1408c3b9a083bdf32b939f3115288499595ad3",
+            "actual_sha256": "eeb2da756b5d2d80e79be3a91e1408c3b9a083bdf32b939f3115288499595ad3",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 68905
+          }
+        }
+      ],
+      "reason": "The exact selected 2018 archive body independently matches the cited hash and names the PI and school.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "captures",
+          "url": "http://plus.kaist.ac.kr/~han/",
+          "capture_url": "https://web.archive.org/web/20180416193208id_/http://plus.kaist.ac.kr:80/~han/",
+          "expected_sha256": "eeb2da756b5d2d80e79be3a91e1408c3b9a083bdf32b939f3115288499595ad3",
+          "actual_sha256": "eeb2da756b5d2d80e79be3a91e1408c3b9a083bdf32b939f3115288499595ad3",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 68905
+        }
+      ],
+      "supplemental_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "captures",
+          "url": "https://web.archive.org/web/20180416193208id_/http://plus.kaist.ac.kr:80/~han/",
+          "capture_url": "https://web.archive.org/web/20180416193208id_/http://plus.kaist.ac.kr:80/~han/",
+          "expected_sha256": "eeb2da756b5d2d80e79be3a91e1408c3b9a083bdf32b939f3115288499595ad3",
+          "actual_sha256": "eeb2da756b5d2d80e79be3a91e1408c3b9a083bdf32b939f3115288499595ad3",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 68905
+        }
+      ],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Tak Yeon Lee",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://takyeonlee.com",
+      "census_names": [
+        "Tak Yeon Lee",
+        "Lee, Tak Yeon",
+        "Lee, Tak, Yeon"
+      ],
+      "evidence": [
+        {
+          "url": "https://takyeonlee.com",
+          "sha256": "668700761bc25fa4b347cf265348fc5744cd95b69f5f95bfed59988f7a0e3ee9",
+          "quotes": [
+            "Tak Yeon (first) Lee (last) is an assistant professor of Industrial Design department at KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://takyeonlee.com",
+            "capture_url": null,
+            "expected_sha256": "668700761bc25fa4b347cf265348fc5744cd95b69f5f95bfed59988f7a0e3ee9",
+            "actual_sha256": "668700761bc25fa4b347cf265348fc5744cd95b69f5f95bfed59988f7a0e3ee9",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 3618
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://takyeonlee.com",
+          "capture_url": null,
+          "expected_sha256": "668700761bc25fa4b347cf265348fc5744cd95b69f5f95bfed59988f7a0e3ee9",
+          "actual_sha256": "668700761bc25fa4b347cf265348fc5744cd95b69f5f95bfed59988f7a0e3ee9",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 3618
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Tek-Jin Nam",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://tekjinnam.com/",
+      "census_names": [
+        "Tek-Jin Nam"
+      ],
+      "evidence": [
+        {
+          "url": "https://tekjinnam.com/",
+          "sha256": "02acdd247d2bb57e8aa8bec2dc02214cb9ab0f3c61883479323ced690fd31acc",
+          "quotes": [
+            "Hello, I'm Tek-Jin Nam Professor at the Department of Industrial Design, KAIST, and Director of the CIDR"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "js_render",
+            "url": "https://tekjinnam.com/",
+            "capture_url": null,
+            "expected_sha256": "02acdd247d2bb57e8aa8bec2dc02214cb9ab0f3c61883479323ced690fd31acc",
+            "actual_sha256": "02acdd247d2bb57e8aa8bec2dc02214cb9ab0f3c61883479323ced690fd31acc",
+            "raw_hash_ok": true,
+            "status": "ok",
+            "raw_bytes": 28957,
+            "original_http": 200,
+            "original_raw_sha256": "4b2a6ad15a8280335924f17e882386fdfe4d8c84a639680f5848d6994d469488",
+            "original_raw_hash_ok": true
+          }
+        }
+      ],
+      "reason": "The settled rendered own personal page names the PI, lab and school; original HTTP and DOM hashes match.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "js_render",
+          "url": "https://tekjinnam.com/",
+          "capture_url": null,
+          "expected_sha256": "02acdd247d2bb57e8aa8bec2dc02214cb9ab0f3c61883479323ced690fd31acc",
+          "actual_sha256": "02acdd247d2bb57e8aa8bec2dc02214cb9ab0f3c61883479323ced690fd31acc",
+          "raw_hash_ok": true,
+          "status": "ok",
+          "raw_bytes": 28957,
+          "original_http": 200,
+          "original_raw_sha256": "4b2a6ad15a8280335924f17e882386fdfe4d8c84a639680f5848d6994d469488",
+          "original_raw_hash_ok": true
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Wanyeong Jung",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://seed.kaist.ac.kr",
+      "census_names": [
+        "Wanyeong Jung",
+        "Wan Yeong Jung",
+        "Jung, Wanyeong"
+      ],
+      "evidence": [
+        {
+          "url": "https://seed.kaist.ac.kr/people/professor/",
+          "sha256": "da42868322049ea9dc20ddfcd8cec6899a556836f13e383c4aed8a46fc106cd5",
+          "quotes": [
+            "Wanyeong Jung Associate Professor , School of Electrical Engineering and Department of AI Systems , KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "https://seed.kaist.ac.kr/people/professor/",
+            "capture_url": null,
+            "expected_sha256": "da42868322049ea9dc20ddfcd8cec6899a556836f13e383c4aed8a46fc106cd5",
+            "actual_sha256": "da42868322049ea9dc20ddfcd8cec6899a556836f13e383c4aed8a46fc106cd5",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 12486
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://seed.kaist.ac.kr",
+          "capture_url": null,
+          "expected_sha256": "6767ab7ca785d828be45acdc300b4a6b5356fd58abd692d1676f0aa02d2db8a7",
+          "actual_sha256": "6767ab7ca785d828be45acdc300b4a6b5356fd58abd692d1676f0aa02d2db8a7",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 12015
+        }
+      ],
+      "supplemental_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://ee.kaist.ac.kr/en/professor/16847/",
+          "capture_url": null,
+          "expected_sha256": "69480a41d39ea32b98d557bad5e03d1ea6a08c4b6af0554871d4d25c328f59e3",
+          "actual_sha256": "69480a41d39ea32b98d557bad5e03d1ea6a08c4b6af0554871d4d25c328f59e3",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 367771
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://seed.kaist.ac.kr/people/professor/",
+          "capture_url": null,
+          "expected_sha256": "da42868322049ea9dc20ddfcd8cec6899a556836f13e383c4aed8a46fc106cd5",
+          "actual_sha256": "da42868322049ea9dc20ddfcd8cec6899a556836f13e383c4aed8a46fc106cd5",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 12486
+        }
+      ],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Yongdae Kim",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "http://syssec.kaist.ac.kr/~yongdaek",
+      "census_names": [
+        "Yongdae Kim"
+      ],
+      "evidence": [
+        {
+          "url": "http://syssec.kaist.ac.kr/~yongdaek",
+          "sha256": "91792e77d9fdfc5d4646babe6ff8b23194c3dae02990764d5c680dea4659fa7c",
+          "quotes": [
+            "Yongdae Kim (IEEE Fellow) is a Professor in the Department of Electrical Engineering and the Graduate School of Information Security at KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "http://syssec.kaist.ac.kr/~yongdaek",
+            "capture_url": null,
+            "expected_sha256": "91792e77d9fdfc5d4646babe6ff8b23194c3dae02990764d5c680dea4659fa7c",
+            "actual_sha256": "91792e77d9fdfc5d4646babe6ff8b23194c3dae02990764d5c680dea4659fa7c",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 129163
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "http://syssec.kaist.ac.kr/~yongdaek",
+          "capture_url": null,
+          "expected_sha256": "91792e77d9fdfc5d4646babe6ff8b23194c3dae02990764d5c680dea4659fa7c",
+          "actual_sha256": "91792e77d9fdfc5d4646babe6ff8b23194c3dae02990764d5c680dea4659fa7c",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 129163
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Youn-kyung Lim",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://cixd.kaist.ac.kr/%EB%B3%B5%EC%A0%9C-people",
+      "census_names": [
+        "Youn-kyung Lim",
+        "Youn-Kyung Lim",
+        "Lim, Youn-kyung"
+      ],
+      "evidence": [
+        {
+          "url": "https://cixd.kaist.ac.kr/%EB%B3%B5%EC%A0%9C-people",
+          "sha256": "e0a2b62f16429a5bde13b89eb6a8f19dd966d9cf3fc667c06703b738b5d1cda9",
+          "quotes": [
+            "Professor Youn-kyung Lim younlim@kaist.ac.kr",
+            "CIxD Lab is a research lab part of the Industrial Design department at KAIST."
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/codex-kaist-websites-1203.sqlite",
+            "table": "captures",
+            "url": "https://cixd.kaist.ac.kr/%EB%B3%B5%EC%A0%9C-people",
+            "capture_url": null,
+            "expected_sha256": "e0a2b62f16429a5bde13b89eb6a8f19dd966d9cf3fc667c06703b738b5d1cda9",
+            "actual_sha256": "e0a2b62f16429a5bde13b89eb6a8f19dd966d9cf3fc667c06703b738b5d1cda9",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 851819
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/codex-kaist-websites-1203.sqlite",
+          "table": "captures",
+          "url": "https://cixd.kaist.ac.kr/%EB%B3%B5%EC%A0%9C-people",
+          "capture_url": null,
+          "expected_sha256": "e0a2b62f16429a5bde13b89eb6a8f19dd966d9cf3fc667c06703b738b5d1cda9",
+          "actual_sha256": "e0a2b62f16429a5bde13b89eb6a8f19dd966d9cf3fc667c06703b738b5d1cda9",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 851819
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Young Hee Lee",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://web.archive.org/web/20160809132503id_/http://comnet.kaist.ac.kr/professor",
+      "census_names": [
+        "Young Hee Lee",
+        "이영희"
+      ],
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20160809132503id_/http://comnet.kaist.ac.kr/professor",
+          "sha256": "a8b8be6b724f55c663525915fd237a7e72e83dda136bd30f32b362b6500619ed",
+          "quotes": [
+            "Young-Hee Lee Title: Professor, Computer Science Department, Korea Advanced Institue of Science and Technology (KAIST)"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish-archives-1203.sqlite",
+            "table": "captures",
+            "url": "https://web.archive.org/web/20160809132503id_/http://comnet.kaist.ac.kr/professor",
+            "capture_url": "https://web.archive.org/web/20160809132503id_/http://comnet.kaist.ac.kr/professor",
+            "expected_sha256": "a8b8be6b724f55c663525915fd237a7e72e83dda136bd30f32b362b6500619ed",
+            "actual_sha256": "a8b8be6b724f55c663525915fd237a7e72e83dda136bd30f32b362b6500619ed",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 15749
+          }
+        }
+      ],
+      "reason": "The selected 2016 archived own professor page names Young-Hee Lee and his KAIST role.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish-archives-1203.sqlite",
+          "table": "captures",
+          "url": "https://web.archive.org/web/20160809132503id_/http://comnet.kaist.ac.kr/professor",
+          "capture_url": "https://web.archive.org/web/20160809132503id_/http://comnet.kaist.ac.kr/professor",
+          "expected_sha256": "a8b8be6b724f55c663525915fd237a7e72e83dda136bd30f32b362b6500619ed",
+          "actual_sha256": "a8b8be6b724f55c663525915fd237a7e72e83dda136bd30f32b362b6500619ed",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 15749
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Youngchul Sung",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://sites.google.com/view/sisrelkaist",
+      "census_names": [
+        "Youngchul Sung",
+        "Sung, Youngchul"
+      ],
+      "evidence": [
+        {
+          "url": "https://sites.google.com/view/sisrelkaist",
+          "sha256": "2eb603c0be093163dbf55364e5218a81f35503254066bf5066174f20fa7971a6",
+          "quotes": [
+            "is headed by Professor Youngchul Sung",
+            "School of Electrical Engineering and Graduate School of AI at Korea Advanced Institute of Science and Technology (KAIST)"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "https://sites.google.com/view/sisrelkaist",
+            "capture_url": null,
+            "expected_sha256": "2eb603c0be093163dbf55364e5218a81f35503254066bf5066174f20fa7971a6",
+            "actual_sha256": "2eb603c0be093163dbf55364e5218a81f35503254066bf5066174f20fa7971a6",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 141469
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://sites.google.com/view/sisrelkaist",
+          "capture_url": null,
+          "expected_sha256": "2eb603c0be093163dbf55364e5218a81f35503254066bf5066174f20fa7971a6",
+          "actual_sha256": "2eb603c0be093163dbf55364e5218a81f35503254066bf5066174f20fa7971a6",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 141469
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Youngsoo Shin",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://dtlab.kaist.ac.kr/team/professor",
+      "census_names": [
+        "Youngsoo Shin",
+        "Youngsoo SHIN"
+      ],
+      "evidence": [
+        {
+          "url": "https://dtlab.kaist.ac.kr/team/professor",
+          "sha256": "76dd70085cb45b3fb883853bf7f82abe9abe020288b829259f5e677ed4a0be8a",
+          "quotes": [
+            "Youngsoo Shin (신영수) Professor, School of EE, KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://dtlab.kaist.ac.kr/team/professor",
+            "capture_url": null,
+            "expected_sha256": "76dd70085cb45b3fb883853bf7f82abe9abe020288b829259f5e677ed4a0be8a",
+            "actual_sha256": "76dd70085cb45b3fb883853bf7f82abe9abe020288b829259f5e677ed4a0be8a",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 56858
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://dtlab.kaist.ac.kr/team/professor",
+          "capture_url": null,
+          "expected_sha256": "76dd70085cb45b3fb883853bf7f82abe9abe020288b829259f5e677ed4a0be8a",
+          "actual_sha256": "76dd70085cb45b3fb883853bf7f82abe9abe020288b829259f5e677ed4a0be8a",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 56858
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "Yung Yi",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://yung-web.github.io/home/",
+      "census_names": [
+        "Yung Yi",
+        "Yi, Yung"
+      ],
+      "evidence": [
+        {
+          "url": "https://yung-web.github.io/home/",
+          "sha256": "3ae8d738feb024458dd4d1b32691ca13b6e7e7efc6985a883c1d5ad3d80ab3b4",
+          "quotes": [
+            "Yung Yi KAIST Chair Professor, Electrical Engineering , KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/codex-kaist-websites-1203.sqlite",
+            "table": "captures",
+            "url": "https://yung-web.github.io/home/",
+            "capture_url": null,
+            "expected_sha256": "3ae8d738feb024458dd4d1b32691ca13b6e7e7efc6985a883c1d5ad3d80ab3b4",
+            "actual_sha256": "3ae8d738feb024458dd4d1b32691ca13b6e7e7efc6985a883c1d5ad3d80ab3b4",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 83206
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/codex-kaist-websites-1203.sqlite",
+          "table": "captures",
+          "url": "https://yung-web.github.io/home/",
+          "capture_url": null,
+          "expected_sha256": "3ae8d738feb024458dd4d1b32691ca13b6e7e7efc6985a883c1d5ad3d80ab3b4",
+          "actual_sha256": "3ae8d738feb024458dd4d1b32691ca13b6e7e7efc6985a883c1d5ad3d80ab3b4",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 83206
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "김경민",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://ldis.kaist.ac.kr",
+      "census_names": [
+        "김경민",
+        "Kyoungmin Kim"
+      ],
+      "evidence": [
+        {
+          "url": "https://ldis.kaist.ac.kr",
+          "sha256": "59073ef83a09df371c1f5e845a88e13ef4acb0d8b85c2a0c045b907080daf625",
+          "quotes": [
+            "KAIST 전산학부 김경민 교수 연구실 (Prof. Kyoungmin Kim, School of Computing, KAIST)"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://ldis.kaist.ac.kr",
+            "capture_url": null,
+            "expected_sha256": "59073ef83a09df371c1f5e845a88e13ef4acb0d8b85c2a0c045b907080daf625",
+            "actual_sha256": "59073ef83a09df371c1f5e845a88e13ef4acb0d8b85c2a0c045b907080daf625",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 43144
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://ldis.kaist.ac.kr",
+          "capture_url": null,
+          "expected_sha256": "59073ef83a09df371c1f5e845a88e13ef4acb0d8b85c2a0c045b907080daf625",
+          "actual_sha256": "59073ef83a09df371c1f5e845a88e13ef4acb0d8b85c2a0c045b907080daf625",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 43144
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "김우준",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://airs.kaist.ac.kr/",
+      "census_names": [
+        "김우준",
+        "Woojun Kim"
+      ],
+      "evidence": [
+        {
+          "url": "https://airs.kaist.ac.kr/",
+          "sha256": "716a19132bf8280a5b1392149c537e51cde4d12fd5bac4fc84fabacbae122f56",
+          "quotes": [
+            "AIRS ) Lab at KAIST, led by Prof. Woojun Kim"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://airs.kaist.ac.kr/",
+            "capture_url": null,
+            "expected_sha256": "716a19132bf8280a5b1392149c537e51cde4d12fd5bac4fc84fabacbae122f56",
+            "actual_sha256": "716a19132bf8280a5b1392149c537e51cde4d12fd5bac4fc84fabacbae122f56",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 20788
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://airs.kaist.ac.kr/",
+          "capture_url": null,
+          "expected_sha256": "716a19132bf8280a5b1392149c537e51cde4d12fd5bac4fc84fabacbae122f56",
+          "actual_sha256": "716a19132bf8280a5b1392149c537e51cde4d12fd5bac4fc84fabacbae122f56",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 20788
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "김우창",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://felab.kaist.ac.kr/team.html",
+      "census_names": [
+        "김우창",
+        "Woo Chang Kim"
+      ],
+      "evidence": [
+        {
+          "url": "https://felab.kaist.ac.kr/team.html",
+          "sha256": "76059f4910dc2b549e577ebd5351de73e1e26ba5900bee25a147c705793ae3af",
+          "quotes": [
+            "Professor Woo Chang Kim (김우창)",
+            "Professor, Industrial and Systems Engineering Department, KAIST, 2009 to Present"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://felab.kaist.ac.kr/team.html",
+            "capture_url": null,
+            "expected_sha256": "76059f4910dc2b549e577ebd5351de73e1e26ba5900bee25a147c705793ae3af",
+            "actual_sha256": "76059f4910dc2b549e577ebd5351de73e1e26ba5900bee25a147c705793ae3af",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 11696
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://felab.kaist.ac.kr/team.html",
+          "capture_url": null,
+          "expected_sha256": "76059f4910dc2b549e577ebd5351de73e1e26ba5900bee25a147c705793ae3af",
+          "actual_sha256": "76059f4910dc2b549e577ebd5351de73e1e26ba5900bee25a147c705793ae3af",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 11696
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "김일문",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://ilmunk.github.io/",
+      "census_names": [
+        "김일문",
+        "Ilmun Kim"
+      ],
+      "evidence": [
+        {
+          "url": "https://ilmunk.github.io/",
+          "sha256": "0b16f12b4c1ec61ac4e6174dad8e39925e761ee9a4c85763fad2917793c24b48",
+          "quotes": [
+            "Ilmun Kim Associate Professor Department of Mathematical Sciences Korea Advanced Institute of Science & Technology (KAIST)"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://ilmunk.github.io/",
+            "capture_url": null,
+            "expected_sha256": "0b16f12b4c1ec61ac4e6174dad8e39925e761ee9a4c85763fad2917793c24b48",
+            "actual_sha256": "0b16f12b4c1ec61ac4e6174dad8e39925e761ee9a4c85763fad2917793c24b48",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 3335
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://ilmunk.github.io/",
+          "capture_url": null,
+          "expected_sha256": "0b16f12b4c1ec61ac4e6174dad8e39925e761ee9a4c85763fad2917793c24b48",
+          "actual_sha256": "0b16f12b4c1ec61ac4e6174dad8e39925e761ee9a4c85763fad2917793c24b48",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 3335
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "김재홍",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://concrete.kaist.ac.kr/members",
+      "census_names": [
+        "김재홍",
+        "Jae Hong Kim"
+      ],
+      "evidence": [
+        {
+          "url": "https://concrete.kaist.ac.kr/members",
+          "sha256": "f6d4f3b142e711bf28b20f883d8f58caff1937ea8425e2555ad0d73af75e3c07",
+          "quotes": [
+            "Principal investigator Jae Hong Kim, PhD, Associate Professor",
+            "jae.kim@kaist.ac.kr"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://concrete.kaist.ac.kr/members",
+            "capture_url": null,
+            "expected_sha256": "f6d4f3b142e711bf28b20f883d8f58caff1937ea8425e2555ad0d73af75e3c07",
+            "actual_sha256": "f6d4f3b142e711bf28b20f883d8f58caff1937ea8425e2555ad0d73af75e3c07",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 153654
+          }
+        }
+      ],
+      "reason": "The own concrete.kaist group page names the canonical census alias Jae Hong Kim as PI and lists KAIST member emails and thesis affiliations.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://concrete.kaist.ac.kr/members",
+          "capture_url": null,
+          "expected_sha256": "f6d4f3b142e711bf28b20f883d8f58caff1937ea8425e2555ad0d73af75e3c07",
+          "actual_sha256": "f6d4f3b142e711bf28b20f883d8f58caff1937ea8425e2555ad0d73af75e3c07",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 153654
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "김준형",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://sites.google.com/site/junhyungkimcv",
+      "census_names": [
+        "김준형",
+        "Jun Hyung Kim"
+      ],
+      "evidence": [
+        {
+          "url": "https://sites.google.com/site/junhyungkimcv",
+          "sha256": "07fb4a8f751adde7bbf04bb76e7ca3e92a95d54c4375b37f62667cceea2db3e1",
+          "quotes": [
+            "Jun Hyung Kim / 김준형 / 金濬熒",
+            "I am an assistant professor of Economics at the School of Digital Humanities and Computational Social Sciences at Korea Advanced Institute of Science and Technology"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://sites.google.com/site/junhyungkimcv",
+            "capture_url": null,
+            "expected_sha256": "07fb4a8f751adde7bbf04bb76e7ca3e92a95d54c4375b37f62667cceea2db3e1",
+            "actual_sha256": "07fb4a8f751adde7bbf04bb76e7ca3e92a95d54c4375b37f62667cceea2db3e1",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 236328
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://sites.google.com/site/junhyungkimcv",
+          "capture_url": null,
+          "expected_sha256": "07fb4a8f751adde7bbf04bb76e7ca3e92a95d54c4375b37f62667cceea2db3e1",
+          "actual_sha256": "07fb4a8f751adde7bbf04bb76e7ca3e92a95d54c4375b37f62667cceea2db3e1",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 236328
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "김혁",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://hyeok.me",
+      "census_names": [
+        "김혁",
+        "Hyeok Kim"
+      ],
+      "evidence": [
+        {
+          "url": "https://hyeok.me",
+          "sha256": "9b2aada86c81ecf0c5da8475e729e5374f1bf987a8bcc3c4f89238b4d9b5f588",
+          "quotes": [
+            "Hyeok Kim is an Assistant Professor at the School of Computing, KAIST."
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://hyeok.me",
+            "capture_url": null,
+            "expected_sha256": "9b2aada86c81ecf0c5da8475e729e5374f1bf987a8bcc3c4f89238b4d9b5f588",
+            "actual_sha256": "9b2aada86c81ecf0c5da8475e729e5374f1bf987a8bcc3c4f89238b4d9b5f588",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 11854
+          }
+        }
+      ],
+      "reason": "The own personal page names the current KAIST post and explicitly says he is departing the Washington postdoc.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://hyeok.me",
+          "capture_url": null,
+          "expected_sha256": "9b2aada86c81ecf0c5da8475e729e5374f1bf987a8bcc3c4f89238b4d9b5f588",
+          "actual_sha256": "9b2aada86c81ecf0c5da8475e729e5374f1bf987a8bcc3c4f89238b4d9b5f588",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 11854
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "노용만",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://www.ivylab.kaist.ac.kr/people/professor",
+      "census_names": [
+        "노용만"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.ivylab.kaist.ac.kr/people/professor",
+          "sha256": "5865b05740fef600a89583eb50d8c341d93d34dd94cb3338ee4b7d6eb96cffcd",
+          "quotes": [
+            "Professor Yong Man Ro ICT Endowed Chair Professor at KAIST",
+            "Director, IVY Lab, IVL Lab, and CARAI"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://www.ivylab.kaist.ac.kr/people/professor",
+            "capture_url": null,
+            "expected_sha256": "5865b05740fef600a89583eb50d8c341d93d34dd94cb3338ee4b7d6eb96cffcd",
+            "actual_sha256": "5865b05740fef600a89583eb50d8c341d93d34dd94cb3338ee4b7d6eb96cffcd",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 205742
+          }
+        }
+      ],
+      "reason": "The own lab professor page identifies Yong Man Ro (unambiguous Roman rendering of 노용만), lab leadership and current KAIST appointment.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://www.ivylab.kaist.ac.kr/people/professor",
+          "capture_url": null,
+          "expected_sha256": "5865b05740fef600a89583eb50d8c341d93d34dd94cb3338ee4b7d6eb96cffcd",
+          "actual_sha256": "5865b05740fef600a89583eb50d8c341d93d34dd94cb3338ee4b7d6eb96cffcd",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 205742
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "송환준",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://disl-lab.github.io",
+      "census_names": [
+        "송환준",
+        "Hwanjun Song"
+      ],
+      "evidence": [
+        {
+          "url": "https://disl-lab.github.io",
+          "sha256": "3f8628f6fbacfa194ddd21ae33d66609d1794161e2a76eec95829cc11567aa33",
+          "quotes": [
+            "Principal Investigator 지도교수 Hwanjun Song 송환준",
+            "Dept. of Industrial & Systems Engineering · Graduate School of Data Science · College of AX, KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "https://disl-lab.github.io",
+            "capture_url": null,
+            "expected_sha256": "3f8628f6fbacfa194ddd21ae33d66609d1794161e2a76eec95829cc11567aa33",
+            "actual_sha256": "3f8628f6fbacfa194ddd21ae33d66609d1794161e2a76eec95829cc11567aa33",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 157953
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://disl-lab.github.io",
+          "capture_url": null,
+          "expected_sha256": "3f8628f6fbacfa194ddd21ae33d66609d1794161e2a76eec95829cc11567aa33",
+          "actual_sha256": "3f8628f6fbacfa194ddd21ae33d66609d1794161e2a76eec95829cc11567aa33",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 157953
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "양재석",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://sites.google.com/view/cssfs/members",
+      "census_names": [
+        "양재석",
+        "Jae-Suk YANG"
+      ],
+      "evidence": [
+        {
+          "url": "https://sites.google.com/view/cssfs/members",
+          "sha256": "a7581ba451b3d3180288e3a63fdeb37d14c76649ed166f36f0cea5f305f26549",
+          "quotes": [
+            "Professors: Jae-Suk YANG",
+            "Professo r, Graduate School of Future Strategy , KAIST (present)"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-s3.sqlite",
+            "table": "captures",
+            "url": "https://sites.google.com/view/cssfs/members",
+            "capture_url": null,
+            "expected_sha256": "a7581ba451b3d3180288e3a63fdeb37d14c76649ed166f36f0cea5f305f26549",
+            "actual_sha256": "a7581ba451b3d3180288e3a63fdeb37d14c76649ed166f36f0cea5f305f26549",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 349448
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-s3.sqlite",
+          "table": "captures",
+          "url": "https://sites.google.com/view/cssfs/members",
+          "capture_url": null,
+          "expected_sha256": "a7581ba451b3d3180288e3a63fdeb37d14c76649ed166f36f0cea5f305f26549",
+          "actual_sha256": "a7581ba451b3d3180288e3a63fdeb37d14c76649ed166f36f0cea5f305f26549",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 349448
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "오태현",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://ami.kaist.ac.kr",
+      "census_names": [
+        "오태현",
+        "Tae-Hyun Oh"
+      ],
+      "evidence": [
+        {
+          "url": "https://ami.kaist.ac.kr/members",
+          "sha256": "1e287eaee606ff8ed963109c08423e9456007730626763438e0779347dfa7362",
+          "quotes": [
+            "Advanced Machine Intelligence Lab (AMI Lab.) @ KAIST",
+            "Tae-Hyun Oh, Ph.D. Professor"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "https://ami.kaist.ac.kr/members",
+            "capture_url": null,
+            "expected_sha256": "1e287eaee606ff8ed963109c08423e9456007730626763438e0779347dfa7362",
+            "actual_sha256": "1e287eaee606ff8ed963109c08423e9456007730626763438e0779347dfa7362",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 306662
+          }
+        }
+      ],
+      "reason": "The own member page and official KAIST card identify the canonical Korean-name PI and exact lab site.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://ami.kaist.ac.kr",
+          "capture_url": null,
+          "expected_sha256": "13d116439b6ca649ef91609d7b3c56f29f72d25c388c227a096771d2d02dd626",
+          "actual_sha256": "13d116439b6ca649ef91609d7b3c56f29f72d25c388c227a096771d2d02dd626",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 216451
+        }
+      ],
+      "supplemental_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://cs.kaist.ac.kr/people/view?idx=651&kind=faculty",
+          "capture_url": null,
+          "expected_sha256": "378ee9b60f1df16c0a9381ecfc16859954399f66d075a71802f99cf7a702c559",
+          "actual_sha256": "378ee9b60f1df16c0a9381ecfc16859954399f66d075a71802f99cf7a702c559",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 100339
+        },
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://ami.kaist.ac.kr/members",
+          "capture_url": null,
+          "expected_sha256": "1e287eaee606ff8ed963109c08423e9456007730626763438e0779347dfa7362",
+          "actual_sha256": "1e287eaee606ff8ed963109c08423e9456007730626763438e0779347dfa7362",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 306662
+        }
+      ],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "우동현",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://sites.google.com/view/thenlab/people",
+      "census_names": [
+        "우동현",
+        "Donghyun Woo"
+      ],
+      "evidence": [
+        {
+          "url": "https://sites.google.com/view/thenlab/people",
+          "sha256": "68f502b220e2761436acf49946a7cebc8108676a1300704f521b3d13cc4a4bcd",
+          "quotes": [
+            "Principal Investigator Donghyun Woo (우동현, 禹東賢), Ph.D. Assistant Professor",
+            "School of Digital Humanities and Computational Social Sciences , KAIST, 2023–"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://sites.google.com/view/thenlab/people",
+            "capture_url": null,
+            "expected_sha256": "68f502b220e2761436acf49946a7cebc8108676a1300704f521b3d13cc4a4bcd",
+            "actual_sha256": "68f502b220e2761436acf49946a7cebc8108676a1300704f521b3d13cc4a4bcd",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 170811
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://sites.google.com/view/thenlab/people",
+          "capture_url": null,
+          "expected_sha256": "68f502b220e2761436acf49946a7cebc8108676a1300704f521b3d13cc4a4bcd",
+          "actual_sha256": "68f502b220e2761436acf49946a7cebc8108676a1300704f521b3d13cc4a4bcd",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 170811
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "윤상호",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://hcitech.org/team",
+      "census_names": [
+        "윤상호"
+      ],
+      "evidence": [
+        {
+          "url": "https://hcitech.org/team",
+          "sha256": "aa4490e4f1f23fb4332e22f17c4e71433120a6c5e4652dd91145a13fb8b71bfa",
+          "quotes": [
+            "Professor Sang Ho Yoon Associate Professor @ Graduate School of Culture Technology",
+            "Member of KAIST HCI Group Office: KAIST N5"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish2-1203.sqlite",
+            "table": "captures",
+            "url": "https://hcitech.org/team",
+            "capture_url": null,
+            "expected_sha256": "aa4490e4f1f23fb4332e22f17c4e71433120a6c5e4652dd91145a13fb8b71bfa",
+            "actual_sha256": "aa4490e4f1f23fb4332e22f17c4e71433120a6c5e4652dd91145a13fb8b71bfa",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 87249
+          }
+        }
+      ],
+      "reason": "The own HCI Tech Lab team page names Sang Ho Yoon, the unambiguous rendering of 윤상호, and KAIST role/office.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish2-1203.sqlite",
+          "table": "captures",
+          "url": "https://hcitech.org/team",
+          "capture_url": null,
+          "expected_sha256": "aa4490e4f1f23fb4332e22f17c4e71433120a6c5e4652dd91145a13fb8b71bfa",
+          "actual_sha256": "aa4490e4f1f23fb4332e22f17c4e71433120a6c5e4652dd91145a13fb8b71bfa",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 87249
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "이문용",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "http://kirc.kaist.ac.kr",
+      "census_names": [
+        "이문용",
+        "Mun Yong Yi"
+      ],
+      "evidence": [
+        {
+          "url": "http://kirc.kaist.ac.kr/people_director.html",
+          "sha256": "2d34556b922181fe720b33ac9cb3215620c68a261520a185df3908e0b34362b2",
+          "quotes": [
+            "Mun Yong Yi Professor Graduate School of Knowledge Service Engineering, KAIST",
+            "Aug. 2015 - Present: Director, Knowledge Innovation Research Center, KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "http://kirc.kaist.ac.kr/people_director.html",
+            "capture_url": null,
+            "expected_sha256": "2d34556b922181fe720b33ac9cb3215620c68a261520a185df3908e0b34362b2",
+            "actual_sha256": "2d34556b922181fe720b33ac9cb3215620c68a261520a185df3908e0b34362b2",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 15771
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "http://kirc.kaist.ac.kr",
+          "capture_url": null,
+          "expected_sha256": "9d228f1b512934307c728c95f20efbd3835449d6e6a111e3f365c0b23360f506",
+          "actual_sha256": "9d228f1b512934307c728c95f20efbd3835449d6e6a111e3f365c0b23360f506",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 81107
+        }
+      ],
+      "supplemental_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "http://kirc.kaist.ac.kr/people_director.html",
+          "capture_url": null,
+          "expected_sha256": "2d34556b922181fe720b33ac9cb3215620c68a261520a185df3908e0b34362b2",
+          "actual_sha256": "2d34556b922181fe720b33ac9cb3215620c68a261520a185df3908e0b34362b2",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 15771
+        }
+      ],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "이병욱",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://cnnl.kaist.ac.kr/24",
+      "census_names": [
+        "이병욱",
+        "Byeongwook Lee"
+      ],
+      "evidence": [
+        {
+          "url": "https://cnnl.kaist.ac.kr/24",
+          "sha256": "bf999c5937fb5c70bef3a37550a7a00f45bbeb8f7560c79eb8ea0d76259487db",
+          "quotes": [
+            "Byeongwook Lee Assistant Professor, KAIST",
+            "CNNL : Computational and Network Neuroscience Laboratory"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-s3.sqlite",
+            "table": "captures",
+            "url": "https://cnnl.kaist.ac.kr/24",
+            "capture_url": null,
+            "expected_sha256": "bf999c5937fb5c70bef3a37550a7a00f45bbeb8f7560c79eb8ea0d76259487db",
+            "actual_sha256": "bf999c5937fb5c70bef3a37550a7a00f45bbeb8f7560c79eb8ea0d76259487db",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 294674
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-s3.sqlite",
+          "table": "captures",
+          "url": "https://cnnl.kaist.ac.kr/24",
+          "capture_url": null,
+          "expected_sha256": "bf999c5937fb5c70bef3a37550a7a00f45bbeb8f7560c79eb8ea0d76259487db",
+          "actual_sha256": "bf999c5937fb5c70bef3a37550a7a00f45bbeb8f7560c79eb8ea0d76259487db",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 294674
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "이상완",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://web.archive.org/web/20240515005201id_/https://aibrain.kaist.ac.kr/sang-wan-lee",
+      "census_names": [
+        "이상완",
+        "Sang Wan Lee"
+      ],
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20240515005201id_/https://aibrain.kaist.ac.kr/sang-wan-lee",
+          "sha256": "62968d1142b96f3d01555b6a65f22d83ec4407515ff5cbd3fad5ba75acf3ce98",
+          "quotes": [
+            "Sang Wan Lee (이상완)",
+            "the Kim Jaechul Graduate School of AI (adjunct) at KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "captures",
+            "url": "https://aibrain.kaist.ac.kr/sang-wan-lee",
+            "capture_url": "https://web.archive.org/web/20240515005201id_/https://aibrain.kaist.ac.kr/sang-wan-lee",
+            "expected_sha256": "62968d1142b96f3d01555b6a65f22d83ec4407515ff5cbd3fad5ba75acf3ce98",
+            "actual_sha256": "62968d1142b96f3d01555b6a65f22d83ec4407515ff5cbd3fad5ba75acf3ce98",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 45207
+          }
+        }
+      ],
+      "reason": "The selected 2024 archive body independently matches the cited hash and correct own professor identity.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "captures",
+          "url": "https://aibrain.kaist.ac.kr/sang-wan-lee",
+          "capture_url": "https://web.archive.org/web/20240515005201id_/https://aibrain.kaist.ac.kr/sang-wan-lee",
+          "expected_sha256": "62968d1142b96f3d01555b6a65f22d83ec4407515ff5cbd3fad5ba75acf3ce98",
+          "actual_sha256": "62968d1142b96f3d01555b6a65f22d83ec4407515ff5cbd3fad5ba75acf3ce98",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 45207
+        }
+      ],
+      "supplemental_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "captures",
+          "url": "https://web.archive.org/web/20240515005201id_/https://aibrain.kaist.ac.kr/sang-wan-lee",
+          "capture_url": "https://web.archive.org/web/20240515005201id_/https://aibrain.kaist.ac.kr/sang-wan-lee",
+          "expected_sha256": "62968d1142b96f3d01555b6a65f22d83ec4407515ff5cbd3fad5ba75acf3ce98",
+          "actual_sha256": "62968d1142b96f3d01555b6a65f22d83ec4407515ff5cbd3fad5ba75acf3ce98",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 45207
+        }
+      ],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "이상호",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://sites.google.com/view/kaist-pai/members",
+      "census_names": [
+        "이상호",
+        "Sang Ho Lee"
+      ],
+      "evidence": [
+        {
+          "url": "https://sites.google.com/view/kaist-pai/members",
+          "sha256": "a526e2dd5213699711ffec4d5a9ab1fdfb7848ca18e71c3fa4f9d2f7b4e5511b",
+          "quotes": [
+            "Principal Investigator Sang Ho Lee Assistant Professor at KAIST (2024 ~ Present)"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://sites.google.com/view/kaist-pai/members",
+            "capture_url": null,
+            "expected_sha256": "a526e2dd5213699711ffec4d5a9ab1fdfb7848ca18e71c3fa4f9d2f7b4e5511b",
+            "actual_sha256": "a526e2dd5213699711ffec4d5a9ab1fdfb7848ca18e71c3fa4f9d2f7b4e5511b",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 190017
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://sites.google.com/view/kaist-pai/members",
+          "capture_url": null,
+          "expected_sha256": "a526e2dd5213699711ffec4d5a9ab1fdfb7848ca18e71c3fa4f9d2f7b4e5511b",
+          "actual_sha256": "a526e2dd5213699711ffec4d5a9ab1fdfb7848ca18e71c3fa4f9d2f7b4e5511b",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 190017
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "전주영",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://sites.google.com/view/jyjeon/about-me",
+      "census_names": [
+        "전주영",
+        "Jooyoung Jeon"
+      ],
+      "evidence": [
+        {
+          "url": "https://sites.google.com/view/jyjeon/about-me",
+          "sha256": "736db5bc7a260e46f34d03fe5bef276e93093ae43ef4902749d3a3fdc8edcdf0",
+          "quotes": [
+            "Jooyoung Jeon (전주영)",
+            "2019 – Present Associate Professor, Department of AI and Futures Studies ( AI미래학과 ), College of AI, KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "url": "https://sites.google.com/view/jyjeon/about-me",
+            "capture_url": null,
+            "expected_sha256": "736db5bc7a260e46f34d03fe5bef276e93093ae43ef4902749d3a3fdc8edcdf0",
+            "actual_sha256": "736db5bc7a260e46f34d03fe5bef276e93093ae43ef4902749d3a3fdc8edcdf0",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 166027
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "url": "https://sites.google.com/view/jyjeon/about-me",
+          "capture_url": null,
+          "expected_sha256": "736db5bc7a260e46f34d03fe5bef276e93093ae43ef4902749d3a3fdc8edcdf0",
+          "actual_sha256": "736db5bc7a260e46f34d03fe5bef276e93093ae43ef4902749d3a3fdc8edcdf0",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 166027
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "정범석",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://drshrink.github.io/",
+      "census_names": [
+        "정범석",
+        "Bumseok Jeong"
+      ],
+      "evidence": [
+        {
+          "url": "https://drshrink.github.io/",
+          "sha256": "201c294dc78415e18713e39884b0d8fc727d1fcb80daa1e68342214af22b6d43",
+          "quotes": [
+            "Professor Bumseok Jeong is a professor at Graduate School of Medical Science and Engineering, KAIST, Daejeon, Republic of Korea."
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://drshrink.github.io/",
+            "capture_url": null,
+            "expected_sha256": "201c294dc78415e18713e39884b0d8fc727d1fcb80daa1e68342214af22b6d43",
+            "actual_sha256": "201c294dc78415e18713e39884b0d8fc727d1fcb80daa1e68342214af22b6d43",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 49231
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://drshrink.github.io/",
+          "capture_url": null,
+          "expected_sha256": "201c294dc78415e18713e39884b0d8fc727d1fcb80daa1e68342214af22b6d43",
+          "actual_sha256": "201c294dc78415e18713e39884b0d8fc727d1fcb80daa1e68342214af22b6d43",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 49231
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "하우석",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://haywse.github.io/",
+      "census_names": [
+        "하우석",
+        "Wooseok Ha"
+      ],
+      "evidence": [
+        {
+          "url": "https://haywse.github.io/",
+          "sha256": "c67b4d4221600eb02cc79b5ec23457f522c632e3b6796482bacde5f61a6c9bc2",
+          "quotes": [
+            "Wooseok Ha",
+            "I am currently an assistant professor in the Department of Mathematical Sciences at the Korea Advanced Institute of Science and Technology (KAIST)"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://haywse.github.io/",
+            "capture_url": null,
+            "expected_sha256": "c67b4d4221600eb02cc79b5ec23457f522c632e3b6796482bacde5f61a6c9bc2",
+            "actual_sha256": "c67b4d4221600eb02cc79b5ec23457f522c632e3b6796482bacde5f61a6c9bc2",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 4761
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://haywse.github.io/",
+          "capture_url": null,
+          "expected_sha256": "c67b4d4221600eb02cc79b5ec23457f522c632e3b6796482bacde5f61a6c9bc2",
+          "actual_sha256": "c67b4d4221600eb02cc79b5ec23457f522c632e3b6796482bacde5f61a6c9bc2",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 4761
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    },
+    {
+      "name": "한민기",
+      "verdict": "PASS",
+      "reviewer": "codex-kaist-final-review-1203",
+      "original_selected_url": "https://hhanmk.github.io/",
+      "census_names": [
+        "한민기",
+        "Minki Hhan"
+      ],
+      "evidence": [
+        {
+          "url": "https://hhanmk.github.io/",
+          "sha256": "0ece93d8faac0b4c8bb0110e6c8341cce4063246886d40f9e0155fe2be666c7c",
+          "quotes": [
+            "My name is Minki Hhan (한민기, 韓旻琪).",
+            "2026.2 - now: Assistant Professor, KAIST"
+          ],
+          "source_check": {
+            "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+            "table": "live",
+            "url": "https://hhanmk.github.io/",
+            "capture_url": null,
+            "expected_sha256": "0ece93d8faac0b4c8bb0110e6c8341cce4063246886d40f9e0155fe2be666c7c",
+            "actual_sha256": "0ece93d8faac0b4c8bb0110e6c8341cce4063246886d40f9e0155fe2be666c7c",
+            "raw_hash_ok": true,
+            "status": 200,
+            "raw_bytes": 10065
+          }
+        }
+      ],
+      "reason": "The independently read own page identifies the correct PI and KAIST. No wrong-owner or current-other-school contradiction was found.",
+      "primary_source_checks": [
+        {
+          "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+          "table": "live",
+          "url": "https://hhanmk.github.io/",
+          "capture_url": null,
+          "expected_sha256": "0ece93d8faac0b4c8bb0110e6c8341cce4063246886d40f9e0155fe2be666c7c",
+          "actual_sha256": "0ece93d8faac0b4c8bb0110e6c8341cce4063246886d40f9e0155fe2be666c7c",
+          "raw_hash_ok": true,
+          "status": 200,
+          "raw_bytes": 10065
+        }
+      ],
+      "supplemental_source_checks": [],
+      "corrected_lead_suggestions": [],
+      "limitations": []
+    }
+  ]
+}
