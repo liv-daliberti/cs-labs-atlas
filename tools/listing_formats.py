@@ -4827,3 +4827,43 @@ def columbia_cs_any(h):
 
 
 FORMATS['columbia_cs_any'] = (columbia_cs_any, re.compile(r'class="listPersons"|faculty-row'))
+
+
+def edinburgh_inf_people_list(h):
+    """School of Informatics academic-staff list on the University site, 2016-2024-11 (www.ed.ac.uk/informatics/people/academic): a names-only
+    <div class="inf-people"> list of links to the person's inf.ed.ac.uk staff page. The page prints no title, so the entry carries only the
+    literal category 'Academic' (never a guessed rank). The category menu above the list, e-mail and phones are not read.
+    """
+    out = []
+    for box in re.findall(r'<div[^>]*class="inf-people"[^>]*>(.*?)</div>', h, re.S):
+        for li in re.findall(r'<li\b[^>]*>(.*?)</li>', box, re.S):
+            a = re.search(r'<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', li, re.S)
+            nm = clean(a.group(2)) if a else ''
+            if nm:
+                out.append(dict(name_listed=nm, titles=['Academic'], homepage=H.unescape(a.group(1)), division='Academic'))
+    return out
+
+
+FORMATS['edinburgh_inf_people_list'] = (edinburgh_inf_people_list, re.compile(r'<div[^>]*class="inf-people"'))
+
+
+def edinburgh_inf_infotab(h):
+    """School of Informatics staff tables on people.inf.ed.ac.uk, 2024-12- (academic.html): table.infotab with Name | Position | Email | Room | Phone.
+    The name link and the Position text are kept; e-mail, room and phone are never read.
+    """
+    out = []
+    for tb in re.findall(r'<table[^>]*class="[^"]*\binfotab\b[^"]*"[^>]*>(.*?)</table>', h, re.S):
+        for tr in re.findall(r'<tr\b[^>]*>(.*?)</tr>', tb, re.S):
+            cells = re.findall(r'<td\b[^>]*>(.*?)</td>', tr, re.S)
+            if len(cells) < 2:
+                continue
+            a = re.search(r'<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', cells[0], re.S)
+            nm = clean(a.group(2)) if a else clean(cells[0])
+            if not nm:
+                continue
+            title = clean(cells[1])
+            out.append(dict(name_listed=nm, titles=[title] if title else [], homepage=H.unescape(a.group(1)) if a else None, division=None))
+    return out
+
+
+FORMATS['edinburgh_inf_infotab'] = (edinburgh_inf_infotab, re.compile(r'<table[^>]*class="[^"]*\binfotab\b'))
