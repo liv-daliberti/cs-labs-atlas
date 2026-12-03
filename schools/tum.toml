@@ -222,6 +222,20 @@ unit = "Departments of Electrical Engineering and Computer Engineering, TUM CIT;
 title_match = 'professor|professur|prof\.|emerit|lehrstuhl|chair|electrical|elektro|information technology|computer\s+engineering'
 coverage = "affiliated"
 url = "https://www.ee.cit.tum.de/ee/startseite/"
+  [[departments.listings]]
+  slot = "EE professors"
+  kind = "main"
+  url = "www.ee.cit.tum.de/ee/professuren/"
+  from = "20230101"
+  to = "20261231"
+  format = "tum_cit_memberlist"
+  [[departments.listings]]
+  slot = "CE professors"
+  kind = "main"
+  url = "www.ce.cit.tum.de/ce/professorinnen-und-professoren/"
+  from = "20230101"
+  to = "20261231"
+  format = "tum_cit_memberlist"
 
 [[departments]]
 code = "MATH"
@@ -230,6 +244,20 @@ unit = "Department of Mathematics, TUM CIT; before 2022 Fakultät für Mathemati
 title_match = 'professor|professur|prof\.|emerit|lehrstuhl|chair|mathematik|mathematics'
 coverage = "affiliated"
 url = "https://www.math.cit.tum.de/math/home/"
+  [[departments.listings]]
+  slot = "MATH professors"
+  kind = "main"
+  url = "www.ma.tum.de/de/personen/professoren.html"
+  from = "20160101"
+  to = "20230630"
+  format = "tum_math_any"
+  [[departments.listings]]
+  slot = "MATH professors"
+  kind = "main"
+  url = "www.math.cit.tum.de/math/personen/professuren/"
+  from = "20230701"
+  to = "20261231"
+  format = "tum_math_any"
 
 
 [[departments]]
