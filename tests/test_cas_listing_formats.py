@@ -134,3 +134,14 @@ def test_iie_supervisor_list_reads_names_kind_and_room():
     assert [(r['name_listed'], r['titles'][0], r['division']) for r in rows] == [
         ('邓燚', '博导', '密码理论与技术研究室'), ('胡磊', '博导', '密码理论与技术研究室'), ('林东岱', '博导', '密码理论与技术研究室'),
         ('陈天宇', '硕导', '密码理论与技术研究室'), ('顾小卓', '硕导', '密码理论与技术研究室'), ('陈驰', '博导', '数据安全研究室')]
+
+
+IIE_TABLE = ('<html><body><div id="zoom"><table><tr><td>姓名</td><td>专业技术职务</td><td>导师类别</td><td>方向</td></tr>'
+             '<tr><td colspan="5">第一研究室</td></tr><tr><td>林东岱</td><td>研究员</td><td>博导</td><td>密码</td><td>x@iie.ac.cn</td></tr>'
+             '<tr><td>杨义先</td><td>教授</td><td>客座博导</td><td>网络</td><td></td></tr></table></div></body></html>')
+
+
+def test_iie_2017_supervisor_table_reads_rank_kind_and_room():
+    rows = F.FORMATS['cas_iie_supervisor_table'][0](IIE_TABLE)
+    assert [(r['name_listed'], r['titles'], r['division']) for r in rows] == [
+        ('林东岱', ['研究员', '博导'], '第一研究室'), ('杨义先', ['教授', '客座博导'], '第一研究室')]

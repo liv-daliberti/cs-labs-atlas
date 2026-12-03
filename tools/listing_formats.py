@@ -4456,3 +4456,25 @@ def cas_iie_supervisors(h):
 
 
 FORMATS['cas_iie_supervisors'] = (cas_iie_supervisors, re.compile(r'(?!)'))
+
+
+def cas_iie_supervisor_table(h):
+    """IIE 导师列表 article (iie.cas.cn/yjsjy_101173/dsyd/201707/t20170712_4832169.html, archived 2018-2020): one table, header 姓名/专业技术职务/导师类别/...;
+    a one-cell row names the research room, every other row is one supervisor. Titles are the rank (研究员, 正高级工程师, 教授) and the supervisor kind."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    room = None
+    for tr in soup.select('#zoom tr, .TRS_Editor tr'):
+        cells = [' '.join(td.get_text(' ', strip=True).split()) for td in tr.find_all(['td', 'th'])]
+        if len(cells) == 1 and cells[0]:
+            room = cells[0]
+            continue
+        if len(cells) < 3 or cells[0] == '姓名':
+            continue
+        name = cells[0].replace(' ', '')
+        if re.fullmatch(r'[一-鿿·]{2,5}', name):
+            out.append(dict(name_listed=name, titles=[t for t in cells[1:3] if t], homepage=None, division=room, profile=None))
+    return out
+
+
+FORMATS['cas_iie_supervisor_table'] = (cas_iie_supervisor_table, re.compile(r'(?!)'))
