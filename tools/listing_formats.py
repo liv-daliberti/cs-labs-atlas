@@ -4931,6 +4931,15 @@ FORMATS['uwaterloo_cs_staff_contact'] = (uwaterloo_cs_staff_contact, re.compile(
 FORMATS['uwaterloo_cs_contacts_list'] = (uwaterloo_cs_contacts_list, re.compile(r'class="staff-contact clearfix"'))
 
 
+def _uwaterloo_name(printed):
+    """Separate post-nominal credentials from the source's given-first heading."""
+    parts = printed.split(',')
+    credentials = r'(?:FIEEE|FCAE|FRSC|PEng|P\.?\s*Eng\.?|Ph\.?D\.?|DSc|FASCE|FEIC)'
+    if len(parts) > 1 and all(re.fullmatch(r'(?:' + credentials + r'\s*)+', p.strip(), re.I) for p in parts[1:]):
+        return dict(name_listed=parts[0].strip(), quote_name=printed)
+    return dict(name_listed=printed)
+
+
 def uwaterloo_contacts_cards(h):
     """University of Waterloo Drupal 10 'Contacts' view (uwaterloo.ca/<unit>/contacts, 2024-2026; CS, C&O, STAT, SYDE, ECE, IQC share it): one
     div.uw-contact per person with the name link in h2.uw-contact__h2 and the printed appointment in span.uw-contact__position. With no group filter one
@@ -4949,7 +4958,7 @@ def uwaterloo_contacts_cards(h):
             continue
         if re.search(r'post[\s-]*doc|visitor|technical|administrative|specialist|laborator|lab\s+instructor|coordinator', title, re.I) and not re.search(r'professor|lecturer', title, re.I):
             continue
-        out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=a.get('href')))
+        out.append(dict(**_uwaterloo_name(name), titles=[title], homepage=None, division=None, profile=a.get('href')))
     return out
 
 
@@ -4973,7 +4982,7 @@ def uwaterloo_people_profiles(h):
         if name and title and _UW_FACULTY_TITLE.search(title):
             if re.search(r'specialist|laborator|lab\s+instructor|coordinator|technical|administrative', title, re.I) and not re.search(r'professor|lecturer', title, re.I):
                 continue
-            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=a.get('href')))
+            out.append(dict(**_uwaterloo_name(name), titles=[title], homepage=None, division=None, profile=a.get('href')))
     return out
 
 
@@ -5688,7 +5697,11 @@ def tau_phonebook(h):
             heading = table.find_previous(['h2', 'h3', 'h4'])
             group = ' '.join(heading.get_text(' ', strip=True).split()) if heading else ''
             category = [group] if re.search(r'emerit|retired', group, re.I) else []
-            out.append(dict(name_listed=match[2], titles=[match[1]] + category, profile=link['href'],
+            name = re.sub(r'\[[^]]*\]', '', match[2]).strip()
+            if name.endswith(' Retired'):
+                name = name[:-8].strip()
+                category = list(dict.fromkeys(category + ['Retired']))
+            out.append(dict(name_listed=name, titles=[match[1]] + category, profile=link['href'],
                             homepage=None, division=group or None, quote_parts=[printed] + category))
     return out
 
@@ -5753,9 +5766,17 @@ def northwestern_mccormick_faculty(h):
                   if not x.select_one('a[href^="mailto:"]') and re.search(r'professor|lecturer|instructor|chair|dean|faculty', x.get_text(), re.I)]
         if not titles:
             continue
+        source_titles = titles
+        titles = []
+        for title in source_titles:
+            split = re.split(r'\s+and\s+\(by courtesy\)\s+', title, maxsplit=1, flags=re.I)
+            if len(split) == 2 and (rank := re.search(r'(?:Assistant |Associate )?Professor', split[0], re.I)):
+                titles.extend([split[0], rank[0] + ' (by courtesy) ' + split[1]])
+            else:
+                titles.append(title)
         link = head.find('a', href=True)
         out.append(dict(name_listed=name, titles=titles, profile=link['href'] if link else None,
-                        homepage=None, division=None, quote_parts=[name] + titles))
+                        homepage=None, division=None, quote_parts=[name] + source_titles))
     return out
 
 
@@ -5878,7 +5899,8 @@ def ucr_profile_embed_cards(h):
         name = ' '.join(head.get_text(' ', strip=True).split())
         if not any(re.search(r'professor|lecturer|instructor|faculty|emerit', title, re.I) for title in titles):
             continue
-        out.append(dict(name_listed=name, titles=titles, homepage=None, division=None, quote_parts=[name] + titles))
+        appointments = [t for t in titles if not re.search(r'visiting.+(?:19|20)\d{2}\s*[-–]\s*(?:19|20)\d{2}', t, re.I)]
+        out.append(dict(name_listed=name, titles=appointments, homepage=None, division=None, quote_parts=[name] + titles))
     return out
 
 

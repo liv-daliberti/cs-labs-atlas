@@ -32,10 +32,13 @@ must_not_match = ["Northeastern University", "Northwestern Polytechnical Univers
 affiliation_strings = ["Northwestern University"]
 legacy_sweep = ""
 [census]
+courtesy_title_of = true
 computing_departments = ["CS"]
 center_units = []
 profile_id_pattern = ''
 home_units = {}
+rank_words = { teaching = '\bprofessor\s+of\s+instruction\b' }
+
 [site]
 depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", IEMS = "Industrial Engineering and Management Sciences", STAT = "Statistics and Data Science" }
 full_codes = ["CS"]
@@ -50,7 +53,7 @@ code = "CS"
 listing_gaps = { "2016" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2017" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2018" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2019" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2020" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2021" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2022" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2023" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2024" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2025" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred." }
 name = "Computer Science"
 unit = "Computer Science"
-title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+title_match = 'computer science'
 coverage = "full"
 url = "https://www.mccormick.northwestern.edu/computer-science/people/faculty/"
   [[departments.listings]]
@@ -66,7 +69,7 @@ code = "ECE"
 listing_gaps = { "2016" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2017" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2018" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2019" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2020" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2021" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2022" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2023" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2024" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2025" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred." }
 name = "Electrical and Computer Engineering"
 unit = "Electrical and Computer Engineering"
-title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+title_match = 'electrical|computer engineering'
 coverage = "affiliated"
 url = "https://www.mccormick.northwestern.edu/electrical-computer/people/faculty.html"
   [[departments.listings]]
@@ -82,7 +85,7 @@ code = "IEMS"
 listing_gaps = { "2016" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2017" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2018" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2019" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2020" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2021" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2022" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2023" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2024" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2025" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred." }
 name = "Industrial Engineering and Management Sciences"
 unit = "Industrial Engineering and Management Sciences"
-title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+title_match = 'industrial|management'
 coverage = "affiliated"
 url = "https://www.mccormick.northwestern.edu/industrial/people/faculty/"
   [[departments.listings]]
@@ -98,7 +101,7 @@ code = "STAT"
 listing_gaps = { "2016" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2017" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2018" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2019" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2020" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2021" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2022" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2023" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2024" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred.", "2025" = "2026-12-03 continuation: this year remains open. Reported coverage: never planned. The recovered source eras/current roster do not establish this year; no faculty appointment inferred." }
 name = "Statistics and Data Science"
 unit = "Statistics and Data Science"
-title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+title_match = 'statistic'
 coverage = "affiliated"
 url = "https://statistics.northwestern.edu/people/faculty/"
   [[departments.listings]]

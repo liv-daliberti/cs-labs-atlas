@@ -79,3 +79,58 @@ def test_rutgers_role_fields_do_not_include_a_research_building_contact_field():
     row, = F.rutgers_joomla_faculty(html)
     assert row['titles'] == ['Associate Professor']
     assert '555' not in str(row)
+
+
+@pytest.mark.parametrize(('school', 'title', 'expected'), [
+    ('nju', '教授', 'ladder'), ('nju', '副教授', 'ladder'),
+    ('nju', '离退休人员', 'emeritus'), ('nju', '讲师（专职科研）', 'lecturer'),
+    ('snu', '교수', 'ladder'), ('snu', '조교수', 'ladder'),
+    ('snu', '전직교수', 'other'), ('snu', '명예교수', 'emeritus'),
+    ('snu', '연구교수', 'research'), ('snu', '초빙교수', 'adjunct'),
+    ('cas', '客座博导', 'visiting'),
+    ('northwestern', 'Assistant Professor of Instruction', 'teaching'),
+    ('rutgers', 'Professor of Professional Practice', 'teaching'),
+    ('umass', 'Senior Teaching Faculty', 'teaching'),
+    ('tum', 'Professorinnen und Professoren', 'ladder'),
+    ('technion', 'Associate Professors (Joint Affiliation with The Faculty of Computer Science)', 'ladder'),
+])
+def test_school_rank_classes_preserve_non_ladder_guards(school, title, expected):
+    import listing_rows as R
+    import school_config as S
+    assert R.rank_of([title], S.get(school)['census']['rank_words']) == expected
+
+
+def test_waterloo_postnominals_do_not_merge_distinct_people():
+    import census_build as C
+    import listing_rows as R
+    names = ['Kankar Bhattacharya', 'Magdy Salama', 'Shesha Jayaram']
+    html = ''.join('<div class="custom-listing-page clearfix"><h2 class="anchor-name"><a href="/people/' + str(i) + '">' + n + ', FIEEE, PEng</a></h2><div class="field-name-field-profile-title"><div class="field-item">Professor</div></div></div>' for i, n in enumerate(names))
+    entries = F.uwaterloo_people_profiles(html)
+    assert [e['name_listed'] for e in entries] == names
+    assert all(e['quote_name'].endswith(', FIEEE, PEng') for e in entries)
+    groups = C.merge_people([dict(name=R.given_first(e['name_listed']), observed='20160101') for e in entries])
+    assert len(groups) == 3
+
+
+def test_tau_printed_alias_and_retirement_do_not_become_name_tokens():
+    html = '<table class="tau-person-results-table"><tbody><tr><td><a href="/person/1">Prof. Dan[Dan Halperin] Halperin Retired</a></td></tr></tbody></table>'
+    row, = F.tau_phonebook(html)
+    assert row['name_listed'] == 'Dan Halperin'
+    assert row['titles'] == ['Prof.', 'Retired']
+    assert row['quote_parts'] == ['Prof. Dan[Dan Halperin] Halperin Retired', 'Retired']
+
+
+def test_northwestern_secondary_appointment_does_not_change_primary_rank():
+    import listing_rows as R
+    html = '<div class="faculty-info"><h3><a href="/person/1">Example Person</a></h3><p>Assistant Professor of Computer Science and (by courtesy) Electrical and Computer Engineering</p></div>'
+    row, = F.northwestern_mccormick_faculty(html)
+    assert R.listing_rank(row['titles'], [t for t in row['titles'] if 'Computer Science' in t]) == 'ladder'
+    assert R.listing_rank(row['titles'], [t for t in row['titles'] if 'Electrical' in t]) == 'courtesy'
+    assert row['quote_parts'][1].endswith('and (by courtesy) Electrical and Computer Engineering')
+
+
+def test_ucr_past_visiting_award_does_not_override_current_professorship():
+    html = '<app-profile-card><div class="header-details"><h5>Example Person</h5><ul><li>Professor of Mathematics</li><li>Infosys Visiting Chair Professor, 2019-2023</li></ul></div></app-profile-card>'
+    row, = F.ucr_profile_embed_cards(html)
+    assert row['titles'] == ['Professor of Mathematics']
+    assert row['quote_parts'][-1] == 'Infosys Visiting Chair Professor, 2019-2023'
