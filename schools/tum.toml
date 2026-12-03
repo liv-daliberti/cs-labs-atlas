@@ -125,10 +125,10 @@ affiliation_strings = ["Technical University of Munich", "Technical University M
 legacy_sweep = ""
 
 [census]
-computing_departments = ["INF", "ECE", "MATH"]
+computing_departments = ["INF", "ECE", "MATH", "CIT"]
 center_units = ["MIRMI", "MDSI", "IAS"]
 home_units = { "Computer Science" = 'computer science|informatics|informatik|\bcs\b|\binf\b', "Electrical and Computer Engineering" = 'electrical|elektrotechnik|computer engineering|information technology|information engineering|\bece\b|\bee\b|\bce\b|\bei\b', "Mathematics" = '^mathematics|mathematik|\bmath\b|statistics', "Engineering and Design" = 'engineering and design|mechanical|aerospace|civil|architecture|\bed\b|maschinenwesen|geodesy|geod', "Natural Sciences" = 'natural sciences|physics|chemistry|\bnat\b', "Medicine and Health" = 'medicine|health|klinikum|\bmed\b|medizin', "Life Sciences" = 'life sciences|weihenstephan|\blife\b|biology', "Management" = 'management|\btum\s+school\s+of\s+management|\bsom\b|heilbronn', "Social Sciences and Technology" = 'social sciences|governance|public policy|\bsot\b' }
-rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor\s+emerit|\bem\.\s*prof|\bretired\s+professor|\bruhestand|\bemeriti\s+of\s+excellence', teaching = '\bteaching\s+professor|\blecturer\b|\bdozent\b|\bprofessor\s+of\s+practice', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bsenior\s+scientist|\bprivatdozent|\bscientific\s+(?:staff|associate)|\bakademischer\s+(?:rat|direktor)', adjunct = '\badjunct\b|\bhonorary\s+professor|\bhonorarprofessor|\baffiliated\s+professor|\bdistinguished\s+affiliated\b|\bapl\.?\s*prof|\bau(?:ß|ss)erplanm', visiting = '\bvisiting\b|\bgast\w*professor', ladder = '\b(?:full\s+|associate\s+|assistant\s+|tenure[\s-]track\s+(?:assistant\s+)?|ordentlich\w*\s+|ausserordentlich\w*\s+|w[123][\s-]*)?professor\b|\bprofessur\b|\bprof\b\.?|\blehrstuhl\b' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor\s+emerit|\bem\.\s*prof|\bretired\s+professor|\bim\s+ruhestand|\bruhestand|\bemeriti\s+of\s+excellence', teaching = '\bteaching\s+professor|\blecturer\b|\bdozent\b|\bprofessor\s+of\s+practice', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bsenior\s+scientist|\bprivatdozent|\bpd\b|\bjunior\s+fellow|\bnachwuchsgruppenleiter|\bscientific\s+(?:staff|associate)|\bakademischer\s+(?:rat|direktor)', adjunct = '\badjunct\b|\bzweitmitglied|\bhonorary\s+professor|\bhonorarprofessor|\baffiliated\s+professor|\bdistinguished\s+affiliated\b|\bapl\.?\s*prof|\bau(?:ß|ss)erplanm', visiting = '\bvisiting\b|\bgast\w*professor', ladder = '\bordinari(?:us|a)\b|\bextraordinari(?:us|a)\b|\b(?:full\s+|associate\s+|assistant\s+|tenure[\s-]track\s+(?:assistant\s+)?|ordentlich\w*\s+|ausserordentlich\w*\s+|w[123][\s-]*)?professor\b|\bprofessur\b|\bprof\b\.?|\blehrstuhl\b' }
 
 [sweep_check]
 exceptions = []
@@ -138,7 +138,7 @@ not_faculty = {}
 share_test_settles = []
 
 [site]
-depts = { INF = "Computer Science", ECE = "Electrical and Computer Engineering", MATH = "Mathematics", ED = "Engineering and Design", NAT = "Natural Sciences", MED = "Medicine and Health", LIFE = "Life Sciences", MGT = "Management", SOT = "Social Sciences and Technology", MIRMI = "Munich Institute of Robotics and Machine Intelligence", MDSI = "Munich Data Science Institute", IAS = "TUM Institute for Advanced Study" }
+depts = { INF = "Computer Science", CIT = "School of Computation, Information and Technology", ECE = "Electrical and Computer Engineering", MATH = "Mathematics", ED = "Engineering and Design", NAT = "Natural Sciences", MED = "Medicine and Health", LIFE = "Life Sciences", MGT = "Management", SOT = "Social Sciences and Technology", MIRMI = "Munich Institute of Robotics and Machine Intelligence", MDSI = "Munich Data Science Institute", IAS = "TUM Institute for Advanced Study" }
 full_codes = ["INF"]
 
 [periods]
@@ -157,13 +157,63 @@ unit = "Department of Computer Science, TUM School of Computation, Information a
 title_match = 'professor|professur|prof\.|emerit|lehrstuhl|chair|informatik|informatics|computer\s+science'
 coverage = "full"
 url = "https://www.cs.cit.tum.de/cs/people/professors/"
+listing_gaps = {2023 = "second half: school-wide CIT lists (www.cit.tum.de, 2022-12 onward) carry no department column, and the CS department page www.cs.cit.tum.de/cs/people/professors/ has no Wayback capture at all (exact-URL CDX 2026-12-02); the old www.in.tum.de professor pages end 2023-03 (last capture 20230307), so Informatics alone is not separable from the school-wide list. Searched: exact-URL CDX of www.in.tum.de professors (/in/die-fakultaet/personen-lehrstuehle/..., /en/the-department/...), www.cs.cit.tum.de/cs/people/professors/ and /cs/people/ (no capture), www.cit.tum.de school lists (all departments mixed); the department page is read live for 2026 only", 2024 = "school-wide CIT lists (www.cit.tum.de, 2022-12 onward) carry no department column, and the CS department page www.cs.cit.tum.de/cs/people/professors/ has no Wayback capture at all (exact-URL CDX 2026-12-02); the old www.in.tum.de professor pages end 2023-03 (last capture 20230307), so Informatics alone is not separable from the school-wide list. Searched: exact-URL CDX of www.in.tum.de professors (/in/die-fakultaet/personen-lehrstuehle/..., /en/the-department/...), www.cs.cit.tum.de/cs/people/professors/ and /cs/people/ (no capture), www.cit.tum.de school lists (all departments mixed); the department page is read live for 2026 only", 2025 = "school-wide CIT lists (www.cit.tum.de, 2022-12 onward) carry no department column, and the CS department page www.cs.cit.tum.de/cs/people/professors/ has no Wayback capture at all (exact-URL CDX 2026-12-02); the old www.in.tum.de professor pages end 2023-03 (last capture 20230307), so Informatics alone is not separable from the school-wide list. Searched: exact-URL CDX of www.in.tum.de professors (/in/die-fakultaet/personen-lehrstuehle/..., /en/the-department/...), www.cs.cit.tum.de/cs/people/professors/ and /cs/people/ (no capture), www.cit.tum.de school lists (all departments mixed); the department page is read live for 2026 only"}
   [[departments.listings]]
   slot = "INF professors"
   kind = "main"
   url = "www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html"
   from = "20160101"
-  to = "20261231"
-  format = ""
+  to = "20171231"
+  format = "tum_infk_caption_2016"
+  [[departments.listings]]
+  slot = "INF professors"
+  kind = "main"
+  url = "www.in.tum.de/en/the-department/people-services/professors/"
+  from = "20180101"
+  to = "20210331"
+  format = "tum_infk_people_2018"
+  [[departments.listings]]
+  slot = "INF professors"
+  kind = "main"
+  url = "www.in.tum.de/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/"
+  from = "20210401"
+  to = "20220331"
+  format = "tum_infk_people_2018"
+  [[departments.listings]]
+  slot = "INF professors"
+  kind = "main"
+  url = "www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/"
+  from = "20220401"
+  to = "20230630"
+  format = "tum_infk_people_2018"
+  [[departments.listings]]
+  slot = "INF emeriti and former professors"
+  kind = "emeritus"
+  url = "www.in.tum.de/metanavigation/personen-services/professorinnen-professoren/emeritiehemalige.html"
+  from = "20160101"
+  to = "20171231"
+  format = "tum_infk_caption_2016"
+  [[departments.listings]]
+  slot = "INF emeriti and former professors"
+  kind = "emeritus"
+  url = "www.in.tum.de/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/emeritierte-professoren/"
+  from = "20210401"
+  to = "20220331"
+  format = "tum_infk_figure_captions"
+  [[departments.listings]]
+  slot = "INF emeriti and former professors"
+  kind = "emeritus"
+  url = "www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/emeritierte-professoren/"
+  from = "20220401"
+  to = "20230630"
+  format = "tum_infk_figure_captions"
+  [[departments.listings]]
+  slot = "INF second members"
+  kind = "courtesy"
+  url = "www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/zweitmitglieder/"
+  from = "20220401"
+  to = "20230630"
+  format = "tum_infk_figure_captions"
 
 [[departments]]
 code = "ECE"
@@ -181,6 +231,28 @@ title_match = 'professor|professur|prof\.|emerit|lehrstuhl|chair|mathematik|math
 coverage = "affiliated"
 url = "https://www.math.cit.tum.de/math/home/"
 
+
+[[departments]]
+code = "CIT"
+name = "School of Computation, Information and Technology (school-wide lists)"
+unit = "TUM School of Computation, Information and Technology (CIT), all departments: Computer Science, Computer Engineering, Electrical Engineering, Mathematics, Mathematics-Informatics-Statistics"
+title_match = 'professor|professur|prof\.|emerit|lehrstuhl|chair'
+coverage = "affiliated"
+url = "https://www.cit.tum.de/en/cit/school/people/professors/"
+  [[departments.listings]]
+  slot = "CIT professors"
+  kind = "main"
+  url = "www.cit.tum.de/cit/school/personen/professuren/"
+  from = "20221201"
+  to = "20260630"
+  format = "tum_cit_memberlist"
+  [[departments.listings]]
+  slot = "CIT professors"
+  kind = "main"
+  url = "www.cit.tum.de/en/cit/school/people/professors/"
+  from = "20260701"
+  to = "20261231"
+  format = "tum_cit_memberlist"
 
 [[affiliated_units]]
 code = "ED"
