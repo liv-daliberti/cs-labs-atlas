@@ -8,6 +8,7 @@ import school_web as W
 
 
 @pytest.mark.parametrize('body', [
+    '<title>Faculty profile</title><p>Dispelling the Fake: Social Bot Detection Based on Edge Confidence Evaluation. IEEE Trans. Neural Networks Learn. Syst. 36(4): 7302-7315 (2025)</p>',
     '<title>Faculty publications</title><li>PhishDecloaker: Detecting CAPTCHA-cloaked Phishing Websites via Hybrid Vision-based Interactive Models (USENIX Security 2024).</li>',
     '<p>We study CAPTCHA security and privacy.</p>',
     '<title>Access denied | School of Interactive Computing</title><link rel="stylesheet" href="/sites/default/files/css/a.css"><h1 class="page-title">Access denied</h1>',
@@ -20,6 +21,9 @@ def test_research_mentions_are_not_challenges(body):
 
 
 @pytest.mark.parametrize('body', [
+    '<title>Bot Detection</title>',
+    '<h1>Bot detection</h1>',
+    'Bot Detection',
     '<title>CAPTCHA verification</title>',
     '<div class="g-recaptcha"></div>',
     '<div class="h-captcha"></div>',

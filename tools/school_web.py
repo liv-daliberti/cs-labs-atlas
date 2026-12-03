@@ -32,7 +32,7 @@ import extract  # noqa: E402
 
 UA = 'HomogenizingScienceResearch/0.2 (academic metadata inventory; robots.txt honoured)'
 AI_AGENTS = ('ClaudeBot', 'anthropic-ai', 'Claude-Web', 'Claude-User', 'Claude-SearchBot')
-CHALLENGE = re.compile(r'bot detection|traffic check|Please enable JavaScript to view the page content|cf-chl|'
+CHALLENGE = re.compile(r'(?:^|>)\s*bot\s+detection\s*(?:<|$)|traffic check|Please enable JavaScript to view the page content|cf-chl|'
                        r'checking your browser|are you a robot|<title>Just a moment\.\.\.</title>|'
                        # A bare 'access denied' is not a challenge: a themed CMS 403 page (Drupal at ic/scs/isye/ece.gatech.edu) says so for one path.
                        # Real WAF stubs: Akamai (head holds only the title, then a Reference # id / errors.edgesuite.net), Sucuri, Cloudflare's own page.
@@ -417,6 +417,22 @@ def block(c, host, why):
     c.execute('insert or replace into blocked values (?,?,?)', (host, time.strftime('%Y-%m-%dT%H:%M:%S'), why[:300])); c.commit()
 
 
+def refresh_host_block(c, host):
+    """See refusals persisted by other collectors after this connection opened."""
+    for (why,) in c.execute('select why from blocked where host=?', (host,)):
+        m = re.match(r'(?:HTTP 403 access refusal|challenge) at (\S+)$', why or '')
+        row = c.execute('select status, raw_zlib from live where url=?', (m.group(1),)).fetchone() if m else None
+        if not (row and _stored_path_denial(c, m.group(1), row[0], row[1])):
+            _blocked.add(host)
+    # Include older refusal receipts, whose collectors did not write blocked.
+    for url, status, raw in c.execute(
+            'select url,status,raw_zlib from live where status in (401,403,429,999) and (url like ? or url like ?)',
+            ('https://' + host + '/%', 'http://' + host + '/%')):
+        if not _stored_path_denial(c, url, status, raw):
+            _blocked.add(host)
+    return host in _blocked
+
+
 def live(c, url, refresh=False, same_origin=False, min_delay=0):
     """A live page (robots honoured, per-host delay); returns (status, sha256, text blocks), or None when robots
     disallows it or the host is blocked (it served a challenge)."""
@@ -426,7 +442,7 @@ def live(c, url, refresh=False, same_origin=False, min_delay=0):
     if row is not None and row[0] == -1:
         row = None   # a transport failure (connection refused, timeout) is no answer from the page: ask again, as robots_row does (JHU 2026-11-25: 39 Wayback snapshots cached as -1 during an archive.org outage)
     if row is None or refresh:
-        if host in _blocked:
+        if refresh_host_block(c, host):
             return None
         ok, delay = robots_ok(c, url, same_origin=True, min_delay=min_delay) if same_origin else robots_ok(c, url)
         if not ok:
@@ -436,6 +452,8 @@ def live(c, url, refresh=False, same_origin=False, min_delay=0):
             time.sleep(w)
         try:
             with shared_origin_slot(host, max(delay, min_delay)) if same_origin else nullcontext():
+                if refresh_host_block(c, host):
+                    return None
                 r = requests.get(url, headers={'User-Agent': UA}, timeout=60, allow_redirects=False)
             body, st, ct = r.content, r.status_code, r.headers.get('Content-Type')
             if 300 <= st < 400:
