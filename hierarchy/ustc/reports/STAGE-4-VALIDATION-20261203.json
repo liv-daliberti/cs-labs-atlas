@@ -1,0 +1,147 @@
+{
+ "school": "ustc",
+ "at": "2026-12-03T18:42:05.117659+00:00",
+ "result": "pass_complete_input_native_validation",
+ "job": "32715219",
+ "code_commit": "bc6d4106ae1656c05eecffcbf6dc63579be856b6",
+ "scheduler_receipt": [
+  "32715219|COMPLETED|0:0|00:17:21|",
+  "32715219.batch|COMPLETED|0:0|00:17:21|16062456K",
+  "32715219.extern|COMPLETED|0:0|00:17:21|"
+ ],
+ "native_receipt_sha256": "64e5ac013ca15ee5cdc3ba00e721b158bc29251d88d7d27f46fa58f898a2e327",
+ "input_entries": 547,
+ "full_native_inputs_match_finished_receipt": true,
+ "full_input_parity_review": "operational-full-fingerprint-parity-after-shared-raw.json",
+ "frozen_recursive_reviewed_manifest": "native-input-recursive-manifests.json",
+ "counts_before_canonical": {
+  "pis": 198,
+  "lab_papers": 9683,
+  "students": 63,
+  "student_paper_links": 157,
+  "pis_with_lab_papers": 195
+ },
+ "counts_after_native": {
+  "pis": 198,
+  "lab_papers": 12653,
+  "students": 63,
+  "student_paper_links": 157,
+  "pis_with_lab_papers": 195
+ },
+ "counts_delta": {
+  "pis": 0,
+  "lab_papers": 2970,
+  "students": 0,
+  "student_paper_links": 0,
+  "pis_with_lab_papers": 0
+ },
+ "output_hashes": {
+  "pis.json": "9befcfb6cd4777fdbd7189a598e3c38b285fcfd32f0541146638ce16bf485ec8",
+  "students.json": "1d02a2e9ddbacf53b6ebc48386be4aea6b0da63cca6b02e42b82e7cdfc36f8d5",
+  "lab_papers.jsonl.gz": "4699afc47ad3007d4a9608fed9535899d25e36b84cf66c7a2f4b23abcc853b9a",
+  "student_papers.jsonl.gz": "87c73f8330219e08339f3cec97507ed014399c4724e6fa80d31e4156e6ba69aa",
+  "report.json": "36666133802710ab47c163ef84a2fe6cf86401aef73eea40625c88dcc76fe6c9"
+ },
+ "gates": [
+  {
+   "stage": 0,
+   "gate": "pass",
+   "open": 0,
+   "items": [],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [],
+   "hosts": 9,
+   "snapshot_works": 228965
+  },
+  {
+   "stage": 1,
+   "gate": "pass",
+   "open": 0,
+   "items": [],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [],
+   "departments": 1,
+   "reviewed_gap_years": 0,
+   "roster_coverage": {
+    "CS": {
+     "partial_or_uncovered": [],
+     "has_roster_source": true
+    }
+   },
+   "roster_years_open": 0
+  },
+  {
+   "stage": 2,
+   "gate": "pass",
+   "open": 0,
+   "items": [],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [],
+   "candidates": 1225,
+   "excluded_unresolved": 954,
+   "accepted": 198,
+   "research_or_other_rank": 66,
+   "faculty_not_computing": 21,
+   "faculty_no_pi_evidence": 14,
+   "not_faculty_listed": 46,
+   "excluded_unresolved_by_reason": {
+    "no_source_covers_window": 861,
+    "identity_collision": 89,
+    "no_source_binds_identity": 4
+   },
+   "audit_sample": 50,
+   "audit_failed": 1,
+   "audit_seed": "s2recall-ustc-20261125"
+  },
+  {
+   "stage": 3,
+   "gate": "pass",
+   "open": 0,
+   "items": [],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [],
+   "pis": 198,
+   "homes": 198,
+   "audit_homes_rows": 198,
+   "audit_homes_sample": 50,
+   "audit_homes_failed": 0,
+   "audit_homes_seed": "ustc-homes-s3-20261201",
+   "audit_websites_rows": 198,
+   "audit_websites_sample": 50,
+   "audit_websites_failed": 1,
+   "audit_websites_seed": "ustc-websites-s3-r4-20261202"
+  },
+  {
+   "stage": 4,
+   "gate": "pass",
+   "open": 0,
+   "items": [],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [],
+   "contiguous_listings": 77,
+   "period": 76,
+   "gap_reviewed_unproven": 45
+  }
+ ],
+ "canonical_installed": false,
+ "prior_source_review": "ustc-independent-recheck.json",
+ "remaining_checks_before_install": [
+  "cuhk: canonical reviewed tree differs: ['census-overrides-school.json', 'faculty-periods.json', 'gap-year-evidence.json']",
+  "ustc: canonical reviewed tree differs: ['appointment-review-20261203.json', 'census-overrides-school.json']",
+  "cuhk: approved native pin has not landed on main: bc6d4106ae1656c05eecffcbf6dc63579be856b6",
+  "cuhk: owned reviewed input not committed on main with approved hash: census-overrides-school.json",
+  "cuhk: owned reviewed input not committed on main with approved hash: faculty-periods.json",
+  "cuhk: owned reviewed input not committed on main with approved hash: gap-year-evidence.json",
+  "cuhk: native/canonical logical input parity mismatch: ['school/cuhk/reviewed/census-overrides-school.json', 'school/cuhk/reviewed/faculty-periods.json', 'school/cuhk/reviewed/gap-year-evidence.json']",
+  "ustc: approved native pin has not landed on main: bc6d4106ae1656c05eecffcbf6dc63579be856b6",
+  "ustc: owned reviewed input not committed on main with approved hash: census-overrides-school.json",
+  "ustc: owned reviewed input not committed on main with approved hash: appointment-review-20261203.json",
+  "ustc: native/canonical logical input parity mismatch: ['school/ustc/reviewed/census-overrides-school.json']"
+ ],
+ "note": "Source decisions were independently verified. This certifies the complete-input native package; canonical installation requires landed reviewed hashes and the separately guarded promotion."
+}
