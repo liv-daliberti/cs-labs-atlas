@@ -97,7 +97,7 @@ profile_id_pattern = ''
 computing_departments = ["CSE", "ECE", "GSDS", "AIP"]
 center_units = []
 home_units = {}
-rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit|명예교수', teaching = '\bteaching\s+professor|\bprofessor of practice|\blecturer\b|\binstructor\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|연구(?:조교수|부교수|교수)', adjunct = '\badjunct\b|\bvisiting\b|겸임|초빙' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit|명예교수', teaching = '\bteaching\s+professor|\bprofessor of practice|\blecturer\b|\binstructor\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|연구(?:조교수|부교수|교수)', adjunct = '\badjunct\b|\bvisiting\b|겸임|초빙', ladder = '(?:^|[|\s])(?:전임\s*)?(?:부교수|조교수|교수)(?:$|[,\s|])' }
 
 [sweep_check]
 exceptions = []
