@@ -30,7 +30,7 @@ CI = {
     'carla': r'carla|airsim|habitat|\bai2-?thor\b|robosuite|maniskill|unreal engine', 'blender': r'blender|open3d|pcl library|point cloud library|meshlab|trimesh',
     'gurobi': r'gurobi|cplex|mosek|\bxpress\b|\bscip\b|\bglpk\b|or-tools', 'cvx': r'\bcvx(?:py)?\b|\bcvxopt\b|\byalmip\b|\bsdpt3\b|\bscs\b|\bosqp\b|\becos\b', 'z3': r'\bz3\b|\bcvc[45]\b|yices|\bsmt solver',
     'sat': r'minisat|cadical|kissat|\bsat solver', 'coq': r'\bcoq\b|\blean\s?4?\b|isabelle|\bagda\b|\bdafny\b|why3', 'klee': r'\bklee\b|\bafl\b|libfuzzer|\bangr\b|\bghidra\b|\bidapro\b|valgrind|sanitizer',
-    'matlab': r'matlab|simulink', 'mathematica': r'mathematica|wolfram|\bsympy\b|\bmaple\b', 'julia': r'\bjulia\b|differentialequations\.jl|flux\.jl', 'rlang': r'\bggplot2?\b|tidyverse|bioconductor|\bcran\b|\blme4\b|\bseurat\b|deseq2|edger|limma',
+    'matlab': r'matlab|simulink', 'mathematica': r'\bmathematica\b|\bwolfram\b|\bsympy\b|\bmaple\b', 'julia': r'\bjulia\b|differentialequations\.jl|flux\.jl', 'rlang': r'\bggplot2?\b|tidyverse|bioconductor|\bcran\b|\blme4\b|\bseurat\b|deseq2|edger|limma',
     'stan': r'\bpymc\d?\b|\bjags\b|\bnumpyro\b|tensorflow probability|\bedward\b|\bpyro\b', 'statsmodels': r'statsmodels|\bspss\b|\bstata\b',
     'qiskit': r'qiskit|cirq|pennylane|pyquil|projectq|\bqutip\b|\btket\b|openqasm', 'gaussian': r'\bgaussian ?\d\d\b|\bvasp\b|quantum espresso|\bgamess\b|psi4|pyscf|\bcp2k\b|\blammps\b|\bgromacs\b|\bnamd\b|openmm|rdkit|openbabel',
     'pytorch3d': r'pytorch3d|nerfstudio|\bnerf\b implementation|kaolin|\bmmcv\b|mmdetection|detectron2|\byolo(?:v\d+)?\b|\btimm\b|openmmlab', 'whisper': r'whisper|wav2vec|espnet|kaldi|torchaudio|librosa|speechbrain|fairseq|nemo toolkit',
@@ -38,7 +38,7 @@ CI = {
     'git': r'github actions|jenkins|travis ci|\bcmake\b|\bbazel\b|\bnpm\b|\bwebpack\b|react\.?js|\bnode\.?js\b|\bwasm\b|webassembly|\brust\b|\bgolang\b', 'verilog': r'verilog|\bvhdl\b|chisel|\bvivado\b|\bquartus\b|\bgem5\b|\bchipyard\b|\bverilator\b|synopsys',
     'ns3': r'\bns-?[23]\b|omnet\+\+|mininet|\bgnu radio\b|\bsionna\b|wireshark|\bdpdk\b|\bebpf\b|\bp4\b(?= )', 'llama': r'\bllama[- ]?\d?\b|mistral|qwen|gemma|\bphi-\d\b|deepseek|falcon-?\d|\bbloom\b|\bt5\b|\bbert\b|\bgpt-?2\b|\broberta\b',
     'gpt4': r'gpt-?4|chatgpt|gpt-?3\.5|claude|gemini|o1-|\bgpt-?5\b', 'wandb': r'weights (?:&|and) biases|wandb|tensorboard|mlflow|\bhydra\b|\boptuna\b|hyperopt', 'jupyter': r'jupyter|colab|\bconda\b|\bpip\b|virtualenv|poetry',
-    'selenium': r'selenium|puppeteer|playwright|beautiful ?soup|scrapy|\brequests\b library|\bpraw\b', 'qualtrics': r'qualtrics|mechanical turk|\bmturk\b|prolific|jspsych|psychopy|lab\.js|otree|\bpavlovia\b',
+    'selenium': r'selenium|puppeteer|playwright|beautiful ?soup|scrapy|\brequests\b library|\bpraw\b', 'qualtrics': r'qualtrics|mechanical turk|\bmturk\b|prolific academic|prolific\.(?:co|ac)|jspsych|psychopy|lab\.js|otree|\bpavlovia\b',
     'eeg': r'\bmne\b|eeglab|fieldtrip|\bspm\d*\b|\bfsl\b|freesurfer|\bafni\b|nilearn|fmriprep|nibabel|brainstorm', 'bio': r'\bblast\b|bowtie|samtools|\bgatk\b|bwa\b|alphafold|rosetta|\bpymol\b|\bvmd\b|biopython|scanpy|cellranger|\bkallisto\b|hisat',
     'gis': r'\bqgis\b|\barcgis\b|\bgdal\b|geopandas|google earth engine|openstreetmap|\bosmnx\b|\bmodflow\b|\bwrf\b|\bcesm\b|\bgeos-chem\b|\bnetcdf\b|\bxarray\b',
     'finite': r'\bfenics\b|\bdeal\.ii\b|\bpetsc\b|\btrilinos\b|openfoam|\bansys\b|\bcomsol\b|\babaqus\b|\bfiredrake\b|\bsu2\b|\bparaview\b|\bvtk\b|\bhypre\b|\bmfem\b|\bdolfinx?\b',
@@ -81,7 +81,7 @@ def cmd_scan(patch=None):
     PATCH = set(patch) if patch else None
     db = sqlite3.connect(OUT / 'repos.sqlite')
     db.execute('create table if not exists sw (k text, pkg text)')
-    tab = 'sw_done' if patch is None else 'sw_done_patch1'
+    tab = 'sw_done' if patch is None else 'sw_done_patch2'
     db.execute(f'create table if not exists {tab} (path text primary key)')
     if patch and db.execute(f'select count(*) from {tab}').fetchone()[0] == 0:
         db.execute(f'delete from sw where pkg in ({",".join("?" * len(patch))})', list(patch)); db.commit()
