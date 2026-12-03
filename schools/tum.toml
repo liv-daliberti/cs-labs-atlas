@@ -1,0 +1,381 @@
+# Technical University of Munich (TUM) charter. Owner scope D-0099 (2026-12-02: the NYU/UCSD default; main campuses only, medical school only via the
+# CS-related rule, hospitals related and regex-only, separately incorporated and joint institutes excluded, overseas/branch campuses out) and D-0103
+# (domestic campuses of the same legal university are in: TUM Campus Heilbronn, Garching, Weihenstephan/Freising, Straubing; TUM Asia in Singapore and TUM CREATE are out).
+# Informatics is full across both eras (Fakultaet fuer Informatik before 2022; Department of Computer Science of the TUM School of Computation, Information and
+# Technology, CIT, after); Electrical and Computer Engineering (Fakultaet fuer Elektrotechnik und Informationstechnik, then the CIT departments of Electrical
+# Engineering and Computer Engineering) and Mathematics are affiliated. Census 2016-2026 incl. departed and retired faculty (as D-0045). Computing faculty only.
+key = "tum"
+name = "Technical University of Munich"
+short = "TUM"
+site_uni = ""
+status = "onboarding"
+order = 1103
+stage = 0
+started = "2026-12-02"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I62916508"]
+openalex_related = ["I2802619606", "I4210148371"]
+openalex_excluded = ["I4403386549", "I4210113080", "I189554337", "I4210137376", "I4387155950"]
+ror = "https://ror.org/02kkvpp62"
+ids_note = """Verified 2026-12-02. Local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'Technical University of Munich' and lineage I62916508): I62916508 'Technical University of Munich', ROR 02kkvpp62, DE, education, no parent (it is its own root; nothing above it is in any lineage array here).
+Live ROR API (api.ror.org/v2/organizations/02kkvpp62, 2026-12-02): active, Munich, display name 'Technical University of Munich', website tum.de; names TUM, 'Technische Universitaet Muenchen', 'Technische Universität München'; ROR children: CALA, IBMI, CIPSM, MCSN, Deutsches Herzzentrum Muenchen, MCML, Hochschule fuer Politik Muenchen, Else Kroener Fresenius Zentrum, TUM Klinikum Rechts der Isar, TUM Klinikum; ROR related: BG Unfallklinik Murnau, TU9, CeTI, Leibniz-Institute for Food Systems Biology, ZIB e.V.
+The snapshot lineage lists 9 children. Read and placed (D-0099):
+ - kept as TUM units: Else Kroener Fresenius Zentrum fuer Ernaehrungsmedizin I4405279875 (a TUM centre in the School of Medicine and Health), Hochschule fuer Politik Muenchen I4405265300 (the TUM Bavarian School of Public Policy, integrated into TUM).
+ - related, regex-only (D-0099: medical school only via the CS-related rule, hospitals related): TUM Klinikum I2802619606 (Klinikum rechts der Isar, the TUM university hospital; the School of Medicine and Health counts only through the CS-related rule) and Deutsches Herzzentrum Muenchen I4210148371 (a foundation hospital with TUM chairs; an authorship tagged only with it counts when its raw string matches the regex, and it never adds a PI).
+ - excluded, joint or separately incorporated units (D-0099 'separately incorporated institutes excluded'; chosen conservatively, flagged to the owner as a joint-unit question): Munich Center for Machine Learning I4403386549 (MCML, a joint LMU-TUM centre), Munich Cluster for Systems Neurology I4210113080 (SyNergy, LMU-TUM), Center for Integrated Protein Science Munich I189554337 (CIPSM, LMU-TUM), Centre for Advanced Laser Applications I4210137376 (CALA, LMU-TUM), Institute of Biological and Medical Imaging I4387155950 (IBMI, a Helmholtz Munich-TUM joint institute). A TUM professor who is a member of one of these still counts through his or her own TUM authorship; the unit itself is not a TUM appointment unit.
+The parent I62916508 is the primary id and is NOT excluded. Not in the lineage and never swept: Leibniz-Institute for Food Systems Biology at TUM I4210144923 (a Leibniz institute), BG Unfallklinik Murnau I4210105334, TU9 I4387153217, CeTI I4405267400, Helmholtz Munich I3018134672, Munich Center for Quantum Science and Technology I4210142743 and Nanosystems Initiative Munich I414166113 (LMU lineage), Ludwig-Maximilians-Universitaet Muenchen (own lineage), Munich University of Applied Sciences I174004417, the Bundeswehr University Munich, the Max Planck institutes and fortiss (separate institutions).
+TUM Asia (Singapore) and TUM CREATE (TUM-NTU, Singapore) have no OpenAlex institution of this lineage; they are excluded by regex (excluded_regex) and by must_not_match cases (overseas branch, D-0099/D-0103).
+Look-alike traps: 'Technical University of X' for other X (Berlin, Denmark, Dresden, Darmstadt, Vienna), 'TU Delft/Wien/Berlin', Ludwig-Maximilians-Universitaet Muenchen (LMU), Hochschule Muenchen (Munich University of Applied Sciences), Universitaet der Bundeswehr Muenchen, bare 'Munich', the abbreviation TUM inside other words (tumor, TUMS = Tehran University of Medical Sciences)."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["tum.de"]
+email_domains = ["tum.de", "in.tum.de", "ei.tum.de", "ma.tum.de", "mytum.de", "cit.tum.de", "cs.cit.tum.de", "ce.cit.tum.de", "ee.cit.tum.de", "math.cit.tum.de", "mri.tum.de"]
+wayback_only_suffixes = []
+excluded_hosts = ["lmu.de", "uni-muenchen.de", "hm.edu", "unibw.de", "unibw-muenchen.de", "helmholtz-munich.de", "helmholtz-muenchen.de", "mpg.de", "mpi-sws.org", "mpi-sp.org", "fortiss.org", "mcml.ai", "tum-asia.edu.sg", "tum-create.edu.sg", "lrz.de", "dlr.de", "fraunhofer.de"]
+
+[affiliation]
+regex = '''(?<![\w.-])Technical\s+Univ(?:ersity|\.)?[\s,()-]{0,3}(?:of\s+)?(?:Munich|M(?:ü|u\u0308|ue)nchen)\b(?!\s+Asia)|(?<!affiliated institute of )(?<!affiliated institute of the )\bTechnisch(?:e|en|er)?\s+Universit(?:ä|a\u0308|ae|a)t[\s,()-]{0,3}M(?:ü|u\u0308|ue|u)nchen\b|\bTU[\s-]*M(?:ü|u\u0308|ue|u)n(?:chen|ich)\b|\bMunich\s+Univ(?:ersity|\.)?\s+of\s+Technology\b|\bUniversity\s+of\s+Technology,?\s+Munich\b|(?-i:\bTUM\b)(?![\s-]*(?:Asia|CREATE)\b)(?=[^;]{0,80}(?:M(?:ü|u\u0308|ue|u)nchen|Munich|Garching|Germany|Deutschland|Heilbronn|Freising|Straubing|Weihenstephan))|(?:M(?:ü|u\u0308|ue|u)nchen|Munich)[\s,()]{1,4}(?-i:TUM)\b|(?-i:\bTUM\b)\s+(?:School|Campus|Klinikum|University\s+Hospital|Institute\s+for\s+Advanced\s+Study)|(?<![\w.-])(?:[\w-]+\.)*(?:tum|mytum)\.de\b(?!\.[a-z])|\bMunich\s+Institute\s+of\s+Robotics\s+and\s+Machine\s+Intelligence\b|\bMunich\s+Data\s+Science\s+Institute\b'''
+excluded_regex = '''\bTUM[\s-]*(?:Asia|CREATE)\b|\bTechnical\s+University\s+of\s+Munich\s+Asia\b|\bLudwig[\s-]+Maximilian|\bLMU\b|\bUniversit(?:ä|ae|a)t\s+der\s+Bundeswehr|\bBundeswehr\s+University|\bMunich\s+University\s+of\s+Applied\s+Sciences\b|\bHochschule\s+M(?:ü|ue|u)nchen\b|\bHelmholtz\s+(?:Munich|Center\s+Munich|Zentrum\s+M(?:ü|ue|u)nchen)|\bMax[\s-]+Planck\b|\bfortiss\b'''
+loose = '''\bTechnical\s+Univ\w*\.?.{0,30}M(?:ü|u\u0308|ue|u)n(?:ich|chen)|\bTechnisch\w*\s+Universit\w*.{0,20}M(?:ü|u\u0308|ue|u)nchen|\bTU[\s-]*M(?:ü|u\u0308|ue|u)n|(?-i:\bTUM\b)|\b(?:tum|mytum)\.de\b|\bMunich\s+University\s+of\s+Technology\b|\bGarching\b.{0,40}\b(?:TU|Technical|Technische)\b'''
+own_units = '''\bMunich\s+Institute\s+of\s+Robotics\s+and\s+Machine\s+Intelligence\b|\bMunich\s+Data\s+Science\s+Institute\b|\bTUM\s+Institute\s+for\s+Advanced\s+Study\b|\bMunich\s+Institute\s+of\s+Integrated\s+Materials,?\s+Energy\s+and\s+Process\s+Engineering\b|\bWalter\s+Schottky\s+Institut\w*\b|\bMunich\s+Center\s+for\s+Technology\s+in\s+Society\b|\bBavarian\s+School\s+of\s+Public\s+Policy\b|\bZentrum\s+Mathematik\b|\bSchool\s+of\s+Computation,\s+Information\s+and\s+Technology\b|\bSchool\s+of\s+Engineering\s+and\s+Design\b|\bSchool\s+of\s+Medicine\s+and\s+Health\b'''
+must_match = [
+  "Technical University of Munich",
+  "Technical University of Munich, Germany",
+  "Technical University Munich, Germany",
+  "Technical University of Munich (TUM), Garching, Germany",
+  "Technical University, Munich, Germany",
+  "Technical University of München",
+  "Technische Universität München",
+  "Technische Universitaet Muenchen",
+  "Technische Universität München (TUM), Garching, Germany",
+  "Klinikum rechts der Isar der Technischen Universität München",
+  "TU Munich, Department of Informatics, Germany",
+  "TU München, Germany",
+  "TU Muenchen",
+  "TU-München",
+  "Munich University of Technology (TUM), Munich, Germany",
+  "TUM, Munich, Germany",
+  "TUM, Campus Heilbronn, Germany",
+  "Munich, TUM",
+  "TUM School of Computation, Information and Technology",
+  "TUM School of Engineering and Design",
+  "TUM Klinikum rechts der Isar",
+  "TUM University Hospital, Human-Centered-Computing and Extended Reality Lab, Munich, Germany",
+  "Technical University of Munich, School of Computation, Information and Technology, Heilbronn, Germany",
+  "Technical University of Munich (TUM), Rechts der Isar Hospital, Munich, Germany",
+  "Technical University of Munich, Campus Straubing for Biotechnology and Sustainability, Germany",
+  "Technical University of Munich, Chair of Cyber Trust, Germany",
+  "Munich Institute of Robotics and Machine Intelligence (MIRMI), Chair of Media Technology",
+  "Department of Computer Science, Technical University of Munich, Garching, Germany",
+  "Fakultät für Informatik, Technische Universität München",
+  "Technical University of Munich, Munich Center for Machine Learning, Munich, Germany",
+  "faculty@in.tum.de",
+  "https://www.cs.cit.tum.de/cs/people/professors/",
+  "https://www.in.tum.de/en/the-department/professors/",
+  "Computer Science, TU Munich, Germany (DBLP note)",
+]
+must_not_match = [
+  "Ludwig Maximilian University of Munich, Germany",
+  "Ludwig-Maximilians-Universität München, Munich, Germany",
+  "LMU Munich, Germany",
+  "University of Munich, Germany",
+  "Bundeswehr University Munich, Neubiberg, Germany",
+  "Universität der Bundeswehr München",
+  "Munich University of Applied Sciences, Germany",
+  "Hochschule München",
+  "Helmholtz Munich, Germany",
+  "Helmholtz Zentrum München",
+  "Max Planck Institute for Informatics, Saarbrücken, Germany",
+  "Max Planck Institute for Plasma Physics, Garching, Germany",
+  "Fortiss GmbH, Munich, Germany",
+  "Fortiss GmbH, affiliated institute of Technische Universität München, Munich, Germany",
+  "TUM CREATE, Singapore",
+  "TUM Asia, Singapore",
+  "Technical University of Munich Asia, Singapore",
+  "Technical University of Denmark",
+  "Technical University of Berlin",
+  "Technische Universität Berlin",
+  "Technische Universität Dresden",
+  "Technische Universität Darmstadt",
+  "TU Berlin",
+  "TU Delft",
+  "TU Wien",
+  "Technical University of Applied Sciences Würzburg-Schweinfurt",
+  "Siemens AG, Munich, Germany",
+  "BMW Group, Munich, Germany",
+  "Huawei Munich Research Center, Germany",
+  "Leibniz Supercomputing Centre, Garching, Germany",
+  "Munich, Germany",
+  "Munich Center for Quantum Science and Technology (MCQST), Germany",
+  "Tehran University of Medical Sciences (TUMS)",
+  "Tumor Immunology, University Medical Center",
+  "faculty@lmu.de",
+  "https://tum.de.example.org/",
+  "https://notetum.de/",
+  "https://www.lmu.de/",
+]
+
+[dblp]
+affiliation_strings = ["Technical University of Munich", "Technical University Munich", "Technical University, Munich", "TU Munich", "TU München", "TU Muenchen", "TU Munchen", "Technische Universität München", "Technische Universitaet Muenchen", "Munich University of Technology", "TUM, Munich", "TUM, München", "TUM, Campus Heilbronn"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["INF", "ECE", "MATH"]
+center_units = ["MIRMI", "MDSI", "IAS"]
+home_units = { "Computer Science" = 'computer science|informatics|informatik|\bcs\b|\binf\b', "Electrical and Computer Engineering" = 'electrical|elektrotechnik|computer engineering|information technology|information engineering|\bece\b|\bee\b|\bce\b|\bei\b', "Mathematics" = '^mathematics|mathematik|\bmath\b|statistics', "Engineering and Design" = 'engineering and design|mechanical|aerospace|civil|architecture|\bed\b|maschinenwesen|geodesy|geod', "Natural Sciences" = 'natural sciences|physics|chemistry|\bnat\b', "Medicine and Health" = 'medicine|health|klinikum|\bmed\b|medizin', "Life Sciences" = 'life sciences|weihenstephan|\blife\b|biology', "Management" = 'management|\btum\s+school\s+of\s+management|\bsom\b|heilbronn', "Social Sciences and Technology" = 'social sciences|governance|public policy|\bsot\b' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor\s+emerit|\bem\.\s*prof|\bretired\s+professor|\bruhestand|\bemeriti\s+of\s+excellence', teaching = '\bteaching\s+professor|\blecturer\b|\bdozent\b|\bprofessor\s+of\s+practice', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bsenior\s+scientist|\bprivatdozent|\bscientific\s+(?:staff|associate)|\bakademischer\s+(?:rat|direktor)', adjunct = '\badjunct\b|\bhonorary\s+professor|\bhonorarprofessor|\baffiliated\s+professor|\bdistinguished\s+affiliated\b|\bapl\.?\s*prof|\bau(?:ß|ss)erplanm', visiting = '\bvisiting\b|\bgast\w*professor', ladder = '\b(?:full\s+|associate\s+|assistant\s+|tenure[\s-]track\s+(?:assistant\s+)?|ordentlich\w*\s+|ausserordentlich\w*\s+|w[123][\s-]*)?professor\b|\bprofessur\b|\bprof\b\.?|\blehrstuhl\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { INF = "Computer Science", ECE = "Electrical and Computer Engineering", MATH = "Mathematics", ED = "Engineering and Design", NAT = "Natural Sciences", MED = "Medicine and Health", LIFE = "Life Sciences", MGT = "Management", SOT = "Social Sciences and Technology", MIRMI = "Munich Institute of Robotics and Machine Intelligence", MDSI = "Munich Data Science Institute", IAS = "TUM Institute for Advanced Study" }
+full_codes = ["INF"]
+
+[periods]
+school_regex = '''(?<![\w.-])Technical\s+Univ(?:ersity|\.)?[\s,()-]{0,3}(?:of\s+)?(?:Munich|M(?:ü|u\u0308|ue)nchen)\b(?!\s+Asia)|\bTechnisch(?:e|en|er)?\s+Universit(?:ä|a\u0308|ae|a)t[\s,()-]{0,3}M(?:ü|u\u0308|ue|u)nchen\b|\bTU[\s-]*M(?:ü|u\u0308|ue|u)n(?:chen|ich)\b|\bMunich\s+Univ(?:ersity|\.)?\s+of\s+Technology\b|(?-i:\bTUM\b)(?![\s-]*(?:Asia|CREATE)\b)(?=[^;]{0,80}(?:M(?:ü|u\u0308|ue|u)nchen|Munich|Garching|Germany|Heilbronn))'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# Informatics: Fakultaet fuer Informatik (www.in.tum.de) until the 2022 reorganisation, then the Department of Computer Science of TUM CIT.
+# Slot URL eras are provisional at stage 0 and are fixed by stage 1 discovery (docs/SCHOOL-PROCESS.md, Stage 1).
+[[departments]]
+code = "INF"
+name = "Computer Science"
+unit = "Department of Computer Science, TUM School of Computation, Information and Technology (CIT); before 2022 Fakultät für Informatik"
+title_match = 'professor|professur|prof\.|emerit|lehrstuhl|chair|informatik|informatics|computer\s+science'
+coverage = "full"
+url = "https://www.cs.cit.tum.de/cs/people/professors/"
+  [[departments.listings]]
+  slot = "INF professors"
+  kind = "main"
+  url = "www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+unit = "Departments of Electrical Engineering and Computer Engineering, TUM CIT; before 2022 Fakultät für Elektrotechnik und Informationstechnik"
+title_match = 'professor|professur|prof\.|emerit|lehrstuhl|chair|electrical|elektro|information technology|computer\s+engineering'
+coverage = "affiliated"
+url = "https://www.ee.cit.tum.de/ee/startseite/"
+
+[[departments]]
+code = "MATH"
+name = "Mathematics"
+unit = "Department of Mathematics, TUM CIT; before 2022 Fakultät für Mathematik"
+title_match = 'professor|professur|prof\.|emerit|lehrstuhl|chair|mathematik|mathematics'
+coverage = "affiliated"
+url = "https://www.math.cit.tum.de/math/home/"
+
+
+[[affiliated_units]]
+code = "ED"
+name = "TUM School of Engineering and Design (robotics, geodesy, mechanical, civil, architecture)"
+url = "https://www.ed.tum.de/"
+listings = []   # per-chair people pages only; no school-wide static listing probed at stage 0: candidates from DBLP/OpenAlex are decided on other evidence or excluded_unresolved
+
+[[affiliated_units]]
+code = "NAT"
+name = "TUM School of Natural Sciences (physics, chemistry; quantum computing)"
+url = "https://www.nat.tum.de/"
+listings = []   # per-chair people pages only; no school-wide static listing probed at stage 0
+
+[[affiliated_units]]
+code = "MED"
+name = "TUM School of Medicine and Health, incl. Klinikum rechts der Isar (CS-related rule only; hospital related, regex-only)"
+url = "https://www.mh.tum.de/"
+listings = []   # per-chair people pages only; no school-wide static listing probed at stage 0
+
+[[affiliated_units]]
+code = "LIFE"
+name = "TUM School of Life Sciences (Weihenstephan; bioinformatics, digital agriculture)"
+url = "https://www.ls.tum.de/"
+listings = []   # per-chair people pages only; no school-wide static listing probed at stage 0
+
+[[affiliated_units]]
+code = "MGT"
+name = "TUM School of Management (Munich and Heilbronn; information systems, operations research)"
+url = "https://www.mgt.tum.de/"
+listings = []   # per-chair people pages only; no school-wide static listing probed at stage 0
+
+[[affiliated_units]]
+code = "SOT"
+name = "TUM School of Social Sciences and Technology (incl. Bavarian School of Public Policy; computational social science)"
+url = "https://www.sot.tum.de/"
+listings = []   # per-chair people pages only; no school-wide static listing probed at stage 0
+
+[[affiliated_units]]
+code = "MIRMI"
+name = "Munich Institute of Robotics and Machine Intelligence (TUM integrative research institute)"
+url = "https://www.mirmi.tum.de/"
+listings = []   # centre: members are professors of the schools above; never a PI's home
+
+[[affiliated_units]]
+code = "MDSI"
+name = "Munich Data Science Institute (TUM integrative research institute)"
+url = "https://www.mdsi.tum.de/"
+listings = []   # centre: members are professors of the schools above; never a PI's home
+
+[[affiliated_units]]
+code = "IAS"
+name = "TUM Institute for Advanced Study"
+url = "https://www.ias.tum.de/"
+listings = []   # centre: fellows are not appointments; never a PI's home
+
+[thesis]
+kind = "datacite"
+base_url = "https://mediatum.ub.tum.de/"
+endpoints = []
+robots = "allowed"
+note = "mediaTUM (TUM University Library repository, own software, DOIs 10.14459/...). robots.txt probed 2026-12-02: 200, no group names ClaudeBot/anthropic-ai/Claude-Web; it disallows /export/, /services/, /publish/ and query/sort parameters, so only document/node pages are read, never the search or export services. Doctoral theses carry the advisor and examiners (Erstgutachter / Prüfer) in the record; no adapter is enabled at stage 0. A student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["mediaTUM doctoral theses with explicit advisor (Erstgutachter) metadata", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.cs.cit.tum.de/cs/research/areas/", "https://www.cit.tum.de/cit/forschung/"]
+
+[repository]
+name = "mediaTUM (mediatum.ub.tum.de; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = 'mediatum\.ub\.tum\.de|doi\.org/10\.14459/|\bmediaTUM\b'
+
+[store]
+path = "stores/tum"
+
+# Every host the stage tools fetch from. use = live | wayback-only | none.
+[[hosts]]
+host = "www.cit.tum.de"
+use = "live"
+purpose = "TUM CIT school-wide professors, retired professors and chairs lists (all departments)"
+probe = "https://www.cit.tum.de/en/cit/school/people/professors/"
+
+[[hosts]]
+host = "www.cs.cit.tum.de"
+use = "live"
+purpose = "Department of Computer Science professors and chair sites"
+probe = "https://www.cs.cit.tum.de/cs/people/professors/"
+
+[[hosts]]
+host = "www.ce.cit.tum.de"
+use = "live"
+purpose = "Department of Computer Engineering (ECE, affiliated; discovery source)"
+probe = "https://www.ce.cit.tum.de/ce/startseite/"
+
+[[hosts]]
+host = "www.ee.cit.tum.de"
+use = "live"
+purpose = "Department of Electrical Engineering (ECE, affiliated; discovery source)"
+probe = "https://www.ee.cit.tum.de/ee/startseite/"
+
+[[hosts]]
+host = "www.math.cit.tum.de"
+use = "live"
+purpose = "Department of Mathematics (affiliated; discovery source)"
+probe = "https://www.math.cit.tum.de/math/home/"
+
+[[hosts]]
+host = "www.in.tum.de"
+use = "wayback-only"
+purpose = "Fakultät für Informatik site until 2022 (now redirects to cit.tum.de): Wayback captures only"
+probe = "https://www.in.tum.de/"
+
+[[hosts]]
+host = "www.ei.tum.de"
+use = "wayback-only"
+purpose = "Fakultät für Elektrotechnik und Informationstechnik site until 2022 (now redirects to cit.tum.de): Wayback captures only"
+probe = "https://www.ei.tum.de/"
+
+[[hosts]]
+host = "www.tum.de"
+use = "live"
+purpose = "TUM central pages (campuses, schools, integrative research institutes)"
+probe = "https://www.tum.de/"
+
+[[hosts]]
+host = "mediatum.ub.tum.de"
+use = "live"
+purpose = "mediaTUM thesis repository"
+probe = "https://mediatum.ub.tum.de/"
+
+[[hosts]]
+host = "campus.tum.de"
+use = "none"
+purpose = "TUMonline person cards: robots.txt group * is Disallow: / (no live use); the cit.tum.de lists link to it"
+probe = "https://campus.tum.de/"
+
+[[hosts]]
+host = "www.ed.tum.de"
+use = "live"
+purpose = "TUM School of Engineering and Design (affiliated unit; discovery source)"
+probe = "https://www.ed.tum.de/"
+
+[[hosts]]
+host = "www.nat.tum.de"
+use = "live"
+purpose = "TUM School of Natural Sciences (affiliated unit; discovery source)"
+probe = "https://www.nat.tum.de/"
+
+[[hosts]]
+host = "www.mh.tum.de"
+use = "live"
+purpose = "TUM School of Medicine and Health (affiliated unit; CS-related rule only)"
+probe = "https://www.mh.tum.de/"
+
+[[hosts]]
+host = "www.ls.tum.de"
+use = "live"
+purpose = "TUM School of Life Sciences (affiliated unit; discovery source)"
+probe = "https://www.ls.tum.de/"
+
+[[hosts]]
+host = "www.mgt.tum.de"
+use = "live"
+purpose = "TUM School of Management (affiliated unit; discovery source)"
+probe = "https://www.mgt.tum.de/"
+
+[[hosts]]
+host = "www.sot.tum.de"
+use = "live"
+purpose = "TUM School of Social Sciences and Technology (affiliated unit; discovery source)"
+probe = "https://www.sot.tum.de/"
+
+[[hosts]]
+host = "www.mirmi.tum.de"
+use = "live"
+purpose = "Munich Institute of Robotics and Machine Intelligence (centre; discovery source)"
+probe = "https://www.mirmi.tum.de/"
+
+[[hosts]]
+host = "www.mdsi.tum.de"
+use = "live"
+purpose = "Munich Data Science Institute (centre; discovery source)"
+probe = "https://www.mdsi.tum.de/"
+
+[[hosts]]
+host = "www.ias.tum.de"
+use = "live"
+purpose = "TUM Institute for Advanced Study (centre; discovery source)"
+probe = "https://www.ias.tum.de/"
