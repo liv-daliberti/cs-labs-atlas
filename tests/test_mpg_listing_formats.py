@@ -143,3 +143,16 @@ def test_mpg_cis_institute_directors_heading_and_department():
     assert [(r['name_listed'], r['division'], r['titles'][0]) for r in rows] == [
         ('Michael J. Black', 'Perceiving Systems', 'Directors in the Area of Computer Science'),
         ('Bernhard Schölkopf', 'Empirical Inference', 'Directors in the Area of Computer Science')]
+
+
+# Trimmed from the Wayback capture www.cis.mpg.de/is/, 2024-08-05 (the later theme puts the heading and the paragraphs in separate modules).
+CIS_IS_2024 = '''<div class="et_pb_text_inner"><h3>Directors</h3></div></div><div class="et_pb_module et_pb_code"><div class="et_pb_code_inner">
+<p><a href="https://ps.is.tuebingen.mpg.de/person/black">Michael J. Black</a><br>Perceiving Systems</p><p><a href="https://mrtz.org/">Moritz Hardt</a><br>Social Foundations of Computation</p>
+<p><a href="https://hi.is.mpg.de/~kjk">Katherine J. Kuchenbecker</a><br>Haptic Intelligence</p></div></div><div><h3>Other</h3><p><a href="x">Nobody</a><br>Else</p></div>'''
+
+
+def test_mpg_cis_institute_directors_2024_layout():
+    rows = F.mpg_cis_institute_directors(CIS_IS_2024)
+    assert [(r['name_listed'], r['division'], r['titles'][0]) for r in rows] == [
+        ('Michael J. Black', 'Perceiving Systems', 'Directors'), ('Moritz Hardt', 'Social Foundations of Computation', 'Directors'),
+        ('Katherine J. Kuchenbecker', 'Haptic Intelligence', 'Directors')]

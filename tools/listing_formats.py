@@ -4757,7 +4757,7 @@ def mpg_cis_institute_directors(h):
         label = ' '.join(head.get_text(' ', strip=True).split())
         if not re.search(r'\bdirectors?\b', label, re.I):
             continue
-        for sib in head.find_next_siblings():
+        for sib in head.find_all_next(['p', 'h2', 'h3', 'h4']):   # the 2024+ theme wraps the heading and the paragraphs in separate modules
             if sib.name != 'p':
                 break
             a = sib.find('a')
