@@ -1,0 +1,291 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "technion"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "Technion - Israel Institute of Technology"                 # full official name ("University of Michigan")
+short = "Technion"                # display name ("Michigan")
+site_uni = "technion-israel-institute-of-technology"             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1104                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-02"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I174306211"]
+openalex_related = ["I2801301638", "I4210113309"]
+openalex_excluded = ["I4210138813"]
+ror = "https://ror.org/03qryx823"
+ids_note = """Verified 2026-12-02 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search Technion; lineage I174306211): I174306211 'Technion - Israel Institute of Technology', ROR 03qryx823, IL, education, no parent, lineage = itself with NO children. The ROR id is the snapshot's; the live ROR API was not queried. Owner scope D-0099 (2026-12-02): the Haifa main campus only; medical faculty count only through the CS-related rule; hospitals related, regex-only.
+Kept: I174306211, which also carries the Henry and Marilyn Taub Faculty of Computer Science, the Viterbi Faculty of Electrical and Computer Engineering, the Faculty of Data and Decision Sciences (formerly Industrial Engineering and Management), Mathematics and the Ruth and Bruce Rappaport Faculty of Medicine (none has its own OpenAlex institution; the Rappaport Family Institute for Research in the Medical Sciences I4210117163 is a 'facility' record that is not swept, its authorships also carry I174306211 or name Technion).
+Related, regex-only (D-0099; OpenAlex 'associated' hospitals, not children): Rambam Health Care Campus I2801301638 and Bnai Zion Medical Center I4210113309. An authorship tagged only with them counts when its raw string matches the regex (Technion Faculty of Medicine); they never add a PI.
+Excluded: Guangdong Technion-Israel Institute of Technology I4210138813 (GTIIT, Shantou: overseas branch campus, D-0099; a separate OpenAlex record, not a lineage child). The Jacobs Technion-Cornell Institute (Cornell Tech, New York) is joint with Cornell and already belongs to Cornell under D-0057: its strings are in excluded_regex and tech.cornell.edu / jacobs.cornell.edu are excluded hosts. American Technion Society I4405270845 is a US fundraising nonprofit, never swept.
+Look-alikes that must not match: Technion-Cornell, Guangdong Technion / GTIIT, American Technion Society, other Israeli institutes (Weizmann Institute of Science, Israel Institute for Advanced Studies, Israel Institute for Biological Research, University of Haifa).
+children-counts returns 0 works for I174306211 (checked 2026-12-02): a property of the snapshot's per-institution works_count, not evidence of no works."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["technion.ac.il"]
+email_domains = ["technion.ac.il", "cs.technion.ac.il", "ee.technion.ac.il", "ece.technion.ac.il", "ie.technion.ac.il", "dds.technion.ac.il", "math.technion.ac.il", "md.technion.ac.il", "campus.technion.ac.il", "tx.technion.ac.il", "bm.technion.ac.il"]
+wayback_only_suffixes = []
+excluded_hosts = ["gtiit.edu.cn", "tech.cornell.edu", "jacobs.cornell.edu", "cornell.edu", "weizmann.ac.il", "haifa.ac.il"]
+
+[affiliation]
+regex = '''(?<![\w-])(?<!guangdong\s)(?<!jacobs\s)technion\b(?!\s*[-–—,]*\s*(?:cornell\b|guangdong\b|gtiit\b))|(?<!guangdong technion-)(?<!guangdong technion - )(?<!guangdong technion – )(?<!guangdong technion — )(?<!guangdong technion )(?<!guangdong technion–)(?<!guangdong technion—)\bisrael\s+institute\s+of\s+technology\b(?!\s+press\b)|(?<![\w.@/-])(?!(?:[\w-]+\.)*(?:gtiit|cornell)\.)(?:[\w-]+\.)*technion\.ac\.il\b|\btaub\s+faculty\s+of\s+computer\s+science\b|\bviterbi\s+faculty\s+of\s+electrical\b|\brappaport\s+faculty\s+of\s+medicine\b|\bfaculty\s+of\s+data\s+(?:and|&)\s+decision\s+sciences\b|הטכניון|טכניון'''
+excluded_regex = '''\bguangdong\s+technion\b|\bgtiit\b|\bgtiit\.edu\.cn\b|\btechnion\s*[-–—]\s*cornell\b|\bjacobs\s+technion\b|\btech\.cornell\.edu\b|\bjacobs\.cornell\.edu\b'''
+loose = '''\btechnion\b|\bisrael\s+institute\s+of\s+technology\b|\btechnion\.ac\.il\b|\bhaifa\b.{0,40}\b3200003\b|הטכניון'''
+own_units = '''\btaub\s+faculty\s+of\s+computer\s+science\b|\bviterbi\s+faculty\s+of\s+electrical\b|\brappaport\s+faculty\s+of\s+medicine\b|\brappaport\s+family\s+institute\b|\bfaculty\s+of\s+data\s+(?:and|&)\s+decision\s+sciences\b|\bfaculty\s+of\s+industrial\s+engineering\s+(?:and|&)\s+management\b'''
+must_match = [
+  "Technion",
+  "Technion - Israel Institute of Technology",
+  "Technion – Israel Institute of Technology, Haifa, Israel",
+  "Technion-Israel Institute of Technology, Haifa 32000, Israel",
+  "Technion, Haifa, Israel",
+  "Israel Institute of Technology",
+  "The Technion - Israel Institute of Technology",
+  "Department of Computer Science, Technion",
+  "Henry and Marilyn Taub Faculty of Computer Science, Technion",
+  "Taub Faculty of Computer Science",
+  "Andrew and Erna Viterbi Faculty of Electrical and Computer Engineering, Technion",
+  "Viterbi Faculty of Electrical Engineering",
+  "Faculty of Industrial Engineering and Management, Technion",
+  "Faculty of Data and Decision Sciences, Technion",
+  "Ruth and Bruce Rappaport Faculty of Medicine, Technion",
+  "Rappaport Faculty of Medicine",
+  "Faculty of Mathematics, Technion - Israel Institute of Technology",
+  "Technion Faculty of Medicine, Rambam Health Care Campus, Haifa",
+  "cs.technion.ac.il",
+  "faculty@cs.technion.ac.il",
+  "https://ece.technion.ac.il/people/faculty-members/",
+  "ie.technion.ac.il",
+  "dds.technion.ac.il",
+  "math.technion.ac.il",
+  "Technion Autonomous Systems Program (TASP)",
+  "Technion Institute of Technology, Haifa",
+  "הטכניון - מכון טכנולוגי לישראל",
+  "הטכניון",
+]
+must_not_match = [
+  "Guangdong Technion - Israel Institute of Technology",
+  "Guangdong Technion-Israel Institute of Technology, Shantou, China",
+  "GTIIT",
+  "Guangdong Technion",
+  "gtiit.edu.cn",
+  "faculty@gtiit.edu.cn",
+  "Jacobs Technion-Cornell Institute",
+  "Jacobs Technion-Cornell Institute, Cornell Tech, New York",
+  "Technion-Cornell Institute",
+  "Technion - Cornell Tech",
+  "tech.cornell.edu",
+  "jacobs.cornell.edu",
+  "Cornell Tech, New York, NY",
+  "Cornell University, Ithaca, NY",
+  "Weizmann Institute of Science, Rehovot, Israel",
+  "Tel Aviv University, Israel",
+  "University of Haifa",
+  "Hebrew University of Jerusalem",
+  "Ben-Gurion University of the Negev",
+  "Bar-Ilan University",
+  "Israel Institute for Advanced Studies",
+  "Israel Institute for Biological Research",
+  "Technical University of Munich",
+  "Technische Universitat Berlin",
+  "Indian Institute of Technology",
+  "Israel Institute of Technology Press",
+  "https://notechnion.ac.il.example.org/",
+  "Rafael Advanced Defense Systems, Haifa, Israel",
+]
+
+[dblp]
+affiliation_strings = ["Technion", "Israel Institute of Technology", "Taub Faculty of Computer Science", "Viterbi Faculty of Electrical", "Rappaport Faculty of Medicine"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "ECE"]
+center_units = []
+home_units = { "Computer Science (Taub)" = '^(?:the\s+)?(?:henry and marilyn taub faculty of\s+)?computer science', "Electrical and Computer Engineering (Viterbi)" = 'electrical.*computer engineering|electrical engineering|viterbi', "Data and Decision Sciences" = 'data and decision sciences|industrial engineering|information systems|data science', "Mathematics" = '^mathematics|faculty of mathematics', "Physics" = '^physics', "Biomedical Engineering" = 'biomedical engineering', "Mechanical Engineering" = 'mechanical engineering', "Aerospace Engineering" = 'aerospace', "Civil and Environmental Engineering" = 'civil.*environmental', "Chemical Engineering" = 'chemical engineering', "Materials Science and Engineering" = 'materials science', "Biotechnology and Food Engineering" = 'biotechnology', "Medicine (Rappaport)" = 'medicine|rappaport', "Biology" = '^biology', "Chemistry" = '^chemistry', "Architecture and Town Planning" = 'architecture' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit|\bפרופ.? אמריטוס|\(ret\.\)', courtesy = '\bsecondary[- ]appointment\b|\bcourtesy\b', teaching = '\bteaching\s+(?:fellow|professor)|\badjunct\s+teacher|\bclinical\s+(?:assistant\s+|associate\s+)?professor|\bprofessor\s+of\s+practice', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bresearch\s+(?:fellow|team|staff|scientist)', adjunct = '\badjunct\b', visiting = '\bvisiting\b|\bdistinguished\s+visiting\b|\bvisitors?\b', not_ladder = '\b(?:emerit\w*|research|teaching|adjunct|visiting|affiliated|affiliate|clinical|practice|courtesy|postdoc\w*|fellow|secondary)\b', ladder = '\bprof\.|\bsenior\s+lecturer\b|^(?:dr\.\s*\|\s*)?faculty$' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science (Henry and Marilyn Taub Faculty)", ECE = "Electrical and Computer Engineering (Andrew and Erna Viterbi Faculty)", DDS = "Data and Decision Sciences (formerly Industrial Engineering and Management)", MATH = "Mathematics", MED = "Ruth and Bruce Rappaport Faculty of Medicine" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''(?<![\w-])(?<!guangdong\s)(?<!jacobs\s)technion\b(?!\s*[-–—,]*\s*(?:cornell\b|guangdong\b|gtiit\b))|(?<!guangdong technion-)(?<!guangdong technion - )(?<!guangdong technion – )(?<!guangdong technion — )(?<!guangdong technion )(?<!guangdong technion–)(?<!guangdong technion—)\bisrael\s+institute\s+of\s+technology\b(?!\s+press\b)'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "Henry and Marilyn Taub Faculty of Computer Science"
+title_match = 'professor|lecturer'
+coverage = "full"
+url = "https://www.cs.technion.ac.il/people/faculty/"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "www.cs.technion.ac.il/people/faculty/"
+  from = "20160101"
+  to = "20261231"
+  format = "technion_cs_any"
+
+  [[departments.listings]]
+  slot = "CS faculty cards"
+  kind = "main"
+  url = "www.cs.technion.ac.il/people/faculty/index.php?index=names"
+  from = "20220101"
+  to = "20261231"
+  format = "technion_cs_any"
+
+  [[departments.listings]]
+  slot = "CS faculty directory"
+  kind = "main"
+  url = "www.cs.technion.ac.il/people/faculty/directory/"
+  from = "20160101"
+  to = "20211231"
+  format = "technion_cs_any"
+
+[[departments]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+unit = "Andrew and Erna Viterbi Faculty of Electrical and Computer Engineering"
+title_match = 'professor|lecturer'
+coverage = "affiliated"
+url = "https://ece.technion.ac.il/people/faculty-members/"
+  [[departments.listings]]
+  slot = "ECE webee people"
+  kind = "main"
+  url = "webee.technion.ac.il/people/"
+  from = "20160101"
+  to = "20171231"
+  format = "technion_ece_any"
+
+  [[departments.listings]]
+  slot = "ECE people"
+  kind = "main"
+  url = "ece.technion.ac.il/people/"
+  from = "20210101"
+  to = "20221231"
+  format = "technion_ece_any"
+
+  [[departments.listings]]
+  slot = "ECE faculty members"
+  kind = "main"
+  url = "ece.technion.ac.il/people/faculty-members/"
+  from = "20220101"
+  to = "20261231"
+  format = "technion_ece_any"
+
+[[affiliated_units]]
+code = "DDS"
+name = "Faculty of Data and Decision Sciences (formerly Industrial Engineering and Management)"
+url = "https://dds.technion.ac.il/people/academic-staff/"
+listings = ["dds.technion.ac.il/people/academic-staff/", "ie.technion.ac.il/"]
+
+[[affiliated_units]]
+code = "MATH"
+name = "Faculty of Mathematics"
+url = "https://math.technion.ac.il/"
+listings = ["math.technion.ac.il/"]
+
+[[affiliated_units]]
+code = "MED"
+name = "Ruth and Bruce Rappaport Faculty of Medicine (CS-related route only, D-0099)"
+url = "https://md.technion.ac.il/"
+listings = ["md.technion.ac.il/"]
+
+[thesis]
+kind = "none"
+base_url = ""
+endpoints = []
+robots = "unreachable"
+note = "No Technion thesis repository adapter at stage 0. Technion graduate theses are catalogued in the Technion Libraries (Primo / Graduate School); the host gate has not been run for them. Theses are read through OpenAlex and CORE only; a student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["thesis records with explicit adviser metadata (OpenAlex/CORE only)", "PhD defense announcements and alumni lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.cs.technion.ac.il/research-labs/", "https://ece.technion.ac.il/research/labs/"]
+
+[repository]
+name = "Technion institutional repository and library records (through OpenAlex and CORE; direct reads only where robots permits)"
+pattern = 'technion\.primo\.exlibrisgroup\.com|elyon\d*\.technion\.ac\.il|\btechnion\.ac\.il/(?:handle|thesis)'
+
+[store]
+path = "stores/technion"
+
+[[hosts]]
+host = "www.cs.technion.ac.il"
+use = "live"
+purpose = "Taub Faculty of Computer Science faculty pages (cs.technion.ac.il redirects here, http 301)"
+probe = "https://www.cs.technion.ac.il/people/faculty/"
+
+[[hosts]]
+host = "ece.technion.ac.il"
+use = "live"
+purpose = "Viterbi Faculty of Electrical and Computer Engineering faculty members table (affiliated; robots disallows only /staff-members)"
+probe = "https://ece.technion.ac.il/people/faculty-members/"
+
+[[hosts]]
+host = "ee.technion.ac.il"
+use = "wayback-only"
+purpose = "old Viterbi EE site (connection times out from the cluster; archived eras only)"
+probe = "https://ee.technion.ac.il/"
+
+[[hosts]]
+host = "dds.technion.ac.il"
+use = "live"
+purpose = "Faculty of Data and Decision Sciences academic staff (affiliated)"
+probe = "https://dds.technion.ac.il/people/academic-staff/"
+
+[[hosts]]
+host = "ie.technion.ac.il"
+use = "wayback-only"
+purpose = "old Industrial Engineering and Management site (connection times out from the cluster; archived eras only)"
+probe = "https://ie.technion.ac.il/"
+
+[[hosts]]
+host = "math.technion.ac.il"
+use = "live"
+purpose = "Mathematics faculty (affiliated; discovery source)"
+probe = "https://math.technion.ac.il/"
+
+[[hosts]]
+host = "md.technion.ac.il"
+use = "live"
+purpose = "Rappaport Faculty of Medicine (CS-related rule only; discovery source)"
+probe = "https://md.technion.ac.il/"
+
+[[hosts]]
+host = "www.technion.ac.il"
+use = "live"
+purpose = "Technion main site (discovery source)"
+probe = "https://www.technion.ac.il/"
+
