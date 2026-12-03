@@ -101,7 +101,7 @@ def check_openalex(db, sweep_ids, lineage_ids, current_year):
         trips.append(dict(test='institutions', why=f"{res['inst_share']:.4f} of works carry a charter id (< {INST_MIN})"))
     for i in lineage_ids:
         if not inst_seen.get(i):
-            trips.append(dict(test='institutions', why=f'charter lineage id {i} occurs on no work'))
+            trips.append(dict(test='institutions', institution_id=i, why=f'charter lineage id {i} occurs on no work'))
     res['trips'] = trips
     return res
 
@@ -156,7 +156,8 @@ def apply_exceptions(trips, exc):
     """(failed, excused): a trip is excused by a reviewed exception {test, year?, reason, verify?} of the charter."""
     failed, excused = [], []
     for t in trips:
-        e = next((e for e in exc if e.get('test') == t['test'] and e.get('year') in (None, t.get('year')) and e.get('reason')), None)
+        e = next((e for e in exc if e.get('test') == t['test'] and e.get('year') in (None, t.get('year'))
+                  and e.get('institution_id') in (None, t.get('institution_id')) and e.get('reason')), None)
         if e and e.get('verify') == 'papers_normal' and t.get('papers_outlier', True):
             e = None  # the stated cause does not explain it: the papers alone are off too
         (excused if e else failed).append(dict(t, **({'exception': e['reason']} if e else {})))

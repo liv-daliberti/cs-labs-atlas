@@ -31,6 +31,16 @@ must_not_match = ["University of California, Irvine", "University of California,
 [dblp]
 affiliation_strings = ["University of California, Riverside", "University of California at Riverside", "UC Riverside"]
 legacy_sweep = ""
+
+[[sweep_check.exceptions]]
+test = "institutions"
+institution_id = "I4405281389"
+reason = "Reviewed 2026-12-03 against the complete 2026-10-14 ext-stage01-1203 snapshot: all 577 works tagged Statewide Air Pollution Research Center are dated 1966-2011; none falls in 2016-2026. The declared internal UCR lineage ID remains included. The 49,128-work window sweep is complete with institution share 1.0. This exception covers only this exact zero-window ID; source histogram receipt scratch/cohort-stage2-1203/ucr-sparse-lineage-review.json."
+
+[[sweep_check.exceptions]]
+test = "institutions"
+institution_id = "I4405279165"
+reason = "Reviewed 2026-12-03 against the complete 2026-10-14 ext-stage01-1203 snapshot: 1,061 dated Citrus Research Center and Agricultural Experiment Station works span 1915-2013, plus two undated works; none falls in 2016-2026. The declared internal UCR lineage ID remains included. The 49,128-work window sweep is complete with institution share 1.0. This exception covers only this exact zero-window ID; source histogram receipt scratch/cohort-stage2-1203/ucr-sparse-lineage-review.json."
 [census]
 computing_departments = ["CSE"]
 center_units = []

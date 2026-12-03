@@ -37,6 +37,16 @@ def test_clean_sweep_passes(tmp_path):
     assert r['trips'] == [] and r['dup_id_rate'] == 0 and r['inst_share'] == 1.0
 
 
+def test_zero_window_institution_exception_cannot_waive_other_institutions_or_share_failure(tmp_path):
+    p = tmp_path / 's.sqlite'; sweep(p, 10)
+    r = SC.check_openalex(p, {INST}, [INST, 'I2', 'I3'], 2026)
+    exceptions = [dict(test='institutions', institution_id='I2', reason='Reviewed snapshot has no window works for I2.')]
+    trips = r['trips'] + [dict(test='institutions', why='0.5000 of works carry a charter id (< 0.98)')]
+    failed, excused = SC.apply_exceptions(trips, exceptions)
+    assert [t.get('institution_id') for t in excused] == ['I2']
+    assert [t.get('institution_id') for t in failed] == ['I3', None]
+
+
 def test_20x_year_and_duplicated_page_fail(tmp_path):
     p = tmp_path / 's.sqlite'; sweep(p, 100, dup_page=True, blow=2022)
     r = SC.check_openalex(p, {INST}, [INST], 2026)
