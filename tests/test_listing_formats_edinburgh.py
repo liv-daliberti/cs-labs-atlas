@@ -53,3 +53,8 @@ def test_uk_ranks_with_the_charter_rank_words():
     assert rank_of(['University Tutor'], rw) == 'teaching'
     assert rank_of(['Honorary Professor'], rw) == 'adjunct'
     assert rank_of(['Programme Manager'], rw) == 'other'
+
+
+def test_one_slot_format_reads_both_eras():
+    assert [r['name_listed'] for r in F.parse(LIST_2016, 'edinburgh_inf_any')[1]] == ['Aggelos Kiayias', 'Mirella Lapata']
+    assert [r['titles'] for r in F.parse(TABLE_2024, 'edinburgh_inf_any')[1]][1] == ['Reader']

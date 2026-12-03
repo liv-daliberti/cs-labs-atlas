@@ -4867,3 +4867,12 @@ def edinburgh_inf_infotab(h):
 
 
 FORMATS['edinburgh_inf_infotab'] = (edinburgh_inf_infotab, re.compile(r'<table[^>]*class="[^"]*\binfotab\b'))
+
+
+def edinburgh_inf_any(h):
+    """Both Informatics academic-staff eras under one slot name (plan_fetch takes one format per slot): the infotab table when the page has one,
+    else the names-only inf-people list."""
+    return edinburgh_inf_infotab(h) if re.search(r'<table[^>]*class="[^"]*\binfotab\b', h) else edinburgh_inf_people_list(h)
+
+
+FORMATS['edinburgh_inf_any'] = (edinburgh_inf_any, re.compile(r'(?!)'))
