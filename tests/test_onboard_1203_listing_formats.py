@@ -83,6 +83,9 @@ def test_rutgers_role_fields_do_not_include_a_research_building_contact_field():
 
 @pytest.mark.parametrize(('school', 'title', 'expected'), [
     ('nju', '教授', 'ladder'), ('nju', '副教授', 'ladder'),
+    ('nju', '准聘副教授（特聘研究员）', 'ladder'),
+    ('nju', '副教授、高级工程师', 'ladder'),
+    ('nju', '助理研究员', 'research'),
     ('nju', '离退休人员', 'emeritus'), ('nju', '讲师（专职科研）', 'lecturer'),
     ('snu', '교수', 'ladder'), ('snu', '조교수', 'ladder'),
     ('snu', '전직교수', 'other'), ('snu', '명예교수', 'emeritus'),
@@ -147,3 +150,48 @@ def test_waterloo_jurisdiction_is_part_of_credential_not_name():
 def test_iscas_en_spaces_separate_people_not_whole_lines():
     html = '<html><head><title>研究员</title></head><body><div id="xlmain"><div class="text"><p>程冬超\u2002程亮\u2002慈轶为</p></div></div></body></html>'
     assert [r['name_listed'] for r in F.cas_text_names(html)] == ['程冬超', '程亮', '慈轶为']
+
+
+def test_mpg_director_honorific_stays_in_the_rank_and_source_quote():
+    import listing_rows as R
+    import school_config as S
+    html = '<div class="department_overview"><div class="department_number">D1</div><div class="department_title"><h1>Algorithms</h1><a href="/person/1">Prof. Dr. Example Person</a></div></div>'
+    row, = F.mpg_inf_departments_2017(html)
+    assert row['name_listed'] == 'Example Person'
+    assert row['titles'] == ['D1 Algorithms', 'Prof.']
+    assert R.rank_of(row['titles'], S.get('mpg')['census']['rank_words']) == 'ladder'
+    assert R.quote_of('D1 Algorithms Prof. Dr. Example Person', row)
+
+
+def test_mpg_local_director_is_separate_from_external_affiliated_professor():
+    import listing_rows as R
+    import school_config as S
+    html = '<p><strong><a class="external" href="/person/1">Example Person</a></strong> is a scientific director at MPI-SP, and affiliated professor at Another University.</p>'
+    row, = F.mpg_sp_faculty_bios(html)
+    assert row['titles'] == ['is a scientific director at MPI-SP']
+    assert R.rank_of(row['titles'], S.get('mpg')['census']['rank_words']) == 'ladder'
+    assert 'affiliated professor' in row['quote']
+
+
+def test_mpg_former_departments_and_groups_do_not_prove_dated_appointments():
+    old = '<div class="department_overview"><div class="department_number">AG2</div><div class="department_title"><h1><a title="Former Department 2: Programming Logics">Programming Logics</a></h1><a href="/alumni/person">Prof. Dr. Former Person</a></div></div>'
+    new = '<div class="department-header department-header--former"><div class="department-header__number">AG2</div><div class="department-header__title">Programming Logics</div><div class="department-header__director">Prof. Dr. Former Person</div></div>'
+    assert F.mpg_inf_departments_2017(old) == []
+    assert F.mpg_inf_departments_2022(new) == []
+    active = '<div class="department_overview"><div class="department_number">RG1</div><div class="department_title"><h1>Logic</h1><a href="/person">Prof. Dr. Active Person</a></div></div><table class="contenttable"><tr><td>Biology (former group)</td><td><a href="/alumni/group">Dr. Former Grouphead</a></td></tr></table>'
+    row, = F.mpg_inf_departments_2017(active)
+    assert row['name_listed'] == 'Active Person'
+    assert row['division'] == 'Research group leader'
+
+
+def test_opaque_source_person_transport_migrations_preserve_identity_queries():
+    import census_build as C
+    rows = [dict(name='김교수', profile=url, observed='20260101') for url in [
+        'http://cse.snu.ac.kr:80/professor/%EA%B9%80%EA%B5%90%EC%88%98',
+        'https://cse.snu.ac.kr/professor/김교수/',
+    ]]
+    assert len(C.merge_people(rows)) == 1
+    ids = [dict(name='김교수', profile='https://ece.snu.ac.kr/person?profid=' + person, observed='20260101')
+           for person in ['p001', 'p002']]
+    assert len(C.merge_people(ids)) == 2
+    assert C.person_pointer('https://example.edu/person#a') != C.person_pointer('https://example.edu/person#b')

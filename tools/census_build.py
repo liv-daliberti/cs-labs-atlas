@@ -373,6 +373,26 @@ def latin_part(name):
     return rest if len(toks(rest)) >= 2 else name
 
 
+def person_pointer(url):
+    """A source person URI with transport-only spelling differences normalized.
+
+    Keep the full host, identity-bearing query and fragment. Raw Unicode and its
+    UTF-8 percent encoding name the same source path; distinct IDs remain apart.
+    """
+    if not url:
+        return None
+    parsed = urllib.parse.urlsplit(url)
+    if parsed.scheme not in ('http', 'https') or not parsed.hostname:
+        return url.rstrip('/')
+    port = parsed.port
+    host = parsed.hostname.lower()
+    if port and (parsed.scheme, port) not in (('http', 80), ('https', 443)):
+        host += ':' + str(port)
+    path = urllib.parse.quote(re.sub(r'/+', '/', parsed.path), safe="/%:@!$&'()*+,;=-._~")
+    path = re.sub(r'%[0-9a-fA-F]{2}', lambda m: m[0].upper(), path).rstrip('/')
+    return urllib.parse.urlunsplit(('', host, path, parsed.query, parsed.fragment))
+
+
 def merge_people(rows, explicit_aliases=(), han_suffix=False, profile_id_rx=None):
     """Group listing rows into persons: same family name and compatible given names (given_compatible); rows of one
     school only, never across schools. profile_id_rx ([census].profile_id_pattern): rows whose `profile` URL carries the same id
@@ -389,9 +409,9 @@ def merge_people(rows, explicit_aliases=(), han_suffix=False, profile_id_rx=None
         if identity:
             g = next((g for g in groups if g.get('reviewed_profile_name') == identity), None)
         elif literal:
-            profile = (r.get('profile') or r.get('homepage') or '').rstrip('/')
+            profile = person_pointer(r.get('profile') or r.get('homepage'))
             g = next((g for g in by_fam[t[-1]] if profile and any(
-                (q.get('profile') or q.get('homepage') or '').rstrip('/') == profile for q in g['rows'])), None)
+                person_pointer(q.get('profile') or q.get('homepage')) == profile for q in g['rows'])), None)
         else:
             g = next((g for g in by_fam[t[-1]] if not g.get('reviewed_profile_name') and any(given_compatible(toks(K(n))[:-1], t[:-1], t[-1]) for n in g['names'])), None)
         if g is None:

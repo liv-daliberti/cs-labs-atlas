@@ -4595,6 +4595,8 @@ def mpg_inf_departments_2017(h):
     out = []
     clean = lambda s: ' '.join(s.replace('\xa0', ' ').split())
     for head in soup.select('div.department_overview'):
+        if head.select_one('.department_title h1 a[title^="Former Department"]'):
+            continue
         num = head.select_one('div.department_number')
         title = head.select_one('div.department_title h1')
         if not title:
@@ -4604,13 +4606,15 @@ def mpg_inf_departments_2017(h):
             full = clean(a.get_text(' '))
             nm, role = _mpg_name(full)
             if nm:
-                out.append(dict(name_listed=nm, titles=[dept] + ([f'({role})'] if role else []), homepage=a['href'], division='Director',
+                out.append(dict(name_listed=nm, titles=[dept] + (['Prof.'] if re.match(r'^Prof\.', full) else []) + ([f'({role})'] if role else []), homepage=a['href'], division='Research group leader' if re.match(r'RG\d', dept) else 'Director',
                                 profile=None, quote=f'{dept} {full}'))
         table = head.find_next('table', class_='contenttable')
         nxt = head.find_next('div', class_='department_overview')
         if table is None or (nxt is not None and table.sourceline and nxt.sourceline and table.sourceline > nxt.sourceline):
             continue
         for tr in table.select('tr'):
+            if re.search(r'\bformer group\b', tr.get_text(' ', strip=True), re.I):
+                continue
             tds = tr.find_all('td')
             if len(tds) < 2:
                 continue
@@ -4638,6 +4642,8 @@ def mpg_inf_departments_2022(h):
     clean = lambda s: ' '.join(s.replace('\xa0', ' ').split())
     heads = soup.select('div.department-header')
     for head in heads:
+        if 'department-header--former' in (head.get('class') or []):
+            continue
         num, title, dire = (head.select_one(f'.department-header__{k}') for k in ('number', 'title', 'director'))
         if not title:
             continue
@@ -4646,13 +4652,15 @@ def mpg_inf_departments_2022(h):
             full = clean(dire.get_text(' '))
             nm, role = _mpg_name(full)
             if nm:
-                out.append(dict(name_listed=nm, titles=[dept] + ([f'({role})'] if role else []), homepage=None, division='Director', profile=None,
+                out.append(dict(name_listed=nm, titles=[dept] + (['Prof.'] if re.match(r'^Prof\.', full) else []) + ([f'({role})'] if role else []), homepage=None, division='Research group leader' if re.match(r'RG\d', dept) else 'Director', profile=None,
                                 quote=f'{dept} {full}'))
         table = head.find_next('table', class_='contenttable')
         nxt = head.find_next('div', class_='department-header')
         if table is None or (nxt is not None and table.sourceline and nxt.sourceline and table.sourceline > nxt.sourceline):
             continue
         for tr in table.select('tr'):
+            if re.search(r'\bformer group\b', tr.get_text(' ', strip=True), re.I):
+                continue
             tds = tr.find_all('td')
             if len(tds) < 2:
                 continue
@@ -4721,7 +4729,7 @@ def mpg_sp_faculty_bios(h):
         m = re.search(r'(?<=[A-Za-z]{2})\.(?=\s+[A-Z]|$)', rest)
         sentence = (rest[:m.start()] if m else rest).strip()
         if sentence:
-            out.append(dict(name_listed=name, titles=[sentence], homepage=None, division=None, profile=a.get('href'), quote=f'{name} {sentence}'))
+            out.append(dict(name_listed=name, titles=[re.split(r',?\s+and\s+affiliated professor at\b', sentence, maxsplit=1, flags=re.I)[0].rstrip(', ')], homepage=None, division=None, profile=a.get('href'), quote=f'{name} {sentence}'))
     return out
 
 
