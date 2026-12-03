@@ -5277,3 +5277,213 @@ def uci_catalogue_faculty(h):
 
 
 FORMATS['uci_catalogue_faculty'] = (uci_catalogue_faculty, re.compile(r'id="facultycontainer"'))
+# ---- Technical University of Munich (TUM) Informatics and CIT listings (Stage 1, 2026-12-02): one reader per site era ----------------------------------
+# The Fakultaet fuer Informatik site changed template three times before the 2022 reorganisation and the school-wide CIT lists replaced it afterwards.
+# None of these auto-detect (the detector never matches): a page is only read by the era that names it in schools/tum.toml.
+_TUM_LEAD = re.compile(r'^(?:(?:Prof|PD|Dr|Dipl|Hon|apl|Univ)\.?(?:[\s-]*(?:Dr|Ing|rer|nat|pol|habil|h\.c|E\.h|med|phil|techn|sc|ETH|Zürich|Prof|pd|Ph\.D|M\.Sc)\.?)*)(?:\s+|$)', re.I)
+
+
+def _tum_t(node):
+    return ' '.join(node.get_text(' ', strip=True).split()) if node is not None else ''
+
+
+def _tum_strip_lead(printed):
+    """'Prof. Dr.-Ing. habil. Markus Becherer' -> ('Markus Becherer', 'Prof. Dr.-Ing. habil.'); a trailing ', Ph.D.' is a degree, dropped from the name."""
+    s = ' '.join(printed.replace('­', '').split())
+    lead, rest = '', s
+    while True:
+        m = re.match(r'^(Prof\.|PD|Dr\.(?:-Ing\.)?|Dipl\.-\w+\.?|Hon\.-Prof\.|apl\.|pd\.|rer\.\s*nat\.|rer\.\s*pol\.|habil\.?|h\.c\.|E\.h\.|Ing\.|med\.|phil\.|Ph\.D\.|ETH|sc\.|Dr\.sc\.|Zürich|Prof)\s+', rest)
+        if not m:
+            break
+        lead = (lead + ' ' + m.group(1)).strip()
+        rest = rest[m.end():]
+    rest = re.sub(r',\s*(?:Ph\.?D\.?|M\.?Sc\.?)\s*$', '', rest).strip(' ,')
+    return rest, lead
+
+
+def tum_infk_caption_2016(h):
+    """Fakultaet fuer Informatik, TYPO3 site 2016-2017 (www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html): one dl.csc-textpic-image
+    per person, dd.csc-textpic-caption = <p>Prof. S. Albers</p><p>Lehrstuhl XIV</p>&nbsp;Ordinaria; the h1 above names the group (Professorinnen & Professoren,
+    Nachwuchsgruppenleiter, Privatdozenten). The printed name is an initial and a surname; the title lines are the chair and the Ordinarius/Extraordinarius word."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    main_group = next((_tum_t(x) for x in soup.find_all('h1') if re.search(r'professor', _tum_t(x), re.I)), None)
+    for cap in soup.select('dd.csc-textpic-caption'):
+        ps = [_tum_t(p) for p in cap.find_all('p')]
+        ps = [p for p in ps if p]
+        if not ps:
+            continue
+        printed = ps[0]
+        name, lead = _tum_strip_lead(printed)
+        tail = ' '.join(cap.get_text(' ', strip=True).split())
+        for p in ps:
+            tail = tail.replace(p, '', 1)
+        extra = ' '.join(tail.split())
+        if not name or not (lead or extra or len(ps) > 1):
+            continue
+        group = None
+        for prev in cap.find_all_previous(['h1']):
+            group = _tum_t(prev)
+            break
+        titles = ([lead] if lead else []) + ps[1:] + ([extra] if extra else []) + ([group] if group and group != main_group else [])
+        link = cap.find('a', href=True)
+        quote = ' '.join(' '.join(ps + ([extra] if extra else [])).split())
+        entry = dict(name_listed=name, titles=titles, homepage=link['href'] if link else None, division=group, quote=quote)
+        if group and group != main_group:
+            entry.pop('quote')
+            entry['quote_parts'] = [quote, group]   # the group heading precedes the person: a second verbatim excerpt
+        out.append(entry)
+    return out
+
+
+def tum_infk_figure_captions(h):
+    """Fakultaet fuer Informatik TYPO3 pages of 2021-2023 that show people as picture galleries (emeriti, former professors, second members):
+    <figure><figcaption>Prof. F.L. Bauer &#9985;<br>Ordinarius<br>1962 - 1989</figcaption></figure>. Line 1 is the printed name, the next lines are the rank word
+    and the years of service; a link around the picture is the homepage. A cross after the name marks a deceased person and is dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for fig in soup.find_all('figure'):
+        cap = fig.find('figcaption')
+        if cap is None:
+            continue
+        lines = [' '.join(x.split()) for x in cap.get_text('\n').split('\n')]
+        lines = [x for x in lines if x]
+        if not lines:
+            continue
+        name, lead = _tum_strip_lead(lines[0].replace('\u2671', '').strip())
+        name = name.strip(' \u2671')
+        if not name or not (lead or len(lines) > 1):
+            continue
+        link = fig.find('a', href=True)
+        titles = ([lead] if lead else []) + lines[1:]
+        out.append(dict(name_listed=name, titles=titles, homepage=link['href'] if link else None, division=None, quote=' '.join(lines)))
+    return out
+
+
+def tum_infk_people_2018(h):
+    """Department of Informatics TYPO3 site 2018-2021 (www.in.tum.de/en/the-department/people-services/professors/ and the 2021 /die-fakultaet/ pages): h2.lines per
+    person ('Prof. Dr. Susanne Albers') followed by '<p>Full Professor - Chair 14</p>', a chair link and a 'Professor's Profile' link; h2.large names the group
+    (TUM Junior Fellows, Adjunct Teaching Professor). The department's section menu repeats the printed names and is not read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, group, main_group = [], 'Professors', None
+    heads = soup.find_all(['h1', 'h2'])
+    for i, hd in enumerate(heads):
+        cls = hd.get('class') or []
+        if hd.name == 'h1' and _tum_t(hd):
+            group = _tum_t(hd)
+            main_group = main_group or group
+            continue
+        if 'large' in cls:
+            group = _tum_t(hd)
+            continue
+        if hd.name != 'h2' or 'lines' not in cls:
+            continue
+        printed = _tum_t(hd)
+        name, lead = _tum_strip_lead(printed)
+        if not name:
+            continue
+        body = []
+        for el in hd.next_elements:
+            if el is hd:
+                continue
+            if getattr(el, 'name', None) in ('h1', 'h2'):
+                break
+            if getattr(el, 'name', None) == 'p':
+                body.append(el)
+        rank = next((_tum_t(p) for p in body if not p.find('a') and not re.search(r'profil', _tum_t(p), re.I)
+                     and re.search(r'professor|professur|chair|lehrstuhl|fellow|ordinari|vertretung', _tum_t(p), re.I)), '')
+        chair = next((_tum_t(p) for p in body if p.find('a') and not re.search(r'profil\w*\s*$', _tum_t(p), re.I) and _tum_t(p)), '')
+        prof = next((p.find('a', href=True) for p in body if re.search(r'profil', _tum_t(p), re.I) and p.find('a', href=True)), None)
+        titles = [t for t in (lead, rank or chair, group if group != main_group else '') if t]
+        quote = ' '.join(' '.join([printed, rank or chair]).split())
+        parts = [quote] + ([group] if group != main_group else [])   # the group heading precedes the person: a second verbatim excerpt
+        out.append(dict(name_listed=name, titles=titles, homepage=prof['href'] if prof else None, division=group, quote_parts=parts))
+    return out
+
+
+_TUM_CIT_GROUPS = re.compile(r'professor|professorium|zweitmitglied|emerit|ruhestand|honorar|adjunct|affiliated|distinguished|au(?:\u00df|ss)erplanm', re.I)
+
+
+def tum_cit_memberlist(h):
+    """TUM CIT school-wide lists 2022-12- (www.cit.tum.de/cit/school/personen/professuren/ and /en/cit/school/people/professors/): the members of the professorium
+    are div.c-tummemberlist__name (span.title + the name; the 2022-12 template wrote div.name inside ul.group of div.tummemberlist) under 'Professors'; every other category (Affiliated, Adjunct, Honorary, Emeriti of Excellence, Retired,
+    TUM Distinguished Affiliated; German: Zweitmitglieder, Aussserplanmaessige, Honorarprofessoren, im Ruhestand) is a plain ul > li name under its own h2. The page
+    names no department. The TUMonline card link is not kept. The category heading is a second verbatim quote excerpt (it precedes the person)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    root = soup.find('main') or soup
+    out, group = [], ''
+    for el in root.descendants:
+        nm = getattr(el, 'name', None)
+        if nm == 'h2':
+            group = _tum_t(el)
+            continue
+        if nm == 'div' and ('c-tummemberlist__name' in (el.get('class') or []) or ('name' in (el.get('class') or []) and el.find_parent(class_='tummemberlist'))):
+            a = el.find('a')
+            title = _tum_t(el.select_one('span.title'))
+            printed = _tum_t(a if a is not None else el)
+            name = printed[len(title):].strip() if title and printed.startswith(title) else _tum_strip_lead(printed)[0]
+            if name:
+                out.append(dict(name_listed=name, titles=[x for x in (title, group) if x], homepage=None, division=group,
+                                quote_parts=[printed] + ([group] if group else [])))
+        elif nm == 'li' and group and _TUM_CIT_GROUPS.search(group) and not el.find('ul') and el.find_parent(class_=re.compile(r'ce-bodytext|frame-type-textmedia')):
+            printed = _tum_t(el)
+            name = re.sub(r'\s*\([^)]*\)\s*$', '', printed).strip()
+            link = el.find('a', href=True)
+            if 3 <= len(name) <= 70 and not re.search(r'[.:;]\s*$', name):
+                out.append(dict(name_listed=name, titles=[group], homepage=None, division=group, profile=link['href'] if link else None,
+                                quote_parts=[printed, group]))
+    return out
+
+
+def tum_math_cards(h):
+    """Fakultaet fuer Mathematik / Department of Mathematics site 2019-2023 (www.ma.tum.de/de/personen/professoren.html and /en/people/professors.html): c-card
+    blocks, each <p><strong>Prof. Dr. Ulrich Bauer</strong></p><p>Applied Topology and Geometry</p>; the page h1 names the main group and each h2 (Adjunct,
+    Honorary, Emeriti of Excellence, Retired professors; German: Ausserplanmaessige, Honorar, im Ruhestand) starts another category."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, group, main = [], '', ''
+    for el in soup.descendants:
+        nm = getattr(el, 'name', None)
+        if nm == 'h1' and 'c-page__headline' in (el.get('class') or []):
+            main = group = _tum_t(el)
+        elif nm == 'h2':
+            group = _tum_t(el) or group
+        elif nm == 'div' and 'c-card__body' in (el.get('class') or []):
+            ps = [_tum_t(p) for p in el.find_all('p')]
+            strong = el.find('strong')
+            if strong is None:
+                continue
+            printed = _tum_t(strong)
+            name, lead = _tum_strip_lead(printed)
+            area = next((x for x in ps[1:] if x and not re.search(r'\(at\)|^secretariat$|^sekretariat$', x, re.I)), '')
+            if not name:
+                continue
+            link = el.find_previous('a', href=True)
+            link = link if link is not None and link.find('img') is not None else None
+            titles = [x for x in (lead, area, group if group != main else '') if x]
+            quote = ' '.join(x for x in (printed, area) if x)
+            entry = dict(name_listed=name, titles=titles, homepage=link['href'] if link else None, division=group)
+            if group and group != main:
+                entry['quote_parts'] = [quote, group]
+            else:
+                entry['quote'] = quote
+            out.append(entry)
+    return out
+
+
+def tum_math_any(h):
+    """Mathematics slot across the 2019-2023 card pages and the CIT-template department page afterwards."""
+    return tum_math_cards(h) or tum_cit_memberlist(h)
+
+
+def tum_infk_professors_any(h):
+    """One slot spans three Informatics site eras (the plan reads the first era's format for the whole slot): the 2016-2017 captions, else the 2018-2023 h2 cards."""
+    return tum_infk_caption_2016(h) or tum_infk_people_2018(h)
+
+
+def tum_infk_emeriti_any(h):
+    """The emeriti and former-professor slot across the 2016-2017 captions and the 2021-2023 figure galleries."""
+    return tum_infk_caption_2016(h) or tum_infk_figure_captions(h)
+
+
+for _n, _f in (('tum_infk_caption_2016', tum_infk_caption_2016), ('tum_infk_people_2018', tum_infk_people_2018), ('tum_cit_memberlist', tum_cit_memberlist), ('tum_infk_figure_captions', tum_infk_figure_captions), ('tum_infk_professors_any', tum_infk_professors_any), ('tum_math_cards', tum_math_cards), ('tum_math_any', tum_math_any), ('tum_infk_emeriti_any', tum_infk_emeriti_any)):
+    FORMATS[_n] = (_f, re.compile(r'(?!)'))
