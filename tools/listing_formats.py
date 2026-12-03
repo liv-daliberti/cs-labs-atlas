@@ -5895,7 +5895,6 @@ def uva_cs_legacy_faculty(h):
         group = ' '.join(section.get_text(' ', strip=True).split()) if section else ''
         if 'Research Professionals' in group:
             continue
-        printed = ' '.join(head.get_text(' ', strip=True).split())
         clean = BeautifulSoup(str(head), 'html.parser')
         for foot in clean.select('sup,sub'):
             foot.decompose()
@@ -5912,12 +5911,10 @@ def uva_cs_legacy_faculty(h):
         title = ' '.join(role.get_text(' ', strip=True).split())
         if not re.search(r'professor|lecturer|instructor', title, re.I):
             continue
-        titles = [title] + ([note[1]] if note else [])
+        titles = [title]
         links = [a for a in cell.select('a[href]') if not a['href'].startswith(('mailto:', '#'))]
         row = dict(name_listed=name, titles=titles, profile=links[0]['href'] if links else None,
                    homepage=None, division=group or None, quote_parts=[name] + titles)
-        if note:
-            row['appointment_note'] = note[1]
         out.append(row)
     return out
 
