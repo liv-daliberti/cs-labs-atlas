@@ -1,0 +1,263 @@
+# UCLA charter. Scope: D-0099 (NYU/UCSD default; each UC campus is its own school): main campus only; the David Geffen School of Medicine counts only
+# through the CS-related rule; UCLA Health hospitals are related (regex-only) and never add a PI; the other UC campuses, the UC Office of the President,
+# separately incorporated institutes and joint/multi-institution entities are excluded. IPAM (NSF institute hosted at UCLA) is discovery-only at most (flagged for the owner).
+# Computing core: Computer Science (Samueli School of Engineering). The department sites www.cs.ucla.edu, www.ee.ucla.edu, www.bioeng.ucla.edu and www.mae.ucla.edu
+# name ClaudeBot with Disallow: / and are never used, live or through Wayback; rosters come from the allowed Samueli school host and the General Catalog.
+key = "ucla"
+name = "University of California, Los Angeles"
+short = "UCLA"
+site_uni = "university-of-california-los-angeles"
+status = "onboarding"
+order = 1103
+stage = 0
+started = "2026-12-02"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I161318765"]
+openalex_related = ["I2799798094", "I2801403999", "I2801272649", "I4210134385"]
+openalex_excluded = ["I142207940", "I4405256350"]
+ror = "https://ror.org/046rm7j60"
+ids_note = """Verified 2026-12-02 against the local OpenAlex institutions snapshot (tools/oa_institutions.py search 'California, Los Angeles' and lineage I161318765) and the ROR v2 API (api.ror.org/v2/organizations/046rm7j60): I161318765 'University of California, Los Angeles', ROR 046rm7j60, US, education, parent UC System I2803209242 (not swept, not excluded: the parent id is the school's own and is never excluded).
+Lineage children kept: UCLA Clinical and Translational Science Institute I4400573288 (UCLA clinical research unit), Higher Education Research Institute I4405266468 (UCLA research unit in the Graduate School of Education; no computing PIs, kept because it is an internal unit).
+Lineage children excluded (D-0099: joint / multi-institution entities, conservative, owner to confirm): California NanoSystems Institute I142207940 (joint UCLA-UCSB institute), NSF-Simons AI Institute for Cosmic Origins I4405256350 (multi-institution NSF institute led from UT Austin).
+Related, regex-only (D-0099: UCLA Health hospitals; they are OpenAlex 'related', not lineage): UCLA Health I2799798094, UCLA Medical Center I2801403999, Ronald Reagan UCLA Medical Center I2801272649, Mattel Children's Hospital I4210134385.
+Not related and never swept (separate legal entities or county/VA/private hospitals): Cedars-Sinai I1282927834, The Lundquist Institute I177607063 (Harbor-UCLA's research institute), Harbor-UCLA Medical Center I4210165985 and Olive View-UCLA Medical Center I4210130891 (LA County hospitals; owner may add them as related), Kern Medical Center, St. Mary, Martin Luther King Jr. Community Hospital, VA West Los Angeles I4210108215, VA Long Beach I4210154430, Good Samaritan, Education and Research Institute, the two Long Term Ecological Research sites. Look-alikes in other lineages: California State University Los Angeles, University of Southern California, Loyola Marymount.
+IPAM (Institute for Pure and Applied Mathematics) has no OpenAlex id of its own in the snapshot; it is a UCLA-hosted NSF institute and is treated as discovery-only (host ipam.ucla.edu), flagged for the owner."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["ucla.edu"]
+email_domains = ["ucla.edu", "cs.ucla.edu", "ee.ucla.edu", "ucla.edu", "stat.ucla.edu", "math.ucla.edu", "mednet.ucla.edu", "g.ucla.edu", "ipam.ucla.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["usc.edu", "calstatela.edu", "lmu.edu", "ucsd.edu", "uci.edu", "berkeley.edu", "ucdavis.edu", "ucr.edu", "ucsb.edu", "ucsc.edu", "ucmerced.edu", "ucsf.edu", "ucop.edu", "universityofcalifornia.edu", "cedars-sinai.org", "cedars-sinai.edu"]
+
+[affiliation]
+regex = '''\buniv(?:ersity|\.)?\s+of\s+california\s*(?:[,(\-–—]\s*|at\s+)?los\s+angeles\b|\buc\s*los\s+angeles\b|\bUCLA\b|(?<![\w.-])(?:[\w-]+\.)*ucla\.edu\b|\bdavid\s+geffen\s+school\s+of\s+medicine\b|\b(?:henry\s+)?samueli\s+school\s+of\s+engineering\b|\bsemel\s+institute\s+for\s+neuroscience\b|\bjules\s+stein\s+eye\s+institute\b'''
+excluded_regex = '''\bcalifornia\s+state\s+university,?\s+los\s+angeles\b|\bcal\s*state\s*(?:la|los\s+angeles)\b|\bloyola\s+marymount\b|\buniversity\s+of\s+southern\s+california\b|\bcalifornia\s+nanosystems\s+institute\b|\bucla[\s–—-]+ucsb\b'''
+loose = '''\buniv(?:ersity|\.)?\s+of\s+california\b.{0,40}\blos\s+angeles\b|\bUC\s*Los\s+Angeles\b|\bUCLA\b|\bucla\.edu\b|\bwestwood\b.{0,40}\b(?:ucla|uc\s+los\s+angeles)\b'''
+own_units = '''\bsemel\s+institute\s+for\s+neuroscience\b|\bjules\s+stein\s+eye\s+institute\b|\bhigher\s+education\s+research\s+institute\b|\bclinical\s+and\s+translational\s+science\s+institute\b|\binstitute\s+for\s+pure\s+and\s+applied\s+mathematics\b'''
+must_match = [
+  "University of California, Los Angeles",
+  "University of California Los Angeles",
+  "University of California, Los Angeles, Los Angeles, CA 90095, USA",
+  "Univ. of California, Los Angeles",
+  "University of California at Los Angeles",
+  "University of California (Los Angeles)",
+  "University of California-Los Angeles",
+  "UC Los Angeles",
+  "UCLA",
+  "Department of Computer Science, UCLA, Los Angeles",
+  "Henry Samueli School of Engineering and Applied Science, University of California, Los Angeles",
+  "UCLA Samueli School of Engineering",
+  "David Geffen School of Medicine, UCLA",
+  "David Geffen School of Medicine at UCLA",
+  "Semel Institute for Neuroscience and Human Behavior, UCLA",
+  "Jules Stein Eye Institute, Los Angeles",
+  "UCLA Health, Los Angeles, CA",
+  "Ronald Reagan UCLA Medical Center",
+  "Department of Statistics and Data Science, University of California, Los Angeles (DBLP note)",
+  "faculty@cs.ucla.edu",
+  "faculty@ee.ucla.edu",
+  "https://www.cs.ucla.edu/people/",
+]
+must_not_match = [
+  "California State University, Los Angeles",
+  "Cal State LA",
+  "Loyola Marymount University, Los Angeles",
+  "University of Southern California",
+  "University of Southern California, Los Angeles, CA",
+  "University of California, San Diego",
+  "University of California, Irvine",
+  "University of California, Berkeley",
+  "University of California San Francisco",
+  "University of California",
+  "University of California System",
+  "University of California Office of the President",
+  "University of Central Lancashire (UCLan)",
+  "Cedars-Sinai Medical Center, Los Angeles",
+  "Los Angeles County Department of Public Health",
+  "Los Angeles, California",
+  "Los Angeles Community College District",
+  "Harbor Hospital, Los Angeles County",
+  "California NanoSystems Institute",
+  "faculty@usc.edu",
+  "faculty@calstatela.edu",
+  "https://notucla.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University of California, Los Angeles", "University of California Los Angeles", "University of California at Los Angeles", "UC Los Angeles", "UCLA"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "ECE", "STAT", "MATH"]
+center_units = []
+home_units = { "Computer Science" = '^computer science$|^cs$|computer science department', "Electrical and Computer Engineering" = 'electrical.*computer engineering|^ece$|^electrical engineering$', "Statistics and Data Science" = '^statistics(?: and data science)?$|^stats?$|statistics and data science', "Mathematics" = '^mathematics', "Computational Medicine" = '^computational medicine', "Bioengineering" = 'bioengineering', "Mechanical and Aerospace Engineering" = 'mechanical.*aerospace', "Information Studies" = 'information studies', "School of Medicine" = '^david geffen school of medicine|^school of medicine$' }
+rank_words = { courtesy = '\baffiliate(?:d)?\b|\bcourtesy\b', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', lecturer = '\blecturer\b|\blpsoe\b', teaching = '\bteaching\s+professor|\bprofessor of teaching', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\badjunct\s+professor', adjunct = '\badjunct\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|adjunct|visiting|affiliated|affiliate)\b', ladder = '\b(?:assistant\s+|associate\s+)?prof(?:essor)?\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", STAT = "Statistics and Data Science", MATH = "Mathematics" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''\buniv(?:ersity|\.)?\s+of\s+california\s*(?:[,(\-–—]\s*|at\s+)?los\s+angeles\b|\buc\s*los\s+angeles\b|\bUCLA\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "Samueli School of Engineering"
+title_match = 'computer science'
+coverage = "full"
+url = "https://samueli.ucla.edu/seas_department/cs/"
+  [[departments.listings]]
+  slot = "CS faculty (Samueli department taxonomy, current only)"
+  kind = "main"
+  url = "samueli.ucla.edu/seas_department/cs/"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[thesis]
+kind = "none"
+base_url = "https://escholarship.org/"
+endpoints = []
+robots = "unreachable"
+note = "eScholarship robots.txt returned HTTP 403 to this project's fetcher on 2026-12-02: the host is wayback-only under the 2026-11-05 owner rule, no live requests. UCLA ETDs are deposited in eScholarship (UC-wide). No thesis adapter is enabled at stage 0; theses with explicit adviser metadata are read only through Wayback, OpenAlex and CORE. A student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["eScholarship ETD records with explicit adviser metadata (Wayback or OpenAlex/CORE only)", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://samueli.ucla.edu/search-faculty/"]
+
+[repository]
+name = "eScholarship (UC open-access repository; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = 'escholarship\.org|\bescholarship\b|library\.ucla\.edu|doi\.org/10\.(?:5070|5068)/'
+
+[store]
+path = "stores/ucla"
+
+[[hosts]]
+host = "samueli.ucla.edu"
+use = "live"
+purpose = "Samueli School of Engineering: school-level faculty directory (CS, ECE, BE, MAE, CEE, MSE, CBE) and department taxonomies"
+probe = "https://samueli.ucla.edu/search-faculty/"
+
+[[hosts]]
+host = "www.cs.ucla.edu"
+use = "none"
+purpose = "Computer Science department site: robots.txt names ClaudeBot with Disallow: /, so never used, live or through Wayback"
+probe = "https://www.cs.ucla.edu/people/"
+
+[[hosts]]
+host = "www.ee.ucla.edu"
+use = "none"
+purpose = "Electrical and Computer Engineering site: robots.txt names ClaudeBot with Disallow: /, never used, live or through Wayback"
+probe = "https://www.ee.ucla.edu/"
+
+[[hosts]]
+host = "www.bioeng.ucla.edu"
+use = "none"
+purpose = "Bioengineering site: robots.txt names ClaudeBot with Disallow: /, never used"
+probe = "https://www.bioeng.ucla.edu/"
+
+[[hosts]]
+host = "www.mae.ucla.edu"
+use = "none"
+purpose = "Mechanical and Aerospace Engineering site: robots.txt names ClaudeBot with Disallow: /, never used"
+probe = "https://www.mae.ucla.edu/"
+
+[[hosts]]
+host = "registrar.ucla.edu"
+use = "live"
+purpose = "Registrar General Catalog archive PDFs (annual faculty rosters per department; candidate CS/ECE/Statistics roster source)"
+probe = "https://registrar.ucla.edu/archives/general-catalog-archive/general-catalog-2021-2030"
+
+[[hosts]]
+host = "catalog.registrar.ucla.edu"
+use = "live"
+purpose = "Current UCLA General Catalog (JavaScript app): department faculty rosters"
+probe = "https://catalog.registrar.ucla.edu/"
+
+[[hosts]]
+host = "www.math.ucla.edu"
+use = "live"
+purpose = "Mathematics: ladder faculty directory (discovery source)"
+probe = "https://www.math.ucla.edu/people/ladder"
+
+[[hosts]]
+host = "www.stat.ucla.edu"
+use = "wayback-only"
+purpose = "Statistics and Data Science (redirects to statistics.ucla.edu): faculty directory (discovery source)"
+probe = "http://www.stat.ucla.edu/"
+
+[[hosts]]
+host = "compmed.ucla.edu"
+use = "live"
+purpose = "Computational Medicine: faculty directory (discovery source)"
+probe = "https://compmed.ucla.edu/"
+
+[[hosts]]
+host = "seis.ucla.edu"
+use = "live"
+purpose = "School of Education and Information Studies: Information Studies (discovery source)"
+probe = "https://seis.ucla.edu/academics/department-of-information-studies/"
+
+[[hosts]]
+host = "www.ipam.ucla.edu"
+use = "live"
+purpose = "IPAM (NSF institute hosted at UCLA): discovery only, flagged for the owner; never a department or lab"
+probe = "https://www.ipam.ucla.edu/"
+
+[[hosts]]
+host = "escholarship.org"
+use = "wayback-only"
+purpose = "UC open-access repository (UCLA ETDs): thesis repository"
+probe = "https://escholarship.org/"
+
+[[hosts]]
+host = "www.library.ucla.edu"
+use = "none"
+purpose = "UCLA Library site: robots.txt names anthropic-ai and ClaudeBot with Disallow: /, never used"
+probe = "https://www.library.ucla.edu/"
+
+[[affiliated_units]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+url = "https://samueli.ucla.edu/seas_department/ece/"
+listings = ["samueli.ucla.edu/seas_department/ece/"]
+
+[[affiliated_units]]
+code = "MATH"
+name = "Mathematics"
+url = "https://www.math.ucla.edu/people/ladder"
+listings = ["www.math.ucla.edu/people/ladder"]
+
+[[affiliated_units]]
+code = "STAT"
+name = "Statistics and Data Science"
+url = "http://www.stat.ucla.edu/"
+listings = []
