@@ -113,18 +113,158 @@ listing_continuity = false
 
 [[departments]]
 code = "CS"
-name = "Cheriton School of Computer Science"
+name = "David R. Cheriton School of Computer Science"
 unit = "Faculty of Mathematics"
 title_match = 'computer\s+science|cheriton|\bcs\b'
 coverage = "full"
-url = "https://uwaterloo.ca/computer-science/about/our-people"
+url = "https://uwaterloo.ca/computer-science/contacts"
+  # URL eras (CDX exact-URL queries 2026-12-02, collapse timestamp:6): Drupal 7 faculty page 2016-09..2019-08 (3 captures), the Drupal 7 'Contacts' list /about/people
+  # 2017-07..2024-07 (31 captures), the Drupal 10 contacts view 2024-11..2026-06 (8 captures). cs.uwaterloo.ca/about/people/faculty and /about/people carry the same people in 2017-2019.
   [[departments.listings]]
-  slot = "CS faculty (stub)"
+  slot = "CS contacts"
   kind = "main"
-  url = "uwaterloo.ca/computer-science/about/our-people"
+  url = "cs.uwaterloo.ca/about/people/faculty"
   from = "20160101"
+  to = "20170630"
+  format = "uwaterloo_cs_staff_contact"
+  [[departments.listings]]
+  slot = "CS contacts"
+  kind = "main"
+  url = "cs.uwaterloo.ca/about/people"
+  from = "20170701"
+  to = "20240630"
+  format = "uwaterloo_cs_contacts_list"
+  [[departments.listings]]
+  slot = "CS contacts"
+  kind = "main"
+  url = "uwaterloo.ca/computer-science/contacts"
+  from = "20240701"
   to = "20261231"
-  format = ""
+  format = "uwaterloo_contacts_cards"
+
+[[departments]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+unit = "Faculty of Engineering"
+title_match = 'electrical|computer\s+engineering|\bece\b'
+coverage = "affiliated"
+url = "https://uwaterloo.ca/electrical-computer-engineering/contacts"
+  [[departments.listings]]
+  slot = "ECE people"
+  kind = "main"
+  url = "uwaterloo.ca/electrical-computer-engineering/people-profiles"
+  from = "20160101"
+  to = "20231130"
+  format = "uwaterloo_people_profiles"
+  [[departments.listings]]
+  slot = "ECE people"
+  kind = "main"
+  url = "uwaterloo.ca/electrical-computer-engineering/contacts"
+  from = "20231201"
+  to = "20261231"
+  format = "uwaterloo_contacts_cards"
+
+[[departments]]
+code = "CO"
+name = "Combinatorics and Optimization"
+unit = "Faculty of Mathematics"
+title_match = 'combinatorics|optimization|\bc\s*&\s*o\b'
+coverage = "affiliated"
+url = "https://uwaterloo.ca/combinatorics-and-optimization/contacts"
+  [[departments.listings]]
+  slot = "CO people"
+  kind = "main"
+  url = "uwaterloo.ca/combinatorics-and-optimization/people-profiles"
+  from = "20160101"
+  to = "20240331"
+  format = "uwaterloo_people_profiles"
+  [[departments.listings]]
+  slot = "CO people"
+  kind = "main"
+  url = "uwaterloo.ca/combinatorics-and-optimization/contacts"
+  from = "20240401"
+  to = "20261231"
+  format = "uwaterloo_contacts_cards"
+
+[[departments]]
+code = "STAT"
+name = "Statistics and Actuarial Science"
+unit = "Faculty of Mathematics"
+title_match = 'statistics|actuarial|\bstat\b'
+coverage = "affiliated"
+url = "https://uwaterloo.ca/statistics-and-actuarial-science/contacts"
+  [[departments.listings]]
+  slot = "STAT people"
+  kind = "main"
+  url = "uwaterloo.ca/statistics-and-actuarial-science/people-profiles"
+  from = "20160101"
+  to = "20230731"
+  format = "uwaterloo_people_profiles"
+  [[departments.listings]]
+  slot = "STAT people"
+  kind = "main"
+  url = "uwaterloo.ca/statistics-and-actuarial-science/contacts"
+  from = "20230801"
+  to = "20261231"
+  format = "uwaterloo_contacts_cards"
+
+[[departments]]
+code = "SYDE"
+name = "Systems Design Engineering"
+unit = "Faculty of Engineering"
+title_match = 'systems\s+design|\bsyde\b'
+coverage = "affiliated"
+url = "https://uwaterloo.ca/systems-design-engineering/contacts"
+  [[departments.listings]]
+  slot = "SYDE people"
+  kind = "main"
+  url = "uwaterloo.ca/systems-design-engineering/people-profiles"
+  from = "20160101"
+  to = "20240131"
+  format = "uwaterloo_people_profiles"
+  [[departments.listings]]
+  slot = "SYDE people"
+  kind = "main"
+  url = "uwaterloo.ca/systems-design-engineering/contacts"
+  from = "20240201"
+  to = "20261231"
+  format = "uwaterloo_contacts_cards"
+
+[[departments]]
+code = "IQC"
+name = "Institute for Quantum Computing"
+unit = "University of Waterloo (institute)"
+title_match = 'quantum|\biqc\b'
+coverage = "affiliated"
+url = "https://uwaterloo.ca/institute-for-quantum-computing/contacts"
+  [[departments.listings]]
+  slot = "IQC people"
+  kind = "main"
+  url = "uwaterloo.ca/institute-for-quantum-computing/people-profiles"
+  from = "20160101"
+  to = "20240229"
+  format = "uwaterloo_people_profiles"
+  [[departments.listings]]
+  slot = "IQC people"
+  kind = "main"
+  url = "uwaterloo.ca/institute-for-quantum-computing/contacts"
+  from = "20240301"
+  to = "20261231"
+  format = "uwaterloo_contacts_cards"
+
+# Affiliated units (D-0099 judgement: computing is the object or method of only part of their faculty; they reach stage 2 through the CS-related-faculty rule). Listing URLs are
+# the Drupal 7 'people-profiles' view (partial roster, 2016-2023) and the Drupal 10 'contacts' view (complete, 2023/24-2026).
+[[affiliated_units]]
+code = "AMATH"
+name = "Applied Mathematics"
+url = "https://uwaterloo.ca/applied-mathematics/people-profiles"
+listings = ["uwaterloo.ca/applied-mathematics/people-profiles"]
+
+[[affiliated_units]]
+code = "CPI"
+name = "Cybersecurity and Privacy Institute"
+url = "https://uwaterloo.ca/cybersecurity-privacy-institute/about/people/researchers"
+listings = ["uwaterloo.ca/cybersecurity-privacy-institute/about/people/researchers"]
 
 [thesis]
 kind = "dspace"
