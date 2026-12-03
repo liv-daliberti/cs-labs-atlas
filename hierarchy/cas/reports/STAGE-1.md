@@ -28,6 +28,22 @@ Dead ends: www.ict.ac.cn/yjdw/yjy2020/ only from 2024; www.ict.ac.cn/jssgk/jssdw
 ## Capture chain (2026-12-02, resumable, shared queue)
 Jobs 32694496 -> 32694497 -> ... -> 32694503 (8 x 59 min, `--dependency=afterany`), script scratch/onboard-1202/cas-captures.sbatch (`run_school.sh cas 8`). IIE and UCAS CS slots have no format yet: their captures will be stored `unusable` (replan with `listings/scripts/replan.py cas <slot>` after the formats).
 
+## Session 2 (2026-12-02, claude-cas-onboard-1202): formats for every era, IIE and UCAS findings, chain 2
+
+New formats (tools/listing_formats.py, tests/test_cas_listing_formats.py, each from a stored capture):
+- `cas_td_names` (ISCAS 2023-24: Excel-pasted table, one name per td) and `cas_sourcedb_cards` (CASIA 2016: photo-and-name table); slots use the combined era formats `cas_iscas_names` and `cas_casia_old`. ISCAS 8 unusable rows now parse (39 ok, 5 nocapture).
+- `cas_ucas_joomla` (UCAS CS Joomla `ul.b-listphoto`; name + 'Post:' title). The 2024-02 professors page lists 7 people on one page (no pager).
+- The remaining unusable rows of ICT and CASIA (23 + 13) are all pager completeness: the plan found the first page but other pages (index_N.html) have no capture in the same half-year. Left as open gaps (no waivers).
+
+IIE finding (stored bytes, 2026-12-02): no roster is published as static HTML in any archived era.
+- 2021-2026 www.iie.cas.cn/yjdw2020/zgjkygw/ and fgjkygw2020/: `<ul id="content">` holds only a comment, 共1页 (captures 2021-06, 2023-01, 2024-06, 2026-01).
+- 2016-2020: 研究队伍 redirects to yjdw_101158/brjh/; www.iie.cas.cn/yjdw_101158/yjy/ and fyjy/ hold only the table header 姓名/性别/专业技术职务/工作部门 with no rows (2018-06). The charter's old dwyjs URL is a 208-byte redirect to a research-room description (第五研究室), not a roster.
+- IIE department-years therefore stay open (listing_gaps recorded in the charter). Slots point at the four real list pages so the capture evidence is stored.
+
+## Capture chain 2
+Jobs 32701857 -> 32701858 -> ... -> 32701862 (6 x 59 min, afterany, scratch/onboard-1202/cas-captures.sbatch). At 2026-12-02 19:00 link 1 was done and link 2 was in CASIA; IIE and UCAS CS rows were not yet planned (the driver works dept by dept under the shared Wayback slot, one CDX answer per 4-6 min).
+
 ## Still to do
-1. IIE roster source and format (2016-2020 dwyjs capture is a 184-byte stub; 2021+ zgjkygw/fgjkygw2020 unsampled); UCAS CS Joomla format; then `replan.py` and another chain.
-2. After the chain: `tools/listing_rows.py cas`, pager completeness (`is_paged`), `atlas stage-gate cas 1`; unresolved years stay open in listing_gaps (no waivers).
+1. When the chain ends: `listings/scripts/plan_fetch.py cas --check`; if rows are still unplanned, submit another link of the same script.
+2. `tools/listing_rows.py cas` from this worktree, then `bin/atlas stage-gate cas 1`; add `listing_gaps` years for every department-year the gate lists as open (ICT/CASIA pager gaps, ISCAS 2022H2/2026H2, CASIA associate 2023H2-2024H1, UCAS CS 2016-2022H1 and lecturers, all IIE).
+3. Update this report with the gate output.
