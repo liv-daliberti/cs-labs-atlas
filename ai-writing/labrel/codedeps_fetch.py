@@ -67,17 +67,22 @@ WINDOW = []          # timestamps of calls in the last hour (own cap, below the 
 CAP = 3800
 
 
+def nap(sec, why):
+    print(f'sleep {int(sec)}s ({why})', flush=True)
+    time.sleep(sec)
+
+
 def api(path, max_wait):
     now = time.time()
     while WINDOW and WINDOW[0] < now - 3600:
         WINDOW.pop(0)
     if len(WINDOW) >= CAP:
-        time.sleep(max(WINDOW[0] + 3600 - now, 0) + 5)
+        nap(max(WINDOW[0] + 3600 - now, 0) + 5, 'own hourly cap')
     if STATE['remaining'] is not None and STATE['remaining'] < RESERVE:
         wait = STATE['reset'] - time.time() + 5
         if wait > max_wait:
             raise Stop(f'rate limit: remaining {STATE["remaining"]}, reset in {int(wait)} s')
-        time.sleep(max(wait, 0)); STATE['remaining'] = None
+        nap(max(wait, 0), 'token budget low'); STATE['remaining'] = None
     h = {'User-Agent': UA, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28'}
     if TOK:
         h['Authorization'] = f'Bearer {TOK}'
@@ -92,7 +97,7 @@ def api(path, max_wait):
         except urllib.error.HTTPError as e:
             hd, body, code = e.headers, e.read(), e.code
         except (urllib.error.URLError, TimeoutError, OSError, http.client.HTTPException):
-            signal.alarm(0); time.sleep(30 * (attempt + 1)); continue
+            signal.alarm(0); nap(30 * (attempt + 1), 'network error'); continue
         finally:
             signal.alarm(0)
         try:
@@ -107,9 +112,9 @@ def api(path, max_wait):
             ra = hd.get('Retry-After')
             if STATE['remaining'] == 0 or ra or 'rate limit' in msg or 'abuse' in msg or code == 429:
                 if STATE['remaining'] == 0:
-                    time.sleep(max(STATE['reset'] - time.time(), 0) + 5); STATE['remaining'] = None
+                    nap(max(STATE['reset'] - time.time(), 0) + 5, 'primary limit'); STATE['remaining'] = None
                 else:
-                    time.sleep(int(ra) + 5 if ra and ra.isdigit() else 120 * (attempt + 1))
+                    nap(int(ra) + 5 if ra and ra.isdigit() else 120 * (attempt + 1), f'secondary limit {msg[:40]}')
                 continue
         return code, (json.loads(body) if body else None), hd
     raise Stop('repeated rate-limit or network errors')
