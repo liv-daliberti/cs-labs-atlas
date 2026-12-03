@@ -28,3 +28,23 @@ def test_upenn_about_people_names_titles_and_website():
 def test_upenn_about_people_is_registered_by_name_only():
     assert 'upenn_about_people' in F.FORMATS
     assert F.parse('<html><body>no people here</body></html>')[0] != 'upenn_about_people'
+
+
+# Excerpt of the stored 2020-11-08 Wayback capture of directory.seas.upenn.edu/computer-and-information-science/ (two cards, markup unchanged).
+SEAS_DIR_2020 = '''<section class="StaffList"><div class="container"><div class="row">
+<div class="col-12 SingleStaffList d-md-flex ft-A  ft-cis  ft-tenure-track"><div class="StaffListPhoto"><a href="https://directory.seas.upenn.edu/shivani-agarwal/"><img src="a.jpg" alt="Shivani Agarwal"></a></div>
+ <div class="StaffListMeta"><div class="StaffListName"><a href="https://directory.seas.upenn.edu/shivani-agarwal/">
+	 			Shivani Agarwal	 		</a></div>
+ 	<div class="StaffListTitles"><div class="d-none">Associate Professor</div><div>Rachleff Family Associate Professor</div><div>Computer and Information Science</div></div>
+ 	<div class="StaffListSpecialTitle"></div><div class="StaffListSocial"><ul><li><a href="mailto:ashivani@cis.upenn.edu"></a></li></ul></div></div></div>
+<div class="col-12 SingleStaffList d-md-flex ft-S  ft-cis  ft-adjunct"><div class="StaffListMeta"><div class="StaffListName"><a href="https://directory.seas.upenn.edu/stella-yu/">Stella Yu</a></div>
+ 	<div class="StaffListTitles"><div>Adjunct Assistant Professor</div><div>Computer and Information Science</div></div></div></div></div></div></section>'''
+
+
+def test_upenn_seas_directory_cards_keep_titles_type_and_profile():
+    rows = F.upenn_seas_directory(SEAS_DIR_2020)
+    assert [(r['name_listed'], r['titles'], r['division']) for r in rows] == [
+        ('Shivani Agarwal', ['Associate Professor', 'Rachleff Family Associate Professor', 'Computer and Information Science'], 'tenure-track'),
+        ('Stella Yu', ['Adjunct Assistant Professor', 'Computer and Information Science'], 'adjunct')]
+    assert rows[0]['profile'] == 'https://directory.seas.upenn.edu/shivani-agarwal/'
+    assert all('@' not in ' '.join(r['titles']) for r in rows)

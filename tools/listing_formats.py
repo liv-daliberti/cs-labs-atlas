@@ -4279,3 +4279,37 @@ def upenn_about_people(h):
 
 
 FORMATS['upenn_about_people'] = (upenn_about_people, re.compile(r'(?!)'))
+
+
+def upenn_seas_directory(h):
+    """Penn SEAS directory WordPress site 2020-2026 (directory.seas.upenn.edu, from 2026 directory.engineering.upenn.edu, /<department>/): one page lists the whole
+    department, each person a div.SingleStaffList (the class tokens `ft-tenure-track`, `ft-emeritus`, ... give the faculty type, kept as `division`); the name is the
+    link in div.StaffListName and the titles are the divs of div.StaffListTitles (the first, often hidden with class d-none, is the rank; then the named chair and the
+    department name). Photos, e-mail and social links are never kept.
+    """
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.SingleStaffList'):
+        a = card.select_one('div.StaffListName a, div.StaffListName')
+        name = clean(a.get_text(' ', strip=True)) if a else ''
+        if not name:
+            continue
+        titles = []
+        box = card.select_one('div.StaffListTitles')
+        if box is not None:
+            for d in box.find_all('div'):
+                t = clean(d.get_text(' ', strip=True))
+                if t and t not in titles:
+                    titles.append(t)
+        special = card.select_one('div.StaffListSpecialTitle')
+        if special is not None:
+            t = clean(special.get_text(' ', strip=True))
+            if t and t not in titles:
+                titles.append(t)
+        kinds = [c[3:] for c in (card.get('class') or []) if c.startswith('ft-') and len(c) > 4 and not re.fullmatch(r'ft-[A-Z]', c) and c != 'ft-cis']
+        link = card.select_one('div.StaffListName a[href]')
+        out.append(dict(name_listed=name, titles=titles, homepage=None, division=' '.join(kinds) or None, profile=link['href'] if link else None))
+    return out
+
+
+FORMATS['upenn_seas_directory'] = (upenn_seas_directory, re.compile(r'(?!)'))
