@@ -70,3 +70,9 @@ def test_lab_instructors_and_coordinators_are_not_faculty():
     card = ('<div class="custom-listing-page clearfix"><h2 class="anchor-name"><a href="/x">A B</a></h2>'
             '<div class="field-name-field-profile-title"><div class="field-item even">Lab Instructor/Hardware Specialist</div></div></div>')
     assert F.uwaterloo_people_profiles(card) == []
+
+
+def test_any_dispatches_one_slot_across_both_site_eras():
+    assert [r['name_listed'] for r in F.uwaterloo_any(ERA_A)] == ['Ashraf Aboulnaga', 'John Akinyemi']
+    assert [r['name_listed'] for r in F.uwaterloo_any(ERA_C)] == ['Mark Giesbrecht', 'Khuzaima Daudjee']
+    assert F.uwaterloo_any(ERA_D) and F.uwaterloo_any('<html></html>') == []

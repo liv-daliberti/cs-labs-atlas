@@ -4967,3 +4967,7 @@ def uwaterloo_people_profiles(h):
 
 
 FORMATS['uwaterloo_people_profiles'] = (uwaterloo_people_profiles, re.compile(r'class="custom-listing-page clearfix"'))
+
+
+uwaterloo_any = _first_parse(uwaterloo_contacts_cards, uwaterloo_cs_staff_contact, uwaterloo_cs_contacts_list, uwaterloo_people_profiles)   # one slot spans the Drupal 7 and Drupal 10 eras
+FORMATS['uwaterloo_any'] = (uwaterloo_any, re.compile(r'(?!)'))
