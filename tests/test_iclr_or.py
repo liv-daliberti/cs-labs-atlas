@@ -1,13 +1,11 @@
 """iclr_or / iclr_labs: decision classes, v1/v2 row parsing, name keys (no network, no data)."""
 import importlib.util
-import sys
 from pathlib import Path
 
 D = Path(__file__).resolve().parents[1] / 'ai-writing' / 'entropy32'
 
 
 def load(name):
-    sys.path.insert(0, str(D))
     spec = importlib.util.spec_from_file_location(name, D / f'{name}.py')
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
