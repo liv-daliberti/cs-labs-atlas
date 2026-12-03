@@ -1177,27 +1177,9 @@
     ],
     "reviewed": "periods_school_deep_workyears_20261105",
     "note": "Dated evidence for every year 2019-2019: listings and dated Wayback captures naming the PI with a ladder title (hierarchy/cuhk/deep-gap-evidence.json, work-years pass). Start is a lower bound; no end is claimed."
-   },
-   {
-    "id": "override_period_workyears_cuhk_minghua_chen_2022",
-    "start": "2022",
-    "end": null,
-    "asof": "2022-01-19",
-    "datePrecision": "year",
-    "evidence": [
-     {
-      "url": "https://web.archive.org/web/20220119001836id_/https://www.mhchen.com/",
-      "sha256": "1dac3a7bcc826cefcf6dac4c50aee1cc7032c415e1c3f7a54de32cd380ce2ea2",
-      "quote": "Minghua Chen Minghua Chen, Professor",
-      "observed": "2022-01-19",
-      "kind": "homepage_capture"
-     }
-    ],
-    "reviewed": "periods_school_deep_workyears_20261105",
-    "note": "Dated evidence for every year 2022-2022: listings and dated Wayback captures naming the PI with a ladder title (hierarchy/cuhk/deep-gap-evidence.json, work-years pass). Start is a lower bound; no end is claimed."
    }
   ],
-  "why_periods": "Years proven by dated captures and listings for the years of the PI's identified works (tools/periods_school.py deep --work-years).",
+  "why_periods": "Only the dated 2016 and 2019 CUHK proofs remain. The 2022 mhchen.com capture names City University of Hong Kong and is explicitly rejected as a CUHK appointment proof.",
   "unproven_years": [
    2017,
    2018,
@@ -1667,5 +1649,11 @@
    2025
   ],
   "why_unproven": "Archive search completed 2026-12-03 (saved jobs 32705705–32705708; tools/periods_school.py deep --work-years): 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2021, 2023, 2024, 2025]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "YOUNG Fung Yu Evangeline": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Retained gap-year search found no dated faculty proof for 2018 after checking the own homepage and three engineering-directory URL variants (gap-year-evidence.json). The 2016 biography proves a 1999 start and confirms the appointment only through 2016-07-02; later dated listings stand separately. No continuous 2018 appointment is asserted."
  }
 }
