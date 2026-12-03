@@ -138,6 +138,10 @@ def main():
                code_commit=commit,
                all_stage_0_and_1_pass=all(row['gates'][str(stage)]['gate'] == 'pass'
                                         for row in doc['rows'] for stage in [0, 1]))
+    if args.native:
+        doc['scope'] = ('All 21 requested schools tracked; available native packages recounted with the original '
+                        '40-school metrics and all ten gates evaluated where a nonempty native package exists. '
+                        'Scores remain provisional until census and native build inputs are settled.')
     args.out_dir.mkdir(parents=True, exist_ok=True)
     (args.out_dir / 'onboarding-snapshot.json').write_text(json.dumps(doc, indent=2, ensure_ascii=False) + '\n')
 
