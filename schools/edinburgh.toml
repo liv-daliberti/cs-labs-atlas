@@ -34,7 +34,7 @@ excluded_hosts = ["napier.ac.uk", "hw.ac.uk", "turing.ac.uk", "ecs.hw.ac.uk", "e
 
 [affiliation]
 regex = '''\buniv(?:ersity|\.)?\s+of\s+edinburgh\b(?!\s+press)|\bedinburgh\s+univ(?:ersity|\.)?(?!\s+press)\b|(?<![\w.-])(?:[\w-]+\.)*ed\.ac\.uk\b(?!\.[a-z])|\bschool\s+of\s+informatics\b[^.;]{0,60}\bedinburgh\b|\broslin\s+institute\b|\bedinburgh\s+futures\s+institute\b'''
-excluded_regex = '''\bedinburgh\s+napier\b|\bnapier\s+university\b|\bheriot[\s-]*watt\b|\bzhejiang\s+university[\s\-–—]+(?:the\s+)?univ(?:ersity|\.)?\s+of\s+edinburgh\b|\bZJU[\s\-–—]*UoE\b|\balan\s+turing\s+institute\b|\bedinburgh\s+college\b|\bedinburgh\s+university\s+press\b'''
+excluded_regex = '''\bedinburgh\s+napier\b|\bnapier\s+university\b|\bheriot[\s-]*watt\b|\bzhejiang\s+university[\s\-–—]+(?:the\s+)?univ(?:ersity|\.)?\s+of\s+edinburgh\b|\bZJU[\s\-–—]*UoE\b|\balan\s+turing\s+institute\b'''
 loose = '''\bedinburgh\b.{0,60}\buniv|\buniv\w*\s+of\s+edinburgh\b|\bed\.ac\.uk\b|\binformatics\s+forum\b|\bbayes\s+centre\b'''
 own_units = '''\broslin\s+institute\b|\bedinburgh\s+futures\s+institute\b|\bbayes\s+centre\b|\binstitute\s+for\s+adaptive\s+and\s+neural\s+computation\b|\blaboratory\s+for\s+foundations\s+of\s+computer\s+science\b|\binstitute\s+for\s+language,\s+cognition\s+and\s+computation\b'''
 must_match = [
@@ -46,6 +46,7 @@ must_match = [
   "Institute for Language, Cognition and Computation, School of Informatics, University of Edinburgh",
   "Laboratory for Foundations of Computer Science, University of Edinburgh",
   "Roslin Institute, University of Edinburgh",
+  "University of Edinburgh, Edinburgh College of Art, UK",
   "Edinburgh Futures Institute, University of Edinburgh",
   "person@inf.ed.ac.uk",
   "person@ed.ac.uk",
@@ -110,22 +111,35 @@ url = "https://people.inf.ed.ac.uk/academic.html"
   [[departments.listings]]
   slot = "main"
   kind = "main"
-  url = "people.inf.ed.ac.uk/academic.html"
+  url = "www.ed.ac.uk/informatics/people/academic"
   from = "20160101"
+  to = "20241130"
+  prefix = false
+  match = ""
+  format = "edinburgh_inf_people_list"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "main"
+  kind = "main"
+  url = "people.inf.ed.ac.uk/academic.html"
+  from = "20241201"
   to = "20261231"
-  format = ""
+  prefix = false
+  match = ""
+  format = "edinburgh_inf_infotab"
+  title_filter = ''
 
 [[affiliated_units]]
 code = "ENG"
 name = "School of Engineering"
 url = "https://eng.ed.ac.uk/about/people"
-listings = []
+listings = ["eng.ed.ac.uk/about/people"]
 
 [[affiliated_units]]
 code = "MATH"
 name = "School of Mathematics"
 url = "https://www.maths.ed.ac.uk/school-of-mathematics/people"
-listings = []
+listings = ["www.maths.ed.ac.uk/school-of-mathematics/people"]
 
 [[affiliated_units]]
 code = "BAYES"
