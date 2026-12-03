@@ -49,3 +49,18 @@ def test_era_d_contacts_cards_keep_professors_only():
     assert not any('Specialist' in r['titles'][0] or 'Postdoctoral' in r['titles'][0] for r in rows)
     assert 'mailto' not in str(rows)
     assert F.parse(ERA_D)[0] == 'uwaterloo_contacts_cards'
+
+
+# Cards copied from the stored Wayback capture uwaterloo.ca/computer-science/people-profiles 2021-07-24 (photo and body removed); the third card is the first with its title changed.
+ERA_C = '''<div class="view-content">
+<div class="views-row"><div about="/computer-science/people-profiles/mark-giesbrecht" class="custom-listing-page clearfix" id="node-593" typeof="sioc:Item foaf:Document"> <h2 class="anchor-name"> <a href="/computer-science/people-profiles/mark-giesbrecht">Mark Giesbrecht</a> </h2> <span class="rdf-meta element-hidden" content="Mark Giesbrecht" property="dc:title"></span><span class="rdf-meta element-hidden" content="0" datatype="xsd:integer" property="sioc:num_replies"></span> <div class="anchor-title"> <div class="field field-name-field-profile-title field-type-text field-label-hidden"><div class="field-items"><div class="field-item even">Professor and Dean, Faculty of Mathematics</div></div></div> </div> </div></div>
+<div class="views-row"><div about="/computer-science/people-profiles/khuzaima-daudjee" class="custom-listing-page clearfix" id="node-1008" typeof="sioc:Item foaf:Document"> <h2 class="anchor-name"> <a href="/computer-science/people-profiles/khuzaima-daudjee">Khuzaima Daudjee</a> </h2> <span class="rdf-meta element-hidden" content="Khuzaima Daudjee" property="dc:title"></span><span class="rdf-meta element-hidden" content="0" datatype="xsd:integer" property="sioc:num_replies"></span> <div class="anchor-title"> <div class="field field-name-field-profile-title field-type-text field-label-hidden"><div class="field-items"><div class="field-item even">Professor</div></div></div> </div> </div></div>
+<div class="views-row"><div about="/computer-science/people-profiles/mark-giesbrecht" class="custom-listing-page clearfix" id="node-593" typeof="sioc:Item foaf:Document"> <h2 class="anchor-name"> <a href="/computer-science/people-profiles/mark-giesbrecht">Some Staffer</a> </h2> <span class="rdf-meta element-hidden" content="Some Staffer" property="dc:title"></span><span class="rdf-meta element-hidden" content="0" datatype="xsd:integer" property="sioc:num_replies"></span> <div class="anchor-title"> <div class="field field-name-field-profile-title field-type-text field-label-hidden"><div class="field-items"><div class="field-item even">Research Assistant</div></div></div> </div> </div></div>
+</div>'''
+
+
+def test_era_c_people_profiles_keep_academic_titles_only():
+    rows = F.uwaterloo_people_profiles(ERA_C)
+    assert [(r['name_listed'], r['titles']) for r in rows] == [
+        ('Mark Giesbrecht', ['Professor and Dean, Faculty of Mathematics']), ('Khuzaima Daudjee', ['Professor'])]
+    assert F.parse(ERA_C)[0] == 'uwaterloo_people_profiles'

@@ -4943,3 +4943,25 @@ def uwaterloo_contacts_cards(h):
 
 
 FORMATS['uwaterloo_contacts_cards'] = (uwaterloo_contacts_cards, re.compile(r'class="uw-contact__h2"'))
+
+
+def uwaterloo_people_profiles(h):
+    """University of Waterloo Drupal 7 'People profiles' view (uwaterloo.ca/<unit>/people-profiles, 2016-2024; CS, ECE, C&O, STAT, SYDE share it): one
+    div.custom-listing-page per profiled person with the name link in h2.anchor-name and the printed appointment in the profile-title field. Only
+    people with a profile page appear, so the list is a partial roster; the academic-appointment filter of the other Waterloo formats applies.
+    Photo, body text and research-interest summaries are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for div in soup.select('div.custom-listing-page'):
+        a = div.select_one('h2.anchor-name a')
+        t = div.select_one('.field-name-field-profile-title .field-item')
+        if a is None:
+            continue
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        title = ' '.join(t.get_text(' ', strip=True).split()) if t is not None else ''
+        if name and title and _UW_FACULTY_TITLE.search(title):
+            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=a.get('href')))
+    return out
+
+
+FORMATS['uwaterloo_people_profiles'] = (uwaterloo_people_profiles, re.compile(r'class="custom-listing-page clearfix"'))
