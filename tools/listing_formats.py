@@ -4802,8 +4802,10 @@ def columbia_cs_wp_rows(h):
     the title(s) in div.faculty-title > small; the page holds the Faculty section and, after <a id=emeritus>, 'Faculty Emeritus and Former Professors' (kept
     as `division`). The contact-info block (office, phone, e-mail) and interests are dropped."""
     cut = h.find('id="emeritus"')
+    head = BeautifulSoup(h, 'html.parser').select_one('h1.entry-title')
+    first = ' '.join(head.get_text(' ', strip=True).split()) if head else 'Faculty'   # /people/faculty-emeritus and /people/affiliates print their own page heading
     out = []
-    for part, group in ((h if cut < 0 else h[:cut], 'Faculty'), ('' if cut < 0 else h[cut:], 'Faculty Emeritus and Former Professors')):
+    for part, group in ((h if cut < 0 else h[:cut], first), ('' if cut < 0 else h[cut:], 'Faculty Emeritus and Former Professors')):
         for row in BeautifulSoup(part, 'html.parser').select('div.faculty-row'):
             a = row.select_one('span.faculty-name a')
             t = row.select_one('div.faculty-title small')
