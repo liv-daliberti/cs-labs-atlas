@@ -274,8 +274,8 @@
   {
    "name": "Chang-Ock Lee",
    "verdict": "fail",
-   "evidence": "http://amath.kaist.ac.kr/~colee/right.htm — independently read original SHA256 8e98bc1a1d8d795963d3c6655ccc8759382a0e24dc406369c328b37406b6b696: \"Prof. Chang-Ock Lee\". FAIL: the recorded no-lab homepage reason is false. The owned homepage links Computational Mathematics and Imaging Lab at http://parter.kaist.ac.kr. Retained readable original https://parter.kaist.ac.kr/ (labpage-audit-captures.sqlite, SHA256 836830d9af2fb6c578f102348f30c06cd0a9c008a44d4f54cb0b1918af13aeec) says Computational Mathematics and Imaging Laboratory (CMI Lab.), supplies Professor/Members/Research navigation and a KAIST Mathematical Sciences address. This independently establishes a KAIST lab site; the personal URL itself belongs to the correct PI.",
-   "fixed": false,
+   "evidence": "http://amath.kaist.ac.kr/~colee/right.htm — independently read original SHA256 8e98bc1a1d8d795963d3c6655ccc8759382a0e24dc406369c328b37406b6b696: \"Prof. Chang-Ock Lee\". FAIL: the recorded no-lab homepage reason is false. The owned homepage links Computational Mathematics and Imaging Lab at http://parter.kaist.ac.kr. Retained readable original https://parter.kaist.ac.kr/ (labpage-audit-captures.sqlite, SHA256 836830d9af2fb6c578f102348f30c06cd0a9c008a44d4f54cb0b1918af13aeec) says Computational Mathematics and Imaging Laboratory (CMI Lab.), supplies Professor/Members/Research navigation and a KAIST Mathematical Sciences address. This independently establishes a KAIST lab site; the personal URL itself belongs to the correct PI. Actual correction independently verified at commit a8544a1bd8ab1d62edaa130af5e23b8e8334e5ec: selected https://parter.kaist.ac.kr/professor.php, status 200, original SHA256 8db74cadf4174cd003b91d1dc640a898b99cf5d3b51d43f5db08b862e5f02e47 (kaist-finish8-1203.sqlite#captures row2; storage zlib). Original text: \"Professor - KAIST CMI Lab\"; \"Prof. Chang-Ock Lee (이창옥)\"; \"Computational Mathematics and Imaging Laboratory Department of Mathematical Sciences, KAIST\". Corrected row is found/lab_site and matches the verified original. Only this failed population fingerprint changed; 189 others are identical. Original failure verdict remains fail; correction is now fixed.",
+   "fixed": true,
    "reviewed_by": "codex-kaist-r6-independent-1203",
    "seed": "kaist-websites-s3-r6-20261203",
    "sample_hash": "64760e6a73ac7455"
@@ -704,5 +704,5 @@
    "sample_hash": "64760e6a73ac7455"
   }
  ],
- "reviewed_at": "2026-12-03T19:15:14Z"
+ "reviewed_at": "2026-12-03T19:20:02Z"
 }

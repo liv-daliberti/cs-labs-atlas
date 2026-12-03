@@ -5,13 +5,6 @@
  "websites": 185,
  "documented_reasons": 5,
  "failed_r3_preserved": "audit-websites-r3-failed-20261203.json",
- "independent_review_pending": {
-  "seed": "kaist-websites-s3-r6-20261203",
-  "sample_hash": "64760e6a73ac7455",
-  "worker": "codex-kaist-websites-finish-1203",
-  "n": 50,
-  "source_packet": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-r6-final-source-packet.json"
- },
  "receipts": [
   {
    "receipt": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-repairs-source-receipt.json",
@@ -1429,5 +1422,19 @@
   }
  ],
  "found_class_rework_report": "STAGE-3-FOUND-CLASS-20261203.json",
- "classification_rework_report": "STAGE-3-CLASSIFICATION-20261203.json"
+ "classification_rework_report": "STAGE-3-CLASSIFICATION-20261203.json",
+ "independent_review": {
+  "reviewer": "codex-kaist-r6-independent-1203",
+  "worker": "codex-kaist-websites-finish-1203",
+  "seed": "kaist-websites-s3-r6-20261203",
+  "sample_hash": "64760e6a73ac7455",
+  "sample": 50,
+  "pass": 49,
+  "fail": 1,
+  "independently_fixed": 1,
+  "native_max_fail": 2,
+  "fix_addendum": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-r6-independent-fix-addendum.json",
+  "fix_addendum_sha256": "cee2c6aed5ec2287928a10f07b34a8e02808ff21e017c2d301a8184ace66e5a3",
+  "fix_source_packet": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-r6-changock-fix-source-packet.json"
+ }
 }

@@ -7299,11 +7299,19 @@
   }
  },
  "regeneration_caveat": "The source-reviewed website register and its fresh seeded audit are the current authoritative class decisions. Legacy tools/lab_websites.py site_kind() and its tests give personal paths precedence before host/title classification; a future full website-discovery/verify_sites regeneration can rederive different kind/reason codes and stale the audit. Preserve the sourced manual decisions or perform a new source review and draw after such regeneration. Shared framework and error bar are unchanged.",
- "fresh_independent_review_pending": {
+ "final_independent_review": {
+  "reviewer": "codex-kaist-r6-independent-1203",
+  "worker": "codex-kaist-websites-finish-1203",
   "seed": "kaist-websites-s3-r6-20261203",
   "sample_hash": "64760e6a73ac7455",
-  "worker": "codex-kaist-websites-finish-1203",
-  "n": 50,
-  "source_packet": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-r6-final-source-packet.json"
- }
+  "sample": 50,
+  "pass": 49,
+  "fail": 1,
+  "independently_fixed": 1,
+  "native_max_fail": 2,
+  "fix_addendum": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-r6-independent-fix-addendum.json",
+  "fix_addendum_sha256": "cee2c6aed5ec2287928a10f07b34a8e02808ff21e017c2d301a8184ace66e5a3",
+  "fix_source_packet": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-r6-changock-fix-source-packet.json"
+ },
+ "post_audit_correction": "Chang-Ock Lee: actual retained CMI lab source and newly captured named professor page supersede the initial selected-page fallback classification. Exact correction and independent recheck are recorded in STAGE-3-R6-CHANGOCK-FIX-20261203.json."
 }
