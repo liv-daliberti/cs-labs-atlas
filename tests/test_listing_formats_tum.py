@@ -132,3 +132,17 @@ def test_slot_wide_readers_pick_the_era():
     assert len(parse(PEOPLE_2018, 'tum_infk_professors_any')[1]) == 3
     assert len(parse(LEGACY_2016, 'tum_infk_emeriti_any')[1]) == 3
     assert len(parse(FIGURES, 'tum_infk_emeriti_any')[1]) == 2
+
+
+MATH = (
+    '<h1 class="c-page__headline">Professors</h1><div class="c-card-gallery"><div class="c-media c-card"><figure><a href="https://x.ma.tum.de/a/"><img alt="" /></a></figure>'
+    '<div class="c-card__body c-media__txt"><p><strong>Prof. Dr. Ulrich Bauer</strong></p><p>Applied Topology&nbsp;and Geometry</p><p><a href="x">ulrich.bauer (at) tum.de</a></p><p><a href="y">Secretariat</a></p></div></div></div>'
+    '<h2>Retired professors</h2><div class="c-media c-card"><div class="c-card__body"><p><strong>Prof. Dr. Peter Gritzmann</strong></p><p>Discrete Mathematics</p></div></div>'
+)
+
+
+def test_math_cards_groups_and_quotes():
+    rows = parse(MATH, 'tum_math_cards')[1]
+    assert [(r['name_listed'], r['division']) for r in rows] == [('Ulrich Bauer', 'Professors'), ('Peter Gritzmann', 'Retired professors')]
+    assert rows[0]['homepage'].endswith('/a/') and rows[0]['quote'] == 'Prof. Dr. Ulrich Bauer Applied Topology and Geometry'
+    assert rank_of(rows[0]['titles'], RW) == 'ladder' and rank_of(rows[1]['titles'], RW) in ('ladder', 'emeritus')

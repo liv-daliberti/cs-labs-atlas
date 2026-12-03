@@ -4403,6 +4403,41 @@ def tum_cit_memberlist(h):
     return out
 
 
+def tum_math_cards(h):
+    """Fakultaet fuer Mathematik / Department of Mathematics site 2019-2023 (www.ma.tum.de/de/personen/professoren.html and /en/people/professors.html): c-card
+    blocks, each <p><strong>Prof. Dr. Ulrich Bauer</strong></p><p>Applied Topology and Geometry</p>; the page h1 names the main group and each h2 (Adjunct,
+    Honorary, Emeriti of Excellence, Retired professors; German: Ausserplanmaessige, Honorar, im Ruhestand) starts another category."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, group, main = [], '', ''
+    for el in soup.descendants:
+        nm = getattr(el, 'name', None)
+        if nm == 'h1' and 'c-page__headline' in (el.get('class') or []):
+            main = group = _tum_t(el)
+        elif nm == 'h2':
+            group = _tum_t(el) or group
+        elif nm == 'div' and 'c-card__body' in (el.get('class') or []):
+            ps = [_tum_t(p) for p in el.find_all('p')]
+            strong = el.find('strong')
+            if strong is None:
+                continue
+            printed = _tum_t(strong)
+            name, lead = _tum_strip_lead(printed)
+            area = next((x for x in ps[1:] if x and not re.search(r'\(at\)|^secretariat$|^sekretariat$', x, re.I)), '')
+            if not name:
+                continue
+            link = el.find_previous('a', href=True)
+            link = link if link is not None and link.find('img') is not None else None
+            titles = [x for x in (lead, area, group if group != main else '') if x]
+            quote = ' '.join(x for x in (printed, area) if x)
+            entry = dict(name_listed=name, titles=titles, homepage=link['href'] if link else None, division=group)
+            if group and group != main:
+                entry['quote_parts'] = [quote, group]
+            else:
+                entry['quote'] = quote
+            out.append(entry)
+    return out
+
+
 def tum_infk_professors_any(h):
     """One slot spans three Informatics site eras (the plan reads the first era's format for the whole slot): the 2016-2017 captions, else the 2018-2023 h2 cards."""
     return tum_infk_caption_2016(h) or tum_infk_people_2018(h)
@@ -4413,5 +4448,5 @@ def tum_infk_emeriti_any(h):
     return tum_infk_caption_2016(h) or tum_infk_figure_captions(h)
 
 
-for _n, _f in (('tum_infk_caption_2016', tum_infk_caption_2016), ('tum_infk_people_2018', tum_infk_people_2018), ('tum_cit_memberlist', tum_cit_memberlist), ('tum_infk_figure_captions', tum_infk_figure_captions), ('tum_infk_professors_any', tum_infk_professors_any), ('tum_infk_emeriti_any', tum_infk_emeriti_any)):
+for _n, _f in (('tum_infk_caption_2016', tum_infk_caption_2016), ('tum_infk_people_2018', tum_infk_people_2018), ('tum_cit_memberlist', tum_cit_memberlist), ('tum_infk_figure_captions', tum_infk_figure_captions), ('tum_infk_professors_any', tum_infk_professors_any), ('tum_math_cards', tum_math_cards), ('tum_infk_emeriti_any', tum_infk_emeriti_any)):
     FORMATS[_n] = (_f, re.compile(r'(?!)'))
