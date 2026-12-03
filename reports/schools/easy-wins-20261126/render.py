@@ -60,8 +60,11 @@ if onboarding:
   gs=r['gates']
   passed=ranges(sorted(int(stage) for stage,g in gs.items() if g['gate']=='pass'))
   failed=', '.join(f"{stage} ({len(g.get('unwaived_items',g.get('items',[]))):,})" for stage,g in gs.items() if g['gate']=='fail')
-  unrun='2–9 not run'
-  table.append({'#':'—','School':r['label'],'Score':'—','PIs':'—','PIs w/ students':'—','PIs w/ papers':'—','Lab homes & websites (PIs done)':'—','Copies':'—','Live':'—','Gates passed':passed,'Gates failing (open items)':(failed+'; ' if failed else '')+unrun})
+  missing_stages=[stage for stage in range(10) if str(stage) not in gs]
+  unrun=(ranges(missing_stages)+' not run') if missing_stages else ''
+  errors=[stage for stage,g in gs.items() if g['gate']=='error']
+  if errors:failed+=('; ' if failed else '')+'errors: '+', '.join(errors)
+  table.append({'#':'—','School':r['label'],'Score':'—','PIs':'—','PIs w/ students':'—','PIs w/ papers':'—','Lab homes & websites (PIs done)':'—','Copies':'—','Live':'—','Gates passed':passed,'Gates failing (open items)':'; '.join(value for value in [failed,unrun] if value) or '—'})
  x['onboarding']=onboarding
 x['rows']=rows
 x['ranking_formula']={'weights_percent':weights,'formula':'30*student_fraction +20*paper_fraction +20*home_website_fraction +20*(resolved_gates_0_to_9/10) +10*local_copy_fraction','gates_resolved':'pass or valid owner-approved waiver','missing_policy':'Unavailable components receive no verified completion credit. Their factual columns remain Error/unmeasured. Provisional scores are marked with an asterisk; upper bound is retained per row.','tie_break':'Unrounded score, then resolved-gate share, student share, home/website share, school label.'}
@@ -87,7 +90,7 @@ if onboarding:
 intro=['# All-school progress refresh','',measurement_note,'']
 notes=['','Score = 30 × student share + 20 × paper share + 20 × resolved home/website share + 20 × resolved gate share + 10 × local-copy share. Shares are fractions from zero to one; gates are stages 0–9.','','Student coverage counts explicit student-role memberships under R-STU-34. Lab homes and websites use the stage-3 process inventory, which can differ from the native PI census; resolved outcomes do not necessarily mean a working lab website. Open school-wide audit findings remain in the gates column.','',('Copy counts retain their individual measurement times; newly measured rows use a fresh native recount of the current unique-paper inventory. ' if scope.get('remeasured_schools') else 'Copy counts use the native quality and identity checks for each current unique-paper inventory and retain their actual measurement times. ')+'Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.','','An asterisk marks a provisional score with an unreadable component; no completion credit is inferred from an unavailable measurement.']
 if onboarding:
- notes+=['','Onboarding rows are unranked. A dash in their scientific coverage columns means unmeasured; roster observations are not admitted PI counts. Only stages 0 and 1 were evaluated for these schools. Later stages remain not run, and historical roster gaps remain open even when stage 1 passes. Exact gate results and source receipts are retained in onboarding-snapshot.json.']
+ notes+=['','Onboarding rows are unranked. A dash in their scientific coverage columns means unmeasured; roster observations are not admitted PI counts. Stages without a recorded evaluation remain not run; historical roster gaps remain open even when stage 1 passes. Exact gate results and source receipts are retained in onboarding-snapshot.json.']
 (D/'table.md').write_text('\n'.join(intro+lines+notes)+'\n')
 validation=dict(rows=len(rows),ranked_by_current_score=True,prior_scores_and_ranks_unused=True,all_pis_counted=True,all_student_percentages_recounted=True,all_rows_stable_during_read=not any(r['inputs_changed_during_read'] for r in rows),package_student_count_disagreements=[r['school'] for r in rows if not r['pis_student_count_agrees']],provisional_scores={r['school']:{'score':r['completion_score'],'maximum':r['completion_score_max'],'unknown':r['unmeasured_components']} for r in rows if r['score_provisional']},gate_errors={r['school']:{s:g['error'] for s,g in r['gates'].items() if g['gate']=='error'} for r in rows if any(g['gate']=='error' for g in r['gates'].values())})
 if scope.get('remeasured_schools'):
