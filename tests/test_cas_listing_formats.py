@@ -122,3 +122,15 @@ def test_ucas_joomla_list_reads_name_and_post():
     assert [r['name_listed'] for r in rows] == ['HUANG Qingming', 'ZHANG Yuqing']
     assert rows[0]['titles'] == ['Executive Dean, Professor'] and rows[1]['profile'].endswith('2282-zhang-yuqing')
     assert F.FORMATS['cas_ucas_joomla'][1].search(UCAS)
+
+
+IIE_SUP = ('<html><body><div id="xlmain"><p><strong>信息工程研究所招生导师列表</strong></p><p><strong>密码理论与技术研究室</strong></p>'
+           '<p><strong>博导：</strong><span>邓</span><span>燚</span><span>、胡磊、林东岱（共3人）</span></p>'
+           '<p><strong>硕导：</strong>陈天宇、顾小卓（2人）</p><p><strong>数据安全研究室</strong></p><p><strong>博导：</strong>陈驰（共1人）</p></div></body></html>')
+
+
+def test_iie_supervisor_list_reads_names_kind_and_room():
+    rows = F.FORMATS['cas_iie_supervisors'][0](IIE_SUP)
+    assert [(r['name_listed'], r['titles'][0], r['division']) for r in rows] == [
+        ('邓燚', '博导', '密码理论与技术研究室'), ('胡磊', '博导', '密码理论与技术研究室'), ('林东岱', '博导', '密码理论与技术研究室'),
+        ('陈天宇', '硕导', '密码理论与技术研究室'), ('顾小卓', '硕导', '密码理论与技术研究室'), ('陈驰', '博导', '数据安全研究室')]

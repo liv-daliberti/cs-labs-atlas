@@ -4432,3 +4432,27 @@ def cas_ucas_joomla(h):
 
 
 FORMATS['cas_ucas_joomla'] = (cas_ucas_joomla, re.compile(r'class="b-listphoto'))
+
+
+def cas_iie_supervisors(h):
+    """IIE graduate-supervisor list (iie.cas.cn/xsjy2020/dsjs2020/, 2021-2026): one article, per research room a bold room heading, then paragraphs
+    '博导：name、name（共N人）' and '硕导：...'. The supervisor kind (博导 / 硕导) is the title; the room is the division."""
+    soup = BeautifulSoup(h, 'html.parser')
+    body = soup.select_one('#xlmain')
+    out = []
+    room = None
+    for para in (body.find_all('p') if body else []):
+        text = ''.join(para.get_text('', strip=True).split())
+        m = re.match(r'(博导|硕导)[:：](.*)$', text)
+        if not m:
+            if text and para.find('strong') and '招生导师列表' not in text and len(text) < 30:
+                room = text
+            continue
+        names = re.sub(r'[（(][^）)]*人[）)]\s*$', '', m.group(2))
+        for name in re.split(r'[、,，;；]', names):
+            if re.fullmatch(r'[一-鿿·]{2,5}', name):
+                out.append(dict(name_listed=name, titles=[m.group(1)], homepage=None, division=room, profile=None))
+    return out
+
+
+FORMATS['cas_iie_supervisors'] = (cas_iie_supervisors, re.compile(r'(?!)'))
