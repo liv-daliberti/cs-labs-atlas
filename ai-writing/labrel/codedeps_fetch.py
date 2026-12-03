@@ -20,6 +20,7 @@ import sqlite3
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -143,7 +144,7 @@ def one(db, owner, repo, cutoff, max_wait):
     allp = list(paths)
     paths = picked[:MAXMAN]
     for p in paths:
-        code, c, _ = call(f'{base}/contents/{p}?ref={sha}')
+        code, c, _ = call(f'{base}/contents/{urllib.parse.quote(p)}?ref={sha}')
         if code == 200 and isinstance(c, dict) and c.get('encoding') == 'base64':
             txt = base64.b64decode(c['content']).decode('utf8', 'ignore')
             for kind, raw, pkg in parse_manifest(p, txt):
@@ -200,7 +201,13 @@ def cmd_run(a):
     n = 0
     try:
         for owner, repo, cutoff in uniq[:a.limit]:
-            one(db, owner, repo, cutoff, a.max_wait); db.commit(); n += 1
+            try:
+                one(db, owner, repo, cutoff, a.max_wait)
+            except Stop:
+                raise
+            except Exception as e:      # one odd repository must not stop the run; recorded, not retried
+                db.execute('insert or replace into fetch values (?,?,?,?,?,?,?,?,?,?)', ('github.com', owner, repo, 'err:' + type(e).__name__, None, None, cutoff, 0, '[]', time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())))
+            db.commit(); n += 1
             if n % 50 == 0:
                 print(n, 'remaining', STATE['remaining'], 'calls_last_hour', len(WINDOW), flush=True)
     except Stop as e:
