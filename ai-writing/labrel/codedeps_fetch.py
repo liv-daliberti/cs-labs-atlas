@@ -12,10 +12,12 @@ kept) when remaining <= RESERVE and the reset is more than MAX_WAIT s away, so a
 """
 import argparse
 import base64
+import http.client
 import json
 import ssl
 import random
 import re
+import signal
 import sqlite3
 import sys
 import time
@@ -50,6 +52,13 @@ def token():
 TOK = token()
 
 
+def _alarm(*_):
+    raise TimeoutError('request deadline')
+
+
+signal.signal(signal.SIGALRM, _alarm)
+
+
 class Stop(Exception):
     pass
 
@@ -76,13 +85,16 @@ def api(path, max_wait):
     for attempt in range(4):
         time.sleep(0.25)
         WINDOW.append(time.time())
+        signal.alarm(90)          # hard deadline for the whole request: a stalled connection must not hang the run
         try:
             with urllib.request.urlopen(req, timeout=40, context=CTX) as r:
                 hd, body, code = r.headers, r.read(), r.status
         except urllib.error.HTTPError as e:
             hd, body, code = e.headers, e.read(), e.code
-        except (urllib.error.URLError, TimeoutError, OSError):
-            time.sleep(30 * (attempt + 1)); continue
+        except (urllib.error.URLError, TimeoutError, OSError, http.client.HTTPException):
+            signal.alarm(0); time.sleep(30 * (attempt + 1)); continue
+        finally:
+            signal.alarm(0)
         try:
             STATE['remaining'] = int(hd.get('X-RateLimit-Remaining')); STATE['reset'] = int(hd.get('X-RateLimit-Reset'))
         except (TypeError, ValueError):
