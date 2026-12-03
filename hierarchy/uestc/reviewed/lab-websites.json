@@ -886,8 +886,8 @@
   {
    "pi": "屈鸿",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=9&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; department_listing https://www.scse.uestc.edu.cn/sz.jsp?urltype=tree.TreeTempUrl&wbtreeid=1081: ok_wayback; school_profile http://faculty.uestc.edu.cn/quhong/en/index.htm: wayback_only_host; school_profile http://www.scse.uestc.edu.cn:80/info/1082/7279.htm: robots_disallowed; 4 further dated checks retained.",
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/quhong/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/quhong/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-03T00:09:43+00:00",
    "checks": [
     {
@@ -947,6 +947,22 @@
      "url": "https://orcid.org/0000-0001-6114-3441/person.json",
      "at": "2026-12-03T00:06:38+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fquhong%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-03T00:26:59+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=9&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "at": "2026-12-03T00:26:59+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "3a9d981aa18b170e1f728100460da1bfeef14487e33a587dde75af217afc4acd",
+     "quote": "屈鸿"
     }
    ],
    "places_checked": [
@@ -964,9 +980,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/quhong/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/quhong/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fquhong%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=9&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "sha256": "3a9d981aa18b170e1f728100460da1bfeef14487e33a587dde75af217afc4acd",
+     "quote": "屈鸿"
+    }
+   ]
   },
   {
    "pi": "商烁",
@@ -1505,8 +1533,8 @@
   {
    "pi": "田玲",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=10&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; department_listing https://www.scse.uestc.edu.cn/sz.jsp?urltype=tree.TreeTempUrl&wbtreeid=1081: ok_wayback; school_profile http://faculty.uestc.edu.cn/tianling1/en/index.htm: wayback_only_host; school_profile http://www.scse.uestc.edu.cn:80/info/1082/7264.htm: robots_disallowed; 3 further dated checks retained.",
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/tianling1/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/tianling1/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-03T00:09:44+00:00",
    "checks": [
     {
@@ -1566,6 +1594,22 @@
      "at": "2026-12-03T00:06:53+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Ftianling1%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-03T00:30:44+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=10&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "at": "2026-12-03T00:30:44+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "9c272117541417b4331627faa61162359a2051daa3ae1f5a69eb48217ced03b3",
+     "quote": "田玲"
     }
    ],
    "places_checked": [
@@ -1582,15 +1626,27 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/tianling1/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/tianling1/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Ftianling1%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=10&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "sha256": "9c272117541417b4331627faa61162359a2051daa3ae1f5a69eb48217ced03b3",
+     "quote": "田玲"
+    }
+   ]
   },
   {
    "pi": "王晓斌",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=10&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; department_listing https://www.scse.uestc.edu.cn/sz.jsp?urltype=tree.TreeTempUrl&wbtreeid=1081: ok_wayback; school_profile http://faculty.uestc.edu.cn/wangxiaobin/en/index.htm: wayback_only_host; school_profile http://www.scse.uestc.edu.cn:80/info/1082/7276.htm: robots_disallowed; 2 further dated checks retained.",
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/wangxiaobin/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/wangxiaobin/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-03T00:09:44+00:00",
    "checks": [
     {
@@ -1650,6 +1706,22 @@
      "at": "2026-12-03T00:06:47+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fwangxiaobin%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-03T00:34:28+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=10&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "at": "2026-12-03T00:34:28+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "9c272117541417b4331627faa61162359a2051daa3ae1f5a69eb48217ced03b3",
+     "quote": "王晓斌"
     }
    ],
    "places_checked": [
@@ -1665,9 +1737,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/wangxiaobin/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/wangxiaobin/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fwangxiaobin%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=10&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "sha256": "9c272117541417b4331627faa61162359a2051daa3ae1f5a69eb48217ced03b3",
+     "quote": "王晓斌"
+    }
+   ]
   },
   {
    "pi": "肖鸣宇",
@@ -1872,8 +1956,8 @@
   {
    "pi": "杨波",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=12&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; department_listing https://www.scse.uestc.edu.cn/sz.jsp?urltype=tree.TreeTempUrl&wbtreeid=1081: ok_wayback; school_profile http://faculty.uestc.edu.cn/yangbo3/en/index.htm: wayback_only_host; school_profile http://www.scse.uestc.edu.cn:80/info/1082/7273.htm: robots_disallowed; 2 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:44+00:00",
    "checks": [
     {
@@ -1933,6 +2017,18 @@
      "at": "2026-12-03T00:06:59+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/yangbo3/zh_CN/index.htm",
+     "at": "2026-12-03T00:37:58+00:00",
+     "sha256": "942efd411b55aecfc61ff3eb8a907b3635a2a7c173744b0f3fa9f38171139d63",
+     "name_quote": "杨波 中文主页 电子科技大学主页平台管理系统 电子科技大学 English 首页",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20211202 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
     }
    ],
    "places_checked": [
@@ -1946,11 +2042,37 @@
    "checked_at": "2026-12-03T00:06:59+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.uestc.edu.cn/yangbo3/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "942efd411b55aecfc61ff3eb8a907b3635a2a7c173744b0f3fa9f38171139d63",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/yangbo3/zh_CN/index.htm",
+     "at": "2026-12-03T00:37:58+00:00",
+     "sha256": "942efd411b55aecfc61ff3eb8a907b3635a2a7c173744b0f3fa9f38171139d63",
+     "name_quote": "杨波 中文主页 电子科技大学主页平台管理系统 电子科技大学 English 首页",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20211202 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20211202 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "杨国武",
@@ -3279,8 +3401,8 @@
   {
    "pi": "罗亮",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=8&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; department_listing https://faculty.uestc.edu.cn/luoliang/zh_CN/index.htm: ok_wayback; school_profile http://faculty.uestc.edu.cn/luoliang/en/index.htm: wayback_only_host; earlier_homepage_find http://faculty.uestc.edu.cn/luoliang/en/index.htm: listed; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:49+00:00",
    "checks": [
     {
@@ -3334,6 +3456,18 @@
      "at": "2026-12-03T00:07:14+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/luoliang/zh_CN/index.htm",
+     "at": "2026-12-03T00:47:59+00:00",
+     "sha256": "5934ecf82a39970038474aa8e445ebb8270148e15e72847ef39fcd16c45da62c",
+     "name_quote": "罗亮 中文主页 电子科技大学主页平台管理系统 电子科技大学 罗亮 访问量： 最后",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20250526 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
     }
    ],
    "places_checked": [
@@ -3346,17 +3480,43 @@
    "checked_at": "2026-12-03T00:07:14+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.uestc.edu.cn/luoliang/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "5934ecf82a39970038474aa8e445ebb8270148e15e72847ef39fcd16c45da62c",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/luoliang/zh_CN/index.htm",
+     "at": "2026-12-03T00:47:59+00:00",
+     "sha256": "5934ecf82a39970038474aa8e445ebb8270148e15e72847ef39fcd16c45da62c",
+     "name_quote": "罗亮 中文主页 电子科技大学主页平台管理系统 电子科技大学 罗亮 访问量： 最后",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20250526 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20250526 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "牛新征",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=8&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; department_listing https://www.scse.uestc.edu.cn/sz.jsp?urltype=tree.TreeTempUrl&wbtreeid=1081: ok_wayback; school_profile http://faculty.uestc.edu.cn/niuxinzheng/en/index.htm: wayback_only_host; school_profile http://www.scse.uestc.edu.cn:80/info/1082/7249.htm: robots_disallowed; 2 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:49+00:00",
    "checks": [
     {
@@ -3416,6 +3576,18 @@
      "at": "2026-12-03T00:07:23+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/niuxinzheng/zh_CN/index.htm",
+     "at": "2026-12-03T00:57:28+00:00",
+     "sha256": "a7fb2dd0dffe9e611bd73412efec0056334e0b68f6cffcc62dc3153e951fda87",
+     "name_quote": "牛新征 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20240706 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
     }
    ],
    "places_checked": [
@@ -3429,11 +3601,37 @@
    "checked_at": "2026-12-03T00:07:23+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.uestc.edu.cn/niuxinzheng/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "a7fb2dd0dffe9e611bd73412efec0056334e0b68f6cffcc62dc3153e951fda87",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/niuxinzheng/zh_CN/index.htm",
+     "at": "2026-12-03T00:57:28+00:00",
+     "sha256": "a7fb2dd0dffe9e611bd73412efec0056334e0b68f6cffcc62dc3153e951fda87",
+     "name_quote": "牛新征 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20240706 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20240706 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "任亚洲",
@@ -3601,8 +3799,8 @@
   {
    "pi": "魏祖宽",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=11&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; department_listing https://www.scse.uestc.edu.cn/sz.jsp?urltype=tree.TreeTempUrl&wbtreeid=1081: ok_wayback; school_profile http://faculty.uestc.edu.cn/weizukuan/en/index.htm: wayback_only_host; school_profile http://www.scse.uestc.edu.cn:80/info/1082/7246.htm: robots_disallowed; 2 further dated checks retained.",
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/weizukuan/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/weizukuan/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-03T00:09:49+00:00",
    "checks": [
     {
@@ -3662,6 +3860,22 @@
      "at": "2026-12-03T00:07:26+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fweizukuan%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-03T01:07:13+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=11&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "at": "2026-12-03T01:07:13+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "11a2b5698516fa62b04561b9fc7b84f132257ccb2be203146a47cc6d4e184294",
+     "quote": "魏祖宽"
     }
    ],
    "places_checked": [
@@ -3677,9 +3891,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/weizukuan/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/weizukuan/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fweizukuan%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=11&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "sha256": "11a2b5698516fa62b04561b9fc7b84f132257ccb2be203146a47cc6d4e184294",
+     "quote": "魏祖宽"
+    }
+   ]
   },
   {
    "pi": "吴洪",
@@ -3782,8 +4008,8 @@
   {
    "pi": "谢宁",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=12&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; department_listing https://faculty.uestc.edu.cn/xiening/zh_CN/index.htm: ok_wayback; school_profile http://faculty.uestc.edu.cn/xiening/en/index.htm: wayback_only_host; dblp_person_url https://dblp.org/pid/55/4104-3: listed; 2 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:49+00:00",
    "checks": [
     {
@@ -3834,6 +4060,18 @@
      "url": "https://orcid.org/0000-0002-1509-464X/person.json",
      "at": "2026-12-03T00:08:35+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/xiening/zh_CN/index.htm",
+     "at": "2026-12-03T01:10:14+00:00",
+     "sha256": "c731a24e3e452feb3719ebb02f23476864eb5812ee4b62da481913b1311bf53b",
+     "name_quote": "谢宁 中文主页 电子科技大学主页平台管理系统 谢宁 (副研究员) 副研究员 硕士",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20250526 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
     }
    ],
    "places_checked": [
@@ -3847,17 +4085,43 @@
    "checked_at": "2026-12-03T00:08:35+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.uestc.edu.cn/xiening/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "c731a24e3e452feb3719ebb02f23476864eb5812ee4b62da481913b1311bf53b",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/xiening/zh_CN/index.htm",
+     "at": "2026-12-03T01:10:14+00:00",
+     "sha256": "c731a24e3e452feb3719ebb02f23476864eb5812ee4b62da481913b1311bf53b",
+     "name_quote": "谢宁 中文主页 电子科技大学主页平台管理系统 谢宁 (副研究员) 副研究员 硕士",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20250526 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20250526 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "余盛季",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=14&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; department_listing https://www.scse.uestc.edu.cn/sz.jsp?urltype=tree.TreeTempUrl&wbtreeid=1081: ok_wayback; school_profile http://faculty.uestc.edu.cn/yushengji/en/index.htm: wayback_only_host; school_profile http://www.scse.uestc.edu.cn:80/info/1082/7229.htm: robots_disallowed; 2 further dated checks retained.",
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/yushengji/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/yushengji/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-03T00:09:49+00:00",
    "checks": [
     {
@@ -3917,6 +4181,22 @@
      "at": "2026-12-03T00:07:38+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fyushengji%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-03T01:15:59+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=14&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "at": "2026-12-03T01:15:59+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "620b88b35d79efc221b8864ea90bf9c50715c8f5d18442af8e088ce8e8892256",
+     "quote": "余盛季"
     }
    ],
    "places_checked": [
@@ -3932,9 +4212,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/yushengji/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/yushengji/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fyushengji%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=14&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "sha256": "620b88b35d79efc221b8864ea90bf9c50715c8f5d18442af8e088ce8e8892256",
+     "quote": "余盛季"
+    }
+   ]
   },
   {
    "pi": "曾伟",
@@ -4262,8 +4554,8 @@
   {
    "pi": "郑莉华",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=15&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; department_listing https://www.scse.uestc.edu.cn/sz.jsp?urltype=tree.TreeTempUrl&wbtreeid=1081: ok_wayback; school_profile http://faculty.uestc.edu.cn/zhenglihua/en/index.htm: wayback_only_host; school_profile http://www.scse.uestc.edu.cn:80/info/1082/7243.htm: robots_disallowed; 2 further dated checks retained.",
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/zhenglihua/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/zhenglihua/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-03T00:09:49+00:00",
    "checks": [
     {
@@ -4323,6 +4615,22 @@
      "at": "2026-12-03T00:08:36+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fzhenglihua%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-03T01:18:58+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=15&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "at": "2026-12-03T01:18:58+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "1099f81f74b2a506bc6a854db76974d3543f9ef03583e95b0f09beee026d382e",
+     "quote": "郑莉华"
     }
    ],
    "places_checked": [
@@ -4338,9 +4646,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/zhenglihua/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/zhenglihua/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fzhenglihua%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=15&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "sha256": "1099f81f74b2a506bc6a854db76974d3543f9ef03583e95b0f09beee026d382e",
+     "quote": "郑莉华"
+    }
+   ]
   },
   {
    "pi": "康昭",
@@ -4720,8 +5040,8 @@
   {
    "pi": "曹晟",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; department_listing https://faculty.uestc.edu.cn/caosheng/zh_CN/index.htm: ok_wayback; school_profile http://faculty.uestc.edu.cn/caosheng/en/index.htm: wayback_only_host; earlier_homepage_find http://faculty.uestc.edu.cn/caosheng/en/index.htm: listed; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:50+00:00",
    "checks": [
     {
@@ -4775,6 +5095,18 @@
      "at": "2026-12-03T00:07:21+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/caosheng/zh_CN/index.htm",
+     "at": "2026-12-03T01:21:59+00:00",
+     "sha256": "d93825532efa5219605e12417d20fd2c8c75b5e810ed77d5181429215a6af9a8",
+     "name_quote": "曹晟 中文主页 电子科技大学主页平台管理系统 电子科技大学 English 首页",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20250412 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
     }
    ],
    "places_checked": [
@@ -4787,11 +5119,37 @@
    "checked_at": "2026-12-03T00:07:21+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.uestc.edu.cn/caosheng/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "d93825532efa5219605e12417d20fd2c8c75b5e810ed77d5181429215a6af9a8",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/caosheng/zh_CN/index.htm",
+     "at": "2026-12-03T01:21:59+00:00",
+     "sha256": "d93825532efa5219605e12417d20fd2c8c75b5e810ed77d5181429215a6af9a8",
+     "name_quote": "曹晟 中文主页 电子科技大学主页平台管理系统 电子科技大学 English 首页",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20250412 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20250412 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Zheng Chang",
@@ -6758,8 +7116,8 @@
   {
    "pi": "姜徐",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=5&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; department_listing https://faculty.uestc.edu.cn/jiangxu/zh_CN/index.htm: ok_wayback; school_profile http://faculty.uestc.edu.cn/jiangxu/en/index.htm: wayback_only_host; dblp_person_url https://dblp.org/pid/38/555-4: no_homepage_url; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:52+00:00",
    "checks": [
     {
@@ -6813,6 +7171,18 @@
      "url": "https://orcid.org/0000-0003-2675-2895/person.json",
      "at": "2026-12-03T00:07:32+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/jiangxu/zh_CN/index.htm",
+     "at": "2026-12-03T01:27:59+00:00",
+     "sha256": "a5d34b994af9c102a559de4789348ae007b18312747324f908a3459a765bcb18",
+     "name_quote": "姜徐 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成果",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20240817 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
     }
    ],
    "places_checked": [
@@ -6827,11 +7197,37 @@
    "checked_at": "2026-12-03T00:07:32+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.uestc.edu.cn/jiangxu/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "a5d34b994af9c102a559de4789348ae007b18312747324f908a3459a765bcb18",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/jiangxu/zh_CN/index.htm",
+     "at": "2026-12-03T01:27:59+00:00",
+     "sha256": "a5d34b994af9c102a559de4789348ae007b18312747324f908a3459a765bcb18",
+     "name_quote": "姜徐 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成果",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20240817 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20240817 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "纪禄平",
@@ -7636,8 +8032,8 @@
   {
    "pi": "李林",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=6&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; department_listing https://faculty.uestc.edu.cn/lilin2/zh_CN/index.htm: ok_wayback; school_profile http://faculty.uestc.edu.cn/lilin2/en/index.htm: wayback_only_host; earlier_homepage_find http://faculty.uestc.edu.cn/lilin2/en/index.htm: listed; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:53+00:00",
    "checks": [
     {
@@ -7691,6 +8087,18 @@
      "at": "2026-12-03T00:07:08+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/lilin2/zh_CN/index.htm",
+     "at": "2026-12-03T01:34:29+00:00",
+     "sha256": "0e182c0461bbdc3a939a0c59ff3a4623f86e24caa8be2c2fb2902769d627496e",
+     "name_quote": "李林 中文主页 电子科技大学主页平台管理系统 English 首页 科学研究 科",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20211015 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
     }
    ],
    "places_checked": [
@@ -7703,11 +8111,37 @@
    "checked_at": "2026-12-03T00:07:08+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.uestc.edu.cn/lilin2/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "0e182c0461bbdc3a939a0c59ff3a4623f86e24caa8be2c2fb2902769d627496e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/lilin2/zh_CN/index.htm",
+     "at": "2026-12-03T01:34:29+00:00",
+     "sha256": "0e182c0461bbdc3a939a0c59ff3a4623f86e24caa8be2c2fb2902769d627496e",
+     "name_quote": "李林 中文主页 电子科技大学主页平台管理系统 English 首页 科学研究 科",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20211015 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20211015 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "刘鸿博",
@@ -8818,8 +9252,8 @@
   {
    "pi": "Chao Song",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=9&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; school_profile http://faculty.uestc.edu.cn/songchao/en/index.htm: wayback_only_host; dblp_person_url https://dblp.org/pid/59/1815-2: no_homepage_url; earlier_homepage_find http://faculty.uestc.edu.cn/songchao/en/index.htm: listed; 2 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:54+00:00",
    "checks": [
     {
@@ -8865,6 +9299,18 @@
      "url": "https://orcid.org/0000-0002-4830-1860/person.json",
      "at": "2026-12-03T00:07:17+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/songchao/en/zhym/162346/list/index.htm",
+     "at": "2026-12-03T02:52:00+00:00",
+     "sha256": "4481aaf8aa0e09822b8127300026da9f3a5dff9bb77a5f5aeb1d8101e1c978a9",
+     "name_quote": "Chao Song Homepage 电子科技大学主页平台管理系统 中文 Hom",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20240416 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
     }
    ],
    "places_checked": [
@@ -8878,11 +9324,37 @@
    "checked_at": "2026-12-03T00:07:17+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.uestc.edu.cn/songchao/en/zhym/162346/list/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "4481aaf8aa0e09822b8127300026da9f3a5dff9bb77a5f5aeb1d8101e1c978a9",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/songchao/en/zhym/162346/list/index.htm",
+     "at": "2026-12-03T02:52:00+00:00",
+     "sha256": "4481aaf8aa0e09822b8127300026da9f3a5dff9bb77a5f5aeb1d8101e1c978a9",
+     "name_quote": "Chao Song Homepage 电子科技大学主页平台管理系统 中文 Hom",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20240416 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20240416 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "孙国林",
@@ -9104,8 +9576,8 @@
   {
    "pi": "汪小芬",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=10&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; department_listing https://faculty.uestc.edu.cn/wangxiaofen/zh_CN/index.htm: ok_wayback; school_profile http://faculty.uestc.edu.cn/wangxiaofen/en/index.htm: wayback_only_host; earlier_homepage_find http://faculty.uestc.edu.cn/wangxiaofen/en/index.htm: listed; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:54+00:00",
    "checks": [
     {
@@ -9159,6 +9631,18 @@
      "at": "2026-12-03T00:07:41+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/wangxiaofen/zh_CN/index.htm",
+     "at": "2026-12-03T01:49:29+00:00",
+     "sha256": "71ee532adcf28d328a01f7a25dc8a96ba1d84f9be8fa82db43deda5a8b47244f",
+     "name_quote": "汪小芬 中文主页 电子科技大学主页平台管理系统 电子科技大学 汪小芬 同专业博导",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20260614 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
     }
    ],
    "places_checked": [
@@ -9171,11 +9655,37 @@
    "checked_at": "2026-12-03T00:07:41+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.uestc.edu.cn/wangxiaofen/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "71ee532adcf28d328a01f7a25dc8a96ba1d84f9be8fa82db43deda5a8b47244f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.uestc.edu.cn/wangxiaofen/zh_CN/index.htm",
+     "at": "2026-12-03T01:49:29+00:00",
+     "sha256": "71ee532adcf28d328a01f7a25dc8a96ba1d84f9be8fa82db43deda5a8b47244f",
+     "name_quote": "汪小芬 中文主页 电子科技大学主页平台管理系统 电子科技大学 汪小芬 同专业博导",
+     "tie_quote": "电子科技大学主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20260614 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20260614 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "王煜宇",
@@ -9319,8 +9829,8 @@
   {
    "pi": "文泉",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=11&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; school_profile http://faculty.uestc.edu.cn/wenquan/en/index.htm: wayback_only_host; earlier_homepage_find http://faculty.uestc.edu.cn/wenquan/en/index.htm: listed; candidate_site http://faculty.uestc.edu.cn/wenquan/en/index.htm: wayback_only_host.",
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/wenquan/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/wenquan/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-03T00:09:54+00:00",
    "checks": [
     {
@@ -9366,6 +9876,22 @@
      "at": "2026-12-03T00:06:36+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fwenquan%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-03T01:58:28+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=11&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "at": "2026-12-03T01:58:28+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "11a2b5698516fa62b04561b9fc7b84f132257ccb2be203146a47cc6d4e184294",
+     "quote": "文泉"
     }
    ],
    "places_checked": [
@@ -9379,9 +9905,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/wenquan/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/wenquan/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fwenquan%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=11&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "sha256": "11a2b5698516fa62b04561b9fc7b84f132257ccb2be203146a47cc6d4e184294",
+     "quote": "文泉"
+    }
+   ]
   },
   {
    "pi": "吴立军",
@@ -9926,8 +10464,8 @@
   {
    "pi": "Chunxiang Xu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=12&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; school_profile http://faculty.uestc.edu.cn/xuchunxiang/en/index.htm: wayback_only_host; dblp_person_url https://dblp.org/pid/15/49: no_homepage_url; earlier_homepage_find http://faculty.uestc.edu.cn/xuchunxiang/en/index.htm: listed; 1 further dated checks retained.",
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/xuchunxiang/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/xuchunxiang/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -9973,6 +10511,22 @@
      "at": "2026-12-03T00:07:03+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fxuchunxiang%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-03T02:01:13+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=12&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "at": "2026-12-03T02:01:13+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "5fa9135f8e28e29138ff3c84c859224c58f2e8e0e2247ef37e660c1b9bccba8f",
+     "quote": "Chunxiang Xu"
     }
    ],
    "places_checked": [
@@ -9987,9 +10541,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/xuchunxiang/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/xuchunxiang/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fxuchunxiang%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=12&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "sha256": "5fa9135f8e28e29138ff3c84c859224c58f2e8e0e2247ef37e660c1b9bccba8f",
+     "quote": "Chunxiang Xu"
+    }
+   ]
   },
   {
    "pi": "Xue Ruini",
@@ -10109,8 +10675,8 @@
   {
    "pi": "徐洁",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=12&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; school_profile http://faculty.uestc.edu.cn/xujie1/en/index.htm: wayback_only_host; earlier_homepage_find http://faculty.uestc.edu.cn/xujie1/en/index.htm: listed; candidate_site http://faculty.uestc.edu.cn/xujie1/en/index.htm: wayback_only_host.",
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/xujie1/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/xujie1/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -10156,6 +10722,22 @@
      "at": "2026-12-03T00:08:39+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fxujie1%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-03T02:03:59+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=12&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "at": "2026-12-03T02:03:59+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "5fa9135f8e28e29138ff3c84c859224c58f2e8e0e2247ef37e660c1b9bccba8f",
+     "quote": "徐洁"
     }
    ],
    "places_checked": [
@@ -10169,15 +10751,27 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/xujie1/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/xujie1/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fxujie1%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=12&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "sha256": "5fa9135f8e28e29138ff3c84c859224c58f2e8e0e2247ef37e660c1b9bccba8f",
+     "quote": "徐洁"
+    }
+   ]
   },
   {
    "pi": "杨挺",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=13&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; school_profile http://faculty.uestc.edu.cn/yangting/en/index.htm: wayback_only_host; earlier_homepage_find http://faculty.uestc.edu.cn/yangting/en/index.htm: listed; candidate_site http://faculty.uestc.edu.cn/yangting/en/index.htm: wayback_only_host.",
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/yangting/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/yangting/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -10223,6 +10817,22 @@
      "at": "2026-12-03T00:06:44+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fyangting%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-03T02:06:43+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=13&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "at": "2026-12-03T02:06:43+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "b1795a78e8425b9d2a081fdcfe972611c811f64ce945b1cef2e04c041db28e96",
+     "quote": "杨挺"
     }
    ],
    "places_checked": [
@@ -10236,9 +10846,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/yangting/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/yangting/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fyangting%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=13&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "sha256": "b1795a78e8425b9d2a081fdcfe972611c811f64ce945b1cef2e04c041db28e96",
+     "quote": "杨挺"
+    }
+   ]
   },
   {
    "pi": "任彦之",
@@ -10314,8 +10936,8 @@
   {
    "pi": "叶娅兰",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=13&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; earlier_homepage_find http://faculty.uestc.edu.cn/yeyalan/en/index.htm: listed; candidate_site http://faculty.uestc.edu.cn/yeyalan/en/index.htm: wayback_only_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -10355,6 +10977,18 @@
      "at": "2026-12-03T00:06:56+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn:80/yeyalan/zh_CN/index.htm",
+     "at": "2026-12-03T02:09:14+00:00",
+     "sha256": "9c83653054c9b3843941be15377913c4c639bccd703c5223cacfe4576b443b19",
+     "name_quote": "叶娅兰 中文主页 电子科技大学主页主页平台管理系统 首页 科学研究 科研项目 著",
+     "tie_quote": "电子科技大学主页主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20190709 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
     }
    ],
    "places_checked": [
@@ -10365,11 +10999,37 @@
    "checked_at": "2026-12-03T00:06:56+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://faculty.uestc.edu.cn:80/yeyalan/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "9c83653054c9b3843941be15377913c4c639bccd703c5223cacfe4576b443b19",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn:80/yeyalan/zh_CN/index.htm",
+     "at": "2026-12-03T02:09:14+00:00",
+     "sha256": "9c83653054c9b3843941be15377913c4c639bccd703c5223cacfe4576b443b19",
+     "name_quote": "叶娅兰 中文主页 电子科技大学主页主页平台管理系统 首页 科学研究 科研项目 著",
+     "tie_quote": "电子科技大学主页主页平台管理系统",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-02",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20190709 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20190709 (CDX lookup 2026-12-02/03); the page names the PI and the UESTC homepage platform. The live host is a bot-challenge host and is not read.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Ke Zhang",
@@ -10547,8 +11207,8 @@
   {
    "pi": "郑旭",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=15&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; school_profile http://faculty.uestc.edu.cn/zhengxu/en/index.htm: wayback_only_host; dblp_person_url https://dblp.org/pid/147/1591-1: no_homepage_url; earlier_homepage_find http://faculty.uestc.edu.cn/zhengxu/en/index.htm: listed; 1 further dated checks retained.",
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/zhengxu/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/zhengxu/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -10594,6 +11254,22 @@
      "at": "2026-12-03T00:06:51+00:00",
      "result": "wayback_only_host",
      "via": "earlier_homepage_find"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fzhengxu%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-03T02:16:45+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=15&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "at": "2026-12-03T02:16:45+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "1099f81f74b2a506bc6a854db76974d3543f9ef03583e95b0f09beee026d382e",
+     "quote": "郑旭"
     }
    ],
    "places_checked": [
@@ -10608,15 +11284,27 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/zhengxu/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/zhengxu/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fzhengxu%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=15&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "sha256": "1099f81f74b2a506bc6a854db76974d3543f9ef03583e95b0f09beee026d382e",
+     "quote": "郑旭"
+    }
+   ]
   },
   {
    "pi": "周毅",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=15&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; school_profile http://faculty.uestc.edu.cn/zhouyi1/en/index.htm: wayback_only_host; dblp_person_url https://dblp.org/pid/01/1901-16: no_homepage_url; earlier_homepage_find http://faculty.uestc.edu.cn/zhouyi1/en/index.htm: listed; 2 further dated checks retained.",
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/zhouyi1/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/zhouyi1/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -10662,6 +11350,22 @@
      "url": "https://orcid.org/0000-0002-9023-4374/person.json",
      "at": "2026-12-03T00:07:44+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fzhouyi1%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-03T02:19:17+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=15&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "at": "2026-12-03T02:19:17+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "1099f81f74b2a506bc6a854db76974d3543f9ef03583e95b0f09beee026d382e",
+     "quote": "周毅"
     }
    ],
    "places_checked": [
@@ -10677,9 +11381,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/zhouyi1/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/zhouyi1/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fzhouyi1%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=15&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
+     "sha256": "1099f81f74b2a506bc6a854db76974d3543f9ef03583e95b0f09beee026d382e",
+     "quote": "周毅"
+    }
+   ]
   },
   {
    "pi": "邹杰",
@@ -12046,8 +12762,8 @@
   {
    "pi": "徐国文",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21357?yxsh=08: ok; dblp_person_url https://dblp.org/pid/87/10142: no_homepage_url; earlier_homepage_find http://faculty.uestc.edu.cn/xuguowen/en/index.htm: listed; candidate_site http://faculty.uestc.edu.cn/xuguowen/en/index.htm: wayback_only_host; 1 further dated checks retained.",
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/xuguowen/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/xuguowen/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -12087,6 +12803,22 @@
      "url": "https://orcid.org/0000-0002-9764-9345/person.json",
      "at": "2026-12-03T00:07:05+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fxuguowen%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-03T02:21:44+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21357?yxsh=08",
+     "at": "2026-12-03T02:21:44+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "7f5762b25ed6c0b8de095c03b28269de7e24f4b74fa43ea2564576a110c7f905",
+     "quote": "徐国文"
     }
    ],
    "places_checked": [
@@ -12101,9 +12833,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/xuguowen/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/xuguowen/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fxuguowen%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    },
+    {
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21357?yxsh=08",
+     "sha256": "7f5762b25ed6c0b8de095c03b28269de7e24f4b74fa43ea2564576a110c7f905",
+     "quote": "徐国文"
+    }
+   ]
   },
   {
    "pi": "张超宁",
