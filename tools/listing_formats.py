@@ -4827,3 +4827,55 @@ def columbia_cs_any(h):
 
 
 FORMATS['columbia_cs_any'] = (columbia_cs_any, re.compile(r'class="listPersons"|faculty-row'))
+
+
+def usc_viterbi_directory(h):
+    """USC Viterbi faculty directory as www.cs.usc.edu/directory/faculty/ serves it (2017-2026; viterbi.usc.edu/directory/faculty/ is the same application):
+    div.faculty-member per person, the name in h5.resultName, the title line(s) after it inside div.faculty-text (the 2017-2021 layout puts the link around the
+    heading and the title in a plain div, the 2022- layout wraps the whole card in the link), the profile in the card's link
+    (/directory/faculty/profile/?lname=..&fname=..). The e-mail link of the early layout and the photo are dropped; one page holds every faculty category."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.faculty-member'):
+        head = card.select_one('h5.resultName')
+        text = card.select_one('div.faculty-text')
+        if head is None or text is None:
+            continue
+        link = head.find_parent('a') or card.find_parent('a') or card.find('a', href=re.compile(r'/directory/faculty/profile'))
+        for a in text.select('a[href^="mailto:"]'):
+            a.decompose()
+        name = ' '.join(head.get_text(' ', strip=True).split())
+        head.decompose()
+        titles = [' '.join(x.split()) for x in text.get_text('\n').split('\n') if x.strip()]
+        if name and titles:
+            out.append(dict(name_listed=name, titles=titles, profile=link.get('href') if link else None, homepage=None, division=None))
+    return out
+
+
+FORMATS['usc_viterbi_directory'] = (usc_viterbi_directory, re.compile(r'class="faculty-member"'))
+
+
+def usc_cs_people_views(h):
+    """USC CS people page 2016-2017 (www.cs.usc.edu/people, Drupal 7 views): one page lists every person (faculty, PhD students, staff, postdocs) as li.views-row;
+    the category is div.field-pfl-type ('Tenured & Tenure-Track Faculty', 'Research Faculty', 'Joint Faculty', 'Teaching Faculty', 'Adjunct & Part-Time Faculty'),
+    the name is h2.title > a ('Adamchik, Victor') and the title is div.field-pfl-title. Only the faculty categories are kept (the category goes to `division`);
+    students, staff and postdocs are dropped. Office, phone and e-mail are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for row in soup.select('li.views-row'):
+        kind = row.select_one('div.field-pfl-type')
+        a = row.select_one('h2.title a')
+        title = row.select_one('div.field-pfl-title')
+        if kind is None or a is None or title is None:
+            continue
+        group = ' '.join(kind.get_text(' ', strip=True).split())
+        if 'faculty' not in group.lower():
+            continue
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        titles = [' '.join(x.split()) for x in title.get_text('\n').split('\n') if x.strip()]
+        if name and titles:
+            out.append(dict(name_listed=name, titles=titles, profile=a.get('href'), homepage=None, division=group))
+    return out
+
+
+FORMATS['usc_cs_people_views'] = (usc_cs_people_views, re.compile(r'class="field-pfl-type"'))
