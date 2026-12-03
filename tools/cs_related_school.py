@@ -1410,7 +1410,20 @@ def review(key):
                             reason=f'the census person {al} (source identity reconciled with the census)',
                             cs_basis=dict(dblp=[c['dblp']] if c.get('dblp') else [], openalex=c.get('openalex') or [])))
             continue
+        # An affiliated-department candidate refers to its own literal census
+        # roster record. Re-evaluate its computing scope below; a previous
+        # admission does not turn that source observation into a new identity.
+        roster = census.get(c['name']) or {}
+        roster_departments = set(c.get('departments') or [])
+        roster_self = (c['source'] == 'affiliated_department' and not metadata
+                       and not any(c.get(field) for field in ('dblp', 'openalex', 'author', 'source_id'))
+                       and bool(roster_departments)
+                       and roster_departments <= set(roster.get('departments') or [])
+                       and any(s.get('rank') == 'ladder'
+                               and (s.get('kind') or '').split(':')[-1] in roster_departments
+                               for s in roster.get('sources') or []))
         core_matches = [x['name'] for x in census.values() if x.get('is_pi')
+                        and not (roster_self and x['name'] == c['name'])
                         and any(source_name_match([x['name']] + list(x.get('aliases') or []), name) for name in names)]
         possible_sources = {}
         for form in names:
