@@ -107,7 +107,7 @@ def run(mode, pilot, budget, shard=0, of=1):
     import vllm
     path = snapshot_dir()
     llm = LLM(path, tensor_parallel_size=1, dtype='bfloat16', max_model_len=10240, gpu_memory_utilization=0.92, seed=SEED, enable_prefix_caching=True,
-              max_num_seqs=48, disable_custom_all_reduce=True)
+              max_num_seqs=48, disable_custom_all_reduce=True, cpu_offload_gb=float(os.environ.get('PROP_CPU_OFFLOAD_GB', 0)))
     tok = llm.get_tokenizer()
     db.executemany('insert or replace into meta values (?,?)', [('model', GEN), ('revision', Path(path).name), ('vllm', vllm.__version__), ('mode', mode),
                    ('cond_prompt', COND), ('generic_prompt', GEN_P), ('system', SYSTEM), ('temperature', '0.7'), ('top_p', '0.95'), ('seed', str(SEED))])
