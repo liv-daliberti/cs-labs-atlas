@@ -4243,3 +4243,39 @@ def uwmadison_stat_any(h):
 
 FORMATS['uwmadison_info_any'] = (uwmadison_info_any, re.compile(r'Faculty and Teaching Staff|class="faculty-member '))
 FORMATS['uwmadison_stat_any'] = (uwmadison_stat_any, re.compile(r'views-field-field-lastname|class="faculty-member '))
+
+
+def upenn_about_people(h):
+    """Penn SEAS departmental sites 2016-2019 (www.cis.upenn.edu / www.ese.upenn.edu /about-people/index.php and /faculty-affil.php, Dreamweaver tables):
+    `<strong>Name:</strong> Rajeev Alur, Zisman Family Professor, CIS<br />`: the name is the first comma part, the rest is the title line
+    (';' separated when several). The 'Affiliation:' label, office, phone, e-mail and research lines are never kept; the site's own
+    'Website' link is the homepage.
+    """
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for st in soup.find_all('strong'):
+        if clean(st.get_text(' ', strip=True)) != 'Name:':
+            continue
+        text, nodes = '', []
+        for node in st.next_siblings:
+            if getattr(node, 'name', None) == 'br':
+                break
+            nodes.append(node)
+            text += node.get_text(' ') if hasattr(node, 'get_text') else str(node)
+        text = clean(text)
+        m = re.match(r'(.+?)(?:,\s*(?!(?:Jr|Sr|II|III|IV)\b)(.*))?$', text)
+        if not m or not m.group(1).strip():
+            continue
+        titles = [t.strip() for t in (m.group(2) or '').split(';') if t.strip()]
+        block = st.find_parent(['p', 'td'])
+        home = None
+        if block is not None:
+            for a in block.find_all('a', href=True):
+                if clean(a.get_text(' ', strip=True)).lower() == 'website':
+                    home = a['href']
+                    break
+        out.append(dict(name_listed=clean(m.group(1)), titles=titles, homepage=home, division=None, profile=None))
+    return out
+
+
+FORMATS['upenn_about_people'] = (upenn_about_people, re.compile(r'(?!)'))
