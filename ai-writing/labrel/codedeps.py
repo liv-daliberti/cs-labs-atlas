@@ -159,14 +159,17 @@ def cmd_run(a):
         r.update(extra); res['layers'][name] = r
         log(layer=name, own=X.b(r['own_lab']['post']), other=X.b(r['other_labs']['post']), other_topic=X.b(r['other_labs']['topic_fe']), placebo=X.b(r['other_labs']['placebo']))
     if a.common and cols:
-        sets = L.item_sets(L.COMMON)
-        base = {n: L._layer(pl, sets[n])[1] for n in L.COMMON}
+        # the words layer needs the abstracts of every paper and is the slow one: skipped here, so this common sample is software x concepts x methods x references
+        L._words = lambda *a, **k: {}
+        used = [n for n in L.COMMON if n != 'words']
+        sets = L.item_sets()
+        base = {n: L._layer(pl, sets[n])[1] for n in used}
         for name, c in cols.items():
             ok = np.ones(len(pl), bool)
-            for n in L.COMMON:
+            for n in used:
                 ok &= base[n]['z_own'].notna().to_numpy() & base[n]['z_oth'].notna().to_numpy()
             ok &= c['z_own'].notna().to_numpy() & c['z_oth'].notna().to_numpy()
-            cs = dict(rows=int(ok.sum()), papers=int(pl.loc[ok, 'paper_id'].nunique()), fits={})
+            cs = dict(layers=used + [name], rows=int(ok.sum()), papers=int(pl.loc[ok, 'paper_id'].nunique()), fits={})
             for n, cc in list(base.items()) + [(name, c)]:
                 dd = pl[ok].copy(); dd['z_own'] = cc['z_own'][ok].to_numpy(); dd['z_oth'] = cc['z_oth'][ok].to_numpy()
                 cs['fits'][n] = dict(own_lab=L.fits(dd, 'z_own'), other_labs=L.fits(dd, 'z_oth'))
