@@ -289,7 +289,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_a_s_madhukumar",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "A S Madhukumar (Assoc Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Assoc Prof A S Madhukumar [...] Appointments: Associate Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Bo An": {
     "no_identity": false,
@@ -373,7 +415,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_bo_an",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Bo An (Asst Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Prof Bo An [...] Appointments: Head, Division of Artificial Intelligence, College of Computing & Data Science President’s Chair in Computer Science and Engineering Professor, College of Computing & Data Science Professor, School of Physical & Mathematical Sciences (Courtesy Appointment) Co-Director, Cyber Research Programme Office (CRPO) Director, Centre of AI-for-X Director of TAISP, College of Computing & Data Science (CCDS)",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Anupam Chattopadhyay": {
     "no_identity": false,
@@ -886,7 +970,56 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_wentong_cai",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Cai Wentong (Professor)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "https://web.archive.org/web/20210416082402id_/https://www3.ntu.edu.sg/SCSE/moss_staffac.asp",
+            "sha256": "b6eba2dfd612a3148ad09dda2445efe3484318829a63da01953b4f36fdf74fef",
+            "quote": "Cai Wentong (Professor",
+            "observed": "2021-04-16",
+            "kind": "unit_page_capture"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Prof Wentong Cai [...] Appointments: Associate Dean (Faculty), College of Computing & Data Science Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2021, 2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Cham Tat Jen": {
     "no_identity": false,
@@ -2032,7 +2165,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_deepu_rajan",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Deepu Rajan (Assoc Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Assoc Prof Deepu Rajan [...] Appointments: Associate Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Dmitrii Ustiugov": {
     "no_identity": false,
@@ -2855,7 +3030,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_jagath_chandana_rajapakse",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Jagath C. Rajapakse (Professor)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Prof Jagath Chandana Rajapakse [...] Appointments: Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Jie Xiong": {
     "no_identity": false,
@@ -3186,7 +3403,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_wai_kin_adams_kong",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Kong Wai Kin, Adams (Assoc Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Assoc Prof Wai Kin Adams Kong [...] Appointments: Associate Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Kwoh Chee Keong": {
     "no_identity": false,
@@ -3453,7 +3712,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_lee_bu_sung",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Lee Bu Sung, Francis (Assoc Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Assoc Prof Lee Bu Sung [...] Appointments: Director, High Performance Computing Centre (HPCC) Associate Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Boyang Albert Li": {
     "no_identity": false,
@@ -4003,7 +4304,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_liu_ziwei",
+        "start": "2021",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20210515230315id_/https://www.ntu.edu.sg/scse/about-us/our-people/faculty",
+            "sha256": "49f3c3f6c7a10d8579299e8e8027c14fb1bc7e2e610ef27acbe0c9b3ca126c24",
+            "quote": "Asst Prof Liu Ziwei [...] Appointments: Nanyang Assistant Professor, School of Computer Science and Engineering",
+            "observed": "2021-05-15",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Assoc Prof Liu Ziwei [...] Appointments: Associate Professor, College of Computing & Data Science ByteDance Professor in Science and Technology Provost’s Chair in Artificial Intelligence",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2021-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Lu Shijian": {
     "no_identity": false,
@@ -4072,7 +4415,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_lu_shijian",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Lu Shijian (Adjunct Asst Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Assoc Prof Lu Shijian [...] Appointments: Associate Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Wei Lu": {
     "no_identity": true,
@@ -4183,7 +4568,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_luo_jun",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Luo Jun (Assoc Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Prof Luo Jun [...] Appointments: Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Luo Siqiang": {
     "no_identity": false,
@@ -4421,7 +4848,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_miao_chun_yan",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Miao Chunyan (Assoc Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Prof Miao Chun Yan [...] Appointments: Associate Vice President (Capability Building) President’s Chair in Computer Science Professor, College of Computing & Data Science Co-Director, Centre of AI in Medicine (C-AIM) Director, Alibaba-NTU Singapore Joint Research Institute (JRI) Director, NTU-PKU Joint Research Institute (JRI) Director, Alibaba-NTU Global e-Sustainability CorpLab (ANGEL) Director, WeBank NTU Joint Research Institute on Fintech Director (Advisory), Jinan-NTU Green Technology Research Institute (GreenTRI)",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Mohamed M. Sabry": {
     "no_identity": false,
@@ -4501,7 +4970,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_mohamed_m_sabry",
+        "start": "2018",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20180602075008id_/http://www3.ntu.edu.sg:80/SCSE/moss_staffac.asp",
+            "sha256": "15f38099ef1f7d55dbbd900606e0543111d07160ce878f3e7d9a86c0d7edc2d0",
+            "quote": "Mohamed Mostafa Sabry Aly (Asst Prof)",
+            "observed": "2018-06-02",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Assoc Prof Mohamed M. Sabry [...] Appointments: Associate Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2018-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Atsushi Nitanda": {
     "no_identity": true,
@@ -5191,7 +5702,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_qian_kemao",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Qian Kemao (Assoc Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Assoc Prof Qian Kemao [...] Appointments: Associate Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Quek Hiok Chai": {
     "no_identity": false,
@@ -5329,7 +5882,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_sourav_saha_bhowmick",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Sourav Saha Bhowmick (Assoc Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Assoc Prof Sourav Saha Bhowmick [...] Appointments: Associate Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Stefano V. Albrecht": {
     "no_identity": false,
@@ -5814,7 +6409,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_tang_xueyan",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Tang Xueyan (Assoc Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Assoc Prof Tang Xueyan [...] Appointments: Associate Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Tao Dacheng": {
     "no_identity": false,
@@ -6720,7 +7357,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_wen_yonggang",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Wen Yonggang (Assoc Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Prof Wen Yonggang [...] Appointments: Vice Provost (Graduate Education) and Dean, Graduate College President’s Chair in Data Science Professor, College of Computing & Data Science Director for NTU Center in Computational Technologies for Finance (CCTF), Graduate College",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Yeo Chai Kiat": {
     "no_identity": true,
@@ -6762,7 +7441,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_yeo_chai_kiat",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Yeo Chai Kiat (Assoc Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Assoc Prof Yeo Chai Kiat [...] Appointments: Associate Dean (Academic) for Graduate College Associate Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Jaehong Yoon": {
     "no_identity": true,
@@ -7246,7 +7967,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_zhang_jie",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Zhang Jie (Assoc Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Prof Zhang Jie [...] Appointments: Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Zhang Mengmi": {
     "no_identity": true,
@@ -7357,7 +8120,49 @@
       },
       "reviewed_by": "codex-three-stage2-20261128",
       "reason": "Existing core and addition have exact same source name and literal university profile; use existing actual collection person ID. Eligibility and all author identifiers unchanged."
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_zhang_tianwei",
+        "start": "2020",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20200623035947id_/https://www3.ntu.edu.sg/SCSE/moss_staffac.asp",
+            "sha256": "0bfcc36fe78fcaa197c641fb6ebeabc9719edc7af770f4e76652005227a08907",
+            "quote": "Zhang Tianwei (Asst Prof)",
+            "observed": "2020-06-23",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Assoc Prof Zhang Tianwei [...] Appointments: Associate Professor, College of Computing & Data Science Provost’s Chair in Computing",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2020-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Chuanxia Zheng": {
     "no_identity": false,
@@ -11306,7 +12111,49 @@
       "reviewed": "2026-11-10",
       "status": "accepted_rule_bound",
       "namesake_check": "fresh-reviewer check of the 13 bindings: 12 ok, 1 unsure (held); R-PAP-44 name check passed"
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_guan_cuntai",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Guan Cuntai (Adjunct Professor)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Prof Guan Cuntai [...] Appointments: Deputy Dean, College of Computing & Data Science ByteDance Professor in Science and Technology President’s Chair in Artificial Intelligence Professor, College of Computing & Data Science Professor, Lee Kong Chian School of Medicine (Courtesy Appointment) Co-Director, S-Lab for Advanced Intelligence Co-Director, Rehabilitation Research Institute of Singapore Director for Artificial Intelligence Research Institute (AI.R), Artificial Intelligence Research Institute (AI.R)",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Arijit Khan": {
     "dblp_orcid_review": {
@@ -11368,7 +12215,49 @@
       "reviewed": "2026-11-10",
       "status": "accepted_rule_bound",
       "namesake_check": "fresh-reviewer check of the 13 bindings: 12 ok, 1 unsure (held); R-PAP-44 name check passed"
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_li_mo",
+        "start": "2016",
+        "end": null,
+        "asof": "2024-06-25",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Li Mo (Assoc Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20240625225031id_/https://www.ntu.edu.sg/computing/our-people/faculty",
+            "sha256": "fd63c088a84dd3a1591ccffd69eddfcca70ca2ed0ebae6ae1852b48a7299eb87",
+            "quote": "Prof Li Mo [...] Appointments: Professor, College of Computing & Data Science",
+            "observed": "2024-06-25",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2024: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Yi Li": {
     "dblp_orcid_review": {
@@ -11488,7 +12377,49 @@
       "evidence": []
     },
     "no_identity": true,
-    "why_no_identity": "Reviewed hold: fresh-reviewer check found some 2026 DBLP titles unlike his database/blockchain background (possible mixed record); the person was a professor on the 2021 SCSE list, so the PI context stays, papers are withheld until an identity source is reviewed."
+    "why_no_identity": "Reviewed hold: fresh-reviewer check found some 2026 DBLP titles unlike his database/blockchain background (possible mixed record); the person was a professor on the 2021 SCSE list, so the PI context stays, papers are withheld until an identity source is reviewed.",
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_wee_keong_ng",
+        "start": "2016",
+        "end": null,
+        "asof": "2025-07-15",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Ng Wee Keong (Assoc Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20250715202539id_/https://www.ntu.edu.sg/computing/our-people/faculty",
+            "sha256": "dc6e50272d891542c73971a65f85c53e4493b579e9c80f00941fb18b97eb4689",
+            "quote": "Assoc Prof Wee Keong NG [...] Appointments: Associate Professor, College of Computing & Data Science",
+            "observed": "2025-07-15",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2025: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Lana Obraztsova": {
     "dblp_orcid_review": {
@@ -11590,7 +12521,49 @@
       "reviewed": "2026-11-10",
       "status": "accepted_rule_bound",
       "namesake_check": "fresh-reviewer check of the 13 bindings: 12 ok, 1 unsure (held); R-PAP-44 name check passed"
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_seah_hock_soon",
+        "start": "2016",
+        "end": null,
+        "asof": "2025-07-15",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Seah Hock Soon (Professor)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20250715202539id_/https://www.ntu.edu.sg/computing/our-people/faculty",
+            "sha256": "dc6e50272d891542c73971a65f85c53e4493b579e9c80f00941fb18b97eb4689",
+            "quote": "Prof Seah Hock Soon [...] Appointments: Professor, College of Computing & Data Science",
+            "observed": "2025-07-15",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2025: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Alexei Sourin": {
     "dblp_orcid_review": {
@@ -11621,7 +12594,49 @@
       "reviewed": "2026-11-10",
       "status": "accepted_rule_bound",
       "namesake_check": "fresh-reviewer check of the 13 bindings: 12 ok, 1 unsure (held); R-PAP-44 name check passed"
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_alexei_sourin",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Sourin Alexei (Assoc Prof)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Assoc Prof Alexei Sourin [...] Appointments: Associate Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Thambipillai Srikanthan": {
     "dblp_orcid_review": {
@@ -11639,7 +12654,49 @@
       "evidence": []
     },
     "no_identity": true,
-    "why_no_identity": "Reviewed hold: no DBLP binding by the standard tiers (29 candidates, none names the school); the person was a professor on the 2021 SCSE list, so the PI context stays, papers are withheld until an identity source is reviewed."
+    "why_no_identity": "Reviewed hold: no DBLP binding by the standard tiers (29 candidates, none names the school); the person was a professor on the 2021 SCSE list, so the PI context stays, papers are withheld until an identity source is reviewed.",
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_zhang_hanwang",
+        "start": "2018",
+        "end": null,
+        "asof": "2025-07-15",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20180602075008id_/http://www3.ntu.edu.sg:80/SCSE/moss_staffac.asp",
+            "sha256": "15f38099ef1f7d55dbbd900606e0543111d07160ce878f3e7d9a86c0d7edc2d0",
+            "quote": "Zhang Hanwang (Asst Prof)",
+            "observed": "2018-06-02",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20250715202539id_/https://www.ntu.edu.sg/computing/our-people/faculty",
+            "sha256": "dc6e50272d891542c73971a65f85c53e4493b579e9c80f00941fb18b97eb4689",
+            "quote": "Assoc Prof Zhang Hanwang [...] Appointments: Associate Professor, College of Computing & Data Science Provost's Chair in Computer Science",
+            "observed": "2025-07-15",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2018-2025: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Zhao Jun": {
     "dblp_orcid_review": {
@@ -11670,7 +12727,49 @@
       "reviewed": "2026-11-10",
       "status": "accepted_rule_bound",
       "namesake_check": "fresh-reviewer check of the 13 bindings: 12 ok, 1 unsure (held); R-PAP-44 name check passed"
-    }
+    },
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_zhao_jun",
+        "start": "2019",
+        "end": null,
+        "asof": "2025-07-15",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20190719123909id_/https://www3.ntu.edu.sg/SCSE/moss_staffac.asp",
+            "sha256": "5b244f02dbf760c3711736bc4711c1980f81d568b5589a825378959c5d3b7f57",
+            "quote": "Zhao Jun (Asst Prof)",
+            "observed": "2019-07-19",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20250715202539id_/https://www.ntu.edu.sg/computing/our-people/faculty",
+            "sha256": "dc6e50272d891542c73971a65f85c53e4493b579e9c80f00941fb18b97eb4689",
+            "quote": "Asst Prof Zhao Jun [...] Appointments: Assistant Professor, College of Computing & Data Science",
+            "observed": "2025-07-15",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2019-2025: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Kelly Ke Yiping": {
     "no_identity": false,
@@ -13859,7 +14958,49 @@
   },
   "Owen Noel Newton Fernando": {
     "no_identity": true,
-    "why_no_identity": "Stage-2 source-only faculty admission. Exact DBLP/OpenAlex paper-author ownership has not been reviewed for this repair; hold identifiers until stage 5."
+    "why_no_identity": "Stage-2 source-only faculty admission. Exact DBLP/OpenAlex paper-author ownership has not been reviewed for this repair; hold identifiers until stage 5.",
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_owen_noel_newton_fernando",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+            "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+            "quote": "Owen Noel Newton Fernando (Senior Lecturer)",
+            "observed": "2016-03-04",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Dr Owen Noel Newton Fernando [...] Appointments: Senior Lecturer, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Han Mao Kiah": {
     "no_identity": true,
@@ -14777,7 +15918,13 @@
     "stage2_qualifying_pi_points": [
       2024
     ],
-    "stage2_pi_point_limit": "Only the separately source-supported role/group point is qualified; earlier role observations are retained without backdating group proof."
+    "stage2_pi_point_limit": "Only the separately source-supported role/group point is qualified; earlier role observations are retained without backdating group proof.",
+    "unproven_years": [
+      2018,
+      2022,
+      2023
+    ],
+    "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps ntu): dated Wayback captures of the gap years [2018, 2022, 2023] of the PI's listed pages and the CCDS/SCSE staff directories (www3.ntu.edu.sg/SCSE/moss_staffac.asp, www.ntu.edu.sg/computing/our-people/faculty and the faculty-at-ccds page) found no capture naming the PI with a ladder title in 2018. CCDS/SCSE has no archived faculty listing for 2022-2023 (hierarchy/ntu/reviewed/department-gap-years.json), and department-wide interpolation is not accepted when an earlier gap year is also open. dr.ntu.edu.sg and research.ntu.edu.sg are use=none (docs/host-rulings.json) and were not used as evidence. No faculty interval, absence or departure is claimed; unproven years attribute no paper by themselves."
   },
   "CHONG Yidong": {
     "no_identity": true,
@@ -14858,5 +16005,102 @@
   "DING Jiatao": {
     "no_identity": true,
     "why_no_identity": "Stage-2 source-only faculty admission. Exact DBLP/OpenAlex paper-author ownership has not been reviewed for this repair; hold identifiers until stage 5."
+  },
+  "Lin Guosheng": {
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_lin_guosheng",
+        "start": "2017",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20170602224854id_/http://www3.ntu.edu.sg:80/scse/moss_staffac.asp",
+            "sha256": "d2ca837ca2c60bdd97f5a00d1c7e481c2518ff656ba8076cee04aa830806cd4b",
+            "quote": "Lin Guosheng (Asst Prof)",
+            "observed": "2017-06-02",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Assoc Prof Guosheng Lin [...] Appointments: Associate Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2017-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+  },
+  "Li Boyang": {
+    "periods": [
+      {
+        "id": "override_period_gaps_ntu_li_boyang",
+        "start": "2021",
+        "end": null,
+        "asof": "2026-08-10",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20210515230315id_/https://www.ntu.edu.sg/scse/about-us/our-people/faculty",
+            "sha256": "49f3c3f6c7a10d8579299e8e8027c14fb1bc7e2e610ef27acbe0c9b3ca126c24",
+            "quote": "Assoc Prof Li Boyang [...] Appointments: Associate Professor, School of Computer Science and Engineering",
+            "observed": "2021-05-15",
+            "kind": "dept_listing"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2022 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2022-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "0de9b74419e988bcc28928e41be13bf124b1db8bf81380e85339b0a7f27a596c",
+            "quote": "no archived faculty listing of CCDS for 2023 names anyone (2 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CCDS before and after (hierarchy/ntu/reviewed/department-gap-years.json)",
+            "observed": "2023-07-01",
+            "kind": "interpolated_department_gap"
+          },
+          {
+            "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+            "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+            "quote": "Assoc Prof Boyang Albert Li [...] Appointments: Associate Professor, College of Computing & Data Science",
+            "observed": "2026-08-10",
+            "kind": "dept_listing"
+          }
+        ],
+        "note": "Bridged from dated evidence for every year 2021-2026: listings, and for the gap years [2022, 2023] dated Wayback captures naming the PI with a professor title (hierarchy/ntu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+        "reviewed": "periods_school_gaps_20261030"
+      }
+    ],
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+  },
+  "Lau Chiew Tong": {
+    "unproven_years": [
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps ntu): dated Wayback captures of the gap years [2020, 2021, 2022, 2023] of the PI's listed pages and the CCDS/SCSE staff directories (www3.ntu.edu.sg/SCSE/moss_staffac.asp, www.ntu.edu.sg/computing/our-people/faculty and the faculty-at-ccds page) found no capture naming the PI with a ladder title in 2020-2021. CCDS/SCSE has no archived faculty listing for 2022-2023 (hierarchy/ntu/reviewed/department-gap-years.json), and department-wide interpolation is not accepted when an earlier gap year is also open. dr.ntu.edu.sg and research.ntu.edu.sg are use=none (docs/host-rulings.json) and were not used as evidence. No faculty interval, absence or departure is claimed; unproven years attribute no paper by themselves."
   }
 }
