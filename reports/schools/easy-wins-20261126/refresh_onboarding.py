@@ -90,7 +90,9 @@ def measure_native(key, gates, out_dir):
                 sources={name: str(path) for name, path in paths.items()}, source_signatures=before,
                 source_sha256={name: hashlib.sha256(path.read_bytes()).hexdigest()
                                for name, path in paths.items() if path.is_file()},
-                copy_recount_path=str(copies_dir / 'copies.json'))
+                copy_recount_path=str(copies_dir / 'copies.json'),
+                native_build_receipt_present=paths['report.json'].with_name('.incremental-build.json').is_file(),
+                native_provenance=report.get('provenance'))
 
 
 def main():
