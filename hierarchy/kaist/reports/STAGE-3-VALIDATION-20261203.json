@@ -1,0 +1,156 @@
+{
+ "school": "kaist",
+ "at": "2026-12-03T18:29:37.576947+00:00",
+ "writer": "codex-kaist-websites-finish-1203",
+ "scope": "Website reason-class source repairs only; no scientific census, identity, period or paper input changes.",
+ "gates": [
+  {
+   "stage": 0,
+   "gate": "pass",
+   "open": 0,
+   "waived_items": [],
+   "unwaived_items": [],
+   "hosts": 28,
+   "snapshot_works": 118782
+  },
+  {
+   "stage": 1,
+   "gate": "pass",
+   "open": 0,
+   "waived_items": [],
+   "unwaived_items": [],
+   "departments": 1,
+   "reviewed_gap_years": 0,
+   "roster_coverage": {
+    "CS": {
+     "partial_or_uncovered": [
+      "2016: never planned",
+      "2017: never planned",
+      "2018: never planned",
+      "2019: never planned",
+      "2020: never planned",
+      "2021: never planned",
+      "2022: never planned",
+      "2023: never planned",
+      "2024: never planned",
+      "2025: never planned",
+      "2026: never planned"
+     ],
+     "has_roster_source": true,
+     "captured_outside_planner_years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ]
+    }
+   },
+   "roster_years_open": 11
+  },
+  {
+   "stage": 2,
+   "gate": "pass",
+   "open": 0,
+   "waived_items": [],
+   "unwaived_items": [],
+   "candidates": 777,
+   "excluded_unresolved": 644,
+   "census_alias": 21,
+   "accepted": 112,
+   "excluded_unresolved_by_reason": {
+    "no_source_covers_window": 415,
+    "identity_collision": 229
+   },
+   "audit_sample": 50,
+   "audit_failed": 0,
+   "audit_seed": "kaist-stage2-20261130-r10"
+  },
+  {
+   "stage": 3,
+   "gate": "fail",
+   "open": 1,
+   "waived_items": [],
+   "unwaived_items": [
+    "websites audit: no independent reviewer recorded"
+   ],
+   "pis": 190,
+   "homes": 190,
+   "audit_homes_rows": 190,
+   "audit_homes_sample": 50,
+   "audit_homes_failed": 1,
+   "audit_homes_seed": "kaist-homes-s3-r2-20261202",
+   "audit_websites_rows": 190,
+   "audit_websites_sample": 50,
+   "audit_websites_failed": 0,
+   "audit_websites_seed": "kaist-websites-s3-r5-20261203"
+  },
+  {
+   "stage": 4,
+   "gate": "pass",
+   "open": 0,
+   "waived_items": [],
+   "unwaived_items": [],
+   "contiguous_listings": 137,
+   "period": 26,
+   "gap_reviewed_unproven": 27
+  }
+ ],
+ "stage3_open_explained": "Fresh r5 independent website50 review pending after entire185 found-class rework. No scientific inputs changed.",
+ "source_capture_jobs": [
+  32714237,
+  32714581,
+  32714583,
+  32714637,
+  32714677,
+  32714699,
+  32714710,
+  32714775,
+  32714776,
+  32714796,
+  32715175,
+  32715177,
+  32715211,
+  32715252
+ ],
+ "cancelled_job_note": "32714699 was superseded by32714710 after correcting native compact CDX-row parsing; no sources from the failed parse were accepted.",
+ "frozen_inputs": {
+  "hierarchy/kaist/reviewed/lab-websites.json": "d5ad35c52967932db19a7f469d5cdabb58421d8d725bf46e4603784ca8cd80ee",
+  "hierarchy/kaist/reviewed/person-website-review.json": "176b53309a303d56bb25e9f801c5cca2f8f6d10feeef8d4edc83a918e92d4462"
+ },
+ "checkout_metadata_proof": [
+  {
+   "name": "cs-related-review.json",
+   "canonical_source": "/n/fs/resemble/homogenizing-science/schools/kaist/reviewed/cs-related-review.json",
+   "private_input": "/n/fs/resemble/homogenizing-science/worktrees/kaist-stage3-resume-1203/hierarchy/kaist/reviewed/cs-related-review.json",
+   "sha256_both": "d5dbfbd680f9bbb271fdbb020bff29909c34b47fd416996b217e9320e11adfc2",
+   "private_mtime_before_ns": 1796317545078720000,
+   "canonical_mtime_ns": 1796057630482257000,
+   "private_mtime_after_ns": 1796057630482257000
+  },
+  {
+   "name": "census-additions.json",
+   "canonical_source": "/n/fs/resemble/homogenizing-science/schools/kaist/reviewed/census-additions.json",
+   "private_input": "/n/fs/resemble/homogenizing-science/worktrees/kaist-stage3-resume-1203/hierarchy/kaist/reviewed/census-additions.json",
+   "sha256_both": "8b7cd1a6dd527483d51c691dacd67b79ff03a1a6590bc2e950c742dd082add19",
+   "private_mtime_before_ns": 1796317544943774000,
+   "canonical_mtime_ns": 1796057630448788000,
+   "private_mtime_after_ns": 1796057630448788000
+  },
+  {
+   "name": "cs-related-hand.json",
+   "canonical_source": "/n/fs/resemble/homogenizing-science/schools/kaist/reviewed/cs-related-hand.json",
+   "private_input": "/n/fs/resemble/homogenizing-science/worktrees/kaist-stage3-resume-1203/hierarchy/kaist/reviewed/cs-related-hand.json",
+   "sha256_both": "d3a0ce87ef28933ce26988d77bd64c36a02e8c2639617352432ab1cc954a8664",
+   "private_mtime_before_ns": 1796317545053670000,
+   "canonical_mtime_ns": 1795929960580092000,
+   "private_mtime_after_ns": 1795929960580092000
+  }
+ ]
+}
