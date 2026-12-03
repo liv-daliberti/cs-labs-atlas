@@ -1,4 +1,4 @@
-# UCLA stage 1 (2026-12-02): gate PASS (run from the worktree; the reviewed manifest exists only on branch agent/ucla-onboard)
+# UCLA stage 1 (2026-12-02, updated 2026-12-03): gate PASS (reviewed manifest on the branch; run through the overlay)
 
 Roster source (D-0109): the Registrar's annual General Catalog PDFs, because www.cs.ucla.edu, www.ee.ucla.edu, www.mae.ucla.edu and
 www.bioeng.ucla.edu name ClaudeBot with `Disallow: /` (use = none, live and Wayback). samueli.ucla.edu has no usable roster: `search-faculty/`
@@ -12,7 +12,12 @@ is a JavaScript search (2019 and 2023 captures hold no names) and `seas_departme
 - An edition covers the calendar year its academic year starts in (observation = the PDF's creation date); it proves no appointment dates.
 - Hook: `ucla_catalog_listing_coverage` / `ucla_catalog_person_rows` in `tools/listing_rows.py`; fixture tests `tests/test_ucla_catalog_listings.py`.
 
-Departments: CS (full), ECE, STAT (Statistics and Data Science), MATH (all affiliated, per the ECE precedent). Rows 1,741; people CS 87, ECE 103, STAT 62, MATH 105.
-Open years (not waived): 2022-2026 for all four. The General Catalog from 2022-23 (catalog.registrar.ucla.edu) loads faculty rosters by JavaScript (none in the page
-HTML of `/major/2024/COMPUTERSCIENCEMSPHD`); a Selenium render of the per-year department pages is the remaining route (owner rule 2026-11-10 allows it).
-`atlas stage-gate ucla 1`: PASS, 4 departments, 0 open, 20 reviewed gap years.
+2022-2026 (follow-up 2026-12-03): the General Catalog site catalog.registrar.ucla.edu (robots `Allow: /`, no challenge) renders each department's
+`/browse/Departments/<Dept>/Faculty-Roster?siteYear=YYYY` page by JavaScript (CourseLoop; h2.faculty rank headings + ul items). Rendered with `tools/js_render_capture.py`
+(Slurm, Firefox/Selenium; 24 pages, DOM and raw HTML stored in the `js_render` table of school-captures.sqlite), parsed by `ucla_catalog_listings.parse_dom`, and
+listed in the same reviewed manifest (`kind = catalog_html`, DOM sha256 and fetch time; re-verified at every run). Editions 2022-23 .. 2026-27 for CS, ECE, STAT, MATH:
+0 unread items; 2026-27 is the page without `siteYear` (`siteYear=2026` answers an empty page); STAT 2022-23 is the `Statistics` slug (the department was renamed Statistics and Data Science in 2023-24).
+The pages print no publication date, so rows carry `observed = "YYYY academic year"` (the edition's start year), not an invented day.
+
+Departments: CS (full), ECE, STAT (Statistics and Data Science), MATH (all affiliated, per the ECE precedent). Rows 3,233; people CS 116, ECE 131, STAT 79, MATH 126.
+Open years: none (2016-2026 all covered; `listing_gaps` removed). `atlas stage-gate ucla 1`: PASS, 4 departments, 0 open, 0 reviewed gap years.
