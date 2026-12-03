@@ -123,13 +123,36 @@ unit = "Samueli School of Engineering"
 title_match = 'computer science'
 coverage = "full"
 url = "https://samueli.ucla.edu/seas_department/cs/"
-  [[departments.listings]]
-  slot = "CS faculty (Samueli department taxonomy, current only)"
-  kind = "main"
-  url = "samueli.ucla.edu/seas_department/cs/"
-  from = "20160101"
-  to = "20261231"
-  format = ""
+listing_gaps = {2022 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)", 2023 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)", 2024 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)", 2025 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)", 2026 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)"}
+# Roster source (D-0109): the Registrar's annual General Catalog PDFs (tools/ucla_catalog_listings.py, reviewed/bulletin-listing-sources.json), editions 2016-17..2021-22.
+# www.cs.ucla.edu is use = none (robots names ClaudeBot); 2022-2026 have no archived catalog roster and stay open in reviewed/listing_gaps.
+
+[[departments]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+unit = "Samueli School of Engineering"
+title_match = 'electrical|computer engineering'
+coverage = "affiliated"
+url = "https://samueli.ucla.edu/seas_department/ece/"
+listing_gaps = {2022 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)", 2023 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)", 2024 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)", 2025 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)", 2026 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)"}
+
+[[departments]]
+code = "STAT"
+name = "Statistics and Data Science"
+unit = "College of Letters and Science (Division of Physical Sciences)"
+title_match = 'statistics'
+coverage = "affiliated"
+url = "http://www.stat.ucla.edu/"
+listing_gaps = {2022 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)", 2023 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)", 2024 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)", 2025 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)", 2026 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)"}
+
+[[departments]]
+code = "MATH"
+name = "Mathematics"
+unit = "College of Letters and Science (Division of Physical Sciences)"
+title_match = 'mathematics'
+coverage = "affiliated"
+url = "https://www.math.ucla.edu/people/ladder"
+listing_gaps = {2022 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)", 2023 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)", 2024 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)", 2025 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)", 2026 = "registrar.ucla.edu's General Catalog archive PDFs end with 2021-22; the 2022-23 on General Catalog (catalog.registrar.ucla.edu) loads its faculty rosters by JavaScript (no roster in the page HTML, checked /major/2024/COMPUTERSCIENCEMSPHD); the department sites name ClaudeBot and are never used; samueli.ucla.edu has no archived roster page before 2025 (search-faculty is a JavaScript search, seas_department/* has 1-2 captures from 2025-26)"}
 
 [thesis]
 kind = "none"
@@ -243,21 +266,3 @@ host = "www.library.ucla.edu"
 use = "none"
 purpose = "UCLA Library site: robots.txt names anthropic-ai and ClaudeBot with Disallow: /, never used"
 probe = "https://www.library.ucla.edu/"
-
-[[affiliated_units]]
-code = "ECE"
-name = "Electrical and Computer Engineering"
-url = "https://samueli.ucla.edu/seas_department/ece/"
-listings = ["samueli.ucla.edu/seas_department/ece/"]
-
-[[affiliated_units]]
-code = "MATH"
-name = "Mathematics"
-url = "https://www.math.ucla.edu/people/ladder"
-listings = ["www.math.ucla.edu/people/ladder"]
-
-[[affiliated_units]]
-code = "STAT"
-name = "Statistics and Data Science"
-url = "http://www.stat.ucla.edu/"
-listings = []
