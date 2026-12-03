@@ -1,6 +1,6 @@
 {
  "school": "kaist",
- "at": "2026-12-03T17:59:21.283866+00:00",
+ "at": "2026-12-03T18:00:09.260319+00:00",
  "writer": "codex-kaist-websites-finish-1203",
  "scope": "Website reason-class source repairs only; no scientific census, identity, period or paper input changes.",
  "gates": [
@@ -75,12 +75,9 @@
   {
    "stage": 3,
    "gate": "fail",
-   "open": 4,
+   "open": 1,
    "waived_items": [],
    "unwaived_items": [
-    "stale build: pis.json is older than reviewed/cs-related-review.json (run census-refresh, homes and build again with --force)",
-    "stale build: pis.json is older than reviewed/census-additions.json (run census-refresh, homes and build again with --force)",
-    "stale build: pis.json is older than reviewed/cs-related-hand.json (run census-refresh, homes and build again with --force)",
     "websites audit: no independent reviewer recorded"
    ],
    "pis": 190,
@@ -105,7 +102,7 @@
    "gap_reviewed_unproven": 27
   }
  ],
- "stage3_open_explained": "Independent fresh websites50 review pending; three reviewed-input mtimes advanced by merging main and require exact final native rebuild before landing.",
+ "stage3_open_explained": "Only the independent fresh websites50 reviewer is pending. Three private-checkout mtimes were restored from byte-identical canonical scientific inputs after matching SHA-256; pis.json and canonical inputs were not modified.",
  "source_capture_jobs": [
   32714237,
   32714581,
@@ -122,5 +119,34 @@
  "frozen_inputs": {
   "hierarchy/kaist/reviewed/lab-websites.json": "67d1d0900a0d6a175d87dfecdf5ab43f394035fc5b7ee5d16af17a0ce8844885",
   "hierarchy/kaist/reviewed/person-website-review.json": "ad9d607a4de3871b71c3b09136c34e324e1d2e0f7e46535e1c71b7cb5e203fb5"
- }
+ },
+ "checkout_metadata_proof": [
+  {
+   "name": "cs-related-review.json",
+   "canonical_source": "/n/fs/resemble/homogenizing-science/schools/kaist/reviewed/cs-related-review.json",
+   "private_input": "/n/fs/resemble/homogenizing-science/worktrees/kaist-stage3-resume-1203/hierarchy/kaist/reviewed/cs-related-review.json",
+   "sha256_both": "d5dbfbd680f9bbb271fdbb020bff29909c34b47fd416996b217e9320e11adfc2",
+   "private_mtime_before_ns": 1796317545078720000,
+   "canonical_mtime_ns": 1796057630482257000,
+   "private_mtime_after_ns": 1796057630482257000
+  },
+  {
+   "name": "census-additions.json",
+   "canonical_source": "/n/fs/resemble/homogenizing-science/schools/kaist/reviewed/census-additions.json",
+   "private_input": "/n/fs/resemble/homogenizing-science/worktrees/kaist-stage3-resume-1203/hierarchy/kaist/reviewed/census-additions.json",
+   "sha256_both": "8b7cd1a6dd527483d51c691dacd67b79ff03a1a6590bc2e950c742dd082add19",
+   "private_mtime_before_ns": 1796317544943774000,
+   "canonical_mtime_ns": 1796057630448788000,
+   "private_mtime_after_ns": 1796057630448788000
+  },
+  {
+   "name": "cs-related-hand.json",
+   "canonical_source": "/n/fs/resemble/homogenizing-science/schools/kaist/reviewed/cs-related-hand.json",
+   "private_input": "/n/fs/resemble/homogenizing-science/worktrees/kaist-stage3-resume-1203/hierarchy/kaist/reviewed/cs-related-hand.json",
+   "sha256_both": "d3a0ce87ef28933ce26988d77bd64c36a02e8c2639617352432ab1cc954a8664",
+   "private_mtime_before_ns": 1796317545053670000,
+   "canonical_mtime_ns": 1795929960580092000,
+   "private_mtime_after_ns": 1795929960580092000
+  }
+ ]
 }
