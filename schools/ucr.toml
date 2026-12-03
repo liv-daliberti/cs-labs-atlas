@@ -58,7 +58,7 @@ url = "https://www1.cs.ucr.edu/people/faculty"
   url = "www1.cs.ucr.edu/people/faculty"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "ucr_profile_embed_cards"
 
 [[departments]]
 code = "ECE"
@@ -66,14 +66,14 @@ name = "Electrical and Computer Engineering"
 unit = "Electrical and Computer Engineering"
 title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
 coverage = "affiliated"
-url = "https://www.ece.ucr.edu/people/faculty"
+url = "https://www.ece.ucr.edu/Tenure-Track-Faculty"
   [[departments.listings]]
   slot = "ECE faculty"
   kind = "main"
-  url = "www.ece.ucr.edu/people/faculty"
+  url = "www.ece.ucr.edu/Tenure-Track-Faculty"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "ucr_profile_embed_cards"
 
 [[departments]]
 code = "STAT"
@@ -88,7 +88,7 @@ url = "https://statistics.ucr.edu/people/faculty"
   url = "statistics.ucr.edu/people/faculty"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "ucr_profile_embed_cards"
 
 [[departments]]
 code = "MATH"
@@ -96,14 +96,14 @@ name = "Mathematics"
 unit = "Mathematics"
 title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
 coverage = "affiliated"
-url = "https://math.ucr.edu/people/faculty"
+url = "https://mathdept.ucr.edu/faculty/all"
   [[departments.listings]]
   slot = "MATH faculty"
   kind = "main"
-  url = "math.ucr.edu/people/faculty"
+  url = "mathdept.ucr.edu/faculty/all"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "ucr_profile_embed_cards"
 
 [[affiliated_units]]
 code = "ME"
@@ -165,7 +165,7 @@ probe = "https://www1.cs.ucr.edu/people/faculty"
 host = "www.ece.ucr.edu"
 use = "live"
 purpose = "Faculty roster and computing-unit discovery"
-probe = "https://www.ece.ucr.edu/people/faculty"
+probe = "https://www.ece.ucr.edu/Tenure-Track-Faculty"
 
 [[hosts]]
 host = "statistics.ucr.edu"
@@ -177,17 +177,17 @@ probe = "https://statistics.ucr.edu/people/faculty"
 host = "math.ucr.edu"
 use = "live"
 purpose = "Faculty roster and computing-unit discovery"
-probe = "https://math.ucr.edu/people/faculty"
+probe = "https://math.ucr.edu/"
 
 [[hosts]]
 host = "www.me.ucr.edu"
-use = "live"
+use = "wayback-only"
 purpose = "Faculty roster and computing-unit discovery"
 probe = "https://www.me.ucr.edu/people/faculty"
 
 [[hosts]]
 host = "www.bioeng.ucr.edu"
-use = "live"
+use = "wayback-only"
 purpose = "Faculty roster and computing-unit discovery"
 probe = "https://www.bioeng.ucr.edu/people/faculty"
 
@@ -199,7 +199,7 @@ probe = "https://iigb.ucr.edu/"
 
 [[hosts]]
 host = "psychology.ucr.edu"
-use = "live"
+use = "wayback-only"
 purpose = "Faculty roster and computing-unit discovery"
 probe = "https://psychology.ucr.edu/faculty/"
 
@@ -207,4 +207,16 @@ probe = "https://psychology.ucr.edu/faculty/"
 host = "business.ucr.edu"
 use = "live"
 purpose = "Faculty roster and computing-unit discovery"
-probe = "https://business.ucr.edu/faculty"
+probe = "https://business.ucr.edu/our-faculty"
+
+[[hosts]]
+host = "mathdept.ucr.edu"
+use = "live"
+purpose = "Verified official roster or directory origin"
+probe = "https://mathdept.ucr.edu/faculty/all"
+
+[[hosts]]
+host = "profiles.ucr.edu"
+use = "live"
+purpose = "Verified official roster or directory origin"
+probe = "https://profiles.ucr.edu/app/embed?groupId=1787&profilePictureMode=always&viewProfileButtonMode=always&showAlphaLinks=true&showFilter=true&showTitle=false&affiliationFilter=All&viewProfilesMode=cards&enableViewModeButton=false&disableSocialLinks=false&excludeStudentEmployees=false&excludeSecondaryDepartmentEmployees=false&customCssUrl=https%3A%2F%2Fcnas.ucr.edu%2Fthemes%2Fcustom%2Fucr_cnas_1%2Fcss%2Fcnas-profiles.css"

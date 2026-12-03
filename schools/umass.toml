@@ -57,7 +57,7 @@ must_match = [
   "Department of Computer Science, University of Massachusetts, Amherst (DBLP note)",
   "faculty@cs.umass.edu",
   "faculty@umass.edu",
-  "https://www.cics.umass.edu/about/directory",
+  "https://www.cics.umass.edu/about/directory?s=&field_person__profile_type_ref_target_id%5B351%5D=351",
   "https://ece.umass.edu/people",
 ]
 must_not_match = [
@@ -120,14 +120,14 @@ name = "Manning College of Information and Computer Sciences"
 unit = "University of Massachusetts Amherst (formerly the School and, until 2014, Department of Computer Science; renamed College of Information and Computer Sciences 2015, Manning in 2020)"
 title_match = 'computer science|information|informatics|computing|\bcics\b'
 coverage = "full"
-url = "https://www.cics.umass.edu/about/directory"
+url = "https://www.cics.umass.edu/about/directory?s=&field_person__profile_type_ref_target_id%5B351%5D=351"
   [[departments.listings]]
   slot = "CICS faculty"
   kind = "main"
-  url = "www.cics.umass.edu/about/directory"
+  url = "www.cics.umass.edu/about/directory?s=&field_person__profile_type_ref_target_id%5B351%5D=351"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "umass_cics_directory_cards"
 
 [[affiliated_units]]
 code = "ECE"

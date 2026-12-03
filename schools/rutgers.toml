@@ -58,7 +58,7 @@ url = "https://www.cs.rutgers.edu/people/professors"
   url = "www.cs.rutgers.edu/people/professors"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "rutgers_joomla_faculty"
 
 [[departments]]
 code = "ECE"
@@ -66,14 +66,14 @@ name = "Electrical and Computer Engineering"
 unit = "Electrical and Computer Engineering"
 title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
 coverage = "affiliated"
-url = "https://ece.rutgers.edu/faculty"
+url = "https://ece.rutgers.edu/full_time_faculty"
   [[departments.listings]]
   slot = "ECE faculty"
   kind = "main"
-  url = "ece.rutgers.edu/faculty"
+  url = "ece.rutgers.edu/full_time_faculty"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "rutgers_engineering_faculty"
 
 [[departments]]
 code = "STAT"
@@ -88,7 +88,7 @@ url = "https://statistics.rutgers.edu/people-pages/faculty"
   url = "statistics.rutgers.edu/people-pages/faculty"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "rutgers_joomla_faculty"
 
 [[departments]]
 code = "SCILS"
@@ -96,38 +96,38 @@ name = "School of Communication and Information"
 unit = "School of Communication and Information"
 title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
 coverage = "affiliated"
-url = "https://comminfo.rutgers.edu/people/faculty"
+url = "https://sci.rutgers.edu/staff-directory"
   [[departments.listings]]
   slot = "SCILS faculty"
   kind = "main"
-  url = "comminfo.rutgers.edu/people/faculty"
+  url = "sci.rutgers.edu/staff-directory"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "rutgers_engineering_faculty"
 
 [[affiliated_units]]
 code = "MATH"
 name = "Mathematics"
-url = "https://math.rutgers.edu/people/department-faculty"
-listings = ["math.rutgers.edu/people/department-faculty"]
+url = "https://math.rutgers.edu/people/tenured-and-tenure-track-faculty"
+listings = ["math.rutgers.edu/people/tenured-and-tenure-track-faculty"]
 
 [[affiliated_units]]
 code = "ISE"
 name = "Industrial and Systems Engineering"
-url = "https://ise.rutgers.edu/faculty"
-listings = ["ise.rutgers.edu/faculty"]
+url = "https://ise.rutgers.edu/staff-directory"
+listings = ["ise.rutgers.edu/staff-directory"]
 
 [[affiliated_units]]
 code = "PSY"
 name = "Psychology"
-url = "https://psych.rutgers.edu/faculty"
-listings = ["psych.rutgers.edu/faculty"]
+url = "https://psych.rutgers.edu/people/facultyblog"
+listings = ["psych.rutgers.edu/people/facultyblog"]
 
 [[affiliated_units]]
 code = "BME"
 name = "Biomedical Engineering"
-url = "https://bme.rutgers.edu/faculty"
-listings = ["bme.rutgers.edu/faculty"]
+url = "https://bme.rutgers.edu/bme-faculty"
+listings = ["bme.rutgers.edu/bme-faculty"]
 
 [thesis]
 kind = "none"
@@ -159,7 +159,7 @@ probe = "https://www.cs.rutgers.edu/people/professors"
 host = "ece.rutgers.edu"
 use = "live"
 purpose = "Faculty roster and computing-unit discovery"
-probe = "https://ece.rutgers.edu/faculty"
+probe = "https://ece.rutgers.edu/full_time_faculty"
 
 [[hosts]]
 host = "statistics.rutgers.edu"
@@ -169,30 +169,36 @@ probe = "https://statistics.rutgers.edu/people-pages/faculty"
 
 [[hosts]]
 host = "comminfo.rutgers.edu"
-use = "live"
+use = "wayback-only"
 purpose = "Faculty roster and computing-unit discovery"
-probe = "https://comminfo.rutgers.edu/people/faculty"
+probe = "https://sci.rutgers.edu/staff-directory"
 
 [[hosts]]
 host = "math.rutgers.edu"
 use = "live"
 purpose = "Faculty roster and computing-unit discovery"
-probe = "https://math.rutgers.edu/people/department-faculty"
+probe = "https://math.rutgers.edu/people/tenured-and-tenure-track-faculty"
 
 [[hosts]]
 host = "ise.rutgers.edu"
 use = "live"
 purpose = "Faculty roster and computing-unit discovery"
-probe = "https://ise.rutgers.edu/faculty"
+probe = "https://ise.rutgers.edu/staff-directory"
 
 [[hosts]]
 host = "psych.rutgers.edu"
 use = "live"
 purpose = "Faculty roster and computing-unit discovery"
-probe = "https://psych.rutgers.edu/faculty"
+probe = "https://psych.rutgers.edu/people/facultyblog"
 
 [[hosts]]
 host = "bme.rutgers.edu"
 use = "live"
 purpose = "Faculty roster and computing-unit discovery"
-probe = "https://bme.rutgers.edu/faculty"
+probe = "https://bme.rutgers.edu/bme-faculty"
+
+[[hosts]]
+host = "sci.rutgers.edu"
+use = "live"
+purpose = "Verified official roster or directory origin"
+probe = "https://sci.rutgers.edu/staff-directory"

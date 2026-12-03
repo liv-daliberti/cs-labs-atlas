@@ -35,6 +35,7 @@ legacy_sweep = ""
 computing_departments = ["CS"]
 center_units = []
 profile_id_pattern = ''
+rank_words = { ladder = '\bProf\.' }
 home_units = {}
 [site]
 depts = { CS = "School of Computer Science and AI", EE = "School of Electrical Engineering", MATH = "School of Mathematical Sciences" }
@@ -58,7 +59,7 @@ url = "https://en-exact-sciences.tau.ac.il/staff_faculty_computer"
   url = "en-exact-sciences.tau.ac.il/staff_faculty_computer"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "tau_phonebook"
 
 [[departments]]
 code = "EE"
@@ -66,14 +67,14 @@ name = "School of Electrical Engineering"
 unit = "School of Electrical Engineering"
 title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
 coverage = "affiliated"
-url = "https://en-engineering.tau.ac.il/Electrical-Engineering-Faculty"
+url = "https://en-engineering.tau.ac.il/School-of-Electrical-Engineering/Our-Team?letter=All"
   [[departments.listings]]
   slot = "EE faculty"
   kind = "main"
-  url = "en-engineering.tau.ac.il/Electrical-Engineering-Faculty"
+  url = "en-engineering.tau.ac.il/School-of-Electrical-Engineering/Our-Team?letter=All"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "tau_phonebook"
 
 [[departments]]
 code = "MATH"
@@ -81,20 +82,20 @@ name = "School of Mathematical Sciences"
 unit = "School of Mathematical Sciences"
 title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
 coverage = "affiliated"
-url = "https://en-exact-sciences.tau.ac.il/math/faculty"
+url = "https://en-exact-sciences.tau.ac.il/math/our-researchers"
   [[departments.listings]]
   slot = "MATH faculty"
   kind = "main"
-  url = "en-exact-sciences.tau.ac.il/math/faculty"
+  url = "en-exact-sciences.tau.ac.il/math/our-researchers"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "tau_researcher_tiles"
 
 [[affiliated_units]]
 code = "IENG"
 name = "Industrial Engineering"
-url = "https://en-engineering.tau.ac.il/School-of-Industrial-Engineering"
-listings = ["en-engineering.tau.ac.il/School-of-Industrial-Engineering"]
+url = "https://en-engineering.tau.ac.il/Department-of-Industrial-Engineering/main"
+listings = ["en-engineering.tau.ac.il/Department-of-Industrial-Engineering/main"]
 
 [[affiliated_units]]
 code = "NEURO"
@@ -132,17 +133,17 @@ path = ""
 host = "en-exact-sciences.tau.ac.il"
 use = "live"
 purpose = "Faculty roster and computing-unit discovery"
-probe = "https://en-exact-sciences.tau.ac.il/math/faculty"
+probe = "https://en-exact-sciences.tau.ac.il/math/our-researchers"
 
 [[hosts]]
 host = "en-engineering.tau.ac.il"
 use = "live"
 purpose = "Faculty roster and computing-unit discovery"
-probe = "https://en-engineering.tau.ac.il/School-of-Industrial-Engineering"
+probe = "https://en-engineering.tau.ac.il/School-of-Electrical-Engineering/Our-Team?letter=All"
 
 [[hosts]]
 host = "www.sagol.tau.ac.il"
-use = "live"
+use = "wayback-only"
 purpose = "Faculty roster and computing-unit discovery"
 probe = "https://www.sagol.tau.ac.il/"
 

@@ -26,7 +26,7 @@ regex = '\bstony\s+brook\s+univ(?:ersity|\.)?\b|\b(?:suny|state\s+univ(?:ersity|
 excluded_regex = '\bnew\s+york\s+sea\s+grant\b|\bbrookhaven\s+national\s+lab'
 loose = '\bstony\s+brook\s+univ(?:ersity|\.)?\b|\b(?:suny|state\s+univ(?:ersity|\.)?\s+of\s+new\s+york)\s*(?:at|,|-)?\s*stony\s+brook\b|(?<![\w.-])(?:[\w-]+\.)*(?:stonybrook|sunysb)\.edu\b'
 own_units = ''
-must_match = ["Stony Brook University", "Stony Brook University", "Computer Science, Stony Brook University", "faculty@stonybrook.edu", "https://www.cs.stonybrook.edu/people/faculty"]
+must_match = ["Stony Brook University", "Stony Brook University", "Computer Science, Stony Brook University", "faculty@stonybrook.edu", "https://www.cs.stonybrook.edu/people/index.html"]
 must_not_match = ["SUNY Buffalo", "Binghamton University", "Brookhaven National Laboratory"]
 [dblp]
 affiliation_strings = ["Stony Brook University", "SUNY at Stony Brook", "SUNY Stony Brook"]
@@ -51,14 +51,14 @@ name = "Computer Science"
 unit = "Computer Science"
 title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
 coverage = "full"
-url = "https://www.cs.stonybrook.edu/people/faculty"
+url = "https://www.cs.stonybrook.edu/people/index.html"
   [[departments.listings]]
   slot = "CS faculty"
   kind = "main"
-  url = "www.cs.stonybrook.edu/people/faculty"
+  url = "www.cs.stonybrook.edu/people/index.html"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "stonybrook_department_cards"
 
 [[departments]]
 code = "AMS"
@@ -66,14 +66,14 @@ name = "Applied Mathematics and Statistics"
 unit = "Applied Mathematics and Statistics"
 title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
 coverage = "affiliated"
-url = "https://www.stonybrook.edu/commcms/ams/people/"
+url = "https://www.stonybrook.edu/ams/faculty/"
   [[departments.listings]]
   slot = "AMS faculty"
   kind = "main"
-  url = "www.stonybrook.edu/commcms/ams/people/"
+  url = "www.stonybrook.edu/ams/faculty/"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "stonybrook_department_cards"
 
 [[departments]]
 code = "ECE"
@@ -81,14 +81,14 @@ name = "Electrical and Computer Engineering"
 unit = "Electrical and Computer Engineering"
 title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
 coverage = "affiliated"
-url = "https://www.stonybrook.edu/commcms/electrical/people/"
+url = "https://www.stonybrook.edu/electrical/faculty/faculty-directory.html"
   [[departments.listings]]
   slot = "ECE faculty"
   kind = "main"
-  url = "www.stonybrook.edu/commcms/electrical/people/"
+  url = "www.stonybrook.edu/electrical/faculty/faculty-directory.html"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "stonybrook_department_cards"
 
 [[affiliated_units]]
 code = "BMI"
@@ -99,8 +99,8 @@ listings = ["bmi.stonybrookmedicine.edu/people"]
 [[affiliated_units]]
 code = "MAT"
 name = "Mathematics"
-url = "https://www.math.stonybrook.edu/people"
-listings = ["www.math.stonybrook.edu/people"]
+url = "https://www.math.stonybrook.edu/departmentmembers"
+listings = ["www.math.stonybrook.edu/departmentmembers"]
 
 [[affiliated_units]]
 code = "PSY"
@@ -132,13 +132,13 @@ path = ""
 host = "www.cs.stonybrook.edu"
 use = "live"
 purpose = "Faculty roster and computing-unit discovery"
-probe = "https://www.cs.stonybrook.edu/people/faculty"
+probe = "https://www.cs.stonybrook.edu/people/index.html"
 
 [[hosts]]
 host = "www.stonybrook.edu"
 use = "live"
 purpose = "Faculty roster and computing-unit discovery"
-probe = "https://www.stonybrook.edu/commcms/psychology/faculty/"
+probe = "https://www.stonybrook.edu/electrical/faculty/faculty-directory.html"
 
 [[hosts]]
 host = "bmi.stonybrookmedicine.edu"
@@ -148,6 +148,6 @@ probe = "https://bmi.stonybrookmedicine.edu/people"
 
 [[hosts]]
 host = "www.math.stonybrook.edu"
-use = "live"
+use = "wayback-only"
 purpose = "Faculty roster and computing-unit discovery"
-probe = "https://www.math.stonybrook.edu/people"
+probe = "https://www.math.stonybrook.edu/departmentmembers"

@@ -96,14 +96,14 @@ name = "School of Data Science"
 unit = "School of Data Science"
 title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
 coverage = "affiliated"
-url = "https://datascience.virginia.edu/people/faculty"
+url = "https://datascience.virginia.edu/people"
   [[departments.listings]]
   slot = "DS faculty"
   kind = "main"
-  url = "datascience.virginia.edu/people/faculty"
+  url = "datascience.virginia.edu/people"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "uva_datascience_teasers"
 
 [[affiliated_units]]
 code = "STAT"
@@ -151,7 +151,7 @@ path = ""
 
 [[hosts]]
 host = "engineering.virginia.edu"
-use = "live"
+use = "wayback-only"
 purpose = "Faculty roster and computing-unit discovery"
 probe = "https://engineering.virginia.edu/department/systems-and-information-engineering/faculty"
 
@@ -159,7 +159,7 @@ probe = "https://engineering.virginia.edu/department/systems-and-information-eng
 host = "datascience.virginia.edu"
 use = "live"
 purpose = "Faculty roster and computing-unit discovery"
-probe = "https://datascience.virginia.edu/people/faculty"
+probe = "https://datascience.virginia.edu/people"
 
 [[hosts]]
 host = "statistics.as.virginia.edu"
@@ -169,13 +169,13 @@ probe = "https://statistics.as.virginia.edu/faculty"
 
 [[hosts]]
 host = "math.virginia.edu"
-use = "live"
+use = "wayback-only"
 purpose = "Faculty roster and computing-unit discovery"
 probe = "https://math.virginia.edu/people/"
 
 [[hosts]]
 host = "biocomplexity.virginia.edu"
-use = "live"
+use = "wayback-only"
 purpose = "Faculty roster and computing-unit discovery"
 probe = "https://biocomplexity.virginia.edu/"
 
@@ -184,3 +184,9 @@ host = "med.virginia.edu"
 use = "live"
 purpose = "Faculty roster and computing-unit discovery"
 probe = "https://med.virginia.edu/"
+
+[[hosts]]
+host = "records.ureg.virginia.edu"
+use = "live"
+purpose = "Verified official roster or directory origin"
+probe = "https://records.ureg.virginia.edu/"
