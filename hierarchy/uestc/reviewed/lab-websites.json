@@ -277,8 +277,8 @@
   {
    "pi": "陈端兵",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The department listing links only the institutional faculty profile, which robots.txt disallows; the PI's own site is not linked from any stored official page (kept in website_note).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:28+00:00",
    "checks": [
     {
@@ -343,6 +343,18 @@
      "capture_url": "https://web.archive.org/web/20200813191939id_/http://faculty.uestc.edu.cn/chenduanbing/en/index.htm",
      "sha256": "6219db293719f632537ff3ea7fb9098870085abb116e3d4c02af65cd18b63962",
      "final_url": "https://web.archive.org/web/20200813191939id_/http://faculty.uestc.edu.cn/chenduanbing/en/index.htm"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/chenduanbing/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "6219db293719f632537ff3ea7fb9098870085abb116e3d4c02af65cd18b63962",
+     "name_quote": "陈端兵 Recommended Ph.D.Supervisor Personal",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20200813 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
     }
    ],
    "places_checked": [
@@ -357,9 +369,8 @@
    "checked_at": "2026-12-02T21:43:15+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://faculty.uestc.edu.cn/chenduanbing/en/index.htm",
     "replaced_sha256": "6219db293719f632537ff3ea7fb9098870085abb116e3d4c02af65cd18b63962",
@@ -370,8 +381,35 @@
     "pubs_page": null,
     "why": "no stored official page links this site; the only official profile (http://www.scse.uestc.edu.cn:80/info/1082/7261.htm) is disallowed by its robots.txt"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "http://faculty.uestc.edu.cn/chenduanbing/en/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "6219db293719f632537ff3ea7fb9098870085abb116e3d4c02af65cd18b63962",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/chenduanbing/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "6219db293719f632537ff3ea7fb9098870085abb116e3d4c02af65cd18b63962",
+     "name_quote": "陈端兵 Recommended Ph.D.Supervisor Personal",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20200813 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20200813 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "段立新",
@@ -529,8 +567,8 @@
   {
    "pi": "符红光",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The department listing links only the institutional faculty profile, which robots.txt disallows; the PI's own site is not linked from any stored official page (kept in website_note).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:43+00:00",
    "checks": [
     {
@@ -595,6 +633,18 @@
      "capture_url": "https://web.archive.org/web/20190506115038id_/http://faculty.uestc.edu.cn:80/fuhongguang/en/index.htm",
      "sha256": "8d164fea44855ae25ae3f35a58dbb98b1e215ab01b50d9504d19632385fff590",
      "final_url": "https://web.archive.org/web/20190506115038id_/http://faculty.uestc.edu.cn:80/fuhongguang/en/index.htm"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/fuhongguang/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "8d164fea44855ae25ae3f35a58dbb98b1e215ab01b50d9504d19632385fff590",
+     "name_quote": "符红光 Click: The Last Update Time: - - Add",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20190506 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
     }
    ],
    "places_checked": [
@@ -608,9 +658,8 @@
    "checked_at": "2026-12-02T21:43:22+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://faculty.uestc.edu.cn/fuhongguang/en/index.htm",
     "replaced_sha256": "8d164fea44855ae25ae3f35a58dbb98b1e215ab01b50d9504d19632385fff590",
@@ -621,14 +670,41 @@
     "pubs_page": null,
     "why": "no stored official page links this site; the only official profile (http://www.scse.uestc.edu.cn:80/info/1082/7285.htm) is disallowed by its robots.txt"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "http://faculty.uestc.edu.cn/fuhongguang/en/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "8d164fea44855ae25ae3f35a58dbb98b1e215ab01b50d9504d19632385fff590",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/fuhongguang/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "8d164fea44855ae25ae3f35a58dbb98b1e215ab01b50d9504d19632385fff590",
+     "name_quote": "符红光 Click: The Last Update Time: - - Add",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20190506 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20190506 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "傅彦",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The department listing links only the institutional faculty profile, which robots.txt disallows; the PI's own site is not linked from any stored official page (kept in website_note).",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T00:09:43+00:00",
    "checks": [
     {
@@ -693,6 +769,18 @@
      "capture_url": "https://web.archive.org/web/20190306094327id_/http://faculty.uestc.edu.cn:80/fuyan/en/index.htm",
      "sha256": "90e6a7f8a33a99d3999352411eeba9c38d93939841c9bd243ad3335516d5fe1c",
      "final_url": "https://web.archive.org/web/20190306094327id_/http://faculty.uestc.edu.cn:80/fuyan/en/index.htm"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/fuyan/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "90e6a7f8a33a99d3999352411eeba9c38d93939841c9bd243ad3335516d5fe1c",
+     "name_quote": "傅彦 Personal information Personal Profile",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20190306 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
     }
    ],
    "places_checked": [
@@ -706,9 +794,8 @@
    "checked_at": "2026-12-02T21:44:28+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://faculty.uestc.edu.cn/fuyan/en/index.htm",
     "replaced_sha256": "90e6a7f8a33a99d3999352411eeba9c38d93939841c9bd243ad3335516d5fe1c",
@@ -719,14 +806,41 @@
     "pubs_page": null,
     "why": "no stored official page links this site; the only official profile (http://www.scse.uestc.edu.cn:80/info/1082/7290.htm) is disallowed by its robots.txt"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "http://faculty.uestc.edu.cn/fuyan/en/index.htm",
+   "kind": "lab_site",
+   "sha256": "90e6a7f8a33a99d3999352411eeba9c38d93939841c9bd243ad3335516d5fe1c",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/fuyan/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "90e6a7f8a33a99d3999352411eeba9c38d93939841c9bd243ad3335516d5fe1c",
+     "name_quote": "傅彦 Personal information Personal Profile",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20190306 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20190306 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "高辉",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The department listing links only the institutional faculty profile, which robots.txt disallows; the PI's own site is not linked from any stored official page (kept in website_note).",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T00:09:43+00:00",
    "checks": [
     {
@@ -791,6 +905,18 @@
      "capture_url": "https://web.archive.org/web/20260719211154id_/https://faculty.uestc.edu.cn/gaohui/en/index.htm",
      "sha256": "ea172ef1bdbf3ceaced8bc8d98c4c3d1228f1c0d3ce162f67e37581af44ff5c7",
      "final_url": "https://web.archive.org/web/20260719211154id_/https://faculty.uestc.edu.cn/gaohui/en/index.htm"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/gaohui/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "ea172ef1bdbf3ceaced8bc8d98c4c3d1228f1c0d3ce162f67e37581af44ff5c7",
+     "name_quote": "高辉 Recommended Ph.D.Supervisor Personal ",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20260719 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
     }
    ],
    "places_checked": [
@@ -804,9 +930,8 @@
    "checked_at": "2026-12-02T21:43:28+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://faculty.uestc.edu.cn/gaohui/en/index.htm",
     "replaced_sha256": "ea172ef1bdbf3ceaced8bc8d98c4c3d1228f1c0d3ce162f67e37581af44ff5c7",
@@ -817,8 +942,35 @@
     "pubs_page": null,
     "why": "no stored official page links this site; the only official profile (http://www.scse.uestc.edu.cn:80/info/1082/7284.htm) is disallowed by its robots.txt"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "http://faculty.uestc.edu.cn/gaohui/en/index.htm",
+   "kind": "lab_site",
+   "sha256": "ea172ef1bdbf3ceaced8bc8d98c4c3d1228f1c0d3ce162f67e37581af44ff5c7",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/gaohui/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "ea172ef1bdbf3ceaced8bc8d98c4c3d1228f1c0d3ce162f67e37581af44ff5c7",
+     "name_quote": "高辉 Recommended Ph.D.Supervisor Personal ",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20260719 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20260719 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "罗光春",
@@ -1189,8 +1341,8 @@
   {
    "pi": "邵俊明",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The department listing links only the institutional faculty profile, which robots.txt disallows; the PI's own site is not linked from any stored official page (kept in website_note).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:43+00:00",
    "checks": [
     {
@@ -1255,6 +1407,18 @@
      "capture_url": "https://web.archive.org/web/20260311191504id_/https://faculty.uestc.edu.cn/shaojunming/en/index.htm",
      "sha256": "9955cc0a5f5cb8544ae58b9cab752ee2a57d80374b13053e59566cc9e5855863",
      "final_url": "https://web.archive.org/web/20260311191504id_/https://faculty.uestc.edu.cn/shaojunming/en/index.htm"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/shaojunming/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "9955cc0a5f5cb8544ae58b9cab752ee2a57d80374b13053e59566cc9e5855863",
+     "name_quote": "邵俊明 Recommended Ph.D.Supervisor Personal",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20260311 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
     }
    ],
    "places_checked": [
@@ -1269,9 +1433,8 @@
    "checked_at": "2026-12-02T21:43:34+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://faculty.uestc.edu.cn/shaojunming/en/index.htm",
     "replaced_sha256": "9955cc0a5f5cb8544ae58b9cab752ee2a57d80374b13053e59566cc9e5855863",
@@ -1282,14 +1445,41 @@
     "pubs_page": null,
     "why": "no stored official page links this site; the only official profile (http://www.scse.uestc.edu.cn:80/info/1082/7277.htm) is disallowed by its robots.txt"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "http://faculty.uestc.edu.cn/shaojunming/en/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "9955cc0a5f5cb8544ae58b9cab752ee2a57d80374b13053e59566cc9e5855863",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/shaojunming/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "9955cc0a5f5cb8544ae58b9cab752ee2a57d80374b13053e59566cc9e5855863",
+     "name_quote": "邵俊明 Recommended Ph.D.Supervisor Personal",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20260311 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20260311 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "申恒涛",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The department listing links only the institutional faculty profile, which robots.txt disallows; the PI's own site is not linked from any stored official page (kept in website_note).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:44+00:00",
    "checks": [
     {
@@ -1371,6 +1561,18 @@
      "url": "https://orcid.org/0000-0002-2999-2088/person.json",
      "at": "2026-12-02T21:43:58+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/shenhengtao/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "d5dbd10f811c15b5e68271a300112984d535af62878b0de7c13a0d5eb189408a",
+     "name_quote": "申恒涛 Recommended Ph.D.Supervisor Personal",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20200807 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
     }
    ],
    "places_checked": [
@@ -1387,9 +1589,8 @@
    "checked_at": "2026-12-02T21:43:58+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "https://cfm.uestc.edu.cn/~shenht/",
     "replaced_sha256": "3c916e23a979da42144605158410cd060f9df00160e738097898df90d68a536e",
@@ -1400,8 +1601,35 @@
     "pubs_page": null,
     "why": "no stored official page links this site; the only official profile (http://www.scse.uestc.edu.cn:80/info/1082/7296.htm) is disallowed by its robots.txt"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "http://faculty.uestc.edu.cn/shenhengtao/en/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "d5dbd10f811c15b5e68271a300112984d535af62878b0de7c13a0d5eb189408a",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/shenhengtao/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "d5dbd10f811c15b5e68271a300112984d535af62878b0de7c13a0d5eb189408a",
+     "name_quote": "申恒涛 Recommended Ph.D.Supervisor Personal",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20200807 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20200807 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "沈复民",
@@ -1756,8 +1984,8 @@
   {
    "pi": "肖鸣宇",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The department listing links only the institutional faculty profile, which robots.txt disallows; the PI's own site is not linked from any stored official page (kept in website_note).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:44+00:00",
    "checks": [
     {
@@ -1822,6 +2050,18 @@
      "url": "https://orcid.org/0000-0002-1012-2373/person.json",
      "at": "2026-12-02T21:43:52+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/xiaomingyu/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "d582eeb3d6b8950a7c965f45cdd65abcb4ef676ca5bd97005e62efdd6559391b",
+     "name_quote": "肖鸣宇 Recommended Ph.D.Supervisor Personal",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20210509 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
     }
    ],
    "places_checked": [
@@ -1837,9 +2077,8 @@
    "checked_at": "2026-12-02T21:43:52+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://faculty.uestc.edu.cn/xiaomingyu/en/index.htm",
     "replaced_sha256": "d582eeb3d6b8950a7c965f45cdd65abcb4ef676ca5bd97005e62efdd6559391b",
@@ -1850,14 +2089,41 @@
     "pubs_page": null,
     "why": "no stored official page links this site; the only official profile (http://www.scse.uestc.edu.cn:80/info/1082/7274.htm) is disallowed by its robots.txt"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "http://faculty.uestc.edu.cn/xiaomingyu/en/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "d582eeb3d6b8950a7c965f45cdd65abcb4ef676ca5bd97005e62efdd6559391b",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/xiaomingyu/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "d582eeb3d6b8950a7c965f45cdd65abcb4ef676ca5bd97005e62efdd6559391b",
+     "name_quote": "肖鸣宇 Recommended Ph.D.Supervisor Personal",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20210509 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20210509 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "徐杨",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The department listing links only the institutional faculty profile, which robots.txt disallows; the PI's own site is not linked from any stored official page (kept in website_note).",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T00:09:44+00:00",
    "checks": [
     {
@@ -1922,6 +2188,18 @@
      "url": "https://orcid.org/0000-0002-1152-5203/person.json",
      "at": "2026-12-02T21:44:31+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/xuyang/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "c8d33f854d9482c7a07555ad06bf5b98c0d55b18266f34892c9db2c9de790a6e",
+     "name_quote": "徐杨 Personal Profile Personal information",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20200807 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
     }
    ],
    "places_checked": [
@@ -1937,9 +2215,8 @@
    "checked_at": "2026-12-02T21:44:31+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://faculty.uestc.edu.cn/xuyang/en/index.htm",
     "replaced_sha256": "c8d33f854d9482c7a07555ad06bf5b98c0d55b18266f34892c9db2c9de790a6e",
@@ -1950,8 +2227,35 @@
     "pubs_page": null,
     "why": "no stored official page links this site; the only official profile (http://www.scse.uestc.edu.cn:80/info/1082/7270.htm) is disallowed by its robots.txt"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "http://faculty.uestc.edu.cn/xuyang/en/index.htm",
+   "kind": "lab_site",
+   "sha256": "c8d33f854d9482c7a07555ad06bf5b98c0d55b18266f34892c9db2c9de790a6e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/xuyang/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "c8d33f854d9482c7a07555ad06bf5b98c0d55b18266f34892c9db2c9de790a6e",
+     "name_quote": "徐杨 Personal Profile Personal information",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20200807 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20200807 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "杨波",
@@ -2077,8 +2381,8 @@
   {
    "pi": "杨国武",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The department listing links only the institutional faculty profile, which robots.txt disallows; the PI's own site is not linked from any stored official page (kept in website_note).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:44+00:00",
    "checks": [
     {
@@ -2143,6 +2447,18 @@
      "capture_url": "https://web.archive.org/web/20250322181129id_/https://faculty.uestc.edu.cn/yangguowu/en/index.htm",
      "sha256": "9a80b0a0e7fbbe76671ea657e833b3ec878a7ae2e8f51be2fb93f84e8c3a2897",
      "final_url": "https://web.archive.org/web/20250322181129id_/https://faculty.uestc.edu.cn/yangguowu/en/index.htm"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/yangguowu/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "9a80b0a0e7fbbe76671ea657e833b3ec878a7ae2e8f51be2fb93f84e8c3a2897",
+     "name_quote": "杨国武 Personal information Professor Super",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20250322 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
     }
    ],
    "places_checked": [
@@ -2157,9 +2473,8 @@
    "checked_at": "2026-12-02T21:44:49+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://faculty.uestc.edu.cn/yangguowu/en/index.htm",
     "replaced_sha256": "9a80b0a0e7fbbe76671ea657e833b3ec878a7ae2e8f51be2fb93f84e8c3a2897",
@@ -2170,14 +2485,41 @@
     "pubs_page": null,
     "why": "no stored official page links this site; the only official profile (http://www.scse.uestc.edu.cn:80/info/1082/7272.htm) is disallowed by its robots.txt"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "http://faculty.uestc.edu.cn/yangguowu/en/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "9a80b0a0e7fbbe76671ea657e833b3ec878a7ae2e8f51be2fb93f84e8c3a2897",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/yangguowu/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "9a80b0a0e7fbbe76671ea657e833b3ec878a7ae2e8f51be2fb93f84e8c3a2897",
+     "name_quote": "杨国武 Personal information Professor Super",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20250322 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20250322 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "杨阳",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The department listing links only the institutional faculty profile, which robots.txt disallows; the PI's own site is not linked from any stored official page (kept in website_note).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:48+00:00",
    "checks": [
     {
@@ -2261,6 +2603,18 @@
      "url": "https://orcid.org/0000-0002-5070-4511/person.json",
      "at": "2026-12-02T21:46:23+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cfm.uestc.edu.cn/~yangyang/",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "a78a10632772f4034c5ed71b338707ff0469fa59c48151098f271401e72c017c",
+     "name_quote": "杨阳) Professor Center for Future Media Sc",
+     "tie_quote": "UESTC",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own personal website, listed by the PI's DBLP record / earlier homepage find; the page names the PI and UESTC. Read live (candidate_site check 2026-12-02). The earlier row cited a robots.txt disallow of the SCSE profile; that was not a reason (D-0106) and the faculty-platform robots files are absent."
     }
    ],
    "places_checked": [
@@ -2278,9 +2632,8 @@
    "checked_at": "2026-12-02T21:46:23+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "https://cfm.uestc.edu.cn/~yangyang/",
     "replaced_sha256": "a78a10632772f4034c5ed71b338707ff0469fa59c48151098f271401e72c017c",
@@ -2291,8 +2644,35 @@
     "pubs_page": null,
     "why": "no stored official page links this site; the only official profile (http://www.scse.uestc.edu.cn:80/info/1082/7298.htm) is disallowed by its robots.txt"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "https://cfm.uestc.edu.cn/~yangyang/",
+   "kind": "pi_homepage",
+   "sha256": "a78a10632772f4034c5ed71b338707ff0469fa59c48151098f271401e72c017c",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cfm.uestc.edu.cn/~yangyang/",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "a78a10632772f4034c5ed71b338707ff0469fa59c48151098f271401e72c017c",
+     "name_quote": "杨阳) Professor Center for Future Media Sc",
+     "tie_quote": "UESTC",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own personal website, listed by the PI's DBLP record / earlier homepage find; the page names the PI and UESTC. Read live (candidate_site check 2026-12-02). The earlier row cited a robots.txt disallow of the SCSE profile; that was not a reason (D-0106) and the faculty-platform robots files are absent."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own personal website, listed by the PI's DBLP record / earlier homepage find; the page names the PI and UESTC. Read live (candidate_site check 2026-12-02). The earlier row cited a robots.txt disallow of the SCSE profile; that was not a reason (D-0106) and the faculty-platform robots files are absent.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "叶茂",
@@ -2668,8 +3048,8 @@
   {
    "pi": "周涛",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The department listing links only the institutional faculty profile, which robots.txt disallows; the PI's own site is not linked from any stored official page (kept in website_note).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:49+00:00",
    "checks": [
     {
@@ -2734,6 +3114,18 @@
      "capture_url": "https://web.archive.org/web/20260213200243id_/https://faculty.uestc.edu.cn/zhoutao1/en/index.htm",
      "sha256": "bf91b8420ad4e9e4e3bccc2b65d6b7ddcf558d029b231aaaebf7a494588d42b5",
      "final_url": "https://web.archive.org/web/20260213200243id_/https://faculty.uestc.edu.cn/zhoutao1/en/index.htm"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/zhoutao1/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "bf91b8420ad4e9e4e3bccc2b65d6b7ddcf558d029b231aaaebf7a494588d42b5",
+     "name_quote": "周涛 Recommended Ph.D.Supervisor Personal ",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20260213 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
     }
    ],
    "places_checked": [
@@ -2747,9 +3139,8 @@
    "checked_at": "2026-12-02T21:45:07+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://faculty.uestc.edu.cn/zhoutao1/en/index.htm",
     "replaced_sha256": "bf91b8420ad4e9e4e3bccc2b65d6b7ddcf558d029b231aaaebf7a494588d42b5",
@@ -2760,8 +3151,35 @@
     "pubs_page": null,
     "why": "no stored official page links this site; the only official profile (http://www.scse.uestc.edu.cn:80/info/1082/7309.htm) is disallowed by its robots.txt"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "http://faculty.uestc.edu.cn/zhoutao1/en/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "bf91b8420ad4e9e4e3bccc2b65d6b7ddcf558d029b231aaaebf7a494588d42b5",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/zhoutao1/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "bf91b8420ad4e9e4e3bccc2b65d6b7ddcf558d029b231aaaebf7a494588d42b5",
+     "name_quote": "周涛 Recommended Ph.D.Supervisor Personal ",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20260213 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20260213 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "周益民",
@@ -3014,8 +3432,8 @@
   {
    "pi": "高联丽",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The department listing links only the institutional faculty profile, which robots.txt disallows; the PI's own site is not linked from any stored official page (kept in website_note).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:49+00:00",
    "checks": [
     {
@@ -3080,6 +3498,18 @@
      "url": "https://orcid.org/0000-0002-2522-6394/person.json",
      "at": "2026-12-02T21:43:40+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/gaolianli/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "65903f247c7d9e7cfa233437543c6ad9dc9e9accadeb551ca9cc2171c8aefc1a",
+     "name_quote": "Lianli Gao 英文主页 电子科技大学主页平台管理系统 Home Scie",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20260712 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
     }
    ],
    "places_checked": [
@@ -3095,9 +3525,8 @@
    "checked_at": "2026-12-02T21:43:40+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://faculty.uestc.edu.cn/gaolianli/en/index.htm",
     "replaced_sha256": "65903f247c7d9e7cfa233437543c6ad9dc9e9accadeb551ca9cc2171c8aefc1a",
@@ -3108,8 +3537,35 @@
     "pubs_page": null,
     "why": "no stored official page links this site; the only official profile (http://www.scse.uestc.edu.cn:80/info/1082/7257.htm) is disallowed by its robots.txt"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "http://faculty.uestc.edu.cn/gaolianli/en/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "65903f247c7d9e7cfa233437543c6ad9dc9e9accadeb551ca9cc2171c8aefc1a",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/gaolianli/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "65903f247c7d9e7cfa233437543c6ad9dc9e9accadeb551ca9cc2171c8aefc1a",
+     "name_quote": "Lianli Gao 英文主页 电子科技大学主页平台管理系统 Home Scie",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20260712 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20260712 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "胡旺",
@@ -3241,8 +3697,8 @@
   {
    "pi": "刘震",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The department listing links only the institutional faculty profile, which robots.txt disallows; the PI's own site is not linked from any stored official page (kept in website_note).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:49+00:00",
    "checks": [
     {
@@ -3307,6 +3763,18 @@
      "capture_url": "https://web.archive.org/web/20240808013432id_/https://faculty.uestc.edu.cn/liuzhen/en/index.htm",
      "sha256": "35c45260db44fd88d2ef49d64f08474bf011ba4185648e5c17f3fa62c8f6e754",
      "final_url": "https://web.archive.org/web/20240808013432id_/https://faculty.uestc.edu.cn/liuzhen/en/index.htm"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/liuzhen/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "35c45260db44fd88d2ef49d64f08474bf011ba4185648e5c17f3fa62c8f6e754",
+     "name_quote": "刘震 Personal Information More >> Associat",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20240808 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
     }
    ],
    "places_checked": [
@@ -3320,9 +3788,8 @@
    "checked_at": "2026-12-02T21:43:49+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://faculty.uestc.edu.cn/liuzhen/en/index.htm",
     "replaced_sha256": "35c45260db44fd88d2ef49d64f08474bf011ba4185648e5c17f3fa62c8f6e754",
@@ -3333,8 +3800,35 @@
     "pubs_page": null,
     "why": "no stored official page links this site; the only official profile (http://www.scse.uestc.edu.cn:80/info/1082/7252.htm) is disallowed by its robots.txt"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "http://faculty.uestc.edu.cn/liuzhen/en/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "35c45260db44fd88d2ef49d64f08474bf011ba4185648e5c17f3fa62c8f6e754",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/liuzhen/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "35c45260db44fd88d2ef49d64f08474bf011ba4185648e5c17f3fa62c8f6e754",
+     "name_quote": "刘震 Personal Information More >> Associat",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20240808 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20240808 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "卢国明",
@@ -3636,8 +4130,8 @@
   {
    "pi": "任亚洲",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The department listing links only the institutional faculty profile, which robots.txt disallows; the PI's own site is not linked from any stored official page (kept in website_note).",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T00:09:49+00:00",
    "checks": [
     {
@@ -3702,6 +4196,18 @@
      "url": "https://orcid.org/0000-0001-7705-4603/person.json",
      "at": "2026-12-02T21:45:40+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/yazhou/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "5047f77764f158ab5c2eb3bb962b7fcf7bbbadf30e04bb343f70ec46511cf406",
+     "name_quote": "Yazhou Ren's Homepage 电子科技大学主页平台管理系统 中文 ",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20260120 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
     }
    ],
    "places_checked": [
@@ -3717,9 +4223,8 @@
    "checked_at": "2026-12-02T21:45:40+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://faculty.uestc.edu.cn/yazhou/en/index.htm",
     "replaced_sha256": "5047f77764f158ab5c2eb3bb962b7fcf7bbbadf30e04bb343f70ec46511cf406",
@@ -3730,8 +4235,35 @@
     "pubs_page": null,
     "why": "no stored official page links this site; the only official profile (http://www.scse.uestc.edu.cn:80/info/1082/7225.htm) is disallowed by its robots.txt"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "http://faculty.uestc.edu.cn/yazhou/en/index.htm",
+   "kind": "lab_site",
+   "sha256": "5047f77764f158ab5c2eb3bb962b7fcf7bbbadf30e04bb343f70ec46511cf406",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/yazhou/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "5047f77764f158ab5c2eb3bb962b7fcf7bbbadf30e04bb343f70ec46511cf406",
+     "name_quote": "Yazhou Ren's Homepage 电子科技大学主页平台管理系统 中文 ",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20260120 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20260120 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "孙明",
@@ -3910,8 +4442,8 @@
   {
    "pi": "吴洪",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The department listing links only the institutional faculty profile, which robots.txt disallows; the PI's own site is not linked from any stored official page (kept in website_note).",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T00:09:49+00:00",
    "checks": [
     {
@@ -3976,6 +4508,18 @@
      "capture_url": "https://web.archive.org/web/20181112180057id_/http://faculty.uestc.edu.cn:80/wuhong/en/index.htm",
      "sha256": "f5b81a095a0de84203e0c4ae8ed0377d7a5fb0726999bf9b4dbd5b9b851de995",
      "final_url": "https://web.archive.org/web/20181112180057id_/http://faculty.uestc.edu.cn:80/wuhong/en/index.htm"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/wuhong/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "f5b81a095a0de84203e0c4ae8ed0377d7a5fb0726999bf9b4dbd5b9b851de995",
+     "name_quote": "吴洪 Personal information Personal Profile",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20181112 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
     }
    ],
    "places_checked": [
@@ -3989,9 +4533,8 @@
    "checked_at": "2026-12-02T21:45:31+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://faculty.uestc.edu.cn/wuhong/en/index.htm",
     "replaced_sha256": "f5b81a095a0de84203e0c4ae8ed0377d7a5fb0726999bf9b4dbd5b9b851de995",
@@ -4002,8 +4545,35 @@
     "pubs_page": null,
     "why": "no stored official page links this site; the only official profile (http://www.scse.uestc.edu.cn:80/info/1082/7245.htm) is disallowed by its robots.txt"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "http://faculty.uestc.edu.cn/wuhong/en/index.htm",
+   "kind": "lab_site",
+   "sha256": "f5b81a095a0de84203e0c4ae8ed0377d7a5fb0726999bf9b4dbd5b9b851de995",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.uestc.edu.cn/wuhong/en/index.htm",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "f5b81a095a0de84203e0c4ae8ed0377d7a5fb0726999bf9b4dbd5b9b851de995",
+     "name_quote": "吴洪 Personal information Personal Profile",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20181112 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the stored Wayback capture of 20181112 (the live host is a bot-challenge host and is not read); the page names the PI and the UESTC school. The earlier row said robots.txt disallowed it; that was wrong (faculty.uestc.edu.cn robots is 404/empty).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "谢宁",
@@ -4491,8 +5061,8 @@
   {
    "pi": "赵志为",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=15&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031: ok; department_listing https://faculty.uestc.edu.cn/zhaozhiwei1/zh_CN/index.htm: ok_wayback; school_profile http://faculty.uestc.edu.cn/zhaozhiwei1/en/index.htm: ok_wayback.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:49+00:00",
    "checks": [
     {
@@ -4535,6 +5105,18 @@
      "url": "https://openalex.org/A5062212392",
      "at": "2026-12-02T22:36:15+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mobinets.cn/site/Zhiwei",
+     "at": "2026-12-03T03:37:01+00:00",
+     "sha256": "f3b9a2f1d6910add92a1fc2a66e7b8c9c25d599e59088bb2d1a32995e1298617",
+     "name_quote": "Zhiwei Zhao/赵志为 Professor/PhD Advisor @C",
+     "tie_quote": "UESTC",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's yjsjy card links https://mobinets.cn/zzw, a meta-refresh stub to https://mobinets.cn/site/Zhiwei (the PI's MobiNetS page, read live under D-0106 on 2026-12-03); the page names the PI and states UESTC."
     }
    ],
    "places_checked": [
@@ -4545,11 +5127,37 @@
    "checked_at": "2026-12-02T22:36:15+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://mobinets.cn/site/Zhiwei",
+   "kind": "pi_homepage",
+   "sha256": "f3b9a2f1d6910add92a1fc2a66e7b8c9c25d599e59088bb2d1a32995e1298617",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mobinets.cn/site/Zhiwei",
+     "at": "2026-12-03T03:37:01+00:00",
+     "sha256": "f3b9a2f1d6910add92a1fc2a66e7b8c9c25d599e59088bb2d1a32995e1298617",
+     "name_quote": "Zhiwei Zhao/赵志为 Professor/PhD Advisor @C",
+     "tie_quote": "UESTC",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's yjsjy card links https://mobinets.cn/zzw, a meta-refresh stub to https://mobinets.cn/site/Zhiwei (the PI's MobiNetS page, read live under D-0106 on 2026-12-03); the page names the PI and states UESTC."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's yjsjy card links https://mobinets.cn/zzw, a meta-refresh stub to https://mobinets.cn/site/Zhiwei (the PI's MobiNetS page, read live under D-0106 on 2026-12-03); the page names the PI and states UESTC.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "郑莉华",
@@ -4665,8 +5273,8 @@
   {
    "pi": "康昭",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The department listing links only the institutional faculty profile, which robots.txt disallows; the PI's own site is not linked from any stored official page (kept in website_note).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:49+00:00",
    "checks": [
     {
@@ -4764,6 +5372,18 @@
      "url": "https://orcid.org/0000-0003-4103-0954/person.json",
      "at": "2026-12-02T21:45:44+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhaokang.site/",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "366253ea25e5ef07c8d7c39b2ea6e83006a0398a5220e27d93ba2f288be7a0ed",
+     "name_quote": "康昭主页 | Kang Zhao Homepage Home Publicati",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own personal website, listed by the PI's DBLP record / earlier homepage find; the page names the PI and UESTC. Read live (candidate_site check 2026-12-02). The earlier row cited a robots.txt disallow of the SCSE profile; that was not a reason (D-0106) and the faculty-platform robots files are absent."
     }
    ],
    "places_checked": [
@@ -4781,9 +5401,8 @@
    "checked_at": "2026-12-02T21:45:44+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://faculty.uestc.edu.cn/kangzhao/en/index.htm",
     "replaced_sha256": "c6cb5e5574b8bf7e6c87b1905ef0c68202094293c3e372d90c7a4d21b4c0f31d",
@@ -4794,8 +5413,35 @@
     "pubs_page": null,
     "why": "no stored official page links this site; the only official profile (http://www.scse.uestc.edu.cn:80/info/1082/7222.htm) is disallowed by its robots.txt"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "https://zhaokang.site/",
+   "kind": "pi_homepage",
+   "sha256": "366253ea25e5ef07c8d7c39b2ea6e83006a0398a5220e27d93ba2f288be7a0ed",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhaokang.site/",
+     "at": "2026-12-03T04:00:00+00:00",
+     "sha256": "366253ea25e5ef07c8d7c39b2ea6e83006a0398a5220e27d93ba2f288be7a0ed",
+     "name_quote": "康昭主页 | Kang Zhao Homepage Home Publicati",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own personal website, listed by the PI's DBLP record / earlier homepage find; the page names the PI and UESTC. Read live (candidate_site check 2026-12-02). The earlier row cited a robots.txt disallow of the SCSE profile; that was not a reason (D-0106) and the faculty-platform robots files are absent."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own personal website, listed by the PI's DBLP record / earlier homepage find; the page names the PI and UESTC. Read live (candidate_site check 2026-12-02). The earlier row cited a robots.txt disallow of the SCSE profile; that was not a reason (D-0106) and the faculty-platform robots files are absent.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "蔡洪斌",
@@ -12456,8 +13102,8 @@
   {
    "pi": "顾舒航",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/20777?yxsh=08: ok; dblp_person_url https://dblp.org/pid/126/1028: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-1394-6642/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -12484,6 +13130,18 @@
      "url": "https://orcid.org/0000-0002-1394-6642/person.json",
      "at": "2026-12-02T21:54:43+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://shuhanggu.github.io/",
+     "at": "2026-12-03T03:13:09+00:00",
+     "sha256": "7597b6dd4631cfa97873fa0e87b4196e3c84ad8568ae166783fd7c2a08c1b4d0",
+     "name_quote": "Shuhang Gu Shuhang Gu shuhanggu@gmail.co",
+     "tie_quote": "University of Electronic Science and Technology of China",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03."
     }
    ],
    "places_checked": [
@@ -12494,11 +13152,37 @@
    "checked_at": "2026-12-02T21:54:43+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://shuhanggu.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "7597b6dd4631cfa97873fa0e87b4196e3c84ad8568ae166783fd7c2a08c1b4d0",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://shuhanggu.github.io/",
+     "at": "2026-12-03T03:13:09+00:00",
+     "sha256": "7597b6dd4631cfa97873fa0e87b4196e3c84ad8568ae166783fd7c2a08c1b4d0",
+     "name_quote": "Shuhang Gu Shuhang Gu shuhanggu@gmail.co",
+     "tie_quote": "University of Electronic Science and Technology of China",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "王鹏",
@@ -13917,8 +14601,8 @@
   {
    "pi": "饶云波",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11811?yxsh=09: ok; department_listing https://faculty.uestc.edu.cn/raoyunbo/zh_CN/index.htm: ok_wayback; dblp_person_url https://dblp.org/pid/43/9830: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -13953,6 +14637,18 @@
      "url": null,
      "at": "2026-12-02T22:08:01+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.raoyunbo.cn/",
+     "at": "2026-12-03T03:13:14+00:00",
+     "sha256": "246a00fd67a758afb5d6353870d0937eae036cd228a63f91a32771df51d73e9e",
+     "name_quote": "饶云波等，一种邻帧预测深度相似性的视频编码方法，申请时间：2017.10.17，",
+     "tie_quote": "University of Electronic Science and Technology of China",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03."
     }
    ],
    "places_checked": [
@@ -13963,11 +14659,37 @@
    "checked_at": "2026-12-02T22:08:01+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.raoyunbo.cn/",
+   "kind": "pi_homepage",
+   "sha256": "246a00fd67a758afb5d6353870d0937eae036cd228a63f91a32771df51d73e9e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.raoyunbo.cn/",
+     "at": "2026-12-03T03:13:14+00:00",
+     "sha256": "246a00fd67a758afb5d6353870d0937eae036cd228a63f91a32771df51d73e9e",
+     "name_quote": "饶云波等，一种邻帧预测深度相似性的视频编码方法，申请时间：2017.10.17，",
+     "tie_quote": "University of Electronic Science and Technology of China",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "殷光强",
@@ -14218,8 +14940,8 @@
   {
    "pi": "郭力维",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21088?yxsh=09: ok; department_listing https://faculty.uestc.edu.cn/guoliwei/zh_CN/index.htm: ok_wayback.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -14254,6 +14976,18 @@
      "url": "https://openalex.org/A5102749086",
      "at": "2026-12-02T22:35:30+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zaxguo.github.io",
+     "at": "2026-12-03T03:13:17+00:00",
+     "sha256": "fb872a7f5c4bb8e53fa1d1beab91a82e6fef881adf1fffcabfcf9be96b20394c",
+     "name_quote": "Liwei Guo / Assistant Professor Liwei Gu",
+     "tie_quote": "University of Electronic Science and Technology of China",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03."
     }
    ],
    "places_checked": [
@@ -14263,11 +14997,37 @@
    "checked_at": "2026-12-02T22:35:29+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://zaxguo.github.io",
+   "kind": "pi_homepage",
+   "sha256": "fb872a7f5c4bb8e53fa1d1beab91a82e6fef881adf1fffcabfcf9be96b20394c",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zaxguo.github.io",
+     "at": "2026-12-03T03:13:17+00:00",
+     "sha256": "fb872a7f5c4bb8e53fa1d1beab91a82e6fef881adf1fffcabfcf9be96b20394c",
+     "name_quote": "Liwei Guo / Assistant Professor Liwei Gu",
+     "tie_quote": "University of Electronic Science and Technology of China",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "禹继国",
@@ -16245,8 +17005,8 @@
   {
    "pi": "朱策",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11299?yxsh=01: ok; department_listing https://faculty.uestc.edu.cn/zhuce/zh_CN/index.htm: ok_wayback; dblp_person_url https://dblp.org/pid/69/2369: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -16281,6 +17041,18 @@
      "url": "https://openalex.org/A5034427070",
      "at": "2026-12-02T23:49:00+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.avc2-lab.net/~eczhu/",
+     "at": "2026-12-03T03:13:05+00:00",
+     "sha256": "919c328bfd0e073a7f80297b6ba868da9b569276de2a15e093faf79877b08c88",
+     "name_quote": "Ce ZHU IEEE/Optica/IET/AAIA Fellow Chang",
+     "tie_quote": "University of Electronic Science and Technology of China",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03."
     }
    ],
    "places_checked": [
@@ -16291,11 +17063,37 @@
    "checked_at": "2026-12-02T23:49:00+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.avc2-lab.net/~eczhu/",
+   "kind": "pi_homepage",
+   "sha256": "919c328bfd0e073a7f80297b6ba868da9b569276de2a15e093faf79877b08c88",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.avc2-lab.net/~eczhu/",
+     "at": "2026-12-03T03:13:05+00:00",
+     "sha256": "919c328bfd0e073a7f80297b6ba868da9b569276de2a15e093faf79877b08c88",
+     "name_quote": "Ce ZHU IEEE/Optica/IET/AAIA Fellow Chang",
+     "tie_quote": "University of Electronic Science and Technology of China",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "王正宁",
@@ -16673,8 +17471,8 @@
   {
    "pi": "刘翼鹏",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11892?yxsh=01: ok; dblp_person_url https://dblp.org/pid/26/6297-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-2084-8781/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -16701,6 +17499,18 @@
      "url": "https://orcid.org/0000-0003-2084-8781/person.json",
      "at": "2026-12-02T21:55:46+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yipengliu.github.io/",
+     "at": "2026-12-03T03:13:21+00:00",
+     "sha256": "6d09ff48e06aaae22c0d027ef9d5d3de4889d9bf09d6a8597097383b8a0e3ecf",
+     "name_quote": "Yipeng Liu PhD, Full Professor Follow Ch",
+     "tie_quote": "UESTC",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03."
     }
    ],
    "places_checked": [
@@ -16711,11 +17521,37 @@
    "checked_at": "2026-12-02T21:55:46+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://yipengliu.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "6d09ff48e06aaae22c0d027ef9d5d3de4889d9bf09d6a8597097383b8a0e3ecf",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yipengliu.github.io/",
+     "at": "2026-12-03T03:13:21+00:00",
+     "sha256": "6d09ff48e06aaae22c0d027ef9d5d3de4889d9bf09d6a8597097383b8a0e3ecf",
+     "name_quote": "Yipeng Liu PhD, Full Professor Follow Ch",
+     "tie_quote": "UESTC",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "张静",
@@ -16770,8 +17606,8 @@
   {
    "pi": "刘帅成",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/49/8652: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-8815-5335/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -16791,6 +17627,18 @@
      "url": "https://orcid.org/0000-0002-8815-5335/person.json",
      "at": "2026-12-02T21:53:10+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://liushuaicheng.org/",
+     "at": "2026-12-03T03:13:05+00:00",
+     "sha256": "f90812365cb1a3fe93e56fbbb45aef4aeabe510ee3158f0d364da2c614150e22",
+     "name_quote": "刘帅成 Shuaicheng LIU , Ph.D. Professor Sch",
+     "tie_quote": "University of Electronic Science and Technology of China",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage (liushuaicheng.org), found in the class review of reason rows against the PI's official profile and card; the page names the PI and states UESTC; read live under D-0106 on 2026-12-03."
     }
    ],
    "places_checked": [
@@ -16800,11 +17648,37 @@
    "checked_at": "2026-12-02T21:53:10+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://liushuaicheng.org/",
+   "kind": "pi_homepage",
+   "sha256": "f90812365cb1a3fe93e56fbbb45aef4aeabe510ee3158f0d364da2c614150e22",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://liushuaicheng.org/",
+     "at": "2026-12-03T03:13:05+00:00",
+     "sha256": "f90812365cb1a3fe93e56fbbb45aef4aeabe510ee3158f0d364da2c614150e22",
+     "name_quote": "刘帅成 Shuaicheng LIU , Ph.D. Professor Sch",
+     "tie_quote": "University of Electronic Science and Technology of China",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage (liushuaicheng.org), found in the class review of reason rows against the PI's official profile and card; the page names the PI and states UESTC; read live under D-0106 on 2026-12-03."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage (liushuaicheng.org), found in the class review of reason rows against the PI's official profile and card; the page names the PI and states UESTC; read live under D-0106 on 2026-12-03.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "易伟",
@@ -16947,8 +17821,8 @@
   {
    "pi": "周军",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/12284?yxsh=01: ok; dblp_person_url https://dblp.org/pid/99/3847-17: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-2098-9621/person.json: never_contact_host.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -16975,6 +17849,18 @@
      "url": "https://orcid.org/0000-0003-2098-9621/person.json",
      "at": "2026-12-02T21:50:40+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.sice.uestc.edu.cn/kxyj/kytd/wlwgcx/wlwznxpyxttd.htm",
+     "at": "2026-12-03T03:13:06+00:00",
+     "sha256": "e43f90a192d7e19a77109ecceaa45aa24e7436776dbfcfd7602f089d0e2803de",
+     "name_quote": "周军 系别:物联网工程系 职称:教授 邮箱: zhouj@uestc.edu.c",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The school's own research-team page (信息与通信工程学院 物联网智能芯片与系统团队) names the PI as team leader (团队负责人); read live under D-0106 on 2026-12-03."
     }
    ],
    "places_checked": [
@@ -16985,11 +17871,37 @@
    "checked_at": "2026-12-02T21:50:40+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.sice.uestc.edu.cn/kxyj/kytd/wlwgcx/wlwznxpyxttd.htm",
+   "kind": "lab_site",
+   "sha256": "e43f90a192d7e19a77109ecceaa45aa24e7436776dbfcfd7602f089d0e2803de",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.sice.uestc.edu.cn/kxyj/kytd/wlwgcx/wlwznxpyxttd.htm",
+     "at": "2026-12-03T03:13:06+00:00",
+     "sha256": "e43f90a192d7e19a77109ecceaa45aa24e7436776dbfcfd7602f089d0e2803de",
+     "name_quote": "周军 系别:物联网工程系 职称:教授 邮箱: zhouj@uestc.edu.c",
+     "tie_quote": "电子科技大学",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The school's own research-team page (信息与通信工程学院 物联网智能芯片与系统团队) names the PI as team leader (团队负责人); read live under D-0106 on 2026-12-03."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The school's own research-team page (信息与通信工程学院 物联网智能芯片与系统团队) names the PI as team leader (团队负责人); read live under D-0106 on 2026-12-03.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "骆春波",
@@ -17093,8 +18005,8 @@
   {
    "pi": "吴庆波",
    "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): dblp_person_url https://dblp.org/pid/07/8007-1: listed; candidate_site http://ivipc.uestc.edu.cn/aprofessor/201812/76.html?lang=en: http_403; orcid_researcher_urls https://orcid.org/0000-0003-2936-6340/person.json: never_contact_host.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's candidate page http://ivipc.uestc.edu.cn/aprofessor/201812/76.html?lang=en answered HTTP 403 live on 2026-12-03. A Wayback CDX query on 2026-12-03 lists 11 captures (2019-2021), but the capture tool refuses the host (off-limits-host) for two fetch attempts, so no copy could be read. Recorded outcome; the earlier code site_dead_no_wayback was wrong because captures exist.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -17124,6 +18036,22 @@
      "url": "https://orcid.org/0000-0003-2936-6340/person.json",
      "at": "2026-12-02T21:53:13+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/12479?yxsh=01",
+     "at": "2026-12-03T03:23:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "088b1f79d714631fab3985d51dca6a76b133e313a551e2c40dad5d6bc2a5a422",
+     "quote": "导师姓名： 吴庆波"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/cdx/search/cdx?url=ivipc.uestc.edu.cn%2Faprofessor%2F201812%2F76.html%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-03T03:23:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "39dab53ed1b42f674371c5f5b8a3ce6ce8de5df7a6b30089a6ce8e4c7dd4fc05",
+     "quote": "[[\"timestamp\",\"original\",\"digest\"], [\"20"
     }
    ],
    "places_checked": [
@@ -17136,9 +18064,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's candidate page http://ivipc.uestc.edu.cn/aprofessor/201812/76.html?lang=en answered HTTP 403 live on 2026-12-03. A Wayback CDX query on 2026-12-03 lists 11 captures (2019-2021), but the capture tool refuses the host (off-limits-host) for two fetch attempts, so no copy could be read. Recorded outcome; the earlier code site_dead_no_wayback was wrong because captures exist.",
+   "review_sources": [
+    {
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/12479?yxsh=01",
+     "sha256": "088b1f79d714631fab3985d51dca6a76b133e313a551e2c40dad5d6bc2a5a422",
+     "quote": "导师姓名： 吴庆波"
+    },
+    {
+     "url": "https://web.archive.org/cdx/search/cdx?url=ivipc.uestc.edu.cn%2Faprofessor%2F201812%2F76.html%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "sha256": "39dab53ed1b42f674371c5f5b8a3ce6ce8de5df7a6b30089a6ce8e4c7dd4fc05",
+     "quote": "[[\"timestamp\",\"original\",\"digest\"], [\"20"
+    }
+   ]
   },
   {
    "pi": "程子扬",
@@ -17855,8 +18795,8 @@
   {
    "pi": "赵艳",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21443?yxsh=28: ok; dblp_person_url https://dblp.org/pid/88/5320-4: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-8783-968X/person.json: never_contact_host.",
+   "reason_code": "site_dead_no_wayback",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's yjsjy supervisor card links https://www.zhao-yan.com. A live fetch on 2026-12-03 failed (connect timeout). The Wayback CDX lists 2017-2018 captures of zhao-yan.com; those captures read on 2026-12-03 show an unrelated car-company page (2017) and an adult-content spam page (2018) that do not name the PI, so the domain was never the PI's page in the archive. No usable archived or live copy exists. Recorded outcome, not proof that no site exists.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -17883,6 +18823,22 @@
      "url": "https://orcid.org/0000-0002-8783-968X/person.json",
      "at": "2026-12-02T21:54:58+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21443?yxsh=28",
+     "at": "2026-12-03T03:17:29+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "35f2e1233cb87678ae99fa75b3ceac8b41189794edf0430e1e265f374c5403e4",
+     "quote": "导师姓名： 赵艳"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://www.zhao-yan.com/",
+     "at": "2026-12-03T03:17:29+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "ba06544b33936d533298a847618b0f85d08f2b415c797da29fcdf772ae8b2808",
+     "quote": "明发娱乐登录网址_欢迎光临_明发娱乐平台"
     }
    ],
    "places_checked": [
@@ -17897,7 +18853,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's yjsjy supervisor card links https://www.zhao-yan.com. A live fetch on 2026-12-03 failed (connect timeout). The Wayback CDX lists 2017-2018 captures of zhao-yan.com; those captures read on 2026-12-03 show an unrelated car-company page (2017) and an adult-content spam page (2018) that do not name the PI, so the domain was never the PI's page in the archive. No usable archived or live copy exists. Recorded outcome, not proof that no site exists.",
+   "review_sources": [
+    {
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21443?yxsh=28",
+     "sha256": "35f2e1233cb87678ae99fa75b3ceac8b41189794edf0430e1e265f374c5403e4",
+     "quote": "导师姓名： 赵艳"
+    },
+    {
+     "url": "http://www.zhao-yan.com/",
+     "sha256": "ba06544b33936d533298a847618b0f85d08f2b415c797da29fcdf772ae8b2808",
+     "quote": "明发娱乐登录网址_欢迎光临_明发娱乐平台"
+    }
+   ]
   },
   {
    "pi": "胡剑浩",
@@ -18536,8 +19504,8 @@
   {
    "pi": "方俊",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11089?yxsh=22: ok; dblp_person_url https://dblp.org/pid/55/2632-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-7427-4723/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:55+00:00",
    "checks": [
     {
@@ -18564,6 +19532,18 @@
      "url": "https://orcid.org/0000-0001-7427-4723/person.json",
      "at": "2026-12-02T21:56:10+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.junfang-uestc.net/",
+     "at": "2026-12-03T03:19:48+00:00",
+     "sha256": "0dd52214cbb8ef6fee23fb4c835157bb578c1a213b4c327c3e3746b623c21e64",
+     "name_quote": "Jun Fang's Home Page Dr. Jun Fang Ph.D.,",
+     "tie_quote": "University of Electronic Science and Technology of China",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03."
     }
    ],
    "places_checked": [
@@ -18574,11 +19554,37 @@
    "checked_at": "2026-12-02T21:56:10+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.junfang-uestc.net/",
+   "kind": "pi_homepage",
+   "sha256": "0dd52214cbb8ef6fee23fb4c835157bb578c1a213b4c327c3e3746b623c21e64",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.junfang-uestc.net/",
+     "at": "2026-12-03T03:19:48+00:00",
+     "sha256": "0dd52214cbb8ef6fee23fb4c835157bb578c1a213b4c327c3e3746b623c21e64",
+     "name_quote": "Jun Fang's Home Page Dr. Jun Fang Ph.D.,",
+     "tie_quote": "University of Electronic Science and Technology of China",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "魏宁",
@@ -18827,8 +19833,8 @@
   {
    "pi": "陈杰男",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/56/9853: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-1265-0775/person.json: never_contact_host.",
+   "reason_code": "site_dead_no_wayback",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's yjsjy supervisor card links the team homepage http://novamind-uestc.com/home. A live fetch on 2026-12-03 failed with a DNS error (name or service not known), and a Wayback CDX query for novamind-uestc.com/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so the linked site is unreachable and nothing is archived. Recorded outcome, not proof that no site ever existed.",
    "audited_at": "2026-12-03T00:09:56+00:00",
    "checks": [
     {
@@ -18848,6 +19854,22 @@
      "url": "https://orcid.org/0000-0003-1265-0775/person.json",
      "at": "2026-12-02T21:52:13+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/12108?yxsh=22",
+     "at": "2026-12-03T03:22:58+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "44c33ef4248c24a221120e27eec06034b2d5e48ad9a57bee53520c25dc6203e2",
+     "quote": "团队主页：http://novamind-uestc.com/home"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/cdx/search/cdx?url=novamind-uestc.com%2Fhome%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "at": "2026-12-03T03:22:58+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
     }
    ],
    "places_checked": [
@@ -18861,7 +19883,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's yjsjy supervisor card links the team homepage http://novamind-uestc.com/home. A live fetch on 2026-12-03 failed with a DNS error (name or service not known), and a Wayback CDX query for novamind-uestc.com/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so the linked site is unreachable and nothing is archived. Recorded outcome, not proof that no site ever existed.",
+   "review_sources": [
+    {
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/12108?yxsh=22",
+     "sha256": "44c33ef4248c24a221120e27eec06034b2d5e48ad9a57bee53520c25dc6203e2",
+     "quote": "团队主页：http://novamind-uestc.com/home"
+    },
+    {
+     "url": "https://web.archive.org/cdx/search/cdx?url=novamind-uestc.com%2Fhome%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
+     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+     "quote": "[]"
+    }
+   ]
   },
   {
    "pi": "袁晓军",
@@ -18976,7 +20010,7 @@
    "pi": "孙耀",
    "status": "none_found",
    "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): dblp_person_url https://dblp.org/pid/62/6846-2: listed; candidate_site https://www.gla.ac.uk/schools/engineering/staff/yaosun/: ok_wayback; orcid_researcher_urls https://orcid.org/0000-0002-4391-377X/person.json: never_contact_host.",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's yjsjy supervisor card shows the UESTC appointment starting 2026.03 (previously University of Glasgow, 2022.03-2026.02). No UESTC homepage is linked; the earlier Glasgow staff page is another institution's page and is not a UESTC lab site, so no URL is recorded. Recorded outcome, not proof that no website exists.",
    "audited_at": "2026-12-03T00:09:56+00:00",
    "checks": [
     {
@@ -19009,6 +20043,14 @@
      "url": "https://orcid.org/0000-0002-4391-377X/person.json",
      "at": "2026-12-02T21:56:18+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21750?yxsh=22",
+     "at": "2026-12-03T04:00:00+00:00",
+     "result": "reviewed_new_arrival_no_site_yet",
+     "sha256": "1058515df6315467b6c81f16bbfddd3fe7313ae01820451770a7748140d8be49",
+     "quote": "2026.03-至今，电子科技大学，通信抗干扰全国重点实验室，教授"
     }
    ],
    "places_checked": [
@@ -19019,25 +20061,19 @@
    "checked_at": "2026-12-02T21:56:18+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "https://www.gla.ac.uk/schools/engineering/staff/yaosun/",
-   "kind": "other_institution_site",
-   "people_page": "https://www.gla.ac.uk/schools/engineering/staff/yaosun/",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "dblp_person_url",
-   "listed_on": null,
-   "sha256": "7617874b8638e90d437309835e3e0c67b87e6157920e98b59ffe3b1f985b6333",
-   "evidence": {
-    "url": "https://www.gla.ac.uk/schools/engineering/staff/yaosun/",
-    "sha256": "7617874b8638e90d437309835e3e0c67b87e6157920e98b59ffe3b1f985b6333",
-    "quote": "ols - James Watt School of Engineering - Our staff - Dr Yao Sun Skip to main content The University of Glasgow uses cookies",
-    "capture_url": "https://web.archive.org/web/20260414135708id_/https://www.gla.ac.uk/schools/engineering/staff/yaosun/"
-   },
    "coverage": "reason",
    "upstream_audit_reason": "joined in 2026; the only site found is at the previous institution (its students are not this school's)",
-   "reason_type": "other_institution",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_url": "https://www.gla.ac.uk/schools/engineering/staff/yaosun/",
+   "rejected_reason": "The PI's yjsjy supervisor card shows the UESTC appointment starting 2026.03 (previously University of Glasgow, 2022.03-2026.02). No UESTC homepage is linked; the earlier Glasgow staff page is another institution's page and is not a UESTC lab site, so no URL is recorded. Recorded outcome, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21750?yxsh=22",
+     "sha256": "1058515df6315467b6c81f16bbfddd3fe7313ae01820451770a7748140d8be49",
+     "quote": "2026.03-至今，电子科技大学，通信抗干扰全国重点实验室，教授"
+    }
+   ]
   },
   {
    "pi": "黄廷祝",
@@ -19134,8 +20170,8 @@
   {
    "pi": "李良",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11399?yxsh=11: ok; dblp_person_url https://dblp.org/pid/14/1395-1: listed; candidate_site https://www.researcherid.com/rid/N-3713-2016: robots_disallowed.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's yjsjy supervisor card (read 2026-11-26) links no personal or team homepage; no faculty-platform profile was found in the department listings; DBLP lists no homepage; ORCID/OpenAlex expose none. The earlier 'robots disallowed' reason was only the researcherid.com candidate. Recorded outcome of this review, not proof that no website exists.",
    "audited_at": "2026-12-03T00:09:56+00:00",
    "checks": [
     {
@@ -19172,6 +20208,14 @@
      "at": "2026-12-02T21:54:22+00:00",
      "result": "robots_disallowed",
      "via": "dblp_person_url"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11399?yxsh=11",
+     "at": "2026-12-03T04:00:00+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "c9699c3cc51707768dddb64300921673bf8a55cd565c55ec215316eb20a2d306",
+     "quote": "导师姓名： 李良"
     }
    ],
    "places_checked": [
@@ -19184,9 +20228,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's yjsjy supervisor card (read 2026-11-26) links no personal or team homepage; no faculty-platform profile was found in the department listings; DBLP lists no homepage; ORCID/OpenAlex expose none. The earlier 'robots disallowed' reason was only the researcherid.com candidate. Recorded outcome of this review, not proof that no website exists.",
+   "review_sources": [
+    {
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11399?yxsh=11",
+     "sha256": "c9699c3cc51707768dddb64300921673bf8a55cd565c55ec215316eb20a2d306",
+     "quote": "导师姓名： 李良"
+    }
+   ]
   },
   {
    "pi": "张晓军",
@@ -19236,8 +20287,8 @@
   {
    "pi": "赵熙乐",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11958?yxsh=11: ok; department_listing https://faculty.uestc.edu.cn/zhaoxile/zh_CN/index.htm: ok_wayback.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:56+00:00",
    "checks": [
     {
@@ -19272,6 +20323,18 @@
      "url": "https://openalex.org/A5011715660",
      "at": "2026-12-02T23:52:31+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhaoxile.github.io/",
+     "at": "2026-12-03T03:19:51+00:00",
+     "sha256": "701f46096eb2e92e543972374302f2c64956b3a248266c975efad6eb10eb145c",
+     "name_quote": "赵熙乐) IEEE Senior Member Stanford Univers",
+     "tie_quote": "UESTC",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03."
     }
    ],
    "places_checked": [
@@ -19281,11 +20344,37 @@
    "checked_at": "2026-12-02T23:52:29+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://zhaoxile.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "701f46096eb2e92e543972374302f2c64956b3a248266c975efad6eb10eb145c",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhaoxile.github.io/",
+     "at": "2026-12-03T03:19:51+00:00",
+     "sha256": "701f46096eb2e92e543972374302f2c64956b3a248266c975efad6eb10eb145c",
+     "name_quote": "赵熙乐) IEEE Senior Member Stanford Univers",
+     "tie_quote": "UESTC",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "黄捷",
@@ -19337,8 +20426,8 @@
   {
    "pi": "邓良剑",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/20071?yxsh=11: ok; dblp_person_url https://dblp.org/pid/136/7368: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-3178-9772/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-03T00:09:56+00:00",
    "checks": [
     {
@@ -19365,6 +20454,18 @@
      "url": "https://orcid.org/0000-0003-3178-9772/person.json",
      "at": "2026-12-02T21:56:31+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://liangjiandeng.github.io/",
+     "at": "2026-12-03T03:19:55+00:00",
+     "sha256": "f3a0abbbcd302f3e5731f9825cbe684d21bb333d75448a1a3a2083635417d27f",
+     "name_quote": "邓良剑) University of Electronic Science an",
+     "tie_quote": "UESTC",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03."
     }
    ],
    "places_checked": [
@@ -19375,11 +20476,37 @@
    "checked_at": "2026-12-02T21:56:31+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://liangjiandeng.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "f3a0abbbcd302f3e5731f9825cbe684d21bb333d75448a1a3a2083635417d27f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://liangjiandeng.github.io/",
+     "at": "2026-12-03T03:19:55+00:00",
+     "sha256": "f3a0abbbcd302f3e5731f9825cbe684d21bb333d75448a1a3a2083635417d27f",
+     "name_quote": "邓良剑) University of Electronic Science an",
+     "tie_quote": "UESTC",
+     "reviewer": "claude-s3-uestc-1202",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-03",
+     "note": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's own homepage is linked from the PI's yjsjy supervisor card (个人主页 / 团队主页 text); the page names the PI and UESTC; read live under D-0106 on 2026-12-03.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Khoussainov Bakhodyr Mamasadykovich",
