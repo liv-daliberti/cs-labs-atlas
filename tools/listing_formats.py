@@ -4438,6 +4438,11 @@ def tum_math_cards(h):
     return out
 
 
+def tum_math_any(h):
+    """Mathematics slot across the 2019-2023 card pages and the CIT-template department page afterwards."""
+    return tum_math_cards(h) or tum_cit_memberlist(h)
+
+
 def tum_infk_professors_any(h):
     """One slot spans three Informatics site eras (the plan reads the first era's format for the whole slot): the 2016-2017 captions, else the 2018-2023 h2 cards."""
     return tum_infk_caption_2016(h) or tum_infk_people_2018(h)
@@ -4448,5 +4453,5 @@ def tum_infk_emeriti_any(h):
     return tum_infk_caption_2016(h) or tum_infk_figure_captions(h)
 
 
-for _n, _f in (('tum_infk_caption_2016', tum_infk_caption_2016), ('tum_infk_people_2018', tum_infk_people_2018), ('tum_cit_memberlist', tum_cit_memberlist), ('tum_infk_figure_captions', tum_infk_figure_captions), ('tum_infk_professors_any', tum_infk_professors_any), ('tum_math_cards', tum_math_cards), ('tum_infk_emeriti_any', tum_infk_emeriti_any)):
+for _n, _f in (('tum_infk_caption_2016', tum_infk_caption_2016), ('tum_infk_people_2018', tum_infk_people_2018), ('tum_cit_memberlist', tum_cit_memberlist), ('tum_infk_figure_captions', tum_infk_figure_captions), ('tum_infk_professors_any', tum_infk_professors_any), ('tum_math_cards', tum_math_cards), ('tum_math_any', tum_math_any), ('tum_infk_emeriti_any', tum_infk_emeriti_any)):
     FORMATS[_n] = (_f, re.compile(r'(?!)'))
