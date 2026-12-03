@@ -44,12 +44,12 @@ NTU’s 2023–2025 appointment years remain unproven. At that November 26 check
 
 ## December 3 onboarding cohort
 
-The progress table also tracks the 21 D-0099 schools in `onboarding-snapshot.json`. These rows are unranked and retain exact stage 0/1 gate results, code pins and roster-year gaps. Their PI counts, student/paper coverage and copies remain unmeasured until later-stage native packages exist; roster entries are not PI admissions. The original 40 measured rows retain their own source snapshots and ranking recipe.
+The progress table also tracks the 21 D-0099 schools in `onboarding-snapshot.json`. The updater retains exact gate results, code pins and roster-year gaps, and can recount available native packages with the same coverage definitions and score weights as the original 40. Native schools join the ranking; scores stay provisional while census review or a stable native build receipt is missing. Schools without a usable native package retain unknown scientific denominators and receive provisional credit only for verified gates. Roster entries are not PI admissions. The original 40 measured rows retain their own source snapshots and ranking recipe.
 
 Refresh the tracked cohort with the same configured interpreter/import environment used by `refresh.py`:
 
 ```sh
-PYTHONPATH="$PWD/tools" CS_ATLAS_TOOLS="$PWD/tools" CS_ATLAS_SCHOOL_CONFIGS="$PWD/schools" "$CS_ATLAS_PY" reports/schools/easy-wins-20261126/refresh_onboarding.py
+PYTHONPATH="$PWD/tools" CS_ATLAS_TOOLS="$PWD/tools" CS_ATLAS_SCHOOL_CONFIGS="$PWD/schools" "$CS_ATLAS_PY" reports/schools/easy-wins-20261126/refresh_onboarding.py --native
 "$CS_ATLAS_PY" reports/schools/easy-wins-20261126/render.py
 ```
 

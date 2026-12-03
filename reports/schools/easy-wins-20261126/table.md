@@ -1,6 +1,6 @@
 # All-school progress refresh
 
-All 40 schools remeasured 2026-12-03T11:53:41-05:00 through 2026-12-03T12:03:55.948137-05:00. Final gate checks use `e873518c3d3915567cc5fcca95e9cd6d75ce6874`; individual measurement times and code pins are retained in snapshot-ranked.json. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-03T12:42:34.532573-05:00; their unranked rows follow the measured schools.
+All 40 schools remeasured 2026-12-03T11:53:41-05:00 through 2026-12-03T12:03:55.948137-05:00. Final gate checks use `e873518c3d3915567cc5fcca95e9cd6d75ce6874`; individual measurement times and code pins are retained in snapshot-ranked.json. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-03T14:46:33.484075-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
 
 | # | School | Score | PIs | PIs w/ students | PIs w/ papers | Lab homes & websites (PIs done) | Copies | Live | Gates passed | Gates failing (open items) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -44,27 +44,27 @@ All 40 schools remeasured 2026-12-03T11:53:41-05:00 through 2026-12-03T12:03:55.
 | 38 | SEU | 47.9 | 202 | 0.0% | 66.3% | 100% (202/202) | 26% | ✅ | 0–4, 8 | 5 (115), 6 (7), 7 (2), 9 (3) |
 | 39 | KAIST | 43.2 | 190 | 0.0% | 45.3% | 100% (190/190) | 42% | ✅ | 0–2, 4, 8 | 3 (1), 5 (209), 6 (7), 7 (2), 9 (4) |
 | 40 | HIT | 38.3 | 881 | 0.0% | 17.0% | 100% (881/881) | 28% | ✅ | 0–4, 8 | 5 (1,461), 6 (7), 7 (2), 9 (8) |
-| — | Nanjing | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | UW-Madison | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | Penn | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | SNU | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | MPG | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | Columbia | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | UCLA | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | Edinburgh | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | Waterloo | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | TUM | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | Technion | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | USC | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | UC Irvine | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | UMass Amherst | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | CAS | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | Tel Aviv | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | Stony Brook | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | Northwestern | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | UC Riverside | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | UVA | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
-| — | Rutgers | — | — | — | — | — | — | — | 0–1 | 2–9 not run |
+| 41 | MPG | 7.2* | 16 | 0.0% | 6.2% | 0% (0/16) | 0% | — | 0–1, 4 | 2 (298), 3 (18), 5 (32), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 42 | Columbia | 6.2* | 90 | 0.0% | 1.1% | 0% (0/90) | 0% | — | 0–1, 4 | 2 (1), 3 (100), 5 (180), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 43 | Edinburgh | 6.0* | 159 | 0.0% | 0.0% | 0% (0/159) | 0% | — | 0–1, 4 | 2 (1), 3 (161), 5 (319), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 44 | Northwestern | 6.0* | 73 | 0.0% | 0.0% | 0% (0/73) | 0% | — | 0–1, 4 | 2 (1), 3 (76), 5 (147), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 45 | Rutgers | 6.0* | 47 | 0.0% | 0.0% | 0% (0/47) | 0% | — | 0–1, 4 | 2 (1), 3 (49), 5 (95), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 46 | Stony Brook | 6.0* | 83 | 0.0% | 0.0% | 0% (0/83) | 0% | — | 0–1, 4 | 2 (1), 3 (85), 5 (167), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 47 | Technion | 6.0* | 74 | 0.0% | 0.0% | 0% (0/74) | 0% | — | 0–1, 4 | 2 (1), 3 (76), 5 (149), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 48 | UC Riverside | 6.0* | 66 | 0.0% | 0.0% | 0% (0/66) | 0% | — | 0–1, 4 | 2 (3), 3 (68), 5 (133), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 49 | UMass Amherst | 6.0* | 67 | 0.0% | 0.0% | 0% (0/67) | 0% | — | 0–1, 4 | 2 (221), 3 (69), 5 (135), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 50 | USC | 6.0* | 90 | 0.0% | 0.0% | 0% (0/90) | 0% | — | 0–1, 4 | 2 (1), 3 (92), 5 (181), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 51 | UVA | 6.0* | 30 | 0.0% | 0.0% | 0% (0/30) | 0% | — | 0–1, 4 | 2 (1), 3 (32), 5 (61), 6 (6), 7 (1), 8 (2), 9 (1) |
+| 52 | UCLA | 4.3* | 79 | 0.0% | 1.3% | 0% (0/79) | 0% | — | 0–1 | 2 (589), 3 (81), 4 (3), 5 (158), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 53 | TUM | 4.2* | 114 | 0.0% | 0.9% | 0% (0/114) | 0% | — | 0–1 | 2 (811), 3 (116), 4 (3), 5 (228), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 54 | Penn | 4.2* | 120 | 0.0% | 0.8% | 0% (0/120) | 0% | — | 0–1 | 2 (1), 3 (124), 4 (1), 5 (240), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 55 | UC Irvine | 4.0* | 221 | 0.0% | 0.0% | 0% (0/221) | 0% | — | 0–1 | 2 (1), 3 (223), 4 (4), 5 (443), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 56 | UW-Madison | 4.0* | 316 | 0.0% | 0.0% | 0% (0/316) | 0% | — | 0–1 | 2 (1), 3 (353), 4 (35), 5 (633), 6 (7), 7 (2), 8 (2), 9 (1) |
+| — | Nanjing | 4.0* | — | — | — | — | — | — | 0–1 | 2 (1); 3–9 not run |
+| — | SNU | 4.0* | — | — | — | — | — | — | 0–1 | 2 (1); 3–9 not run |
+| — | Waterloo | 4.0* | — | — | — | — | — | — | 0–1 | 2 (677); 3–9 not run |
+| — | CAS | 4.0* | — | — | — | — | — | — | 0–1 | 2 (1); 3–9 not run |
+| — | Tel Aviv | 4.0* | — | — | — | — | — | — | 0–1 | 2 (1); 3–9 not run |
 
 Score = 30 × student share + 20 × paper share + 20 × resolved home/website share + 20 × resolved gate share + 10 × local-copy share. Shares are fractions from zero to one; gates are stages 0–9.
 
@@ -74,4 +74,4 @@ Copy counts use the native quality and identity checks for each current unique-p
 
 An asterisk marks a provisional score with an unreadable component; no completion credit is inferred from an unavailable measurement.
 
-Onboarding rows are unranked. A dash in their scientific coverage columns means unmeasured; roster observations are not admitted PI counts. Stages without a recorded evaluation remain not run; historical roster gaps remain open even when stage 1 passes. Exact gate results and source receipts are retained in onboarding-snapshot.json.
+Onboarding schools with native packages are measured and ranked using the same formula. Their scores remain provisional while census review or a stable native build receipt is missing; counts refer to the current admitted package and can change as the census is resolved. Remaining schools are unranked; their provisional scores credit only verified gates. A dash in scientific coverage means unmeasured; roster observations are not admitted PI counts. Stages without a recorded evaluation remain not run; historical roster gaps remain open even when stage 1 passes. Exact gate results and source receipts are retained in onboarding-snapshot.json.
