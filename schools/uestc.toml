@@ -12,6 +12,13 @@ openalex = ["I150229711"]
 openalex_related = []
 openalex_excluded = ["I4405281499", "I4405281183"]
 ror = "https://ror.org/04qr3zq92"
+# Stage 3 websites r3 2026-12-03 (UESTC-S3-1203): the UESTC IVIPC lab site (a PI's candidate lab page, 吴庆波). Live answered 403 on 2026-11-18, so it is read from
+# Wayback copies only (CDX lists 11 captures of /aprofessor/201812/76.html); no live read.
+[[hosts]]
+host = "ivipc.uestc.edu.cn"
+use = "wayback-only"
+purpose = "UESTC IVIPC lab site (Wu Qingbo's page); live host answers 403 to the project client (2026-11-18), read from Wayback captures only"
+probe = "https://ivipc.uestc.edu.cn/aprofessor/201812/76.html"
 ids_note = "Local OpenAlex institutions snapshot checked 2026-11-11: I150229711 names University of Electronic Science and Technology of China, CN, ROR 04qr3zq92. Its lineage child is the State Key Laboratory of Electronic Thin Films. Zhongshan Institute I4405281499 and Chengdu College I4405281183 are separately named institutions; exclusion from UESTC appointment inference was approved by owner 2026-11-11."
 [web]
 domains = ["uestc.edu.cn"]

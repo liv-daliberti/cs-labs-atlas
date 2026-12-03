@@ -54,18 +54,20 @@
   },
   {
    "person": "梁应敞",
-   "url": "https://www.researcherid.com/rid/G-1294-2014",
-   "decision": "absence",
-   "reason_code": "no_web_presence_found",
-   "reason": "The PI's only official profile on file is the graduate-school individual profile card (read 2026-12-02, stored capture sha256 413d04fac28b05d605a3619c44504a834df24c4f9c00f78a8030c8c71b918900): it carries no 个人主页/homepage field or link. DBLP and ORCID list no UESTC homepage; the ResearcherID address that discovery selected is an identifier registry page, not a website. Recorded outcome of this review, not proof that no website exists.",
+   "url": "http://faculty.uestc.edu.cn/liangyingchang/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "4c9d6acf51600896737a4aa1f2eb39c81097c0bae8456fe40b8891e3ce2b4fe6",
+   "name_quote": "梁应敞 中文主页 电子科技大学主页主页平台管理系统 首页 科学研究 科研项目 著",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
    "reviewer": "claude-s3-uestc-1202",
-   "reviewed_on": "2026-12-02",
-   "at": "2026-12-02T23:30:00+00:00",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
    "sources": [
     {
-     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11906?yxsh=22",
-     "sha256": "413d04fac28b05d605a3619c44504a834df24c4f9c00f78a8030c8c71b918900",
-     "quote": "导师姓名： 梁应敞 性 别： 男"
+     "url": "http://faculty.uestc.edu.cn/liangyingchang/zh_CN/index.htm",
+     "sha256": "4c9d6acf51600896737a4aa1f2eb39c81097c0bae8456fe40b8891e3ce2b4fe6",
+     "quote": "梁应敞 中文主页 电子科技大学主页主页平台管理系统 首页 科学研究 科研项目 著"
     }
    ]
   },
@@ -88,35 +90,44 @@
   },
   {
    "person": "Chao Xu",
-   "url": "http://chaoxuprime.com/",
-   "decision": "absence",
-   "reason_code": "no_web_presence_found",
-   "reason": "DBLP lists chaoxuprime.com for 'Chao Xu', but the captured page (sha256 f041ee37cdbaae58d6ac28d6a325a35c2d9ee1246850bba95930f5fef594f997) never names UESTC or any school tie and no official UESTC page links it, so it is not accepted as this PI's own site. The PI's official faculty-platform homepage is not retrievable (wayback-only host, no capture). Recorded outcome of this review.",
+   "url": "https://chaoxu.prof/",
+   "decision": "website_found",
+   "sha256": "e3ec6a16eac215abe4fa57c87c126ccceac39a67be4105313b9122ceb1699f0b",
+   "name_quote": "Chao Xu | 许超 chaoxu.prof Publications Wr",
+   "tie_quote": "Associate Professor, UESTC",
+   "reason": "The PI's own site (http://chaoxuprime.com/, now https://chaoxu.prof/, found through the PI's DBLP record); read live under D-0106 on 2026-12-03. The home page names the PI; his CV on the same site (https://chaoxu.prof/files/cv.pdf, sha256 e3d2cdae47c8dc5531e6d4918a56485dccf640e4f00d1d206f79456c910bf33b) states 'Jan.2023- Dec.2026 Associate Professor, UESTC, Chengdu, China. School of Computer Science and Engineering'.",
    "reviewer": "claude-s3-uestc-1202",
-   "reviewed_on": "2026-12-02",
-   "at": "2026-12-02T23:30:00+00:00",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:04:59+00:00",
    "sources": [
     {
-     "url": "http://chaoxuprime.com/",
-     "sha256": "f041ee37cdbaae58d6ac28d6a325a35c2d9ee1246850bba95930f5fef594f997",
-     "quote": "Chao Xu | 许超 chaoxu.prof Publications Writing 中文博客 Open Problems CV"
+     "url": "https://chaoxu.prof/",
+     "sha256": "e3ec6a16eac215abe4fa57c87c126ccceac39a67be4105313b9122ceb1699f0b",
+     "quote": "Chao Xu | 许超 chaoxu.prof Publications Wr"
+    },
+    {
+     "url": "https://chaoxu.prof/files/cv.pdf",
+     "sha256": "e3d2cdae47c8dc5531e6d4918a56485dccf640e4f00d1d206f79456c910bf33b",
+     "quote": "Associate Professor, UESTC"
     }
    ]
   },
   {
    "person": "纪禄平",
-   "url": null,
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing links only the institutional faculty-platform page faculty.uestc.edu.cn/jiluping, whose stored Wayback capture does not carry the PI's name in its text; DBLP/ORCID list no homepage. Recorded outcome of this review.",
+   "url": "https://faculty.uestc.edu.cn/jiluping/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "f3c347dec346c997528e3d5b1ebfc6d44d87463493ffb7ca4fe8e6e80e798d56",
+   "name_quote": "纪禄平 中文主页 电子科技大学主页平台管理系统 电子科技大学 English 首",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (profile_only_no_homepage) missed the stored capture.",
    "reviewer": "claude-s3-uestc-1202",
-   "reviewed_on": "2026-12-02",
-   "at": "2026-12-02T23:30:00+00:00",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
    "sources": [
     {
-     "url": "https://faculty-en.uestc.edu.cn/xylb.jsp?totalpage=15&PAGENUM=5&id=2031&lang=en&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1031",
-     "sha256": "dc89bad94ba15b2b73c8398c905d6d263f8e7af5f3b13abd3c5a4e6d4438d46a",
-     "quote": "纪禄平"
+     "url": "https://faculty.uestc.edu.cn/jiluping/zh_CN/index.htm",
+     "sha256": "f3c347dec346c997528e3d5b1ebfc6d44d87463493ffb7ca4fe8e6e80e798d56",
+     "quote": "纪禄平 中文主页 电子科技大学主页平台管理系统 电子科技大学 English 首"
     }
    ]
   },
@@ -479,23 +490,20 @@
   },
   {
    "person": "徐国文",
-   "url": null,
-   "decision": "absence",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "The PI's official faculty-platform homepage http://faculty.uestc.edu.cn/xuguowen/en/index.htm is linked from the university faculty listing but the host is a bot-challenge host (project block row, school-captures.sqlite table blocked, 2026-11-07: 'challenge at https://faculty.uestc.edu.cn/KeZhang/en/index.htm'), so it is read from Wayback only (charter use = wayback-only). A Wayback CDX query for faculty.uestc.edu.cn/xuguowen/* (status 200) answered successfully with an empty result on 2026-12-03 (attempt 1; stored response sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570), so no capture exists to read. No other homepage is linked from any official page read; DBLP/ORCID list none. Recorded outcome of this review, not proof that no website exists.",
+   "url": "https://faculty.uestc.edu.cn/xuguowen/en/index.htm",
+   "decision": "website_found",
+   "sha256": "8ce2d78a98394f6ec5c2faba4d8fab2ad480cb0c7cba5e8a53ec5cf106bd5dc1",
+   "name_quote": "徐国文 Recommended Ph.D.Supervisor Personal",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (host_challenge_no_wayback) missed the stored capture.",
    "reviewer": "claude-s3-uestc-1202",
    "reviewed_on": "2026-12-03",
-   "at": "2026-12-03T02:21:44+00:00",
+   "at": "2026-12-03T04:30:00+00:00",
    "sources": [
     {
-     "url": "https://web.archive.org/cdx/search/cdx?url=faculty.uestc.edu.cn%2Fxuguowen%2F%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
-     "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-     "quote": "[]"
-    },
-    {
-     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21357?yxsh=08",
-     "sha256": "7f5762b25ed6c0b8de095c03b28269de7e24f4b74fa43ea2564576a110c7f905",
-     "quote": "徐国文"
+     "url": "https://faculty.uestc.edu.cn/xuguowen/en/index.htm",
+     "sha256": "8ce2d78a98394f6ec5c2faba4d8fab2ad480cb0c7cba5e8a53ec5cf106bd5dc1",
+     "quote": "徐国文 Recommended Ph.D.Supervisor Personal"
     }
    ]
   },
@@ -1265,23 +1273,20 @@
   },
   {
    "person": "吴庆波",
-   "url": null,
-   "decision": "absence",
-   "reason_code": "host_access_blocked",
+   "url": "https://ivipc.uestc.edu.cn/aprofessor/201812/76.html",
+   "decision": "website_found",
+   "sha256": "a0071f9db716b6834ca6e4f881870ddbd01019cf1f3b21ce3a7d022b3fb192d0",
+   "name_quote": "吴庆波 - 电子科技大学智能视觉信息处理实验室 首页 实验室简介 实验室成员 教",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's member page on the UESTC IVIPC lab site (ivipc.uestc.edu.cn/aprofessor/201812/76.html), read from the Wayback capture of 20210924 (CDX lists 11 captures 2019-2021; the live host answers 403 and is read from Wayback only, charter use wayback-only added 2026-12-03). The page names the PI, lists his card email qbwu@uestc.edu.cn and states the university.",
    "reviewer": "claude-s3-uestc-1202",
    "reviewed_on": "2026-12-03",
-   "at": "2026-12-03T03:23:02+00:00",
-   "reason": "The PI's candidate page http://ivipc.uestc.edu.cn/aprofessor/201812/76.html?lang=en answered HTTP 403 live on 2026-12-03. A Wayback CDX query on 2026-12-03 lists 11 captures (2019-2021), but the capture tool refuses the host (off-limits-host) for two fetch attempts, so no copy could be read. Recorded outcome; the earlier code site_dead_no_wayback was wrong because captures exist.",
+   "at": "2026-12-03T04:39:44+00:00",
    "sources": [
     {
-     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/12479?yxsh=01",
-     "sha256": "088b1f79d714631fab3985d51dca6a76b133e313a551e2c40dad5d6bc2a5a422",
-     "quote": "导师姓名： 吴庆波"
-    },
-    {
-     "url": "https://web.archive.org/cdx/search/cdx?url=ivipc.uestc.edu.cn%2Faprofessor%2F201812%2F76.html%2A&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
-     "sha256": "39dab53ed1b42f674371c5f5b8a3ce6ce8de5df7a6b30089a6ce8e4c7dd4fc05",
-     "quote": "[[\"timestamp\",\"original\",\"digest\"], [\"20"
+     "url": "https://ivipc.uestc.edu.cn/aprofessor/201812/76.html",
+     "sha256": "a0071f9db716b6834ca6e4f881870ddbd01019cf1f3b21ce3a7d022b3fb192d0",
+     "quote": "吴庆波 - 电子科技大学智能视觉信息处理实验室 首页 实验室简介 实验室成员 教"
     }
    ]
   },
@@ -1299,6 +1304,1051 @@
      "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21750?yxsh=22",
      "sha256": "1058515df6315467b6c81f16bbfddd3fe7313ae01820451770a7748140d8be49",
      "quote": "2026.03-至今，电子科技大学，通信抗干扰全国重点实验室，教授"
+    }
+   ]
+  },
+  {
+   "person": "罗光春",
+   "url": "http://faculty.uestc.edu.cn/luoguangchun/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "33f6f890030a99e721d7d80541d3108c5ed9de921f3262e0643b768d1970d974",
+   "name_quote": "罗光春 中文主页 电子科技大学主页主页平台管理系统 首页 科学研究 科研项目 著",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/luoguangchun/zh_CN/index.htm",
+     "sha256": "33f6f890030a99e721d7d80541d3108c5ed9de921f3262e0643b768d1970d974",
+     "quote": "罗光春 中文主页 电子科技大学主页主页平台管理系统 首页 科学研究 科研项目 著"
+    }
+   ]
+  },
+  {
+   "person": "张彦如",
+   "url": "https://faculty.uestc.edu.cn/yanruzhang/en/index.htm",
+   "decision": "website_found",
+   "sha256": "dbb610f114e9c67e89f2a321aed9718de009110ab15723c79588b003f3d4c6df",
+   "name_quote": "Zhang Yanru Home 电子科技大学主页平台管理系统 Universi",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (profile_only_no_homepage) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/yanruzhang/en/index.htm",
+     "sha256": "dbb610f114e9c67e89f2a321aed9718de009110ab15723c79588b003f3d4c6df",
+     "quote": "Zhang Yanru Home 电子科技大学主页平台管理系统 Universi"
+    }
+   ]
+  },
+  {
+   "person": "张可",
+   "url": "https://faculty.uestc.edu.cn/KeZhang/en/index.htm",
+   "decision": "website_found",
+   "sha256": "82272e6d5332bff97be5e1b96c73a9c65c3371cd9101ab3ac3a05a9fc0a66e75",
+   "name_quote": "张可) received the Ph.D. degree in compute",
+   "tie_quote": "UESTC",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/KeZhang/en/index.htm",
+     "sha256": "82272e6d5332bff97be5e1b96c73a9c65c3371cd9101ab3ac3a05a9fc0a66e75",
+     "quote": "张可) received the Ph.D. degree in compute"
+    }
+   ]
+  },
+  {
+   "person": "陈爱国",
+   "url": "https://faculty.uestc.edu.cn/chenaiguo/en/index.htm",
+   "decision": "website_found",
+   "sha256": "8d30ea15694676bf3f6fdf9e1e34dd77a550d8709e5a802fcd2de31305a83ed6",
+   "name_quote": "Aiguo CHEN Home 电子科技大学主页平台管理系统 Universit",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (profile_only_no_homepage) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/chenaiguo/en/index.htm",
+     "sha256": "8d30ea15694676bf3f6fdf9e1e34dd77a550d8709e5a802fcd2de31305a83ed6",
+     "quote": "Aiguo CHEN Home 电子科技大学主页平台管理系统 Universit"
+    }
+   ]
+  },
+  {
+   "person": "李发根",
+   "url": "http://faculty.uestc.edu.cn/lifagen/en/index.htm",
+   "decision": "website_found",
+   "sha256": "055b380ff0c0e552b32f950fc6eb2b1da57f5b690013fe3004445a63484af041",
+   "name_quote": "李发根 , 男 , 博士 , 电子科技大学计算机科学与工程学院 ( 网络空间安全",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (profile_only_no_homepage) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/lifagen/en/index.htm",
+     "sha256": "055b380ff0c0e552b32f950fc6eb2b1da57f5b690013fe3004445a63484af041",
+     "quote": "李发根 , 男 , 博士 , 电子科技大学计算机科学与工程学院 ( 网络空间安全"
+    }
+   ]
+  },
+  {
+   "person": "任彦之",
+   "url": "https://faculty.uestc.edu.cn/renyanzhi/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "36cf99f34f466b6594a1289d5f8932ab285e66afccd71678ecb80ead3d28a598",
+   "name_quote": "任彦之 中文主页 电子科技大学主页平台管理系统 任彦之 (教授) 教授 博士生导",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (profile_only_no_homepage) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/renyanzhi/zh_CN/index.htm",
+     "sha256": "36cf99f34f466b6594a1289d5f8932ab285e66afccd71678ecb80ead3d28a598",
+     "quote": "任彦之 中文主页 电子科技大学主页平台管理系统 任彦之 (教授) 教授 博士生导"
+    }
+   ]
+  },
+  {
+   "person": "Ke Zhang",
+   "url": "https://faculty.uestc.edu.cn/KeZhang/en/index.htm",
+   "decision": "website_found",
+   "sha256": "82272e6d5332bff97be5e1b96c73a9c65c3371cd9101ab3ac3a05a9fc0a66e75",
+   "name_quote": "Ke Zhang UESTC Faculty 电子科技大学主页平台管理系统 Ho",
+   "tie_quote": "UESTC",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (profile_only_no_homepage) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/KeZhang/en/index.htm",
+     "sha256": "82272e6d5332bff97be5e1b96c73a9c65c3371cd9101ab3ac3a05a9fc0a66e75",
+     "quote": "Ke Zhang UESTC Faculty 电子科技大学主页平台管理系统 Ho"
+    }
+   ]
+  },
+  {
+   "person": "张永昭",
+   "url": "https://faculty.uestc.edu.cn/zhangyongzhao/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "4d03432a9734f6fd935e0baf0a96a201129cdb66c330f48741e936a43f64975a",
+   "name_quote": "张永昭 中文主页 电子科技大学主页平台管理系统 张永昭 (研究员) 研究员 博士",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (profile_only_no_homepage) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/zhangyongzhao/zh_CN/index.htm",
+     "sha256": "4d03432a9734f6fd935e0baf0a96a201129cdb66c330f48741e936a43f64975a",
+     "quote": "张永昭 中文主页 电子科技大学主页平台管理系统 张永昭 (研究员) 研究员 博士"
+    }
+   ]
+  },
+  {
+   "person": "Yuan Zhang",
+   "url": "https://faculty.uestc.edu.cn/ZY_LoYe/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "3b1c39b51099bdb2a22a87bdf42a9076876658c1b38849b10896b42230d128cb",
+   "name_quote": "张源 张源的个人主页 电子科技大学主页平台管理系统 张源 (研究员) 研究员 博",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (profile_only_no_homepage) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/ZY_LoYe/zh_CN/index.htm",
+     "sha256": "3b1c39b51099bdb2a22a87bdf42a9076876658c1b38849b10896b42230d128cb",
+     "quote": "张源 张源的个人主页 电子科技大学主页平台管理系统 张源 (研究员) 研究员 博"
+    }
+   ]
+  },
+  {
+   "person": "张小松",
+   "url": "https://faculty.uestc.edu.cn/zhangxiaosong/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "543173224eb703cd7b0613adefd1eed82c759337d0279cce4c1ff80c3f9a0143",
+   "name_quote": "张小松 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/zhangxiaosong/zh_CN/index.htm",
+     "sha256": "543173224eb703cd7b0613adefd1eed82c759337d0279cce4c1ff80c3f9a0143",
+     "quote": "张小松 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成"
+    }
+   ]
+  },
+  {
+   "person": "侯孟书",
+   "url": "http://faculty.uestc.edu.cn/houmengshu/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "2516e7aa09598f60e096c34bd77ae964b7e7fd8fd43d85709b930ae297f21b47",
+   "name_quote": "侯孟书 中文主页 电子科技大学主页主页平台管理系统 首页 科学研究 科研项目 著",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/houmengshu/zh_CN/index.htm",
+     "sha256": "2516e7aa09598f60e096c34bd77ae964b7e7fd8fd43d85709b930ae297f21b47",
+     "quote": "侯孟书 中文主页 电子科技大学主页主页平台管理系统 首页 科学研究 科研项目 著"
+    }
+   ]
+  },
+  {
+   "person": "李洪伟",
+   "url": "https://faculty.uestc.edu.cn/lihongwei/en/xsxx/142412/list/index.htm",
+   "decision": "website_found",
+   "sha256": "cf03c94c37d92ea1fdcc6c06684f5179ad79537b6a12879ba81e4ae88906f8e8",
+   "name_quote": "Hongwei Li Home 电子科技大学主页平台管理系统 Universit",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/lihongwei/en/xsxx/142412/list/index.htm",
+     "sha256": "cf03c94c37d92ea1fdcc6c06684f5179ad79537b6a12879ba81e4ae88906f8e8",
+     "quote": "Hongwei Li Home 电子科技大学主页平台管理系统 Universit"
+    }
+   ]
+  },
+  {
+   "person": "郭磊",
+   "url": "https://faculty.uestc.edu.cn/guolei1/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "f8727214e3dfceb86f92e9722b921607aea16ea2933fa9c3a26358b36d19e750",
+   "name_quote": "郭磊 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成果",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (site_at_other_institution) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/guolei1/zh_CN/index.htm",
+     "sha256": "f8727214e3dfceb86f92e9722b921607aea16ea2933fa9c3a26358b36d19e750",
+     "quote": "郭磊 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成果"
+    }
+   ]
+  },
+  {
+   "person": "刘勇国",
+   "url": "https://faculty.uestc.edu.cn/liuyongguo/zh_CN/xsxx/309733/list/index.htm",
+   "decision": "website_found",
+   "sha256": "c85347f72e540dc8735c09403ebc115315fef7672fdd2cc0751d3a28a06894c7",
+   "name_quote": "刘勇国 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/liuyongguo/zh_CN/xsxx/309733/list/index.htm",
+     "sha256": "c85347f72e540dc8735c09403ebc115315fef7672fdd2cc0751d3a28a06894c7",
+     "quote": "刘勇国 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成"
+    }
+   ]
+  },
+  {
+   "person": "聂旭云",
+   "url": "https://faculty.uestc.edu.cn/niexuyun/en/index.htm",
+   "decision": "website_found",
+   "sha256": "790b63b059ac3204fc78f3acbacb0a99f1e4d4de15207c199edcbc9bcb8c2b7c",
+   "name_quote": "聂旭云 Recommended MA Supervisor Personal P",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/niexuyun/en/index.htm",
+     "sha256": "790b63b059ac3204fc78f3acbacb0a99f1e4d4de15207c199edcbc9bcb8c2b7c",
+     "quote": "聂旭云 Recommended MA Supervisor Personal P"
+    }
+   ]
+  },
+  {
+   "person": "江维",
+   "url": "https://faculty.uestc.edu.cn/jiangwei1/en/index.htm",
+   "decision": "website_found",
+   "sha256": "fb1dc5d81a7f4e1865f22d0645a11fbdf0b9cb232964f5279533468542caad3a",
+   "name_quote": "Wei Jiang Home 电子科技大学主页平台管理系统 Home Scien",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/jiangwei1/en/index.htm",
+     "sha256": "fb1dc5d81a7f4e1865f22d0645a11fbdf0b9cb232964f5279533468542caad3a",
+     "quote": "Wei Jiang Home 电子科技大学主页平台管理系统 Home Scien"
+    }
+   ]
+  },
+  {
+   "person": "林迪",
+   "url": "https://faculty.uestc.edu.cn/lindi/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "d22e34d882785968b64cb0424f1d6dd805276e3b85e28381aba2e51526b9a428",
+   "name_quote": "林迪 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成果",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/lindi/zh_CN/index.htm",
+     "sha256": "d22e34d882785968b64cb0424f1d6dd805276e3b85e28381aba2e51526b9a428",
+     "quote": "林迪 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成果"
+    }
+   ]
+  },
+  {
+   "person": "吴海威",
+   "url": "https://faculty.uestc.edu.cn/wuhaiwei/en/xsxx/551745/list/index.htm",
+   "decision": "website_found",
+   "sha256": "717bc5ae045923f2ef3846756368051877760fbf63a8f4d12b026ac0691486ae",
+   "name_quote": "吴海威 Personal Homepage Home Scientific Re",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/wuhaiwei/en/xsxx/551745/list/index.htm",
+     "sha256": "717bc5ae045923f2ef3846756368051877760fbf63a8f4d12b026ac0691486ae",
+     "quote": "吴海威 Personal Homepage Home Scientific Re"
+    }
+   ]
+  },
+  {
+   "person": "刘贵松",
+   "url": "http://faculty.uestc.edu.cn/liuguisong/en/index.htm",
+   "decision": "website_found",
+   "sha256": "c1774ddaf4aaf7ea70bd16fd7b8065266298cdc73c52d87f12c494dd7ca2fb26",
+   "name_quote": "刘贵松 Professional Title:Professor Honors ",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/liuguisong/en/index.htm",
+     "sha256": "c1774ddaf4aaf7ea70bd16fd7b8065266298cdc73c52d87f12c494dd7ca2fb26",
+     "quote": "刘贵松 Professional Title:Professor Honors "
+    }
+   ]
+  },
+  {
+   "person": "解修蕊",
+   "url": "http://faculty.uestc.edu.cn/jiexiurui/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "cfb93d82dfc6324f7f648a1c324701fbe65d500130a56175d95e752b44d21985",
+   "name_quote": "解修蕊 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/jiexiurui/zh_CN/index.htm",
+     "sha256": "cfb93d82dfc6324f7f648a1c324701fbe65d500130a56175d95e752b44d21985",
+     "quote": "解修蕊 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成"
+    }
+   ]
+  },
+  {
+   "person": "胡光岷",
+   "url": "http://faculty.uestc.edu.cn/huguangmin/en/index.htm",
+   "decision": "website_found",
+   "sha256": "34a00ca57a936aab3b64873db986b12b6939fb0059997f5744bc4f1e5801c202",
+   "name_quote": "胡光岷 Recommended Ph.D.Supervisor Click: T",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/huguangmin/en/index.htm",
+     "sha256": "34a00ca57a936aab3b64873db986b12b6939fb0059997f5744bc4f1e5801c202",
+     "quote": "胡光岷 Recommended Ph.D.Supervisor Click: T"
+    }
+   ]
+  },
+  {
+   "person": "许都",
+   "url": "https://faculty.uestc.edu.cn/xudou/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "d45dee0ae42552f8162df6fc25ca2d87e9e1ba0051687d198469d9d4f307ba6d",
+   "name_quote": "许都 中文主页 电子科技大学主页平台管理系统 许都 (教授) 教授 博士生导师 ",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/xudou/zh_CN/index.htm",
+     "sha256": "d45dee0ae42552f8162df6fc25ca2d87e9e1ba0051687d198469d9d4f307ba6d",
+     "quote": "许都 中文主页 电子科技大学主页平台管理系统 许都 (教授) 教授 博士生导师 "
+    }
+   ]
+  },
+  {
+   "person": "徐世中",
+   "url": "https://faculty.uestc.edu.cn/xushizhong/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "f5c92339643b1a1b9c3b487fe77e28fc63cb527c468c8aa9246cf169fc7b1459",
+   "name_quote": "徐世中 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/xushizhong/zh_CN/index.htm",
+     "sha256": "f5c92339643b1a1b9c3b487fe77e28fc63cb527c468c8aa9246cf169fc7b1459",
+     "quote": "徐世中 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成"
+    }
+   ]
+  },
+  {
+   "person": "虞红芳",
+   "url": "http://faculty.uestc.edu.cn/yuhongfang/en/index.htm",
+   "decision": "website_found",
+   "sha256": "341edaae484859d178474070d13d3b1cab1cdc350ca7ca52d473ccbc96c0a8ac",
+   "name_quote": "虞红芳 Personal Profile Personal informatio",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/yuhongfang/en/index.htm",
+     "sha256": "341edaae484859d178474070d13d3b1cab1cdc350ca7ca52d473ccbc96c0a8ac",
+     "quote": "虞红芳 Personal Profile Personal informatio"
+    }
+   ]
+  },
+  {
+   "person": "甘露",
+   "url": "http://faculty.uestc.edu.cn/ganlu/en/index.htm",
+   "decision": "website_found",
+   "sha256": "9418da3e9942e9957160b7fa535824dd1abd207f3693de62a5c2de4ab2d05081",
+   "name_quote": "甘露 Recommended Ph.D.Supervisor Personal ",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/ganlu/en/index.htm",
+     "sha256": "9418da3e9942e9957160b7fa535824dd1abd207f3693de62a5c2de4ab2d05081",
+     "quote": "甘露 Recommended Ph.D.Supervisor Personal "
+    }
+   ]
+  },
+  {
+   "person": "郭贤生",
+   "url": "http://faculty.uestc.edu.cn/guoxiansheng/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "33b50d45c6f747dd5ae1f5285844fed5d6f21ad449f1166a88387885e0d65180",
+   "name_quote": "郭贤生 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/guoxiansheng/zh_CN/index.htm",
+     "sha256": "33b50d45c6f747dd5ae1f5285844fed5d6f21ad449f1166a88387885e0d65180",
+     "quote": "郭贤生 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成"
+    }
+   ]
+  },
+  {
+   "person": "王文钦",
+   "url": "http://faculty.uestc.edu.cn/wangwenqin/en/index.htm",
+   "decision": "website_found",
+   "sha256": "9645408eb049e37f4bdad8f5a9076a4328c7d0aafa50bc6199ab9616c9d895d9",
+   "name_quote": "王文钦 Personal Homepage My Resume Publicat",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (profile_only_no_homepage) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/wangwenqin/en/index.htm",
+     "sha256": "9645408eb049e37f4bdad8f5a9076a4328c7d0aafa50bc6199ab9616c9d895d9",
+     "quote": "王文钦 Personal Homepage My Resume Publicat"
+    }
+   ]
+  },
+  {
+   "person": "张瑛",
+   "url": "https://faculty.uestc.edu.cn/zhangying2/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "64dc06bd5e0797267a1727a69351335ae7b91192ca21b8d51dec4f14b4609f38",
+   "name_quote": "张瑛 中文主页 电子科技大学主页平台管理系统 张瑛 (副教授) 副教授 博士生导",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/zhangying2/zh_CN/index.htm",
+     "sha256": "64dc06bd5e0797267a1727a69351335ae7b91192ca21b8d51dec4f14b4609f38",
+     "quote": "张瑛 中文主页 电子科技大学主页平台管理系统 张瑛 (副教授) 副教授 博士生导"
+    }
+   ]
+  },
+  {
+   "person": "王正宁",
+   "url": "http://faculty.uestc.edu.cn/wangzhengning/zh_CN/xsxx/162278/list/index.htm",
+   "decision": "website_found",
+   "sha256": "db1a2b32112bb804deecc73ed3bf96a425f15f8b006af6005beaf3634ad2f6ad",
+   "name_quote": "王正宁 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/wangzhengning/zh_CN/xsxx/162278/list/index.htm",
+     "sha256": "db1a2b32112bb804deecc73ed3bf96a425f15f8b006af6005beaf3634ad2f6ad",
+     "quote": "王正宁 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成"
+    }
+   ]
+  },
+  {
+   "person": "崔国龙",
+   "url": "https://faculty.uestc.edu.cn/cuiguolong/zh_CN/xsxx/159306/list/index.htm",
+   "decision": "website_found",
+   "sha256": "4e4e75dd80608764630a92c1edb97b54f6d8192070192c2fc7323db5498d17c3",
+   "name_quote": "崔国龙 中文主页 电子科技大学主页平台管理系统 首页 科学研究 研究领域 著作成",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/cuiguolong/zh_CN/xsxx/159306/list/index.htm",
+     "sha256": "4e4e75dd80608764630a92c1edb97b54f6d8192070192c2fc7323db5498d17c3",
+     "quote": "崔国龙 中文主页 电子科技大学主页平台管理系统 首页 科学研究 研究领域 著作成"
+    }
+   ]
+  },
+  {
+   "person": "李晋",
+   "url": "https://faculty.uestc.edu.cn/lijin/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "384f0bc7579f277dbeda6e097a40ffa890bc6d8389f9ca2d8d9c387364817052",
+   "name_quote": "李晋 中文主页 电子科技大学主页平台管理系统 教师个人主页 首页 科学研究 科研",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/lijin/zh_CN/index.htm",
+     "sha256": "384f0bc7579f277dbeda6e097a40ffa890bc6d8389f9ca2d8d9c387364817052",
+     "quote": "李晋 中文主页 电子科技大学主页平台管理系统 教师个人主页 首页 科学研究 科研"
+    }
+   ]
+  },
+  {
+   "person": "肖卓凌",
+   "url": "http://faculty.uestc.edu.cn/xiaozhuoling/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "bb00e9fa3a3561f4af9557042041e4cec527cadfe0c81f7bbad448027979e64a",
+   "name_quote": "肖卓凌 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/xiaozhuoling/zh_CN/index.htm",
+     "sha256": "bb00e9fa3a3561f4af9557042041e4cec527cadfe0c81f7bbad448027979e64a",
+     "quote": "肖卓凌 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成"
+    }
+   ]
+  },
+  {
+   "person": "骆春波",
+   "url": "http://faculty.uestc.edu.cn/luochunbo1/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "bb320ef00da4452ced2cf4da5e6a00f0a8a9206fe7c4d8d55afe9bfa87ea3e30",
+   "name_quote": "骆春波 中文主页 电子科技大学主页平台管理系统 电子科技大学 首页 科学研究 科",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/luochunbo1/zh_CN/index.htm",
+     "sha256": "bb320ef00da4452ced2cf4da5e6a00f0a8a9206fe7c4d8d55afe9bfa87ea3e30",
+     "quote": "骆春波 中文主页 电子科技大学主页平台管理系统 电子科技大学 首页 科学研究 科"
+    }
+   ]
+  },
+  {
+   "person": "崔宗勇",
+   "url": "https://faculty.uestc.edu.cn/cuizongyong1/en/index.htm",
+   "decision": "website_found",
+   "sha256": "f8ad3a91dfa1371ced778158a9b93ab6178867f111c55b1ea31f04d285cfd10c",
+   "name_quote": "崔宗勇 Personal Homepage Home Scientific Re",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/cuizongyong1/en/index.htm",
+     "sha256": "f8ad3a91dfa1371ced778158a9b93ab6178867f111c55b1ea31f04d285cfd10c",
+     "quote": "崔宗勇 Personal Homepage Home Scientific Re"
+    }
+   ]
+  },
+  {
+   "person": "张帆",
+   "url": "https://faculty.uestc.edu.cn/zhangfan123/en/index.htm",
+   "decision": "website_found",
+   "sha256": "4cd75cebef540a17420515382daf0cef63da7417f6e00c552e41d0855f9eb628",
+   "name_quote": "张帆 Name (English): Fan Zhang Name (Pinyi",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/zhangfan123/en/index.htm",
+     "sha256": "4cd75cebef540a17420515382daf0cef63da7417f6e00c552e41d0855f9eb628",
+     "quote": "张帆 Name (English): Fan Zhang Name (Pinyi"
+    }
+   ]
+  },
+  {
+   "person": "汤啸辰",
+   "url": "https://faculty.uestc.edu.cn/tangxiaochen/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "419030f7e9d066261fbcc436ef09f30cb4adebd0536cc311ca5c45ba42a879d9",
+   "name_quote": "汤啸辰 中文主页 电子科技大学主页平台管理系统 汤啸辰 (教授) 教授 博士生导",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/tangxiaochen/zh_CN/index.htm",
+     "sha256": "419030f7e9d066261fbcc436ef09f30cb4adebd0536cc311ca5c45ba42a879d9",
+     "quote": "汤啸辰 中文主页 电子科技大学主页平台管理系统 汤啸辰 (教授) 教授 博士生导"
+    }
+   ]
+  },
+  {
+   "person": "李冰",
+   "url": "https://faculty.uestc.edu.cn/libing12/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "a7d278178e0d73c71515201239bf882b9b864ce88c073f637e39282518ff8476",
+   "name_quote": "李冰 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成果",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/libing12/zh_CN/index.htm",
+     "sha256": "a7d278178e0d73c71515201239bf882b9b864ce88c073f637e39282518ff8476",
+     "quote": "李冰 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成果"
+    }
+   ]
+  },
+  {
+   "person": "贾磊",
+   "url": "https://faculty.uestc.edu.cn/jialei/zh_CN/xsxx/554289/list/index.htm",
+   "decision": "website_found",
+   "sha256": "9feb96669e10d248746d5c3c636b3ed21bf3e98fc53570cb35f5e70a920d6615",
+   "name_quote": "贾磊 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成果",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/jialei/zh_CN/xsxx/554289/list/index.htm",
+     "sha256": "9feb96669e10d248746d5c3c636b3ed21bf3e98fc53570cb35f5e70a920d6615",
+     "quote": "贾磊 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成果"
+    }
+   ]
+  },
+  {
+   "person": "胡剑浩",
+   "url": "https://faculty.uestc.edu.cn/hujianhao/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "142f78dd51a9cc3459d8baba685bcd52d71b68cf667524afb894fcc407de3cd2",
+   "name_quote": "胡剑浩 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/hujianhao/zh_CN/index.htm",
+     "sha256": "142f78dd51a9cc3459d8baba685bcd52d71b68cf667524afb894fcc407de3cd2",
+     "quote": "胡剑浩 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成"
+    }
+   ]
+  },
+  {
+   "person": "冯钢",
+   "url": "http://faculty.uestc.edu.cn/fenggang/en/index.htm",
+   "decision": "website_found",
+   "sha256": "a9e656acf85300c143bab05af49302533390bd0c4f481b4e0bb4b72a8134d5d5",
+   "name_quote": "冯钢 Professor Supervisor of Doctorate Can",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/fenggang/en/index.htm",
+     "sha256": "a9e656acf85300c143bab05af49302533390bd0c4f481b4e0bb4b72a8134d5d5",
+     "quote": "冯钢 Professor Supervisor of Doctorate Can"
+    }
+   ]
+  },
+  {
+   "person": "朱立东",
+   "url": "http://faculty.uestc.edu.cn/zhulidong/en/index.htm",
+   "decision": "website_found",
+   "sha256": "2315328da23ce519eac5c9b8a671c89e2946d50b3a9812bb38c049103281c2bf",
+   "name_quote": "朱立东 Personal information Personal Profil",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/zhulidong/en/index.htm",
+     "sha256": "2315328da23ce519eac5c9b8a671c89e2946d50b3a9812bb38c049103281c2bf",
+     "quote": "朱立东 Personal information Personal Profil"
+    }
+   ]
+  },
+  {
+   "person": "史治平",
+   "url": "https://faculty.uestc.edu.cn/shizhiping/en/index.htm",
+   "decision": "website_found",
+   "sha256": "05255395824d4607d95b7fb0e3977508433905b01381bed662c2604e4731099c",
+   "name_quote": "史治平 Recommended Ph.D.Supervisor Personal",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/shizhiping/en/index.htm",
+     "sha256": "05255395824d4607d95b7fb0e3977508433905b01381bed662c2604e4731099c",
+     "quote": "史治平 Recommended Ph.D.Supervisor Personal"
+    }
+   ]
+  },
+  {
+   "person": "陈智",
+   "url": "https://faculty.uestc.edu.cn/chenzhi2/zh_CN/xsxx/156737/list/index.htm",
+   "decision": "website_found",
+   "sha256": "385559163c99d72b1b16163a6d0b4ffdb2d5f71d480dc62a06a8e45e5cea939a",
+   "name_quote": "陈智 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成果",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/chenzhi2/zh_CN/xsxx/156737/list/index.htm",
+     "sha256": "385559163c99d72b1b16163a6d0b4ffdb2d5f71d480dc62a06a8e45e5cea939a",
+     "quote": "陈智 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成果"
+    }
+   ]
+  },
+  {
+   "person": "王军",
+   "url": "https://faculty.uestc.edu.cn/wangjun3/zh_CN/xsxx/156974/list/index.htm",
+   "decision": "website_found",
+   "sha256": "207d839dc3d8e3d2abfaf92eb4e735e5b4bb3b13092fc8782193fa953b14278c",
+   "name_quote": "王军 中文主页 电子科技大学主页平台管理系统 最新消息 公告（KingLab N",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/wangjun3/zh_CN/xsxx/156974/list/index.htm",
+     "sha256": "207d839dc3d8e3d2abfaf92eb4e735e5b4bb3b13092fc8782193fa953b14278c",
+     "quote": "王军 中文主页 电子科技大学主页平台管理系统 最新消息 公告（KingLab N"
+    }
+   ]
+  },
+  {
+   "person": "成先涛",
+   "url": "http://faculty.uestc.edu.cn/chengxiantao/en/index.htm",
+   "decision": "website_found",
+   "sha256": "96a88c14522a5bd16c2f93339f87b2f988d5dee0174d843b640f9bfe702548bc",
+   "name_quote": "成先涛 Personal Profile Personal informatio",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/chengxiantao/en/index.htm",
+     "sha256": "96a88c14522a5bd16c2f93339f87b2f988d5dee0174d843b640f9bfe702548bc",
+     "quote": "成先涛 Personal Profile Personal informatio"
+    }
+   ]
+  },
+  {
+   "person": "邵士海",
+   "url": "https://faculty.uestc.edu.cn/shaoshihai/zh_CN/xsxx/146462/list/index.htm",
+   "decision": "website_found",
+   "sha256": "73d1171272a78fe0dc757c37e42af72db3e23632611281e006c3abdbc8ce048c",
+   "name_quote": "邵士海 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/shaoshihai/zh_CN/xsxx/146462/list/index.htm",
+     "sha256": "73d1171272a78fe0dc757c37e42af72db3e23632611281e006c3abdbc8ce048c",
+     "quote": "邵士海 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成"
+    }
+   ]
+  },
+  {
+   "person": "魏宁",
+   "url": "https://faculty.uestc.edu.cn/weining/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "d08385c52bde33ba260fa004b2a1b1f90061550207a1ef339e9c481ee6af23c5",
+   "name_quote": "魏宁 中文主页 电子科技大学主页平台管理系统 电子科技大学 中文版 Englis",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/weining/zh_CN/index.htm",
+     "sha256": "d08385c52bde33ba260fa004b2a1b1f90061550207a1ef339e9c481ee6af23c5",
+     "quote": "魏宁 中文主页 电子科技大学主页平台管理系统 电子科技大学 中文版 Englis"
+    }
+   ]
+  },
+  {
+   "person": "马上",
+   "url": "https://faculty.uestc.edu.cn/mashang/en/index.htm",
+   "decision": "website_found",
+   "sha256": "c694de24a50abe00ddf29500833130105df95c8437adab9050a912820e9df65e",
+   "name_quote": "马上 Personal Profile Personal information",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/mashang/en/index.htm",
+     "sha256": "c694de24a50abe00ddf29500833130105df95c8437adab9050a912820e9df65e",
+     "quote": "马上 Personal Profile Personal information"
+    }
+   ]
+  },
+  {
+   "person": "胡苏",
+   "url": "https://faculty.uestc.edu.cn/husu/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "aa6832a2d729efb34b53101320040a5c976ba6ba36d4c89255d18533d7b53b29",
+   "name_quote": "胡苏 中文主页 电子科技大学主页平台管理系统 首页 学术科研 科研项目 著作与论",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/husu/zh_CN/index.htm",
+     "sha256": "aa6832a2d729efb34b53101320040a5c976ba6ba36d4c89255d18533d7b53b29",
+     "quote": "胡苏 中文主页 电子科技大学主页平台管理系统 首页 学术科研 科研项目 著作与论"
+    }
+   ]
+  },
+  {
+   "person": "袁晓军",
+   "url": "http://faculty.uestc.edu.cn/yuanxiaojun/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "789156caaa3f779c9f78f9fc318a3d27127078b86c6f292efdc48f8594d3c134",
+   "name_quote": "袁晓军 中文主页 电子科技大学教师个人主页系统 电子科技大学 English 首",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (carries the yjsjy card email) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/yuanxiaojun/zh_CN/index.htm",
+     "sha256": "789156caaa3f779c9f78f9fc318a3d27127078b86c6f292efdc48f8594d3c134",
+     "quote": "袁晓军 中文主页 电子科技大学教师个人主页系统 电子科技大学 English 首"
+    }
+   ]
+  },
+  {
+   "person": "高晴",
+   "url": "https://faculty.uestc.edu.cn/gaoqing/zh_CN/xsxx/153936/list/index.htm",
+   "decision": "website_found",
+   "sha256": "2a95d588b2c55d3d07be354b492c681d48b6593dd153fcf1b74b3c8b658567ad",
+   "name_quote": "高晴 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成果",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/gaoqing/zh_CN/xsxx/153936/list/index.htm",
+     "sha256": "2a95d588b2c55d3d07be354b492c681d48b6593dd153fcf1b74b3c8b658567ad",
+     "quote": "高晴 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成果"
+    }
+   ]
+  },
+  {
+   "person": "陈云坪",
+   "url": "https://faculty.uestc.edu.cn/chenyunping/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "61b3d5c00d2bcad8e37cab1a4cb64c8c1f16484dddc18926b55e86e1713b7545",
+   "name_quote": "陈云坪 陈云坪的个人主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from a stored Wayback capture (the live host is a bot-challenge host and is not read). The page names the PI (name in the page header) and the UESTC faculty platform; found by searching every stored capture store (r3 method a). The earlier row (no_web_presence_found) missed the stored capture.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/chenyunping/zh_CN/index.htm",
+     "sha256": "61b3d5c00d2bcad8e37cab1a4cb64c8c1f16484dddc18926b55e86e1713b7545",
+     "quote": "陈云坪 陈云坪的个人主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目"
+    }
+   ]
+  },
+  {
+   "person": "任福继",
+   "url": "https://faculty.uestc.edu.cn/renfuji/zh_CN/index.htm",
+   "decision": "website_found",
+   "sha256": "486494d9031fb75612fe61a356ebfe7291ff39b7633699d21d4550dfc37b852e",
+   "name_quote": "任福继，四川南充人，日本国立北海道大学电子与信息科学博士，日本工程院院士、俄罗斯",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn/renfuji), read from a stored Wayback capture (live host not read); the page names the PI (任福继), lists the pinyin name 'ren fuji' and the school of Computer Science and Engineering, as on the yjsjy card; r3 method a.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:30:00+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/renfuji/zh_CN/index.htm",
+     "sha256": "486494d9031fb75612fe61a356ebfe7291ff39b7633699d21d4550dfc37b852e",
+     "quote": "任福继，四川南充人，日本国立北海道大学电子与信息科学博士，日本工程院院士、俄罗斯"
+    }
+   ]
+  },
+  {
+   "person": "程子扬",
+   "url": "https://faculty.uestc.edu.cn/ZiyangCheng/zh_CN/zzcg/310025/list/index.htm",
+   "decision": "website_found",
+   "sha256": "e11a97f79d77ee9a08f400aa60d4340724a93e7072bcb627177755de3dc4a9af",
+   "name_quote": "程子扬 程子扬 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成果",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20260720 (CDX lookup 2026-12-03, 48 captures; the live host is a bot-challenge host and is not read). The page names the PI and the UESTC faculty platform. The slug is the one linked from the PI's yjsjy card.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:09:14+00:00",
+   "sources": [
+    {
+     "url": "https://faculty.uestc.edu.cn/ZiyangCheng/zh_CN/zzcg/310025/list/index.htm",
+     "sha256": "e11a97f79d77ee9a08f400aa60d4340724a93e7072bcb627177755de3dc4a9af",
+     "quote": "程子扬 程子扬 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成果"
+    }
+   ]
+  },
+  {
+   "person": "王卓然",
+   "url": "http://faculty.uestc.edu.cn/wangzhuoran/zh_CN/zzcg/280317/list/index.htm",
+   "decision": "website_found",
+   "sha256": "0f252503f201f83b0da995996311e76fa8ae554b9df83c293a89e035592f053a",
+   "name_quote": "王卓然 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成",
+   "tie_quote": "电子科技大学",
+   "reason": "The PI's own homepage on the university faculty-homepage platform (faculty.uestc.edu.cn), read from the Wayback capture of 20200807 (CDX lookup 2026-12-03, 21 captures; the live host is a bot-challenge host and is not read). The page names the PI and the UESTC faculty platform. The slug comes from the department faculty listing link.",
+   "reviewer": "claude-s3-uestc-1202",
+   "reviewed_on": "2026-12-03",
+   "at": "2026-12-03T04:15:58+00:00",
+   "sources": [
+    {
+     "url": "http://faculty.uestc.edu.cn/wangzhuoran/zh_CN/zzcg/280317/list/index.htm",
+     "sha256": "0f252503f201f83b0da995996311e76fa8ae554b9df83c293a89e035592f053a",
+     "quote": "王卓然 中文主页 电子科技大学主页平台管理系统 首页 科学研究 科研项目 著作成"
     }
    ]
   }
