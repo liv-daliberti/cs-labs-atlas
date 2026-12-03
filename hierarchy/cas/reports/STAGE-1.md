@@ -1,3 +1,27 @@
+# Chinese Academy of Sciences: stage 1 PASS
+
+Verified 2026-12-03T12:42:34.532573-05:00, code `0f0b354b9ea65274b56bcac03595139e0d52bb02`. Stage 0 and stage 1 both pass with zero blocking items; status remains `onboarding`. Scope is D-0099 and the existing school-specific owner decisions.
+
+5 departments have roster evidence. Parsed roster observations: 7,356; distinct printed names: 1,157. These are source observations, not admitted PI counts. 30 partial/uncovered department-years remain open under the 2026-11-17 correctness gate. No historical appointment or complete year is inferred from a current roster.
+
+| Department | Roster evidence | Partial/uncovered years still open |
+| --- | --- | --- |
+| ICT | yes | 2022, 2023, 2024, 2025, 2026 |
+| ISCAS | yes | none |
+| CASIA | yes | 2019, 2021, 2022, 2023, 2024, 2025, 2026 |
+| IIE | yes | 2016, 2019, 2020, 2021, 2022, 2023, 2026 |
+| UCASCS | yes | 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
+
+Reviewed manifests: the existing archived roster pipeline.
+
+All current receipts retain actual capture dates, original hashes and literal role quotes. Rendered rosters retain both the raw HTTP-200 original and settled DOM.
+
+Exact gate results, all open-year reasons and source hashes are in `reports/schools/easy-wins-20261126/onboarding-snapshot.json`. Stages 2–9 were not advanced by this continuation.
+
+## Earlier source notes (retained as history)
+
+<!-- retained-before-cohort-closeout-20261203 -->
+
 # CAS stage 1: NOT PASSED (2026-12-02, claude-cas-onboard-1202). Stopped after discovery, two formats and the charter eras.
 
 Captures were not started (`run_school.sh cas` would store every ICT/IIE/UCAS capture as `unusable`: no formats yet for those eras).

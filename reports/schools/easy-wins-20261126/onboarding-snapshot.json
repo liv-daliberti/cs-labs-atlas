@@ -1,0 +1,1633 @@
+{
+  "generated_at_utc": "2026-12-03T17:42:34.532573+00:00",
+  "generated_at_eastern": "2026-12-03T12:42:34.532573-05:00",
+  "scope": "D-0099: all 21 requested schools through stages 0 and 1; later stages are not run and native scientific metrics remain unmeasured",
+  "all_stage_0_and_1_pass": true,
+  "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+  "snapshot_extension": {
+    "path": "external/openalex-snapshot/2026-10-14/ext-stage01-1203.sqlite",
+    "jobs": {
+      "filter": "32713959",
+      "merge": "32713960"
+    },
+    "merge_status": "COMPLETED      0:0",
+    "institution_ids_file_sha256": "57a20cad1d8ad7c7ca335c73d9065be554ea47c8c1bc59d3ff309a5c12f03f9c",
+    "kind": "multi-institution discovery only; later per-school admissions still enforce charter boundaries",
+    "institution_ids_file": "evidence/onboarding-snapshot-institutions-20261203.json",
+    "manifest_file": "evidence/onboarding-snapshot-extension-20261203.json",
+    "manifest_sha256": "b67ea1db366c91f1905cfd853b110eac31136fa1738cf83ea19a1162198a35fb"
+  },
+  "rows": [
+    {
+      "school": "nju",
+      "label": "Nanjing",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 9,
+          "snapshot_works": 216260
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 4,
+          "reviewed_gap_years": 16,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "AI": {
+              "partial_or_uncovered": [
+                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "SE": {
+              "partial_or_uncovered": [
+                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "IS": {
+              "partial_or_uncovered": [
+                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2024: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2025: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 16
+        }
+      },
+      "roster_observations": 5461,
+      "unique_printed_roster_names": 491,
+      "source_sha256": {
+        "schools/nju.toml": "56a7c6214e7380ddd72cb8244748ca460f839b284e10a349dab554e8f071b07e",
+        "schools/nju/listings/derived/coverage.json": "2cd88376ba6cc38a4073d944a8a995e222472a90bdaff2ff0bc07d36846a2ae5",
+        "schools/nju/listings/derived/rows.json": "9352b0b44cb5e758724ce5dba8c5265063b47094e1721d28d86380109273d50b",
+        "hierarchy/nju/reviewed/live-listing-sources.json": "e63d1e80022178ed7edc8a00e650cab79042a2639ef0d4f45b90b09d545de3a6"
+      },
+      "reviewed_manifests": [
+        "hierarchy/nju/reviewed/live-listing-sources.json"
+      ],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "uwmadison",
+      "label": "UW-Madison",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 16,
+          "snapshot_works": 393100
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 5,
+          "reviewed_gap_years": 3,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "ECE": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "STAT": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "ISYE": {
+              "partial_or_uncovered": [
+                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "INFO": {
+              "partial_or_uncovered": [
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 3
+        }
+      },
+      "roster_observations": 6486,
+      "unique_printed_roster_names": 704,
+      "source_sha256": {
+        "schools/uwmadison.toml": "af8f37157a57685ce781e04f43e0799f5ed2e73523c3607a57339e20ac02d076",
+        "schools/uwmadison/listings/derived/coverage.json": "ae9a74817b32b00d365d0847e5177c7c6305563ed980cb3bff0efd1b1a4c0c54",
+        "schools/uwmadison/listings/derived/rows.json": "5aaa0c95488081ac225d529d746ad38e2a536d4a262231173034b55a804c5351"
+      },
+      "reviewed_manifests": [],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "upenn",
+      "label": "Penn",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 13,
+          "snapshot_works": 457262
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 1,
+          "reviewed_gap_years": 0,
+          "roster_coverage": {
+            "CIS": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 0
+        }
+      },
+      "roster_observations": 2345,
+      "unique_printed_roster_names": 183,
+      "source_sha256": {
+        "schools/upenn.toml": "900332fec294f6da30e90fd341741d57312b769ea2ab2e1b0224c2a96c9ef981",
+        "schools/upenn/listings/derived/coverage.json": "ae32f3537972e417dc27d02cda55a1cf7b20f07d8c76ef4d9b74dba1ffefba5c",
+        "schools/upenn/listings/derived/rows.json": "a5966a6c6ebf3a927b34aaa5fd35e0d9d9d44670753c02e9679a766693a432c9"
+      },
+      "reviewed_manifests": [],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "snu",
+      "label": "SNU",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 6,
+          "snapshot_works": 290817
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 4,
+          "reviewed_gap_years": 12,
+          "roster_coverage": {
+            "CSE": {
+              "partial_or_uncovered": [
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "ECE": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "GSDS": {
+              "partial_or_uncovered": [
+                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "AIP": {
+              "partial_or_uncovered": [
+                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 12
+        }
+      },
+      "roster_observations": 3718,
+      "unique_printed_roster_names": 491,
+      "source_sha256": {
+        "schools/snu.toml": "67fa416529eca272fb6c626d428325127cc41921169032a19f044d2fc087b982",
+        "schools/snu/listings/derived/coverage.json": "0a57d4d0e7862838e9470c9ffb28a7411e3b969020ee95ee6fb71a76903cd88c",
+        "schools/snu/listings/derived/rows.json": "656ab91f7b809a9b84f81745c0917bed48325423e0c06e581a69fe8950742086"
+      },
+      "reviewed_manifests": [],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "mpg",
+      "label": "MPG",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 6,
+          "snapshot_works": 11129
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 4,
+          "reviewed_gap_years": 6,
+          "roster_coverage": {
+            "MPI-INF": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "MPI-SWS": {
+              "partial_or_uncovered": [
+                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "MPI-IS": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "MPI-SP": {
+              "partial_or_uncovered": [
+                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 6
+        }
+      },
+      "roster_observations": 1685,
+      "unique_printed_roster_names": 147,
+      "source_sha256": {
+        "schools/mpg.toml": "926bb7de5315a79cb6ad64d5ea94c9360946cf7a726184bafd46ebb19629187b",
+        "schools/mpg/listings/derived/coverage.json": "1ffdae1d6717f731e68d07d792b89e1d38e4c2632e5e447f815d81bc03602c79",
+        "schools/mpg/listings/derived/rows.json": "635aced8ba8e07a09e94dda964b5180d0f15f7259a85300f4c1ec2842786367a"
+      },
+      "reviewed_manifests": [],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "columbia",
+      "label": "Columbia",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 12,
+          "snapshot_works": 434402
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 1,
+          "reviewed_gap_years": 0,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 0
+        }
+      },
+      "roster_observations": 1984,
+      "unique_printed_roster_names": 140,
+      "source_sha256": {
+        "schools/columbia.toml": "c2ef8512b2f7f1d7c57df72d0953c482324bf9d88bcb0c5fdcd0c4aec49e8cc4",
+        "schools/columbia/listings/derived/coverage.json": "804a2aebbedeb2ad50d830b4a6794b2a0038f1ec3ae10b0b7057c698c668527e",
+        "schools/columbia/listings/derived/rows.json": "a03786910ff9acb8fba1ea0174b72a5eea2be1d96cb086022c26749d5a33fba3"
+      },
+      "reviewed_manifests": [],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "ucla",
+      "label": "UCLA",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 14,
+          "snapshot_works": 531675
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 4,
+          "reviewed_gap_years": 0,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "ECE": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "STAT": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "MATH": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 0
+        }
+      },
+      "roster_observations": 3233,
+      "unique_printed_roster_names": 417,
+      "source_sha256": {
+        "schools/ucla.toml": "2a1c1dd617e553e184d77441c32ff9c36bbab0e4db87bb07a856e9a4ed98e861",
+        "schools/ucla/listings/derived/coverage.json": "28448ead3093fd5191b4755acbb5d29a7b78bbd5cde4bc3eff82fd65e2ad72ce",
+        "schools/ucla/listings/derived/rows.json": "627fb9f740e26a0b5219d838914f097257afae259c0e0264f76f254665e423ff",
+        "hierarchy/ucla/reviewed/bulletin-listing-sources.json": "fa8fe5b542a86c6797119106581031b7d38bf7a5c175c60abe566530165a7a2c"
+      },
+      "reviewed_manifests": [
+        "hierarchy/ucla/reviewed/bulletin-listing-sources.json"
+      ],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "edinburgh",
+      "label": "Edinburgh",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 10,
+          "snapshot_works": 305066
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 1,
+          "reviewed_gap_years": 4,
+          "roster_coverage": {
+            "INF": {
+              "partial_or_uncovered": [
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 1
+        }
+      },
+      "roster_observations": 2479,
+      "unique_printed_roster_names": 274,
+      "source_sha256": {
+        "schools/edinburgh.toml": "07d74f1423ba08a9e6a2cfe87436cfde74aef6d3bae66adce2cef95786fa6562",
+        "schools/edinburgh/listings/derived/coverage.json": "bd8e22aaee917ef51354977d6b6f552737957f55d5c595e4f7f9bd659263e2a7",
+        "schools/edinburgh/listings/derived/rows.json": "b265e839a56e7391fc921d8c9944f221e12752b230723940387009773f20a1ac"
+      },
+      "reviewed_manifests": [],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "uwaterloo",
+      "label": "Waterloo",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 6,
+          "snapshot_works": 157318
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 6,
+          "reviewed_gap_years": 24,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "ECE": {
+              "partial_or_uncovered": [
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "CO": {
+              "partial_or_uncovered": [
+                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: listing format uwaterloo_any parses 3 person entries (< 5)",
+                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: listing format uwaterloo_any parses 3 person entries (< 5)",
+                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: listing format uwaterloo_any parses 3 person entries (< 5)",
+                "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "STAT": {
+              "partial_or_uncovered": [
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "SYDE": {
+              "partial_or_uncovered": [
+                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "IQC": {
+              "partial_or_uncovered": [
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 24
+        }
+      },
+      "roster_observations": 7590,
+      "unique_printed_roster_names": 1025,
+      "source_sha256": {
+        "schools/uwaterloo.toml": "90949a0c3336d02816a30fdbe289849e61cbafdbd0bb43c9b2529666cd4690f9",
+        "schools/uwaterloo/listings/derived/coverage.json": "99f9104d68720cb00778a058515bcc33634044e5672eb68996f1d2824ad6b5e3",
+        "schools/uwaterloo/listings/derived/rows.json": "f0ea323170e2b7182dd0a8b8dc9861b08ca3d16a7f309f7b776a5988f5fbc5f9"
+      },
+      "reviewed_manifests": [],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "tum",
+      "label": "TUM",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 19,
+          "snapshot_works": 274620
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 4,
+          "reviewed_gap_years": 20,
+          "roster_coverage": {
+            "INF": {
+              "partial_or_uncovered": [
+                "2024: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2025: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "ECE": {
+              "partial_or_uncovered": [
+                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "MATH": {
+              "partial_or_uncovered": [
+                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "CIT": {
+              "partial_or_uncovered": [
+                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 19
+        }
+      },
+      "roster_observations": 4511,
+      "unique_printed_roster_names": 465,
+      "source_sha256": {
+        "schools/tum.toml": "1f83e8965109710fe679bf8a4df67a1575816d5ad8a56abd1482558339a74a6a",
+        "schools/tum/listings/derived/coverage.json": "ce5d1473976ea975d03b50d0e722781316864e7d9410f80627d95bdb5e67766d",
+        "schools/tum/listings/derived/rows.json": "217c9ecf1c2a2830f686f78e6e64596ce94abd1f12719c4c2a5e613b6c3a2bc0",
+        "hierarchy/tum/reviewed/live-listing-sources.json": "abf80df1324937ca0145c71330d8ed4b63345c45783bb589347b54c2f6abe522"
+      },
+      "reviewed_manifests": [
+        "hierarchy/tum/reviewed/live-listing-sources.json"
+      ],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "technion",
+      "label": "Technion",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 8,
+          "snapshot_works": 122346
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 2,
+          "reviewed_gap_years": 3,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "ECE": {
+              "partial_or_uncovered": [
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 3
+        }
+      },
+      "roster_observations": 4279,
+      "unique_printed_roster_names": 338,
+      "source_sha256": {
+        "schools/technion.toml": "17c36fba1ad595cb1bf87f49c3a774b31d772acfa7bfe9ab0730a0ddb560e0fb",
+        "schools/technion/listings/derived/coverage.json": "b850522c24cb79d2565a977af3f9d395558eed25ad485992c7437de1128857c1",
+        "schools/technion/listings/derived/rows.json": "b52fca7003812da7d08526a18956755b4201501430cb532e7c90ce30646cdbcc"
+      },
+      "reviewed_manifests": [],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "usc",
+      "label": "USC",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 13,
+          "snapshot_works": 295318
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 2,
+          "reviewed_gap_years": 20,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            },
+            "ISE": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 20
+        }
+      },
+      "roster_observations": 172,
+      "unique_printed_roster_names": 168,
+      "source_sha256": {
+        "schools/usc.toml": "92a3d39491f57ff735c5e443b5b2ae9619c2a17788740663a06724e0a58f8a4b",
+        "schools/usc/listings/derived/coverage.json": "32cccec6a60d2c68bf0432ab6f85fb3a94f74f9de49648ce6ddcb84966f60ea1",
+        "schools/usc/listings/derived/rows.json": "d3b9b36621abc03886e80fe9c1999b72b96d7160ab10ed97bf5c5530bddf9137",
+        "hierarchy/usc/reviewed/live-listing-sources.json": "ae0ced75d33d3d832e315df9f532bf8050a99abac2ba638008e0c41a5b5d8061"
+      },
+      "reviewed_manifests": [
+        "hierarchy/usc/reviewed/live-listing-sources.json"
+      ],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "uci",
+      "label": "UC Irvine",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 10,
+          "snapshot_works": 204442
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 5,
+          "reviewed_gap_years": 0,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "INF": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "STAT": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "EECS": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "MATH": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 0
+        }
+      },
+      "roster_observations": 9764,
+      "unique_printed_roster_names": 371,
+      "source_sha256": {
+        "schools/uci.toml": "2bcaa1ff5d846253d1153d790108ec2077c48b30465a8ac2746150f6fbb133f2",
+        "schools/uci/listings/derived/coverage.json": "d79ac47c00194a6ac520843391c8e1947c9d9206a86926bc44e7473e7d807387",
+        "schools/uci/listings/derived/rows.json": "63fd0c9d698d12df5f910079f2c90537fbf5792bf61a030fc3ade3713163a4a8"
+      },
+      "reviewed_manifests": [],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "umass",
+      "label": "UMass Amherst",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 7,
+          "snapshot_works": 269614
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 1,
+          "reviewed_gap_years": 10,
+          "roster_coverage": {
+            "CICS": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 10
+        }
+      },
+      "roster_observations": 106,
+      "unique_printed_roster_names": 106,
+      "source_sha256": {
+        "schools/umass.toml": "cc57e8b352c0ad827497994762ced7a67b92d47c9112612f4ef1f0d1bf36374c",
+        "schools/umass/listings/derived/coverage.json": "a49825902856f13e232d5561224da9684d903e4ef289b4f8649be13ed2027702",
+        "schools/umass/listings/derived/rows.json": "00360c274b5983fd9a948c663ca6921345dede26a00cfa64287fd4f4b2f60da3",
+        "hierarchy/umass/reviewed/live-listing-sources.json": "5e95d9fa1dd70ce4933d084c4ea8e88eb0edfb19736f506ceaa70c10d2e03932"
+      },
+      "reviewed_manifests": [
+        "hierarchy/umass/reviewed/live-listing-sources.json"
+      ],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "cas",
+      "label": "CAS",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 11,
+          "snapshot_works": 18136
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 5,
+          "reviewed_gap_years": 11,
+          "roster_coverage": {
+            "ICT": {
+              "partial_or_uncovered": [
+                "2022: ICT researchers and associate researchers missing ICT associate researchers",
+                "2023: ICT researchers and associate researchers missing ICT researchers, ICT associate researchers",
+                "2024: ICT researchers and associate researchers missing ICT associate researchers",
+                "2025: ICT researchers and associate researchers missing ICT associate researchers",
+                "2026: ICT researchers and associate researchers missing ICT associate researchers"
+              ],
+              "has_roster_source": true
+            },
+            "ISCAS": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            },
+            "CASIA": {
+              "partial_or_uncovered": [
+                "2019: CASIA researchers and associate researchers (2016-2024H1) missing CASIA associate researchers 2016-2023",
+                "2021: CASIA researchers and associate researchers (2016-2024H1) missing CASIA researchers 2016-2024, CASIA associate researchers 2016-2023",
+                "2022: CASIA researchers and associate researchers (2016-2024H1) missing CASIA researchers 2016-2024, CASIA associate researchers 2016-2023",
+                "2023: CASIA researchers and associate researchers (2016-2024H1) missing CASIA researchers 2016-2024, CASIA associate researchers 2016-2023",
+                "2024: CASIA researchers and associate researchers (2016-2024H1) missing CASIA researchers 2016-2024, CASIA associate researchers 2016-2023; CASIA researchers and associate researchers missing CASIA researchers, CASIA associate researchers",
+                "2025: CASIA researchers and associate researchers missing CASIA associate researchers",
+                "2026: CASIA researchers and associate researchers missing CASIA researchers, CASIA associate researchers"
+              ],
+              "has_roster_source": true
+            },
+            "IIE": {
+              "partial_or_uncovered": [
+                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: no listing in the capture (28 text blocks, 0 title lines, no input PI name)",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: no listing in the capture (28 text blocks, 0 title lines, no input PI name)",
+                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: no listing in the capture (27 text blocks, 0 title lines, no input PI name); unusable: no listing in the capture (28 text blocks, 0 title lines, no input PI name)",
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: listing format cas_iie_supervisors parses 0 person entries (< 5); unusable: no listing in the capture (75 text blocks, 0 title lines, no input PI name); unusable: no listing in the capture (76 text blocks, 0 title lines, no input PI name)",
+                "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: listing format cas_iie_supervisors parses 0 person entries (< 5); unusable: no listing in the capture (76 text blocks, 0 title lines, no input PI name)",
+                "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: listing format cas_iie_supervisors parses 0 person entries (< 5); unusable: no listing in the capture (76 text blocks, 0 title lines, no input PI name)",
+                "2026: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: no listing in the capture (74 text blocks, 0 title lines, no input PI name)"
+              ],
+              "has_roster_source": true
+            },
+            "UCASCS": {
+              "partial_or_uncovered": [
+                "2016: UCAS CS professors, associate professors and lecturers missing UCAS CS professors, UCAS CS associate professors, UCAS CS lecturers",
+                "2017: UCAS CS professors, associate professors and lecturers missing UCAS CS professors, UCAS CS associate professors, UCAS CS lecturers",
+                "2018: UCAS CS professors, associate professors and lecturers missing UCAS CS professors, UCAS CS associate professors, UCAS CS lecturers",
+                "2019: UCAS CS professors, associate professors and lecturers missing UCAS CS professors, UCAS CS associate professors, UCAS CS lecturers",
+                "2020: UCAS CS professors, associate professors and lecturers missing UCAS CS professors, UCAS CS associate professors, UCAS CS lecturers",
+                "2021: UCAS CS professors, associate professors and lecturers missing UCAS CS professors, UCAS CS associate professors, UCAS CS lecturers",
+                "2022: UCAS CS professors, associate professors and lecturers missing UCAS CS associate professors, UCAS CS lecturers",
+                "2023: UCAS CS professors, associate professors and lecturers missing UCAS CS associate professors, UCAS CS lecturers",
+                "2024: UCAS CS professors, associate professors and lecturers missing UCAS CS associate professors, UCAS CS lecturers",
+                "2025: UCAS CS professors, associate professors and lecturers missing UCAS CS associate professors, UCAS CS lecturers",
+                "2026: UCAS CS professors, associate professors and lecturers missing UCAS CS professors, UCAS CS associate professors, UCAS CS lecturers"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 30
+        }
+      },
+      "roster_observations": 7356,
+      "unique_printed_roster_names": 1157,
+      "source_sha256": {
+        "schools/cas.toml": "8f7aadd69182a2ed5b7c906de59ee3b10d1532035fc95ddeac444e5e3c15e0fc",
+        "schools/cas/listings/derived/coverage.json": "510e6efaa011d892335a847ab422fc25fb544b508e4fab3820b0f1400b2e3863",
+        "schools/cas/listings/derived/rows.json": "202d22a88b02782765ad698723180ba68453903542d0c737a81fee655c7b3902"
+      },
+      "reviewed_manifests": [],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "tau",
+      "label": "Tel Aviv",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 4,
+          "snapshot_works": 209232
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 3,
+          "reviewed_gap_years": 30,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            },
+            "EE": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            },
+            "MATH": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 30
+        }
+      },
+      "roster_observations": 220,
+      "unique_printed_roster_names": 218,
+      "source_sha256": {
+        "schools/tau.toml": "dabd5e42b9554efdcfd1c8ecd2823bd99b8307434cd04ccbe1c293065e1e74fa",
+        "schools/tau/listings/derived/coverage.json": "0a1a701974d927c298bb674d9150d5fa08e3aa0c969e29c3cb322c43aa2df386",
+        "schools/tau/listings/derived/rows.json": "709e381490b1ae5a839a5a01d61289440f30b50da6bf52fe324f369016720d17",
+        "hierarchy/tau/reviewed/live-listing-sources.json": "5cbc80a0a278a6832c6a044818d0f54ac5923ebfc3f4038f75e93ac271737259"
+      },
+      "reviewed_manifests": [
+        "hierarchy/tau/reviewed/live-listing-sources.json"
+      ],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "stonybrook",
+      "label": "Stony Brook",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 4,
+          "snapshot_works": 146724
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 3,
+          "reviewed_gap_years": 30,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            },
+            "AMS": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            },
+            "ECE": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 30
+        }
+      },
+      "roster_observations": 241,
+      "unique_printed_roster_names": 225,
+      "source_sha256": {
+        "schools/stonybrook.toml": "751a04b50bee5f6057de3cc4cd57e2439df5bdb13596dcedc1b096cf0d2ca02f",
+        "schools/stonybrook/listings/derived/coverage.json": "7de8ecad11f53e4f5e0ee51cf5a1d4ea1dc105db4c05cca9eef1d7f321aa756a",
+        "schools/stonybrook/listings/derived/rows.json": "317f51fad8644b2032337ff664273d720da25c4254d1c3e418703e1f20164411",
+        "hierarchy/stonybrook/reviewed/live-listing-sources.json": "1534553b1282812d4595749eeb0d23441bd096d16ba2099cd909de939252b5bf"
+      },
+      "reviewed_manifests": [
+        "hierarchy/stonybrook/reviewed/live-listing-sources.json"
+      ],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "northwestern",
+      "label": "Northwestern",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 4,
+          "snapshot_works": 330129
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 4,
+          "reviewed_gap_years": 40,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            },
+            "ECE": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            },
+            "IEMS": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            },
+            "STAT": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 40
+        }
+      },
+      "roster_observations": 193,
+      "unique_printed_roster_names": 172,
+      "source_sha256": {
+        "schools/northwestern.toml": "258beae31b0e24b5938bbd2844d6e6e1e7b4d67abfcf85b1fde23b2c720b39dd",
+        "schools/northwestern/listings/derived/coverage.json": "3a0052a3398cba6478946dc5e8d7c62dcf6270abd58e2ae9e218d2e22bfe71f4",
+        "schools/northwestern/listings/derived/rows.json": "1047c248dda14b90d730f0a2b54981904baefec5543f63411a6937dff2f56b9a",
+        "hierarchy/northwestern/reviewed/live-listing-sources.json": "d5a4864c10db57b6fdfa212b1b23ae5b46f909343a23576449ea04a3fc01040d"
+      },
+      "reviewed_manifests": [
+        "hierarchy/northwestern/reviewed/live-listing-sources.json"
+      ],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "ucr",
+      "label": "UC Riverside",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 11,
+          "snapshot_works": 105323
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 4,
+          "reviewed_gap_years": 40,
+          "roster_coverage": {
+            "CSE": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            },
+            "ECE": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            },
+            "STAT": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            },
+            "MATH": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 40
+        }
+      },
+      "roster_observations": 192,
+      "unique_printed_roster_names": 173,
+      "source_sha256": {
+        "schools/ucr.toml": "f595bd323b815e2f05a7b121aad9de7056e420415daa02032671e713cf45569e",
+        "schools/ucr/listings/derived/coverage.json": "9a4b5216ab3ea1238d0e4649017d496b22177b4c3262f9c6b37c4ea08260300c",
+        "schools/ucr/listings/derived/rows.json": "ce5fd440e5b989bbddaa80f0a4b5224af61f037fa09ae2b147e1769b03aeb982",
+        "hierarchy/ucr/reviewed/live-listing-sources.json": "c3e7c94f5743e4ae42b5ab04efb473d599a3bf35d13f18bcedb0f1b975e15b49"
+      },
+      "reviewed_manifests": [
+        "hierarchy/ucr/reviewed/live-listing-sources.json"
+      ],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "uva",
+      "label": "UVA",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 10,
+          "snapshot_works": 213787
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 4,
+          "reviewed_gap_years": 37,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2024: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2025: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2026: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "ECE": {
+              "partial_or_uncovered": [
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2024: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2025: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2026: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "SYS": {
+              "partial_or_uncovered": [
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2024: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2025: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2026: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "DS": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 37
+        }
+      },
+      "roster_observations": 526,
+      "unique_printed_roster_names": 169,
+      "source_sha256": {
+        "schools/uva.toml": "544eb5cd88560136ac3abb49d395f15cd092d44f3543079e71cd43b06cdba230",
+        "schools/uva/listings/derived/coverage.json": "b1bb3195766ad6c24a8982dc7395b1a4361947a022b847a4e2ec703774f79582",
+        "schools/uva/listings/derived/rows.json": "f442f0ec6fe7588576413f32a65445e07cff0b035ccbdc30a09f9a7a792158e8",
+        "hierarchy/uva/reviewed/live-listing-sources.json": "432889a3ce123a712a884add1bc576021971d6c986bec7b2fc6ee782391449d8"
+      },
+      "reviewed_manifests": [
+        "hierarchy/uva/reviewed/live-listing-sources.json"
+      ],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    },
+    {
+      "school": "rutgers",
+      "label": "Rutgers",
+      "checked_at_utc": "2026-12-03T17:42:34.532573+00:00",
+      "code_commit": "0f0b354b9ea65274b56bcac03595139e0d52bb02",
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 9,
+          "snapshot_works": 293501
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 4,
+          "reviewed_gap_years": 40,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            },
+            "ECE": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            },
+            "STAT": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            },
+            "SCILS": {
+              "partial_or_uncovered": [
+                "2016: never planned",
+                "2017: never planned",
+                "2018: never planned",
+                "2019: never planned",
+                "2020: never planned",
+                "2021: never planned",
+                "2022: never planned",
+                "2023: never planned",
+                "2024: never planned",
+                "2025: never planned"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 40
+        }
+      },
+      "roster_observations": 249,
+      "unique_printed_roster_names": 249,
+      "source_sha256": {
+        "schools/rutgers.toml": "d0633299308105025140f592cd8ecf484b3fd2dce3a6e75908fe6cd02c377773",
+        "schools/rutgers/listings/derived/coverage.json": "f10750d5221466aeca5a417e62c0203b99a3a7966a6b6ac894f62e27bb8020c8",
+        "schools/rutgers/listings/derived/rows.json": "9fb3e8510d834fa9cec909140c5c4ff85c7fd6d9c2a9326eaf802c5116955a9d",
+        "hierarchy/rutgers/reviewed/live-listing-sources.json": "51c60d5e3db3f9e99d739e174b701fad760bceaca6442e25f08652c01d3bf9de"
+      },
+      "reviewed_manifests": [
+        "hierarchy/rutgers/reviewed/live-listing-sources.json"
+      ],
+      "scientific_metrics": "unmeasured; no stage-2 native PI census/package is implied"
+    }
+  ]
+}
