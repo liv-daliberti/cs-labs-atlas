@@ -113,7 +113,7 @@ validation=dict(rows=len(rows),ranked_by_current_score=True,prior_scores_and_ran
 if scope.get('remeasured_schools'):
  validation.update(all_student_percentages_recounted=False,newly_measured_schools=scope['remeasured_schools'],other_school_measurements_retained=True,measurement_note='Stable-read flags refer to each row\'s own recorded measurement. Only the named schools were recounted in this partial update.')
 if onboarding:
- validation.update(tracked_rows=len(table),measured_rows=len(rows),onboarding_rows=len(onboarding['rows']),onboarding_unranked=True,onboarding_scientific_metrics_unmeasured=True)
+ validation.update(tracked_rows=len(table),measured_rows=len(rows),onboarding_rows=len(onboarding['rows']),onboarding_measured_rows=len(rows)-len(original_schools),onboarding_unknown_denominators=[r['school'] for r in onboarding['rows'] if (r.get('native') or {}).get('status')!='measured'],all_tracked_schools_have_native_packages=len(rows)==len(table))
 assert validation['all_rows_stable_during_read']
 (D/'validation.json').write_text(json.dumps(validation,ensure_ascii=False,indent=2)+'\n')
 print('DONE',json.dumps(validation),flush=True)
