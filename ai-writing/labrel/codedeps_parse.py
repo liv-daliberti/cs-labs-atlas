@@ -2,7 +2,7 @@
 import json
 import re
 
-MANIFEST_RX = re.compile(r'(^|/)(requirements[^/]*\.txt|setup\.py|setup\.cfg|pyproject\.toml|environment[^/]*\.ya?ml|conda[^/]*\.ya?ml|Pipfile|package\.json|Cargo\.toml|CMakeLists\.txt|DESCRIPTION)$')
+MANIFEST_RX = re.compile(r'(^|/)(requirements[^/]*\.txt|setup\.py|setup\.cfg|pyproject\.toml|environment[^/]*\.ya?ml|conda[^/]*\.ya?ml|Pipfile|package\.json|Cargo\.toml|go\.mod|CMakeLists\.txt|DESCRIPTION)$')
 IMPORT_TO_DIST = {'sklearn': 'scikit-learn', 'cv2': 'opencv-python', 'pil': 'pillow', 'yaml': 'pyyaml', 'bs4': 'beautifulsoup4', 'skimage': 'scikit-image',
                   'dateutil': 'python-dateutil', 'attr': 'attrs', 'google-protobuf': 'protobuf', 'opencv-python-headless': 'opencv-python', 'torch': 'torch',
                   'pytorch': 'torch', 'tensorflow-gpu': 'tensorflow', 'tensorflow-cpu': 'tensorflow', 'faiss-gpu': 'faiss', 'faiss-cpu': 'faiss',
@@ -79,6 +79,8 @@ def parse_manifest(path, txt):
         m = re.search(r'\[dependencies\]\n(.*?)(?:\n\[|\Z)', txt, re.S)
         if m:
             out = [('cargo', k, 'cargo:' + k.lower()) for k in re.findall(r'^([A-Za-z0-9_\-]+)\s*=', m.group(1), re.M)]
+    elif low == 'go.mod':
+        out = [('go', k, 'go:' + k.lower()) for k in re.findall(r'^\s*(?:require\s+)?([a-z0-9.\-]+\.[a-z]+/[^\s]+)\s+v', txt, re.M | re.I)]
     elif low == 'cmakelists.txt':
         out = [('cmake', k, 'cmake:' + k.lower()) for k in re.findall(r'find_package\(\s*([A-Za-z0-9_]+)', txt, re.I) if k.lower() not in ('threads',)]
     elif low == 'description':
