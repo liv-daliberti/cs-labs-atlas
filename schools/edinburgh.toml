@@ -1,0 +1,229 @@
+# The University of Edinburgh charter. Owner scope D-0099 (NYU/UCSD default): the University (one legal body, one campus), the School of Informatics in full
+# (its institutes ICSA, IANC/ANC, ILCC, LFCS, IPAB, CISA, ... are parts of the School, not separate units), affiliated review in Engineering and Mathematics,
+# Bayes Centre / Edinburgh Futures Institute discovery only. The Alan Turing Institute, ZJU-UoE Institute and joint or separately incorporated bodies are excluded;
+# NHS Lothian hospitals are related, regex-only.
+key = "edinburgh"
+name = "The University of Edinburgh"
+short = "Edinburgh"
+site_uni = ""
+status = "onboarding"
+order = 1104
+stage = 0
+started = "2026-12-02"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I98677209"]
+openalex_related = ["I2802789809", "I2800150677", "I4210108139", "I4210112303", "I2801618995"]
+openalex_excluded = ["I4210158570", "I4210160559", "I4210130014", "I4210117017", "I4405261767", "I4394709252", "I4210166564", "I251738", "I3130638677"]
+ror = "https://ror.org/01nrxwf90"
+ids_note = """Verified 2026-12-02 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'University of Edinburgh', search Edinburgh, lineage I98677209) and the live ROR v2 API (api.ror.org/v2/organizations/01nrxwf90, HTTP 200, status active): I98677209 'The University of Edinburgh', ROR 01nrxwf90, GB, education, no parent; lineage = itself plus 19 children. Owner scope D-0099 (2026-12-02): main University only; medical faculty only through the CS-related rule; hospitals related, regex-only; separately incorporated or joint bodies excluded.
+Lineage children kept (all parts of the University or its own units; none adds a PI by itself): Roslin Institute I133960621 (part of the University since the 2008 merger of the Roslin Institute with the Royal (Dick) School of Veterinary Studies; its people count only under the CS-related rule), Edinburgh Cancer Research I2802581871, MRC Human Genetics Unit I4387154614, MRC Centre for Regenerative Medicine I4210108209, MRC Centre for Reproductive Health I4210116174, MRC Centre for Inflammation Research I4210151647, Institute of Genetics and Cancer I4210158898, Wellcome Centre for Cell Biology I4210134627, BHF Centre for Cardiovascular Science I4210087520, Queen's Medical Research Institute I4210164624, Asthma UK Centre for Applied Research I4392738210, Scottish Longitudinal Study Development & Support Unit I4405258840.
+Lineage children excluded (conservative, owner question in the stage report): Zhejiang University-University of Edinburgh Institute I4210158570 (joint institute on the ZJU Haining campus; D-0099 puts overseas/joint entities out), Scottish Universities Environmental Research Centre I4210160559 (jointly run with Glasgow, a consortium), International Centre for Mathematical Sciences I4210130014 (separate charity), Maxwell Institute for Mathematical Sciences I4210117017 (joint with Heriot-Watt), Smart Data Foundry I4405261767 (separately incorporated data innovation centre), South-East Scotland School of Anaesthesia I4394709252 (NHS Education for Scotland training body), Scottish Collaboration for Public Health Research and Policy I4210166564 (multi-university collaboration).
+Related, regex-only (D-0099; the NHS Lothian hospitals: Royal Infirmary I2802789809, Western General I2800150677, St John's I4210108139, Royal Hospital for Children and Young People I4210112303, Royal Edinburgh Hospital I2801618995): they credit papers of in-scope PIs and never add a PI.
+Look-alikes in other lineages, never swept: Edinburgh Napier University I251738, Edinburgh College I3130638677, Heriot-Watt University (Edinburgh campus; separate institution), Royal Society of Edinburgh, the Royal Colleges of Edinburgh. The Alan Turing Institute is a national institute (joint appointments enter only through an Edinburgh appointment)."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["ed.ac.uk"]
+email_domains = ["ed.ac.uk", "inf.ed.ac.uk", "sms.ed.ac.uk", "staffmail.ed.ac.uk", "exseed.ed.ac.uk", "exseed.ac.uk"]
+wayback_only_suffixes = []
+excluded_hosts = ["napier.ac.uk", "hw.ac.uk", "turing.ac.uk", "ecs.hw.ac.uk", "edinburghcollege.ac.uk", "glasgow.ac.uk", "nhslothian.scot.nhs.uk"]
+
+[affiliation]
+regex = '''\buniv(?:ersity|\.)?\s+of\s+edinburgh\b(?!\s+press)|\bedinburgh\s+univ(?:ersity|\.)?(?!\s+press)\b|(?<![\w.-])(?:[\w-]+\.)*ed\.ac\.uk\b(?!\.[a-z])|\bschool\s+of\s+informatics\b[^.;]{0,60}\bedinburgh\b|\broslin\s+institute\b|\bedinburgh\s+futures\s+institute\b'''
+excluded_regex = '''\bedinburgh\s+napier\b|\bnapier\s+university\b|\bheriot[\s-]*watt\b|\bzhejiang\s+university[\s\-–—]+(?:the\s+)?univ(?:ersity|\.)?\s+of\s+edinburgh\b|\bZJU[\s\-–—]*UoE\b|\balan\s+turing\s+institute\b|\bedinburgh\s+college\b|\bedinburgh\s+university\s+press\b'''
+loose = '''\bedinburgh\b.{0,60}\buniv|\buniv\w*\s+of\s+edinburgh\b|\bed\.ac\.uk\b|\binformatics\s+forum\b|\bbayes\s+centre\b'''
+own_units = '''\broslin\s+institute\b|\bedinburgh\s+futures\s+institute\b|\bbayes\s+centre\b|\binstitute\s+for\s+adaptive\s+and\s+neural\s+computation\b|\blaboratory\s+for\s+foundations\s+of\s+computer\s+science\b|\binstitute\s+for\s+language,\s+cognition\s+and\s+computation\b'''
+must_match = [
+  "University of Edinburgh",
+  "The University of Edinburgh, Edinburgh, United Kingdom",
+  "School of Informatics, University of Edinburgh, Edinburgh EH8 9AB, UK",
+  "Univ. of Edinburgh",
+  "Edinburgh University, UK",
+  "Institute for Language, Cognition and Computation, School of Informatics, University of Edinburgh",
+  "Laboratory for Foundations of Computer Science, University of Edinburgh",
+  "Roslin Institute, University of Edinburgh",
+  "Edinburgh Futures Institute, University of Edinburgh",
+  "person@inf.ed.ac.uk",
+  "person@ed.ac.uk",
+  "https://homepages.inf.ed.ac.uk/person/",
+  "University of Edinburgh, Edinburgh, UK (DBLP note)",
+]
+must_not_match = [
+  "Edinburgh Napier University",
+  "Edinburgh Napier University, Scotland",
+  "Heriot-Watt University, Edinburgh",
+  "Heriot-Watt University, Edinburgh, UK",
+  "Edinburgh University Press",
+  "Edinburgh College, UK",
+  "Royal Society of Edinburgh",
+  "Royal College of Surgeons of Edinburgh",
+  "Edinburgh, Scotland, United Kingdom",
+  "The Alan Turing Institute, London",
+  "University of Glasgow",
+  "University of Aberdeen",
+  "Queen Margaret University, Edinburgh",
+  "person@hw.ac.uk",
+  "person@napier.ac.uk",
+  "person@bed.ac.uk",
+  "https://inf.ed.ac.uk.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University of Edinburgh", "Edinburgh University", "The University of Edinburgh", "Univ. of Edinburgh", "Informatics, Edinburgh"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["INF"]
+center_units = ["BAYES", "EFI"]
+home_units = { "Informatics" = 'informatics|\binf\b', "Engineering" = 'engineering', "Mathematics" = 'mathematics|\bmaths\b', "Roslin Institute" = 'roslin', "Linguistics and English Language" = 'linguistics', "Psychology" = 'psychology' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor\s+emerit', adjunct = '\bhonorary\b|\bassociate\s+of\b', visiting = '\bvisiting\b', teaching = '\bteaching\s+(?:fellow|lecturer|professor)|\buniversity\s+tutor|\bprofessor\s+of\s+practice|\bprofessor\s+of\s+the\s+practice|\bdemonstrator\b|\bpractice\b', research = '\bresearch\s+(?:fellow|associate|scientist|assistant|professor)|\bpostdoc\w*|\bsenior\s+research\b', ladder = '\b(?:professor|chair|personal\s+chair|reader|senior\s+lecturer|lecturer|chancellor.s\s+fellow)\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { INF = "Informatics", ENG = "Engineering", MATH = "Mathematics" }
+full_codes = ["INF"]
+
+[periods]
+school_regex = '''\buniv(?:ersity|\.)?\s+of\s+edinburgh\b(?!\s+press)|\bedinburgh\s+univ(?:ersity|\.)?(?!\s+press)\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "INF"
+name = "Informatics"
+unit = "School of Informatics, College of Science and Engineering"
+title_match = '.'
+coverage = "full"
+url = "https://people.inf.ed.ac.uk/academic.html"
+  [[departments.listings]]
+  slot = "main"
+  kind = "main"
+  url = "people.inf.ed.ac.uk/academic.html"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[affiliated_units]]
+code = "ENG"
+name = "School of Engineering"
+url = "https://eng.ed.ac.uk/about/people"
+listings = []
+
+[[affiliated_units]]
+code = "MATH"
+name = "School of Mathematics"
+url = "https://www.maths.ed.ac.uk/school-of-mathematics/people"
+listings = []
+
+[[affiliated_units]]
+code = "BAYES"
+name = "Bayes Centre"
+url = "https://bayes-centre.ed.ac.uk/"
+listings = []
+
+[[affiliated_units]]
+code = "EFI"
+name = "Edinburgh Futures Institute"
+url = "https://efi.ed.ac.uk/"
+listings = []
+
+[thesis]
+kind = "none"
+base_url = "https://era.ed.ac.uk/"
+endpoints = []
+robots = "disallowed-for-ai-agents"
+note = "Edinburgh Research Archive (DSpace 7) robots.txt names AI agents with Disallow: / (checked 2026-12-02), so the host is use = none and never asked. Theses reach the atlas through OpenAlex and CORE. Collect explicit thesis supervisor statements only; repository authorship alone is not advising."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "proceedings", "arxiv_title", "dblp_ee", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages", "pihomes"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["Edinburgh Research Archive theses with explicit supervisor metadata", "dated official graduation lists", "PI-owned lab member and alumni pages"]
+
+[labpages]
+skip_pages = []
+hints = ["https://web.inf.ed.ac.uk/research", "https://www.inf.ed.ac.uk/research/", "https://informatics.ed.ac.uk/research"]
+
+[repository]
+name = "Edinburgh Research Archive (ERA; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = 'era\.ed\.ac\.uk|\bEdinburgh Research Archive\b|hdl\.handle\.net/1842/'
+
+[store]
+path = "stores/edinburgh"
+
+[[hosts]]
+host = "people.inf.ed.ac.uk"
+use = "wayback-only"
+purpose = "Informatics academic staff list (current)"
+probe = "https://people.inf.ed.ac.uk/academic.html"
+
+[[hosts]]
+host = "informatics.ed.ac.uk"
+use = "wayback-only"
+purpose = "School of Informatics site (people directory index, research institutes)"
+probe = "https://informatics.ed.ac.uk/people"
+
+[[hosts]]
+host = "www.inf.ed.ac.uk"
+use = "wayback-only"
+purpose = "Legacy Informatics site (people lists 2016-2020s)"
+probe = "https://www.inf.ed.ac.uk/people/"
+
+[[hosts]]
+host = "www.ed.ac.uk"
+use = "wayback-only"
+purpose = "University site (Informatics people era, Bayes Centre, Roslin)"
+probe = "https://www.ed.ac.uk/"
+
+[[hosts]]
+host = "eng.ed.ac.uk"
+use = "live"
+purpose = "School of Engineering people (affiliated review)"
+probe = "https://eng.ed.ac.uk/about/people"
+
+[[hosts]]
+host = "www.maths.ed.ac.uk"
+use = "wayback-only"
+purpose = "School of Mathematics people (affiliated review)"
+probe = "https://www.maths.ed.ac.uk/school-of-mathematics/people"
+
+[[hosts]]
+host = "efi.ed.ac.uk"
+use = "live"
+purpose = "Edinburgh Futures Institute (discovery)"
+probe = "https://efi.ed.ac.uk/"
+
+[[hosts]]
+host = "era.ed.ac.uk"
+use = "none"
+purpose = "Edinburgh Research Archive (thesis repository)"
+probe = "https://era.ed.ac.uk/"
+
+[[hosts]]
+host = "www.research.ed.ac.uk"
+use = "live"
+purpose = "Edinburgh Research Explorer (Pure) staff profiles"
+probe = "https://www.research.ed.ac.uk/"
+
+[[hosts]]
+host = "bayes-centre.ed.ac.uk"
+use = "wayback-only"
+purpose = "Bayes Centre (discovery)"
+probe = "https://bayes-centre.ed.ac.uk/"
