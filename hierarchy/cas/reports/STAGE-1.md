@@ -49,9 +49,11 @@ IIE finding (stored bytes, 2026-12-02): no roster is published as static HTML in
 - (c) UCAS supervisor directory not searched (no dated archived list known). Older UCAS Joomla URL eras: not searched (no candidate URL).
 - The IIE research-staff list pages (yjdw*) stay unusable in the plan ("no listing in the capture").
 
+IIE roster decision: D-0108 accepts both supervisor lists as IIE's stage-1 roster, with the disclosed limit that they cover supervisors only, not non-supervising staff; IIE `title_match` now includes 博导/硕导/博士生导师/硕士生导师.
+
 ## Capture chains (all resumable, shared Wayback slot, ~6 min per CDX answer)
 - chain 2: 32701857 .. 32701862 (all of cas; link 1 done, link 2 finished CASIA, link 3 (32701859) running at 20:10)
-- chain 3 (IIE and UCAS CS only, scratch/onboard-1202/cas-iie-ucas.sbatch, plan_fetch with slot filters): 32703336 .. 32703339 (afterany). 7 plan lines in the first 30 min, so IIE+UCAS need more links than submitted.
+- chain 3 (IIE and UCAS CS only, scratch/onboard-1202/cas-iie-ucas.sbatch, plan_fetch with slot filters): 32703336 .. 32703339 (afterany), extended with 4 more links (see chain4: 32703557,32703558,32703559,32703560). 7 plan lines in the first 30 min, so IIE+UCAS need more links than submitted.
 
 ## Still to do
 1. When the chains end: `listings/scripts/plan_fetch.py cas --check`; submit more links (chain 3 script) while unplanned rows remain.
