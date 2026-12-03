@@ -1,0 +1,280 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "usc"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "University of Southern California"                 # full official name ("University of Michigan")
+short = "USC"                # display name ("Michigan")
+site_uni = "university-of-southern-california"             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1104                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-03"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I1174212", "I4388482679"]             # institution ids whose lineage IS the school (authorships.institutions.lineage); the first is primary
+openalex_related = ["I2800154431", "I1342924430", "I4210117038"]     # related (not lineage) institutions whose works are swept too; an authorship tagged only with
+                          # one of these counts for the school only when its raw string matches [affiliation].regex
+openalex_excluded = ["I4210137391", "I4396570572", "I4210116796"]    # same-name institutions that are NOT the school (other campuses), for the record and the tests
+ror = "https://ror.org/03taz7m60"                  # https://ror.org/<id> of the school
+ids_note = """Verified 2026-12-03 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'Southern California' / 'USC' / 'Keck' and lineage I1174212): I1174212 'University of Southern California', ROR 03taz7m60, US, education, no parent. Scope is D-0099 (NYU/UCSD default): Los Angeles main campus (UPC and Health Sciences campus), medical school only via the CS-related rule, hospitals related and regex-only, separately incorporated institutes excluded.
+Lineage children kept: USC Institute for Creative Technologies I4388482679 (ICT, a USC unit; discovery). The USC Information Sciences Institute (ISI, Marina del Rey, a USC Viterbi research unit) has no OpenAlex institution id of its own: its works carry I1174212 or the raw string, which the affiliation regex matches.
+Lineage children excluded: University of Southern California Sea Grant I4210137391 (state Sea Grant consortium programme, UCSD Sea Grant precedent), NSF CI Compass I4396570572 (multi-institution NSF cyberinfrastructure centre), METRANS Transportation Center I4210116796 (USC and Cal State Long Beach joint DOT centre; conservative, owner may reverse).
+Related, regex-only (OpenAlex 'related' associations or lineage children of related ids; gated by the affiliation regex): Keck Hospital of USC I2800154431, LAC+USC Medical Center I1342924430, USC Norris Comprehensive Cancer Center I4210117038 (child of Keck Hospital).
+Not USC and never swept: Cedars-Sinai I1282927834, Huntington Hospital I1306117286, Children's Hospital Los Angeles I1336910626, Rancho Los Amigos I2802549562, VA West Los Angeles I4210108215, Good Samaritan Hospital I4210164417, Southern California Clinical and Translational Science Institute I4210110520 (multi-institution), Graduate Fellowships for STEM Diversity I4387155674. Look-alikes that must not match: University of South Carolina and its regional campuses (also 'USC'), Universidade de Santiago de Compostela ('USC'), University of the Sunshine Coast ('USC'), Keck Graduate Institute (Claremont), Southern California Institute of Architecture, Southern California University of Health Sciences, Caltech.
+Live ROR API not queried in this run; the ROR id is the snapshot's."""             # how the ids and the lineage were verified (API call, date)
+
+[evidence]
+# Where this school's reviewed decisions are written (docs/EVIDENCE-STORE.md). "json" (default): the reviewed JSON files in
+# hierarchy/<key>/reviewed/ are the source. "store": <stores>/<key>/evidence.sqlite is; the JSON files are an export
+# (evidence_store.py sync) and a direct edit to them is refused by the pre-commit hook, `evidence_store.py check` and atlas doctor.
+source = "json"
+# unmanaged = []     # file-name patterns kept out of a store-sourced school's store and guard (tool-regenerated audit samples)
+# shared = "json"   # "store" (needs source = "store"): the school's rows in the shared reviewed files (hierarchy/reviewed/*.json) are sourced from its store as well
+
+
+[web]
+domains = ["usc.edu", "isi.edu"]
+email_domains = ["usc.edu", "cs.usc.edu", "isi.edu", "ict.usc.edu", "ee.usc.edu", "ise.usc.edu", "marshall.usc.edu", "keck.usc.edu", "med.usc.edu", "uscmed.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["sc.edu", "usc.es", "usc.edu.au", "kgi.edu", "scu.edu", "uscupstate.edu", "usca.edu", "uscb.edu", "chla.org", "cedars-sinai.org", "sciarc.edu", "scuhs.edu", "caltech.edu", "ucla.edu"]
+
+[affiliation]
+regex = '''\buniv(?:ersity|\.)?\s+of\s+southern\s+california\b|\buniv(?:ersity|\.)?\s+of\s+southern\s+calif\.?(?=\W|$)|\busc\s+(?:viterbi|information\s+sciences|institute\s+for\s+creative|keck|norris|marshall|dornsife|annenberg|iovine|leventhal|price\b|roski|lusk|schaeffer|ming\s+hsieh|epstein|center\s+for|school\s+of)|\bviterbi\s+school\s+of\s+engineering\b|\bthomas\s+lord\s+department\s+of\s+computer\s+science\b|\bming\s+hsieh\s+department\b|\bkeck\s+(?:school\s+of\s+medicine|hospital|medicine)\b.{0,20}\busc\b|\bLAC\s*\+\s*USC\b|\binformation\s+sciences\s+institute\b.{0,60}\b(?:usc|southern\s+california|marina\s+del\s+rey)\b|\b(?:usc|southern\s+california)\b.{0,40}\binformation\s+sciences\s+institute\b|(?<![\w.-])(?:[\w-]+\.)*(?:usc|isi)\.edu\b'''
+excluded_regex = '''\buniversity\s+of\s+southern\s+california\s+sea\s+grant\b|\bsouth\s+carolina\b|\bsantiago\s+de\s+compostela\b|\bsunshine\s+coast\b|\bkeck\s+graduate\s+institute\b|\bci\s+compass\b'''
+loose = '''\buniv(?:ersity|\.)?\s+of\s+southern\s+california\b|\bUSC\b.{0,40}\b(?:los\s+angeles|viterbi|keck|marina\s+del\s+rey|information\s+sciences)\b|\b(?:los\s+angeles|marina\s+del\s+rey)\b.{0,40}\bUSC\b|\b(?:usc|isi)\.edu\b|\bviterbi\b'''
+own_units = '''\binformation\s+sciences\s+institute\b|\binstitute\s+for\s+creative\s+technologies\b|\bviterbi\s+school\s+of\s+engineering\b|\bthomas\s+lord\s+department\s+of\s+computer\s+science\b|\bsignal\s+analysis\s+and\s+interpretation\s+laboratory\b|\bcenter\s+for\s+autonomy\s+and\s+artificial\s+intelligence\b'''
+must_match = [
+  "University of Southern California",
+  "University of Southern California, Los Angeles, CA 90089, USA",
+  "Univ. of Southern California",
+  "University of Southern California (USC)",
+  "USC Viterbi School of Engineering",
+  "Viterbi School of Engineering, University of Southern California",
+  "Thomas Lord Department of Computer Science, University of Southern California",
+  "Ming Hsieh Department of Electrical and Computer Engineering, USC",
+  "Information Sciences Institute, University of Southern California, Marina del Rey, CA",
+  "USC Information Sciences Institute",
+  "Information Sciences Institute, Marina del Rey, CA",
+  "USC Institute for Creative Technologies",
+  "Institute for Creative Technologies, University of Southern California, Playa Vista",
+  "Keck School of Medicine of USC",
+  "Keck Hospital of USC",
+  "LAC+USC Medical Center",
+  "USC Norris Comprehensive Cancer Center",
+  "USC Marshall School of Business",
+  "USC Dornsife College of Letters, Arts and Sciences",
+  "Daniel J. Epstein Department of Industrial and Systems Engineering, University of Southern California",
+  "faculty@cs.usc.edu",
+  "faculty@isi.edu",
+  "https://viterbischool.usc.edu/faculty/",
+  "https://www.cs.usc.edu/directory/faculty/",
+  "Computer Science, University of Southern California (DBLP note)",
+  "USC Information Sciences Institute (DBLP note)",
+]
+must_not_match = [
+  "University of South Carolina",
+  "University of South Carolina, Columbia, SC",
+  "USC Upstate",
+  "University of Santiago de Compostela",
+  "Universidade de Santiago de Compostela (USC)",
+  "University of the Sunshine Coast",
+  "Keck Graduate Institute, Claremont, CA",
+  "Southern California Institute of Architecture",
+  "Southern California University of Health Sciences",
+  "Southern California Edison",
+  "California Institute of Technology, Pasadena",
+  "University of California, Los Angeles",
+  "University of California, Irvine",
+  "California State University, Long Beach",
+  "USC",
+  "faculty@sc.edu",
+  "faculty@usc.es",
+  "Children's Hospital Los Angeles",
+  "Cedars-Sinai Medical Center, Los Angeles",
+  "Huntington Hospital, Pasadena",
+  "Southern California",
+  "Southern Cross University",
+  "University of Southern Denmark",
+  "University of Southern Queensland",
+  "Southern Methodist University",
+  "https://notusc.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University of Southern California", "Univ. of Southern California", "USC Viterbi", "USC Information Sciences Institute", "Information Sciences Institute", "USC Institute for Creative Technologies", "Institute for Creative Technologies", "Keck School of Medicine of USC"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "ECE", "ISE", "MATH", "ISI", "ICT"]
+center_units = ["ISI", "ICT"]
+home_units = { "Computer Science" = 'computer science', "Electrical and Computer Engineering" = 'electrical.*computer engineering', "Industrial and Systems Engineering" = 'industrial (?:and|&) systems engineering', "Mathematics" = '^mathematics', "Information Sciences Institute" = 'information sciences institute', "Institute for Creative Technologies" = 'creative technologies' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', teaching = '\bprofessor\s+of\s+(?:\w+\s+){0,6}practice|\bprofessor\s+of\s+engineering\s+practice|\bsenior\s+lecturer|\blecturer\b|\bclinical\s+(?:assistant\s+|associate\s+)?professor|\bprofessor\s+of\s+teaching', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bresearch\s+(?:assistant|associate)\s+prof|\bassociate\s+research\b', adjunct = '\badjunct\b|\bpart-time\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|adjunct|part-time|visiting|affiliated|affiliate|clinical|practice)\b', ladder = '\b(?:assistant\s+|associate\s+)?prof(?:essor)?\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", ISE = "Industrial and Systems Engineering", MATH = "Mathematics", ISI = "Information Sciences Institute", ICT = "Institute for Creative Technologies" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''\buniv(?:ersity|\.)?\s+of\s+southern\s+california\b|\bUSC\s+(?:viterbi|information\s+sciences)\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Thomas Lord Department of Computer Science"
+unit = "Viterbi School of Engineering"
+title_match = 'computer science'
+coverage = "full"
+url = "https://www.cs.usc.edu/directory/faculty/"
+  [[departments.listings]]
+  slot = "CS people 2016-2017 (Drupal views, all categories)"
+  kind = "main"
+  url = "www.cs.usc.edu/people"
+  from = "20160101"
+  to = "20171031"
+  format = "usc_cs_people_views"
+  [[departments.listings]]
+  slot = "CS faculty directory 2017-2026 (Viterbi directory)"
+  kind = "main"
+  url = "www.cs.usc.edu/directory/faculty/"
+  from = "20171101"
+  to = "20261231"
+  format = "usc_viterbi_directory"
+
+[[departments]]
+code = "ISE"
+name = "Daniel J. Epstein Department of Industrial and Systems Engineering"
+unit = "Viterbi School of Engineering"
+title_match = 'industrial\s+(?:and|&)\s+systems\s+engineering'
+coverage = "affiliated"
+url = "https://ise.usc.edu/directory/faculty/"
+  [[departments.listings]]
+  slot = "ISE faculty directory 2019-2026 (Viterbi directory)"
+  kind = "main"
+  url = "ise.usc.edu/directory/faculty/"
+  from = "20190101"
+  to = "20261231"
+  format = "usc_viterbi_directory"
+
+[thesis]
+kind = "none"
+base_url = "https://digitallibrary.usc.edu/"
+endpoints = []
+robots = "allowed"
+note = "USC dissertations are deposited in the USC Digital Library (digitallibrary.usc.edu; robots.txt allows generic crawlers, Crawl-delay 30 s, checked 2026-12-03) and ProQuest. No thesis adapter at stage 0: theses are read through OpenAlex and CORE; a student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["USC Digital Library dissertation records with explicit adviser metadata (OpenAlex/CORE or direct reads where robots permits)", "CS PhD defense announcements and alumni lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.cs.usc.edu/research/research-areas-labs/", "https://www.isi.edu/research/", "https://ict.usc.edu/research/"]
+
+[repository]
+name = "USC Digital Library and ProQuest dissertations (through OpenAlex and CORE; direct reads only where robots permits)"
+pattern = 'digitallibrary\.usc\.edu|\busc\s+digital\s+library\b|doi\.org/10\.25549/'
+
+[store]
+path = "stores/usc"
+
+[[hosts]]
+host = "www.cs.usc.edu"
+use = "live"
+purpose = "Thomas Lord Department of Computer Science: faculty directory and people pages"
+probe = "https://www.cs.usc.edu/directory/faculty/"
+
+[[hosts]]
+host = "viterbischool.usc.edu"
+use = "live"
+purpose = "USC Viterbi School of Engineering site (the CS site's parent; robots allows generic crawlers)"
+probe = "https://viterbischool.usc.edu/"
+
+[[hosts]]
+host = "viterbi.usc.edu"
+use = "none"
+purpose = "Viterbi engineering site: robots.txt names ClaudeBot with Disallow: /, so it is not used in any form (live or Wayback)"
+probe = "https://viterbi.usc.edu/directory/faculty/"
+
+[[hosts]]
+host = "minghsiehece.usc.edu"
+use = "live"
+purpose = "Ming Hsieh Department of Electrical and Computer Engineering: faculty or research directory"
+probe = "https://minghsiehece.usc.edu/"
+
+[[hosts]]
+host = "ee.usc.edu"
+use = "wayback-only"
+purpose = "Former Electrical Engineering site (HTTP 301 to minghsiehece.usc.edu live; read through Wayback keys only for the pre-2018 ECE slot)"
+probe = "https://ee.usc.edu/"
+
+[[hosts]]
+host = "ise.usc.edu"
+use = "live"
+purpose = "Daniel J. Epstein Department of Industrial and Systems Engineering: faculty directory"
+probe = "https://ise.usc.edu/directory/faculty/"
+
+[[hosts]]
+host = "dornsife.usc.edu"
+use = "live"
+purpose = "Dornsife College (Mathematics): faculty directory (discovery source)"
+probe = "https://dornsife.usc.edu/mathematics/"
+
+[[hosts]]
+host = "www.isi.edu"
+use = "live"
+purpose = "Information Sciences Institute (Viterbi research unit, Marina del Rey): people and research staff"
+probe = "https://www.isi.edu/people/"
+
+[[hosts]]
+host = "isi.edu"
+use = "wayback-only"
+purpose = "Information Sciences Institute, bare host (HTTP 302 to www.isi.edu live; read through Wayback keys only)"
+probe = "https://isi.edu/"
+
+[[hosts]]
+host = "ict.usc.edu"
+use = "live"
+purpose = "Institute for Creative Technologies (USC unit, Playa Vista): people pages (discovery source)"
+probe = "https://ict.usc.edu/"
+
+[[hosts]]
+host = "catalogue.usc.edu"
+use = "live"
+purpose = "USC Catalogue (annual, official dated publication); the D-0109 roster fallback if a department host names AI crawlers"
+probe = "https://catalogue.usc.edu/"
+
+[[hosts]]
+host = "digitallibrary.usc.edu"
+use = "live"
+purpose = "USC Digital Library (dissertation records); Crawl-delay 30 s"
+probe = "https://digitallibrary.usc.edu/"
+
+[[hosts]]
+host = "keck.usc.edu"
+use = "live"
+purpose = "Keck School of Medicine of USC: faculty search (CS-related rule only; discovery source)"
+probe = "https://keck.usc.edu/"
