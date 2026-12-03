@@ -1,0 +1,590 @@
+{
+ "school": "cuhk",
+ "reviewer": "codex-cuhk-independent-1203",
+ "at": "2026-12-03T18:14:50.900201+00:00",
+ "result": "superseded_diagnostic_complete_build_incomplete_input_routing",
+ "job": "32714743",
+ "code_commit": "2db436c7cdd78b177a7394a5ebec50cd92b737c8",
+ "candidate_input_commit": "2db436c7cdd78b177a7394a5ebec50cd92b737c8",
+ "scheduler_receipt": [
+  "32714743|COMPLETED|0:0|00:07:51|",
+  "32714743.batch|COMPLETED|0:0|00:07:51|10125720K",
+  "32714743.extern|COMPLETED|0:0|00:07:51|"
+ ],
+ "log": {
+  "path": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/cuhk-build-32714743.out",
+  "sha256": "45bc6639e9f07fbc97800ac61fb82847946582dceb992d6c6509c2dbb1dabaa2"
+ },
+ "native_receipt": {
+  "path": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/cuhk-tree/cuhk/derived/.incremental-build.json",
+  "sha256": "8f293e30b26f694d5512dda078d1e7729ff334db64ffcac2d3dfd5b95f8968b0",
+  "schema": 1,
+  "input_entries": 547,
+  "checks": {
+   "git_code_byte_hashes_verified": 399,
+   "content_input_hashes_verified": 39,
+   "metadata_input_fingerprints_verified": 7,
+   "expected_absent_inputs_verified": 102
+  }
+ },
+ "reviewed_source_inputs": {
+  "census-overrides-school.json": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/cuhk-tree/cuhk/reviewed/census-overrides-school.json",
+   "git_path": "hierarchy/cuhk/reviewed/census-overrides-school.json",
+   "sha256": "450d7ee3bed6e7dfdf35093f806ecec1d40b4ec0673c5608a36621e8cd2f6fea",
+   "matches_pinned_commit_bytes": true
+  },
+  "faculty-periods.json": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/cuhk-tree/cuhk/reviewed/faculty-periods.json",
+   "git_path": "hierarchy/cuhk/reviewed/faculty-periods.json",
+   "sha256": "b3adb297b61414083b0a71e3a3851aa588da646cfed0187b349d6193898fc92a",
+   "matches_pinned_commit_bytes": true
+  },
+  "gap-year-evidence.json": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/cuhk-tree/cuhk/reviewed/gap-year-evidence.json",
+   "git_path": "hierarchy/cuhk/reviewed/gap-year-evidence.json",
+   "sha256": "cc795d9f92cd961e5414b50ae67562912d1a7e330ab423495c96c78b14f30dff",
+   "matches_pinned_commit_bytes": true
+  }
+ },
+ "source_evidence": {
+  "new_periods": 10,
+  "citations": 32,
+  "raw_source_and_quote_checks": [
+   {
+    "person": "Jie Huang",
+    "sha256": "c9b49d46b4d036638a07d599840b407dc4d6d9e5c5c8b60ebc7bbcf4cdc5b64a",
+    "url": "https://web.archive.org/web/20160104215745id_/http://www.erg.cuhk.edu.hk:80/erg/FacultyMembers",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Jie Huang",
+    "sha256": "36a1a63f0a71c99d6f71762823740e0fc67d0a74f2facc7b983472d9103064a0",
+    "url": "https://web.archive.org/web/20170401220150id_/http://www.mae.cuhk.edu.hk:80/~jhuang/",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Jie Huang",
+    "sha256": "5c739590cc0fb97ddde93ee44b62d0dbd1015b792b4a4a494a5fd5f90cabdf7e",
+    "url": "https://web.archive.org/web/20180201062801id_/http://www.mae.cuhk.edu.hk:80/~jhuang/",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Jie Huang",
+    "sha256": "e682e87b31d023e6b04e39ef601f19fc57291776313b327d487b24d9c386c654",
+    "url": "https://web.archive.org/web/20190112104847id_/http://www.mae.cuhk.edu.hk:80/~jhuang/",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Jie Huang",
+    "sha256": "6a5af39b4f92107204f2e9a6f6467bc600c33f6cedce7a0838d15e5e72867d67",
+    "url": "https://web.archive.org/web/20200301110535id_/https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Wu Yuan",
+    "sha256": "a10417e9bd2abf6911288280b5a5856172758bf32f11c7ff1b2b1f26b65a8660",
+    "url": "https://web.archive.org/web/20210614154705id_/https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Wu Yuan",
+    "sha256": "90a435be680612afa4cda80cec12513aea07292ac7c1d75258bfdaff1c5028b0",
+    "url": "https://web.archive.org/web/20220925185551id_/https://loop.frontiersin.org/people/666306/overview",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Wu Yuan",
+    "sha256": "71c77791abf7937c4bf0d04b7f036f7fe25a8173fa08832f4f03f188db527a2a",
+    "url": "https://web.archive.org/web/20231207014757id_/https://loop.frontiersin.org/people/666306/overview",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Wu Yuan",
+    "sha256": "1933ce0626ffb042336b2203f60a1080c43d8f3dac84c2301b33fe61a8f0a7f4",
+    "url": "https://web.archive.org/web/20240120193711id_/https://loop.frontiersin.org/people/666306/overview",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Wu Yuan",
+    "sha256": "365e82b69db1474b9234a782332fe93ebb1275ff54e7d112409b848522d41d67",
+    "url": "https://web.archive.org/web/20250516181348id_/https://loop.frontiersin.org/people/666306/overview",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Wu Yuan",
+    "sha256": "ada02b92c1ac7d18f6ca3c57e891054ad026d203f16b6005a7a962ac9b4ba630",
+    "url": "https://web.archive.org/web/20260113191754id_/https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Xiangyu Yue",
+    "sha256": "21c8633171274fb900554b8331546955ae9c0cffcd5a130f679246663199fb14",
+    "url": "https://web.archive.org/web/20230607094401id_/https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Xiangyu Yue",
+    "sha256": "dfe2b86fcfecf970c0f14408439eb0fc7fd110afc6d20100ee66d15a2bb96f57",
+    "url": "https://web.archive.org/web/20240707045820id_/https://xyue.io/",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Xiangyu Yue",
+    "sha256": "dfe2b86fcfecf970c0f14408439eb0fc7fd110afc6d20100ee66d15a2bb96f57",
+    "url": "https://web.archive.org/web/20250120183301id_/https://xyue.io/",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Xiangyu Yue",
+    "sha256": "ada02b92c1ac7d18f6ca3c57e891054ad026d203f16b6005a7a962ac9b4ba630",
+    "url": "https://web.archive.org/web/20260113191754id_/https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Helen M. Meng",
+    "sha256": "c9b49d46b4d036638a07d599840b407dc4d6d9e5c5c8b60ebc7bbcf4cdc5b64a",
+    "url": "https://web.archive.org/web/20160104215745id_/http://www.erg.cuhk.edu.hk:80/erg/FacultyMembers",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Helen M. Meng",
+    "sha256": "6407023057875a3e0154b217f6c0c37036c544358294889e521ac6b56cf4f631",
+    "url": "https://web.archive.org/web/20170219080325id_/http://www.se.cuhk.edu.hk:80/people/hmmeng.html",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Helen M. Meng",
+    "sha256": "55a40daeb39369135d6b957ff9b0f59fd474745eab1ebdf7e9477419d4ab9bec",
+    "url": "https://web.archive.org/web/20180108042241id_/http://www.se.cuhk.edu.hk:80/people/hmmeng.html",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Helen M. Meng",
+    "sha256": "a6fb57c336f4fc5a26340d29e4bd809122203c5ddbd890ca6b4f1f30b5e97141",
+    "url": "https://web.archive.org/web/20190106100313id_/http://www.se.cuhk.edu.hk:80/people/hmmeng.html",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Helen M. Meng",
+    "sha256": "ada02b92c1ac7d18f6ca3c57e891054ad026d203f16b6005a7a962ac9b4ba630",
+    "url": "https://web.archive.org/web/20260113191754id_/https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Kong-Pang Pun",
+    "sha256": "c9b49d46b4d036638a07d599840b407dc4d6d9e5c5c8b60ebc7bbcf4cdc5b64a",
+    "url": "https://web.archive.org/web/20160104215745id_/http://www.erg.cuhk.edu.hk:80/erg/FacultyMembers",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Kong-Pang Pun",
+    "sha256": "ac95c488c489a0563b036db6bc1e2ec16db41e3aa838005019b9987da742a49d",
+    "url": "https://web.archive.org/web/20170205094159id_/http://www.ee.cuhk.edu.hk:80/~kppun/",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Kong-Pang Pun",
+    "sha256": "d84e4ce230c24af64b966968b7a08c51c5554c92cedf7de150da37c0c09e0ddb",
+    "url": "https://web.archive.org/web/20180113044737id_/http://www.ee.cuhk.edu.hk:80/~kppun/",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Kong-Pang Pun",
+    "sha256": "63c3ce55193db90713ab08cfe11f2cd0a5d3f63e0c114ffcad54901fb5a501cb",
+    "url": "https://web.archive.org/web/20190126111202id_/http://www.ee.cuhk.edu.hk:80/~kppun/",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Kong-Pang Pun",
+    "sha256": "105a5942c97558bf0d8112f4a3b718653b6c2c92d90bc6eb4c30693495dc5ed6",
+    "url": "https://web.archive.org/web/20200203133636id_/http://www.ee.cuhk.edu.hk:80/~kppun/",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Kong-Pang Pun",
+    "sha256": "2d7f2bc38f99587a89c652f68b383f931418612d4d3b4fdec64bb87212515112",
+    "url": "https://web.archive.org/web/20230321072115id_/http://www.ee.cuhk.edu.hk/~kppun/",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Kong-Pang Pun",
+    "sha256": "4912f3648245d81c0001c632fc7a732bab64be1fd83d32d97d0d8aafdb88511d",
+    "url": "https://web.archive.org/web/20240506091135id_/http://www.ee.cuhk.edu.hk/~kppun/",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Kong-Pang Pun",
+    "sha256": "8f4003e836e15ed3575876089cb1afbf78a8db2ad75c5409e12d84cc58991bc3",
+    "url": "https://web.archive.org/web/20250117004130id_/http://www.ee.cuhk.edu.hk/~kppun/",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Kong-Pang Pun",
+    "sha256": "ada02b92c1ac7d18f6ca3c57e891054ad026d203f16b6005a7a962ac9b4ba630",
+    "url": "https://web.archive.org/web/20260113191754id_/https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Minghua Chen",
+    "sha256": "c9b49d46b4d036638a07d599840b407dc4d6d9e5c5c8b60ebc7bbcf4cdc5b64a",
+    "url": "https://web.archive.org/web/20160104215745id_/http://www.erg.cuhk.edu.hk:80/erg/FacultyMembers",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "Minghua Chen",
+    "sha256": "f9896dc55344c687cdc7ca3cfa8f2f7fda79c58af158e7b524cc0f502571bea2",
+    "url": "https://web.archive.org/web/20190820194130id_/https://www.erg.cuhk.edu.hk/erg/FacultyMembers",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   },
+   {
+    "person": "YOUNG Fung Yu Evangeline",
+    "sha256": "863bfeda6bdbd645f44357ad4634ddc36fda06ead1853963682a5b2f18c1b2d1",
+    "url": "https://web.archive.org/web/20160702015901id_/http://www.cse.cuhk.edu.hk:80/~fyyoung/",
+    "source_store": "/n/fs/resemble/homogenizing-science/schools/cuhk/raw/school-captures.sqlite",
+    "raw_hash_verified": true,
+    "literal_quote_verified": true
+   }
+  ]
+ },
+ "source_reviews": [
+  "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/cuhk-independent-review.json",
+  "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/cuhk-independent-recheck.json"
+ ],
+ "outputs": {
+  "home-departments-school.json": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/cuhk-tree/cuhk/derived/home-departments-school.json",
+   "sha256": null,
+   "bytes": null,
+   "matches_native_receipt": true,
+   "required_core_output": false
+  },
+  "lab_papers.jsonl.gz": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/cuhk-tree/cuhk/derived/lab_papers.jsonl.gz",
+   "sha256": "cc967fb738983cae719d1240cbfb50435b6f323717b0d882248bb216375ccd29",
+   "bytes": 1360285,
+   "matches_native_receipt": true,
+   "required_core_output": true
+  },
+  "pis.json": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/cuhk-tree/cuhk/derived/pis.json",
+   "sha256": "d398156e4af3cf960423d55b545650875db0c1e8512324a03ff45cbfa7aa3757",
+   "bytes": 543195,
+   "matches_native_receipt": true,
+   "required_core_output": true
+  },
+  "report.json": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/cuhk-tree/cuhk/derived/report.json",
+   "sha256": "70f1440a43796a1bd52bf651d4722efb62a8ffef04bf78c660599c6cf4148db4",
+   "bytes": 145852,
+   "matches_native_receipt": true,
+   "required_core_output": true
+  },
+  "student_papers.jsonl.gz": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/cuhk-tree/cuhk/derived/student_papers.jsonl.gz",
+   "sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+   "bytes": 25,
+   "matches_native_receipt": true,
+   "required_core_output": true
+  },
+  "students.json": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/cuhk-tree/cuhk/derived/students.json",
+   "sha256": "455cce6f9736750d8aa986854b078788edc636cfaa2cceacdc78126097afaf66",
+   "bytes": 2691,
+   "matches_native_receipt": true,
+   "required_core_output": true
+  }
+ },
+ "native_provenance": {
+  "at": "2026-12-03T17:57:03Z",
+  "code": {
+   "commit": "2db436c7cdd78b177a7394a5ebec50cd92b737c8",
+   "dirty": false,
+   "dirty_paths": [],
+   "other_dirty_paths": [],
+   "snapshot": true,
+   "live_head": "267683e56c954971ac96499f1e575e4626693fcc"
+  }
+ },
+ "gates": [
+  {
+   "stage": 0,
+   "gate": "pass",
+   "open": 0,
+   "items": [],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [],
+   "hosts": 2,
+   "snapshot_works": 201067
+  },
+  {
+   "stage": 1,
+   "gate": "pass",
+   "open": 0,
+   "items": [],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [],
+   "departments": 1,
+   "reviewed_gap_years": 0,
+   "roster_coverage": {
+    "CSE": {
+     "partial_or_uncovered": [
+      "2016: never planned",
+      "2017: never planned",
+      "2018: never planned",
+      "2019: never planned",
+      "2020: never planned",
+      "2021: never planned",
+      "2022: never planned",
+      "2023: never planned",
+      "2024: never planned",
+      "2025: never planned",
+      "2026: never planned"
+     ],
+     "has_roster_source": true,
+     "captured_outside_planner_years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ]
+    }
+   },
+   "roster_years_open": 11
+  },
+  {
+   "stage": 2,
+   "gate": "pass",
+   "open": 0,
+   "items": [],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [],
+   "candidates": 892,
+   "excluded_unresolved": 692,
+   "faculty_not_computing": 25,
+   "not_faculty_listed": 60,
+   "accepted": 75,
+   "research_or_other_rank": 37,
+   "census_alias": 3,
+   "excluded_unresolved_by_reason": {
+    "no_source_covers_window": 692
+   },
+   "audit_sample": 50,
+   "audit_failed": 1,
+   "audit_seed": "g2rework-cuhk-20261117-s2"
+  },
+  {
+   "stage": 3,
+   "gate": "pass",
+   "open": 0,
+   "items": [],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [],
+   "pis": 127,
+   "homes": 134,
+   "audit_homes_rows": 134,
+   "audit_homes_sample": 50,
+   "audit_homes_failed": 0,
+   "audit_homes_seed": "cuhk-homes-s3-20261201",
+   "audit_websites_rows": 127,
+   "audit_websites_sample": 50,
+   "audit_websites_failed": 0,
+   "audit_websites_seed": "cuhk-websites-s3-r3-20261202"
+  },
+  {
+   "stage": 4,
+   "gate": "pass",
+   "open": 0,
+   "items": [],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [],
+   "contiguous_listings": 62,
+   "gap_reviewed_unproven": 49,
+   "period": 16
+  }
+ ],
+ "count_changes": {
+  "pis": {
+   "canonical_before": 127,
+   "corrected_native": 127,
+   "delta": 0
+  },
+  "lab_papers": {
+   "canonical_before": 7688,
+   "corrected_native": 8207,
+   "delta": 519
+  },
+  "pis_with_lab_papers": {
+   "canonical_before": 127,
+   "corrected_native": 127,
+   "delta": 0
+  },
+  "students": {
+   "canonical_before": 0,
+   "corrected_native": 0,
+   "delta": 0
+  },
+  "student_paper_links": {
+   "canonical_before": 0,
+   "corrected_native": 0,
+   "delta": 0
+  },
+  "lab_student_pairs": {
+   "canonical_before": 0,
+   "corrected_native": 0,
+   "delta": 0
+  }
+ },
+ "paper_membership_comparison": {
+  "key": [
+   "pi",
+   "oa_or_doi_or_work_or_title",
+   "date",
+   "type"
+  ],
+  "canonical_rows": 7688,
+  "native_rows": 8207,
+  "added": 526,
+  "removed": 7,
+  "added_by_pi": {
+   "Helen M. Meng": 262,
+   "Wu Yuan": 85,
+   "Jie Huang": 59,
+   "Kong-Pang Pun": 49,
+   "Xiangyu Yue": 46,
+   "Minghua Chen": 25
+  },
+  "removed_by_pi": {
+   "Jie Huang": 4,
+   "Minghua Chen": 2,
+   "Kong-Pang Pun": 1
+  }
+ },
+ "explanation": "Reviewed appointment evidence changes which dated papers the native builder may admit. Supported period extensions add papers; explicitly bounded historical confirmations and withdrawal of the CityU2022 source can remove or reclassify papers. Narrower evidence is a correctness improvement, not a reason to retain unsupported papers. The corrected native package has8207 lab-paper rows versus7688 in the current canonical package (+519 net), and two fewer than the superseded8209-row diagnostic candidate. PI count127 and student/link counts0 are unchanged. No full historical appointment coverage or later-stage precision is inferred.",
+ "canonical_before_guard": {
+  "pis.json": {
+   "sha256": "d9f01ff9281b0b2d68be3cec0c560fa0bb35cec3c69be9dde030c2fa320f8342",
+   "bytes": 523054,
+   "modified_ns": 1795969162117803000
+  },
+  "students.json": {
+   "sha256": "455cce6f9736750d8aa986854b078788edc636cfaa2cceacdc78126097afaf66",
+   "bytes": 2691,
+   "modified_ns": 1795969162203051000
+  },
+  "lab_papers.jsonl.gz": {
+   "sha256": "2c3a351bcc7384cc8ebef16170af7c629f0a64249b020a52a684f011578f620a",
+   "bytes": 1269274,
+   "modified_ns": 1795969162884189000
+  },
+  "student_papers.jsonl.gz": {
+   "sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+   "bytes": 25,
+   "modified_ns": 1795969162927307000
+  },
+  "report.json": {
+   "sha256": "e10ec5092e93733f59a39a028ebdaef76481e7e606a97269aaf933e125eb34c2",
+   "bytes": 139616,
+   "modified_ns": 1795969179698469000
+  }
+ },
+ "canonical_guard_unchanged_during_review": true,
+ "promotion_requirements": {
+  "copy_corrected_deep_gap_evidence": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/cuhk-tree/cuhk/derived/deep-gap-evidence.json",
+   "sha256": "adf4119cc9498cc0c517a7e2b3a1ec9402b54325f58d0f9d00132c07001a1033",
+   "minghua_2022_proof_withdrawn": true,
+   "rejected_source_preserved": true
+  },
+  "required_native_outputs": [
+   "pis.json",
+   "students.json",
+   "lab_papers.jsonl.gz",
+   "student_papers.jsonl.gz",
+   "report.json"
+  ],
+  "preserve_foreign_main_uncommitted_inputs": true,
+  "rerun_canonical_gates_after_guarded_promotion": true
+ },
+ "limits": [
+  "This validates isolated native outputs and source bindings; it is not a claim of canonical promotion, landing, website publication or research release.",
+  "home-departments-school.json is not emitted into this private derived directory; native receipt records it as optional absent, while the existing accepted reviewed home inputs and independent stage3 audits pass."
+ ],
+ "scientifically_approved": false,
+ "superseded_by_job": "32715218",
+ "superseded_reason": "Full native parity found missing shared global DBLP input. Source review remains valid; complete-input rebuild required."
+}
