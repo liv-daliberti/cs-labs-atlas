@@ -1093,7 +1093,7 @@ class Kit:
         def fetch(school_, url, **kw):
             original = archive_original_url(url)
             use = self.host_use(urlsplit(original).hostname or '') if original else self.host_use(lpcap.host_of(url) or '')
-            if original and (use == 'none' or not self._ai_allowed(original)):
+            if original and (use == 'none' or not self._archive_original_allowed(original)):
                 return {'url': url, 'capture_url': None, 'status': None, 'error': 'off-limits-host', 'content': b''}
             if original and os.environ.get('CS_ATLAS_LABPAGE_LIVE_ONLY') == '1':
                 return cached_archive_only(lpcap, school_, url, self.deferred_archive_urls)
@@ -1148,6 +1148,19 @@ class Kit:
             else:
                 ok = self._d0106_allowed(url)
         self.robots_log[urlsplit(url).netloc] = ok
+        return ok
+
+    def _archive_original_allowed(self, original):
+        """The robots gate for a Wayback capture of `original`: the strict AI-agent check, and under D-0106 (ATLAS_ROBOTS_D0106=1) the same decision as a
+        live single page (_robots_gate): an unreadable/erroring robots.txt or a generic Disallow no longer refuses, an AI-named Disallow (wider D-0106 list)
+        still does. Found by UESTC 2026-12-03: ivipc.uestc.edu.cn robots.txt answers 403, so its Wayback copies were refused although D-0106 allows them."""
+        ok = self._ai_allowed(original)
+        if ROBOTS_D0106.enabled():
+            if ok:
+                _, st, body = self._stored_robots(original)
+                ok = ROBOTS_D0106.decide(st, body, original)
+            else:
+                ok = self._d0106_allowed(original)
         return ok
 
     def _stored_robots(self, url):

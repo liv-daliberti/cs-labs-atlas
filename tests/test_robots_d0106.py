@@ -143,3 +143,25 @@ def test_kit_on_ai_named_blocks(on, monkeypatch, tmp_path, body):
     k = _kit(tmp_path, 200, body)
     assert _gate(k) is False
     assert k.d0106_note(URL) is None
+
+
+# ---- labpage_audit.Kit._archive_original_allowed (the robots gate for a Wayback capture of a host's page; UESTC ivipc 2026-12-03)
+def test_archive_gate_off_refuses_403_robots(off, monkeypatch, tmp_path):
+    monkeypatch.delenv('CS_ATLAS_LABPAGE_LIVE_ONLY', raising=False)
+    assert _kit(tmp_path, 403, 'Forbidden')._archive_original_allowed(URL) is False
+
+
+def test_archive_gate_on_allows_403_and_generic_and_notes(on, monkeypatch, tmp_path):
+    monkeypatch.delenv('CS_ATLAS_LABPAGE_LIVE_ONLY', raising=False)
+    for st, body in [(403, 'Forbidden'), (200, GENERIC)]:
+        k = _kit(tmp_path, st, body)
+        assert k._archive_original_allowed(URL) is True
+        assert k.d0106_note(URL) == 'd0106'
+
+
+@pytest.mark.parametrize('body', [GPT, CLAUDE])
+def test_archive_gate_on_ai_named_still_blocks(on, monkeypatch, tmp_path, body):
+    monkeypatch.delenv('CS_ATLAS_LABPAGE_LIVE_ONLY', raising=False)
+    k = _kit(tmp_path, 200, body)
+    assert k._archive_original_allowed(URL) is False
+    assert k.d0106_note(URL) is None
