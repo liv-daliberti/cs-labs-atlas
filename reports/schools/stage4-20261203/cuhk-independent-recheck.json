@@ -1,0 +1,60 @@
+{
+ "school": "cuhk",
+ "reviewer": "codex-cuhk-independent-1203",
+ "reviewed_at": "2026-12-03T17:39:06.187089+00:00",
+ "reviewed_commit": "68d131d66b6074e7c10d790099ef231f4f9839d6",
+ "overall": "pass_source_corrections",
+ "initial_failed_review": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/cuhk-independent-review.json",
+ "periods_rechecked": 10,
+ "citations_reverified": 32,
+ "unique_sources": 25,
+ "corrections": {
+  "CUHK-S4-SEMANTIC-001": {
+   "status": "fixed",
+   "unsafe_2022_override_period_absent": true,
+   "remaining_minghua_period_starts": [
+    "2016",
+    "2019"
+   ],
+   "derived_2022_evidence_absent": true,
+   "derived_2022_unproven": true,
+   "original_rejected_source_retained": true,
+   "gate_proven_years_does_not_credit_2022": true
+  },
+  "CUHK-S4-ID-002": {
+   "status": "fixed",
+   "young_id": "cuhk_faculty_period_8",
+   "all_faculty_period_ids_unique": true
+  },
+  "CUHK-S4-BOUND-003": {
+   "status": "fixed",
+   "young_native_asof": "2016-07-02",
+   "2018_period_test": "outside",
+   "young_2018_gap_explicitly_unproven": true
+  }
+ },
+ "gate4": {
+  "stage": 4,
+  "gate": "pass",
+  "open": 0,
+  "items": [],
+  "waiver": null,
+  "waived_items": [],
+  "unwaived_items": [],
+  "contiguous_listings": 62,
+  "gap_reviewed_unproven": 49,
+  "period": 16
+ },
+ "source_semantics": "Remaining period identities, school affiliations, professor roles, dated capture bounds and gap segmentation were independently read against original stored sources. No other newperiod semantic failure found.",
+ "native_validation": "Final corrected native rebuild still required. Prior32714051validation correctly retained as superseded diagnostic, scientifically_approvedfalse. This review approves source decisions, not final package promotion.",
+ "guarded_derived_output": {
+  "path": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/cuhk-tree/cuhk/derived/deep-gap-evidence.json",
+  "sha256": "adf4119cc9498cc0c517a7e2b3a1ec9402b54325f58d0f9d00132c07001a1033",
+  "promotion_note": "Canonical derived deep-gap-evidence must receive this corrected export when the final reviewed package is promoted; the uncorrected canonical2022proof must not remain active."
+ },
+ "nonblocking_documentation_note": "Per-person older tool-generated why_unproven wording still says R-PAP-28 bridges the papers; interpret only under the explicit conditional affiliation/departure safeguards in the top-level report and builder, not a blanket continuity guarantee.",
+ "input_hashes": {
+  "hierarchy/cuhk/reviewed/census-overrides-school.json": "5b19b87bd323fa23390ed5df53c3ce144031e2afdafad7cbb35a833b05d1edc0",
+  "hierarchy/cuhk/reviewed/faculty-periods.json": "b3adb297b61414083b0a71e3a3851aa588da646cfed0187b349d6193898fc92a"
+ }
+}

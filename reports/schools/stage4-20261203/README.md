@@ -1,0 +1,11 @@
+# Original forty schools: stages 0–4 — 2026-12-03
+
+This report follows the original forty schools from the selected easy-wins table. It tracks correctness gates through stage 4; it does not grant later-stage or research-release approval.
+
+The fresh baseline (job 32713940) found three remaining blockers: CUHK stage 4 (56 findings), USTC stage 4 (72), and KAIST stage 3 (an unrecorded independent website review, later confirmed as a failed round with 12 errors). All other gates 0–4 passed. Original measurements and per-school times are retained in baseline-gates.json.
+
+CUHK and USTC appointment decisions have passed independent source review after documented corrections. Their final native validations and canonical integration are pending. KAIST website reasons are undergoing whole-class repairs before a fresh independent review.
+
+Historical unknowns remain explicit. A stage-4 pass can include searched but unproven appointment years; current titles alone do not establish historical continuity. R-PAP-28 paper bridges still require their separate affiliation and departure checks.
+
+The initial failed and corrected independent source reviews are both retained here. The corrected CUHK derived export withdraws the false 2022 Minghua Chen proof and has a before/after hash guard for promotion. Native input snapshots preserve current unrelated reviewed files as private data; those files are not committed as this task’s work.
