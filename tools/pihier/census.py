@@ -40,14 +40,19 @@ def load(ctx):
     if P.data('census-additions.json', school, root=HERE).exists():  # listed faculty the census missed (tools/listed_not_in_census.py)
         census = list(census) + fold_dblp_ids(read(P.data('census-additions.json', school, root=HERE)),
                                               read(P.data('dblp-ids.json', school, root=HERE)) if P.data('dblp-ids.json', school, root=HERE).exists() else {})
+    from source_identity_groups import reject_person_export
+    reject_person_export(census)
     own_c = P.data('collection.json.gz', school, root=HERE)  # a school without a site collection (Berkeley) brings its own
     C = read(own_c if own_c.exists() else SITE / f'collection-{school}.json.gz')
+    reject_person_export(C)
     people = C['people'] if isinstance(C['people'], list) else list(C['people'].values())
     Pid = {p['id']: p for p in people}; units = {u['id']: u for u in C['units']}; works = C['works']
     periods = list(C.get('facultyPeriods') or [])
     pf = P.data('faculty-periods.json', school, root=HERE)
     if pf.exists():
-        x = read(pf); periods += x if isinstance(x, list) else x.get('periods', [])
+        x = read(pf)
+        reject_person_export(x)
+        periods += x if isinstance(x, list) else x.get('periods', [])
     inst = 'https://openalex.org/' + INST[school]; aff = re.compile(AFF[school], re.I)
     pls = collections.defaultdict(list)
     for l in C['personLinks']:
@@ -87,6 +92,8 @@ def reviewed_inputs(ctx):
         o['dblp'] = as_list(o.get('dblp')) + as_list(idn.get('dblp'))
         if r.get('collection_person_id') and not o.get('collection_person_id'):
             o['collection_person_id'] = r['collection_person_id']
+    from source_identity_groups import reject_person_export
+    reject_person_export(ov)
     ctx.yearly, ctx.ov, ctx.ge = yearly, ov, ge
     aliases_path = P.data('census-name-aliases.json', school, root=HERE)
     ctx.native_pi_merges = (read(aliases_path) if aliases_path.exists() else {}).get('native_pi_merges', [])
@@ -151,8 +158,14 @@ def merge_census_rows(census, ov, n, reviewed_merges=()):
             if qualified in source_canonical_for and source_canonical_for[qualified] != target:
                 raise ValueError('Conflicting explicit merges for one source-reviewed census identity: ' + qualified)
             source_canonical_for[qualified] = target
+    from source_identity_groups import reject_source_record_admission
+    reject_source_record_admission(census, ov)
     prepared = []
     for x in census:
+        if x.get('source_record_only'):
+            if x.get('is_pi') or (ov.get(x['name']) or {}).get('is_pi'):
+                raise ValueError('Source-only observation needs resolved person identity before PI admission: ' + x['name'])
+            continue
         if not (x.get('is_pi') or (ov.get(x['name']) or {}).get('is_pi')) or x.get('not_faculty'):  # a reviewed is_pi wins
             continue
         t = toks(x['name'])
@@ -389,6 +402,8 @@ def pi_records(ctx):
     duplicate_names = [name for name, count in collections.Counter(p['pi'] for p in pis).items() if count > 1]
     if duplicate_names:
         raise ValueError('Distinct PI identities need reviewed unique display names before indexing: ' + ', '.join(duplicate_names))
+    from source_identity_groups import reject_person_export
+    reject_person_export(pis)
     n['pis_excluded_by_review'] = len(excluded)
     n['pis'] = len(pis); n['pis_without_person'] = sum(not p['personIds'] for p in pis)
     n['labs_reused'] = sum(p['lab']['unitId'] is not None for p in pis); n['labs_new'] = n['pis'] - n['labs_reused']

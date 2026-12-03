@@ -30,6 +30,7 @@ from pathlib import Path
 
 import atlas_paths as P  # noqa: E402
 import school_config as S  # noqa: E402
+import source_identity_groups as SIG
 import census_overrides as CO
 from pi_hierarchy import Name, toks as _toks, nick_ok, EAST_ASIAN_FAMILY, nosuffix, SUFFIX, as_list  # noqa: F401,E402
 from pihier.names import literal_cjk_name
@@ -203,30 +204,37 @@ def reviewed_source_names(key, rows, doc):
         return (url, sha, listed, pointer(profile), quote)
     mapping, spellings, canonical_names = {}, set(), set()
     qualified_profiles = {profile_key(item.get('profile')) for item in doc.get('profile_names') or []} - {None}
+    source_cache = {}
     db = P.data('listings-captures.sqlite', key)
     with sqlite3.connect(db.resolve().as_uri() + '?mode=ro', uri=True) as c:
         for item in bindings:
             name = item.get('canonical_name')
+            if item.get('identity_status') not in (None, 'resolved', 'source_record_only'):
+                raise ValueError('unknown source identity status')
             if not isinstance(name, str) or not name.strip() or not item.get('evidence'):
                 raise ValueError('source-name review lacks canonical name or evidence')
             canonical_names.add(name)
             for ev in item['evidence']:
-                saved = c.execute('select http_status,sha256,raw_zlib,text from captures where capture_url=?', (ev['url'],)).fetchone()
-                if not saved:   # a reviewed current (live) listing page lives in school-captures.sqlite's live table (tools/live_listing_manifest.py)
-                    with sqlite3.connect(P.data('school-captures.sqlite', key).resolve().as_uri() + '?mode=ro', uri=True) as lc:
-                        saved = lc.execute('select status,sha256,raw_zlib,text from live where url=?', (ev['url'],)).fetchone()
-                if not saved or saved[0] != 200 or not saved[2] or saved[1] != ev['sha256'] or hashlib.sha256(zlib.decompress(saved[2])).hexdigest() != ev['sha256']:
-                    raise ValueError('source-name evidence hash mismatch: ' + ev['url'])
-                html = wb.text(body(saved[2]))
-                _, entries = LF.parse(html, ev['format'])
-                flat = ' '.join((saved[3] or '').split())
-                if '/web/' not in ev['url']:   # a live page: the flat text listing_rows.live_listing_rows builds from the raw bytes
-                    from school_web import extract as html_extract
-                    flat = ' '.join(' '.join(t for _, t in html_extract.blocks(zlib.decompress(saved[2]), 'text/html', ev['url'])).split())
-                if '/web/' not in ev['url']:   # a live page's rows carry absolute profile urls (listing_rows.live_listing_rows)
-                    entries = [dict(e, profile=urllib.parse.urljoin(ev['url'], e['profile'])) if e.get('profile') else e for e in entries]
-                else:   # a Wayback capture resolves relative profile links against its ORIGINAL url, as listing_rows does (UMD links '/people/hal3')
-                    entries = [dict(e, profile=urllib.parse.urljoin(wayback_original(ev['url']), e['profile'])) if e.get('profile') else e for e in entries]
+                cache_key = (ev['url'], ev['sha256'], ev['format'])
+                if cache_key not in source_cache:
+                    saved = c.execute('select http_status,sha256,raw_zlib,text from captures where capture_url=?', (ev['url'],)).fetchone()
+                    if not saved:   # a reviewed current (live) listing page lives in school-captures.sqlite's live table (tools/live_listing_manifest.py)
+                        with sqlite3.connect(P.data('school-captures.sqlite', key).resolve().as_uri() + '?mode=ro', uri=True) as lc:
+                            saved = lc.execute('select status,sha256,raw_zlib,text from live where url=?', (ev['url'],)).fetchone()
+                    if not saved or saved[0] != 200 or not saved[2] or saved[1] != ev['sha256'] or hashlib.sha256(zlib.decompress(saved[2])).hexdigest() != ev['sha256']:
+                        raise ValueError('source-name evidence hash mismatch: ' + ev['url'])
+                    html = wb.text(body(saved[2]))
+                    _, entries = LF.parse(html, ev['format'])
+                    flat = ' '.join((saved[3] or '').split())
+                    if '/web/' not in ev['url']:   # a live page: the flat text listing_rows.live_listing_rows builds from the raw bytes
+                        from school_web import extract as html_extract
+                        flat = ' '.join(' '.join(t for _, t in html_extract.blocks(zlib.decompress(saved[2]), 'text/html', ev['url'])).split())
+                    if '/web/' not in ev['url']:   # a live page's rows carry absolute profile urls (listing_rows.live_listing_rows)
+                        entries = [dict(e, profile=urllib.parse.urljoin(ev['url'], e['profile'])) if e.get('profile') else e for e in entries]
+                    else:   # a Wayback capture resolves relative profile links against its ORIGINAL url, as listing_rows does (UMD links '/people/hal3')
+                        entries = [dict(e, profile=urllib.parse.urljoin(wayback_original(ev['url']), e['profile'])) if e.get('profile') else e for e in entries]
+                    source_cache[cache_key] = (html, entries, flat)
+                html, entries, flat = source_cache[cache_key]
                 ev_profile = ev.get('profile')   # reviewed evidence may store the page-relative link as listed (ZJU redir.php): resolve it like the entries; absolute links are unchanged
                 if ev_profile:
                     ev_profile = urllib.parse.urljoin(wayback_original(ev['url']), ev_profile)
@@ -238,16 +246,18 @@ def reviewed_source_names(key, rows, doc):
                 binding = row_key(ev['url'], ev['sha256'], ev['name_listed'], ev.get('profile'), ev['quote'])
                 if binding in mapping:
                     raise ValueError('duplicate reviewed source-name row: ' + ev['url'])
-                mapping[binding] = name
+                mapping[binding] = (name, item.get('identity_status'))
                 spellings.add(ev['name_listed'])
     out = []
     for row in rows:
         listed = row.get('name_listed', row['name'])
         binding = row_key(row.get('capture_url'), row.get('sha256'), listed, row.get('profile'), row.get('quote'))
         if binding in mapping:
-            name = mapping[binding]
+            name, identity_status = mapping[binding]
             forms = list(dict.fromkeys([row['name'], listed]))
             row = dict(row, name=name, reviewed_profile_name=name, reviewed_name_forms=forms)
+            if identity_status:
+                row['source_identity_status'] = identity_status
         elif (listed in spellings or row['name'] in canonical_names) and profile_key(row.get('profile')) not in qualified_profiles:
             raise ValueError('unreviewed source row for canonical faculty name: ' + listed)
         out.append(row)
@@ -494,6 +504,7 @@ def main(key):
     rows = read(rows_path)
     if not isinstance(rows, list) or not rows:
         raise SystemExit(f'Faculty listing rows are empty or invalid: {rows_path}; existing census outputs were preserved')
+    rows, source_groups, source_partition = SIG.partition(key, rows)
     review = {r['name']: r for r in read(P.data('cs-related-review.json', key), {}).get('decisions', [])} \
         if isinstance(read(P.data('cs-related-review.json', key), {}), dict) else {}
     basis_ev = {r['pi']: r for r in read(P.data('pi-basis-evidence.json', key), [])}
@@ -589,6 +600,12 @@ def main(key):
             why_not = f"rank {best[max(best)]} without reviewed advising or own-group evidence"
         if name in not_pi or any(a_ in not_pi for a_ in g['names']):
             basis, why_not = None, 'owner decision: ' + not_pi.get(name, next((not_pi[a_] for a_ in g['names'] if a_ in not_pi), ''))
+        statuses = {r.get('source_identity_status') or 'resolved' for r in rs}
+        source_record_only = 'source_record_only' in statuses
+        if source_record_only:
+            if len(statuses) != 1 or basis is not None:
+                raise ValueError('source-only identity conflicts with resolved observations or a positive PI basis: ' + name)
+            why_not = 'source-qualified observation only; physical-person continuation unresolved'
         is_pi = basis is not None
         n[f'pi:{is_pi}'] += 1; n[f"basis:{(basis or {}).get('kind')}"] += 1
         cid = f'{key}_fac_' + slug(name)
@@ -604,6 +621,8 @@ def main(key):
                            sources=sources, is_pi=is_pi, pi_basis=basis, not_pi_reason=None if is_pi else why_not,
                            lab_units=[], collectives=[], emeritus_since=min((y for y, b in best.items() if b == 'emeritus'), default=None),
                            **({'reviewed_profile_name': g['reviewed_profile_name']} if g.get('reviewed_profile_name') else {})))
+        if source_record_only:
+            census[-1]['source_record_only'] = True
         people.append(dict(id=cid, name=name, roles=['faculty'], contexts=[], profileUrl=profile_url))
         by_dy = {}
         for r in rs:
@@ -618,7 +637,9 @@ def main(key):
     import period_proofs as PP  # reviewed year proofs of courtesy-listed PIs (census-overrides-school.json year_proofs; tools/period_proofs.py)
     PP.merge_year_proofs(census, key)
     rule = __doc__.split('\n-> ')[0]
-    P.data_w('census-faculty.json', key).write_text(json.dumps(dict(school=key, built_at=datetime.datetime.utcnow().isoformat() + 'Z', rule=rule, faculty=census),
+    for payload in (census, people, listing_rows, read(P.data('census-additions.json', key), []), corrections):
+        SIG.reject_person_export(payload)
+    P.data_w('census-faculty.json', key).write_text(json.dumps(dict(school=key, built_at=datetime.datetime.utcnow().isoformat() + 'Z', rule=rule, faculty=census, source_observation_partition=source_partition),
                                                              indent=1, ensure_ascii=False))
     P.data_w('listings.json', key).write_text(json.dumps(listing_rows, indent=0, ensure_ascii=False))
     C = dict(people=people, works={}, personLinks=[], unitLinks=[], units=[], facultyPeriods=[],
@@ -634,6 +655,8 @@ def main(key):
         if by[(r, True)] or by[(r, False)]:
             L.append(f'| {r} | {by[(r, True)]} | {by[(r, False)]} |')
     L += ['', '| department | PI | not PI |', '|---|---|---|'] + [f'| {d} | {dep[(d, True)]} | {dep[(d, False)]} |' for d in coverage]
+    if source_groups:
+        L += ['', f"- unresolved source-name groups: {len(source_groups)}; source observations: {source_partition['unresolved_observations']}. These are evidence containers, not faculty/PI counts."]
     L += ['', '## PI basis', ''] + [f'- {k[6:]}: {v}' for k, v in sorted(n.items()) if k.startswith('basis:') and k != 'basis:None']
     L += ['', '## Not PI, by reason', ''] + [f'- {k}: {v}' for k, v in collections.Counter(x['not_pi_reason'] for x in census if not x['is_pi']).most_common()]
     P.data_w('census-report.md', key).write_text('\n'.join(L) + '\n')

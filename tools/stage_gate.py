@@ -53,7 +53,8 @@ from pathlib import Path
 import atlas_paths as P  # noqa: E402
 import school_config as S  # noqa: E402
 import census_overrides as CO  # noqa: E402
-import excluded_audit as EA  # noqa: E402
+import excluded_audit as EA
+import source_identity_groups as SIG  # noqa: E402
 
 
 def read(p, default=None):
@@ -329,8 +330,10 @@ def g2(key):
     # Owner ruling 2026-11-17: unresolved candidates are excluded (class, reason, sources tried) and audited by sample, not blocking.
     audit_bad, audit_counts = EA.findings(key, decisions)
     bad += audit_bad
+    group_bad, group_counts = SIG.gate_findings(key, cands, decisions)
+    bad += group_bad
     bad += sweep_gate(key)  # the OpenAlex sweep and the DBLP pulls feed the review (owner standard 2026-10-30)
-    return bad, {**dict(candidates=len(cands)), **collections.Counter(d['decision'] for d in decisions), **audit_counts}
+    return bad, {**dict(candidates=len(cands)), **collections.Counter(d['decision'] for d in decisions), **audit_counts, **group_counts}
 
 
 def known_homes(key):

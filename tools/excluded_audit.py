@@ -21,6 +21,7 @@ a drawn row left the class without being a recorded failure.
 import argparse, collections, datetime, hashlib, json, random, re, shutil, sys
 from pathlib import Path
 
+import source_identity_groups as SIG
 import atlas_paths as P  # noqa: E402
 
 EXCLUDED = 'excluded_unresolved'
@@ -32,6 +33,8 @@ MAX_FAIL = 2
 def source_selector(candidate):
     """A discovery record's selector; an official URL is never a bibliographic ID."""
     source = candidate.get('source')
+    if source == SIG.KIND:
+        return SIG.selector(candidate)
     if source == 'dblp_affiliation':
         return candidate.get('dblp') or None
     if source == 'openalex_rule':
@@ -51,6 +54,8 @@ def source_selector(candidate):
 
 
 def decision_covers(candidate, decision):
+    if candidate.get('source') == SIG.KIND:
+        return SIG.covers(candidate, decision)
     sid = source_selector(candidate)
     if not sid or decision.get('source_id') != sid:
         return False
@@ -172,15 +177,26 @@ def pick(names, n, seed, key):
     return sorted(random.Random(f'{key}:{seed}').sample(names, min(n, len(names))))
 
 
+def exclusion_workers(decisions, worker=None):
+    authors = {worker} if worker else set()
+    for row in decisions:
+        if row.get('decision') == EXCLUDED and row.get('source') == SIG.KIND:
+            author = (row.get('source_record') or {}).get('worker')
+            if author:
+                authors.add(author)
+    return {author.strip() for author in authors if isinstance(author, str) and author.strip()}
+
+
 def draw(key, worker, n=DEFAULT_N, seed=None, redraw=False):
-    rows = excluded_rows((_read(review_path(key), {}) or {}).get('decisions', []))
+    decisions = (_read(review_path(key), {}) or {}).get('decisions', [])
+    rows = excluded_rows(decisions)
     pop = {name: fingerprint(r) for name, r in rows.items()}
     old = _read(audit_path(key))
     seed = seed if seed is not None else (old or {}).get('seed') or hashlib.sha256(json.dumps(pop, sort_keys=True).encode()).hexdigest()[:12]
     if old and not redraw and old.get('population') == pop and old.get('seed') == seed and old.get('n') == n:
         return old
     doc = dict(school=key, drawn_at=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), seed=seed, n=n,
-               worker=worker, population=pop, sample=pick(pop, n, seed, key), reviewer=None, verdicts=[])
+               worker=worker, workers=sorted(exclusion_workers(decisions, worker)), population=pop, sample=pick(pop, n, seed, key), reviewer=None, verdicts=[])
     audit_path(key).parent.mkdir(parents=True, exist_ok=True)
     audit_path(key).write_text(json.dumps(doc, indent=1, ensure_ascii=False) + '\n')
     return doc
@@ -190,7 +206,9 @@ def record(key, reviewer, verdicts):
     doc = _read(audit_path(key))
     if not doc:
         raise SystemExit('no audit drawn')
-    if reviewer.strip() == (doc.get('worker') or '').strip():
+    decisions = (_read(review_path(key), {}) or {}).get('decisions', [])
+    workers = exclusion_workers(decisions, doc.get('worker')) | set(doc.get('workers') or [])
+    if reviewer.strip() in workers:
         raise SystemExit('the reviewer must not be the worker who wrote the exclusions')
     doc['reviewer'] = reviewer
     doc['reviewed_at'] = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
@@ -222,7 +240,8 @@ def findings(key, decisions):
         return bad, counts
     if sorted(a.get('sample') or []) != pick(pop, a.get('n') or DEFAULT_N, a.get('seed'), key) or len(a['sample']) != min(a.get('n') or DEFAULT_N, len(pop)):
         bad.append('excluded_unresolved audit: sample is not the seeded draw of the population (redraw)')
-    if not a.get('reviewer') or a.get('reviewer') == a.get('worker'):
+    workers = exclusion_workers(decisions, a.get('worker')) | set(a.get('workers') or [])
+    if not a.get('reviewer') or a.get('reviewer').strip() in workers:
         bad.append('excluded_unresolved audit: no independent reviewer recorded')
     elif set(verdicts) != set(a['sample']) or any(v.get('verdict') not in ('pass', 'fail') for v in verdicts.values()):
         bad.append('excluded_unresolved audit: verdicts do not cover exactly the drawn sample')

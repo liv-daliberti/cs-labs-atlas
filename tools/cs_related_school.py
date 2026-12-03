@@ -87,7 +87,8 @@ import atlas_paths as P  # noqa: E402
 import census_overrides as CO  # noqa: E402
 import school_config as S  # noqa: E402
 import school_web as W  # noqa: E402
-import excluded_audit as EA  # noqa: E402
+import excluded_audit as EA
+import source_identity_groups as SIG  # noqa: E402
 from pi_hierarchy import Name, toks, nosuffix, nick_ok  # noqa: E402
 from pihier.names import EAST_ASIAN_FAMILY, full_pair, given_conflict, gwords, middle_conflict  # noqa: E402
 from dblp_ids_school import identity_binds  # noqa: E402
@@ -340,6 +341,7 @@ def candidates(key):
                         source_url=e.get('url'), source_sha256=e.get('sha256'))
         if EA.source_selector(official):
             out.append(official)
+    out.extend(SIG.candidate(group) for group in SIG.load(key))
     P.data_w('cs-related-candidates.json', key).write_text(json.dumps(out, indent=1, ensure_ascii=False))
     print(json.dumps(dict(candidates=len(out), **collections.Counter(c['source'] for c in out))))
 
@@ -1367,6 +1369,11 @@ def review(key):
             words = gwords(form)
             by_family_name[words[-1] if words else form].append(c)
     for c in cands:
+        if c.get('source') == SIG.KIND:
+            decision = SIG.exclusion(c)
+            dec.append(decision)
+            n[decision['decision']] += 1
+            continue
         names = candidate_names(c, source_aliases)
         name_key = ' '.join(toks(c['name']))
         disposition = dispositions.get(candidate_identity(c))
