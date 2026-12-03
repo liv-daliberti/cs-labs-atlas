@@ -1,0 +1,25 @@
+{
+ "at": "2026-12-03T19:56:52.776037+00:00",
+ "source_main_commit": "faa7ee91667bdce12318a8fd186cfac638dfa8f2",
+ "source_test_job": "32716508",
+ "full_suite": {
+  "passed": 6859,
+  "skipped": 23,
+  "failed": 0,
+  "log": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/source-land-tests-local.log",
+  "sha256": "e3513af1c58b4250424d7f55c7d7dbbba8897bbd7390c8e0fa9864dba2010bfd"
+ },
+ "initial_nfs_temp_diagnostic": {
+  "job": "32716356",
+  "passed": 6858,
+  "failed": 1,
+  "reason": "SQLite local-copy cleanup fixture ran under an NFS TMPDIR. Targeted check and complete suite passed with local compute-node temporary storage; no test or code weakened."
+ },
+ "lint": "pass",
+ "charters": 61,
+ "canonical_measurement_job": "32716588",
+ "canonical_schools_passing": 40,
+ "canonical_gates_passing": 200,
+ "no_waivers": true,
+ "published_or_pushed": false
+}
