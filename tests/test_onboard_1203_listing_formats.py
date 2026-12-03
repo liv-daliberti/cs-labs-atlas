@@ -127,6 +127,7 @@ def test_northwestern_secondary_appointment_does_not_change_primary_rank():
     assert R.listing_rank(row['titles'], [t for t in row['titles'] if 'Computer Science' in t]) == 'ladder'
     assert R.listing_rank(row['titles'], [t for t in row['titles'] if 'Electrical' in t]) == 'courtesy'
     assert row['quote_parts'][1].endswith('and (by courtesy) Electrical and Computer Engineering')
+    assert R.quote_of('Example Person ' + row['quote_parts'][1], row)
 
 
 def test_ucr_past_visiting_award_does_not_override_current_professorship():

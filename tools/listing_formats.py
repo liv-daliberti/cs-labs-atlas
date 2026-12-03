@@ -5771,7 +5771,7 @@ def northwestern_mccormick_faculty(h):
         for title in source_titles:
             split = re.split(r'\s+and\s+\(by courtesy\)\s+', title, maxsplit=1, flags=re.I)
             if len(split) == 2 and (rank := re.search(r'(?:Assistant |Associate )?Professor', split[0], re.I)):
-                titles.extend([split[0], rank[0] + ' (by courtesy) ' + split[1]])
+                titles.extend([split[0], '(by courtesy) ' + split[1]])
             else:
                 titles.append(title)
         link = head.find('a', href=True)
