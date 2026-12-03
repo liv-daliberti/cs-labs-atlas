@@ -785,7 +785,7 @@ def census_alias(census, names, dblp=None, openalex=None, oa_map=None, identity_
             return x['name']
         if pids and known_pids:
             continue   # distinct person IDs need a source review, even when their display names agree
-        forms = [x['name']] + list(x.get('aliases') or [])
+        forms = [x['name']] + list(x.get('aliases') or []) + list(owned.get('aliases') or [])
         if (pids or openalex) and not identity_binds(identity_cfg or {}, x['name'], forms[1:], 'school_affiliation'):
             continue
         for n in names:

@@ -58,3 +58,19 @@ def test_an_unmatched_roster_department_does_not_claim_the_existing_person(tmp_p
 
 def test_competing_census_identity_remains_held(tmp_path, monkeypatch):
     assert review(tmp_path, monkeypatch, competing=True)['decision'] == 'pending_identity_collision'
+
+
+def test_explicit_reviewed_punctuation_alias_reconciles_the_existing_census_person():
+    census = {'V.S. Subrahmanian': dict(name='V.S. Subrahmanian', aliases=[], dblp=[])}
+    candidate = ['V. S. Subrahmanian']
+    assert C.census_alias(census, candidate) is None
+    reviewed = {'V.S. Subrahmanian': dict(aliases=['V. S. Subrahmanian'])}
+    assert C.census_alias(census, candidate, reviewed=reviewed) == 'V.S. Subrahmanian'
+
+
+def test_reviewed_alias_does_not_overrule_a_conflicting_person_identifier():
+    census = {'V.S. Subrahmanian': dict(name='V.S. Subrahmanian', aliases=[],
+                                       dblp=['https://dblp.org/pid/1'])}
+    reviewed = {'V.S. Subrahmanian': dict(aliases=['V. S. Subrahmanian'])}
+    assert C.census_alias(census, ['V. S. Subrahmanian'], dblp='https://dblp.org/pid/2',
+                          reviewed=reviewed) is None
