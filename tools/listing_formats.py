@@ -4933,3 +4933,80 @@ FORMATS['technion_cs_names_list'] = (technion_cs_names_list, re.compile(r'(?!)')
 FORMATS['technion_cs_cards'] = (technion_cs_cards, re.compile(r'(?!)'))
 FORMATS['technion_cs_directory'] = (technion_cs_directory, re.compile(r'(?!)'))
 FORMATS['technion_cs_any'] = (technion_cs_any, re.compile(r'(?!)'))
+
+
+def _tn_family_first(printed):
+    """True when a list of printed names ('Adler Robert', 'Atar Rami') is ordered family-name first: the page is alphabetical by family name, so
+    the first tokens have fewer inversions than the last tokens (the Technion ECE pages flipped order between 2021 and 2022)."""
+    def inversions(tokens):
+        return sum(1 for a, b in zip(tokens, tokens[1:]) if a.lower() > b.lower())
+    names = [n.split() for n in printed if len(n.split()) > 1]
+    return inversions([n[0] for n in names]) <= inversions([n[-1] for n in names])
+
+
+def _tn_given_first(printed, family_first):
+    """'Adler Robert' -> 'Robert Adler' (family first: the given name is the last token, with the name before a trailing initial such as 'C.');
+    'Rami Atar' stays. A name with a single token or a comma is returned as printed."""
+    tokens = printed.split()
+    if len(tokens) < 2 or ',' in printed or not family_first:
+        return printed
+    k = len(tokens) - 1
+    while k > 1 and re.fullmatch(r'[A-Z]\.?', tokens[k]):
+        k -= 1
+    return ' '.join(tokens[k:] + tokens[:k])
+
+
+def technion_ee_people(h):
+    """Technion Electrical Engineering portal (webee.technion.ac.il/people/, 2016-2017): h3.title sections ('Faculty - Members', 'Faculty- Emeriti',
+    'Faculty- Visitors'), one li per person with `<h4><a>Adler Robert</a>, <span>Professor</span></h4>` (family name first; emeriti are not linked),
+    then Email/Phone/Office/Research (dropped). The printed rank is the title ('Professor Emeritus', 'Visiting Professor', 'Professor (Secondary
+    Appoint.)'); name_listed is given-first, quote_name the printed order."""
+    soup = BeautifulSoup(h, 'html.parser')
+    raw = []
+    for li in soup.select('li'):
+        h4 = li.find('h4', recursive=False)
+        span = h4.find('span') if h4 else None
+        if h4 is None or span is None:
+            continue
+        a = h4.find('a')
+        printed = ' '.join((a.get_text(' ', strip=True) if a else h4.get_text(' ', strip=True).split(',')[0]).split()).strip(' ,')
+        rank = ' '.join(span.get_text(' ', strip=True).split())
+        if printed and rank:
+            head = li.find_previous('h3', class_='title')
+            raw.append((printed, rank, a.get('href') if a else None, ' '.join(head.get_text(' ', strip=True).split()) if head else None))
+    ff = _tn_family_first([r[0] for r in raw])
+    return [dict(name_listed=_tn_given_first(p, ff), quote_name=p, titles=[rk], homepage=hp, division=sec, profile=None) for p, rk, hp, sec in raw]
+
+
+def technion_ece_phonebook(h):
+    """Technion ECE phone-book table (ece.technion.ac.il/people/ and /people/faculty-members/, 2021-): one `archive-phonebook-item-link` per person with
+    `.sm-name` (given-first in 2021, family-first from 2022), the rank in `span.font-lt.lh-1` ('Professor', 'Associate Professor (Joint Affiliation with The
+    Faculty of Computer Science)', 'Professor Emeritus', 'Retired Associate Professor', 'Incoming Assistant Professor'); h4.sm-name headings ('Secondary
+    Affiliated Faculty', 'Emeriti') only name sections. The 2021-22 captures hold the first ten rows (ajax 'load more'): `is_paged` does not see that,
+    so those half-years stay partial in the stage report. Phone, e-mail, office and research text are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    raw = []
+    section = None
+    for el in soup.select('h4.sm-name, div.archive-phonebook-item-link'):
+        if el.name == 'h4':
+            section = ' '.join(el.get_text(' ', strip=True).split())
+            continue
+        n = el.select_one('button .sm-name') or el.select_one('.sm-name')
+        rk = el.select_one('span.font-lt')
+        printed = ' '.join(n.get_text(' ', strip=True).split()) if n else ''
+        rank = ' '.join(rk.get_text(' ', strip=True).split()) if rk else ''
+        site = next((a.get('href') for a in el.select('a[href^="http"]') if 'ece.technion.ac.il' not in a.get('href', '') and not a.get('href', '').startswith('mailto')), None)
+        if printed and rank:
+            raw.append((printed, rank, site, section))
+    ff = _tn_family_first([r[0] for r in raw])
+    return [dict(name_listed=_tn_given_first(p, ff), quote_name=p, titles=[rk], homepage=hp, division=sec, profile=None, quote_parts=[p, rk]) for p, rk, hp, sec in raw]
+
+
+def technion_ece_any(h):
+    """Technion EE/ECE people pages across the portal change: the 2016-2017 webee list or the 2021- phone-book table."""
+    return technion_ece_phonebook(h) if 'archive-phonebook-item-link' in h else technion_ee_people(h)
+
+
+FORMATS['technion_ee_people'] = (technion_ee_people, re.compile(r'(?!)'))
+FORMATS['technion_ece_phonebook'] = (technion_ece_phonebook, re.compile(r'(?!)'))
+FORMATS['technion_ece_any'] = (technion_ece_any, re.compile(r'(?!)'))

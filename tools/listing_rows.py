@@ -97,7 +97,7 @@ def quote_of(flat, e, raw=None):
         if not isinstance(parts, list) or not parts or any(not isinstance(p, str) or not p.strip() for p in parts):
             return None
         parts = [' '.join(p.split()) for p in parts]
-        if (any(p not in flat for p in parts) or e['name_listed'] not in parts[0]
+        if (any(p not in flat for p in parts) or (e.get('quote_name') or e['name_listed']) not in parts[0]
                 or any(not any(t in p for p in parts) for t in e['titles'])):
             return None
         # Name and title can be separated by contact details or a biography.
