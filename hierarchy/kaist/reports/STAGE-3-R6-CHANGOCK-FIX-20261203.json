@@ -1,0 +1,224 @@
+{
+ "school": "kaist",
+ "scope": "Only failed Chang-Ock Lee population row and corresponding person-website decision corrected after actual49PASS1FAIL review; no redraw.",
+ "seed": "kaist-websites-s3-r6-20261203",
+ "sample_hash": "64760e6a73ac7455",
+ "actual_initial_reviewer": "codex-kaist-r6-independent-1203",
+ "initial_audit_preserved": "audit-websites-r6-initial-20261203.json",
+ "selected_professor_source": {
+  "url": "https://parter.kaist.ac.kr/professor.php",
+  "capture_url": null,
+  "observed": "2026-12-03T19:16:03+00:00",
+  "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish8-1203.sqlite",
+  "sha256": "8db74cadf4174cd003b91d1dc640a898b99cf5d3b51d43f5db08b862e5f02e47",
+  "raw_sha_verified": true,
+  "raw_bytes": 4201
+ },
+ "source_packet": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-r6-changock-fix-source-packet.json",
+ "source_packet_sha256": "a6e7031e3468b149d7e68d4c0ded5ff1b09cbdfec1cb314e9c5605782de2d6e8",
+ "population_proof": {
+  "changed": [
+   "Chang-Ock Lee"
+  ],
+  "unchanged": 189,
+  "seed": "kaist-websites-s3-r6-20261203",
+  "before": [
+   "32da0df154be6fdb",
+   {
+    "url": "http://amath.kaist.ac.kr/~colee/right.htm",
+    "status": "found",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason": "Captured PI homepage used as the lab-page fallback.",
+    "sha256": "8e98bc1a1d8d795963d3c6655ccc8759382a0e24dc406369c328b37406b6b696",
+    "found_via": "web_search_reviewed"
+   }
+  ],
+  "after": [
+   "ceb7fa3cca34ae72",
+   {
+    "url": "https://parter.kaist.ac.kr/professor.php",
+    "status": "found",
+    "reason_code": "lab_site",
+    "reason": "Captured lab/group website.",
+    "sha256": "8db74cadf4174cd003b91d1dc640a898b99cf5d3b51d43f5db08b862e5f02e47",
+    "found_via": "web_search_reviewed"
+   }
+  ]
+ },
+ "independent_fix_recheck_pending": false,
+ "independent_fix_recheck": {
+  "reviewer": "codex-kaist-r6-independent-1203",
+  "worker": "codex-kaist-websites-finish-1203",
+  "seed": "kaist-websites-s3-r6-20261203",
+  "sample_hash": "64760e6a73ac7455",
+  "sample": 50,
+  "pass": 49,
+  "fail": 1,
+  "independently_fixed": 1,
+  "native_max_fail": 2,
+  "fix_addendum": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-r6-independent-fix-addendum.json",
+  "fix_addendum_sha256": "cee2c6aed5ec2287928a10f07b34a8e02808ff21e017c2d301a8184ace66e5a3",
+  "fix_source_packet": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-r6-changock-fix-source-packet.json"
+ },
+ "actual_addendum": {
+  "reviewed_by": "codex-kaist-r6-independent-1203",
+  "worker": "codex-kaist-websites-finish-1203",
+  "task": "KAIST-R6-FIX-CHECK-1203",
+  "reviewed_at": "2026-12-03T19:19:21.487584+00:00",
+  "original_source_commit": "574fc26d51854eab3b0744779f69241ceabb1509",
+  "corrected_source_commit": "a8544a1bd8ab1d62edaa130af5e23b8e8334e5ec",
+  "worktree": "/n/fs/resemble/homogenizing-science/worktrees/kaist-stage3-resume-1203",
+  "original_review": {
+   "verdict_path": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-r6-independent-verdicts.json",
+   "verdict_sha256": "9ecf9d79f68da66daffa5e7ed03bc5decd3a0937266c537548f4ef84cdb521e3",
+   "receipt_path": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-r6-independent-review.json",
+   "receipt_sha256": "c226d1e75f35eed4cfa609c695d3b6748bbeb4672c63de669620d0274726dcdf",
+   "both_unchanged": true
+  },
+  "draw_binding": {
+   "seed": "kaist-websites-s3-r6-20261203",
+   "sample_hash": "64760e6a73ac7455",
+   "population": 190,
+   "sample": 50,
+   "same_initial_draw": true,
+   "no_redraw": true,
+   "failed_row_fix_exception": "Original failure stays fail; actual failed-row fingerprint changed, other189 unchanged. Original49pass verdict entries byte-content-identical as JSON objects.",
+   "fingerprints_changed": [
+    "Chang-Ock Lee"
+   ],
+   "unchanged_count": 189,
+   "old_fingerprint": "32da0df154be6fdb",
+   "corrected_fingerprint": "ceb7fa3cca34ae72"
+  },
+  "frozen_inputs": {
+   "lab-websites.json": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/kaist-stage3-resume-1203/hierarchy/kaist/reviewed/lab-websites.json",
+    "original_sha256": "04cf2e900549beb1db6a66bb014bcf9630d06e3a49baa58ccb776678502b7142",
+    "corrected_frozen_sha256": "20f968412fc2e28f71938e03401de146c173a89cca5bd63f22a322766a0906b2",
+    "candidate_worktree_matches_commit": true
+   },
+   "person-website-review.json": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/kaist-stage3-resume-1203/hierarchy/kaist/reviewed/person-website-review.json",
+    "original_sha256": "1b1c7eacaf987009b8f4faf383841b24a1358bd9bd5620292065010f151b8ba3",
+    "corrected_frozen_sha256": "72503704f89ceedd7ac1c67c301b58888a5772465d5ec7a85a5a975a7495f5bd",
+    "candidate_worktree_matches_commit": true
+   }
+  },
+  "actual_corrected_row": {
+   "pi": "Chang-Ock Lee",
+   "url": "https://parter.kaist.ac.kr/professor.php",
+   "sha256": "8db74cadf4174cd003b91d1dc640a898b99cf5d3b51d43f5db08b862e5f02e47",
+   "status": "found",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "coverage": "website"
+  },
+  "source": {
+   "id": 2,
+   "url": "https://parter.kaist.ac.kr/professor.php",
+   "final_url": "https://parter.kaist.ac.kr/professor.php",
+   "capture_url": null,
+   "fetched_at": "2026-12-03T19:16:03+00:00",
+   "status": 200,
+   "sha256": "8db74cadf4174cd003b91d1dc640a898b99cf5d3b51d43f5db08b862e5f02e47",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "copied_from": null,
+   "store": "/n/fs/resemble/homogenizing-science/scratch/stage3-1201/tool/captures/kaist-finish8-1203.sqlite",
+   "table": "captures",
+   "storage_compression": "zlib",
+   "body_sha256": "8db74cadf4174cd003b91d1dc640a898b99cf5d3b51d43f5db08b862e5f02e47",
+   "visible_text": "Professor - KAIST CMI Lab Computational Mathematics and Imaging Laboratory Home Professor Members Research Interests Research Papers Computing Resources Photos Links Prof. Chang-Ock Lee (이창옥) Ph.D., University of Wisconsion-Madison, 1995 Office: Industrial Engineering & Management Building 3211 TEL: +82-42-350-2738 FAX: +82-42-350-5710 E-mail: colee@kaist.edu President of KAIST Faculty Council , 2022.03.--2024.02. President of Korean Society for Industrial and Applied Mathematics ( KSIAM ), 2021--2022 Vice President of KSCM General Council member of IACM Director, Global Institute for Talented Education, KAIST , 2017.03.--2019.02. Head, Department of Mathematical Sciences, KAIST , 2015.03.--2017.06. Secretary General of KMS , 2011--2012 Computational Mathematics and Imaging Laboratory Department of Mathematical Sciences, KAIST 291 Daehak-ro, Yuseong-gu, Daejeon 34141, Korea External links KAIST Department of Mathematical Sciences",
+   "links": [
+    {
+     "text": "Home",
+     "href": "home.php"
+    },
+    {
+     "text": "Professor",
+     "href": "professor.php"
+    },
+    {
+     "text": "Members",
+     "href": "members.php"
+    },
+    {
+     "text": "Research Interests",
+     "href": "research_interests.php"
+    },
+    {
+     "text": "Research Papers",
+     "href": "research_papers.php"
+    },
+    {
+     "text": "Computing Resources",
+     "href": "computing_resources.php"
+    },
+    {
+     "text": "Photos",
+     "href": "photos.php"
+    },
+    {
+     "text": "Links",
+     "href": "links.php"
+    },
+    {
+     "text": "Prof. Chang-Ock Lee (이창옥)",
+     "href": "http://mathsci.kaist.ac.kr/~colee"
+    },
+    {
+     "text": "KAIST Faculty Council",
+     "href": "https://profasso.kaist.ac.kr"
+    },
+    {
+     "text": "KSIAM",
+     "href": "https://www.ksiam.org"
+    },
+    {
+     "text": "KSCM",
+     "href": "http://kscm-society.org"
+    },
+    {
+     "text": "IACM",
+     "href": "https://iacm.info"
+    },
+    {
+     "text": "Global Institute for Talented Education, KAIST",
+     "href": "http://gifted.kaist.ac.kr"
+    },
+    {
+     "text": "Department of Mathematical Sciences, KAIST",
+     "href": "http://mathsci.kaist.ac.kr"
+    },
+    {
+     "text": "KMS",
+     "href": "http://www.kms.or.kr"
+    },
+    {
+     "text": "KAIST",
+     "href": "http://www.kaist.ac.kr"
+    },
+    {
+     "text": "Department of Mathematical Sciences",
+     "href": "http://mathsci.kaist.ac.kr"
+    }
+   ]
+  },
+  "judgment": {
+   "name": "Chang-Ock Lee",
+   "original_verdict": "fail",
+   "fixed": true,
+   "basis": "New selected retained original explicitly names correct PI and KAIST CMI laboratory; lab title, school footer, and separate Members link satisfy literal website classification. Corrected register URL/hash/status/reason agree.",
+   "no_other_row_change_authorized_or_reviewed": true
+  },
+  "fixed_verdict_file": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-r6-independent-fixed-verdicts.json",
+   "sha256": "4914c657f550172c756f07788bcc921fae13f50cc06149858f8402c161c6842b",
+   "pass": 49,
+   "fail": 1,
+   "fixed_failures": 1
+  },
+  "reviewer_mutations": "Only scratch review outputs and task/lease bookkeeping; no scientific source inputs, native audit, draw, source stores, or commits written by reviewer."
+ }
+}

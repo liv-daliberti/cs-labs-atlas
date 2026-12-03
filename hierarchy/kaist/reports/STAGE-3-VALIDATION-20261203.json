@@ -1,6 +1,6 @@
 {
  "school": "kaist",
- "at": "2026-12-03T18:59:58.109784+00:00",
+ "at": "2026-12-03T19:21:03.048096+00:00",
  "writer": "codex-kaist-websites-finish-1203",
  "scope": "Website reason-class source repairs only; no scientific census, identity, period or paper input changes.",
  "gates": [
@@ -74,12 +74,10 @@
   },
   {
    "stage": 3,
-   "gate": "fail",
-   "open": 1,
+   "gate": "pass",
+   "open": 0,
    "waived_items": [],
-   "unwaived_items": [
-    "websites audit: no independent reviewer recorded"
-   ],
+   "unwaived_items": [],
    "pis": 190,
    "homes": 190,
    "audit_homes_rows": 190,
@@ -88,7 +86,7 @@
    "audit_homes_seed": "kaist-homes-s3-r2-20261202",
    "audit_websites_rows": 190,
    "audit_websites_sample": 50,
-   "audit_websites_failed": 0,
+   "audit_websites_failed": 1,
    "audit_websites_seed": "kaist-websites-s3-r6-20261203"
   },
   {
@@ -102,7 +100,6 @@
    "gap_reviewed_unproven": 27
   }
  ],
- "stage3_open_explained": "Fresh r6 independent website50 review pending after source ownership and full185 classification rework. No scientific inputs changed.",
  "source_capture_jobs": [
   32714237,
   32714581,
@@ -117,12 +114,13 @@
   32715175,
   32715177,
   32715211,
-  32715252
+  32715252,
+  32716324
  ],
  "cancelled_job_note": "32714699 was superseded by32714710 after correcting native compact CDX-row parsing; no sources from the failed parse were accepted.",
  "frozen_inputs": {
-  "hierarchy/kaist/reviewed/lab-websites.json": "04cf2e900549beb1db6a66bb014bcf9630d06e3a49baa58ccb776678502b7142",
-  "hierarchy/kaist/reviewed/person-website-review.json": "1b1c7eacaf987009b8f4faf383841b24a1358bd9bd5620292065010f151b8ba3"
+  "hierarchy/kaist/reviewed/lab-websites.json": "20f968412fc2e28f71938e03401de146c173a89cca5bd63f22a322766a0906b2",
+  "hierarchy/kaist/reviewed/person-website-review.json": "72503704f89ceedd7ac1c67c301b58888a5772465d5ec7a85a5a975a7495f5bd"
  },
  "checkout_metadata_proof": [
   {
@@ -152,5 +150,20 @@
    "canonical_mtime_ns": 1795929960580092000,
    "private_mtime_after_ns": 1795929960580092000
   }
- ]
+ ],
+ "stage3_result": "All0–4 gates pass with zero open items after actual independent r6 source review and its verified sole-row correction.",
+ "final_independent_review": {
+  "reviewer": "codex-kaist-r6-independent-1203",
+  "worker": "codex-kaist-websites-finish-1203",
+  "seed": "kaist-websites-s3-r6-20261203",
+  "sample_hash": "64760e6a73ac7455",
+  "sample": 50,
+  "pass": 49,
+  "fail": 1,
+  "independently_fixed": 1,
+  "native_max_fail": 2,
+  "fix_addendum": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-r6-independent-fix-addendum.json",
+  "fix_addendum_sha256": "cee2c6aed5ec2287928a10f07b34a8e02808ff21e017c2d301a8184ace66e5a3",
+  "fix_source_packet": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-r6-changock-fix-source-packet.json"
+ }
 }

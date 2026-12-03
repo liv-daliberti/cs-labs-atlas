@@ -15869,8 +15869,8 @@
   {
    "pi": "Chang-Ock Lee",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:02+00:00",
    "checks": [
     {
@@ -15907,12 +15907,12 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "http://amath.kaist.ac.kr/~colee/right.htm",
-     "at": "2026-12-03T17:28:50.143967+00:00",
-     "sha256": "8e98bc1a1d8d795963d3c6655ccc8759382a0e24dc406369c328b37406b6b696",
-     "name_quote": "Prof. Chang-Ock Lee Prof. Chang-Ock Lee Computational Mathematics and Imaging Lab. Department of Mathematical Sciences , KAIST Office: Industrial Engineering & Management Building 3211 TEL: +82-42-350-2738 FAX: +82-42-350-5710 E-mail: colee@kaist.ed",
-     "tie_quote": "tics and Imaging Lab. Department of Mathematical Sciences , KAIST Office: Industrial Engineering & Management Building 3211 TEL: +82-42-350-2738 FAX: +82-42-350-5710 E-mail: colee@kaist.edu",
-     "reviewer": "codex-all40-stage4-1203",
+     "url": "https://parter.kaist.ac.kr/professor.php",
+     "at": "2026-12-03T19:17:19.546620+00:00",
+     "sha256": "8db74cadf4174cd003b91d1dc640a898b99cf5d3b51d43f5db08b862e5f02e47",
+     "name_quote": "apers Computing Resources Photos Links Prof. Chang-Ock Lee (이창옥) Ph.D., University of Wisconsion-Madison, 1995 Office: Industrial Engineering & Management Building 3211 TEL: +82-42-350-2738 FAX: +82-42-350-5710 E-mail: colee@kaist.edu President of KAIST Faculty Council , 2022.03.--2024.0",
+     "tie_quote": "Professor - KAIST CMI Lab Computational Mathematics and Imaging Laboratory Home Professor Members Research Interests Research Papers Computing Resources Photos Links Prof. Chang-Ock Lee (이창옥) Ph.D., University of Wisc",
+     "reviewer": "codex-kaist-websites-finish-1203",
      "result": "primary_page_names_pi_and_school",
      "reviewed_on": "2026-12-03"
     }
@@ -15921,38 +15921,38 @@
     "department_listing:ok",
     "school_profile:ok"
    ],
-   "checked_at": "2026-12-03T17:28:50.143967+00:00",
+   "checked_at": "2026-12-03T19:17:19.546620+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
    "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "http://amath.kaist.ac.kr/~colee/right.htm",
-   "kind": "pi_homepage",
-   "sha256": "8e98bc1a1d8d795963d3c6655ccc8759382a0e24dc406369c328b37406b6b696",
+   "url": "https://parter.kaist.ac.kr/professor.php",
+   "kind": "lab_site",
+   "sha256": "8db74cadf4174cd003b91d1dc640a898b99cf5d3b51d43f5db08b862e5f02e47",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "http://amath.kaist.ac.kr/~colee/right.htm",
-     "at": "2026-12-03T17:28:50.143967+00:00",
-     "sha256": "8e98bc1a1d8d795963d3c6655ccc8759382a0e24dc406369c328b37406b6b696",
-     "name_quote": "Prof. Chang-Ock Lee Prof. Chang-Ock Lee Computational Mathematics and Imaging Lab. Department of Mathematical Sciences , KAIST Office: Industrial Engineering & Management Building 3211 TEL: +82-42-350-2738 FAX: +82-42-350-5710 E-mail: colee@kaist.ed",
-     "tie_quote": "tics and Imaging Lab. Department of Mathematical Sciences , KAIST Office: Industrial Engineering & Management Building 3211 TEL: +82-42-350-2738 FAX: +82-42-350-5710 E-mail: colee@kaist.edu",
-     "reviewer": "codex-all40-stage4-1203",
+     "url": "https://parter.kaist.ac.kr/professor.php",
+     "at": "2026-12-03T19:17:19.546620+00:00",
+     "sha256": "8db74cadf4174cd003b91d1dc640a898b99cf5d3b51d43f5db08b862e5f02e47",
+     "name_quote": "apers Computing Resources Photos Links Prof. Chang-Ock Lee (이창옥) Ph.D., University of Wisconsion-Madison, 1995 Office: Industrial Engineering & Management Building 3211 TEL: +82-42-350-2738 FAX: +82-42-350-5710 E-mail: colee@kaist.edu President of KAIST Faculty Council , 2022.03.--2024.0",
+     "tie_quote": "Professor - KAIST CMI Lab Computational Mathematics and Imaging Laboratory Home Professor Members Research Interests Research Papers Computing Resources Photos Links Prof. Chang-Ock Lee (이창옥) Ph.D., University of Wisc",
+     "reviewer": "codex-kaist-websites-finish-1203",
      "result": "primary_page_names_pi_and_school",
      "reviewed_on": "2026-12-03"
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Read retained original website bytes; named PI and KAIST tie, including lab member/professor subpages and dated school-era copies.",
+   "verification_reason": "Read original captured own-site bytes and confirmed the named PI, school tie, and professor/member context; full found-site class ownership review and named professor/member subpage repair.",
    "review_prior": {
-    "status": "none_found",
-    "coverage": "reason",
-    "url": null,
-    "reason_code": "profile_only_no_homepage"
+    "status": "found",
+    "coverage": "website",
+    "url": "http://amath.kaist.ac.kr/~colee/right.htm",
+    "reason_code": "pi_homepage_only_no_lab_site"
    },
    "classification_review": {
     "reviewed_by": "codex-kaist-websites-finish-1203",
