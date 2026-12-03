@@ -1,0 +1,186 @@
+# Stage 0/1 charter; scope approved in D-0099. Historical roster gaps stay open.
+key = "uva"
+name = "University of Virginia"
+short = "UVA"
+site_uni = ""
+status = "onboarding"
+order = 1114
+stage = 0
+started = "2026-12-03"
+window = [2016, 2026]
+[ids]
+openalex = ["I51556381"]
+openalex_related = ["I2799765794", "I2800468613", "I2800553677", "I2802785207", "I4210107925", "I4210119250", "I4210134211"]
+openalex_excluded = ["I4901143", "I4387154482", "I4405256350"]
+ror = "https://ror.org/0153tk833"
+ids_note = "Verified 2026-12-03 against local OpenAlex institutions snapshot (2026-10-14); primary I51556381 University of Virginia, ROR https://ror.org/0153tk833. Every lineage child and related record inspected; complete receipt scratch/school-stage01-1203/institutions.json. Scope D-0099: domestic main campus(es); medical faculty only via CS-related rule; hospitals related and regex-only; separately incorporated/joint institutions excluded. Included children: []. Other children: [('https://openalex.org/I4405256350', 'NSF-Simons AI Institute for Cosmic Origins'), ('https://openalex.org/I4387154482', 'Virginia Coast Reserve Long Term Ecological Research')]. Snapshot ROR used; live ROR not independently queried."
+[evidence]
+source = "json"
+[web]
+domains = ["virginia.edu"]
+email_domains = ["virginia.edu"]
+wayback_only_suffixes = []
+excluded_hosts = []
+[affiliation]
+regex = '\buniv(?:ersity|\.)?\s+of\s+virginia\b|(?<![\w.-])(?:[\w-]+\.)*virginia\.edu\b'
+excluded_regex = '\b(?:college\s+at\s+wise|uva\s+wise|university\s+of\s+virginia.{0,12}wise|virginia\s+coast\s+reserve|cosmic\s+origins)\b'
+loose = '\buniv(?:ersity|\.)?\s+of\s+virginia\b|(?<![\w.-])(?:[\w-]+\.)*virginia\.edu\b'
+own_units = ''
+must_match = ["University of Virginia", "University of Virginia", "Computer Science, University of Virginia", "faculty@virginia.edu", "https://engineering.virginia.edu/department/computer-science/faculty"]
+must_not_match = ["Virginia Tech", "Virginia Commonwealth University", "West Virginia University"]
+[dblp]
+affiliation_strings = ["University of Virginia"]
+legacy_sweep = ""
+[census]
+computing_departments = ["CS"]
+center_units = []
+profile_id_pattern = ''
+home_units = {}
+[site]
+depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", SYS = "Systems and Information Engineering", DS = "School of Data Science" }
+full_codes = ["CS"]
+[periods]
+school_regex = '\buniv(?:ersity|\.)?\s+of\s+virginia\b|(?<![\w.-])(?:[\w-]+\.)*virginia\.edu\b'
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "Computer Science"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "full"
+url = "https://engineering.virginia.edu/department/computer-science/faculty"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "engineering.virginia.edu/department/computer-science/faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+unit = "Electrical and Computer Engineering"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://engineering.virginia.edu/department/electrical-and-computer-engineering/faculty"
+  [[departments.listings]]
+  slot = "ECE faculty"
+  kind = "main"
+  url = "engineering.virginia.edu/department/electrical-and-computer-engineering/faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "SYS"
+name = "Systems and Information Engineering"
+unit = "Systems and Information Engineering"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://engineering.virginia.edu/department/systems-and-information-engineering/faculty"
+  [[departments.listings]]
+  slot = "SYS faculty"
+  kind = "main"
+  url = "engineering.virginia.edu/department/systems-and-information-engineering/faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "DS"
+name = "School of Data Science"
+unit = "School of Data Science"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://datascience.virginia.edu/people/faculty"
+  [[departments.listings]]
+  slot = "DS faculty"
+  kind = "main"
+  url = "datascience.virginia.edu/people/faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[affiliated_units]]
+code = "STAT"
+name = "Statistics"
+url = "https://statistics.as.virginia.edu/faculty"
+listings = ["statistics.as.virginia.edu/faculty"]
+
+[[affiliated_units]]
+code = "MATH"
+name = "Mathematics"
+url = "https://math.virginia.edu/people/"
+listings = ["math.virginia.edu/people/"]
+
+[[affiliated_units]]
+code = "BIOCOMP"
+name = "Biocomplexity Institute"
+url = "https://biocomplexity.virginia.edu/"
+listings = ["biocomplexity.virginia.edu/"]
+
+[[affiliated_units]]
+code = "MED"
+name = "School of Medicine"
+url = "https://med.virginia.edu/"
+listings = ["med.virginia.edu/"]
+
+[thesis]
+kind = "none"
+base_url = "https://libraetd.lib.virginia.edu/"
+endpoints = []
+robots = "unreachable"
+note = "Repository retained as a later-stage discovery lead; thesis protocol and host access have not yet been verified. No thesis collection in stages 0/1."
+[repository]
+name = "UVA Libra (discovery through OpenAlex/CORE; direct access unverified)"
+pattern = 'libra(?:etd|open)?\.lib\.virginia\.edu'
+[collector]
+channels = []
+[students]
+directories = []
+sources = ["thesis repository", "defence and graduation lists", "lab pages"]
+[labpages]
+skip_pages = []
+hints = []
+[store]
+path = ""
+
+[[hosts]]
+host = "engineering.virginia.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://engineering.virginia.edu/department/systems-and-information-engineering/faculty"
+
+[[hosts]]
+host = "datascience.virginia.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://datascience.virginia.edu/people/faculty"
+
+[[hosts]]
+host = "statistics.as.virginia.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://statistics.as.virginia.edu/faculty"
+
+[[hosts]]
+host = "math.virginia.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://math.virginia.edu/people/"
+
+[[hosts]]
+host = "biocomplexity.virginia.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://biocomplexity.virginia.edu/"
+
+[[hosts]]
+host = "med.virginia.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://med.virginia.edu/"

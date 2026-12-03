@@ -1,0 +1,174 @@
+# Stage 0/1 charter; scope approved in D-0099. Historical roster gaps stay open.
+key = "northwestern"
+name = "Northwestern University"
+short = "Northwestern"
+site_uni = ""
+status = "onboarding"
+order = 1112
+stage = 0
+started = "2026-12-03"
+window = [2016, 2026]
+[ids]
+openalex = ["I111979921", "I4391768238"]
+openalex_related = ["I1294278766", "I1296745818", "I1324242722", "I2799932517", "I2801730953", "I4210089162", "I4210135737", "I4210147348", "I4390039227"]
+openalex_excluded = ["I4210088457", "I4210100400", "I4210133411", "I4210151203", "I4396570630", "I4210087539"]
+ror = "https://ror.org/000e0be47"
+ids_note = "Verified 2026-12-03 against local OpenAlex institutions snapshot (2026-10-14); primary I111979921 Northwestern University, ROR https://ror.org/000e0be47. Every lineage child and related record inspected; complete receipt scratch/school-stage01-1203/institutions.json. Scope D-0099: domestic main campus(es); medical faculty only via CS-related rule; hospitals related and regex-only; separately incorporated/joint institutions excluded. Included children: [('https://openalex.org/I4391768238', 'International Institute for Nanotechnology')]. Other children: [('https://openalex.org/I4210087539', 'Center for Light Energy Activated Redox Processes'), ('https://openalex.org/I4396570630', 'Chan Zuckerberg Biohub Chicago')]. Snapshot ROR used; live ROR not independently queried. I4210100400 is a same-name Philippines institution (not the US school); Qatar and joint Biohub/solar-fuels centre excluded conservatively. IIN is an internal Northwestern institute."
+[evidence]
+source = "json"
+[web]
+domains = ["northwestern.edu"]
+email_domains = ["northwestern.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["qatar.northwestern.edu"]
+[affiliation]
+regex = '\bnorthwestern\s+univ(?:ersity|\.)?\b|(?<![\w.-])(?:[\w-]+\.)*northwestern\.edu\b'
+excluded_regex = '\b(?:qatar|lyceum[ -]northwestern|northwestern\s+polytechnical|chan\s+zuckerberg\s+biohub)\b'
+loose = '\bnorthwestern\s+univ(?:ersity|\.)?\b|(?<![\w.-])(?:[\w-]+\.)*northwestern\.edu\b'
+own_units = ''
+must_match = ["Northwestern University", "Northwestern University", "Computer Science, Northwestern University", "faculty@northwestern.edu", "https://www.mccormick.northwestern.edu/computer-science/people/faculty/"]
+must_not_match = ["Northeastern University", "Northwestern Polytechnical University", "Northwest University"]
+[dblp]
+affiliation_strings = ["Northwestern University"]
+legacy_sweep = ""
+[census]
+computing_departments = ["CS"]
+center_units = []
+profile_id_pattern = ''
+home_units = {}
+[site]
+depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", IEMS = "Industrial Engineering and Management Sciences", STAT = "Statistics and Data Science" }
+full_codes = ["CS"]
+[periods]
+school_regex = '\bnorthwestern\s+univ(?:ersity|\.)?\b|(?<![\w.-])(?:[\w-]+\.)*northwestern\.edu\b'
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "Computer Science"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "full"
+url = "https://www.mccormick.northwestern.edu/computer-science/people/faculty/"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "www.mccormick.northwestern.edu/computer-science/people/faculty/"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+unit = "Electrical and Computer Engineering"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://www.mccormick.northwestern.edu/electrical-computer/people/faculty/"
+  [[departments.listings]]
+  slot = "ECE faculty"
+  kind = "main"
+  url = "www.mccormick.northwestern.edu/electrical-computer/people/faculty/"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "IEMS"
+name = "Industrial Engineering and Management Sciences"
+unit = "Industrial Engineering and Management Sciences"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://www.mccormick.northwestern.edu/industrial/people/faculty/"
+  [[departments.listings]]
+  slot = "IEMS faculty"
+  kind = "main"
+  url = "www.mccormick.northwestern.edu/industrial/people/faculty/"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "STAT"
+name = "Statistics and Data Science"
+unit = "Statistics and Data Science"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://statistics.northwestern.edu/people/faculty/"
+  [[departments.listings]]
+  slot = "STAT faculty"
+  kind = "main"
+  url = "statistics.northwestern.edu/people/faculty/"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[affiliated_units]]
+code = "MECH"
+name = "Mechanical Engineering"
+url = "https://www.mccormick.northwestern.edu/mechanical/people/faculty/"
+listings = ["www.mccormick.northwestern.edu/mechanical/people/faculty/"]
+
+[[affiliated_units]]
+code = "BME"
+name = "Biomedical Engineering"
+url = "https://www.mccormick.northwestern.edu/biomedical/people/faculty/"
+listings = ["www.mccormick.northwestern.edu/biomedical/people/faculty/"]
+
+[[affiliated_units]]
+code = "COMM"
+name = "Communication Studies"
+url = "https://communication.northwestern.edu/faculty/"
+listings = ["communication.northwestern.edu/faculty/"]
+
+[[affiliated_units]]
+code = "MED"
+name = "Feinberg School of Medicine"
+url = "https://www.feinberg.northwestern.edu/faculty-profiles/"
+listings = ["www.feinberg.northwestern.edu/faculty-profiles/"]
+
+[thesis]
+kind = "none"
+base_url = "https://arch.library.northwestern.edu/"
+endpoints = []
+robots = "unreachable"
+note = "Repository retained as a later-stage discovery lead; thesis protocol and host access have not yet been verified. No thesis collection in stages 0/1."
+[repository]
+name = "Northwestern Arch (discovery through OpenAlex/CORE; direct access unverified)"
+pattern = 'arch\.library\.northwestern\.edu'
+[collector]
+channels = []
+[students]
+directories = []
+sources = ["thesis repository", "defence and graduation lists", "lab pages"]
+[labpages]
+skip_pages = []
+hints = []
+[store]
+path = ""
+
+[[hosts]]
+host = "www.mccormick.northwestern.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://www.mccormick.northwestern.edu/biomedical/people/faculty/"
+
+[[hosts]]
+host = "statistics.northwestern.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://statistics.northwestern.edu/people/faculty/"
+
+[[hosts]]
+host = "communication.northwestern.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://communication.northwestern.edu/faculty/"
+
+[[hosts]]
+host = "www.feinberg.northwestern.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://www.feinberg.northwestern.edu/faculty-profiles/"

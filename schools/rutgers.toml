@@ -1,0 +1,198 @@
+# Stage 0/1 charter; scope approved in D-0099. Historical roster gaps stay open.
+key = "rutgers"
+name = "Rutgers University-New Brunswick"
+short = "Rutgers"
+site_uni = ""
+status = "onboarding"
+order = 1115
+stage = 0
+started = "2026-12-03"
+window = [2016, 2026]
+[ids]
+openalex = ["I102322142"]
+openalex_related = ["I1283092701", "I1297760795", "I1324520350", "I1339963072", "I2800054365", "I2800099964", "I2801555636", "I2801683584", "I2802992155", "I4210087687", "I4210118587", "I4210146588", "I4210162446", "I4390039325", "I4390039302"]
+openalex_excluded = ["I4402554120", "I4387154979", "I4210086200", "I2799411422"]
+ror = "https://ror.org/05vt9qd57"
+ids_note = "Verified 2026-12-03 against local OpenAlex institutions snapshot (2026-10-14); primary I102322142 Rutgers, The State University of New Jersey, ROR https://ror.org/05vt9qd57. Every lineage child and related record inspected; complete receipt scratch/school-stage01-1203/institutions.json. Scope D-0099: domestic main campus(es); medical faculty only via CS-related rule; hospitals related and regex-only; separately incorporated/joint institutions excluded. Included children: []. Other children: [('https://openalex.org/I4387154979', 'Palmer Long Term Ecological Research'), ('https://openalex.org/I4390039325', 'Rutgers Cancer Institute'), ('https://openalex.org/I2799411422', 'Center for Discrete Mathematics and Theoretical Computer Science'), ('https://openalex.org/I4390039302', 'Rutgers Health'), ('https://openalex.org/I4402554120', 'Rutgers New Jersey Medical School'), ('https://openalex.org/I4210086200', 'New Jersey Space Grant Consortium')]. Snapshot ROR used; live ROR not independently queried. OpenAlex primary pools Rutgers campuses; Newark and Camden are excluded by raw affiliation and all later faculty admissions require New Brunswick/Piscataway appointment evidence. DIMACS is joint and excluded as an institution; Rutgers-appointed researchers remain discoverable via the Rutgers primary. Rutgers Health is related only and its Newark medical-school child is excluded."
+[evidence]
+source = "json"
+[web]
+domains = ["rutgers.edu"]
+email_domains = ["rutgers.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["newark.rutgers.edu", "camden.rutgers.edu"]
+[affiliation]
+regex = '\brutgers\b|(?<![\w.-])(?:[\w-]+\.)*rutgers\.edu\b'
+excluded_regex = '\b(?:newark|camden|new\s+jersey\s+medical\s+school|palmer\s+long\s+term|new\s+jersey\s+space\s+grant)\b'
+loose = '\brutgers\b|(?<![\w.-])(?:[\w-]+\.)*rutgers\.edu\b'
+own_units = ''
+must_match = ["Rutgers University-New Brunswick", "Rutgers University, New Brunswick", "Computer Science, Rutgers University-New Brunswick", "faculty@rutgers.edu", "https://www.cs.rutgers.edu/people/professors"]
+must_not_match = ["Princeton University", "New Jersey Institute of Technology", "Rowan University"]
+[dblp]
+affiliation_strings = ["Rutgers University, New Brunswick", "Rutgers University, Piscataway", "Rutgers, The State University of New Jersey"]
+legacy_sweep = ""
+[census]
+computing_departments = ["CS"]
+center_units = []
+profile_id_pattern = ''
+home_units = {}
+[site]
+depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", STAT = "Statistics", SCILS = "School of Communication and Information" }
+full_codes = ["CS"]
+[periods]
+school_regex = '\brutgers\b|(?<![\w.-])(?:[\w-]+\.)*rutgers\.edu\b'
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "Computer Science"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "full"
+url = "https://www.cs.rutgers.edu/people/professors"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "www.cs.rutgers.edu/people/professors"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+unit = "Electrical and Computer Engineering"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://ece.rutgers.edu/faculty"
+  [[departments.listings]]
+  slot = "ECE faculty"
+  kind = "main"
+  url = "ece.rutgers.edu/faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "STAT"
+name = "Statistics"
+unit = "Statistics"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://statistics.rutgers.edu/people-pages/faculty"
+  [[departments.listings]]
+  slot = "STAT faculty"
+  kind = "main"
+  url = "statistics.rutgers.edu/people-pages/faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "SCILS"
+name = "School of Communication and Information"
+unit = "School of Communication and Information"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://comminfo.rutgers.edu/people/faculty"
+  [[departments.listings]]
+  slot = "SCILS faculty"
+  kind = "main"
+  url = "comminfo.rutgers.edu/people/faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[affiliated_units]]
+code = "MATH"
+name = "Mathematics"
+url = "https://math.rutgers.edu/people/department-faculty"
+listings = ["math.rutgers.edu/people/department-faculty"]
+
+[[affiliated_units]]
+code = "ISE"
+name = "Industrial and Systems Engineering"
+url = "https://ise.rutgers.edu/faculty"
+listings = ["ise.rutgers.edu/faculty"]
+
+[[affiliated_units]]
+code = "PSY"
+name = "Psychology"
+url = "https://psych.rutgers.edu/faculty"
+listings = ["psych.rutgers.edu/faculty"]
+
+[[affiliated_units]]
+code = "BME"
+name = "Biomedical Engineering"
+url = "https://bme.rutgers.edu/faculty"
+listings = ["bme.rutgers.edu/faculty"]
+
+[thesis]
+kind = "none"
+base_url = "https://rucore.libraries.rutgers.edu/"
+endpoints = []
+robots = "unreachable"
+note = "Repository retained as a later-stage discovery lead; thesis protocol and host access have not yet been verified. No thesis collection in stages 0/1."
+[repository]
+name = "Rutgers RUcore (discovery through OpenAlex/CORE; direct access unverified)"
+pattern = 'rucore\.libraries\.rutgers\.edu|scholarship\.libraries\.rutgers\.edu'
+[collector]
+channels = []
+[students]
+directories = []
+sources = ["thesis repository", "defence and graduation lists", "lab pages"]
+[labpages]
+skip_pages = []
+hints = []
+[store]
+path = ""
+
+[[hosts]]
+host = "www.cs.rutgers.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://www.cs.rutgers.edu/people/professors"
+
+[[hosts]]
+host = "ece.rutgers.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://ece.rutgers.edu/faculty"
+
+[[hosts]]
+host = "statistics.rutgers.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://statistics.rutgers.edu/people-pages/faculty"
+
+[[hosts]]
+host = "comminfo.rutgers.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://comminfo.rutgers.edu/people/faculty"
+
+[[hosts]]
+host = "math.rutgers.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://math.rutgers.edu/people/department-faculty"
+
+[[hosts]]
+host = "ise.rutgers.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://ise.rutgers.edu/faculty"
+
+[[hosts]]
+host = "psych.rutgers.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://psych.rutgers.edu/faculty"
+
+[[hosts]]
+host = "bme.rutgers.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://bme.rutgers.edu/faculty"

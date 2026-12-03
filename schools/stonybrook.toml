@@ -1,0 +1,153 @@
+# Stage 0/1 charter; scope approved in D-0099. Historical roster gaps stay open.
+key = "stonybrook"
+name = "Stony Brook University"
+short = "Stony Brook"
+site_uni = ""
+status = "onboarding"
+order = 1111
+stage = 0
+started = "2026-12-03"
+window = [2016, 2026]
+[ids]
+openalex = ["I59553526", "I4210102711"]
+openalex_related = ["I1289739345", "I1334819555", "I2799691395", "I2801410363", "I4210109353", "I4210149180"]
+openalex_excluded = ["I4210134430"]
+ror = "https://ror.org/05qghxh33"
+ids_note = "Verified 2026-12-03 against local OpenAlex institutions snapshot (2026-10-14); primary I59553526 Stony Brook University, ROR https://ror.org/05qghxh33. Every lineage child and related record inspected; complete receipt scratch/school-stage01-1203/institutions.json. Scope D-0099: domestic main campus(es); medical faculty only via CS-related rule; hospitals related and regex-only; separately incorporated/joint institutions excluded. Included children: [('https://openalex.org/I4210102711', 'Stony Brook Medicine')]. Other children: [('https://openalex.org/I2801410363', 'Stony Brook University Hospital'), ('https://openalex.org/I4210149180', \"Stony Brook Children's Hospital\"), ('https://openalex.org/I4210134430', 'New York Sea Grant')]. Snapshot ROR used; live ROR not independently queried. SUNY parent not swept wholesale; Brookhaven is separate and excluded; domestic Southampton campus remains part of SBU. Stony Brook Medicine is a university medical unit, hospitals are related only."
+[evidence]
+source = "json"
+[web]
+domains = ["stonybrook.edu", "sunysb.edu"]
+email_domains = ["stonybrook.edu", "sunysb.edu"]
+wayback_only_suffixes = []
+excluded_hosts = []
+[affiliation]
+regex = '\bstony\s+brook\s+univ(?:ersity|\.)?\b|\b(?:suny|state\s+univ(?:ersity|\.)?\s+of\s+new\s+york)\s*(?:at|,|-)?\s*stony\s+brook\b|(?<![\w.-])(?:[\w-]+\.)*(?:stonybrook|sunysb)\.edu\b'
+excluded_regex = '\bnew\s+york\s+sea\s+grant\b|\bbrookhaven\s+national\s+lab'
+loose = '\bstony\s+brook\s+univ(?:ersity|\.)?\b|\b(?:suny|state\s+univ(?:ersity|\.)?\s+of\s+new\s+york)\s*(?:at|,|-)?\s*stony\s+brook\b|(?<![\w.-])(?:[\w-]+\.)*(?:stonybrook|sunysb)\.edu\b'
+own_units = ''
+must_match = ["Stony Brook University", "Stony Brook University", "Computer Science, Stony Brook University", "faculty@stonybrook.edu", "https://www.cs.stonybrook.edu/people/faculty"]
+must_not_match = ["SUNY Buffalo", "Binghamton University", "Brookhaven National Laboratory"]
+[dblp]
+affiliation_strings = ["Stony Brook University", "SUNY at Stony Brook", "SUNY Stony Brook"]
+legacy_sweep = ""
+[census]
+computing_departments = ["CS"]
+center_units = []
+profile_id_pattern = ''
+home_units = {}
+[site]
+depts = { CS = "Computer Science", AMS = "Applied Mathematics and Statistics", ECE = "Electrical and Computer Engineering" }
+full_codes = ["CS"]
+[periods]
+school_regex = '\bstony\s+brook\s+univ(?:ersity|\.)?\b|\b(?:suny|state\s+univ(?:ersity|\.)?\s+of\s+new\s+york)\s*(?:at|,|-)?\s*stony\s+brook\b|(?<![\w.-])(?:[\w-]+\.)*(?:stonybrook|sunysb)\.edu\b'
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "Computer Science"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "full"
+url = "https://www.cs.stonybrook.edu/people/faculty"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "www.cs.stonybrook.edu/people/faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "AMS"
+name = "Applied Mathematics and Statistics"
+unit = "Applied Mathematics and Statistics"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://www.stonybrook.edu/commcms/ams/people/"
+  [[departments.listings]]
+  slot = "AMS faculty"
+  kind = "main"
+  url = "www.stonybrook.edu/commcms/ams/people/"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+unit = "Electrical and Computer Engineering"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://www.stonybrook.edu/commcms/electrical/people/"
+  [[departments.listings]]
+  slot = "ECE faculty"
+  kind = "main"
+  url = "www.stonybrook.edu/commcms/electrical/people/"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[affiliated_units]]
+code = "BMI"
+name = "Biomedical Informatics"
+url = "https://bmi.stonybrookmedicine.edu/people"
+listings = ["bmi.stonybrookmedicine.edu/people"]
+
+[[affiliated_units]]
+code = "MAT"
+name = "Mathematics"
+url = "https://www.math.stonybrook.edu/people"
+listings = ["www.math.stonybrook.edu/people"]
+
+[[affiliated_units]]
+code = "PSY"
+name = "Psychology"
+url = "https://www.stonybrook.edu/commcms/psychology/faculty/"
+listings = ["www.stonybrook.edu/commcms/psychology/faculty/"]
+
+[thesis]
+kind = "none"
+base_url = "https://commons.library.stonybrook.edu/"
+endpoints = []
+robots = "unreachable"
+note = "Repository retained as a later-stage discovery lead; thesis protocol and host access have not yet been verified. No thesis collection in stages 0/1."
+[repository]
+name = "Stony Brook Academic Commons (discovery through OpenAlex/CORE; direct access unverified)"
+pattern = 'commons\.library\.stonybrook\.edu|ir\.stonybrook\.edu'
+[collector]
+channels = []
+[students]
+directories = []
+sources = ["thesis repository", "defence and graduation lists", "lab pages"]
+[labpages]
+skip_pages = []
+hints = []
+[store]
+path = ""
+
+[[hosts]]
+host = "www.cs.stonybrook.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://www.cs.stonybrook.edu/people/faculty"
+
+[[hosts]]
+host = "www.stonybrook.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://www.stonybrook.edu/commcms/psychology/faculty/"
+
+[[hosts]]
+host = "bmi.stonybrookmedicine.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://bmi.stonybrookmedicine.edu/people"
+
+[[hosts]]
+host = "www.math.stonybrook.edu"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://www.math.stonybrook.edu/people"

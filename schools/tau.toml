@@ -1,0 +1,153 @@
+# Stage 0/1 charter; scope approved in D-0099. Historical roster gaps stay open.
+key = "tau"
+name = "Tel Aviv University"
+short = "Tel Aviv"
+site_uni = ""
+status = "onboarding"
+order = 1110
+stage = 0
+started = "2026-12-03"
+window = [2016, 2026]
+[ids]
+openalex = ["I16391192"]
+openalex_related = ["I2799807261", "I2799810450", "I2800389475", "I2800717019", "I2801839060", "I4210091070", "I4210102221", "I4210109312", "I4210114157", "I4210143818", "I4210143993", "I4210148306", "I4210159594", "I4210163701", "I4405255687"]
+openalex_excluded = ["I4210153002"]
+ror = "https://ror.org/04mhzgx49"
+ids_note = "Verified 2026-12-03 against local OpenAlex institutions snapshot (2026-10-14); primary I16391192 Tel Aviv University, ROR https://ror.org/04mhzgx49. Every lineage child and related record inspected; complete receipt scratch/school-stage01-1203/institutions.json. Scope D-0099: domestic main campus(es); medical faculty only via CS-related rule; hospitals related and regex-only; separately incorporated/joint institutions excluded. Included children: []. Other children: []. Snapshot ROR used; live ROR not independently queried."
+[evidence]
+source = "json"
+[web]
+domains = ["tau.ac.il"]
+email_domains = ["tau.ac.il"]
+wayback_only_suffixes = []
+excluded_hosts = []
+[affiliation]
+regex = '\btel[ -]aviv\s+univ(?:ersity|\.)?\b|\buniv(?:ersity|\.)?\s+(?:of\s+)?tel[ -]aviv\b|(?<![\w.-])(?:[\w-]+\.)*tau\.ac\.il\b'
+excluded_regex = '\bamerican\s+friends\s+of\s+tel[ -]aviv\b'
+loose = '\btel[ -]aviv\s+univ(?:ersity|\.)?\b|\buniv(?:ersity|\.)?\s+(?:of\s+)?tel[ -]aviv\b|(?<![\w.-])(?:[\w-]+\.)*tau\.ac\.il\b'
+own_units = ''
+must_match = ["Tel Aviv University", "Tel Aviv University", "School of Computer Science and AI, Tel Aviv University", "faculty@tau.ac.il", "https://en-exact-sciences.tau.ac.il/staff_faculty_computer"]
+must_not_match = ["Technion - Israel Institute of Technology", "Hebrew University of Jerusalem", "Ben Gurion University of the Negev"]
+[dblp]
+affiliation_strings = ["Tel Aviv University", "Tel-Aviv University"]
+legacy_sweep = ""
+[census]
+computing_departments = ["CS"]
+center_units = []
+profile_id_pattern = ''
+home_units = {}
+[site]
+depts = { CS = "School of Computer Science and AI", EE = "School of Electrical Engineering", MATH = "School of Mathematical Sciences" }
+full_codes = ["CS"]
+[periods]
+school_regex = '\btel[ -]aviv\s+univ(?:ersity|\.)?\b|\buniv(?:ersity|\.)?\s+(?:of\s+)?tel[ -]aviv\b|(?<![\w.-])(?:[\w-]+\.)*tau\.ac\.il\b'
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "School of Computer Science and AI"
+unit = "School of Computer Science and AI"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "full"
+url = "https://en-exact-sciences.tau.ac.il/staff_faculty_computer"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "en-exact-sciences.tau.ac.il/staff_faculty_computer"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "EE"
+name = "School of Electrical Engineering"
+unit = "School of Electrical Engineering"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://en-engineering.tau.ac.il/Electrical-Engineering-Faculty"
+  [[departments.listings]]
+  slot = "EE faculty"
+  kind = "main"
+  url = "en-engineering.tau.ac.il/Electrical-Engineering-Faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "MATH"
+name = "School of Mathematical Sciences"
+unit = "School of Mathematical Sciences"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://en-exact-sciences.tau.ac.il/math/faculty"
+  [[departments.listings]]
+  slot = "MATH faculty"
+  kind = "main"
+  url = "en-exact-sciences.tau.ac.il/math/faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[affiliated_units]]
+code = "IENG"
+name = "Industrial Engineering"
+url = "https://en-engineering.tau.ac.il/School-of-Industrial-Engineering"
+listings = ["en-engineering.tau.ac.il/School-of-Industrial-Engineering"]
+
+[[affiliated_units]]
+code = "NEURO"
+name = "Sagol School of Neuroscience"
+url = "https://www.sagol.tau.ac.il/"
+listings = ["www.sagol.tau.ac.il/"]
+
+[[affiliated_units]]
+code = "MED"
+name = "Faculty of Medical and Health Sciences"
+url = "https://en-med.tau.ac.il/"
+listings = ["en-med.tau.ac.il/"]
+
+[thesis]
+kind = "none"
+base_url = "https://tau.primo.exlibrisgroup.com/"
+endpoints = []
+robots = "unreachable"
+note = "Repository retained as a later-stage discovery lead; thesis protocol and host access have not yet been verified. No thesis collection in stages 0/1."
+[repository]
+name = "Tel Aviv University Research Repository (discovery through OpenAlex/CORE; direct access unverified)"
+pattern = 'tau\.primo\.exlibrisgroup\.com'
+[collector]
+channels = []
+[students]
+directories = []
+sources = ["thesis repository", "defence and graduation lists", "lab pages"]
+[labpages]
+skip_pages = []
+hints = []
+[store]
+path = ""
+
+[[hosts]]
+host = "en-exact-sciences.tau.ac.il"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://en-exact-sciences.tau.ac.il/math/faculty"
+
+[[hosts]]
+host = "en-engineering.tau.ac.il"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://en-engineering.tau.ac.il/School-of-Industrial-Engineering"
+
+[[hosts]]
+host = "www.sagol.tau.ac.il"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://www.sagol.tau.ac.il/"
+
+[[hosts]]
+host = "en-med.tau.ac.il"
+use = "live"
+purpose = "Faculty roster and computing-unit discovery"
+probe = "https://en-med.tau.ac.il/"
