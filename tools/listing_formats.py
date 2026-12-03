@@ -4403,5 +4403,15 @@ def tum_cit_memberlist(h):
     return out
 
 
-for _n, _f in (('tum_infk_caption_2016', tum_infk_caption_2016), ('tum_infk_people_2018', tum_infk_people_2018), ('tum_cit_memberlist', tum_cit_memberlist), ('tum_infk_figure_captions', tum_infk_figure_captions)):
+def tum_infk_professors_any(h):
+    """One slot spans three Informatics site eras (the plan reads the first era's format for the whole slot): the 2016-2017 captions, else the 2018-2023 h2 cards."""
+    return tum_infk_caption_2016(h) or tum_infk_people_2018(h)
+
+
+def tum_infk_emeriti_any(h):
+    """The emeriti and former-professor slot across the 2016-2017 captions and the 2021-2023 figure galleries."""
+    return tum_infk_caption_2016(h) or tum_infk_figure_captions(h)
+
+
+for _n, _f in (('tum_infk_caption_2016', tum_infk_caption_2016), ('tum_infk_people_2018', tum_infk_people_2018), ('tum_cit_memberlist', tum_cit_memberlist), ('tum_infk_figure_captions', tum_infk_figure_captions), ('tum_infk_professors_any', tum_infk_professors_any), ('tum_infk_emeriti_any', tum_infk_emeriti_any)):
     FORMATS[_n] = (_f, re.compile(r'(?!)'))

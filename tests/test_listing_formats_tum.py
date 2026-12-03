@@ -125,3 +125,10 @@ def test_cit_2022_template_div_name():
     rows = parse(CIT_2022, 'tum_cit_memberlist')[1]
     assert [r['name_listed'] for r in rows] == ['Susanne Albers', 'Zeynep Akata-Schulz']
     assert rank_of(rows[0]['titles'], RW) == 'ladder'
+
+
+def test_slot_wide_readers_pick_the_era():
+    assert len(parse(LEGACY_2016, 'tum_infk_professors_any')[1]) == 3
+    assert len(parse(PEOPLE_2018, 'tum_infk_professors_any')[1]) == 3
+    assert len(parse(LEGACY_2016, 'tum_infk_emeriti_any')[1]) == 3
+    assert len(parse(FIGURES, 'tum_infk_emeriti_any')[1]) == 2
