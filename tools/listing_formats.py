@@ -5883,3 +5883,102 @@ def ucr_profile_embed_cards(h):
 
 
 FORMATS['ucr_profile_embed_cards'] = (ucr_profile_embed_cards, re.compile(r'<app-profile-card'))
+
+
+def uva_cs_legacy_faculty(h):
+    """UVA CS 2016-17 faculty cards; award footnotes are not part of names or ranks."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for head in soup.select('td > h3'):
+        cell = head.parent
+        section = head.find_previous('h2')
+        group = ' '.join(section.get_text(' ', strip=True).split()) if section else ''
+        if 'Research Professionals' in group:
+            continue
+        printed = ' '.join(head.get_text(' ', strip=True).split())
+        clean = BeautifulSoup(str(head), 'html.parser')
+        for foot in clean.select('sup,sub'):
+            foot.decompose()
+        name = ' '.join(clean.get_text(' ', strip=True).split())
+        note = re.search(r'\{([^}]+)\}', name)
+        if note:
+            # A listing that still announces an appointment is not evidence that it began.
+            # Keep the announcement in the capture; later appointment review can recover it.
+            continue
+        para = head.find_next_sibling('p')
+        role = para.find('i') if para else None
+        if role is None:
+            continue
+        title = ' '.join(role.get_text(' ', strip=True).split())
+        if not re.search(r'professor|lecturer|instructor', title, re.I):
+            continue
+        titles = [title] + ([note[1]] if note else [])
+        links = [a for a in cell.select('a[href]') if not a['href'].startswith(('mailto:', '#'))]
+        row = dict(name_listed=name, titles=titles, profile=links[0]['href'] if links else None,
+                   homepage=None, division=group or None, quote_parts=[name] + titles)
+        if note:
+            row['appointment_note'] = note[1]
+        out.append(row)
+    return out
+
+
+FORMATS['uva_cs_legacy_faculty'] = (uva_cs_legacy_faculty, re.compile(r'Faculty &amp; Lecturers'))
+
+
+def uva_ece_legacy_faculty(h):
+    """UVA ECE's 2016-17 three-column faculty table; contact and research columns are omitted."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    courtesy = 'Courtesy appointment in Electrical and Computer Engineering'
+    for tr in soup.select('table[cellpadding="6"] tr'):
+        cells = tr.find_all('td', recursive=False)
+        if len(cells) < 3:
+            continue
+        cell = cells[0]
+        head = cell.find('b')
+        if head is None:
+            continue
+        printed = ' '.join(head.get_text(' ', strip=True).split())
+        name = printed.rstrip('*').strip()
+        texts = list(cell.stripped_strings)
+        titles = [' '.join(t.split()) for t in texts if re.search(r'professor|lecturer|instructor', t, re.I)]
+        if not name or not titles:
+            continue
+        if '*' in printed and courtesy in soup.get_text(' ', strip=True):
+            titles.append(courtesy)
+        link = head.find('a', href=True)
+        out.append(dict(name_listed=name, titles=titles, profile=link['href'] if link else None,
+                        homepage=None, division=None, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['uva_ece_legacy_faculty'] = (uva_ece_legacy_faculty, re.compile(r'ECE Engineering, U\.Va\.'))
+
+
+def uva_sys_legacy_faculty(h):
+    """UVA Systems' 2016-17 person cells, stopping before office/phone/email fields."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for cell in soup.select('td'):
+        link = cell.find('a', href=True, recursive=False)
+        if link is None or link.find('img') is not None or link['href'].startswith(('mailto:', '#')):
+            continue
+        name = ' '.join(link.get_text(' ', strip=True).split())
+        pieces = []
+        for text in cell.stripped_strings:
+            if re.match(r'Office:|Phone:|Email:', text):
+                break
+            pieces.append(' '.join(text.split()))
+        titles = [t for t in pieces if t != name and re.search(r'professor|lecturer|instructor', t, re.I)]
+        if not name or not titles:
+            continue
+        heading = cell.find_previous(['h2', 'h3'])
+        group = ' '.join(heading.get_text(' ', strip=True).split()) if heading else ''
+        if 'Courtesy Appointments' in group:
+            titles.append(group)
+        out.append(dict(name_listed=name, titles=titles, profile=link['href'], homepage=None,
+                        division=group or None, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['uva_sys_legacy_faculty'] = (uva_sys_legacy_faculty, re.compile(r'Department of Systems &amp; Information Engineering'))

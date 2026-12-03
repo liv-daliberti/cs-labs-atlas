@@ -56,9 +56,18 @@ url = "https://engineering.virginia.edu/department/computer-science/faculty"
   slot = "CS faculty"
   kind = "main"
   url = "engineering.virginia.edu/department/computer-science/faculty"
-  from = "20160101"
+  from = "20180101"
   to = "20261231"
   format = ""
+
+
+  [[departments.listings]]
+  slot = "CS legacy faculty 2016-2017"
+  kind = "main"
+  url = "www.cs.virginia.edu/people/faculty/"
+  from = "20160101"
+  to = "20171231"
+  format = "uva_cs_legacy_faculty"
 
 [[departments]]
 code = "ECE"
@@ -71,9 +80,18 @@ url = "https://engineering.virginia.edu/department/electrical-and-computer-engin
   slot = "ECE faculty"
   kind = "main"
   url = "engineering.virginia.edu/department/electrical-and-computer-engineering/faculty"
-  from = "20160101"
+  from = "20180101"
   to = "20261231"
   format = ""
+
+
+  [[departments.listings]]
+  slot = "ECE legacy faculty 2016-2017"
+  kind = "main"
+  url = "www.ece.virginia.edu/faculty/"
+  from = "20160101"
+  to = "20171231"
+  format = "uva_ece_legacy_faculty"
 
 [[departments]]
 code = "SYS"
@@ -86,9 +104,18 @@ url = "https://engineering.virginia.edu/department/systems-and-information-engin
   slot = "SYS faculty"
   kind = "main"
   url = "engineering.virginia.edu/department/systems-and-information-engineering/faculty"
-  from = "20160101"
+  from = "20180101"
   to = "20261231"
   format = ""
+
+
+  [[departments.listings]]
+  slot = "SYS legacy faculty 2016-2017"
+  kind = "main"
+  url = "www.sys.virginia.edu/people/faculty.html"
+  from = "20160101"
+  to = "20171231"
+  format = "uva_sys_legacy_faculty"
 
 [[departments]]
 code = "DS"
@@ -190,3 +217,21 @@ host = "records.ureg.virginia.edu"
 use = "live"
 purpose = "Verified official roster or directory origin"
 probe = "https://records.ureg.virginia.edu/"
+
+[[hosts]]
+host = "www.cs.virginia.edu"
+use = "wayback-only"
+purpose = "Legacy department faculty rosters located from original 2016 homepages"
+probe = "https://www.cs.virginia.edu/"
+
+[[hosts]]
+host = "www.ece.virginia.edu"
+use = "wayback-only"
+purpose = "Legacy department faculty rosters located from original 2016 homepages"
+probe = "https://www.ece.virginia.edu/"
+
+[[hosts]]
+host = "www.sys.virginia.edu"
+use = "wayback-only"
+purpose = "Legacy department faculty rosters located from original 2016 homepages"
+probe = "https://www.sys.virginia.edu/"

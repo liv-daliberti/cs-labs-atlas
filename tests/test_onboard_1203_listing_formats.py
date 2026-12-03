@@ -53,3 +53,22 @@ def test_ucr_blank_position_field_does_not_drop_a_printed_teaching_appointment()
     row, = F.ucr_profile_embed_cards(html)
     assert row['titles'] == ['Assistant Professor of Teaching']
     assert row['quote_parts'] == ['Example Person', 'Assistant Professor of Teaching']
+
+
+@pytest.mark.parametrize(('fmt', 'name', 'role'), [
+    ('uva_cs_legacy_faculty', 'Connelly Barnes', 'Assistant Professor, Computer Science'),
+    ('uva_ece_legacy_faculty', 'Scott T. Acton', 'Professor and Director, VIVA'),
+    ('uva_sys_legacy_faculty', 'Reid Bailey', 'Associate Professor'),
+])
+def test_uva_historical_faculty_fragments(fmt, name, role):
+    rows = F.parse((FIXTURES / f'{fmt}.html').read_text(), fmt)[1]
+    row = next(r for r in rows if r['name_listed'] == name)
+    assert role in row['titles']
+    assert all('@' not in str(r) and '434.' not in str(r) and 'Office:' not in str(r) for r in rows)
+
+
+def test_uva_award_footnotes_and_future_hire_announcements_are_not_current_names():
+    html = '<table><td><h3>Current Example<sub>3</sub></h3><p><i>Assistant Professor</i></p></td><td><h3>Future Example {starting August 2017}</h3><p><i>Assistant Professor</i></p></td></table>'
+    row, = F.uva_cs_legacy_faculty(html)
+    assert row['name_listed'] == 'Current Example'
+    assert row['titles'] == ['Assistant Professor']
