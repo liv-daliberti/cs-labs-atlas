@@ -1,0 +1,55 @@
+{
+ "shared_raw_and_derived_routes": "canonical read-only routes added by parent before this fresh calculation",
+ "expected_unlanded_owned_only": true,
+ "schools": {
+  "cuhk": {
+   "native_count": 547,
+   "canonical_count": 547,
+   "mismatches": {
+    "school/cuhk/reviewed/census-overrides-school.json": {
+     "native": {
+      "bytes": 90602,
+      "sha256": "450d7ee3bed6e7dfdf35093f806ecec1d40b4ec0673c5608a36621e8cd2f6fea"
+     },
+     "canonical": {
+      "bytes": 39016,
+      "sha256": "54e02ffd76602e3975dc70c79e5e59aced41cefa68388d1795fd05049c8ce759"
+     }
+    },
+    "school/cuhk/reviewed/faculty-periods.json": {
+     "native": {
+      "bytes": 8546,
+      "sha256": "b3adb297b61414083b0a71e3a3851aa588da646cfed0187b349d6193898fc92a"
+     },
+     "canonical": {
+      "bytes": 7243,
+      "sha256": "ba83b119ff0b91132c4fe1c956b638766c793122571917c90e0fe9a587b5b302"
+     }
+    },
+    "school/cuhk/reviewed/gap-year-evidence.json": {
+     "native": {
+      "bytes": 28600,
+      "sha256": "cc795d9f92cd961e5414b50ae67562912d1a7e330ab423495c96c78b14f30dff"
+     },
+     "canonical": null
+    }
+   }
+  },
+  "ustc": {
+   "native_count": 547,
+   "canonical_count": 547,
+   "mismatches": {
+    "school/ustc/reviewed/census-overrides-school.json": {
+     "native": {
+      "bytes": 114610,
+      "sha256": "f1c47e9a1610c7d9091ac65d850aa8c5a759e37de66d48860699924eeb6921a8"
+     },
+     "canonical": {
+      "bytes": 38250,
+      "sha256": "c98bc77725a8924a30997543706111cbedd54f2c2b8ed987b74fedc90bc787be"
+     }
+    }
+   }
+  }
+ }
+}

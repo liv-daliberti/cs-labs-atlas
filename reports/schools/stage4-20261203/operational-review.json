@@ -1,0 +1,117 @@
+{
+ "reviewer": "codex-ustc-independent-1203",
+ "reviewed_at": "2026-12-03T18:05:37.607582+00:00",
+ "result": "requires_guard_fixes_before_apply",
+ "script": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/promote_native.py",
+ "script_sha256": "6d465b029c2243ccd037ba8568f2f97386966399676a0c3ffc83acc40d7cc6ab",
+ "scope": "Read-only operational review; no --apply, no source/script/approved input mutation, no native promotion performed.",
+ "native_jobs": {
+  "cuhk": "32714743",
+  "ustc": "32714745 (root cancelling/replacing after listing parity fix)"
+ },
+ "native_code_pin": "2db436c7cdd78b177a7394a5ebec50cd92b737c8",
+ "positive_checks": [
+  "Canonical unrelated reviewed files were not modified by this review. Recursive comparison confirms foreign private reviewed copies match current canonical bytes; only approved owned input overlays differ.",
+  "The script already checks complete package output hashes, a matching native report code commit, zero-open passing gate results, PI count consistency and the approved CUHK before/after derived-proof correction hash.",
+  "Per-file installation uses same-directory os.replace and preserves existing file mode; scientific reviewed inputs are not installed by this script.",
+  "All8 logical native_upstream_paths have exact canonical/overlay byte parity for CUHK; USTC differs only in listings.json and coverage.json."
+ ],
+ "reviewed_snapshot_verification": {
+  "cuhk": {
+   "recursive_snapshot_files": 51,
+   "foreign_snapshot_files_match_current_canonical": true,
+   "foreign_mismatches": [],
+   "overlaid_owned_inputs": [
+    "census-overrides-school.json",
+    "faculty-periods.json",
+    "gap-year-evidence.json"
+   ]
+  },
+  "ustc": {
+   "recursive_snapshot_files": 269,
+   "foreign_snapshot_files_match_current_canonical": true,
+   "foreign_mismatches": [],
+   "overlaid_owned_inputs": [
+    "appointment-review-20261203.json",
+    "census-overrides-school.json"
+   ]
+  }
+ },
+ "upstream_parity_receipt": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/operational-native-upstream-parity.json",
+ "findings": [
+  {
+   "id": "OP-01",
+   "severity": "required",
+   "lines": "19-23",
+   "issue": "The complete-output receipt is checked, but its full inputs map is never compared with a fresh exact-overlay input state. A raw store or upstream product can change after the build before/after check and still pass promotion.",
+   "minimal_fix": "Under canonical per-school build locks, recompute incremental_build.inputs for each exact overlay using the pinned code and compare to the finished receipt. Also certify logical canonical-input parity (with only approved reviewed overlays and CUHK derived correction) before the final native job and at promotion."
+  },
+  {
+   "id": "OP-02",
+   "severity": "required",
+   "lines": "14-15,30-31",
+   "issue": "Reviewed equality only visits top-level snapshot files. It does not guard nested identity-sources/ or shared nicknames/reader data, files newly added canonically after the snapshot, or private files changed to match a new canonical version after the build.",
+   "minimal_fix": "Freeze recursive relative-path\u2192SHA256 manifests for all private shared/school reviewed inputs, require exact equality to the frozen manifest and the current canonical manifest, except only enumerated owned inputs before landing. Do not infer immutability from directory ownership or the read-only-data label."
+  },
+  {
+   "id": "OP-03",
+   "severity": "required",
+   "issue": "USTC overlay omits listings routing while canonical listings data exists. Logical upstream parity found missing listings.json and coverage.json; broader raw input parity also finds missing listings/raw/captures.sqlite. CUHK upstream inputs match canonical.",
+   "minimal_fix": "Route or copy canonical USTC listings raw/derived inputs into the overlay, run complete parity before the final native build, then regenerate the USTC native receipt and gates. Root has already agreed to cancel the incomplete job before fixing the overlay.",
+   "evidence": "operational-native-upstream-parity.json"
+  },
+  {
+   "id": "OP-04",
+   "severity": "required",
+   "lines": "40-61",
+   "issue": "Promotion does not hold the canonical .incremental-build.lock, so a canonical builder can write between validation and the per-file replacement. Reviewed/raw fingerprints are not rechecked at the end although the receipt says reviewed_inputs_unchanged=True.",
+   "minimal_fix": "Acquire both schools' canonical incremental-build locks in a stable order before check(), keep them through verification/replacement, and recheck guarded input state before writing the success receipt. Confirm existing canonical output versions and backup collisions before the first replacement."
+  },
+  {
+   "id": "OP-05",
+   "severity": "recommended",
+   "lines": "19-27,32-34",
+   "issue": "Receipt schema/school, report.school, exact stage IDs, and actual landing are not explicitly checked. Byte equality with canonical files alone would also accept manually copied but uncommitted owned input changes.",
+   "minimal_fix": "Require schema=1, receipt.school=report.school=key, stage IDs exactly0\u20134 with zero-open PASS, and git merge-base --is-ancestor PIN main plus committed owned-file hash checks; keep foreign unrelated reviewed files as uncommitted data."
+  },
+  {
+   "id": "OP-06",
+   "severity": "recommended",
+   "lines": "44-58",
+   "issue": "Backups are created lazily during replacements, and the old incremental receipt backup is overwritten without the guard used for other files. A later backup collision or I/O failure can leave a partly promoted package needing manual recovery.",
+   "minimal_fix": "Preflight/stage every source and backup before replacing any target. Preserve the first incremental receipt backup or refuse a different second version. Keep explicit recovery instructions or restore originals if the apply fails after the first replacement."
+  }
+ ],
+ "ready_for_promotion": false,
+ "remaining_parent_work": "Implement guard fixes, rerun the affected exact-input native job, retain old diagnostic receipts, land owned reviewed changes through required tests, then dry-run and apply only when every guard is clean.",
+ "listing_parity_recheck": {
+  "at": "2026-12-03T18:06:53.984526+00:00",
+  "result": "pass_with_only_expected_owned_unlanded_reviewed_differences",
+  "scope": "All8logical native_upstream_paths plus every registered raw/reviewed slot in school_closeout.input_specs, with the USTC job's explicit CS_ATLAS_CODE override reproduced.",
+  "schools": {
+   "cuhk": {
+    "logical_paths_checked": 143,
+    "upstream_paths_checked": 8,
+    "upstream_mismatches": 0,
+    "remaining_differences": [
+     "reviewed:school:census-overrides-school.json",
+     "reviewed:school:faculty-periods.json",
+     "reviewed:school:gap-year-evidence.json"
+    ]
+   },
+   "ustc": {
+    "logical_paths_checked": 143,
+    "upstream_paths_checked": 8,
+    "upstream_mismatches": 0,
+    "remaining_differences": [
+     "reviewed:school:census-overrides-school.json"
+    ]
+   }
+  },
+  "receipts": [
+   "operational-native-upstream-parity-after-listings.json",
+   "operational-full-logical-parity-after-listings.json"
+  ],
+  "note": "USTC listing-overlay omission is resolved. Other promotion-guard fixes remain parent implementation work; this is not approval to apply the originally reviewed promoter."
+ }
+}

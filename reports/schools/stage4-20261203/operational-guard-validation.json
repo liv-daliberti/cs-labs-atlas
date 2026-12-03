@@ -1,0 +1,130 @@
+{
+ "at": "2026-12-03T18:23:43.370459+00:00",
+ "scope": "Operational guard implementation and dry run only; no apply/canonical/source-input mutations",
+ "script": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/promote_native.py",
+ "script_sha256": "d3081155103a698744a1b22a88f0fb5e84ee326f7a37d019871ae8440fb9b07b",
+ "frozen_recursive_manifests": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/native-input-recursive-manifests.json",
+ "frozen_recursive_manifest_sha256": "63b8a05bf7d8c4105445bc25bfb078ff44b55abb00406dbe2c369d8e17392343",
+ "frozen_file_counts": {
+  "cuhk": 51,
+  "shared": 18,
+  "ustc": 269
+ },
+ "syntax": "pass",
+ "private_recursive_manifests": "unchanged",
+ "final_jobs": {
+  "cuhk": "32715218",
+  "ustc": "32715219"
+ },
+ "final_pins": {
+  "cuhk": "bc6d4106ae1656c05eecffcbf6dc63579be856b6",
+  "ustc": "bc6d4106ae1656c05eecffcbf6dc63579be856b6"
+ },
+ "implemented_guards": [
+  "Recursive immutable reviewed tree manifests; reject missing/added/nested/changed private or canonical files",
+  "Full native receipt fresh fingerprints recomputed from exact git-archived job code, including vendor",
+  "All logical canonical input parity, including shared global DBLP raw route",
+  "Exact receipt schema/school/report school, code provenance, output hashes and PI counts",
+  "Exact completed scheduler job, pinned log and stages0\u20134 PASS zero open findings with no waivers",
+  "Main ancestry and committed approved owned-file hashes; scientific code changes require new decision/validation",
+  "Canonical and private incremental locks held through checks, staging, copy and postcheck",
+  "All outputs staged and backed up before installation; immediate before-hash checks and rollback on failure",
+  "Approved CUHK derived correction before/after hash guard and old incremental receipt invalidation",
+  "Main HEAD stable through staging/install; reject overlay target layout before apply locks"
+ ],
+ "canonical_parity_receipt": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/operational-full-fingerprint-parity-after-shared-raw.json",
+ "dryrun": {
+  "ready": false,
+  "main_commit": "5c52044a88a84ac2378b8560b3c381cc59fe0345",
+  "findings": [
+   "cuhk: canonical reviewed tree differs: ['census-overrides-school.json', 'faculty-periods.json', 'gap-year-evidence.json']",
+   "ustc: canonical reviewed tree differs: ['appointment-review-20261203.json', 'census-overrides-school.json']",
+   "cuhk: approved native pin has not landed on main: bc6d4106ae1656c05eecffcbf6dc63579be856b6",
+   "cuhk: owned reviewed input not committed on main with approved hash: census-overrides-school.json",
+   "cuhk: owned reviewed input not committed on main with approved hash: faculty-periods.json",
+   "cuhk: owned reviewed input not committed on main with approved hash: gap-year-evidence.json",
+   "cuhk: final native job is not COMPLETED with ExitCode0:0: [['32715218', 'RUNNING', '0:0']]",
+   "cuhk: native report code pin mismatch",
+   "cuhk: native receipt input fingerprints changed: ['/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/native-inputs/hierarchy/raw/dblp-dump-persons.json.gz', 'code/tools/listing_formats.py', 'code/tools/listing_rows.py']",
+   "cuhk: native/canonical logical input parity mismatch: ['school/cuhk/reviewed/census-overrides-school.json', 'school/cuhk/reviewed/faculty-periods.json', 'school/cuhk/reviewed/gap-year-evidence.json']",
+   "cuhk: final job did not report exact gates0\u20134 PASS with zero open findings",
+   "ustc: approved native pin has not landed on main: bc6d4106ae1656c05eecffcbf6dc63579be856b6",
+   "ustc: owned reviewed input not committed on main with approved hash: census-overrides-school.json",
+   "ustc: owned reviewed input not committed on main with approved hash: appointment-review-20261203.json",
+   "ustc: final native job is not COMPLETED with ExitCode0:0: [['32715219', 'RUNNING', '0:0']]",
+   "ustc: native report code pin mismatch",
+   "ustc: native receipt input fingerprints changed: ['/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/native-inputs/hierarchy/raw/dblp-dump-persons.json.gz', '/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/ustc-tree/ustc/listings/derived/coverage.json', '/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/ustc-tree/ustc/listings/derived/listings.json', '/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/ustc-tree/ustc/listings/raw/captures.sqlite', 'code/tools/listing_formats.py', 'code/tools/listing_rows.py']",
+   "ustc: native/canonical logical input parity mismatch: ['school/ustc/reviewed/census-overrides-school.json']",
+   "ustc: final job did not report exact gates0\u20134 PASS with zero open findings"
+  ],
+  "schools": {
+   "cuhk": {
+    "job": "32715218",
+    "code_commit": "bc6d4106ae1656c05eecffcbf6dc63579be856b6",
+    "receipt_sha256": "8f293e30b26f694d5512dda078d1e7729ff334db64ffcac2d3dfd5b95f8968b0",
+    "scheduler_job": [
+     [
+      "32715218",
+      "RUNNING",
+      "0:0"
+     ]
+    ],
+    "scheduler_complete": false,
+    "native_counts": {
+     "pis": 127,
+     "lab_papers": 8207,
+     "students": 0,
+     "student_paper_links": 0,
+     "pis_with_lab_papers": 127
+    },
+    "output_hashes": {
+     "pis.json": "d398156e4af3cf960423d55b545650875db0c1e8512324a03ff45cbfa7aa3757",
+     "students.json": "455cce6f9736750d8aa986854b078788edc636cfaa2cceacdc78126097afaf66",
+     "lab_papers.jsonl.gz": "cc967fb738983cae719d1240cbfb50435b6f323717b0d882248bb216375ccd29",
+     "student_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+     "report.json": "70f1440a43796a1bd52bf651d4722efb62a8ffef04bf78c660599c6cf4148db4"
+    },
+    "gates": null,
+    "native_inputs_match_receipt": false,
+    "canonical_logical_parity": false,
+    "newer_main_non_scientific_code_paths": [],
+    "newer_main_scientific_paths": []
+   },
+   "ustc": {
+    "job": "32715219",
+    "code_commit": "bc6d4106ae1656c05eecffcbf6dc63579be856b6",
+    "receipt_sha256": "ccf658b1810e42626bd03d72d1350d5a7938607963dd11316c86b18df2a50160",
+    "scheduler_job": [
+     [
+      "32715219",
+      "RUNNING",
+      "0:0"
+     ]
+    ],
+    "scheduler_complete": false,
+    "native_counts": {
+     "pis": 198,
+     "lab_papers": 10758,
+     "students": 63,
+     "student_paper_links": 157,
+     "pis_with_lab_papers": 174
+    },
+    "output_hashes": {
+     "pis.json": "0e9cee32a37881e09c56834cd3dcf91855b82fd97762124ca226b979f67e8830",
+     "students.json": "1d02a2e9ddbacf53b6ebc48386be4aea6b0da63cca6b02e42b82e7cdfc36f8d5",
+     "lab_papers.jsonl.gz": "4547765514eb56348d23bc3957b351b0948647b6af7b467a66ffea58951c4a58",
+     "student_papers.jsonl.gz": "87c73f8330219e08339f3cec97507ed014399c4724e6fa80d31e4156e6ba69aa",
+     "report.json": "136b57a9cbd73b74b731eeaf86dda7be5f40976bd789303eaa0e380d8b3b1141"
+    },
+    "gates": null,
+    "native_inputs_match_receipt": false,
+    "canonical_logical_parity": false,
+    "newer_main_non_scientific_code_paths": [],
+    "newer_main_scientific_paths": []
+   }
+  },
+  "apply_requires_exclusive_build_locks_and_fresh_recheck": true
+ },
+ "expected_current_blockers": "Final jobs are running; main does not yet contain owned reviewed changes and pins. Existing native files/receipts belong to superseded jobs and are expected to fail freshness/provenance/log checks until replaced. Canonical logical parity now differs only by approved unlanded owned reviewed files.",
+ "still_needed": "Wait for both final jobs to complete successfully; land approved inputs/pins; rerun dry run from canonical environment; parent independently inspects guarded --apply. No approval to apply given to this reviewer."
+}
