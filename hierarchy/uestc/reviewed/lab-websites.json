@@ -22677,8 +22677,8 @@
   {
    "pi": "Khoussainov Bakhodyr Mamasadykovich",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/20401?yxsh=08: ok; dblp_person_url https://dblp.org/pid/59/1434: listed; candidate_site https://www.cs.auckland.ac.nz/~bmk/: does_not_name_pi_kept_strong_source; orcid_researcher_urls https://orcid.org/0000-0002-7522-1241/person.json: never_contact_host.",
+   "reason_code": "site_at_other_institution",
+   "reason": "reviewed (claude-s3-uestc-1202, 2026-12-03): The PI's homepage is at the University of Auckland, his other institution: https://www.cs.auckland.ac.nz/~bmk/ (stored capture, title 'Bakhadyr Khoussainov', a frameset page). The path ~bmk matches the email local part 'bmk' on his yjsjy supervisor card (UESTC), and the local DBLP dump lists this page as his homepage. The earlier candidate check rejected it as not naming the PI only because the card spells his name Bakhodyr and the page Bakhadyr. No UESTC-hosted site is linked from the card. D-0104: a site at another institution is a recorded reason, not a UESTC lab site. Recorded outcome of this review, not proof that no UESTC page exists.",
    "audited_at": "2026-12-03T00:09:56+00:00",
    "checks": [
     {
@@ -22716,6 +22716,22 @@
      "url": "https://orcid.org/0000-0002-7522-1241/person.json",
      "at": "2026-12-02T21:54:25+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/20401?yxsh=08",
+     "at": "2026-12-03T06:30:00+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "0eb652a44e1ca4246edc4b5715e4ddfc118c4df5097e25dfc019757c8ab58ea3",
+     "quote": "电子邮件： bmk @ uestc.edu.cn"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cs.auckland.ac.nz/~bmk/",
+     "at": "2026-12-03T06:30:00+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "1626409be5b1558db6f5f50a96277d1f1aeeecfadc3a2eba843aa83c692e225e",
+     "quote": "Bakhadyr Khoussainov"
     }
    ],
    "places_checked": [
@@ -22729,9 +22745,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The PI's homepage is at the University of Auckland, his other institution: https://www.cs.auckland.ac.nz/~bmk/ (stored capture, title 'Bakhadyr Khoussainov', a frameset page). The path ~bmk matches the email local part 'bmk' on his yjsjy supervisor card (UESTC), and the local DBLP dump lists this page as his homepage. The earlier candidate check rejected it as not naming the PI only because the card spells his name Bakhodyr and the page Bakhadyr. No UESTC-hosted site is linked from the card. D-0104: a site at another institution is a recorded reason, not a UESTC lab site. Recorded outcome of this review, not proof that no UESTC page exists.",
+   "review_sources": [
+    {
+     "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/20401?yxsh=08",
+     "sha256": "0eb652a44e1ca4246edc4b5715e4ddfc118c4df5097e25dfc019757c8ab58ea3",
+     "quote": "电子邮件： bmk @ uestc.edu.cn"
+    },
+    {
+     "url": "https://www.cs.auckland.ac.nz/~bmk/",
+     "sha256": "1626409be5b1558db6f5f50a96277d1f1aeeecfadc3a2eba843aa83c692e225e",
+     "quote": "Bakhadyr Khoussainov"
+    }
+   ]
   },
   {
    "pi": "邓勇",

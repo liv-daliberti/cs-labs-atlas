@@ -327,6 +327,458 @@
   "黄廷祝"
  ],
  "sample_hash": "6c3dfb45ec2a5af1",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "uestc-websites-reviewer-s3r3-1203",
+ "verdicts": [
+  {
+   "name": "Chunxiang Xu",
+   "verdict": "pass",
+   "evidence": "reason row; faculty-platform slug from the faculty-en listing capture; worker CDX (cdx2.jsonl) for faculty.uestc.edu.cn/<slug>/* returned ok-empty so no capture to read; no other homepage on the card/listing; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "KE HUANG",
+   "verdict": "pass",
+   "evidence": "http://faculty.uestc.edu.cn/huangke/en/index.htm (sha a7b315c238) stored capture read: the PI's own homepage, names 'KE HUANG' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "Khoussainov Bakhodyr Mamasadykovich",
+   "verdict": "fail",
+   "evidence": "https://www.cs.auckland.ac.nz/~bmk/ (sha 1626409be5b1) <title>Bakhadyr Khoussainov</title>, frameset homepage; card email 'bmk' matches ~bmk and DBLP lists it as his homepage. Worker rejected it as 'does_not_name_pi' only because of the spelling Bakhadyr/Bakhodyr; it names him. Correct row per D-0104: reason site_at_other_institution citing this page, not no_web_presence_found.",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "Zheng Chang",
+   "verdict": "pass",
+   "evidence": "http://faculty.uestc.edu.cn/changzheng/en/index.htm (sha 934ac545a8) stored capture read: the PI's own homepage, names 'Zheng Chang' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "丁熠",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "余盛季",
+   "verdict": "pass",
+   "evidence": "reason row; faculty-platform slug from the faculty-en listing capture; worker CDX (cdx2.jsonl) for faculty.uestc.edu.cn/<slug>/* returned ok-empty so no capture to read; no other homepage on the card/listing; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "刘勇国",
+   "verdict": "pass",
+   "evidence": "https://faculty.uestc.edu.cn/liuyongguo/zh_CN/xsxx/309733/list/index.htm (sha c85347f72e) stored capture read: the PI's own homepage, names '刘勇国' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "刘姝",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "刘明",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "刘贵松",
+   "verdict": "pass",
+   "evidence": "http://faculty.uestc.edu.cn/liuguisong/en/index.htm (sha c1774ddaf4) stored capture read: the PI's own homepage, names '刘贵松' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "刘鸿博",
+   "verdict": "pass",
+   "evidence": "http://faculty.uestc.edu.cn/liuhongbo/en/index.htm (sha e5e674783d) stored capture read: the PI's own homepage, names '刘鸿博' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "匡平",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "向渝",
+   "verdict": "pass",
+   "evidence": "http://faculty.uestc.edu.cn/xiangyu/en/index.htm (sha 644c58bead) stored capture read: the PI's own homepage, names '向渝' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "周帆",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "周毅",
+   "verdict": "pass",
+   "evidence": "reason row; faculty-platform slug from the faculty-en listing capture; worker CDX (cdx2.jsonl) for faculty.uestc.edu.cn/<slug>/* returned ok-empty so no capture to read; no other homepage on the card/listing; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "周涛",
+   "verdict": "pass",
+   "evidence": "http://faculty.uestc.edu.cn/zhoutao1/en/index.htm (sha bf91b8420a) stored capture read: the PI's own homepage, names '周涛' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "唐勇",
+   "verdict": "pass",
+   "evidence": "http://faculty.uestc.edu.cn/tangyong/en/index.htm (sha 8ffaf9fd2b) stored capture read: the PI's own homepage, names '唐勇' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "夏威",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "崔宗勇",
+   "verdict": "pass",
+   "evidence": "https://faculty.uestc.edu.cn/cuizongyong1/en/index.htm (sha f8ad3a91df) stored capture read: the PI's own homepage, names '崔宗勇' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "左琳",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "康昭",
+   "verdict": "pass",
+   "evidence": "https://zhaokang.site/ (sha 366253ea25) stored capture read: the PI's own homepage, names '康昭' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "廖建明",
+   "verdict": "pass",
+   "evidence": "http://faculty.uestc.edu.cn/liaojianming/en/index.htm (sha d06f5a7a05) stored capture read: the PI's own homepage, names '廖建明' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "张天贤",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "张晓玲",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "张洪斌",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "张马路",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "徐世中",
+   "verdict": "pass",
+   "evidence": "https://faculty.uestc.edu.cn/xushizhong/zh_CN/index.htm (sha f5c9233964) stored capture read: the PI's own homepage, names '徐世中' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "曾伟",
+   "verdict": "pass",
+   "evidence": "http://faculty.uestc.edu.cn/cengwei/en/index.htm (sha 8bdc685d1c) stored capture read: the PI's own homepage, names '曾伟' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "李良",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "杨国武",
+   "verdict": "pass",
+   "evidence": "http://faculty.uestc.edu.cn/yangguowu/en/index.htm (sha 9a80b0a0e7) stored capture read: the PI's own homepage, names '杨国武' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "杨晓波",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "武刚",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "沈复民",
+   "verdict": "pass",
+   "evidence": "http://faculty.uestc.edu.cn/shenfumin/en/index.htm (sha 45bdd84eaf) stored capture read: the PI's own homepage, names '沈复民' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "王卓然",
+   "verdict": "pass",
+   "evidence": "http://faculty.uestc.edu.cn/wangzhuoran/zh_CN/zzcg/280317/list/index.htm (sha 0f252503f2) stored capture read: the PI's own homepage, names '王卓然' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "王国庆",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "王晟",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "王雄",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "申恒涛",
+   "verdict": "pass",
+   "evidence": "http://faculty.uestc.edu.cn/shenhengtao/en/index.htm (sha d5dbd10f81) stored capture read: the PI's own homepage, names '申恒涛' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "聂旭云",
+   "verdict": "pass",
+   "evidence": "https://faculty.uestc.edu.cn/niexuyun/en/index.htm (sha 790b63b059) stored capture read: the PI's own homepage, names '聂旭云' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "肖卓凌",
+   "verdict": "pass",
+   "evidence": "http://faculty.uestc.edu.cn/xiaozhuoling/zh_CN/index.htm (sha bb00e9fa3a) stored capture read: the PI's own homepage, names '肖卓凌' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "胡剑浩",
+   "verdict": "pass",
+   "evidence": "https://faculty.uestc.edu.cn/hujianhao/zh_CN/index.htm (sha 142f78dd51) stored capture read: the PI's own homepage, names '胡剑浩' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "胡旺",
+   "verdict": "pass",
+   "evidence": "http://faculty.uestc.edu.cn/huwang/en/index.htm (sha e6b0692708) stored capture read: the PI's own homepage, names '胡旺' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "詹瑾瑜",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "谢宁",
+   "verdict": "pass",
+   "evidence": "https://faculty.uestc.edu.cn/xiening/zh_CN/index.htm (sha c731a24e3e) stored capture read: the PI's own homepage, names '谢宁' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "邵杰",
+   "verdict": "pass",
+   "evidence": "http://faculty.uestc.edu.cn/shaojie/en/index.htm (sha b5d89efd87) stored capture read: the PI's own homepage, names '邵杰' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "郑凯",
+   "verdict": "pass",
+   "evidence": "http://zheng-kai.com/ (sha f8e2f193d3) stored capture read: the PI's own homepage, names '郑凯' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "钟婷",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "陈力思",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "饶云波",
+   "verdict": "pass",
+   "evidence": "http://www.raoyunbo.cn/ (sha 246a00fd67) stored capture read: the PI's own homepage, names '饶云波' (title/name field), consistent with the PI's department/card",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  },
+  {
+   "name": "黄廷祝",
+   "verdict": "pass",
+   "evidence": "reason row; read the PI's yjsjy supervisor card (labpage-audit-captures.sqlite, URL in reason): no 个人主页/团队主页 link or website field (email and bio only); no stored faculty-platform capture names the PI; prior CDX guesses for the pinyin slug empty; not disproved",
+   "fixed": false,
+   "reviewed_by": "uestc-websites-reviewer-s3r3-1203",
+   "seed": "uestc-websites-s3-r3-20261203",
+   "sample_hash": "6c3dfb45ec2a5af1"
+  }
+ ],
+ "reviewed_at": "2026-12-03T05:01:46Z"
 }
