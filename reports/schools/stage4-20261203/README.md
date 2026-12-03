@@ -4,7 +4,7 @@ This report follows the original forty schools from the selected easy-wins table
 
 The fresh baseline (job 32713940) found three remaining blockers: CUHK stage 4 (56 findings), USTC stage 4 (72), and KAIST stage 3 (an unrecorded independent website review, later confirmed as a failed round with 12 errors). All other gates 0–4 passed. Original measurements and per-school times are retained in baseline-gates.json.
 
-CUHK and USTC appointment decisions have passed independent source review after documented corrections. Their final native validations and canonical integration are pending. KAIST website reasons are undergoing whole-class repairs before a fresh independent review.
+CUHK and USTC appointment decisions have passed independent source review after documented corrections. CUHK final native job 32714743 passes all five gates with no waivers (127 PIs; 8,207 lab papers). USTC’s final rebuild and canonical integration are pending. KAIST website assignments are undergoing whole-class repairs after the fresh r4 review found two incorrect assignments (48 pass, 2 fail). A fresh review will follow the repairs.
 
 Historical unknowns remain explicit. A stage-4 pass can include searched but unproven appointment years; current titles alone do not establish historical continuity. R-PAP-28 paper bridges still require their separate affiliation and departure checks.
 
