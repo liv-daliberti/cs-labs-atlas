@@ -29,3 +29,8 @@ def test_wp_rows_2020_sections_and_no_contact_lines():
     assert '212-939' not in str(rows) and 'mailto' not in str(rows) and 'CEPSR' not in str(rows)
     assert F.parse(WP_2020)[0] == 'columbia_cs_wp_rows'
     assert not F.is_paged(WP_2020)
+
+
+def test_any_dispatches_both_eras():
+    assert [r['name_listed'] for r in F.columbia_cs_any(TABLE_2016)] == [r['name_listed'] for r in F.columbia_cs_table(TABLE_2016)]
+    assert [r['name_listed'] for r in F.columbia_cs_any(WP_2020)] == [r['name_listed'] for r in F.columbia_cs_wp_rows(WP_2020)]

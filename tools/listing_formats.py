@@ -4819,3 +4819,11 @@ def columbia_cs_wp_rows(h):
 
 
 FORMATS['columbia_cs_wp_rows'] = (columbia_cs_wp_rows, re.compile(r'class="faculty-name-and-title"|faculty-row'))
+
+
+def columbia_cs_any(h):
+    """Columbia CS /people/faculty/ across its 2017 platform change: the 2016-17 table or the WordPress faculty rows, whichever the capture is."""
+    return columbia_cs_table(h) or columbia_cs_wp_rows(h)
+
+
+FORMATS['columbia_cs_any'] = (columbia_cs_any, re.compile(r'class="listPersons"|faculty-row'))
