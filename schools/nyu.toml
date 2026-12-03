@@ -151,6 +151,7 @@ depts = { CS = "Computer Science (Courant Institute)", CDS = "Center for Data Sc
 full_codes = ["CS", "CDS", "CSE", "ECE"]
 
 [periods]
+profile_patterns = ["engineering.nyu.edu/faculty/{all}", "cds.nyu.edu/people/{all}/", "math.nyu.edu/faculty/{last}/", "cims.nyu.edu/dynamic/people/profiles/{last}.html", "cs.nyu.edu/people/faculty/{first}-{last}"]   # 2026-12-02 stage 4: per-person profile URL eras for the gap-year search
 school_regex = '''\bnew\s+york\s+univ(?:ersity|\.|(?=\W|$))(?!\s*[-–—,(]*\s*(?:abu\s*dhabi|shanghai|paris|florence|press)\b)|(?<![\w.@/-])NYU\b(?!\.[a-z])(?![\s-]*(?:abu\s*dhabi|ad\b|shanghai|sh\b|paris|florence|press\b))|\bpolytechnic\s+institute\s+of\s+nyu\b'''
 
 [rules]
