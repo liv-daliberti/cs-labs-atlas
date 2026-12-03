@@ -420,8 +420,8 @@
   {
    "pi": "Sang Kil Cha",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:05+00:00",
    "checks": [
     {
@@ -484,7 +484,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "https://softsec.kaist.ac.kr/~sangkilc/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
@@ -511,7 +511,23 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "sang kil cha kaist professor in software security toggle navigation sang kil cha home lab"
+   "verification_quote": "sang kil cha kaist professor in software security toggle navigation sang kil cha home lab",
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "dedicated_lab_group_host",
+    "source_url": "https://softsec.kaist.ac.kr/~sangkilc/",
+    "source_sha256": "b07167327a8c28501c0639803ca66de68a3f9da4527aff6fe8a0c9073ec995c2",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
+   }
   },
   {
    "pi": "Otfried Cheong",
@@ -626,8 +642,8 @@
   {
    "pi": "KwangMoo Choe",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:05+00:00",
    "checks": [
     {
@@ -702,7 +718,7 @@
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://web.archive.org/web/20190601054834id_/http://adamant.kaist.ac.kr:80/",
-   "kind": "pi_homepage_only_no_lab_site",
+   "kind": "lab_site",
    "sha256": "bfd6437dc197d9f022c5fc7467275eddecbea36c403ec860646bacde8d9089e8",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -727,6 +743,22 @@
     "coverage": "reason",
     "url": null,
     "reason_code": "emeritus_or_admin_no_lab"
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "dedicated_lab_group_host",
+    "source_url": "https://web.archive.org/web/20190601054834id_/http://adamant.kaist.ac.kr:80/",
+    "source_sha256": "bfd6437dc197d9f022c5fc7467275eddecbea36c403ec860646bacde8d9089e8",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage_only_no_lab_site",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -981,8 +1013,8 @@
   {
    "pi": "Ho Jin Choi",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:13+00:00",
    "checks": [
     {
@@ -1113,7 +1145,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://keai.kaist.ac.kr/people/professor/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://keai.kaist.ac.kr/people/members/",
    "alumni_page": "https://keai.kaist.ac.kr/people/alumni/",
    "pubs_page": null,
@@ -1151,7 +1183,23 @@
     "url": "https://keai.kaist.ac.kr",
     "rejected_url": null
    },
-   "unverified_reason": "no stored capture of the page to check against"
+   "unverified_reason": "no stored capture of the page to check against",
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "dedicated_lab_group_host",
+    "source_url": "https://keai.kaist.ac.kr/people/professor/",
+    "source_sha256": "cb5a3732c2f48d04992c2d8dc1d55063131698f004f0363ef569b5f545598d32",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
+   }
   },
   {
    "pi": "Taisook Han",
@@ -1233,7 +1281,7 @@
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://web.archive.org/web/20180416193208id_/http://plus.kaist.ac.kr:80/~han/",
-   "kind": "pi_homepage_only_no_lab_site",
+   "kind": "pi_homepage",
    "sha256": "eeb2da756b5d2d80e79be3a91e1408c3b9a083bdf32b939f3115288499595ad3",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -1258,6 +1306,22 @@
     "coverage": "reason",
     "url": null,
     "reason_code": "emeritus_or_admin_no_lab"
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "personal_page_title_and_personal_content_no_confirmed_classifying_lab_or_member_target",
+    "source_url": "https://web.archive.org/web/20180416193208id_/http://plus.kaist.ac.kr:80/~han/",
+    "source_sha256": "eeb2da756b5d2d80e79be3a91e1408c3b9a083bdf32b939f3115288499595ad3",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "keep",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage_only_no_lab_site",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -1903,8 +1967,8 @@
   {
    "pi": "Brent Byunghoon Kang",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:22+00:00",
    "checks": [
     {
@@ -1981,7 +2045,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://cysec.kr/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "666cce59759c0ad401db9c74eeb5a02deb64cd2af123d07b03ffd6a39f81b6b9",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -2007,6 +2071,22 @@
     "reason_code": "profile_only_no_homepage",
     "url": null,
     "rejected_url": null
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "original_page_title_names_lab_group_or_centre",
+    "source_url": "https://cysec.kr/",
+    "source_sha256": "666cce59759c0ad401db9c74eeb5a02deb64cd2af123d07b03ffd6a39f81b6b9",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -2348,8 +2428,8 @@
   {
    "pi": "John Dongjun Kim",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:24+00:00",
    "checks": [
     {
@@ -2441,7 +2521,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
    "url": "https://icn.kaist.ac.kr/~jjk12/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://icn.kaist.ac.kr/~jjk12/publications.html",
@@ -2468,7 +2548,23 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "john kim john kim associate professor kaist home research teaching publications conta"
+   "verification_quote": "john kim john kim associate professor kaist home research teaching publications conta",
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "dedicated_lab_group_host_with_readable_root",
+    "source_url": "https://icn.kaist.ac.kr/~jjk12/",
+    "source_sha256": "86532f1ca7ce0e6ffa267c9dcb01cc3ce7036880e2a5b2d3e37fb8f648c21fdf",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
+   }
   },
   {
    "pi": "Kwangjo Kim",
@@ -3156,8 +3252,8 @@
   {
    "pi": "Yoon Joon Lee",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:29+00:00",
    "checks": [
     {
@@ -3228,7 +3324,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
    "url": "http://dbserver.kaist.ac.kr/~yjlee/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "http://dbserver.kaist.ac.kr/~yjlee/publication.html",
@@ -3255,7 +3351,23 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "lee yoon joon lee yoonjoon ph d professor database laboratory division of comput"
+   "verification_quote": "lee yoon joon lee yoonjoon ph d professor database laboratory division of comput",
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "dedicated_lab_group_host",
+    "source_url": "http://dbserver.kaist.ac.kr/~yjlee/",
+    "source_sha256": "3129c3f07e8ddb245182c91977b2974dc26c4b3de47d9e8bfe2c4bcfa9acb08e",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
+   }
   },
   {
    "pi": "HeungKyu Lee",
@@ -3865,8 +3977,8 @@
   {
    "pi": "Seungryoul Maeng",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:38+00:00",
    "checks": [
     {
@@ -3952,7 +4064,7 @@
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://web.archive.org/web/20190525032402id_/http://calab.kaist.ac.kr:8080/~maeng/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "43afb8f17024c18bf72c819212e1708fb14c8a494624c150a4bbefd64d8b4345",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -3977,13 +4089,29 @@
     "coverage": "reason",
     "url": null,
     "reason_code": "emeritus_or_admin_no_lab"
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "dedicated_lab_group_host",
+    "source_url": "https://web.archive.org/web/20190525032402id_/http://calab.kaist.ac.kr:8080/~maeng/",
+    "source_sha256": "43afb8f17024c18bf72c819212e1708fb14c8a494624c150a4bbefd64d8b4345",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
    "pi": "Sue Bok Moon",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:38+00:00",
    "checks": [
     {
@@ -4065,7 +4193,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://an.kaist.ac.kr/~sbmoon/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "61948de78e8e10d7e9bdc517c796128c093280fc89df9d6b4bb59b8ff70ba6be",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -4091,6 +4219,22 @@
     "reason_code": "profile_only_no_homepage",
     "url": null,
     "rejected_url": null
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "original_page_title_names_lab_group_or_centre",
+    "source_url": "https://an.kaist.ac.kr/~sbmoon/",
+    "source_sha256": "61948de78e8e10d7e9bdc517c796128c093280fc89df9d6b4bb59b8ff70ba6be",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -4779,7 +4923,7 @@
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://web.archive.org/web/20160410061603id_/http://cps.kaist.ac.kr:80/~ishin/",
-   "kind": "pi_homepage_only_no_lab_site",
+   "kind": "pi_homepage",
    "sha256": "432db7af5001361f232323759423f46e5b968d30d42f4e64004d0b956714d672",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -4804,6 +4948,22 @@
     "coverage": "reason",
     "url": null,
     "reason_code": "site_dead_no_wayback"
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "personal_page_title_and_personal_content_no_confirmed_classifying_lab_or_member_target",
+    "source_url": "https://web.archive.org/web/20160410061603id_/http://cps.kaist.ac.kr:80/~ishin/",
+    "source_sha256": "432db7af5001361f232323759423f46e5b968d30d42f4e64004d0b956714d672",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "keep",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage_only_no_lab_site",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -5244,8 +5404,8 @@
   {
    "pi": "Shin Yoo",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:40+00:00",
    "checks": [
     {
@@ -5339,7 +5499,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "https://coinse.github.io",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
@@ -5366,7 +5526,23 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "tudy kenneth paulsen florian tambon mike papadakis and shin yoo findings of the association for computational linguistics emnlp 2026 p40595 "
+   "verification_quote": "tudy kenneth paulsen florian tambon mike papadakis and shin yoo findings of the association for computational linguistics emnlp 2026 p40595 ",
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "page_heading_names_lab",
+    "source_url": "https://coinse.github.io",
+    "source_sha256": "1c1890122513dde75532d879097e558c52d19771f2af0b1e6e19e44df50eecd7",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
+   }
   },
   {
    "pi": "Sung-Eui Yoon",
@@ -5591,8 +5767,8 @@
   {
    "pi": "Martin Ziegler",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:41+00:00",
    "checks": [
     {
@@ -5713,7 +5889,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "http://theoryofcomputation.asia/members",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
@@ -5747,7 +5923,23 @@
     "url": "http://www.mathematik.tu-darmstadt.de/~ziegler/",
     "rejected_url": null
    },
-   "unverified_reason": "no stored capture of the page to check against"
+   "unverified_reason": "no stored capture of the page to check against",
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "original_page_title_names_lab_group_or_centre",
+    "source_url": "http://theoryofcomputation.asia/members",
+    "source_sha256": "e74cc100ee91be54e90724210e8794b62316e78220c17af200aba677660d4b0f",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
+   }
   },
   {
    "pi": "Juho Kim",
@@ -6654,8 +6846,8 @@
   {
    "pi": "Jeehoon Kang",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:51+00:00",
    "checks": [
     {
@@ -6731,7 +6923,7 @@
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://web.archive.org/web/20240625033318id_/https://cp.kaist.ac.kr/jeehoon.kang/",
-   "kind": "pi_homepage_only_no_lab_site",
+   "kind": "lab_site",
    "sha256": "49ea8b351b048bd5ed7cbf2403db15dff1feb97a8edaeaf4ce24b7c958a0a78a",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -6756,13 +6948,29 @@
     "coverage": "reason",
     "url": null,
     "reason_code": "site_dead_no_wayback"
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "dedicated_lab_group_host",
+    "source_url": "https://web.archive.org/web/20240625033318id_/https://cp.kaist.ac.kr/jeehoon.kang/",
+    "source_sha256": "49ea8b351b048bd5ed7cbf2403db15dff1feb97a8edaeaf4ce24b7c958a0a78a",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage_only_no_lab_site",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
    "pi": "Tae-Kyun Kim",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:14:54+00:00",
    "checks": [
     {
@@ -6854,7 +7062,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://sites.google.com/view/tkkim/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://sites.google.com/view/tkkim/students",
    "alumni_page": null,
    "pubs_page": "https://sites.google.com/view/tkkim/publications",
@@ -6881,7 +7089,23 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "bs kaist computer vision and learning lab kcvl tae kyun t k kim phd professor school of computing kaist tae kyun t k kim is professor and th"
+   "verification_quote": "bs kaist computer vision and learning lab kcvl tae kyun t k kim phd professor school of computing kaist tae kyun t k kim is professor and th",
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "page_heading_names_lab",
+    "source_url": "https://sites.google.com/view/tkkim/",
+    "source_sha256": "681fe8baeaa9c63ddec12219595391ee05cd7fb349d135a32a4c36bc40379bef",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
+   }
   },
   {
    "pi": "Seunghoon Hong",
@@ -8312,8 +8536,8 @@
   {
    "pi": "Noseong Park",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:14+00:00",
    "checks": [
     {
@@ -8363,6 +8587,17 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "532725c0792a6e8961ec2eca48d7f042ceb127b50e3d7955d6703916770bb4f3"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/npark",
+     "at": "2026-12-03T18:51:46.893647+00:00",
+     "sha256": "267124e2a8ceddb091accc0c49409815ee8de6fff688aabc58705068df37ee3f",
+     "name_quote": "for oral presentation. (June 19, 2026) Prof. Noseong Park will serve as editor in Transactions on Machine Learning Research (TMLR), and he is also serving as area chair in NeurIPS, ICML, and ICLR. ( June 12 , 2026) Dr. Jeongwhan Choi will visit Georgia Tech for his spatiotemporal foreca",
+     "tie_quote": "oundation model. ( December 8, 2025) 박노성 교수가 KAIST 데이터사이언스대학원 , AI대학원과 더불에 새롭게 KAIST AI수학대학원에도 참여하게 되었습니다! ( November 8 , 2025) Two papers (one oral and one poster) were accepted in AAAI Conference on Artificial Intelligence ( AAAI ) 202 6 . ( Octobe",
+     "reviewer": "codex-kaist-websites-finish-1203",
+     "result": "primary_page_names_pi_and_school",
+     "reviewed_on": "2026-12-03"
     }
    ],
    "places_checked": [
@@ -8372,17 +8607,17 @@
     "school_profile:ok",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-12-02T21:54:18+00:00",
+   "checked_at": "2026-12-03T18:51:46.893647+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://sites.google.com/view/noseong",
-   "kind": "pi_homepage",
+   "url": "https://sites.google.com/view/npark",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.kaist.ac.kr/people/view?idx=644&kind=faculty",
-   "sha256": "532725c0792a6e8961ec2eca48d7f042ceb127b50e3d7955d6703916770bb4f3",
+   "sha256": "267124e2a8ceddb091accc0c49409815ee8de6fff688aabc58705068df37ee3f",
    "evidence": {
     "url": "https://sites.google.com/view/noseong",
     "sha256": "532725c0792a6e8961ec2eca48d7f042ceb127b50e3d7955d6703916770bb4f3",
@@ -8391,19 +8626,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://sites.google.com/view/noseong",
-     "at": "2026-12-02T21:54:18+00:00",
-     "result": "listed",
-     "anchor": "https://sites.google.com/view/noseong",
-     "on": "https://cs.kaist.ac.kr/people/view?idx=644&kind=faculty"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/npark",
+     "at": "2026-12-03T18:51:46.893647+00:00",
+     "sha256": "267124e2a8ceddb091accc0c49409815ee8de6fff688aabc58705068df37ee3f",
+     "name_quote": "for oral presentation. (June 19, 2026) Prof. Noseong Park will serve as editor in Transactions on Machine Learning Research (TMLR), and he is also serving as area chair in NeurIPS, ICML, and ICLR. ( June 12 , 2026) Dr. Jeongwhan Choi will visit Georgia Tech for his spatiotemporal foreca",
+     "tie_quote": "oundation model. ( December 8, 2025) 박노성 교수가 KAIST 데이터사이언스대학원 , AI대학원과 더불에 새롭게 KAIST AI수학대학원에도 참여하게 되었습니다! ( November 8 , 2025) Two papers (one oral and one poster) were accepted in AAAI Conference on Artificial Intelligence ( AAAI ) 202 6 . ( Octobe",
+     "reviewer": "codex-kaist-websites-finish-1203",
+     "result": "primary_page_names_pi_and_school",
+     "reviewed_on": "2026-12-03"
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "edded files skip to main content skip to navigation noseong park tenured associate professor school of computing kim jaechul graduate school"
+   "verification_quote": "edded files skip to main content skip to navigation noseong park tenured associate professor school of computing kim jaechul graduate school",
+   "verified_by": "hand_review",
+   "verification_reason": "Read original captured own-site bytes and confirmed the named PI, school tie, and professor/member context; full found-site class ownership review and named professor/member subpage repair.",
+   "review_prior": {
+    "status": "found",
+    "coverage": "website",
+    "url": "https://sites.google.com/view/noseong",
+    "reason_code": "pi_homepage_only_no_lab_site"
+   }
   },
   {
    "pi": "Joseph Seering",
@@ -10124,7 +10369,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://kijungs.github.io/",
-   "kind": "pi_homepage_only_no_lab_site",
+   "kind": "pi_homepage",
    "sha256": "f5886f5e717287123ab2c9b793a3d04f479faa42dc3e811bb76d294f62860deb",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -10149,6 +10394,22 @@
     "coverage": "reason",
     "url": null,
     "reason_code": "no_web_presence_found"
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "personal_page_title_and_personal_content_no_confirmed_classifying_lab_or_member_target",
+    "source_url": "https://kijungs.github.io/",
+    "source_sha256": "f5886f5e717287123ab2c9b793a3d04f479faa42dc3e811bb76d294f62860deb",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "keep",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage_only_no_lab_site",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -10395,8 +10656,8 @@
   {
    "pi": "Jun Kyun Choi",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:25+00:00",
    "checks": [
     {
@@ -10482,7 +10743,7 @@
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://sites.google.com/view/mnlabkaist/home",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "8fdc5c424d5c19756edac9c772e07ac8061256b65125892694af16c356422a95",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -10508,6 +10769,22 @@
     "reason_code": "site_dead_no_wayback",
     "url": null,
     "rejected_url": null
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "original_page_title_names_lab_group_or_centre",
+    "source_url": "https://sites.google.com/view/mnlabkaist/home",
+    "source_sha256": "8fdc5c424d5c19756edac9c772e07ac8061256b65125892694af16c356422a95",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -10932,7 +11209,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://yung-web.github.io/home/",
-   "kind": "pi_homepage_only_no_lab_site",
+   "kind": "pi_homepage",
    "sha256": "3ae8d738feb024458dd4d1b32691ca13b6e7e7efc6985a883c1d5ad3d80ab3b4",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -10957,6 +11234,22 @@
     "coverage": "reason",
     "url": null,
     "reason_code": "no_web_presence_found"
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "personal_page_title_and_personal_content_no_confirmed_classifying_lab_or_member_target",
+    "source_url": "https://yung-web.github.io/home/",
+    "source_sha256": "3ae8d738feb024458dd4d1b32691ca13b6e7e7efc6985a883c1d5ad3d80ab3b4",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "keep",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage_only_no_lab_site",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -11645,8 +11938,12 @@
      "source": "department_listing",
      "url": "https://id.kaist.ac.kr/people/Faculty",
      "at": "2026-12-02T22:12:00+00:00",
-     "result": "ok",
-     "sha256": "64949db610539553f68f8217c37dc705d9747d5b3549dc0b9adf0f653f70a25d"
+     "result": "captured_javascript_shell_no_roster_text",
+     "sha256": "64949db610539553f68f8217c37dc705d9747d5b3549dc0b9adf0f653f70a25d",
+     "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+     "table": "captures",
+     "prior_result": "ok",
+     "source_limit": "Exact URL+SHA exists in canonical captured originals (647 raw bytes), but HTML is only a JavaScript app shell. It is not positive roster, name or faculty evidence. Current website decision uses the separately captured own site and primary named sources."
     },
     {
      "source": "dblp_person_url",
@@ -12009,8 +12306,8 @@
   {
    "pi": "Sang-il Oum",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:43+00:00",
    "checks": [
     {
@@ -12083,7 +12380,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "https://sangil.dimag.kr/profile/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://sangil.dimag.kr/2026/hiring-2026/",
    "alumni_page": null,
    "pubs_page": null,
@@ -12120,6 +12417,22 @@
     "coverage": "website",
     "url": "https://sangil.dimag.kr/2026/hiring-2026/",
     "reason_code": "lab_site"
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "group_host_and_site_brand",
+    "source_url": "https://sangil.dimag.kr/profile/",
+    "source_sha256": "78725c4bb769de77947b6b0d570998510ae006224f239b350ffeb4862ec1af37",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -12190,8 +12503,8 @@
   {
    "pi": "Hyun-Sik Kim",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:45+00:00",
    "checks": [
     {
@@ -12295,7 +12608,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://www.icdesignlab.net",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://www.icdesignlab.net/students",
    "alumni_page": "https://www.icdesignlab.net/alumni",
    "pubs_page": null,
@@ -12322,7 +12635,23 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "circuit lab kaist prof hyun sik kim top of page circuit lab electrical engineering kaist home people professor s"
+   "verification_quote": "circuit lab kaist prof hyun sik kim top of page circuit lab electrical engineering kaist home people professor s",
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "original_page_title_names_lab_group_or_centre",
+    "source_url": "https://www.icdesignlab.net",
+    "source_sha256": "d27f069ed0e34e679c18323deafa985384217a6bbaaeb61385906a61a303f69d",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
+   }
   },
   {
    "pi": "Hyeon-Min Bae",
@@ -12715,7 +13044,11 @@
      "reviewer": "claude-s3-kaist-1202",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-02",
-     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20200227195835/http://gsai.kaist.ac.kr:80/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20200227195835/http://gsai.kaist.ac.kr:80/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+     "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+     "table": "live",
+     "capture_fetched_at": "2026-12-02T21:23:19",
+     "source_provenance_note": "Rehashed original canonical live capture at this exact URL (45350 raw bytes). Same payload was also captured at sail.kaist.ac.kr/en; no private capture at another URL is substituted."
     }
    ],
    "places_checked": [
@@ -12743,7 +13076,11 @@
      "reviewer": "claude-s3-kaist-1202",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-02",
-     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20200227195835/http://gsai.kaist.ac.kr:80/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A)."
+     "note": "An official KAIST page lists this site for the PI (Website field of the GSAI people listing: https://web.archive.org/web/20200227195835/http://gsai.kaist.ac.kr:80/people/); the page, read under owner decision D-0106 (redirects followed page by page), names the PI and ties them to KAIST. Websites r2 audit rework (class A).",
+     "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/school-captures.sqlite",
+     "table": "live",
+     "capture_fetched_at": "2026-12-02T21:23:19",
+     "source_provenance_note": "Rehashed original canonical live capture at this exact URL (45350 raw bytes). Same payload was also captured at sail.kaist.ac.kr/en; no private capture at another URL is substituted."
     }
    ],
    "verified": true,
@@ -13263,8 +13600,12 @@
      "source": "department_listing",
      "url": "https://id.kaist.ac.kr/people/Faculty",
      "at": "2026-12-02T22:12:30+00:00",
-     "result": "ok",
-     "sha256": "64949db610539553f68f8217c37dc705d9747d5b3549dc0b9adf0f653f70a25d"
+     "result": "captured_javascript_shell_no_roster_text",
+     "sha256": "64949db610539553f68f8217c37dc705d9747d5b3549dc0b9adf0f653f70a25d",
+     "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+     "table": "captures",
+     "prior_result": "ok",
+     "source_limit": "Exact URL+SHA exists in canonical captured originals (647 raw bytes), but HTML is only a JavaScript app shell. It is not positive roster, name or faculty evidence. Current website decision uses the separately captured own site and primary named sources."
     },
     {
      "source": "dblp_person_url",
@@ -13336,16 +13677,20 @@
   {
    "pi": "Tek-Jin Nam",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:48+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://id.kaist.ac.kr/people/Faculty",
      "at": "2026-12-02T21:57:00+00:00",
-     "result": "ok",
-     "sha256": "64949db610539553f68f8217c37dc705d9747d5b3549dc0b9adf0f653f70a25d"
+     "result": "captured_javascript_shell_no_roster_text",
+     "sha256": "64949db610539553f68f8217c37dc705d9747d5b3549dc0b9adf0f653f70a25d",
+     "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+     "table": "captures",
+     "prior_result": "ok",
+     "source_limit": "Exact URL+SHA exists in canonical captured originals (647 raw bytes), but HTML is only a JavaScript app shell. It is not positive roster, name or faculty evidence. Current website decision uses the separately captured own site and primary named sources."
     },
     {
      "source": "dblp_person_url",
@@ -13387,7 +13732,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://tekjinnam.com/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "02acdd247d2bb57e8aa8bec2dc02214cb9ab0f3c61883479323ced690fd31acc",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -13412,6 +13757,22 @@
     "coverage": "website",
     "url": "https://tekjinnam.com/",
     "reason_code": "pi_homepage_only_no_lab_site"
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "site_brand_names_lab",
+    "source_url": "https://tekjinnam.com/",
+    "source_sha256": "02acdd247d2bb57e8aa8bec2dc02214cb9ab0f3c61883479323ced690fd31acc",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -13887,8 +14248,8 @@
   {
    "pi": "Hangjung Zo",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:53+00:00",
    "checks": [
     {
@@ -13929,7 +14290,7 @@
    "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "url": "https://www.arachnelab.com/people",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "a49c06746fb83a35ef6fbf50a6944fde11ece7232593a981c4afb5307a5b60b7",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -13955,6 +14316,22 @@
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "original_page_title_names_lab_group_or_centre",
+    "source_url": "https://www.arachnelab.com/people",
+    "source_sha256": "a49c06746fb83a35ef6fbf50a6944fde11ece7232593a981c4afb5307a5b60b7",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -13968,8 +14345,12 @@
      "source": "department_listing",
      "url": "https://id.kaist.ac.kr/people/Faculty",
      "at": "2026-12-02T21:55:02+00:00",
-     "result": "ok",
-     "sha256": "64949db610539553f68f8217c37dc705d9747d5b3549dc0b9adf0f653f70a25d"
+     "result": "captured_javascript_shell_no_roster_text",
+     "sha256": "64949db610539553f68f8217c37dc705d9747d5b3549dc0b9adf0f653f70a25d",
+     "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+     "table": "captures",
+     "prior_result": "ok",
+     "source_limit": "Exact URL+SHA exists in canonical captured originals (647 raw bytes), but HTML is only a JavaScript app shell. It is not positive roster, name or faculty evidence. Current website decision uses the separately captured own site and primary named sources."
     },
     {
      "source": "dblp_person_url",
@@ -14011,7 +14392,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://takyeonlee.com",
-   "kind": "pi_homepage_only_no_lab_site",
+   "kind": "pi_homepage",
    "sha256": "668700761bc25fa4b347cf265348fc5744cd95b69f5f95bfed59988f7a0e3ee9",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -14036,13 +14417,29 @@
     "coverage": "reason",
     "url": null,
     "reason_code": "no_web_presence_found"
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "personal_page_title_and_personal_content_no_confirmed_classifying_lab_or_member_target",
+    "source_url": "https://takyeonlee.com",
+    "source_sha256": "668700761bc25fa4b347cf265348fc5744cd95b69f5f95bfed59988f7a0e3ee9",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "keep",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage_only_no_lab_site",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
    "pi": "Ganguk Hwang",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:15:53+00:00",
    "checks": [
     {
@@ -14101,7 +14498,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://sites.google.com/view/probai-lab/people",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "57d6c69b3405d6f4746f956f6b79c644bced2fa6cb9a258ee397632654e63185",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -14127,6 +14524,22 @@
     "reason_code": "profile_only_no_homepage",
     "url": null,
     "rejected_url": null
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "original_page_title_names_lab_group_or_centre",
+    "source_url": "https://sites.google.com/view/probai-lab/people",
+    "source_sha256": "57d6c69b3405d6f4746f956f6b79c644bced2fa6cb9a258ee397632654e63185",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -14297,8 +14710,12 @@
      "source": "department_listing",
      "url": "https://id.kaist.ac.kr/people/Faculty",
      "at": "2026-12-02T21:55:03+00:00",
-     "result": "ok",
-     "sha256": "64949db610539553f68f8217c37dc705d9747d5b3549dc0b9adf0f653f70a25d"
+     "result": "captured_javascript_shell_no_roster_text",
+     "sha256": "64949db610539553f68f8217c37dc705d9747d5b3549dc0b9adf0f653f70a25d",
+     "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+     "table": "captures",
+     "prior_result": "ok",
+     "source_limit": "Exact URL+SHA exists in canonical captured originals (647 raw bytes), but HTML is only a JavaScript app shell. It is not positive roster, name or faculty evidence. Current website decision uses the separately captured own site and primary named sources."
     },
     {
      "source": "dblp_person_url",
@@ -15511,7 +15928,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "http://amath.kaist.ac.kr/~colee/right.htm",
-   "kind": "pi_homepage_only_no_lab_site",
+   "kind": "pi_homepage",
    "sha256": "8e98bc1a1d8d795963d3c6655ccc8759382a0e24dc406369c328b37406b6b696",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -15536,6 +15953,22 @@
     "coverage": "reason",
     "url": null,
     "reason_code": "profile_only_no_homepage"
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "personal_page_title_and_personal_content_no_confirmed_classifying_lab_or_member_target",
+    "source_url": "http://amath.kaist.ac.kr/~colee/right.htm",
+    "source_sha256": "8e98bc1a1d8d795963d3c6655ccc8759382a0e24dc406369c328b37406b6b696",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "keep",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage_only_no_lab_site",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -16942,8 +17375,8 @@
   {
    "pi": "강형률",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:10+00:00",
    "checks": [
     {
@@ -16994,7 +17427,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://yulkanglab.org",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "9d4eaafc671fcc3ca6d076aaf5f1b4e3b83cb15e5abd6d384d69ea89f54430a0",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -17020,6 +17453,22 @@
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "original_page_title_names_lab_group_or_centre",
+    "source_url": "https://yulkanglab.org",
+    "source_sha256": "9d4eaafc671fcc3ca6d076aaf5f1b4e3b83cb15e5abd6d384d69ea89f54430a0",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -17690,8 +18139,8 @@
   {
    "pi": "송환준",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:13+00:00",
    "checks": [
     {
@@ -17748,7 +18197,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://disl-lab.github.io",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://disl-lab.github.io",
    "alumni_page": null,
    "pubs_page": null,
@@ -17786,13 +18235,29 @@
     "url": "https://disl-lab.github.io",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "unverified_reason": "stored page does not carry the PI full name (surname present)",
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "original_page_title_names_lab_group_or_centre",
+    "source_url": "https://disl-lab.github.io",
+    "source_sha256": "3f8628f6fbacfa194ddd21ae33d66609d1794161e2a76eec95829cc11567aa33",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
+   }
   },
   {
    "pi": "양재석",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:13+00:00",
    "checks": [
     {
@@ -17833,7 +18298,7 @@
    "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "url": "https://sites.google.com/view/cssfs/members",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "a7581ba451b3d3180288e3a63fdeb37d14c76649ed166f36f0cea5f305f26549",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -17859,13 +18324,29 @@
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "original_page_title_names_lab_group_or_centre",
+    "source_url": "https://sites.google.com/view/cssfs/members",
+    "source_sha256": "a7581ba451b3d3180288e3a63fdeb37d14c76649ed166f36f0cea5f305f26549",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
    "pi": "우동현",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:13+00:00",
    "checks": [
     {
@@ -17923,7 +18404,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://sites.google.com/view/thenlab/people",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "68f502b220e2761436acf49946a7cebc8108676a1300704f521b3d13cc4a4bcd",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -17949,6 +18430,22 @@
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "original_page_title_names_lab_group_or_centre",
+    "source_url": "https://sites.google.com/view/thenlab/people",
+    "source_sha256": "68f502b220e2761436acf49946a7cebc8108676a1300704f521b3d13cc4a4bcd",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -18383,8 +18880,8 @@
   {
    "pi": "전주영",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:13+00:00",
    "checks": [
     {
@@ -18425,7 +18922,7 @@
    "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "url": "https://sites.google.com/view/jyjeon/about-me",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "736db5bc7a260e46f34d03fe5bef276e93093ae43ef4902749d3a3fdc8edcdf0",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -18451,13 +18948,29 @@
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "original_page_title_names_lab_group_or_centre",
+    "source_url": "https://sites.google.com/view/jyjeon/about-me",
+    "source_sha256": "736db5bc7a260e46f34d03fe5bef276e93093ae43ef4902749d3a3fdc8edcdf0",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
    "pi": "정범석",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:13+00:00",
    "checks": [
     {
@@ -18508,7 +19021,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://drshrink.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "201c294dc78415e18713e39884b0d8fc727d1fcb80daa1e68342214af22b6d43",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -18534,6 +19047,22 @@
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "original_page_title_names_lab_group_or_centre",
+    "source_url": "https://drshrink.github.io/",
+    "source_sha256": "201c294dc78415e18713e39884b0d8fc727d1fcb80daa1e68342214af22b6d43",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -19383,8 +19912,12 @@
      "source": "department_listing",
      "url": "https://id.kaist.ac.kr/people/Faculty",
      "at": "2026-12-02T21:57:19+00:00",
-     "result": "ok",
-     "sha256": "64949db610539553f68f8217c37dc705d9747d5b3549dc0b9adf0f653f70a25d"
+     "result": "captured_javascript_shell_no_roster_text",
+     "sha256": "64949db610539553f68f8217c37dc705d9747d5b3549dc0b9adf0f653f70a25d",
+     "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+     "table": "captures",
+     "prior_result": "ok",
+     "source_limit": "Exact URL+SHA exists in canonical captured originals (647 raw bytes), but HTML is only a JavaScript app shell. It is not positive roster, name or faculty evidence. Current website decision uses the separately captured own site and primary named sources."
     },
     {
      "source": "department_listing",
@@ -19824,8 +20357,8 @@
   {
    "pi": "Yong Hoon Lee",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:22+00:00",
    "checks": [
     {
@@ -19892,7 +20425,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://web.archive.org/web/20200428052330id_/http://kalman.kaist.ac.kr/professor/",
-   "kind": "pi_homepage_only_no_lab_site",
+   "kind": "lab_site",
    "sha256": "d461a14b24ed6991c3d35aef023b33498080d821e81b51e4cb0cf95add816fdc",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -19917,6 +20450,22 @@
     "coverage": "reason",
     "url": null,
     "reason_code": "no_web_presence_found"
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "original_page_title_names_lab_group_or_centre",
+    "source_url": "https://web.archive.org/web/20200428052330id_/http://kalman.kaist.ac.kr/professor/",
+    "source_sha256": "d461a14b24ed6991c3d35aef023b33498080d821e81b51e4cb0cf95add816fdc",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage_only_no_lab_site",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -20150,8 +20699,8 @@
   {
    "pi": "정재웅",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:24+00:00",
    "checks": [
     {
@@ -20202,7 +20751,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://www.jeongresearch.org/current",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "8d466e7b0a22a85efa9db5214e484648966be06d244461ab0b126654127c769d",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -20228,6 +20777,22 @@
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "original_page_title_names_lab_group_or_centre",
+    "source_url": "https://www.jeongresearch.org/current",
+    "source_sha256": "8d466e7b0a22a85efa9db5214e484648966be06d244461ab0b126654127c769d",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -20404,8 +20969,12 @@
      "source": "department_listing",
      "url": "https://id.kaist.ac.kr/people/Faculty",
      "at": "2026-12-02T21:57:00+00:00",
-     "result": "ok",
-     "sha256": "64949db610539553f68f8217c37dc705d9747d5b3549dc0b9adf0f653f70a25d"
+     "result": "captured_javascript_shell_no_roster_text",
+     "sha256": "64949db610539553f68f8217c37dc705d9747d5b3549dc0b9adf0f653f70a25d",
+     "store": "/n/fs/resemble/homogenizing-science/schools/kaist/raw/labpage-audit-captures.sqlite",
+     "table": "captures",
+     "prior_result": "ok",
+     "source_limit": "Exact URL+SHA exists in canonical captured originals (647 raw bytes), but HTML is only a JavaScript app shell. It is not positive roster, name or faculty evidence. Current website decision uses the separately captured own site and primary named sources."
     },
     {
      "source": "dblp_person_url",
@@ -20942,8 +21511,8 @@
   {
    "pi": "Edward Choi",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:25+00:00",
    "checks": [
     {
@@ -20995,7 +21564,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://mp2893.com/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "3f6a17ca156e854baaa90a074ad82383b3e14d5402e0d9fa3d57c903d7caa366",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -21021,6 +21590,22 @@
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "site_brand_names_lab",
+    "source_url": "https://mp2893.com/",
+    "source_sha256": "3f6a17ca156e854baaa90a074ad82383b3e14d5402e0d9fa3d57c903d7caa366",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   },
   {
@@ -21110,8 +21695,8 @@
   {
    "pi": "Steven Euijong Whang",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-03T01:16:25+00:00",
    "checks": [
     {
@@ -21163,7 +21748,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://sites.google.com/view/whanglab/professor",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "7bf68cbcc68e894d4b00653b17e842971cec14e8fbbea0d4652eae4a6a6dbb16",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -21189,6 +21774,22 @@
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
+   },
+   "classification_review": {
+    "reviewed_by": "codex-kaist-websites-finish-1203",
+    "reviewed_at": "2026-12-03T18:56:41.203827+00:00",
+    "rule_source": "docs/LAB-PAGES.md:112-113",
+    "basis": "original_page_title_names_lab_group_or_centre",
+    "source_url": "https://sites.google.com/view/whanglab/professor",
+    "source_sha256": "7bf68cbcc68e894d4b00653b17e842971cec14e8fbbea0d4652eae4a6a6dbb16",
+    "precheck_file": "/n/fs/resemble/homogenizing-science/scratch/all40-stage4-1203/kaist-classification-precheck.json",
+    "precheck_decision": "change",
+    "prior": {
+     "status": "found",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback."
+    }
    }
   }
  ]
