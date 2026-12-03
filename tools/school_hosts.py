@@ -18,6 +18,7 @@ import json, sys, time, urllib.parse
 import atlas_paths as P  # noqa: E402
 import school_config as S  # noqa: E402
 import school_web as W  # noqa: E402
+import robots_d0106 as D0106  # noqa: E402  (owner decision D-0106, opt-in: ATLAS_ROBOTS_D0106=1)
 
 
 # Hosts that are never contacted, not even for robots.txt, when the charter says use = none: DBLP (local dump only, never fetch dblp.org),
@@ -55,6 +56,13 @@ def main(key, refresh=False):
                     else W.robots_row(c, host, refresh=refresh))
         ours, ai, delay = W.robots_decision(st, body, probe or f'https://{host}/')
         robots = 'unreachable' if (st == -1 or st >= 500) else ('allowed' if ours and ai else ('disallowed-for-ai-agents' if ours else 'disallowed'))
+        d0106 = False
+        if D0106.enabled() and robots in ('unreachable', 'disallowed') and D0106.decide(st, body, probe or f'https://{host}/'):
+            # D-0106 (owner 2026-12-02, opt-in): an unreachable/erroring robots.txt or a generic disallow no longer blocks single-page
+            # fetches; a robots group naming an AI crawler still does (decide() refuses those, so they keep their strict verdict)
+            robots, d0106 = 'allowed', True
+        elif D0106.enabled() and robots == 'allowed' and not D0106.decide(st, body, probe or f'https://{host}/'):
+            robots = 'disallowed-for-ai-agents'   # D-0106 honours the wider AI-crawler list (GPTBot, CCBot, ...), as the labpage Kit does
         pr = 'skipped'
         blocked = c.execute('select why from blocked where host=?', (host,)).fetchone()
         if blocked and host in W._blocked:   # a stored block that school_web.con() re-judged as a per-path Apache denial is no block (cs.toronto.edu, 2026-11-10)
@@ -83,6 +91,7 @@ def main(key, refresh=False):
             problems.append(f'probe returned {pr}')
         out.append(dict(host=host, use=use, purpose=h.get('purpose'), robots=robots, robots_status=st, crawl_delay=delay, probe=probe, probe_result=pr,
                         blocked=blocked[0] if blocked else None, consistent=not problems, problems=problems,
+                        **({'robots_note': D0106.NOTE} if d0106 else {}),
                         checked_at=time.strftime('%Y-%m-%dT%H:%M:%S')))
         print(json.dumps(out[-1], ensure_ascii=False), flush=True)
     P.data_w('hosts.json', key).write_text(json.dumps(dict(school=key, hosts=out, gate=all(x['consistent'] for x in out)), indent=1, ensure_ascii=False))
