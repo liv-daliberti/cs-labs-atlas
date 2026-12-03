@@ -1,0 +1,126 @@
+{
+ "school": "kaist",
+ "at": "2026-12-03T17:59:21.283866+00:00",
+ "writer": "codex-kaist-websites-finish-1203",
+ "scope": "Website reason-class source repairs only; no scientific census, identity, period or paper input changes.",
+ "gates": [
+  {
+   "stage": 0,
+   "gate": "pass",
+   "open": 0,
+   "waived_items": [],
+   "unwaived_items": [],
+   "hosts": 28,
+   "snapshot_works": 118782
+  },
+  {
+   "stage": 1,
+   "gate": "pass",
+   "open": 0,
+   "waived_items": [],
+   "unwaived_items": [],
+   "departments": 1,
+   "reviewed_gap_years": 0,
+   "roster_coverage": {
+    "CS": {
+     "partial_or_uncovered": [
+      "2016: never planned",
+      "2017: never planned",
+      "2018: never planned",
+      "2019: never planned",
+      "2020: never planned",
+      "2021: never planned",
+      "2022: never planned",
+      "2023: never planned",
+      "2024: never planned",
+      "2025: never planned",
+      "2026: never planned"
+     ],
+     "has_roster_source": true,
+     "captured_outside_planner_years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ]
+    }
+   },
+   "roster_years_open": 11
+  },
+  {
+   "stage": 2,
+   "gate": "pass",
+   "open": 0,
+   "waived_items": [],
+   "unwaived_items": [],
+   "candidates": 777,
+   "excluded_unresolved": 644,
+   "census_alias": 21,
+   "accepted": 112,
+   "excluded_unresolved_by_reason": {
+    "no_source_covers_window": 415,
+    "identity_collision": 229
+   },
+   "audit_sample": 50,
+   "audit_failed": 0,
+   "audit_seed": "kaist-stage2-20261130-r10"
+  },
+  {
+   "stage": 3,
+   "gate": "fail",
+   "open": 4,
+   "waived_items": [],
+   "unwaived_items": [
+    "stale build: pis.json is older than reviewed/cs-related-review.json (run census-refresh, homes and build again with --force)",
+    "stale build: pis.json is older than reviewed/census-additions.json (run census-refresh, homes and build again with --force)",
+    "stale build: pis.json is older than reviewed/cs-related-hand.json (run census-refresh, homes and build again with --force)",
+    "websites audit: no independent reviewer recorded"
+   ],
+   "pis": 190,
+   "homes": 190,
+   "audit_homes_rows": 190,
+   "audit_homes_sample": 50,
+   "audit_homes_failed": 1,
+   "audit_homes_seed": "kaist-homes-s3-r2-20261202",
+   "audit_websites_rows": 190,
+   "audit_websites_sample": 50,
+   "audit_websites_failed": 0,
+   "audit_websites_seed": "kaist-websites-s3-r4-20261203"
+  },
+  {
+   "stage": 4,
+   "gate": "pass",
+   "open": 0,
+   "waived_items": [],
+   "unwaived_items": [],
+   "contiguous_listings": 137,
+   "period": 26,
+   "gap_reviewed_unproven": 27
+  }
+ ],
+ "stage3_open_explained": "Independent fresh websites50 review pending; three reviewed-input mtimes advanced by merging main and require exact final native rebuild before landing.",
+ "source_capture_jobs": [
+  32714237,
+  32714581,
+  32714583,
+  32714637,
+  32714677,
+  32714699,
+  32714710,
+  32714775,
+  32714776,
+  32714796
+ ],
+ "cancelled_job_note": "32714699 was superseded by32714710 after correcting native compact CDX-row parsing; no sources from the failed parse were accepted.",
+ "frozen_inputs": {
+  "hierarchy/kaist/reviewed/lab-websites.json": "67d1d0900a0d6a175d87dfecdf5ab43f394035fc5b7ee5d16af17a0ce8844885",
+  "hierarchy/kaist/reviewed/person-website-review.json": "ad9d607a4de3871b71c3b09136c34e324e1d2e0f7e46535e1c71b7cb5e203fb5"
+ }
+}
