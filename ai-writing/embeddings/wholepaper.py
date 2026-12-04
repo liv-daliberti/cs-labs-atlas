@@ -211,6 +211,64 @@ def prepare(a):
     C.log(stage='prepared', **meta)
 
 
+def explicit_abstract(text):
+    """Recover only text explicitly labeled Abstract, ending at a named section."""
+    head = text[:30000]
+    start = re.search(r'(?im)^\s*(?:abstract|a[ \t]+b[ \t]+s[ \t]+t[ \t]+r[ \t]+a[ \t]+c[ \t]+t)\b[ \t]*[-—–:.]?[ \t]*', head)
+    if not start:
+        return ''
+    tail = head[start.end():]
+    end = re.search(r'(?im)^\s*(?:(?:1|I)[.)]?[ \t\n]+)?(?:Introduction|Keywords|Index Terms|CCS Concepts|ACM Reference Format)\b', tail)
+    if not end:
+        return ''
+    abstract = ' '.join(tail[:end.start()].split())
+    return abstract if 10 <= len(abstract.split()) <= 2000 else ''
+
+
+def recover(a):
+    """Add real cached and explicitly labeled PDF/XML abstracts before GPU jobs start."""
+    db = sqlite3.connect(a.run / 'inputs.sqlite', timeout=600)
+    papers = {pid: (oa, title) for pid, oa, title in db.execute('select paper_id,oa,title from papers')}
+    have = {r[0] for r in db.execute('select paper_id from abstracts')}
+    counts = Counter()
+
+    def add(pid, abstract, source):
+        if pid not in have and abstract and len(abstract.split()) >= 10:
+            title = papers[pid][1]
+            db.execute('insert into abstracts values(?,?,?,?,?,?)', (pid, title, abstract, source, len(abstract.split()), digest(title + '\n' + abstract)))
+            have.add(pid)
+            counts[source] += 1
+
+    for path in sorted((a.run / 'texts').glob('texts-*.sqlite')):
+        with ro(path) as d:
+            for pid, flags in d.execute("select paper_id,flags from texts where status='ready'"):
+                add(pid, json.loads(flags).get('abstract_text', ''), 'explicit_abstract_in_local_copy')
+    db.commit()
+    missing = {}
+    for pid, (oa, title) in papers.items():
+        if pid not in have and oa:
+            missing.setdefault(oa, []).append(pid)
+    snapshot = P.OA_SNAPSHOT / 'current/openalex.sqlite'
+    if snapshot.exists():
+        with ro(snapshot) as d:
+            ids = list(missing)
+            for offset in range(0, len(ids), 400):
+                batch = ids[offset:offset + 400]
+                for oa, body in d.execute('select id,body from works where id in (' + ','.join('?' for _ in batch) + ')', batch):
+                    payload = json.loads(zlib.decompress(body))
+                    inv = payload.get('abstract_inverted_index') or {}
+                    abstract = ' '.join(w for _, w in sorted((i, w) for w, positions in inv.items() for i in positions))
+                    for pid in missing.get(short(oa), []):
+                        add(pid, abstract, 'current_openalex_snapshot')
+                db.commit()
+    total = db.execute('select count(*) from abstracts').fetchone()[0]
+    db.execute('insert or replace into meta values(?,?)', ('abstracts', dump(total)))
+    db.execute('insert or replace into meta values(?,?)', ('abstract_recovery', dump(dict(counts))))
+    db.commit()
+    db.close()
+    C.log(stage='abstract_recovery_complete', recovered=dict(counts), abstracts=total, papers=len(papers))
+
+
 def extract_one(job):
     """Extract every page and section. Never substitute a cached, truncated body."""
     pid, path, kind, title = job
@@ -223,11 +281,17 @@ def extract_one(job):
                 return pid, '', 'extraction_failed', {'returncode': proc.returncode}
             text = proc.stdout.decode('utf-8', 'replace')
             pages = text.count('\x0c')
+            abstract = explicit_abstract(text)
         else:
             from lxml import etree
             parser = etree.XMLParser(resolve_entities=False, no_network=True, recover=True)
             root = etree.parse(str(file), parser)
             text = ' '.join(root.getroot().itertext())
+            abstract_nodes = root.xpath("//*[local-name()='abstract']")
+            abstract = ' '.join(' '.join(n.itertext()) for n in abstract_nodes)
+            abstract = ' '.join(abstract.split())
+            if len(abstract.split()) < 10:
+                abstract = ''
             pages = None
         after = file.stat()
         if (before.st_size, before.st_mtime_ns) != (after.st_size, after.st_mtime_ns):
@@ -235,7 +299,7 @@ def extract_one(job):
         title_match = bool(normal(title)) and normal(title)[:40] in normal(text[:12000])
         text = ' '.join(text.replace('ﬁ', 'fi').replace('ﬂ', 'fl').split())
         flags = dict(path=str(file), bytes=before.st_size, mtime_ns=before.st_mtime_ns, pages=pages, title_found=title_match,
-                     includes_references=True, includes_appendices=True, page_cap=None, character_cap=None)
+                     abstract_text=abstract, includes_references=True, includes_appendices=True, page_cap=None, character_cap=None)
         if not text or len(text.split()) < 10:
             return pid, '', 'no_extractable_text', flags
         if not title_match:
@@ -257,17 +321,27 @@ def extract(a):
     inputs.close()
     t0 = time.time()
     C.log(stage='extract_start', shard=a.shard, todo=len(jobs), done=len(done))
+    incomplete = False
     with ProcessPoolExecutor(a.workers) as pool:
-        for i, (pid, text, status, flags) in enumerate(pool.map(extract_one, jobs, chunksize=4), 1):
+        def results():
+            for offset in range(0, len(jobs), a.workers * 4):
+                yield from pool.map(extract_one, jobs[offset:offset + a.workers * 4], chunksize=1)
+
+        for i, (pid, text, status, flags) in enumerate(results(), 1):
             db.execute('insert or replace into texts values(?,?,?,?,?)', (pid, zlib.compress(text.encode(), 3) if text else None,
                        digest(text) if text else '', status, dump(flags)))
             if i % 100 == 0:
                 db.commit()
+            if time.time() - t0 > a.budget:
+                incomplete = True
+                break
             if i % 1000 == 0:
                 C.log(stage='extract_progress', shard=a.shard, done=i, total=len(jobs), seconds=round(time.time() - t0))
     db.commit()
     counts = dict(db.execute('select status,count(*) from texts group by status'))
     db.close()
+    if incomplete:
+        raise SystemExit(75)
     (a.run / 'texts' / f'complete-{a.shard:03d}.json').write_text(dump(counts))
     C.log(stage='extract_complete', shard=a.shard, counts=counts)
 
@@ -450,9 +524,47 @@ def export(a):
     C.log(stage='export_complete', **counts, complete_for_available_text=manifest['complete_for_available_text'])
 
 
+def advance(a):
+    """Continue this finite batch task; stop visibly on failed workers, export only after all finish."""
+    phase = os.environ.get('WHOLE_PHASE', 'extract')
+    markers = a.run / ('texts' if phase == 'extract' else 'vectors')
+    present = len(list(markers.glob('complete-*.json')))
+    script = Path(__file__).with_name('wholepaper.slurm')
+    common = ['sbatch', '--parsable', '--partition=all', '--cpus-per-task=2', '--mem=16G', '--time=00:59:00',
+              '--exclude=node302,node014,node805,node808', '--export=ALL']
+    if present < a.of:
+        active = subprocess.run(['squeue', '--noheader', '--name', 'specter2-whole-' + phase, '--format=%i'], capture_output=True, text=True, check=True).stdout.strip()
+        if not active:
+            (a.run / 'FAILED.json').write_text(dump(dict(phase=phase, complete=present, expected=a.of, at=C.now())))
+            raise RuntimeError(f'{phase}: only {present}/{a.of} completion markers, no active workers; see job logs')
+        job = subprocess.check_output(common + ['--job-name=specter2-whole-control', '--begin=now+5minutes',
+                                      '--output=' + str(a.run / 'logs/control-%j.out'), str(script), 'advance'], text=True).strip()
+        C.log(stage='waiting', phase=phase, completed=present, total=a.of, controller=job)
+        return
+    if phase == 'extract':
+        recover(a)
+        env = dict(os.environ, WHOLE_PHASE='gpu')
+        gpu_job = subprocess.check_output(common + ['--job-name=specter2-whole-gpu', '--account=mltheory', '--gres=gpu:a5000:1',
+                                          '--cpus-per-task=4', '--mem=24G', '--array=0-' + str(a.of - 1) + '%' + str(a.of),
+                                          '--output=' + str(a.run / 'logs/gpu-%A_%a.out'), str(script), 'gpu'], env=env, text=True).strip()
+        controller = subprocess.check_output(common + ['--job-name=specter2-whole-control', '--dependency=afterany:' + gpu_job,
+                                             '--output=' + str(a.run / 'logs/control-%j.out'), str(script), 'advance'], env=env, text=True).strip()
+        (a.run / 'GPU_JOBS.json').write_text(dump(dict(gpu=gpu_job, controller=controller)))
+        C.log(stage='gpu_submitted', gpu=gpu_job, controller=controller)
+    else:
+        # Preserve yesterday's completed files without copying their multi-GB contents.
+        for name in ('papers.csv', 'papers.csv.gz', 'manifest.json'):
+            original = a.csv_dir / name
+            backup = a.csv_dir / (name + '.before-wholepaper-20261204')
+            if original.exists() and not backup.exists():
+                os.link(original, backup)
+        export(a)
+        (a.run / 'COMPLETE.json').write_text(dump(dict(at=C.now(), csv=str(a.csv_dir / 'papers.csv'))))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('stage', choices=['prepare', 'extract', 'gpu', 'export'])
+    ap.add_argument('stage', choices=['prepare', 'extract', 'recover', 'gpu', 'export', 'advance'])
     ap.add_argument('--run', type=Path, required=True)
     ap.add_argument('--csv-dir', type=Path, required=True)
     ap.add_argument('--shard', type=int, default=0)

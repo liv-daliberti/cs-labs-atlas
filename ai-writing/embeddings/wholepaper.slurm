@@ -18,8 +18,11 @@ set +e
 "$CS_ATLAS_ENV_PY" -u wholepaper.py "${1:?stage}" --run "${WHOLE_RUN:?}" --csv-dir "${WHOLE_CSV_DIR:?}" --shard "${WHOLE_SHARD:-${SLURM_ARRAY_TASK_ID:-0}}" --of "${WHOLE_SHARDS:-1}" -j "${SLURM_CPUS_PER_TASK:-4}"
 rc=$?
 set -e
-if [ "$rc" = 75 ] && [ "$1" = gpu ]; then
-    sbatch --job-name=specter2-whole --partition=all --account=mltheory --gres=gpu:a5000:1 --cpus-per-task=4 --mem=24G --time=00:59:00 --exclude=node302,node014,node805,node808 --dependency=afterany:"$SLURM_JOB_ID" --export=ALL,WHOLE_SHARD="${WHOLE_SHARD:-${SLURM_ARRAY_TASK_ID:-0}}" --output="$WHOLE_RUN/logs/gpu-%j.out" "$CS_ATLAS_AI_WRITING/embeddings/wholepaper.slurm" gpu
+if [ "$rc" = 75 ]; then
+    # A nonzero status keeps downstream afterok jobs waiting; submit a continuation
+    # and use the completion-marker controller to launch the next stage.
+    if [ "$1" = gpu ]; then resource=(--gres=gpu:a5000:1 --account=mltheory); else resource=(); fi
+    sbatch --job-name="specter2-whole-$1" --partition=all "${resource[@]}" --cpus-per-task=4 --mem=24G --time=00:59:00 --exclude=node302,node014,node805,node808 --dependency=afterany:"$SLURM_JOB_ID" --export=ALL,WHOLE_SHARD="${WHOLE_SHARD:-${SLURM_ARRAY_TASK_ID:-0}}" --output="$WHOLE_RUN/logs/$1-%j.out" "$CS_ATLAS_AI_WRITING/embeddings/wholepaper.slurm" "$1"
     exit 0
 fi
 exit "$rc"

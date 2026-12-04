@@ -80,3 +80,44 @@ def test_export_rejects_stale_text_hash_before_replacing_csv(tmp_path):
     with pytest.raises(RuntimeError, match='stale text hash'):
         W.export(args)
     assert (out / 'papers.csv').read_text() == 'previous completed export'
+
+
+def test_pdf_abstract_recovery_requires_explicit_boundaries():
+    text = 'Paper title\nAbstract—This is the actual abstract explaining our method and results for the study.\n1 Introduction\nBody text'
+    assert W.explicit_abstract(text) == 'This is the actual abstract explaining our method and results for the study.'
+    assert W.explicit_abstract('Paper title\nHere are some opening paragraphs without an abstract heading.\n1 Introduction\nBody') == ''
+    assert W.explicit_abstract('Abstract\nUnbounded text without a known next section') == ''
+
+
+def test_export_two_kinds_roundtrip_and_unavailable_rows(tmp_path):
+    import csv
+    import json
+    pytest.importorskip('orjson')
+    run, out = tmp_path / 'run', tmp_path / 'out'
+    d = W.connect(run / 'inputs.sqlite')
+    d.executescript('create table meta(key text,value text); create table abstracts(paper_id text,text_hash text);'
+                   'create table papers(paper_id text,title text,amount_ai text,year int,lab text,department text,university text,PI text,copy_path text);')
+    d.execute('insert into meta values(?,?)', ('created_utc', json.dumps('earlier')))
+    d.execute('insert into abstracts values(?,?)', ('p1', 'ab'))
+    d.executemany('insert into papers values(?,?,?,?,?,?,?,?,?)', [('p1', 'First paper', '0.25', 2020, '["Lab"]', '[["CS"]]', '["Uni"]', '["PI"]', 'copy.pdf'),
+                  ('p2', 'Missing paper', '', 2021, '[]', '[]', '[]', '[]', '')])
+    d.commit()
+    d.close()
+    d = W.connect(run / 'texts/texts-000.sqlite')
+    d.execute('create table texts(paper_id text,text_hash text,status text)')
+    d.execute('insert into texts values(?,?,?)', ('p1', 'body', 'ready'))
+    d.commit()
+    d.close()
+    d = W.result_db(run / 'vectors/vectors-000.sqlite')
+    v = np.random.default_rng(2).normal(size=768).astype(np.float16)
+    d.executemany('insert into vectors values(?,?,?,?,?,?)', [('p1', 'abstract', 'ab', v.tobytes(), 1, 200), ('p1', 'whole_paper', 'body', (-v).tobytes(), 100, 50999)])
+    d.commit()
+    d.close()
+    args = type('Args', (), {'run': run, 'csv_dir': out, 'allow_pending': False})()
+    W.export(args)
+    with (out / 'papers.csv').open() as f:
+        rows = list(csv.DictReader(f))
+    assert len(rows) == 2 and rows[0]['vector'] == rows[0]['abstract_vector']
+    assert np.asarray(json.loads(rows[0]['whole_paper_vector']), np.float16).tobytes() == (-v).tobytes()
+    assert rows[1]['abstract_status'] == 'abstract_unavailable' and rows[1]['whole_paper_status'] == 'full_text_unavailable'
+    assert json.loads((out / 'manifest.json').read_text())['complete_for_available_text'] is True
