@@ -1,4 +1,4 @@
-"""Replay reviewed JATS publication dates without altering indexed source records.
+"""Replay reviewed primary publication dates without altering indexed records.
 
 The exact work, DOI, title, former date and original article metadata must agree.
 This supplies a date to the ordinary appointment check; it grants no authorship,
@@ -9,10 +9,12 @@ import hashlib
 import json
 import re
 import xml.etree.ElementTree as ET
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 
 import atlas_paths as P
 from .common import ndoi
+from .source_metadata import digest as fingerprint, _source_names
+from .names import Name
 
 MAX_BYTES = 24 << 20
 
@@ -69,6 +71,80 @@ def original(school, review):
                 captured=source['captured'], field='front/article-meta/pub-date[epub]')
 
 
+def deposited_original(school, review):
+    """A reviewed DOI creation-date error needs the original publisher deposit.
+
+    This distinct route permits a different year only with a second, owned DBLP
+    edition checked at selection time. The older JATS same-year rule is intact.
+    """
+    source = review['source']
+    sha = source['sha256']
+    url = urlsplit(source['url'])
+    if (source.get('http_status') != 200 or source.get('format') != 'crossref_work_json'
+            or not re.fullmatch('[0-9a-f]{64}', str(sha))
+            or source.get('source_file') != sha + '.json'
+            or url.scheme != 'https' or url.netloc != 'api.crossref.org' or url.query or url.fragment
+            or unquote(url.path).casefold() != '/works/' + ndoi(review['match']['doi'])):
+        raise ValueError('invalid_publisher_deposit_source')
+    datetime.datetime.fromisoformat(source['captured'])
+    if (not review.get('pi') or not review.get('independent_reviewer')
+            or review['independent_reviewer'] == review['reviewed_by']):
+        raise ValueError('publisher_deposit_needs_independent_review')
+    path = P.store(school) / 'metadata/publication-date-sources' / source['source_file']
+    if not path.is_file() or path.stat().st_size > 2 << 20:
+        raise ValueError('missing_publisher_deposit_original')
+    raw = path.read_bytes()
+    if hashlib.sha256(raw).hexdigest() != sha:
+        raise ValueError('publisher_deposit_original_changed')
+    response = json.loads(raw)
+    if response.get('status') != 'ok' or response.get('message-type') != 'work':
+        raise ValueError('not_crossref_work_response')
+    work = response['message']
+    if (work.get('type') != 'journal-article' or ndoi(work.get('DOI')) != ndoi(review['match']['doi'])
+            or [normalized(t) for t in work.get('title', [])] != [normalized(review['title'])]):
+        raise ValueError('publisher_deposit_wrong_article')
+    parts = work['published-online']['date-parts']
+    if (not isinstance(parts, list) or len(parts) != 1 or len(parts[0]) != 3
+            or any(type(v) is not int for v in parts[0])):
+        raise ValueError('publisher_deposit_not_day_precise')
+    if datetime.date(*parts[0]).isoformat() != review['date']:
+        raise ValueError('publisher_deposit_date_not_attested')
+    created = datetime.datetime.fromisoformat(work['created']['date-time'].replace('Z', '+00:00'))
+    if created.date().isoformat() != review['previous_date'] or review['date'] <= review['previous_date']:
+        raise ValueError('publisher_deposit_not_creation_date_error')
+    names = [' '.join((a.get('given', ''), a.get('family', ''))).strip() for a in work['author']]
+    if not names or any(len(n.split()) < 2 for n in names):
+        raise ValueError('publisher_deposit_incomplete_author_names')
+    return dict(url=source['url'], sha256=sha, source_file=source['source_file'],
+                captured=source['captured'], field='message/published-online/date-parts',
+                ordered_byline=names)
+
+
+def deposited_edition(ctx, work, review):
+    """Bind the unchanged indexed work and its owner's independently dated edition."""
+    owned = review['owned_dblp']
+    p = ctx.pid0.get(review['pi']) or {}
+    if p.get('identityHold') or owned['pid'] not in p.get('dblp', []):
+        raise ValueError('publisher_deposit_without_owned_identity')
+    records = ctx.dblp_persons.get('persons', {}).get(owned['pid'], {}).get('pubs', [])
+    records = [r for r in records if r.get('key') == owned['key']]
+    if (len(records) != 1 or fingerprint(records[0]) != owned['record_sha256']
+            or fingerprint(work) != review['work_sha256']):
+        raise ValueError('publisher_deposit_edition_preimage_changed')
+    record = records[0]
+    names = review['proof']['ordered_byline']
+    if not any(Name(p.get('names') or [review['pi']]).match(n) for n in names):
+        raise ValueError('publisher_deposit_pi_not_credited')
+    indexed_names = _source_names(work)
+    dblp_names = [re.sub(r'\s+\d{4}$', '', a[0]) for a in record.get('authors', [])]
+    if (record.get('type') != 'article' or record.get('year') != int(review['date'][:4])
+            or normalized(record.get('title', '').rstrip('.')) != normalized(review['title'].rstrip('.'))
+            or ndoi(work.get('doi')) not in {ndoi(d) for d in record.get('dois', [])}
+            or [normalized(n) for n in names] != [normalized(n) for n in indexed_names]
+            or [normalized(n) for n in names] != [normalized(n) for n in dblp_names]):
+        raise ValueError('publisher_deposit_edition_mismatch')
+
+
 def prepare(ctx):
     if hasattr(ctx, '_publication_date_reviews'):
         return ctx._publication_date_reviews
@@ -87,14 +163,16 @@ def prepare(ctx):
             datetime.date.fromisoformat(decision['reviewed_on'])
             for field in ('date', 'previous_date'):
                 datetime.date.fromisoformat(decision[field])
-            if decision['date'][:4] != decision['previous_date'][:4]:
+            deposit = (decision.get('source') or {}).get('format') == 'crossref_work_json'
+            if not deposit and decision['date'][:4] != decision['previous_date'][:4]:
                 raise ValueError('publication_date_year_change_requires_review')
             if decision['date'] > datetime.date.today().isoformat():
                 raise ValueError('future_publication_date')
             key = decision['match']['oa']
             if not re.fullmatch(r'https://openalex.org/W\d+', key) or key in reviews:
                 raise ValueError('duplicate_or_invalid_publication_date_selector')
-            reviews[key] = dict(decision, proof=original(ctx.school, decision))
+            replay = deposited_original if deposit else original
+            reviews[key] = dict(decision, proof=replay(ctx.school, decision))
     ctx._publication_date_reviews = reviews
     return reviews
 
@@ -104,11 +182,19 @@ def select(ctx, work):
     review = prepare(ctx).get(work.get('id'))
     if review is None:
         return None
-    if (work.get('type') != 'article' or work.get('publication_year') != int(review['date'][:4])
+    deposit = review['source'].get('format') == 'crossref_work_json'
+    expected_year = review['previous_date'][:4] if deposit else review['date'][:4]
+    if (work.get('type') != 'article' or work.get('publication_year') != int(expected_year)
             or ndoi(work.get('doi')) != ndoi(review['match']['doi'])
             or normalized(work.get('title')) != normalized(review['title'])
             or work.get('publication_date') != review['previous_date']):
         raise ValueError('publication_date_indexed_record_changed')
-    return review['date'], dict(kind='reviewed_publisher_publication_date',
-                               oa_date=review['previous_date'], source=review['proof'],
-                               reviewed_by=review['reviewed_by'], reviewed_on=review['reviewed_on'])
+    if deposit:
+        deposited_edition(ctx, work, review)
+    provenance = dict(kind='reviewed_publisher_publication_date',
+                      oa_date=review['previous_date'], source=review['proof'],
+                      reviewed_by=review['reviewed_by'], reviewed_on=review['reviewed_on'])
+    if deposit:
+        provenance.update(pi=review['pi'], independent_reviewer=review['independent_reviewer'],
+                          owned_dblp=review['owned_dblp'], work_sha256=review['work_sha256'])
+    return review['date'], provenance
