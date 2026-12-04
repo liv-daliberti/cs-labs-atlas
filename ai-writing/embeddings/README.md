@@ -91,3 +91,62 @@ sbatch ai-writing/dose/dose_cpu.slurm dose_analysis.py paper --kind fulltext --m
 sbatch ai-writing/dose/dose_cpu.slurm dose_analysis.py boot  --kind fulltext --model M     # if the study bootstraps the same model
 ```
 (`dose_analysis.py` also takes `--exposure`, `--scope`, `--boot N`; see `ai-writing/dose/README.md` on agent/ai-dose.)
+
+## Complete whole-paper export (2026-12-04)
+
+`wholepaper.py` builds a separate run for **every current native lab-linked paper,
+2016–2025**, including schools and memberships added after the 40-school study.
+It does not change sealed study vectors. Its stages are `prepare`, `extract`,
+`recover`, `gpu`, `export`; `advance` coordinates the finite batch through
+checkpointed Slurm workers and exports only when every worker finishes.
+
+The abstract model is `allenai/specter2_base` with the `allenai/specter2` proximity
+adapter, using title `[SEP]` abstract and the standard 512-token limit. Abstracts
+come from cached actual abstracts, the current OpenAlex snapshot, or explicitly
+labeled Abstract sections in title-checked local copies. A missing abstract is
+never replaced by a title or an invented summary.
+
+The **whole-paper recipe differs from the legacy fulltext recipe above**: extract
+all PDF pages or the entire XML document, keep references and appendices, tokenize
+without truncation, embed every consecutive 510-token window plus special tokens,
+and keep the final tail regardless of length. Store the unweighted float32 mean
+of all window CLS vectors as one raw float16 vector (768 dimensions). There is no
+page, character, or window cap. This is our document aggregation method; SPECTER2's
+official example is title and abstract, with a 512-token maximum, rather than a
+native unlimited-context document encoder: https://huggingface.co/allenai/specter2.
+
+Run data lives in a dedicated directory, passed as `--run`, with `inputs.sqlite`
+(frozen current memberships and actual abstract texts), `texts/texts-*.sqlite`
+(whole texts, SHA-256 hashes, extraction flags), and `vectors/vectors-*.sqlite`
+(per-paper vectors, input hashes, chunk/token counts, exact model revision and
+recipe). Worker completion markers distinguish completed work from checkpoints;
+`FAILED.json` records a stalled batch and `COMPLETE.json` records a validated export.
+Restarting a worker skips its completed papers. At most eight GPU workers run.
+
+The CSV retains the old `vector` column as an alias of `abstract_vector` and adds
+`whole_paper_vector`, `abstract_status`, `whole_paper_status`,
+`whole_paper_chunks`, and `whole_paper_tokens`. All coordinates are numerical JSON
+arrays. Every coordinate is read back and checked against its stored float16 bit
+pattern; source-text hashes and gzip integrity are also checked before replacement.
+Unavailable abstracts, missing full texts, extraction errors and title mismatches
+remain explicit rows. Previous CSV/gzip/manifest files are preserved as
+`*.before-wholepaper-20261204`. `amount_ai` retains existing detector scores by
+paper ID; newly added papers without a detector score have a blank value.
+
+For the Dec 4 run:
+
+```sh
+# Set CS_ATLAS_CODE and a pinned SNAPSHOT_REPO / CS_ATLAS_SNAPSHOT_COMMIT.
+# WHOLE_CSV_DIR is the existing paper-ai-vectors-20261203 report directory.
+export WHOLE_RUN="$CS_ATLAS_HOMOGENIZATION_STUDY/work/specter2-wholepaper-20261204"
+export WHOLE_SHARDS=8
+# wholepaper.slurm passes --run, --csv-dir, --of and the array shard.
+# Validate resources with sbatch --test-only before submitting each worker type.
+# prepare -> extract array -> advance (WHOLE_PHASE=extract) -> gpu array -> export.
+```
+
+Tests: `tests/test_wholepaper.py` covers every token beyond the legacy cap,
+100-page extraction, references/appendix retention, XML entity handling,
+explicit-abstract boundaries, stale hash rejection, both vector columns, missing
+source rows and full numeric round trips. Use the ML Python 3.10 environment for
+`orjson` checks; repository path/snapshot checks use the atlas Python 3.12 environment.
