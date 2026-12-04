@@ -130,6 +130,7 @@ def targeted_state(school, papers):
 
 
 def prepare(a):
+    started = time.monotonic()
     guard(a.run)
     w = wrapper()
     info = []
@@ -140,6 +141,8 @@ def prepare(a):
         if marker.exists():
             info.append(json.loads(marker.read_text()))
             continue
+        if time.monotonic() - started > a.budget:
+            return 75
         papers = F.lab_papers(s)
         log(stage="resolving_known_papers", school=s, papers=len(papers))
         state = targeted_state(s, papers)
@@ -553,6 +556,39 @@ def dispatch(a):
     path = a.run / "DISPATCH.json"
     state = json.loads(path.read_text()) if path.exists() else {}
     live = set(subprocess.check_output(["squeue", "-u", os.environ["USER"], "-h", "-o", "%i"], text=True).split())
+    if not (a.run / "PREPARED.json").exists():
+        pp = a.run / "PREPARE-JOBS.json"
+        preparation = (
+            json.loads(pp.read_text())
+            if pp.exists()
+            else dict(job=json.loads((a.run / "JOBS.json").read_text())["prepare"], attempts=1)
+        )
+        if preparation["job"] not in live and preparation["attempts"] < 8:
+            args = [
+                "--parsable",
+                "--chdir=" + str(P.CODE),
+                "--job-name=known-fulltext-prepare",
+                "--partition=all",
+                "--cpus-per-task=4",
+                "--mem=16G",
+                "--time=00:59:00",
+                "--exclude=node302,node014,node805,node808",
+                "--output=" + str(a.run / "logs/prepare-%j.out"),
+                str(P.FULLTEXT_PUSH / "recover-missing.slurm"),
+                "prepare",
+            ]
+            subprocess.run(["sbatch", "--test-only"] + args, check=True)
+            preparation = dict(
+                job=subprocess.check_output(["sbatch"] + args, text=True).strip().split(";")[0],
+                attempts=preparation["attempts"] + 1,
+            )
+        atomic(pp, preparation)
+        if preparation["job"] not in live and preparation["attempts"] >= 8:
+            atomic(
+                a.report / "ATTENTION.json",
+                dict(reason="Target preparation exhausted eight attempts; inspect the preparation logs."),
+            )
+            return
     slots = 4 - sum(r["job"] in live for r in state.values())
     script = str(P.FULLTEXT_PUSH / "recover-missing.slurm")
     for i, school in enumerate(SCHOOLS):
