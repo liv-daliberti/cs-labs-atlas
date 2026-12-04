@@ -4,6 +4,8 @@ Partial update 2026-12-04T13:01:03.228420-05:00. Newly measured: Georgia Tech, P
 
 Stage 11 tracks code discovery for every unique paper, with per-lab detail in each school’s `reports/STAGE-11.md`. Code searched counts evidenced found, not-found and not-applicable outcomes; blocked searches and unreviewed candidate links remain open. Code found counts papers with a confirmed repository or code archive on GitHub or another host. These columns have their own measurement times in snapshot-ranked.json and do not change the stages 0–9 score. Unmeasured/stale means refresh with `atlas paper-code status SCHOOL --write`. See [the collection process](../../../docs/PAPER-CODE.md).
 
+Targeted student-recovery refresh 2026-12-04T13:51:04.862049-05:00: NUS and NYU remeasured from their rebuilt native packages, including copies and gates 0–9. Other school measurements are retained. Ranks use the same published scoring formula.
+
 | # | School | Score | PIs | PIs w/ students | PIs w/ papers | Lab homes & websites (PIs done) | Copies | Live | Gates passed | Gates failing (open items) | Code searched (papers) | Code found (papers) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | EPFL | 91.4 | 174 | 100.0% | 98.9% | 100% (180/180) | 76% | ✅ | 0–5, 8 | 6 (1), 7 (1), 9 (5) | 0/12,926 | 0/12,926 |
@@ -31,9 +33,9 @@ Stage 11 tracks code discovery for every unique paper, with per-lab detail in ea
 | 23 | Cornell | 73.4 | 239 | 46.9% | 99.6% | 100% (239/239) | 54% | ✅ | 0–5, 8 | 6 (7), 7 (2), 9 (4) | 0/7,580 | 0/7,580 |
 | 24 | UMD | 70.8 | 217 | 93.5% | 44.7% | 100% (217/217) | 18% | ✅ | 0–4, 8 | 5 (118), 6 (4), 7 (3), 9 (3) | 0/6,419 | 0/6,419 |
 | 25 | WashU | 70.1 | 74 | 45.9% | 91.9% | 100% (74/74) | 60% | ✅ | 0–4, 8 | 5 (11), 6 (4), 7 (3), 9 (7) | 0/2,754 | 0/2,754 |
-| 26 | SJTU | 61.0 | 461 | 50.5% | 45.6% | 100% (461/461) | 48% | ✅ | 0–4, 8 | 5 (137), 6 (4), 7 (2), 9 (9) | 0/10,588 | 0/10,588 |
-| 27 | NUS | 59.2 | 148 | 7.4% | 91.2% | 100% (148/148) | 67% | ✅ | 0–4, 8 | 5 (11), 6 (7), 7 (3), 9 (4) | 0/6,476 | 0/6,476 |
-| 28 | NYU | 58.5 | 222 | 8.1% | 95.0% | 100% (222/222) | 50% | ✅ | 0–4, 8 | 5 (22), 6 (7), 7 (3), 9 (7) | 0/7,161 | 0/7,161 |
+| 26 | NUS | 68.9 | 148 | 29.7% | 98.6% | 100% (148/148) | 63% | ✅ | 0–5, 8 | 6 (7), 7 (2), 9 (4) | 0/6,476 | 0/6,476 |
+| 27 | NYU | 67.3 | 222 | 37.4% | 95.0% | 100% (222/222) | 50% | ✅ | 0–4, 8 | 5 (16), 6 (6), 7 (3), 9 (7) | 0/7,161 | 0/7,161 |
+| 28 | SJTU | 61.0 | 461 | 50.5% | 45.6% | 100% (461/461) | 48% | ✅ | 0–4, 8 | 5 (137), 6 (4), 7 (2), 9 (9) | 0/10,588 | 0/10,588 |
 | 29 | CUHK | 57.8 | 127 | 0.0% | 100.0% | 100% (127/127) | 58% | ✅ | 0–3, 5, 8 | 4 (56), 6 (7), 7 (1), 9 (1) | 0/7,465 | 0/7,465 |
 | 30 | ZJU | 56.7 | 359 | 15.0% | 83.8% | 100% (359/359) | 34% | ✅ | 0–4, 8 | 5 (3), 6 (6), 7 (3), 9 (8) | 0/8,115 | 0/8,115 |
 | 31 | NTU | 56.4 | 440 | 39.1% | 45.0% | 100% (440/440) | 36% | ✅ | 0–4, 8 | 5 (60), 6 (6), 7 (2), 9 (5) | 0/14,471 | 0/14,471 |

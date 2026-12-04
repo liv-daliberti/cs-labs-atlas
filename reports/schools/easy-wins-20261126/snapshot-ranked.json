@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-12-03T16:53:41.871159+00:00",
-  "generated_at_eastern": "2026-12-04T13:01:03.228420-05:00",
+  "generated_at_eastern": "2026-12-04T13:51:04.862049-05:00",
   "main_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
   "release": "2026-11-07",
   "definition_students": "PIs with at least one student-role row under R-STU-34, independently recounted from students.json. Postdocs, staff and untyped non-student members excluded.",
@@ -17681,6 +17681,1412 @@
       }
     },
     {
+      "school": "nus",
+      "label": "NUS",
+      "pis": 148,
+      "pis_with_students": 44,
+      "pis_with_papers": 146,
+      "student_percent": 29.72972972972973,
+      "paper_percent": 98.64864864864865,
+      "student_rows": 439,
+      "pis_student_count_agrees": true,
+      "stored_pis_with_students": 44,
+      "report_pis_with_members": 44,
+      "built_at": "2026-12-04T18:35:04.627629Z",
+      "stage3_done": 148,
+      "stage3_total": 148,
+      "stage3_open_pi_names": [],
+      "copies": {
+        "school": "nus",
+        "lab_papers": 6476,
+        "local": 4078,
+        "access_cause:None": 770,
+        "needs_access_review": 770,
+        "queued": 1165,
+        "not_in_catalog": 433,
+        "identity_unconfirmed": 30,
+        "local_share": 0.63,
+        "counted_at": "2026-12-04T18:50:21Z"
+      },
+      "published": true,
+      "unique_papers": 6476,
+      "pi_paper_rows": 7199,
+      "formal_release_included": false,
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 3,
+          "snapshot_works": 311554
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 1,
+          "reviewed_gap_years": 0,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 0
+        },
+        "2": {
+          "stage": 2,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "candidates": 959,
+          "excluded_unresolved": 894,
+          "not_faculty_listed": 10,
+          "accepted": 18,
+          "census_alias": 33,
+          "research_or_other_rank": 4,
+          "excluded_unresolved_by_reason": {
+            "no_source_covers_window": 838,
+            "identity_collision": 56
+          },
+          "audit_sample": 50,
+          "audit_failed": 2,
+          "audit_seed": "nus-excl-s3-20261202",
+          "unresolved_roster_source_groups": 0,
+          "unresolved_roster_source_observations": 0
+        },
+        "3": {
+          "stage": 3,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "pis": 148,
+          "homes": 158,
+          "audit_homes_rows": 158,
+          "audit_homes_sample": 50,
+          "audit_homes_failed": 0,
+          "audit_homes_seed": "nus-homes-s3-r2-20261202",
+          "audit_websites_rows": 148,
+          "audit_websites_sample": 50,
+          "audit_websites_failed": 1,
+          "audit_websites_seed": "nus-websites-s3-r3-20261202"
+        },
+        "4": {
+          "stage": 4,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "contiguous_listings": 139,
+          "period": 9
+        },
+        "5": {
+          "stage": 5,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "dblp": 34,
+          "dblp+orcid": 62,
+          "openalex": 18,
+          "dblp+openalex": 25,
+          "dblp+orcid+openalex": 8,
+          "reviewed_no_identity": 1,
+          "anchors_yield_checked": true,
+          "pi_cov_lab_papers_gap": 22,
+          "pi_cov_students_gap": 119,
+          "pi_cov_links_gap": 116,
+          "audit_identity_rows": 2,
+          "audit_identity_sample": 2,
+          "audit_identity_failed": 0,
+          "audit_identity_seed": "25012fc0d884"
+        },
+        "6": {
+          "stage": 6,
+          "gate": "fail",
+          "open": 7,
+          "items": [
+            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "students: 82 unexplained of 148",
+            "one_person: 1 unexplained of 1",
+            "recall Z: 104 of 148 PIs (70.3%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw nus; read 30 sampled member-list pages; student_recall.py check nus)",
+            "PI coverage students: 119 of 148 PIs (80%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 70, no_website 29, thin_students 14. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nus: 148 PIs; gap lab_papers 22, students 119, links 116 (reason lab_papers 2, students 0, links 0). Ledger: pi_coverage.py report nus",
+            "students audit stale: 363 rows added/changed and 0 removed since the draw (Abhik ROYCHOUDHURY | Abhijeet Banerjee...); redraw and re-review"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "students: 82 unexplained of 148",
+            "one_person: 1 unexplained of 1",
+            "recall Z: 104 of 148 PIs (70.3%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw nus; read 30 sampled member-list pages; student_recall.py check nus)",
+            "PI coverage students: 119 of 148 PIs (80%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 70, no_website 29, thin_students 14. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nus: 148 PIs; gap lab_papers 22, students 119, links 116 (reason lab_papers 2, students 0, links 0). Ledger: pi_coverage.py report nus",
+            "students audit stale: 363 rows added/changed and 0 removed since the draw (Abhik ROYCHOUDHURY | Abhijeet Banerjee...); redraw and re-review"
+          ],
+          "students": 44,
+          "one_person": 0,
+          "recall_pis_with_current_phd": 23,
+          "recall_zero_recorded_unreasoned": 104,
+          "recall_r1": null,
+          "recall_u": null,
+          "recall_r2": null,
+          "pi_cov_lab_papers_gap": 22,
+          "pi_cov_students_gap": 119,
+          "pi_cov_links_gap": 116,
+          "audit_students_rows": 439,
+          "audit_students_sample": 50,
+          "audit_students_failed": 0,
+          "audit_students_seed": "easywins-wave2-nus-students-20261127"
+        },
+        "7": {
+          "stage": 7,
+          "gate": "fail",
+          "open": 2,
+          "items": [
+            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "links: 85 unexplained of 439"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "links: 85 unexplained of 439"
+          ],
+          "papers": 146,
+          "links": 216
+        },
+        "8": {
+          "stage": 8,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "lab_papers": 6069,
+          "local": 4087,
+          "local_share": 0.673,
+          "copy_target": 0.85,
+          "copy_target_met": false
+        },
+        "9": {
+          "stage": 9,
+          "gate": "fail",
+          "open": 4,
+          "items": [
+            "accuracy: accuracy/summary-nus.json missing (accuracy/sample.py --school nus, then the verdicts and summarize.py)",
+            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate nus 3 --record` re-evaluates and records it)",
+            "stale: stage-4-gate.json is older than faculty-periods.json; the recorded gate no longer describes the data (`atlas stage-gate nus 4 --record` re-evaluates and records it)",
+            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate nus 5 --record` re-evaluates and records it)"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "accuracy: accuracy/summary-nus.json missing (accuracy/sample.py --school nus, then the verdicts and summarize.py)",
+            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate nus 3 --record` re-evaluates and records it)",
+            "stale: stage-4-gate.json is older than faculty-periods.json; the recorded gate no longer describes the data (`atlas stage-gate nus 4 --record` re-evaluates and records it)",
+            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate nus 5 --record` re-evaluates and records it)"
+          ]
+        }
+      },
+      "sources": {
+        "pis.json": "/n/fs/resemble/homogenizing-science/schools/nus/derived/pis.json",
+        "students.json": "/n/fs/resemble/homogenizing-science/schools/nus/derived/students.json",
+        "report.json": "/n/fs/resemble/homogenizing-science/schools/nus/derived/report.json",
+        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/nus/derived/home-departments.json",
+        "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/lab-websites.json",
+        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/nus/derived/lab_papers.jsonl.gz",
+        "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/nus/derived/census-faculty.json",
+        "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/gap-year-evidence.json",
+        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/worktrees/nus-nyu-students-1204/hierarchy/reviewed/census-overrides.json",
+        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/census-overrides-school.json",
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/nus-nyu-students-1204/progress-measure/copy-counts/nus/copies.json"
+      },
+      "source_signatures": {
+        "pis.json": [
+          1796409303873537000,
+          733612
+        ],
+        "students.json": [
+          1796409303903301000,
+          349505
+        ],
+        "report.json": [
+          1796409340432616000,
+          174060
+        ],
+        "home-departments-school.json": [
+          1796224440281366000,
+          80456
+        ],
+        "lab-websites.json": [
+          1796228321056036000,
+          641350
+        ],
+        "lab_papers.jsonl.gz": [
+          1796355379754477000,
+          1108364
+        ],
+        "census-faculty.json": [
+          1796224358280351000,
+          1513351
+        ],
+        "gap-year-evidence.json": null,
+        "shared_census_overrides": [
+          1796403510867122000,
+          1514140
+        ],
+        "school_census_overrides": [
+          1796224439525462000,
+          91991
+        ],
+        "copies.json": [
+          1796410221767197000,
+          1222012
+        ]
+      },
+      "inputs_changed_during_read": [],
+      "measured_at_utc": "2026-12-04T18:50:27.983452+00:00",
+      "seconds": 41.75,
+      "measurement_code_commit": "d486f48435c93bafb3a741acac2a49b27987a118",
+      "gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
+      "gates_measured_at_utc": "2026-12-03T16:58:38.813675+00:00",
+      "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
+      "live_evidence_guard": {
+        "before": {
+          "/n/fs/resemble/homogenizing-science/schools/nus/derived/census-faculty.json": {
+            "bytes": 1513351,
+            "sha256": "84be164ec4d7644f2a6cf25fa8fbca548d42f8af54c881b3698700534ba496be"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/derived/census-faculty-hierarchy.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/derived/collection.json.gz": {
+            "bytes": 7977,
+            "sha256": "8110f6b24c7bedaaacbf9f7d227b7fd5307d44a04935dc8de37c66ed3a3e1d46"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/listings/derived/listings.json": {
+            "bytes": 759565,
+            "sha256": "2ab14d7cab769997730af7c68787676da9ad000773670440f187cd91fb95ecd3"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/listings/derived/coverage.json": {
+            "bytes": 978,
+            "sha256": "377ca6774b358be6a57c755908c0950633585a371eab654202363deb75f7e15b"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/work/dblp-recovered.jsonl.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/work/labpage-recovered.jsonl.gz": {
+            "bytes": 3465,
+            "sha256": "53b079dabf7948cdede83840ab66c28350ce6b0be54e40d840fa7971ec0bc2c3"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/work/labpage-pubs.jsonl.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/derived/hosts.json": {
+            "bytes": 1483,
+            "sha256": "28aa415c191c9550d73a90b0fe3f846b7a6b4a92a152216c3fa852c2e4f2a771"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/openalex-sweep.sqlite": {
+            "bytes": 172998656,
+            "modified_ns": 1794965351769101000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/openalex-sweep.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/openalex-sweep.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/pi-works.sqlite": {
+            "bytes": 548864,
+            "modified_ns": 1795244356933104000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/pi-works.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/pi-works.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/dblp_pubs.json.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/relation-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/relation-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/relation-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/pubs-pages.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/pubs-pages.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/pubs-pages.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/gap-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/gap-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/gap-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/few-students-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/few-students-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/few-students-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/thesis-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/thesis-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/thesis-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/cs-related-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/cs-related-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/cs-related-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-audit-captures.sqlite": {
+            "bytes": 10567680,
+            "modified_ns": 1796199423259022000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-audit-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-audit-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/school-captures.sqlite": {
+            "bytes": 2707456,
+            "modified_ns": 1796223238193627000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/school-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/school-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/listings/raw/captures.sqlite": {
+            "bytes": 1757184,
+            "modified_ns": 1794437087104253000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/listings/raw/captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/listings/raw/captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/bulletin-listing-sources.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/live-listing-sources.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/release-corrections.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/gap-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/few-students-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/undated-capture-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/surname-adviser-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/thesis-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/roster-evidence.json": {
+            "bytes": 115397,
+            "sha256": "795de771496748ab6e35760f96b8fdfb48a757e8b1b68c2a09ad700148fedf1b"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/group-source-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/defense-adviser-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/thesis-committee-chair-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/department-directory-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/thesis-held-years-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/labpage-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/extra-lab-pages.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/student-decisions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/cv-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/wikidata-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/lab-coverage-reasons.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/publisher-publications.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/recovery-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/labpage-additions.json": {
+            "bytes": 158717,
+            "sha256": "57f500c87b59435c11c63dd26a2a8013be81adfda5564b5053b42ea2d6f659e2"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/labpage-acceptance.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/lab-websites.json": {
+            "bytes": 641350,
+            "sha256": "c78cdb915af19462479773d8ad1edd3653ac7f67687fab0e0f7d39982ee0e132"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/host-alias-rule.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/person-websites.json": {
+            "bytes": 498700,
+            "sha256": "4c1d66ca32446b77b1cbb4defd01edba53e04c991942b03a1e71c8463b5f0626"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/profile-links.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/person-website-review.json": {
+            "bytes": 45212,
+            "sha256": "d5a654a8b36ff55b669e8ea3d2f6c305ce9f83f6333fbf5e5af883d250e8e660"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/lab-websites-sweep.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/relation-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/pi-publication-lists.json": {
+            "bytes": 62028,
+            "sha256": "6893271c8b91f4e473983909b1326fa485f7914edf19e15e3af66a1f9c9769e2"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/cs-related-review.json": {
+            "bytes": 1386907,
+            "sha256": "191ddec6a84ec6fd0d410587870dc2679727fcc63ec63e89e1287a45fa6425ed"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/excluded-unresolved-audit.json": {
+            "bytes": 51963,
+            "sha256": "cee32b8eeb1d5ddf48d222cb988ccf37ba6aa9b3e1827294ee3274357708b58d"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/audit-homes.json": {
+            "bytes": 30389,
+            "sha256": "c0c15c5ebc62863815e3d3b12aecc2647bec8cf5cbedd3e541a0ee618ce49866"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/audit-websites.json": {
+            "bytes": 26437,
+            "sha256": "d0eb27cbc33e0627049c43785ec952ad42f991e65442b64d5fb7c9f3b77b5b4c"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/audit-identity.json": {
+            "bytes": 2603,
+            "sha256": "5087dc2d8cc22305b28f70ba8fdf55ec1f88b2b5fbe8fc68418c5d6438134eca"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/audit-students.json": {
+            "bytes": 57666,
+            "sha256": "db6eb07cb4e1e95d0fa9037a79a1d652881fc8985fdb68833f3af8f4218c3fa7"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/missing-pi-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/openalex-identity-review.json": {
+            "bytes": 17747,
+            "sha256": "b4e8ce33ded319cc9ddd93cba2e9a5ca217db09a0846858989d4673a15933fd7"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/census-overrides-school.json": {
+            "bytes": 91991,
+            "sha256": "0e03b9cd259071f86173fe3a334c38f2fd85b466b5a943228c65a45554194328"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/identity-bindings-school.json": {
+            "bytes": 877092,
+            "sha256": "7eefc1e95c41b65e542d7fb9c0bf01de8991766aee2dee7fc24762c725709276"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/post-snapshot-works.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/person-urls.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/census-additions.json": {
+            "bytes": 21666,
+            "sha256": "2c714e21841ae38c51f7f62e00d916835af4e58dccbbbe4b5b88828725ea1891"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/paper-claim-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/publication-date-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/publication-page-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/student-link-exclusions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/paper-title-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/paper-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/member-paper-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/student-authorship-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/cs-related-hand.json": {
+            "bytes": 5330,
+            "sha256": "64a3ff109f265e13b20ca7a27f7b8decbd1e62102351ef4f299db3733fb2f8e1"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/cs-related-source-exclusions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/census-name-aliases.json": {
+            "bytes": 32033,
+            "sha256": "1a887c82fe07384ba9530a6caae7121d7dee56a6179e599e5bb93dfc7a437b3c"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/profile-romanization.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/faculty-periods.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json": {
+            "bytes": 1514140,
+            "sha256": "4007be4d9d7ab624048b309e504a3b713e976f040f3e749b1cd6f9a24f0b7289"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json": {
+            "bytes": 229388,
+            "sha256": "e89337603303a16a40e466164b1c7876be72436505ce5c869bc4d21eb44aa5f2"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json": {
+            "bytes": 187283,
+            "sha256": "443355771b0d028fe6046f1b0e126ada1d8f9157afa69f668bc468a31887ed7c"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json": {
+            "bytes": 24827,
+            "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json": {
+            "bytes": 1465564,
+            "sha256": "42d5c1e12d8bd3559b3425e3fa70e638a8c6e38f25e19c8b904f2ab9ec81f9c9"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json": {
+            "bytes": 59420,
+            "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json": {
+            "bytes": 39227,
+            "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json": {
+            "bytes": 84479,
+            "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames": {
+            "kind": "directory",
+            "modified_ns": 1794018234172490000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/dblp-dump-persons-school.json.gz": {
+            "bytes": 3019113,
+            "modified_ns": 1795240057016419000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/dblp-dump-pages-school.json.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/pi-basis-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/defense-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/directory-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/gap-year-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/profile-year-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/home-department-decisions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/labpage-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-audit-discovery.jsonl": {
+            "bytes": 343791,
+            "sha256": "e9c9cb664e4b57e5a6993293b2986b986ef39a861e032349cd68a617e175281e"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-audit-discovery.done.json": {
+            "bytes": 163,
+            "sha256": "a06923d6c1db22414c61ef40f3b8487fd5301b16bbd97ff2b1e962405500ad12"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-audit-history.jsonl": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/labpage-handcheck.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/gate-exceptions.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json": {
+            "bytes": 2883,
+            "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/tobagi-review.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json": {
+            "bytes": 10833,
+            "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/listings-input.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl": {
+            "bytes": 1139286,
+            "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/few-students-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/gap-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/cs-related-home-departments.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/departures-20261031.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/catalog-listing-sources.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/historical-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/faculty-directory-identity-matches.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/home-department-rules.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/missed-labs-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/listings/raw/catalog-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/listings/raw/catalog-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/listings/raw/catalog-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/derived/home-departments.json": {
+            "bytes": 80456,
+            "sha256": "90dca9206b44d599e648ae83183daadc2cccf822a97e22a6a97eb08c254ddca8"
+          },
+          "/dev/shm/atlas-code-od2961-32714059/schools/nus.toml": {
+            "bytes": 4397,
+            "sha256": "95473104a3499c2b44d6f065d19c46c7fbfb7523753b5c91b581a927beb5d72e"
+          },
+          "/n/fs/resemble/homogenizing-science/code/accuracy/summary-nus.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2b/summary-nus.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2c/summary-nus.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2d/summary-nus.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nus/derived/pis.json": {
+            "bytes": 666016,
+            "sha256": "05f8ec686ffa21d786529b0385666c4faf7dcccca1366925ae0770f476c58586"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/derived/students.json": {
+            "bytes": 72459,
+            "sha256": "91627ae1d3605722b16bd407bfe2dc50cf83f88603f9051d51d0a12b3b473932"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/derived/lab_papers.jsonl.gz": {
+            "bytes": 1020844,
+            "sha256": "c2b4d1e37405f24eef6095775836b174b37611cbc394374ccfbe648ece67151f"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/derived/student_papers.jsonl.gz": {
+            "bytes": 5416,
+            "sha256": "634ce39cf8f0a1f8fd30d9a94a9a7ace1c4e313ca49f1efcbd1575fad11ecc31"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/derived/report.json": {
+            "bytes": 152236,
+            "sha256": "ec2623395c7fad21d8675bf9ac466cd0e2a84de96b8e17c354e02328425cdeca"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nus/derived/copies.json": {
+            "bytes": 2085133,
+            "sha256": "e63010dfac8210309c4b9403bf70ffad0792b0c07bf5a70bf388e155682bdf9a"
+          }
+        },
+        "after_equal": true,
+        "changed": [],
+        "captured_readonly_databases": {}
+      },
+      "score_components": {
+        "students": 0.2972972972972973,
+        "papers": 0.9864864864864864,
+        "homes_websites": 1.0,
+        "gates": 0.7,
+        "copies": 0.6297096973440395
+      },
+      "completion_score": 68.94574562208904,
+      "unmeasured_components": [],
+      "score_provisional": false,
+      "completion_score_max": 68.94574562208904,
+      "rank": 26,
+      "paper_code": {
+        "school": "nus",
+        "stage": 11,
+        "measured_at": "2026-12-04T18:57:30+00:00",
+        "gate": "fail",
+        "source": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/nus/derived/lab_papers.jsonl.gz",
+          "available": true,
+          "mtime_ns": 1796355379754477000,
+          "bytes": 1108364,
+          "inventory_sha256": "3ab7123af42f807d9f769edc4d41b7614385db24f29943646ad2d5d6ce8c2d0e"
+        },
+        "review_signature": null,
+        "summary": {
+          "papers": 6476,
+          "searched": 0,
+          "found": 0,
+          "not_found": 0,
+          "not_applicable": 0,
+          "blocked": 0,
+          "pending": 6476,
+          "candidates": 0,
+          "open": 6476,
+          "search_share": 0.0,
+          "code_share": 0.0
+        }
+      }
+    },
+    {
+      "school": "nyu",
+      "label": "NYU",
+      "pis": 222,
+      "pis_with_students": 83,
+      "pis_with_papers": 211,
+      "student_percent": 37.387387387387385,
+      "paper_percent": 95.04504504504504,
+      "student_rows": 701,
+      "pis_student_count_agrees": true,
+      "stored_pis_with_students": 83,
+      "report_pis_with_members": 83,
+      "built_at": "2026-12-04T18:39:52.387985Z",
+      "stage3_done": 222,
+      "stage3_total": 222,
+      "stage3_open_pi_names": [],
+      "copies": {
+        "school": "nyu",
+        "lab_papers": 7161,
+        "local": 3600,
+        "not_in_catalog": 1812,
+        "access_cause:None": 493,
+        "needs_access_review": 493,
+        "identity_unconfirmed": 47,
+        "queued": 1207,
+        "copy_quality_unconfirmed": 2,
+        "local_share": 0.503,
+        "counted_at": "2026-12-04T18:50:58Z"
+      },
+      "published": true,
+      "unique_papers": 7161,
+      "pi_paper_rows": 7792,
+      "formal_release_included": false,
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 23,
+          "snapshot_works": 326415
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 4,
+          "reviewed_gap_years": 0,
+          "roster_coverage": {
+            "CDS": {
+              "partial_or_uncovered": [
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2025: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2026: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            },
+            "CSE": {
+              "partial_or_uncovered": [
+                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: listing format nyu_tandon_cards parses 0 person entries (< 5); unusable: listing format nyu_tandon_courtesy parses 0 person entries (< 5)"
+              ],
+              "has_roster_source": true
+            },
+            "ECE": {
+              "partial_or_uncovered": [
+                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2018: unusable: listing format nyu_tandon_cards parses 0 person entries (< 5); unusable: listing format nyu_tandon_courtesy parses 0 person entries (< 5)"
+              ],
+              "has_roster_source": true
+            },
+            "CS": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 10
+        },
+        "2": {
+          "stage": 2,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "candidates": 391,
+          "accepted": 47,
+          "excluded_unresolved": 339,
+          "excluded_scope": 1,
+          "research_or_other_rank": 3,
+          "census_alias": 1,
+          "excluded_unresolved_by_reason": {
+            "no_source_covers_window": 321,
+            "identity_unresolved": 4,
+            "computing_scope_unresolved": 7,
+            "identity_collision": 7
+          },
+          "audit_sample": 50,
+          "audit_failed": 1,
+          "audit_seed": "cd387fe107b3",
+          "unresolved_roster_source_groups": 0,
+          "unresolved_roster_source_observations": 0
+        },
+        "3": {
+          "stage": 3,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "pis": 222,
+          "homes": 222,
+          "audit_homes_rows": 222,
+          "audit_homes_sample": 50,
+          "audit_homes_failed": 0,
+          "audit_homes_seed": "9a0bae349d8f",
+          "audit_websites_rows": 222,
+          "audit_websites_sample": 50,
+          "audit_websites_failed": 0,
+          "audit_websites_seed": "2d3574c4718e"
+        },
+        "4": {
+          "stage": 4,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "contiguous_listings": 196,
+          "period": 15,
+          "gap_reviewed_unproven": 11
+        },
+        "5": {
+          "stage": 5,
+          "gate": "fail",
+          "open": 16,
+          "items": [
+            "Kok-Ming Leung: no DBLP id, ORCID or reviewed OpenAlex id",
+            "Peter Voltz: no DBLP id, ORCID or reviewed OpenAlex id",
+            "Michelle Lee: no DBLP id, ORCID or reviewed OpenAlex id",
+            "Aziza Almanakly: no DBLP id, ORCID or reviewed OpenAlex id",
+            "Evan Johnson: no DBLP id, ORCID or reviewed OpenAlex id",
+            "Benjamin Goldberg: anchors yield 0 papers (DBLP)",
+            "Allan Gottlieb: anchors yield 0 papers (DBLP)",
+            "Alan Siegel: anchors yield 0 papers (DBLP)",
+            "Lloyd N. Trefethen: anchors yield 0 papers (DBLP)",
+            "Kok-Ming Leung: anchors yield 0 papers (no anchor)",
+            "Shan Muthukrishnan: anchors yield 0 papers (DBLP)",
+            "Peter Voltz: anchors yield 0 papers (no anchor)",
+            "Michelle Lee: anchors yield 0 papers (no anchor)",
+            "Aziza Almanakly: anchors yield 0 papers (no anchor)",
+            "Thibault Dardinier: anchors yield 0 papers (DBLP+ORCID)",
+            "Evan Johnson: anchors yield 0 papers (no anchor)"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "Kok-Ming Leung: no DBLP id, ORCID or reviewed OpenAlex id",
+            "Peter Voltz: no DBLP id, ORCID or reviewed OpenAlex id",
+            "Michelle Lee: no DBLP id, ORCID or reviewed OpenAlex id",
+            "Aziza Almanakly: no DBLP id, ORCID or reviewed OpenAlex id",
+            "Evan Johnson: no DBLP id, ORCID or reviewed OpenAlex id",
+            "Benjamin Goldberg: anchors yield 0 papers (DBLP)",
+            "Allan Gottlieb: anchors yield 0 papers (DBLP)",
+            "Alan Siegel: anchors yield 0 papers (DBLP)",
+            "Lloyd N. Trefethen: anchors yield 0 papers (DBLP)",
+            "Kok-Ming Leung: anchors yield 0 papers (no anchor)",
+            "Shan Muthukrishnan: anchors yield 0 papers (DBLP)",
+            "Peter Voltz: anchors yield 0 papers (no anchor)",
+            "Michelle Lee: anchors yield 0 papers (no anchor)",
+            "Aziza Almanakly: anchors yield 0 papers (no anchor)",
+            "Thibault Dardinier: anchors yield 0 papers (DBLP+ORCID)",
+            "Evan Johnson: anchors yield 0 papers (no anchor)"
+          ],
+          "dblp+orcid": 76,
+          "openalex": 51,
+          "dblp+orcid+openalex": 5,
+          "dblp": 77,
+          "dblp+openalex": 8,
+          "anchors_yield_checked": true,
+          "pi_cov_lab_papers_gap": 24,
+          "pi_cov_students_gap": 160,
+          "pi_cov_links_gap": 164,
+          "audit_identity_rows": 0
+        },
+        "6": {
+          "stage": 6,
+          "gate": "fail",
+          "open": 6,
+          "items": [
+            "students: 111 unexplained of 222",
+            "one_person: 1 unexplained of 1",
+            "recall Z: 139 of 222 PIs (62.6%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw nyu; read 30 sampled member-list pages; student_recall.py check nyu)",
+            "PI coverage students: 160 of 222 PIs (72%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 83, no_website 54, thin_students 18. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nyu: 222 PIs; gap lab_papers 24, students 160, links 164 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report nyu",
+            "students audit stale: 701 rows added/changed and 0 removed since the draw (Amy Hurst | Alexander Parent...); redraw and re-review"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "students: 111 unexplained of 222",
+            "one_person: 1 unexplained of 1",
+            "recall Z: 139 of 222 PIs (62.6%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw nyu; read 30 sampled member-list pages; student_recall.py check nyu)",
+            "PI coverage students: 160 of 222 PIs (72%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 83, no_website 54, thin_students 18. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nyu: 222 PIs; gap lab_papers 24, students 160, links 164 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report nyu",
+            "students audit stale: 701 rows added/changed and 0 removed since the draw (Amy Hurst | Alexander Parent...); redraw and re-review"
+          ],
+          "students": 83,
+          "one_person": 0,
+          "recall_pis_with_current_phd": 65,
+          "recall_zero_recorded_unreasoned": 139,
+          "recall_r1": null,
+          "recall_u": null,
+          "recall_r2": null,
+          "pi_cov_lab_papers_gap": 24,
+          "pi_cov_students_gap": 160,
+          "pi_cov_links_gap": 164,
+          "audit_students_rows": 724,
+          "audit_students_sample": 42,
+          "audit_students_failed": 0,
+          "audit_students_seed": "easywins-wave2-nyu-students-20261127"
+        },
+        "7": {
+          "stage": 7,
+          "gate": "fail",
+          "open": 3,
+          "items": [
+            "lab-page papers acceptance: not accepted (no decision)",
+            "papers: 7 unexplained of 222",
+            "links: 151 unexplained of 724"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "lab-page papers acceptance: not accepted (no decision)",
+            "papers: 7 unexplained of 222",
+            "links: 151 unexplained of 724"
+          ],
+          "papers": 211,
+          "links": 378
+        },
+        "8": {
+          "stage": 8,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "lab_papers": 5693,
+          "local": 3602,
+          "local_share": 0.633,
+          "copy_target": 0.85,
+          "copy_target_met": false
+        },
+        "9": {
+          "stage": 9,
+          "gate": "fail",
+          "open": 7,
+          "items": [
+            "accuracy: accuracy/summary-nyu.json missing (accuracy/sample.py --school nyu, then the verdicts and summarize.py)",
+            "stale: stage-2-gate.json is older than cs-related-review.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 2 --record` re-evaluates and records it)",
+            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 3 --record` re-evaluates and records it)",
+            "stale: stage-4-gate.json is older than faculty-periods.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 4 --record` re-evaluates and records it)",
+            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 5 --record` re-evaluates and records it)",
+            "stale: stage-6-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 6 --record` re-evaluates and records it)",
+            "stale: stage-7-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 7 --record` re-evaluates and records it)"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "accuracy: accuracy/summary-nyu.json missing (accuracy/sample.py --school nyu, then the verdicts and summarize.py)",
+            "stale: stage-2-gate.json is older than cs-related-review.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 2 --record` re-evaluates and records it)",
+            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 3 --record` re-evaluates and records it)",
+            "stale: stage-4-gate.json is older than faculty-periods.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 4 --record` re-evaluates and records it)",
+            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 5 --record` re-evaluates and records it)",
+            "stale: stage-6-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 6 --record` re-evaluates and records it)",
+            "stale: stage-7-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 7 --record` re-evaluates and records it)"
+          ]
+        }
+      },
+      "sources": {
+        "pis.json": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/pis.json",
+        "students.json": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/students.json",
+        "report.json": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/report.json",
+        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/home-departments.json",
+        "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/lab-websites.json",
+        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/lab_papers.jsonl.gz",
+        "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/census-faculty.json",
+        "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/gap-year-evidence.json",
+        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/worktrees/nus-nyu-students-1204/hierarchy/reviewed/census-overrides.json",
+        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/census-overrides-school.json",
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/nus-nyu-students-1204/progress-measure/copy-counts/nyu/copies.json"
+      },
+      "source_signatures": {
+        "pis.json": [
+          1796409590516677000,
+          1153209
+        ],
+        "students.json": [
+          1796409590554242000,
+          536218
+        ],
+        "report.json": [
+          1796409595841446000,
+          199416
+        ],
+        "home-departments-school.json": [
+          1796066785286465000,
+          332695
+        ],
+        "lab-websites.json": [
+          1796065805441110000,
+          1047618
+        ],
+        "lab_papers.jsonl.gz": [
+          1796066784967725000,
+          2730922
+        ],
+        "census-faculty.json": [
+          1796066785197683000,
+          1870398
+        ],
+        "gap-year-evidence.json": [
+          1796274670810345000,
+          17757
+        ],
+        "shared_census_overrides": [
+          1796403510867122000,
+          1514140
+        ],
+        "school_census_overrides": [
+          1796274670798891000,
+          58833
+        ],
+        "copies.json": [
+          1796410258559240000,
+          1324207
+        ]
+      },
+      "inputs_changed_during_read": [],
+      "measured_at_utc": "2026-12-04T18:51:04.837516+00:00",
+      "seconds": 36.83,
+      "measurement_code_commit": "d486f48435c93bafb3a741acac2a49b27987a118",
+      "gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
+      "gates_measured_at_utc": "2026-12-03T16:58:37.163196+00:00",
+      "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
+      "live_evidence_guard": {
+        "before": {
+          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/census-faculty.json": {
+            "bytes": 1870398,
+            "sha256": "18abe3c068a0b243fac440481bb1140f9a308b9898c280bf0c16a32bfd301981"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/census-faculty-hierarchy.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/collection.json.gz": {
+            "bytes": 7620,
+            "sha256": "eb9a9a1ac7212a61bd5aa5e68e3a6eaea97b4ac64d15ff2930518379ce67dcde"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/listings/derived/listings.json": {
+            "bytes": 912410,
+            "sha256": "ce2c92a1bae49cb5b71c5d9066d4012c7d036836194c0c106093ac7920b2a38f"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/listings/derived/coverage.json": {
+            "bytes": 19430,
+            "sha256": "0b647fcb9a05fadca7100d00c890e682a9f0348ff492c6538bf762d6efe49949"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/work/dblp-recovered.jsonl.gz": {
+            "bytes": 189186,
+            "sha256": "2da1e25ea6048afbf65a108002ed4f635591caa6a668953a197c00cb96ab9d84"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/work/labpage-recovered.jsonl.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/work/labpage-pubs.jsonl.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/hosts.json": {
+            "bytes": 10796,
+            "sha256": "16c3a5c42ef3cfcc788fb665817e9384b567c950aad752138504a375e3e9f812"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/openalex-sweep.sqlite": {
+            "bytes": 380715008,
+            "modified_ns": 1795556662150605000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/openalex-sweep.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/openalex-sweep.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/pi-works.sqlite": {
+            "bytes": 4538368,
+            "modified_ns": 1795614159880408000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/pi-works.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/pi-works.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/dblp_pubs.json.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/relation-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/relation-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/relation-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/pubs-pages.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/pubs-pages.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/pubs-pages.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/gap-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/gap-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/gap-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/few-students-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/few-students-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/few-students-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/thesis-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/thesis-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/thesis-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/cs-related-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/cs-related-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/cs-related-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-audit-captures.sqlite": {
+            "bytes": 14675968,
+            "modified_ns": 1796066783915569000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-audit-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-audit-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/school-captures.sqlite": {
+            "bytes": 92487680,
+            "modified_ns": 1796272453994752000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/school-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/school-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/listings/raw/captures.sqlite": {
+            "bytes": 4177920,
+            "modified_ns": 1795614658838967000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/listings/raw/captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/listings/raw/captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/bulletin-listing-sources.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/live-listing-sources.json": {
+            "bytes": 1749,
+            "sha256": "512c82b4ebbb0fd12ab2e3e571693b9c6c194bce2748b2711c095e40a6015fe3"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/release-corrections.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/gap-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/few-students-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/undated-capture-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/surname-adviser-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/thesis-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/roster-evidence.json": {
+            "bytes": 54577,
+            "sha256": "196fdfb4de8debdce8cca884ff1b09faf65901c3e0228a4f5056ba078876c3e3"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/group-source-evidence.json": {
+            "bytes": 10093,
+            "sha256": "c9164d482638fd06c64dac94173531f6157d534dbfdf2cb863c9dd9f45ffcbbe"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/defense-adviser-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/thesis-committee-chair-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/department-directory-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/thesis-held-years-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/labpage-evidence.json": {
+            "bytes": 8072,
+            "sha256": "b1ecde8281112b0d3d9fcb8be07ab0f3aa0fb55360506379d4dea6688bfb0c52"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/extra-lab-pages.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/student-decisions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/cv-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/wikidata-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/lab-coverage-reasons.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/publisher-publications.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/recovery-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/labpage-additions.json": {
+            "bytes": 411447,
+            "sha256": "988290042176dfe6cd06733479ed2a0eda15ed4a5aec2d45b9f573a81a6f8ace"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/labpage-acceptance.json": {
+            "bytes": 557,
+            "sha256": "da2f61bb5d4614ffaff7c7ee8cefcb3c60db0b4b5ad6ed720d079e95382f32fc"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/lab-websites.json": {
+            "bytes": 1047618,
+            "sha256": "681df7d2f26caa4ad26a1e5749f5bfb5a7ed4cf25c192be9068e7dfc7bad5761"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/host-alias-rule.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/person-websites.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/profile-links.json": {
+            "bytes": 169208,
+            "sha256": "2701945f7fe6b28c06dee43e109832e0aad155d53ad62f36e85751598b96ca90"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/person-website-review.json": {
+            "bytes": 93156,
+            "sha256": "1a727391e84a6608ebcef52a3b76f39fbde9bfcb5c1e9beace25bd03cfbe0418"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/lab-websites-sweep.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/relation-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/pi-publication-lists.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/cs-related-review.json": {
+            "bytes": 879058,
+            "sha256": "224c21360acc95bd8ba0cbedc2df3e9b488211ee5c21e4469b843832098a1adb"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/excluded-unresolved-audit.json": {
+            "bytes": 57273,
+            "sha256": "0a70ccb5cb48f9a92f702b899b0bb0628c56485b33604cdf9cdf3aff40e0e0d6"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/audit-homes.json": {
+            "bytes": 268376,
+            "sha256": "ee04d66b96b219ea4bc63d4b849d5766380a4415bf857ed6eb9c468ee26d221d"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/audit-websites.json": {
+            "bytes": 43603,
+            "sha256": "f4de96f29dc85eaf3c22df7a20f4fd81505c789687e4c41bddc80269f6e727f9"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/audit-identity.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/audit-students.json": {
+            "bytes": 44559,
+            "sha256": "cc024a461f0c8fb63fa1987887891f6387a7825b716fc529b92ccb52d019cfbc"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/missing-pi-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/openalex-identity-review.json": {
+            "bytes": 49183,
+            "sha256": "2ef2160874d8a27b4dd247b5e724b055d856fd5c5ca3a806cb6c3c5b1c8a70cd"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/census-overrides-school.json": {
+            "bytes": 58833,
+            "sha256": "1c361718b9959e8b439a28909124e53e0fc64c8762bf26d4dcc6bdf932bb58b3"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/identity-bindings-school.json": {
+            "bytes": 56113,
+            "sha256": "4653cef38bed6db258b4935c36224c7a1733a9da8666b3ab0ba553b730ad6ba5"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/post-snapshot-works.json": {
+            "bytes": 77030,
+            "sha256": "c32af91786e929ccd5b0ecf76ce4505587123625862f3fff669b56951ce1f5e6"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/person-urls.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/census-additions.json": {
+            "bytes": 198682,
+            "sha256": "8ab8b373283fda9cffeea3f7fd4dda3ff050f423f97fe9fc16cbf3807c85cc8d"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/paper-claim-review.json": {
+            "bytes": 2067,
+            "sha256": "65fb82334a0642b8038ce16c44ad1f1971c6480ac51ce456b0e7f204fb687369"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/publication-date-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/publication-page-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/student-link-exclusions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/paper-title-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/paper-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/member-paper-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/student-authorship-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/cs-related-hand.json": {
+            "bytes": 68146,
+            "sha256": "23184c04405cf7305bee2736b8cfd235493af202af61239f2b29edbcaeb61b82"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/cs-related-source-exclusions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/census-name-aliases.json": {
+            "bytes": 3199,
+            "sha256": "b1c1f96304d90b6a60edeaeff562d7225ab2620c5ac6b4d420df676a872d09b1"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/profile-romanization.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/faculty-periods.json": {
+            "bytes": 4721,
+            "sha256": "9678112c0fdc07bd142690f81e8a39f129c5881556e60fe92952cfa43ec51331"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json": {
+            "bytes": 1514140,
+            "sha256": "4007be4d9d7ab624048b309e504a3b713e976f040f3e749b1cd6f9a24f0b7289"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json": {
+            "bytes": 229388,
+            "sha256": "e89337603303a16a40e466164b1c7876be72436505ce5c869bc4d21eb44aa5f2"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json": {
+            "bytes": 187283,
+            "sha256": "443355771b0d028fe6046f1b0e126ada1d8f9157afa69f668bc468a31887ed7c"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json": {
+            "bytes": 24827,
+            "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json": {
+            "bytes": 1465564,
+            "sha256": "42d5c1e12d8bd3559b3425e3fa70e638a8c6e38f25e19c8b904f2ab9ec81f9c9"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json": {
+            "bytes": 59420,
+            "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json": {
+            "bytes": 39227,
+            "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json": {
+            "bytes": 84479,
+            "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames": {
+            "kind": "directory",
+            "modified_ns": 1794018234172490000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/dblp-dump-persons-school.json.gz": {
+            "bytes": 2822785,
+            "modified_ns": 1796066786263095000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/dblp-dump-pages-school.json.gz": {
+            "bytes": 308609,
+            "modified_ns": 1796066786341422000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/pi-basis-evidence.json": {
+            "bytes": 2539,
+            "sha256": "c2df564c8c8b3c3e075b16164b0488d69d51de8a7cdd110cecc1c818eee76cd2"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/defense-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/directory-evidence.json": {
+            "bytes": 2,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/gap-year-evidence.json": {
+            "bytes": 17757,
+            "sha256": "f8369083c4f47c417464f4944397ed07716da998dd1a2aca5f3dfefdb420a027"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/profile-year-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/home-department-decisions.json": {
+            "bytes": 232583,
+            "sha256": "9b1a919ce8d78001513d34afbf47172d0ecebf4552b7703f1c0991769533196e"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/labpage-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-audit-discovery.jsonl": {
+            "bytes": 1002361,
+            "sha256": "5671ac5a29fa4c47fe5b6d0e74c7072f665269dabc529fe8df86f2e2dffd05bc"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-audit-discovery.done.json": {
+            "bytes": 163,
+            "sha256": "2c0f49878d1e7d49f1fd1d0d1057f42edcbc567e4b02f3b2841ed1080c47aa51"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-audit-history.jsonl": {
+            "bytes": 66528,
+            "sha256": "602daaa27eecab23ddf93a911911035e11517b9d5719209ae295c093b782f3ac"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/labpage-handcheck.json": {
+            "bytes": 1107,
+            "sha256": "dfb3420d1e2c8e513cc908181fb7eadcde8eb660adc448871343a43def05eb17"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/gate-exceptions.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json": {
+            "bytes": 2883,
+            "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/tobagi-review.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json": {
+            "bytes": 10833,
+            "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/listings-input.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl": {
+            "bytes": 1139286,
+            "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/few-students-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/gap-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/cs-related-home-departments.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/departures-20261031.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/catalog-listing-sources.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/historical-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/faculty-directory-identity-matches.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/home-department-rules.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/missed-labs-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/listings/raw/catalog-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/listings/raw/catalog-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/listings/raw/catalog-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/home-departments.json": {
+            "bytes": 332695,
+            "sha256": "bca1b3ceff2412727c16e318b335271b6861e5a7499a7cfb165e2e91894f5e3a"
+          },
+          "/dev/shm/atlas-code-od2961-32714058/schools/nyu.toml": {
+            "bytes": 29570,
+            "sha256": "52b99c3279830babf782c10756fcb7a5fd2ba10613f5a12c3cf8665f5eeee789"
+          },
+          "/n/fs/resemble/homogenizing-science/code/accuracy/summary-nyu.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2b/summary-nyu.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2c/summary-nyu.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2d/summary-nyu.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/pis.json": {
+            "bytes": 1014834,
+            "sha256": "e7da3912d5ed7a81ad402d4237bd8bc3d8dce89c238f0b2c1f6609177850d8b2"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/students.json": {
+            "bytes": 137505,
+            "sha256": "46673512da4edac5a10ee5cfb17068c69cf0892cd3568b360fe4fbf565d4e831"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/lab_papers.jsonl.gz": {
+            "bytes": 2730922,
+            "sha256": "c4aae3dbb39dfb544222e44b0f2296764383bccf3d8807b91176efd5260258d0"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/student_papers.jsonl.gz": {
+            "bytes": 19560,
+            "sha256": "493a926a35346009c51e4d08fdae6c8c59f1842989b0c8e6b95fa537528784e8"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/report.json": {
+            "bytes": 175572,
+            "sha256": "99c7771cbe2016ab742265c187408483727646ab5d6df3012412c136ab817365"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/copies.json": {
+            "bytes": 2213924,
+            "sha256": "97faf89196bfc45c4204e3d793f94a5e17941de4e58cda270c603d6fbdf3abc7"
+          }
+        },
+        "after_equal": true,
+        "changed": [],
+        "captured_readonly_databases": {}
+      },
+      "score_components": {
+        "students": 0.37387387387387383,
+        "papers": 0.9504504504504504,
+        "homes_websites": 1.0,
+        "gates": 0.6,
+        "copies": 0.5027230833682447
+      },
+      "completion_score": 67.25245605890767,
+      "unmeasured_components": [],
+      "score_provisional": false,
+      "completion_score_max": 67.25245605890767,
+      "rank": 27,
+      "paper_code": {
+        "school": "nyu",
+        "stage": 11,
+        "measured_at": "2026-12-04T18:57:24+00:00",
+        "gate": "fail",
+        "source": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/lab_papers.jsonl.gz",
+          "available": true,
+          "mtime_ns": 1796066784967725000,
+          "bytes": 2730922,
+          "inventory_sha256": "24f931f64fd56b1cc5fdaaf8f6151b3e1d568f9b68409642a655503fc6bd7e44"
+        },
+        "review_signature": null,
+        "summary": {
+          "papers": 7161,
+          "searched": 0,
+          "found": 0,
+          "not_found": 0,
+          "not_applicable": 0,
+          "blocked": 0,
+          "pending": 7161,
+          "candidates": 0,
+          "open": 7161,
+          "search_share": 0.0,
+          "code_share": 0.0
+        }
+      }
+    },
+    {
       "school": "sjtu",
       "label": "SJTU",
       "pis": 461,
@@ -18617,7 +20023,7 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 61.019257670657325,
-      "rank": 26,
+      "rank": 28,
       "paper_code": {
         "school": "sjtu",
         "stage": 11,
@@ -18641,1448 +20047,6 @@
           "pending": 10588,
           "candidates": 0,
           "open": 10588,
-          "search_share": 0.0,
-          "code_share": 0.0
-        }
-      }
-    },
-    {
-      "school": "nus",
-      "label": "NUS",
-      "pis": 148,
-      "pis_with_students": 11,
-      "pis_with_papers": 135,
-      "student_percent": 7.4324324324324325,
-      "paper_percent": 91.21621621621621,
-      "student_rows": 76,
-      "pis_student_count_agrees": true,
-      "stored_pis_with_students": 11,
-      "report_pis_with_members": 11,
-      "built_at": "2026-12-02T15:16:40.465066Z",
-      "stage3_done": 148,
-      "stage3_total": 148,
-      "stage3_open_pi_names": [],
-      "copies": {
-        "school": "nus",
-        "lab_papers": 6058,
-        "local": 4085,
-        "access_cause:None": 775,
-        "needs_access_review": 775,
-        "queued": 1166,
-        "identity_unconfirmed": 30,
-        "not_in_catalog": 2,
-        "local_share": 0.674,
-        "counted_at": "2026-12-03T16:58:35Z"
-      },
-      "published": true,
-      "unique_papers": 6058,
-      "pi_paper_rows": 6735,
-      "formal_release_included": false,
-      "gates": {
-        "0": {
-          "stage": 0,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "hosts": 3,
-          "snapshot_works": 311554
-        },
-        "1": {
-          "stage": 1,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "departments": 1,
-          "reviewed_gap_years": 0,
-          "roster_coverage": {
-            "CS": {
-              "partial_or_uncovered": [],
-              "has_roster_source": true
-            }
-          },
-          "roster_years_open": 0
-        },
-        "2": {
-          "stage": 2,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "candidates": 959,
-          "excluded_unresolved": 894,
-          "not_faculty_listed": 10,
-          "accepted": 18,
-          "census_alias": 33,
-          "research_or_other_rank": 4,
-          "excluded_unresolved_by_reason": {
-            "no_source_covers_window": 838,
-            "identity_collision": 56
-          },
-          "audit_sample": 50,
-          "audit_failed": 2,
-          "audit_seed": "nus-excl-s3-20261202"
-        },
-        "3": {
-          "stage": 3,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "pis": 148,
-          "homes": 158,
-          "audit_homes_rows": 158,
-          "audit_homes_sample": 50,
-          "audit_homes_failed": 0,
-          "audit_homes_seed": "nus-homes-s3-r2-20261202",
-          "audit_websites_rows": 148,
-          "audit_websites_sample": 50,
-          "audit_websites_failed": 1,
-          "audit_websites_seed": "nus-websites-s3-r3-20261202"
-        },
-        "4": {
-          "stage": 4,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "contiguous_listings": 144,
-          "period": 4
-        },
-        "5": {
-          "stage": 5,
-          "gate": "fail",
-          "open": 11,
-          "items": [
-            "Bharadwaj Veeravalli: anchors yield 0 papers (DBLP)",
-            "Biplab Sikdar: anchors yield 0 papers (DBLP)",
-            "Chen-Khong Tham: anchors yield 0 papers (DBLP)",
-            "Danny Chiang Choon Poo: anchors yield 0 papers (DBLP+OpenAlex)",
-            "Gurusamy Mohan: anchors yield 0 papers (DBLP)",
-            "Khim Yong Goh: anchors yield 0 papers (DBLP+OpenAlex)",
-            "Loong Fah Cheong: anchors yield 0 papers (DBLP)",
-            "Xudong Chen: anchors yield 0 papers (DBLP)",
-            "Chuan-Hoo Tan: anchors yield 0 papers (DBLP+OpenAlex)",
-            "Renwen Zhang: anchors yield 0 papers (OpenAlex)",
-            "Zhenning Cai: anchors yield 0 papers (OpenAlex)"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "Bharadwaj Veeravalli: anchors yield 0 papers (DBLP)",
-            "Biplab Sikdar: anchors yield 0 papers (DBLP)",
-            "Chen-Khong Tham: anchors yield 0 papers (DBLP)",
-            "Danny Chiang Choon Poo: anchors yield 0 papers (DBLP+OpenAlex)",
-            "Gurusamy Mohan: anchors yield 0 papers (DBLP)",
-            "Khim Yong Goh: anchors yield 0 papers (DBLP+OpenAlex)",
-            "Loong Fah Cheong: anchors yield 0 papers (DBLP)",
-            "Xudong Chen: anchors yield 0 papers (DBLP)",
-            "Chuan-Hoo Tan: anchors yield 0 papers (DBLP+OpenAlex)",
-            "Renwen Zhang: anchors yield 0 papers (OpenAlex)",
-            "Zhenning Cai: anchors yield 0 papers (OpenAlex)"
-          ],
-          "dblp": 34,
-          "dblp+orcid": 62,
-          "openalex": 18,
-          "dblp+openalex": 25,
-          "dblp+orcid+openalex": 8,
-          "reviewed_no_identity": 1,
-          "anchors_yield_checked": true,
-          "pi_cov_lab_papers_gap": 32,
-          "pi_cov_students_gap": 140,
-          "pi_cov_links_gap": 139,
-          "audit_identity_rows": 2,
-          "audit_identity_sample": 2,
-          "audit_identity_failed": 0,
-          "audit_identity_seed": "25012fc0d884"
-        },
-        "6": {
-          "stage": 6,
-          "gate": "fail",
-          "open": 7,
-          "items": [
-            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "students: 109 unexplained of 148",
-            "one_person: 1 unexplained of 1",
-            "recall Z: 137 of 148 PIs (92.6%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
-            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw nus; read 30 sampled member-list pages; student_recall.py check nus)",
-            "PI coverage students: 140 of 148 PIs (95%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 99, no_website 32, website_host_off_limits 5. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nus: 148 PIs; gap lab_papers 32, students 140, links 139 (reason lab_papers 2, students 0, links 0). Ledger: pi_coverage.py report nus",
-            "PI coverage links: 139 of 148 PIs (94%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 137, students_without_paper_links 2. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nus: 148 PIs; gap lab_papers 32, students 140, links 139 (reason lab_papers 2, students 0, links 0). Ledger: pi_coverage.py report nus"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "students: 109 unexplained of 148",
-            "one_person: 1 unexplained of 1",
-            "recall Z: 137 of 148 PIs (92.6%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
-            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw nus; read 30 sampled member-list pages; student_recall.py check nus)",
-            "PI coverage students: 140 of 148 PIs (95%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 99, no_website 32, website_host_off_limits 5. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nus: 148 PIs; gap lab_papers 32, students 140, links 139 (reason lab_papers 2, students 0, links 0). Ledger: pi_coverage.py report nus",
-            "PI coverage links: 139 of 148 PIs (94%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 137, students_without_paper_links 2. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nus: 148 PIs; gap lab_papers 32, students 140, links 139 (reason lab_papers 2, students 0, links 0). Ledger: pi_coverage.py report nus"
-          ],
-          "students": 11,
-          "one_person": 0,
-          "recall_pis_with_current_phd": 2,
-          "recall_zero_recorded_unreasoned": 137,
-          "recall_r1": null,
-          "recall_u": null,
-          "recall_r2": null,
-          "pi_cov_lab_papers_gap": 32,
-          "pi_cov_students_gap": 140,
-          "pi_cov_links_gap": 139,
-          "audit_students_rows": 76,
-          "audit_students_sample": 50,
-          "audit_students_failed": 0,
-          "audit_students_seed": "easywins-wave2-nus-students-20261127"
-        },
-        "7": {
-          "stage": 7,
-          "gate": "fail",
-          "open": 3,
-          "items": [
-            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "papers: 11 unexplained of 148",
-            "links: 21 unexplained of 76"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "papers: 11 unexplained of 148",
-            "links: 21 unexplained of 76"
-          ],
-          "papers": 135,
-          "links": 43
-        },
-        "8": {
-          "stage": 8,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "lab_papers": 6069,
-          "local": 4087,
-          "local_share": 0.673,
-          "copy_target": 0.85,
-          "copy_target_met": false
-        },
-        "9": {
-          "stage": 9,
-          "gate": "fail",
-          "open": 4,
-          "items": [
-            "accuracy: accuracy/summary-nus.json missing (accuracy/sample.py --school nus, then the verdicts and summarize.py)",
-            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate nus 3 --record` re-evaluates and records it)",
-            "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate nus 4 --record` re-evaluates and records it)",
-            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate nus 5 --record` re-evaluates and records it)"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "accuracy: accuracy/summary-nus.json missing (accuracy/sample.py --school nus, then the verdicts and summarize.py)",
-            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate nus 3 --record` re-evaluates and records it)",
-            "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate nus 4 --record` re-evaluates and records it)",
-            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate nus 5 --record` re-evaluates and records it)"
-          ]
-        }
-      },
-      "sources": {
-        "pis.json": "/n/fs/resemble/homogenizing-science/schools/nus/derived/pis.json",
-        "students.json": "/n/fs/resemble/homogenizing-science/schools/nus/derived/students.json",
-        "report.json": "/n/fs/resemble/homogenizing-science/schools/nus/derived/report.json",
-        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/nus/derived/home-departments.json",
-        "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/lab-websites.json",
-        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/nus/derived/lab_papers.jsonl.gz",
-        "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/nus/derived/census-faculty.json",
-        "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/gap-year-evidence.json",
-        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
-        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/integrate-claude-1203/shards/nus/copy-counts/nus/copies.json"
-      },
-      "source_signatures": {
-        "pis.json": [
-          1796224600003837000,
-          666016
-        ],
-        "students.json": [
-          1796224600015988000,
-          72459
-        ],
-        "report.json": [
-          1796224635838225000,
-          152236
-        ],
-        "home-departments-school.json": [
-          1796224440281366000,
-          80456
-        ],
-        "lab-websites.json": [
-          1796228321056036000,
-          641350
-        ],
-        "lab_papers.jsonl.gz": [
-          1796224600455060000,
-          1020844
-        ],
-        "census-faculty.json": [
-          1796224358280351000,
-          1513351
-        ],
-        "gap-year-evidence.json": null,
-        "shared_census_overrides": [
-          1796229885832167000,
-          1514140
-        ],
-        "school_census_overrides": [
-          1796224439525462000,
-          91991
-        ],
-        "copies.json": [
-          1796317115471893000,
-          1149035
-        ]
-      },
-      "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-03T16:58:38.813675+00:00",
-      "seconds": 56.51,
-      "measurement_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
-      "gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
-      "gates_measured_at_utc": "2026-12-03T16:58:38.813675+00:00",
-      "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
-      "live_evidence_guard": {
-        "before": {
-          "/n/fs/resemble/homogenizing-science/schools/nus/derived/census-faculty.json": {
-            "bytes": 1513351,
-            "sha256": "84be164ec4d7644f2a6cf25fa8fbca548d42f8af54c881b3698700534ba496be"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/derived/census-faculty-hierarchy.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/derived/collection.json.gz": {
-            "bytes": 7977,
-            "sha256": "8110f6b24c7bedaaacbf9f7d227b7fd5307d44a04935dc8de37c66ed3a3e1d46"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/listings/derived/listings.json": {
-            "bytes": 759565,
-            "sha256": "2ab14d7cab769997730af7c68787676da9ad000773670440f187cd91fb95ecd3"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/listings/derived/coverage.json": {
-            "bytes": 978,
-            "sha256": "377ca6774b358be6a57c755908c0950633585a371eab654202363deb75f7e15b"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/work/dblp-recovered.jsonl.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/work/labpage-recovered.jsonl.gz": {
-            "bytes": 3465,
-            "sha256": "53b079dabf7948cdede83840ab66c28350ce6b0be54e40d840fa7971ec0bc2c3"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/work/labpage-pubs.jsonl.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/derived/hosts.json": {
-            "bytes": 1483,
-            "sha256": "28aa415c191c9550d73a90b0fe3f846b7a6b4a92a152216c3fa852c2e4f2a771"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/openalex-sweep.sqlite": {
-            "bytes": 172998656,
-            "modified_ns": 1794965351769101000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/openalex-sweep.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/openalex-sweep.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/pi-works.sqlite": {
-            "bytes": 548864,
-            "modified_ns": 1795244356933104000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/pi-works.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/pi-works.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/dblp_pubs.json.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/relation-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/relation-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/relation-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/pubs-pages.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/pubs-pages.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/pubs-pages.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/gap-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/gap-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/gap-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/few-students-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/few-students-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/few-students-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/thesis-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/thesis-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/thesis-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/cs-related-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/cs-related-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/cs-related-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-audit-captures.sqlite": {
-            "bytes": 10567680,
-            "modified_ns": 1796199423259022000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-audit-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-audit-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/school-captures.sqlite": {
-            "bytes": 2707456,
-            "modified_ns": 1796223238193627000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/school-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/school-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/listings/raw/captures.sqlite": {
-            "bytes": 1757184,
-            "modified_ns": 1794437087104253000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/listings/raw/captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/listings/raw/captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/bulletin-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/live-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/release-corrections.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/gap-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/few-students-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/undated-capture-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/surname-adviser-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/thesis-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/roster-evidence.json": {
-            "bytes": 115397,
-            "sha256": "795de771496748ab6e35760f96b8fdfb48a757e8b1b68c2a09ad700148fedf1b"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/group-source-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/defense-adviser-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/thesis-committee-chair-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/department-directory-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/thesis-held-years-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/labpage-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/extra-lab-pages.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/student-decisions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/cv-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/wikidata-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/lab-coverage-reasons.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/publisher-publications.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/recovery-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/labpage-additions.json": {
-            "bytes": 158717,
-            "sha256": "57f500c87b59435c11c63dd26a2a8013be81adfda5564b5053b42ea2d6f659e2"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/labpage-acceptance.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/lab-websites.json": {
-            "bytes": 641350,
-            "sha256": "c78cdb915af19462479773d8ad1edd3653ac7f67687fab0e0f7d39982ee0e132"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/host-alias-rule.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/person-websites.json": {
-            "bytes": 498700,
-            "sha256": "4c1d66ca32446b77b1cbb4defd01edba53e04c991942b03a1e71c8463b5f0626"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/profile-links.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/person-website-review.json": {
-            "bytes": 45212,
-            "sha256": "d5a654a8b36ff55b669e8ea3d2f6c305ce9f83f6333fbf5e5af883d250e8e660"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/lab-websites-sweep.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/relation-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/pi-publication-lists.json": {
-            "bytes": 62028,
-            "sha256": "6893271c8b91f4e473983909b1326fa485f7914edf19e15e3af66a1f9c9769e2"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/cs-related-review.json": {
-            "bytes": 1386907,
-            "sha256": "191ddec6a84ec6fd0d410587870dc2679727fcc63ec63e89e1287a45fa6425ed"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/excluded-unresolved-audit.json": {
-            "bytes": 51963,
-            "sha256": "cee32b8eeb1d5ddf48d222cb988ccf37ba6aa9b3e1827294ee3274357708b58d"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/audit-homes.json": {
-            "bytes": 30389,
-            "sha256": "c0c15c5ebc62863815e3d3b12aecc2647bec8cf5cbedd3e541a0ee618ce49866"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/audit-websites.json": {
-            "bytes": 26437,
-            "sha256": "d0eb27cbc33e0627049c43785ec952ad42f991e65442b64d5fb7c9f3b77b5b4c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/audit-identity.json": {
-            "bytes": 2603,
-            "sha256": "5087dc2d8cc22305b28f70ba8fdf55ec1f88b2b5fbe8fc68418c5d6438134eca"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/audit-students.json": {
-            "bytes": 57666,
-            "sha256": "db6eb07cb4e1e95d0fa9037a79a1d652881fc8985fdb68833f3af8f4218c3fa7"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/missing-pi-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/openalex-identity-review.json": {
-            "bytes": 17747,
-            "sha256": "b4e8ce33ded319cc9ddd93cba2e9a5ca217db09a0846858989d4673a15933fd7"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/census-overrides-school.json": {
-            "bytes": 91991,
-            "sha256": "0e03b9cd259071f86173fe3a334c38f2fd85b466b5a943228c65a45554194328"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/identity-bindings-school.json": {
-            "bytes": 877092,
-            "sha256": "7eefc1e95c41b65e542d7fb9c0bf01de8991766aee2dee7fc24762c725709276"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/post-snapshot-works.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/person-urls.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/census-additions.json": {
-            "bytes": 21666,
-            "sha256": "2c714e21841ae38c51f7f62e00d916835af4e58dccbbbe4b5b88828725ea1891"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/paper-claim-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/publication-date-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/publication-page-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/student-link-exclusions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/paper-title-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/paper-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/member-paper-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/student-authorship-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/cs-related-hand.json": {
-            "bytes": 5330,
-            "sha256": "64a3ff109f265e13b20ca7a27f7b8decbd1e62102351ef4f299db3733fb2f8e1"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/cs-related-source-exclusions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/census-name-aliases.json": {
-            "bytes": 32033,
-            "sha256": "1a887c82fe07384ba9530a6caae7121d7dee56a6179e599e5bb93dfc7a437b3c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/profile-romanization.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/faculty-periods.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json": {
-            "bytes": 1514140,
-            "sha256": "4007be4d9d7ab624048b309e504a3b713e976f040f3e749b1cd6f9a24f0b7289"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json": {
-            "bytes": 229388,
-            "sha256": "e89337603303a16a40e466164b1c7876be72436505ce5c869bc4d21eb44aa5f2"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json": {
-            "bytes": 187283,
-            "sha256": "443355771b0d028fe6046f1b0e126ada1d8f9157afa69f668bc468a31887ed7c"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json": {
-            "bytes": 24827,
-            "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json": {
-            "bytes": 1465564,
-            "sha256": "42d5c1e12d8bd3559b3425e3fa70e638a8c6e38f25e19c8b904f2ab9ec81f9c9"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json": {
-            "bytes": 59420,
-            "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json": {
-            "bytes": 39227,
-            "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json": {
-            "bytes": 84479,
-            "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames": {
-            "kind": "directory",
-            "modified_ns": 1794018234172490000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/dblp-dump-persons-school.json.gz": {
-            "bytes": 3019113,
-            "modified_ns": 1795240057016419000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/dblp-dump-pages-school.json.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/pi-basis-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/defense-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/directory-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/gap-year-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/profile-year-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/home-department-decisions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/labpage-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-audit-discovery.jsonl": {
-            "bytes": 343791,
-            "sha256": "e9c9cb664e4b57e5a6993293b2986b986ef39a861e032349cd68a617e175281e"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-audit-discovery.done.json": {
-            "bytes": 163,
-            "sha256": "a06923d6c1db22414c61ef40f3b8487fd5301b16bbd97ff2b1e962405500ad12"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/raw/labpage-audit-history.jsonl": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/labpage-handcheck.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/gate-exceptions.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json": {
-            "bytes": 2883,
-            "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/tobagi-review.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json": {
-            "bytes": 10833,
-            "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/listings-input.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl": {
-            "bytes": 1139286,
-            "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/few-students-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/gap-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/cs-related-home-departments.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/departures-20261031.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/catalog-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/historical-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/faculty-directory-identity-matches.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/home-department-rules.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/missed-labs-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/listings/raw/catalog-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/listings/raw/catalog-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/listings/raw/catalog-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/derived/home-departments.json": {
-            "bytes": 80456,
-            "sha256": "90dca9206b44d599e648ae83183daadc2cccf822a97e22a6a97eb08c254ddca8"
-          },
-          "/dev/shm/atlas-code-od2961-32714059/schools/nus.toml": {
-            "bytes": 4397,
-            "sha256": "95473104a3499c2b44d6f065d19c46c7fbfb7523753b5c91b581a927beb5d72e"
-          },
-          "/n/fs/resemble/homogenizing-science/code/accuracy/summary-nus.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2b/summary-nus.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2c/summary-nus.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2d/summary-nus.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nus/derived/pis.json": {
-            "bytes": 666016,
-            "sha256": "05f8ec686ffa21d786529b0385666c4faf7dcccca1366925ae0770f476c58586"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/derived/students.json": {
-            "bytes": 72459,
-            "sha256": "91627ae1d3605722b16bd407bfe2dc50cf83f88603f9051d51d0a12b3b473932"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/derived/lab_papers.jsonl.gz": {
-            "bytes": 1020844,
-            "sha256": "c2b4d1e37405f24eef6095775836b174b37611cbc394374ccfbe648ece67151f"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/derived/student_papers.jsonl.gz": {
-            "bytes": 5416,
-            "sha256": "634ce39cf8f0a1f8fd30d9a94a9a7ace1c4e313ca49f1efcbd1575fad11ecc31"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/derived/report.json": {
-            "bytes": 152236,
-            "sha256": "ec2623395c7fad21d8675bf9ac466cd0e2a84de96b8e17c354e02328425cdeca"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nus/derived/copies.json": {
-            "bytes": 2085133,
-            "sha256": "e63010dfac8210309c4b9403bf70ffad0792b0c07bf5a70bf388e155682bdf9a"
-          }
-        },
-        "after_equal": true,
-        "changed": [],
-        "captured_readonly_databases": {}
-      },
-      "score_components": {
-        "students": 0.07432432432432433,
-        "papers": 0.9121621621621621,
-        "homes_websites": 1.0,
-        "gates": 0.6,
-        "copies": 0.6743149554308353
-      },
-      "completion_score": 59.21612252728133,
-      "unmeasured_components": [],
-      "score_provisional": false,
-      "completion_score_max": 59.21612252728133,
-      "rank": 27,
-      "paper_code": {
-        "school": "nus",
-        "stage": 11,
-        "measured_at": "2026-12-04T18:57:30+00:00",
-        "gate": "fail",
-        "source": {
-          "path": "/n/fs/resemble/homogenizing-science/schools/nus/derived/lab_papers.jsonl.gz",
-          "available": true,
-          "mtime_ns": 1796355379754477000,
-          "bytes": 1108364,
-          "inventory_sha256": "3ab7123af42f807d9f769edc4d41b7614385db24f29943646ad2d5d6ce8c2d0e"
-        },
-        "review_signature": null,
-        "summary": {
-          "papers": 6476,
-          "searched": 0,
-          "found": 0,
-          "not_found": 0,
-          "not_applicable": 0,
-          "blocked": 0,
-          "pending": 6476,
-          "candidates": 0,
-          "open": 6476,
-          "search_share": 0.0,
-          "code_share": 0.0
-        }
-      }
-    },
-    {
-      "school": "nyu",
-      "label": "NYU",
-      "pis": 222,
-      "pis_with_students": 18,
-      "pis_with_papers": 211,
-      "student_percent": 8.108108108108109,
-      "paper_percent": 95.04504504504504,
-      "student_rows": 190,
-      "pis_student_count_agrees": true,
-      "stored_pis_with_students": 18,
-      "report_pis_with_members": 19,
-      "built_at": "2026-11-30T19:24:15.446149Z",
-      "stage3_done": 222,
-      "stage3_total": 222,
-      "stage3_open_pi_names": [],
-      "copies": {
-        "school": "nyu",
-        "lab_papers": 7161,
-        "local": 3600,
-        "not_in_catalog": 1812,
-        "access_cause:None": 493,
-        "needs_access_review": 493,
-        "identity_unconfirmed": 47,
-        "queued": 1207,
-        "copy_quality_unconfirmed": 2,
-        "local_share": 0.503,
-        "counted_at": "2026-12-03T16:58:32Z"
-      },
-      "published": true,
-      "unique_papers": 7161,
-      "pi_paper_rows": 7792,
-      "formal_release_included": false,
-      "gates": {
-        "0": {
-          "stage": 0,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "hosts": 23,
-          "snapshot_works": 326415
-        },
-        "1": {
-          "stage": 1,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "departments": 4,
-          "reviewed_gap_years": 0,
-          "roster_coverage": {
-            "CDS": {
-              "partial_or_uncovered": [
-                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
-                "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
-                "2025: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
-                "2026: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
-              ],
-              "has_roster_source": true
-            },
-            "CSE": {
-              "partial_or_uncovered": [
-                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
-                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
-                "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: listing format nyu_tandon_cards parses 0 person entries (< 5); unusable: listing format nyu_tandon_courtesy parses 0 person entries (< 5)"
-              ],
-              "has_roster_source": true
-            },
-            "ECE": {
-              "partial_or_uncovered": [
-                "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
-                "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
-                "2018: unusable: listing format nyu_tandon_cards parses 0 person entries (< 5); unusable: listing format nyu_tandon_courtesy parses 0 person entries (< 5)"
-              ],
-              "has_roster_source": true
-            },
-            "CS": {
-              "partial_or_uncovered": [],
-              "has_roster_source": true
-            }
-          },
-          "roster_years_open": 10
-        },
-        "2": {
-          "stage": 2,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "candidates": 391,
-          "accepted": 47,
-          "excluded_unresolved": 339,
-          "excluded_scope": 1,
-          "research_or_other_rank": 3,
-          "census_alias": 1,
-          "excluded_unresolved_by_reason": {
-            "no_source_covers_window": 321,
-            "identity_unresolved": 4,
-            "computing_scope_unresolved": 7,
-            "identity_collision": 7
-          },
-          "audit_sample": 50,
-          "audit_failed": 1,
-          "audit_seed": "cd387fe107b3"
-        },
-        "3": {
-          "stage": 3,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "pis": 222,
-          "homes": 222,
-          "audit_homes_rows": 222,
-          "audit_homes_sample": 50,
-          "audit_homes_failed": 0,
-          "audit_homes_seed": "9a0bae349d8f",
-          "audit_websites_rows": 222,
-          "audit_websites_sample": 50,
-          "audit_websites_failed": 0,
-          "audit_websites_seed": "2d3574c4718e"
-        },
-        "4": {
-          "stage": 4,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "contiguous_listings": 196,
-          "period": 15,
-          "gap_reviewed_unproven": 11
-        },
-        "5": {
-          "stage": 5,
-          "gate": "fail",
-          "open": 22,
-          "items": [
-            "Allan Gottlieb: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Lloyd N. Trefethen: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Kok-Ming Leung: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Dariusz Czarkowski: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Peter Voltz: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Michelle Lee: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Qi Lei: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Aziza Almanakly: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Allen Liu: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Evan Johnson: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Camillia Matuk: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Benjamin Goldberg: anchors yield 0 papers (DBLP)",
-            "Allan Gottlieb: anchors yield 0 papers (no anchor)",
-            "Alan Siegel: anchors yield 0 papers (DBLP)",
-            "Lloyd N. Trefethen: anchors yield 0 papers (no anchor)",
-            "Kok-Ming Leung: anchors yield 0 papers (no anchor)",
-            "Shan Muthukrishnan: anchors yield 0 papers (DBLP)",
-            "Peter Voltz: anchors yield 0 papers (no anchor)",
-            "Michelle Lee: anchors yield 0 papers (no anchor)",
-            "Aziza Almanakly: anchors yield 0 papers (no anchor)",
-            "Thibault Dardinier: anchors yield 0 papers (DBLP+ORCID)",
-            "Evan Johnson: anchors yield 0 papers (no anchor)"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "Allan Gottlieb: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Lloyd N. Trefethen: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Kok-Ming Leung: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Dariusz Czarkowski: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Peter Voltz: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Michelle Lee: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Qi Lei: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Aziza Almanakly: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Allen Liu: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Evan Johnson: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Camillia Matuk: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Benjamin Goldberg: anchors yield 0 papers (DBLP)",
-            "Allan Gottlieb: anchors yield 0 papers (no anchor)",
-            "Alan Siegel: anchors yield 0 papers (DBLP)",
-            "Lloyd N. Trefethen: anchors yield 0 papers (no anchor)",
-            "Kok-Ming Leung: anchors yield 0 papers (no anchor)",
-            "Shan Muthukrishnan: anchors yield 0 papers (DBLP)",
-            "Peter Voltz: anchors yield 0 papers (no anchor)",
-            "Michelle Lee: anchors yield 0 papers (no anchor)",
-            "Aziza Almanakly: anchors yield 0 papers (no anchor)",
-            "Thibault Dardinier: anchors yield 0 papers (DBLP+ORCID)",
-            "Evan Johnson: anchors yield 0 papers (no anchor)"
-          ],
-          "dblp+orcid": 76,
-          "openalex": 49,
-          "dblp+orcid+openalex": 5,
-          "dblp": 73,
-          "dblp+openalex": 8,
-          "anchors_yield_checked": true,
-          "pi_cov_lab_papers_gap": 24,
-          "pi_cov_students_gap": 210,
-          "pi_cov_links_gap": 210,
-          "audit_identity_rows": 0
-        },
-        "6": {
-          "stage": 6,
-          "gate": "fail",
-          "open": 7,
-          "items": [
-            "students: 163 unexplained of 222",
-            "one_person: 1 unexplained of 1",
-            "recall Z: 203 of 222 PIs (91.4%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
-            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw nyu; read 30 sampled member-list pages; student_recall.py check nyu)",
-            "PI coverage students: 210 of 222 PIs (95%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 144, no_website 58, website_host_off_limits 5. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nyu: 222 PIs; gap lab_papers 24, students 210, links 210 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report nyu",
-            "PI coverage links: 210 of 222 PIs (95%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 207, thin_links 1, students_without_paper_links 1. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nyu: 222 PIs; gap lab_papers 24, students 210, links 210 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report nyu",
-            "students audit stale: 191 rows added/changed and 0 removed since the draw (Carlos Fernandez-Granda | Boyang Yu...); redraw and re-review"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "students: 163 unexplained of 222",
-            "one_person: 1 unexplained of 1",
-            "recall Z: 203 of 222 PIs (91.4%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
-            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw nyu; read 30 sampled member-list pages; student_recall.py check nyu)",
-            "PI coverage students: 210 of 222 PIs (95%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 144, no_website 58, website_host_off_limits 5. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nyu: 222 PIs; gap lab_papers 24, students 210, links 210 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report nyu",
-            "PI coverage links: 210 of 222 PIs (95%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 207, thin_links 1, students_without_paper_links 1. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nyu: 222 PIs; gap lab_papers 24, students 210, links 210 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report nyu",
-            "students audit stale: 191 rows added/changed and 0 removed since the draw (Carlos Fernandez-Granda | Boyang Yu...); redraw and re-review"
-          ],
-          "students": 19,
-          "one_person": 0,
-          "recall_pis_with_current_phd": 12,
-          "recall_zero_recorded_unreasoned": 203,
-          "recall_r1": null,
-          "recall_u": null,
-          "recall_r2": null,
-          "pi_cov_lab_papers_gap": 24,
-          "pi_cov_students_gap": 210,
-          "pi_cov_links_gap": 210,
-          "audit_students_rows": 214,
-          "audit_students_sample": 42,
-          "audit_students_failed": 0,
-          "audit_students_seed": "easywins-wave2-nyu-students-20261127"
-        },
-        "7": {
-          "stage": 7,
-          "gate": "fail",
-          "open": 3,
-          "items": [
-            "lab-page papers acceptance: not accepted (no decision)",
-            "papers: 7 unexplained of 222",
-            "links: 26 unexplained of 214"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "lab-page papers acceptance: not accepted (no decision)",
-            "papers: 7 unexplained of 222",
-            "links: 26 unexplained of 214"
-          ],
-          "papers": 211,
-          "links": 110
-        },
-        "8": {
-          "stage": 8,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "lab_papers": 5693,
-          "local": 3602,
-          "local_share": 0.633,
-          "copy_target": 0.85,
-          "copy_target_met": false
-        },
-        "9": {
-          "stage": 9,
-          "gate": "fail",
-          "open": 7,
-          "items": [
-            "accuracy: accuracy/summary-nyu.json missing (accuracy/sample.py --school nyu, then the verdicts and summarize.py)",
-            "stale: stage-2-gate.json is older than cs-related-review.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 2 --record` re-evaluates and records it)",
-            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 3 --record` re-evaluates and records it)",
-            "stale: stage-4-gate.json is older than faculty-periods.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 4 --record` re-evaluates and records it)",
-            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 5 --record` re-evaluates and records it)",
-            "stale: stage-6-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 6 --record` re-evaluates and records it)",
-            "stale: stage-7-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 7 --record` re-evaluates and records it)"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "accuracy: accuracy/summary-nyu.json missing (accuracy/sample.py --school nyu, then the verdicts and summarize.py)",
-            "stale: stage-2-gate.json is older than cs-related-review.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 2 --record` re-evaluates and records it)",
-            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 3 --record` re-evaluates and records it)",
-            "stale: stage-4-gate.json is older than faculty-periods.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 4 --record` re-evaluates and records it)",
-            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 5 --record` re-evaluates and records it)",
-            "stale: stage-6-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 6 --record` re-evaluates and records it)",
-            "stale: stage-7-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate nyu 7 --record` re-evaluates and records it)"
-          ]
-        }
-      },
-      "sources": {
-        "pis.json": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/pis.json",
-        "students.json": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/students.json",
-        "report.json": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/report.json",
-        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/home-departments.json",
-        "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/lab-websites.json",
-        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/lab_papers.jsonl.gz",
-        "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/census-faculty.json",
-        "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/gap-year-evidence.json",
-        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
-        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/integrate-claude-1203/shards/nyu/copy-counts/nyu/copies.json"
-      },
-      "source_signatures": {
-        "pis.json": [
-          1796066784877955000,
-          1014834
-        ],
-        "students.json": [
-          1796066784921684000,
-          137505
-        ],
-        "report.json": [
-          1796066785085846000,
-          175572
-        ],
-        "home-departments-school.json": [
-          1796066785286465000,
-          332695
-        ],
-        "lab-websites.json": [
-          1796065805441110000,
-          1047618
-        ],
-        "lab_papers.jsonl.gz": [
-          1796066784967725000,
-          2730922
-        ],
-        "census-faculty.json": [
-          1796066785197683000,
-          1870398
-        ],
-        "gap-year-evidence.json": [
-          1796274670810345000,
-          17757
-        ],
-        "shared_census_overrides": [
-          1796229885832167000,
-          1514140
-        ],
-        "school_census_overrides": [
-          1796274670798891000,
-          58833
-        ],
-        "copies.json": [
-          1796317112820497000,
-          1324207
-        ]
-      },
-      "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-03T16:58:37.163196+00:00",
-      "seconds": 54.43,
-      "measurement_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
-      "gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
-      "gates_measured_at_utc": "2026-12-03T16:58:37.163196+00:00",
-      "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
-      "live_evidence_guard": {
-        "before": {
-          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/census-faculty.json": {
-            "bytes": 1870398,
-            "sha256": "18abe3c068a0b243fac440481bb1140f9a308b9898c280bf0c16a32bfd301981"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/census-faculty-hierarchy.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/collection.json.gz": {
-            "bytes": 7620,
-            "sha256": "eb9a9a1ac7212a61bd5aa5e68e3a6eaea97b4ac64d15ff2930518379ce67dcde"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/listings/derived/listings.json": {
-            "bytes": 912410,
-            "sha256": "ce2c92a1bae49cb5b71c5d9066d4012c7d036836194c0c106093ac7920b2a38f"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/listings/derived/coverage.json": {
-            "bytes": 19430,
-            "sha256": "0b647fcb9a05fadca7100d00c890e682a9f0348ff492c6538bf762d6efe49949"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/work/dblp-recovered.jsonl.gz": {
-            "bytes": 189186,
-            "sha256": "2da1e25ea6048afbf65a108002ed4f635591caa6a668953a197c00cb96ab9d84"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/work/labpage-recovered.jsonl.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/work/labpage-pubs.jsonl.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/hosts.json": {
-            "bytes": 10796,
-            "sha256": "16c3a5c42ef3cfcc788fb665817e9384b567c950aad752138504a375e3e9f812"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/openalex-sweep.sqlite": {
-            "bytes": 380715008,
-            "modified_ns": 1795556662150605000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/openalex-sweep.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/openalex-sweep.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/pi-works.sqlite": {
-            "bytes": 4538368,
-            "modified_ns": 1795614159880408000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/pi-works.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/pi-works.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/dblp_pubs.json.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/relation-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/relation-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/relation-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/pubs-pages.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/pubs-pages.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/pubs-pages.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/gap-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/gap-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/gap-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/few-students-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/few-students-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/few-students-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/thesis-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/thesis-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/thesis-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/cs-related-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/cs-related-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/cs-related-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-audit-captures.sqlite": {
-            "bytes": 14675968,
-            "modified_ns": 1796066783915569000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-audit-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-audit-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/school-captures.sqlite": {
-            "bytes": 92487680,
-            "modified_ns": 1796272453994752000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/school-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/school-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/listings/raw/captures.sqlite": {
-            "bytes": 4177920,
-            "modified_ns": 1795614658838967000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/listings/raw/captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/listings/raw/captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/bulletin-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/live-listing-sources.json": {
-            "bytes": 1749,
-            "sha256": "512c82b4ebbb0fd12ab2e3e571693b9c6c194bce2748b2711c095e40a6015fe3"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/release-corrections.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/gap-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/few-students-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/undated-capture-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/surname-adviser-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/thesis-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/roster-evidence.json": {
-            "bytes": 54577,
-            "sha256": "196fdfb4de8debdce8cca884ff1b09faf65901c3e0228a4f5056ba078876c3e3"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/group-source-evidence.json": {
-            "bytes": 10093,
-            "sha256": "c9164d482638fd06c64dac94173531f6157d534dbfdf2cb863c9dd9f45ffcbbe"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/defense-adviser-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/thesis-committee-chair-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/department-directory-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/thesis-held-years-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/labpage-evidence.json": {
-            "bytes": 8072,
-            "sha256": "b1ecde8281112b0d3d9fcb8be07ab0f3aa0fb55360506379d4dea6688bfb0c52"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/extra-lab-pages.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/student-decisions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/cv-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/wikidata-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/lab-coverage-reasons.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/publisher-publications.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/recovery-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/labpage-additions.json": {
-            "bytes": 411447,
-            "sha256": "988290042176dfe6cd06733479ed2a0eda15ed4a5aec2d45b9f573a81a6f8ace"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/labpage-acceptance.json": {
-            "bytes": 557,
-            "sha256": "da2f61bb5d4614ffaff7c7ee8cefcb3c60db0b4b5ad6ed720d079e95382f32fc"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/lab-websites.json": {
-            "bytes": 1047618,
-            "sha256": "681df7d2f26caa4ad26a1e5749f5bfb5a7ed4cf25c192be9068e7dfc7bad5761"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/host-alias-rule.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/person-websites.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/profile-links.json": {
-            "bytes": 169208,
-            "sha256": "2701945f7fe6b28c06dee43e109832e0aad155d53ad62f36e85751598b96ca90"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/person-website-review.json": {
-            "bytes": 93156,
-            "sha256": "1a727391e84a6608ebcef52a3b76f39fbde9bfcb5c1e9beace25bd03cfbe0418"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/lab-websites-sweep.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/relation-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/pi-publication-lists.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/cs-related-review.json": {
-            "bytes": 879058,
-            "sha256": "224c21360acc95bd8ba0cbedc2df3e9b488211ee5c21e4469b843832098a1adb"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/excluded-unresolved-audit.json": {
-            "bytes": 57273,
-            "sha256": "0a70ccb5cb48f9a92f702b899b0bb0628c56485b33604cdf9cdf3aff40e0e0d6"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/audit-homes.json": {
-            "bytes": 268376,
-            "sha256": "ee04d66b96b219ea4bc63d4b849d5766380a4415bf857ed6eb9c468ee26d221d"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/audit-websites.json": {
-            "bytes": 43603,
-            "sha256": "f4de96f29dc85eaf3c22df7a20f4fd81505c789687e4c41bddc80269f6e727f9"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/audit-identity.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/audit-students.json": {
-            "bytes": 44559,
-            "sha256": "cc024a461f0c8fb63fa1987887891f6387a7825b716fc529b92ccb52d019cfbc"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/missing-pi-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/openalex-identity-review.json": {
-            "bytes": 49183,
-            "sha256": "2ef2160874d8a27b4dd247b5e724b055d856fd5c5ca3a806cb6c3c5b1c8a70cd"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/census-overrides-school.json": {
-            "bytes": 58833,
-            "sha256": "1c361718b9959e8b439a28909124e53e0fc64c8762bf26d4dcc6bdf932bb58b3"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/identity-bindings-school.json": {
-            "bytes": 56113,
-            "sha256": "4653cef38bed6db258b4935c36224c7a1733a9da8666b3ab0ba553b730ad6ba5"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/post-snapshot-works.json": {
-            "bytes": 77030,
-            "sha256": "c32af91786e929ccd5b0ecf76ce4505587123625862f3fff669b56951ce1f5e6"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/person-urls.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/census-additions.json": {
-            "bytes": 198682,
-            "sha256": "8ab8b373283fda9cffeea3f7fd4dda3ff050f423f97fe9fc16cbf3807c85cc8d"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/paper-claim-review.json": {
-            "bytes": 2067,
-            "sha256": "65fb82334a0642b8038ce16c44ad1f1971c6480ac51ce456b0e7f204fb687369"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/publication-date-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/publication-page-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/student-link-exclusions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/paper-title-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/paper-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/member-paper-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/student-authorship-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/cs-related-hand.json": {
-            "bytes": 68146,
-            "sha256": "23184c04405cf7305bee2736b8cfd235493af202af61239f2b29edbcaeb61b82"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/cs-related-source-exclusions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/census-name-aliases.json": {
-            "bytes": 3199,
-            "sha256": "b1c1f96304d90b6a60edeaeff562d7225ab2620c5ac6b4d420df676a872d09b1"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/profile-romanization.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/faculty-periods.json": {
-            "bytes": 4721,
-            "sha256": "9678112c0fdc07bd142690f81e8a39f129c5881556e60fe92952cfa43ec51331"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json": {
-            "bytes": 1514140,
-            "sha256": "4007be4d9d7ab624048b309e504a3b713e976f040f3e749b1cd6f9a24f0b7289"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json": {
-            "bytes": 229388,
-            "sha256": "e89337603303a16a40e466164b1c7876be72436505ce5c869bc4d21eb44aa5f2"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json": {
-            "bytes": 187283,
-            "sha256": "443355771b0d028fe6046f1b0e126ada1d8f9157afa69f668bc468a31887ed7c"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json": {
-            "bytes": 24827,
-            "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json": {
-            "bytes": 1465564,
-            "sha256": "42d5c1e12d8bd3559b3425e3fa70e638a8c6e38f25e19c8b904f2ab9ec81f9c9"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json": {
-            "bytes": 59420,
-            "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json": {
-            "bytes": 39227,
-            "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json": {
-            "bytes": 84479,
-            "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames": {
-            "kind": "directory",
-            "modified_ns": 1794018234172490000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/dblp-dump-persons-school.json.gz": {
-            "bytes": 2822785,
-            "modified_ns": 1796066786263095000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/dblp-dump-pages-school.json.gz": {
-            "bytes": 308609,
-            "modified_ns": 1796066786341422000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/pi-basis-evidence.json": {
-            "bytes": 2539,
-            "sha256": "c2df564c8c8b3c3e075b16164b0488d69d51de8a7cdd110cecc1c818eee76cd2"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/defense-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/directory-evidence.json": {
-            "bytes": 2,
-            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/gap-year-evidence.json": {
-            "bytes": 17757,
-            "sha256": "f8369083c4f47c417464f4944397ed07716da998dd1a2aca5f3dfefdb420a027"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/profile-year-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/home-department-decisions.json": {
-            "bytes": 232583,
-            "sha256": "9b1a919ce8d78001513d34afbf47172d0ecebf4552b7703f1c0991769533196e"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/labpage-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-audit-discovery.jsonl": {
-            "bytes": 1002361,
-            "sha256": "5671ac5a29fa4c47fe5b6d0e74c7072f665269dabc529fe8df86f2e2dffd05bc"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-audit-discovery.done.json": {
-            "bytes": 163,
-            "sha256": "2c0f49878d1e7d49f1fd1d0d1057f42edcbc567e4b02f3b2841ed1080c47aa51"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/raw/labpage-audit-history.jsonl": {
-            "bytes": 66528,
-            "sha256": "602daaa27eecab23ddf93a911911035e11517b9d5719209ae295c093b782f3ac"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/labpage-handcheck.json": {
-            "bytes": 1107,
-            "sha256": "dfb3420d1e2c8e513cc908181fb7eadcde8eb660adc448871343a43def05eb17"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/gate-exceptions.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json": {
-            "bytes": 2883,
-            "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/tobagi-review.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json": {
-            "bytes": 10833,
-            "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/listings-input.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl": {
-            "bytes": 1139286,
-            "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/few-students-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/gap-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/cs-related-home-departments.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/departures-20261031.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/catalog-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/historical-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/faculty-directory-identity-matches.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/home-department-rules.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/missed-labs-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/listings/raw/catalog-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/listings/raw/catalog-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/listings/raw/catalog-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/home-departments.json": {
-            "bytes": 332695,
-            "sha256": "bca1b3ceff2412727c16e318b335271b6861e5a7499a7cfb165e2e91894f5e3a"
-          },
-          "/dev/shm/atlas-code-od2961-32714058/schools/nyu.toml": {
-            "bytes": 29570,
-            "sha256": "52b99c3279830babf782c10756fcb7a5fd2ba10613f5a12c3cf8665f5eeee789"
-          },
-          "/n/fs/resemble/homogenizing-science/code/accuracy/summary-nyu.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2b/summary-nyu.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2c/summary-nyu.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2d/summary-nyu.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/pis.json": {
-            "bytes": 1014834,
-            "sha256": "e7da3912d5ed7a81ad402d4237bd8bc3d8dce89c238f0b2c1f6609177850d8b2"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/students.json": {
-            "bytes": 137505,
-            "sha256": "46673512da4edac5a10ee5cfb17068c69cf0892cd3568b360fe4fbf565d4e831"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/lab_papers.jsonl.gz": {
-            "bytes": 2730922,
-            "sha256": "c4aae3dbb39dfb544222e44b0f2296764383bccf3d8807b91176efd5260258d0"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/student_papers.jsonl.gz": {
-            "bytes": 19560,
-            "sha256": "493a926a35346009c51e4d08fdae6c8c59f1842989b0c8e6b95fa537528784e8"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/report.json": {
-            "bytes": 175572,
-            "sha256": "99c7771cbe2016ab742265c187408483727646ab5d6df3012412c136ab817365"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/nyu/derived/copies.json": {
-            "bytes": 2213924,
-            "sha256": "97faf89196bfc45c4204e3d793f94a5e17941de4e58cda270c603d6fbdf3abc7"
-          }
-        },
-        "after_equal": true,
-        "changed": [],
-        "captured_readonly_databases": {}
-      },
-      "score_components": {
-        "students": 0.08108108108108109,
-        "papers": 0.9504504504504504,
-        "homes_websites": 1.0,
-        "gates": 0.6,
-        "copies": 0.5027230833682447
-      },
-      "completion_score": 58.468672275123886,
-      "unmeasured_components": [],
-      "score_provisional": false,
-      "completion_score_max": 58.468672275123886,
-      "rank": 28,
-      "paper_code": {
-        "school": "nyu",
-        "stage": 11,
-        "measured_at": "2026-12-04T18:57:24+00:00",
-        "gate": "fail",
-        "source": {
-          "path": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/lab_papers.jsonl.gz",
-          "available": true,
-          "mtime_ns": 1796066784967725000,
-          "bytes": 2730922,
-          "inventory_sha256": "24f931f64fd56b1cc5fdaaf8f6151b3e1d568f9b68409642a655503fc6bd7e44"
-        },
-        "review_signature": null,
-        "summary": {
-          "papers": 7161,
-          "searched": 0,
-          "found": 0,
-          "not_found": 0,
-          "not_applicable": 0,
-          "blocked": 0,
-          "pending": 7161,
-          "candidates": 0,
-          "open": 7161,
           "search_share": 0.0,
           "code_share": 0.0
         }
@@ -97097,6 +97061,14 @@
         "purdue"
       ],
       "code_commit": "c550be1f2c9fc448731bb7c0747210b28006f60f"
+    },
+    {
+      "generated_at_eastern": "2026-12-04T13:51:04.862049-05:00",
+      "schools": [
+        "nus",
+        "nyu"
+      ],
+      "code_commit": "d486f48435c93bafb3a741acac2a49b27987a118"
     }
   ],
   "final_gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
@@ -97156,11 +97128,11 @@
   },
   "refresh_scope": {
     "remeasured_schools": [
-      "Georgia Tech",
-      "Purdue"
+      "NUS",
+      "NYU"
     ],
     "retained_other_school_measurements": true,
-    "code_commit": "c550be1f2c9fc448731bb7c0747210b28006f60f"
+    "code_commit": "d486f48435c93bafb3a741acac2a49b27987a118"
   },
   "onboarding": {
     "generated_at_utc": "2026-12-04T18:51:18.674671+00:00",

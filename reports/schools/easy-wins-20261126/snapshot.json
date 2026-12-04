@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-12-03T16:53:41.871159+00:00",
-  "generated_at_eastern": "2026-12-04T13:01:03.228420-05:00",
+  "generated_at_eastern": "2026-12-04T13:51:04.862049-05:00",
   "main_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
   "release": "2026-11-07",
   "definition_students": "PIs with at least one student-role row under R-STU-34, independently recounted from students.json. Postdocs, staff and untyped non-student members excluded.",
@@ -25691,15 +25691,15 @@
       "school": "nyu",
       "label": "NYU",
       "pis": 222,
-      "pis_with_students": 18,
+      "pis_with_students": 83,
       "pis_with_papers": 211,
-      "student_percent": 8.108108108108109,
+      "student_percent": 37.387387387387385,
       "paper_percent": 95.04504504504504,
-      "student_rows": 190,
+      "student_rows": 701,
       "pis_student_count_agrees": true,
-      "stored_pis_with_students": 18,
-      "report_pis_with_members": 19,
-      "built_at": "2026-11-30T19:24:15.446149Z",
+      "stored_pis_with_students": 83,
+      "report_pis_with_members": 83,
+      "built_at": "2026-12-04T18:39:52.387985Z",
       "stage3_done": 222,
       "stage3_total": 222,
       "stage3_open_pi_names": [],
@@ -25714,7 +25714,7 @@
         "queued": 1207,
         "copy_quality_unconfirmed": 2,
         "local_share": 0.503,
-        "counted_at": "2026-12-03T16:58:32Z"
+        "counted_at": "2026-12-04T18:50:58Z"
       },
       "published": true,
       "unique_papers": 7161,
@@ -25797,7 +25797,9 @@
           },
           "audit_sample": 50,
           "audit_failed": 1,
-          "audit_seed": "cd387fe107b3"
+          "audit_seed": "cd387fe107b3",
+          "unresolved_roster_source_groups": 0,
+          "unresolved_roster_source_observations": 0
         },
         "3": {
           "stage": 3,
@@ -25833,23 +25835,17 @@
         "5": {
           "stage": 5,
           "gate": "fail",
-          "open": 22,
+          "open": 16,
           "items": [
-            "Allan Gottlieb: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Lloyd N. Trefethen: no DBLP id, ORCID or reviewed OpenAlex id",
             "Kok-Ming Leung: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Dariusz Czarkowski: no DBLP id, ORCID or reviewed OpenAlex id",
             "Peter Voltz: no DBLP id, ORCID or reviewed OpenAlex id",
             "Michelle Lee: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Qi Lei: no DBLP id, ORCID or reviewed OpenAlex id",
             "Aziza Almanakly: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Allen Liu: no DBLP id, ORCID or reviewed OpenAlex id",
             "Evan Johnson: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Camillia Matuk: no DBLP id, ORCID or reviewed OpenAlex id",
             "Benjamin Goldberg: anchors yield 0 papers (DBLP)",
-            "Allan Gottlieb: anchors yield 0 papers (no anchor)",
+            "Allan Gottlieb: anchors yield 0 papers (DBLP)",
             "Alan Siegel: anchors yield 0 papers (DBLP)",
-            "Lloyd N. Trefethen: anchors yield 0 papers (no anchor)",
+            "Lloyd N. Trefethen: anchors yield 0 papers (DBLP)",
             "Kok-Ming Leung: anchors yield 0 papers (no anchor)",
             "Shan Muthukrishnan: anchors yield 0 papers (DBLP)",
             "Peter Voltz: anchors yield 0 papers (no anchor)",
@@ -25861,21 +25857,15 @@
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
-            "Allan Gottlieb: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Lloyd N. Trefethen: no DBLP id, ORCID or reviewed OpenAlex id",
             "Kok-Ming Leung: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Dariusz Czarkowski: no DBLP id, ORCID or reviewed OpenAlex id",
             "Peter Voltz: no DBLP id, ORCID or reviewed OpenAlex id",
             "Michelle Lee: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Qi Lei: no DBLP id, ORCID or reviewed OpenAlex id",
             "Aziza Almanakly: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Allen Liu: no DBLP id, ORCID or reviewed OpenAlex id",
             "Evan Johnson: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Camillia Matuk: no DBLP id, ORCID or reviewed OpenAlex id",
             "Benjamin Goldberg: anchors yield 0 papers (DBLP)",
-            "Allan Gottlieb: anchors yield 0 papers (no anchor)",
+            "Allan Gottlieb: anchors yield 0 papers (DBLP)",
             "Alan Siegel: anchors yield 0 papers (DBLP)",
-            "Lloyd N. Trefethen: anchors yield 0 papers (no anchor)",
+            "Lloyd N. Trefethen: anchors yield 0 papers (DBLP)",
             "Kok-Ming Leung: anchors yield 0 papers (no anchor)",
             "Shan Muthukrishnan: anchors yield 0 papers (DBLP)",
             "Peter Voltz: anchors yield 0 papers (no anchor)",
@@ -25885,51 +25875,49 @@
             "Evan Johnson: anchors yield 0 papers (no anchor)"
           ],
           "dblp+orcid": 76,
-          "openalex": 49,
+          "openalex": 51,
           "dblp+orcid+openalex": 5,
-          "dblp": 73,
+          "dblp": 77,
           "dblp+openalex": 8,
           "anchors_yield_checked": true,
           "pi_cov_lab_papers_gap": 24,
-          "pi_cov_students_gap": 210,
-          "pi_cov_links_gap": 210,
+          "pi_cov_students_gap": 160,
+          "pi_cov_links_gap": 164,
           "audit_identity_rows": 0
         },
         "6": {
           "stage": 6,
           "gate": "fail",
-          "open": 7,
+          "open": 6,
           "items": [
-            "students: 163 unexplained of 222",
+            "students: 111 unexplained of 222",
             "one_person: 1 unexplained of 1",
-            "recall Z: 203 of 222 PIs (91.4%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall Z: 139 of 222 PIs (62.6%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw nyu; read 30 sampled member-list pages; student_recall.py check nyu)",
-            "PI coverage students: 210 of 222 PIs (95%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 144, no_website 58, website_host_off_limits 5. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nyu: 222 PIs; gap lab_papers 24, students 210, links 210 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report nyu",
-            "PI coverage links: 210 of 222 PIs (95%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 207, thin_links 1, students_without_paper_links 1. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nyu: 222 PIs; gap lab_papers 24, students 210, links 210 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report nyu",
-            "students audit stale: 191 rows added/changed and 0 removed since the draw (Carlos Fernandez-Granda | Boyang Yu...); redraw and re-review"
+            "PI coverage students: 160 of 222 PIs (72%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 83, no_website 54, thin_students 18. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nyu: 222 PIs; gap lab_papers 24, students 160, links 164 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report nyu",
+            "students audit stale: 701 rows added/changed and 0 removed since the draw (Amy Hurst | Alexander Parent...); redraw and re-review"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
-            "students: 163 unexplained of 222",
+            "students: 111 unexplained of 222",
             "one_person: 1 unexplained of 1",
-            "recall Z: 203 of 222 PIs (91.4%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall Z: 139 of 222 PIs (62.6%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw nyu; read 30 sampled member-list pages; student_recall.py check nyu)",
-            "PI coverage students: 210 of 222 PIs (95%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 144, no_website 58, website_host_off_limits 5. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nyu: 222 PIs; gap lab_papers 24, students 210, links 210 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report nyu",
-            "PI coverage links: 210 of 222 PIs (95%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 207, thin_links 1, students_without_paper_links 1. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nyu: 222 PIs; gap lab_papers 24, students 210, links 210 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report nyu",
-            "students audit stale: 191 rows added/changed and 0 removed since the draw (Carlos Fernandez-Granda | Boyang Yu...); redraw and re-review"
+            "PI coverage students: 160 of 222 PIs (72%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 83, no_website 54, thin_students 18. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nyu: 222 PIs; gap lab_papers 24, students 160, links 164 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report nyu",
+            "students audit stale: 701 rows added/changed and 0 removed since the draw (Amy Hurst | Alexander Parent...); redraw and re-review"
           ],
-          "students": 19,
+          "students": 83,
           "one_person": 0,
-          "recall_pis_with_current_phd": 12,
-          "recall_zero_recorded_unreasoned": 203,
+          "recall_pis_with_current_phd": 65,
+          "recall_zero_recorded_unreasoned": 139,
           "recall_r1": null,
           "recall_u": null,
           "recall_r2": null,
           "pi_cov_lab_papers_gap": 24,
-          "pi_cov_students_gap": 210,
-          "pi_cov_links_gap": 210,
-          "audit_students_rows": 214,
+          "pi_cov_students_gap": 160,
+          "pi_cov_links_gap": 164,
+          "audit_students_rows": 724,
           "audit_students_sample": 42,
           "audit_students_failed": 0,
           "audit_students_seed": "easywins-wave2-nyu-students-20261127"
@@ -25941,17 +25929,17 @@
           "items": [
             "lab-page papers acceptance: not accepted (no decision)",
             "papers: 7 unexplained of 222",
-            "links: 26 unexplained of 214"
+            "links: 151 unexplained of 724"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
             "lab-page papers acceptance: not accepted (no decision)",
             "papers: 7 unexplained of 222",
-            "links: 26 unexplained of 214"
+            "links: 151 unexplained of 724"
           ],
           "papers": 211,
-          "links": 110
+          "links": 378
         },
         "8": {
           "stage": 8,
@@ -26002,22 +25990,22 @@
         "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/lab_papers.jsonl.gz",
         "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/census-faculty.json",
         "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/gap-year-evidence.json",
-        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
+        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/worktrees/nus-nyu-students-1204/hierarchy/reviewed/census-overrides.json",
         "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/integrate-claude-1203/shards/nyu/copy-counts/nyu/copies.json"
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/nus-nyu-students-1204/progress-measure/copy-counts/nyu/copies.json"
       },
       "source_signatures": {
         "pis.json": [
-          1796066784877955000,
-          1014834
+          1796409590516677000,
+          1153209
         ],
         "students.json": [
-          1796066784921684000,
-          137505
+          1796409590554242000,
+          536218
         ],
         "report.json": [
-          1796066785085846000,
-          175572
+          1796409595841446000,
+          199416
         ],
         "home-departments-school.json": [
           1796066785286465000,
@@ -26040,7 +26028,7 @@
           17757
         ],
         "shared_census_overrides": [
-          1796229885832167000,
+          1796403510867122000,
           1514140
         ],
         "school_census_overrides": [
@@ -26048,14 +26036,14 @@
           58833
         ],
         "copies.json": [
-          1796317112820497000,
+          1796410258559240000,
           1324207
         ]
       },
       "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-03T16:58:37.163196+00:00",
-      "seconds": 54.43,
-      "measurement_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
+      "measured_at_utc": "2026-12-04T18:51:04.837516+00:00",
+      "seconds": 36.83,
+      "measurement_code_commit": "d486f48435c93bafb3a741acac2a49b27987a118",
       "gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
       "gates_measured_at_utc": "2026-12-03T16:58:37.163196+00:00",
       "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
@@ -26419,33 +26407,33 @@
       "school": "nus",
       "label": "NUS",
       "pis": 148,
-      "pis_with_students": 11,
-      "pis_with_papers": 135,
-      "student_percent": 7.4324324324324325,
-      "paper_percent": 91.21621621621621,
-      "student_rows": 76,
+      "pis_with_students": 44,
+      "pis_with_papers": 146,
+      "student_percent": 29.72972972972973,
+      "paper_percent": 98.64864864864865,
+      "student_rows": 439,
       "pis_student_count_agrees": true,
-      "stored_pis_with_students": 11,
-      "report_pis_with_members": 11,
-      "built_at": "2026-12-02T15:16:40.465066Z",
+      "stored_pis_with_students": 44,
+      "report_pis_with_members": 44,
+      "built_at": "2026-12-04T18:35:04.627629Z",
       "stage3_done": 148,
       "stage3_total": 148,
       "stage3_open_pi_names": [],
       "copies": {
         "school": "nus",
-        "lab_papers": 6058,
-        "local": 4085,
-        "access_cause:None": 775,
-        "needs_access_review": 775,
-        "queued": 1166,
+        "lab_papers": 6476,
+        "local": 4078,
+        "access_cause:None": 770,
+        "needs_access_review": 770,
+        "queued": 1165,
+        "not_in_catalog": 433,
         "identity_unconfirmed": 30,
-        "not_in_catalog": 2,
-        "local_share": 0.674,
-        "counted_at": "2026-12-03T16:58:35Z"
+        "local_share": 0.63,
+        "counted_at": "2026-12-04T18:50:21Z"
       },
       "published": true,
-      "unique_papers": 6058,
-      "pi_paper_rows": 6735,
+      "unique_papers": 6476,
+      "pi_paper_rows": 7199,
       "formal_release_included": false,
       "gates": {
         "0": {
@@ -26497,7 +26485,9 @@
           },
           "audit_sample": 50,
           "audit_failed": 2,
-          "audit_seed": "nus-excl-s3-20261202"
+          "audit_seed": "nus-excl-s3-20261202",
+          "unresolved_roster_source_groups": 0,
+          "unresolved_roster_source_observations": 0
         },
         "3": {
           "stage": 3,
@@ -26526,41 +26516,17 @@
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [],
-          "contiguous_listings": 144,
-          "period": 4
+          "contiguous_listings": 139,
+          "period": 9
         },
         "5": {
           "stage": 5,
-          "gate": "fail",
-          "open": 11,
-          "items": [
-            "Bharadwaj Veeravalli: anchors yield 0 papers (DBLP)",
-            "Biplab Sikdar: anchors yield 0 papers (DBLP)",
-            "Chen-Khong Tham: anchors yield 0 papers (DBLP)",
-            "Danny Chiang Choon Poo: anchors yield 0 papers (DBLP+OpenAlex)",
-            "Gurusamy Mohan: anchors yield 0 papers (DBLP)",
-            "Khim Yong Goh: anchors yield 0 papers (DBLP+OpenAlex)",
-            "Loong Fah Cheong: anchors yield 0 papers (DBLP)",
-            "Xudong Chen: anchors yield 0 papers (DBLP)",
-            "Chuan-Hoo Tan: anchors yield 0 papers (DBLP+OpenAlex)",
-            "Renwen Zhang: anchors yield 0 papers (OpenAlex)",
-            "Zhenning Cai: anchors yield 0 papers (OpenAlex)"
-          ],
+          "gate": "pass",
+          "open": 0,
+          "items": [],
           "waiver": null,
           "waived_items": [],
-          "unwaived_items": [
-            "Bharadwaj Veeravalli: anchors yield 0 papers (DBLP)",
-            "Biplab Sikdar: anchors yield 0 papers (DBLP)",
-            "Chen-Khong Tham: anchors yield 0 papers (DBLP)",
-            "Danny Chiang Choon Poo: anchors yield 0 papers (DBLP+OpenAlex)",
-            "Gurusamy Mohan: anchors yield 0 papers (DBLP)",
-            "Khim Yong Goh: anchors yield 0 papers (DBLP+OpenAlex)",
-            "Loong Fah Cheong: anchors yield 0 papers (DBLP)",
-            "Xudong Chen: anchors yield 0 papers (DBLP)",
-            "Chuan-Hoo Tan: anchors yield 0 papers (DBLP+OpenAlex)",
-            "Renwen Zhang: anchors yield 0 papers (OpenAlex)",
-            "Zhenning Cai: anchors yield 0 papers (OpenAlex)"
-          ],
+          "unwaived_items": [],
           "dblp": 34,
           "dblp+orcid": 62,
           "openalex": 18,
@@ -26568,9 +26534,9 @@
           "dblp+orcid+openalex": 8,
           "reviewed_no_identity": 1,
           "anchors_yield_checked": true,
-          "pi_cov_lab_papers_gap": 32,
-          "pi_cov_students_gap": 140,
-          "pi_cov_links_gap": 139,
+          "pi_cov_lab_papers_gap": 22,
+          "pi_cov_students_gap": 119,
+          "pi_cov_links_gap": 116,
           "audit_identity_rows": 2,
           "audit_identity_sample": 2,
           "audit_identity_failed": 0,
@@ -26582,35 +26548,35 @@
           "open": 7,
           "items": [
             "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "students: 109 unexplained of 148",
+            "students: 82 unexplained of 148",
             "one_person: 1 unexplained of 1",
-            "recall Z: 137 of 148 PIs (92.6%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall Z: 104 of 148 PIs (70.3%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw nus; read 30 sampled member-list pages; student_recall.py check nus)",
-            "PI coverage students: 140 of 148 PIs (95%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 99, no_website 32, website_host_off_limits 5. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nus: 148 PIs; gap lab_papers 32, students 140, links 139 (reason lab_papers 2, students 0, links 0). Ledger: pi_coverage.py report nus",
-            "PI coverage links: 139 of 148 PIs (94%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 137, students_without_paper_links 2. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nus: 148 PIs; gap lab_papers 32, students 140, links 139 (reason lab_papers 2, students 0, links 0). Ledger: pi_coverage.py report nus"
+            "PI coverage students: 119 of 148 PIs (80%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 70, no_website 29, thin_students 14. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nus: 148 PIs; gap lab_papers 22, students 119, links 116 (reason lab_papers 2, students 0, links 0). Ledger: pi_coverage.py report nus",
+            "students audit stale: 363 rows added/changed and 0 removed since the draw (Abhik ROYCHOUDHURY | Abhijeet Banerjee...); redraw and re-review"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
             "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "students: 109 unexplained of 148",
+            "students: 82 unexplained of 148",
             "one_person: 1 unexplained of 1",
-            "recall Z: 137 of 148 PIs (92.6%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall Z: 104 of 148 PIs (70.3%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw nus; read 30 sampled member-list pages; student_recall.py check nus)",
-            "PI coverage students: 140 of 148 PIs (95%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 99, no_website 32, website_host_off_limits 5. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nus: 148 PIs; gap lab_papers 32, students 140, links 139 (reason lab_papers 2, students 0, links 0). Ledger: pi_coverage.py report nus",
-            "PI coverage links: 139 of 148 PIs (94%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 137, students_without_paper_links 2. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nus: 148 PIs; gap lab_papers 32, students 140, links 139 (reason lab_papers 2, students 0, links 0). Ledger: pi_coverage.py report nus"
+            "PI coverage students: 119 of 148 PIs (80%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 70, no_website 29, thin_students 14. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: nus: 148 PIs; gap lab_papers 22, students 119, links 116 (reason lab_papers 2, students 0, links 0). Ledger: pi_coverage.py report nus",
+            "students audit stale: 363 rows added/changed and 0 removed since the draw (Abhik ROYCHOUDHURY | Abhijeet Banerjee...); redraw and re-review"
           ],
-          "students": 11,
+          "students": 44,
           "one_person": 0,
-          "recall_pis_with_current_phd": 2,
-          "recall_zero_recorded_unreasoned": 137,
+          "recall_pis_with_current_phd": 23,
+          "recall_zero_recorded_unreasoned": 104,
           "recall_r1": null,
           "recall_u": null,
           "recall_r2": null,
-          "pi_cov_lab_papers_gap": 32,
-          "pi_cov_students_gap": 140,
-          "pi_cov_links_gap": 139,
-          "audit_students_rows": 76,
+          "pi_cov_lab_papers_gap": 22,
+          "pi_cov_students_gap": 119,
+          "pi_cov_links_gap": 116,
+          "audit_students_rows": 439,
           "audit_students_sample": 50,
           "audit_students_failed": 0,
           "audit_students_seed": "easywins-wave2-nus-students-20261127"
@@ -26618,21 +26584,19 @@
         "7": {
           "stage": 7,
           "gate": "fail",
-          "open": 3,
+          "open": 2,
           "items": [
             "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "papers: 11 unexplained of 148",
-            "links: 21 unexplained of 76"
+            "links: 85 unexplained of 439"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
             "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "papers: 11 unexplained of 148",
-            "links: 21 unexplained of 76"
+            "links: 85 unexplained of 439"
           ],
-          "papers": 135,
-          "links": 43
+          "papers": 146,
+          "links": 216
         },
         "8": {
           "stage": 8,
@@ -26655,7 +26619,7 @@
           "items": [
             "accuracy: accuracy/summary-nus.json missing (accuracy/sample.py --school nus, then the verdicts and summarize.py)",
             "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate nus 3 --record` re-evaluates and records it)",
-            "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate nus 4 --record` re-evaluates and records it)",
+            "stale: stage-4-gate.json is older than faculty-periods.json; the recorded gate no longer describes the data (`atlas stage-gate nus 4 --record` re-evaluates and records it)",
             "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate nus 5 --record` re-evaluates and records it)"
           ],
           "waiver": null,
@@ -26663,7 +26627,7 @@
           "unwaived_items": [
             "accuracy: accuracy/summary-nus.json missing (accuracy/sample.py --school nus, then the verdicts and summarize.py)",
             "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate nus 3 --record` re-evaluates and records it)",
-            "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate nus 4 --record` re-evaluates and records it)",
+            "stale: stage-4-gate.json is older than faculty-periods.json; the recorded gate no longer describes the data (`atlas stage-gate nus 4 --record` re-evaluates and records it)",
             "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate nus 5 --record` re-evaluates and records it)"
           ]
         }
@@ -26677,22 +26641,22 @@
         "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/nus/derived/lab_papers.jsonl.gz",
         "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/nus/derived/census-faculty.json",
         "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/gap-year-evidence.json",
-        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
+        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/worktrees/nus-nyu-students-1204/hierarchy/reviewed/census-overrides.json",
         "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/integrate-claude-1203/shards/nus/copy-counts/nus/copies.json"
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/nus-nyu-students-1204/progress-measure/copy-counts/nus/copies.json"
       },
       "source_signatures": {
         "pis.json": [
-          1796224600003837000,
-          666016
+          1796409303873537000,
+          733612
         ],
         "students.json": [
-          1796224600015988000,
-          72459
+          1796409303903301000,
+          349505
         ],
         "report.json": [
-          1796224635838225000,
-          152236
+          1796409340432616000,
+          174060
         ],
         "home-departments-school.json": [
           1796224440281366000,
@@ -26703,8 +26667,8 @@
           641350
         ],
         "lab_papers.jsonl.gz": [
-          1796224600455060000,
-          1020844
+          1796355379754477000,
+          1108364
         ],
         "census-faculty.json": [
           1796224358280351000,
@@ -26712,7 +26676,7 @@
         ],
         "gap-year-evidence.json": null,
         "shared_census_overrides": [
-          1796229885832167000,
+          1796403510867122000,
           1514140
         ],
         "school_census_overrides": [
@@ -26720,14 +26684,14 @@
           91991
         ],
         "copies.json": [
-          1796317115471893000,
-          1149035
+          1796410221767197000,
+          1222012
         ]
       },
       "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-03T16:58:38.813675+00:00",
-      "seconds": 56.51,
-      "measurement_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
+      "measured_at_utc": "2026-12-04T18:50:27.983452+00:00",
+      "seconds": 41.75,
+      "measurement_code_commit": "d486f48435c93bafb3a741acac2a49b27987a118",
       "gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
       "gates_measured_at_utc": "2026-12-03T16:58:38.813675+00:00",
       "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
@@ -31538,6 +31502,14 @@
         "purdue"
       ],
       "code_commit": "c550be1f2c9fc448731bb7c0747210b28006f60f"
+    },
+    {
+      "generated_at_eastern": "2026-12-04T13:51:04.862049-05:00",
+      "schools": [
+        "nus",
+        "nyu"
+      ],
+      "code_commit": "d486f48435c93bafb3a741acac2a49b27987a118"
     }
   ],
   "final_gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
@@ -31597,10 +31569,10 @@
   },
   "refresh_scope": {
     "remeasured_schools": [
-      "Georgia Tech",
-      "Purdue"
+      "NUS",
+      "NYU"
     ],
     "retained_other_school_measurements": true,
-    "code_commit": "c550be1f2c9fc448731bb7c0747210b28006f60f"
+    "code_commit": "d486f48435c93bafb3a741acac2a49b27987a118"
   }
 }
