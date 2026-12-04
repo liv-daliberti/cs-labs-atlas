@@ -26,7 +26,8 @@ if onboarding:
     path=Path(native['sources'][name])
     now=[path.stat().st_mtime_ns,path.stat().st_size] if path.is_file() else None
     assert now==signature,(r['school'],'stale native measurement',name)
-   rows.append(dict(native,school=r['school'],label=r['label'],gates=r['gates'],published=False,formal_release_included=False))
+   rows.append(dict(native,school=r['school'],label=r['label'],gates=r['gates'],published=False,formal_release_included=False,
+                    source_co_reference_unresolved=bool(r.get('scientific_denominator_note'))))
 weights={'students':30,'papers':20,'homes_websites':20,'gates':20,'copies':10}
 
 def ranges(nums):
@@ -47,12 +48,13 @@ for r in rows:
  if r['school'] not in original_schools:
   if r['gates'].get('2',{}).get('gate') not in ('pass','waived'):missing.append('census_review')
   if not r.get('native_build_receipt_present'):missing.append('native_build_receipt')
+  if r.get('source_co_reference_unresolved'):missing.append('record_co_reference')
  r['score_components']=components
  r['completion_score']=sum(weights[k]*v for k,v in components.items() if v is not None)
  r['unmeasured_components']=missing
  r['score_provisional']=bool(missing)
  r['completion_score_max']=r['completion_score']+sum(weights[k] for k,v in components.items() if v is None)+2*sum(g['gate']=='error' for g in r['gates'].values())
- if any(k in missing for k in ('census_review','native_build_receipt')):
+ if any(k in missing for k in ('census_review','native_build_receipt','record_co_reference')):
   r['completion_score_max']=max(r['completion_score_max'],80+20*components['gates']+2*sum(g['gate']=='error' for g in r['gates'].values()))
  assert 0<=r['completion_score']<=r['completion_score_max']<=100.0000001
 rows.sort(key=lambda r:(-r['completion_score'],-r['score_components']['gates'],-r['student_percent'],-(r['score_components']['homes_websites'] or 0),r['label']))
@@ -110,7 +112,7 @@ else:
 if onboarding:
  measurement_note+=f" Tracking also includes {len(onboarding['rows'])} onboarding schools, checked {onboarding['generated_at_eastern']}; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators."
 intro=['# All-school progress refresh','',measurement_note,'']
-notes=['','Score = 30 × student share + 20 × paper share + 20 × resolved home/website share + 20 × resolved gate share + 10 × local-copy share. Shares are fractions from zero to one; gates are stages 0–9.','','Student coverage counts explicit student-role memberships under R-STU-34. Lab homes and websites use the stage-3 process inventory, which can differ from the native PI census; resolved outcomes do not necessarily mean a working lab website. Open school-wide audit findings remain in the gates column.','',('Copy counts retain their individual measurement times; newly measured rows use a fresh native recount of the current unique-paper inventory. ' if scope.get('remeasured_schools') else 'Copy counts use the native quality and identity checks for each current unique-paper inventory and retain their actual measurement times. ')+'Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.','','An asterisk marks a provisional score with an unreadable component; no completion credit is inferred from an unavailable measurement.']
+notes=['','Score = 30 × student share + 20 × paper share + 20 × resolved home/website share + 20 × resolved gate share + 10 × local-copy share. Shares are fractions from zero to one; gates are stages 0–9.','','Student coverage counts explicit student-role memberships under R-STU-34. Lab homes and websites use the stage-3 process inventory, which can differ from the native PI census; resolved outcomes do not necessarily mean a working lab website. Open school-wide audit findings remain in the gates column.','',('Copy counts retain their individual measurement times; newly measured rows use a fresh native recount of the current unique-paper inventory. ' if scope.get('remeasured_schools') else 'Copy counts use the native quality and identity checks for each current unique-paper inventory and retain their actual measurement times. ')+'Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.','','An asterisk marks a provisional score because a measurement or census denominator is unresolved. Missing measurements receive no completion credit.']
 if onboarding:
  notes+=['','Onboarding schools with native packages are measured and ranked using the same formula. Their scores remain provisional while census review or a stable native build receipt is missing; counts refer to the current admitted package and can change as the census is resolved. Remaining schools are unranked; their provisional scores credit only verified gates. A dash in scientific coverage means unmeasured; roster observations are not admitted PI counts. Stages without a recorded evaluation remain not run; historical roster gaps remain open even when stage 1 passes. Exact gate results and source receipts are retained in onboarding-snapshot.json.']
  for note in onboarding.get('scientific_denominator_notes',[]):
