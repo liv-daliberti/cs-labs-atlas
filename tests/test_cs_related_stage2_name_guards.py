@@ -152,6 +152,30 @@ def test_unbound_metadata_cannot_create_a_duplicate_core_faculty_addition(tmp_pa
     assert additions == []
 
 
+@pytest.mark.parametrize('owned_pid', [None, 'https://dblp.org/pid/other', 'https://dblp.org/pid/1'])
+def test_exact_reviewed_outside_identifier_can_use_its_own_faculty_scope(tmp_path, monkeypatch, owned_pid):
+    rows = [dict(name='Avery Kim', aliases=[], source='dblp_affiliation', dblp='https://dblp.org/pid/1'),
+            dict(name='Avery Kim', aliases=[], source='openalex_rule', openalex=['https://openalex.org/A2'])]
+    reviewed = {'Avery Kim': dict(dblp=[owned_pid], dblp_identity_review={'decision': 'owned_person_identifier'})} if owned_pid else {}
+    monkeypatch.setattr(C.CO, 'section', lambda key: reviewed)
+    decision, additions = stage2_scope_review(tmp_path, monkeypatch, candidates=rows)
+    assert decision['decision'] == ('accepted' if owned_pid == 'https://dblp.org/pid/1' else 'pending_identity_collision')
+    saved = json.loads((tmp_path / 'cs-related-review.json').read_text())['decisions']
+    assert saved[1]['decision'] == 'pending_identity_collision'
+    assert len(additions) == (1 if owned_pid == 'https://dblp.org/pid/1' else 0)
+
+
+def test_reviewed_outside_identifier_still_needs_faculty_role(tmp_path, monkeypatch):
+    pid = 'https://dblp.org/pid/1'
+    monkeypatch.setattr(C.CO, 'section', lambda key: {'Avery Kim': dict(
+        dblp=[pid], dblp_identity_review={'decision': 'owned_person_identifier'})})
+    rows = [dict(name='Avery Kim', aliases=[], source='dblp_affiliation', dblp=pid),
+            dict(name='Avery Kim', aliases=[], source='openalex_rule', openalex=['https://openalex.org/A2'])]
+    decision, additions = stage2_scope_review(tmp_path, monkeypatch, candidates=rows,
+        pages=[('EE', 'source', 'sha', '20260101', 'Different Person Professor')])
+    assert decision['decision'] == 'pending_source_coverage' and additions == []
+
+
 def test_owned_core_identifier_is_reconciled_before_unknown_homonym(tmp_path, monkeypatch):
     rows = [dict(name='Avery Kim', aliases=[], source='dblp_affiliation', dblp='https://dblp.org/pid/1'),
             dict(name='Avery Kim', aliases=[], source='openalex_rule', openalex=['https://openalex.org/A2'])]

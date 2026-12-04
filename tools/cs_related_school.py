@@ -1430,6 +1430,9 @@ def review(key):
                             years_listed=[], units_searched=searched))
             continue
         metadata = candidate_identity(c) is not None
+        owned_review = source_aliases.get(c['name']) or {}
+        owned_candidate = bool(c.get('dblp') and c['dblp'] in (owned_review.get('dblp') or [])
+                               and (owned_review.get('dblp_identity_review') or {}).get('decision') == 'owned_person_identifier')
         possible_sources = {}
         for form in names:
             words = gwords(form)
@@ -1478,7 +1481,7 @@ def review(key):
         core_matches = [x['name'] for x in census.values() if x.get('is_pi')
                         and not (roster_self and x['name'] == c['name'])
                         and any(source_name_match([x['name']] + list(x.get('aliases') or []), name) for name in names)]
-        if (metadata and compatible_sources) or core_matches:
+        if (metadata and compatible_sources and not owned_candidate) or core_matches:
             n['pending_identity_collision'] += 1
             dec.append(dict(name=c['name'], aliases=names[1:], source=c['source'], decision='pending_identity_collision',
                             source_id=EA.source_selector(c), source_record=c,
