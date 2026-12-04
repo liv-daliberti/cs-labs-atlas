@@ -1,0 +1,52 @@
+import collections
+import datetime as dt
+import gzip
+import hashlib
+import json
+import os
+from pathlib import Path
+import atlas_paths as P
+import oa_identity_candidates as O
+import school_config as S
+from cs_related_candidates import works, school_test
+
+root=P.SCRATCH/'first40-stage05-20261203';out=root/'automatic-identities'
+key=['ntu','nyu','northeastern','ucsd','seu'][int(os.environ['SLURM_ARRAY_TASK_ID'])]
+proposal=json.loads((root/key/'identity-proposals.json').read_text())
+stats_path=P.data('oa-author-stats.json.gz',key)
+assert hashlib.sha256(stats_path.read_bytes()).hexdigest()==proposal['stats_sha256'], 'Statistics changed; redraw proposals'
+stats=json.load(gzip.open(stats_path,'rt'))['authors'];pis=proposal['source_pis']
+auto,ambiguous,unmatched=O.propose(pis,stats,name_only=(S.get(key).get('identity') or {}).get('name_only','bind'))
+assert auto==proposal['auto'], 'Documented rule no longer reproduces the candidates'
+by_name={p['name']:p for p in pis}
+held={}
+if key=='ntu':
+ for name in ['Yi Li [SPMS]','Lin Wang']:
+  if name in auto:held[name]=dict(proposal=auto.pop(name),reason='Common-name author needs own-profile corroboration against the exact department and discipline; not accepted on a dominant same-school name match alone.')
+owner=collections.defaultdict(list)
+for name,row in auto.items():
+ assert len(row['openalex'])==1
+ owner[row['openalex'][0]].append(name)
+assert all(len(v)==1 for v in owner.values()), 'An author id was proposed for distinct census people'
+evidence=collections.defaultdict(list);seen=collections.defaultdict(set);at_school=school_test(key)
+for work in works(key):
+ if work.get('type') in O.NOT_PAPERS:continue
+ for authorship in work.get('authorships') or []:
+  aid=(authorship.get('author') or {}).get('id')
+  if aid not in owner or not at_school(authorship):continue
+  name=owner[aid][0];pi=by_name[name];raw=authorship.get('raw_author_name') or (authorship.get('author') or {}).get('display_name') or ''
+  if not any(O.name_match(n,raw,strict=True) for n in [name]+list(pi.get('aliases') or [])):continue
+  if work['id'] in seen[name]:continue
+  seen[name].add(work['id'])
+  if len(evidence[name])<3:
+   affiliations=authorship.get('raw_affiliation_strings') or []
+   evidence[name].append(dict(url=work['id'].replace('https://openalex.org/','https://api.openalex.org/works/'),sha256=hashlib.sha256(json.dumps(work,sort_keys=True,ensure_ascii=False).encode()).hexdigest(),quote=raw+' | '+'; '.join(affiliations),observed=work.get('publication_date'),title=work.get('title'),doi=work.get('doi'),source='Retained canonical OpenAlex school sweep',author_id=aid))
+decisions={}
+for name,proposal_row in auto.items():
+ if len(evidence[name])<3:
+  held[name]=dict(proposal=proposal_row,reason='Fewer than three distinct retained school-affiliated paper records with a strict full given-name match.');continue
+ decisions[name]=dict(openalex=proposal_row['openalex'],why_openalex=proposal_row['why'],openalex_evidence=evidence[name],review_basis='Documented unique-school-author rule reproduced, faculty department and disciplinary context reviewed; at least three distinct strict-name own-school authorships verified.',source_stats_sha256=proposal['stats_sha256'])
+assert hashlib.sha256(stats_path.read_bytes()).hexdigest()==proposal['stats_sha256']
+result=dict(school=key,code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],verified_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),decisions=decisions,held=held,notice='Source-verified preparation only; reviewed input integration and a full native replay remain separate.')
+(out/(key+'.json')).write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+print('SOURCE_VERIFIED_AUTOMATIC_IDENTITIES',key,'verified',len(decisions),'held',len(held),flush=True)

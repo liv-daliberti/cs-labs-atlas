@@ -1,0 +1,344 @@
+{
+  "school": "harvard",
+  "code_commit": "72c5067a163142dd8e9eac50e9b39d8f2d972afd",
+  "overlay": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/repair-replays/harvard-32720841",
+  "canonical_inputs": {
+    "/n/fs/resemble/homogenizing-science/schools/harvard/derived/census-faculty.json": {
+      "bytes": 356807,
+      "sha256": "3402ddc70e02829541ecd067664db6bf687158cc2e314ba81d6a2186b7dcd705"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/derived/census-faculty-hierarchy.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/derived/collection.json.gz": {
+      "bytes": 5783,
+      "sha256": "c3b3f5f1af21cfa1082bfdc8a89f34835ff6c14b9a391180628e645c2321b371"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/listings/derived/listings.json": {
+      "bytes": 249696,
+      "sha256": "c4838b40a314e902bcf5fb6df0ee93037d3a12add7dd6e75e9e304f7765b4cf4"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/listings/derived/coverage.json": {
+      "bytes": 8554,
+      "sha256": "936f7d0a39acdd7226bbfc650a9fa0cb5c4eef23cb27030978a961b140cdbee0"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/work/dblp-recovered.jsonl.gz": {
+      "bytes": 440794,
+      "sha256": "5c70432250ca931ba0ba6e2c924c549ec618fd398ee884d5484e124fc9330521"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/work/labpage-recovered.jsonl.gz": {
+      "bytes": 918,
+      "sha256": "132c13c698e87b655222a8309b07458950230ef7bce2e541ea7ab28773fe889d"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/work/labpage-pubs.jsonl.gz": {
+      "bytes": 16072,
+      "sha256": "d5154b58d14419fe85d0597265edde19a50106c33952fca6fe9a2aa8df9e6bad"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/derived/hosts.json": {
+      "bytes": 35654,
+      "sha256": "3be4b6d3afb30c514a91b7ba99ccc319e69b5b9928be1dcca0cdedd403147a08"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/openalex-sweep.sqlite": {
+      "bytes": 466411520,
+      "modified_ns": 1794028410334527000
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/openalex-sweep.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/openalex-sweep.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pi-works.sqlite": {
+      "bytes": 2646016,
+      "modified_ns": 1795495622687201000
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pi-works.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pi-works.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/dblp_pubs.json.gz": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/relation-captures.sqlite": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/relation-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/relation-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pubs-pages.sqlite": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pubs-pages.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pubs-pages.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/gap-captures.sqlite": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/gap-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/gap-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/few-students-captures.sqlite": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/few-students-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/few-students-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/thesis-captures.sqlite": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/thesis-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/thesis-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/cs-related-captures.sqlite": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/cs-related-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/cs-related-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-captures.sqlite": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-captures.sqlite": {
+      "bytes": 350613504,
+      "modified_ns": 1796189238752444000
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/school-captures.sqlite": {
+      "bytes": 2263048192,
+      "modified_ns": 1796006236462552000
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/school-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/school-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/captures.sqlite": {
+      "bytes": 10104832,
+      "modified_ns": 1795569392676196000
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/bulletin-listing-sources.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/live-listing-sources.json": {
+      "bytes": 808,
+      "sha256": "2240f909e5466b6f8e41e1e960cc24236a7795a60b8ac3e993ee164867594012"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/release-corrections.json": {
+      "bytes": 5620,
+      "sha256": "9cbe85f8f21f2b846aea93c95a87fbca6418a5ded69fd4afbf725f330ea2f50c"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/gap-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/few-students-evidence.json": {
+      "bytes": 605497,
+      "sha256": "4e799fb3a472eb6b721510244f5a3e8e7152a2ef6de8a008a7e65534d9244147"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/undated-capture-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/surname-adviser-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/thesis-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/roster-evidence.json": {
+      "bytes": 615204,
+      "sha256": "0457a4fdee4943b14e0a50b08c255c35e40ecef5399fd38c64acc8d6a9a166f1"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/group-source-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/defense-adviser-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/thesis-committee-chair-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/department-directory-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/thesis-held-years-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/labpage-evidence.json": {
+      "bytes": 36134,
+      "sha256": "a508d22512516fbf944b4c157d03382c7dd862e0ab2770979ebe63318d7207be"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/extra-lab-pages.json": {
+      "bytes": 3543,
+      "sha256": "7d7d53cc60f11930c95bb98b2229ac37d2ce1f2a60d6131f3bca834d554b7fee"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/student-decisions.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/cv-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/wikidata-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/lab-coverage-reasons.json": {
+      "bytes": 167133,
+      "sha256": "9b470081b3ab098eeaeef6f7f75d6150da0de59d23da77c15f7c7f92a708e5a7"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/publisher-publications.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/recovery-source-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/labpage-additions.json": {
+      "bytes": 186301,
+      "sha256": "6c4f911936dc5733aa3147901d108800b6e8c1d0a75ef175ddeb9066e13b5910"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/labpage-acceptance.json": {
+      "bytes": 3139,
+      "sha256": "7d8297a3bf9f8e6ef34097d93f8859fcc88fc77fbb798d17a7cd326c04db5920"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/lab-websites.json": {
+      "bytes": 1212335,
+      "sha256": "df75ae0a767d9251b28167306dcb3ecde1cc0faa6fd7010188c17258884476bc"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/host-alias-rule.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/person-websites.json": {
+      "bytes": 163168,
+      "sha256": "856df0b5f9c048d34d34fa225354880104dcd13738af1086afabd45510c6545b"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/profile-links.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/person-website-review.json": {
+      "bytes": 169754,
+      "sha256": "dae5ce0e5be8a4016f5ed645b1059405844256b9cc10d73e2860bbc1e54d2def"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/lab-websites-sweep.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/relation-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/pi-publication-lists.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/cs-related-review.json": {
+      "bytes": 3990652,
+      "sha256": "ab4c5a199228a9ea1128774ec42055eefeb34f38f23e02bcc78dc4c24932700b"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/excluded-unresolved-audit.json": {
+      "bytes": 18400,
+      "sha256": "ee6d0d69b857e1ad08c75f4d8a16f390024c6648d428952e854d98cb62fd2832"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/audit-homes.json": {
+      "bytes": 11152,
+      "sha256": "30eb1a1340dbc93d1c61d1ebddba25df61c0f1b3851375e580c240c7452b155d"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/audit-websites.json": {
+      "bytes": 11185,
+      "sha256": "d4121030005530af369bf0345fa3a2ff49f952a41202c5103610046fce99b933"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/audit-identity.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/audit-students.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/missing-pi-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/openalex-identity-review.json": {
+      "bytes": 9710,
+      "sha256": "b507d8b6ea75a458e2ebc803204e6a9ee035b4c8a591d63c4fa1f0dc4be4a6c7"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/census-overrides-school.json": {
+      "bytes": 333724,
+      "sha256": "91ae5821f276a49a475070a346a3ed39110d704eb0473fd6ef4ca0fd2e1f9e04"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/identity-bindings-school.json": {
+      "bytes": 142714,
+      "sha256": "0d68050f6de2d110095c9e8c551baaa7442f060e3962398b3d928428e091b8dd"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/post-snapshot-works.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/person-urls.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/census-additions.json": {
+      "bytes": 1149615,
+      "sha256": "e3cfd6ce9e40bd6d102be51af17a802a3d7d17cbd2aa717a7e1dd1e1742f0eff"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/paper-claim-review.json": {
+      "bytes": 176316,
+      "sha256": "4f773ed06a83e628ac134e633d6eb6d80a6aee2535402f2a92812bdf44b1eb13"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/publication-date-review.json": {
+      "bytes": 1267,
+      "sha256": "d723e16552e95a00f23883ad46dfe15ae9659b813a30a5f1f1d8c5490530569c"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/publication-page-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/student-link-exclusions.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/paper-title-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/paper-source-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/member-paper-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/student-authorship-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/cs-related-hand.json": {
+      "bytes": 108343,
+      "sha256": "c5420fbe96911e722858f805abddf239304993e8ef697c62616185ceafcc4a96"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/cs-related-source-exclusions.json": {
+      "bytes": 375704,
+      "sha256": "8984354fc11823b545d48f51997d6aeb82c159927c9468f5e2d59d33ee6a228b"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/census-name-aliases.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/profile-romanization.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/faculty-periods.json": {
+      "bytes": 548127,
+      "sha256": "1e8a3617f23848c826acc499ce47e7b90e639409b53a27bf3ac6e35b9986c3bc"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json": {
+      "bytes": 1514140,
+      "sha256": "4007be4d9d7ab624048b309e504a3b713e976f040f3e749b1cd6f9a24f0b7289"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json": {
+      "bytes": 229388,
+      "sha256": "e89337603303a16a40e466164b1c7876be72436505ce5c869bc4d21eb44aa5f2"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json": {
+      "bytes": 187283,
+      "sha256": "443355771b0d028fe6046f1b0e126ada1d8f9157afa69f668bc468a31887ed7c"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json": {
+      "bytes": 24827,
+      "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json": {
+      "bytes": 1465564,
+      "sha256": "42d5c1e12d8bd3559b3425e3fa70e638a8c6e38f25e19c8b904f2ab9ec81f9c9"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json": {
+      "bytes": 59420,
+      "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json": {
+      "bytes": 39227,
+      "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json": {
+      "bytes": 84479,
+      "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames": {
+      "kind": "directory",
+      "modified_ns": 1794018234172490000
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/dblp-dump-persons-school.json.gz": {
+      "bytes": 3215385,
+      "modified_ns": 1795495625490895000
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/dblp-dump-pages-school.json.gz": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/pi-basis-evidence.json": {
+      "bytes": 28852,
+      "sha256": "616a9db770b7ccb00b0724829672fa52d8249b9d3961eab8a2d56870bab0037f"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/defense-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/directory-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/gap-year-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/profile-year-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/home-department-decisions.json": {
+      "bytes": 56836,
+      "sha256": "fc6d5d428900c0d75dfd4d4c2b5d646622b55a88299870bb9f7d83e619fea405"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/labpage-input.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-discovery.jsonl": {
+      "bytes": 632346,
+      "sha256": "06c9f76ec8731d17afe80db14e82e7251b270971cba0496b2844ae8de679fd74"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-discovery.done.json": {
+      "bytes": 167,
+      "sha256": "156b9780cac040e59b241ee68985e42c4382ac846e1756a7565b92a5e7381fcc"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-history.jsonl": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/labpage-handcheck.json": {
+      "bytes": 146390,
+      "sha256": "19155ab11a7912d7ae40b236d3ee3c785091f93ac79abd1b0387d8db6a57b143"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/gate-exceptions.json": {
+      "bytes": 3860,
+      "sha256": "59e0c11c0e4bd90da073b266a1f90a8b2b953831525ddaaa053203404dd18651"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json": {
+      "bytes": 2883,
+      "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/tobagi-review.json": null,
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json": {
+      "bytes": 10833,
+      "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/listings-input.json": null,
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl": {
+      "bytes": 1139286,
+      "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/few-students-input.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/gap-input.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/cs-related-home-departments.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/departures-20261031.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/catalog-listing-sources.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/historical-source-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/faculty-directory-identity-matches.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/home-department-rules.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/missed-labs-review.json": {
+      "bytes": 489277,
+      "sha256": "2770b63df8032e0a912fd182c4b1caa2287853f2bd7ddd09fc654d659ac7b992"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/catalog-captures.sqlite": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/catalog-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/catalog-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/harvard/derived/home-departments.json": {
+      "bytes": 385889,
+      "sha256": "daa64a120a15d7cb09185d08f28874ad3f32540ff5fa07808f8e4677deabc0be"
+    },
+    "/tmp/atlas-code-od2961-32720841/schools/harvard.toml": {
+      "bytes": 37885,
+      "sha256": "0ff49d62ea35f9743591e37af0788137e286bf72371d99d3a0145161ae6deba2"
+    }
+  },
+  "reviewed_patches": {
+    "identity-bindings-school.json": {
+      "source": "/tmp/atlas-code-od2961-32720841/hierarchy/harvard/reviewed/identity-bindings-school.json",
+      "sha256": "a7e427024bccd738165fc45c5fc17033baeca5693d09dcb9812a059f5063da93"
+    },
+    "faculty-periods.json": {
+      "source": "/tmp/atlas-code-od2961-32720841/hierarchy/harvard/reviewed/faculty-periods.json",
+      "sha256": "f70f39746bff2c14be143b595d674a10ff7c83501ee77e7f79c9b2617a49b57a"
+    }
+  },
+  "started_at_utc": "2026-12-04T00:53:23.776482+00:00"
+}

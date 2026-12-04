@@ -1,0 +1,15 @@
+#!/bin/bash
+#SBATCH --job-name=first40-sjtu-retry
+#SBATCH --partition=all
+#SBATCH --account=mltheory
+#SBATCH --exclude=node302,node014,node805,node808
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=48G
+#SBATCH --time=00:59:00
+#SBATCH --output=/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/retry-sjtu-%j.log
+set -euo pipefail
+. /n/fs/resemble/homogenizing-science/code/paths.sh
+export CS_ATLAS_SNAPSHOT_COMMIT=b341d957e145ce363f8d45fd71be8a2c263b75ff
+. "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
+export PYTHONPATH="$CS_ATLAS_TOOLS${PYTHONPATH:+:$PYTHONPATH}"
+"$CS_ATLAS_PY" -u "$CS_ATLAS_SCRATCH/first40-stage05-20261203/retry-sjtu.py"

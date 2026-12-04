@@ -1,0 +1,25 @@
+import datetime as dt
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import atlas_paths as P
+import school_closeout as C
+root=P.SCRATCH/'first40-stage05-20261203'
+out=root/'sjtu';seal=json.loads((out/'replay-canonical-inputs.json').read_text());overlay=Path(seal['overlay']);snapshot=Path(os.environ['CS_ATLAS_TOOLS']).parent
+changed=[]
+for name,expected in seal['inputs'].items():
+ path=Path(name)
+ # Normalize the old temporary snapshot root to this job's identical pinned code.
+ if name.startswith(('/tmp/atlas-code-','/dev/shm/atlas-code-')):
+  path=snapshot/Path(*path.parts[3:])
+ actual=C.fingerprint(path,content=bool(expected and 'sha256' in expected))
+ if actual!=expected:changed.append(str(path))
+assert not changed, ('Reviewed inputs changed; a fresh candidate is required',changed)
+env=dict(os.environ,CS_ATLAS_CODE=str(overlay),CS_ATLAS_WORK=str(overlay),CS_ATLAS_HIERARCHY=str(overlay/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(overlay/'school-data'),CS_ATLAS_CENSUS=str(overlay/'census'),CS_ATLAS_LISTINGS=str(overlay/'listings'),CS_ATLAS_PERIODS=str(overlay/'periods'),CS_ATLAS_CAPTURES=str(overlay/'captures'))
+env.pop('PI_HIERARCHY_OUT',None)
+subprocess.run([sys.executable,'-u',str(snapshot/'tools/pi_hierarchy.py'),'sjtu'],env=env,check=True)
+script="""import json,sys,datetime as dt;from pathlib import Path;import stage_gate as G;g={str(i):G.evaluate('sjtu',str(i)) for i in range(6)};r=dict(school='sjtu',gates=g,all_0_to_5_pass=all(x['gate']=='pass' for x in g.values()),measured_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),notice='Private retry after 55-minute timeout, canonical package unchanged.');Path(sys.argv[1]).write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\\n');print('SJTU_RETRY_GATES',{s:len(x.get('unwaived_items',x.get('items',[]))) for s,x in g.items() if x['gate']!='pass'},flush=True)"""
+subprocess.run([sys.executable,'-c',script,str(out/'bibliography-replay-gates.json')],env=env,check=True)
+(out/'retry-receipt.json').write_text(json.dumps(dict(school='sjtu',original_job=32720276,retry_job=os.environ['SLURM_JOB_ID'],code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],original_seal=str(out/'replay-canonical-inputs.json'),finished_at_utc=dt.datetime.now(dt.timezone.utc).isoformat()),indent=2)+'\n')
