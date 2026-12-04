@@ -176,6 +176,16 @@ def test_reviewed_outside_identifier_still_needs_faculty_role(tmp_path, monkeypa
     assert decision['decision'] == 'pending_source_coverage' and additions == []
 
 
+def test_supporting_official_role_is_not_a_competing_provider_identity(tmp_path, monkeypatch):
+    rows = [dict(name='Avery Kim', aliases=[], source='dblp_affiliation', dblp='https://dblp.org/pid/1'),
+            dict(name='Avery Kim', aliases=[], source='official_profile_ladder', unit='EE',
+                 source_url='https://example.edu/faculty/avery', source_sha256='a' * 64)]
+    decision, additions = stage2_scope_review(tmp_path, monkeypatch, candidates=rows)
+    assert decision['decision'] == 'accepted'
+    assert decision['cs_basis']['dblp'] == ['https://dblp.org/pid/1']
+    assert len(additions) == 1
+
+
 def test_owned_core_identifier_is_reconciled_before_unknown_homonym(tmp_path, monkeypatch):
     rows = [dict(name='Avery Kim', aliases=[], source='dblp_affiliation', dblp='https://dblp.org/pid/1'),
             dict(name='Avery Kim', aliases=[], source='openalex_rule', openalex=['https://openalex.org/A2'])]

@@ -1481,7 +1481,13 @@ def review(key):
         core_matches = [x['name'] for x in census.values() if x.get('is_pi')
                         and not (roster_self and x['name'] == c['name'])
                         and any(source_name_match([x['name']] + list(x.get('aliases') or []), name) for name in names)]
-        if (metadata and compatible_sources and not owned_candidate) or core_matches:
+        competing_identity = any(
+            candidate_identity(other) not in (None, candidate_identity(c))
+            or (candidate_identity(other) is None
+                and (other.get('source') != 'official_profile_ladder'
+                     or not source_name_match(candidate_names(c), other['name'])))
+            for other in compatible_sources)
+        if (metadata and competing_identity and not owned_candidate) or core_matches:
             n['pending_identity_collision'] += 1
             dec.append(dict(name=c['name'], aliases=names[1:], source=c['source'], decision='pending_identity_collision',
                             source_id=EA.source_selector(c), source_record=c,
