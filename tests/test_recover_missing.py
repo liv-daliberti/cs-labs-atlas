@@ -163,12 +163,18 @@ def test_publish_registers_xml_reference_and_keeps_existing_registration(tmp_pat
     a = SimpleNamespace(run=run, report=report, shard=0)
     R.export(a)
     assert json.loads((report / "STATUS.json").read_text())["verified"] == 1
+    # Match the real Slurm bootstrap: no implicit vendor import path or preloaded base module.
+    monkeypatch.setattr(R.sys, "path", [p for p in R.sys.path if "/vendor/" not in p])
+    monkeypatch.delitem(R.sys.modules, "collect_princeton_fulltext", raising=False)
     R.publish(a)
     with sqlite3.connect(store / "catalog.sqlite") as db:
         assert R.F.CQ.catalog_status(db, store, "work", "fulltext_xml")[0] == "fulltext_xml"
         assert db.execute("select count(*) from attempts").fetchone()[0] == 1
     assert (store / "objects" / path.name).is_symlink()
     assert (run / "backups" / school / "catalog-before-recovery.sqlite").exists()
+    (run / f"FETCH-{school}.json").write_text("{}")
+    assert not R.school_done(run, school)
     R.publish(a)
+    assert R.school_done(run, school)
     rows = json.loads((report / f"REGISTERED-{school}.json").read_text())["rows"]
     assert len(rows) == 1 and rows[0]["status"] == "registered"

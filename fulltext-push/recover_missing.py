@@ -446,6 +446,7 @@ def publish(a):
     import copy_quality as CQ
 
     # The native writer is called under our existing catalog lock; its wrapper would acquire that lock twice.
+    Q._load("collect_princeton_fulltext", P.vendor("homogenizing_scripts") / "collect_princeton_fulltext.py")
     writer = Q._load(
         "recovery_catalog_writer", P.vendor("homogenizing_scripts") / "collect_princeton_fulltext_expanded.py"
     )
@@ -457,6 +458,9 @@ def publish(a):
             )
         ]
         if not rows:
+            atomic(
+                a.run / f"PUBLISH-{school}.json", dict(fetch_done=(a.run / f"FETCH-{school}.json").exists(), verified=0)
+            )
             return
         backup = a.run / "backups" / school / "catalog-before-recovery.sqlite"
         if not backup.exists():
@@ -545,7 +549,19 @@ def publish(a):
         if combined.get(r["id"], {}).get("status") != "registered":
             combined[r["id"]] = r
     atomic(previous, dict(school=school, rows=list(combined.values())))
+    atomic(
+        a.run / f"PUBLISH-{school}.json", dict(fetch_done=(a.run / f"FETCH-{school}.json").exists(), verified=len(rows))
+    )
     log(published=school, counts=dict(collections.Counter(r["status"] for r in outcomes)))
+
+
+def school_done(run, school):
+    marker = run / f"PUBLISH-{school}.json"
+    return (
+        (run / f"FETCH-{school}.json").exists()
+        and marker.exists()
+        and json.loads(marker.read_text()).get("fetch_done", False)
+    )
 
 
 def dispatch(a):
@@ -590,11 +606,7 @@ def dispatch(a):
     script = str(P.FULLTEXT_PUSH / "recover-missing.slurm")
     for i, school in enumerate(SCHOOLS):
         prep = a.run / f"PREPARED-{school}.json"
-        if (
-            not prep.exists()
-            or not json.loads(prep.read_text())["selected"]
-            or (a.run / f"FETCH-{school}.json").exists()
-        ):
+        if not prep.exists() or not json.loads(prep.read_text())["selected"] or school_done(a.run, school):
             continue
         old = state.get(school, {})
         if old.get("job") in live or old.get("attempts", 0) >= 8 or slots <= 0:
@@ -623,10 +635,10 @@ def dispatch(a):
     if (a.run / "PREPARED.json").exists():
         ready = json.loads((a.run / "PREPARED.json").read_text())["schools"]
         needed = [r["school"] for r in ready if r["selected"]]
-        if all((a.run / f"FETCH-{s}.json").exists() for s in needed):
+        if all(school_done(a.run, s) for s in needed):
             atomic(a.run / "COMPLETE.json", dict(schools=needed, report=str(a.report)))
             return
-        if all((a.run / f"FETCH-{s}.json").exists() or state.get(s, {}).get("attempts", 0) >= 8 for s in needed):
+        if all(school_done(a.run, s) or state.get(s, {}).get("attempts", 0) >= 8 for s in needed):
             atomic(
                 a.report / "ATTENTION.json",
                 dict(reason="Some school workers exhausted eight attempts; inspect logs and dispatch manifest."),
