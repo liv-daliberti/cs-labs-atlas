@@ -58,8 +58,8 @@ run it before anything else (2026-10-31: a store created without `sources/` fail
 - **Quotas.** Read `df` on the share (`df -h /n/fs/resemble`), never `du` over the stores. Scope any listing to one store
   directory with a bounded depth.
 
-## Explicit external object storage
+## Recovery uses the original school stores
 
-When the project filesystem is below its 250 GiB download floor, new retrievals may use a separate filesystem with sufficient headroom. Existing objects stay in place. `recover_missing.py` uses the unchanged guarded collector, saves new bytes on the named staging volume, takes consistent pre-registration catalog backups there, and registers verified copies through canonical `objects/<sha256>.pdf|xml` references.
+All recovered paper bytes stay in the original school's store. The guarded recovery collector uses `store/staged/<run-name>/<school>/` while validating a candidate; accepted files are registered as regular `objects/<sha256>.pdf|xml` files. Catalog backups stay in the school's existing `backups/` directory. No alternate object storage or external object references are used.
 
-An external reference counts only when the store's `.external-object-paths.json` explicitly binds that exact relative object name to its resolved physical path, SHA-256 and byte count (`version: 1`, `objects: {relative_path: {real_path, sha256, bytes}}`). It authorizes no directory or other object. Ordinary identity, full-article content and actual checksum/byte-count checks still apply. Unregistered references outside the store remain ineligible; unavailable staging files stop counting. Registration records the external storage path, source URL and original catalog backup in the catalog receipt. Scratch-backed files must be migrated to durable storage before scratch retention expires; preserving the canonical object names keeps consumers stable.
+Recovery control metadata lives in the project, and a run outside the project is rejected. New downloads wait when the main project filesystem is below the existing 250 GiB headroom floor; migration of already recovered files preserves their checksums and original catalog associations. Files outside a store remain ineligible regardless of an old external-registration file.

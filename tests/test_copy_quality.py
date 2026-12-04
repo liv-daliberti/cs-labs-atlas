@@ -223,23 +223,14 @@ def test_parseable_title_only_PDF_is_quality_unconfirmed(tmp_path):
     assert not result['ok'] and result['reason']=='pdf_no_substantive_text'
 
 
-def test_external_object_requires_exact_registration_and_unchanged_bytes(tmp_path):
+def test_external_object_is_rejected_even_with_a_legacy_registration(tmp_path):
     store=tmp_path/'store';(store/'objects').mkdir(parents=True)
-    external=tmp_path/'scratch';external.mkdir()
+    external=tmp_path/'other-filesystem';external.mkdir()
     raw=article('<body><p>'+TEXT+'</p></body>')
     digest=hashlib.sha256(raw).hexdigest();src=external/(digest+'.xml');src.write_bytes(raw)
-    relative='objects/'+src.name;link=store/relative;link.symlink_to(src)
+    relative='objects/'+src.name;(store/relative).symlink_to(src)
     asset=dict(kind='xml',path=relative,sha256=digest,bytes=len(raw),identity_check='doi_in_jats_article_metadata')
-    work=dict(status='fulltext_xml')
-    chosen,reason=Q.catalog_copy(store,work,[asset])
-    assert chosen is None and reason['reason']=='asset_outside_store'
     registry=dict(version=1,objects={relative:dict(real_path=str(src.resolve()),sha256=digest,bytes=len(raw))})
     (store/'.external-object-paths.json').write_text(json.dumps(registry))
-    chosen,reason=Q.catalog_copy(store,work,[asset])
-    assert chosen and reason['ok']
-    # Registration never authorizes a different file or a source modified later.
-    other=external/'other.xml';other.write_bytes(raw)
-    link.unlink();link.symlink_to(other)
-    assert Q.catalog_copy(store,work,[asset])[0] is None
-    link.unlink();link.symlink_to(src);src.write_bytes(raw.replace(b'controlled',b'uncontrolled'))
-    assert Q.catalog_copy(store,work,[asset])[0] is None
+    chosen,reason=Q.catalog_copy(store,dict(status='fulltext_xml'),[asset])
+    assert chosen is None and reason['reason']=='asset_outside_store'

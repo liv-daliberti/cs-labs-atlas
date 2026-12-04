@@ -183,30 +183,6 @@ def file_quality(path, kind, store=None):
     return result
 
 
-def registered_external_object(store, path, asset):
-    """An explicit per-object registration may name a verified file on another volume.
-
-    A directory allowlist cannot authorize other files or changed bytes. The usual
-    content, identity, checksum and byte-count checks still apply in catalog_copy.
-    """
-    store, path = Path(store), Path(path)
-    try:
-        digest = asset.get('sha256') or ''
-        if not re.fullmatch(r'[0-9a-f]{64}', digest) or asset.get('kind') not in ('pdf', 'xml'):
-            return False
-        relative = path.relative_to(store).as_posix()
-        if relative != f"objects/{digest}.{asset['kind']}":
-            return False
-        registry = json.loads((store / '.external-object-paths.json').read_text())
-        entry = registry['objects'].get(relative) or {}
-        return (registry.get('version') == 1 and entry.get('sha256') == digest
-                and entry.get('bytes') == asset.get('bytes')
-                and entry.get('real_path') == str(path.resolve())
-                and path.resolve().name == f"{digest}.{asset['kind']}")
-    except (OSError, ValueError, KeyError, TypeError, AttributeError):
-        return False
-
-
 def catalog_copy(store, work, assets):
     """Return a qualifying asset and evidence; XML always uses its OWN fields.
 
@@ -225,7 +201,7 @@ def catalog_copy(store, work, assets):
         if not a.get('path'):
             continue
         path = Path(a['path']); path = path if path.is_absolute() else Path(store) / path
-        if not path.resolve().is_relative_to(Path(store).resolve()) and not registered_external_object(store, path, a):
+        if not path.resolve().is_relative_to(Path(store).resolve()):
             failures.append('asset_outside_store'); continue
         q = file_quality(path, a['kind'], store)
         if q.get('ok') and (q['actual_sha256'] != a['sha256'] or q['actual_bytes'] != a.get('bytes')):

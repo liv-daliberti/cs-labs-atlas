@@ -1,7 +1,7 @@
-"""Recover known missing full texts on a filesystem with download headroom.
+"""Recover known missing full texts into the original school stores.
 
-Use the existing guarded collector unchanged. Canonical registration is a separate
-stage; downloaded bytes and catalog backups remain in the explicitly recorded staging root.
+The native guarded collector works under each school's staged directory; verified
+objects are placed as regular files in its existing objects directory.
 """
 
 import argparse
@@ -51,6 +51,16 @@ def guard(root, limit=250):
     if free < limit:
         raise RuntimeError(f"download storage has {free:.1f} GiB free, below {limit} GiB floor")
     return free
+
+
+def recovery_store(run, school):
+    # The native identity checker infers the school from the catalog directory name.
+    return P.store(school) / "staged" / run.name / school
+
+
+def require_project_run(run):
+    if not run.resolve().is_relative_to(P.ROOT.resolve()):
+        raise ValueError("Recovery control files must stay in the project; papers use the original school stores")
 
 
 def wrapper():
@@ -128,7 +138,7 @@ def targeted_state(school, papers):
 
 def prepare(a):
     started = time.monotonic()
-    guard(a.run)
+    guard(P.ROOT)
     w = wrapper()
     info = []
     active = set(live_schools())
@@ -197,7 +207,7 @@ def prepare(a):
                 return (not public, -int(by_id[wid].get("year") or 0), wid)
 
             selected = sorted(pending, key=priority)[: a.limit]
-            out = a.run / "stores" / s
+            out = recovery_store(a.run, s)
             out.mkdir(parents=True, exist_ok=True)
             dst = w.c.base.connect(out)
             dst.execute(
@@ -239,7 +249,7 @@ def prepare(a):
         info.append(count)
         atomic(
             a.report / "PREPARATION.json",
-            dict(schools=info, storage=str(a.run), storage_free_GiB=guard(a.run), active_schools=sorted(active)),
+            dict(schools=info, storage=str(a.run), storage_free_GiB=guard(P.ROOT), active_schools=sorted(active)),
         )
         log(prepared=count)
     atomic(
@@ -248,9 +258,10 @@ def prepare(a):
             schools=info,
             selected=sum(r["selected"] for r in info),
             missing_school_paper_pairs=sum(r["missing_papers"] for r in info),
-            staging_root=str(a.run),
+            control_root=str(a.run),
+            storage="original_school_stores",
             project_free_GiB=shutil.disk_usage(P.ROOT).free / (1 << 30),
-            storage_free_GiB=guard(a.run),
+            storage_free_GiB=guard(P.ROOT),
             code_commit=os.environ.get("CS_ATLAS_SNAPSHOT_COMMIT"),
         ),
     )
@@ -274,7 +285,7 @@ def fetch(a):
         atomic(marker, dict(school=school, selected=0))
         return
     w = wrapper()
-    out = a.run / "stores" / school
+    out = recovery_store(a.run, school)
     db = w.c.base.connect(out)
     pending = choose_pending(
         db, [r[0] for r in db.execute("select id from works where status not in ('downloaded','fulltext_xml')")]
@@ -322,7 +333,7 @@ def fetch(a):
         active = {}
         while launched < len(queue) or active:
             while launched < len(queue) and len(active) < a.workers and time.monotonic() - start < a.budget:
-                guard(a.run)
+                guard(P.ROOT)
                 work = queue[launched]
                 active[pool.submit(w.c.process_work, work, client, out)] = work["id"]
                 launched += 1
@@ -356,18 +367,27 @@ def verify_file(path, digest):
         raise ValueError("downloaded object checksum mismatch")
 
 
-def place_reference(src, dst, digest):
-    """Keep bytes on staging storage. Never overwrite an existing object."""
+def place_canonical(src, dst, digest):
+    """Keep verified bytes in the original objects directory as a regular file."""
     verify_file(src, digest)
-    if dst.is_symlink() or dst.exists():
+    if dst.exists() and not dst.is_symlink():
         verify_file(dst, digest)
         return "existing_object"
     dst.parent.mkdir(parents=True, exist_ok=True)
+    tmp = dst.with_name("." + dst.name + f".{os.getpid()}.{time.time_ns()}.part")
     try:
-        dst.symlink_to(src.resolve())
-    except FileExistsError:
-        verify_file(dst, digest)
-    return "scratch_reference"
+        try:
+            os.link(src, tmp)
+            method = "hard_link"
+        except OSError:
+            shutil.copy2(src, tmp)
+            method = "copy"
+        verify_file(tmp, digest)
+        os.replace(tmp, dst)
+    finally:
+        tmp.unlink(missing_ok=True)
+    assert not dst.is_symlink()
+    return method
 
 
 def export(a):
@@ -383,7 +403,7 @@ def export_locked(a):
     rows = []
     status = []
     for s in SCHOOLS:
-        f = a.run / "stores" / s / "catalog.sqlite"
+        f = recovery_store(a.run, s) / "catalog.sqlite"
         if not f.exists():
             continue
         with contextlib.closing(ro(f)) as db:
@@ -421,7 +441,8 @@ def export_locked(a):
         wr.writerows(rows)
     tmp.replace(a.report / "recovered-papers.csv")
     value = dict(
-        staging_root=str(a.run),
+        control_root=str(a.run),
+        storage="original_school_stores",
         downloaded=len(rows),
         verified=sum(r["verified"] for r in rows),
         bytes=sum(r["byte_count"] or 0 for r in rows),
@@ -434,13 +455,14 @@ def export_locked(a):
 
 
 def publish(a):
-    """Register verified files with references; keep the payload bytes and backup on staging storage."""
+    """Register verified regular files in the original school objects directory."""
     school = SCHOOLS[a.shard]
+    fetch_done_at_start = (a.run / f"FETCH-{school}.json").exists()
     scope = a.run / "REGISTRATION-SCOPE.json"
     if not scope.exists() or school not in json.loads(scope.read_text())["schools"]:
         return
     store = P.store(school)
-    staged = a.run / "stores" / school
+    staged = recovery_store(a.run, school)
     if not (staged / "catalog.sqlite").exists():
         return
     import copy_quality as CQ
@@ -458,21 +480,20 @@ def publish(a):
             )
         ]
         if not rows:
-            atomic(
-                a.run / f"PUBLISH-{school}.json", dict(fetch_done=(a.run / f"FETCH-{school}.json").exists(), verified=0)
-            )
+            atomic(a.run / f"PUBLISH-{school}.json", dict(fetch_done=fetch_done_at_start, verified=0))
             return
-        backup = a.run / "backups" / school / "catalog-before-recovery.sqlite"
-        if not backup.exists():
-            backup.parent.mkdir(parents=True, exist_ok=True)
-            part = backup.with_suffix(".part")
-            with (
-                F.catalog_lock(store),
-                contextlib.closing(ro(store / "catalog.sqlite")) as original,
-                sqlite3.connect(part) as dst,
-            ):
-                original.backup(dst)
-            part.replace(backup)
+        migrated_backup = (
+            store / "backups" / "catalog.recovery-before-unification-20261204-catalog-before-recovery.sqlite"
+        )
+        backup_marker = staged / "canonical-backup.json"
+        if backup_marker.exists():
+            backup = Path(json.loads(backup_marker.read_text())["path"])
+        elif migrated_backup.exists():
+            backup = migrated_backup
+            atomic(backup_marker, dict(path=str(backup)))
+        else:
+            backup = F.backup_catalog(store, "before-fulltext-recovery")
+            atomic(backup_marker, dict(path=str(backup)))
         outcomes = []
         dst = sqlite3.connect(store / "catalog.sqlite", timeout=120)
         dst.row_factory = sqlite3.Row
@@ -491,18 +512,10 @@ def publish(a):
                     outcomes.append(dict(id=r["id"], status="already_local"))
                     continue
                 path = staged / r["path"]
-                if not path.resolve().is_relative_to(a.run.resolve()):
-                    raise ValueError("object escaped staging root")
+                if not path.resolve().is_relative_to(store.resolve()):
+                    raise ValueError("paper object is outside its original school store")
                 rel = Path("objects") / (r["sha256"] + "." + r["kind"])
-                placed = place_reference(path, store / rel, r["sha256"])
-                registry_path = store / ".external-object-paths.json"
-                registry = (
-                    json.loads(registry_path.read_text()) if registry_path.exists() else dict(version=1, objects={})
-                )
-                registry["objects"][rel.as_posix()] = dict(
-                    real_path=str(path.resolve()), sha256=r["sha256"], bytes=r["bytes"], source_url=r["url"]
-                )
-                atomic(registry_path, registry)
+                placed = place_canonical(path, store / rel, r["sha256"])
                 attempts = [
                     tuple(t)
                     for t in src.execute(
@@ -527,7 +540,7 @@ def publish(a):
                 )
                 writer.save_result(dst, result)
                 receipt = dict(
-                    storage="scratch_reference",
+                    storage="canonical_object",
                     source=str(path),
                     canonical_path=str(store / rel),
                     sha256=r["sha256"],
@@ -549,9 +562,7 @@ def publish(a):
         if combined.get(r["id"], {}).get("status") != "registered":
             combined[r["id"]] = r
     atomic(previous, dict(school=school, rows=list(combined.values())))
-    atomic(
-        a.run / f"PUBLISH-{school}.json", dict(fetch_done=(a.run / f"FETCH-{school}.json").exists(), verified=len(rows))
-    )
+    atomic(a.run / f"PUBLISH-{school}.json", dict(fetch_done=fetch_done_at_start, verified=len(rows)))
     log(published=school, counts=dict(collections.Counter(r["status"] for r in outcomes)))
 
 
@@ -566,6 +577,41 @@ def school_done(run, school):
 
 def dispatch(a):
     """At most four school jobs; completion markers and a finite attempt limit make restarts safe."""
+    try:
+        free = guard(P.ROOT)
+    except RuntimeError:
+        free = shutil.disk_usage(P.ROOT).free / (1 << 30)
+        atomic(
+            a.report / "STORAGE_STATUS.json",
+            dict(
+                status="waiting_for_primary_storage_headroom",
+                free_GiB=free,
+                required_GiB=250,
+                storage="original_school_stores",
+            ),
+        )
+        export(a)
+        args = [
+            "--parsable",
+            "--begin=now+10minutes",
+            "--chdir=" + str(P.CODE),
+            "--job-name=known-fulltext-watch",
+            "--partition=all",
+            "--cpus-per-task=1",
+            "--mem=4G",
+            "--time=00:15:00",
+            "--exclude=node302,node014,node805,node808",
+            "--output=" + str(a.run / "logs/watch-%j.out"),
+            str(P.FULLTEXT_PUSH / "recover-missing.slurm"),
+            "dispatch",
+        ]
+        subprocess.run(["sbatch", "--test-only"] + args, check=True)
+        log(waiting_for_space=free, next_watch=subprocess.check_output(["sbatch"] + args, text=True).strip())
+        return
+    atomic(
+        a.report / "STORAGE_STATUS.json",
+        dict(status="ready", free_GiB=free, required_GiB=250, storage="original_school_stores"),
+    )
     path = a.run / "DISPATCH.json"
     state = json.loads(path.read_text()) if path.exists() else {}
     live = set(subprocess.check_output(["squeue", "-u", os.environ["USER"], "-h", "-o", "%i"], text=True).split())
@@ -673,6 +719,7 @@ def main():
     p.add_argument("--budget", type=int, default=2700)
     p.add_argument("--exclude", nargs="*", default=["purdue", "uiuc"])
     a = p.parse_args()
+    require_project_run(a.run)
     a.run.mkdir(parents=True, exist_ok=True)
     a.report.mkdir(parents=True, exist_ok=True)
     return globals()[a.stage](a) or 0

@@ -30,14 +30,14 @@ def test_only_never_attempted_valid_urls_are_selected():
     assert "b" not in R.choose_pending(db, ["a", "b"])
 
 
-def test_reference_keeps_new_bytes_on_staging_storage(tmp_path):
+def test_verified_object_is_a_regular_file_in_original_storage(tmp_path):
     src = tmp_path / "stage.pdf"
     src.write_bytes(b"new verified PDF bytes")
     digest = hashlib.sha256(src.read_bytes()).hexdigest()
     dest = tmp_path / "canonical/objects" / f"{digest}.pdf"
-    assert R.place_reference(src, dest, digest) == "scratch_reference"
-    assert dest.is_symlink() and dest.resolve() == src.resolve()
-    assert R.place_reference(src, dest, digest) == "existing_object"
+    assert R.place_canonical(src, dest, digest) == "hard_link"
+    assert not dest.is_symlink() and dest.read_bytes() == src.read_bytes()
+    assert R.place_canonical(src, dest, digest) == "existing_object"
 
 
 def test_never_replace_an_existing_wrong_object_or_accept_changed_source(tmp_path):
@@ -47,11 +47,11 @@ def test_never_replace_an_existing_wrong_object_or_accept_changed_source(tmp_pat
     dest = tmp_path / "old.pdf"
     dest.write_bytes(b"old")
     with pytest.raises(ValueError):
-        R.place_reference(src, dest, digest)
+        R.place_canonical(src, dest, digest)
     assert dest.read_bytes() == b"old"
     src.write_bytes(b"changed")
     with pytest.raises(ValueError):
-        R.place_reference(src, tmp_path / "missing.pdf", digest)
+        R.place_canonical(src, tmp_path / "missing.pdf", digest)
     assert not (tmp_path / "missing.pdf").exists()
 
 
@@ -115,7 +115,8 @@ def test_publish_registers_xml_reference_and_keeps_existing_registration(tmp_pat
     school = "sample"
     store = tmp_path / "canonical"
     store.mkdir()
-    staged = run / "stores" / school
+    monkeypatch.setattr(R.P, "store", lambda s: store)
+    staged = R.recovery_store(run, school)
     staged.mkdir(parents=True)
     w = R.Q._load(
         "test_recovery_native_writer", R.P.vendor("homogenizing_scripts") / "collect_princeton_fulltext_expanded.py"
@@ -170,11 +171,66 @@ def test_publish_registers_xml_reference_and_keeps_existing_registration(tmp_pat
     with sqlite3.connect(store / "catalog.sqlite") as db:
         assert R.F.CQ.catalog_status(db, store, "work", "fulltext_xml")[0] == "fulltext_xml"
         assert db.execute("select count(*) from attempts").fetchone()[0] == 1
-    assert (store / "objects" / path.name).is_symlink()
-    assert (run / "backups" / school / "catalog-before-recovery.sqlite").exists()
+    assert not (store / "objects" / path.name).is_symlink()
+    assert (store / "objects" / path.name).read_bytes() == raw
+    assert list((store / "backups").glob("catalog.*.sqlite"))
     (run / f"FETCH-{school}.json").write_text("{}")
     assert not R.school_done(run, school)
     R.publish(a)
     assert R.school_done(run, school)
     rows = json.loads((report / f"REGISTERED-{school}.json").read_text())["rows"]
     assert len(rows) == 1 and rows[0]["status"] == "registered"
+
+
+def test_legacy_reference_is_replaced_by_a_regular_file(tmp_path):
+    src = tmp_path / "src.pdf"
+    src.write_bytes(b"verified paper")
+    dest = tmp_path / "canonical.pdf"
+    dest.symlink_to(src)
+    h = hashlib.sha256(src.read_bytes()).hexdigest()
+    R.place_canonical(src, dest, h)
+    assert not dest.is_symlink() and dest.read_bytes() == src.read_bytes()
+
+
+def test_control_root_cannot_redirect_recovery_to_another_location(tmp_path, monkeypatch):
+    project = tmp_path / "project"
+    project.mkdir()
+    other = tmp_path / "other"
+    other.mkdir()
+    monkeypatch.setattr(R.P, "ROOT", project)
+    R.require_project_run(project / "work/run")
+    with pytest.raises(ValueError):
+        R.require_project_run(other / "run")
+    (project / "redirect").symlink_to(other, target_is_directory=True)
+    with pytest.raises(ValueError):
+        R.require_project_run(project / "redirect/run")
+
+
+def test_low_primary_disk_headroom_waits_without_starting_downloads(tmp_path, monkeypatch):
+    import json
+
+    run = tmp_path / "run"
+    report = tmp_path / "report"
+    run.mkdir()
+    report.mkdir()
+
+    def no_space(path):
+        raise RuntimeError("below 250 GiB")
+
+    monkeypatch.setattr(R, "guard", no_space)
+    monkeypatch.setattr(R.shutil, "disk_usage", lambda p: SimpleNamespace(free=219 * (1 << 30)))
+    monkeypatch.setattr(R, "export", lambda a: None)
+    calls = []
+    monkeypatch.setattr(R.subprocess, "run", lambda args, **kw: calls.append(args))
+    monkeypatch.setattr(R.subprocess, "check_output", lambda args, **kw: calls.append(args) or "12345\n")
+    R.dispatch(SimpleNamespace(run=run, report=report))
+    assert json.loads((report / "STORAGE_STATUS.json").read_text())["status"] == "waiting_for_primary_storage_headroom"
+    assert calls and all(args[-1] == "dispatch" for args in calls)
+    assert not (run / "DISPATCH.json").exists()
+
+
+def test_in_store_staging_preserves_native_school_identity_context(tmp_path, monkeypatch):
+    store = tmp_path / "school-store"
+    monkeypatch.setattr(R.P, "store", lambda s: store)
+    stage = R.recovery_store(tmp_path / "controls/run", "epfl")
+    assert stage.name == "epfl" and stage.is_relative_to(store)
