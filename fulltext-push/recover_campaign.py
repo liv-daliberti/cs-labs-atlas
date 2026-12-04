@@ -159,8 +159,12 @@ def distinct_new(rows, aliases, missing, available):
     """Rows have already passed canonical storage and quality checks."""
     graph, keyed, baseline = Identities(), [], set()
     for row in rows:
+        prefix = row["school"] + "_oa_"
+        oa = row["id"].removeprefix(prefix)
+        oa = ("https://openalex.org/" + oa
+              if row["id"].startswith(prefix) and oa.startswith("W") and oa[1:].isdigit() else None)
         components = {
-            aliases[t] for t in tokens(dict(doi=row.get("doi"), work=row["id"]), row["school"]) if t in aliases
+            aliases[t] for t in tokens(dict(doi=row.get("doi"), work=row["id"], oa=oa), row["school"]) if t in aliases
         }
         components.update(missing.get((row["school"], row["id"]), set()))
         if not components:
@@ -311,6 +315,8 @@ def coordinate(complete=False):
     if not session:
         raise RuntimeError("Campaign monitoring needs its owning ATLAS_SESSION")
     commit = os.environ["CS_ATLAS_SNAPSHOT_COMMIT"]
+    subprocess.run([str(P.CODE / "bin/atlas"), "lease", "acquire", "fulltext-goal10k-1204",
+                    "--session", session], check=True)
     for task in ("FULLTEXT-GOAL10K-COLLECT-1204", "FULLTEXT-GOAL10K-MONITOR-1204"):
         args = [
             str(P.CODE / "bin/atlas"),

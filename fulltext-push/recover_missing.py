@@ -134,6 +134,32 @@ def goal_papers(run, school, papers):
     return {key: r for key, r in papers.items() if key in eligible}
 
 
+def preparation_order(run):
+    """Start campaign preparation with the largest most recently observed source queues."""
+    if not (run / "GOAL.json").exists():
+        return SCHOOLS
+    counts = {}
+    manifest = run / "PRIOR-RUNS.json"
+    for previous in json.loads(manifest.read_text()) if manifest.exists() else []:
+        path = Path(previous) / "PREPARED.json"
+        if path.exists():
+            counts.update({r["school"]: int(r.get("unattempted_works") or 0)
+                           for r in json.loads(path.read_text())["schools"]})
+    return sorted(SCHOOLS, key=lambda s: -counts.get(s, 0))
+
+
+def dispatch_order(run):
+    """Keep original shard numbers while starting large prepared campaign batches first."""
+    order = list(enumerate(SCHOOLS))
+    if (run / "GOAL.json").exists():
+        sizes = {}
+        for school in SCHOOLS:
+            path = run / f"PREPARED-{school}.json"
+            sizes[school] = json.loads(path.read_text())["selected"] if path.exists() else 0
+        order.sort(key=lambda pair: -sizes[pair[1]])
+    return order
+
+
 def targeted_state(school, papers):
     """Use the same exact-ID/DOI rules, but quality-check only possible lab-paper matches."""
     ids = set()
@@ -178,7 +204,7 @@ def prepare(a):
     scope = a.run / "REGISTRATION-SCOPE.json"
     owned = set(json.loads(scope.read_text())["schools"]) if scope.exists() else set(SCHOOLS)
     a.report.mkdir(parents=True, exist_ok=True)
-    for s in SCHOOLS:
+    for s in preparation_order(a.run):
         marker = a.run / f"PREPARED-{s}.json"
         if marker.exists():
             info.append(json.loads(marker.read_text()))
@@ -692,7 +718,7 @@ def dispatch(a):
             return
     slots = 4 - sum(r["job"] in live for r in state.values())
     script = str(P.FULLTEXT_PUSH / "recover-missing.slurm")
-    for i, school in enumerate(SCHOOLS):
+    for i, school in dispatch_order(a.run):
         prep = a.run / f"PREPARED-{school}.json"
         if not prep.exists() or not json.loads(prep.read_text())["selected"] or school_done(a.run, school):
             continue

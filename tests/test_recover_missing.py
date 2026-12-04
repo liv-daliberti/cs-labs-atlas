@@ -287,3 +287,55 @@ def test_preparation_never_selects_school_outside_registration_scope(tmp_path, m
     R.prepare(SimpleNamespace(run=run, report=tmp_path / "report", exclude=[], limit=1000, budget=2700))
     status = json.loads((run / "PREPARED-unowned.json").read_text())
     assert status["selected"] == 0 and status["outside_registration_scope"]
+
+
+def test_campaign_prepares_latest_large_queues_first_without_changing_shards(tmp_path, monkeypatch):
+    import json
+
+    monkeypatch.setattr(R, "SCHOOLS", ["small", "large", "medium"])
+    assert R.preparation_order(tmp_path) == ["small", "large", "medium"]
+    old, recent = tmp_path / "old", tmp_path / "recent"
+    for p, counts in [(old, [100, 200, 1]), (recent, [1, 1000, 400])]:
+        p.mkdir()
+        (p / "PREPARED.json").write_text(json.dumps(dict(schools=[
+            dict(school=s, unattempted_works=n) for s, n in zip(R.SCHOOLS, counts)])))
+    (tmp_path / "PRIOR-RUNS.json").write_text(json.dumps([str(old), str(recent)]))
+    (tmp_path / "GOAL.json").write_text("{}")
+    assert R.preparation_order(tmp_path) == ["large", "medium", "small"]
+    for school, n in zip(R.SCHOOLS, [1, 1000, 400]):
+        (tmp_path / f"PREPARED-{school}.json").write_text(json.dumps(dict(selected=n)))
+    assert R.dispatch_order(tmp_path) == [(1, "large"), (2, "medium"), (0, "small")]
+
+
+def test_dispatch_keeps_four_worker_limit_and_correct_shards_when_prioritizing(tmp_path, monkeypatch):
+    import json
+
+    run, report = tmp_path / "run", tmp_path / "report"
+    run.mkdir()
+    report.mkdir()
+    schools = ["a", "b", "c", "d", "e"]
+    monkeypatch.setattr(R, "SCHOOLS", schools)
+    (run / "GOAL.json").write_text("{}")
+    ready = [dict(school=s, selected=n) for s, n in zip(schools, [1, 500, 2, 900, 20])]
+    (run / "PREPARED.json").write_text(json.dumps(dict(schools=ready)))
+    for r in ready:
+        (run / f"PREPARED-{r['school']}.json").write_text(json.dumps(r))
+    monkeypatch.setattr(R, "guard", lambda path: 200)
+    monkeypatch.setattr(R, "export", lambda a: None)
+    monkeypatch.setattr(R.subprocess, "run", lambda *args, **kw: None)
+    submissions = []
+
+    def output(args, **kw):
+        if args[0] == "squeue":
+            return ""
+        submissions.append(args)
+        return str(100 + len(submissions))
+
+    monkeypatch.setattr(R.subprocess, "check_output", output)
+    R.dispatch(SimpleNamespace(run=run, report=report))
+    state = json.loads((run / "DISPATCH.json").read_text())
+    assert list(state) == ["d", "b", "e", "c"]
+    assert len(state) == 4
+    assert [next(a for a in args if a.startswith("--export=")) for args in submissions[:4]] == [
+        "--export=ALL,RECOVERY_SHARD=3", "--export=ALL,RECOVERY_SHARD=1",
+        "--export=ALL,RECOVERY_SHARD=4", "--export=ALL,RECOVERY_SHARD=2"]

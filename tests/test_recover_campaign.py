@@ -41,6 +41,13 @@ def test_missing_inventory_matches_works_without_dois():
     assert len(unique) == 1 and components == ["known-missing"]
 
 
+def test_newly_seeded_native_openalex_work_without_doi_uses_frozen_identity():
+    rows = [row(wid="s_oa_W42", doi="")]
+    unique, components = C.distinct_new(rows, {"oa:W42": "known-missing"}, {}, set())
+    assert len(unique) == 1 and components == ["known-missing"]
+    assert not C.distinct_new(rows, {"oa:W42": "already-present"}, {}, {"already-present"})[0]
+
+
 def test_monitor_snapshots_live_index_and_retries_nfs_stale_handles(monkeypatch):
     class LiveIndex:
         reads = 0
