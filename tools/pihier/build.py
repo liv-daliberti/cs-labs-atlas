@@ -103,6 +103,7 @@ def build(school):
     papers.lab_papers(ctx)
     reviewed_claims.apply(ctx)
     retained_dates.apply(ctx)
+    papers.enforce_independent_pi_scope(ctx)  # before any student/paper links; faculty dates stay literal
     students.add_corroborated(ctx)  # R-STU-20
     links.link_students(ctx)
     students.drop_weak(ctx, ctx.sp)

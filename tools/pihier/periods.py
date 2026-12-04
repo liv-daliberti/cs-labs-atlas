@@ -8,6 +8,28 @@ from .names import Name, literal_cjk_name, nosuffix, toks
 SEASON = {'spring': ('01-01', '05-31'), 'summer': ('06-01', '08-31'), 'fall': ('08-01', '12-31'), 'autumn': ('08-01', '12-31')}
 
 
+def independent_pi_date_supported(person, date):
+    """Apply independent research-PI scope separately from the unchanged faculty periods."""
+    basis = person.get('piBasis') or {}
+    if basis.get('kind') != 'independent_project_pi':
+        return True
+    project = basis.get('source_asserted_grant_period') or {}
+    years = basis.get('appointment_overlap_supported_years')
+    start, end = project.get('start'), project.get('end')
+    if (not isinstance(years, list) or not years or any(type(y) is not int for y in years)
+            or project.get('datePrecision') != 'month'
+            or not all(isinstance(v, str) and re.fullmatch(r'\d{4}-\d{2}', v) for v in (start, end))
+            or start > end):
+        raise ValueError('independent project PI lacks reviewed grant/faculty eligibility scope')
+    grant_start, grant_end = datebounds(start), datebounds(end)
+    publication = datebounds(date)
+    if not publication:
+        return False
+    first, last = publication
+    return (int(first[:4]) in years and int(last[:4]) in years
+            and first >= grant_start[0] and last <= grant_end[1])
+
+
 def datebounds(value):
     """A date's earliest and latest day. A reviewed value may carry a note after the date ('2020 (Fall)', '2022-12 (first
     dated observation; ...)'): the leading date counts, narrowed to the term when the note names a season."""

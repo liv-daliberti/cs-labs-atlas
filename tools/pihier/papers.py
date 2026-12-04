@@ -9,7 +9,7 @@ import school_config as _S  # the school charters (R-PAP-15's foreign-title exce
 from .common import NOT_PAPERS, OWN_UNITS, SCHOOL_LOOSE, TODAY, WINDOW_START, accepted_additions, excluded_school_only, ndoi, norm_title, related_gate, school_scope_work
 from .identity import in_blocked_cluster
 from .names import NICK, _nick_pairs, byline_name, full_pair, name_toks, toks, Name, quotes_name_pi, tie_for_pi  # noqa: F401
-from .periods import _year, before_window, LISTING_BRIDGE, bridge_periods, listing_bridge_periods, contains, same_year, transition_side, transition_status
+from .periods import _year, before_window, LISTING_BRIDGE, bridge_periods, listing_bridge_periods, contains, independent_pi_date_supported, same_year, transition_side, transition_status
 from . import identity, primary_affiliations, recovery_reviews, reviewed_claims, source_metadata, title_enrichment, primary_publications, publisher_issue_dates, recovered_dates
 from dblp_dump_pages import page_count  # noqa: E402  (DBLP's `pages` string -> number of pages; R-PAP-27)
 
@@ -1914,6 +1914,24 @@ def listing_review_prepass(ctx):
     ctx.stale_years, ctx.twin_records, ctx.listing_review = stale, twin, []
     n = ctx.n
     n['stale_listing_pi_years'] = sum(len(v) for v in stale.values())
+
+
+def enforce_independent_pi_scope(ctx):
+    """All paper routes and date corrections must fit the independent PI-basis evidence."""
+    dropped = [r for r in ctx.rows if not independent_pi_date_supported(ctx.pid0[r['pi']], r.get('date') or str(r['year']))]
+    if not dropped:
+        return
+    rejected = {id(r) for r in dropped}
+    kept = [r for r in ctx.rows if id(r) not in rejected]
+    ctx.n['outside_independent_pi_scope'] += len(dropped)
+    ctx.rows = kept
+    ctx.n['lab_papers'] = len(kept)
+    ctx.n['lab_papers_in_collection'] = sum(bool(r['work']) for r in kept)
+    ctx.n['lab_papers_new'] = len(kept) - ctx.n['lab_papers_in_collection']
+    ctx.n['lab_papers_by_period'] = sum('periodId' in r['appointment'] for r in kept)
+    ctx.n['lab_papers_by_listing'] = len(kept) - ctx.n['lab_papers_by_period']
+    for kind, count in collections.Counter(r['identity'] for r in dropped).items():
+        ctx.n['identity:' + kind] -= count
 
 
 def lab_papers(ctx):
