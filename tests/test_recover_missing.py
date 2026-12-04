@@ -270,3 +270,20 @@ def test_campaign_focus_excludes_prior_coverage_and_recovered_components(tmp_pat
     (tmp_path / "GOAL.json").write_text(json.dumps(dict(baseline=str(tmp_path / "baseline.sqlite"),
                                                        recovered_components=["done"])))
     assert R.goal_papers(tmp_path, "s", {"n": {}, "d": {}, "o": {}}) == {"n": {}}
+
+
+def test_preparation_never_selects_school_outside_registration_scope(tmp_path, monkeypatch):
+    import json
+
+    run = tmp_path / "run"
+    run.mkdir()
+    (run / "REGISTRATION-SCOPE.json").write_text(json.dumps(dict(schools=[])))
+    monkeypatch.setattr(R, "SCHOOLS", ["unowned"])
+    monkeypatch.setattr(R, "guard", lambda root: 200)
+    monkeypatch.setattr(R, "wrapper", lambda: None)
+    monkeypatch.setattr(R, "live_schools", lambda: [])
+    monkeypatch.setattr(R.F, "lab_papers", lambda s: {})
+    monkeypatch.setattr(R, "targeted_state", lambda *args: {})
+    R.prepare(SimpleNamespace(run=run, report=tmp_path / "report", exclude=[], limit=1000, budget=2700))
+    status = json.loads((run / "PREPARED-unowned.json").read_text())
+    assert status["selected"] == 0 and status["outside_registration_scope"]

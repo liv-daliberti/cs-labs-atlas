@@ -175,6 +175,8 @@ def prepare(a):
     w = wrapper()
     info = []
     active = set(live_schools())
+    scope = a.run / "REGISTRATION-SCOPE.json"
+    owned = set(json.loads(scope.read_text())["schools"]) if scope.exists() else set(SCHOOLS)
     a.report.mkdir(parents=True, exist_ok=True)
     for s in SCHOOLS:
         marker = a.run / f"PREPARED-{s}.json"
@@ -193,6 +195,7 @@ def prepare(a):
             missing_papers=len(missing),
             not_in_catalog=sum(not x[2] for x in missing),
             active_loop=s in active,
+            outside_registration_scope=s not in owned,
             selected=0,
             unattempted_works=0,
         )
@@ -213,7 +216,7 @@ def prepare(a):
                 )
                 for k, r, wid in missing
             )
-        if s not in active and s not in a.exclude:
+        if s in owned and s not in active and s not in a.exclude:
             source = ro(P.store(s) / "catalog.sqlite")
             by_id = {wid: r for _, r, wid in missing if wid}
             pending = choose_pending(source, list(by_id))
