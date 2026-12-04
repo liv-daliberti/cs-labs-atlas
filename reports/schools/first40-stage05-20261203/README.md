@@ -23,9 +23,9 @@ canonical completion count.
 | WHU | 69 | 69 |
 | ZJU | 3 | 3 |
 | UMD | 118 | 6 |
-| HIT | 1,461 | 1,348 |
+| HIT | 1,461 | 1,219 |
 | NYU | 22 | 20 |
-| NUS | 11 | 3 |
+| NUS | 11 | **0, all gates 0–5 pass; promotion pending** |
 | SEU | 115 | 114, diagnostic only: original input guard failed |
 | KAIST | 209 | 209 |
 | UESTC | 85 | 85 |
@@ -40,6 +40,49 @@ producer jobs. Final integration requires matching inputs and verification.
 SJTU's first native attempt timed out at 55 minutes. Retry `32720868`, with
 48 GiB, completed in 54:10; a separate post-run receipt confirms unchanged
 canonical inputs. Its remaining findings include an independent identity audit.
+
+## Latest verified repairs
+
+Native array `32721492`, pinned to `0072b5d1a`, completed both private builds
+with unchanged canonical inputs. HIT has 1,219 findings; NUS has two. These
+are private candidate measurements. The 25/40 canonical count is unchanged.
+
+The next HIT source batch adds 101 author clusters for 92 distinct PIs, each
+reviewed against at least two distinct original faculty-owned publication
+citations. Eight candidate clusters remain held for mixed full names or
+possibly duplicate publication editions. Accepted decisions and held cases
+are retained separately.
+
+Independent reviewers were authorized by the owner. Northeastern initially
+failed its 15-row identity audit on three disproved source-only holds. The
+three official publication lists were repaired; a new fixed draw independently
+passes 15/15, covering 36 owned titles. The original failure receipt remains.
+SJTU initially failed 8/50 identity rows. Reading literal numbered HTML line
+breaks identified a ninth failure; the original and corrected failure receipts
+are retained. All 117 class rows were reworked, yielding 17 source-backed DBLP
+bindings. The new fixed 50-of-100 draw awaits a fresh independent reviewer. These failures were not waived.
+
+SJTU Bo Peng now has a source-stated bilingual self-name and seven exact owned
+citations selecting one DBLP person, with all same-name competitors checked.
+No ORCID is inherited. Two historical NUS Goh faculty observations use authored
+event bodies, supported by original institutional membership evidence;
+administrative roles and current dynamic contact cards are not dated faculty
+intervals. Native batch `32721574` confirms NUS has one remaining finding (Poo), while
+Northeastern has ten: the identity review passes, and Gupta’s remaining
+zero yield is an appointment-year issue. Four source-owned 2019 Gupta
+citations and three further DBLP bindings are committed for another replay.
+
+NUS native `32721623`, pinned to `ec17e6807`, passes every gate 0–5 with
+canonical inputs unchanged. It adds only the actual 2016 and 2017 Poo faculty
+roster calendar-year proofs. A requested 2018 archive URL redirected to 2017;
+the requested date was not used. No hire date or interval was inferred. The
+frozen seven-file promotion plan is prepared; canonical NUS promotion and
+the canonical completion count remain pending integration.
+
+The independent ZJU identity audit reviewed its fixed 50-row sample and all
+81 owned-work citations. Two obsolete zero-yield holds were repaired with
+original reasons preserved. The same draw retains both failed verdicts as
+fixed, passing the existing two-failure limit; no redraw or waiver was used.
 
 ## Scientific repairs and limits
 
