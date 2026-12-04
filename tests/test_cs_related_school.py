@@ -130,7 +130,7 @@ def test_literal_year_slash_month_keeps_exact_historical_appointment_bounds(monk
     decision, additions = research_review(monkeypatch, tmp_path, rank='adjunct', historical=bounds,
         period_text='2012/07–2018/06: Adjunct Professor at University of Cambridge.')
     assert decision['decision'] == 'accepted'
-    actual = additions[0]['pi_basis']['historical_appointment']
+    actual = decision['faculty_evidence'][0]['historical_appointment']
     assert actual['start'] == '2012-07' and actual['end'] == '2018-06'
     assert additions[0]['years_listed'] == decision['years_listed'] == []
 
