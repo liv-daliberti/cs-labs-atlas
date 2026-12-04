@@ -43,6 +43,7 @@ STAGES = {
     8: ('Copies and availability', (1,), 'Count current copies and finish the availability ledger.'),
     9: ('Accuracy review', (6, 7, 8), 'Judge the final fixed accuracy sample on this same candidate.'),
     10: ('Research release', tuple(range(10)), 'Freeze and integrate the reviewed research; prepare and verify publication.'),
+    11: ('Paper code discovery', (1,), 'Search every current paper for associated code; atlas paper-code queue/status/record (docs/PAPER-CODE.md). Runs alongside catalogue collection.'),
 }
 OUTPUTS = {
     'build': ('pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz', 'report.json', 'home-departments-school.json'),

@@ -26,6 +26,7 @@ stubs that point here. Part A is the v4 process as it now exists; Part B is the 
 census (stages 0,1,2) -> PIs + homes (3) -> windows + identity (4,5) -> catalogue + downloads (7,8)   [critical path; never waits for the tracks below]
                                |-> websites + lab pages (3)   -> a website or a recorded reason per lab (docs/LAB-PAGES.md)
                                |-> students (6)               -> rosters, rounds, student audit (never blocks 7-8)
+                               |-> paper code (11) after catalogue -> per-paper code search, evidence and per-lab coverage (docs/PAPER-CODE.md)
                                |-> accuracy sample (9) on the built package -> release (10)
 ```
 | Track | Stages | Blocks downloads? | Check |
@@ -36,6 +37,7 @@ census (stages 0,1,2) -> PIs + homes (3) -> windows + identity (4,5) -> catalogu
 | catalogue + downloads | 7, 8 | no | copies measurement; the copy-target gate reports share and never fails on it (L-80) |
 | websites, lab pages | 3 (parallel) | no | register of one record per PI; `docs/LAB-PAGES.md` pass condition |
 | students | 6 (parallel) | no | recall R1/U/R2/X, seeded student audit (50 rows) |
+| paper code | 11 (parallel, after catalogue) | no | every current unique paper has a researched outcome; searched and code-found coverage reported separately per lab and school ([workflow](PAPER-CODE.md)) |
 | accuracy, release | 9, 10 | n/a | per-measure 50-row spot-checks; owner approves release |
 
 ### A.3 Running it
@@ -77,6 +79,20 @@ The full cohort note (host and source review, gate results) is `archive/docs/STA
 ---
 
 # Part B. Stage reference (from `ADDING-A-SCHOOL.md`, v3.1, 2026-11-16)
+
+### Stage 11 — paper code discovery (owner request 2026-12-04)
+
+For every university and PI lab, find and record code associated with each
+current admitted paper, on GitHub or another host. Run `atlas paper-code
+status <school> --write`, research `atlas paper-code queue <school>`, and save
+source-backed outcomes with `atlas paper-code record <school> REVIEW.json`.
+`atlas stage-gate <school> 11 --record` checks current exact-paper coverage;
+`atlas closeout stages <school>` includes this track. The per-paper JSON and
+`STAGE-11.md` record lab-level progress, and the all-school table shows searched
+papers and confirmed code separately. [PAPER-CODE.md](PAPER-CODE.md) defines
+search routes, association evidence, review records and negative outcomes.
+Stages 0–10 keep their existing numbers; this parallel track does not change
+their release conditions or the current stages 0–9 score.
 
 **Version 3.1, 2026-11-16.**
 

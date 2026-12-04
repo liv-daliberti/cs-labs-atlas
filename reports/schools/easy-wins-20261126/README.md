@@ -4,6 +4,16 @@ All 40 schools have fresh measurements of their current canonical native package
 
 [Full 40-school table](table.md) · [CSV](table.csv) · [Easiest next wins](NEXT-WINS.md) · [Machine-readable snapshot](snapshot-ranked.json) · [Yesterday's local acquisitions](YESTERDAY-LOCAL.md)
 
+The table also monitors **Stage 11: paper code discovery** using separate
+searched-paper and code-found counts for every university. Per-lab and per-paper
+reports live in each school's routed reports directory. See
+[the collection workflow](../../../docs/PAPER-CODE.md) for research and recording
+commands. Refresh the baseline with `atlas paper-code status all --write` (or
+submit `paper-code.slurm` with the existing snapshot environment), then rerun
+`render.py` with `PYTHONPATH="$PWD/tools"`. No repository is counted as found
+until its exact paper association has captured evidence. These observations
+retain their own timestamps and do not change existing scores.
+
 **November 29 local acquisitions: 973 distinct qualifying catalog papers, including 972 in the current lab inventories.** The calendar day uses America/New_York, from November 29 05:00 UTC through, but excluding, November 30 05:00 UTC. Exact original hashes, native work identity and DOI deduplicate acquisitions across schools. Of the 972 lab papers, 808 have remote-source acquisition provenance and 164 have only recorded local-file import provenance. This counts retained qualifying acquisitions, not HTTP requests or a reconstructed net library-stock change. The linked acquisition report gives the school breakdown and evidence and preserves its original inventory baseline and measurement window.
 
 ## Measurement and interpretation

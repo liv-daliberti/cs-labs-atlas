@@ -1,4 +1,5 @@
 import csv,json,os
+import paper_code as PC
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from pathlib import Path
@@ -40,11 +41,12 @@ def ranges(nums):
  return ', '.join(out)
 
 for r in rows:
+ score_gates=[g for s,g in r['gates'].items() if 0<=int(s)<10]
  cp=r['copies'];home=None if not r['stage3_total'] else r['stage3_done']/r['stage3_total']
  copy=None if not cp or cp.get('local_share') is None else cp.get('local',0)/cp['lab_papers'] if cp['lab_papers'] else 0
- components=dict(students=r['student_percent']/100,papers=r['paper_percent']/100,homes_websites=home,gates=sum(g['gate'] in ('pass','waived') for g in r['gates'].values())/10,copies=copy)
+ components=dict(students=r['student_percent']/100,papers=r['paper_percent']/100,homes_websites=home,gates=sum(g['gate'] in ('pass','waived') for g in score_gates)/10,copies=copy)
  missing=[k for k,v in components.items() if v is None]
- if any(g['gate']=='error' for g in r['gates'].values()):missing.append('gate_errors')
+ if any(g['gate']=='error' for g in score_gates):missing.append('gate_errors')
  if r['school'] not in original_schools:
   if r['gates'].get('2',{}).get('gate') not in ('pass','waived'):missing.append('census_review')
   if not r.get('native_build_receipt_present'):missing.append('native_build_receipt')
@@ -53,15 +55,15 @@ for r in rows:
  r['completion_score']=sum(weights[k]*v for k,v in components.items() if v is not None)
  r['unmeasured_components']=missing
  r['score_provisional']=bool(missing)
- r['completion_score_max']=r['completion_score']+sum(weights[k] for k,v in components.items() if v is None)+2*sum(g['gate']=='error' for g in r['gates'].values())
+ r['completion_score_max']=r['completion_score']+sum(weights[k] for k,v in components.items() if v is None)+2*sum(g['gate']=='error' for g in score_gates)
  if any(k in missing for k in ('census_review','native_build_receipt','record_co_reference')):
-  r['completion_score_max']=max(r['completion_score_max'],80+20*components['gates']+2*sum(g['gate']=='error' for g in r['gates'].values()))
+  r['completion_score_max']=max(r['completion_score_max'],80+20*components['gates']+2*sum(g['gate']=='error' for g in score_gates))
  assert 0<=r['completion_score']<=r['completion_score_max']<=100.0000001
 rows.sort(key=lambda r:(-r['completion_score'],-r['score_components']['gates'],-r['student_percent'],-(r['score_components']['homes_websites'] or 0),r['label']))
 table=[]
 for i,r in enumerate(rows,1):
  r['rank']=i
- gs=r['gates'];done,total=r['stage3_done'],r['stage3_total'];cp=r['copies']
+ gs={s:g for s,g in r['gates'].items() if 0<=int(s)<10};done,total=r['stage3_done'],r['stage3_total'];cp=r['copies']
  passed=ranges([int(s) for s,g in gs.items() if g['gate']=='pass'])
  failing=', '.join(f"{s} ({len(g.get('unwaived_items',g.get('items',[]))):,})" for s,g in gs.items() if g['gate']=='fail') or '—'
  errors=[s for s,g in gs.items() if g['gate']=='error']
@@ -69,13 +71,15 @@ for i,r in enumerate(rows,1):
  waived=[s for s,g in gs.items() if g['gate']=='waived']
  if waived:failing+='; waived: '+','.join(waived)
  table.append({'#':i,'School':r['label'],'Score':f"{r['completion_score']:.1f}"+('*' if r['score_provisional'] else ''),'PIs':r['pis'],'PIs w/ students':f"{r['student_percent']:.1f}%",'PIs w/ papers':f"{r['paper_percent']:.1f}%",'Lab homes & websites (PIs done)':f'{round(100*done/total)}% ({done}/{total})' if total else 'Error','Copies':f"{round(cp['local_share']*100)}%" if cp and cp.get('local_share') is not None else 'unmeasured','Live':'✅' if r['published'] else '—','Gates passed':passed,'Gates failing (open items)':failing})
+ r['paper_code']=PC.progress(r['school'])
+ table[-1].update(PC.cells(r['paper_code']))
 # Schools without a usable native package retain unknown denominators. Their
 # provisional score credits only gates actually passed, using the same weights.
 if onboarding:
  measured={r['school'] for r in rows}
  for r in onboarding['rows']:
   if r['school'] in measured:continue
-  gs=r['gates']
+  gs={s:g for s,g in r['gates'].items() if 0<=int(s)<10}
   passed=ranges(sorted(int(stage) for stage,g in gs.items() if g['gate']=='pass'))
   failed=', '.join(f"{stage} ({len(g.get('unwaived_items',g.get('items',[]))):,})" for stage,g in gs.items() if g['gate']=='fail')
   missing_stages=[stage for stage in range(10) if str(stage) not in gs]
@@ -89,6 +93,8 @@ if onboarding:
   r['unmeasured_components']=['students','papers','homes_websites','copies']
   r['score_components']=dict(students=None,papers=None,homes_websites=None,gates=gate_share,copies=None)
   table.append({'#':'—','School':r['label'],'Score':f"{r['completion_score']:.1f}*",'PIs':'—','PIs w/ students':'—','PIs w/ papers':'—','Lab homes & websites (PIs done)':'—','Copies':'—','Live':'—','Gates passed':passed,'Gates failing (open items)':'; '.join(value for value in [failed,unrun] if value) or '—'})
+  r['paper_code']=PC.progress(r['school'])
+  table[-1].update(PC.cells(r['paper_code']))
  x['onboarding']=onboarding
 x['rows']=rows
 x['ranking_formula']={'weights_percent':weights,'formula':'30*student_fraction +20*paper_fraction +20*home_website_fraction +20*(resolved_gates_0_to_9/10) +10*local_copy_fraction','gates_resolved':'pass or valid owner-approved waiver','missing_policy':'Unavailable components receive no verified completion credit. Their factual columns remain Error/unmeasured. Provisional scores are marked with an asterisk; upper bound is retained per row.','tie_break':'Unrounded score, then resolved-gate share, student share, home/website share, school label.'}
@@ -112,6 +118,7 @@ else:
 if onboarding:
  measurement_note+=f" Tracking also includes {len(onboarding['rows'])} onboarding schools, checked {onboarding['generated_at_eastern']}; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators."
 intro=['# All-school progress refresh','',measurement_note,'']
+intro+=['Stage 11 tracks code discovery for every unique paper, with per-lab detail in each school’s `reports/STAGE-11.md`. Code searched counts evidenced found, not-found and not-applicable outcomes; blocked searches and unreviewed candidate links remain open. Code found counts papers with a confirmed repository or code archive on GitHub or another host. These columns have their own measurement times in snapshot-ranked.json and do not change the stages 0–9 score. Unmeasured/stale means refresh with `atlas paper-code status SCHOOL --write`. See [the collection process](../../../docs/PAPER-CODE.md).','']
 notes=['','Score = 30 × student share + 20 × paper share + 20 × resolved home/website share + 20 × resolved gate share + 10 × local-copy share. Shares are fractions from zero to one; gates are stages 0–9.','','Student coverage counts explicit student-role memberships under R-STU-34. Lab homes and websites use the stage-3 process inventory, which can differ from the native PI census; resolved outcomes do not necessarily mean a working lab website. Open school-wide audit findings remain in the gates column.','',('Copy counts retain their individual measurement times; newly measured rows use a fresh native recount of the current unique-paper inventory. ' if scope.get('remeasured_schools') else 'Copy counts use the native quality and identity checks for each current unique-paper inventory and retain their actual measurement times. ')+'Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.','','An asterisk marks a provisional score because a measurement or census denominator is unresolved. Missing measurements receive no completion credit.']
 if onboarding:
  notes+=['','Onboarding schools with native packages are measured and ranked using the same formula. Their scores remain provisional while census review or a stable native build receipt is missing; counts refer to the current admitted package and can change as the census is resolved. Remaining schools are unranked; their provisional scores credit only verified gates. A dash in scientific coverage means unmeasured; roster observations are not admitted PI counts. Stages without a recorded evaluation remain not run; historical roster gaps remain open even when stage 1 passes. Exact gate results and source receipts are retained in onboarding-snapshot.json.']

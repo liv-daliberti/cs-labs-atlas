@@ -20,6 +20,7 @@ COMMANDS = {
     'rebuild':    ('sh', 'hierarchy/rebuild.sh', 'the full rebuild (STAGES=..., SCHOOLS=... in the environment)'),
     'ids':        ('py', 'tools/atlas_ids.py', 'stable atlas ids into the packages'),
     'copies':     ('py', 'tools/lab_paper_copies.py', 'copies.json from the stores: atlas copies <school> [...]'),
+    'paper-code': ('py', 'tools/paper_code.py', 'stage 11 per-paper code discovery: atlas paper-code status|queue|record <school> [--write]'),
     'doctor':     ('py', 'tools/onboarding_doctor.py', 'read-only onboarding freshness, next actions and website/local-copy gaps: atlas doctor [school ...] [--gates live|recorded|off] [--site-dir DIR] [--out-dir DIR]'),
     'closeout':   ('py', 'tools/school_closeout.py', 'source research checkpoints, stage advancement and resumable closeout: atlas closeout research|stages|plan|seal|submit|status|certify|draw <school> [--run-dir DIR]'),
     'ledger':     ('py', 'fulltext-push/unavailable_ledger.py', 'the unavailability ledger: atlas ledger <school> [...]'),

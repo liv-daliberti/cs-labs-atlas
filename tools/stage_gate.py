@@ -705,7 +705,12 @@ def g10(key):
 
 
 PER_PI_STAGES = ('3', '4', '5', '6', '7')   # judged per PI (tools/pi_states.py); a failing gate here holds the PIs it names, not the school
-GATES = {'0': g0, '1': g1, '2': g2, '3': g3, '4': g4, '5': g5, '6': g6, '7': g7, '8': g8, '9': g9, '10': g10}
+def g11(key):
+    from paper_code import gate_findings
+    return gate_findings(key)
+
+
+GATES = {'0': g0, '1': g1, '2': g2, '3': g3, '4': g4, '5': g5, '6': g6, '7': g7, '8': g8, '9': g9, '10': g10, '11': g11}
 
 
 def exceptions(key):
@@ -824,6 +829,8 @@ STEPS = {
     '9': [L('sample', 'accuracy/sample.py', '--school', '{key}'),
           H('verdicts', '105 hand judgments (atlas review-page accuracy/sample-{key}.json), then accuracy/summarize.py; below a threshold add a general rule with a test, never a one-off fix')],
     '10': [H('release', 'status = "released" in the charter, regenerate paths.sh, run the rebuild and the export, hand off to the site (the owner or coordinator decides)')],
+    '11': [L('paper-code-inventory', 'tools/paper_code.py', 'status', '{key}', '--write'),
+           H('paper-code-research', 'atlas paper-code queue {key}; inspect each paper, project and code hosts; record evidenced outcomes with atlas paper-code record {key} REVIEW.json (docs/PAPER-CODE.md)')],
 }
 
 
