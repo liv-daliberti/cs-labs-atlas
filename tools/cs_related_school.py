@@ -787,6 +787,7 @@ def census_alias(census, names, dblp=None, openalex=None, oa_map=None, identity_
     tools/dblp_url_binding_school.py), a Name match, or the candidate's tokens are the start of a census
     name ('Satinder Singh' is 'Satinder Singh Baveja')."""
     pids = {d for d in ([dblp] if isinstance(dblp, str) else dblp or []) if d}
+    aids = set([openalex] if isinstance(openalex, str) else openalex or [])
     for a in ([openalex] if isinstance(openalex, str) else openalex or []):   # a reviewed OpenAlex binding of a Han census person (D-0010 extension, Q-0354)
         if (oa_map or {}).get(a) in census:
             return oa_map[a]
@@ -794,10 +795,15 @@ def census_alias(census, names, dblp=None, openalex=None, oa_map=None, identity_
         owned = (reviewed or {}).get(x['name']) or {}
         reviewed_pids = (owned.get('dblp') or []) if (owned.get('dblp_identity_review') or {}).get('decision') == 'owned_person_identifier' else []
         known_pids = set(x.get('dblp') or []) | set(reviewed_pids)
+        known_aids = set(owned.get('openalex') or []) if (owned.get('openalex_identity_review') or {}).get('decision') == 'owned_person_identifier' else set()
         if pids and pids & known_pids:
+            return x['name']
+        if aids and aids <= known_aids:
             return x['name']
         if pids and known_pids:
             continue   # distinct person IDs need a source review, even when their display names agree
+        if aids and known_aids:
+            continue
         forms = [x['name']] + list(x.get('aliases') or []) + list(owned.get('aliases') or [])
         if (pids or openalex) and not identity_binds(identity_cfg or {}, x['name'], forms[1:], 'school_affiliation'):
             continue
@@ -1433,6 +1439,8 @@ def review(key):
         owned_review = source_aliases.get(c['name']) or {}
         owned_candidate = bool(c.get('dblp') and c['dblp'] in (owned_review.get('dblp') or [])
                                and (owned_review.get('dblp_identity_review') or {}).get('decision') == 'owned_person_identifier')
+        owned_candidate |= bool(c.get('openalex') and set(c['openalex']) <= set(owned_review.get('openalex') or [])
+                                and (owned_review.get('openalex_identity_review') or {}).get('decision') == 'owned_person_identifier')
         possible_sources = {}
         for form in names:
             words = gwords(form)
@@ -1457,6 +1465,8 @@ def review(key):
                 known_pids.update(owned.get('dblp') or [])
             exact_owned = bool(c.get('dblp') and c['dblp'] in known_pids) or any(
                 OA_MAP.get(author) == al for author in c.get('openalex') or [])
+            exact_owned |= bool(c.get('openalex') and set(c['openalex']) <= set(owned.get('openalex') or [])
+                                and (owned.get('openalex_identity_review') or {}).get('decision') == 'owned_person_identifier')
             if not exact_owned:
                 al = None
         if al:

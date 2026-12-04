@@ -186,6 +186,23 @@ def test_supporting_official_role_is_not_a_competing_provider_identity(tmp_path,
     assert len(additions) == 1
 
 
+def test_owned_outside_openalex_record_uses_its_exact_share_without_owning_dblp(tmp_path, monkeypatch):
+    aid = 'https://openalex.org/A1'
+    rows = [dict(name='Avery Kim', aliases=[], source='openalex_rule', openalex=[aid]),
+            dict(name='Avery Kim', aliases=[], source='dblp_affiliation', dblp='https://dblp.org/pid/1')]
+    monkeypatch.setattr(C.CO, 'section', lambda key: {'Avery Kim': dict(openalex=[aid],
+        openalex_identity_review={'decision': 'owned_person_identifier'})})
+    monkeypatch.setattr(C, 'share_test', lambda *args: dict(result='computing', ids=[aid],
+        school_works=10, dblp_indexed=8, share=.8, excluded=[]))
+    decision, additions = stage2_scope_review(tmp_path, monkeypatch, candidates=rows, hangul=True,
+        pages=[('EE', 'source', 'sha', '20260101', 'Avery Kim Professor')])
+    assert decision['decision'] == 'accepted'
+    assert decision['cs_basis']['openalex_share']['ids'] == [aid]
+    assert len(additions) == 1
+    decisions = json.loads((tmp_path / 'cs-related-review.json').read_text())['decisions']
+    assert decisions[1]['decision'] == 'pending_identity_collision'
+
+
 def test_owned_core_identifier_is_reconciled_before_unknown_homonym(tmp_path, monkeypatch):
     rows = [dict(name='Avery Kim', aliases=[], source='dblp_affiliation', dblp='https://dblp.org/pid/1'),
             dict(name='Avery Kim', aliases=[], source='openalex_rule', openalex=['https://openalex.org/A2'])]
@@ -287,6 +304,19 @@ def test_strict_census_identity_needs_its_own_identifier_binding():
         reviewed={'Avery Kim': {'dblp': [pid]}}) is None
     owned = {'Avery Kim': dict(dblp=[pid], dblp_identity_review={'decision': 'owned_person_identifier'})}
     assert C.census_alias(census, ['Avery Kim'], pid, identity_cfg=cfg, reviewed=owned) == 'Avery Kim'
+
+
+def test_explicit_owned_openalex_review_is_exact_and_not_an_unreviewed_alias():
+    census = {'Andreas Scientist': dict(name='Andreas Scientist', aliases=[], dblp=[])}
+    cfg = {'name_only': 'propose', 'common_surnames': ['scientist']}
+    aids = ['https://openalex.org/A1']
+    owned = {'Andreas Scientist': dict(openalex=aids, aliases=['A. Scientist'],
+        openalex_identity_review={'decision': 'owned_person_identifier'})}
+    assert C.census_alias(census, ['A. Scientist'], openalex=aids, identity_cfg=cfg, reviewed=owned) == 'Andreas Scientist'
+    assert C.census_alias(census, ['Andreas Scientist'], openalex=['https://openalex.org/A2'], reviewed=owned) is None
+    assert C.census_alias(census, ['Andreas Scientist'], openalex=[*aids, 'https://openalex.org/A2'], reviewed=owned) is None
+    unreviewed = {'Andreas Scientist': dict(openalex=aids, aliases=['A. Scientist'])}
+    assert C.census_alias(census, ['A. Scientist'], openalex=aids, identity_cfg=cfg, reviewed=unreviewed) is None
 
 
 def test_computing_share_cannot_use_a_conflicting_middle_given_name():
