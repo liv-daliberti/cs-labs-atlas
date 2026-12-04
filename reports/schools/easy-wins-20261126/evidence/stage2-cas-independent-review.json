@@ -1,0 +1,202 @@
+{
+  "school": "cas",
+  "reviewer": "codex-review-remaining-final-1203",
+  "independent": true,
+  "status": "pass_independent_native_fixcheck",
+  "reviewed_at": "2026-12-04T05:21:05.356394+00:00",
+  "frame_sha256": "4a91423b6c0b339895f8cf509d283810ea3a7e2c2e4b51527b3198d365468a44",
+  "native_pin": "4b9b9a003b889a073037cf678d926667208a0741",
+  "native_before": 331,
+  "native_after": 332,
+  "current_excluded_population": 2314,
+  "preserved_draw_population": 2316,
+  "sample_count": 50,
+  "actual_prior_passes": 48,
+  "actual_prior_failures": 2,
+  "only_actual_failed_rows_removed": [
+    "Guozhu Meng",
+    "Yang Gao [https://dblp.org/pid/89/4402-21]"
+  ],
+  "all_other_excluded_fingerprints_identical": true,
+  "real_audit_findings": [],
+  "raw_primary_evidence": [
+    {
+      "url": "https://impillar.github.io/",
+      "sha256": "2abfe04011371108a70618a31db68fe9640a985c2297eea27e0255246fb9a799",
+      "quote": "DR. MENG GUOZHU Full Professor @ Institute of Information Engineering, Chinese Academy of Sciences/ University of Chinese Academy of Sciences",
+      "observed": "2026-12-03T22:27:49",
+      "source_store": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/cas-r3/primary-originals.sqlite",
+      "source_table": "live"
+    },
+    {
+      "url": "https://people.ucas.ac.cn/~gzmeng",
+      "sha256": "8d14de9ba29cac40d817a3357d0bc5daf66ac6ea02ac0fea76243dc1e4587ac3",
+      "quote": null,
+      "observed": "2026-12-03T15:47:46",
+      "source_store": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/cas-nju-resume/private-cas/school-data/cas/raw/school-captures.sqlite",
+      "source_table": "live"
+    },
+    {
+      "url": "https://impillar.github.io/team/",
+      "sha256": "74ae5c91d7f23cb281a54a6b7101cd5e854e0b29f762091cb07206d9733e56be",
+      "quote": "I lead the AI Model Security Group in the State Key Laboratory of Cybersecurity Defense at the Institute of Information Engineering, Chinese Academy of Sciences.",
+      "observed": "2026-12-03T22:40:44",
+      "source_store": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/cas-r3-extra/primary-originals.sqlite",
+      "source_table": "live"
+    },
+    {
+      "url": "https://sites.google.com/site/yanggaoalex/home",
+      "sha256": "081af1c74602fb6150a6f903b2c4315edfc6925fbc7e64e78bbbb2b875e6d558",
+      "quote": "I was the principal investigator of project 61602453 funded by the National Natural Science Foundation of China, from Jan 2017 to Dec 2019.",
+      "observed": "2026-12-03T22:30:10",
+      "source_store": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/cas-r3/primary-originals.sqlite",
+      "source_table": "live"
+    }
+  ],
+  "own_frozen_raw_capsule_sha256": "7524b14c16ad130f6de45bef9ab8e754d37d0831956c48677ab3e819e6d5b54c",
+  "original_audit_correction": {
+    "immutable_original": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/cas-r3/audit-review.json",
+    "immutable_original_sha256": "267844f0c1f9e96b61f6db413e26916d42ef7e1cd87f147428dbfd2f490e7351",
+    "correction": "The original audit rationale that no孟国柱nativewasfound is superseded. Exact existing孟国柱[UCASprofilebdd15a9af318]/cas_fac_ucas-profile-bdd15a9af318 already existed in331native. The actual excludedOAassociationA5017417068 was incorrect and is now linked to this same existing source-person via an actual own中文pointer and exact English authored Emailhref matching the Chinese printed contact. No new physical Guozhu is added. Original receipt remains immutable."
+  },
+  "guozhu": {
+    "existing_native": "孟国柱 [UCAS profile bdd15a9af318]",
+    "existing_person_ids": [
+      "cas_fac_ucas-profile-bdd15a9af318"
+    ],
+    "reviewedOpenAlex": [
+      "https://openalex.org/A5017417068"
+    ],
+    "orcid": [
+      "0000-0001-6388-2571"
+    ],
+    "rank": "research",
+    "no_english_duplicate": true,
+    "identity_proof": "Own Englishhomepage visible中文→same UCAS~gzmeng path plus exactEnglishEmailhrefmatchingChineseprintedaddress; actualownORCID exactlymatchesoriginalOAworks. Existing Chinese doctoral-supervisor/researchrank remains."
+  },
+  "yang": {
+    "actual_rank": "an Assistant Professorship at Chinese Academy of Sciences (2015-2017)",
+    "rank_family": "research",
+    "faculty_period": [
+      {
+        "start": "2015",
+        "end": "2017",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://sites.google.com/site/yanggaoalex/home",
+            "sha256": "081af1c74602fb6150a6f903b2c4315edfc6925fbc7e64e78bbbb2b875e6d558",
+            "quote": "an Assistant Professorship at Chinese Academy of Sciences (2015-2017)"
+          }
+        ],
+        "id": "override_period_yang_gao_2015_2017",
+        "asof": null
+      }
+    ],
+    "actual_project_basis": {
+      "kind": "independent_project_pi",
+      "url": "https://sites.google.com/site/yanggaoalex/home",
+      "sha256": "081af1c74602fb6150a6f903b2c4315edfc6925fbc7e64e78bbbb2b875e6d558",
+      "quote": "I was the principal investigator of project 61602453 funded by the National Natural Science Foundation of China, from Jan 2017 to Dec 2019.",
+      "observed": "2026-12-03T22:30:10",
+      "role": "Explicit principal investigator of NSFC research project61602453; project-PI-only evidence, not a named laboratory or student-supervision assertion",
+      "project_identifier": "61602453",
+      "source_asserted_grant_period": {
+        "start": "2017-01",
+        "end": "2019-12",
+        "datePrecision": "month",
+        "start_quote": "Jan 2017",
+        "end_quote": "Dec 2019"
+      },
+      "appointment_overlap_supported_years": [
+        2017
+      ],
+      "cs_related": {
+        "dblp": [
+          "https://dblp.org/pid/89/4402-21"
+        ],
+        "dblp_window": 49,
+        "share": 0.714,
+        "identity_scope": "Exact DBLP person is source-owned; share-test author IDs are discovery diagnostics and confer no additional bibliography identity. Unowned author identifiers are withheld from native PI metadata."
+      }
+    },
+    "source_asserts_named_lab": false,
+    "source_asserts_student_supervision": false,
+    "generic_native_group_wrapper": "Generated PIgroup container only; not source evidence of a named laboratory.",
+    "unowned_OA_and_ORCID_absent": true,
+    "current_lab_papers": 0
+  },
+  "old_person_ids_preserved": true,
+  "old_names_preserved": true,
+  "old_dblp_preserved": true,
+  "duplicate_native_person_ids": [],
+  "source_observations_conserved": {
+    "source_observations": 7864,
+    "retained_observations": 4120,
+    "unresolved_observations": 3744,
+    "unresolved_groups": 558,
+    "group_population_sha256": "6b881f2db8b4d976305d4eb650348c9e697d05a874c2b1162ccfdbb04a724bfe",
+    "rows_sha256": "97513263507adbf74f064881eaad3146fa2fd53cabcbdfba5e162e1129be488c"
+  },
+  "unique_physical_people_certified": false,
+  "native_promotion_hold": false,
+  "scientific_files_modified": false,
+  "remaining_check": null,
+  "source_identity_checks_preserved": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/cas-r4/SOURCE-NATIVE-FIXCHECK-PENDING-TEMPORAL.json",
+    "sha256": "9681c4f7c109890b4897e3a666f1e99e36d46ac53793cf503caca8442bc5f25f"
+  },
+  "new_native_all332_PI_objects_semantically_identical_to_source_verified_frame": true,
+  "new_native_all23_paper_records_identical": true,
+  "temporal_code": [
+    {
+      "path": "tools/pihier/periods.py",
+      "sha256": "daff6b5208839fd2a09b9abe8e95ca6bc45358e3eee9dfe644a2374da3d94902",
+      "pinned_commit": "4b9b9a003b889a073037cf678d926667208a0741"
+    },
+    {
+      "path": "tools/pihier/papers.py",
+      "sha256": "4c730ec287043ea2e7c2030f892d9bc5927378e5737ac822782842c468497615",
+      "pinned_commit": "4b9b9a003b889a073037cf678d926667208a0741"
+    },
+    {
+      "path": "tools/pihier/build.py",
+      "sha256": "ec66081af14b5ce3d5c91b06e43ccb92fbf98d1a1a3426f8dc2e1ecd2b0e108c",
+      "pinned_commit": "4b9b9a003b889a073037cf678d926667208a0741"
+    }
+  ],
+  "actual_date_boundary_cases": {
+    "2016": false,
+    "2016-12-31": false,
+    "2017": true,
+    "2017-01": true,
+    "2017-01-01": true,
+    "2017-12-31": true,
+    "2018": false,
+    "2019-12": false,
+    "2026": false,
+    "": false
+  },
+  "all_route_consumer_check": {
+    "input_rows": 13,
+    "retained_rows": 4,
+    "dropped_rows": 9,
+    "retained_years": [
+      2017
+    ],
+    "routes": [
+      "direct_affiliation",
+      "collection",
+      "dblp_recovered",
+      "labpage_recovered"
+    ],
+    "retained_date_correction_is_checked_after_override": true,
+    "before_any_student_paper_links": true
+  },
+  "actual_faculty_period_preserved": "2015–2017 (year precision)",
+  "actual_grant_period_preserved": "2017-01–2019-12 (month precision)",
+  "actual_PI_supported_overlap_only": [
+    2017
+  ],
+  "temporal_gap_resolved": true
+}
