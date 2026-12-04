@@ -5337,7 +5337,7 @@
   "dblp": [
    "https://dblp.org/pid/68/9553"
   ],
-  "why_dblp": "2026-11-23: independently reviewed the faculty-owned primary publication page against the original official September 2026 DBLP dump. At least two distinct literal long-title citations identify this bibliography; compatible names and the primary professional biography/account identify the faculty member. School affiliation, appointment, research-paper type and edition selection remain separate native gates.",
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
   "dblp_evidence": [
    {
     "url": "https://sinscj.com/wp/publications/",
@@ -5371,53 +5371,38 @@
     "dblp_work_key": "journals/tele/ZhengKST22",
     "kind": "verified_owned_publication",
     "representation": "html_text"
+   },
+   {
+    "url": "https://dblp.org/pid/68/9553",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "a6af89dd095830a1f048c84eb67e674a0a90a8cc68a80da0ab235a91b66afeb0",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/a6af89dd095830a1f048c84eb67e674a0a90a8cc68a80da0ab235a91b66afeb0.xml",
+    "quote": "Nanyang Technological University, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
    }
   ],
   "dblp_identity_review": {
-   "by": "Codex",
-   "reviewed_on": "2026-11-23",
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
    "candidate_pid": "https://dblp.org/pid/68/9553",
-   "compatible_names": [
+   "basis": "unique_compatible_school_record",
+   "record_names": [
     "Sei-Ching Joanna Sin",
     "Joanna Sin"
    ],
-   "matching_unique_works_in_candidate_layer": 47,
-   "reviewed_works": [
-    {
-     "url": "https://sinscj.com/wp/publications/",
-     "sha256": "c15e5135f3198fd6cc1aed3c50ec56c6d312057d6b2f0a028e9da3c01ae1aee1",
-     "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-zero-1123/source-bytes/c15e5135f3198fd6cc1aed3c50ec56c6d312057d6b2f0a028e9da3c01ae1aee1",
-     "quote": "of Information Science , 31 (4), 317-331. Journal link Conference proceedings Sin, S.-C. J. (2026). Does trustworthy AI motivate generative AI usage? In S. Oh, A. Doucet, M. Buranarach, I. Buenrostro-Cabbab, Y. Liu, & B. S. Olgado (Eds.), ICADL 2025. Lecture Notes in Computer Science (Vol. 16242, pp. 53-63). Springer Nature. h",
-     "title": "Does Trustworthy AI Motivate Generative AI Usage?",
-     "year": 2025,
-     "dblp_work_key": "conf/icadl/Sin25",
-     "kind": "verified_owned_publication",
-     "representation": "html_text"
-    },
-    {
-     "url": "https://sinscj.com/wp/publications/",
-     "sha256": "c15e5135f3198fd6cc1aed3c50ec56c6d312057d6b2f0a028e9da3c01ae1aee1",
-     "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-zero-1123/source-bytes/c15e5135f3198fd6cc1aed3c50ec56c6d312057d6b2f0a028e9da3c01ae1aee1",
-     "quote": ". V., Sin, S.-C. J. , Srirahayu, D. P., Kusumaningtiyas, T., Santos, Y. T., & Mannan, E. F. (2025). Librarian behaviour towards AI: An explorative study of how librarians use AI through the lens of the diffusion of innovations theory. The Electronic Library, 43(4), 578-599. https://doi.org/10.1108/EL-10-2024-0341 Sin, S.-C. J. , & Kim, K.-S. (2025). Undergraduates’ appraisal and coping responses to dis/misinfo",
-     "title": "Librarian behaviour towards AI: an explorative study of how librarians use AI through the lens of the diffusion of innovations theory.",
-     "year": 2025,
-     "dblp_work_key": "journals/el/HarisantyASSKSM25",
-     "kind": "verified_owned_publication",
-     "representation": "html_text"
-    },
-    {
-     "url": "https://sinscj.com/wp/publications/",
-     "sha256": "c15e5135f3198fd6cc1aed3c50ec56c6d312057d6b2f0a028e9da3c01ae1aee1",
-     "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-zero-1123/source-bytes/c15e5135f3198fd6cc1aed3c50ec56c6d312057d6b2f0a028e9da3c01ae1aee1",
-     "quote": "/doi.org/10.1016/j.acalib.2025.103019 Zheng, H., Kim, H. K., Sin, S.-C. J. , & Theng, Y. L. (2022). Exploring developmental trajectory of cyberchondria over time: A three-wave panel study. Telematics and Informatics , 75 , 101892, pp. 1-12. Journal link Zhou, Q., Lee, C. S., & Sin, S.-C. J. (2021). When social media use for formal learning is voluntary: A study of ",
-     "title": "Exploring developmental trajectory of cyberchondria over time: A three-wave panel study.",
-     "year": 2022,
-     "dblp_work_key": "journals/tele/ZhengKST22",
-     "kind": "verified_owned_publication",
-     "representation": "html_text"
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "url": "https://www.ntu.edu.sg/wkwsci/about-us/our-people",
+    "sha256": "89f4c563267633c122d6798f4d53f7871a53743baa499bcdf6e51e08d9efaa73",
+    "quote": "Assoc Prof Joanna Sin Sei Ching Associate Chair, Graduate and Continuing Education",
+    "observed": "20261115",
+    "role": "Associate Professor (literal own heading Assoc Prof)",
+    "cs_related": {
+     "computing_share": 0.697,
+     "school_works": 33,
+     "dblp_indexed": 23
     }
-   ],
-   "source_dump": "dblp-2026-09-01.xml.gz"
+   }
   },
   "dblp_orcid_review": {
    "allowed": [],
@@ -8025,7 +8010,9 @@
    "Christopher S.G. Khoo",
    "Chris Khoo"
   ],
-  "dblp": [],
+  "dblp": [
+   "https://dblp.org/pid/88/1561"
+  ],
   "dblp_drop": [],
   "dblp_orcid_review": {
    "allowed": [],
@@ -8054,6 +8041,39 @@
     }
    ],
    "why": "Only individually owned or original professional-account verified works are enabled. No broad OpenAlex cluster expansion."
+  },
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/88/1561",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "c85d2647fe34232aa9f61fa555460b8bba6ca5b3d0bf30530e7b1b7fb49b7184",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/c85d2647fe34232aa9f61fa555460b8bba6ca5b3d0bf30530e7b1b7fb49b7184.xml",
+    "quote": "Nanyang Technological University, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/88/1561",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Christopher S. G. Khoo"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "url": "https://www.ntu.edu.sg/wkwsci/about-us/our-people",
+    "sha256": "89f4c563267633c122d6798f4d53f7871a53743baa499bcdf6e51e08d9efaa73",
+    "quote": "Assoc Prof Khoo Soo Guan, Christopher Associate Professor",
+    "observed": "20261115",
+    "role": "Associate Professor (literal own heading Assoc Prof)",
+    "cs_related": {
+     "computing_share": 0.217,
+     "school_works": 23,
+     "dblp_indexed": 5
+    }
+   }
   }
  },
  "Nachiket Ganesh Kapre": {
@@ -8222,7 +8242,48 @@
   "review_basis": "Documented unique-school-author rule reproduced, faculty department and disciplinary context reviewed; at least three distinct strict-name own-school authorships verified.",
   "source_stats_sha256": "fc7736fc7b6b85173d4443adf9f95190eddb2fb7ae50c82f1a348739e38fee4d",
   "reviewer": "codex-stage5-20261203",
-  "reviewed_on": "2026-12-03"
+  "reviewed_on": "2026-12-03",
+  "dblp": [
+   "https://dblp.org/pid/w/MelanieWeis"
+  ],
+  "aliases": [
+   "Melanie Herschel",
+   "Melanie Weis"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/w/MelanieWeis",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "b55c5189da00d63ef9fc6ecde9b6853d376b6af3f4d0b4d6f05a774a4f023028",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/b55c5189da00d63ef9fc6ecde9b6853d376b6af3f4d0b4d6f05a774a4f023028.xml",
+    "quote": "Nanyang Technological University, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/w/MelanieWeis",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Melanie Herschel",
+    "Melanie Weis"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "url": "https://web.archive.org/web/20250715202539id_/https://www.ntu.edu.sg/computing/our-people/faculty",
+    "sha256": "dc6e50272d891542c73971a65f85c53e4493b579e9c80f00941fb18b97eb4689",
+    "quote": "Assoc Prof Melanie Herschel [...] Appointments: Associate Professor, College of Computing & Data Science",
+    "observed": "20250715202539",
+    "role": "Associate Professor, College of Computing & Data Science"
+   }
+  }
  },
  "Shen Zhiqi": {
   "dblp": [
@@ -9664,5 +9725,1441 @@
    },
    "unique_compatible_school_record": true
   }
+ },
+ "Guo Jian": {
+  "dblp": [
+   "https://dblp.org/pid/96/2596-1"
+  ],
+  "aliases": [
+   "Jian Guo"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/96/2596-1",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "6ef81bcfb3de00a28df9844802213d1aa24ed42948af62227aacea4fac29fb53",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/6ef81bcfb3de00a28df9844802213d1aa24ed42948af62227aacea4fac29fb53.xml",
+    "quote": "Nanyang Technological University, Division of Mathematical Sciences, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/96/2596-1",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Jian Guo 0001"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "SPMS",
+    "role": "GUO Jian Associate Professor",
+    "url": "https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty",
+    "sha256": "ffa438a195b845295e5410da9883a66fcb15da0ee73d6495d33ff85059b34f65",
+    "quote": "GUO Jian Associate Professor",
+    "observed": "2026-11-11",
+    "point_observation_only": true,
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  }
+ },
+ "LI Zhi-Feng, Michael": {
+  "dblp": [
+   "https://dblp.org/pid/50/603"
+  ],
+  "aliases": [
+   "Michael Z. F. Li",
+   "Michael Zhi-Feng Li"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/50/603",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "32dd61b1eacbfa1b785a13711d2eb8af46edde0da2d6cde429eff946afd4037b",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/32dd61b1eacbfa1b785a13711d2eb8af46edde0da2d6cde429eff946afd4037b.xml",
+    "quote": "Nanyang Technological University, Business School, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/50/603",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Michael Z. F. Li",
+    "Michael Zhi-Feng Li"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "NBS",
+    "role": "LI Zhi-Feng, Michael Associate Professor ABS-06-015 zfli@ntu.edu.sg",
+    "url": "https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
+    "sha256": "4882c41e741eeebce0c9d1030ea189dfc241791f6d436507302ed779b014ddb8",
+    "quote": "LI Zhi-Feng, Michael Associate Professor ABS-06-015 zfli@ntu.edu.sg",
+    "observed": "2026-11-28",
+    "owner_heading_quote": "LI Zhi-Feng, Michael",
+    "owner_role_quote": "Associate Professor",
+    "owner_email": "zfli@ntu.edu.sg",
+    "owned_role_context_quote": "LI Zhi-Feng, Michael Associate Professor ABS-06-015 zfli@ntu.edu.sg",
+    "source_format": "owned_itom_h3_role_email",
+    "point_observation_only": true,
+    "retrieved_at": "2026-11-28",
+    "actual_unit_as_stated": "Department of Information Technology & Operations Management, Nanyang Business School",
+    "html_selector": "div.profile-row",
+    "owner_heading_selector": "h3.profile-row-name",
+    "role_selector": ".profile-row-designation",
+    "owner_profile_href": "https://dr.ntu.edu.sg/cris/rp/rp00994",
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  }
+ },
+ "Quek Choon Lang, Gwendoline": {
+  "dblp": [
+   "https://dblp.org/pid/85/1891"
+  ],
+  "aliases": [
+   "Choon Lang Quek",
+   "Choon Lang Gwendoline Quek"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/85/1891",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "bf5323c20e780803d00adec7365f9591de5332d104d2b90bb2c85b0d5b60aaf0",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/bf5323c20e780803d00adec7365f9591de5332d104d2b90bb2c85b0d5b60aaf0.xml",
+    "quote": "Nanyang Technological University, National Institute of Education, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/85/1891",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Choon Lang Quek",
+    "Choon Lang Gwendoline Quek"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "NIE",
+    "role": "Assoc Prof Quek Choon Lang, Gwendoline",
+    "url": "https://www.ntu.edu.sg/research/research-focus/research-cluster-3-BrainandLearning/our-people",
+    "sha256": "96f1722d7c08afe72a40d873fbbb376d05b5b2527eccf826645831b56663450b",
+    "quote": "Assoc Prof Quek Choon Lang, Gwendoline",
+    "observed": "2026-11-28",
+    "point_observation_only": true,
+    "owned_card_context": "Assoc Prof Quek Choon Lang, Gwendoline National Institute of Education choonlang.quek@nie.edu.sg A/P Quek Choon Lang, Gwendoline is an Associate Professor in the Learning Sciences and Assessment Academic Group (LSA AG), National Institute of Education, Nanyang Technological University in Singapore.\n\nShe teaches and supervises Undergraduat ... Appointments: Associate Professor, Learning Sciences and Assessment\nAssociate Professor, National Institute of Education - Learning Sciences & Assessment Keywords: Education and Pedagogy | Science of Learning",
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28",
+    "cs_related": {
+     "openalex_share": {
+      "result": "computing",
+      "ids": [
+       "https://openalex.org/A5103506007"
+      ],
+      "school_works": 21,
+      "dblp_indexed": 6,
+      "share": 0.286,
+      "thresholds": {
+       "dblp_indexed": 5,
+       "share": 0.2,
+       "min_works_for_negative": 8
+      },
+      "namesake_orcids": false,
+      "excluded": [],
+      "authors": [
+       {
+        "author": "https://openalex.org/A5103506007",
+        "basis": "full name: Choon Lang Quek",
+        "works": 21,
+        "dblp_indexed": 6,
+        "years": [
+         2016,
+         2025
+        ],
+        "names": [
+         "Choon Lang Quek",
+         "Choon Lang Gwendoline Quek"
+        ],
+        "orcids": [
+         "0000-0003-0005-6269"
+        ],
+        "venues": [
+         "ASCILITE Publications",
+         "International Journal of Continuing Engineering Education and Life-Long Learning",
+         "Education and Information Technologies"
+        ],
+        "dblp_examples": [
+         {
+          "oa": "https://openalex.org/W2525108581",
+          "year": 2016,
+          "title": "Design for blended synchronous learning using video conferencing: a design-based research",
+          "venue": "International Journal of Social Media and Interactive Learning Environments"
+         },
+         {
+          "oa": "https://openalex.org/W3004777564",
+          "year": 2020,
+          "title": "A case study investigating programming students’ peer review of codes and their perceptions of the online learning environment",
+          "venue": "Education and Information Technologies"
+         }
+        ],
+        "other_examples": [
+         {
+          "oa": "https://openalex.org/W2563710246",
+          "year": 2016,
+          "title": "Teachers' time investment in online teaching",
+          "venue": "International Journal of Continuing Engineering Education and Life-Long Learning"
+         },
+         {
+          "oa": "https://openalex.org/W4236899585",
+          "year": 2016,
+          "title": "Teachers' time investment in online teaching",
+          "venue": "International Journal of Continuing Engineering Education and Life-Long Learning"
+         }
+        ]
+       }
+      ],
+      "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+     },
+     "identity_activation": false
+    }
+   }
+  }
+ },
+ "Keng Meng Ng": {
+  "dblp": [
+   "https://dblp.org/pid/85/2767"
+  ],
+  "aliases": [
+   "Keng Meng Ng"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/85/2767",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "f1610df3bb6c7b11c5f7ac29b73ea5211188964e2b93e17a814d3c4d80dafecf",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/f1610df3bb6c7b11c5f7ac29b73ea5211188964e2b93e17a814d3c4d80dafecf.xml",
+    "quote": "Nanyang Technological University, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/85/2767",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Keng Meng Ng"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "SPMS",
+    "role": "NG Keng Meng Professor",
+    "url": "https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty",
+    "sha256": "ffa438a195b845295e5410da9883a66fcb15da0ee73d6495d33ff85059b34f65",
+    "quote": "NG Keng Meng Professor",
+    "observed": "2026-11-11",
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  }
+ },
+ "Shum Ping": {
+  "dblp": [
+   "https://dblp.org/pid/13/9976"
+  ],
+  "aliases": [
+   "Perry Ping Shum",
+   "Ping Shum"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/13/9976",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "965738e25b6e57ef2e748d20f3bc365d188a47083c83fc7109a662fd1d57bde5",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/965738e25b6e57ef2e748d20f3bc365d188a47083c83fc7109a662fd1d57bde5.xml",
+    "quote": "Nanyang Technological University, School of Electrical and Electronics Engineering, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/13/9976",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Perry Ping Shum",
+    "Ping Shum 0001"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "COFT",
+    "role": "Prof. Dr. Shum Ping, OSA Fellow, Director, Centre for Optical Fibre Technology, Nanyang Technological University, Singapore",
+    "url": "https://easychair.org/cfp/ICCET2018",
+    "sha256": "74de9b60ffb39c60912a7ee3eb881a3ebaafe43c69902a58f93d3051b529c029",
+    "quote": "Prof. Dr. Shum Ping, OSA Fellow, Director, Centre for Optical Fibre Technology, Nanyang Technological University, Singapore",
+    "observed": "2018",
+    "date_quote": "Singapore, Singapore, February 24-26, 2018",
+    "point_observation_only": true,
+    "actual_unit_as_stated": "Centre for Optical Fibre Technology (COFT)",
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  }
+ },
+ "Ben CHOI": {
+  "dblp": [
+   "https://dblp.org/pid/134/9437"
+  ],
+  "aliases": [
+   "Ben Choi",
+   "Ben C. F. Choi",
+   "Chun Fung (Ben) Choi"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/134/9437",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "34972a37f3a6a30352775f6a97b6a2cd9948818b97f10f1563f7fd76125eab22",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/34972a37f3a6a30352775f6a97b6a2cd9948818b97f10f1563f7fd76125eab22.xml",
+    "quote": "Nanyang Technological University, College of Business, Division of Information Technology & Operations Management, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/134/9437",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Ben Choi 0001",
+    "Ben C. F. Choi",
+    "Chun Fung (Ben) Choi"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "NBS",
+    "role": "Ben CHOI Associate Professor ABS-06-016 benchoi@ntu.edu.sg",
+    "url": "https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
+    "sha256": "4882c41e741eeebce0c9d1030ea189dfc241791f6d436507302ed779b014ddb8",
+    "quote": "Ben CHOI Associate Professor ABS-06-016 benchoi@ntu.edu.sg",
+    "observed": "2026-11-28",
+    "source_format": "owned_itom_h3_role_email",
+    "html_selector": "div.profile-row",
+    "owner_heading_selector": "h3.profile-row-name",
+    "role_selector": ".profile-row-designation",
+    "owner_heading_quote": "Ben CHOI",
+    "owner_role_quote": "Associate Professor",
+    "owner_email": "benchoi@ntu.edu.sg",
+    "owner_profile_href": "https://dr.ntu.edu.sg/cris/rp/rp00148",
+    "owned_role_context_quote": "Ben CHOI Associate Professor ABS-06-016 benchoi@ntu.edu.sg",
+    "point_observation_only": true,
+    "actual_unit_as_stated": "Department of Information Technology & Operations Management, Nanyang Business School",
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  }
+ },
+ "Cheong Siew Ann": {
+  "dblp": [
+   "https://dblp.org/pid/34/10756"
+  ],
+  "aliases": [
+   "Siew Ann Cheong"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/34/10756",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "8947cfa9ce0516253aff0dca00b7e961302ec868a0ce2f1fe9d0dfe133cf45b1",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/8947cfa9ce0516253aff0dca00b7e961302ec868a0ce2f1fe9d0dfe133cf45b1.xml",
+    "quote": "Nanyang Technological University, Division of Physics and Applied Physics, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/34/10756",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Siew Ann Cheong"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "SPMS",
+    "role": "CHEONG Siew Ann Associate Professor",
+    "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
+    "sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
+    "quote": "CHEONG Siew Ann Associate Professor",
+    "observed": "2026-11-28",
+    "point_observation_only": true,
+    "role_scope": "OwnFull-TimePhysicsFacultycard, not neighboringprofessor.",
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  }
+ },
+ "Dion Goh Hoe Lian": {
+  "dblp": [
+   "https://dblp.org/pid/06/4612"
+  ],
+  "aliases": [
+   "Dion Hoe-Lian Goh",
+   "Dion Goh"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/06/4612",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "84d2a6e42a816af49c9203e73e0e79ecc9b15b4efc2300c7ce4c3e7154b01043",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/84d2a6e42a816af49c9203e73e0e79ecc9b15b4efc2300c7ce4c3e7154b01043.xml",
+    "quote": "Nanyang Technological University, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/06/4612",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Dion Hoe-Lian Goh",
+    "Dion Goh"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "WKWSCI",
+    "role": "Prof Dion Goh Hoe Lian",
+    "url": "https://www.ntu.edu.sg/wkwsci/about-us/our-people",
+    "sha256": "89f4c563267633c122d6798f4d53f7871a53743baa499bcdf6e51e08d9efaa73",
+    "quote": "Prof Dion Goh Hoe Lian",
+    "observed": "2026-11-15",
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  }
+ },
+ "Xu Hong": {
+  "dblp": [
+   "https://dblp.org/pid/01/5265-4"
+  ],
+  "aliases": [
+   "Hong Xu"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/01/5265-4",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "8b9e748ac728e062a9c553949dee26e5431896728a61baac71b1eacd80b53229",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/8b9e748ac728e062a9c553949dee26e5431896728a61baac71b1eacd80b53229.xml",
+    "quote": "Nanyang Technological University, Division of Psychology, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/01/5265-4",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Hong Xu 0004"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "SSS",
+    "role": "Hong Xu is Associate Professor of Psychology, Associate Chair (Research) in School of Social Sciences",
+    "url": "https://blogs.ntu.edu.sg/multi-net-lab/xu-hong/",
+    "sha256": "d049849e7ba9554cdc482725f2ecb1e72f88fd150f4c18861ffb247cf28efdd2",
+    "quote": "Hong Xu is Associate Professor of Psychology, Associate Chair (Research) in School of Social Sciences",
+    "observed": "2026-11-28",
+    "point_observation_only": true,
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  }
+ },
+ "Chen Shen-Hsing Annabel": {
+  "dblp": [
+   "https://dblp.org/pid/116/2520"
+  ],
+  "aliases": [
+   "Shen-Hsing Annabel Chen",
+   "S. H. Annabel Chen"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/116/2520",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "a988cefb4559537668e0e8b336d1820d08001163409d1144851bbf67e66e2603",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/a988cefb4559537668e0e8b336d1820d08001163409d1144851bbf67e66e2603.xml",
+    "quote": "Nanyang Technological University, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/116/2520",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Shen-Hsing Annabel Chen",
+    "S. H. Annabel Chen"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "SSS",
+    "role": "Prof S.H. Annabel Chen is the President's Chair Professor of Psychology at School of Social Sciences and has joint appointments at LKCMedicine and the National Institute of Education.",
+    "url": "https://www.ntu.edu.sg/research/research-focus/research-cluster-3-BrainandLearning/our-people",
+    "sha256": "96f1722d7c08afe72a40d873fbbb376d05b5b2527eccf826645831b56663450b",
+    "quote": "Prof S.H. Annabel Chen is the President's Chair Professor of Psychology at School of Social Sciences and has joint appointments at LKCMedicine and the National Institute of Education.",
+    "observed": "2026-11-28",
+    "point_observation_only": true,
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  }
+ },
+ "Boh Wai Fong": {
+  "dblp": [
+   "https://dblp.org/pid/60/2789"
+  ],
+  "aliases": [
+   "Wai Fong Boh",
+   "Waifong Boh"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/60/2789",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "e65327f21c7786edbfe45309e7634c46d0ffac8e61e44e8ceb8d86053ea20410",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/e65327f21c7786edbfe45309e7634c46d0ffac8e61e44e8ceb8d86053ea20410.xml",
+    "quote": "Nanyang Technological University, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/60/2789",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Wai Fong Boh",
+    "Waifong Boh"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "NBS",
+    "role": "Prof Boh Wai Fong, Deputy Dean of NTU’s Nanyang Business School",
+    "url": "https://www.ntu.edu.sg/research/research-hub/news/detail/bringing-a-human-touch-to-problem-solving-prof-boh-wai-fong",
+    "sha256": "3c4b7c6a471c9ab44c5a6f20a171aecaf23c273545af31eb91c292474386ddc2",
+    "quote": "Prof Boh Wai Fong, Deputy Dean of NTU’s Nanyang Business School",
+    "observed": "2023-10-11",
+    "point_observation_only": true,
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  }
+ },
+ "SIA Siew Kien": {
+  "dblp": [
+   "https://dblp.org/pid/81/2125"
+  ],
+  "aliases": [
+   "Sia Siew Kien",
+   "Siew Kien Sia"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/81/2125",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "ac84ab434ece45749c1c0a2bf2fab0500a8666dbc0b2e494000611a012e3d7d4",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/ac84ab434ece45749c1c0a2bf2fab0500a8666dbc0b2e494000611a012e3d7d4.xml",
+    "quote": "Nanyang Technological University, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/81/2125",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Sia Siew Kien",
+    "Siew Kien Sia"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "NBS",
+    "role": "SIA Siew Kien Associate Vice President (Lifelong Learning – Continuing Education) Director, Asian Business Case Centre (ABCC) Associate Professor ABS-06-023 asksia@ntu.edu.sg",
+    "url": "https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
+    "sha256": "4882c41e741eeebce0c9d1030ea189dfc241791f6d436507302ed779b014ddb8",
+    "quote": "SIA Siew Kien Associate Vice President (Lifelong Learning – Continuing Education) Director, Asian Business Case Centre (ABCC) Associate Professor ABS-06-023 asksia@ntu.edu.sg",
+    "observed": "2026-11-28",
+    "source_format": "owned_itom_h3_role_email",
+    "html_selector": "div.profile-row",
+    "owner_heading_selector": "h3.profile-row-name",
+    "role_selector": ".profile-row-designation",
+    "owner_heading_quote": "SIA Siew Kien",
+    "owner_role_quote": "Associate Vice President (Lifelong Learning – Continuing Education)\nDirector, Asian Business Case Centre (ABCC)\nAssociate Professor",
+    "owner_email": "asksia@ntu.edu.sg",
+    "owner_profile_href": "https://dr.ntu.edu.sg/cris/rp/rp00787",
+    "owned_role_context_quote": "SIA Siew Kien Associate Vice President (Lifelong Learning – Continuing Education) Director, Asian Business Case Centre (ABCC) Associate Professor ABS-06-023 asksia@ntu.edu.sg",
+    "point_observation_only": true,
+    "actual_unit_as_stated": "Department of Information Technology & Operations Management, Nanyang Business School",
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  }
+ },
+ "Edmund Lee Wei Jian": {
+  "dblp": [
+   "https://dblp.org/pid/191/1648"
+  ],
+  "aliases": [
+   "Edmund W. J. Lee",
+   "Edmund Wei Jian Lee"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/191/1648",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "5a70aaef1e65788af6cfcb77879c7b7ec2f891e696110041945efb7c89f53ff6",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/5a70aaef1e65788af6cfcb77879c7b7ec2f891e696110041945efb7c89f53ff6.xml",
+    "quote": "Nanyang Technological University, School of Communication and Information, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/191/1648",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Edmund W. J. Lee",
+    "Edmund Wei Jian Lee"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "WKWSCI",
+    "role": "PI: Asst Prof Edmund Lee Wei Jian",
+    "url": "https://www.ntu.edu.sg/docs/librariesprovider127/default-document-library/in-review-2022.pdf",
+    "sha256": "eaa8f8a1bedc0a635bfe8125ef34cbc7a5a4fad99f4259deadfa82f889fa90d8",
+    "quote": "PI: Asst Prof Edmund Lee Wei Jian",
+    "observed": "2022",
+    "source_context": "Cover2022;printed16AppendixCownTech&DataEquityLab; datedNTUladderrank",
+    "retrieved_at": "2026-11-28",
+    "point_observation_only": true,
+    "dated_observation": {
+     "document": "NTUIN-cubeInReview2022",
+     "printed_page": 16,
+     "section": "AppendixC,Tech&DataEquityLab",
+     "rule": "OwnAssistantProfessor2022point; notcurrent2026NTUrole."
+    },
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  }
+ },
+ "Lap-Pui Chau": {
+  "dblp": [
+   "https://dblp.org/pid/03/5597"
+  ],
+  "aliases": [
+   "Lap-Pui Chau"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/03/5597",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "e2d3c745f2ddf246d234ff2454857c6db20e2ed9ead7f0ae6aff8059ef04a0da",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/e2d3c745f2ddf246d234ff2454857c6db20e2ed9ead7f0ae6aff8059ef04a0da.xml",
+    "quote": "Nanyang Technological University, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/03/5597",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Lap-Pui Chau"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "EEE",
+    "role": "Prof. Lap-Pui Chau Nanyang Technological University, Singapore",
+    "url": "https://www.inc.cuhk.edu.hk/seminars/light-field-imaging-and-its-applications/",
+    "sha256": "ab947bf543ea66f8be6188a7507c0a46ddb7d883158c432124335bb5f4f6a6ea",
+    "quote": "Prof. Lap-Pui Chau Nanyang Technological University, Singapore",
+    "observed": "2018-12-19",
+    "retrieved_at": "2026-11-28",
+    "date_precision": "day",
+    "dated_observation": {
+     "date_quote": "Wednesday, 19 December, 2018",
+     "kind": "University seminar biography and named faculty affiliation; point observation."
+    },
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  }
+ },
+ "Fan Rui": {
+  "dblp": [
+   "https://dblp.org/pid/03/1805-4"
+  ],
+  "aliases": [
+   "Rui Fan"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/03/1805-4",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "c682c3d9dc9e4370e9d11ae22fa149332c6788bc8bca250b351e56e5f9a19408",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/c682c3d9dc9e4370e9d11ae22fa149332c6788bc8bca250b351e56e5f9a19408.xml",
+    "quote": "Nanyang Technological University, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/03/1805-4",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Rui Fan 0004"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "url": "https://web.archive.org/web/20160304155707id_/http://www3.ntu.edu.sg:80/SCE/moss_staffac.asp",
+    "sha256": "88381f55ea881aff1b5ebaeeda1030a2fed72c6eb99b680ea009c35e1c214644",
+    "quote": "Fan Rui (Asst Prof)",
+    "observed": "20160304155707",
+    "role": "Asst Prof"
+   }
+  }
+ },
+ "Schubert Foo": {
+  "dblp": [
+   "https://dblp.org/pid/f/SchubertFoo"
+  ],
+  "aliases": [
+   "Schubert Foo",
+   "Schubert Shou-Boon Foo"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/f/SchubertFoo",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "659c01a1053ade8e1f2dee0de434ab2e50b3af5b4f66f9ed043c7a492df2dbea",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/659c01a1053ade8e1f2dee0de434ab2e50b3af5b4f66f9ed043c7a492df2dbea.xml",
+    "quote": "Nanyang Technological University, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/f/SchubertFoo",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Schubert Foo",
+    "Schubert Shou-Boon Foo"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "WKWSCI",
+    "role": "NTU has appointed Professor Schubert Foo as Deputy Associate Provost (Information and Knowledge)",
+    "url": "https://www.ndl.go.jp/en/cdnlao/meetings/pdf/AR2017_Singapore.pdf",
+    "sha256": "6a2e6e2bd68524353d8eec081c7710f226bd5388bbf5a1f3f7d2acf071208176",
+    "quote": "NTU has appointed Professor Schubert Foo as Deputy Associate Provost (Information and Knowledge)",
+    "observed": "2017",
+    "retrieved_at": "2026-11-28",
+    "date_precision": "year",
+    "dated_observation": {
+     "document": "CDNLAO Annual meeting2017 Singapore countryreport",
+     "physical_page": 16,
+     "kind": "Dated national library institutional appointment report."
+    },
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  }
+ },
+ "Pee Loo Geok": {
+  "dblp": [
+   "https://dblp.org/pid/39/4313"
+  ],
+  "aliases": [
+   "Loo Geok Pee",
+   "L. G. Pee"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/39/4313",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "7da277bd5042e523aa343a977a7c775cb9c0e19332cc41fbc743d7d94e54f5b2",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/7da277bd5042e523aa343a977a7c775cb9c0e19332cc41fbc743d7d94e54f5b2.xml",
+    "quote": "Nanyang Technological University, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/39/4313",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Loo Geok Pee",
+    "L. G. Pee 0001"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "WKWSCI",
+    "role": "Assoc Prof Pee Loo Geok",
+    "url": "https://www.ntu.edu.sg/wkwsci/about-us/our-people",
+    "sha256": "89f4c563267633c122d6798f4d53f7871a53743baa499bcdf6e51e08d9efaa73",
+    "quote": "Assoc Prof Pee Loo Geok",
+    "observed": "2026-11-15",
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28",
+    "scope_review": {
+     "reviewer": "codex-three-stage2-audit-20261128",
+     "name": "Pee Loo Geok",
+     "aliases": [
+      "Loo Geok Pee",
+      "L. G. Pee"
+     ],
+     "rule": "R-HIER-05",
+     "verdict": "computing_method_scope_supported_by_new_primary_originals",
+     "supersedes_scope_reasoning": "The old generic social/sustainability informatics card and DBLP venue share alone do not establish eligibility. Earlier receipt is context only. Adjacent Osop generative-AI text is not candidate evidence.",
+     "judgment": "Actual recurring computational research methods are independently established across authored work: a wildlife analytics system was designed, implemented, and iteratively evaluated, with R algorithms and ArcGIS spatial simulation documented in Appendix C; a separate 2021 scientometrics article applied Python/Gensim preprocessing, co-occurrence networks, and MALLET latent Dirichlet allocation to research-impact texts. Her January 2022 own academic page also records a March 2020 PI project developing a recommender system. These are computing as the method and designed artefact, beyond studies of digital society or policy as objects. No novel-algorithm requirement is invented. Scope is supported independently of the venue proxy.",
+     "evidence": [
+      {
+       "sha256": "9201eb3eeb3b69abf19ffe3f12bac09ef3394020a7d5fc66f0be1a741308b799",
+       "url": "https://personal.ntu.edu.sg/peelg/publications/Sustainability%20Design%20Principles%20for%20a%20Wildlife%20Management%20Analytics%20System%20An%20Action%20Design%20Research.pdf",
+       "work": "Sustainability Design Principles for a Wildlife Management Analytics System: An Action Design Research",
+       "doi": "10.1080/0960085X.2020.1811786",
+       "source_dates": "Publisher first online 6 September 2020; journal issue 2021. Author-hosted original labels the work 2020 and identifies L.G. Pee with NTU.",
+       "quote": "We use the scatter plots on maps (see https://plotly.com/r/maps/) in R programming to design the algorithm for wildlife distribution (Feature1-b).",
+       "location": "Appendix C, printed page 21; Figure A2 and Table A2 specify algorithm inputs and processing."
+      },
+      {
+       "sha256": "07f5cef01da723b21cb94b3ef66bc476b85b630324800e33f16f74fd72e58a8d",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8272605/",
+       "work": "Societal impact of research: a text mining study of impact types",
+       "doi": "10.1007/s11192-021-04096-6",
+       "source_dates": "Published online 10 July 2021.",
+       "quote": "The Latent Dirichlet Allocation (LDA) topic modeling package in MALLET (McCallum 2002) was employed.",
+       "location": "Topic modeling of EI and REF impact cases; preceding methods detail Python 3, Gensim phrases, and word co-occurrence networks."
+      },
+      {
+       "sha256": "c94a46f2dedaa5c27bc1b8628056808c1cab6c2640cbf310ec059969f2a540da",
+       "url": "https://personal.ntu.edu.sg/peelg/",
+       "source_dates": "Personal page explicitly Last Updated in Jan 2022; project begins Mar 2020. Current rank should come from the newer exact official card.",
+       "quote": "Principal investigator, \"CoSIC: Developing a Pedagogical Co-Skilling Framework and Recommender System for School-Industry-Community (SIC) Partnerships\", Education Research Funding Program, Mar 2020 - Current"
+      }
+     ],
+     "original_checks": [
+      {
+       "school": "ntu",
+       "url": "https://personal.ntu.edu.sg/peelg/",
+       "fetched_at": "2026-11-28T15:10:02",
+       "status": 200,
+       "sha256": "c94a46f2dedaa5c27bc1b8628056808c1cab6c2640cbf310ec059969f2a540da",
+       "content_type": "text/html",
+       "raw_file": "/n/fs/resemble/homogenizing-science/scratch/three-stage2-20261128/independent-c94a46f2dedaa5c27bc1b8628056808c1cab6c2640cbf310ec059969f2a540da.bin",
+       "text_file": "/n/fs/resemble/homogenizing-science/scratch/three-stage2-20261128/independent-c94a46f2dedaa5c27bc1b8628056808c1cab6c2640cbf310ec059969f2a540da.txt"
+      },
+      {
+       "school": "ntu",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8272605/",
+       "fetched_at": "2026-11-28T15:10:03",
+       "status": 200,
+       "sha256": "07f5cef01da723b21cb94b3ef66bc476b85b630324800e33f16f74fd72e58a8d",
+       "content_type": "text/html; charset=utf-8",
+       "raw_file": "/n/fs/resemble/homogenizing-science/scratch/three-stage2-20261128/independent-07f5cef01da723b21cb94b3ef66bc476b85b630324800e33f16f74fd72e58a8d.bin",
+       "text_file": "/n/fs/resemble/homogenizing-science/scratch/three-stage2-20261128/independent-07f5cef01da723b21cb94b3ef66bc476b85b630324800e33f16f74fd72e58a8d.txt"
+      },
+      {
+       "school": "ntu",
+       "url": "https://personal.ntu.edu.sg/peelg/publications/Sustainability%20Design%20Principles%20for%20a%20Wildlife%20Management%20Analytics%20System%20An%20Action%20Design%20Research.pdf",
+       "fetched_at": "2026-11-28T15:10:50",
+       "status": 200,
+       "sha256": "9201eb3eeb3b69abf19ffe3f12bac09ef3394020a7d5fc66f0be1a741308b799",
+       "content_type": "application/pdf",
+       "raw_file": "/n/fs/resemble/homogenizing-science/scratch/three-stage2-20261128/independent-9201eb3eeb3b69abf19ffe3f12bac09ef3394020a7d5fc66f0be1a741308b799.bin",
+       "text_file": "/n/fs/resemble/homogenizing-science/scratch/three-stage2-20261128/independent-9201eb3eeb3b69abf19ffe3f12bac09ef3394020a7d5fc66f0be1a741308b799.txt"
+      },
+      {
+       "school": "ntu",
+       "url": "https://personal.ntu.edu.sg/peelg/publications/Societal%20impact%20of%20research-a%20text%20mining%20study%20of%20impact%20types.pdf",
+       "fetched_at": "2026-11-28T15:10:55",
+       "status": 200,
+       "sha256": "be3ab072ea1c55f1a88f45488ed6eeae3e6e1cbb1da196896df3c4524cd006c1",
+       "content_type": "application/pdf",
+       "raw_file": "/n/fs/resemble/homogenizing-science/scratch/three-stage2-20261128/independent-be3ab072ea1c55f1a88f45488ed6eeae3e6e1cbb1da196896df3c4524cd006c1.bin",
+       "text_file": "/n/fs/resemble/homogenizing-science/scratch/three-stage2-20261128/independent-be3ab072ea1c55f1a88f45488ed6eeae3e6e1cbb1da196896df3c4524cd006c1.txt"
+      }
+     ],
+     "access_limits": "Sage 2022/2024 topic-modelling article returned project-client status999 challenge; no positive original bytes claimed, no retry. Its parsed publisher result is a corroborating lead only, unnecessary to this positive judgment. No author identifiers are activated by this scope review."
+    }
+   }
+  }
+ },
+ "Gerald Seet": {
+  "dblp": [
+   "https://dblp.org/pid/90/6919"
+  ],
+  "aliases": [
+   "Gerald Seet",
+   "Gerald Lee Gim Seet",
+   "Gerald G. Seet",
+   "Gerald Gim Lee Seet",
+   "Gerald Seet Gim Lee"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/90/6919",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "55fc28b4afc722e9467f40a04075d7d413c90e243718c9df8a20a9e76d814f5d",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/55fc28b4afc722e9467f40a04075d7d413c90e243718c9df8a20a9e76d814f5d.xml",
+    "quote": "Nanyang Technological University, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/90/6919",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Gerald Seet",
+    "Gerald Lee Gim Seet",
+    "Gerald G. Seet",
+    "Gerald Gim Lee Seet",
+    "Gerald Seet Gim Lee"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "MAE",
+    "role": "Gerald Seet Associate Professor,",
+    "url": "https://www.ntu.edu.sg/docs/librariesprovider109/infrastructure-robot/dtss_write-up.pdf",
+    "sha256": "0b62a799a09b3f9d06bdb590820c4fb927624639108f6340e9c52438969edd8f",
+    "quote": "Gerald Seet Associate Professor,",
+    "observed": "2016",
+    "retrieved_at": "2026-11-28",
+    "point_observation_only": true,
+    "date_precision": "year",
+    "dated_observation": {
+     "context": "Source project personnel and PI for two explicitly dated grants spanning2016–2017.",
+     "date_quote": "2 Feb 2016 – 1Aug 2017",
+     "scope": "Window overlap from project context; no continuous faculty interval inferred."
+    },
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  }
+ },
+ "Chaoping Xing": {
+  "dblp": [
+   "https://dblp.org/pid/72/2199"
+  ],
+  "aliases": [
+   "Chaoping Xing"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/72/2199",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "01a0e9ef9319d95dedaad389c30d114beee0234462cb7080f29ad987cf4a4349",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/01a0e9ef9319d95dedaad389c30d114beee0234462cb7080f29ad987cf4a4349.xml",
+    "quote": "Nanyang Technological University, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/72/2199",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Chaoping Xing"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "SPMS",
+    "role": "From December 2007 to October 2019, he worked with Nanyang Technological University, as a Full Professor.",
+    "url": "https://simons.berkeley.edu/people/chaoping-xing",
+    "sha256": "8393a6a0aab98216e8bc9ac8b73ccc34f708f2392678b896e8e5dec67386c1cb",
+    "quote": "From December 2007 to October 2019, he worked with Nanyang Technological University, as a Full Professor.",
+    "observed": "2026-11-28",
+    "historical_appointment": {
+     "start": "2007-12",
+     "end": "2019-10",
+     "start_quote": "December 2007",
+     "end_quote": "October 2019"
+    },
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  }
+ },
+ "Dong Fengming": {
+  "dblp": [
+   "https://dblp.org/pid/43/4824"
+  ],
+  "aliases": [
+   "Fengming Dong",
+   "Feng Ming Dong"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/43/4824",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "8f534097158782768a5b9b012d6909e4891c241e8bcd8e23325147ce1ab068cf",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/8f534097158782768a5b9b012d6909e4891c241e8bcd8e23325147ce1ab068cf.xml",
+    "quote": "Nanyang Technological University, National Institute of Education, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/43/4824",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Fengming Dong",
+    "Feng Ming Dong"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "NIE",
+    "role": "Professor Dong Fengming Mathematics and Mathematics Education",
+    "url": "https://www.ntu.edu.sg/media/docs/nielibraries/spaq/institutional-profile-highlights-2024-2025dc9fc8e0-2daf-4800-a019-5cf66dcdbc9b.pdf",
+    "sha256": "9c49d7b79969260884a2f472e04d026a767829fb37c545d397ffcbb857801973",
+    "quote": "Professor Dong Fengming Mathematics and Mathematics Education",
+    "observed": "2025-05",
+    "retrieved_at": "2026-11-28",
+    "point_observation_only": true,
+    "dated_observation": {
+     "physical_page": 58,
+     "printed_page": 52,
+     "header_quote": "Correct as of May 2025",
+     "section": "NIEFullProfessors"
+    },
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28",
+    "cs_related": {
+     "openalex_share": {
+      "result": "computing",
+      "ids": [
+       "https://openalex.org/A5040286132",
+       "https://openalex.org/A5147782694"
+      ],
+      "school_works": 61,
+      "dblp_indexed": 33,
+      "share": 0.541,
+      "thresholds": {
+       "dblp_indexed": 5,
+       "share": 0.2,
+       "min_works_for_negative": 8
+      },
+      "namesake_orcids": false,
+      "excluded": [],
+      "authors": [
+       {
+        "author": "https://openalex.org/A5040286132",
+        "basis": "full name: Fengming Dong",
+        "works": 55,
+        "dblp_indexed": 33,
+        "years": [
+         2017,
+         2026
+        ],
+        "names": [
+         "Fengming Dong",
+         "Dong, Fengming",
+         "Feng Ming Dong"
+        ],
+        "orcids": [
+         "0000-0002-8510-2262"
+        ],
+        "venues": [
+         "Journal of Graph Theory",
+         "Discrete Mathematics",
+         "Discrete Applied Mathematics"
+        ],
+        "dblp_examples": [
+         {
+          "oa": "https://openalex.org/W2607325709",
+          "year": 2017,
+          "title": "Properties of chromatic polynomials of hypergraphs not held for chromatic polynomials of graphs",
+          "venue": "European Journal of Combinatorics"
+         },
+         {
+          "oa": "https://openalex.org/W2887092590",
+          "year": 2018,
+          "title": "On Graphs whose Flow Polynomials have Real Roots Only",
+          "venue": "The Electronic Journal of Combinatorics"
+         }
+        ],
+        "other_examples": [
+         {
+          "oa": "https://openalex.org/W2771387978",
+          "year": 2017,
+          "title": "A note on distance spectral radius of trees",
+          "venue": "Special Matrices"
+         },
+         {
+          "oa": "https://openalex.org/W4310992297",
+          "year": 2018,
+          "title": "Zero-free intervals of chromatic polynomials of mixed hypergraphs",
+          "venue": null
+         }
+        ]
+       },
+       {
+        "author": "https://openalex.org/A5147782694",
+        "basis": "full name: Dong, Fengming",
+        "works": 6,
+        "dblp_indexed": 0,
+        "years": [
+         2026,
+         2026
+        ],
+        "names": [
+         "Dong, Fengming"
+        ],
+        "orcids": [],
+        "venues": [],
+        "dblp_examples": [],
+        "other_examples": [
+         {
+          "oa": "https://openalex.org/W7154291947",
+          "year": 2026,
+          "title": "A Recursive Characterization of Laplacian Spectral Radii of Trees with Bounded Maximum Degree",
+          "venue": null
+         },
+         {
+          "oa": "https://openalex.org/W7162405275",
+          "year": 2026,
+          "title": "Tight cuts in matching covered graphs",
+          "venue": null
+         }
+        ]
+       }
+      ],
+      "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+     },
+     "identity_activation": false
+    }
+   }
+  }
+ },
+ "Alex Chichung Kot": {
+  "dblp": [
+   "https://dblp.org/pid/k/AlexChiChungKot"
+  ],
+  "aliases": [
+   "Alex Chichung Kot",
+   "Alex C. Kot",
+   "A. C. Kot"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/k/AlexChiChungKot",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "57b7944893f8e030521569bf8a5b19b9057cfd0358c67aaf3fde173de9705f29",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/57b7944893f8e030521569bf8a5b19b9057cfd0358c67aaf3fde173de9705f29.xml",
+    "quote": "Nanyang Technological University, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/k/AlexChiChungKot",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Alex Chichung Kot",
+    "Alex C. Kot",
+    "A. C. Kot"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "EEE",
+    "role": "He is currently Professor and Director of Rapid-Rich Object SEarch (ROSE) Lab and NTU-PKU Joint Research Institute.",
+    "url": "https://www.ntu.edu.sg/media/docs/librariesprovider106/publications/object-recognition-retrieval/jdnet-a-joint-learning-distilled-network-for-mobile-visual-food-recognition.pdf",
+    "sha256": "1c2de60ca51dd1d2c3cc62a1fbf0e329ec99c1a2bc9400a418025494d05e2610",
+    "quote": "He is currently Professor and Director of Rapid-Rich Object SEarch (ROSE) Lab and NTU-PKU Joint Research Institute.",
+    "observed": "2020-05",
+    "retrieved_at": "2026-11-28",
+    "point_observation_only": true,
+    "dated_observation": {
+     "document": "JDNet: A Joint Learning Distilled Network for Mobile Visual Food Recognition",
+     "identity_quote": "Prof. Alex Chichung Kot",
+     "doi": "10.1109/jstsp.2020.2969328",
+     "publication_metadata": {
+      "url": "https://api.crossref.org/works/10.1109%2FJSTSP.2020.2969328",
+      "sha256": "9c7724d0d43b5210cb380119347668b9a08d26d9cfde01eed3d629e6be69ebc7",
+      "json_pointer": "/message/published-print/date-parts",
+      "date_parts": [
+       [
+        2020,
+        5
+       ]
+      ],
+      "title": [
+       "JDNet: A Joint-Learning Distilled Network for Mobile Visual Food Recognition"
+      ]
+     },
+     "limitation": "Author-hosted PDF lacks date header; exact publication year/month independently bound by retained Crossref singleton original. Current2026emeritus card is not regular-rank evidence."
+    },
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  },
+  "year_proofs": [
+   {
+    "url": "https://www.ntu.edu.sg/media/docs/librariesprovider106/publications/object-recognition-retrieval/jdnet-a-joint-learning-distilled-network-for-mobile-visual-food-recognition.pdf",
+    "sha256": "1c2de60ca51dd1d2c3cc62a1fbf0e329ec99c1a2bc9400a418025494d05e2610",
+    "quote": "Alex Chichung Kot Prof. Alex Chichung Kot has been with the Nanyang Technological University, Singapore since 1991. He headed the Division of Information Engineering at the School of Electrical and Electronic Engineering for eleven years and served as Associate Chair/ Research and Vice Dean Research for the School of Electrical and Electronic Engineering and eight years as Associate Dean for College of Engineering. He is currently Professor and Director of Rapid-Rich Object SEarch (ROSE) Lab and NTU-PKU Joint Research Institute.",
+    "observed": "2020-05",
+    "kind": "dated_author_biography_faculty",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/1c2de60ca51dd1d2c3cc62a1fbf0e329ec99c1a2bc9400a418025494d05e2610.pdf",
+    "date_context": {
+     "document": "JDNet: A Joint Learning Distilled Network for Mobile Visual Food Recognition",
+     "identity_quote": "Prof. Alex Chichung Kot",
+     "doi": "10.1109/jstsp.2020.2969328",
+     "publication_metadata": {
+      "url": "https://api.crossref.org/works/10.1109%2FJSTSP.2020.2969328",
+      "sha256": "9c7724d0d43b5210cb380119347668b9a08d26d9cfde01eed3d629e6be69ebc7",
+      "json_pointer": "/message/published-print/date-parts",
+      "date_parts": [
+       [
+        2020,
+        5
+       ]
+      ],
+      "title": [
+       "JDNet: A Joint-Learning Distilled Network for Mobile Visual Food Recognition"
+      ]
+     },
+     "limitation": "Author-hosted PDF lacks date header; exact publication year/month independently bound by retained Crossref singleton original. Current2026emeritus card is not regular-rank evidence."
+    },
+    "reviewed_by": "codex-papers25-20261204",
+    "reviewed_on": "2026-12-04",
+    "scope": "The dated published author biography names this person, faculty title and NTU. It proves its own calendar year only; no continuous period inferred."
+   }
+  ]
+ },
+ "Guoan Bi": {
+  "dblp": [
+   "https://dblp.org/pid/12/201"
+  ],
+  "aliases": [
+   "Guoan Bi"
+  ],
+  "why_dblp": "2026-12-04: second paper-recovery batch. Complete name tokens match the official DBLP person record, permitting family/given order and punctuation. Exactly one non-disambiguation compatible record names NTU or carries an NTU personal URL. Original XML and faculty context retained. Identity only; all papers retain independent school, appointment, genre and edition checks.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/12/201",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "011ebefc5d81cb67ce8fcd2b31b97710dba0d74d99f72f39a8596da8c7cf9cc4",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/011ebefc5d81cb67ce8fcd2b31b97710dba0d74d99f72f39a8596da8c7cf9cc4.xml",
+    "quote": "Nanyang Technological University, Singapore",
+    "kind": "official_dblp_person_school_affiliation"
+   }
+  ],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "The DBLP person binding does not authorize inheritance of unreviewed ORCID identifiers.",
+   "evidence": []
+  },
+  "dblp_identity_review": {
+   "reviewed_by": "codex-papers25-20261204",
+   "reviewed_on": "2026-12-04",
+   "candidate_pid": "https://dblp.org/pid/12/201",
+   "basis": "unique_compatible_school_record",
+   "record_names": [
+    "Guoan Bi"
+   ],
+   "faculty_source": {
+    "kind": "ladder_faculty",
+    "unit": "EEE",
+    "role": "He is currently an Associate Profes- sor with the School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore.",
+    "url": "https://content.openalex.org/works/W2992720571.pdf",
+    "sha256": "f7d7924714a027561a3899082257064ce1f820832ad3b6517e435ddc982042ed",
+    "quote": "He is currently an Associate Profes- sor with the School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore.",
+    "observed": "2019-12-02",
+    "retrieved_at": "2026-11-28",
+    "dated_observation": {
+     "publication_date": "2019-12-02",
+     "doi": "10.1109/ACCESS.2019.2956958",
+     "physical_page": 13,
+     "identity_quote": "GUOAN BI",
+     "source_route": "Original published article retained through OpenAlex full-text archive; source line-break hyphen in Professor preserved verbatim.",
+     "article_page": 12,
+     "printed_page": "175032"
+    },
+    "reviewed_by": "codex-three-stage2-20261128",
+    "reviewed_on": "2026-11-28"
+   }
+  },
+  "year_proofs": [
+   {
+    "url": "https://content.openalex.org/works/W2992720571.pdf",
+    "sha256": "f7d7924714a027561a3899082257064ce1f820832ad3b6517e435ddc982042ed",
+    "quote": "GUOAN BI was born in 1954. He received the bachelor’s degree in radio communications from the Dalian University of Technology, China, in 1982, the master’s degree in telecommunica- tion systems and Ph.D. degree in electronics sys- tems, Essex University, U.K., in 1985 and 1988, respectively. He is currently an Associate Profes- sor with the School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore.",
+    "observed": "2019-12-02",
+    "kind": "dated_author_biography_faculty",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/papers25-next-20261204/f7d7924714a027561a3899082257064ce1f820832ad3b6517e435ddc982042ed.pdf",
+    "date_context": {
+     "publication_date": "2019-12-02",
+     "doi": "10.1109/ACCESS.2019.2956958",
+     "physical_page": 13,
+     "identity_quote": "GUOAN BI",
+     "source_route": "Original published article retained through OpenAlex full-text archive; source line-break hyphen in Professor preserved verbatim.",
+     "article_page": 12,
+     "printed_page": "175032"
+    },
+    "reviewed_by": "codex-papers25-20261204",
+    "reviewed_on": "2026-12-04",
+    "scope": "The dated published author biography names this person, faculty title and NTU. It proves its own calendar year only; no continuous period inferred."
+   }
+  ]
  }
 }
