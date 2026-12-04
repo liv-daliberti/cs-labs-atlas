@@ -36,6 +36,7 @@ computing_departments = ["CS"]
 center_units = []
 profile_id_pattern = ''
 home_units = {}
+rank_words = { teaching = '\bteaching\s+track\b', research = '\bresearch\s+track\b' }
 [site]
 depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", SYS = "Systems and Information Engineering", DS = "School of Data Science" }
 full_codes = ["CS"]
