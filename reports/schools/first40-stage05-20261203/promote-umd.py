@@ -24,7 +24,7 @@ def sha(path):
 def promote(apply):
     assert P.overlay_main() is None, 'Use canonical data paths.'
     root = P.SCRATCH / 'first40-stage05-20261203'
-    output = root / 'promotion-umd'
+    output = root / 'promotion-umd-after-stage2'
     output.mkdir(exist_ok=True)
     plan_path = output / 'plan.json'
     frozen = json.loads(plan_path.read_text()) if apply else None
@@ -39,12 +39,12 @@ def promote(apply):
         assert receipt['canonical_unchanged'] and not receipt['changed_inputs']
         assert gates['all_0_to_5_pass']
         assert all(gates['gates'][str(i)]['gate'] == 'pass' for i in range(6))
-        # These two changes concern future source extraction, not native paper
-        # attribution. All other tool bytes, including stage_gate, must match.
+        # These reviewed Stage2 source-extraction changes did not affect this
+        # native producer. The exact diff is retained with the applied receipt.
         changed_code = subprocess.check_output(
             ['git', '-C', str(Path.cwd()), 'diff', '--name-only',
              seal['code_commit'], 'HEAD', '--', 'tools'], text=True).splitlines()
-        assert set(changed_code) <= {'tools/cs_related_school.py', 'tools/listing_formats.py'}, changed_code
+        assert set(changed_code) <= {'tools/cs_related_school.py', 'tools/listing_formats.py', 'tools/census_build.py'}, changed_code
         specs = C.input_specs(school)
         repaired = {str(P.data(name, school)): row['sha256']
                     for name, row in seal['reviewed_patches'].items()}

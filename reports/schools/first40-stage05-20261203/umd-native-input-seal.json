@@ -1,0 +1,339 @@
+{
+  "school": "umd",
+  "code_commit": "0cd3d7fe004c1022b7751fef1a8b662c38a53522",
+  "overlay": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/repair-replays/umd-32723948",
+  "canonical_inputs": {
+    "/n/fs/resemble/homogenizing-science/schools/umd/derived/census-faculty.json": {
+      "bytes": 1533336,
+      "sha256": "ed6e566f1a46a2914d03515af1b2ce122fdd4b984206ad26e8eaa6f6c149a30f"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/derived/census-faculty-hierarchy.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/derived/collection.json.gz": {
+      "bytes": 7705,
+      "sha256": "22ecf17303bef876f0cd457dc59c0576a8341196d815dc73e55fbf9fd315fd04"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/listings/derived/listings.json": {
+      "bytes": 774159,
+      "sha256": "6d2ec794e74a2dc3261c7a719f8538cac485ec652bb061ac04b1dc2fbc656780"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/listings/derived/coverage.json": {
+      "bytes": 2734,
+      "sha256": "a76a84c5d9a54717ebf4499fa5c8e06813b08b334a5f9a9e79dcb5f477444837"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/work/dblp-recovered.jsonl.gz": {
+      "bytes": 103513,
+      "sha256": "600418c893b01351beee09d6be6506d8818345ea097d9448dbef969f937acfaf"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/work/labpage-recovered.jsonl.gz": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/work/labpage-pubs.jsonl.gz": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/derived/hosts.json": {
+      "bytes": 17830,
+      "sha256": "7ca97bcbf9b7b1310c678d572ec2179d882ecc32fad87f66094398f94492aa99"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/openalex-sweep.sqlite": {
+      "bytes": 253214720,
+      "modified_ns": 1795557193453604000
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/openalex-sweep.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/openalex-sweep.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/pi-works.sqlite": {
+      "bytes": 28672,
+      "modified_ns": 1795633315877704000
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/pi-works.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/pi-works.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/dblp_pubs.json.gz": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/relation-captures.sqlite": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/relation-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/relation-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/pubs-pages.sqlite": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/pubs-pages.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/pubs-pages.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/gap-captures.sqlite": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/gap-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/gap-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/few-students-captures.sqlite": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/few-students-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/few-students-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/thesis-captures.sqlite": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/thesis-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/thesis-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/cs-related-captures.sqlite": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/cs-related-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/cs-related-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/labpage-captures.sqlite": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/labpage-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/labpage-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/labpage-audit-captures.sqlite": {
+      "bytes": 50479104,
+      "modified_ns": 1796141839882331000
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/labpage-audit-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/labpage-audit-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/school-captures.sqlite": {
+      "bytes": 151957504,
+      "modified_ns": 1796273279141194000
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/school-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/school-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/listings/raw/captures.sqlite": {
+      "bytes": 1392640,
+      "modified_ns": 1795556333778998000
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/listings/raw/captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/listings/raw/captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/bulletin-listing-sources.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/live-listing-sources.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/release-corrections.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/gap-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/few-students-evidence.json": {
+      "bytes": 99216,
+      "sha256": "79d8655624c3693fb3057e792d6f5e3917a90a11b463dc1b24664bf5f7e44769"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/undated-capture-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/surname-adviser-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/thesis-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/roster-evidence.json": {
+      "bytes": 185478,
+      "sha256": "71bc639471984fd0631c332f97cc38c02f4476002cd50a053d9e3dd00aca6976"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/group-source-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/defense-adviser-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/thesis-committee-chair-evidence.json": {
+      "bytes": 916768,
+      "sha256": "7831c9581f0542ce52812e3b33fea242d76f4493bcc1494f159a56b1420fa247"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/department-directory-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/thesis-held-years-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/labpage-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/extra-lab-pages.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/student-decisions.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/cv-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/wikidata-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/lab-coverage-reasons.json": {
+      "bytes": 15512,
+      "sha256": "bea58e96f81be4d663cb6039bcdf3771b0adb03c3b7cac22e06e97fa6d045ebd"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/publisher-publications.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/recovery-source-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/labpage-additions.json": {
+      "bytes": 154614,
+      "sha256": "90f2d8657886a7edbf5605b4e944e91c819af901f19c951f62baf5e3a86cb9a3"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/labpage-acceptance.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/lab-websites.json": {
+      "bytes": 844981,
+      "sha256": "e678a64fd1ab07f4e0e2806d8b73ef3d67c1fb80e146763bbe12923168bc7680"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/host-alias-rule.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/person-websites.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/profile-links.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/person-website-review.json": {
+      "bytes": 55565,
+      "sha256": "448e3d6e8c48bf751fd14563035d6d41552ee89d34cabef58b7033652ce327ca"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/lab-websites-sweep.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/relation-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/pi-publication-lists.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/cs-related-review.json": {
+      "bytes": 2621721,
+      "sha256": "76c8240aad69ea8e720dc950487ac3c0984b2ec4c10298c0bac0af7dd9f84013"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/excluded-unresolved-audit.json": {
+      "bytes": 129548,
+      "sha256": "8d4a6e77e7545dee8ad442cf438e65ca3726428f63ea9bfdc56b65ea779825d4"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/audit-homes.json": {
+      "bytes": 37053,
+      "sha256": "909a45e5879b92f8a02c3d206538f2a43326b3352623cc8f7d633b3f03d410fe"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/audit-websites.json": {
+      "bytes": 31137,
+      "sha256": "86da1f7cbe422a91941eaf41ab2fc54d36bfcd6f090aa2c7c3881b2fa036b078"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/audit-identity.json": {
+      "bytes": 3158,
+      "sha256": "2c1f6b71e91c0871e4685b54577e177657db254277c0594d5241e5a54d7603e7"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/audit-students.json": {
+      "bytes": 66077,
+      "sha256": "0dfcbd1f03c55719cd39a293e54b93ddfa2e72e11ab8275d289252dd576624d9"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/missing-pi-review.json": {
+      "bytes": 31114,
+      "sha256": "01eded7c4564347e9ffc97cc742439c85374b99fca5ba6ea01272ea299bc4263"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/openalex-identity-review.json": {
+      "bytes": 74534,
+      "sha256": "3c8455a32854be6a22155158f4745c84ac0bfa0196ea92826e54bae37d34b49e"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/census-overrides-school.json": {
+      "bytes": 166468,
+      "sha256": "b5db4eb6aa057e0e9c998cdcb20bcfbe5d2754050489825bcef6fa85339323cf"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/identity-bindings-school.json": {
+      "bytes": 6689,
+      "sha256": "e21c901721ea531c72e583474f86fb02f774aa18c9fc5230af6ba014caf91199"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/post-snapshot-works.json": {
+      "bytes": 3441337,
+      "sha256": "9ec060e93f3ac1870c5a8ea4a5d9e5decba1faeeb65762ad2ab55e871d83ec0d"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/person-urls.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/census-additions.json": {
+      "bytes": 377597,
+      "sha256": "a2a68af33c2d238062813f36b9c57d691ebec15aa3034d616db36335574a5159"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/paper-claim-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/publication-date-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/publication-page-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/student-link-exclusions.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/paper-title-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/paper-source-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/member-paper-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/student-authorship-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/cs-related-hand.json": {
+      "bytes": 2161,
+      "sha256": "f57c5b1e63d4f50e0e19e68bb9657b32dc827d3b6b0a96b11e677425edcd9ab9"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/cs-related-source-exclusions.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/census-name-aliases.json": {
+      "bytes": 22216,
+      "sha256": "fe73abd3a69721c50274b790be9ff04873814eb576468199af2cac529a63733e"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/profile-romanization.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/faculty-periods.json": null,
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json": {
+      "bytes": 1514140,
+      "sha256": "4007be4d9d7ab624048b309e504a3b713e976f040f3e749b1cd6f9a24f0b7289"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json": {
+      "bytes": 229388,
+      "sha256": "e89337603303a16a40e466164b1c7876be72436505ce5c869bc4d21eb44aa5f2"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json": {
+      "bytes": 187283,
+      "sha256": "443355771b0d028fe6046f1b0e126ada1d8f9157afa69f668bc468a31887ed7c"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json": {
+      "bytes": 24827,
+      "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json": {
+      "bytes": 1465564,
+      "sha256": "42d5c1e12d8bd3559b3425e3fa70e638a8c6e38f25e19c8b904f2ab9ec81f9c9"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json": {
+      "bytes": 59420,
+      "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json": {
+      "bytes": 39227,
+      "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json": {
+      "bytes": 84479,
+      "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames": {
+      "kind": "directory",
+      "modified_ns": 1794018234172490000
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/dblp-dump-persons-school.json.gz": {
+      "bytes": 3025335,
+      "modified_ns": 1796146007750859000
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/dblp-dump-pages-school.json.gz": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/pi-basis-evidence.json": {
+      "bytes": 81469,
+      "sha256": "506b257925afeb3a291d29ec8e5b2465d9c32a4135eed6bc5b9ad43342ed8530"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/defense-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/directory-evidence.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/gap-year-evidence.json": {
+      "bytes": 13418,
+      "sha256": "d73a97ae9c6667710f8ad544e3a55e7ea5845d7e73152db88b54089fd1340d2b"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/profile-year-evidence.json": {
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/home-department-decisions.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/labpage-input.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/labpage-audit-discovery.jsonl": {
+      "bytes": 623350,
+      "sha256": "ffbea6c62ad55212e111c52df034e4b0ffa2f88bca199358653b3dd13d6eb294"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/labpage-audit-discovery.done.json": {
+      "bytes": 163,
+      "sha256": "2fea1b90d1958636bd020a722a29f07817e02eda750970ab0133f8bd10fad1e4"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/raw/labpage-audit-history.jsonl": {
+      "bytes": 23109,
+      "sha256": "3a845b13f49a0b7c9b948cbd6df970d263054671405275c63e68c297d162711f"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/labpage-handcheck.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/gate-exceptions.json": null,
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json": {
+      "bytes": 2883,
+      "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/tobagi-review.json": null,
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json": {
+      "bytes": 10833,
+      "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/listings-input.json": null,
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl": {
+      "bytes": 1139286,
+      "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/few-students-input.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/gap-input.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/cs-related-home-departments.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/departures-20261031.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/catalog-listing-sources.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/historical-source-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/faculty-directory-identity-matches.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/home-department-rules.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/reviewed/missed-labs-review.json": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/listings/raw/catalog-captures.sqlite": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/listings/raw/catalog-captures.sqlite-journal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/listings/raw/catalog-captures.sqlite-wal": null,
+    "/n/fs/resemble/homogenizing-science/schools/umd/derived/home-departments.json": {
+      "bytes": 121873,
+      "sha256": "99020a72416e31f213d82bb7cb79dcc0678f915766069f39f7d6fece23af8a0c"
+    },
+    "/tmp/atlas-code-od2961-32723948/schools/umd.toml": {
+      "bytes": 28359,
+      "sha256": "0e58a51de8fbec428be53b40ecd3c87fbfa68a11c8512a0d403812974e79ab8b"
+    }
+  },
+  "reviewed_patches": {
+    "identity-bindings-school.json": {
+      "source": "/tmp/atlas-code-od2961-32723948/hierarchy/umd/reviewed/identity-bindings-school.json",
+      "sha256": "566a84128ab4130f3a23ae180ff75416af5992f65fa0cfab86d5847390180f92"
+    },
+    "faculty-periods.json": {
+      "source": "/tmp/atlas-code-od2961-32723948/hierarchy/umd/reviewed/faculty-periods.json",
+      "sha256": "0829f5b65c17e3576bfc021b69f4e9653de10b16ee5c59105a810a50f94a91ee"
+    }
+  },
+  "started_at_utc": "2026-12-04T04:44:06.297054+00:00",
+  "bibliography_sources": {
+    "dblp-dump-persons-school.json.gz": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/umd/refreshed-dblp-persons-school.json.gz",
+      "fingerprint": {
+        "bytes": 3020942,
+        "sha256": "662e8d13cf8c8bdcfe32178dd63d322dbe97ad1e6bbb7aaa5328cc23e1954828"
+      }
+    },
+    "dblp-dump-pages-school.json.gz": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/umd/refreshed-dblp-pages-school.json.gz",
+      "fingerprint": {
+        "bytes": 366595,
+        "sha256": "9efb31cc4df358a4237b0ba6865ed1776ca702206963d5cdacb693a75fdf3564"
+      }
+    }
+  }
+}

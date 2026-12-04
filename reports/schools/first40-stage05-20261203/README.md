@@ -1,15 +1,15 @@
 # Original forty schools through stage five
 
-The canonical audit `32722291`, after delivery commit `04faecef1`, confirms
-**26/40 pass every gate 0–5**, with all forty input guards stable. Harvard, WashU
-and NUS are the three new completions. All forty pass gates 0–4. No gate or
-threshold was waived. The checkpoint passed 6,944 tests (23 skipped).
+The canonical audit `32724259`, after delivery commit `d94637edb`, confirms
+**27/40 pass every gate 0–5**, with all forty input guards stable. Harvard,
+WashU, NUS and UMD are the four new completions. All forty pass gates 0–4.
+No gate or threshold was waived. The checkpoint passed 7,014 tests (23 skipped).
 
 `status.json` and `status.csv` contain the canonical results. Suggestions from
 the original identity audit are counted only for PIs still missing an anchor;
 they are not accepted identities or completed gates.
 
-## Remaining fourteen schools
+## Remaining thirteen schools
 
 These are stage-five **findings**, which can include multiple findings per PI.
 The right column describes private native packages and does not replace the
@@ -19,18 +19,45 @@ canonical completion count.
 | --- | ---: | ---: |
 | Michigan | 168 | 145 |
 | NTU | 60 | 37 |
-| SJTU | 137 | 10 |
+| SJTU | 137 | 10 in the older build; newer identity/chronology batch awaiting native replay |
 | PKU | 82 | 82 |
 | WHU | 69 | 69 |
-| ZJU | 3 | 3 |
-| UMD | 118 | 6 |
-| HIT | 1,461 | 1,219 |
+| ZJU | 3 | 3 in the older build; repaired 63-row identity review passes, native replay pending |
+| HIT | 1,461 | 1,219 before the additional 41-PI per-work batch; replay pending |
 | NYU | 22 | 16 |
 | SEU | 115 | 114, verified repeat build with stable inputs |
 | KAIST | 209 | 209 |
 | UESTC | 85 | 85 |
 | UCSD | 70 | 23 |
-| Northeastern | 16 | 6 |
+| Northeastern | 16 | 0; batch `32725108` passes all gates, canonical delivery pending |
+
+UMD native job `32723948` passes all six gates with stable inputs. Seven exact
+package/raw files were delivered with their original producer provenance and
+backups in `promotion-umd-after-stage2`. The earlier `promotion-umd` plan was
+never applied. The recorded source-extraction code exception is retained with
+the actual applied receipt; no native attribution code exception was used.
+
+Northeastern native `32725108`, producer `219841b54`, passes all six gates with
+stable inputs and a fresh independent 20/20 identity review. Main subsequently
+changed its independent-project-PI date enforcement, so a repeat native run on
+the integrated code will precede canonical delivery.
+
+SJTU now has nine further source-stated Latin-name DBLP bindings, twelve added
+2026 exact owned citations, Gu Lixu's additional 2018 citation, and eleven
+literal professor intervals for seven PIs. Its prior 96/96 independent pass is
+preserved; the changed full 87-row class independently passes 87/87 with zero failures.
+The three mixed whole records (Gan Yu, Chen Qian, Qiu Huang) remain unbound.
+Xiao Zhou binds only PID267/2864-7; the separately owned SpotSound citation does
+not bind the mixed PID267/2864-4. No ORCID or OpenAlex ID is inherited.
+
+HIT adds 49 exact personally credited works for 41 PIs, plus 19 literal professor
+intervals. A fresh independent identity draw includes and passes all 41 owned PIs, with zero failures. Two
+uncredited proposals remain unresolved, and Li Xin's conflicting historical
+start dates were not applied. Three Wang Wei citation years are explicitly
+unknown in the source; the retained indexed year is identified as such.
+
+The following notes retain the earlier repair and validation history; their
+older native counts do not measure the newer reviewed batches.
 
 The original NTU, UCSD and SEU guards detected the reviewed identity-file landing while
 their builds used frozen private inputs. Their original failed receipts are
