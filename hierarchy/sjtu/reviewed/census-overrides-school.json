@@ -1700,9 +1700,109 @@
       "orcid_inheritance": false
     },
     "no_papers": true,
-    "why_no_papers": "Reviewed 2026-11-11: the official profile chronology states '2026年5月至今 上海交通大学计算机学院，长聘教轨副教授' (appointment from 2026-05); all 23 identity-confirmed works of the bound DBLP person fall in 2016-2025 (funnel outside_appointment_2016..2025) and none in 2026. Papers before the appointment are outside it (R-PAP-01); none is attributed.",
-    "no_papers_reviewer": "claude-tsinghua-students-1111",
-    "no_papers_reviewed_on": "2026-11-11"
+    "why_no_papers": "Reviewed 2026-12-04 against the official SJTU faculty start of2026-05. The full pinned DBLP person89/5615-25 contains four2026records, including AquaScope; the earlier statement that none exist in2026 is withdrawn. Retained primary CaT-GSv1 (20Jul2026) explicitly marks BoChen as University of Illinois Urbana-Champaign only; its SJTU affiliations belong to coauthors. Viewport-based Neural360° Image Compressionv1 (24Mar2026) is before the hire and likewise explicitly credits BoChen to UIUC. AquaScopev1 (15Feb2025) has an all-UIUC byline; its2026published record exists, and retained provider metadata also credits BoChen to UIUC. For Revisiting Disaggregated LLM Serving, the final2026DBLPrecord includesBoChen, but the retained earlier draft does not; final provider metadata dates it27Apr2026 and credits UIUC. Published ACM PDFs were not read after a recorded999challenge; no bypass or final-version affiliation inference was made. No inspected primary version establishes a post-start BoChen authorship atSJTU. Zero currently attributed lab papers is a bounded appointment/own-affiliation outcome, not publication absence; retain the identity anchor and allow future qualifying matches.",
+    "no_papers_reviewer": "codex-stage5-20261203",
+    "no_papers_reviewed_on": "2026-12-04",
+    "superseded_no_papers_explanations": [
+      {
+        "why": "Reviewed 2026-11-11: the official profile chronology states '2026年5月至今 上海交通大学计算机学院，长聘教轨副教授' (appointment from 2026-05); all 23 identity-confirmed works of the bound DBLP person fall in 2016-2025 (funnel outside_appointment_2016..2025) and none in 2026. Papers before the appointment are outside it (R-PAP-01); none is attributed.",
+        "reviewer": "claude-tsinghua-students-1111",
+        "reviewed_on": "2026-11-11",
+        "superseded_because": "Four 2026 bibliography records exist; the previous no-2026 assertion was false."
+      }
+    ],
+    "no_papers_evidence": [
+      {
+        "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/chenbo.html",
+        "sha256": "791f201ac7efb4f5a28d7c6906a297d82b49f3008e17cb260de29eb449b105d5",
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage9-1124/all-pi-profile-source-bodies/791f201ac7efb4f5a28d7c6906a297d82b49f3008e17cb260de29eb449b105d5.html",
+        "quote": "2026年5月至今 上海交通大学计算机学院，长聘教轨副教授、博士生导师",
+        "kind": "explicit_own_faculty_start"
+      },
+      {
+        "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2607/2607.17842v1.pdf",
+        "landing_url": "https://arxiv.org/abs/2607.17842v1",
+        "sha256": "503458a2d6f0a5f6509500ca07564c97e1071df5dc100b2c6a3a4ca393a3e00b",
+        "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/store/objects/503458a2d6f0a5f6509500ca07564c97e1071df5dc100b2c6a3a4ca393a3e00b.pdf",
+        "quote": "Tingjia Zhang1*, Bo Chen2, Shengzhong Liu1, Fan Wu1, Guihai Chen1; 1 Shanghai Jiao Tong University, 2 University of Illinois Urbana-Champaign",
+        "quote_note": "Superscripts transcribed from visually inspected page1; page1 image and pdftotext retained.",
+        "kind": "primary_pdf_own_author_affiliation_elsewhere",
+        "version": "v1",
+        "source_date": "2026-07-20"
+      },
+      {
+        "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2502/2502.10891v1.pdf",
+        "landing_url": "https://arxiv.org/abs/2502.10891v1",
+        "sha256": "07971497aabf55fa96393ad53d0e013e6ede18608b7a00dfc122c01f212bc982",
+        "path": "/n/fs/resemble/homogenizing-science/schools/uiuc/store/objects/07971497aabf55fa96393ad53d0e013e6ede18608b7a00dfc122c01f212bc982.pdf",
+        "quote": "Bo Chen; University of Illinois Urbana-Champaign",
+        "kind": "primary_pdf_earlier_version_byline",
+        "version": "v1",
+        "source_date": "2025-02-15",
+        "limitation": "This is the2025preprint, not the inaccessible2026publishedPDF."
+      },
+      {
+        "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2603/2603.22776v1.pdf",
+        "landing_url": "https://arxiv.org/abs/2603.22776v1",
+        "sha256": "4aa72ba2f710af13bb43475ac544058f4ff01e90d262c8e5e40f00bff8c9a5f7",
+        "path": "/n/fs/resemble/homogenizing-science/schools/uiuc/store/objects/4aa72ba2f710af13bb43475ac544058f4ff01e90d262c8e5e40f00bff8c9a5f7.pdf",
+        "quote": "BO CHEN, University of Illinois Urbana-Champaign, USA",
+        "kind": "primary_pdf_own_author_affiliation_before_hire",
+        "version": "v1",
+        "source_date": "2026-03-24"
+      },
+      {
+        "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2601/2601.08833v1.pdf",
+        "landing_url": "https://arxiv.org/abs/2601.08833v1",
+        "sha256": "b256a1cae509bd16e196e29341cb70d243529b4b237a44825ef66d9cbf62fc37",
+        "path": "/n/fs/resemble/homogenizing-science/schools/uiuc/store/objects/b256a1cae509bd16e196e29341cb70d243529b4b237a44825ef66d9cbf62fc37.pdf",
+        "quote": "Jiaxi Li; Yue Zhu; Eun Kyung Lee; Klara Nahrstedt",
+        "kind": "primary_pdf_earlier_version_authorship_mismatch",
+        "version": "v1",
+        "source_date_as_printed": "2025-11-14",
+        "limitation": "Bo Chen absent from this retained draft. No own affiliation is borrowed from coauthors for the final five-author2026record; printeddate preserved despite January2026arXividentifier."
+      },
+      {
+        "url": "https://api.openalex.org/works/W7169882451",
+        "sha256": "837090fc71896bb907e51b123dbc2432e51a558f0d3f60c65db4780f323470ce",
+        "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/sjtu-reviewer/class-rework/chen-bo-followup/sjtu-W7169882451.json",
+        "quote": "{\"publication_date\": \"2026-07-20\", \"bo_authorships\": [{\"author_position\": \"middle\", \"author\": {\"id\": \"https://openalex.org/A5141290295\", \"display_name\": \"Bo Chen\", \"orcid\": null, \"observed_orcids\": []}, \"institutions\": [{\"id\": \"https://openalex.org/I157725225\", \"display_name\": \"University of Illinois Urbana-Champaign\", \"ror\": \"https://ror.org/047426m28\", \"country_code\": \"US\", \"type\": \"education\", \"lineage\": [\"https://openalex.org/I157725225\"]}], \"countries\": [\"US\"], \"is_corresponding\": false, \"raw_author_name\": \"Chen, Bo\", \"raw_affiliation_strings\": [\"University of Illinois Urbana-Champaign\"], \"raw_orcid\": null, \"affiliations\": [{\"raw_affiliation_string\": \"University of Illinois Urbana-Champaign\", \"institution_ids\": [\"https://openalex.org/I157725225\"]}]}]}",
+        "kind": "retained_provider_record_corroboration_not_primary_pdf",
+        "source_database": "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/pi-works.sqlite"
+      },
+      {
+        "url": "https://api.openalex.org/works/W4407686269",
+        "sha256": "2224befad78fb1204836dd43e65bc908110c6e6ffe6c3b16a25d29636b6bb95a",
+        "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/sjtu-reviewer/class-rework/chen-bo-followup/uiuc-W4407686269.json",
+        "quote": "{\"publication_date\": \"2026-05-29\", \"bo_authorships\": [{\"author\": {\"display_name\": \"Bo Chen\", \"id\": \"https://openalex.org/A5100427322\", \"orcid\": \"https://orcid.org/0000-0002-2780-7141\", \"observed_orcids\": [\"https://orcid.org/0000-0002-2780-7141\", \"https://orcid.org/0009-0006-3392-4834\"]}, \"author_position\": \"middle\", \"institutions\": [{\"country_code\": \"US\", \"display_name\": \"University of Illinois Urbana-Champaign\", \"id\": \"https://openalex.org/I157725225\", \"lineage\": [\"https://openalex.org/I157725225\"], \"ror\": \"https://ror.org/047426m28\", \"type\": \"education\"}], \"raw_affiliation_strings\": [\"University of Illinois Urbana-Champaign, Urbana, USA\"], \"raw_author_name\": \"Bo Chen\", \"is_corresponding\": false}]}",
+        "kind": "retained_provider_record_corroboration_not_primary_pdf",
+        "source_database": "/n/fs/resemble/homogenizing-science/schools/uiuc/raw/pi-works.sqlite"
+      },
+      {
+        "url": "https://api.openalex.org/works/W7157740106",
+        "sha256": "665a944d31b89f8e4c2e8b3e0fa4594d3b4d1685a3d3b77b237fef9585bda5bd",
+        "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/sjtu-reviewer/class-rework/chen-bo-followup/uiuc-W7157740106.json",
+        "quote": "{\"publication_date\": \"2026-04-27\", \"bo_authorships\": [{\"author\": {\"display_name\": \"Bo Chen\", \"id\": \"https://openalex.org/A5134845978\", \"orcid\": \"https://orcid.org/0009-0006-3392-4834\", \"observed_orcids\": [\"https://orcid.org/0009-0006-3392-4834\"]}, \"author_position\": \"middle\", \"institutions\": [{\"country_code\": \"US\", \"display_name\": \"University of Illinois Urbana-Champaign\", \"id\": \"https://openalex.org/I157725225\", \"lineage\": [\"https://openalex.org/I157725225\"], \"ror\": \"https://ror.org/047426m28\", \"type\": \"education\"}], \"raw_affiliation_strings\": [\"University of Illinois Urbana-Champaign, Urbana, Illinois, USA\"], \"raw_author_name\": \"Bo Chen\", \"is_corresponding\": false}]}",
+        "kind": "retained_provider_record_corroboration_not_primary_pdf",
+        "source_database": "/n/fs/resemble/homogenizing-science/schools/uiuc/raw/pi-works.sqlite"
+      },
+      {
+        "url": "https://arxiv.org/abs/2502.10891",
+        "sha256": "327b00ab9a5f4af111c9efda1759befea1b4d540ad082bd4014c4e028782e8d9",
+        "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/sjtu-reviewer/class-rework/chen-bo-followup/aquascope-arxiv-abs-327b00ab9a5f4af111c9efda1759befea1b4d540ad082bd4014c4e028782e8d9.html",
+        "quote": "[v1] Sat, 15 Feb 2025",
+        "kind": "primary_arxiv_version_history"
+      },
+      {
+        "url": "https://arxiv.org/abs/2601.08833",
+        "sha256": "6c7f61bd6fdb3ee74422683d97be85644f1a170c6451df4da48a928a37ae3d05",
+        "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/sjtu-reviewer/class-rework/chen-bo-followup/disaggregated-arxiv-abs-6c7f61bd6fdb3ee74422683d97be85644f1a170c6451df4da48a928a37ae3d05.html",
+        "quote": "[v1] Fri, 14 Nov 2025",
+        "kind": "primary_arxiv_version_history"
+      }
+    ],
+    "no_papers_source_review_by": "codex-sjtu-independent-review-1203",
+    "no_papers_scope": "Zero currently attributed papers in the proven appointment/own-affiliation evidence; known publications and all identity anchors are retained. Future qualifying matches remain enabled."
   },
   "陈 晨": {
     "no_identity": false,
