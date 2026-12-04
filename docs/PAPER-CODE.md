@@ -86,8 +86,9 @@ Copy `paper` and `fingerprint` from the current queue. A positive example:
 `record` checks source hashes and literal quotes against local UTF-8 files,
 stores their bytes, and appends the review to `store(school)/paper-code.sqlite`.
 An updated decision is a new review; old decisions and evidence are retained.
-Only records for the current exact identity are counted. The store follows the
-existing store backup policy; derived reports can be regenerated from it.
+Only records for the current exact identity are counted. Preserve this SQLite
+file alongside the other collection stores; derived reports can be regenerated
+from it.
 
 Outcomes:
 
