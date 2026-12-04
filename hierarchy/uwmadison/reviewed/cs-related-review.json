@@ -1,7 +1,7 @@
 {
  "school": "uwmadison",
  "reviewed": "2026-12-03",
- "rule": "CS-related faculty for a protocol school (protocol stage 2; owner rule 2026-10-22/28: computing-related faculty in any\ndepartment, computing being the object or the method of their research; administrative advisers are not PIs).\n\ncandidates  (a) every person a department with coverage \"affiliated\" lists with a professor rank (census rank ladder),\n                whose computing work is to be decided (Michigan ECE)\n            (b) every DBLP person whose dump record names the school (tools/dblp_affiliated.py: affiliation note or a URL\n                on a school domain) with >= MIN_DBLP records 2016-2026 and who is not in the census\n            (c) once the OpenAlex sweep is complete: tools/cs_related_candidates.py's rule on the school's sweep\n                (>= 8 school works, >= 5 DBLP-indexed and >= 20% so, ...), read from\n                hierarchy/<key>/cs-related-candidates-openalex.json (run it with --no-venues --stats --out that name);\n                an author id whose names match a census person or an (a)/(b) candidate is not a new candidate\n            -> hierarchy/<key>/cs-related-candidates.json\nunits       one Wayback capture per year 2016-2026 of every faculty listing URL the charter's [[affiliated_units]] name\n            (`listings`), into captures/<key>.sqlite (live only where the host's charter `use` is live)\nreview      faculty evidence: a 2016-2026 unit capture whose text has the candidate's name followed (within 300\n            characters, before the next person's name) by a professor title; the quote runs from the name through the\n            title. For (a) the department listing itself is the evidence.\n            computing evidence: the person's DBLP record (for (a) the one tools/dblp_ids_school.py decides; for (b) the\n            record that names the school) with its 2016-2026 record count (every DBLP record is a computing venue or a CS\n            preprint); >= MIN_DBLP records is computing as object or method. Learned 2026-10-29: a DBLP record without\n            the school in its notes is not evidence of no computing output (Hun-Seok Kim, Nadakuditi), so (a) is decided\n            negatively only when no DBLP person of the name has a 2016-2026 record.\n            computing-share test (owner decision 2026-10-30, Michigan; once hierarchy/<key>/oa-author-stats.json.gz\n            exists): it decides computing for pending (a) people, OpenAlex-rule (c) candidates, people without >=\n            MIN_DBLP DBLP records, and the acceptances the charter's [cs_related].share_test_settles names. Any other\n            DBLP-decided acceptance stands; its share result is recorded, with share_flag when the test fails. The person's\n            OpenAlex author ids at the school are (1) ids carrying the person's ORCID (census, from DBLP), and (2) ids\n            whose raw name has the person's family name and first spelled-out given name (nicknames allowed; 'Hyungjin\n            Myra Kim' is not Hun-Seok Kim), unless the id carries another ORCID or all its works end more than one year\n            before the person's first listing (a namesake: 'Joyce Wang', infectious diseases 2017-2023, is not Joyce\n            Yan-Ran Wang, listed from 2026). Over these ids' school works (papers only, 2016-2026): computing when >=\n            SHARE_MIN_CS are DBLP-indexed and they are >= SHARE_MIN of the works (the candidate rule's thresholds);\n            not computing when the test fails on >= SHARE_MIN_N works. With fewer works the test cannot fail: the\n            DBLP decision stands (>= MIN_DBLP records of the decided DBLP person: accepted), and a person with no\n            decided DBLP record (pending) is too_few_school_works (new and recent faculty: nothing to place in a lab\n            yet; revisit at the next sweep). When the person has no ORCID and the name-matched ids carry several, the\n            ids of the ORCID with the most school works are kept (with ids that carry none).\n            decision  accepted                 faculty evidence (ladder professor title) and computing evidence\n                      faculty_not_computing    faculty evidence, < MIN_DBLP DBLP records naming the school\n                      not_faculty_listed       reviewed source-specific exclusion (for example, an owner-decided\n                                               non-faculty record in the school charter)\n                      pending_source_coverage  no faculty evidence in the collected pages; absence cannot be decided\n                                               until the unit directories and pagination are reviewed for completeness\n                      research_or_other_rank   listed, but with a research / adjunct / emeritus / clinical title only\n                      pending_openalex         (a) only: DBLP has namesakes and none names the school; decided with the\n                                               OpenAlex sweep (an open coverage item until then)\n                      too_few_school_works     faculty evidence, fewer than SHARE_MIN_N school works and the share\n                                               test does not pass (revisit at the next sweep; not open)\n                      census_alias             the DBLP person is a census person under another name form\n                                               ('Satinder Singh' / 'Satinder Singh Baveja'); recorded for stage 5\n            -> hierarchy/<key>/cs-related-review.json {school, rule, reviewed, provisional, decisions: [...]}\n            -> census/<key>-additions.json: accepted people of other units (census format; is_pi with pi_basis\n               ladder_faculty from the unit listing; added = cs_related_review_<date>)\nhand        reviewed/cs-related-hand.json: faculty evidence from a person's own profile page (a unit directory that is a script shell proves nothing):\n            [{name, unit, url, sha256, observed, quote, ladder}]. `cs_related_school.py profile <key> \"<Name>\" <unit> <url>` fetches the page (the live page where\n            robots allows, else the latest Wayback capture), requires the name followed by a professor title, and appends the entry; `review` reads the file as\n            faculty evidence only when the sha256 is a stored capture whose text holds the quote verbatim. Computing uses the normal share test or the\n            existing minimum output of an evidenced, decided DBLP person; undecided namesake counts cannot supply that output.\nresearch/teaching PIs: a source-checked research/teaching appointment can use an explicit\n            pi-basis-evidence.json own_group, advises_phd or advises_students record marked stage2_review=true,\n            with unit, role, observed and appointment_rank (research|teaching). Its group/advising\n            quote is checked against stored source bytes. Appointment evidence, computing scope,\n            and candidate identity remain separate requirements. The appointment hand-review must\n            carry the same appointment_rank and unit; the original rank is retained.\ncandidate dispositions: a hand review may carry candidate_review with source, complete ids,\n            decision, why, identity_note and source-bound identity_evidence. Only negative\n            rank/status decisions or excluded_scope (R-HIER-05, with separate scope_evidence)\n            are supported. Exact source IDs keep homonyms separate; these reviews never admit a PI.\nhistorical appointments: a hand review may carry historical_appointment={start,end}\n            with explicit year or month bounds stated in its quote and matching a source-bound\n            census override period. The biography observation date is preserved but\n            supplies no current listing year. Research/teaching ranks still require the\n            separate PI-basis review. Native builders use the reviewed period.\ndated officer listings: a hand review may carry dated_listing with the PDF's date\n            and literal date quote, physical page, active PROFESSORS/READERS heading,\n            full entry name, appointment year and column-definition quote. The saved\n            PDF bytes and exact URL are checked. It supplies that calendar year only;\n            retrieval is retained separately and no appointment interval is inferred.",
+ "rule": "CS-related faculty for a protocol school (protocol stage 2; owner rule 2026-10-22/28: computing-related faculty in any\ndepartment, computing being the object or the method of their research; administrative advisers are not PIs).\n\ncandidates  (a) every person a department with coverage \"affiliated\" lists with a professor rank (census rank ladder),\n                whose computing work is to be decided (Michigan ECE)\n            (b) every DBLP person whose dump record names the school (tools/dblp_affiliated.py: affiliation note or a URL\n                on a school domain) with >= MIN_DBLP records 2016-2026 and who is not in the census\n            (c) once the OpenAlex sweep is complete: tools/cs_related_candidates.py's rule on the school's sweep\n                (>= 8 school works, >= 5 DBLP-indexed and >= 20% so, ...), read from\n                hierarchy/<key>/cs-related-candidates-openalex.json (run it with --no-venues --stats --out that name);\n                an author id whose names match a census person or an (a)/(b) candidate is not a new candidate\n            -> hierarchy/<key>/cs-related-candidates.json\nunits       one Wayback capture per year 2016-2026 of every faculty listing URL the charter's [[affiliated_units]] name\n            (`listings`), into captures/<key>.sqlite (live only where the host's charter `use` is live)\nreview      faculty evidence: a 2016-2026 unit capture whose text has the candidate's name followed (within 300\n            characters, before the next person's name) by a professor title; the quote runs from the name through the\n            title. For (a) the department listing itself is the evidence.\n            computing evidence: the person's DBLP record (for (a) the one tools/dblp_ids_school.py decides; for (b) the\n            record that names the school) with its 2016-2026 record count (every DBLP record is a computing venue or a CS\n            preprint); >= MIN_DBLP records is computing as object or method. Learned 2026-10-29: a DBLP record without\n            the school in its notes is not evidence of no computing output (Hun-Seok Kim, Nadakuditi), so (a) is decided\n            negatively only when no DBLP person of the name has a 2016-2026 record.\n            computing-share test (owner decision 2026-10-30, Michigan; once hierarchy/<key>/oa-author-stats.json.gz\n            exists): it decides computing for pending (a) people, OpenAlex-rule (c) candidates, people without >=\n            MIN_DBLP DBLP records, and the acceptances the charter's [cs_related].share_test_settles names. Any other\n            DBLP-decided acceptance stands; its share result is recorded, with share_flag when the test fails. The person's\n            OpenAlex author ids at the school are (1) ids carrying the person's ORCID (census, from DBLP), and (2) ids\n            whose raw name has the person's family name and first spelled-out given name (nicknames allowed; 'Hyungjin\n            Myra Kim' is not Hun-Seok Kim), unless the id carries another ORCID or all its works end more than one year\n            before the person's first listing (a namesake: 'Joyce Wang', infectious diseases 2017-2023, is not Joyce\n            Yan-Ran Wang, listed from 2026). Over these ids' school works (papers only, 2016-2026): computing when >=\n            SHARE_MIN_CS are DBLP-indexed and they are >= SHARE_MIN of the works (the candidate rule's thresholds);\n            not computing when the test fails on >= SHARE_MIN_N works. With fewer works the test cannot fail: the\n            DBLP decision stands (>= MIN_DBLP records of the decided DBLP person: accepted), and a person with no\n            decided DBLP record (pending) is too_few_school_works (new and recent faculty: nothing to place in a lab\n            yet; revisit at the next sweep). When the person has no ORCID and the name-matched ids carry several, the\n            ids of the ORCID with the most school works are kept (with ids that carry none).\n            decision  accepted                 faculty evidence (ladder professor title) and computing evidence\n                      faculty_not_computing    faculty evidence, < MIN_DBLP DBLP records naming the school\n                      not_faculty_listed       reviewed source-specific exclusion (for example, an owner-decided\n                                               non-faculty record in the school charter)\n                      pending_source_coverage  no faculty evidence in the collected pages; absence cannot be decided\n                                               until the unit directories and pagination are reviewed for completeness\n                      research_or_other_rank   listed, but with a research / adjunct / emeritus / clinical title only\n                      pending_openalex         (a) only: DBLP has namesakes and none names the school; decided with the\n                                               OpenAlex sweep (an open coverage item until then)\n                      too_few_school_works     faculty evidence, fewer than SHARE_MIN_N school works and the share\n                                               test does not pass (revisit at the next sweep; not open)\n                      census_alias             the DBLP person is a census person under another name form\n                                               ('Satinder Singh' / 'Satinder Singh Baveja'); recorded for stage 5\n            -> hierarchy/<key>/cs-related-review.json {school, rule, reviewed, provisional, decisions: [...]}\n            -> census/<key>-additions.json: accepted people of other units (census format; is_pi with pi_basis\n               ladder_faculty from the unit listing; added = cs_related_review_<date>)\nhand        reviewed/cs-related-hand.json: faculty evidence from a person's own profile page (a unit directory that is a script shell proves nothing):\n            [{name, unit, url, sha256, observed, quote, ladder}]. `cs_related_school.py profile <key> \"<Name>\" <unit> <url>` fetches the page (the live page where\n            robots allows, else the latest Wayback capture), requires the name followed by a professor title, and appends the entry; `review` reads the file as\n            faculty evidence only when the sha256 is a stored capture whose text holds the quote verbatim. Computing uses the normal share test or the\n            existing minimum output of an evidenced, decided DBLP person; undecided namesake counts cannot supply that output.\nnon-ladder PIs: a source-checked non-ladder appointment can use an explicit\n            pi-basis-evidence.json own_group, advises_phd or advises_students record marked stage2_review=true,\n            with unit, role, observed and the original non-ladder appointment_rank. Its group/advising\n            quote is checked against stored source bytes. Appointment evidence, computing scope,\n            and candidate identity remain separate requirements. The appointment hand-review must\n            carry the same appointment_rank and unit; the original rank is retained.\ncandidate dispositions: a hand review may carry candidate_review with source, complete ids,\n            decision, why, identity_note and source-bound identity_evidence. Only negative\n            rank/status decisions or excluded_scope (R-HIER-05, with separate scope_evidence)\n            are supported. Exact source IDs keep homonyms separate; these reviews never admit a PI.\nhistorical appointments: a hand review may carry historical_appointment={start,end}\n            with explicit year or month bounds stated in its quote and matching a source-bound\n            census override period. The biography observation date is preserved but\n            supplies no current listing year. Research/teaching ranks still require the\n            separate PI-basis review. Native builders use the reviewed period.\ndated officer listings: a hand review may carry dated_listing with the PDF's date\n            and literal date quote, physical page, active PROFESSORS/READERS heading,\n            full entry name, appointment year and column-definition quote. The saved\n            PDF bytes and exact URL are checked. It supplies that calendar year only;\n            retrieval is retained separately and no appointment interval is inferred.",
  "min_dblp": 5,
  "share_test": {
   "min_dblp_indexed": 5,
@@ -21,10 +21,10 @@
   "PHYS"
  ],
  "counts": {
-  "pending_source_coverage": 302,
-  "pending_identity_collision": 10,
-  "accepted": 21,
-  "faculty_not_computing": 1
+  "pending_source_coverage": 289,
+  "pending_identity_collision": 12,
+  "accepted": 44,
+  "faculty_not_computing": 2
  },
  "decisions": [
   {
@@ -3402,8 +3402,8 @@
     "David W. Shaffer"
    ],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BME, BMI, CBE, CEE, COMMARTS, GEOG, MATH, ME, PHYS; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (EDPSYCH listing, professor rank) with 80 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/10/5421"
@@ -3418,10 +3418,101 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "University of Wisconsin-Madison, Department of Educational Psychology, USA"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5043097802"
+     ],
+     "school_works": 103,
+     "dblp_indexed": 60,
+     "share": 0.583,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5043097802",
+       "basis": "full name: David Williamson Shaffer",
+       "works": 103,
+       "dblp_indexed": 60,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "David Williamson Shaffer",
+        "David Shaffer",
+        "David W. Shaffer"
+       ],
+       "orcids": [
+        "0000-0001-9613-5740"
+       ],
+       "venues": [
+        "Communications in computer and information science",
+        "Journal of Learning Analytics",
+        "ASEE Annual Conference & Exposition"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W3157167705",
+         "year": 2016,
+         "title": "In Search of Conversational Grain Size: Modeling Semantic Structure Using Moving Stanza Windows.",
+         "venue": "International Conference of Learning Sciences"
+        },
+        {
+         "oa": "https://openalex.org/W2730850866",
+         "year": 2017,
+         "title": "Automating the Detection of Reflection-on-Action",
+         "venue": "Journal of Learning Analytics"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2474497041",
+         "year": 2016,
+         "title": "Teaching health care workers to adopt a systems perspective for improved control and prevention of health care–associated infections",
+         "venue": "American Journal of Infection Control"
+        },
+        {
+         "oa": "https://openalex.org/W2613047140",
+         "year": 2016,
+         "title": "Innovative Design within the Context of Virtual Internships: How Can It Be Defined and How is It Related to the Student Design Process?",
+         "venue": "ASEE Annual Conference & Exposition"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "EDPSYCH",
+     "url": "https://edpsych.education.wisc.edu/fac-staff/williamson-shaffer-david/",
+     "sha256": "deb4c07d5689e18ff20a65c3fe9ed6b787ef1c927365daf067acedf29376344d",
+     "observed": "2026-12-03T16:12:36",
+     "quote": "David Williamson Shaffer Sears Bascom Professor of Learning Analytics and Learning Sciences",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "EDPSYCH",
+     "url": "https://edpsych.education.wisc.edu/fac-staff/williamson-shaffer-david/",
+     "sha256": "deb4c07d5689e18ff20a65c3fe9ed6b787ef1c927365daf067acedf29376344d",
+     "observed": "2026-12-03T16:12:36",
+     "quote": "Sears Bascom Professor of Learning Analytics and Learning Sciences",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BME",
     "BMI",
@@ -3448,21 +3539,7 @@
     "matched_by": [
      "affiliation_note"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BME",
-    "BMI",
-    "CBE",
-    "CEE",
-    "COMMARTS",
-    "GEOG",
-    "MATH",
-    "ME",
-    "PHYS"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Di Wu",
@@ -7429,8 +7506,8 @@
    "name": "Joseph S. Miller",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BME, BMI, CBE, CEE, COMMARTS, GEOG, MATH, ME, PHYS; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (MATH listing, professor rank) with 22 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/75/629"
@@ -7445,10 +7522,92 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "University of Wisconsin-Madison, Wisconsin, USA"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5064815634"
+     ],
+     "school_works": 27,
+     "dblp_indexed": 18,
+     "share": 0.667,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5064815634",
+       "basis": "full name: Joseph S. Miller",
+       "works": 27,
+       "dblp_indexed": 18,
+       "years": [
+        2016,
+        2025
+       ],
+       "names": [
+        "Joseph S. Miller",
+        "JOSEPH S. MILLER",
+        "Joseph Miller"
+       ],
+       "orcids": [
+        "0000-0002-6411-5670"
+       ],
+       "venues": [
+        "Israel Journal of Mathematics",
+        "Journal of Symbolic Logic",
+        "Computability"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2114878369",
+         "year": 2016,
+         "title": "On Kalimullin pairs",
+         "venue": "Computability"
+        },
+        {
+         "oa": "https://openalex.org/W2491196189",
+         "year": 2016,
+         "title": "The Brouwer Fixed Point Theorem Revisited",
+         "venue": "Lecture notes in computer science"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2516774363",
+         "year": 2016,
+         "title": "Theory spectra and classes of theories",
+         "venue": "Transactions of the American Mathematical Society"
+        },
+        {
+         "oa": "https://openalex.org/W2530254649",
+         "year": 2016,
+         "title": "Generic muchnik reducibility and presentations of fields",
+         "venue": "Israel Journal of Mathematics"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "MATH",
+     "url": "https://people.math.wisc.edu/~jsmiller8/",
+     "sha256": "cf973f8ca33acb45dbccb18e7444b5aa4932b1e49b919822ba02d1c3566e1c3a",
+     "observed": "2026-12-03T23:06:54",
+     "quote": "Professor, Department of Mathematics University of Wisconsin–Madison",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BME",
     "BMI",
@@ -7474,21 +7633,7 @@
      "affiliation_note",
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BME",
-    "BMI",
-    "CBE",
-    "CEE",
-    "COMMARTS",
-    "GEOG",
-    "MATH",
-    "ME",
-    "PHYS"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "João Ricardo Rebouças Dórea",
@@ -11566,73 +11711,6 @@
    "converted_on": "2026-12-03"
   },
   {
-   "name": "Paraschos Koutris",
-   "aliases": [],
-   "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BME, BMI, CBE, CEE, COMMARTS, GEOG, MATH, ME, PHYS; directory coverage and pagination require review before exclusion",
-   "cs_basis": {
-    "dblp": [
-     "https://dblp.org/pid/49/8316"
-    ],
-    "dblp_window": 120,
-    "affiliation_notes": [
-     "University of Wisconsin, Madison, WI, USA"
-    ],
-    "evidence": [
-     {
-      "url": "https://dblp.org/pid/49/8316",
-      "source": "DBLP dump dblp-2026-09-01.xml.gz",
-      "quote": "University of Wisconsin, Madison, WI, USA"
-     }
-    ]
-   },
-   "faculty_evidence": [],
-   "years_listed": [],
-   "units_searched": [
-    "BME",
-    "BMI",
-    "CBE",
-    "CEE",
-    "COMMARTS",
-    "GEOG",
-    "MATH",
-    "ME",
-    "PHYS"
-   ],
-   "source_id": "https://dblp.org/pid/49/8316",
-   "source_record": {
-    "name": "Paraschos Koutris",
-    "aliases": [
-     "Paris Koutris"
-    ],
-    "source": "dblp_affiliation",
-    "dblp": "https://dblp.org/pid/49/8316",
-    "dblp_window": 120,
-    "affiliations": [
-     "University of Wisconsin, Madison, WI, USA"
-    ],
-    "matched_by": [
-     "affiliation_note",
-     "url_domain"
-    ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BME",
-    "BMI",
-    "CBE",
-    "CEE",
-    "COMMARTS",
-    "GEOG",
-    "MATH",
-    "ME",
-    "PHYS"
-   ],
-   "converted_on": "2026-12-03"
-  },
-  {
    "name": "Paul M. Terwilliger",
    "aliases": [],
    "source": "dblp_affiliation",
@@ -12102,8 +12180,8 @@
    "name": "Qin Li",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BME, BMI, CBE, CEE, COMMARTS, GEOG, MATH, ME, PHYS; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (MATH listing, professor rank) with 94 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/80/43-7"
@@ -12118,10 +12196,98 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "University of Wisconsin, Madison, WI, USA"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5100438891"
+     ],
+     "school_works": 65,
+     "dblp_indexed": 34,
+     "share": 0.523,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [
+      {
+       "author": "https://openalex.org/A5101584016",
+       "why": "namesake: ORCID 0000-0001-5220-9090, not the busiest ORCID 0000-0001-9210-8948",
+       "n": 3
+      }
+     ],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5100438891",
+       "basis": "full name: Qin Li",
+       "works": 65,
+       "dblp_indexed": 34,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Qin Li",
+        "Li, Qin",
+        "Q. Li"
+       ],
+       "orcids": [
+        "0000-0001-9210-8948"
+       ],
+       "venues": [
+        "Multiscale Modeling and Simulation",
+        "SIAM Journal on Numerical Analysis",
+        "Inverse Problems"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2964241805",
+         "year": 2016,
+         "title": "Half-space kinetic equations with general boundary conditions",
+         "venue": "Mathematics of Computation"
+        },
+        {
+         "oa": "https://openalex.org/W2963066768",
+         "year": 2017,
+         "title": "A Sparse Decomposition of Low Rank Symmetric Positive Semidefinite Matrices",
+         "venue": "Multiscale Modeling and Simulation"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2411900373",
+         "year": 2016,
+         "title": "Validity and Regularization of Classical Half-Space Equations",
+         "venue": "Journal of Statistical Physics"
+        },
+        {
+         "oa": "https://openalex.org/W2257781909",
+         "year": 2017,
+         "title": "Implicit Asymptotic Preserving Method for Linear Transport Equations",
+         "venue": "Communications in Computational Physics"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "MATH",
+     "url": "https://people.math.wisc.edu/~qli36/cv/index.html",
+     "sha256": "16e7f6fddc2d2c319403b99be148b158a66f53924fb22236e95545dbc250d677",
+     "observed": "2026-12-03T16:12:35",
+     "quote": "associate professor, University of Wisconsin-Madison, 2019-",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BME",
     "BMI",
@@ -12146,21 +12312,7 @@
     "matched_by": [
      "affiliation_note"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BME",
-    "BMI",
-    "CBE",
-    "CEE",
-    "COMMARTS",
-    "GEOG",
-    "MATH",
-    "ME",
-    "PHYS"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Qiong Luo",
@@ -12786,8 +12938,8 @@
    "name": "Richard J. Davidson",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BME, BMI, CBE, CEE, COMMARTS, GEOG, MATH, ME, PHYS; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (PSYCH listing, professor rank) with 16 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/48/2879"
@@ -12803,10 +12955,127 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "University of Wisconsin-Madison, Department of Psychology"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "not_computing",
+     "ids": [
+      "https://openalex.org/A5044580005",
+      "https://openalex.org/A5158137684"
+     ],
+     "school_works": 251,
+     "dblp_indexed": 16,
+     "share": 0.064,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5044580005",
+       "basis": "full name: Richard J. Davidson",
+       "works": 248,
+       "dblp_indexed": 16,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Richard J. Davidson",
+        "Richard Davidson",
+        "Richard J Davidson"
+       ],
+       "orcids": [
+        "0000-0002-8506-4964"
+       ],
+       "venues": [
+        "Scientific Reports",
+        "PLoS ONE",
+        "Biological Psychiatry"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2623520015",
+         "year": 2017,
+         "title": "Neurobiological correlates of impulsivity in healthy adults: Lower prefrontal gray matter volume and spontaneous eye-blink rate but greater resting-st",
+         "venue": "NeuroImage"
+        },
+        {
+         "oa": "https://openalex.org/W2751082970",
+         "year": 2017,
+         "title": "Topological Network Analysis of Electroencephalographic Power Maps",
+         "venue": "Lecture notes in computer science"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2230206271",
+         "year": 2016,
+         "title": "Cognitive Processes Are Central in Compassion Meditation",
+         "venue": "Trends in Cognitive Sciences"
+        },
+        {
+         "oa": "https://openalex.org/W2256412767",
+         "year": 2016,
+         "title": "Evaluating consistency of deterministic streamline tractography in non-linearly warped DTI data",
+         "venue": null
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5158137684",
+       "basis": "full name: Richard J. Davidson",
+       "works": 3,
+       "dblp_indexed": 0,
+       "years": [
+        2023,
+        2026
+       ],
+       "names": [
+        "Richard J. Davidson"
+       ],
+       "orcids": [],
+       "venues": [
+        "The Journal of Positive Psychology",
+        "Child Protection and Practice"
+       ],
+       "dblp_examples": [],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W6939250923",
+         "year": 2023,
+         "title": "Systematic review and individual participant data meta-analysis of randomized controlled trials assessing mindfulness-based programs for mental health",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W7164586662",
+         "year": 2026,
+         "title": "From self-regulation to character: digital well-being intervention effects on character strengths and subsequent distress",
+         "venue": "The Journal of Positive Psychology"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "share_flag": "the computing-share test fails; the DBLP decision stands (owner to decide)"
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "PSYCH",
+     "url": "https://www.richardjdavidson.com/",
+     "sha256": "74f73e7211bfb30fcfc2741018a7e29cfb4374a4f90a0b5b2d670baeae23c9d5",
+     "observed": "2026-12-03T23:03:46",
+     "quote": "Dr. Davidson is the William James and Vilas Professor of Psychology and Psychiatry at the University of Wisconsin–Madison and the Founder and Director of the Center for Healthy Minds.",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BME",
     "BMI",
@@ -12833,21 +13102,7 @@
      "affiliation_note",
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BME",
-    "BMI",
-    "CBE",
-    "CEE",
-    "COMMARTS",
-    "GEOG",
-    "MATH",
-    "ME",
-    "PHYS"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Ru Wang",
@@ -14200,8 +14455,8 @@
    "name": "Steffen Lempp",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BME, BMI, CBE, CEE, COMMARTS, GEOG, MATH, ME, PHYS; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (MATH listing, professor rank) with 20 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/81/6401"
@@ -14216,9 +14471,93 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "University of Wisconsin Madison, Department of Mathematics, USA"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5032435178"
+     ],
+     "school_works": 28,
+     "dblp_indexed": 17,
+     "share": 0.607,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5032435178",
+       "basis": "full name: Steffen Lempp",
+       "works": 28,
+       "dblp_indexed": 17,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Steffen Lempp",
+        "STEFFEN LEMPP",
+        "Lempp, Steffen"
+       ],
+       "orcids": [
+        "0000-0002-2958-4017"
+       ],
+       "venues": [
+        "Computability",
+        "Journal of Symbolic Logic",
+        "Fundamenta Mathematicae"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2114878369",
+         "year": 2016,
+         "title": "On Kalimullin pairs",
+         "venue": "Computability"
+        },
+        {
+         "oa": "https://openalex.org/W2466266791",
+         "year": 2016,
+         "title": "Kenneth Kunen, The Foundations of Mathematics, Studies in Logic, Mathematical Logic and Foundations, vol. 19. College Publications, London, 2009, vii ",
+         "venue": "Bulletin of Symbolic Logic"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2484482943",
+         "year": 2016,
+         "title": "Asymptotic density, computable traceability, and 1-randomness",
+         "venue": "Fundamenta Mathematicae"
+        },
+        {
+         "oa": "https://openalex.org/W2516774363",
+         "year": 2016,
+         "title": "Theory spectra and classes of theories",
+         "venue": "Transactions of the American Mathematical Society"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
+   "faculty_evidence": [
+    {
+     "unit": "MATH",
+     "url": "https://people.math.wisc.edu/~slempp/personal/cv.pdf",
+     "sha256": "cc7ec12e0f5a0028267637cc53791a92bf55cd25a553a910b9f89a4ae3e8a41a",
+     "observed": "2026-12-03T16:20:12",
+     "quote": "1996-2024: Professor, University of Wisconsin–Madison",
+     "ladder": true,
+     "hand": true,
+     "historical_appointment": {
+      "start": "1996",
+      "end": "2024"
+     }
+    }
+   ],
    "years_listed": [],
    "units_searched": [
     "BME",
@@ -14245,28 +14584,14 @@
      "affiliation_note",
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BME",
-    "BMI",
-    "CBE",
-    "CEE",
-    "COMMARTS",
-    "GEOG",
-    "MATH",
-    "ME",
-    "PHYS"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Sterling C. Johnson",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BME, BMI, CBE, CEE, COMMARTS, GEOG, MATH, ME, PHYS; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (MED listing, professor rank) with 32 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/49/8273"
@@ -14282,10 +14607,163 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "University of Wisconsin-Madison, Department of Medicine"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "not_computing",
+     "ids": [
+      "https://openalex.org/A5084579251",
+      "https://openalex.org/A5121078972",
+      "https://openalex.org/A5121879501"
+     ],
+     "school_works": 975,
+     "dblp_indexed": 19,
+     "share": 0.019,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5084579251",
+       "basis": "full name: Sterling C. Johnson",
+       "works": 966,
+       "dblp_indexed": 19,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Sterling C. Johnson",
+        "Sterling C Johnson",
+        "Sterling Johnson"
+       ],
+       "orcids": [
+        "0000-0002-8501-545X"
+       ],
+       "venues": [
+        "Alzheimer s & Dementia",
+        "Journal of Alzheimer s Disease",
+        "Alzheimer s & Dementia Diagnosis Assessment & Disease Monitoring"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2519060277",
+         "year": 2016,
+         "title": "Abundant Inverse Regression Using Sufficient Reduction and Its Applications",
+         "venue": "Lecture notes in computer science"
+        },
+        {
+         "oa": "https://openalex.org/W2557228046",
+         "year": 2016,
+         "title": "Hypothesis Testing in Unsupervised Domain Adaptation with Applications in Alzheimer's Disease.",
+         "venue": null
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2279216165",
+         "year": 2016,
+         "title": "Fornix Microstructure and Memory Performance Is Associated with Altered Neural Connectivity during Episodic Recognition",
+         "venue": "Journal of the International Neuropsychological Society"
+        },
+        {
+         "oa": "https://openalex.org/W2281654420",
+         "year": 2016,
+         "title": "Beta‐amyloid and cognitive decline in late middle age: Findings from the Wisconsin Registry for Alzheimer's Prevention study",
+         "venue": "Alzheimer s & Dementia"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5121879501",
+       "basis": "full name: Sterling Johnson",
+       "works": 5,
+       "dblp_indexed": 0,
+       "years": [
+        2024,
+        2026
+       ],
+       "names": [
+        "Sterling Johnson",
+        "Johnson, Sterling"
+       ],
+       "orcids": [],
+       "venues": [
+        "Innovation in Aging",
+        "Imaging Neuroscience",
+        "Physiology"
+       ],
+       "dblp_examples": [],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7075344517",
+         "year": 2024,
+         "title": "The striatum is an early, accurate indicator of amyloid burden using [11C]PiB in Down syndrome: Comparison of two radiotracers.",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W7118065375",
+         "year": 2025,
+         "title": "Accelerated Phenotypical Aging in Midlife is Associated With Long-Term Cognitive Decline",
+         "venue": "Innovation in Aging"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5121078972",
+       "basis": "full name: Sterling C Johnson",
+       "works": 4,
+       "dblp_indexed": 0,
+       "years": [
+        2025,
+        2025
+       ],
+       "names": [
+        "Sterling C Johnson",
+        "Sterling C. Johnson"
+       ],
+       "orcids": [],
+       "venues": [
+        "Alzheimer s & Dementia"
+       ],
+       "dblp_examples": [],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7116976307",
+         "year": 2025,
+         "title": "Associations between Early‐Life Area‐Level Disadvantage and Plasma Markers of Alzheimer’s Disease Pathology and Neurodegeneration – A Mixed‐Longitudin",
+         "venue": "Alzheimer s & Dementia"
+        },
+        {
+         "oa": "https://openalex.org/W7117128381",
+         "year": 2025,
+         "title": "Fecal levels of short‐chain fatty acids and prominent bacterial taxa involved in their production are inversely associated with amyloid‐positive statu",
+         "venue": "Alzheimer s & Dementia"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "share_flag": "the computing-share test fails; the DBLP decision stands (owner to decide)"
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "MED",
+     "url": "https://wai.wisc.edu/staff/johnson-sterling/",
+     "sha256": "f8e9a6308d71973fd959893086719b9c3598713ed3ca7957d35f277407c50134",
+     "observed": "2026-12-03T16:12:42",
+     "quote": "Jean R. Finley Professor of Geriatrics and Dementia",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BME",
     "BMI",
@@ -14312,21 +14790,7 @@
      "affiliation_note",
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BME",
-    "BMI",
-    "CBE",
-    "CEE",
-    "COMMARTS",
-    "GEOG",
-    "MATH",
-    "ME",
-    "PHYS"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Steven R. Kecskemeti",
@@ -15521,14 +15985,14 @@
        ]
       },
       {
-       "author": "https://openalex.org/A5100392285",
-       "why": "namesake: ORCID 0000-0003-4023-2845, not the busiest ORCID 0009-0000-8509-5536",
-       "n": 12
-      },
-      {
        "author": "https://openalex.org/A5100391700",
        "why": "namesake: ORCID 0000-0001-6853-7785, not the busiest ORCID 0009-0000-8509-5536",
        "n": 3
+      },
+      {
+       "author": "https://openalex.org/A5100392285",
+       "why": "namesake: ORCID 0000-0003-4023-2845, not the busiest ORCID 0009-0000-8509-5536",
+       "n": 12
       }
      ],
      "authors": [
@@ -16446,8 +16910,8 @@
     "Xiaojin (Jerry) Zhu"
    ],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BME, BMI, CBE, CEE, COMMARTS, GEOG, MATH, ME, PHYS; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (CS listing, professor rank) with 118 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/z/XiaojinZhu"
@@ -16462,10 +16926,157 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "University of Wisconsin-Madison, Department of Computer Sciences, WI, USA"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5100562781",
+      "https://openalex.org/A5103428074"
+     ],
+     "school_works": 64,
+     "dblp_indexed": 41,
+     "share": 0.641,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [
+      {
+       "author": "https://openalex.org/A5058947127",
+       "why": "works end 2021, before the first listing (2026)",
+       "n": 4,
+       "raw": [
+        "Zhu, Xiaojin",
+        "Jerry Zhu"
+       ]
+      }
+     ],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5103428074",
+       "basis": "full name: Xiaojin Zhu",
+       "works": 53,
+       "dblp_indexed": 34,
+       "years": [
+        2016,
+        2025
+       ],
+       "names": [
+        "Xiaojin Zhu",
+        "Zhu, Xiaojin"
+       ],
+       "orcids": [
+        "0009-0003-1827-2143"
+       ],
+       "venues": [
+        "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "International Joint Conference on Artificial Intelligence",
+        "Lecture notes in computer science"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2418983643",
+         "year": 2016,
+         "title": "Top Arm Identification in Multi-Armed Bandits with Batch Arm Pulls",
+         "venue": "International Conference on Artificial Intelligence and Statistics"
+        },
+        {
+         "oa": "https://openalex.org/W2444650685",
+         "year": 2016,
+         "title": "To Join or Not to Join?",
+         "venue": "Proceedings - ACM-SIGMOD International Conference on Management of Data"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2414378065",
+         "year": 2016,
+         "title": "Analysis of National Institutes of Health R01 Application Critiques, Impact, and Criteria Scores: Does the Sex of the Principal Investigator Make a Di",
+         "venue": "Academic Medicine"
+        },
+        {
+         "oa": "https://openalex.org/W2528800495",
+         "year": 2016,
+         "title": "Celebrities emerge as advocates in tweets about bullying.",
+         "venue": "Translational Issues in Psychological Science"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5100562781",
+       "basis": "full name: Zhu, Xiaojin",
+       "works": 11,
+       "dblp_indexed": 7,
+       "years": [
+        2022,
+        2025
+       ],
+       "names": [
+        "Zhu, Xiaojin",
+        "Xiaojin Zhu"
+       ],
+       "orcids": [],
+       "venues": [
+        "Proceedings of the AAAI Conference on Artificial Intelligence"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4281918453",
+         "year": 2022,
+         "title": "Byzantine-Robust Online and Offline Distributed Reinforcement Learning",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W4382318590",
+         "year": 2023,
+         "title": "Reward Poisoning Attacks on Offline Multi-Agent Reinforcement Learning",
+         "venue": "Proceedings of the AAAI Conference on Artificial Intelligence"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W4323570317",
+         "year": 2023,
+         "title": "Non-Parametric Outlier Synthesis",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W4380989402",
+         "year": 2023,
+         "title": "Data Poisoning to Fake a Nash Equilibrium in Markov Games",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "CS",
+     "url": "https://pages.cs.wisc.edu/~jerryzhu/index.html",
+     "sha256": "1bc5f66a924d44d67669e5a8cc468a24892d336be48d7258c683b7810d988782",
+     "observed": "2026-12-03T16:12:34",
+     "quote": "Xiaojin (Jerry) Zhu Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "CS",
+     "url": "https://pages.cs.wisc.edu/~jerryzhu/vitae.pdf",
+     "sha256": "b4c4676dd09c4b5ac71031de6590a6059d9194202ecfcf98ed0f0989b22b308a",
+     "observed": "2026-12-03T16:20:13",
+     "quote": "Professor 2016–present Department of Computer Sciences University of Wisconsin–Madison",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BME",
     "BMI",
@@ -16493,21 +17104,7 @@
      "affiliation_note",
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BME",
-    "BMI",
-    "CBE",
-    "CEE",
-    "COMMARTS",
-    "GEOG",
-    "MATH",
-    "ME",
-    "PHYS"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Xiating Ouyang",
@@ -17426,79 +18023,6 @@
     ],
     "matched_by": [
      "affiliation_note"
-    ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BME",
-    "BMI",
-    "CBE",
-    "CEE",
-    "COMMARTS",
-    "GEOG",
-    "MATH",
-    "ME",
-    "PHYS"
-   ],
-   "converted_on": "2026-12-03"
-  },
-  {
-   "name": "Yixuan Li",
-   "aliases": [],
-   "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BME, BMI, CBE, CEE, COMMARTS, GEOG, MATH, ME, PHYS; directory coverage and pagination require review before exclusion",
-   "cs_basis": {
-    "dblp": [
-     "https://dblp.org/pid/144/6087-1"
-    ],
-    "dblp_window": 229,
-    "affiliation_notes": [
-     "University of Wisconsin-Madison, Department of Computer Sciences, Madison, WI, USA",
-     "Stanford University, Department of Computer Science, Stanford, CA, USA",
-     "Facebook AI, Menlo Park, CA, USA",
-     "Cornell University, Ithaca, NY, USA"
-    ],
-    "evidence": [
-     {
-      "url": "https://dblp.org/pid/144/6087-1",
-      "source": "DBLP dump dblp-2026-09-01.xml.gz",
-      "quote": "University of Wisconsin-Madison, Department of Computer Sciences, Madison, WI, USA"
-     }
-    ]
-   },
-   "faculty_evidence": [],
-   "years_listed": [],
-   "units_searched": [
-    "BME",
-    "BMI",
-    "CBE",
-    "CEE",
-    "COMMARTS",
-    "GEOG",
-    "MATH",
-    "ME",
-    "PHYS"
-   ],
-   "source_id": "https://dblp.org/pid/144/6087-1",
-   "source_record": {
-    "name": "Yixuan Li",
-    "aliases": [
-     "Sharon Li"
-    ],
-    "source": "dblp_affiliation",
-    "dblp": "https://dblp.org/pid/144/6087-1",
-    "dblp_window": 229,
-    "affiliations": [
-     "University of Wisconsin-Madison, Department of Computer Sciences, Madison, WI, USA",
-     "Stanford University, Department of Computer Science, Stanford, CA, USA",
-     "Facebook AI, Menlo Park, CA, USA",
-     "Cornell University, Ithaca, NY, USA"
-    ],
-    "matched_by": [
-     "affiliation_note",
-     "url_domain"
     ]
    },
    "converted_from": "pending_source_coverage",
@@ -18933,14 +19457,14 @@
      "namesake_orcids": false,
      "excluded": [
       {
-       "author": "https://openalex.org/A5101811648",
-       "why": "namesake: ORCID 0000-0002-0845-8716, not the busiest ORCID 0000-0002-5464-0930",
-       "n": 39
-      },
-      {
        "author": "https://openalex.org/A5101811649",
        "why": "namesake: ORCID 0000-0002-3269-6909, not the busiest ORCID 0000-0002-5464-0930",
        "n": 15
+      },
+      {
+       "author": "https://openalex.org/A5101811648",
+       "why": "namesake: ORCID 0000-0002-0845-8716, not the busiest ORCID 0000-0002-5464-0930",
+       "n": 39
       }
      ],
      "authors": [
@@ -18996,47 +19520,6 @@
        ]
       },
       {
-       "author": "https://openalex.org/A5109266603",
-       "basis": "full name: Bin Ran",
-       "works": 4,
-       "dblp_indexed": 1,
-       "years": [
-        2024,
-        2026
-       ],
-       "names": [
-        "Bin Ran"
-       ],
-       "orcids": [],
-       "venues": [
-        "IEEE Internet of Things Journal",
-        "Lecture notes in electrical engineering",
-        "Transportation Research Part C Emerging Technologies"
-       ],
-       "dblp_examples": [
-        {
-         "oa": "https://openalex.org/W4402389299",
-         "year": 2024,
-         "title": "Linear Stability of Heterogeneous Traffic Flow Incorporating V2X Communication and Intraplatoon Spatial Distribution",
-         "venue": "IEEE Internet of Things Journal"
-        }
-       ],
-       "other_examples": [
-        {
-         "oa": "https://openalex.org/W4392846275",
-         "year": 2024,
-         "title": "Cell Transmission Model Based Connected Automated",
-         "venue": null
-        },
-        {
-         "oa": "https://openalex.org/W4412976093",
-         "year": 2025,
-         "title": "Incorporation of Travel Behavioural Changes in Travel Demand Model Due to the Emergence of Connected and Automated Vehicles (CAVs)",
-         "venue": "Lecture notes in electrical engineering"
-        }
-       ]
-      },
-      {
        "author": "https://openalex.org/A5120106663",
        "basis": "full name: Bin Ran",
        "works": 4,
@@ -19074,6 +19557,47 @@
          "year": 2026,
          "title": "Vehicle group risk modeling based on risk propagation mechanism",
          "venue": "Accident Analysis & Prevention"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5109266603",
+       "basis": "full name: Bin Ran",
+       "works": 4,
+       "dblp_indexed": 1,
+       "years": [
+        2024,
+        2026
+       ],
+       "names": [
+        "Bin Ran"
+       ],
+       "orcids": [],
+       "venues": [
+        "IEEE Internet of Things Journal",
+        "Lecture notes in electrical engineering",
+        "Transportation Research Part C Emerging Technologies"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4402389299",
+         "year": 2024,
+         "title": "Linear Stability of Heterogeneous Traffic Flow Incorporating V2X Communication and Intraplatoon Spatial Distribution",
+         "venue": "IEEE Internet of Things Journal"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W4392846275",
+         "year": 2024,
+         "title": "Cell Transmission Model Based Connected Automated",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W4412976093",
+         "year": 2025,
+         "title": "Incorporation of Travel Behavioural Changes in Travel Demand Model Due to the Emergence of Connected and Automated Vehicles (CAVs)",
+         "venue": "Lecture notes in electrical engineering"
         }
        ]
       },
@@ -19366,6 +19890,66 @@
    }
   },
   {
+   "name": "Paraschos Koutris",
+   "aliases": [
+    "Koutris, Paraschos"
+   ],
+   "source": "openalex_rule",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of BME, BMI, CBE, CEE, COMMARTS, GEOG, MATH, ME, PHYS; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": []
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "source_id": "https://openalex.org/A5040506752",
+   "source_record": {
+    "name": "Paraschos Koutris",
+    "aliases": [
+     "Koutris, Paraschos"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5040506752"
+    ],
+    "oa_works": 70,
+    "oa_dblp_works": 67,
+    "oa_cs_share": 0.957,
+    "oa_years": [
+     2016,
+     2026
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "converted_on": "2026-12-03"
+  },
+  {
    "name": "Qunying Huang",
    "aliases": [
     "Huang, Qunying"
@@ -19563,16 +20147,172 @@
     "Moo K Chung"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BME, BMI, CBE, CEE, COMMARTS, GEOG, MATH, ME, PHYS; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (BMI listing, professor rank); computing-share test passes: 45 of 109 school works DBLP-indexed (share 0.41; 2 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5029674397",
+      "https://openalex.org/A5111196265"
+     ],
+     "school_works": 109,
+     "dblp_indexed": 45,
+     "share": 0.413,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5029674397",
+       "basis": "candidate author id",
+       "works": 99,
+       "dblp_indexed": 44,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Moo K. Chung",
+        "Chung, Moo K.",
+        "Moo Chung"
+       ],
+       "orcids": [
+        "0000-0003-2852-9670"
+       ],
+       "venues": [
+        "Lecture notes in computer science",
+        "Cambridge University Press eBooks",
+        "IEEE International Symposium on Biomedical Imaging (ISBI)"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2751082970",
+         "year": 2017,
+         "title": "Topological Network Analysis of Electroencephalographic Power Maps",
+         "venue": "Lecture notes in computer science"
+        },
+        {
+         "oa": "https://openalex.org/W2752106769",
+         "year": 2017,
+         "title": "Topological Distances Between Brain Networks",
+         "venue": "Lecture notes in computer science"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W1487709190",
+         "year": 2016,
+         "title": "Integrated multimodal network approach to PET and MRI based on multidimensional persistent homology",
+         "venue": "Human Brain Mapping"
+        },
+        {
+         "oa": "https://openalex.org/W2508464997",
+         "year": 2016,
+         "title": "Degree‐based statistic and center persistency for brain connectivity analysis",
+         "venue": "Human Brain Mapping"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5111196265",
+       "basis": "full name: Chung, Moo K.",
+       "works": 10,
+       "dblp_indexed": 1,
+       "years": [
+        2024,
+        2026
+       ],
+       "names": [
+        "Chung, Moo K.",
+        "Moo K. Chung"
+       ],
+       "orcids": [],
+       "venues": [
+        "IEEE International Symposium on Biomedical Imaging (ISBI)"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W7161780716",
+         "year": 2026,
+         "title": "Counterfactual Analysis of Brain Dynamics",
+         "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W4396914023",
+         "year": 2024,
+         "title": "Topological Embedding of Human Brain Networks with Applications to Dynamics of Temporal Lobe Epilepsy",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W7134107076",
+         "year": 2026,
+         "title": "Mapping Higher-Order Topology in OCD Brain Networks with Hodge Laplacian",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "BMI",
+     "url": "https://web.archive.org/web/20200403164021id_/https://biostat.wisc.edu/people/",
+     "sha256": "3a5256b04eacbfeaac093adc798e90b017095efd92b7fb1146f7e759ec830336",
+     "observed": "20200403164021",
+     "quote": "Moo Chung Associate Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "BMI",
+     "url": "https://web.archive.org/web/20210109144903id_/https://biostat.wisc.edu/people/",
+     "sha256": "ae1e1e0f6846f274f8132562ef74c24bd743f860dc63be3b846baeeed3fbed6c",
+     "observed": "20210109144903",
+     "quote": "Moo Chung Position title: Associate Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "BMI",
+     "url": "https://web.archive.org/web/20220101111236id_/https://biostat.wisc.edu/people/",
+     "sha256": "8262e55f7f2c9a866e10490a8f9a59299e0a2d0a4fed5b35f32c392605a167f8",
+     "observed": "20220101111236",
+     "quote": "Moo Chung Position title: Associate Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "BMI",
+     "url": "https://web.archive.org/web/20260110104819id_/https://biostat.wisc.edu/people/",
+     "sha256": "c5627d01cfba8cbbf37953f5c994b87b68a7674c80ffb617ee70bdb1ecd72237",
+     "observed": "20260110104819",
+     "quote": "Moo Chung Position title: Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
    "units_searched": [
     "BME",
     "BMI",
@@ -19603,21 +20343,7 @@
      2016,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BME",
-    "BMI",
-    "CBE",
-    "CEE",
-    "COMMARTS",
-    "GEOG",
-    "MATH",
-    "ME",
-    "PHYS"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Brendan Eagan",
@@ -20364,16 +21090,105 @@
    "name": "Sadhana Puntambekar",
    "aliases": [],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BME, BMI, CBE, CEE, COMMARTS, GEOG, MATH, ME, PHYS; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (EDPSYCH listing, professor rank); computing-share test passes: 22 of 47 school works DBLP-indexed (share 0.47; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5015585490"
+     ],
+     "school_works": 47,
+     "dblp_indexed": 22,
+     "share": 0.468,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5015585490",
+       "basis": "candidate author id",
+       "works": 47,
+       "dblp_indexed": 22,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Sadhana Puntambekar"
+       ],
+       "orcids": [
+        "0000-0002-7102-0127"
+       ],
+       "venues": [
+        "Proceedings.",
+        "Lecture notes in computer science",
+        "Computer Supported Collaborative Learning"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2971379544",
+         "year": 2016,
+         "title": "Negotiation Towards Intersubjectivity and Impacts on Conceptual Outcomes.",
+         "venue": "International Conference of Learning Sciences"
+        },
+        {
+         "oa": "https://openalex.org/W2902381395",
+         "year": 2017,
+         "title": "Integrating Physical and Virtual Models in Biology: A Study of Students' Reasoning While Solving a Design Challenge.",
+         "venue": null
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2734237894",
+         "year": 2017,
+         "title": "Middle school students’ learning of mechanics concepts through engagement in different sequences of physical and virtual experiments",
+         "venue": "International Journal of Science Education"
+        },
+        {
+         "oa": "https://openalex.org/W2996237307",
+         "year": 2017,
+         "title": "Conceptualizing scaffolding for science learning in classrooms and museums using mixed-methods approaches",
+         "venue": "Computer Supported Collaborative Learning"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "EDPSYCH",
+     "url": "https://edpsych.education.wisc.edu/fac-staff/puntambekar-sadhana/",
+     "sha256": "bf7f0fdfe7d011c65a50be5d18c736f665cd7bad3f1716c89eced6a1fe24f4a3",
+     "observed": "2026-12-03T16:12:38",
+     "quote": "Sadhana Puntambekar Sears-Bascom Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "EDPSYCH",
+     "url": "https://edpsych.education.wisc.edu/fac-staff/puntambekar-sadhana/",
+     "sha256": "bf7f0fdfe7d011c65a50be5d18c736f665cd7bad3f1716c89eced6a1fe24f4a3",
+     "observed": "2026-12-03T16:12:38",
+     "quote": "Sears-Bascom Professor, Learning Sciences Area",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BME",
     "BMI",
@@ -20400,21 +21215,7 @@
      2016,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BME",
-    "BMI",
-    "CBE",
-    "CEE",
-    "COMMARTS",
-    "GEOG",
-    "MATH",
-    "ME",
-    "PHYS"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Yuhao Kang",
@@ -21806,16 +22607,130 @@
     "Roch, Sebastien"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BME, BMI, CBE, CEE, COMMARTS, GEOG, MATH, ME, PHYS; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (STAT listing, professor rank); computing-share test passes: 11 of 37 school works DBLP-indexed (share 0.30; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5057444173"
+     ],
+     "school_works": 37,
+     "dblp_indexed": 11,
+     "share": 0.297,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5057444173",
+       "basis": "candidate author id",
+       "works": 37,
+       "dblp_indexed": 11,
+       "years": [
+        2016,
+        2025
+       ],
+       "names": [
+        "Sebastien Roch",
+        "Sébastien Roch",
+        "Roch, Sebastien"
+       ],
+       "orcids": [
+        "0000-0002-7608-8550"
+       ],
+       "venues": [
+        "Cambridge University Press eBooks",
+        "Lecture notes in computer science",
+        "The Annals of Applied Probability"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2608378253",
+         "year": 2017,
+         "title": "Species Tree Estimation Using ASTRAL: How Many Genes Are Enough?",
+         "venue": "IEEE Transactions on Computational Biology and Bioinformatics"
+        },
+        {
+         "oa": "https://openalex.org/W2891681283",
+         "year": 2018,
+         "title": "On the Variance of Internode Distance Under the Multispecies Coalescent",
+         "venue": "Lecture notes in computer science"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W1913347639",
+         "year": 2016,
+         "title": "Phase transition on the convergence rate of parameter estimation under an Ornstein–Uhlenbeck diffusion on a tree",
+         "venue": "Journal of Mathematical Biology"
+        },
+        {
+         "oa": "https://openalex.org/W2214610353",
+         "year": 2017,
+         "title": "Phase transition in the sample complexity of likelihood-based phylogeny inference",
+         "venue": "Probability Theory and Related Fields"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "STAT",
+     "url": "https://web.archive.org/web/20210123183756id_/https://stat.wisc.edu/people-main-faculty/",
+     "sha256": "011dd015ecb813f2843057ce943dbf4e9b69ceef2abb73c831e3f4cb3ed9d0c1",
+     "observed": "20210123183756",
+     "quote": "Roch, Sebastien Position title: Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "STAT",
+     "url": "https://web.archive.org/web/20210413204201id_/https://stat.wisc.edu/people-main-faculty/",
+     "sha256": "19f5e55dbb877e35da6a02916bfe295bab240da49be3e7fe66d185c9e7e58e0f",
+     "observed": "20210413204201",
+     "quote": "Roch, Sebastien Position title: Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "STAT",
+     "url": "https://web.archive.org/web/20210624071551id_/https://stat.wisc.edu/people-main-faculty/",
+     "sha256": "bf8971b15f9792c1764322ca8b54f4b2c3bc349a9a3c1d8171870f00d5251844",
+     "observed": "20210624071551",
+     "quote": "Roch, Sebastien Position title: Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "STAT",
+     "url": "https://web.archive.org/web/20260402210751id_/https://stat.wisc.edu/people-main-faculty/",
+     "sha256": "e67d020e381d42198516df9f05ab38a67cceeb6e8338c6e8920a30a8f4556fd7",
+     "observed": "20260402210751",
+     "quote": "Roch, Sebastien Position title: Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
    "units_searched": [
     "BME",
     "BMI",
@@ -21845,21 +22760,7 @@
      2016,
      2025
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BME",
-    "BMI",
-    "CBE",
-    "CEE",
-    "COMMARTS",
-    "GEOG",
-    "MATH",
-    "ME",
-    "PHYS"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "David Gagnon",
@@ -23006,15 +23907,98 @@
     "Sandholm, William H."
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BME, BMI, CBE, CEE, COMMARTS, GEOG, MATH, ME, PHYS; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (ECON listing, professor rank); computing-share test passes: 8 of 14 school works DBLP-indexed (share 0.57; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5017369526"
+     ],
+     "school_works": 14,
+     "dblp_indexed": 8,
+     "share": 0.571,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5017369526",
+       "basis": "candidate author id",
+       "works": 14,
+       "dblp_indexed": 8,
+       "years": [
+        2016,
+        2024
+       ],
+       "names": [
+        "William H. Sandholm",
+        "Sandholm, William H."
+       ],
+       "orcids": [
+        "0000-0003-4731-419X"
+       ],
+       "venues": [
+        "Mathematics of Operations Research",
+        "Journal of Economic Theory",
+        "Journal of Dynamics and Games"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2254533881",
+         "year": 2016,
+         "title": "Learning in Games via Reinforcement and Regularization",
+         "venue": "Mathematics of Operations Research"
+        },
+        {
+         "oa": "https://openalex.org/W2323226677",
+         "year": 2018,
+         "title": "Riemannian game dynamics",
+         "venue": "Journal of Economic Theory"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2274687851",
+         "year": 2016,
+         "title": "Large deviations and stochastic stability in the small noise double limit",
+         "venue": "Theoretical Economics"
+        },
+        {
+         "oa": "https://openalex.org/W4211216608",
+         "year": 2020,
+         "title": "Evolutionary Game Theory",
+         "venue": "Springer eBooks"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
+   "faculty_evidence": [
+    {
+     "unit": "ECON",
+     "url": "https://users.ssc.wisc.edu/~whs/research/cv.pdf",
+     "sha256": "e101b0a04b9a7572d89c22f231f29d0db207758554ffc6b192330836ab4ed96b",
+     "observed": "2026-12-03T16:23:02",
+     "quote": "Professor of Economics, University of Wisconsin, 2005–2017.",
+     "ladder": true,
+     "hand": true,
+     "historical_appointment": {
+      "start": "2005",
+      "end": "2017"
+     }
+    }
+   ],
    "years_listed": [],
    "units_searched": [
     "BME",
@@ -23044,21 +24028,7 @@
      2016,
      2024
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BME",
-    "BMI",
-    "CBE",
-    "CEE",
-    "COMMARTS",
-    "GEOG",
-    "MATH",
-    "ME",
-    "PHYS"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "James B. Rawlings",
@@ -23795,16 +24765,98 @@
     "Leonardo Zepeda-Nunez"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BME, BMI, CBE, CEE, COMMARTS, GEOG, MATH, ME, PHYS; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (MATH listing, professor rank); computing-share test passes: 6 of 12 school works DBLP-indexed (share 0.50; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5079186251"
+     ],
+     "school_works": 12,
+     "dblp_indexed": 6,
+     "share": 0.5,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5079186251",
+       "basis": "candidate author id",
+       "works": 12,
+       "dblp_indexed": 6,
+       "years": [
+        2020,
+        2026
+       ],
+       "names": [
+        "Leonardo Zepeda-Núñez",
+        "Zepeda-Núñez, Leonardo",
+        "Leonardo Zepeda-Nuñez"
+       ],
+       "orcids": [
+        "0000-0002-7310-6493"
+       ],
+       "venues": [
+        "Journal of Computational Physics",
+        "Communications on Applied Mathematics and Computation",
+        "Multiscale Modeling and Simulation"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W3041771677",
+         "year": 2020,
+         "title": "L-Sweeps: A scalable, parallel preconditioner for the high-frequency Helmholtz equation",
+         "venue": "Journal of Computational Physics"
+        },
+        {
+         "oa": "https://openalex.org/W3175511888",
+         "year": 2021,
+         "title": "Deep Density: Circumventing the Kohn-Sham equations via symmetry preserving neural networks",
+         "venue": "Journal of Computational Physics"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W3007580751",
+         "year": 2020,
+         "title": "Learning the mapping $\\mathbf{x}\\mapsto \\sum_{i=1}^d x_i^2$: the cost of finding the needle in a haystack",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W3047755916",
+         "year": 2020,
+         "title": "Learning the Mapping $$\\mathbf {x}\\mapsto \\sum\\limits _{i=1}^d x_i^2$$: the Cost of Finding the Needle in a Haystack",
+         "venue": "Communications on Applied Mathematics and Computation"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "MATH",
+     "url": "https://ame.usc.edu/seminars/2023-seminar-archive/",
+     "sha256": "8c0eb392995d506a0a7c95541d34ef6031ddb64aba3d12b80918f62ca447d05a",
+     "observed": "20230208",
+     "quote": "Leonardo Zepeda-Núñez is a Senior Research Scientist at Google Research and an Assistant Professor of Mathematics at the University of Wisconsin-Madison.",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2023
+   ],
    "units_searched": [
     "BME",
     "BMI",
@@ -23835,21 +24887,7 @@
      2020,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BME",
-    "BMI",
-    "CBE",
-    "CEE",
-    "COMMARTS",
-    "GEOG",
-    "MATH",
-    "ME",
-    "PHYS"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Charles A. Mistretta",
@@ -24427,6 +25465,116 @@
    }
   },
   {
+   "name": "Yixuan Li",
+   "aliases": [],
+   "source": "openalex_rule",
+   "decision": "excluded_unresolved",
+   "source_id": "https://openalex.org/A5100443469",
+   "source_record": {
+    "name": "Yixuan Li",
+    "aliases": [
+     "Yixuan Li",
+     "Li, Sharon"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5100443469"
+    ],
+    "oa_works": 37,
+    "oa_dblp_works": 27,
+    "oa_cs_share": 0.73,
+    "oa_years": [
+     2017,
+     2025
+    ]
+   },
+   "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
+   "cs_basis": {},
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "converted_from": "pending_identity_collision",
+   "reason_code": "identity_collision",
+   "sources_tried": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "converted_on": "2026-12-03"
+  },
+  {
+   "name": "Yixuan Li",
+   "aliases": [
+    "Li, Yixuan"
+   ],
+   "source": "openalex_rule",
+   "decision": "excluded_unresolved",
+   "source_id": "https://openalex.org/A5076432790",
+   "source_record": {
+    "name": "Yixuan Li",
+    "aliases": [
+     "Sharon Li",
+     "Li, Yixuan"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5076432790"
+    ],
+    "oa_works": 14,
+    "oa_dblp_works": 12,
+    "oa_cs_share": 0.857,
+    "oa_years": [
+     2023,
+     2025
+    ]
+   },
+   "reason": "distinct candidate source records have compatible faculty name spellings; resolve this source identity before PI admission",
+   "cs_basis": {},
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "converted_from": "pending_identity_collision",
+   "reason_code": "identity_collision",
+   "sources_tried": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "converted_on": "2026-12-03"
+  },
+  {
    "name": "Parmesh Ramanathan",
    "aliases": [
     "Ramanathan, Parmesh"
@@ -24485,6 +25633,1734 @@
     "PHYS"
    ],
    "converted_on": "2026-12-03"
+  },
+  {
+   "name": "Sebastien Roch",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (STAT listing, professor rank); computing-share test passes: 11 of 37 school works DBLP-indexed (share 0.30; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5057444173"
+     ],
+     "school_works": 37,
+     "dblp_indexed": 11,
+     "share": 0.297,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5057444173",
+       "basis": "full name: Sebastien Roch",
+       "works": 37,
+       "dblp_indexed": 11,
+       "years": [
+        2016,
+        2025
+       ],
+       "names": [
+        "Sebastien Roch",
+        "Sébastien Roch",
+        "Roch, Sebastien"
+       ],
+       "orcids": [
+        "0000-0002-7608-8550"
+       ],
+       "venues": [
+        "Cambridge University Press eBooks",
+        "Lecture notes in computer science",
+        "The Annals of Applied Probability"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2608378253",
+         "year": 2017,
+         "title": "Species Tree Estimation Using ASTRAL: How Many Genes Are Enough?",
+         "venue": "IEEE Transactions on Computational Biology and Bioinformatics"
+        },
+        {
+         "oa": "https://openalex.org/W2891681283",
+         "year": 2018,
+         "title": "On the Variance of Internode Distance Under the Multispecies Coalescent",
+         "venue": "Lecture notes in computer science"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W1913347639",
+         "year": 2016,
+         "title": "Phase transition on the convergence rate of parameter estimation under an Ornstein–Uhlenbeck diffusion on a tree",
+         "venue": "Journal of Mathematical Biology"
+        },
+        {
+         "oa": "https://openalex.org/W2214610353",
+         "year": 2017,
+         "title": "Phase transition in the sample complexity of likelihood-based phylogeny inference",
+         "venue": "Probability Theory and Related Fields"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "STAT",
+     "url": "https://web.archive.org/web/20210123183756id_/https://stat.wisc.edu/people-main-faculty/",
+     "sha256": "011dd015ecb813f2843057ce943dbf4e9b69ceef2abb73c831e3f4cb3ed9d0c1",
+     "observed": "20210123183756",
+     "quote": "Roch, Sebastien Position title: Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "STAT",
+     "url": "https://web.archive.org/web/20210413204201id_/https://stat.wisc.edu/people-main-faculty/",
+     "sha256": "19f5e55dbb877e35da6a02916bfe295bab240da49be3e7fe66d185c9e7e58e0f",
+     "observed": "20210413204201",
+     "quote": "Roch, Sebastien Position title: Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "STAT",
+     "url": "https://web.archive.org/web/20210624071551id_/https://stat.wisc.edu/people-main-faculty/",
+     "sha256": "bf8971b15f9792c1764322ca8b54f4b2c3bc349a9a3c1d8171870f00d5251844",
+     "observed": "20210624071551",
+     "quote": "Roch, Sebastien Position title: Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "STAT",
+     "url": "https://web.archive.org/web/20260402210751id_/https://stat.wisc.edu/people-main-faculty/",
+     "sha256": "e67d020e381d42198516df9f05ab38a67cceeb6e8338c6e8920a30a8f4556fd7",
+     "observed": "20260402210751",
+     "quote": "Roch, Sebastien Position title: Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "units_searched": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "source_id": "source-record:19bce40418621ee68dd89f9ee02f1ba63cb7910a9400b86fb11e19fbb5c676ee",
+   "source_record": {
+    "name": "Sebastien Roch",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "STAT",
+    "source_url": "https://web.archive.org/web/20210624071551id_/https://stat.wisc.edu/people-main-faculty/",
+    "source_sha256": "bf8971b15f9792c1764322ca8b54f4b2c3bc349a9a3c1d8171870f00d5251844"
+   }
+  },
+  {
+   "name": "Moo K. Chung",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (BMI listing, professor rank); computing-share test passes: 45 of 109 school works DBLP-indexed (share 0.41; 2 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5029674397",
+      "https://openalex.org/A5111196265"
+     ],
+     "school_works": 109,
+     "dblp_indexed": 45,
+     "share": 0.413,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5029674397",
+       "basis": "full name: Moo K. Chung",
+       "works": 99,
+       "dblp_indexed": 44,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Moo K. Chung",
+        "Chung, Moo K.",
+        "Moo Chung"
+       ],
+       "orcids": [
+        "0000-0003-2852-9670"
+       ],
+       "venues": [
+        "Lecture notes in computer science",
+        "Cambridge University Press eBooks",
+        "IEEE International Symposium on Biomedical Imaging (ISBI)"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2751082970",
+         "year": 2017,
+         "title": "Topological Network Analysis of Electroencephalographic Power Maps",
+         "venue": "Lecture notes in computer science"
+        },
+        {
+         "oa": "https://openalex.org/W2752106769",
+         "year": 2017,
+         "title": "Topological Distances Between Brain Networks",
+         "venue": "Lecture notes in computer science"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W1487709190",
+         "year": 2016,
+         "title": "Integrated multimodal network approach to PET and MRI based on multidimensional persistent homology",
+         "venue": "Human Brain Mapping"
+        },
+        {
+         "oa": "https://openalex.org/W2508464997",
+         "year": 2016,
+         "title": "Degree‐based statistic and center persistency for brain connectivity analysis",
+         "venue": "Human Brain Mapping"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5111196265",
+       "basis": "full name: Chung, Moo K.",
+       "works": 10,
+       "dblp_indexed": 1,
+       "years": [
+        2024,
+        2026
+       ],
+       "names": [
+        "Chung, Moo K.",
+        "Moo K. Chung"
+       ],
+       "orcids": [],
+       "venues": [
+        "IEEE International Symposium on Biomedical Imaging (ISBI)"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W7161780716",
+         "year": 2026,
+         "title": "Counterfactual Analysis of Brain Dynamics",
+         "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W4396914023",
+         "year": 2024,
+         "title": "Topological Embedding of Human Brain Networks with Applications to Dynamics of Temporal Lobe Epilepsy",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W7134107076",
+         "year": 2026,
+         "title": "Mapping Higher-Order Topology in OCD Brain Networks with Hodge Laplacian",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "BMI",
+     "url": "https://web.archive.org/web/20200403164021id_/https://biostat.wisc.edu/people/",
+     "sha256": "3a5256b04eacbfeaac093adc798e90b017095efd92b7fb1146f7e759ec830336",
+     "observed": "20200403164021",
+     "quote": "Moo Chung Associate Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "BMI",
+     "url": "https://web.archive.org/web/20210109144903id_/https://biostat.wisc.edu/people/",
+     "sha256": "ae1e1e0f6846f274f8132562ef74c24bd743f860dc63be3b846baeeed3fbed6c",
+     "observed": "20210109144903",
+     "quote": "Moo Chung Position title: Associate Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "BMI",
+     "url": "https://web.archive.org/web/20220101111236id_/https://biostat.wisc.edu/people/",
+     "sha256": "8262e55f7f2c9a866e10490a8f9a59299e0a2d0a4fed5b35f32c392605a167f8",
+     "observed": "20220101111236",
+     "quote": "Moo Chung Position title: Associate Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "BMI",
+     "url": "https://web.archive.org/web/20260110104819id_/https://biostat.wisc.edu/people/",
+     "sha256": "c5627d01cfba8cbbf37953f5c994b87b68a7674c80ffb617ee70bdb1ecd72237",
+     "observed": "20260110104819",
+     "quote": "Moo Chung Position title: Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "units_searched": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "source_id": "source-record:53e417c73ea2a0e006919cbc3c71ddeea5b69c5a9484772a35a6a1b9e0593698",
+   "source_record": {
+    "name": "Moo K. Chung",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "BMI",
+    "source_url": "https://web.archive.org/web/20200403164021id_/https://biostat.wisc.edu/people/",
+    "source_sha256": "3a5256b04eacbfeaac093adc798e90b017095efd92b7fb1146f7e759ec830336"
+   }
+  },
+  {
+   "name": "Xiaojin Zhu",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (CS listing, professor rank); computing-share test passes: 41 of 64 school works DBLP-indexed (share 0.64; 2 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5100562781",
+      "https://openalex.org/A5103428074"
+     ],
+     "school_works": 64,
+     "dblp_indexed": 41,
+     "share": 0.641,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [
+      {
+       "author": "https://openalex.org/A5058947127",
+       "why": "works end 2021, before the first listing (2026)",
+       "n": 4,
+       "raw": [
+        "Zhu, Xiaojin",
+        "Jerry Zhu"
+       ]
+      }
+     ],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5103428074",
+       "basis": "full name: Xiaojin Zhu",
+       "works": 53,
+       "dblp_indexed": 34,
+       "years": [
+        2016,
+        2025
+       ],
+       "names": [
+        "Xiaojin Zhu",
+        "Zhu, Xiaojin"
+       ],
+       "orcids": [
+        "0009-0003-1827-2143"
+       ],
+       "venues": [
+        "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "International Joint Conference on Artificial Intelligence",
+        "Lecture notes in computer science"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2418983643",
+         "year": 2016,
+         "title": "Top Arm Identification in Multi-Armed Bandits with Batch Arm Pulls",
+         "venue": "International Conference on Artificial Intelligence and Statistics"
+        },
+        {
+         "oa": "https://openalex.org/W2444650685",
+         "year": 2016,
+         "title": "To Join or Not to Join?",
+         "venue": "Proceedings - ACM-SIGMOD International Conference on Management of Data"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2414378065",
+         "year": 2016,
+         "title": "Analysis of National Institutes of Health R01 Application Critiques, Impact, and Criteria Scores: Does the Sex of the Principal Investigator Make a Di",
+         "venue": "Academic Medicine"
+        },
+        {
+         "oa": "https://openalex.org/W2528800495",
+         "year": 2016,
+         "title": "Celebrities emerge as advocates in tweets about bullying.",
+         "venue": "Translational Issues in Psychological Science"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5100562781",
+       "basis": "full name: Zhu, Xiaojin",
+       "works": 11,
+       "dblp_indexed": 7,
+       "years": [
+        2022,
+        2025
+       ],
+       "names": [
+        "Zhu, Xiaojin",
+        "Xiaojin Zhu"
+       ],
+       "orcids": [],
+       "venues": [
+        "Proceedings of the AAAI Conference on Artificial Intelligence"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4281918453",
+         "year": 2022,
+         "title": "Byzantine-Robust Online and Offline Distributed Reinforcement Learning",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W4382318590",
+         "year": 2023,
+         "title": "Reward Poisoning Attacks on Offline Multi-Agent Reinforcement Learning",
+         "venue": "Proceedings of the AAAI Conference on Artificial Intelligence"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W4323570317",
+         "year": 2023,
+         "title": "Non-Parametric Outlier Synthesis",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W4380989402",
+         "year": 2023,
+         "title": "Data Poisoning to Fake a Nash Equilibrium in Markov Games",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "CS",
+     "url": "https://pages.cs.wisc.edu/~jerryzhu/index.html",
+     "sha256": "1bc5f66a924d44d67669e5a8cc468a24892d336be48d7258c683b7810d988782",
+     "observed": "2026-12-03T16:12:34",
+     "quote": "Xiaojin (Jerry) Zhu Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "CS",
+     "url": "https://pages.cs.wisc.edu/~jerryzhu/vitae.pdf",
+     "sha256": "b4c4676dd09c4b5ac71031de6590a6059d9194202ecfcf98ed0f0989b22b308a",
+     "observed": "2026-12-03T16:20:13",
+     "quote": "Professor 2016–present Department of Computer Sciences University of Wisconsin–Madison",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "source_id": "source-record:a925efcb2ac4d15a61ef1f22f7b24e69ef4aad8c148a8b3d9309696267e2666f",
+   "source_record": {
+    "name": "Xiaojin Zhu",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "CS",
+    "source_url": "https://pages.cs.wisc.edu/~jerryzhu/index.html",
+    "source_sha256": "1bc5f66a924d44d67669e5a8cc468a24892d336be48d7258c683b7810d988782"
+   }
+  },
+  {
+   "name": "David Williamson Shaffer",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (EDPSYCH listing, professor rank); computing-share test passes: 60 of 103 school works DBLP-indexed (share 0.58; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5043097802"
+     ],
+     "school_works": 103,
+     "dblp_indexed": 60,
+     "share": 0.583,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5043097802",
+       "basis": "full name: David Williamson Shaffer",
+       "works": 103,
+       "dblp_indexed": 60,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "David Williamson Shaffer",
+        "David Shaffer",
+        "David W. Shaffer"
+       ],
+       "orcids": [
+        "0000-0001-9613-5740"
+       ],
+       "venues": [
+        "Communications in computer and information science",
+        "Journal of Learning Analytics",
+        "ASEE Annual Conference & Exposition"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W3157167705",
+         "year": 2016,
+         "title": "In Search of Conversational Grain Size: Modeling Semantic Structure Using Moving Stanza Windows.",
+         "venue": "International Conference of Learning Sciences"
+        },
+        {
+         "oa": "https://openalex.org/W2730850866",
+         "year": 2017,
+         "title": "Automating the Detection of Reflection-on-Action",
+         "venue": "Journal of Learning Analytics"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2474497041",
+         "year": 2016,
+         "title": "Teaching health care workers to adopt a systems perspective for improved control and prevention of health care–associated infections",
+         "venue": "American Journal of Infection Control"
+        },
+        {
+         "oa": "https://openalex.org/W2613047140",
+         "year": 2016,
+         "title": "Innovative Design within the Context of Virtual Internships: How Can It Be Defined and How is It Related to the Student Design Process?",
+         "venue": "ASEE Annual Conference & Exposition"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "EDPSYCH",
+     "url": "https://edpsych.education.wisc.edu/fac-staff/williamson-shaffer-david/",
+     "sha256": "deb4c07d5689e18ff20a65c3fe9ed6b787ef1c927365daf067acedf29376344d",
+     "observed": "2026-12-03T16:12:36",
+     "quote": "David Williamson Shaffer Sears Bascom Professor of Learning Analytics and Learning Sciences",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "EDPSYCH",
+     "url": "https://edpsych.education.wisc.edu/fac-staff/williamson-shaffer-david/",
+     "sha256": "deb4c07d5689e18ff20a65c3fe9ed6b787ef1c927365daf067acedf29376344d",
+     "observed": "2026-12-03T16:12:36",
+     "quote": "Sears Bascom Professor of Learning Analytics and Learning Sciences",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "source_id": "source-record:ea6df80b1c4fcdd8065d31f295af0ca580b2b119821151198a4a51f676926347",
+   "source_record": {
+    "name": "David Williamson Shaffer",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "EDPSYCH",
+    "source_url": "https://edpsych.education.wisc.edu/fac-staff/williamson-shaffer-david/",
+    "source_sha256": "deb4c07d5689e18ff20a65c3fe9ed6b787ef1c927365daf067acedf29376344d"
+   }
+  },
+  {
+   "name": "Sadhana Puntambekar",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (EDPSYCH listing, professor rank); computing-share test passes: 22 of 47 school works DBLP-indexed (share 0.47; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5015585490"
+     ],
+     "school_works": 47,
+     "dblp_indexed": 22,
+     "share": 0.468,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5015585490",
+       "basis": "full name: Sadhana Puntambekar",
+       "works": 47,
+       "dblp_indexed": 22,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Sadhana Puntambekar"
+       ],
+       "orcids": [
+        "0000-0002-7102-0127"
+       ],
+       "venues": [
+        "Proceedings.",
+        "Lecture notes in computer science",
+        "Computer Supported Collaborative Learning"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2971379544",
+         "year": 2016,
+         "title": "Negotiation Towards Intersubjectivity and Impacts on Conceptual Outcomes.",
+         "venue": "International Conference of Learning Sciences"
+        },
+        {
+         "oa": "https://openalex.org/W2902381395",
+         "year": 2017,
+         "title": "Integrating Physical and Virtual Models in Biology: A Study of Students' Reasoning While Solving a Design Challenge.",
+         "venue": null
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2734237894",
+         "year": 2017,
+         "title": "Middle school students’ learning of mechanics concepts through engagement in different sequences of physical and virtual experiments",
+         "venue": "International Journal of Science Education"
+        },
+        {
+         "oa": "https://openalex.org/W2996237307",
+         "year": 2017,
+         "title": "Conceptualizing scaffolding for science learning in classrooms and museums using mixed-methods approaches",
+         "venue": "Computer Supported Collaborative Learning"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "EDPSYCH",
+     "url": "https://edpsych.education.wisc.edu/fac-staff/puntambekar-sadhana/",
+     "sha256": "bf7f0fdfe7d011c65a50be5d18c736f665cd7bad3f1716c89eced6a1fe24f4a3",
+     "observed": "2026-12-03T16:12:38",
+     "quote": "Sadhana Puntambekar Sears-Bascom Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "EDPSYCH",
+     "url": "https://edpsych.education.wisc.edu/fac-staff/puntambekar-sadhana/",
+     "sha256": "bf7f0fdfe7d011c65a50be5d18c736f665cd7bad3f1716c89eced6a1fe24f4a3",
+     "observed": "2026-12-03T16:12:38",
+     "quote": "Sears-Bascom Professor, Learning Sciences Area",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "source_id": "source-record:0646374c79ff7425f4e7a89f2fd376fd5c836f7bfc096ae80b44053097cbb5af",
+   "source_record": {
+    "name": "Sadhana Puntambekar",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "EDPSYCH",
+    "source_url": "https://edpsych.education.wisc.edu/fac-staff/puntambekar-sadhana/",
+    "source_sha256": "bf7f0fdfe7d011c65a50be5d18c736f665cd7bad3f1716c89eced6a1fe24f4a3"
+   }
+  },
+  {
+   "name": "Qin Li",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (MATH listing, professor rank); computing-share test passes: 34 of 65 school works DBLP-indexed (share 0.52; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5100438891"
+     ],
+     "school_works": 65,
+     "dblp_indexed": 34,
+     "share": 0.523,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [
+      {
+       "author": "https://openalex.org/A5101584016",
+       "why": "namesake: ORCID 0000-0001-5220-9090, not the busiest ORCID 0000-0001-9210-8948",
+       "n": 3
+      }
+     ],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5100438891",
+       "basis": "full name: Qin Li",
+       "works": 65,
+       "dblp_indexed": 34,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Qin Li",
+        "Li, Qin",
+        "Q. Li"
+       ],
+       "orcids": [
+        "0000-0001-9210-8948"
+       ],
+       "venues": [
+        "Multiscale Modeling and Simulation",
+        "SIAM Journal on Numerical Analysis",
+        "Inverse Problems"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2964241805",
+         "year": 2016,
+         "title": "Half-space kinetic equations with general boundary conditions",
+         "venue": "Mathematics of Computation"
+        },
+        {
+         "oa": "https://openalex.org/W2963066768",
+         "year": 2017,
+         "title": "A Sparse Decomposition of Low Rank Symmetric Positive Semidefinite Matrices",
+         "venue": "Multiscale Modeling and Simulation"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2411900373",
+         "year": 2016,
+         "title": "Validity and Regularization of Classical Half-Space Equations",
+         "venue": "Journal of Statistical Physics"
+        },
+        {
+         "oa": "https://openalex.org/W2257781909",
+         "year": 2017,
+         "title": "Implicit Asymptotic Preserving Method for Linear Transport Equations",
+         "venue": "Communications in Computational Physics"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "MATH",
+     "url": "https://people.math.wisc.edu/~qli36/cv/index.html",
+     "sha256": "16e7f6fddc2d2c319403b99be148b158a66f53924fb22236e95545dbc250d677",
+     "observed": "2026-12-03T16:12:35",
+     "quote": "associate professor, University of Wisconsin-Madison, 2019-",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "source_id": "source-record:daca49270512e49f3b8dfa6d6dd97c0e989c5a57ea148de28049e9a5cf699dcb",
+   "source_record": {
+    "name": "Qin Li",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "MATH",
+    "source_url": "https://people.math.wisc.edu/~qli36/cv/index.html",
+    "source_sha256": "16e7f6fddc2d2c319403b99be148b158a66f53924fb22236e95545dbc250d677"
+   }
+  },
+  {
+   "name": "Steffen Lempp",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (MATH listing, professor rank); computing-share test passes: 17 of 28 school works DBLP-indexed (share 0.61; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5032435178"
+     ],
+     "school_works": 28,
+     "dblp_indexed": 17,
+     "share": 0.607,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5032435178",
+       "basis": "full name: Steffen Lempp",
+       "works": 28,
+       "dblp_indexed": 17,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Steffen Lempp",
+        "STEFFEN LEMPP",
+        "Lempp, Steffen"
+       ],
+       "orcids": [
+        "0000-0002-2958-4017"
+       ],
+       "venues": [
+        "Computability",
+        "Journal of Symbolic Logic",
+        "Fundamenta Mathematicae"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2114878369",
+         "year": 2016,
+         "title": "On Kalimullin pairs",
+         "venue": "Computability"
+        },
+        {
+         "oa": "https://openalex.org/W2466266791",
+         "year": 2016,
+         "title": "Kenneth Kunen, The Foundations of Mathematics, Studies in Logic, Mathematical Logic and Foundations, vol. 19. College Publications, London, 2009, vii ",
+         "venue": "Bulletin of Symbolic Logic"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2484482943",
+         "year": 2016,
+         "title": "Asymptotic density, computable traceability, and 1-randomness",
+         "venue": "Fundamenta Mathematicae"
+        },
+        {
+         "oa": "https://openalex.org/W2516774363",
+         "year": 2016,
+         "title": "Theory spectra and classes of theories",
+         "venue": "Transactions of the American Mathematical Society"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "MATH",
+     "url": "https://people.math.wisc.edu/~slempp/personal/cv.pdf",
+     "sha256": "cc7ec12e0f5a0028267637cc53791a92bf55cd25a553a910b9f89a4ae3e8a41a",
+     "observed": "2026-12-03T16:20:12",
+     "quote": "1996-2024: Professor, University of Wisconsin–Madison",
+     "ladder": true,
+     "hand": true,
+     "historical_appointment": {
+      "start": "1996",
+      "end": "2024"
+     }
+    }
+   ],
+   "years_listed": [],
+   "units_searched": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "source_id": "source-record:d65a20de7eae7b26c716537ca30584ddcdc5f4557870f71e24718b62daaf7f10",
+   "source_record": {
+    "name": "Steffen Lempp",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "MATH",
+    "source_url": "https://people.math.wisc.edu/~slempp/personal/cv.pdf",
+    "source_sha256": "cc7ec12e0f5a0028267637cc53791a92bf55cd25a553a910b9f89a4ae3e8a41a"
+   }
+  },
+  {
+   "name": "Sterling C. Johnson",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "faculty_not_computing",
+   "reason": "faculty (MED); computing-share test fails: 19 of 975 school works DBLP-indexed (share 0.02; 3 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "not_computing",
+     "ids": [
+      "https://openalex.org/A5084579251",
+      "https://openalex.org/A5121078972",
+      "https://openalex.org/A5121879501"
+     ],
+     "school_works": 975,
+     "dblp_indexed": 19,
+     "share": 0.019,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5084579251",
+       "basis": "full name: Sterling C. Johnson",
+       "works": 966,
+       "dblp_indexed": 19,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Sterling C. Johnson",
+        "Sterling C Johnson",
+        "Sterling Johnson"
+       ],
+       "orcids": [
+        "0000-0002-8501-545X"
+       ],
+       "venues": [
+        "Alzheimer s & Dementia",
+        "Journal of Alzheimer s Disease",
+        "Alzheimer s & Dementia Diagnosis Assessment & Disease Monitoring"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2519060277",
+         "year": 2016,
+         "title": "Abundant Inverse Regression Using Sufficient Reduction and Its Applications",
+         "venue": "Lecture notes in computer science"
+        },
+        {
+         "oa": "https://openalex.org/W2557228046",
+         "year": 2016,
+         "title": "Hypothesis Testing in Unsupervised Domain Adaptation with Applications in Alzheimer's Disease.",
+         "venue": null
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2279216165",
+         "year": 2016,
+         "title": "Fornix Microstructure and Memory Performance Is Associated with Altered Neural Connectivity during Episodic Recognition",
+         "venue": "Journal of the International Neuropsychological Society"
+        },
+        {
+         "oa": "https://openalex.org/W2281654420",
+         "year": 2016,
+         "title": "Beta‐amyloid and cognitive decline in late middle age: Findings from the Wisconsin Registry for Alzheimer's Prevention study",
+         "venue": "Alzheimer s & Dementia"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5121879501",
+       "basis": "full name: Sterling Johnson",
+       "works": 5,
+       "dblp_indexed": 0,
+       "years": [
+        2024,
+        2026
+       ],
+       "names": [
+        "Sterling Johnson",
+        "Johnson, Sterling"
+       ],
+       "orcids": [],
+       "venues": [
+        "Innovation in Aging",
+        "Imaging Neuroscience",
+        "Physiology"
+       ],
+       "dblp_examples": [],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7075344517",
+         "year": 2024,
+         "title": "The striatum is an early, accurate indicator of amyloid burden using [11C]PiB in Down syndrome: Comparison of two radiotracers.",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W7118065375",
+         "year": 2025,
+         "title": "Accelerated Phenotypical Aging in Midlife is Associated With Long-Term Cognitive Decline",
+         "venue": "Innovation in Aging"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5121078972",
+       "basis": "full name: Sterling C Johnson",
+       "works": 4,
+       "dblp_indexed": 0,
+       "years": [
+        2025,
+        2025
+       ],
+       "names": [
+        "Sterling C Johnson",
+        "Sterling C. Johnson"
+       ],
+       "orcids": [],
+       "venues": [
+        "Alzheimer s & Dementia"
+       ],
+       "dblp_examples": [],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7116976307",
+         "year": 2025,
+         "title": "Associations between Early‐Life Area‐Level Disadvantage and Plasma Markers of Alzheimer’s Disease Pathology and Neurodegeneration – A Mixed‐Longitudin",
+         "venue": "Alzheimer s & Dementia"
+        },
+        {
+         "oa": "https://openalex.org/W7117128381",
+         "year": 2025,
+         "title": "Fecal levels of short‐chain fatty acids and prominent bacterial taxa involved in their production are inversely associated with amyloid‐positive statu",
+         "venue": "Alzheimer s & Dementia"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "MED",
+     "url": "https://wai.wisc.edu/staff/johnson-sterling/",
+     "sha256": "f8e9a6308d71973fd959893086719b9c3598713ed3ca7957d35f277407c50134",
+     "observed": "2026-12-03T16:12:42",
+     "quote": "Jean R. Finley Professor of Geriatrics and Dementia",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "source_id": "source-record:b115308fae204600dd8b987cf7ad2f8dffd47f55cdc2b78c79754ea5c4c8d5dc",
+   "source_record": {
+    "name": "Sterling C. Johnson",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "MED",
+    "source_url": "https://wai.wisc.edu/staff/johnson-sterling/",
+    "source_sha256": "f8e9a6308d71973fd959893086719b9c3598713ed3ca7957d35f277407c50134"
+   }
+  },
+  {
+   "name": "William H. Sandholm",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (ECON listing, professor rank); computing-share test passes: 8 of 14 school works DBLP-indexed (share 0.57; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5017369526"
+     ],
+     "school_works": 14,
+     "dblp_indexed": 8,
+     "share": 0.571,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5017369526",
+       "basis": "full name: William H. Sandholm",
+       "works": 14,
+       "dblp_indexed": 8,
+       "years": [
+        2016,
+        2024
+       ],
+       "names": [
+        "William H. Sandholm",
+        "Sandholm, William H."
+       ],
+       "orcids": [
+        "0000-0003-4731-419X"
+       ],
+       "venues": [
+        "Mathematics of Operations Research",
+        "Journal of Economic Theory",
+        "Journal of Dynamics and Games"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2254533881",
+         "year": 2016,
+         "title": "Learning in Games via Reinforcement and Regularization",
+         "venue": "Mathematics of Operations Research"
+        },
+        {
+         "oa": "https://openalex.org/W2323226677",
+         "year": 2018,
+         "title": "Riemannian game dynamics",
+         "venue": "Journal of Economic Theory"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2274687851",
+         "year": 2016,
+         "title": "Large deviations and stochastic stability in the small noise double limit",
+         "venue": "Theoretical Economics"
+        },
+        {
+         "oa": "https://openalex.org/W4211216608",
+         "year": 2020,
+         "title": "Evolutionary Game Theory",
+         "venue": "Springer eBooks"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "ECON",
+     "url": "https://users.ssc.wisc.edu/~whs/research/cv.pdf",
+     "sha256": "e101b0a04b9a7572d89c22f231f29d0db207758554ffc6b192330836ab4ed96b",
+     "observed": "2026-12-03T16:23:02",
+     "quote": "Professor of Economics, University of Wisconsin, 2005–2017.",
+     "ladder": true,
+     "hand": true,
+     "historical_appointment": {
+      "start": "2005",
+      "end": "2017"
+     }
+    }
+   ],
+   "years_listed": [],
+   "units_searched": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "source_id": "source-record:1f70dcbe181d9ce404978fd60a9c470d8c35da545cc1e5b7a4999e6463dab789",
+   "source_record": {
+    "name": "William H. Sandholm",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "ECON",
+    "source_url": "https://users.ssc.wisc.edu/~whs/research/cv.pdf",
+    "source_sha256": "e101b0a04b9a7572d89c22f231f29d0db207758554ffc6b192330836ab4ed96b"
+   }
+  },
+  {
+   "name": "Leonardo Zepeda-Núñez",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (MATH listing, professor rank); computing-share test passes: 6 of 12 school works DBLP-indexed (share 0.50; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5079186251"
+     ],
+     "school_works": 12,
+     "dblp_indexed": 6,
+     "share": 0.5,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5079186251",
+       "basis": "full name: Leonardo Zepeda-Núñez",
+       "works": 12,
+       "dblp_indexed": 6,
+       "years": [
+        2020,
+        2026
+       ],
+       "names": [
+        "Leonardo Zepeda-Núñez",
+        "Zepeda-Núñez, Leonardo",
+        "Leonardo Zepeda-Nuñez"
+       ],
+       "orcids": [
+        "0000-0002-7310-6493"
+       ],
+       "venues": [
+        "Journal of Computational Physics",
+        "Communications on Applied Mathematics and Computation",
+        "Multiscale Modeling and Simulation"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W3041771677",
+         "year": 2020,
+         "title": "L-Sweeps: A scalable, parallel preconditioner for the high-frequency Helmholtz equation",
+         "venue": "Journal of Computational Physics"
+        },
+        {
+         "oa": "https://openalex.org/W3175511888",
+         "year": 2021,
+         "title": "Deep Density: Circumventing the Kohn-Sham equations via symmetry preserving neural networks",
+         "venue": "Journal of Computational Physics"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W3007580751",
+         "year": 2020,
+         "title": "Learning the mapping $\\mathbf{x}\\mapsto \\sum_{i=1}^d x_i^2$: the cost of finding the needle in a haystack",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W3047755916",
+         "year": 2020,
+         "title": "Learning the Mapping $$\\mathbf {x}\\mapsto \\sum\\limits _{i=1}^d x_i^2$$: the Cost of Finding the Needle in a Haystack",
+         "venue": "Communications on Applied Mathematics and Computation"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "MATH",
+     "url": "https://ame.usc.edu/seminars/2023-seminar-archive/",
+     "sha256": "8c0eb392995d506a0a7c95541d34ef6031ddb64aba3d12b80918f62ca447d05a",
+     "observed": "20230208",
+     "quote": "Leonardo Zepeda-Núñez is a Senior Research Scientist at Google Research and an Assistant Professor of Mathematics at the University of Wisconsin-Madison.",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2023
+   ],
+   "units_searched": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "source_id": "source-record:dbaa05835e05f20e0852f1027f2827d010246b226797e2deb6fd5fe38d00f1e5",
+   "source_record": {
+    "name": "Leonardo Zepeda-Núñez",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "MATH",
+    "source_url": "https://ame.usc.edu/seminars/2023-seminar-archive/",
+    "source_sha256": "8c0eb392995d506a0a7c95541d34ef6031ddb64aba3d12b80918f62ca447d05a"
+   }
+  },
+  {
+   "name": "Joseph S. Miller",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (MATH listing, professor rank) with 22 DBLP records 2016-2026 in the decided person record",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/75/629"
+    ],
+    "dblp_window": 22,
+    "affiliation_notes": [
+     "University of Wisconsin-Madison, Wisconsin, USA"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/75/629",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "University of Wisconsin-Madison, Wisconsin, USA"
+     }
+    ],
+    "dblp_basis": "reviewed_source_owned_identifier",
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5064815634"
+     ],
+     "school_works": 27,
+     "dblp_indexed": 18,
+     "share": 0.667,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5064815634",
+       "basis": "full name: Joseph S. Miller",
+       "works": 27,
+       "dblp_indexed": 18,
+       "years": [
+        2016,
+        2025
+       ],
+       "names": [
+        "Joseph S. Miller",
+        "JOSEPH S. MILLER",
+        "Joseph Miller"
+       ],
+       "orcids": [
+        "0000-0002-6411-5670"
+       ],
+       "venues": [
+        "Israel Journal of Mathematics",
+        "Journal of Symbolic Logic",
+        "Computability"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2114878369",
+         "year": 2016,
+         "title": "On Kalimullin pairs",
+         "venue": "Computability"
+        },
+        {
+         "oa": "https://openalex.org/W2491196189",
+         "year": 2016,
+         "title": "The Brouwer Fixed Point Theorem Revisited",
+         "venue": "Lecture notes in computer science"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2516774363",
+         "year": 2016,
+         "title": "Theory spectra and classes of theories",
+         "venue": "Transactions of the American Mathematical Society"
+        },
+        {
+         "oa": "https://openalex.org/W2530254649",
+         "year": 2016,
+         "title": "Generic muchnik reducibility and presentations of fields",
+         "venue": "Israel Journal of Mathematics"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "MATH",
+     "url": "https://people.math.wisc.edu/~jsmiller8/",
+     "sha256": "cf973f8ca33acb45dbccb18e7444b5aa4932b1e49b919822ba02d1c3566e1c3a",
+     "observed": "2026-12-03T23:06:54",
+     "quote": "Professor, Department of Mathematics University of Wisconsin–Madison",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "source_id": "source-record:39ae70bc7883871f17721e0eaef9f16adef1b7215ae47de179dc528dcc093b15",
+   "source_record": {
+    "name": "Joseph S. Miller",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "MATH",
+    "source_url": "https://people.math.wisc.edu/~jsmiller8/",
+    "source_sha256": "cf973f8ca33acb45dbccb18e7444b5aa4932b1e49b919822ba02d1c3566e1c3a"
+   }
+  },
+  {
+   "name": "Richard J. Davidson",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (PSYCH listing, professor rank) with 16 DBLP records 2016-2026 in the decided person record",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/48/2879"
+    ],
+    "dblp_window": 16,
+    "affiliation_notes": [
+     "University of Wisconsin-Madison, Department of Psychology",
+     "University of Wisconsin-Madison, Waisman Laboratory for Brain Imaging and Behavior"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/48/2879",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "University of Wisconsin-Madison, Department of Psychology"
+     }
+    ],
+    "dblp_basis": "reviewed_source_owned_identifier",
+    "openalex_share": {
+     "result": "not_computing",
+     "ids": [
+      "https://openalex.org/A5044580005",
+      "https://openalex.org/A5158137684"
+     ],
+     "school_works": 251,
+     "dblp_indexed": 16,
+     "share": 0.064,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5044580005",
+       "basis": "full name: Richard J. Davidson",
+       "works": 248,
+       "dblp_indexed": 16,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Richard J. Davidson",
+        "Richard Davidson",
+        "Richard J Davidson"
+       ],
+       "orcids": [
+        "0000-0002-8506-4964"
+       ],
+       "venues": [
+        "Scientific Reports",
+        "PLoS ONE",
+        "Biological Psychiatry"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2623520015",
+         "year": 2017,
+         "title": "Neurobiological correlates of impulsivity in healthy adults: Lower prefrontal gray matter volume and spontaneous eye-blink rate but greater resting-st",
+         "venue": "NeuroImage"
+        },
+        {
+         "oa": "https://openalex.org/W2751082970",
+         "year": 2017,
+         "title": "Topological Network Analysis of Electroencephalographic Power Maps",
+         "venue": "Lecture notes in computer science"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2230206271",
+         "year": 2016,
+         "title": "Cognitive Processes Are Central in Compassion Meditation",
+         "venue": "Trends in Cognitive Sciences"
+        },
+        {
+         "oa": "https://openalex.org/W2256412767",
+         "year": 2016,
+         "title": "Evaluating consistency of deterministic streamline tractography in non-linearly warped DTI data",
+         "venue": null
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5158137684",
+       "basis": "full name: Richard J. Davidson",
+       "works": 3,
+       "dblp_indexed": 0,
+       "years": [
+        2023,
+        2026
+       ],
+       "names": [
+        "Richard J. Davidson"
+       ],
+       "orcids": [],
+       "venues": [
+        "The Journal of Positive Psychology",
+        "Child Protection and Practice"
+       ],
+       "dblp_examples": [],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W6939250923",
+         "year": 2023,
+         "title": "Systematic review and individual participant data meta-analysis of randomized controlled trials assessing mindfulness-based programs for mental health",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W7164586662",
+         "year": 2026,
+         "title": "From self-regulation to character: digital well-being intervention effects on character strengths and subsequent distress",
+         "venue": "The Journal of Positive Psychology"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "share_flag": "the computing-share test fails; the DBLP decision stands (owner to decide)"
+   },
+   "faculty_evidence": [
+    {
+     "unit": "PSYCH",
+     "url": "https://www.richardjdavidson.com/",
+     "sha256": "74f73e7211bfb30fcfc2741018a7e29cfb4374a4f90a0b5b2d670baeae23c9d5",
+     "observed": "2026-12-03T23:03:46",
+     "quote": "Dr. Davidson is the William James and Vilas Professor of Psychology and Psychiatry at the University of Wisconsin–Madison and the Founder and Director of the Center for Healthy Minds.",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BME",
+    "BMI",
+    "CBE",
+    "CEE",
+    "COMMARTS",
+    "GEOG",
+    "MATH",
+    "ME",
+    "PHYS"
+   ],
+   "source_id": "source-record:ae5f1fb7b8151509ad4eafdd4225d765ab0f283edb8bd781e49ef587e87aecb7",
+   "source_record": {
+    "name": "Richard J. Davidson",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "PSYCH",
+    "source_url": "https://www.richardjdavidson.com/",
+    "source_sha256": "74f73e7211bfb30fcfc2741018a7e29cfb4374a4f90a0b5b2d670baeae23c9d5"
+   }
   }
  ]
 }

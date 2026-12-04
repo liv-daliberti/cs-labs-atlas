@@ -1,0 +1,50 @@
+{
+ "school": "uwmadison",
+ "rows": [],
+ "native_pi_merges": [
+  {
+   "canonical": "Jing Li",
+   "aliases": [
+    "Jane Li"
+   ],
+   "reviewed_by": "codex-stage2-source-proposals-1204",
+   "reviewed_on": "2026-12-04",
+   "why": "Literal Jing Li and Jane Li faculty cards own the same official /ece/Faculty/Li_Jing/ profile. This is physical faculty co-reference only. The separate unsupported Jing Jane Li hand LABEL is corrected upstream, not added as a bibliographic alias.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20160406224634id_/http://directory.engr.wisc.edu:80/ece/faculty",
+     "sha256": "79c1c352d4af09c65878a6740e6c488aaa7176723e927a478b962603970173dd",
+     "observed": "20160406224634",
+     "quote": "Jing Li Assistant Professor"
+    },
+    {
+     "url": "https://web.archive.org/web/20190309042820id_/https://www.cs.wisc.edu/people/faculty/",
+     "sha256": "a2c398523907f1e7446748ab701347db0f66b41d007364b2ad38fca848f4f49b",
+     "observed": "20190309042820",
+     "quote": "Jane Li Assistant Professor, Electrical & Computer Engineering"
+    }
+   ],
+   "source_profile_co_reference_review": {
+    "scope": "Two literal faculty names own the same official host/path. Resolve the relative href against its own official URL; do not infer ece/eecs host equivalence.",
+    "anchors": [
+     {
+      "source_url": "https://web.archive.org/web/20160406224634id_/http://directory.engr.wisc.edu:80/ece/faculty",
+      "name": "Jing Li",
+      "raw_href": "/ece/Faculty/Li_Jing/"
+     },
+     {
+      "source_url": "https://web.archive.org/web/20190309042820id_/https://www.cs.wisc.edu/people/faculty/",
+      "name": "Jane Li",
+      "raw_href": "https://directory.engr.wisc.edu/ece/Faculty/Li_Jing/"
+     }
+    ],
+    "raw_anchors_independently_verified": true
+   },
+   "person_ids": [
+    "uwmadison_fac_jing-li",
+    "uwmadison_fac_jane-li"
+   ],
+   "person_id_review": "Retain both existing collection person IDs of this explicitly source-proven core roster duplicate. No unsupported hand label or unowned provider is introduced."
+  }
+ ]
+}

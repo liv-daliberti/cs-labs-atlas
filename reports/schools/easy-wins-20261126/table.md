@@ -1,6 +1,6 @@
 # All-school progress refresh
 
-All 40 schools remeasured 2026-12-03T11:53:41-05:00 through 2026-12-03T12:03:55.948137-05:00. Final gate checks use `e873518c3d3915567cc5fcca95e9cd6d75ce6874`; individual measurement times and code pins are retained in snapshot-ranked.json. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-04T00:27:29.965753-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
+All 40 schools remeasured 2026-12-03T11:53:41-05:00 through 2026-12-03T12:03:55.948137-05:00. Final gate checks use `e873518c3d3915567cc5fcca95e9cd6d75ce6874`; individual measurement times and code pins are retained in snapshot-ranked.json. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-04T00:51:25.844536-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
 
 | # | School | Score | PIs | PIs w/ students | PIs w/ papers | Lab homes & websites (PIs done) | Copies | Live | Gates passed | Gates failing (open items) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -46,19 +46,19 @@ All 40 schools remeasured 2026-12-03T11:53:41-05:00 through 2026-12-03T12:03:55.
 | 40 | HIT | 38.3 | 881 | 0.0% | 17.0% | 100% (881/881) | 28% | ✅ | 0–4, 8 | 5 (1,461), 6 (7), 7 (2), 9 (8) |
 | 41 | MPG | 8.5 | 154 | 0.0% | 2.6% | 0% (0/154) | 0% | — | 0–2, 4 | 3 (252), 5 (293), 6 (7), 7 (2), 8 (2), 9 (1) |
 | 42 | UC Riverside | 8.0 | 90 | 0.0% | 0.0% | 0% (0/90) | 0% | — | 0–2, 4 | 3 (99), 5 (173), 6 (7), 7 (2), 8 (2), 9 (1) |
-| 43 | Columbia | 6.5 | 158 | 0.0% | 2.5% | 0% (0/158) | 0% | — | 0–2 | 3 (175), 4 (36), 5 (269), 6 (7), 7 (2), 8 (2), 9 (1) |
-| 44 | Penn | 6.5 | 160 | 0.0% | 2.5% | 0% (0/160) | 0% | — | 0–2 | 3 (177), 4 (6), 5 (302), 6 (7), 7 (2), 8 (2), 9 (1) |
-| 45 | Technion | 6.4 | 159 | 0.0% | 1.9% | 0% (0/159) | 0% | — | 0–2 | 3 (169), 4 (30), 5 (296), 6 (7), 7 (2), 8 (2), 9 (1) |
-| 46 | TUM | 6.3 | 173 | 0.0% | 1.7% | 0% (0/173) | 0% | — | 0–2 | 3 (175), 4 (5), 5 (337), 6 (7), 7 (2), 8 (2), 9 (1) |
-| 47 | SNU | 6.3 | 270 | 0.0% | 1.5% | 0% (0/270) | 0% | — | 0–2 | 3 (430), 4 (35), 5 (531), 6 (7), 7 (2), 8 (2), 9 (1) |
-| 48 | UCLA | 6.2 | 180 | 0.0% | 1.1% | 0% (0/180) | 0% | — | 0–2 | 3 (223), 4 (6), 5 (341), 6 (7), 7 (2), 8 (2), 9 (1) |
-| 49 | CAS | 6.2* | 332 | 0.0% | 0.9% | 0% (0/332) | 0% | — | 0–2 | 3 (436), 4 (5), 5 (651), 6 (12), 7 (7), 8 (2), 9 (1) |
-| 50 | UMass Amherst | 6.2 | 122 | 0.0% | 0.8% | 0% (0/122) | 0% | — | 0–2 | 3 (140), 4 (14), 5 (218), 6 (7), 7 (2), 8 (2), 9 (1) |
-| 51 | UVA | 6.0 | 114 | 0.0% | 0.0% | 0% (0/114) | 0% | — | 0–2 | 3 (122), 4 (1), 5 (204), 6 (7), 7 (2), 8 (2), 9 (1) |
-| — | Nanjing | 4.0* | — | — | — | — | — | — | 0–1 | 2 (1); 3–9 not run |
-| — | UW-Madison | 4.0* | — | — | — | — | — | — | 0–1 | 2 (1); 3–9 not run |
+| 43 | UW-Madison | 7.0 | 348 | 0.0% | 5.2% | 0% (0/348) | 0% | — | 0–2 | 3 (388), 4 (37), 5 (645), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 44 | Nanjing | 6.9* | 532 | 0.0% | 4.3% | 0% (0/532) | 0% | — | 0–2 | 3 (534), 4 (25), 5 (1,015), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 45 | Columbia | 6.5 | 158 | 0.0% | 2.5% | 0% (0/158) | 0% | — | 0–2 | 3 (175), 4 (36), 5 (269), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 46 | Waterloo | 6.5 | 319 | 0.0% | 2.5% | 0% (0/319) | 0% | — | 0–2 | 3 (375), 4 (155), 5 (605), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 47 | Penn | 6.5 | 160 | 0.0% | 2.5% | 0% (0/160) | 0% | — | 0–2 | 3 (177), 4 (6), 5 (302), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 48 | Technion | 6.4 | 159 | 0.0% | 1.9% | 0% (0/159) | 0% | — | 0–2 | 3 (169), 4 (30), 5 (296), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 49 | TUM | 6.3 | 173 | 0.0% | 1.7% | 0% (0/173) | 0% | — | 0–2 | 3 (175), 4 (5), 5 (337), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 50 | SNU | 6.3 | 270 | 0.0% | 1.5% | 0% (0/270) | 0% | — | 0–2 | 3 (430), 4 (35), 5 (531), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 51 | UCLA | 6.2 | 180 | 0.0% | 1.1% | 0% (0/180) | 0% | — | 0–2 | 3 (223), 4 (6), 5 (341), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 52 | CAS | 6.2* | 332 | 0.0% | 0.9% | 0% (0/332) | 0% | — | 0–2 | 3 (436), 4 (5), 5 (651), 6 (12), 7 (7), 8 (2), 9 (1) |
+| 53 | UMass Amherst | 6.2 | 122 | 0.0% | 0.8% | 0% (0/122) | 0% | — | 0–2 | 3 (140), 4 (14), 5 (218), 6 (7), 7 (2), 8 (2), 9 (1) |
+| 54 | UVA | 6.0 | 114 | 0.0% | 0.0% | 0% (0/114) | 0% | — | 0–2 | 3 (122), 4 (1), 5 (204), 6 (7), 7 (2), 8 (2), 9 (1) |
 | — | Edinburgh | 4.0* | — | — | — | — | — | — | 0–1 | 2 (1); 3–9 not run |
-| — | Waterloo | 4.0* | — | — | — | — | — | — | 0–1 | 2 (1); 3–9 not run |
 | — | USC | 4.0* | — | — | — | — | — | — | 0–1 | 2 (1); 3–9 not run |
 | — | UC Irvine | 4.0* | — | — | — | — | — | — | 0–1 | 2 (1); 3–9 not run |
 | — | Tel Aviv | 4.0* | — | — | — | — | — | — | 0–1 | 2 (1); 3–9 not run |
