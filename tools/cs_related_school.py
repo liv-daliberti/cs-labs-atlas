@@ -1307,6 +1307,19 @@ def candidate_identity(candidate):
     return (source, tuple(sorted(ids))) if ids and all(isinstance(i, str) and i for i in ids) else None
 
 
+def candidate_review_identity(candidate):
+    """Review scope may target a saved faculty card without creating a provider identity."""
+    identity = candidate_identity(candidate)
+    if identity:
+        return identity
+    if candidate.get('source') == 'official_profile_ladder' and not any(
+            candidate.get(k) for k in ('dblp', 'openalex', 'author')):
+        selector = EA.source_selector(candidate)
+        if selector and selector.startswith('source-record:'):
+            return candidate['source'], (selector,)
+    return None
+
+
 def reviewed_candidate_dispositions(key, candidates, groups):
     """Validate explicit negative reviews against one exact current candidate."""
     out = {}
@@ -1343,13 +1356,17 @@ def reviewed_candidate_dispositions(key, candidates, groups):
         if not isinstance(proof, dict) or proof.get('decision') not in ('excluded_scope', 'research_or_other_rank', 'not_faculty_listed', 'pending_identity_collision', 'pending_source_coverage'):
             fail(name, 'supports only explicit negative decisions or unresolved source/identity holds')
         ids, source = proof.get('ids'), proof.get('source')
-        if (source not in ('dblp_affiliation', 'openalex_rule') or not isinstance(ids, list) or not ids
+        if (source not in ('dblp_affiliation', 'openalex_rule', 'official_profile_ladder') or not isinstance(ids, list) or not ids
                 or not all(isinstance(i, str) and i for i in ids) or len(set(ids)) != len(ids)):
             fail(name, 'needs a source and unique complete candidate IDs')
         selector = source, tuple(sorted(ids))
-        matches = [c for c in candidates if candidate_identity(c) == selector and toks(c['name']) == toks(name)]
+        matches = [c for c in candidates if candidate_review_identity(c) == selector and toks(c['name']) == toks(name)]
         if len(matches) != 1:
             fail(name, 'must bind exactly one current candidate by name, source and complete IDs')
+        if source == 'official_profile_ladder' and (proof['decision'] != 'excluded_scope'
+                or matches[0].get('source_url') != entry.get('url')
+                or matches[0].get('source_sha256') != entry.get('sha256')):
+            fail(name, 'source-only scope review must bind its exact original faculty card')
         if selector in out:
             fail(name, 'has duplicate or conflicting reviews for one source identity')
         if not all(isinstance(proof.get(k), str) and proof[k].strip() for k in ('why', 'identity_note')):
@@ -1471,16 +1488,19 @@ def review(key):
             continue
         names = candidate_names(c, source_aliases)
         name_key = ' '.join(toks(c['name']))
-        disposition = dispositions.get(candidate_identity(c))
+        disposition = dispositions.get(candidate_review_identity(c))
         if disposition:
             e, proof = disposition['entry'], disposition['proof']
             if census_alias(census, names):
                 raise SystemExit(f"{c['name']}: candidate_review targets an existing core census identity; reconcile the core PI first")
             review_ids = proof['ids']
-            comp = dict(dblp=review_ids, **({'dblp_window': c['dblp_window']} if 'dblp_window' in c else {})) if c['source'] == 'dblp_affiliation' else dict(openalex=review_ids)
+            comp = (dict(dblp=review_ids, **({'dblp_window': c['dblp_window']} if 'dblp_window' in c else {}))
+                    if c['source'] == 'dblp_affiliation' else dict(openalex=review_ids)
+                    if c['source'] == 'openalex_rule' else dict(source_record_ids=review_ids))
             d = proof['decision']
             n[d] += 1
             dec.append(dict(name=c['name'], aliases=c.get('aliases') or [], source=c['source'], decision=d,
+                            **({'source_record': c} if c['source'] == 'official_profile_ladder' else {}),
                             **({'source_id': review_ids[0]} if len(review_ids) == 1 else {'source_ids': review_ids}),
                             reason=proof['why'], cs_basis=comp,
                             faculty_evidence=[dict(unit=e['unit'], ladder=bool(e.get('ladder')),

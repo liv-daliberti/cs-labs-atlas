@@ -693,21 +693,22 @@ def test_hand_json_rejects_malformed_bytes_and_wrong_hash():
         json_hand(b'{"role":"Professor"}', 'Professor', sha='0' * 64)
 
 
-def official_profile_review(monkeypatch, tmp_path, identity, *, reviewed=None, owned_records=()):
+def official_profile_review(monkeypatch, tmp_path, identity, *, reviewed=None, owned_records=(), scope_review=None):
     import hashlib
     import json
     import sqlite3
     import zlib
 
     name = 'Avery Scientist'
-    html = b'<h1>Avery Scientist</h1><p>Assistant Professor</p>'
+    html = b'<h1>Avery Scientist</h1><p>Assistant Professor</p><p>I study information policy and digital society.</p>'
     sha = hashlib.sha256(html).hexdigest()
     db = sqlite3.connect(':memory:')
     db.execute('create table captures (sha256 text, text text)')
-    db.execute('create table live (url text, sha256 text, raw_zlib blob)')
-    db.execute('insert into live values (?,?,?)', ('https://school.example/avery', sha, zlib.compress(html)))
+    db.execute('create table live (url text, sha256 text, raw_zlib blob, status integer default 200)')
+    db.execute('insert into live (url,sha256,raw_zlib) values (?,?,?)', ('https://school.example/avery', sha, zlib.compress(html)))
     files = {
-        'cs-related-candidates.json': [dict(name=name, aliases=[], source='official_profile_ladder')],
+        'cs-related-candidates.json': [dict(name=name, aliases=[], source='official_profile_ladder', unit='CS',
+                                          source_url='https://school.example/avery', source_sha256=sha)],
         # A busy namesake must not supply computing evidence to the faculty card.
         'dblp-affiliated.json': {'persons': [dict(pid='https://dblp.org/pid/namesake', n_window=900,
                                                 affiliations=[{'text': 'University of Cambridge'}]), *owned_records]},
@@ -716,6 +717,17 @@ def official_profile_review(monkeypatch, tmp_path, identity, *, reviewed=None, o
         'cs-related-hand.json': [dict(name=name, unit='CS', url='https://school.example/avery', sha256=sha,
                                       quote='Avery Scientist Assistant Professor', observed='20261115', ladder=True)],
     }
+    if scope_review:
+        candidate = files['cs-related-candidates.json'][0]
+        role = files['cs-related-hand.json'][0]
+        role.update(reviewed_by='independent reviewer', reviewed_on='2026-12-04')
+        role['candidate_review'] = dict(source='official_profile_ladder',
+            ids=[C.EA.source_selector(candidate) if scope_review == 'valid' else 'source-record:wrong'],
+            decision='excluded_scope', rule='R-HIER-05', why='Research is information policy rather than computing methods.',
+            identity_note='Only this exact saved faculty card is reviewed; no provider is assigned.',
+            identity_evidence=[{k:role[k] for k in ('url','sha256','quote','observed')}])
+        role['scope_evidence'] = dict(url=role['url'], sha256=sha, observed=role['observed'],
+                                    quote='I study information policy and digital society.')
     for filename, obj in files.items():
         (tmp_path / filename).write_text(json.dumps(obj))
     monkeypatch.setattr(C.P, 'data', lambda filename, key=None: tmp_path / filename)
@@ -740,6 +752,21 @@ def test_official_ladder_profile_uses_evidenced_owned_dblp_person(monkeypatch, t
     assert decision['cs_basis']['dblp'] == [pid]
     assert decision['cs_basis']['dblp_window'] == 73
     assert additions[0]['dblp'] == [pid]
+
+
+@pytest.mark.parametrize('scope', ['valid', 'stale'])
+def test_source_only_scope_exclusion_requires_the_exact_saved_faculty_card(monkeypatch, tmp_path, scope):
+    if scope == 'stale':
+        with pytest.raises(SystemExit, match='exactly one current candidate'):
+            official_profile_review(monkeypatch, tmp_path, {}, scope_review=scope)
+        return
+    decision, additions = official_profile_review(monkeypatch, tmp_path, {}, scope_review=scope)
+    assert decision['decision'] == 'excluded_scope'
+    assert decision['faculty_evidence'][0]['ladder'] is True
+    assert decision['cs_basis']['source_record_ids'] == [decision['source_id']]
+    assert C.EA.decision_covers(decision['source_record'], decision)
+    assert 'openalex' not in decision['cs_basis'] and 'dblp' not in decision['cs_basis']
+    assert additions == []
 
 
 @pytest.mark.parametrize('reviewed_owned', [True, False, None])
