@@ -385,6 +385,7 @@ def gpu(a):
     from embed import Embedder
     emb = Embedder(MODEL)
     meta = dict(model=MODEL, hf=emb.cfg['hf'], adapter=emb.cfg['adapter'], revision=emb.revision, recipe=RECIPE, dim=768,
+                device=emb.torch.cuda.get_device_name(0) if emb.dev == 'cuda' else emb.dev, batch_token_budget=emb.cfg['budget'],
                 dtype='float16', pooling='CLS per window; unweighted float32 mean of all windows; float16 storage',
                 abstract_recipe='title [SEP] abstract; canonical max_length=512', whole_paper_recipe='all extracted pages and sections; all 510-token windows; keep final tail; no window cap',
                 code_commit=os.environ.get('CS_ATLAS_SNAPSHOT_COMMIT', 'unknown'))
@@ -470,6 +471,7 @@ def export(a):
     out.mkdir(parents=True, exist_ok=True)
     tmp = out / 'papers.csv.partial'
     counts = Counter()
+    universities = set()
     with tmp.open('w', newline='') as f:
         writer = csv.DictWriter(f, FIELDS)
         writer.writeheader()
@@ -488,6 +490,8 @@ def export(a):
             val = vectors.get((pid, 'whole_paper'))
             r['whole_paper_chunks'], r['whole_paper_tokens'] = (val[1], val[2]) if val else ('', '')
             writer.writerow(r)
+            universities.update(json.loads(r['university']))
+            counts['with_ai_score'] += bool(r['amount_ai'])
             counts['rows'] += 1
             counts['abstract_' + r['abstract_status']] += 1
             counts['whole_paper_' + r['whole_paper_status']] += 1
@@ -516,11 +520,35 @@ def export(a):
             pass
     tmp.replace(out / 'papers.csv')
     gz.replace(out / 'papers.csv.gz')
-    manifest = dict(info, exported_utc=C.now(), coverage=dict(counts), vector_model=MODEL, vector_dimension=768,
+    manifest = dict(info, exported_utc=C.now(), rows=counts['rows'], universities=len(universities),
+                    papers_with_ai_score=counts['with_ai_score'], papers_missing_ai_score=counts['rows'] - counts['with_ai_score'],
+                    papers_with_vector=counts['abstract_embedded'], papers_missing_vector=counts['rows'] - counts['abstract_embedded'],
+                    papers_with_abstract_vector=counts['abstract_embedded'], papers_with_whole_paper_vector=counts['whole_paper_embedded'],
+                    vector_text_kind='abstract', vector_alias='vector equals abstract_vector',
+                    coverage=dict(counts), vector_model=MODEL, vector_dimension=768,
                     model_metadata=metadata, run=str(run), csv_bytes=(out / 'papers.csv').stat().st_size,
                     validation='Every vector dimension, finite value and all float16 coordinates read back bit-for-bit. Text hashes checked. Gzip integrity checked.',
                     complete_for_available_text=not any('pending' in k for k in counts))
     (out / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
+    (out / 'README.txt').write_text(
+        'Lab-paper AI scores and SPECTER2 abstract / whole-paper embeddings\n\n'
+        f"papers.csv and papers.csv.gz contain {counts['rows']:,} current native lab-linked papers from 2016-2025.\n"
+        f"Abstract embeddings: {counts['abstract_embedded']:,}. Whole-paper embeddings: {counts['whole_paper_embedded']:,}.\n\n"
+        'Columns paper_id, title, amount_ai, year, lab, department, university, PI retain their meanings.\n'
+        'Affiliation columns are aligned JSON arrays. amount_ai is the existing detector-v3 main-body passage share (0-1); blank means unavailable.\n'
+        'abstract_vector: the 768 raw numerical CLS coordinates of title [SEP] abstract, canonical 512-token input limit.\n'
+        'vector: an identical alias of abstract_vector, preserving the earlier column definition.\n'
+        'whole_paper_vector: 768 raw numerical coordinates, the unweighted float32 mean of CLS vectors over EVERY 510-token window of the whole document, stored float16.\n'
+        'All PDF pages / XML sections, references and appendices are included. No page, character or chunk cap. Final short windows are retained.\n'
+        'Model: allenai/specter2_base with allenai/specter2 proximity adapter; exact revisions and GPU/batch settings are in manifest.json.\n'
+        'This whole-document aggregation is our method; SPECTER2 itself has a 512-token input limit.\n'
+        'abstract_status / whole_paper_status state embedded, unavailable, title mismatch, or extraction failure. Missing vectors are blank; no invented text or title-only substitute is used.\n'
+        'whole_paper_chunks / whole_paper_tokens record complete document token coverage.\n\n'
+        'Every numerical coordinate was read back bit-for-bit to its stored float16 value; input hashes, 768 dimensions, finite values and gzip integrity were checked.\n'
+        f"Run data and provenance: {run}\n"
+        'Previous completed CSV, gzip, manifest and README are preserved as *.before-wholepaper-20261204.\n'
+        'The old location catalog describes the previous export; the current vector provenance is in the run SQLite stores and manifest.json.\n'
+    )
     C.log(stage='export_complete', **counts, complete_for_available_text=manifest['complete_for_available_text'])
 
 
@@ -544,7 +572,7 @@ def advance(a):
     if phase == 'extract':
         recover(a)
         env = dict(os.environ, WHOLE_PHASE='gpu')
-        gpu_job = subprocess.check_output(common + ['--job-name=specter2-whole-gpu', '--account=mltheory', '--gres=gpu:a5000:1',
+        gpu_job = subprocess.check_output(common + ['--job-name=specter2-whole-gpu', '--account=mltheory', '--gres=' + os.environ.get('WHOLE_GPU_GRES', 'gpu:a5000:1'),
                                           '--cpus-per-task=4', '--mem=24G', '--array=0-' + str(a.of - 1) + '%' + str(a.of),
                                           '--output=' + str(a.run / 'logs/gpu-%A_%a.out'), str(script), 'gpu'], env=env, text=True).strip()
         controller = subprocess.check_output(common + ['--job-name=specter2-whole-control', '--dependency=afterany:' + gpu_job,
@@ -553,7 +581,7 @@ def advance(a):
         C.log(stage='gpu_submitted', gpu=gpu_job, controller=controller)
     else:
         # Preserve yesterday's completed files without copying their multi-GB contents.
-        for name in ('papers.csv', 'papers.csv.gz', 'manifest.json'):
+        for name in ('papers.csv', 'papers.csv.gz', 'manifest.json', 'README.txt'):
             original = a.csv_dir / name
             backup = a.csv_dir / (name + '.before-wholepaper-20261204')
             if original.exists() and not backup.exists():

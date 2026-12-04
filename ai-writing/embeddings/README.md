@@ -122,6 +122,9 @@ Run data lives in a dedicated directory, passed as `--run`, with `inputs.sqlite`
 recipe). Worker completion markers distinguish completed work from checkpoints;
 `FAILED.json` records a stalled batch and `COMPLETE.json` records a validated export.
 Restarting a worker skips its completed papers. At most eight GPU workers run.
+`WHOLE_GPU_GRES` can select another supported GPU type (default `gpu:a5000:1`);
+`EMB_BUDGET_SCALE` controls the token batch budget. The actual card and budget are
+recorded in every vector shard. Triton caches stay on node-local `/tmp`.
 
 The CSV retains the old `vector` column as an alias of `abstract_vector` and adds
 `whole_paper_vector`, `abstract_status`, `whole_paper_status`,

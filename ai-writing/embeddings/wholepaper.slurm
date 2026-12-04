@@ -12,6 +12,7 @@ set -euo pipefail
 export LD_LIBRARY_PATH="$CS_ATLAS_ENV_LIB${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 export HF_HOME=$CS_ATLAS_HF_HOME HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
 export TOKENIZERS_PARALLELISM=false OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+export TRITON_CACHE_DIR="/tmp/specter2-triton-${SLURM_JOB_ID:?}"
 export EMB_BUDGET_SCALE=${EMB_BUDGET_SCALE:-2}
 cd "$CS_ATLAS_AI_WRITING/embeddings"
 set +e
@@ -21,7 +22,7 @@ set -e
 if [ "$rc" = 75 ]; then
     # A nonzero status keeps downstream afterok jobs waiting; submit a continuation
     # and use the completion-marker controller to launch the next stage.
-    if [ "$1" = gpu ]; then resource=(--gres=gpu:a5000:1 --account=mltheory); else resource=(); fi
+    if [ "$1" = gpu ]; then resource=(--gres="${WHOLE_GPU_GRES:-gpu:a5000:1}" --account=mltheory); else resource=(); fi
     sbatch --job-name="specter2-whole-$1" --partition=all "${resource[@]}" --cpus-per-task=4 --mem=24G --time=00:59:00 --exclude=node302,node014,node805,node808 --dependency=afterany:"$SLURM_JOB_ID" --export=ALL,WHOLE_SHARD="${WHOLE_SHARD:-${SLURM_ARRAY_TASK_ID:-0}}" --output="$WHOLE_RUN/logs/$1-%j.out" "$CS_ATLAS_AI_WRITING/embeddings/wholepaper.slurm" "$1"
     exit 0
 fi
