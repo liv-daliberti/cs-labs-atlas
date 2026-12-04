@@ -68,3 +68,105 @@ def test_pending_identity_is_never_reported_as_verified():
     assert not R.eligible_result({"kind": None})
     assert R.eligible_result({"kind": "pdf", "identity_check": "title_in_first_three_pages"})
     assert R.eligible_result({"kind": "xml", "identity_check": "doi_in_jats_article_metadata"})
+
+
+def test_targeted_state_never_quality_checks_unrelated_papers(tmp_path, monkeypatch):
+    store = tmp_path / "store"
+    store.mkdir()
+    db = sqlite3.connect(store / "catalog.sqlite")
+    db.execute("create table works(id text,status text)")
+    db.executemany(
+        "insert into works values(?,?)",
+        [("s_oa_W1", "downloaded"), ("doi-match", "downloaded"), ("unrelated", "downloaded")],
+    )
+    db.commit()
+    db.close()
+    monkeypatch.setattr(R.P, "store", lambda s: store)
+    monkeypatch.setattr(R.F, "alias_map", lambda db: {})
+    monkeypatch.setattr(
+        R.F,
+        "works_rows",
+        lambda *args: [
+            ("s_oa_W1", "10.1/one", "downloaded"),
+            ("doi-match", "10.1/two", "downloaded"),
+            ("unrelated", "10.1/other", "downloaded"),
+        ],
+    )
+    checked = []
+
+    def status(db, path, wid, st):
+        checked.append(wid)
+        return st, None
+
+    monkeypatch.setattr(R.F.CQ, "catalog_status", status)
+    papers = {"p": dict(work=None, oa="https://openalex.org/W1", doi="10.1/two")}
+    result = R.targeted_state("s", papers)
+    assert set(checked) == {"s_oa_W1", "doi-match"}
+    assert result["doi"]["10.1/two"] == "doi-match"
+
+
+def test_publish_registers_xml_reference_and_keeps_existing_registration(tmp_path, monkeypatch):
+    import json
+
+    run = tmp_path / "run"
+    report = tmp_path / "report"
+    report.mkdir()
+    run.mkdir()
+    school = "sample"
+    store = tmp_path / "canonical"
+    store.mkdir()
+    staged = run / "stores" / school
+    staged.mkdir(parents=True)
+    w = R.wrapper()
+    schema = "create table assets(work_id text,kind text,url text,path text,sha256 text,bytes integer,version text,license text,metadata_source text,downloaded_at text,identity_check text,primary key(work_id,kind,url))"
+    for directory in [store, staged]:
+        db = w.c.base.connect(directory)
+        db.execute(schema)
+        db.execute(
+            "insert into works(id,title,doi,year,graph_json,status) values(?,?,?,?,?,?)",
+            ("work", "Real paper", "10.1/x", 2020, "{}", "queued"),
+        )
+        db.commit()
+        db.close()
+    raw = (
+        '<article><front><article-meta><article-id pub-id-type="doi">10.1/x</article-id></article-meta></front><body><p>'
+        + ("This paper describes the scientific method and measured results in detail. " * 40)
+        + "</p></body></article>"
+    ).encode()
+    digest = hashlib.sha256(raw).hexdigest()
+    (staged / "objects").mkdir()
+    path = staged / "objects" / f"{digest}.xml"
+    path.write_bytes(raw)
+    db = w.c.base.connect(staged)
+    result = dict(
+        work_id="work",
+        kind="xml",
+        file_path="objects/" + path.name,
+        sha256=digest,
+        bytes=len(raw),
+        pages=None,
+        download_url="https://example.org/p.xml",
+        downloaded_at="2026-12-04T00:00:00Z",
+        identity_check="doi_in_jats_article_metadata",
+        license="CC-BY",
+        version="publishedVersion",
+        metadata_source="source-proof",
+        attempts=[("https://example.org/p.xml", "fulltext_xml", "{}")],
+    )
+    w.c.save_result(db, result)
+    db.close()
+    (run / "REGISTRATION-SCOPE.json").write_text(json.dumps(dict(schools=[school])))
+    monkeypatch.setattr(R, "SCHOOLS", [school])
+    monkeypatch.setattr(R.P, "store", lambda s: store)
+    a = SimpleNamespace(run=run, report=report, shard=0)
+    R.export(a)
+    assert json.loads((report / "STATUS.json").read_text())["verified"] == 1
+    R.publish(a)
+    with sqlite3.connect(store / "catalog.sqlite") as db:
+        assert R.F.CQ.catalog_status(db, store, "work", "fulltext_xml")[0] == "fulltext_xml"
+        assert db.execute("select count(*) from attempts").fetchone()[0] == 1
+    assert (store / "objects" / path.name).is_symlink()
+    assert (run / "backups" / school / "catalog-before-recovery.sqlite").exists()
+    R.publish(a)
+    rows = json.loads((report / f"REGISTERED-{school}.json").read_text())["rows"]
+    assert len(rows) == 1 and rows[0]["status"] == "registered"

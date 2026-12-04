@@ -57,3 +57,9 @@ run it before anything else (2026-10-31: a store created without `sources/` fail
 - **No store data enters git.** The repository holds code, docs and reviewed inputs only.
 - **Quotas.** Read `df` on the share (`df -h /n/fs/resemble`), never `du` over the stores. Scope any listing to one store
   directory with a bounded depth.
+
+## Explicit external object storage
+
+When the project filesystem is below its 250 GiB download floor, new retrievals may use a separate filesystem with sufficient headroom. Existing objects stay in place. `recover_missing.py` uses the unchanged guarded collector, saves new bytes on the named staging volume, takes consistent pre-registration catalog backups there, and registers verified copies through canonical `objects/<sha256>.pdf|xml` references.
+
+An external reference counts only when the store's `.external-object-paths.json` explicitly binds that exact relative object name to its resolved physical path, SHA-256 and byte count (`version: 1`, `objects: {relative_path: {real_path, sha256, bytes}}`). It authorizes no directory or other object. Ordinary identity, full-article content and actual checksum/byte-count checks still apply. Unregistered references outside the store remain ineligible; unavailable staging files stop counting. Registration records the external storage path, source URL and original catalog backup in the catalog receipt. Scratch-backed files must be migrated to durable storage before scratch retention expires; preserving the canonical object names keeps consumers stable.

@@ -94,6 +94,41 @@ def choose_pending(db, work_ids):
     return out
 
 
+def targeted_state(school, papers):
+    """Use the same exact-ID/DOI rules, but quality-check only possible lab-paper matches."""
+    ids = set()
+    dois = set()
+    for r in papers.values():
+        for e in [r] + list(r.get("editions") or []):
+            ids.update(x for x in [e.get("work"), f"{school}_oa_{F.oa_short(e.get('oa'))}"] if x)
+            if e.get("doi"):
+                dois.add(F.ndoi(e["doi"]))
+        if r.get("arxiv"):
+            dois.add("10.48550/arxiv." + r["arxiv"])
+    store = P.store(school)
+    if not (store / "catalog.sqlite").exists():
+        return dict(status={}, doi={}, title={}, local=set(), alias={})
+    db = ro(store / "catalog.sqlite")
+    aliases = F.alias_map(db)
+    matches = [(i, d, st) for i, d, st in F.works_rows(db, "id, doi, status") if i in ids or F.ndoi(d) in dois]
+    canonical = {aliases.get(i, i) for i, _, _ in matches}
+    status = {}
+    for i in canonical:
+        row = db.execute("select status from works where id=?", (i,)).fetchone()
+        if row:
+            status[i] = F.CQ.catalog_status(db, store, i, row[0])[0]
+    bydoi = {}
+    for i, d, _ in matches:
+        i = aliases.get(i, i)
+        if d and (F.ndoi(d) not in bydoi or status.get(i) in LOCAL):
+            bydoi[F.ndoi(d)] = i
+    for alias, c in aliases.items():
+        if c in status:
+            status[alias] = status[c]
+    db.close()
+    return dict(status=status, doi=bydoi, title={}, local=set(), alias=aliases)
+
+
 def prepare(a):
     guard(a.run)
     w = wrapper()
@@ -106,7 +141,8 @@ def prepare(a):
             info.append(json.loads(marker.read_text()))
             continue
         papers = F.lab_papers(s)
-        state = F.catalog_state(s, with_urls=False)
+        log(stage="resolving_known_papers", school=s, papers=len(papers))
+        state = targeted_state(s, papers)
         missing = [(key, r, F.match_work(s, r, state)) for key, r in papers.items() if not F.is_local(s, r, state)]
         count = dict(
             school=s,
@@ -268,7 +304,7 @@ def fetch(a):
     def status():
         counts = dict(db.execute("select status,count(*) from works group by status"))
         eligible = db.execute(
-            "select count(*) from works where status in ('downloaded','fulltext_xml') and identity_check != 'provider_link_only_review_pending'"
+            "select count(distinct work_id) from assets where identity_check is not null and identity_check != 'provider_link_only_review_pending'"
         ).fetchone()[0]
         value = dict(
             school=school,
@@ -352,7 +388,7 @@ def export_locked(a):
             continue
         with contextlib.closing(ro(f)) as db:
             for r in db.execute(
-                "select id,title,doi,year,status,file_path,sha256,byte_count,download_url,identity_check from works where status in ('downloaded','fulltext_xml')"
+                "select w.id,w.title,w.doi,w.year,w.status,a.path as file_path,a.sha256,a.bytes as byte_count,a.url as download_url,a.identity_check from works w join assets a on a.work_id=w.id where a.kind in ('pdf','xml')"
             ):
                 row = dict(r)
                 row["school"] = s
@@ -395,9 +431,190 @@ def export_locked(a):
     log(summary=value)
 
 
+def publish(a):
+    """Register verified files with references; keep the payload bytes and backup on staging storage."""
+    school = SCHOOLS[a.shard]
+    scope = a.run / "REGISTRATION-SCOPE.json"
+    if not scope.exists() or school not in json.loads(scope.read_text())["schools"]:
+        return
+    store = P.store(school)
+    staged = a.run / "stores" / school
+    if not (staged / "catalog.sqlite").exists():
+        return
+    import copy_quality as CQ
+
+    w = wrapper()
+    with contextlib.closing(ro(staged / "catalog.sqlite")) as src:
+        rows = [
+            dict(r)
+            for r in src.execute(
+                "select w.id,w.title,w.doi,w.year,w.status,w.pages,a.* from works w join assets a on a.work_id=w.id where a.kind in ('pdf','xml') and a.identity_check is not null and a.identity_check != 'provider_link_only_review_pending'"
+            )
+        ]
+        if not rows:
+            return
+        backup = a.run / "backups" / school / "catalog-before-recovery.sqlite"
+        if not backup.exists():
+            backup.parent.mkdir(parents=True, exist_ok=True)
+            part = backup.with_suffix(".part")
+            with (
+                F.catalog_lock(store),
+                contextlib.closing(ro(store / "catalog.sqlite")) as original,
+                sqlite3.connect(part) as dst,
+            ):
+                original.backup(dst)
+            part.replace(backup)
+        outcomes = []
+        dst = sqlite3.connect(store / "catalog.sqlite", timeout=120)
+        dst.row_factory = sqlite3.Row
+        for r in rows:
+            with F.catalog_lock(store):
+                current = dst.execute("select id,title,doi,status from works where id=?", (r["id"],)).fetchone()
+                if (
+                    not current
+                    or F.nt(current["title"]) != F.nt(r["title"])
+                    or F.ndoi(current["doi"]) != F.ndoi(r["doi"])
+                ):
+                    outcomes.append(dict(id=r["id"], status="catalog_identity_changed"))
+                    continue
+                status, _ = CQ.catalog_status(dst, store, r["id"], current["status"])
+                if status in LOCAL:
+                    outcomes.append(dict(id=r["id"], status="already_local"))
+                    continue
+                path = staged / r["path"]
+                if not path.resolve().is_relative_to(a.run.resolve()):
+                    raise ValueError("object escaped staging root")
+                rel = Path("objects") / (r["sha256"] + "." + r["kind"])
+                placed = place_reference(path, store / rel, r["sha256"])
+                registry_path = store / ".external-object-paths.json"
+                registry = (
+                    json.loads(registry_path.read_text()) if registry_path.exists() else dict(version=1, objects={})
+                )
+                registry["objects"][rel.as_posix()] = dict(
+                    real_path=str(path.resolve()), sha256=r["sha256"], bytes=r["bytes"], source_url=r["url"]
+                )
+                atomic(registry_path, registry)
+                attempts = [
+                    tuple(t)
+                    for t in src.execute(
+                        "select url,status,detail from attempts where work_id=? and status in ('downloaded','fulltext_xml') order by id",
+                        (r["id"],),
+                    )
+                ]
+                result = dict(
+                    work_id=r["id"],
+                    kind=r["kind"],
+                    file_path=str(rel),
+                    sha256=r["sha256"],
+                    bytes=r["bytes"],
+                    pages=r.get("pages"),
+                    download_url=r["url"],
+                    downloaded_at=r["downloaded_at"],
+                    identity_check=r["identity_check"],
+                    license=r["license"],
+                    version=r["version"],
+                    metadata_source=r["metadata_source"],
+                    attempts=attempts,
+                )
+                w.c.save_result(dst, result)
+                receipt = dict(
+                    storage="scratch_reference",
+                    source=str(path),
+                    canonical_path=str(store / rel),
+                    sha256=r["sha256"],
+                    backup=str(backup),
+                    identity=r["identity_check"],
+                )
+                dst.execute(
+                    "insert or replace into receipts values(?,?)",
+                    ("missing-fulltext-20261204:" + r["id"], json.dumps(receipt)),
+                )
+                dst.commit()
+                outcomes.append(dict(id=r["id"], status="registered", **receipt, placed=placed))
+        dst.close()
+    previous = a.report / f"REGISTERED-{school}.json"
+    # A continuation keeps the first registration receipts rather than relabeling them already-local.
+    old = json.loads(previous.read_text())["rows"] if previous.exists() else []
+    combined = {r["id"]: r for r in old}
+    for r in outcomes:
+        if combined.get(r["id"], {}).get("status") != "registered":
+            combined[r["id"]] = r
+    atomic(previous, dict(school=school, rows=list(combined.values())))
+    log(published=school, counts=dict(collections.Counter(r["status"] for r in outcomes)))
+
+
+def dispatch(a):
+    """At most four school jobs; completion markers and a finite attempt limit make restarts safe."""
+    path = a.run / "DISPATCH.json"
+    state = json.loads(path.read_text()) if path.exists() else {}
+    live = set(subprocess.check_output(["squeue", "-u", os.environ["USER"], "-h", "-o", "%i"], text=True).split())
+    slots = 4 - sum(r["job"] in live for r in state.values())
+    script = str(P.FULLTEXT_PUSH / "recover-missing.slurm")
+    for i, school in enumerate(SCHOOLS):
+        prep = a.run / f"PREPARED-{school}.json"
+        if (
+            not prep.exists()
+            or not json.loads(prep.read_text())["selected"]
+            or (a.run / f"FETCH-{school}.json").exists()
+        ):
+            continue
+        old = state.get(school, {})
+        if old.get("job") in live or old.get("attempts", 0) >= 8 or slots <= 0:
+            continue
+        args = [
+            "--parsable",
+            "--chdir=" + str(P.CODE),
+            "--job-name=known-fulltext-recovery",
+            "--partition=all",
+            "--cpus-per-task=4",
+            "--mem=16G",
+            "--time=00:59:00",
+            "--exclude=node302,node014,node805,node808",
+            "--export=ALL,RECOVERY_SHARD=" + str(i),
+            "--output=" + str(a.run / "logs/fetch-%j.out"),
+            script,
+            "fetch",
+        ]
+        subprocess.run(["sbatch", "--test-only"] + args, check=True)
+        job = subprocess.check_output(["sbatch"] + args, text=True).strip().split(";")[0]
+        state[school] = dict(job=job, attempts=old.get("attempts", 0) + 1)
+        slots -= 1
+        log(submitted=school, job=job)
+    atomic(path, state)
+    export(a)
+    if (a.run / "PREPARED.json").exists():
+        ready = json.loads((a.run / "PREPARED.json").read_text())["schools"]
+        needed = [r["school"] for r in ready if r["selected"]]
+        if all((a.run / f"FETCH-{s}.json").exists() for s in needed):
+            atomic(a.run / "COMPLETE.json", dict(schools=needed, report=str(a.report)))
+            return
+        if all((a.run / f"FETCH-{s}.json").exists() or state.get(s, {}).get("attempts", 0) >= 8 for s in needed):
+            atomic(
+                a.report / "ATTENTION.json",
+                dict(reason="Some school workers exhausted eight attempts; inspect logs and dispatch manifest."),
+            )
+            return
+    args = [
+        "--parsable",
+        "--begin=now+3minutes",
+        "--chdir=" + str(P.CODE),
+        "--job-name=known-fulltext-watch",
+        "--partition=all",
+        "--cpus-per-task=1",
+        "--mem=4G",
+        "--time=00:15:00",
+        "--exclude=node302,node014,node805,node808",
+        "--output=" + str(a.run / "logs/watch-%j.out"),
+        script,
+        "dispatch",
+    ]
+    subprocess.run(["sbatch", "--test-only"] + args, check=True)
+    log(next_watch=subprocess.check_output(["sbatch"] + args, text=True).strip())
+
+
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("stage", choices=["prepare", "fetch", "export"])
+    p.add_argument("stage", choices=["prepare", "fetch", "export", "publish", "dispatch"])
     p.add_argument("--run", type=Path, required=True)
     p.add_argument("--report", type=Path, required=True)
     p.add_argument("--shard", type=int, default=0)
