@@ -1519,19 +1519,35 @@ def review(key):
             continue
         N = Name(names)
         recs = [p for p in dblp if p['pid'] == c.get('dblp')] if c['source'] == 'dblp_affiliation' else []
+        di = ids.get(c['name'])
+        owned_profile_records = []
+        owner_proof = owned_review.get('dblp_identity_review') or {}
+        if (c['source'] == 'official_profile_ladder' and not (di or {}).get('pid')
+                and owner_proof.get('decision') == 'owned_person_identifier'
+                and owner_proof.get('reviewed_by')
+                and (owner_proof.get('primary_evidence') or owner_proof.get('evidence'))):
+            owned_pids = set(owned_review.get('dblp') or [])
+            owned_profile_records = [p for p in dblp if p['pid'] in owned_pids]
+            if {p['pid'] for p in owned_profile_records} != owned_pids:
+                owned_profile_records = []
+            recs = owned_profile_records
         win = max([p.get('n_window', 0) for p in recs] or [0])
         comp = dict(dblp=[p['pid'] for p in recs], dblp_window=win, affiliation_notes=[a['text'] for p in recs for a in p['affiliations']][:4],
                     evidence=[dict(url=p['pid'], source=f'DBLP dump {P.DBLP_DUMP_FILE}', quote=next((a['text'] for a in p['affiliations']), None)) for p in recs][:2])
         undecided = None
-        di = ids.get(c['name'])
         # A source-checked individual faculty card can establish the same ladder
         # appointment as a directory row. Its computing evidence must still be
         # a decided, evidenced person record, never a namesake candidate count.
-        official_decided = (c['source'] == 'official_profile_ladder' and di and di.get('pid')
+        official_decided = bool(owned_profile_records) or (c['source'] == 'official_profile_ladder' and di and di.get('pid')
                             and di.get('basis') in {'homepage_url', 'school_affiliation', 'school_coauthors', 'unique_name', 'unique_exact_name'}
                             and all(di.get(k) for k in ('url', 'dump', 'sha256', 'quote')))
         if c['source'] == 'affiliated_department' or official_decided:  # the person's own decided DBLP record
-            if di and di.get('pid'):
+            if owned_profile_records:
+                # A source-only faculty card uses the same explicitly reviewed
+                # person record as its provider-specific candidate. It cannot
+                # borrow another same-name author's publication count.
+                comp['dblp_basis'] = 'reviewed_source_owned_identifier'
+            elif di and di.get('pid'):
                 win = di.get('n_window', 0)
                 comp = dict(dblp=[di['pid']], dblp_window=win, dblp_basis=di['basis'],
                             evidence=[dict(url=di['url'], source=f"DBLP dump {di['dump']}", sha256=di['sha256'], quote=di['quote'])])

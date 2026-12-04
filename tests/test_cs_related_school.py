@@ -654,7 +654,7 @@ def test_hand_json_rejects_malformed_bytes_and_wrong_hash():
         json_hand(b'{"role":"Professor"}', 'Professor', sha='0' * 64)
 
 
-def official_profile_review(monkeypatch, tmp_path, identity):
+def official_profile_review(monkeypatch, tmp_path, identity, *, reviewed=None, owned_records=()):
     import hashlib
     import json
     import sqlite3
@@ -671,7 +671,7 @@ def official_profile_review(monkeypatch, tmp_path, identity):
         'cs-related-candidates.json': [dict(name=name, aliases=[], source='official_profile_ladder')],
         # A busy namesake must not supply computing evidence to the faculty card.
         'dblp-affiliated.json': {'persons': [dict(pid='https://dblp.org/pid/namesake', n_window=900,
-                                                affiliations=[{'text': 'University of Cambridge'}])]},
+                                                affiliations=[{'text': 'University of Cambridge'}]), *owned_records]},
         'dblp-ids.json': {name: identity},
         'census-faculty.json': {'faculty': []},
         'cs-related-hand.json': [dict(name=name, unit='CS', url='https://school.example/avery', sha256=sha,
@@ -686,6 +686,7 @@ def official_profile_review(monkeypatch, tmp_path, identity):
     monkeypatch.setattr(C, 'unit_pages', lambda key: [])
     monkeypatch.setattr(C.W, 'con', lambda key: db)
     monkeypatch.setattr(C, 'oa_stats', lambda key: {})
+    monkeypatch.setattr(C.CO, 'section', lambda key: reviewed or {})
     C.review('cambridge')
     return (json.loads((tmp_path / 'cs-related-review.json').read_text())['decisions'][0],
             json.loads((tmp_path / 'census-additions.json').read_text()))
@@ -700,6 +701,20 @@ def test_official_ladder_profile_uses_evidenced_owned_dblp_person(monkeypatch, t
     assert decision['cs_basis']['dblp'] == [pid]
     assert decision['cs_basis']['dblp_window'] == 73
     assert additions[0]['dblp'] == [pid]
+
+
+@pytest.mark.parametrize('reviewed_owned', [True, False])
+def test_official_profile_uses_only_explicitly_source_owned_record_counts(monkeypatch, tmp_path, reviewed_owned):
+    pid = 'https://dblp.org/pid/owned'
+    owned = {'Avery Scientist': dict(dblp=[pid], dblp_identity_review=dict(
+        decision='owned_person_identifier' if reviewed_owned else 'unresolved', reviewed_by='independent reviewer',
+        primary_evidence=[dict(url='https://school.example/avery', sha256='a' * 64, quote='Owned person homepage')]))}
+    decision, additions = official_profile_review(monkeypatch, tmp_path, {}, reviewed=owned,
+        owned_records=[dict(pid=pid, n_window=17, affiliations=[{'text': 'University of Cambridge'}])])
+    assert decision['decision'] == ('accepted' if reviewed_owned else 'faculty_not_computing')
+    assert decision['cs_basis']['dblp'] == ([pid] if reviewed_owned else [])
+    assert decision['cs_basis']['dblp_window'] == (17 if reviewed_owned else 0)
+    assert bool(additions) is reviewed_owned
 
 
 def test_official_profile_does_not_borrow_undecided_namesake_count(monkeypatch, tmp_path):
