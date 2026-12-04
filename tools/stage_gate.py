@@ -32,6 +32,7 @@ wired into pi_hierarchy.py / chain_audit.py. Prints one JSON line per stage and 
   8 texts     copies are measured (the 85% local share is a target reported as copy_target_met, not a gate), the chain audit's copies check is explained, and the ledger exists
   9 accuracy  accuracy/summary-<key>.json: lab precision >= .95, student-link precision >= .97, lab coverage >= .90, on the current build
  10 release   the charter says released and the newest release counts the school
+ 11 code      every current unique paper has a source-backed code-search outcome (parallel collection; docs/PAPER-CODE.md)
 A gate a hand decision waives is recorded in hierarchy/<key>/reviewed/gate-exceptions.json ({"6": {"reason", "by", "decided"}}): it
 reports `waived`, with the reason, and the open items stay listed. Michigan shipped that way (stages 6-9, owner, 2026-11-02).
 

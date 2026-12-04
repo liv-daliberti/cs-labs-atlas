@@ -164,3 +164,30 @@ def test_numbered_stage_and_closeout_include_parallel_code_track(case, monkeypat
     assert G.evaluate('u', 11)['gate'] == 'pass'
     assert 11 in S.STAGES
     assert 11 not in S.STAGES[10][1]
+
+
+def test_renderer_adds_code_columns_without_counting_stage11_in_existing_score(tmp_path, monkeypatch):
+    import csv
+    from pathlib import Path
+    import runpy
+
+    renderer = Path(__file__).resolve().parents[1] / 'reports' / 'schools' / 'easy-wins-20261126' / 'render.py'
+    # Use the recipe's fixed publication roster, with fixture-only measurements.
+    schools = json.loads(renderer.with_name('website-publication.json').read_text())['schools']
+    rows = [dict(school=s, label=s, copies=dict(local_share=0.5, local=5, lab_papers=10),
+                 stage3_done=1, stage3_total=1, student_percent=100, paper_percent=100,
+                 gates={str(i): dict(gate='pass') for i in range(12)}, pis=1,
+                 inputs_changed_during_read=False, pis_student_count_agrees=True) for s in schools]
+    snapshot = dict(rows=rows, started_at_utc='2026-12-04T12:00:00+00:00',
+                    generated_at_eastern='2026-12-04T07:00:00-05:00', main_commit='fixture', release='fixture')
+    (tmp_path / 'snapshot.json').write_text(json.dumps(snapshot))
+    monkeypatch.setenv('ATLAS_PROGRESS_OUT_DIR', str(tmp_path))
+    monkeypatch.setattr(C, 'progress', lambda school: dict(gate='fail', summary=dict(papers=10, searched=2, found=1)))
+    runpy.run_path(str(renderer), run_name='__main__')
+    ranked = json.loads((tmp_path / 'snapshot-ranked.json').read_text())['rows']
+    assert all(row['completion_score'] == 95 for row in ranked)
+    assert all(row['gates']['11']['gate'] == 'pass' for row in ranked)
+    table = list(csv.DictReader((tmp_path / 'table.csv').open()))
+    assert all(row['Code searched (papers)'] == '2/10' and row['Code found (papers)'] == '1/10' for row in table)
+    assert all(row['Gates passed'] == '0–9' for row in table)
+    assert 'Code searched (papers)' in (tmp_path / 'table.md').read_text()
