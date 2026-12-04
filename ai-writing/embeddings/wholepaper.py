@@ -552,42 +552,77 @@ def export(a):
     C.log(stage='export_complete', **counts, complete_for_available_text=manifest['complete_for_available_text'])
 
 
+def pending_gpu_shards(run, nshards):
+    """Recheck actual input hashes: a completion marker may predate newly recovered abstracts."""
+    expected = {}
+    with ro(run / 'inputs.sqlite') as d:
+        expected.update({(pid, 'abstract'): h for pid, h in d.execute('select paper_id,text_hash from abstracts')})
+    for source in sorted((run / 'texts').glob('texts-*.sqlite')):
+        with ro(source) as d:
+            expected.update({(pid, 'whole_paper'): h for pid, h in d.execute("select paper_id,text_hash from texts where status='ready'")})
+    done = {}
+    for source in sorted((run / 'vectors').glob('vectors-*.sqlite')):
+        with ro(source) as d:
+            done.update({(pid, kind): h for pid, kind, h in d.execute('select paper_id,kind,text_hash from vectors')})
+    return sorted({shard_of(pid, nshards) for (pid, kind), h in expected.items() if done.get((pid, kind)) != h})
+
+
 def advance(a):
-    """Continue this finite batch task; stop visibly on failed workers, export only after all finish."""
+    """Continue the finite batch; recheck late sources before replacing the completed CSV."""
     phase = os.environ.get('WHOLE_PHASE', 'extract')
     markers = a.run / ('texts' if phase == 'extract' else 'vectors')
     present = len(list(markers.glob('complete-*.json')))
     script = Path(__file__).with_name('wholepaper.slurm')
     common = ['sbatch', '--parsable', '--partition=all', '--cpus-per-task=2', '--mem=16G', '--time=00:59:00',
-              '--exclude=node302,node014,node805,node808', '--export=ALL']
+              '--exclude=node302,node014,node805,node808', '--export=ALL', '--chdir=' + str(P.CODE)]
+
+    def wait_for_workers(label):
+        job = subprocess.check_output(common + ['--job-name=specter2-whole-control', '--begin=now+5minutes',
+                                      '--output=' + str(a.run / 'logs/control-%j.out'), str(script), 'advance'], text=True).strip()
+        C.log(stage='waiting', phase=label, completed=present, total=a.of, controller=job)
+
+    def submit_gpu(shards):
+        env = dict(os.environ, WHOLE_PHASE='gpu')
+        gpu_job = subprocess.check_output(common + ['--job-name=specter2-whole-gpu', '--account=mltheory',
+                                          '--gres=' + os.environ.get('WHOLE_GPU_GRES', 'gpu:a5000:1'),
+                                          '--cpus-per-task=4', '--mem=24G', '--array=' + ','.join(map(str, shards)) + '%' + str(a.of),
+                                          '--output=' + str(a.run / 'logs/gpu-%A_%a.out'), str(script), 'gpu'], env=env, text=True).strip()
+        controller = subprocess.check_output(common + ['--job-name=specter2-whole-control', '--dependency=afterany:' + gpu_job,
+                                             '--output=' + str(a.run / 'logs/control-%j.out'), str(script), 'advance'], env=env, text=True).strip()
+        (a.run / 'GPU_JOBS.json').write_text(dump(dict(gpu=gpu_job, controller=controller)))
+        C.log(stage='gpu_submitted', gpu=gpu_job, controller=controller, shards=shards)
+
     if present < a.of:
         active = subprocess.run(['squeue', '--noheader', '--name', 'specter2-whole-' + phase, '--format=%i'], capture_output=True, text=True, check=True).stdout.strip()
         if not active:
             (a.run / 'FAILED.json').write_text(dump(dict(phase=phase, complete=present, expected=a.of, at=C.now())))
             raise RuntimeError(f'{phase}: only {present}/{a.of} completion markers, no active workers; see job logs')
-        job = subprocess.check_output(common + ['--job-name=specter2-whole-control', '--begin=now+5minutes',
-                                      '--output=' + str(a.run / 'logs/control-%j.out'), str(script), 'advance'], text=True).strip()
-        C.log(stage='waiting', phase=phase, completed=present, total=a.of, controller=job)
+        wait_for_workers(phase)
         return
     if phase == 'extract':
         recover(a)
-        env = dict(os.environ, WHOLE_PHASE='gpu')
-        gpu_job = subprocess.check_output(common + ['--job-name=specter2-whole-gpu', '--account=mltheory', '--gres=' + os.environ.get('WHOLE_GPU_GRES', 'gpu:a5000:1'),
-                                          '--cpus-per-task=4', '--mem=24G', '--array=0-' + str(a.of - 1) + '%' + str(a.of),
-                                          '--output=' + str(a.run / 'logs/gpu-%A_%a.out'), str(script), 'gpu'], env=env, text=True).strip()
-        controller = subprocess.check_output(common + ['--job-name=specter2-whole-control', '--dependency=afterany:' + gpu_job,
-                                             '--output=' + str(a.run / 'logs/control-%j.out'), str(script), 'advance'], env=env, text=True).strip()
-        (a.run / 'GPU_JOBS.json').write_text(dump(dict(gpu=gpu_job, controller=controller)))
-        C.log(stage='gpu_submitted', gpu=gpu_job, controller=controller)
-    else:
-        # Preserve yesterday's completed files without copying their multi-GB contents.
-        for name in ('papers.csv', 'papers.csv.gz', 'manifest.json', 'README.txt'):
-            original = a.csv_dir / name
-            backup = a.csv_dir / (name + '.before-wholepaper-20261204')
-            if original.exists() and not backup.exists():
-                os.link(original, backup)
-        export(a)
-        (a.run / 'COMPLETE.json').write_text(dump(dict(at=C.now(), csv=str(a.csv_dir / 'papers.csv'))))
+        submit_gpu(range(a.of))
+        return
+    wait_file = os.environ.get('WHOLE_WAIT_FILE')
+    if wait_file and not Path(wait_file).exists():
+        active = subprocess.run(['squeue', '--noheader', '--name', 'specter2-abstract-recovery', '--format=%i'], capture_output=True, text=True, check=True).stdout.strip()
+        if not active:
+            raise RuntimeError('The required abstract lookup has stopped without a completion marker; preserve the old CSV and inspect its logs.')
+        wait_for_workers('abstract_recovery')
+        return
+    pending = pending_gpu_shards(a.run, a.of)
+    if pending:
+        for shard in pending:
+            (a.run / 'vectors' / f'complete-{shard:03d}.json').unlink(missing_ok=True)
+        submit_gpu(pending)
+        return
+    for name in ('papers.csv', 'papers.csv.gz', 'manifest.json', 'README.txt'):
+        original = a.csv_dir / name
+        backup = a.csv_dir / (name + '.before-wholepaper-20261204')
+        if original.exists() and not backup.exists():
+            os.link(original, backup)
+    export(a)
+    (a.run / 'COMPLETE.json').write_text(dump(dict(at=C.now(), csv=str(a.csv_dir / 'papers.csv'))))
 
 
 def main():

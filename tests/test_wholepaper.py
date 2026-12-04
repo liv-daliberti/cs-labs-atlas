@@ -121,3 +121,29 @@ def test_export_two_kinds_roundtrip_and_unavailable_rows(tmp_path):
     assert np.asarray(json.loads(rows[0]['whole_paper_vector']), np.float16).tobytes() == (-v).tobytes()
     assert rows[1]['abstract_status'] == 'abstract_unavailable' and rows[1]['whole_paper_status'] == 'full_text_unavailable'
     assert json.loads((out / 'manifest.json').read_text())['complete_for_available_text'] is True
+
+
+def test_new_abstract_after_worker_completion_is_scheduled(tmp_path):
+    run = tmp_path / 'run'
+    d = W.connect(run / 'inputs.sqlite')
+    d.execute('create table abstracts(paper_id text primary key,text_hash text)')
+    d.execute('insert into abstracts values(?,?)', ('old', 'hash-old'))
+    d.commit()
+    d.close()
+    d = W.result_db(run / 'vectors/vectors-000.sqlite')
+    d.execute('insert into vectors values(?,?,?,?,?,?)', ('old', 'abstract', 'hash-old', np.ones(768,np.float16).tobytes(),1,20))
+    d.commit()
+    d.close()
+    assert W.pending_gpu_shards(run,4) == []
+    # An approved provider response arrives after the worker wrote its completion marker.
+    d = W.connect(run / 'inputs.sqlite')
+    d.execute('insert into abstracts values(?,?)', ('new', 'hash-new'))
+    d.commit()
+    d.close()
+    assert W.pending_gpu_shards(run,4) == [W.shard_of('new',4)]
+    # A changed input hash also invalidates the old completion state.
+    d = W.connect(run / 'inputs.sqlite')
+    d.execute('update abstracts set text_hash=? where paper_id=?', ('changed','old'))
+    d.commit()
+    d.close()
+    assert W.pending_gpu_shards(run,4) == sorted({W.shard_of('new',4),W.shard_of('old',4)})
