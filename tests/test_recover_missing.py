@@ -117,10 +117,12 @@ def test_publish_registers_xml_reference_and_keeps_existing_registration(tmp_pat
     store.mkdir()
     staged = run / "stores" / school
     staged.mkdir(parents=True)
-    w = R.wrapper()
+    w = R.Q._load(
+        "test_recovery_native_writer", R.P.vendor("homogenizing_scripts") / "collect_princeton_fulltext_expanded.py"
+    )
     schema = "create table assets(work_id text,kind text,url text,path text,sha256 text,bytes integer,version text,license text,metadata_source text,downloaded_at text,identity_check text,primary key(work_id,kind,url))"
     for directory in [store, staged]:
-        db = w.c.base.connect(directory)
+        db = w.base.connect(directory)
         db.execute(schema)
         db.execute(
             "insert into works(id,title,doi,year,graph_json,status) values(?,?,?,?,?,?)",
@@ -137,7 +139,7 @@ def test_publish_registers_xml_reference_and_keeps_existing_registration(tmp_pat
     (staged / "objects").mkdir()
     path = staged / "objects" / f"{digest}.xml"
     path.write_bytes(raw)
-    db = w.c.base.connect(staged)
+    db = w.base.connect(staged)
     result = dict(
         work_id="work",
         kind="xml",
@@ -153,7 +155,7 @@ def test_publish_registers_xml_reference_and_keeps_existing_registration(tmp_pat
         metadata_source="source-proof",
         attempts=[("https://example.org/p.xml", "fulltext_xml", "{}")],
     )
-    w.c.save_result(db, result)
+    w.save_result(db, result)
     db.close()
     (run / "REGISTRATION-SCOPE.json").write_text(json.dumps(dict(schools=[school])))
     monkeypatch.setattr(R, "SCHOOLS", [school])

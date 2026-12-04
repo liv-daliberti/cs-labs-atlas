@@ -304,7 +304,7 @@ def fetch(a):
     def status():
         counts = dict(db.execute("select status,count(*) from works group by status"))
         eligible = db.execute(
-            "select count(distinct work_id) from assets where identity_check is not null and identity_check != 'provider_link_only_review_pending'"
+            "select count(distinct work_id) from assets where identity_check is not null and identity_check != '' and identity_check != 'provider_link_only_review_pending'"
         ).fetchone()[0]
         value = dict(
             school=school,
@@ -393,7 +393,9 @@ def export_locked(a):
                 row = dict(r)
                 row["school"] = s
                 row["path"] = str(f.parent / row.pop("file_path"))
-                row["verified"] = int(row["identity_check"] != "provider_link_only_review_pending")
+                row["verified"] = int(
+                    bool(row["identity_check"]) and row["identity_check"] != "provider_link_only_review_pending"
+                )
                 rows.append(row)
         p = a.report / f"STATUS-{s}.json"
         if p.exists():
@@ -443,7 +445,10 @@ def publish(a):
         return
     import copy_quality as CQ
 
-    w = wrapper()
+    # The native writer is called under our existing catalog lock; its wrapper would acquire that lock twice.
+    writer = Q._load(
+        "recovery_catalog_writer", P.vendor("homogenizing_scripts") / "collect_princeton_fulltext_expanded.py"
+    )
     with contextlib.closing(ro(staged / "catalog.sqlite")) as src:
         rows = [
             dict(r)
@@ -516,7 +521,7 @@ def publish(a):
                     metadata_source=r["metadata_source"],
                     attempts=attempts,
                 )
-                w.c.save_result(dst, result)
+                writer.save_result(dst, result)
                 receipt = dict(
                     storage="scratch_reference",
                     source=str(path),
