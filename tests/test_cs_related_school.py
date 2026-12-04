@@ -329,6 +329,28 @@ def test_historical_months_bind_literal_dates_and_native_period(monkeypatch, tmp
     assert additions[0]['rank'] == 'research'
 
 
+@pytest.mark.parametrize('start_text,end_text,start,end', [
+    ('8/2022', '8/2023', '2022-08', '2023-08'),
+    ('12/2019', '7/2022', '2019-12', '2022-07'),
+])
+def test_single_digit_months_preserve_literal_historical_bounds(monkeypatch, tmp_path, start_text, end_text, start, end):
+    decision, additions = research_review(monkeypatch, tmp_path, share_result='computing',
+        historical={'start': start, 'end': end, 'start_quote': start_text, 'end_quote': end_text},
+        period_text=f'{start_text}-{end_text} Research Associate at University of Cambridge.')
+    assert decision['decision'] == 'accepted'
+    assert decision['faculty_evidence'][0]['historical_appointment'] == {'start': start, 'end': end}
+    assert additions[0]['years_listed'] == []
+    assert additions[0]['rank'] == 'research'
+
+
+@pytest.mark.parametrize('source_start', ['08/2022', '18/2022'])
+def test_single_digit_month_literal_must_be_present_in_full(monkeypatch, tmp_path, source_start):
+    with pytest.raises(SystemExit, match='bounds are absent from its source quote'):
+        research_review(monkeypatch, tmp_path,
+            historical={'start': '2022-08', 'end': '2023-08', 'start_quote': '8/2022', 'end_quote': '8/2023'},
+            period_text=f'{source_start}-8/2023 Research Associate at University of Cambridge.')
+
+
 def test_historical_month_cannot_be_invented_from_a_year(monkeypatch, tmp_path):
     import pytest
     with pytest.raises(SystemExit, match='bounds are absent from its source quote'):

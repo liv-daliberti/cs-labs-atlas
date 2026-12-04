@@ -849,8 +849,9 @@ def historical_appointment(key, entry):
         # Transcribe explicit numeric or English month/year source dates.
         # Matching only the year would authorize an invented month boundary.
         normalized = literal
-        if isinstance(literal, str) and re.fullmatch(r'\d{2}/\d{4}', literal):
-            normalized = literal[3:] + '-' + literal[:2]
+        numeric_month = re.fullmatch(r'(\d{1,2})/(\d{4})', literal) if isinstance(literal, str) else None
+        if numeric_month:
+            normalized = f'{numeric_month[2]}-{int(numeric_month[1]):02d}'
         if isinstance(literal, str) and re.fullmatch(r'\d{4}/\d{2}', literal):
             normalized = literal.replace('/', '-')
         named_month = re.fullmatch(r'([A-Za-z]+)\.?\s+(\d{4})', literal) if isinstance(literal, str) else None
