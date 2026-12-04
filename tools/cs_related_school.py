@@ -1141,7 +1141,26 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
                 pass
             texts_by_sha[e['sha256']] = texts
         texts = texts_by_sha[e['sha256']]
-        if e['sha256'] in json_by_sha:
+        if 'html_attribute' in e:
+            from bs4 import BeautifulSoup
+            attr = e['html_attribute']
+            if (not isinstance(attr, dict) or attr.get('attribute') not in ('title', 'aria-label')
+                    or not isinstance(attr.get('selector'), str) or not attr['selector'].strip()):
+                raise SystemExit(f"{label}: invalid named HTML attribute for {e['name']}")
+            raw = c.execute('select status, raw_zlib from live where url=? and sha256=?', (e['url'], e['sha256'])).fetchone()
+            if raw is None:
+                raw = c.execute('select http_status, raw_zlib from captures where capture_url=? and sha256=?', (e['url'], e['sha256'])).fetchone()
+            if not raw or raw[0] != 200 or not raw[1] or hashlib.sha256(zlib.decompress(raw[1])).hexdigest() != e['sha256']:
+                raise SystemExit(f"{label}: HTML attribute needs the exact successful original URL and byte hash for {e['name']}")
+            soup = BeautifulSoup(W.body(raw[1]), 'html.parser')
+            try:
+                nodes = soup.select(attr['selector'])
+            except Exception as exc:
+                raise SystemExit(f"{label}: invalid HTML selector for {e['name']}") from exc
+            if len(nodes) != 1 or not isinstance(nodes[0].get(attr['attribute']), str):
+                raise SystemExit(f"{label}: HTML attribute must select exactly one original element for {e['name']}")
+            texts = [nodes[0][attr['attribute']]]
+        elif e['sha256'] in json_by_sha:
             # For JSON, validate original byte-bound values, never a derived capture's narration.
             node = json_by_sha[e['sha256']]
             if 'json_pointer' in e:
@@ -1172,6 +1191,7 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
         out.setdefault(' '.join(toks(e['name'])), []).append(dict(unit=e['unit'], url=e['url'], sha256=e['sha256'], observed=e.get('observed') or '', quote=e['quote'],
                                                                    ladder=bool(e.get('ladder', True)), hand=True,
                                                                    **({'json_pointer': e['json_pointer']} if 'json_pointer' in e else {}),
+                                                                   **({'html_attribute': e['html_attribute']} if 'html_attribute' in e else {}),
                                                                    **({'appointment_rank': e['appointment_rank']} if e.get('appointment_rank') else {}),
                                                                    **({'dated_listing': dated} if dated else {}),
                                                                    **({'dated_roster': roster} if roster else {}),
