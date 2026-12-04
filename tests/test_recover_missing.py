@@ -239,3 +239,34 @@ def test_in_store_staging_preserves_native_school_identity_context(tmp_path, mon
     monkeypatch.setattr(R.P, "store", lambda s: store)
     stage = R.recovery_store(tmp_path / "controls/run", "epfl")
     assert stage.name == "epfl" and stage.is_relative_to(store)
+
+
+def test_new_batches_preserve_refusals_from_previous_batches(tmp_path, monkeypatch):
+    import json
+
+    run = tmp_path / "new"
+    run.mkdir()
+    previous = tmp_path / "old"
+    store = tmp_path / "school-store"
+    monkeypatch.setattr(R.P, "store", lambda s: store)
+    staged = R.recovery_store(previous, "s")
+    staged.mkdir(parents=True)
+    with sqlite3.connect(staged / "catalog.sqlite") as db:
+        db.execute("create table attempts(work_id text,url text,status text)")
+        db.executemany("insert into attempts values(?,?,?)", [("w", "https://a/blocked", "robots_disallow"),
+                                                            ("w", "https://a/good", "downloaded")])
+    (run / "PRIOR-RUNS.json").write_text(json.dumps([str(previous)]))
+    assert R.previous_attempts(run, "s") == {("w", "https://a/blocked"), ("w", "https://a/good")}
+
+
+def test_campaign_focus_excludes_prior_coverage_and_recovered_components(tmp_path):
+    import json
+
+    with sqlite3.connect(tmp_path / "baseline.sqlite") as db:
+        db.executescript("create table missing(school text,paper_key text,component text);"
+                         "create table components(id text,baseline_available integer);")
+        db.executemany("insert into components values(?,?)", [("new", 0), ("done", 0), ("old", 1)])
+        db.executemany("insert into missing values('s',?,?)", [("n", "new"), ("d", "done"), ("o", "old")])
+    (tmp_path / "GOAL.json").write_text(json.dumps(dict(baseline=str(tmp_path / "baseline.sqlite"),
+                                                       recovered_components=["done"])))
+    assert R.goal_papers(tmp_path, "s", {"n": {}, "d": {}, "o": {}}) == {"n": {}}

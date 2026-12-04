@@ -1,0 +1,114 @@
+"""The ten-thousand-paper target counts new eligible papers, never duplicate files or prior coverage."""
+
+import csv
+import hashlib
+import json
+import sqlite3
+from types import SimpleNamespace
+
+import pytest
+
+import recover_campaign as C
+
+
+def row(school="s", wid="w", doi="10.1/new", digest="abc"):
+    return dict(school=school, id=wid, doi=doi, sha256=digest)
+
+
+def test_counter_deduplicates_school_copies_editions_and_identical_files():
+    rows = [
+        row(),
+        row("other", "x"),
+        row("s", "edition", "10.1/edition", "def"),
+        row("s", "separate-id", "10.1/other", "abc"),
+    ]
+    aliases = {"doi:10.1/new": "paper", "doi:10.1/edition": "paper", "doi:10.1/other": "other-paper"}
+    unique, components = C.distinct_new(rows, aliases, {}, set())
+    assert len(unique) == 1
+    assert set(components) == {"paper", "other-paper"}
+
+
+def test_counter_excludes_prior_text_even_when_copy_has_another_identifier():
+    rows = [row(), row("other", "x", "10.1/old", "abc"), row(wid="unknown", doi="10.1/unmapped", digest="q")]
+    aliases = {"doi:10.1/new": "new", "doi:10.1/old": "old"}
+    unique, components = C.distinct_new(rows, aliases, {}, {"old"})
+    assert not unique and not components
+
+
+def test_missing_inventory_matches_works_without_dois():
+    unique, components = C.distinct_new([row(doi="")], {}, {("s", "w"): {"known-missing"}}, set())
+    assert len(unique) == 1 and components == ["known-missing"]
+
+
+def test_counter_requires_real_registered_original_store_object(tmp_path, monkeypatch):
+    store = tmp_path / "store"
+    store.mkdir()
+    raw = b"verified original paper bytes"
+    digest = hashlib.sha256(raw).hexdigest()
+    asset = store / "objects" / (digest + ".pdf")
+    asset.parent.mkdir()
+    asset.write_bytes(raw)
+    with sqlite3.connect(store / "catalog.sqlite") as db:
+        db.executescript(
+            "create table works(id text,status text);create table assets(work_id text,path text,sha256 text,identity_check text);"
+        )
+        db.execute("insert into works values('w','downloaded')")
+        db.execute("insert into assets values(?,?,?,?)", ("w", str(asset), digest, "title_and_first_author"))
+    monkeypatch.setattr(C.P, "store", lambda school: store)
+    monkeypatch.setattr(C.R.F.CQ, "catalog_status", lambda *args: ("downloaded", None))
+    cache = sqlite3.connect(":memory:")
+    cache.execute("create table checks(key text primary key,eligible integer)")
+    connections = {}
+    try:
+        assert C.canonical_row(row(digest=digest), connections, cache)["path"] == str(asset)
+        outside = tmp_path / "other.pdf"
+        asset.rename(outside)
+        asset.symlink_to(outside)
+        assert C.canonical_row(row(digest=digest), connections, cache) is None
+        asset.unlink()
+        asset.write_bytes(b"changed bytes")
+        with pytest.raises(ValueError, match="checksum"):
+            C.canonical_row(row(digest=digest), connections, cache)
+    finally:
+        for db in connections.values():
+            db.close()
+        cache.close()
+
+
+def test_baseline_excludes_any_school_with_prior_text_and_keeps_original_missing_proof(tmp_path, monkeypatch):
+    run = tmp_path / "run"
+    report = tmp_path / "report"
+    initial = tmp_path / "initial"
+    for p in (run, report, initial):
+        p.mkdir()
+    ready = tmp_path / "work/ai-detector-units-20261204/inputs.sqlite"
+    ready.parent.mkdir(parents=True)
+    with sqlite3.connect(ready) as db:
+        db.executescript(
+            "create table papers(paper_id text,oa text,doi text);create table eligible_fulltext(paper_id text);"
+        )
+    monkeypatch.setattr(C.P, "HOMOGENIZATION_STUDY", tmp_path)
+    monkeypatch.setattr(C.R, "SCHOOLS", ["s", "other"])
+    paper = dict(work="w", oa="https://openalex.org/W1", doi="10.1/existing")
+    new = dict(work="n", oa="https://openalex.org/W2", doi="10.1/new")
+    monkeypatch.setattr(C.R.F, "lab_papers", lambda school: {"w": paper, "n": new} if school == "s" else {"w": paper})
+    fields = ["paper_key", "catalog_work", "doi", "atlasWorkId"]
+    for school in ["s", "other"]:
+        with (initial / f"missing-{school}.csv").open("w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=fields)
+            w.writeheader()
+            if school == "s":
+                w.writerows(
+                    [
+                        dict(paper_key="w", catalog_work="w", doi="10.1/existing"),
+                        dict(paper_key="n", catalog_work="n", doi="10.1/new"),
+                    ]
+                )
+    C.freeze(SimpleNamespace(run=run, report=report, initial_report=initial))
+    with sqlite3.connect(run / "baseline.sqlite") as db:
+        rows = dict(
+            db.execute("select a.token,c.baseline_available from aliases a join components c on a.component=c.id")
+        )
+    assert rows["doi:10.1/existing"] == 1
+    assert rows["doi:10.1/new"] == 0
+    assert json.loads((report / "BASELINE.json").read_text())["missing_school_paper_records"] == 2

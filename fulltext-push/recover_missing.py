@@ -103,6 +103,37 @@ def choose_pending(db, work_ids):
     return out
 
 
+def previous_attempts(run, school):
+    """Carry URL outcomes across batches, including refusals that were never published."""
+    manifest = run / "PRIOR-RUNS.json"
+    attempted = set()
+    for previous in json.loads(manifest.read_text()) if manifest.exists() else []:
+        path = recovery_store(Path(previous), school) / "catalog.sqlite"
+        if path.exists():
+            with contextlib.closing(ro(path)) as db:
+                attempted.update(tuple(r) for r in db.execute("select work_id,url from attempts"))
+    return attempted
+
+
+def goal_papers(run, school, papers):
+    """An optional campaign baseline limits work to globally missing, not-yet-recovered papers."""
+    marker = run / "GOAL.json"
+    if not marker.exists():
+        return papers
+    goal = json.loads(marker.read_text())
+    recovered = set(goal.get("recovered_components", []))
+    with contextlib.closing(ro(Path(goal["baseline"]))) as db:
+        eligible = {
+            r["paper_key"]
+            for r in db.execute(
+                "select m.paper_key,m.component from missing m join components c on c.id=m.component "
+                "where m.school=? and c.baseline_available=0", (school,)
+            )
+            if r["component"] not in recovered
+        }
+    return {key: r for key, r in papers.items() if key in eligible}
+
+
 def targeted_state(school, papers):
     """Use the same exact-ID/DOI rules, but quality-check only possible lab-paper matches."""
     ids = set()
@@ -152,7 +183,7 @@ def prepare(a):
             continue
         if time.monotonic() - started > a.budget:
             return 75
-        papers = F.lab_papers(s)
+        papers = goal_papers(a.run, s, F.lab_papers(s))
         log(stage="resolving_known_papers", school=s, papers=len(papers))
         state = targeted_state(s, papers)
         missing = [(key, r, F.match_work(s, r, state)) for key, r in papers.items() if not F.is_local(s, r, state)]
@@ -186,6 +217,12 @@ def prepare(a):
             source = ro(P.store(s) / "catalog.sqlite")
             by_id = {wid: r for _, r, wid in missing if wid}
             pending = choose_pending(source, list(by_id))
+            prior = previous_attempts(a.run, s)
+            pending = {
+                wid: [r for r in locs if (wid, r["url"]) not in prior]
+                for wid, locs in pending.items()
+            }
+            pending = {wid: locs for wid, locs in pending.items() if locs}
             count["unattempted_works"] = len(pending)
 
             # Prioritize public repositories and open proceedings; all other candidates still use native policy checks.

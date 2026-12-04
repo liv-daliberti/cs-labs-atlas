@@ -12,7 +12,7 @@ export PYTHONPATH="$CS_ATLAS_TOOLS:$CS_ATLAS_FULLTEXT_PUSH${PYTHONPATH:+:$PYTHON
 export PYTHONDONTWRITEBYTECODE=1 WAYBACK_HOLD=1 COLLECTOR_DEFER_COOLDOWN=1 OPENBLAS_NUM_THREADS=1
 recovery_shard=${RECOVERY_SHARD:-${SLURM_ARRAY_TASK_ID:-0}}
 set +e
-"$CS_ATLAS_PY" -u "$CS_ATLAS_FULLTEXT_PUSH/recover_missing.py" "${1:?stage}" --run "$RECOVERY_RUN" --report "$RECOVERY_REPORT" --shard "$recovery_shard" --workers 4
+"$CS_ATLAS_PY" -u "$CS_ATLAS_FULLTEXT_PUSH/recover_missing.py" "${1:?stage}" --run "$RECOVERY_RUN" --report "$RECOVERY_REPORT" --shard "$recovery_shard" --workers 4 --limit "${RECOVERY_LIMIT:-250}"
 rc=$?
 set -e
 if [ "$1" = fetch ]; then
