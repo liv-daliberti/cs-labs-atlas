@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-12-03T16:53:41.871159+00:00",
-  "generated_at_eastern": "2026-12-04T13:51:04.862049-05:00",
+  "generated_at_eastern": "2026-12-04T14:20:48.548419-05:00",
   "main_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
   "release": "2026-11-07",
   "definition_students": "PIs with at least one student-role row under R-STU-34, independently recounted from students.json. Postdocs, staff and untyped non-student members excluded.",
@@ -16421,15 +16421,15 @@
       "school": "pku",
       "label": "PKU",
       "pis": 179,
-      "pis_with_students": 0,
+      "pis_with_students": 25,
       "pis_with_papers": 151,
-      "student_percent": 0.0,
+      "student_percent": 13.966480446927374,
       "paper_percent": 84.35754189944134,
-      "student_rows": 0,
+      "student_rows": 561,
       "pis_student_count_agrees": true,
-      "stored_pis_with_students": 0,
-      "report_pis_with_members": 0,
-      "built_at": "2026-11-26T12:12:47.751330Z",
+      "stored_pis_with_students": 25,
+      "report_pis_with_members": 25,
+      "built_at": "2026-12-04T19:17:08.351742Z",
       "stage3_done": 179,
       "stage3_total": 179,
       "stage3_open_pi_names": [],
@@ -16443,7 +16443,7 @@
         "identity_unconfirmed": 21,
         "not_in_catalog": 1,
         "local_share": 0.56,
-        "counted_at": "2026-12-03T16:57:27Z"
+        "counted_at": "2026-12-04T19:20:44Z"
       },
       "published": true,
       "unique_papers": 5041,
@@ -16534,7 +16534,9 @@
           },
           "audit_sample": 50,
           "audit_failed": 0,
-          "audit_seed": "66e50b89fb03"
+          "audit_seed": "66e50b89fb03",
+          "unresolved_roster_source_groups": 0,
+          "unresolved_roster_source_observations": 0
         },
         "3": {
           "stage": 3,
@@ -16748,62 +16750,66 @@
           "dblp+openalex": 1,
           "anchors_yield_checked": true,
           "pi_cov_lab_papers_gap": 44,
-          "pi_cov_students_gap": 179,
-          "pi_cov_links_gap": 179,
+          "pi_cov_students_gap": 154,
+          "pi_cov_links_gap": 162,
           "audit_identity_rows": 0
         },
         "6": {
           "stage": 6,
           "gate": "fail",
-          "open": 7,
+          "open": 8,
           "items": [
             "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "students: 136 unexplained of 179",
+            "students: 115 unexplained of 179",
             "one_person: 1 unexplained of 1",
-            "recall Z: 179 of 179 PIs (100.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall Z: 154 of 179 PIs (86.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw pku; read 30 sampled member-list pages; student_recall.py check pku)",
-            "PI coverage students: 179 of 179 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 99, website_without_members 77, website_host_off_limits 3. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: pku: 179 PIs; gap lab_papers 44, students 179, links 179 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report pku",
-            "PI coverage links: 179 of 179 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 179. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: pku: 179 PIs; gap lab_papers 44, students 179, links 179 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report pku"
+            "PI coverage students: 154 of 179 PIs (86%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 99, website_without_members 52, website_host_off_limits 3. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: pku: 179 PIs; gap lab_papers 44, students 154, links 162 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report pku",
+            "PI coverage links: 162 of 179 PIs (91%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 154, no_lab_papers 5, students_without_paper_links 2. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: pku: 179 PIs; gap lab_papers 44, students 154, links 162 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report pku",
+            "students audit missing: 561 rows (stage_audit.py draw pku students, review the page with a fresh independent reviewer, record)"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
             "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "students: 136 unexplained of 179",
+            "students: 115 unexplained of 179",
             "one_person: 1 unexplained of 1",
-            "recall Z: 179 of 179 PIs (100.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall Z: 154 of 179 PIs (86.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw pku; read 30 sampled member-list pages; student_recall.py check pku)",
-            "PI coverage students: 179 of 179 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 99, website_without_members 77, website_host_off_limits 3. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: pku: 179 PIs; gap lab_papers 44, students 179, links 179 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report pku",
-            "PI coverage links: 179 of 179 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 179. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: pku: 179 PIs; gap lab_papers 44, students 179, links 179 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report pku"
+            "PI coverage students: 154 of 179 PIs (86%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 99, website_without_members 52, website_host_off_limits 3. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: pku: 179 PIs; gap lab_papers 44, students 154, links 162 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report pku",
+            "PI coverage links: 162 of 179 PIs (91%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 154, no_lab_papers 5, students_without_paper_links 2. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: pku: 179 PIs; gap lab_papers 44, students 154, links 162 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report pku",
+            "students audit missing: 561 rows (stage_audit.py draw pku students, review the page with a fresh independent reviewer, record)"
           ],
-          "students": 0,
+          "students": 25,
           "one_person": 0,
-          "recall_pis_with_current_phd": 0,
-          "recall_zero_recorded_unreasoned": 179,
+          "recall_pis_with_current_phd": 21,
+          "recall_zero_recorded_unreasoned": 154,
           "recall_r1": null,
           "recall_u": null,
           "recall_r2": null,
           "pi_cov_lab_papers_gap": 44,
-          "pi_cov_students_gap": 179,
-          "pi_cov_links_gap": 179,
-          "audit_students_rows": 0
+          "pi_cov_students_gap": 154,
+          "pi_cov_links_gap": 162,
+          "audit_students_rows": 561
         },
         "7": {
           "stage": 7,
           "gate": "fail",
-          "open": 2,
+          "open": 3,
           "items": [
             "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "papers: 26 unexplained of 179"
+            "papers: 26 unexplained of 179",
+            "links: 67 unexplained of 561"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
             "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "papers: 26 unexplained of 179"
+            "papers: 26 unexplained of 179",
+            "links: 67 unexplained of 561"
           ],
           "papers": 151,
-          "links": 0
+          "links": 229
         },
         "8": {
           "stage": 8,
@@ -16842,22 +16848,22 @@
         "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/pku/derived/lab_papers.jsonl.gz",
         "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/pku/derived/census-faculty.json",
         "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/pku/reviewed/gap-year-evidence.json",
-        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
+        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/worktrees/ucsd-pku-students25-1204/hierarchy/reviewed/census-overrides.json",
         "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/pku/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/integrate-claude-1203/shards/pku/copy-counts/pku/copies.json"
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/ucsd-pku-students25-1204/progress-measure/copy-counts/pku/copies.json"
       },
       "source_signatures": {
         "pis.json": [
-          1795695166786198000,
-          652013
+          1796411827715707000,
+          728266
         ],
         "students.json": [
-          1795695167020989000,
-          3044
+          1796411827751826000,
+          442861
         ],
         "report.json": [
-          1795695170877088000,
-          109045
+          1796411832544631000,
+          153016
         ],
         "home-departments-school.json": [
           1796183561198573000,
@@ -16877,7 +16883,7 @@
         ],
         "gap-year-evidence.json": null,
         "shared_census_overrides": [
-          1796229885832167000,
+          1796409902812724000,
           1514140
         ],
         "school_census_overrides": [
@@ -16885,14 +16891,14 @@
           828475
         ],
         "copies.json": [
-          1796317047688683000,
+          1796412044344930000,
           946048
         ]
       },
       "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-03T16:57:33.093391+00:00",
-      "seconds": 50.58,
-      "measurement_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
+      "measured_at_utc": "2026-12-04T19:20:48.534492+00:00",
+      "seconds": 22.81,
+      "measurement_code_commit": "002884ecab8f8278154fce9b21912795fd232631",
       "gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
       "gates_measured_at_utc": "2026-12-03T16:57:33.093391+00:00",
       "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
@@ -29680,15 +29686,15 @@
       "school": "ucsd",
       "label": "UCSD",
       "pis": 252,
-      "pis_with_students": 0,
+      "pis_with_students": 25,
       "pis_with_papers": 213,
-      "student_percent": 0.0,
+      "student_percent": 9.920634920634921,
       "paper_percent": 84.52380952380952,
-      "student_rows": 0,
+      "student_rows": 549,
       "pis_student_count_agrees": true,
-      "stored_pis_with_students": 0,
-      "report_pis_with_members": 0,
-      "built_at": "2026-11-30T16:53:54.160759Z",
+      "stored_pis_with_students": 25,
+      "report_pis_with_members": 25,
+      "built_at": "2026-12-04T19:18:10.227881Z",
       "stage3_done": 252,
       "stage3_total": 252,
       "stage3_open_pi_names": [],
@@ -29702,7 +29708,7 @@
         "identity_unconfirmed": 126,
         "queued": 2589,
         "local_share": 0.571,
-        "counted_at": "2026-12-03T17:00:32Z"
+        "counted_at": "2026-12-04T19:20:18Z"
       },
       "published": true,
       "unique_papers": 9662,
@@ -29757,7 +29763,9 @@
           },
           "audit_sample": 50,
           "audit_failed": 0,
-          "audit_seed": "bfb152171556"
+          "audit_seed": "bfb152171556",
+          "unresolved_roster_source_groups": 0,
+          "unresolved_roster_source_observations": 0
         },
         "3": {
           "stage": 3,
@@ -29793,66 +29801,49 @@
         "5": {
           "stage": 5,
           "gate": "fail",
-          "open": 70,
+          "open": 53,
           "items": [
-            "Sadik C. Esener: no DBLP id, ORCID or reviewed OpenAlex id",
             "Jeanne Ferrante: no DBLP id, ORCID or reviewed OpenAlex id",
             "Pradeep K. Khosla: no DBLP id, ORCID or reviewed OpenAlex id",
             "Ingolf Krueger: no DBLP id, ORCID or reviewed OpenAlex id",
             "Falko Kuester: no DBLP id, ORCID or reviewed OpenAlex id",
             "Carlos Jensen: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Marcelo Mattar: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Mikio Aoi: no DBLP id, ORCID or reviewed OpenAlex id",
             "Mikhail Belkin: no DBLP id, ORCID or reviewed OpenAlex id",
             "Virginia de Sa: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Sylvia Herbert: no DBLP id, ORCID or reviewed OpenAlex id",
             "Zhiting Hu: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Lilly Irani: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Yian Ma: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Arya Mazumdar: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Gal Mishne: no DBLP id, ORCID or reviewed OpenAlex id",
             "Babak Salimi: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Berk Ustun: no DBLP id, ORCID or reviewed OpenAlex id",
             "Edward Wang: no DBLP id, ORCID or reviewed OpenAlex id",
             "Xiaolong Wang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Yusu Wang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Haijun Xia: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Xinyu Zhang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Yatish Turakhia: no DBLP id, ORCID or reviewed OpenAlex id",
             "Yang Zheng: no DBLP id, ORCID or reviewed OpenAlex id",
-            "David Danks: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Haojian Jin: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Tauhidur Rahman: no DBLP id, ORCID or reviewed OpenAlex id",
             "Hao Zhang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Leon Bergen: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Sadik C. Esener: anchors yield 0 papers (no anchor)",
+            "Sadik C. Esener: anchors yield 0 papers (OpenAlex)",
             "Pradeep K. Khosla: anchors yield 0 papers (no anchor)",
             "Ingolf Krueger: anchors yield 0 papers (DBLP)",
             "Carlos Jensen: anchors yield 0 papers (no anchor)",
-            "Marcelo Mattar: anchors yield 0 papers (no anchor)",
-            "Mikio Aoi: anchors yield 0 papers (no anchor)",
+            "Marcelo Mattar: anchors yield 0 papers (OpenAlex)",
+            "Mikio Aoi: anchors yield 0 papers (OpenAlex)",
             "Mikhail Belkin: anchors yield 0 papers (no anchor)",
             "Virginia de Sa: anchors yield 0 papers (no anchor)",
-            "Sylvia Herbert: anchors yield 0 papers (no anchor)",
+            "Sylvia Herbert: anchors yield 0 papers (OpenAlex)",
             "Zhiting Hu: anchors yield 0 papers (no anchor)",
-            "Lilly Irani: anchors yield 0 papers (no anchor)",
-            "Yian Ma: anchors yield 0 papers (no anchor)",
-            "Arya Mazumdar: anchors yield 0 papers (no anchor)",
-            "Gal Mishne: anchors yield 0 papers (no anchor)",
+            "Lilly Irani: anchors yield 0 papers (OpenAlex)",
+            "Yian Ma: anchors yield 0 papers (OpenAlex)",
+            "Arya Mazumdar: anchors yield 0 papers (OpenAlex)",
+            "Gal Mishne: anchors yield 0 papers (OpenAlex)",
             "Babak Salimi: anchors yield 0 papers (no anchor)",
-            "Berk Ustun: anchors yield 0 papers (no anchor)",
+            "Berk Ustun: anchors yield 0 papers (OpenAlex)",
             "Edward Wang: anchors yield 0 papers (no anchor)",
             "Xiaolong Wang: anchors yield 0 papers (no anchor)",
-            "Yusu Wang: anchors yield 0 papers (no anchor)",
-            "Haijun Xia: anchors yield 0 papers (no anchor)",
-            "Xinyu Zhang: anchors yield 0 papers (no anchor)",
-            "Yatish Turakhia: anchors yield 0 papers (no anchor)",
+            "Yusu Wang: anchors yield 0 papers (OpenAlex)",
+            "Haijun Xia: anchors yield 0 papers (OpenAlex)",
+            "Xinyu Zhang: anchors yield 0 papers (OpenAlex)",
+            "Yatish Turakhia: anchors yield 0 papers (OpenAlex)",
             "Yang Zheng: anchors yield 0 papers (no anchor)",
-            "David Danks: anchors yield 0 papers (no anchor)",
-            "Haojian Jin: anchors yield 0 papers (no anchor)",
-            "Tauhidur Rahman: anchors yield 0 papers (no anchor)",
+            "David Danks: anchors yield 0 papers (OpenAlex)",
+            "Haojian Jin: anchors yield 0 papers (OpenAlex)",
+            "Tauhidur Rahman: anchors yield 0 papers (OpenAlex)",
             "Hao Zhang: anchors yield 0 papers (no anchor)",
-            "Leon Bergen: anchors yield 0 papers (no anchor)",
+            "Leon Bergen: anchors yield 0 papers (OpenAlex)",
             "Bhaskar D. Rao: anchors yield 0 papers (DBLP)",
             "Frank Würthwein: anchors yield 0 papers (DBLP)",
             "Jacques Verstraëte: anchors yield 0 papers (DBLP)",
@@ -29869,64 +29860,47 @@
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
-            "Sadik C. Esener: no DBLP id, ORCID or reviewed OpenAlex id",
             "Jeanne Ferrante: no DBLP id, ORCID or reviewed OpenAlex id",
             "Pradeep K. Khosla: no DBLP id, ORCID or reviewed OpenAlex id",
             "Ingolf Krueger: no DBLP id, ORCID or reviewed OpenAlex id",
             "Falko Kuester: no DBLP id, ORCID or reviewed OpenAlex id",
             "Carlos Jensen: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Marcelo Mattar: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Mikio Aoi: no DBLP id, ORCID or reviewed OpenAlex id",
             "Mikhail Belkin: no DBLP id, ORCID or reviewed OpenAlex id",
             "Virginia de Sa: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Sylvia Herbert: no DBLP id, ORCID or reviewed OpenAlex id",
             "Zhiting Hu: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Lilly Irani: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Yian Ma: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Arya Mazumdar: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Gal Mishne: no DBLP id, ORCID or reviewed OpenAlex id",
             "Babak Salimi: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Berk Ustun: no DBLP id, ORCID or reviewed OpenAlex id",
             "Edward Wang: no DBLP id, ORCID or reviewed OpenAlex id",
             "Xiaolong Wang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Yusu Wang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Haijun Xia: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Xinyu Zhang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Yatish Turakhia: no DBLP id, ORCID or reviewed OpenAlex id",
             "Yang Zheng: no DBLP id, ORCID or reviewed OpenAlex id",
-            "David Danks: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Haojian Jin: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Tauhidur Rahman: no DBLP id, ORCID or reviewed OpenAlex id",
             "Hao Zhang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Leon Bergen: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Sadik C. Esener: anchors yield 0 papers (no anchor)",
+            "Sadik C. Esener: anchors yield 0 papers (OpenAlex)",
             "Pradeep K. Khosla: anchors yield 0 papers (no anchor)",
             "Ingolf Krueger: anchors yield 0 papers (DBLP)",
             "Carlos Jensen: anchors yield 0 papers (no anchor)",
-            "Marcelo Mattar: anchors yield 0 papers (no anchor)",
-            "Mikio Aoi: anchors yield 0 papers (no anchor)",
+            "Marcelo Mattar: anchors yield 0 papers (OpenAlex)",
+            "Mikio Aoi: anchors yield 0 papers (OpenAlex)",
             "Mikhail Belkin: anchors yield 0 papers (no anchor)",
             "Virginia de Sa: anchors yield 0 papers (no anchor)",
-            "Sylvia Herbert: anchors yield 0 papers (no anchor)",
+            "Sylvia Herbert: anchors yield 0 papers (OpenAlex)",
             "Zhiting Hu: anchors yield 0 papers (no anchor)",
-            "Lilly Irani: anchors yield 0 papers (no anchor)",
-            "Yian Ma: anchors yield 0 papers (no anchor)",
-            "Arya Mazumdar: anchors yield 0 papers (no anchor)",
-            "Gal Mishne: anchors yield 0 papers (no anchor)",
+            "Lilly Irani: anchors yield 0 papers (OpenAlex)",
+            "Yian Ma: anchors yield 0 papers (OpenAlex)",
+            "Arya Mazumdar: anchors yield 0 papers (OpenAlex)",
+            "Gal Mishne: anchors yield 0 papers (OpenAlex)",
             "Babak Salimi: anchors yield 0 papers (no anchor)",
-            "Berk Ustun: anchors yield 0 papers (no anchor)",
+            "Berk Ustun: anchors yield 0 papers (OpenAlex)",
             "Edward Wang: anchors yield 0 papers (no anchor)",
             "Xiaolong Wang: anchors yield 0 papers (no anchor)",
-            "Yusu Wang: anchors yield 0 papers (no anchor)",
-            "Haijun Xia: anchors yield 0 papers (no anchor)",
-            "Xinyu Zhang: anchors yield 0 papers (no anchor)",
-            "Yatish Turakhia: anchors yield 0 papers (no anchor)",
+            "Yusu Wang: anchors yield 0 papers (OpenAlex)",
+            "Haijun Xia: anchors yield 0 papers (OpenAlex)",
+            "Xinyu Zhang: anchors yield 0 papers (OpenAlex)",
+            "Yatish Turakhia: anchors yield 0 papers (OpenAlex)",
             "Yang Zheng: anchors yield 0 papers (no anchor)",
-            "David Danks: anchors yield 0 papers (no anchor)",
-            "Haojian Jin: anchors yield 0 papers (no anchor)",
-            "Tauhidur Rahman: anchors yield 0 papers (no anchor)",
+            "David Danks: anchors yield 0 papers (OpenAlex)",
+            "Haojian Jin: anchors yield 0 papers (OpenAlex)",
+            "Tauhidur Rahman: anchors yield 0 papers (OpenAlex)",
             "Hao Zhang: anchors yield 0 papers (no anchor)",
-            "Leon Bergen: anchors yield 0 papers (no anchor)",
+            "Leon Bergen: anchors yield 0 papers (OpenAlex)",
             "Bhaskar D. Rao: anchors yield 0 papers (DBLP)",
             "Frank Würthwein: anchors yield 0 papers (DBLP)",
             "Jacques Verstraëte: anchors yield 0 papers (DBLP)",
@@ -29940,69 +29914,73 @@
             "Yu-Xiang Wang: anchors yield 0 papers (DBLP)",
             "identity audit missing: 1 rows (stage_audit.py draw ucsd identity, review the page with a fresh independent reviewer, record)"
           ],
-          "openalex": 165,
+          "openalex": 182,
           "dblp": 19,
           "orcid": 1,
           "owned_per_work": 1,
           "dblp+openalex": 36,
           "anchors_yield_checked": true,
           "pi_cov_lab_papers_gap": 56,
-          "pi_cov_students_gap": 252,
-          "pi_cov_links_gap": 252,
+          "pi_cov_students_gap": 228,
+          "pi_cov_links_gap": 235,
           "audit_identity_rows": 1
         },
         "6": {
           "stage": 6,
           "gate": "fail",
-          "open": 7,
+          "open": 8,
           "items": [
             "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "students: 227 unexplained of 252",
+            "students: 202 unexplained of 252",
             "one_person: 1 unexplained of 1",
-            "recall Z: 252 of 252 PIs (100.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall Z: 227 of 252 PIs (90.1%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw ucsd; read 30 sampled member-list pages; student_recall.py check ucsd)",
-            "PI coverage students: 252 of 252 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 184, no_website 62, website_host_off_limits 6. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: ucsd: 252 PIs; gap lab_papers 56, students 252, links 252 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report ucsd",
-            "PI coverage links: 252 of 252 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 252. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: ucsd: 252 PIs; gap lab_papers 56, students 252, links 252 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report ucsd"
+            "PI coverage students: 228 of 252 PIs (90%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 159, no_website 62, website_host_off_limits 6. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: ucsd: 252 PIs; gap lab_papers 56, students 228, links 235 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report ucsd",
+            "PI coverage links: 235 of 252 PIs (93%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 227, no_lab_papers 8. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: ucsd: 252 PIs; gap lab_papers 56, students 228, links 235 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report ucsd",
+            "students audit missing: 549 rows (stage_audit.py draw ucsd students, review the page with a fresh independent reviewer, record)"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
             "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "students: 227 unexplained of 252",
+            "students: 202 unexplained of 252",
             "one_person: 1 unexplained of 1",
-            "recall Z: 252 of 252 PIs (100.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall Z: 227 of 252 PIs (90.1%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw ucsd; read 30 sampled member-list pages; student_recall.py check ucsd)",
-            "PI coverage students: 252 of 252 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 184, no_website 62, website_host_off_limits 6. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: ucsd: 252 PIs; gap lab_papers 56, students 252, links 252 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report ucsd",
-            "PI coverage links: 252 of 252 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 252. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: ucsd: 252 PIs; gap lab_papers 56, students 252, links 252 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report ucsd"
+            "PI coverage students: 228 of 252 PIs (90%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 159, no_website 62, website_host_off_limits 6. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: ucsd: 252 PIs; gap lab_papers 56, students 228, links 235 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report ucsd",
+            "PI coverage links: 235 of 252 PIs (93%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 227, no_lab_papers 8. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: ucsd: 252 PIs; gap lab_papers 56, students 228, links 235 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report ucsd",
+            "students audit missing: 549 rows (stage_audit.py draw ucsd students, review the page with a fresh independent reviewer, record)"
           ],
-          "students": 0,
+          "students": 25,
           "one_person": 0,
-          "recall_pis_with_current_phd": 0,
-          "recall_zero_recorded_unreasoned": 252,
+          "recall_pis_with_current_phd": 19,
+          "recall_zero_recorded_unreasoned": 227,
           "recall_r1": null,
           "recall_u": null,
           "recall_r2": null,
           "pi_cov_lab_papers_gap": 56,
-          "pi_cov_students_gap": 252,
-          "pi_cov_links_gap": 252,
-          "audit_students_rows": 0
+          "pi_cov_students_gap": 228,
+          "pi_cov_links_gap": 235,
+          "audit_students_rows": 549
         },
         "7": {
           "stage": 7,
           "gate": "fail",
-          "open": 2,
+          "open": 3,
           "items": [
             "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "papers: 36 unexplained of 252"
+            "papers: 36 unexplained of 252",
+            "links: 48 unexplained of 549"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
             "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "papers: 36 unexplained of 252"
+            "papers: 36 unexplained of 252",
+            "links: 48 unexplained of 549"
           ],
           "papers": 213,
-          "links": 0
+          "links": 253
         },
         "8": {
           "stage": 8,
@@ -30045,22 +30023,22 @@
         "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/lab_papers.jsonl.gz",
         "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/census-faculty.json",
         "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/gap-year-evidence.json",
-        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
+        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/worktrees/ucsd-pku-students25-1204/hierarchy/reviewed/census-overrides.json",
         "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/integrate-claude-1203/shards/ucsd/copy-counts/ucsd/copies.json"
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/ucsd-pku-students25-1204/progress-measure/copy-counts/ucsd/copies.json"
       },
       "source_signatures": {
         "pis.json": [
-          1796058385515311000,
-          1181979
+          1796411888767568000,
+          1276524
         ],
         "students.json": [
-          1796058385654055000,
-          5801
+          1796411888804502000,
+          420562
         ],
         "report.json": [
-          1796058385868033000,
-          267717
+          1796411893432528000,
+          295716
         ],
         "home-departments-school.json": [
           1796058386179078000,
@@ -30083,7 +30061,7 @@
           79031
         ],
         "shared_census_overrides": [
-          1796229885832167000,
+          1796409902812724000,
           1514140
         ],
         "school_census_overrides": [
@@ -30091,14 +30069,14 @@
           846304
         ],
         "copies.json": [
-          1796317232413138000,
+          1796412018746438000,
           1834916
         ]
       },
       "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-03T17:00:38.997183+00:00",
-      "seconds": 115.9,
-      "measurement_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
+      "measured_at_utc": "2026-12-04T19:20:25.691211+00:00",
+      "seconds": 40.63,
+      "measurement_code_commit": "002884ecab8f8278154fce9b21912795fd232631",
       "gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
       "gates_measured_at_utc": "2026-12-03T17:00:38.997183+00:00",
       "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
@@ -31510,6 +31488,14 @@
         "nyu"
       ],
       "code_commit": "d486f48435c93bafb3a741acac2a49b27987a118"
+    },
+    {
+      "generated_at_eastern": "2026-12-04T14:20:48.548419-05:00",
+      "schools": [
+        "ucsd",
+        "pku"
+      ],
+      "code_commit": "002884ecab8f8278154fce9b21912795fd232631"
     }
   ],
   "final_gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
@@ -31569,10 +31555,10 @@
   },
   "refresh_scope": {
     "remeasured_schools": [
-      "NUS",
-      "NYU"
+      "UCSD",
+      "PKU"
     ],
     "retained_other_school_measurements": true,
-    "code_commit": "d486f48435c93bafb3a741acac2a49b27987a118"
+    "code_commit": "002884ecab8f8278154fce9b21912795fd232631"
   }
 }
