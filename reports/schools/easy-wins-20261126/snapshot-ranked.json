@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-12-03T16:53:41.871159+00:00",
-  "generated_at_eastern": "2026-12-04T01:01:30.795834-05:00",
+  "generated_at_eastern": "2026-12-04T11:35:06.130672-05:00",
   "main_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
   "release": "2026-11-07",
   "definition_students": "PIs with at least one student-role row under R-STU-34, independently recounted from students.json. Postdocs, staff and untyped non-student members excluded.",
@@ -7820,6 +7820,669 @@
       "rank": 12
     },
     {
+      "school": "harvard",
+      "label": "Harvard",
+      "pis": 244,
+      "pis_with_students": 216,
+      "pis_with_papers": 239,
+      "student_percent": 88.52459016393442,
+      "paper_percent": 97.95081967213115,
+      "student_rows": 913,
+      "pis_student_count_agrees": true,
+      "stored_pis_with_students": 216,
+      "report_pis_with_members": 217,
+      "built_at": "2026-12-04T16:26:56.112384Z",
+      "stage3_done": 244,
+      "stage3_total": 244,
+      "stage3_open_pi_names": [],
+      "copies": {
+        "school": "harvard",
+        "lab_papers": 9125,
+        "local": 6104,
+        "not_in_catalog": 626,
+        "access_cause:None": 1317,
+        "needs_access_review": 1317,
+        "queued": 989,
+        "identity_unconfirmed": 89,
+        "local_share": 0.669,
+        "counted_at": "2026-12-04T16:34:01Z"
+      },
+      "published": true,
+      "unique_papers": 9125,
+      "pi_paper_rows": 10046,
+      "formal_release_included": true,
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 78,
+          "snapshot_works": 1139920
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 1,
+          "reviewed_gap_years": 0,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 0
+        },
+        "2": {
+          "stage": 2,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "candidates": 462,
+          "not_faculty_listed": 228,
+          "accepted": 168,
+          "excluded_unresolved": 113,
+          "census_alias": 9,
+          "research_or_other_rank": 33,
+          "faculty_not_computing": 1,
+          "faculty_no_pi_evidence": 2,
+          "excluded_scope": 2,
+          "too_few_school_works": 1,
+          "excluded_unresolved_by_reason": {
+            "no_source_covers_window": 110,
+            "identity_collision": 3
+          },
+          "audit_sample": 50,
+          "audit_failed": 0,
+          "audit_seed": "hv-s2c-20261129",
+          "unresolved_roster_source_groups": 0,
+          "unresolved_roster_source_observations": 0
+        },
+        "3": {
+          "stage": 3,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "pis": 244,
+          "homes": 244
+        },
+        "4": {
+          "stage": 4,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "contiguous_listings": 41,
+          "period": 203
+        },
+        "5": {
+          "stage": 5,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "dblp+orcid+openalex": 14,
+          "dblp": 80,
+          "dblp+orcid": 101,
+          "dblp+openalex": 17,
+          "reviewed_no_identity": 1,
+          "openalex": 3,
+          "orcid": 10,
+          "orcid+openalex": 18,
+          "anchors_yield_checked": true,
+          "pi_cov_lab_papers_gap": 14,
+          "pi_cov_students_gap": 110,
+          "pi_cov_links_gap": 112
+        },
+        "6": {
+          "stage": 6,
+          "gate": "fail",
+          "open": 4,
+          "items": [
+            "students: 22 unexplained of 244",
+            "one_person: 1 unexplained of 1",
+            "recall Z: 22 of 244 PIs (9.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw harvard; read 30 sampled member-list pages; student_recall.py check harvard)"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "students: 22 unexplained of 244",
+            "one_person: 1 unexplained of 1",
+            "recall Z: 22 of 244 PIs (9.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw harvard; read 30 sampled member-list pages; student_recall.py check harvard)"
+          ],
+          "students": 217,
+          "one_person": 0,
+          "recall_pis_with_current_phd": 79,
+          "recall_zero_recorded_unreasoned": 22,
+          "recall_r1": null,
+          "recall_u": null,
+          "recall_r2": null,
+          "pi_cov_lab_papers_gap": 14,
+          "pi_cov_students_gap": 110,
+          "pi_cov_links_gap": 112
+        },
+        "7": {
+          "stage": 7,
+          "gate": "fail",
+          "open": 2,
+          "items": [
+            "papers: 2 unexplained of 244",
+            "links: 195 unexplained of 1070"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "papers: 2 unexplained of 244",
+            "links: 195 unexplained of 1070"
+          ],
+          "papers": 239,
+          "links": 423
+        },
+        "8": {
+          "stage": 8,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "lab_papers": 8688,
+          "local": 6116,
+          "local_share": 0.704,
+          "copy_target": 0.85,
+          "copy_target_met": false
+        },
+        "9": {
+          "stage": 9,
+          "gate": "fail",
+          "open": 8,
+          "items": [
+            "accuracy: the included PIs changed since the draw (225 now, 141 drawn); redraw on the current subset",
+            "accuracy: the included PIs' package content changed since the draw (subset files differ); redraw",
+            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 3 --record` re-evaluates and records it)",
+            "stale: stage-4-gate.json is older than faculty-periods.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 4 --record` re-evaluates and records it)",
+            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 5 --record` re-evaluates and records it)",
+            "stale: stage-6-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 6 --record` re-evaluates and records it)",
+            "stale: stage-7-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 7 --record` re-evaluates and records it)",
+            "stale: stage-8-gate.json is older than copies.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 8 --record` re-evaluates and records it)"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "accuracy: the included PIs changed since the draw (225 now, 141 drawn); redraw on the current subset",
+            "accuracy: the included PIs' package content changed since the draw (subset files differ); redraw",
+            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 3 --record` re-evaluates and records it)",
+            "stale: stage-4-gate.json is older than faculty-periods.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 4 --record` re-evaluates and records it)",
+            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 5 --record` re-evaluates and records it)",
+            "stale: stage-6-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 6 --record` re-evaluates and records it)",
+            "stale: stage-7-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 7 --record` re-evaluates and records it)",
+            "stale: stage-8-gate.json is older than copies.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 8 --record` re-evaluates and records it)"
+          ],
+          "n_verdicts": 175,
+          "subset_pis": 141
+        }
+      },
+      "sources": {
+        "pis.json": "/n/fs/resemble/homogenizing-science/schools/harvard/derived/pis.json",
+        "students.json": "/n/fs/resemble/homogenizing-science/schools/harvard/derived/students.json",
+        "report.json": "/n/fs/resemble/homogenizing-science/schools/harvard/derived/report.json",
+        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/harvard/derived/home-departments.json",
+        "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/lab-websites.json",
+        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/harvard/derived/lab_papers.jsonl.gz",
+        "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/harvard/derived/census-faculty.json",
+        "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/gap-year-evidence.json",
+        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/worktrees/harvard-utaustin-students-1204/hierarchy/reviewed/census-overrides.json",
+        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/census-overrides-school.json",
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/harvard-utaustin-students-1204/progress-measure/copy-counts/harvard/copies.json"
+      },
+      "source_signatures": {
+        "pis.json": [
+          1796401614742165000,
+          1759802
+        ],
+        "students.json": [
+          1796401614798061000,
+          781738
+        ],
+        "report.json": [
+          1796401620710479000,
+          366786
+        ],
+        "home-departments-school.json": [
+          1796181691906061000,
+          385889
+        ],
+        "lab-websites.json": [
+          1796207155344406000,
+          1212335
+        ],
+        "lab_papers.jsonl.gz": [
+          1796347409690800000,
+          2427754
+        ],
+        "census-faculty.json": [
+          1796062662903269000,
+          356807
+        ],
+        "gap-year-evidence.json": null,
+        "shared_census_overrides": [
+          1796394877142636000,
+          1514140
+        ],
+        "school_census_overrides": [
+          1796207155313253000,
+          333724
+        ],
+        "copies.json": [
+          1796402041661468000,
+          1765675
+        ]
+      },
+      "inputs_changed_during_read": [],
+      "measured_at_utc": "2026-12-04T16:34:14.821274+00:00",
+      "seconds": 93.25,
+      "measurement_code_commit": "5fec6785341631d628c10edeeb1b7c5024f3f35d",
+      "gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
+      "gates_measured_at_utc": "2026-12-03T16:56:27.141485+00:00",
+      "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
+      "live_evidence_guard": {
+        "before": {
+          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/census-faculty.json": {
+            "bytes": 356807,
+            "sha256": "3402ddc70e02829541ecd067664db6bf687158cc2e314ba81d6a2186b7dcd705"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/census-faculty-hierarchy.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/collection.json.gz": {
+            "bytes": 5783,
+            "sha256": "c3b3f5f1af21cfa1082bfdc8a89f34835ff6c14b9a391180628e645c2321b371"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/listings/derived/listings.json": {
+            "bytes": 249696,
+            "sha256": "c4838b40a314e902bcf5fb6df0ee93037d3a12add7dd6e75e9e304f7765b4cf4"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/listings/derived/coverage.json": {
+            "bytes": 8554,
+            "sha256": "936f7d0a39acdd7226bbfc650a9fa0cb5c4eef23cb27030978a961b140cdbee0"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/work/dblp-recovered.jsonl.gz": {
+            "bytes": 440794,
+            "sha256": "5c70432250ca931ba0ba6e2c924c549ec618fd398ee884d5484e124fc9330521"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/work/labpage-recovered.jsonl.gz": {
+            "bytes": 918,
+            "sha256": "132c13c698e87b655222a8309b07458950230ef7bce2e541ea7ab28773fe889d"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/work/labpage-pubs.jsonl.gz": {
+            "bytes": 16072,
+            "sha256": "d5154b58d14419fe85d0597265edde19a50106c33952fca6fe9a2aa8df9e6bad"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/hosts.json": {
+            "bytes": 35654,
+            "sha256": "3be4b6d3afb30c514a91b7ba99ccc319e69b5b9928be1dcca0cdedd403147a08"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/openalex-sweep.sqlite": {
+            "bytes": 466411520,
+            "modified_ns": 1794028410334527000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/openalex-sweep.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/openalex-sweep.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pi-works.sqlite": {
+            "bytes": 2646016,
+            "modified_ns": 1795495622687201000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pi-works.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pi-works.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/dblp_pubs.json.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/relation-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/relation-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/relation-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pubs-pages.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pubs-pages.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pubs-pages.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/gap-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/gap-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/gap-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/few-students-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/few-students-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/few-students-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/thesis-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/thesis-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/thesis-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/cs-related-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/cs-related-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/cs-related-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-captures.sqlite": {
+            "bytes": 350613504,
+            "modified_ns": 1796189238752444000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/school-captures.sqlite": {
+            "bytes": 2263048192,
+            "modified_ns": 1796006236462552000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/school-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/school-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/captures.sqlite": {
+            "bytes": 10104832,
+            "modified_ns": 1795569392676196000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/bulletin-listing-sources.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/live-listing-sources.json": {
+            "bytes": 808,
+            "sha256": "2240f909e5466b6f8e41e1e960cc24236a7795a60b8ac3e993ee164867594012"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/release-corrections.json": {
+            "bytes": 5620,
+            "sha256": "9cbe85f8f21f2b846aea93c95a87fbca6418a5ded69fd4afbf725f330ea2f50c"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/gap-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/few-students-evidence.json": {
+            "bytes": 605497,
+            "sha256": "4e799fb3a472eb6b721510244f5a3e8e7152a2ef6de8a008a7e65534d9244147"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/undated-capture-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/surname-adviser-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/thesis-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/roster-evidence.json": {
+            "bytes": 615204,
+            "sha256": "0457a4fdee4943b14e0a50b08c255c35e40ecef5399fd38c64acc8d6a9a166f1"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/group-source-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/defense-adviser-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/thesis-committee-chair-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/department-directory-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/thesis-held-years-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/labpage-evidence.json": {
+            "bytes": 36134,
+            "sha256": "a508d22512516fbf944b4c157d03382c7dd862e0ab2770979ebe63318d7207be"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/extra-lab-pages.json": {
+            "bytes": 3543,
+            "sha256": "7d7d53cc60f11930c95bb98b2229ac37d2ce1f2a60d6131f3bca834d554b7fee"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/student-decisions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/cv-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/wikidata-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/lab-coverage-reasons.json": {
+            "bytes": 167133,
+            "sha256": "9b470081b3ab098eeaeef6f7f75d6150da0de59d23da77c15f7c7f92a708e5a7"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/publisher-publications.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/recovery-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/labpage-additions.json": {
+            "bytes": 186301,
+            "sha256": "6c4f911936dc5733aa3147901d108800b6e8c1d0a75ef175ddeb9066e13b5910"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/labpage-acceptance.json": {
+            "bytes": 3139,
+            "sha256": "7d8297a3bf9f8e6ef34097d93f8859fcc88fc77fbb798d17a7cd326c04db5920"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/lab-websites.json": {
+            "bytes": 1212335,
+            "sha256": "df75ae0a767d9251b28167306dcb3ecde1cc0faa6fd7010188c17258884476bc"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/host-alias-rule.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/person-websites.json": {
+            "bytes": 163168,
+            "sha256": "856df0b5f9c048d34d34fa225354880104dcd13738af1086afabd45510c6545b"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/profile-links.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/person-website-review.json": {
+            "bytes": 169754,
+            "sha256": "dae5ce0e5be8a4016f5ed645b1059405844256b9cc10d73e2860bbc1e54d2def"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/lab-websites-sweep.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/relation-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/pi-publication-lists.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/cs-related-review.json": {
+            "bytes": 3990652,
+            "sha256": "ab4c5a199228a9ea1128774ec42055eefeb34f38f23e02bcc78dc4c24932700b"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/excluded-unresolved-audit.json": {
+            "bytes": 18400,
+            "sha256": "ee6d0d69b857e1ad08c75f4d8a16f390024c6648d428952e854d98cb62fd2832"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/audit-homes.json": {
+            "bytes": 11152,
+            "sha256": "30eb1a1340dbc93d1c61d1ebddba25df61c0f1b3851375e580c240c7452b155d"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/audit-websites.json": {
+            "bytes": 11185,
+            "sha256": "d4121030005530af369bf0345fa3a2ff49f952a41202c5103610046fce99b933"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/audit-identity.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/audit-students.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/missing-pi-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/openalex-identity-review.json": {
+            "bytes": 9710,
+            "sha256": "b507d8b6ea75a458e2ebc803204e6a9ee035b4c8a591d63c4fa1f0dc4be4a6c7"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/census-overrides-school.json": {
+            "bytes": 333724,
+            "sha256": "91ae5821f276a49a475070a346a3ed39110d704eb0473fd6ef4ca0fd2e1f9e04"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/identity-bindings-school.json": {
+            "bytes": 142714,
+            "sha256": "0d68050f6de2d110095c9e8c551baaa7442f060e3962398b3d928428e091b8dd"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/post-snapshot-works.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/person-urls.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/census-additions.json": {
+            "bytes": 1149615,
+            "sha256": "e3cfd6ce9e40bd6d102be51af17a802a3d7d17cbd2aa717a7e1dd1e1742f0eff"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/paper-claim-review.json": {
+            "bytes": 176316,
+            "sha256": "4f773ed06a83e628ac134e633d6eb6d80a6aee2535402f2a92812bdf44b1eb13"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/publication-date-review.json": {
+            "bytes": 1267,
+            "sha256": "d723e16552e95a00f23883ad46dfe15ae9659b813a30a5f1f1d8c5490530569c"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/publication-page-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/student-link-exclusions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/paper-title-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/paper-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/member-paper-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/student-authorship-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/cs-related-hand.json": {
+            "bytes": 108343,
+            "sha256": "c5420fbe96911e722858f805abddf239304993e8ef697c62616185ceafcc4a96"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/cs-related-source-exclusions.json": {
+            "bytes": 375704,
+            "sha256": "8984354fc11823b545d48f51997d6aeb82c159927c9468f5e2d59d33ee6a228b"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/census-name-aliases.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/profile-romanization.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/faculty-periods.json": {
+            "bytes": 548127,
+            "sha256": "1e8a3617f23848c826acc499ce47e7b90e639409b53a27bf3ac6e35b9986c3bc"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json": {
+            "bytes": 1514140,
+            "sha256": "4007be4d9d7ab624048b309e504a3b713e976f040f3e749b1cd6f9a24f0b7289"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json": {
+            "bytes": 229388,
+            "sha256": "e89337603303a16a40e466164b1c7876be72436505ce5c869bc4d21eb44aa5f2"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json": {
+            "bytes": 187283,
+            "sha256": "443355771b0d028fe6046f1b0e126ada1d8f9157afa69f668bc468a31887ed7c"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json": {
+            "bytes": 24827,
+            "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json": {
+            "bytes": 1465564,
+            "sha256": "42d5c1e12d8bd3559b3425e3fa70e638a8c6e38f25e19c8b904f2ab9ec81f9c9"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json": {
+            "bytes": 59420,
+            "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json": {
+            "bytes": 39227,
+            "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json": {
+            "bytes": 84479,
+            "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames": {
+            "kind": "directory",
+            "modified_ns": 1794018234172490000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/dblp-dump-persons-school.json.gz": {
+            "bytes": 3215385,
+            "modified_ns": 1795495625490895000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/dblp-dump-pages-school.json.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/pi-basis-evidence.json": {
+            "bytes": 28852,
+            "sha256": "616a9db770b7ccb00b0724829672fa52d8249b9d3961eab8a2d56870bab0037f"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/defense-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/directory-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/gap-year-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/profile-year-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/home-department-decisions.json": {
+            "bytes": 56836,
+            "sha256": "fc6d5d428900c0d75dfd4d4c2b5d646622b55a88299870bb9f7d83e619fea405"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/labpage-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-discovery.jsonl": {
+            "bytes": 632346,
+            "sha256": "06c9f76ec8731d17afe80db14e82e7251b270971cba0496b2844ae8de679fd74"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-discovery.done.json": {
+            "bytes": 167,
+            "sha256": "156b9780cac040e59b241ee68985e42c4382ac846e1756a7565b92a5e7381fcc"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-history.jsonl": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/labpage-handcheck.json": {
+            "bytes": 146390,
+            "sha256": "19155ab11a7912d7ae40b236d3ee3c785091f93ac79abd1b0387d8db6a57b143"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/gate-exceptions.json": {
+            "bytes": 3860,
+            "sha256": "59e0c11c0e4bd90da073b266a1f90a8b2b953831525ddaaa053203404dd18651"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json": {
+            "bytes": 2883,
+            "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/tobagi-review.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json": {
+            "bytes": 10833,
+            "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/listings-input.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl": {
+            "bytes": 1139286,
+            "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/few-students-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/gap-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/cs-related-home-departments.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/departures-20261031.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/catalog-listing-sources.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/historical-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/faculty-directory-identity-matches.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/home-department-rules.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/missed-labs-review.json": {
+            "bytes": 489277,
+            "sha256": "2770b63df8032e0a912fd182c4b1caa2287853f2bd7ddd09fc654d659ac7b992"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/catalog-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/catalog-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/catalog-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/home-departments.json": {
+            "bytes": 385889,
+            "sha256": "daa64a120a15d7cb09185d08f28874ad3f32540ff5fa07808f8e4677deabc0be"
+          },
+          "/dev/shm/atlas-code-od2961-32714003/schools/harvard.toml": {
+            "bytes": 37885,
+            "sha256": "0ff49d62ea35f9743591e37af0788137e286bf72371d99d3a0145161ae6deba2"
+          },
+          "/n/fs/resemble/homogenizing-science/code/accuracy/summary-harvard.json": {
+            "bytes": 9309,
+            "sha256": "665e3031b186aea1784e93d374c61fc88b5df98f1d83294f303e2bef9f663280"
+          },
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2b/summary-harvard.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2c/summary-harvard.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2d/summary-harvard.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/pis.json": {
+            "bytes": 1725844,
+            "sha256": "bfcbd80723b521db3a7b86b9e8d14c64c47de6e7a147c5079ee31752464bf346"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/students.json": {
+            "bytes": 654498,
+            "sha256": "696198c201dd3c34c03220bd17db66b8c90545533a95b1e3b8f9093b685e7354"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/lab_papers.jsonl.gz": {
+            "bytes": 2334900,
+            "sha256": "3c2dea0a4cf0d9494b8704dd597b57207fd9c92b50c4df93e2231558f0d40738"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/student_papers.jsonl.gz": {
+            "bytes": 126613,
+            "sha256": "6e7725f6e05a03c3cf336a1015a6c4f5dccd9faf76ea1c216ebe87bf2ebbf272"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/report.json": {
+            "bytes": 709183,
+            "sha256": "0f70a171f1b1d780538a1143381e078e2e482993743940d13cf7a1859063ddc3"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/copies.json": {
+            "bytes": 3133200,
+            "sha256": "482964cfb191a77530cbba39421553c16dca6e21d75389c6c3cc03d56460db0e"
+          }
+        },
+        "after_equal": true,
+        "changed": [],
+        "captured_readonly_databases": {}
+      },
+      "score_components": {
+        "students": 0.8852459016393442,
+        "papers": 0.9795081967213115,
+        "homes_websites": 1.0,
+        "gates": 0.7,
+        "copies": 0.668931506849315
+      },
+      "completion_score": 86.8368560520997,
+      "unmeasured_components": [],
+      "score_provisional": false,
+      "completion_score_max": 86.8368560520997,
+      "rank": 13
+    },
+    {
       "school": "tsinghua",
       "label": "Tsinghua",
       "pis": 371,
@@ -8547,7 +9210,7 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 85.80149350278207,
-      "rank": 13
+      "rank": 14
     },
     {
       "school": "gatech",
@@ -9244,7 +9907,7 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 85.37158222188637,
-      "rank": 14
+      "rank": 15
     },
     {
       "school": "purdue",
@@ -9910,7 +10573,620 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 85.20286095858546,
-      "rank": 15
+      "rank": 16
+    },
+    {
+      "school": "utaustin",
+      "label": "UT Austin",
+      "pis": 275,
+      "pis_with_students": 224,
+      "pis_with_papers": 272,
+      "student_percent": 81.45454545454545,
+      "paper_percent": 98.9090909090909,
+      "student_rows": 2245,
+      "pis_student_count_agrees": true,
+      "stored_pis_with_students": 224,
+      "report_pis_with_members": 224,
+      "built_at": "2026-12-04T16:24:08.298238Z",
+      "stage3_done": 275,
+      "stage3_total": 275,
+      "stage3_open_pi_names": [],
+      "copies": {
+        "school": "utaustin",
+        "lab_papers": 7778,
+        "local": 4602,
+        "access_cause:None": 866,
+        "needs_access_review": 866,
+        "queued": 2280,
+        "not_in_catalog": 5,
+        "identity_unconfirmed": 25,
+        "local_share": 0.592,
+        "counted_at": "2026-12-04T16:34:59Z"
+      },
+      "published": true,
+      "unique_papers": 7778,
+      "pi_paper_rows": 8598,
+      "formal_release_included": false,
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 15,
+          "snapshot_works": 361327
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 1,
+          "reviewed_gap_years": 0,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 0
+        },
+        "2": {
+          "stage": 2,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "candidates": 507,
+          "not_faculty_listed": 324,
+          "accepted": 168,
+          "research_or_other_rank": 16,
+          "faculty_not_computing": 1,
+          "excluded_unresolved": 0,
+          "excluded_unresolved_by_reason": {},
+          "unresolved_roster_source_groups": 0,
+          "unresolved_roster_source_observations": 0
+        },
+        "3": {
+          "stage": 3,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "pis": 275,
+          "homes": 312,
+          "audit_homes_rows": 312,
+          "audit_homes_sample": 50,
+          "audit_homes_failed": 0,
+          "audit_homes_seed": "utaustin-homes-source-class-rework-20261201-b",
+          "audit_websites_rows": 275,
+          "audit_websites_sample": 50,
+          "audit_websites_failed": 0,
+          "audit_websites_seed": "utaustin-websites-source-class-repaired-20261201-c"
+        },
+        "4": {
+          "stage": 4,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "contiguous_listings": 248,
+          "period": 10,
+          "gap_reviewed_unproven": 17
+        },
+        "5": {
+          "stage": 5,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "dblp": 139,
+          "reviewed_no_identity": 1,
+          "dblp+openalex": 88,
+          "openalex": 19,
+          "dblp+orcid+openalex": 28,
+          "anchors_yield_checked": true,
+          "pi_cov_lab_papers_gap": 32,
+          "pi_cov_students_gap": 55,
+          "pi_cov_links_gap": 86,
+          "audit_identity_rows": 20,
+          "audit_identity_sample": 20,
+          "audit_identity_failed": 0,
+          "audit_identity_seed": "b52bbab5a0f2"
+        },
+        "6": {
+          "stage": 6,
+          "gate": "fail",
+          "open": 3,
+          "items": [
+            "lab-page students acceptance: not accepted (No student additions proposed in this task.)",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw utaustin; read 30 sampled member-list pages; student_recall.py check utaustin)",
+            "students audit missing: 2245 rows (stage_audit.py draw utaustin students, review the page with a fresh independent reviewer, record)"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "lab-page students acceptance: not accepted (No student additions proposed in this task.)",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw utaustin; read 30 sampled member-list pages; student_recall.py check utaustin)",
+            "students audit missing: 2245 rows (stage_audit.py draw utaustin students, review the page with a fresh independent reviewer, record)"
+          ],
+          "students": 224,
+          "one_person": 2245,
+          "recall_pis_with_current_phd": 64,
+          "recall_zero_recorded_unreasoned": 4,
+          "recall_r1": null,
+          "recall_u": null,
+          "recall_r2": null,
+          "pi_cov_lab_papers_gap": 32,
+          "pi_cov_students_gap": 55,
+          "pi_cov_links_gap": 86,
+          "audit_students_rows": 2245
+        },
+        "7": {
+          "stage": 7,
+          "gate": "fail",
+          "open": 2,
+          "items": [
+            "papers: 1 unexplained of 275",
+            "links: 46 unexplained of 2245"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "papers: 1 unexplained of 275",
+            "links: 46 unexplained of 2245"
+          ],
+          "papers": 272,
+          "links": 1074
+        },
+        "8": {
+          "stage": 8,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "lab_papers": 7778,
+          "local": 4596,
+          "local_share": 0.591,
+          "copy_target": 0.85,
+          "copy_target_met": false
+        },
+        "9": {
+          "stage": 9,
+          "gate": "fail",
+          "open": 1,
+          "items": [
+            "accuracy: accuracy/summary-utaustin.json missing (accuracy/sample.py --school utaustin, then the verdicts and summarize.py)"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "accuracy: accuracy/summary-utaustin.json missing (accuracy/sample.py --school utaustin, then the verdicts and summarize.py)"
+          ]
+        }
+      },
+      "sources": {
+        "pis.json": "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/pis.json",
+        "students.json": "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/students.json",
+        "report.json": "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/report.json",
+        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/home-departments.json",
+        "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/lab-websites.json",
+        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/lab_papers.jsonl.gz",
+        "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/census-faculty.json",
+        "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/gap-year-evidence.json",
+        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/worktrees/harvard-utaustin-students-1204/hierarchy/reviewed/census-overrides.json",
+        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/census-overrides-school.json",
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/harvard-utaustin-students-1204/progress-measure/copy-counts/utaustin/copies.json"
+      },
+      "source_signatures": {
+        "pis.json": [
+          1796401447002526000,
+          1127640
+        ],
+        "students.json": [
+          1796401447141990000,
+          2464640
+        ],
+        "report.json": [
+          1796401481411748000,
+          183448
+        ],
+        "home-departments-school.json": [
+          1796111669035121000,
+          304834
+        ],
+        "lab-websites.json": [
+          1796101455173636000,
+          2301162
+        ],
+        "lab_papers.jsonl.gz": [
+          1796110856759564000,
+          1507309
+        ],
+        "census-faculty.json": [
+          1795236767869624000,
+          1187917
+        ],
+        "gap-year-evidence.json": null,
+        "shared_census_overrides": [
+          1796394877142636000,
+          1514140
+        ],
+        "school_census_overrides": [
+          1795732297277835000,
+          215862
+        ],
+        "copies.json": [
+          1796402100061280000,
+          1509420
+        ]
+      },
+      "inputs_changed_during_read": [],
+      "measured_at_utc": "2026-12-04T16:35:06.107905+00:00",
+      "seconds": 51.26,
+      "measurement_code_commit": "5fec6785341631d628c10edeeb1b7c5024f3f35d",
+      "gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
+      "gates_measured_at_utc": "2026-12-03T16:59:13.599326+00:00",
+      "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
+      "live_evidence_guard": {
+        "before": {
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/census-faculty.json": {
+            "bytes": 1187917,
+            "sha256": "9e925b3af9bcb449c9f98465386b0589cb69b3f89a78f21f82c0b98fbd42aeb9"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/census-faculty-hierarchy.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/collection.json.gz": {
+            "bytes": 5359,
+            "sha256": "b9b37cb0f7574fd097b100aceaa126443bb9cfce6582ed0e568b6635a9f71c18"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/listings/derived/listings.json": {
+            "bytes": 641035,
+            "sha256": "d44b56bbb587b23da4bd289e28af31822850cceccb4ebfdfb08b583682a18694"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/listings/derived/coverage.json": {
+            "bytes": 3203,
+            "sha256": "03a3a71b571c9599e1a07d6446003819ad47d90fe4ed682d146fd65580445df2"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/work/dblp-recovered.jsonl.gz": {
+            "bytes": 776,
+            "sha256": "e8e3bc17ad24a9095bf00a6cdb1d997c41515faef54d76de84ec05215817e55c"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/work/labpage-recovered.jsonl.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/work/labpage-pubs.jsonl.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/hosts.json": {
+            "bytes": 5999,
+            "sha256": "c790ae2a7515cc1cf490a8556fa4179b7d4690b7e1db485b87d0e99d05da1fea"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/openalex-sweep.sqlite": {
+            "bytes": 321830912,
+            "modified_ns": 1794499159252983000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/openalex-sweep.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/openalex-sweep.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/pi-works.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/pi-works.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/pi-works.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/dblp_pubs.json.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/relation-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/relation-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/relation-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/pubs-pages.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/pubs-pages.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/pubs-pages.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/gap-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/gap-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/gap-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/few-students-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/few-students-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/few-students-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/thesis-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/thesis-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/thesis-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/cs-related-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/cs-related-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/cs-related-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-audit-captures.sqlite": {
+            "bytes": 591298560,
+            "modified_ns": 1796105817654977000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-audit-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-audit-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/school-captures.sqlite": {
+            "bytes": 220270592,
+            "modified_ns": 1796093971470370000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/school-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/school-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/listings/raw/captures.sqlite": {
+            "bytes": 1789952,
+            "modified_ns": 1794431075864461000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/listings/raw/captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/listings/raw/captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/bulletin-listing-sources.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/live-listing-sources.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/release-corrections.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/gap-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/few-students-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/undated-capture-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/surname-adviser-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/thesis-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/roster-evidence.json": {
+            "bytes": 2693863,
+            "sha256": "b60e173300a5aff7284650994b42a287b3c7f67921ff835e007ad14ea66469dc"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/group-source-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/defense-adviser-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/thesis-committee-chair-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/department-directory-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/thesis-held-years-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/labpage-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/extra-lab-pages.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/student-decisions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/cv-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/wikidata-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/lab-coverage-reasons.json": {
+            "bytes": 80980,
+            "sha256": "5aed47eb9eb36a140be95e56d39023ef8892cda37b8dac771751b938697e6729"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/publisher-publications.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/recovery-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/labpage-additions.json": {
+            "bytes": 9778,
+            "sha256": "a8da2740c60d9f40a46a189655161adfeaf9b271a221938371d7dae2448d0420"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/labpage-acceptance.json": {
+            "bytes": 1200,
+            "sha256": "26826a969a4fcf127f67a91190bb2ccb86f1e49c44dcc6e3998f831b31b2fcaf"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/lab-websites.json": {
+            "bytes": 2301162,
+            "sha256": "2fc869e30f487a3bc3d15145d812aef8ebe8d034d211208e5df50e510d1d44dd"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/host-alias-rule.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/person-websites.json": {
+            "bytes": 351962,
+            "sha256": "c3f5049831961cbf3087df52ed3633e9b1f8fe2fdd4af8ed0c26908dcee61bc0"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/profile-links.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/person-website-review.json": {
+            "bytes": 559722,
+            "sha256": "b6c8e7c7e47485e9f2e7668dd3616fdc6ff3755d7b008c1affddc3ca1fce0b5e"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/lab-websites-sweep.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/relation-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/pi-publication-lists.json": {
+            "bytes": 1079,
+            "sha256": "96ddec1176df644740fd1a06d7fcca4b8c5df02ff17a807a9693dd9888971ea9"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/cs-related-review.json": {
+            "bytes": 1980832,
+            "sha256": "f0844299921efcbbc2c9853f4652427e4a87ea5aea60417ca07af217aca081af"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/excluded-unresolved-audit.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/audit-homes.json": {
+            "bytes": 120674,
+            "sha256": "835541ccdc2302ad90b27bd1221fc8935c13c969416e893d0b9ed4fbd68f0665"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/audit-websites.json": {
+            "bytes": 281237,
+            "sha256": "dad3328a3cda5039e290e31731b8a355929789f79dd01bb4fece2b941455e074"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/audit-identity.json": {
+            "bytes": 11265,
+            "sha256": "2e0c93943c15ccc6435234eb051d131f0ff03161e6b48ea0909f57e7c8d95931"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/audit-students.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/missing-pi-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/openalex-identity-review.json": {
+            "bytes": 13188,
+            "sha256": "2f2505a0f72b3f4812181fd34a99a637c0d356816940671b311c7afe371c1917"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/census-overrides-school.json": {
+            "bytes": 215862,
+            "sha256": "20c91d7e9951f8e7b467c4b1128bb2cc913e73c65f1d083853ae06800aab12ac"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/identity-bindings-school.json": {
+            "bytes": 81688,
+            "sha256": "b85cb1169e3226c72d1ad5d8a523b4f10e044044353bc9965d5b3108ec37e654"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/post-snapshot-works.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/person-urls.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/census-additions.json": {
+            "bytes": 419233,
+            "sha256": "8af7149d5b7b14e2e74966fd2659f4c4b963e1133fbdc105ceafff3c2a5402a4"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/paper-claim-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/publication-date-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/publication-page-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/student-link-exclusions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/paper-title-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/paper-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/member-paper-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/student-authorship-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/cs-related-hand.json": {
+            "bytes": 83746,
+            "sha256": "c2a27a7873fe343fd62da8c2cb04b18d19ce01e516f339b3feb51922fa9e66d0"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/cs-related-source-exclusions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/census-name-aliases.json": {
+            "bytes": 7997,
+            "sha256": "d5a30700d0b52e36a3acd3a648b09fadcc5e23e62894c39d7cc243dca7429652"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/profile-romanization.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/faculty-periods.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json": {
+            "bytes": 1514140,
+            "sha256": "4007be4d9d7ab624048b309e504a3b713e976f040f3e749b1cd6f9a24f0b7289"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json": {
+            "bytes": 229388,
+            "sha256": "e89337603303a16a40e466164b1c7876be72436505ce5c869bc4d21eb44aa5f2"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json": {
+            "bytes": 187283,
+            "sha256": "443355771b0d028fe6046f1b0e126ada1d8f9157afa69f668bc468a31887ed7c"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json": {
+            "bytes": 24827,
+            "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json": {
+            "bytes": 1465564,
+            "sha256": "42d5c1e12d8bd3559b3425e3fa70e638a8c6e38f25e19c8b904f2ab9ec81f9c9"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json": {
+            "bytes": 59420,
+            "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json": {
+            "bytes": 39227,
+            "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json": {
+            "bytes": 84479,
+            "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames": {
+            "kind": "directory",
+            "modified_ns": 1794018234172490000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/dblp-dump-persons-school.json.gz": {
+            "bytes": 3765889,
+            "modified_ns": 1795229964606079000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/dblp-dump-pages-school.json.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/pi-basis-evidence.json": {
+            "bytes": 1614,
+            "sha256": "99ce9fea2d4286cb4604022245f37ac8f012fcb77fdc5ad97fd23db63442a28a"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/defense-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/directory-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/gap-year-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/profile-year-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/home-department-decisions.json": {
+            "bytes": 151353,
+            "sha256": "16dcc19bd488a611f14456fa97d7db02bd02ae5b6188f0a131607c7f33b9127e"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/labpage-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-audit-discovery.jsonl": {
+            "bytes": 758882,
+            "sha256": "72b7f05592cc489711648e7c1c6023f55ee1ce40bcfa716f2d4dd0e62bc5e354"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-audit-discovery.done.json": {
+            "bytes": 168,
+            "sha256": "51e03924b4807d5e1aace5d2d8b46a22d3867c3b89f929b88827db63a5889989"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-audit-history.jsonl": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/labpage-handcheck.json": {
+            "bytes": 1432,
+            "sha256": "6012852a2c94768a3a945232b4b814a1a1bfd51a0f1857c4b966af34d36506ac"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/gate-exceptions.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json": {
+            "bytes": 2883,
+            "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/tobagi-review.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json": {
+            "bytes": 10833,
+            "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/listings-input.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl": {
+            "bytes": 1139286,
+            "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/few-students-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/gap-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/cs-related-home-departments.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/departures-20261031.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/catalog-listing-sources.json": {
+            "bytes": 774,
+            "sha256": "47f05228968c6b908572f7fb2a48cf0aff7578900c5adb83702062eb1906b9da"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/historical-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/faculty-directory-identity-matches.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/home-department-rules.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/missed-labs-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/listings/raw/catalog-captures.sqlite": {
+            "bytes": 32768,
+            "modified_ns": 1794430993284593000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/listings/raw/catalog-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/listings/raw/catalog-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/home-departments.json": {
+            "bytes": 304834,
+            "sha256": "6975dd47a903e1e2f353cc14593f79101e89339fee4ce03bd6de3a2132352cb2"
+          },
+          "/dev/shm/atlas-code-od2961-32714055/schools/utaustin.toml": {
+            "bytes": 12634,
+            "sha256": "b4227a52e23c444ccf8a7d6be24785bc59ba996e935c1f695295ef33b426a13d"
+          },
+          "/n/fs/resemble/homogenizing-science/code/accuracy/summary-utaustin.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2b/summary-utaustin.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2c/summary-utaustin.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2d/summary-utaustin.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/pis.json": {
+            "bytes": 1101430,
+            "sha256": "39d428dfa90c57a3129b68dd3d16d32d303dc30b049ef6d6124845ec8adc76fa"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/students.json": {
+            "bytes": 2358726,
+            "sha256": "e7c22e5968480ea95585b3d0535d4c71e639279724a5104ef6b5c9427bc8f358"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/lab_papers.jsonl.gz": {
+            "bytes": 1507309,
+            "sha256": "32347b5433131240bc1d76fdd5c85515f740afadd07d7d39c01e9daf418d2c68"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/student_papers.jsonl.gz": {
+            "bytes": 479629,
+            "sha256": "55817964d8a1d0efe853eec5ed0e4d8e531dbf403523df3819f0a3288ad0d80c"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/report.json": {
+            "bytes": 166551,
+            "sha256": "ab86770cbf6d848813ae5275472b45432698a218bc291c8eb35818af7b9e9143"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/copies.json": {
+            "bytes": 3190819,
+            "sha256": "6dee5b306e6c262f3e14a20bc368fd47af18600a1bd6c5007bb612886a9df459"
+          }
+        },
+        "after_equal": true,
+        "changed": [],
+        "captured_readonly_databases": {}
+      },
+      "score_components": {
+        "students": 0.8145454545454546,
+        "papers": 0.989090909090909,
+        "homes_websites": 1.0,
+        "gates": 0.7,
+        "copies": 0.5916688094625868
+      },
+      "completion_score": 84.13486991280769,
+      "unmeasured_components": [],
+      "score_provisional": false,
+      "completion_score_max": 84.13486991280769,
+      "rank": 17
     },
     {
       "school": "uiuc",
@@ -10552,7 +11828,7 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 84.0582948456738,
-      "rank": 16
+      "rank": 18
     },
     {
       "school": "hkust",
@@ -11211,1302 +12487,6 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 82.88855147024519,
-      "rank": 17
-    },
-    {
-      "school": "harvard",
-      "label": "Harvard",
-      "pis": 244,
-      "pis_with_students": 200,
-      "pis_with_papers": 229,
-      "student_percent": 81.9672131147541,
-      "paper_percent": 93.85245901639344,
-      "student_rows": 793,
-      "pis_student_count_agrees": true,
-      "stored_pis_with_students": 200,
-      "report_pis_with_members": 201,
-      "built_at": "2026-11-30T18:26:18.774251Z",
-      "stage3_done": 244,
-      "stage3_total": 244,
-      "stage3_open_pi_names": [],
-      "copies": {
-        "school": "harvard",
-        "lab_papers": 8814,
-        "local": 6115,
-        "access_cause:None": 1319,
-        "needs_access_review": 1319,
-        "queued": 1014,
-        "not_in_catalog": 277,
-        "identity_unconfirmed": 89,
-        "local_share": 0.694,
-        "counted_at": "2026-12-03T16:56:13Z"
-      },
-      "published": true,
-      "unique_papers": 8814,
-      "pi_paper_rows": 9727,
-      "formal_release_included": true,
-      "gates": {
-        "0": {
-          "stage": 0,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "hosts": 78,
-          "snapshot_works": 1139920
-        },
-        "1": {
-          "stage": 1,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "departments": 1,
-          "reviewed_gap_years": 0,
-          "roster_coverage": {
-            "CS": {
-              "partial_or_uncovered": [],
-              "has_roster_source": true
-            }
-          },
-          "roster_years_open": 0
-        },
-        "2": {
-          "stage": 2,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "candidates": 462,
-          "not_faculty_listed": 228,
-          "accepted": 168,
-          "excluded_unresolved": 113,
-          "census_alias": 9,
-          "research_or_other_rank": 33,
-          "faculty_not_computing": 1,
-          "faculty_no_pi_evidence": 2,
-          "excluded_scope": 2,
-          "too_few_school_works": 1,
-          "excluded_unresolved_by_reason": {
-            "no_source_covers_window": 110,
-            "identity_collision": 3
-          },
-          "audit_sample": 50,
-          "audit_failed": 0,
-          "audit_seed": "hv-s2c-20261129"
-        },
-        "3": {
-          "stage": 3,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "pis": 244,
-          "homes": 244
-        },
-        "4": {
-          "stage": 4,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "contiguous_listings": 41,
-          "period": 203
-        },
-        "5": {
-          "stage": 5,
-          "gate": "fail",
-          "open": 12,
-          "items": [
-            "Dimitrios Mitsouras: anchors yield 0 papers (DBLP)",
-            "Randy L. Buckner: anchors yield 0 papers (DBLP)",
-            "Richard Zeckhauser: anchors yield 0 papers (DBLP)",
-            "Jeremy D. Schmahmann: anchors yield 0 papers (DBLP)",
-            "Keith J. Dreyer: anchors yield 0 papers (DBLP)",
-            "Stelios M. Smirnakis: anchors yield 0 papers (DBLP)",
-            "Lana Vasung: anchors yield 0 papers (ORCID)",
-            "Doug J. Chung: anchors yield 0 papers (ORCID+OpenAlex)",
-            "Shing-Tung Yau: anchors yield 0 papers (DBLP)",
-            "Oliver Knill: anchors yield 0 papers (DBLP)",
-            "Gonzalo Vegas-Sánchez-Ferrero: anchors yield 0 papers (ORCID+OpenAlex)",
-            "Charles Safran: anchors yield 0 papers (OpenAlex)"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "Dimitrios Mitsouras: anchors yield 0 papers (DBLP)",
-            "Randy L. Buckner: anchors yield 0 papers (DBLP)",
-            "Richard Zeckhauser: anchors yield 0 papers (DBLP)",
-            "Jeremy D. Schmahmann: anchors yield 0 papers (DBLP)",
-            "Keith J. Dreyer: anchors yield 0 papers (DBLP)",
-            "Stelios M. Smirnakis: anchors yield 0 papers (DBLP)",
-            "Lana Vasung: anchors yield 0 papers (ORCID)",
-            "Doug J. Chung: anchors yield 0 papers (ORCID+OpenAlex)",
-            "Shing-Tung Yau: anchors yield 0 papers (DBLP)",
-            "Oliver Knill: anchors yield 0 papers (DBLP)",
-            "Gonzalo Vegas-Sánchez-Ferrero: anchors yield 0 papers (ORCID+OpenAlex)",
-            "Charles Safran: anchors yield 0 papers (OpenAlex)"
-          ],
-          "dblp+orcid+openalex": 14,
-          "dblp": 80,
-          "dblp+orcid": 101,
-          "dblp+openalex": 17,
-          "reviewed_no_identity": 1,
-          "openalex": 3,
-          "orcid": 10,
-          "orcid+openalex": 18,
-          "anchors_yield_checked": true,
-          "pi_cov_lab_papers_gap": 24,
-          "pi_cov_students_gap": 116,
-          "pi_cov_links_gap": 117
-        },
-        "6": {
-          "stage": 6,
-          "gate": "fail",
-          "open": 3,
-          "items": [
-            "students: 38 unexplained of 244",
-            "recall Z: 38 of 244 PIs (15.6%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
-            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw harvard; read 30 sampled member-list pages; student_recall.py check harvard)"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "students: 38 unexplained of 244",
-            "recall Z: 38 of 244 PIs (15.6%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
-            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw harvard; read 30 sampled member-list pages; student_recall.py check harvard)"
-          ],
-          "students": 201,
-          "one_person": 950,
-          "recall_pis_with_current_phd": 72,
-          "recall_zero_recorded_unreasoned": 38,
-          "recall_r1": null,
-          "recall_u": null,
-          "recall_r2": null,
-          "pi_cov_lab_papers_gap": 24,
-          "pi_cov_students_gap": 116,
-          "pi_cov_links_gap": 117
-        },
-        "7": {
-          "stage": 7,
-          "gate": "fail",
-          "open": 2,
-          "items": [
-            "papers: 12 unexplained of 244",
-            "links: 177 unexplained of 950"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "papers: 12 unexplained of 244",
-            "links: 177 unexplained of 950"
-          ],
-          "papers": 229,
-          "links": 383
-        },
-        "8": {
-          "stage": 8,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "lab_papers": 8688,
-          "local": 6116,
-          "local_share": 0.704,
-          "copy_target": 0.85,
-          "copy_target_met": false
-        },
-        "9": {
-          "stage": 9,
-          "gate": "fail",
-          "open": 8,
-          "items": [
-            "accuracy: the included PIs changed since the draw (213 now, 141 drawn); redraw on the current subset",
-            "accuracy: the included PIs' package content changed since the draw (subset files differ); redraw",
-            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 3 --record` re-evaluates and records it)",
-            "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 4 --record` re-evaluates and records it)",
-            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 5 --record` re-evaluates and records it)",
-            "stale: stage-6-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 6 --record` re-evaluates and records it)",
-            "stale: stage-7-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 7 --record` re-evaluates and records it)",
-            "stale: stage-8-gate.json is older than copies.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 8 --record` re-evaluates and records it)"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "accuracy: the included PIs changed since the draw (213 now, 141 drawn); redraw on the current subset",
-            "accuracy: the included PIs' package content changed since the draw (subset files differ); redraw",
-            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 3 --record` re-evaluates and records it)",
-            "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 4 --record` re-evaluates and records it)",
-            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 5 --record` re-evaluates and records it)",
-            "stale: stage-6-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 6 --record` re-evaluates and records it)",
-            "stale: stage-7-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 7 --record` re-evaluates and records it)",
-            "stale: stage-8-gate.json is older than copies.json; the recorded gate no longer describes the data (`atlas stage-gate harvard 8 --record` re-evaluates and records it)"
-          ],
-          "n_verdicts": 175,
-          "subset_pis": 141
-        }
-      },
-      "sources": {
-        "pis.json": "/n/fs/resemble/homogenizing-science/schools/harvard/derived/pis.json",
-        "students.json": "/n/fs/resemble/homogenizing-science/schools/harvard/derived/students.json",
-        "report.json": "/n/fs/resemble/homogenizing-science/schools/harvard/derived/report.json",
-        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/harvard/derived/home-departments.json",
-        "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/lab-websites.json",
-        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/harvard/derived/lab_papers.jsonl.gz",
-        "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/harvard/derived/census-faculty.json",
-        "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/gap-year-evidence.json",
-        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
-        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/integrate-claude-1203/shards/harvard/copy-counts/harvard/copies.json"
-      },
-      "source_signatures": {
-        "pis.json": [
-          1796063177634155000,
-          1725844
-        ],
-        "students.json": [
-          1796063177691021000,
-          654498
-        ],
-        "report.json": [
-          1796063192176602000,
-          709183
-        ],
-        "home-departments-school.json": [
-          1796181691906061000,
-          385889
-        ],
-        "lab-websites.json": [
-          1796207155344406000,
-          1212335
-        ],
-        "lab_papers.jsonl.gz": [
-          1796063178674605000,
-          2334900
-        ],
-        "census-faculty.json": [
-          1796062662903269000,
-          356807
-        ],
-        "gap-year-evidence.json": null,
-        "shared_census_overrides": [
-          1796229885832167000,
-          1514140
-        ],
-        "school_census_overrides": [
-          1796207155313253000,
-          333724
-        ],
-        "copies.json": [
-          1796316973992210000,
-          1711936
-        ]
-      },
-      "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-03T16:56:27.141485+00:00",
-      "seconds": 162.99,
-      "measurement_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
-      "gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
-      "gates_measured_at_utc": "2026-12-03T16:56:27.141485+00:00",
-      "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
-      "live_evidence_guard": {
-        "before": {
-          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/census-faculty.json": {
-            "bytes": 356807,
-            "sha256": "3402ddc70e02829541ecd067664db6bf687158cc2e314ba81d6a2186b7dcd705"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/census-faculty-hierarchy.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/collection.json.gz": {
-            "bytes": 5783,
-            "sha256": "c3b3f5f1af21cfa1082bfdc8a89f34835ff6c14b9a391180628e645c2321b371"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/listings/derived/listings.json": {
-            "bytes": 249696,
-            "sha256": "c4838b40a314e902bcf5fb6df0ee93037d3a12add7dd6e75e9e304f7765b4cf4"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/listings/derived/coverage.json": {
-            "bytes": 8554,
-            "sha256": "936f7d0a39acdd7226bbfc650a9fa0cb5c4eef23cb27030978a961b140cdbee0"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/work/dblp-recovered.jsonl.gz": {
-            "bytes": 440794,
-            "sha256": "5c70432250ca931ba0ba6e2c924c549ec618fd398ee884d5484e124fc9330521"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/work/labpage-recovered.jsonl.gz": {
-            "bytes": 918,
-            "sha256": "132c13c698e87b655222a8309b07458950230ef7bce2e541ea7ab28773fe889d"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/work/labpage-pubs.jsonl.gz": {
-            "bytes": 16072,
-            "sha256": "d5154b58d14419fe85d0597265edde19a50106c33952fca6fe9a2aa8df9e6bad"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/hosts.json": {
-            "bytes": 35654,
-            "sha256": "3be4b6d3afb30c514a91b7ba99ccc319e69b5b9928be1dcca0cdedd403147a08"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/openalex-sweep.sqlite": {
-            "bytes": 466411520,
-            "modified_ns": 1794028410334527000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/openalex-sweep.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/openalex-sweep.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pi-works.sqlite": {
-            "bytes": 2646016,
-            "modified_ns": 1795495622687201000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pi-works.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pi-works.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/dblp_pubs.json.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/relation-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/relation-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/relation-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pubs-pages.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pubs-pages.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/pubs-pages.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/gap-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/gap-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/gap-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/few-students-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/few-students-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/few-students-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/thesis-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/thesis-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/thesis-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/cs-related-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/cs-related-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/cs-related-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-captures.sqlite": {
-            "bytes": 350613504,
-            "modified_ns": 1796189238752444000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/school-captures.sqlite": {
-            "bytes": 2263048192,
-            "modified_ns": 1796006236462552000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/school-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/school-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/captures.sqlite": {
-            "bytes": 10104832,
-            "modified_ns": 1795569392676196000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/bulletin-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/live-listing-sources.json": {
-            "bytes": 808,
-            "sha256": "2240f909e5466b6f8e41e1e960cc24236a7795a60b8ac3e993ee164867594012"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/release-corrections.json": {
-            "bytes": 5620,
-            "sha256": "9cbe85f8f21f2b846aea93c95a87fbca6418a5ded69fd4afbf725f330ea2f50c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/gap-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/few-students-evidence.json": {
-            "bytes": 605497,
-            "sha256": "4e799fb3a472eb6b721510244f5a3e8e7152a2ef6de8a008a7e65534d9244147"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/undated-capture-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/surname-adviser-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/thesis-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/roster-evidence.json": {
-            "bytes": 615204,
-            "sha256": "0457a4fdee4943b14e0a50b08c255c35e40ecef5399fd38c64acc8d6a9a166f1"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/group-source-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/defense-adviser-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/thesis-committee-chair-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/department-directory-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/thesis-held-years-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/labpage-evidence.json": {
-            "bytes": 36134,
-            "sha256": "a508d22512516fbf944b4c157d03382c7dd862e0ab2770979ebe63318d7207be"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/extra-lab-pages.json": {
-            "bytes": 3543,
-            "sha256": "7d7d53cc60f11930c95bb98b2229ac37d2ce1f2a60d6131f3bca834d554b7fee"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/student-decisions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/cv-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/wikidata-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/lab-coverage-reasons.json": {
-            "bytes": 167133,
-            "sha256": "9b470081b3ab098eeaeef6f7f75d6150da0de59d23da77c15f7c7f92a708e5a7"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/publisher-publications.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/recovery-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/labpage-additions.json": {
-            "bytes": 186301,
-            "sha256": "6c4f911936dc5733aa3147901d108800b6e8c1d0a75ef175ddeb9066e13b5910"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/labpage-acceptance.json": {
-            "bytes": 3139,
-            "sha256": "7d8297a3bf9f8e6ef34097d93f8859fcc88fc77fbb798d17a7cd326c04db5920"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/lab-websites.json": {
-            "bytes": 1212335,
-            "sha256": "df75ae0a767d9251b28167306dcb3ecde1cc0faa6fd7010188c17258884476bc"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/host-alias-rule.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/person-websites.json": {
-            "bytes": 163168,
-            "sha256": "856df0b5f9c048d34d34fa225354880104dcd13738af1086afabd45510c6545b"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/profile-links.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/person-website-review.json": {
-            "bytes": 169754,
-            "sha256": "dae5ce0e5be8a4016f5ed645b1059405844256b9cc10d73e2860bbc1e54d2def"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/lab-websites-sweep.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/relation-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/pi-publication-lists.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/cs-related-review.json": {
-            "bytes": 3990652,
-            "sha256": "ab4c5a199228a9ea1128774ec42055eefeb34f38f23e02bcc78dc4c24932700b"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/excluded-unresolved-audit.json": {
-            "bytes": 18400,
-            "sha256": "ee6d0d69b857e1ad08c75f4d8a16f390024c6648d428952e854d98cb62fd2832"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/audit-homes.json": {
-            "bytes": 11152,
-            "sha256": "30eb1a1340dbc93d1c61d1ebddba25df61c0f1b3851375e580c240c7452b155d"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/audit-websites.json": {
-            "bytes": 11185,
-            "sha256": "d4121030005530af369bf0345fa3a2ff49f952a41202c5103610046fce99b933"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/audit-identity.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/audit-students.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/missing-pi-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/openalex-identity-review.json": {
-            "bytes": 9710,
-            "sha256": "b507d8b6ea75a458e2ebc803204e6a9ee035b4c8a591d63c4fa1f0dc4be4a6c7"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/census-overrides-school.json": {
-            "bytes": 333724,
-            "sha256": "91ae5821f276a49a475070a346a3ed39110d704eb0473fd6ef4ca0fd2e1f9e04"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/identity-bindings-school.json": {
-            "bytes": 142714,
-            "sha256": "0d68050f6de2d110095c9e8c551baaa7442f060e3962398b3d928428e091b8dd"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/post-snapshot-works.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/person-urls.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/census-additions.json": {
-            "bytes": 1149615,
-            "sha256": "e3cfd6ce9e40bd6d102be51af17a802a3d7d17cbd2aa717a7e1dd1e1742f0eff"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/paper-claim-review.json": {
-            "bytes": 176316,
-            "sha256": "4f773ed06a83e628ac134e633d6eb6d80a6aee2535402f2a92812bdf44b1eb13"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/publication-date-review.json": {
-            "bytes": 1267,
-            "sha256": "d723e16552e95a00f23883ad46dfe15ae9659b813a30a5f1f1d8c5490530569c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/publication-page-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/student-link-exclusions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/paper-title-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/paper-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/member-paper-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/student-authorship-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/cs-related-hand.json": {
-            "bytes": 108343,
-            "sha256": "c5420fbe96911e722858f805abddf239304993e8ef697c62616185ceafcc4a96"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/cs-related-source-exclusions.json": {
-            "bytes": 375704,
-            "sha256": "8984354fc11823b545d48f51997d6aeb82c159927c9468f5e2d59d33ee6a228b"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/census-name-aliases.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/profile-romanization.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/faculty-periods.json": {
-            "bytes": 548127,
-            "sha256": "1e8a3617f23848c826acc499ce47e7b90e639409b53a27bf3ac6e35b9986c3bc"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json": {
-            "bytes": 1514140,
-            "sha256": "4007be4d9d7ab624048b309e504a3b713e976f040f3e749b1cd6f9a24f0b7289"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json": {
-            "bytes": 229388,
-            "sha256": "e89337603303a16a40e466164b1c7876be72436505ce5c869bc4d21eb44aa5f2"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json": {
-            "bytes": 187283,
-            "sha256": "443355771b0d028fe6046f1b0e126ada1d8f9157afa69f668bc468a31887ed7c"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json": {
-            "bytes": 24827,
-            "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json": {
-            "bytes": 1465564,
-            "sha256": "42d5c1e12d8bd3559b3425e3fa70e638a8c6e38f25e19c8b904f2ab9ec81f9c9"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json": {
-            "bytes": 59420,
-            "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json": {
-            "bytes": 39227,
-            "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json": {
-            "bytes": 84479,
-            "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames": {
-            "kind": "directory",
-            "modified_ns": 1794018234172490000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/dblp-dump-persons-school.json.gz": {
-            "bytes": 3215385,
-            "modified_ns": 1795495625490895000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/dblp-dump-pages-school.json.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/pi-basis-evidence.json": {
-            "bytes": 28852,
-            "sha256": "616a9db770b7ccb00b0724829672fa52d8249b9d3961eab8a2d56870bab0037f"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/defense-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/directory-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/gap-year-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/profile-year-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/home-department-decisions.json": {
-            "bytes": 56836,
-            "sha256": "fc6d5d428900c0d75dfd4d4c2b5d646622b55a88299870bb9f7d83e619fea405"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/labpage-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-discovery.jsonl": {
-            "bytes": 632346,
-            "sha256": "06c9f76ec8731d17afe80db14e82e7251b270971cba0496b2844ae8de679fd74"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-discovery.done.json": {
-            "bytes": 167,
-            "sha256": "156b9780cac040e59b241ee68985e42c4382ac846e1756a7565b92a5e7381fcc"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/raw/labpage-audit-history.jsonl": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/labpage-handcheck.json": {
-            "bytes": 146390,
-            "sha256": "19155ab11a7912d7ae40b236d3ee3c785091f93ac79abd1b0387d8db6a57b143"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/gate-exceptions.json": {
-            "bytes": 3860,
-            "sha256": "59e0c11c0e4bd90da073b266a1f90a8b2b953831525ddaaa053203404dd18651"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json": {
-            "bytes": 2883,
-            "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/tobagi-review.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json": {
-            "bytes": 10833,
-            "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/listings-input.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl": {
-            "bytes": 1139286,
-            "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/few-students-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/gap-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/cs-related-home-departments.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/departures-20261031.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/catalog-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/historical-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/faculty-directory-identity-matches.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/home-department-rules.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/reviewed/missed-labs-review.json": {
-            "bytes": 489277,
-            "sha256": "2770b63df8032e0a912fd182c4b1caa2287853f2bd7ddd09fc654d659ac7b992"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/catalog-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/catalog-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/listings/raw/catalog-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/home-departments.json": {
-            "bytes": 385889,
-            "sha256": "daa64a120a15d7cb09185d08f28874ad3f32540ff5fa07808f8e4677deabc0be"
-          },
-          "/dev/shm/atlas-code-od2961-32714003/schools/harvard.toml": {
-            "bytes": 37885,
-            "sha256": "0ff49d62ea35f9743591e37af0788137e286bf72371d99d3a0145161ae6deba2"
-          },
-          "/n/fs/resemble/homogenizing-science/code/accuracy/summary-harvard.json": {
-            "bytes": 9309,
-            "sha256": "665e3031b186aea1784e93d374c61fc88b5df98f1d83294f303e2bef9f663280"
-          },
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2b/summary-harvard.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2c/summary-harvard.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2d/summary-harvard.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/pis.json": {
-            "bytes": 1725844,
-            "sha256": "bfcbd80723b521db3a7b86b9e8d14c64c47de6e7a147c5079ee31752464bf346"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/students.json": {
-            "bytes": 654498,
-            "sha256": "696198c201dd3c34c03220bd17db66b8c90545533a95b1e3b8f9093b685e7354"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/lab_papers.jsonl.gz": {
-            "bytes": 2334900,
-            "sha256": "3c2dea0a4cf0d9494b8704dd597b57207fd9c92b50c4df93e2231558f0d40738"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/student_papers.jsonl.gz": {
-            "bytes": 126613,
-            "sha256": "6e7725f6e05a03c3cf336a1015a6c4f5dccd9faf76ea1c216ebe87bf2ebbf272"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/report.json": {
-            "bytes": 709183,
-            "sha256": "0f70a171f1b1d780538a1143381e078e2e482993743940d13cf7a1859063ddc3"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/harvard/derived/copies.json": {
-            "bytes": 3133200,
-            "sha256": "482964cfb191a77530cbba39421553c16dca6e21d75389c6c3cc03d56460db0e"
-          }
-        },
-        "after_equal": true,
-        "changed": [],
-        "captured_readonly_databases": {}
-      },
-      "score_components": {
-        "students": 0.819672131147541,
-        "papers": 0.9385245901639344,
-        "homes_websites": 1.0,
-        "gates": 0.6,
-        "copies": 0.6937826185613796
-      },
-      "completion_score": 82.29848192331872,
-      "unmeasured_components": [],
-      "score_provisional": false,
-      "completion_score_max": 82.29848192331872,
-      "rank": 18
-    },
-    {
-      "school": "utaustin",
-      "label": "UT Austin",
-      "pis": 275,
-      "pis_with_students": 207,
-      "pis_with_papers": 272,
-      "student_percent": 75.27272727272727,
-      "paper_percent": 98.9090909090909,
-      "student_rows": 2136,
-      "pis_student_count_agrees": true,
-      "stored_pis_with_students": 207,
-      "report_pis_with_members": 207,
-      "built_at": "2026-12-01T07:40:56.906928Z",
-      "stage3_done": 275,
-      "stage3_total": 275,
-      "stage3_open_pi_names": [],
-      "copies": {
-        "school": "utaustin",
-        "lab_papers": 7778,
-        "local": 4602,
-        "access_cause:None": 866,
-        "needs_access_review": 866,
-        "queued": 2280,
-        "not_in_catalog": 5,
-        "identity_unconfirmed": 25,
-        "local_share": 0.592,
-        "counted_at": "2026-12-03T16:59:07Z"
-      },
-      "published": true,
-      "unique_papers": 7778,
-      "pi_paper_rows": 8598,
-      "formal_release_included": false,
-      "gates": {
-        "0": {
-          "stage": 0,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "hosts": 15,
-          "snapshot_works": 361327
-        },
-        "1": {
-          "stage": 1,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "departments": 1,
-          "reviewed_gap_years": 0,
-          "roster_coverage": {
-            "CS": {
-              "partial_or_uncovered": [],
-              "has_roster_source": true
-            }
-          },
-          "roster_years_open": 0
-        },
-        "2": {
-          "stage": 2,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "candidates": 507,
-          "not_faculty_listed": 324,
-          "accepted": 168,
-          "research_or_other_rank": 16,
-          "faculty_not_computing": 1,
-          "excluded_unresolved": 0,
-          "excluded_unresolved_by_reason": {}
-        },
-        "3": {
-          "stage": 3,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "pis": 275,
-          "homes": 312,
-          "audit_homes_rows": 312,
-          "audit_homes_sample": 50,
-          "audit_homes_failed": 0,
-          "audit_homes_seed": "utaustin-homes-source-class-rework-20261201-b",
-          "audit_websites_rows": 275,
-          "audit_websites_sample": 50,
-          "audit_websites_failed": 0,
-          "audit_websites_seed": "utaustin-websites-source-class-repaired-20261201-c"
-        },
-        "4": {
-          "stage": 4,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "contiguous_listings": 248,
-          "period": 10,
-          "gap_reviewed_unproven": 17
-        },
-        "5": {
-          "stage": 5,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "dblp": 139,
-          "reviewed_no_identity": 1,
-          "dblp+openalex": 88,
-          "openalex": 19,
-          "dblp+orcid+openalex": 28,
-          "anchors_yield_checked": true,
-          "pi_cov_lab_papers_gap": 32,
-          "pi_cov_students_gap": 55,
-          "pi_cov_links_gap": 78,
-          "audit_identity_rows": 20,
-          "audit_identity_sample": 20,
-          "audit_identity_failed": 0,
-          "audit_identity_seed": "b52bbab5a0f2"
-        },
-        "6": {
-          "stage": 6,
-          "gate": "fail",
-          "open": 3,
-          "items": [
-            "lab-page students acceptance: not accepted (No student additions proposed in this task.)",
-            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw utaustin; read 30 sampled member-list pages; student_recall.py check utaustin)",
-            "students audit missing: 2136 rows (stage_audit.py draw utaustin students, review the page with a fresh independent reviewer, record)"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "lab-page students acceptance: not accepted (No student additions proposed in this task.)",
-            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw utaustin; read 30 sampled member-list pages; student_recall.py check utaustin)",
-            "students audit missing: 2136 rows (stage_audit.py draw utaustin students, review the page with a fresh independent reviewer, record)"
-          ],
-          "students": 207,
-          "one_person": 2136,
-          "recall_pis_with_current_phd": 58,
-          "recall_zero_recorded_unreasoned": 4,
-          "recall_r1": null,
-          "recall_u": null,
-          "recall_r2": null,
-          "pi_cov_lab_papers_gap": 32,
-          "pi_cov_students_gap": 55,
-          "pi_cov_links_gap": 78,
-          "audit_students_rows": 2136
-        },
-        "7": {
-          "stage": 7,
-          "gate": "fail",
-          "open": 2,
-          "items": [
-            "papers: 1 unexplained of 275",
-            "links: 4 unexplained of 2136"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "papers: 1 unexplained of 275",
-            "links: 4 unexplained of 2136"
-          ],
-          "papers": 272,
-          "links": 1043
-        },
-        "8": {
-          "stage": 8,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "lab_papers": 7778,
-          "local": 4596,
-          "local_share": 0.591,
-          "copy_target": 0.85,
-          "copy_target_met": false
-        },
-        "9": {
-          "stage": 9,
-          "gate": "fail",
-          "open": 1,
-          "items": [
-            "accuracy: accuracy/summary-utaustin.json missing (accuracy/sample.py --school utaustin, then the verdicts and summarize.py)"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "accuracy: accuracy/summary-utaustin.json missing (accuracy/sample.py --school utaustin, then the verdicts and summarize.py)"
-          ]
-        }
-      },
-      "sources": {
-        "pis.json": "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/pis.json",
-        "students.json": "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/students.json",
-        "report.json": "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/report.json",
-        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/home-departments.json",
-        "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/lab-websites.json",
-        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/lab_papers.jsonl.gz",
-        "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/census-faculty.json",
-        "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/gap-year-evidence.json",
-        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
-        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/integrate-claude-1203/shards/utaustin/copy-counts/utaustin/copies.json"
-      },
-      "source_signatures": {
-        "pis.json": [
-          1796110856051590000,
-          1101430
-        ],
-        "students.json": [
-          1796110856147814000,
-          2358726
-        ],
-        "report.json": [
-          1796110859809280000,
-          166551
-        ],
-        "home-departments-school.json": [
-          1796111669035121000,
-          304834
-        ],
-        "lab-websites.json": [
-          1796101455173636000,
-          2301162
-        ],
-        "lab_papers.jsonl.gz": [
-          1796110856759564000,
-          1507309
-        ],
-        "census-faculty.json": [
-          1795236767869624000,
-          1187917
-        ],
-        "gap-year-evidence.json": null,
-        "shared_census_overrides": [
-          1796229885832167000,
-          1514140
-        ],
-        "school_census_overrides": [
-          1795732297277835000,
-          215862
-        ],
-        "copies.json": [
-          1796317147431561000,
-          1509420
-        ]
-      },
-      "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-03T16:59:13.599326+00:00",
-      "seconds": 89.28,
-      "measurement_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
-      "gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
-      "gates_measured_at_utc": "2026-12-03T16:59:13.599326+00:00",
-      "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
-      "live_evidence_guard": {
-        "before": {
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/census-faculty.json": {
-            "bytes": 1187917,
-            "sha256": "9e925b3af9bcb449c9f98465386b0589cb69b3f89a78f21f82c0b98fbd42aeb9"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/census-faculty-hierarchy.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/collection.json.gz": {
-            "bytes": 5359,
-            "sha256": "b9b37cb0f7574fd097b100aceaa126443bb9cfce6582ed0e568b6635a9f71c18"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/listings/derived/listings.json": {
-            "bytes": 641035,
-            "sha256": "d44b56bbb587b23da4bd289e28af31822850cceccb4ebfdfb08b583682a18694"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/listings/derived/coverage.json": {
-            "bytes": 3203,
-            "sha256": "03a3a71b571c9599e1a07d6446003819ad47d90fe4ed682d146fd65580445df2"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/work/dblp-recovered.jsonl.gz": {
-            "bytes": 776,
-            "sha256": "e8e3bc17ad24a9095bf00a6cdb1d997c41515faef54d76de84ec05215817e55c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/work/labpage-recovered.jsonl.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/work/labpage-pubs.jsonl.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/hosts.json": {
-            "bytes": 5999,
-            "sha256": "c790ae2a7515cc1cf490a8556fa4179b7d4690b7e1db485b87d0e99d05da1fea"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/openalex-sweep.sqlite": {
-            "bytes": 321830912,
-            "modified_ns": 1794499159252983000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/openalex-sweep.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/openalex-sweep.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/pi-works.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/pi-works.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/pi-works.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/dblp_pubs.json.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/relation-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/relation-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/relation-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/pubs-pages.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/pubs-pages.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/pubs-pages.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/gap-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/gap-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/gap-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/few-students-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/few-students-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/few-students-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/thesis-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/thesis-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/thesis-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/cs-related-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/cs-related-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/cs-related-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-audit-captures.sqlite": {
-            "bytes": 591298560,
-            "modified_ns": 1796105817654977000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-audit-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-audit-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/school-captures.sqlite": {
-            "bytes": 220270592,
-            "modified_ns": 1796093971470370000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/school-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/school-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/listings/raw/captures.sqlite": {
-            "bytes": 1789952,
-            "modified_ns": 1794431075864461000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/listings/raw/captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/listings/raw/captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/bulletin-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/live-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/release-corrections.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/gap-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/few-students-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/undated-capture-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/surname-adviser-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/thesis-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/roster-evidence.json": {
-            "bytes": 2693863,
-            "sha256": "b60e173300a5aff7284650994b42a287b3c7f67921ff835e007ad14ea66469dc"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/group-source-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/defense-adviser-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/thesis-committee-chair-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/department-directory-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/thesis-held-years-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/labpage-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/extra-lab-pages.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/student-decisions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/cv-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/wikidata-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/lab-coverage-reasons.json": {
-            "bytes": 80980,
-            "sha256": "5aed47eb9eb36a140be95e56d39023ef8892cda37b8dac771751b938697e6729"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/publisher-publications.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/recovery-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/labpage-additions.json": {
-            "bytes": 9778,
-            "sha256": "a8da2740c60d9f40a46a189655161adfeaf9b271a221938371d7dae2448d0420"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/labpage-acceptance.json": {
-            "bytes": 1200,
-            "sha256": "26826a969a4fcf127f67a91190bb2ccb86f1e49c44dcc6e3998f831b31b2fcaf"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/lab-websites.json": {
-            "bytes": 2301162,
-            "sha256": "2fc869e30f487a3bc3d15145d812aef8ebe8d034d211208e5df50e510d1d44dd"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/host-alias-rule.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/person-websites.json": {
-            "bytes": 351962,
-            "sha256": "c3f5049831961cbf3087df52ed3633e9b1f8fe2fdd4af8ed0c26908dcee61bc0"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/profile-links.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/person-website-review.json": {
-            "bytes": 559722,
-            "sha256": "b6c8e7c7e47485e9f2e7668dd3616fdc6ff3755d7b008c1affddc3ca1fce0b5e"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/lab-websites-sweep.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/relation-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/pi-publication-lists.json": {
-            "bytes": 1079,
-            "sha256": "96ddec1176df644740fd1a06d7fcca4b8c5df02ff17a807a9693dd9888971ea9"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/cs-related-review.json": {
-            "bytes": 1980832,
-            "sha256": "f0844299921efcbbc2c9853f4652427e4a87ea5aea60417ca07af217aca081af"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/excluded-unresolved-audit.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/audit-homes.json": {
-            "bytes": 120674,
-            "sha256": "835541ccdc2302ad90b27bd1221fc8935c13c969416e893d0b9ed4fbd68f0665"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/audit-websites.json": {
-            "bytes": 281237,
-            "sha256": "dad3328a3cda5039e290e31731b8a355929789f79dd01bb4fece2b941455e074"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/audit-identity.json": {
-            "bytes": 11265,
-            "sha256": "2e0c93943c15ccc6435234eb051d131f0ff03161e6b48ea0909f57e7c8d95931"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/audit-students.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/missing-pi-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/openalex-identity-review.json": {
-            "bytes": 13188,
-            "sha256": "2f2505a0f72b3f4812181fd34a99a637c0d356816940671b311c7afe371c1917"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/census-overrides-school.json": {
-            "bytes": 215862,
-            "sha256": "20c91d7e9951f8e7b467c4b1128bb2cc913e73c65f1d083853ae06800aab12ac"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/identity-bindings-school.json": {
-            "bytes": 81688,
-            "sha256": "b85cb1169e3226c72d1ad5d8a523b4f10e044044353bc9965d5b3108ec37e654"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/post-snapshot-works.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/person-urls.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/census-additions.json": {
-            "bytes": 419233,
-            "sha256": "8af7149d5b7b14e2e74966fd2659f4c4b963e1133fbdc105ceafff3c2a5402a4"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/paper-claim-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/publication-date-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/publication-page-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/student-link-exclusions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/paper-title-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/paper-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/member-paper-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/student-authorship-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/cs-related-hand.json": {
-            "bytes": 83746,
-            "sha256": "c2a27a7873fe343fd62da8c2cb04b18d19ce01e516f339b3feb51922fa9e66d0"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/cs-related-source-exclusions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/census-name-aliases.json": {
-            "bytes": 7997,
-            "sha256": "d5a30700d0b52e36a3acd3a648b09fadcc5e23e62894c39d7cc243dca7429652"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/profile-romanization.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/faculty-periods.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json": {
-            "bytes": 1514140,
-            "sha256": "4007be4d9d7ab624048b309e504a3b713e976f040f3e749b1cd6f9a24f0b7289"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json": {
-            "bytes": 229388,
-            "sha256": "e89337603303a16a40e466164b1c7876be72436505ce5c869bc4d21eb44aa5f2"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json": {
-            "bytes": 187283,
-            "sha256": "443355771b0d028fe6046f1b0e126ada1d8f9157afa69f668bc468a31887ed7c"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json": {
-            "bytes": 24827,
-            "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json": {
-            "bytes": 1465564,
-            "sha256": "42d5c1e12d8bd3559b3425e3fa70e638a8c6e38f25e19c8b904f2ab9ec81f9c9"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json": {
-            "bytes": 59420,
-            "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json": {
-            "bytes": 39227,
-            "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json": {
-            "bytes": 84479,
-            "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames": {
-            "kind": "directory",
-            "modified_ns": 1794018234172490000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/dblp-dump-persons-school.json.gz": {
-            "bytes": 3765889,
-            "modified_ns": 1795229964606079000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/dblp-dump-pages-school.json.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/pi-basis-evidence.json": {
-            "bytes": 1614,
-            "sha256": "99ce9fea2d4286cb4604022245f37ac8f012fcb77fdc5ad97fd23db63442a28a"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/defense-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/directory-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/gap-year-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/profile-year-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/home-department-decisions.json": {
-            "bytes": 151353,
-            "sha256": "16dcc19bd488a611f14456fa97d7db02bd02ae5b6188f0a131607c7f33b9127e"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/labpage-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-audit-discovery.jsonl": {
-            "bytes": 758882,
-            "sha256": "72b7f05592cc489711648e7c1c6023f55ee1ce40bcfa716f2d4dd0e62bc5e354"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-audit-discovery.done.json": {
-            "bytes": 168,
-            "sha256": "51e03924b4807d5e1aace5d2d8b46a22d3867c3b89f929b88827db63a5889989"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/raw/labpage-audit-history.jsonl": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/labpage-handcheck.json": {
-            "bytes": 1432,
-            "sha256": "6012852a2c94768a3a945232b4b814a1a1bfd51a0f1857c4b966af34d36506ac"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/gate-exceptions.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json": {
-            "bytes": 2883,
-            "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/tobagi-review.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json": {
-            "bytes": 10833,
-            "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/listings-input.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl": {
-            "bytes": 1139286,
-            "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/few-students-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/gap-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/cs-related-home-departments.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/departures-20261031.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/catalog-listing-sources.json": {
-            "bytes": 774,
-            "sha256": "47f05228968c6b908572f7fb2a48cf0aff7578900c5adb83702062eb1906b9da"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/historical-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/faculty-directory-identity-matches.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/home-department-rules.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/reviewed/missed-labs-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/listings/raw/catalog-captures.sqlite": {
-            "bytes": 32768,
-            "modified_ns": 1794430993284593000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/listings/raw/catalog-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/listings/raw/catalog-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/home-departments.json": {
-            "bytes": 304834,
-            "sha256": "6975dd47a903e1e2f353cc14593f79101e89339fee4ce03bd6de3a2132352cb2"
-          },
-          "/dev/shm/atlas-code-od2961-32714055/schools/utaustin.toml": {
-            "bytes": 12634,
-            "sha256": "b4227a52e23c444ccf8a7d6be24785bc59ba996e935c1f695295ef33b426a13d"
-          },
-          "/n/fs/resemble/homogenizing-science/code/accuracy/summary-utaustin.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2b/summary-utaustin.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2c/summary-utaustin.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2d/summary-utaustin.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/pis.json": {
-            "bytes": 1101430,
-            "sha256": "39d428dfa90c57a3129b68dd3d16d32d303dc30b049ef6d6124845ec8adc76fa"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/students.json": {
-            "bytes": 2358726,
-            "sha256": "e7c22e5968480ea95585b3d0535d4c71e639279724a5104ef6b5c9427bc8f358"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/lab_papers.jsonl.gz": {
-            "bytes": 1507309,
-            "sha256": "32347b5433131240bc1d76fdd5c85515f740afadd07d7d39c01e9daf418d2c68"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/student_papers.jsonl.gz": {
-            "bytes": 479629,
-            "sha256": "55817964d8a1d0efe853eec5ed0e4d8e531dbf403523df3819f0a3288ad0d80c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/report.json": {
-            "bytes": 166551,
-            "sha256": "ab86770cbf6d848813ae5275472b45432698a218bc291c8eb35818af7b9e9143"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/utaustin/derived/copies.json": {
-            "bytes": 3190819,
-            "sha256": "6dee5b306e6c262f3e14a20bc368fd47af18600a1bd6c5007bb612886a9df459"
-          }
-        },
-        "after_equal": true,
-        "changed": [],
-        "captured_readonly_databases": {}
-      },
-      "score_components": {
-        "students": 0.7527272727272727,
-        "papers": 0.989090909090909,
-        "homes_websites": 1.0,
-        "gates": 0.7,
-        "copies": 0.5916688094625868
-      },
-      "completion_score": 82.28032445826223,
-      "unmeasured_components": [],
-      "score_provisional": false,
-      "completion_score_max": 82.28032445826223,
       "rank": 19
     },
     {
@@ -89595,6 +89575,14 @@
         "michigan"
       ],
       "code_commit": "ea20140bb6df6cc495d9e7e08cefc90d29fb8970"
+    },
+    {
+      "generated_at_eastern": "2026-12-04T11:35:06.130672-05:00",
+      "schools": [
+        "harvard",
+        "utaustin"
+      ],
+      "code_commit": "5fec6785341631d628c10edeeb1b7c5024f3f35d"
     }
   ],
   "final_gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
@@ -89654,11 +89642,11 @@
   },
   "refresh_scope": {
     "remeasured_schools": [
-      "Virginia Tech",
-      "Michigan"
+      "Harvard",
+      "UT Austin"
     ],
     "retained_other_school_measurements": true,
-    "code_commit": "ea20140bb6df6cc495d9e7e08cefc90d29fb8970"
+    "code_commit": "5fec6785341631d628c10edeeb1b7c5024f3f35d"
   },
   "onboarding": {
     "generated_at_utc": "2026-12-04T15:30:23.422604+00:00",
