@@ -2,6 +2,8 @@
 
 All 40 schools remeasured 2026-12-03T11:53:41-05:00 through 2026-12-03T12:03:55.948137-05:00. Final gate checks use `e873518c3d3915567cc5fcca95e9cd6d75ce6874`; individual measurement times and code pins are retained in snapshot-ranked.json. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-04T00:51:25.844536-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
 
+Targeted student-recovery refresh 2026-12-04T01:01:30.795834-05:00: Virginia Tech and Michigan remeasured from their rebuilt native packages, including copies and gates 0–9. Other school measurements are retained. Ranks use the same published scoring formula.
+
 | # | School | Score | PIs | PIs w/ students | PIs w/ papers | Lab homes & websites (PIs done) | Copies | Live | Gates passed | Gates failing (open items) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | EPFL | 91.4 | 174 | 100.0% | 98.9% | 100% (180/180) | 76% | ✅ | 0–5, 8 | 6 (1), 7 (1), 9 (5) |
@@ -23,9 +25,9 @@ All 40 schools remeasured 2026-12-03T11:53:41-05:00 through 2026-12-03T12:03:55.
 | 17 | HKUST | 82.9 | 137 | 76.6% | 99.3% | 100% (137/137) | 60% | ✅ | 0–5, 8 | 6 (2), 7 (1), 9 (8) |
 | 18 | Harvard | 82.3 | 244 | 82.0% | 93.9% | 100% (244/244) | 69% | ✅ | 0–4, 8 | 5 (12), 6 (3), 7 (2), 9 (8) |
 | 19 | UT Austin | 82.3 | 275 | 75.3% | 98.9% | 100% (275/275) | 59% | ✅ | 0–5, 8 | 6 (3), 7 (2), 9 (1) |
-| 20 | ETH Zurich | 77.0 | 210 | 74.8% | 98.6% | 100% (210/210) | 9% | ✅ | 0–5, 8 | 6 (5), 7 (3), 9 (4) |
-| 21 | Virginia Tech | 75.5 | 141 | 55.3% | 96.5% | 100% (141/141) | 57% | ✅ | 0–5, 8 | 6 (3), 7 (1), 9 (5) |
-| 22 | Michigan | 75.4 | 381 | 73.5% | 76.9% | 100% (381/381) | 60% | ✅ | 0–4, 8 | 5 (168), 6 (4), 7 (2), 9 (8) |
+| 20 | Virginia Tech | 81.9 | 141 | 76.6% | 96.5% | 100% (141/141) | 57% | ✅ | 0–5, 8 | 6 (4), 7 (1), 9 (5) |
+| 21 | Michigan | 79.5 | 381 | 85.6% | 79.8% | 100% (381/381) | 59% | ✅ | 0–4, 8 | 5 (157), 6 (5), 7 (2), 9 (8) |
+| 22 | ETH Zurich | 77.0 | 210 | 74.8% | 98.6% | 100% (210/210) | 9% | ✅ | 0–5, 8 | 6 (5), 7 (3), 9 (4) |
 | 23 | Cornell | 73.4 | 239 | 46.9% | 99.6% | 100% (239/239) | 54% | ✅ | 0–5, 8 | 6 (7), 7 (2), 9 (4) |
 | 24 | UMD | 70.8 | 217 | 93.5% | 44.7% | 100% (217/217) | 18% | ✅ | 0–4, 8 | 5 (118), 6 (4), 7 (3), 9 (3) |
 | 25 | WashU | 70.1 | 74 | 45.9% | 91.9% | 100% (74/74) | 60% | ✅ | 0–4, 8 | 5 (11), 6 (4), 7 (3), 9 (7) |
