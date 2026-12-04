@@ -280,3 +280,7 @@ host = "keck.usc.edu"
 use = "live"
 purpose = "Keck School of Medicine of USC: faculty search (CS-related rule only; discovery source)"
 probe = "https://keck.usc.edu/"
+
+# Source-worker reviewed computing-method exception; actual named faculty source only.
+[cs_related.object_method_accepts]
+"Jason Zevin" = "Owner object-or-method rule: actual ordinary AssociateProfessor source explicitly states Computational Modeling. Literal source quote: Jason Zevin * (Ph.D., 2003, University of Southern California) Associate Professor of Psychology Psycholinguistics, Cognitive Neuroscience, Computational Modeling. Original https://dornsife.usc.edu/psyc/brain-and-cognitive-science-faculty/ sha256 bd5e0c49ebcb700072f9418ced405853851907fb9c0aa131cb06e833bccefad7. This applies only to source-person JasonZevin and grants no unowned external author ID."
