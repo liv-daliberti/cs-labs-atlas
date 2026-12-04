@@ -1,0 +1,28 @@
+{
+  "reviewer_id": "codex-zju-date-second-reviewer-1203",
+  "reviewed_at": "2026-12-04T04:22:58.144932+00:00",
+  "verdict": "pass_after_parent_fixes",
+  "source_verdict": "pass",
+  "code_path": "/n/fs/resemble/homogenizing-science/worktrees/first40-stage05-1203/tools/pihier/publication_dates.py",
+  "code_sha256": "d149beb4e10e11896dbc05b7f6d8208867ffc02f9172b74f9980e738e9df3e8b",
+  "reviewed_scope": "Explicit Crossref original-work JSON date-only hook and focused regression tests; no implementation edits by this reviewer.",
+  "findings_resolved": {
+    "F1": "Parent added explicit source byline PI-name credit guard. Initial counterexample now raises publisher_deposit_pi_not_credited.",
+    "F2": "Parent retained reviewed PI, independent reviewer, owned DBLP identity/key/record fingerprint and unchanged work fingerprint in the returned derived date proof."
+  },
+  "tests": {
+    "command": "python -m pytest -q -p no:cacheprovider --basetemp=<reviewer scratch>/test-tmp tests/test_reviewed_deposit_dates.py tests/test_reviewed_publication_dates.py tests/test_publication_dates.py",
+    "exit_code": 0,
+    "outcome": "All three focused modules passed.",
+    "observed_progress": "[53%] then [100%], no failures",
+    "coverage": "New deposit route positive/negative original source and edition proofs; uncredited PI; same reviewer; unchanged raw work; existing JATS date behavior; ordinary appointment excludes dates after departure."
+  },
+  "no_remaining_concrete_blocker_found": true,
+  "limitations": [
+    "No whole-suite test or native ZJU build run by this reviewer; parent owns integration.",
+    "HTTP200 capture provenance is independently verified for this exact source; the JSON hook must not be described as publisher HTML/PDF proof.",
+    "The review supports this unchanged work/owned exact edition, not generalized date replacement or new identity/affiliation privileges."
+  ],
+  "counterexample_artifact": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/zju-date-second-reviewer/missing-explicit-pi-credit-counterexample.json",
+  "source_verdict_artifact": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/zju-date-second-reviewer/source-verdict.json"
+}

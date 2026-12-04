@@ -1,14 +1,15 @@
 # Original forty schools through stage five
 
-The canonical audit after delivery commit `fee24fa24` confirms **25/40 pass every
-gate 0–5**, with all forty input guards stable. Harvard and WashU are the two
-new completions. All forty pass gates 0–4. No gate or threshold was waived.
+The canonical audit `32722291`, after delivery commit `04faecef1`, confirms
+**26/40 pass every gate 0–5**, with all forty input guards stable. Harvard, WashU
+and NUS are the three new completions. All forty pass gates 0–4. No gate or
+threshold was waived. The checkpoint passed 6,944 tests (23 skipped).
 
 `status.json` and `status.csv` contain the canonical results. Suggestions from
 the original identity audit are counted only for PIs still missing an anchor;
 they are not accepted identities or completed gates.
 
-## Remaining fifteen schools
+## Remaining fourteen schools
 
 These are stage-five **findings**, which can include multiple findings per PI.
 The right column describes private native packages and does not replace the
@@ -17,25 +18,25 @@ canonical completion count.
 | School | Original findings | Latest private native findings |
 | --- | ---: | ---: |
 | Michigan | 168 | 145 |
-| NTU | 60 | 37, diagnostic only: original input guard failed |
+| NTU | 60 | 37 |
 | SJTU | 137 | 10 |
 | PKU | 82 | 82 |
 | WHU | 69 | 69 |
 | ZJU | 3 | 3 |
 | UMD | 118 | 6 |
 | HIT | 1,461 | 1,219 |
-| NYU | 22 | 20 |
-| NUS | 11 | **0, all gates 0–5 pass; promotion pending** |
-| SEU | 115 | 114, diagnostic only: original input guard failed |
+| NYU | 22 | 16 |
+| SEU | 115 | 114, verified repeat build with stable inputs |
 | KAIST | 209 | 209 |
 | UESTC | 85 | 85 |
-| UCSD | 70 | 23, diagnostic only: original input guard failed |
-| Northeastern | 16 | 10 |
+| UCSD | 70 | 23 |
+| Northeastern | 16 | 6 |
 
-The NTU, UCSD and SEU guards detected the reviewed identity-file landing while
+The original NTU, UCSD and SEU guards detected the reviewed identity-file landing while
 their builds used frozen private inputs. Their original failed receipts are
-retained. These candidates have not been promoted or relabeled as successful
-producer jobs. Final integration requires matching inputs and verification.
+retained. Repeat array `32721757` verified all three with stable inputs. These private
+candidates have not been promoted. The original failed receipts remain unchanged;
+final integration requires matching inputs and verification.
 
 SJTU's first native attempt timed out at 55 minutes. Retry `32720868`, with
 48 GiB, completed in 54:10; a separate post-run receipt confirms unchanged
@@ -45,7 +46,7 @@ canonical inputs. Its remaining findings include an independent identity audit.
 
 Native array `32721492`, pinned to `0072b5d1a`, completed both private builds
 with unchanged canonical inputs. HIT has 1,219 findings; NUS has two. These
-are private candidate measurements. The 25/40 canonical count is unchanged.
+are private candidate measurements. The later canonical count is 26/40 after NUS delivery.
 
 The next HIT source batch adds 101 author clusters for 92 distinct PIs, each
 reviewed against at least two distinct original faculty-owned publication
@@ -60,7 +61,20 @@ passes 15/15, covering 36 owned titles. The original failure receipt remains.
 SJTU initially failed 8/50 identity rows. Reading literal numbered HTML line
 breaks identified a ninth failure; the original and corrected failure receipts
 are retained. All 117 class rows were reworked, yielding 17 source-backed DBLP
-bindings. The new fixed 50-of-100 draw awaits a fresh independent reviewer. These failures were not waived.
+bindings. The new fixed 50-of-100 draw received a fresh independent review and failed
+30/50: 26 per-paper identity omissions, one stale 2026 bibliography statement
+and three incorrect homepage-search premises. The follow-up reworks the entire
+100-row class under the existing per-paper evidence route. It adds 57 exact
+per-work identity lists (79 credited citations), corrects the false Chen Bo
+2026-publication statement, and binds Hongbin Shen through the exact institutional
+email on his published corresponding-author credit. A full draw then covered all
+99 remaining rows; the fresh reviewer found two more source-stated unique Latin
+name identities (Ling Pei and Anzhu Gao), now corrected without inheriting ORCIDs.
+The actual full review finished 93 pass / 6 fail. The additional four failures
+were repaired with one exact named-homepage binding (Hesheng Wang) and three
+more personally owned work lists. All 60 owned PIs / 89 exact citations and
+36 individually bounded holds are now in a new full 96-row independent draw;
+the prior six failures remain preserved as failures. These failures were not waived.
 
 SJTU Bo Peng now has a source-stated bilingual self-name and seven exact owned
 citations selecting one DBLP person, with all same-name competitors checked.
@@ -76,8 +90,9 @@ NUS native `32721623`, pinned to `ec17e6807`, passes every gate 0–5 with
 canonical inputs unchanged. It adds only the actual 2016 and 2017 Poo faculty
 roster calendar-year proofs. A requested 2018 archive URL redirected to 2017;
 the requested date was not used. No hire date or interval was inferred. The
-frozen seven-file promotion plan is prepared; canonical NUS promotion and
-the canonical completion count remain pending integration.
+frozen seven-file promotion plan is prepared; NUS was promoted after the 6,944-test checkpoint, preserving original producer
+provenance and all overwritten bytes. Fresh canonical audit `32722291` confirms
+26 completed schools, all with stable inputs.
 
 The independent ZJU identity audit reviewed its fixed 50-row sample and all
 81 owned-work citations. Two obsolete zero-yield holds were repaired with
@@ -110,7 +125,7 @@ fixed, passing the existing two-failure limit; no redraw or waiver was used.
 
 Independent review remains required where the existing stage-five audit rules
 apply. New source matches and prospective repairs are preparation until reviewed;
-they do not count toward the 25 completed schools.
+they do not count toward completed schools until verified and delivered.
 
 ## Evidence and verification
 
@@ -128,3 +143,25 @@ substituted for canonical evidence without an explicit guarded delivery.
 The first delivered branch passed the full Slurm test suite, repository lint,
 all 61 charter checks and the secret scan. Later source repairs require the same
 landing checks before integration. Nothing was pushed or released.
+
+## Current source verification
+
+Native array `32723728` tests the source-backed UMD faculty observations, Winter
+doctoral-research span and exact ZJU TC-YOLO date repair. The original publisher
+deposit gives online publication 2026-01-22; the indexed 2025-10-24 equals the
+DOI creation date. The opt-in date repair rehashes original HTTP-200 Crossref
+bytes, the complete unchanged indexed work and its exact owned DBLP edition,
+and checks all three ordered bylines and an explicit credited PI. Independent
+review found and fixed a missing PI-credit guard before application. It does
+not assign any identifier, affiliation or appointment. All 134 focused date
+tests pass, including ordinary departure exclusion and unchanged JATS guards.
+Full-suite and native verification are still required for this checkpoint.
+
+The first UMD native trial `32723728_1` built its package but failed the gate
+reader because the newly authored faculty-period file had the wrong object
+shape. That failed trial is retained. The reviewed file now uses the native
+period-row schema, includes the actual Roger group/faculty interval, and keeps
+the two PIs’ research/advising bases explicit. Corrected repeat `32723948` is
+running. It is not counted as a passing school. ZJU’s new individually
+researched Lei reason is in a fresh full 66-row identity review; all identifiers
+and future eligible matching remain intact.

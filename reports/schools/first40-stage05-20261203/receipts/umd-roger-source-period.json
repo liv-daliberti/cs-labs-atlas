@@ -1,0 +1,87 @@
+{
+  "proposal_sha256": "421e3583356627ca49664f0b94acbe5b41bf109be66d6a224f1996596d422b51",
+  "periods": [
+    {
+      "start": "2016-05",
+      "end": null,
+      "asof": "2021-01",
+      "rank": "Research Professor",
+      "basis": "Explicit university-hosted dated CV faculty interval intersected with explicit research-team leadership interval",
+      "evidence": [
+        {
+          "url": "https://geog.umd.edu/sites/geog.umd.edu/files/cv/CV-JC.ROGER_.pdf",
+          "sha256": "d9faadc0637e6761dccd4ded30e99e47d03a5106253da5ccd5eec527e6d973b3",
+          "source_file": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/umd-roger-reviewer/original-january2021-cv.pdf",
+          "original_source_db": "/n/fs/resemble/homogenizing-science/schools/umd/raw/school-captures.sqlite",
+          "original_source_table": "live",
+          "http_status": 200,
+          "fetched_at": "2026-11-29T17:21:14",
+          "source_document_asof": "2021-01",
+          "document_date_quote": "January 2021",
+          "document_date_precision": "month",
+          "document_date_is_capture_date": false,
+          "page": 1,
+          "quote": "May 2016 - present      Research Professor at the University of Maryland",
+          "exact_stated_start": "2016-05",
+          "exact_stated_end": "present",
+          "actual_rank": "Research Professor",
+          "research_faculty_not_ladder": true
+        },
+        {
+          "url": "https://geog.umd.edu/sites/geog.umd.edu/files/cv/CV-JC.ROGER_.pdf",
+          "sha256": "d9faadc0637e6761dccd4ded30e99e47d03a5106253da5ccd5eec527e6d973b3",
+          "source_file": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/umd-roger-reviewer/original-january2021-cv.pdf",
+          "original_source_db": "/n/fs/resemble/homogenizing-science/schools/umd/raw/school-captures.sqlite",
+          "original_source_table": "live",
+          "http_status": 200,
+          "fetched_at": "2026-11-29T17:21:14",
+          "source_document_asof": "2021-01",
+          "document_date_quote": "January 2021",
+          "document_date_precision": "month",
+          "document_date_is_capture_date": false,
+          "page": 2,
+          "section": "SERVICE and OUTREACH / Research",
+          "quote": "2015-present       Co-Manager of the UMD SALSA team (involving 9 people)",
+          "exact_stated_start": "2015",
+          "start_precision": "year",
+          "exact_stated_end": "present",
+          "role": "Co-Manager",
+          "unit": "UMD SALSA team",
+          "explicit_people": 9,
+          "render_read": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/umd-roger-reviewer/cv-page2.png",
+          "explanation": "The entry itself explicitly names UMD, a nine-person team, the faculty member as co-manager, and a dated2015-present leadership interval. It sits in the CV Research subsection, beside named computational atmospheric-correction projects and algorithms. Management of the actual research team is separate from the website-maintenance role below. Shared leadership does not assert that the whole SALSA collective is this PI's own single-leader lab."
+        }
+      ],
+      "reviewed": "explicit_cv_research_faculty_and_own_group_interval",
+      "reviewer": "codex-stage5-20261203",
+      "reviewed_on": "2026-12-04",
+      "independent_source_review_by": "codex-umd-roger-reviewer-1203",
+      "qualifying_research_pi_basis": {
+        "kind": "own_group",
+        "role": "Explicit co-management of the nine-person UMD SALSA scientific research team",
+        "url": "https://geog.umd.edu/sites/geog.umd.edu/files/cv/CV-JC.ROGER_.pdf",
+        "sha256": "d9faadc0637e6761dccd4ded30e99e47d03a5106253da5ccd5eec527e6d973b3",
+        "quote": "2015-present       Co-Manager of the UMD SALSA team (involving 9 people)",
+        "observed": "2021-01",
+        "supported_years": [
+          2017,
+          2018,
+          2019,
+          2020
+        ],
+        "source_stated_group_start": "2015",
+        "source_stated_group_start_precision": "year",
+        "stage2_review": true,
+        "appointment_rank": "research",
+        "unit": "GEOG",
+        "review_note": "Actual named scientific-team co-manager2015–present in original January2021 university CV, paired with actual UMD ResearchProfessorMay2016–present. Bounded at January2021 source asof; no doctorate-start or stale advising inference. Supported_years list denotes full interior years after actualMay2016 start only if ordinary day/month window check admits the paper; does not itself create a calendar listing.",
+        "partial_boundary_years": [
+          2016,
+          2021
+        ]
+      }
+    }
+  ],
+  "actual_source_month_precision": true,
+  "native_verification_pending": true
+}

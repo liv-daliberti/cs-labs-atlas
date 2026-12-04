@@ -1,0 +1,116 @@
+{
+  "at_utc": "2026-12-04T03:36:20.498369+00:00",
+  "applied": true,
+  "rows": [
+    {
+      "school": "nus",
+      "name": "pis.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/repair-replays/nus-32721623/school-data/nus/derived/pis.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/nus/derived/pis.json",
+      "before": {
+        "bytes": 666016,
+        "sha256": "05f8ec686ffa21d786529b0385666c4faf7dcccca1366925ae0770f476c58586"
+      },
+      "after": {
+        "bytes": 685546,
+        "sha256": "95df617297dd8000393e0cf9d3aec80da4d0dc68bb810d0b80b0ffd574a25c2e"
+      }
+    },
+    {
+      "school": "nus",
+      "name": "students.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/repair-replays/nus-32721623/school-data/nus/derived/students.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/nus/derived/students.json",
+      "before": {
+        "bytes": 72459,
+        "sha256": "91627ae1d3605722b16bd407bfe2dc50cf83f88603f9051d51d0a12b3b473932"
+      },
+      "after": {
+        "bytes": 72459,
+        "sha256": "91627ae1d3605722b16bd407bfe2dc50cf83f88603f9051d51d0a12b3b473932"
+      }
+    },
+    {
+      "school": "nus",
+      "name": "lab_papers.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/repair-replays/nus-32721623/school-data/nus/derived/lab_papers.jsonl.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/nus/derived/lab_papers.jsonl.gz",
+      "before": {
+        "bytes": 1020844,
+        "sha256": "c2b4d1e37405f24eef6095775836b174b37611cbc394374ccfbe648ece67151f"
+      },
+      "after": {
+        "bytes": 1108364,
+        "sha256": "e4527eaef300340268cd919b4106af88a25f22777ae43829ca29a957a1aabd2d"
+      }
+    },
+    {
+      "school": "nus",
+      "name": "student_papers.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/repair-replays/nus-32721623/school-data/nus/derived/student_papers.jsonl.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/nus/derived/student_papers.jsonl.gz",
+      "before": {
+        "bytes": 5416,
+        "sha256": "634ce39cf8f0a1f8fd30d9a94a9a7ace1c4e313ca49f1efcbd1575fad11ecc31"
+      },
+      "after": {
+        "bytes": 5660,
+        "sha256": "267d212661b7d9fc54a24c3fe371651ddddd2587ed6b8968329b580fbcbab5f7"
+      }
+    },
+    {
+      "school": "nus",
+      "name": "report.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/repair-replays/nus-32721623/school-data/nus/derived/report.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/nus/derived/report.json",
+      "before": {
+        "bytes": 152236,
+        "sha256": "ec2623395c7fad21d8675bf9ac466cd0e2a84de96b8e17c354e02328425cdeca"
+      },
+      "after": {
+        "bytes": 606878,
+        "sha256": "3171409340884d07392494f77c2a50ca2a02c26b6855b32e9cad93ef304388dd"
+      }
+    },
+    {
+      "school": "nus",
+      "name": "dblp-dump-persons-school.json.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/nus/refreshed-dblp-persons-school.json.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/nus/raw/dblp-dump-persons-school.json.gz",
+      "before": {
+        "bytes": 3019113,
+        "sha256": "d8ce9fe1778cd8c1cfc1561df09b39584f22ed7153605714123647e983f731ec"
+      },
+      "after": {
+        "bytes": 3985040,
+        "sha256": "b4d144a0a8fae40a2c66f6a23a3c09b65a798b27c56a66bad49f062e00bd2426"
+      }
+    },
+    {
+      "school": "nus",
+      "name": "dblp-dump-pages-school.json.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/nus/refreshed-dblp-pages-school.json.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/nus/raw/dblp-dump-pages-school.json.gz",
+      "before": null,
+      "after": {
+        "bytes": 441909,
+        "sha256": "803c8bdd9250beb4acfbe306b1a09aa0bfa076ebe6fb4e976c72f9c7dee40dc0"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "school": "nus",
+      "producer_commit": "ec17e6807d58288ec2ffebde0527206311b1a3ad",
+      "unchanged_tool_exceptions": [
+        "tools/cs_related_school.py"
+      ],
+      "reviewed_sha256": {
+        "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/faculty-periods.json": "e7a6e701eb28e38a50523dc5466b09e5fd198452bf060da3216582a4bf4252d2",
+        "/n/fs/resemble/homogenizing-science/schools/nus/reviewed/identity-bindings-school.json": "fecbb39616f0d9dd9534e5bb46def40ff6991a1eec310cb9243c4594d11ec944"
+      },
+      "input_seal_sha256": "afb7eb8c1a04a98c8ca45474182e555b65d7b501183d9b5c5550cd59fc8e3df9",
+      "output_receipt_sha256": "38a9e07a48d24a6240293dec4ec3fd9b291513824ef0d7680640d1b5ca8a5731"
+    }
+  ]
+}

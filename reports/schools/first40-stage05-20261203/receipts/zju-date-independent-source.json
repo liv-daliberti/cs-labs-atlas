@@ -1,0 +1,67 @@
+{
+  "reviewer_id": "codex-zju-date-second-reviewer-1203",
+  "independent_of_source_worker": "codex-zju-zero-review-1203",
+  "reviewed_at_utc": "2026-12-04T04:20:10.371029+00:00",
+  "verdict": "pass",
+  "scope": "Independent source/date/edition verification only; code finding below and ordinary native gates remain separate.",
+  "pi": "张明敏",
+  "work": "https://openalex.org/W4415517215",
+  "doi": "10.1145/3765960",
+  "title": "TC-YOLO: An Improved Tai Chi Movement Pose Estimation Algorithm Based on YOLOv8",
+  "proposed_date": "2026-01-22",
+  "previous_date": "2025-10-24",
+  "print_date_retained_separately": "2026-03-31",
+  "original_raw_sha256": "b2910df349d240f815da20b0a040e9e8c2772491597378ec366758368e3f237f",
+  "original_source_url": "https://api.crossref.org/works/10.1145%2F3765960",
+  "original_HTTP_status": 200,
+  "source_kind": "publisher_deposited_Crossref_original_work_JSON",
+  "source_proves": {
+    "day_precise_published_online": true,
+    "published_and_issued_agree": true,
+    "DOI_created_equals_original_index_date": true,
+    "title_DOI_ordered_full_byline_agree_across_three_sources": true,
+    "named_PI_has_explicit_own_ZJU_affiliation_in_depositor_JSON": true,
+    "owned_DBLP_exact_publication_year_2026": true,
+    "original_OA_source_unchanged": true
+  },
+  "owned_dblp": {
+    "pid": "https://dblp.org/pid/19/3068-1",
+    "key": "journals/jocch/HouLHXLZ26",
+    "record_sha256": "ef0ea73aef1a388a35ed4c141bc5dc1ea79f0f2de21e242ae8ffc309f2b088d7"
+  },
+  "original_work_fingerprint_sha256": "e097bd6cec8cb3b25ccb140da2a13ba495c1bba100b9adf4e240153f7661aa44",
+  "original_work_source_check": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/zju-date-second-reviewer/independent-original-oa-source-check.json",
+  "faculty_and_identity_bounds": {
+    "Latin_name_source": {
+      "sha256": "8caad995962fa19a870f18a391b0d6ad3e4091216805238f87b0aa2d62d3b133",
+      "observed_literal_name": "Mingmin Zhang",
+      "email": "zhangmm95@zju.edu.cn"
+    },
+    "official_2026_listing": {
+      "sha256": "daeb3eac12c9d40920a9ec8ad4dd301f7acb80d2c0a270034957425801d0ffd3",
+      "quote": "张明敏 副教授 zhangmm95@zju.edu.cn",
+      "meaning": "Current2026faculty listing only; no earlier faculty start inferred."
+    },
+    "new_ORCIDs": [],
+    "new_IDs": [],
+    "appointment_changes": [],
+    "new_affiliation_permission": false,
+    "source_classification": "Crossref structured deposited metadata, not publisher landing HTML, not PDF/page1, not PI-owned list."
+  },
+  "limitations": [
+    "No proof of the mechanism by which OpenAlex selected its2025date; only original source date-field equality is established.",
+    "No final ACM HTML or PDF was recovered; existing publisher HTML/PDF review route cannot be claimed satisfied by this JSON.",
+    "Only this exact unchanged indexed work and owned DBLP edition are verified. This does not justify general Crossref year replacement or waive identity/appointment/affiliation/type/edition rules."
+  ],
+  "code_review_initial_finding": "Missing explicit named-PI credit in edition validation reproduced and sent parent; actual TC-YOLO credit is present. Separate date source verdict remains positive.",
+  "provenance": {
+    "source_search_job": "32723680",
+    "actual_snapshot": "70539de4548d895a54fd302e3b4d67fde32a5830",
+    "scanned_OA_source_pages": 1575,
+    "original_source_raw_check": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/zju-date-second-reviewer/independent-http-source-check.json"
+  },
+  "no_tracked_edits": true,
+  "no_audit_record": true,
+  "code_review_after_parent_fixes": "pass_after_parent_fixes; independently reproduced rejection of uncredited PI and all three focused date test modules passed",
+  "code_verdict_artifact": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/zju-date-second-reviewer/code-verdict.json"
+}
