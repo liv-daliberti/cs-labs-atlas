@@ -1,0 +1,291 @@
+{
+  "school": "tau",
+  "reviewer": "codex-review-remaining-final-1203",
+  "independent": true,
+  "status": "pass_independent_final_two_source_repairs",
+  "reviewed_at": "2026-12-04T15:11:16.793886+00:00",
+  "frame": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/final-root-frames/tau-r5-final-recency/tau/FROZEN-FRAME.json",
+    "sha256": "1ab7c9bb4ff6d2801faccef58df77df3a60e2cdd89220d2dabadd1cbc8057039"
+  },
+  "native_pin": "1c0ead902023c7e765c041dce10c33019697e863",
+  "native_before": 106,
+  "native_after": 108,
+  "all106_prior_owned_ids_names_rank_title_literal_periods_preserved": true,
+  "asof_only_deltas": [],
+  "duplicate_person_ids": [],
+  "actual_original_independent_audit": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/tau-r4-independent/review-receipt.json",
+    "sha256": "d76a167428c78ebef867faf3bd9898f1731ba3e1c4c2bea6f6d644654e7aa670",
+    "passes": 48,
+    "failures": 2,
+    "population": 122,
+    "sample_count": 50
+  },
+  "only_actual_two_failed_source_rows_removed": true,
+  "all120_other_excluded_fingerprints_identical": true,
+  "real_EA_findings": [],
+  "audit_counts": {
+    "excluded_unresolved": 120,
+    "excluded_unresolved_by_reason": {
+      "no_source_covers_window": 120
+    },
+    "audit_sample": 50,
+    "audit_failed": 2,
+    "audit_seed": "tau-whole-class-scope-20261204-r4"
+  },
+  "actual_new_role_replays": [
+    {
+      "name": "George Weiss",
+      "unit": "EE",
+      "url": "https://cris.tau.ac.il/en/persons/george-weiss/",
+      "sha256": "347491c08eb7704b93972cb5eaa87cc8714008bc526a372cd22856bc2d3abb0e",
+      "quote": "Full Professor (Emeritus)",
+      "observed": "2026-12-03T22:27:10",
+      "ladder": false,
+      "appointment_rank": "emeritus",
+      "role_only": true,
+      "reviewed_by": "codex-stage2-20261203",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "name": "Goren Gordon",
+      "unit": "Industrial Engineering",
+      "url": "https://en-engineering.tau.ac.il/Department_of_Industrial_Engineering/Industrial_Engineering",
+      "sha256": "e0a9f157a06e649ac9f31d5204a8710088efa529be8b1c8996a1f2ac74380a93",
+      "quote": "Prof. Goren Gordon",
+      "observed": "2026-12-03T18:52:14",
+      "ladder": true,
+      "reviewed_by": "codex-stage2-20261203",
+      "reviewed_on": "2026-12-04",
+      "role_only": true
+    }
+  ],
+  "independent_original_source_proofs": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/tau-r5/SOURCE-REPLAY-PREPARATION.json",
+    "sha256": "6acd1c5f86b939a3a1328a8f87c1b1a262955e0c074ebff394e43dd53ccbbc7f"
+  },
+  "weiss": {
+    "current_literal_rank": "Full Professor (Emeritus)",
+    "native_rank": "emeritus",
+    "basis": {
+      "kind": "advises_phd",
+      "url": "http://www.eng.tau.ac.il/~gweiss/",
+      "sha256": "8e0777f7bd9fb0cd95e181b9e2fb0704e7cd6ab41e8526102a8ce41d1f27b36e",
+      "quote": "Past and Current PhD students: (year of PhD in bracketts) Qing-Chang Zhong (robust control of systems with delays) (2004) (now Prof. at the Illinois Inst. of Technology, Chicago) Bayu Jayawardhana (internal model based control of nonlinear systems) (2006) (now Prof. at the Univ. of Groningen, The Netherlands) Chen Wang (control of variable speed induction generators) (2008) (now at Bank of America, Merrill Lynch, London, UK) Xinxin Wang (control of PWM power converters in micro-grids) (2008) (now at a power research institute in the UK) Xiaowei Zhao (observation and prediction for distributed parameter systems) (2009) (now at the Univ. of Warwick, UK) Moshe Blau (stability of the power grid, synchronverters) (deceased) Jyun Lin (virtual infinite capacitors, modular multilevel converters) (now working on his degree) Zeev Kustanovich (modeling of microgrids, virtual friction) (now working on his degree)",
+      "observed": "2026-12-04T00:52:19",
+      "role": "Full Professor (Emeritus); named doctoral supervision stated on the source. Student recency is not independently dated; the dated 2017 PI grant is separate in-window corroboration.",
+      "cs_related": {
+        "dblp": [
+          "https://dblp.org/pid/75/3872"
+        ],
+        "dblp_window": 35,
+        "share": 0.371,
+        "identity_scope": "Bibliometric counts and shares describe discovery only. Native actor identifiers are limited to independently source-owned identifiers; unowned OpenAlex share-test identifiers are withheld."
+      },
+      "source_recency_caveat": "The source footer says Last update:16th October,2012 but its body includes later publications and a grant started October2017. The footer does not date the entire body. Observed is the capture date, not a supervision or degree date; no current-student year, Emeritus transition, faculty interval, or named lab is inferred.",
+      "source_named_phd_students": [
+        "Jyun Lin",
+        "Zeev Kustanovich"
+      ]
+    },
+    "no_invented_faculty_period": true,
+    "ConFlex_is_supplemental_project_not_named_lab": true,
+    "recency_caveat": "Footer literallyLastupdate16October2012 conflicts with2015publications/October2017grant; capturedate2026doesnotindependentlydatecurrentstudentstatus. Preserve direct2017PIevidence separately; never inventemeritustransitionorcontinuousProfessorinterval."
+  },
+  "gordon": {
+    "current_literal_rank": "Prof. Goren Gordon",
+    "native_rank": "ladder",
+    "reviewed_openalex": [
+      "https://openalex.org/A5048980839"
+    ],
+    "no_invented_faculty_start_or_promotion_date": true,
+    "owned_English_to_Hebrew_to_exact_CRIS_UUID_and_ORCID_raw_three_works_verified": true,
+    "literal_former_CRIS_roles_preserved_in_source_record": true
+  },
+  "old_unowned_DavidBurstein_JasonFriedman_nested_OA_withheld": true,
+  "actual_scope_exclusions": [
+    {
+      "name": "Niva Elkin-Koren",
+      "source_ids": [
+        "https://dblp.org/pid/43/4628",
+        "source-record:6f91c4f4e5d73d94a4d43eb03977bc3795e59b82d8f6a7532aaaa83681c25a42"
+      ],
+      "actual_scope_exclusions_preserved": true
+    },
+    {
+      "name": "Lior Zalmanson",
+      "source_ids": [
+        "https://openalex.org/A5031505649",
+        "source-record:a409ba8a56c8b0323981374e30fe58e7aaec0691c9c2b6aaae251d79492d75e7"
+      ],
+      "actual_scope_exclusions_preserved": true
+    },
+    {
+      "name": "Gal Oestreicher-Singer",
+      "source_ids": [
+        "https://openalex.org/A5079624858",
+        "source-record:0511e4fed2e655bdae60575223cebbb2385c2ce7ecf9e506b43d25398d28c9de"
+      ],
+      "actual_scope_exclusions_preserved": true
+    }
+  ],
+  "native_promotion_hold": false,
+  "scientific_files_modified": false,
+  "limits": [
+    "Weisssourcecapturedate is not a supervision date; footer2012conflicts withlaterpagecontent, andcurrentstudentstatusisnotindependentlydated. No appointment/retirementdate inferred.",
+    "ActualnamedPhDsupervision anddatedConFlex2017independentPIcontextremainseparate. GenericgeneratedPIgroupwrapperisnotanactualnamedlabclaim.",
+    "GorenactualprimarycurrentProfessor/lableadershipdoesnotdateearliergrades; literalCRISFormergradesremainasprinted.",
+    "This checks repairedStage2source/native/samplepreservation; itdoesnot certifylater-stagepaperorstudentattributions."
+  ],
+  "final_recency_note_delta": {
+    "all_other107_native_objects_exactly_identical_to_pre_note_frame": true,
+    "only_Weiss_piBasis_and_mirrored_lab_evidence_changed": true,
+    "literal_footer_and_undated_student_status_explicitly_retained": true,
+    "no_appointment_or_student_date_inferred": true
+  },
+  "source_recency_clarification_archived": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/tau-owned-r5/SOURCE-RECENCY-CLARIFICATION.json",
+    "sha256": "8baddfe02cdecba2ef15f15bc88cf9d38c286e7c3cc98ac43b04473979712275",
+    "content": {
+      "actor": "George Weiss",
+      "scope": "Clarify source statement recency only; no new dates or change to eligibility, rank, provider identifiers, or evidence bytes.",
+      "role": "Full Professor (Emeritus); named doctoral supervision stated on the source. Student recency is not independently dated; the dated 2017 PI grant is separate in-window corroboration.",
+      "caveat": "The source footer says Last update:16th October,2012 but its body includes later publications and a grant started October2017. The footer does not date the entire body. Observed is the capture date, not a supervision or degree date; no current-student year, Emeritus transition, faculty interval, or named lab is inferred."
+    }
+  },
+  "original_independent_review_archived": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/tau-r4-independent/review-receipt.json",
+    "sha256": "d76a167428c78ebef867faf3bd9898f1731ba3e1c4c2bea6f6d644654e7aa670",
+    "content": {
+      "school": "tau",
+      "reviewer": "codex-stage2-tau-r4-independent-1204",
+      "independent": true,
+      "scientific_worker": "codex-stage2-20261203",
+      "reviewed_at": "2026-12-04T06:17:00.792477+00:00",
+      "frame": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/final-root-frames/tau-r4-scope/tau/FROZEN-FRAME.json",
+        "sha256": "3141e94c69762874a512c1951c73ad9b07f18a8827e37303679718014d1951f2"
+      },
+      "code_commit": "4b9b9a003b889a073037cf678d926667208a0741",
+      "population": 122,
+      "sample_count": 50,
+      "seed": "tau-whole-class-scope-20261204-r4",
+      "passes": 48,
+      "failures": 2,
+      "exact_original_sample_reviewed": true,
+      "verdicts": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/tau-r4-independent/verdicts.json",
+        "sha256": "36f483e08c43baf8b18cd045fa934a4e52d76645b8e10bfdfc6864e019019f81"
+      },
+      "positive_findings": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/tau-r4-independent/positive-findings.json",
+        "sha256": "4e3834ad813d137dafd7c785bc981572ef7df3e246dea759c064d9f8ea209319"
+      },
+      "native_count": 106,
+      "native_pis_sha256": "3c4f32b0c36d0c53ab18f813c360c19474b837443c3a794145ea1fb0c9fb4f37",
+      "native_scientific_inputs_stable": true,
+      "duplicate_person_ids": [],
+      "native_original_role_and_owned_anchor_replays": 64,
+      "native_source_original_errors": 0,
+      "native_source_replay": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/tau-r4-independent/NATIVE-SOURCE-ORIGINAL-REPLAY.json",
+        "sha256": "27929462d6fc8bf6a9dc9770c14bf4e030f9f7fe020800d52da6e3a0b3dbfb3b"
+      },
+      "source_scope_exclusions_rechecked": [
+        {
+          "name": "Niva Elkin-Koren",
+          "source_actors": [
+            {
+              "source": "dblp_affiliation",
+              "source_id": "https://dblp.org/pid/43/4628"
+            },
+            {
+              "source": "official_profile_ladder",
+              "source_id": "source-record:6f91c4f4e5d73d94a4d43eb03977bc3795e59b82d8f6a7532aaaa83681c25a42"
+            }
+          ],
+          "actual_professor_and_owned_identity_facts_preserved": true,
+          "decision": "excluded_scope",
+          "rule": "R-HIER-05"
+        },
+        {
+          "name": "Lior Zalmanson",
+          "source_actors": [
+            {
+              "source": "openalex_rule",
+              "source_id": "https://openalex.org/A5031505649"
+            },
+            {
+              "source": "official_profile_ladder",
+              "source_id": "source-record:a409ba8a56c8b0323981374e30fe58e7aaec0691c9c2b6aaae251d79492d75e7"
+            }
+          ],
+          "actual_professor_and_owned_identity_facts_preserved": true,
+          "decision": "excluded_scope",
+          "rule": "R-HIER-05"
+        },
+        {
+          "name": "Gal Oestreicher-Singer",
+          "source_actors": [
+            {
+              "source": "openalex_rule",
+              "source_id": "https://openalex.org/A5079624858"
+            },
+            {
+              "source": "official_profile_ladder",
+              "source_id": "source-record:0511e4fed2e655bdae60575223cebbb2385c2ce7ecf9e506b43d25398d28c9de"
+            }
+          ],
+          "actual_professor_and_owned_identity_facts_preserved": true,
+          "decision": "excluded_scope",
+          "rule": "R-HIER-05"
+        }
+      ],
+      "native_unowned_diagnostic_holds": [
+        {
+          "pi": "David Burstein",
+          "actual_owned_openalex": [],
+          "unowned_nested": [
+            "https://openalex.org/A5101885296"
+          ],
+          "actual_dblp": [
+            "https://dblp.org/pid/53/4200"
+          ]
+        },
+        {
+          "pi": "Jason Friedman",
+          "actual_owned_openalex": [],
+          "unowned_nested": [
+            "https://openalex.org/A5042190963"
+          ],
+          "actual_dblp": [
+            "https://dblp.org/pid/127/8340"
+          ]
+        }
+      ],
+      "native_promotion_hold": true,
+      "raw_primary_capsules": [
+        {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/tau-r4-independent/primary-originals-frozen.sqlite",
+          "sha256": "d1994cf95df5322f8b172f49fcfc85b9c8949acfcb741d8469cc1db3d5da509a"
+        },
+        {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/tau-r4-independent/extra-primary-originals-frozen.sqlite",
+          "sha256": "a05c328fbb2dc2cddb5541fac4eabfd5ec83b856cf5fd3ea85bb29b4018de767"
+        }
+      ],
+      "source_contexts": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/tau-r4-independent/tau/tau-contexts.json",
+        "sha256": "bdd62973b5c444397f6e695167fe929c3ff58d50325160640cea07ded9c933a1",
+        "originals_rehashed": 142,
+        "source_hash_errors": 0
+      },
+      "bounded_actual_provider_url_reads": 23,
+      "additional_actual_owned_navigation_reads": 10,
+      "source_or_scientific_inputs_modified": false,
+      "audit_not_recorded_by_reviewer": true,
+      "limits": "Exact seeded50 independent admission review plus original source/native scope/identity checks. Pass unresolved is a bounded evidence judgment, never faculty absence. Current Emeritus and explicitly Former titles are retained literally; a publication range is not an appointment range. Two actual omitted owned faculty/PI associations and two unowned native diagnostic-ID holds require source-worker repair and independent final fix checks."
+    }
+  }
+}
