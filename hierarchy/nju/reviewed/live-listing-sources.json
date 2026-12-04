@@ -1,20 +1,80 @@
 {
-  "school": "nju",
-  "sources": [
+ "school": "nju",
+ "sources": [
+  {
+   "dept": "IS",
+   "slot": "IS faculty",
+   "format": "nju_is_teacher_json",
+   "complete": true,
+   "expected_entries": 82,
+   "note": "is.nju.edu.cn lists its faculty by script from _wp3services/generalQuery (empty in every Wayback capture). The service reports total=90 but withholds 8 records inside the pages it serves (rows=30 pages return 29, 24, 29 and page 4 none; rows=100 returns the same 82), so the records are removed server-side after counting, not lost by our paging; the public page renders these 82. Reviewed complete at 82 by the coordinator claude-uiuc-1201 on 2026-12-02 (raised to the owner in the stage 1 report).",
+   "pages": [
     {
-      "dept": "IS",
-      "slot": "IS faculty",
-      "format": "nju_is_teacher_json",
-      "complete": true,
-      "expected_entries": 82,
-      "note": "is.nju.edu.cn lists its faculty by script from _wp3services/generalQuery (empty in every Wayback capture). The service reports total=90 but withholds 8 records inside the pages it serves (rows=30 pages return 29, 24, 29 and page 4 none; rows=100 returns the same 82), so the records are removed server-side after counting, not lost by our paging; the public page renders these 82. Reviewed complete at 82 by the coordinator claude-uiuc-1201 on 2026-12-02 (raised to the owner in the stage 1 report).",
-      "pages": [
-        {
-          "url": "https://is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome&siteId=786&pageIndex=1&rows=100&orders=%5B%7B%22field%22%3A%22siteSort%22%2C%22type%22%3A%22asc%22%7D%5D&returnInfos=%5B%7B%22field%22%3A%22exField2%22%2C%22name%22%3A%22exField2%22%7D%2C%7B%22field%22%3A%22title%22%2C%22name%22%3A%22title%22%7D%5D&conditions=%5B%7B%22field%22%3A%22published%22%2C%22value%22%3A%221%22%2C%22judge%22%3A%22%3D%22%7D%5D&articleType=1&level=1",
-          "sha256": "aa1ff4e9ebeab14a5f13f21f725617395d34686aee52bbf0a8caa2de40c6948e",
-          "fetched_at": "2026-12-02T02:23:59"
-        }
-      ]
+     "url": "https://is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome&siteId=786&pageIndex=1&rows=100&orders=%5B%7B%22field%22%3A%22siteSort%22%2C%22type%22%3A%22asc%22%7D%5D&returnInfos=%5B%7B%22field%22%3A%22exField2%22%2C%22name%22%3A%22exField2%22%7D%2C%7B%22field%22%3A%22title%22%2C%22name%22%3A%22title%22%7D%5D&conditions=%5B%7B%22field%22%3A%22published%22%2C%22value%22%3A%221%22%2C%22judge%22%3A%22%3D%22%7D%5D&articleType=1&level=1",
+     "sha256": "aa1ff4e9ebeab14a5f13f21f725617395d34686aee52bbf0a8caa2de40c6948e",
+     "fetched_at": "2026-12-02T02:23:59"
     }
-  ]
+   ]
+  },
+  {
+   "dept": "CS",
+   "slot": "CS professors",
+   "format": "nju_webplus_lists",
+   "complete": true,
+   "expected_entries": 51,
+   "note": "Bounded saved English current CS listing. All linked pager pages replayed. Counts are source entries: one associate-category aggregate artifact is separately preserved as source-only, not a person. English/Chinese physical-person co-reference remains unresolved unless unique visible identifiers prove it.",
+   "pages": [
+    {
+     "url": "https://cs.nju.edu.cn/cs_en/Professors/list.htm",
+     "sha256": "247347b4624724fa202edfe7ef4830d593f21317e72016522abad13b8e844267",
+     "fetched_at": "2026-12-03T13:47:31"
+    },
+    {
+     "url": "https://cs.nju.edu.cn/cs_en/Professors/list2.htm",
+     "sha256": "d0eee72d9efcba3c51eed3dcb29e1f4b68a3ced1f09def1a2b82f99c139e3fbb",
+     "fetched_at": "2026-12-03T14:02:30"
+    },
+    {
+     "url": "https://cs.nju.edu.cn/cs_en/Professors/list3.htm",
+     "sha256": "4a3c8d15ac703faccbbde28506e069c53b50601b726d649d6d142ec9297ec5b9",
+     "fetched_at": "2026-12-03T14:02:34"
+    },
+    {
+     "url": "https://cs.nju.edu.cn/cs_en/Professors/list4.htm",
+     "sha256": "a2cc8872505a4b3075f1c7ae0f2b979b1c3e2dbd685bde0c722ccdebfe0a39e6",
+     "fetched_at": "2026-12-03T14:02:38"
+    },
+    {
+     "url": "https://cs.nju.edu.cn/cs_en/Professors/list5.htm",
+     "sha256": "79228d5f5e48d2596ad6e81e085a37e119e13c22b76eccf08d2f16ec035c7b5b",
+     "fetched_at": "2026-12-03T14:02:42"
+    }
+   ]
+  },
+  {
+   "dept": "CS",
+   "slot": "CS associate professors",
+   "format": "nju_webplus_lists",
+   "complete": true,
+   "expected_entries": 29,
+   "note": "All three saved pager pages replayed:30raw entry markers comprise29personal entries+one aggregate category artifact named associate professors. The parser omits that exact category token; the separate source review dossier preserves its URL/hash/literal text. No invented person or provider identity.",
+   "pages": [
+    {
+     "url": "https://cs.nju.edu.cn/cs_en/AssociateProfessors/list.htm",
+     "sha256": "e7bcd3194812f1e9b87663f4d57fde3cb3899ead09453dc3f1601133b215105c",
+     "fetched_at": "2026-12-03T13:47:34"
+    },
+    {
+     "url": "https://cs.nju.edu.cn/cs_en/AssociateProfessors/list2.htm",
+     "sha256": "baaf22d8939e3d1d4601e06e06ce686b011d9be7ce48da63ce06e63d6f0639bc",
+     "fetched_at": "2026-12-03T14:02:46"
+    },
+    {
+     "url": "https://cs.nju.edu.cn/cs_en/AssociateProfessors/list3.htm",
+     "sha256": "15cf88d65db9ac75dde28e74463271b05981d79460fe5795190f154f20c1da64",
+     "fetched_at": "2026-12-03T14:02:50"
+    }
+   ]
+  }
+ ]
 }

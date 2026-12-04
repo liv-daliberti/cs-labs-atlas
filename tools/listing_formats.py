@@ -4002,7 +4002,9 @@ def nju_webplus_lists(h):
             continue
         printed = a.get('title') or a.get_text(' ', strip=True)
         name, tags = _nju_split_name(printed)
-        if not name or re.fullmatch(r'[\d\s]+', name):
+        # The English associate roster also links an aggregate article named
+        # exactly like its category. It is navigation, not a faculty person.
+        if not name or name.casefold() == (heading or category).casefold() or re.fullmatch(r'[\d\s]+', name):
             continue
         titles = [heading or category] + [t for t in tags if t != (heading or category)]
         out.append(dict(name_listed=name, quote_name=' '.join(printed.split()), titles=[t for t in titles if t],
