@@ -12,7 +12,7 @@ import json
 from pathlib import Path
 
 
-def assemble(source, baseline, output):
+def assemble(source, baseline, output, proposals_source=None):
     schools = baseline['school_order']
     assert len(schools) == len(set(schools)) == 40
     results = []
@@ -36,11 +36,13 @@ def assemble(source, baseline, output):
                         'zero_yield' if ': anchors yield 0 papers' in text else
                         'identity_audit' if 'identity audit' in text else 'other')
             categories[category] += 1
-        proposal_path = source / school / 'identity-proposals.json'
+        proposal_path = (proposals_source or source) / school / 'identity-proposals.json'
         proposals = json.loads(proposal_path.read_text()) if proposal_path.exists() else {}
+        unanchored = {row['finding'].split(': no DBLP id')[0] for row in findings
+                      if ': no DBLP id' in row['finding']}
         result = dict(receipt, open_findings=findings, finding_counts=dict(categories),
-                      openalex_candidates=len(proposals.get('auto', {})),
-                      openalex_ambiguous=len(proposals.get('ambiguous', {})))
+                      openalex_candidates=len(set(proposals.get('auto', {})) & unanchored),
+                      openalex_ambiguous=len(set(proposals.get('ambiguous', {})) & unanchored))
         results.append(result)
         table.append(dict(school=school, through_stage_5='PASS' if complete else 'OPEN',
                           **{f'stage_{stage}': gate['gate'] for stage, gate in gates.items()},
@@ -58,11 +60,12 @@ def assemble(source, baseline, output):
                                            collections.Counter())),
                    openalex_candidates=sum(row['openalex_candidates'] for row in results),
                    caveat='Identity proposals and refreshed bibliography artifacts do not count as completed gates.',
+                   identity_proposals_source=str(proposals_source or source),
                    source_directory=str(source), rows=results)
     output.mkdir(parents=True, exist_ok=True)
     (output / 'status.json').write_text(json.dumps(summary, ensure_ascii=False, indent=2) + '\n')
     with (output / 'status.csv').open('w', newline='') as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(table[0]))
+        writer = csv.DictWriter(stream, fieldnames=list(table[0]), lineterminator='\n')
         writer.writeheader()
         writer.writerows(table)
     print(json.dumps({key: value for key, value in summary.items() if key != 'rows'}, ensure_ascii=False, indent=2))
@@ -73,5 +76,7 @@ if __name__ == '__main__':
     parser.add_argument('--source', type=Path, required=True)
     parser.add_argument('--baseline', type=Path, required=True)
     parser.add_argument('--output', type=Path, default=Path(__file__).parent)
+    parser.add_argument('--proposals-source', type=Path,
+                        help='Original proposal artifacts; count only PIs still unanchored in the current audit.')
     args = parser.parse_args()
-    assemble(args.source, json.loads(args.baseline.read_text()), args.output)
+    assemble(args.source, json.loads(args.baseline.read_text()), args.output, args.proposals_source)

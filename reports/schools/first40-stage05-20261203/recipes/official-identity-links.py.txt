@@ -1,0 +1,54 @@
+"""Read original own-profile responses, decoding JSON-wrapped HTML before links."""
+import collections
+import datetime as dt
+import hashlib
+import json
+import os
+from pathlib import Path
+import sqlite3
+from bs4 import BeautifulSoup
+import atlas_paths as P
+import homepage_links_school as H
+import lab_websites as L
+
+root=P.SCRATCH/'first40-stage05-20261203';school=['hit','pku','seu','whu','kaist'][int(os.environ['SLURM_ARRAY_TASK_ID'])];out=root/'official-identity-links'/school;out.mkdir(parents=True,exist_ok=True);proposal=json.loads((root/school/'identity-proposals.json').read_text());pis=proposal['source_pis'];by_sha=collections.defaultdict(list)
+for pi in pis:
+ source=pi.get('pi_basis') or {}
+ if source.get('url') and source.get('sha256'):by_sha[source['sha256']].append(pi)
+want=set(by_sha);found={};issues=[]
+for filename in ['school-captures.sqlite','cs-related-captures.sqlite']:
+ path=P.data(filename,school)
+ if not path.exists():continue
+ with sqlite3.connect(path.resolve().as_uri()+'?mode=ro',uri=True) as c:
+  for table in ['live','captures']:
+   cols={x[1] for x in c.execute('pragma table_info('+table+')')}
+   if not {'sha256','raw_zlib'}<=cols or not want:continue
+   status='status' if 'status' in cols else 'http_status'
+   for sha,blob,state in c.execute('select sha256,raw_zlib,'+status+' from '+table+' where sha256 in ('+','.join('?' for _ in want)+')',list(want)):
+    if state!=200 or not blob or sha in found:continue
+    body=L.capture_body_view(blob)
+    if hashlib.sha256(body).hexdigest()!=sha:continue
+    try:decoded=json.loads(body);wrapped=True
+    except (ValueError,UnicodeDecodeError):decoded=body.decode('utf-8','replace');wrapped=False
+    if not isinstance(decoded,str):continue
+    d={m.group(2).rstrip('/'):m.group(1) for m in H.DBLP.finditer(decoded)};o={m.group(2):m.group(1) for m in H.ORCID.finditer(decoded)}
+    for url in H.same_as_urls(decoded):
+     for match in H.DBLP.finditer('href="'+url+'"'):d[match.group(2).rstrip('/')]=url
+     for match in H.ORCID.finditer('href="'+url+'"'):o[match.group(2)]=url
+    if not d and not o:continue
+    artifact=out/(sha+'.raw');artifact.write_bytes(body);soup=BeautifulSoup(decoded,'html.parser')
+    for tag in soup(['script','style','nav','footer']):tag.decompose()
+    text=soup.get_text(' ',strip=True);contexts=[]
+    for a in soup.find_all('a',href=True):
+     if 'dblp.' in a['href'] or 'orcid.org' in a['href']:
+      contexts.append(dict(href=a['href'],anchor_text=a.get_text(' ',strip=True),parent_text=a.parent.get_text(' ',strip=True)[:700]))
+    found[sha]=dict(dblp=[dict(pid='https://dblp.org/pid/'+pid,quote=quote) for pid,quote in d.items()],orcid=[dict(orcid=oid,quote=quote) for oid,quote in o.items()],artifact=str(artifact),json_string_decoded=wrapped,anchor_contexts=contexts,text_preview=text[:1600],text=text)
+rows=[]
+for sha,source in found.items():
+ owners=by_sha[sha]
+ for pi in owners:
+  literal=pi['name'].split('（')[0]
+  if literal not in source['text'] and not any(n in source['text'] for n in pi.get('aliases',[]) if n.isascii() and ' ' in n):continue
+  rows.append(dict(pi=pi['name'],source=pi['pi_basis'],shared_source_people=[p['name'] for p in owners] if len(owners)>1 else [],**{k:v for k,v in source.items() if k!='text'}))
+result=dict(school=school,measured_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],source_profiles_with_identifiers=rows,distinct_source_bodies=len(found),source_targets=len(want),notice='Original cached responses only. Direct identifiers remain proposals pending individual source ownership and anchor-context review; shared/group pages and multiple identifiers are not accepted automatically.')
+(out/'proposals.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print('OFFICIAL_ID_LINKS',school,len(rows),'from',len(found),'bodies',flush=True)

@@ -1,0 +1,62 @@
+"""Prepare exact original-homepage publication matches; never write decisions."""
+import collections
+import datetime as dt
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import sqlite3
+import unicodedata
+from bs4 import BeautifulSoup
+import atlas_paths as P
+import lab_websites as L
+import oa_identity_candidates as O
+from cs_related_candidates import works, school_test
+
+root=P.SCRATCH/'first40-stage05-20261203';key='hit';out=root/'automatic-identities/hit-primary-proof';out.mkdir(exist_ok=True)
+def norm(s):return re.sub(r'[^a-z0-9\u4e00-\u9fff]','',unicodedata.normalize('NFKD',s or '').lower())
+proposal=json.loads((root/key/'identity-proposals.json').read_text());pis={p['name']:p for p in proposal['source_pis']};ids=collections.defaultdict(set)
+for name,row in proposal['auto'].items():
+ for aid in row['openalex']:ids[aid].add(name)
+for name,rows in proposal['ambiguous'].items():
+ for row in rows:ids[row['id']].add(name)
+registry=P.data('lab-websites.json',key);reg_sha=hashlib.sha256(registry.read_bytes()).hexdigest();reg=json.loads(registry.read_text());wanted={p['pi']:p for p in reg['labs'] if p['pi'] in pis and p.get('coverage')=='website' and p.get('verified') and p.get('sha256')};bodies={};issues=[]
+for database in L.capture_stores(key):
+ with sqlite3.connect(Path(database).resolve().as_uri()+'?mode=ro',uri=True) as c:
+  cols={x[1] for x in c.execute('pragma table_info(captures)')}
+  if not {'content','sha256'}<=cols:continue
+  for name,regrow in wanted.items():
+   if name in bodies:continue
+   row=c.execute('select content from captures where sha256=? and content is not null limit 1',(regrow['sha256'],)).fetchone()
+   if not row:continue
+   body=L.capture_body_view(row[0])
+   if hashlib.sha256(body).hexdigest()!=regrow['sha256']:
+    issues.append(dict(pi=name,reason='Original body hash did not match registry'));continue
+   soup=BeautifulSoup(body,'html.parser')
+   for tag in soup(['script','style','nav','footer']):tag.decompose()
+   text=soup.get_text(' ',strip=True);textnorm=norm(text)
+   if not any(norm(n) and norm(n) in textnorm for n in [name.split('（')[0]]+list(pis[name].get('aliases') or [])):
+    issues.append(dict(pi=name,reason='Captured page did not literally name the PI in visible text'));continue
+   artifact=out/(regrow['sha256']+'.html');artifact.write_bytes(body)
+   bodies[name]=dict(url=regrow['url'],sha256=regrow['sha256'],artifact=str(artifact),text=text,normal=textnorm,html=body.decode('utf-8','replace').lower())
+print('PRIMARY_PAGES',len(bodies),'candidate_people',len(pis),flush=True)
+evidence=collections.defaultdict(list);seen=collections.defaultdict(set);at_school=school_test(key)
+for w in works(key):
+ if w.get('type') in O.NOT_PAPERS:continue
+ for a in w.get('authorships') or []:
+  aid=(a.get('author') or {}).get('id')
+  if aid not in ids or not at_school(a):continue
+  raw=a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or ''
+  for name in ids[aid]:
+   if name not in bodies or len(evidence[name,aid])>=3:continue
+   if not any(O.name_match(n,raw,strict=True) for n in [name]+list(pis[name].get('aliases') or [])):continue
+   source=bodies[name];doi=(w.get('doi') or '').lower().replace('https://doi.org/','').replace('http://doi.org/','');title=w.get('title') or '';t=norm(title)
+   if t in seen[name,aid]:continue
+   exact_doi=bool(doi and doi in source['html']);exact_title=len(t)>=40 and t in source['normal']
+   if not (exact_doi or exact_title):continue
+   seen[name,aid].add(t);evidence[name,aid].append(dict(work_id=w['id'],doi=w.get('doi'),title=title,own_school_name=raw,own_affiliation=a.get('raw_affiliation_strings'),work_sha256=hashlib.sha256(json.dumps(w,sort_keys=True,ensure_ascii=False).encode()).hexdigest(),source={k:source[k] for k in ['url','sha256','artifact']},match='exact_doi' if exact_doi else 'literal_long_title'))
+rows=[dict(pi=n,author_id=aid,matches=es,proposal_kind='ordinary_rule' if n in proposal['auto'] else 'ambiguous_candidate') for (n,aid),es in evidence.items() if len(es)>=2]
+assert hashlib.sha256(registry.read_bytes()).hexdigest()==reg_sha
+result=dict(school=key,prepared_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],registry_sha256=reg_sha,original_pages_checked=len(bodies),candidates_with_two_primary_matches=rows,issues=issues,notice='Preparation only. Exact publication matches need manual ownership/context/cluster review; no reviewed input, whole-author binding, or native output was changed.')
+(out/'evidence.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print('PRIMARY_PUBLICATION_CANDIDATES',len(rows),flush=True)

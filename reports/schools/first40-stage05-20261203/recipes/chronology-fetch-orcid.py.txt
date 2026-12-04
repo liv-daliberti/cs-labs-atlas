@@ -1,0 +1,48 @@
+import datetime as dt
+import hashlib
+import json
+import os
+from pathlib import Path
+import sqlite3
+import subprocess
+import zlib
+from bs4 import BeautifulSoup
+import atlas_paths as P
+import school_web as W
+
+root=P.SCRATCH/'first40-stage05-20261203/chronology-review'
+key=['nus','umd'][int(os.environ['SLURM_ARRAY_TASK_ID'])]
+urls={'nus':[('tham-employment','https://orcid.org/0000-0002-6005-1198/affiliationGroups.json'),('goh-employment','https://orcid.org/0000-0002-9291-2386/affiliationGroups.json'),('tan-candidate-employment','https://orcid.org/0000-0003-4031-6010/affiliationGroups.json')],'umd':[('chellappa-employment','https://orcid.org/0000-0002-7638-1650/affiliationGroups.json'),('winter-employment','https://orcid.org/0000-0002-4524-0927/affiliationGroups.json'),('roger-employment','https://orcid.org/0000-0002-3119-1175/affiliationGroups.json')]}
+folder=root/key
+W.db_path=lambda _:folder/'source-captures.sqlite'
+c=W.con(key)
+for name in ['school-captures.sqlite','cs-related-captures.sqlite']:
+ p=P.data(name,key)
+ if not p.exists():continue
+ with sqlite3.connect(p.resolve().as_uri()+'?mode=ro',uri=True) as old:
+  for table in ['blocked','robots']:
+   if old.execute('select 1 from sqlite_master where name=?',(table,)).fetchone():
+    for row in old.execute('select * from '+table):
+     c.execute('insert or ignore into '+table+' values ('+','.join('?' for _ in row)+')',row)
+  if old.execute("select 1 from sqlite_master where name='live'").fetchone():
+   for _,url in urls[key]:
+    row=old.execute('select * from live where url=?',(url,)).fetchone()
+    if row:c.execute('insert or ignore into live values (?,?,?,?,?,?,?)',row)
+c.commit();c.close();c=W.con(key)
+receipts=[]
+for name,url in urls[key]:
+ result=W.live(c,url)
+ row=c.execute('select fetched_at,status,sha256,content_type,raw_zlib from live where url=?',(url,)).fetchone()
+ record=dict(name=name,url=url,observed_at_utc=dt.datetime.now(dt.timezone.utc).isoformat())
+ if row:
+  fetched,status,digest,ct,raw=row;body=zlib.decompress(raw) if raw else b''
+  assert not body or hashlib.sha256(body).hexdigest()==digest
+  ext='.pdf' if body.startswith(b'%PDF') else '.json' if 'json' in (ct or '') else '.html'
+  rawpath=folder/(name+'-'+str(digest)+ext);rawpath.write_bytes(body)
+  textpath=folder/(name+'.txt')
+  if ext=='.pdf':subprocess.run(['pdftotext','-layout',str(rawpath),str(textpath)],check=True)
+  elif ext=='.json':textpath.write_text(json.dumps(json.loads(body),ensure_ascii=False,indent=2))
+  else:textpath.write_text(BeautifulSoup(body,'html.parser').get_text(' ',strip=True))
+  record.update(status=status,sha256=digest,content_type=ct,fetched_at=fetched,raw_path=str(rawpath),text_path=str(textpath))
+ receipts.append(record);(folder/'fetch-orcid-receipts.json').write_text(json.dumps(receipts,ensure_ascii=False,indent=2)+'\n')
+ print('FETCH',key,name,record.get('status'),flush=True)

@@ -1,0 +1,80 @@
+"""Prepare own-publication matches from original official faculty profiles."""
+import collections
+import datetime as dt
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import sqlite3
+import unicodedata
+from urllib.parse import urlsplit
+from bs4 import BeautifulSoup
+import atlas_paths as P
+import lab_websites as L
+import oa_identity_candidates as O
+from cs_related_candidates import works, school_test
+
+root=P.SCRATCH/'first40-stage05-20261203';key='hit';out=root/'automatic-identities/hit-official-primary-proof';out.mkdir(exist_ok=True)
+def norm(s):return re.sub(r'[^a-z0-9\u4e00-\u9fff]','',unicodedata.normalize('NFKD',s or '').lower())
+proposal=json.loads((root/key/'identity-proposals.json').read_text());pis={p['name']:p for p in proposal['source_pis']};review=json.loads(P.data('identity-bindings-school.json',key,root=Path(os.environ['CS_ATLAS_TOOLS']).parent,layout='split').read_text());already={n for n,v in review.items() if v.get('openalex') or v.get('dblp') or v.get('orcid')}
+ids=collections.defaultdict(set)
+for name,row in proposal['auto'].items():
+ if name not in already:
+  for aid in row['openalex']:ids[aid].add(name)
+for name,rows in proposal['ambiguous'].items():
+ if name not in already:
+  for row in rows:ids[row['id']].add(name)
+names={n for values in ids.values() for n in values};sources={};sha_owners=collections.defaultdict(set)
+for name in names:
+ basis=pis[name].get('pi_basis') or {};url=basis.get('url','');parsed=urlsplit(url)
+ if parsed.hostname!='homepage.hit.edu.cn' or 'findTeachers' in url or not basis.get('sha256'):continue
+ if not ('TeacherHome/teacherBody' in parsed.path or parsed.path.strip('/')):continue
+ sources[name]=basis;sha_owners[basis['sha256']].add(name)
+issues=[dict(pi=n,reason='Source body is shared by distinct census people; owner needs manual disambiguation') for sha,ns in sha_owners.items() if len(ns)>1 for n in ns]
+for row in issues:sources.pop(row['pi'],None)
+want={s['sha256'] for s in sources.values()};originals={}
+for filename in ['school-captures.sqlite','cs-related-captures.sqlite']:
+ database=P.data(filename,key)
+ if not database.exists():continue
+ with sqlite3.connect(database.resolve().as_uri()+'?mode=ro',uri=True) as c:
+  for table in ['live','captures']:
+   cols={x[1] for x in c.execute('pragma table_info('+table+')')}
+   if not {'raw_zlib','sha256'}<=cols or not want:continue
+   status='status' if 'status' in cols else 'http_status'
+   for sha,blob,state in c.execute('select sha256,raw_zlib,'+status+' from '+table+' where sha256 in ('+','.join('?' for _ in want)+')',list(want)):
+    if state!=200 or not blob:continue
+    body=L.capture_body_view(blob)
+    if hashlib.sha256(body).hexdigest()!=sha:continue
+    artifact=out/(sha+'.raw');artifact.write_bytes(body)
+    try:decoded=json.loads(body)
+    except (ValueError,UnicodeDecodeError):decoded=body.decode('utf-8','replace')
+    if not isinstance(decoded,str):continue
+    soup=BeautifulSoup(decoded,'html.parser')
+    for tag in soup(['script','style','nav','footer']):tag.decompose()
+    text=soup.get_text(' ',strip=True);originals[sha]=dict(artifact=str(artifact),text=text,normal=norm(text),html=decoded.lower())
+bodies={}
+for name,source in sources.items():
+ body=originals.get(source['sha256'])
+ if body is None:continue
+ if norm(name.split('（')[0]) not in body['normal']:continue
+ bodies[name]=dict(**body,url=source['url'],sha256=source['sha256'],subject_quote=source.get('quote'),source_observed=source.get('observed'))
+print('OFFICIAL_OWN_PROFILES',len(bodies),'candidate_people',len(names),'already_reviewed_skipped',len(already),flush=True)
+evidence=collections.defaultdict(list);seen=collections.defaultdict(set);at_school=school_test(key)
+for work in works(key):
+ if work.get('type') in O.NOT_PAPERS:continue
+ title=work.get('title') or '';t=norm(title)
+ if len(t)<40:continue
+ for author in work.get('authorships') or []:
+  aid=(author.get('author') or {}).get('id')
+  if aid not in ids or not at_school(author):continue
+  raw=author.get('raw_author_name') or (author.get('author') or {}).get('display_name') or ''
+  for name in ids[aid]:
+   if name not in bodies or len(evidence[name,aid])>=3 or t in seen[name,aid]:continue
+   if not any(O.name_match(n,raw,strict=True) for n in [name]+list(pis[name].get('aliases') or [])):continue
+   body=bodies[name];doi=(work.get('doi') or '').lower().replace('https://doi.org/','').replace('http://doi.org/','');exact_doi=bool(doi and doi in body['html']);exact_title=t in body['normal']
+   if not (exact_doi or exact_title):continue
+   seen[name,aid].add(t);evidence[name,aid].append(dict(work_id=work['id'],doi=work.get('doi'),title=title,own_school_name=raw,own_affiliation=author.get('raw_affiliation_strings'),work_sha256=hashlib.sha256(json.dumps(work,sort_keys=True,ensure_ascii=False).encode()).hexdigest(),source={k:body[k] for k in ['url','sha256','artifact','subject_quote','source_observed']},match='exact_doi' if exact_doi else 'literal_long_title'))
+rows=[dict(pi=n,author_id=aid,matches=es,proposal_kind='ordinary_rule' if n in proposal['auto'] else 'ambiguous_candidate') for (n,aid),es in evidence.items() if len(es)>=2]
+result=dict(school=key,prepared_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],original_profiles_checked=len(bodies),candidates_with_two_primary_matches=rows,issues=issues,notice='Preparation only. Original official faculty-profile ownership, full publication attribution and whole-cluster context need manual review. Repeated editions of the same title count once. No reviewed or canonical files changed.')
+(out/'evidence.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print('OFFICIAL_PRIMARY_CANDIDATES',len(rows),flush=True)

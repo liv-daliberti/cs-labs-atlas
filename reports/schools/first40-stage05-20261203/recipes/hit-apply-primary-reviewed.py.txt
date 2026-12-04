@@ -1,0 +1,63 @@
+import collections
+import hashlib
+import json
+from pathlib import Path
+import re
+import unicodedata
+from bs4 import BeautifulSoup
+import atlas_paths as P
+
+root=P.SCRATCH/'first40-stage05-20261203';wt=Path.cwd();key='hit';base=root/'automatic-identities/hit-primary-proof';proof=json.loads((base/'evidence.json').read_text());homepage=json.loads((root/key/'homepage-gap-candidates.json').read_text())['candidates']
+p=P.data('identity-bindings-school.json',key,root=wt,layout='split');before=p.read_bytes() if p.exists() else b'';data=json.loads(before) if before else {};indent=len(re.match(r' *',before.decode().splitlines()[1]).group()) if before else 1
+by_person=collections.defaultdict(list)
+for row in proof['candidates_with_two_primary_matches']:by_person[row['pi']].append(row)
+page_cache={}
+def page(source):
+ sha=source['sha256']
+ if sha not in page_cache:
+  body=Path(source['artifact']).read_bytes();assert hashlib.sha256(body).hexdigest()==sha
+  soup=BeautifulSoup(body,'html.parser')
+  for tag in soup(['script','style','nav','footer']):tag.decompose()
+  text=soup.get_text(' ',strip=True);fold='';positions=[]
+  for i,ch in enumerate(text):
+   for char in unicodedata.normalize('NFKD',ch).lower():
+    if re.match(r'[a-z0-9\u4e00-\u9fff]',char):fold+=char;positions.append(i)
+  page_cache[sha]=(soup,text,fold,positions)
+ return page_cache[sha]
+def literal_title(source,title):
+ _,text,fold,positions=page(source);needle=re.sub(r'[^a-z0-9\u4e00-\u9fff]','',unicodedata.normalize('NFKD',title).lower());index=fold.find(needle)
+ assert index>=0,(source['url'],title)
+ return text[positions[index]:positions[index+len(needle)-1]+1]
+for name,rows in by_person.items():
+ existing=data.setdefault(name,{})
+ selected={row['author_id'] for row in rows};assert not selected&set(existing.get('not_openalex',[]));assert not selected&set(existing.get('mixed_openalex',[]))
+ existing['openalex']=list(dict.fromkeys(existing.get('openalex',[])+sorted(selected)))
+ evidence=[]
+ for row in rows:
+  assert len({' '.join(w['title'].lower().split()) for w in row['matches']})>=2
+  for work in row['matches']:
+   source=work['source'];quote=literal_title(source,work['title'])
+   evidence.append(dict(url=source['url'],sha256=source['sha256'],artifact=source['artifact'],quote=quote,title=work['title'],doi=work['doi'],work_id=work['work_id'],retained_work_sha256=work['work_sha256'],selected_author_id=row['author_id'],own_school_author_name=work['own_school_name'],own_school_affiliation=work['own_affiliation'],kind='original_owned_publication_matches_retained_school_authorship'))
+ existing['why_openalex']='Individually reviewed original faculty-owned homepage, its literal name/own-school role and research field. Each selected author cluster separately matches at least two distinct owned publication titles and strict-name own-school authorships in the retained sweep. Competing candidate IDs remain unbound; repeated editions of one title do not count as separate identity evidence. No publication date or faculty interval is inferred by this identity decision.'
+ existing['openalex_evidence']=evidence
+ existing['openalex_identity_review']=dict(by='codex-stage5-20261203',reviewed_on='2026-12-03',route='original_owned_publications_and_own_school_bylines',selected_author_ids=sorted(selected),primary_page_ownership_reviewed=True,research_context_reviewed=True,minimum_distinct_owned_publications_per_selected_cluster=2)
+ existing['reviewer']='codex-stage5-20261203';existing['reviewed_on']='2026-12-03'
+for name,row in homepage.items():
+ existing=data.setdefault(name,{})
+ if row['dblp']:
+  ev=row['dblp'];artifact=base/(ev['sha256']+'.html');body=artifact.read_bytes();assert hashlib.sha256(body).hexdigest()==ev['sha256'];assert ev['quote'] in body.decode('utf-8','replace');assert not row['conflicts']
+  assert not existing.get('dblp') or existing['dblp']==[ev['pid']]
+  existing['dblp']=[ev['pid']];existing['why_dblp']='The individually reviewed faculty-owned homepage names this PI and own HIT role and directly links this single DBLP person page as the personal bibliography. Original href and body hash retained; not selected from same-name search ranking.';existing['dblp_evidence']=[{k:v for k,v in ev.items() if k!='pid'}|dict(artifact=str(artifact),kind='original_PI_owned_DBLP_self_link')]
+ if row['orcid']:
+  assert len(row['orcid'])==1
+  ev=row['orcid'][0];artifact=base/(ev['sha256']+'.html');assert ev['quote'] in artifact.read_text()
+  existing['orcid']=list(dict.fromkeys(existing.get('orcid',[])+[ev['orcid']]))
+  existing['why_orcid']='The source-reviewed own homepage directly declares this ORCID with a literal personal self-link. No ORCID inferred from a provider author cluster.'
+  existing['orcid_evidence']=[{k:v for k,v in ev.items() if k!='orcid'}|dict(artifact=str(artifact),kind='original_PI_owned_ORCID_self_link')]
+ existing['reviewer']='codex-stage5-20261203';existing['reviewed_on']='2026-12-03'
+p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(data,ensure_ascii=False,indent=indent)+'\n')
+# Only this homepage explicitly dates the faculty rank itself. Other current
+# faculty biographies and earlier publications supply no inferred hire dates.
+s=next(x for x in proof['candidates_with_two_primary_matches'] if x['pi']=='陈科海')['matches'][0]['source'];quote='I have been a professor in the School of Computer Science and Technology at Harbin Institute of Technology, Shenzhen, China, since October 2023.';assert quote in page(s)[1]
+p=P.data('faculty-periods.json',key,root=wt,layout='split');periods=json.loads(p.read_text()) if p.exists() else [];pis={x['pi']:x for x in json.loads(P.data('pis.json',key).read_text())};entry=dict(id='hit_chenkehai_owned_professor_since_202310',personId=pis['陈科海']['personIds'][0],name='陈科海',school='hit',unitIds=[],facultyStart='2023-10',facultyEnd=None,facultyLastConfirmed='2026-12-02',ongoingAsOf='2026-12-02',datePrecision='month',facultyPeriodStatus='source_stated_professor_employment_range',labStart=None,labEnd=None,labPeriodStatus='unresolved',evidence=[dict(url=s['url'],sha256=s['sha256'],quote=quote,raw_path=s['artifact'],observedAt='2026-12-02T04:10:36+00:00',kind='PI_owned_explicit_professor_since_date')],qualification='Own faculty biography explicitly states professor at HIT Shenzhen since October2023. Month precision retained; no faculty role before this date or lab founding date inferred.',addedBy='codex-stage5-20261203');assert not any(x.get('id')==entry['id'] for x in periods);periods.append(entry);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(periods,ensure_ascii=False,indent=1)+'\n')
+print('REVIEWED_HIT_PRIMARY',len(by_person),'PIs',sum(len(x) for x in by_person.values()),'OpenAlex clusters',sum(bool(x['dblp']) for x in homepage.values()),'DBLP self-links')

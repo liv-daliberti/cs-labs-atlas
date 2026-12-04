@@ -1,0 +1,129 @@
+{
+  "school": "sjtu",
+  "gates": {
+    "0": {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 39,
+      "snapshot_works": 429551
+    },
+    "1": {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 1,
+      "reviewed_gap_years": 3,
+      "roster_coverage": {
+        "CS": {
+          "partial_or_uncovered": [],
+          "has_roster_source": true
+        }
+      },
+      "roster_years_open": 0
+    },
+    "2": {
+      "stage": 2,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "candidates": 0,
+      "accepted": 258,
+      "not_faculty_listed": 41,
+      "research_or_other_rank": 144,
+      "faculty_no_pi_evidence": 94,
+      "faculty_not_computing": 25,
+      "excluded_unresolved": 0,
+      "excluded_unresolved_by_reason": {},
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    },
+    "3": {
+      "stage": 3,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "pis": 461,
+      "homes": 461,
+      "audit_homes_rows": 461,
+      "audit_homes_sample": 50,
+      "audit_homes_failed": 0,
+      "audit_homes_seed": "sjtu-homes-s3-r2-20261201",
+      "audit_websites_rows": 461,
+      "audit_websites_sample": 50,
+      "audit_websites_failed": 2,
+      "audit_websites_seed": "sjtu-websites-s3-20261201"
+    },
+    "4": {
+      "stage": 4,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "period": 217,
+      "contiguous_listings": 242,
+      "gap_reviewed_unproven": 2
+    },
+    "5": {
+      "stage": 5,
+      "gate": "fail",
+      "open": 10,
+      "items": [
+        "李承璋: no DBLP id, ORCID or reviewed OpenAlex id",
+        "彭 博: no DBLP id, ORCID or reviewed OpenAlex id",
+        "王 东: no DBLP id, ORCID or reviewed OpenAlex id",
+        "李承璋: anchors yield 0 papers (no anchor)",
+        "陈明达: anchors yield 0 papers (DBLP)",
+        "肖帅: anchors yield 0 papers (DBLP)",
+        "潘鹿鹿: anchors yield 0 papers (DBLP)",
+        "熊刚: anchors yield 0 papers (DBLP)",
+        "陈立鹏: anchors yield 0 papers (ORCID)",
+        "identity audit missing: 117 rows (stage_audit.py draw sjtu identity, review the page with a fresh independent reviewer, record)"
+      ],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [
+        "李承璋: no DBLP id, ORCID or reviewed OpenAlex id",
+        "彭 博: no DBLP id, ORCID or reviewed OpenAlex id",
+        "王 东: no DBLP id, ORCID or reviewed OpenAlex id",
+        "李承璋: anchors yield 0 papers (no anchor)",
+        "陈明达: anchors yield 0 papers (DBLP)",
+        "肖帅: anchors yield 0 papers (DBLP)",
+        "潘鹿鹿: anchors yield 0 papers (DBLP)",
+        "熊刚: anchors yield 0 papers (DBLP)",
+        "陈立鹏: anchors yield 0 papers (ORCID)",
+        "identity audit missing: 117 rows (stage_audit.py draw sjtu identity, review the page with a fresh independent reviewer, record)"
+      ],
+      "dblp": 292,
+      "dblp+openalex": 18,
+      "openalex": 25,
+      "dblp+orcid": 5,
+      "reviewed_no_identity": 116,
+      "orcid": 2,
+      "anchors_yield_checked": true,
+      "pi_cov_lab_papers_gap": 38,
+      "pi_cov_students_gap": 220,
+      "pi_cov_links_gap": 311,
+      "audit_identity_rows": 117
+    }
+  },
+  "all_0_to_5_pass": false,
+  "measured_at_utc": "2026-12-04T01:50:47.719011+00:00",
+  "notice": "Private retry after 55-minute timeout, canonical package unchanged."
+}

@@ -1,0 +1,57 @@
+import json
+from pathlib import Path
+import atlas_paths as P
+root=P.SCRATCH/'first40-stage05-20261203';wt=Path.cwd();proof=json.loads((root/'automatic-identities/hit-unique-zero.json').read_text());pis={x['name']:x for x in json.loads((root/'hit/identity-proposals.json').read_text())['source_pis']}
+p=P.data('identity-bindings-school.json','hit',root=wt,layout='split');data=json.loads(p.read_text())
+contexts={
+'汤步洲':'Computing/intelligence faculty; biomedical relation extraction and graph/network learning.',
+'何道敬':'Computing faculty; system security, privacy and federated learning.',
+'付希明':'Computing faculty; cryptography, preimage attacks and blockchain protocols.',
+'楼云江':'Intelligence/control faculty; robotics and multiaxis contour control.',
+'田倬韬':'Computing faculty; visual/language learning and image segmentation.',
+'朱东杰':'Own computing group studies knowledge graphs and cloud storage; retained works concern object storage and unstructured data.',
+'邢宇明':'Mathematics faculty; differential forms and integrability research matches the retained mathematical analysis publications.',
+'谢俊好':'Electronics faculty explicitly studies radar processing and ocean remote sensing; retained ISAR/radar works agree.',
+'沈锋':'Instrument-science faculty; signal recovery, GNSS and beamforming.',
+'董帅':'Electrical engineering faculty; inverter and wireless power-transfer systems.',
+'任际范':'Management faculty explicitly studies big data and intelligent decision making; e-commerce and business analytics records agree.',
+'田兆硕':'Optoelectronics instrumentation institute director; laser control and FPGA electro-optical tracking records agree.',
+'邓翔':'Computing faculty; embodied spatial reasoning and visual-language navigation.',
+'董瑞琦':'Intelligence/control faculty; system identification and parameter estimation.',
+'毛兴鹏':'Electronics faculty; radar, interference suppression and signal processing.',
+'冯峥晖':'Science/mathematics faculty; computational statistical models and plankton image recognition.',
+'裴文杰':'Computing faculty; computer vision, image synthesis and recognition.',
+'廖清':'Computing/cybersecurity faculty; privacy-preserving databases and machine learning.',
+'Philippe Fournier-Viger':'Source-reviewed historical HIT Shenzhen professor; data mining and high-utility/frequent-pattern algorithms.',
+'曾海金':'Computing faculty; computational imaging and visual/medical segmentation.',
+'杨金宇':'Computing faculty; robotics, embodied navigation and human-scene interaction.',
+'夏良昊':'Computing/informatics faculty; personalized multimodal content generation.',
+'张亚斌':'Computing faculty; out-of-distribution detection and multimodal evaluation.',
+'王锦鹏':'Computing faculty; multimodal reasoning and visual/language memory/search.',
+'于萍':'Computing faculty; cloud security, encrypted queries and DNS configuration analysis.',
+'邵奕天':'Computing faculty; interactive acoustic/tactile/material sensing. Demo records support identity only; native paper-type rules remain separate.',
+'彭福军':'Robotics faculty; deployable robotic grippers and spacecraft manipulator modeling.',
+'潘尔振':'Robotics faculty; flapping-wing vehicles and autonomous capturing/control.',
+'房宵杰':'Electronics faculty; wireless resource allocation and communication signal processing.',
+'乔立岩':'Electronics faculty; flash-memory reliability, coding and sensor systems.',
+'柴凤':'Electrical engineering faculty; motor electromagnetic/thermal modeling and optimization.',
+'丛大成':'Mechatronics faculty; parallel manipulators and hybrid force/position control.',
+'钟诗胜':'Mechanical engineering faculty; equipment condition monitoring and fault diagnosis.',
+'樊绍巍':'Mechatronics faculty; robotic hands, end effectors and haptic perception.',
+'屈桢深':'Aerospace faculty; computer vision, optical flow and rendezvous simulation.',
+'付旭云':'Marine engineering faculty; equipment diagnostics and computational process/engine optimization.',
+'曾庆双':'Aerospace faculty; inertial navigation, control and nonlinear dynamical systems.',
+'宋杰':'Physics faculty; quantum information and state-preparation algorithms.'}
+assert set(contexts)==set(proof['decisions'])
+for name,row in proof['decisions'].items():
+ assert len({' '.join(e['title'].lower().split()) for e in row['openalex_evidence']})==3
+ existing=data.setdefault(name,{})
+ assert not set(row['openalex'])&set(existing.get('not_openalex',[]))
+ assert not set(row['openalex'])&set(existing.get('mixed_openalex',[]))
+ existing['openalex']=list(dict.fromkeys(existing.get('openalex',[])+row['openalex']))
+ existing['openalex_evidence']=existing.get('openalex_evidence',[])+row['openalex_evidence']
+ if 'why_openalex' not in existing:existing['why_openalex']=row['why_openalex']+'; manually reviewed the original faculty unit/research context against the retained publication topics; no incompatible full given-name or disciplinary evidence found.'
+ basis=pis[name]['pi_basis']
+ existing['unique_school_author_review']=dict(by='codex-stage5-20261203',reviewed_on='2026-12-03',competing_name_matches=0,distinct_publication_titles_checked=3,context_review=contexts[name],faculty_source={k:v for k,v in basis.items() if k in ['url','sha256','quote','home_unit']},source_stats_sha256=row['source_stats_sha256'])
+ existing['reviewer']='codex-stage5-20261203';existing['reviewed_on']='2026-12-03'
+p.write_text(json.dumps(data,ensure_ascii=False,indent=1)+'\n');print('REVIEWED_HIT_UNIQUE',len(proof['decisions']),'six insufficient-evidence candidates remain held')

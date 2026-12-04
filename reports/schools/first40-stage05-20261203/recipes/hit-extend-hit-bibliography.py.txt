@@ -1,0 +1,26 @@
+import datetime as dt
+import gzip
+import hashlib
+import json
+import os
+from pathlib import Path
+import atlas_paths as P
+import dblp_dump_persons as D
+import dblp_dump_pages as R
+root=P.SCRATCH/'first40-stage05-20261203';out=root/'automatic-identities/hit-extended-bibliography';out.mkdir(exist_ok=True)
+branch_root=Path(os.environ['CS_ATLAS_TOOLS']).parent
+review=json.loads(P.data('identity-bindings-school.json','hit',root=branch_root,layout='split').read_text())
+new_ids={pid for row in review.values() for pid in row.get('dblp',[])}
+original=D.source_targets('hit');targets=(original[0]|new_ids,original[1]);dump_stat=(P.DBLP_DUMP_XML.stat().st_size,P.DBLP_DUMP_XML.stat().st_mtime_ns)
+D.source_targets=lambda key:targets;D.SCHOOLS=['hit'];D.OUT=out/'refreshed-dblp-persons-school.json.gz';D.main()
+full=json.load(gzip.open(D.OUT,'rt'));assert new_ids<=set(full['persons']),sorted(new_ids-set(full['persons']))
+wanted={r['key'] for person in full['persons'].values() for r in person.get('pubs',[])};pages={}
+for key,body in R.records(P.DBLP_DUMP_XML):
+ if key in wanted:
+  m=R.PAGES.search(body)
+  if m:pages[key]=R.html.unescape(m.group(1)).strip()
+with gzip.open(out/'refreshed-dblp-pages-school.json.gz','wt') as f:json.dump(dict(dump=full['dump'],pages=pages),f)
+assert original==D.__dict__.get('_unused_original',original)
+assert dump_stat==(P.DBLP_DUMP_XML.stat().st_size,P.DBLP_DUMP_XML.stat().st_mtime_ns)
+receipt=dict(school='hit',code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],finished_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),new_reviewed_pids=sorted(new_ids),persons=len(full['persons']),records=len(wanted),with_pages=len(pages),dump_stat=dump_stat,files={p.name:dict(bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in out.glob('*.gz')},notice='Private official-dump extraction including source-owned DBLP self-links. No canonical raw or native file was changed.')
+(out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n');print('EXTENDED_HIT_BIBLIOGRAPHY_COMPLETE',receipt['persons'],receipt['records'],flush=True)

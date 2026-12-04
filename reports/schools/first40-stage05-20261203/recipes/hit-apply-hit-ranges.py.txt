@@ -1,0 +1,43 @@
+import hashlib
+import json
+from pathlib import Path
+import re
+from bs4 import BeautifulSoup
+import atlas_paths as P
+root=P.SCRATCH/'first40-stage05-20261203';wt=Path.cwd();sources={r['pi']:r for r in json.loads((root/'automatic-identities/hit-source-context/sources.json').read_text())};pis={x['pi']:x for x in json.loads(P.data('pis.json','hit').read_text())}
+# Only explicit own-rank ranges. Generic join dates, researcher-only histories,
+# promotion-year lists without ranges, and student dates remain unexpanded.
+items=[
+('邢宇明','2010',None,'2010年至今，哈尔滨工业大学理学院数学系教授'),
+('董帅','2021-12',None,'2021.12—至今哈尔滨工业大学，电气工程，准聘副教授'),
+('毛兴鹏','2012-03',None,'2012.3-哈尔滨工业大学教授、博士生导师'),
+('房宵杰','2021-12','2024-12','标题副教授工作单位哈尔滨工业大学，通信技术研究所职位/职称副教授、博导起讫时间2021.12~2024.12'),
+('房宵杰','2024-12',None,'标题教授工作单位哈尔滨工业大学，通信技术研究所职位/职称教授、博导起讫时间2024.12~至今'),
+('钟诗胜','2007-01','2024-06','2007年1月-2024年6月哈尔滨工业大学机电工程学院教授、博士生导师哈尔滨工业大学（威海）副校长、常务副校长'),
+('钟诗胜','2024-06',None,'2024年6月-至今哈尔滨工业大学机电工程学院教授、博士生导师'),
+('宋杰','2012','2017','2012-2017哈尔滨工业大学理学院副教授'),
+('宋杰','2017',None,'2017-至今哈尔滨工业大学物理学院教授'),
+('王锦鹏','2026-01',None,'王锦鹏，2026年1月起担任哈尔滨工业大学（深圳）信息学部/计算机科学与技术学院副教授'),
+('柴凤','2009-12',None,'2009.12-至今2010.4-至今哈工大电气学院电磁与电子技术研究所教授哈工大电气工程学科博士生导师'),
+]
+entries=[]
+for name,start,end,needle in items:
+ s=sources[name];raw=Path(s['source']);body=raw.read_bytes();assert hashlib.sha256(body).hexdigest()==s['basis']['sha256']
+ decoded=json.loads(body)
+ assert isinstance(decoded,str)
+ soup=BeautifulSoup(decoded,'html.parser')
+ for tag in soup(['script','style','nav','footer']):tag.decompose()
+ text=soup.get_text(' ',strip=True);fold='';positions=[]
+ for i,char in enumerate(text):
+  if not char.isspace():fold+=char;positions.append(i)
+ index=fold.find(needle);assert index>=0,(name,needle)
+ quote=text[positions[index]:positions[index+len(needle)-1]+1]
+ if name=='柴凤':
+  row=next(tr for tr in soup.select('tr') if '2009.12-至今' in tr.get_text())
+  cells=row.select('td');assert cells[0].select('p')[0].get_text(strip=True)=='2009.12-至今';assert cells[1].select('p')[0].get_text(strip=True)=='哈工大电气学院电磁与电子技术研究所教授'
+ observed=s['basis']['observed'][:10];assert re.fullmatch(r'2026-\d{2}-\d{2}',observed)
+ precision='month' if len(start)==7 else 'year';end_precision='month' if end and len(end)==7 else 'year' if end else None
+ evidence=dict(url=s['basis']['url'],sha256=s['basis']['sha256'],quote=quote,observedAt=s['basis']['observed'],raw_path=str(raw),representation='original JSON-string HTML response, decoded once then read as HTML',kind='official_owned_explicit_faculty_rank_range')
+ if name=='柴凤':evidence['table_alignment']='First date paragraph and first role paragraph in the same two-cell row give professor since2009.12; second paragraphs give doctoral-supervisor since2010.4. These are distinct dates.'
+ entries.append(dict(id='hit_stage5_explicit_'+name+'_'+start,personId=pis[name]['personIds'][0],name=name,school='hit',unitIds=[],facultyStart=start,facultyEnd=end,facultyLastConfirmed=end or observed,ongoingAsOf=end or observed,datePrecision=precision,endDatePrecision=end_precision,facultyPeriodStatus='source_stated_professor_employment_range',labStart=None,labEnd=None,labPeriodStatus='unresolved',evidence=[evidence],qualification='Literal own-school professor/associate-professor range, preserving source year/month precision. Distinct rank intervals remain separate; no day-level boundaries, earlier faculty rank, or lab founding date inferred.',addedBy='codex-stage5-20261203'))
+p=P.data('faculty-periods.json','hit',root=wt,layout='split');rows=json.loads(p.read_text()) if p.exists() else [];assert not {r['id'] for r in rows}&{r['id'] for r in entries};rows+=entries;p.write_text(json.dumps(rows,ensure_ascii=False,indent=1)+'\n');print('HIT_EXPLICIT_RANGES',len(entries),'for',len({r['name'] for r in entries}),'PIs')
