@@ -4,12 +4,15 @@ import argparse
 import contextlib
 import csv
 import datetime as dt
+import errno
 import fcntl
 import hashlib
+import io
 import json
 import os
 import sqlite3
 import subprocess
+import time
 from pathlib import Path
 
 import atlas_paths as P
@@ -70,6 +73,17 @@ def read_json(path, default=None):
 
 def now():
     return dt.datetime.now(dt.timezone.utc).isoformat()
+
+
+def csv_snapshot(path):
+    # Read before checking any PDFs: a live exporter replaces the NFS inode every few minutes.
+    for attempt in range(5):
+        try:
+            return list(csv.DictReader(io.StringIO(path.read_text())))
+        except OSError as exc:
+            if exc.errno != errno.ESTALE or attempt == 4:
+                raise
+            time.sleep(0.2)
 
 
 def freeze(a):
@@ -228,12 +242,13 @@ def audit(a, rounds):
                 path = Path(round_["report"]) / "recovered-papers.csv"
                 if not path.exists():
                     continue
-                with path.open(newline="") as f:
-                    for row in csv.DictReader(f):
-                        if row["verified"] == "1":
-                            source_count += 1
-                            if eligible := canonical_row(row, connections, cache):
-                                rows.append(eligible)
+                for row in csv_snapshot(path):
+                    if row["verified"] == "1":
+                        source_count += 1
+                        if eligible := canonical_row(row, connections, cache):
+                            rows.append(eligible)
+                        if source_count % 50 == 0:
+                            cache.commit()
     finally:
         for db in connections.values():
             db.close()

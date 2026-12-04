@@ -1,6 +1,7 @@
 """The ten-thousand-paper target counts new eligible papers, never duplicate files or prior coverage."""
 
 import csv
+import errno
 import hashlib
 import json
 import sqlite3
@@ -38,6 +39,22 @@ def test_counter_excludes_prior_text_even_when_copy_has_another_identifier():
 def test_missing_inventory_matches_works_without_dois():
     unique, components = C.distinct_new([row(doi="")], {}, {("s", "w"): {"known-missing"}}, set())
     assert len(unique) == 1 and components == ["known-missing"]
+
+
+def test_monitor_snapshots_live_index_and_retries_nfs_stale_handles(monkeypatch):
+    class LiveIndex:
+        reads = 0
+
+        def read_text(self):
+            self.reads += 1
+            if self.reads == 1:
+                raise OSError(errno.ESTALE, "Stale file handle")
+            return "id,verified\npaper,1\n"
+
+    path = LiveIndex()
+    monkeypatch.setattr(C.time, "sleep", lambda seconds: None)
+    snapshot = C.csv_snapshot(path)
+    assert snapshot == [{"id": "paper", "verified": "1"}] and path.reads == 2
 
 
 def test_counter_requires_real_registered_original_store_object(tmp_path, monkeypatch):
