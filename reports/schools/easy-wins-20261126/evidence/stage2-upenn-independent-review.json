@@ -1,0 +1,60 @@
+{
+  "school": "upenn",
+  "reviewer": "codex-review-remaining-final-1203",
+  "independent": true,
+  "status": "pass_independent_native_fixcheck",
+  "reviewed_at": "2026-12-04T04:01:11.020933+00:00",
+  "frame_sha256": "f96e1bc887eae91b78179646de01455ea1d64e4169413da31a4e4b9f2292b545",
+  "native_pin": "267f982a9edbc495f42717bc92913427badef92f",
+  "native_before": 159,
+  "native_after": 160,
+  "current_excluded_population": 314,
+  "preserved_draw_population": 315,
+  "sample_count": 50,
+  "audit_findings": [],
+  "audit_counts": {
+    "excluded_unresolved": 314,
+    "excluded_unresolved_by_reason": {
+      "no_source_covers_window": 312,
+      "identity_collision": 2
+    },
+    "audit_sample": 50,
+    "audit_failed": 1,
+    "audit_seed": "source-role-identity-20261204-r3"
+  },
+  "target": "Sophie H. Yu",
+  "target_native_records": 1,
+  "actual_appointment_rank": "Assistant Professor",
+  "raw_primary_evidence": [
+    {
+      "url": "https://www.wharton.upenn.edu/faculty-directory/",
+      "sha256": "8067eb3eb18b5cde20eda347573e77774bd5d5514be543a08cdbc426a0c294f5",
+      "quote": "Sophie Yu | Assistant Professor of Operations, Information and Decisions",
+      "observed": "2026-12-02T17:43:11",
+      "html_attribute": {
+        "selector": "a[href=\"https://oid.wharton.upenn.edu/profile/hysophie\"][title=\"Sophie Yu | Assistant Professor of Operations, Information and Decisions\"]",
+        "attribute": "title"
+      }
+    },
+    {
+      "url": "https://people.duke.edu/~jx77/",
+      "sha256": "09b8b67e596001672552bf7d8e85d1c8c1d71646796f916ede500eae259ee62f",
+      "quote": "Sophie H. Yu (Assistant Professor, The Wharton School)",
+      "observed": "2026-12-03T16:12:52",
+      "html_attribute": null
+    }
+  ],
+  "real_hand_validator": "pass_against_own_in_memory_source_copy",
+  "safe_name_proof": "Exact primary Duke faculty page explicitly gives full Sophie H. Yu and Wharton Assistant Professor; independent Wharton own card title gives Sophie Yu and actual hysophie personal-profile pointer. No global middle-initial rule or bibliography ownership grant.",
+  "old_person_ids_preserved": true,
+  "old_dblp_preserved": true,
+  "duplicate_native_person_ids": [],
+  "no_provider_id_grant": true,
+  "no_invented_intervals": true,
+  "native_promotion_hold": false,
+  "scientific_files_modified": false,
+  "limitations": [
+    "Sampled OA remains diagnostic context with zero reviewed OA, DBLP and ORCID identity grant; native source-qualified faculty admission only.",
+    "This verifies the one historical failed role repair and native source/person preservation, not a fresh self-audit."
+  ]
+}

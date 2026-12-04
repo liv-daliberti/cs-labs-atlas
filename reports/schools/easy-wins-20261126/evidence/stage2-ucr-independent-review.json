@@ -1,0 +1,78 @@
+{
+  "school": "ucr",
+  "reviewer": "codex-review-remaining-final-1203",
+  "independent": true,
+  "status": "pass_independent_native_fixcheck",
+  "reviewed_at": "2026-12-04T04:21:24.544541+00:00",
+  "frame_sha256": "db8bb2731a0962a73b18d09ec8df82927e5822a735f9d7e4cb10b4d49fe07303",
+  "native_pin": "267f982a9edbc495f42717bc92913427badef92f",
+  "native_before": 89,
+  "native_after": 90,
+  "current_excluded_population": 146,
+  "preserved_draw_population": 148,
+  "sample_count": 50,
+  "audit_findings": [],
+  "audit_counts": {
+    "excluded_unresolved": 146,
+    "excluded_unresolved_by_reason": {
+      "no_source_covers_window": 142,
+      "identity_collision": 4
+    },
+    "audit_sample": 50,
+    "audit_failed": 2,
+    "audit_seed": "whole-source-class-20261204-r3"
+  },
+  "raw_primary_evidence": [
+    {
+      "url": "https://documents.ucr.edu/registrar/UCR%20Catalog%202026-2027_updated.pdf",
+      "sha256": "d26815bedd16000d1d5396d0cace214b4005ed0fc292d9c314b1da60f5174e6f",
+      "quote": "Professors Nael Abu-Ghazaleh, Ph.D. Philip Brisk, Ph.D. Zizhong Chen, Ph.D. Evangelos Christidis, Ph.D. Marek Chrobak, Ph.D. Emiliano De Cristofaro, Ph.D. Michalis Faloutsos, Ph.D. Trent Jaeger, Ph.D. Srikanth Krishnamurthy, Ph.D.",
+      "observed": "2026"
+    },
+    {
+      "url": "https://documents.ucr.edu/registrar/UCR%20Catalog%202026-2027_updated.pdf",
+      "sha256": "d26815bedd16000d1d5396d0cace214b4005ed0fc292d9c314b1da60f5174e6f",
+      "quote": "Assistant Professors Jennifer C. Gaudette, J.D., Ph.D. Wei Guo, Ph.D. Wei Kang, Ph.D.",
+      "observed": "2026"
+    }
+  ],
+  "original_json_fields_verified": {
+    "netId": "michalisf",
+    "name": "Michail Faloutsos",
+    "profilePicture": "/api/profilePicture/2203",
+    "title": "Professor",
+    "department": "Computer Science & Engineering Dept",
+    "email": "michalis.faloutsos@ucr.edu",
+    "otherEmail": "michalis@cs.ucr.edu",
+    "biography": "<p>Michalis Faloutsos&#39;s research interests include internet protocols and measurements, peer-to-peer networks, social networks, network security, and ad-hoc networks.</p>\n",
+    "website": "http://www.cs.ucr.edu/~michalis/"
+  },
+  "physical_merge": {
+    "target": "Michail Faloutsos",
+    "native_records": 1,
+    "preserved_person_ids": [
+      "ucr_fac_michail-faloutsos",
+      "ucr_fac_michalis-faloutsos"
+    ],
+    "actual_owned_dblp": [
+      "https://dblp.org/pid/f/MichalisFaloutsos"
+    ],
+    "primary_url": "https://profiles.ucr.edu/api/profile/michalisf",
+    "primary_sha256": "dd61d80dcd9dfc61c77768c50c555c9d6dc93be120fe5a4208905f5349837a59",
+    "owned_homepage_url": "http://www.cs.ucr.edu/~michalis/",
+    "owned_homepage_sha256": "e85e176709ff13e38e9b23573d2c7c41ce7589a59f1d10d0578ae8f29c9bbd31",
+    "structured_proof": "One institutional JSON actor contains both name forms, both contacts and exact retained DBLP-owned homepage. The JSON proof uses literal field values rather than a constructed contiguous quote."
+  },
+  "old_person_ids_preserved": true,
+  "old_dblp_preserved": true,
+  "duplicate_native_person_ids": [],
+  "no_new_provider_id_grant": true,
+  "no_invented_intervals": true,
+  "native_promotion_hold": false,
+  "scientific_files_modified": false,
+  "limitations": [
+    "Catalogue evidence provides 2026 appointment points; no continuous historical interval inferred.",
+    "Native title stores each literal catalogue rank heading plus names; actual grades remain Professor for Srikanth and Assistant Professor for Wei Kang.",
+    "This verifies two previously failed repairs and one positive physical merge, not a fresh fifty-row self-audit."
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "school": "technion",
+  "reviewer": "codex-review-remaining-final-1203",
+  "independent": true,
+  "status": "pass_independent_native_fixcheck",
+  "reviewed_at": "2026-12-04T03:59:21.683306+00:00",
+  "source_worker": "codex-stage2-role-repairs-1204",
+  "frame_sha256": "43338f052f03f11442eccee19324ad90a4381fc93796af8473366af4e962c36d",
+  "native_pin": "267f982a9edbc495f42717bc92913427badef92f",
+  "native_before": 157,
+  "native_after": 159,
+  "current_excluded_population": 134,
+  "preserved_draw_population": 136,
+  "sample_count": 50,
+  "audit_findings": [],
+  "audit_counts": {
+    "excluded_unresolved": 134,
+    "excluded_unresolved_by_reason": {
+      "identity_collision": 2,
+      "no_source_covers_window": 132
+    },
+    "audit_sample": 50,
+    "audit_failed": 2,
+    "audit_seed": "source-role-identity-20261204-r3"
+  },
+  "raw_primary_evidence": [
+    {
+      "url": "https://keshet.technion.ac.il/",
+      "sha256": "d89a616dd25cc7b4055c4e6fef60de22d037793cac31e2ab2a48b3a8f5135cd0",
+      "quote": "Joseph ‘Yossi’ Keshet Speech, Language, and Artificial Intelligence. I am an Associate Professor in the Viterbi Faculty of Electrical and Computer Engineering at the Technion – Israel Institute of Technology, where I direct the Speech, Language, and AI Lab, which is affiliated with the Signal and Image Processing Lab (SIPL).",
+      "raw_store": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/seven-source-role-repairs/frozen-267f982a9/technion/school-captures.sqlite"
+    },
+    {
+      "url": "https://ece.technion.ac.il/people/faculty-members/",
+      "sha256": "d1504fb7a3151b0b1040c6ebd713f575a957b7c111216f91ac510013a78824de",
+      "quote": "Keshet Yossi (Joseph) +972-77-887-4758 Zisapel, 720 Associate Professor",
+      "raw_store": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/seven-source-role-repairs/frozen-267f982a9/technion/school-captures.sqlite"
+    },
+    {
+      "url": "https://www.cs.technion.ac.il/news/view-new.php?nwid=1656",
+      "sha256": "1c11f98ed53122ca656248cead9daaba6587c79c70f34470d62e57652657385c",
+      "quote": "Barak Pinkovich supervised by Prof. Ehud Rivlin and Dr. Hector Rotstein",
+      "raw_store": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/seven-source-role-repairs/frozen-267f982a9/technion/school-captures.sqlite"
+    },
+    {
+      "url": "https://www.cs.technion.ac.il/people/faculty/",
+      "sha256": "9da04c500af7611ded4344cbb9080548ce7f65e9c8689161f7c54d987f83c3ce",
+      "quote": "Research Fellows (4) Barel, Ariel Radinsky, Kira Rotstein, Hector Yakhini, Zohar",
+      "raw_store": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/seven-source-role-repairs/frozen-267f982a9/technion/school-captures.sqlite"
+    }
+  ],
+  "physical_merge": {
+    "actual_target": "Joseph Keshet",
+    "target_native_records": 1,
+    "source_owned_chain": "Exact official ECE faculty card -> keshet.technion.ac.il -> exactDBLP45/4451",
+    "actual_rank": "Associate Professor",
+    "aliases": [
+      "Joseph Keshet",
+      "(Joseph) Keshet Yossi",
+      "Yossi (Joseph) Keshet",
+      "Keshet Yossi (Joseph)",
+      "Yossi Keshet"
+    ]
+  },
+  "research_basis": {
+    "name": "Hector Rotstein",
+    "actual_rank": "Research Fellow",
+    "basis": "Named completed CS PhD supervision of Barak Pinkovich",
+    "source_date": "2026-09-08",
+    "reviewedOpenAlex": [],
+    "no_provider_ownership_grant": true
+  },
+  "old_person_ids_preserved": true,
+  "old_dblp_preserved": true,
+  "duplicate_native_person_ids": [],
+  "native_promotion_hold": false,
+  "scientific_files_modified": false,
+  "limitations": [
+    "Rotstein is a source-qualified native CS research PI; sampled OA A5045855783 remains diagnostic context, with no reviewed OA/ORCID/DBLP identity grant or fabricated anchor.",
+    "No continuous appointment interval inferred from the dated2026role/supervision observations.",
+    "This verifies the two repaired historical failures and native physical merge, not a new fifty-row self-audit."
+  ]
+}

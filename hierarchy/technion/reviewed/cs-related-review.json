@@ -1,7 +1,7 @@
 {
  "school": "technion",
  "reviewed": "2026-12-03",
- "rule": "CS-related faculty for a protocol school (protocol stage 2; owner rule 2026-10-22/28: computing-related faculty in any\ndepartment, computing being the object or the method of their research; administrative advisers are not PIs).\n\ncandidates  (a) every person a department with coverage \"affiliated\" lists with a professor rank (census rank ladder),\n                whose computing work is to be decided (Michigan ECE)\n            (b) every DBLP person whose dump record names the school (tools/dblp_affiliated.py: affiliation note or a URL\n                on a school domain) with >= MIN_DBLP records 2016-2026 and who is not in the census\n            (c) once the OpenAlex sweep is complete: tools/cs_related_candidates.py's rule on the school's sweep\n                (>= 8 school works, >= 5 DBLP-indexed and >= 20% so, ...), read from\n                hierarchy/<key>/cs-related-candidates-openalex.json (run it with --no-venues --stats --out that name);\n                an author id whose names match a census person or an (a)/(b) candidate is not a new candidate\n            -> hierarchy/<key>/cs-related-candidates.json\nunits       one Wayback capture per year 2016-2026 of every faculty listing URL the charter's [[affiliated_units]] name\n            (`listings`), into captures/<key>.sqlite (live only where the host's charter `use` is live)\nreview      faculty evidence: a 2016-2026 unit capture whose text has the candidate's name followed (within 300\n            characters, before the next person's name) by a professor title; the quote runs from the name through the\n            title. For (a) the department listing itself is the evidence.\n            computing evidence: the person's DBLP record (for (a) the one tools/dblp_ids_school.py decides; for (b) the\n            record that names the school) with its 2016-2026 record count (every DBLP record is a computing venue or a CS\n            preprint); >= MIN_DBLP records is computing as object or method. Learned 2026-10-29: a DBLP record without\n            the school in its notes is not evidence of no computing output (Hun-Seok Kim, Nadakuditi), so (a) is decided\n            negatively only when no DBLP person of the name has a 2016-2026 record.\n            computing-share test (owner decision 2026-10-30, Michigan; once hierarchy/<key>/oa-author-stats.json.gz\n            exists): it decides computing for pending (a) people, OpenAlex-rule (c) candidates, people without >=\n            MIN_DBLP DBLP records, and the acceptances the charter's [cs_related].share_test_settles names. Any other\n            DBLP-decided acceptance stands; its share result is recorded, with share_flag when the test fails. The person's\n            OpenAlex author ids at the school are (1) ids carrying the person's ORCID (census, from DBLP), and (2) ids\n            whose raw name has the person's family name and first spelled-out given name (nicknames allowed; 'Hyungjin\n            Myra Kim' is not Hun-Seok Kim), unless the id carries another ORCID or all its works end more than one year\n            before the person's first listing (a namesake: 'Joyce Wang', infectious diseases 2017-2023, is not Joyce\n            Yan-Ran Wang, listed from 2026). Over these ids' school works (papers only, 2016-2026): computing when >=\n            SHARE_MIN_CS are DBLP-indexed and they are >= SHARE_MIN of the works (the candidate rule's thresholds);\n            not computing when the test fails on >= SHARE_MIN_N works. With fewer works the test cannot fail: the\n            DBLP decision stands (>= MIN_DBLP records of the decided DBLP person: accepted), and a person with no\n            decided DBLP record (pending) is too_few_school_works (new and recent faculty: nothing to place in a lab\n            yet; revisit at the next sweep). When the person has no ORCID and the name-matched ids carry several, the\n            ids of the ORCID with the most school works are kept (with ids that carry none).\n            decision  accepted                 faculty evidence (ladder professor title) and computing evidence\n                      faculty_not_computing    faculty evidence, < MIN_DBLP DBLP records naming the school\n                      not_faculty_listed       reviewed source-specific exclusion (for example, an owner-decided\n                                               non-faculty record in the school charter)\n                      pending_source_coverage  no faculty evidence in the collected pages; absence cannot be decided\n                                               until the unit directories and pagination are reviewed for completeness\n                      research_or_other_rank   listed, but with a research / adjunct / emeritus / clinical title only\n                      pending_openalex         (a) only: DBLP has namesakes and none names the school; decided with the\n                                               OpenAlex sweep (an open coverage item until then)\n                      too_few_school_works     faculty evidence, fewer than SHARE_MIN_N school works and the share\n                                               test does not pass (revisit at the next sweep; not open)\n                      census_alias             the DBLP person is a census person under another name form\n                                               ('Satinder Singh' / 'Satinder Singh Baveja'); recorded for stage 5\n            -> hierarchy/<key>/cs-related-review.json {school, rule, reviewed, provisional, decisions: [...]}\n            -> census/<key>-additions.json: accepted people of other units (census format; is_pi with pi_basis\n               ladder_faculty from the unit listing; added = cs_related_review_<date>)\nhand        reviewed/cs-related-hand.json: faculty evidence from a person's own profile page (a unit directory that is a script shell proves nothing):\n            [{name, unit, url, sha256, observed, quote, ladder}]. `cs_related_school.py profile <key> \"<Name>\" <unit> <url>` fetches the page (the live page where\n            robots allows, else the latest Wayback capture), requires the name followed by a professor title, and appends the entry; `review` reads the file as\n            faculty evidence only when the sha256 is a stored capture whose text holds the quote verbatim. Computing uses the normal share test or the\n            existing minimum output of an evidenced, decided DBLP person; undecided namesake counts cannot supply that output.\nresearch/teaching PIs: a source-checked research/teaching appointment can use an explicit\n            pi-basis-evidence.json own_group, advises_phd or advises_students record marked stage2_review=true,\n            with unit, role, observed and appointment_rank (research|teaching). Its group/advising\n            quote is checked against stored source bytes. Appointment evidence, computing scope,\n            and candidate identity remain separate requirements. The appointment hand-review must\n            carry the same appointment_rank and unit; the original rank is retained.\ncandidate dispositions: a hand review may carry candidate_review with source, complete ids,\n            decision, why, identity_note and source-bound identity_evidence. Only negative\n            rank/status decisions or excluded_scope (R-HIER-05, with separate scope_evidence)\n            are supported. Exact source IDs keep homonyms separate; these reviews never admit a PI.\nhistorical appointments: a hand review may carry historical_appointment={start,end}\n            with explicit year or month bounds stated in its quote and matching a source-bound\n            census override period. The biography observation date is preserved but\n            supplies no current listing year. Research/teaching ranks still require the\n            separate PI-basis review. Native builders use the reviewed period.\ndated officer listings: a hand review may carry dated_listing with the PDF's date\n            and literal date quote, physical page, active PROFESSORS/READERS heading,\n            full entry name, appointment year and column-definition quote. The saved\n            PDF bytes and exact URL are checked. It supplies that calendar year only;\n            retrieval is retained separately and no appointment interval is inferred.",
+ "rule": "CS-related faculty for a protocol school (protocol stage 2; owner rule 2026-10-22/28: computing-related faculty in any\ndepartment, computing being the object or the method of their research; administrative advisers are not PIs).\n\ncandidates  (a) every person a department with coverage \"affiliated\" lists with a professor rank (census rank ladder),\n                whose computing work is to be decided (Michigan ECE)\n            (b) every DBLP person whose dump record names the school (tools/dblp_affiliated.py: affiliation note or a URL\n                on a school domain) with >= MIN_DBLP records 2016-2026 and who is not in the census\n            (c) once the OpenAlex sweep is complete: tools/cs_related_candidates.py's rule on the school's sweep\n                (>= 8 school works, >= 5 DBLP-indexed and >= 20% so, ...), read from\n                hierarchy/<key>/cs-related-candidates-openalex.json (run it with --no-venues --stats --out that name);\n                an author id whose names match a census person or an (a)/(b) candidate is not a new candidate\n            -> hierarchy/<key>/cs-related-candidates.json\nunits       one Wayback capture per year 2016-2026 of every faculty listing URL the charter's [[affiliated_units]] name\n            (`listings`), into captures/<key>.sqlite (live only where the host's charter `use` is live)\nreview      faculty evidence: a 2016-2026 unit capture whose text has the candidate's name followed (within 300\n            characters, before the next person's name) by a professor title; the quote runs from the name through the\n            title. For (a) the department listing itself is the evidence.\n            computing evidence: the person's DBLP record (for (a) the one tools/dblp_ids_school.py decides; for (b) the\n            record that names the school) with its 2016-2026 record count (every DBLP record is a computing venue or a CS\n            preprint); >= MIN_DBLP records is computing as object or method. Learned 2026-10-29: a DBLP record without\n            the school in its notes is not evidence of no computing output (Hun-Seok Kim, Nadakuditi), so (a) is decided\n            negatively only when no DBLP person of the name has a 2016-2026 record.\n            computing-share test (owner decision 2026-10-30, Michigan; once hierarchy/<key>/oa-author-stats.json.gz\n            exists): it decides computing for pending (a) people, OpenAlex-rule (c) candidates, people without >=\n            MIN_DBLP DBLP records, and the acceptances the charter's [cs_related].share_test_settles names. Any other\n            DBLP-decided acceptance stands; its share result is recorded, with share_flag when the test fails. The person's\n            OpenAlex author ids at the school are (1) ids carrying the person's ORCID (census, from DBLP), and (2) ids\n            whose raw name has the person's family name and first spelled-out given name (nicknames allowed; 'Hyungjin\n            Myra Kim' is not Hun-Seok Kim), unless the id carries another ORCID or all its works end more than one year\n            before the person's first listing (a namesake: 'Joyce Wang', infectious diseases 2017-2023, is not Joyce\n            Yan-Ran Wang, listed from 2026). Over these ids' school works (papers only, 2016-2026): computing when >=\n            SHARE_MIN_CS are DBLP-indexed and they are >= SHARE_MIN of the works (the candidate rule's thresholds);\n            not computing when the test fails on >= SHARE_MIN_N works. With fewer works the test cannot fail: the\n            DBLP decision stands (>= MIN_DBLP records of the decided DBLP person: accepted), and a person with no\n            decided DBLP record (pending) is too_few_school_works (new and recent faculty: nothing to place in a lab\n            yet; revisit at the next sweep). When the person has no ORCID and the name-matched ids carry several, the\n            ids of the ORCID with the most school works are kept (with ids that carry none).\n            decision  accepted                 faculty evidence (ladder professor title) and computing evidence\n                      faculty_not_computing    faculty evidence, < MIN_DBLP DBLP records naming the school\n                      not_faculty_listed       reviewed source-specific exclusion (for example, an owner-decided\n                                               non-faculty record in the school charter)\n                      pending_source_coverage  no faculty evidence in the collected pages; absence cannot be decided\n                                               until the unit directories and pagination are reviewed for completeness\n                      research_or_other_rank   listed, but with a research / adjunct / emeritus / clinical title only\n                      pending_openalex         (a) only: DBLP has namesakes and none names the school; decided with the\n                                               OpenAlex sweep (an open coverage item until then)\n                      too_few_school_works     faculty evidence, fewer than SHARE_MIN_N school works and the share\n                                               test does not pass (revisit at the next sweep; not open)\n                      census_alias             the DBLP person is a census person under another name form\n                                               ('Satinder Singh' / 'Satinder Singh Baveja'); recorded for stage 5\n            -> hierarchy/<key>/cs-related-review.json {school, rule, reviewed, provisional, decisions: [...]}\n            -> census/<key>-additions.json: accepted people of other units (census format; is_pi with pi_basis\n               ladder_faculty from the unit listing; added = cs_related_review_<date>)\nhand        reviewed/cs-related-hand.json: faculty evidence from a person's own profile page (a unit directory that is a script shell proves nothing):\n            [{name, unit, url, sha256, observed, quote, ladder}]. `cs_related_school.py profile <key> \"<Name>\" <unit> <url>` fetches the page (the live page where\n            robots allows, else the latest Wayback capture), requires the name followed by a professor title, and appends the entry; `review` reads the file as\n            faculty evidence only when the sha256 is a stored capture whose text holds the quote verbatim. Computing uses the normal share test or the\n            existing minimum output of an evidenced, decided DBLP person; undecided namesake counts cannot supply that output.\nnon-ladder PIs: a source-checked non-ladder appointment can use an explicit\n            pi-basis-evidence.json own_group, advises_phd or advises_students record marked stage2_review=true,\n            with unit, role, observed and the original non-ladder appointment_rank. Its group/advising\n            quote is checked against stored source bytes. Appointment evidence, computing scope,\n            and candidate identity remain separate requirements. The appointment hand-review must\n            carry the same appointment_rank and unit; the original rank is retained.\ncandidate dispositions: a hand review may carry candidate_review with source, complete ids,\n            decision, why, identity_note and source-bound identity_evidence. Only negative\n            rank/status decisions or excluded_scope (R-HIER-05, with separate scope_evidence)\n            are supported. Exact source IDs keep homonyms separate; these reviews never admit a PI.\nhistorical appointments: a hand review may carry historical_appointment={start,end}\n            with explicit year or month bounds stated in its quote and matching a source-bound\n            census override period. The biography observation date is preserved but\n            supplies no current listing year. Research/teaching ranks still require the\n            separate PI-basis review. Native builders use the reviewed period.\ndated officer listings: a hand review may carry dated_listing with the PDF's date\n            and literal date quote, physical page, active PROFESSORS/READERS heading,\n            full entry name, appointment year and column-definition quote. The saved\n            PDF bytes and exact URL are checked. It supplies that calendar year only;\n            retrieval is retained separately and no appointment interval is inferred.",
  "min_dblp": 5,
  "share_test": {
   "min_dblp_indexed": 5,
@@ -15,12 +15,13 @@
   "MED"
  ],
  "counts": {
-  "faculty_not_computing": 28,
-  "accepted": 70,
-  "too_few_school_works": 15,
+  "faculty_not_computing": 29,
+  "accepted": 96,
+  "too_few_school_works": 14,
   "pending_identity_collision": 2,
-  "pending_source_coverage": 147,
-  "research_or_other_rank": 5
+  "pending_source_coverage": 132,
+  "research_or_other_rank": 5,
+  "census_alias": 1
  },
  "decisions": [
   {
@@ -6082,21 +6083,28 @@
   },
   {
    "name": "(Joseph) Keshet Yossi",
-   "aliases": [],
+   "aliases": [
+    "Joseph Keshet",
+    "Yossi Keshet",
+    "Keshet Yossi (Joseph)"
+   ],
    "source": "affiliated_department",
-   "decision": "too_few_school_works",
-   "reason": "faculty (ECE); fewer than 8 school works and no pass, no decided DBLP record: 0 of 0 school works DBLP-indexed (share 0.00; 0 OpenAlex author ids)",
+   "decision": "accepted",
+   "reason": "faculty (ECE listing, professor rank); computing-share test passes: 13 of 34 school works DBLP-indexed (share 0.38; 2 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
     "evidence": [],
     "openalex_share": {
-     "result": "too_few_school_works",
-     "ids": [],
-     "school_works": 0,
-     "dblp_indexed": 0,
-     "share": 0.0,
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5008847407",
+      "https://openalex.org/A5043768519"
+     ],
+     "school_works": 34,
+     "dblp_indexed": 13,
+     "share": 0.382,
      "thresholds": {
       "dblp_indexed": 5,
       "share": 0.2,
@@ -6104,7 +6112,98 @@
      },
      "namesake_orcids": false,
      "excluded": [],
-     "authors": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5008847407",
+       "basis": "full name: Joseph Keshet",
+       "works": 31,
+       "dblp_indexed": 12,
+       "years": [
+        2021,
+        2026
+       ],
+       "names": [
+        "Joseph Keshet",
+        "Keshet, Joseph"
+       ],
+       "orcids": [
+        "0000-0003-2332-5783"
+       ],
+       "venues": [
+        "The Journal of the Acoustical Society of America",
+        "Interspeech (USB)",
+        "IEEE Transactions on Audio Speech and Language Processing"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4225524773",
+         "year": 2022,
+         "title": "DeepFry: Identifying Vocal Fry Using Deep Neural Networks",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W4283775130",
+         "year": 2022,
+         "title": "Correcting Mispronunciations in Speech using Spectrogram Inpainting",
+         "venue": null
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W3136095779",
+         "year": 2021,
+         "title": "Constant Random Perturbations Provide Adversarial Robustness with Minimal Effect on Accuracy",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W4367145597",
+         "year": 2023,
+         "title": "Using automatic acoustic analysis to reveal disruptions to speech articulation in individuals at risk for psychosis",
+         "venue": "The Journal of the Acoustical Society of America"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5043768519",
+       "basis": "full name: Keshet, Joseph",
+       "works": 3,
+       "dblp_indexed": 1,
+       "years": [
+        2025,
+        2026
+       ],
+       "names": [
+        "Keshet, Joseph",
+        "Joseph Keshet"
+       ],
+       "orcids": [],
+       "venues": [
+        "neural information processing systems"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W7197047558",
+         "year": 2025,
+         "title": "Spectral Analysis of Diffusion Models with Application to Schedule Design",
+         "venue": "neural information processing systems"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7160245013",
+         "year": 2026,
+         "title": "Mitigating Multimodal LLMs Hallucinations via Relevance Propagation at Inference Time",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W7167246099",
+         "year": 2026,
+         "title": "Self-Supervised Test-Time Tuning for Packet Loss Concealment",
+         "venue": null
+        }
+       ]
+      }
+     ],
      "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
     }
    },
@@ -8812,8 +8911,8 @@
    "name": "Chaim Baskin",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (CS listing, reviewed own-group/advising evidence) with 97 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/205/2308"
@@ -8828,10 +8927,98 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "Technion, Israel Institute of Technology, Israel"
      }
-    ]
+    ],
+    "pi_basis_review": {
+     "kind": "advises_phd",
+     "url": "https://www.cs.technion.ac.il/news/view-new.php?nwid=1656",
+     "sha256": "1c11f98ed53122ca656248cead9daaba6587c79c70f34470d62e57652657385c",
+     "quote": "Itshak Blau supervised by Prof. Alex Bronstein and Dr. Chaim Baskin",
+     "unit": "CS",
+     "appointment_rank": "research"
+    },
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5019913171"
+     ],
+     "school_works": 23,
+     "dblp_indexed": 15,
+     "share": 0.652,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5019913171",
+       "basis": "full name: Chaim Baskin",
+       "works": 23,
+       "dblp_indexed": 15,
+       "years": [
+        2017,
+        2024
+       ],
+       "names": [
+        "Chaim Baskin",
+        "Baskin, Chaim"
+       ],
+       "orcids": [],
+       "venues": [
+        "Mathematics",
+        "ACM International Conference on Research in Adaptive and Convergent Systems (RACS)",
+        "Proceedings - International Conference on Image Processing"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2766099703",
+         "year": 2017,
+         "title": "Efficient Horizon Line Detection Using an Energy Function",
+         "venue": "ACM International Conference on Research in Adaptive and Convergent Systems (RACS)"
+        },
+        {
+         "oa": "https://openalex.org/W2912997768",
+         "year": 2019,
+         "title": "Beholder-Gan: Generation and Beautification of Facial Images with Conditioning on Their Beauty Level",
+         "venue": "Proceedings - International Conference on Image Processing"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2940108474",
+         "year": 2019,
+         "title": "Towards Learning of Filter-Level Heterogeneous Compression of Convolutional Neural Networks",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W3009869839",
+         "year": 2020,
+         "title": "Colored Noise Injection for Training Adversarially Robust Neural Networks",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "CS",
+     "url": "https://web.archive.org/web/20240212154638id_/https://cs.technion.ac.il/people/faculty/index.php?index=names",
+     "sha256": "17154eb8c40e4f82c2964722d65e9f864044787730857576fa4db931a01c1be6",
+     "observed": "20240212154638",
+     "quote": "Chaim Baskin Research Associate, Visual Sensing Theory & Applications Lab (VISTA)",
+     "ladder": false,
+     "hand": true,
+     "appointment_rank": "research"
+    }
+   ],
+   "years_listed": [
+    2024
+   ],
    "units_searched": [
     "DDS",
     "MATH",
@@ -8851,15 +9038,7 @@
      "affiliation_note",
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Daniella Bar-Lev",
@@ -8970,8 +9149,8 @@
    "name": "Davide Schaumann",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (ARCH listing, professor rank) with 15 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/176/0578"
@@ -8986,10 +9165,93 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "Technion - Israel Institute of Technology, Haifa, Israel"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "not_computing",
+     "ids": [
+      "https://openalex.org/A5077399359"
+     ],
+     "school_works": 19,
+     "dblp_indexed": 3,
+     "share": 0.158,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5077399359",
+       "basis": "full name: Davide Schaumann",
+       "works": 19,
+       "dblp_indexed": 3,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Davide Schaumann",
+        "Schaumann, Davide",
+        "Davide Schaumann Davide Schaumann"
+       ],
+       "orcids": [
+        "0000-0001-9899-2818"
+       ],
+       "venues": [
+        "Annali dell Istituto Superiore di Sanità",
+        "Computers Environment and Urban Systems",
+        "Lecture notes in computer science"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2496234418",
+         "year": 2016,
+         "title": "Human behavior simulation in architectural design projects: An observational study in an academic course",
+         "venue": "Computers Environment and Urban Systems"
+        },
+        {
+         "oa": "https://openalex.org/W2567956654",
+         "year": 2017,
+         "title": "How Smart is the Smart City? Assessing the Impact of ICT on Cities",
+         "venue": "Lecture notes in computer science"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2301404910",
+         "year": 2016,
+         "title": "A study of human behavior simulation in architectural design for healthcare facilities.",
+         "venue": "Annali dell Istituto Superiore di Sanità"
+        },
+        {
+         "oa": "https://openalex.org/W2626125313",
+         "year": 2017,
+         "title": "Simulating use scenarios in hospitals using multi-agent narratives",
+         "venue": "Journal of Building Performance Simulation"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "share_flag": "the computing-share test fails; the DBLP decision stands (owner to decide)"
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "ARCH",
+     "url": "https://architecture.technion.ac.il/members/davide-schaumann/",
+     "sha256": "668aed91ca2c16f2e74087d0bd274ed1893e6d278807ee497122580ba98187ee",
+     "observed": "2026-12-03T16:18:17",
+     "quote": "Search עברית (Hebrew) English Back to Faculty Members Dr. Davide Schaumann Assistant Professor Architecture Track Research and Professional Interests: /Human behavior prediction and analytics /Smart and responsive environments /Building-human interactions /Spatial perception and cognition /IoT and digital twins /Mixed reality d.schaumann@technion.ac.il https://i",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DDS",
     "MATH",
@@ -9008,15 +9270,7 @@
     "matched_by": [
      "affiliation_note"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Dor Ma'ayan",
@@ -10335,123 +10589,11 @@
    "converted_on": "2026-12-03"
   },
   {
-   "name": "Joseph Keshet",
-   "aliases": [],
-   "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
-   "cs_basis": {
-    "dblp": [
-     "https://dblp.org/pid/45/4451"
-    ],
-    "dblp_window": 96,
-    "affiliation_notes": [
-     "Israel Institute of Technology, Haifa, Israel"
-    ],
-    "evidence": [
-     {
-      "url": "https://dblp.org/pid/45/4451",
-      "source": "DBLP dump dblp-2026-09-01.xml.gz",
-      "quote": "Israel Institute of Technology, Haifa, Israel"
-     }
-    ]
-   },
-   "faculty_evidence": [],
-   "years_listed": [],
-   "units_searched": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "source_id": "https://dblp.org/pid/45/4451",
-   "source_record": {
-    "name": "Joseph Keshet",
-    "aliases": [
-     "Yossi Keshet"
-    ],
-    "source": "dblp_affiliation",
-    "dblp": "https://dblp.org/pid/45/4451",
-    "dblp_window": 96,
-    "affiliations": [
-     "Israel Institute of Technology, Haifa, Israel"
-    ],
-    "matched_by": [
-     "affiliation_note"
-    ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "converted_on": "2026-12-03"
-  },
-  {
-   "name": "Joseph Naor",
-   "aliases": [
-    "Joseph (Seffi) Naor"
-   ],
-   "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
-   "cs_basis": {
-    "dblp": [
-     "https://dblp.org/pid/n/JosephNaor"
-    ],
-    "dblp_window": 66,
-    "affiliation_notes": [
-     "Technion - Israel Institute of Technology, Haifa, Israel"
-    ],
-    "evidence": [
-     {
-      "url": "https://dblp.org/pid/n/JosephNaor",
-      "source": "DBLP dump dblp-2026-09-01.xml.gz",
-      "quote": "Technion - Israel Institute of Technology, Haifa, Israel"
-     }
-    ]
-   },
-   "faculty_evidence": [],
-   "years_listed": [],
-   "units_searched": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "source_id": "https://dblp.org/pid/n/JosephNaor",
-   "source_record": {
-    "name": "Joseph Naor",
-    "aliases": [
-     "Seffi Naor",
-     "Joseph (Seffi) Naor"
-    ],
-    "source": "dblp_affiliation",
-    "dblp": "https://dblp.org/pid/n/JosephNaor",
-    "dblp_window": 66,
-    "affiliations": [
-     "Technion - Israel Institute of Technology, Haifa, Israel"
-    ],
-    "matched_by": [
-     "affiliation_note",
-     "url_domain"
-    ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "converted_on": "2026-12-03"
-  },
-  {
    "name": "Kira Radinsky",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (CS listing, reviewed own-group/advising evidence) with 82 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/08/6560"
@@ -10467,10 +10609,100 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "Technion - Israel Institute of Technology, Department of Computer Science, Haifa, Israel"
      }
-    ]
+    ],
+    "pi_basis_review": {
+     "kind": "advises_phd",
+     "url": "https://www.cs.technion.ac.il/news/view-new.php?nwid=1656",
+     "sha256": "1c11f98ed53122ca656248cead9daaba6587c79c70f34470d62e57652657385c",
+     "quote": "Shunit Agmon supervised by Prof. Benny Kimelfeld and Dr. Kira Radinsky",
+     "unit": "CS",
+     "appointment_rank": "research"
+    },
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5029708595"
+     ],
+     "school_works": 70,
+     "dblp_indexed": 54,
+     "share": 0.771,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5029708595",
+       "basis": "full name: Kira Radinsky",
+       "works": 70,
+       "dblp_indexed": 54,
+       "years": [
+        2017,
+        2026
+       ],
+       "names": [
+        "Kira Radinsky",
+        "Radinsky, Kira"
+       ],
+       "orcids": [
+        "0009-0007-7918-2204"
+       ],
+       "venues": [
+        "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "ACM International Conference on Information and Knowledge Management (CIKM)",
+        "Conference on Computational Natural Language Learning"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2732503766",
+         "year": 2017,
+         "title": "Named Entity Disambiguation for Noisy Text",
+         "venue": "Conference on Computational Natural Language Learning"
+        },
+        {
+         "oa": "https://openalex.org/W2736557444",
+         "year": 2017,
+         "title": "Learning Word Relatedness over Time",
+         "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2799923309",
+         "year": 2018,
+         "title": "Machine learning of big data in gaining insight into successful treatment of hypertension",
+         "venue": "Pharmacology Research & Perspectives"
+        },
+        {
+         "oa": "https://openalex.org/W2886049025",
+         "year": 2018,
+         "title": "Prototype-Based Compound Discovery Using Deep Generative Models",
+         "venue": "Molecular Pharmaceutics"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "CS",
+     "url": "https://www.cs.technion.ac.il/news/view-new.php?nwid=1656",
+     "sha256": "1c11f98ed53122ca656248cead9daaba6587c79c70f34470d62e57652657385c",
+     "observed": "202609",
+     "quote": "Shunit Agmon supervised by Prof. Benny Kimelfeld and Dr. Kira Radinsky",
+     "ladder": false,
+     "hand": true,
+     "appointment_rank": "research"
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DDS",
     "MATH",
@@ -10490,22 +10722,14 @@
     "matched_by": [
      "affiliation_note"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Leonid Mirkin",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (AERO listing, professor rank) with 34 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/46/3525"
@@ -10520,10 +10744,99 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "Technion - Israel Institute of Technology, Haifa, Israel"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5061337820"
+     ],
+     "school_works": 35,
+     "dblp_indexed": 30,
+     "share": 0.857,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5061337820",
+       "basis": "full name: Leonid Mirkin",
+       "works": 35,
+       "dblp_indexed": 30,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Leonid Mirkin"
+       ],
+       "orcids": [
+        "0000-0003-3336-900X"
+       ],
+       "venues": [
+        "Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes",
+        "IEEE Control Systems Letters",
+        "IFAC-PapersOnLine"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2027160786",
+         "year": 2016,
+         "title": "$H_{2}$ Optimal Coordination of Homogeneous Agents Subject to Limited Information Exchange",
+         "venue": "IEEE Transactions on Automatic Control"
+        },
+        {
+         "oa": "https://openalex.org/W2235166652",
+         "year": 2016,
+         "title": "Intermittent Redesign of Analog Controllers via the Youla Parameter",
+         "venue": "IEEE Transactions on Automatic Control"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2517710647",
+         "year": 2016,
+         "title": "H2 optimal Cooperation of Homogeneous Agents Subject to Delyed Information Exchange**This research was supported by the Bernard M. Gordon Center for S",
+         "venue": "IFAC-PapersOnLine"
+        },
+        {
+         "oa": "https://openalex.org/W2575972426",
+         "year": 2016,
+         "title": "On the real-time power sharing problem",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "AERO",
+     "url": "https://aerospace.technion.ac.il/person/leonid-mirkin/",
+     "sha256": "6fa468ce96f446bb3f9737a89c96fcfcb8f7fa3fcff30cd268b04c4f9bc17ac1",
+     "observed": "2026-12-03T16:18:23",
+     "quote": "Leonid Mirkin Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "AERO",
+     "url": "https://aerospace.technion.ac.il/person/leonid-mirkin/",
+     "sha256": "6fa468ce96f446bb3f9737a89c96fcfcb8f7fa3fcff30cd268b04c4f9bc17ac1",
+     "observed": "2026-12-03T16:18:23",
+     "quote": "ersons > Faculty Members Category > Faculty > Leonid Mirkin Leonid Mirkin Professor Vice Dean for Graduate Studies Phone: +972-(0)73-378-3149 Email: mirkin@technion.ac.il Office: Lady Davis 653 Personal Website Biographical Data 1989 – M.Sc., Electrical Engineering, Frunze Polytechnic Institute, Frunze, USSR 1992 – Ph.D., Control Engineering, Academy",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DDS",
     "MATH",
@@ -10543,15 +10856,7 @@
      "affiliation_note",
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Ling Ma",
@@ -11634,8 +11939,8 @@
    "name": "Orit Hazzan",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (EDU listing, professor rank) with 38 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/h/OritHazzan"
@@ -11650,10 +11955,92 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "Technion - Israel Institute of Technology, Haifa, Israel"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5086061408"
+     ],
+     "school_works": 158,
+     "dblp_indexed": 38,
+     "share": 0.241,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5086061408",
+       "basis": "full name: Orit Hazzan",
+       "works": 158,
+       "dblp_indexed": 38,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Orit Hazzan",
+        "Orit, Hazzan",
+        "ORIT HAZZAN"
+       ],
+       "orcids": [
+        "0000-0002-8627-0997"
+       ],
+       "venues": [
+        "Springer eBooks",
+        "SpringerBriefs in business",
+        "Springer briefs in education"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2559055266",
+         "year": 2016,
+         "title": "Assessing abstraction skills",
+         "venue": "Communications of the ACM"
+        },
+        {
+         "oa": "https://openalex.org/W2789805966",
+         "year": 2018,
+         "title": "The Dual Ladder -- Academic vs. Industrial Experience",
+         "venue": "ACM Technical Symposium on Computer Science Education (SIGCSE)"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2442603588",
+         "year": 2016,
+         "title": "Implications of the MERge Model for Academic and Beyond–Academic Education",
+         "venue": "SpringerBriefs in business"
+        },
+        {
+         "oa": "https://openalex.org/W2463098836",
+         "year": 2016,
+         "title": "Academia: Faculty Members–Management",
+         "venue": "SpringerBriefs in business"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "EDU",
+     "url": "https://edu.technion.ac.il/en/member/orit-hazzan/",
+     "sha256": "b677a1888eed94a2e53b42551657d0e2439f139c9e19aaa026f8f75aeb1020f2",
+     "observed": "2026-12-03T16:13:30",
+     "quote": "ion.ac.il Office: 245 About CV Publications Research Topics Professor Orit Hazzan is a faculty member at the Technion’s Department of Education in Science and Technology since October 2000. Her research focuses on computer science, software engineering and data science education. Within this framework she researches cognitive and social processes on the individual, the",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DDS",
     "MATH",
@@ -11673,15 +12060,7 @@
      "affiliation_note",
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Orr Dunkelman",
@@ -14124,6 +14503,57 @@
    }
   },
   {
+   "name": "Joseph (Seffi) Naor",
+   "aliases": [
+    "Joseph Naor",
+    "Naor, Joseph (Seffi)"
+   ],
+   "source": "openalex_rule",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": []
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [
+    "DDS",
+    "MATH",
+    "MED"
+   ],
+   "source_id": "https://openalex.org/A5025400832",
+   "source_record": {
+    "name": "Joseph (Seffi) Naor",
+    "aliases": [
+     "Joseph Naor",
+     "Naor, Joseph (Seffi)",
+     "Seffi Naor"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5025400832"
+    ],
+    "oa_works": 42,
+    "oa_dblp_works": 37,
+    "oa_cs_share": 0.881,
+    "oa_years": [
+     2016,
+     2026
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "DDS",
+    "MATH",
+    "MED"
+   ],
+   "converted_on": "2026-12-03"
+  },
+  {
    "name": "Joachim A. Behar",
    "aliases": [
     "Joachim A Behar",
@@ -14441,16 +14871,98 @@
     "Freiman, Moti"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (BME listing, professor rank); computing-share test passes: 32 of 61 school works DBLP-indexed (share 0.53; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5089641146"
+     ],
+     "school_works": 61,
+     "dblp_indexed": 32,
+     "share": 0.525,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5089641146",
+       "basis": "candidate author id",
+       "works": 61,
+       "dblp_indexed": 32,
+       "years": [
+        2020,
+        2026
+       ],
+       "names": [
+        "Moti Freiman",
+        "Freiman, Moti",
+        "M Freiman"
+       ],
+       "orcids": [
+        "0000-0003-1083-1548"
+       ],
+       "venues": [
+        "Lecture notes in computer science",
+        "IEEE International Symposium on Biomedical Imaging (ISBI)",
+        "Computerized Medical Imaging and Graphics"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4224990564",
+         "year": 2022,
+         "title": "Gadolinium-Free Crohn’s Disease Assessment from Magnetic Resonance Enterography Data",
+         "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)"
+        },
+        {
+         "oa": "https://openalex.org/W4281869507",
+         "year": 2022,
+         "title": "NPBDREG: Uncertainty assessment in diffeomorphic brain MRI registration using a non-parametric Bayesian deep-learning based approach",
+         "venue": "Computerized Medical Imaging and Graphics"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W3048238399",
+         "year": 2020,
+         "title": "Unsupervised Deep-Learning Based Deformable Image Registration: A Bayesian Framework",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W3201006013",
+         "year": 2021,
+         "title": "Deep-Learning based Motion Correction for Myocardial T1 Mapping",
+         "venue": "IEEE International Conference on Microwaves, Antennas, Communications and Electronic Systems (COMCAS)"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "BME",
+     "url": "https://bme.technion.ac.il/en/team/dr-freiman-moti/",
+     "sha256": "239ffd0f4cdc52ec517a49570b296c98cfc0bc08cef0a2de9f4cebbac01e4798",
+     "observed": "2026-12-03T16:18:37",
+     "quote": "cience, Bar-Ilan University, Israel Academic Appointments▼ 2025 Associate Professor, Faculty of Biomedical Engineering, Technion, Israel 2019 Assistant Professor, Faculty of Biomedical Engineering, Technion, Israel 2013-2019 Staff Research Scientist, Philips Healthcare, Haifa, Israel 2012-2019 Instructor of Radiology, Harvard Medical School, Boston, M",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DDS",
     "MATH",
@@ -14474,15 +14986,7 @@
      2020,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Ronny Ronen",
@@ -15550,16 +16054,98 @@
     "Dalyot, Sagi"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (CEE listing, professor rank); computing-share test passes: 20 of 53 school works DBLP-indexed (share 0.38; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5079092416"
+     ],
+     "school_works": 53,
+     "dblp_indexed": 20,
+     "share": 0.377,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5079092416",
+       "basis": "candidate author id",
+       "works": 53,
+       "dblp_indexed": 20,
+       "years": [
+        2016,
+        2025
+       ],
+       "names": [
+        "Sagi Dalyot",
+        "S. Dalyot",
+        "Dalyot, Sagi"
+       ],
+       "orcids": [
+        "0000-0002-5639-8009"
+       ],
+       "venues": [
+        "ISPRS International Journal of Geo-Information",
+        "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+        "ISPRS annals of the photogrammetry, remote sensing and spatial information sciences"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2590552949",
+         "year": 2017,
+         "title": "Crowdsourcing User-Generated Mobile Sensor Weather Data for Densifying Static Geosensor Networks",
+         "venue": "ISPRS International Journal of Geo-Information"
+        },
+        {
+         "oa": "https://openalex.org/W2624059517",
+         "year": 2017,
+         "title": "Extracting spatial patterns in bicycle routes from crowdsourced data",
+         "venue": "Transactions in GIS"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2469333040",
+         "year": 2016,
+         "title": "WIKIPEDIA ENTRIES AS A SOURCE OF CAR NAVIGATION LANDMARKS",
+         "venue": "ISPRS annals of the photogrammetry, remote sensing and spatial information sciences"
+        },
+        {
+         "oa": "https://openalex.org/W2587355040",
+         "year": 2017,
+         "title": "Adoption of volunteered geographic information into the formal land administration system in Kenya",
+         "venue": "Land Use Policy"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "CEE",
+     "url": "https://ecsl.net.technion.ac.il/members/asst-prof-sagi-dalyot/",
+     "sha256": "af3db1192799ac3e777409bb279c6162f093e93564e072c805449a824e52dc8e",
+     "observed": "2026-12-03T16:18:50",
+     "quote": "tunities Homepage Sagi Dalyot Sagi Dalyot Sagi_member_photo I am an Assistant Professor at the Mapping and Geoinformation Engineering Department, Faculty of Civil and Environmental Engineering, Technion – Israel Institute of Technology. I hold a B.Sc., M.Sc. and Ph.D. degrees in Mapping and Geoinformation Engineering from the Technion. I served for 2.5 ye",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DDS",
     "MATH",
@@ -15583,15 +16169,7 @@
      2016,
      2025
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Per-Olof Gutman",
@@ -15649,16 +16227,98 @@
     "Shalit, Uri"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (DDS listing, professor rank); computing-share test passes: 19 of 41 school works DBLP-indexed (share 0.46; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5039663119"
+     ],
+     "school_works": 41,
+     "dblp_indexed": 19,
+     "share": 0.463,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5039663119",
+       "basis": "candidate author id",
+       "works": 41,
+       "dblp_indexed": 19,
+       "years": [
+        2018,
+        2025
+       ],
+       "names": [
+        "Uri Shalit",
+        "Shalit, Uri",
+        "U Shalit"
+       ],
+       "orcids": [
+        "0000-0002-4026-2692"
+       ],
+       "venues": [
+        "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "Statistical Science",
+        "Nature Communications"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2891210672",
+         "year": 2018,
+         "title": "Removing Hidden Confounding by Experimental Grounding",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W2904220453",
+         "year": 2019,
+         "title": "Building Causal Graphs from Medical Literature and Electronic Medical Records",
+         "venue": "Proceedings of the AAAI Conference on Artificial Intelligence"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W3024223079",
+         "year": 2018,
+         "title": "Automated versus Do-It-Yourself Methods for Causal Inference: Lessons Learned from a Data Analysis Competition.",
+         "venue": "Grantee Submission"
+        },
+        {
+         "oa": "https://openalex.org/W2937342833",
+         "year": 2019,
+         "title": "Rejoinder: Response to Discussions and a Look Ahead",
+         "venue": "Statistical Science"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "DDS",
+     "url": "https://lokeycenter.net.technion.ac.il/members/uri-shalit-assistant-professor/",
+     "sha256": "9b82905a41e2f02dd082db2083256a53c1a17dcc5efbd5bdd7ddbbf8c2f02353",
+     "observed": "2026-12-03T16:13:34",
+     "quote": "ctoral Scholarship Homepage Uri Shalit, Assistant Professor I am a senior lecturer (assistant professor) at the Technion – Israel Institute of Technology. My research has two themes: The first is applying machine learning to the field of healthcare, especially in terms of providing physicians with decision support tools based on big health data. The second is the intersec",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DDS",
     "MATH",
@@ -15682,15 +16342,7 @@
      2018,
      2025
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Avi Parush",
@@ -16118,16 +16770,97 @@
     "Idan, Moshe"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (AERO listing, professor rank); computing-share test passes: 16 of 35 school works DBLP-indexed (share 0.46; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5020946117"
+     ],
+     "school_works": 35,
+     "dblp_indexed": 16,
+     "share": 0.457,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5020946117",
+       "basis": "candidate author id",
+       "works": 35,
+       "dblp_indexed": 16,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Moshe Idan",
+        "Idan, Moshe"
+       ],
+       "orcids": [
+        "0000-0002-4825-3811"
+       ],
+       "venues": [
+        "AIAA SciTech Forum",
+        "Journal of Guidance Control and Dynamics",
+        "2006 14th Mediterranean Conference on Control and Automation"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2500330649",
+         "year": 2016,
+         "title": "Characteristic function approach to estimation of linear stochastic systems",
+         "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference"
+        },
+        {
+         "oa": "https://openalex.org/W2571020874",
+         "year": 2016,
+         "title": "Efficient Cauchy estimation via a pre-computational technique",
+         "venue": "Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2440228027",
+         "year": 2016,
+         "title": "Experimental Evaluation of Sliding-Mode Controller for Seeker-Head Line-of-Sight Stabilization",
+         "venue": "Journal of Guidance Control and Dynamics"
+        },
+        {
+         "oa": "https://openalex.org/W2587395549",
+         "year": 2017,
+         "title": "Deformation Control of Highly Flexible Aircraft in Trimmed Flight and Gust Encounter",
+         "venue": "Journal of Aircraft"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "AERO",
+     "url": "https://mosheidan.technion.ac.il/",
+     "sha256": "96a53c2ca68753059cab1441aec0726d4ea09934602a5454e0ccc7778d4815c6",
+     "observed": "2026-12-03T16:18:28",
+     "quote": "n Search Menu Main menu Home Research Publications Teaching Professor Department of Aerospace Engineering Technion – Israel Institute of Technology Haifa, Israel 32000 Office: 306 Asher Space Research Center Tel: (972)-4-8293489 Fax: (972)-4-8292030 (Att. Moshe Idan) E-mail: moshe.idan@technion.ac.il Office Hours: by appointment Education 1990 PhD in Aeronautics and Astron",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DDS",
     "MATH",
@@ -16150,15 +16883,7 @@
      2016,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Baruch Berdugo",
@@ -16311,16 +17036,106 @@
     "Pinchasi, Rom"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (MATH listing, professor rank); computing-share test passes: 15 of 24 school works DBLP-indexed (share 0.62; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5085876020"
+     ],
+     "school_works": 24,
+     "dblp_indexed": 15,
+     "share": 0.625,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5085876020",
+       "basis": "candidate author id",
+       "works": 24,
+       "dblp_indexed": 15,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Rom Pinchasi",
+        "Pinchasi, Rom"
+       ],
+       "orcids": [
+        "0000-0002-1604-6877"
+       ],
+       "venues": [
+        "Discrete & Computational Geometry",
+        "The PUMP Journal of Undergraduate Research",
+        "Springer eBooks"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2294176142",
+         "year": 2016,
+         "title": "On the Odd Area of Planar Sets",
+         "venue": "Discrete & Computational Geometry"
+        },
+        {
+         "oa": "https://openalex.org/W2786183258",
+         "year": 2018,
+         "title": "A Theorem on Unit Segments on the Real Line",
+         "venue": "American Mathematical Monthly"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2584142435",
+         "year": 2017,
+         "title": "Rational Polygons: Odd Compression Ratio and Odd Plane Coverings",
+         "venue": "Springer eBooks"
+        },
+        {
+         "oa": "https://openalex.org/W2789078060",
+         "year": 2018,
+         "title": "On Pseudo-disk Hypergraphs",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "MATH",
+     "url": "https://math.technion.ac.il/en/tg_members/pinchasi-rom/",
+     "sha256": "5de4734c5c3bfd0fc4612c69323abd1719da53cab3360b2e7aec8d6d0617b489",
+     "observed": "2026-12-03T16:18:40",
+     "quote": "Rom Pinchasi Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "MATH",
+     "url": "https://math.technion.ac.il/en/tg_members/pinchasi-rom/",
+     "sha256": "5de4734c5c3bfd0fc4612c69323abd1719da53cab3360b2e7aec8d6d0617b489",
+     "observed": "2026-12-03T16:18:40",
+     "quote": "asi, Rom Home » אנשי צוות » Faculty Members » Pinchasi, Rom Rom Pinchasi Professor 073-378-2282 room@technion.ac.il Amado, room 607 Website Research Fields Combinatorics, Discrete Geometry, Computational Geometry, Topological Graphs Research Overview: CRIS Contact Us Undergraduate Studies Pi – Math Excellence Program Graduate Studies Library About Ac",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DDS",
     "MATH",
@@ -16343,15 +17158,7 @@
      2016,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Barak Fishbain",
@@ -16838,16 +17645,96 @@
    "name": "Yoav Sterman",
    "aliases": [],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (ARCH listing, professor rank); computing-share test passes: 13 of 22 school works DBLP-indexed (share 0.59; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5037273479"
+     ],
+     "school_works": 22,
+     "dblp_indexed": 13,
+     "share": 0.591,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5037273479",
+       "basis": "candidate author id",
+       "works": 22,
+       "dblp_indexed": 13,
+       "years": [
+        2021,
+        2026
+       ],
+       "names": [
+        "Yoav Sterman"
+       ],
+       "orcids": [
+        "0000-0003-3072-8337"
+       ],
+       "venues": [
+        "ACM Symposium on Computational Fabrication (SCF)",
+        "Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)",
+        "CHI Conference on Human Factors in Computing Systems"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4210517773",
+         "year": 2022,
+         "title": "A Computational Design Tool for Gradual Transition of Knit Structures in Seamless Circular Knitting",
+         "venue": "Computer-Aided Design"
+        },
+        {
+         "oa": "https://openalex.org/W4287509596",
+         "year": 2022,
+         "title": "Programmable Eclairs",
+         "venue": "ACM SIGGRAPH Posters"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W3120630398",
+         "year": 2021,
+         "title": "Safety on demand: A case study for the design and manufacturing-on-demand of personal protective equipment for healthcare workers during the COVID-19 ",
+         "venue": "Safety Science"
+        },
+        {
+         "oa": "https://openalex.org/W4319601743",
+         "year": 2023,
+         "title": "3D Printed Spacer Fabrics",
+         "venue": "Additive manufacturing"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "ARCH",
+     "url": "https://t3.technion.ac.il/researcher/yoav-sterman/",
+     "sha256": "cba8a2b29f38ffcc8a0755369526e3f207fb98787fd41df729140cd40eb9bf5d",
+     "observed": "2026-12-03T16:18:55",
+     "quote": "ass customization. Digital Craft. Smart textiles. Short Bio Yoav Sterman is an assistant professor at the Faculty of Architecture and Town Planning at the Technion. Yoav is an expert in Additive Manufacturing and Computational Design. He graduated from the Department of Industrial Design at Bezalel Academy of Art and Design in Jerusalem. He obtained his master’s deg",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DDS",
     "MATH",
@@ -16868,15 +17755,7 @@
      2021,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Alexander Spiegelman",
@@ -16973,6 +17852,26 @@
     "MED"
    ],
    "converted_on": "2026-12-03"
+  },
+  {
+   "name": "Joseph Keshet",
+   "aliases": [
+    "Keshet, Joseph",
+    "Yossi (Joseph) Keshet",
+    "Keshet Yossi (Joseph)",
+    "Yossi Keshet"
+   ],
+   "source": "openalex_rule",
+   "decision": "census_alias",
+   "census_name": "(Joseph) Keshet Yossi",
+   "source_id": "https://openalex.org/A5008847407",
+   "reason": "the census person (Joseph) Keshet Yossi (source identity reconciled with the census)",
+   "cs_basis": {
+    "dblp": [],
+    "openalex": [
+     "https://openalex.org/A5008847407"
+    ]
+   }
   },
   {
    "name": "Yevgeni Berzak",
@@ -17310,16 +18209,107 @@
     "Kizel, Fadi"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (University-wide faculty directory; department unresolved listing, professor rank); computing-share test passes: 11 of 49 school works DBLP-indexed (share 0.22; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5006152410"
+     ],
+     "school_works": 49,
+     "dblp_indexed": 11,
+     "share": 0.224,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5006152410",
+       "basis": "candidate author id",
+       "works": 49,
+       "dblp_indexed": 11,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Fadi Kizel",
+        "F. Kizel",
+        "Kizel, Fadi"
+       ],
+       "orcids": [
+        "0000-0002-0821-296X"
+       ],
+       "venues": [
+        "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
+        "Remote Sensing",
+        "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2610928256",
+         "year": 2017,
+         "title": "A Stepwise Analytical Projected Gradient Descent Search for Hyperspectral Unmixing and Its Code Vectorization",
+         "venue": "IEEE Transactions on Geoscience and Remote Sensing"
+        },
+        {
+         "oa": "https://openalex.org/W2983884905",
+         "year": 2019,
+         "title": "Ground Truth Simulation for Deep Learning Classification of Mid-Resolution Venus Images Via Unmixing of High-Resolution Hyperspectral Fenix Data",
+         "venue": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2521334837",
+         "year": 2016,
+         "title": "An evaluation tool kit of air quality micro-sensing units",
+         "venue": "The Science of The Total Environment"
+        },
+        {
+         "oa": "https://openalex.org/W2756901848",
+         "year": 2017,
+         "title": "Node-to-node field calibration of wireless distributed air pollution sensor network",
+         "venue": "Environmental Pollution"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "University-wide faculty directory; department unresolved",
+     "url": "https://cris.technion.ac.il/en/persons/fadi-kizel/",
+     "sha256": "c0c905d69de8fd6ebf5b30e7f85315d22f5539b5021e0bba48d37b44a69951c1",
+     "observed": "2026-12-03T16:21:01",
+     "quote": "Fadi Kizel Assoc. Prof. Associate Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "CEE",
+     "url": "https://cris.technion.ac.il/en/persons/fadi-kizel/",
+     "sha256": "c0c905d69de8fd6ebf5b30e7f85315d22f5539b5021e0bba48d37b44a69951c1",
+     "observed": "2026-12-03T16:21:01",
+     "quote": "Research output View Scopus Profile Fadi Kizel Assoc. Prof. Associate Professor, Civil and Environmental Engineering Former affiliation Assistant Professor, Civil and Environmental Engineering https://orcid.org/0000-0002-0821-296X 20112026 Research activity per year Overview Fingerprint Network Research output (46) Similar Profiles (1) Fingerpr",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DDS",
     "MATH",
@@ -17343,15 +18333,7 @@
      2016,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Noa Zychlinski",
@@ -18481,16 +19463,106 @@
     "Rotstein, Hector"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (CS listing, reviewed own-group/advising evidence); computing-share test passes: 8 of 15 school works DBLP-indexed (share 0.53; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "pi_basis_review": {
+     "kind": "advises_phd",
+     "url": "https://www.cs.technion.ac.il/news/view-new.php?nwid=1656",
+     "sha256": "1c11f98ed53122ca656248cead9daaba6587c79c70f34470d62e57652657385c",
+     "quote": "Barak Pinkovich supervised by Prof. Ehud Rivlin and Dr. Hector Rotstein",
+     "unit": "CS",
+     "appointment_rank": "research"
+    },
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5045855783"
+     ],
+     "school_works": 15,
+     "dblp_indexed": 8,
+     "share": 0.533,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5045855783",
+       "basis": "candidate author id",
+       "works": 15,
+       "dblp_indexed": 8,
+       "years": [
+        2017,
+        2026
+       ],
+       "names": [
+        "Hector Rotstein",
+        "Rotstein, Hector"
+       ],
+       "orcids": [
+        "0000-0001-8564-5825"
+       ],
+       "venues": [
+        "Sensors",
+        "NAVIGATION Journal of the Institute of Navigation",
+        "IEEE Transactions on Aerospace and Electronic Systems"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2588471546",
+         "year": 2017,
+         "title": "Estimating Pose and Motion Using Bundle Adjustment and Digital Elevation Model Constraints",
+         "venue": "IEEE Transactions on Aerospace and Electronic Systems"
+        },
+        {
+         "oa": "https://openalex.org/W2901348904",
+         "year": 2018,
+         "title": "Lightweight Line Features for Indoor Camera Pose Estimation",
+         "venue": "International Conference on Indoor Positioning and Indoor Navigation"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2640095904",
+         "year": 2017,
+         "title": "Combining Bundle Adjustment with a Digital Terrain Map: Soft and hard constraints",
+         "venue": "European Navigation Conference (ENC)"
+        },
+        {
+         "oa": "https://openalex.org/W3209174513",
+         "year": 2021,
+         "title": "Local Trajectory Planning For UAV Autonomous Landing",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "CS",
+     "url": "https://www.cs.technion.ac.il/people/faculty/",
+     "sha256": "9da04c500af7611ded4344cbb9080548ce7f65e9c8689161f7c54d987f83c3ce",
+     "observed": "2026-12-02T23:45:26",
+     "quote": "Research Fellows (4) Barel, Ariel Radinsky, Kira Rotstein, Hector Yakhini, Zohar",
+     "ladder": false,
+     "hand": true,
+     "appointment_rank": "research"
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DDS",
     "MATH",
@@ -18513,15 +19585,7 @@
      2017,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Anna Korhonen",
@@ -19505,16 +20569,105 @@
    "name": "Ron Rosenthal",
    "aliases": [],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of DDS, MATH, MED; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (MATH listing, professor rank); computing-share test passes: 5 of 11 school works DBLP-indexed (share 0.46; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5039794487"
+     ],
+     "school_works": 11,
+     "dblp_indexed": 5,
+     "share": 0.455,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5039794487",
+       "basis": "candidate author id",
+       "works": 11,
+       "dblp_indexed": 5,
+       "years": [
+        2017,
+        2025
+       ],
+       "names": [
+        "Ron Rosenthal"
+       ],
+       "orcids": [
+        "0000-0002-5354-981X"
+       ],
+       "venues": [
+        "The Annals of Applied Probability",
+        "Random Structures and Algorithms",
+        "Probability Theory and Related Fields"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2223646845",
+         "year": 2017,
+         "title": "Eigenvalue confinement and spectral gap for random simplicial complexes",
+         "venue": "Random Structures and Algorithms"
+        },
+        {
+         "oa": "https://openalex.org/W2278245426",
+         "year": 2018,
+         "title": "Random Steiner systems and bounded degree coboundary expanders of every dimension",
+         "venue": "Discrete & Computational Geometry"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2549380157",
+         "year": 2017,
+         "title": "Isotropic self-consistent equations for mean-field random matrices",
+         "venue": "Probability Theory and Related Fields"
+        },
+        {
+         "oa": "https://openalex.org/W2886157841",
+         "year": 2018,
+         "title": "Book Review: 50 years of first-passage percolation",
+         "venue": "Bulletin of the American Mathematical Society"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "MATH",
+     "url": "https://math.technion.ac.il/en/tg_members/rosenthal-ron/",
+     "sha256": "ea4a6f332f3f4c4cf1d028dfee565121d8278e13a7bff70badccb5927ab8114c",
+     "observed": "2026-12-03T16:18:46",
+     "quote": "Ron Rosenthal Associate Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "MATH",
+     "url": "https://math.technion.ac.il/en/tg_members/rosenthal-ron/",
+     "sha256": "ea4a6f332f3f4c4cf1d028dfee565121d8278e13a7bff70badccb5927ab8114c",
+     "observed": "2026-12-03T16:18:46",
+     "quote": "al, Ron Home » אנשי צוות » Faculty Members » Rosenthal, Ron Ron Rosenthal Associate Professor 073-378-1437 ron.ro@technion.ac.il Amado, room 714 Website Research Fields Mathematical Physics, Probability and stochastic processes Research Overview: CRIS Contact Us Undergraduate Studies Pi – Math Excellence Program Graduate Studies Library About Accessibility Stat",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "DDS",
     "MATH",
@@ -19535,15 +20688,7 @@
      2017,
      2025
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "DDS",
-    "MATH",
-    "MED"
-   ],
-   "converted_on": "2026-12-03"
+   }
   },
   {
    "name": "Atara Kaplan",
@@ -19634,6 +20779,1419 @@
     "MED"
    ],
    "converted_on": "2026-12-03"
+  },
+  {
+   "name": "Leonid Mirkin",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (AERO listing, professor rank); computing-share test passes: 30 of 35 school works DBLP-indexed (share 0.86; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5061337820"
+     ],
+     "school_works": 35,
+     "dblp_indexed": 30,
+     "share": 0.857,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5061337820",
+       "basis": "full name: Leonid Mirkin",
+       "works": 35,
+       "dblp_indexed": 30,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Leonid Mirkin"
+       ],
+       "orcids": [
+        "0000-0003-3336-900X"
+       ],
+       "venues": [
+        "Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes",
+        "IEEE Control Systems Letters",
+        "IFAC-PapersOnLine"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2027160786",
+         "year": 2016,
+         "title": "$H_{2}$ Optimal Coordination of Homogeneous Agents Subject to Limited Information Exchange",
+         "venue": "IEEE Transactions on Automatic Control"
+        },
+        {
+         "oa": "https://openalex.org/W2235166652",
+         "year": 2016,
+         "title": "Intermittent Redesign of Analog Controllers via the Youla Parameter",
+         "venue": "IEEE Transactions on Automatic Control"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2517710647",
+         "year": 2016,
+         "title": "H2 optimal Cooperation of Homogeneous Agents Subject to Delyed Information Exchange**This research was supported by the Bernard M. Gordon Center for S",
+         "venue": "IFAC-PapersOnLine"
+        },
+        {
+         "oa": "https://openalex.org/W2575972426",
+         "year": 2016,
+         "title": "On the real-time power sharing problem",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "AERO",
+     "url": "https://aerospace.technion.ac.il/person/leonid-mirkin/",
+     "sha256": "6fa468ce96f446bb3f9737a89c96fcfcb8f7fa3fcff30cd268b04c4f9bc17ac1",
+     "observed": "2026-12-03T16:18:23",
+     "quote": "Leonid Mirkin Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "AERO",
+     "url": "https://aerospace.technion.ac.il/person/leonid-mirkin/",
+     "sha256": "6fa468ce96f446bb3f9737a89c96fcfcb8f7fa3fcff30cd268b04c4f9bc17ac1",
+     "observed": "2026-12-03T16:18:23",
+     "quote": "ersons > Faculty Members Category > Faculty > Leonid Mirkin Leonid Mirkin Professor Vice Dean for Graduate Studies Phone: +972-(0)73-378-3149 Email: mirkin@technion.ac.il Office: Lady Davis 653 Personal Website Biographical Data 1989 – M.Sc., Electrical Engineering, Frunze Polytechnic Institute, Frunze, USSR 1992 – Ph.D., Control Engineering, Academy",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "DDS",
+    "MATH",
+    "MED"
+   ],
+   "source_id": "source-record:c38ba0a49a61bfdbf833a789984782d4c4fb70f6363c7eaeb1e3939c16fd67d6",
+   "source_record": {
+    "name": "Leonid Mirkin",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "AERO",
+    "source_url": "https://aerospace.technion.ac.il/person/leonid-mirkin/",
+    "source_sha256": "6fa468ce96f446bb3f9737a89c96fcfcb8f7fa3fcff30cd268b04c4f9bc17ac1"
+   }
+  },
+  {
+   "name": "Rom Pinchasi",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (MATH listing, professor rank); computing-share test passes: 15 of 24 school works DBLP-indexed (share 0.62; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5085876020"
+     ],
+     "school_works": 24,
+     "dblp_indexed": 15,
+     "share": 0.625,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5085876020",
+       "basis": "full name: Rom Pinchasi",
+       "works": 24,
+       "dblp_indexed": 15,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Rom Pinchasi",
+        "Pinchasi, Rom"
+       ],
+       "orcids": [
+        "0000-0002-1604-6877"
+       ],
+       "venues": [
+        "Discrete & Computational Geometry",
+        "The PUMP Journal of Undergraduate Research",
+        "Springer eBooks"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2294176142",
+         "year": 2016,
+         "title": "On the Odd Area of Planar Sets",
+         "venue": "Discrete & Computational Geometry"
+        },
+        {
+         "oa": "https://openalex.org/W2786183258",
+         "year": 2018,
+         "title": "A Theorem on Unit Segments on the Real Line",
+         "venue": "American Mathematical Monthly"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2584142435",
+         "year": 2017,
+         "title": "Rational Polygons: Odd Compression Ratio and Odd Plane Coverings",
+         "venue": "Springer eBooks"
+        },
+        {
+         "oa": "https://openalex.org/W2789078060",
+         "year": 2018,
+         "title": "On Pseudo-disk Hypergraphs",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "MATH",
+     "url": "https://math.technion.ac.il/en/tg_members/pinchasi-rom/",
+     "sha256": "5de4734c5c3bfd0fc4612c69323abd1719da53cab3360b2e7aec8d6d0617b489",
+     "observed": "2026-12-03T16:18:40",
+     "quote": "Rom Pinchasi Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "MATH",
+     "url": "https://math.technion.ac.il/en/tg_members/pinchasi-rom/",
+     "sha256": "5de4734c5c3bfd0fc4612c69323abd1719da53cab3360b2e7aec8d6d0617b489",
+     "observed": "2026-12-03T16:18:40",
+     "quote": "asi, Rom Home » אנשי צוות » Faculty Members » Pinchasi, Rom Rom Pinchasi Professor 073-378-2282 room@technion.ac.il Amado, room 607 Website Research Fields Combinatorics, Discrete Geometry, Computational Geometry, Topological Graphs Research Overview: CRIS Contact Us Undergraduate Studies Pi – Math Excellence Program Graduate Studies Library About Ac",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "DDS",
+    "MATH",
+    "MED"
+   ],
+   "source_id": "source-record:65b2d682ef5bff2d4e83a97eb6dbe66789c2b55e735694050e56b370b064e510",
+   "source_record": {
+    "name": "Rom Pinchasi",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "MATH",
+    "source_url": "https://math.technion.ac.il/en/tg_members/pinchasi-rom/",
+    "source_sha256": "5de4734c5c3bfd0fc4612c69323abd1719da53cab3360b2e7aec8d6d0617b489"
+   }
+  },
+  {
+   "name": "Ron Rosenthal",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (MATH listing, professor rank); computing-share test passes: 5 of 11 school works DBLP-indexed (share 0.46; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5039794487"
+     ],
+     "school_works": 11,
+     "dblp_indexed": 5,
+     "share": 0.455,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5039794487",
+       "basis": "full name: Ron Rosenthal",
+       "works": 11,
+       "dblp_indexed": 5,
+       "years": [
+        2017,
+        2025
+       ],
+       "names": [
+        "Ron Rosenthal"
+       ],
+       "orcids": [
+        "0000-0002-5354-981X"
+       ],
+       "venues": [
+        "The Annals of Applied Probability",
+        "Random Structures and Algorithms",
+        "Probability Theory and Related Fields"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2223646845",
+         "year": 2017,
+         "title": "Eigenvalue confinement and spectral gap for random simplicial complexes",
+         "venue": "Random Structures and Algorithms"
+        },
+        {
+         "oa": "https://openalex.org/W2278245426",
+         "year": 2018,
+         "title": "Random Steiner systems and bounded degree coboundary expanders of every dimension",
+         "venue": "Discrete & Computational Geometry"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2549380157",
+         "year": 2017,
+         "title": "Isotropic self-consistent equations for mean-field random matrices",
+         "venue": "Probability Theory and Related Fields"
+        },
+        {
+         "oa": "https://openalex.org/W2886157841",
+         "year": 2018,
+         "title": "Book Review: 50 years of first-passage percolation",
+         "venue": "Bulletin of the American Mathematical Society"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "MATH",
+     "url": "https://math.technion.ac.il/en/tg_members/rosenthal-ron/",
+     "sha256": "ea4a6f332f3f4c4cf1d028dfee565121d8278e13a7bff70badccb5927ab8114c",
+     "observed": "2026-12-03T16:18:46",
+     "quote": "Ron Rosenthal Associate Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "MATH",
+     "url": "https://math.technion.ac.il/en/tg_members/rosenthal-ron/",
+     "sha256": "ea4a6f332f3f4c4cf1d028dfee565121d8278e13a7bff70badccb5927ab8114c",
+     "observed": "2026-12-03T16:18:46",
+     "quote": "al, Ron Home » אנשי צוות » Faculty Members » Rosenthal, Ron Ron Rosenthal Associate Professor 073-378-1437 ron.ro@technion.ac.il Amado, room 714 Website Research Fields Mathematical Physics, Probability and stochastic processes Research Overview: CRIS Contact Us Undergraduate Studies Pi – Math Excellence Program Graduate Studies Library About Accessibility Stat",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "DDS",
+    "MATH",
+    "MED"
+   ],
+   "source_id": "source-record:93ca076216c6a415e93b6f80043c5ef42ba154bcb0f70752ecbe78d4fc5a66d7",
+   "source_record": {
+    "name": "Ron Rosenthal",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "MATH",
+    "source_url": "https://math.technion.ac.il/en/tg_members/rosenthal-ron/",
+    "source_sha256": "ea4a6f332f3f4c4cf1d028dfee565121d8278e13a7bff70badccb5927ab8114c"
+   }
+  },
+  {
+   "name": "Fadi Kizel",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (University-wide faculty directory; department unresolved listing, professor rank); computing-share test passes: 11 of 49 school works DBLP-indexed (share 0.22; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5006152410"
+     ],
+     "school_works": 49,
+     "dblp_indexed": 11,
+     "share": 0.224,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5006152410",
+       "basis": "full name: Fadi Kizel",
+       "works": 49,
+       "dblp_indexed": 11,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Fadi Kizel",
+        "F. Kizel",
+        "Kizel, Fadi"
+       ],
+       "orcids": [
+        "0000-0002-0821-296X"
+       ],
+       "venues": [
+        "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
+        "Remote Sensing",
+        "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2610928256",
+         "year": 2017,
+         "title": "A Stepwise Analytical Projected Gradient Descent Search for Hyperspectral Unmixing and Its Code Vectorization",
+         "venue": "IEEE Transactions on Geoscience and Remote Sensing"
+        },
+        {
+         "oa": "https://openalex.org/W2983884905",
+         "year": 2019,
+         "title": "Ground Truth Simulation for Deep Learning Classification of Mid-Resolution Venus Images Via Unmixing of High-Resolution Hyperspectral Fenix Data",
+         "venue": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2521334837",
+         "year": 2016,
+         "title": "An evaluation tool kit of air quality micro-sensing units",
+         "venue": "The Science of The Total Environment"
+        },
+        {
+         "oa": "https://openalex.org/W2756901848",
+         "year": 2017,
+         "title": "Node-to-node field calibration of wireless distributed air pollution sensor network",
+         "venue": "Environmental Pollution"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "University-wide faculty directory; department unresolved",
+     "url": "https://cris.technion.ac.il/en/persons/fadi-kizel/",
+     "sha256": "c0c905d69de8fd6ebf5b30e7f85315d22f5539b5021e0bba48d37b44a69951c1",
+     "observed": "2026-12-03T16:21:01",
+     "quote": "Fadi Kizel Assoc. Prof. Associate Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "CEE",
+     "url": "https://cris.technion.ac.il/en/persons/fadi-kizel/",
+     "sha256": "c0c905d69de8fd6ebf5b30e7f85315d22f5539b5021e0bba48d37b44a69951c1",
+     "observed": "2026-12-03T16:21:01",
+     "quote": "Research output View Scopus Profile Fadi Kizel Assoc. Prof. Associate Professor, Civil and Environmental Engineering Former affiliation Assistant Professor, Civil and Environmental Engineering https://orcid.org/0000-0002-0821-296X 20112026 Research activity per year Overview Fingerprint Network Research output (46) Similar Profiles (1) Fingerpr",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "DDS",
+    "MATH",
+    "MED"
+   ],
+   "source_id": "source-record:945655cd8fdec0626b1e8baf3490c7ae029fea9a45386f6c948244d42a9ab561",
+   "source_record": {
+    "name": "Fadi Kizel",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "University-wide faculty directory; department unresolved",
+    "source_url": "https://cris.technion.ac.il/en/persons/fadi-kizel/",
+    "source_sha256": "c0c905d69de8fd6ebf5b30e7f85315d22f5539b5021e0bba48d37b44a69951c1"
+   }
+  },
+  {
+   "name": "Davide Schaumann",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "faculty_not_computing",
+   "reason": "faculty (ARCH); computing-share test fails: 3 of 19 school works DBLP-indexed (share 0.16; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "not_computing",
+     "ids": [
+      "https://openalex.org/A5077399359"
+     ],
+     "school_works": 19,
+     "dblp_indexed": 3,
+     "share": 0.158,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5077399359",
+       "basis": "full name: Davide Schaumann",
+       "works": 19,
+       "dblp_indexed": 3,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Davide Schaumann",
+        "Schaumann, Davide",
+        "Davide Schaumann Davide Schaumann"
+       ],
+       "orcids": [
+        "0000-0001-9899-2818"
+       ],
+       "venues": [
+        "Annali dell Istituto Superiore di Sanità",
+        "Computers Environment and Urban Systems",
+        "Lecture notes in computer science"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2496234418",
+         "year": 2016,
+         "title": "Human behavior simulation in architectural design projects: An observational study in an academic course",
+         "venue": "Computers Environment and Urban Systems"
+        },
+        {
+         "oa": "https://openalex.org/W2567956654",
+         "year": 2017,
+         "title": "How Smart is the Smart City? Assessing the Impact of ICT on Cities",
+         "venue": "Lecture notes in computer science"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2301404910",
+         "year": 2016,
+         "title": "A study of human behavior simulation in architectural design for healthcare facilities.",
+         "venue": "Annali dell Istituto Superiore di Sanità"
+        },
+        {
+         "oa": "https://openalex.org/W2626125313",
+         "year": 2017,
+         "title": "Simulating use scenarios in hospitals using multi-agent narratives",
+         "venue": "Journal of Building Performance Simulation"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "ARCH",
+     "url": "https://architecture.technion.ac.il/members/davide-schaumann/",
+     "sha256": "668aed91ca2c16f2e74087d0bd274ed1893e6d278807ee497122580ba98187ee",
+     "observed": "2026-12-03T16:18:17",
+     "quote": "Search עברית (Hebrew) English Back to Faculty Members Dr. Davide Schaumann Assistant Professor Architecture Track Research and Professional Interests: /Human behavior prediction and analytics /Smart and responsive environments /Building-human interactions /Spatial perception and cognition /IoT and digital twins /Mixed reality d.schaumann@technion.ac.il https://i",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "DDS",
+    "MATH",
+    "MED"
+   ],
+   "source_id": "source-record:11ed48c15aeef496e43f3d0191de6349ec171e424a528a141163cd4ce12b06ff",
+   "source_record": {
+    "name": "Davide Schaumann",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "ARCH",
+    "source_url": "https://architecture.technion.ac.il/members/davide-schaumann/",
+    "source_sha256": "668aed91ca2c16f2e74087d0bd274ed1893e6d278807ee497122580ba98187ee"
+   }
+  },
+  {
+   "name": "Moshe Idan",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (AERO listing, professor rank); computing-share test passes: 16 of 35 school works DBLP-indexed (share 0.46; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5020946117"
+     ],
+     "school_works": 35,
+     "dblp_indexed": 16,
+     "share": 0.457,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5020946117",
+       "basis": "full name: Moshe Idan",
+       "works": 35,
+       "dblp_indexed": 16,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Moshe Idan",
+        "Idan, Moshe"
+       ],
+       "orcids": [
+        "0000-0002-4825-3811"
+       ],
+       "venues": [
+        "AIAA SciTech Forum",
+        "Journal of Guidance Control and Dynamics",
+        "2006 14th Mediterranean Conference on Control and Automation"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2500330649",
+         "year": 2016,
+         "title": "Characteristic function approach to estimation of linear stochastic systems",
+         "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference"
+        },
+        {
+         "oa": "https://openalex.org/W2571020874",
+         "year": 2016,
+         "title": "Efficient Cauchy estimation via a pre-computational technique",
+         "venue": "Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2440228027",
+         "year": 2016,
+         "title": "Experimental Evaluation of Sliding-Mode Controller for Seeker-Head Line-of-Sight Stabilization",
+         "venue": "Journal of Guidance Control and Dynamics"
+        },
+        {
+         "oa": "https://openalex.org/W2587395549",
+         "year": 2017,
+         "title": "Deformation Control of Highly Flexible Aircraft in Trimmed Flight and Gust Encounter",
+         "venue": "Journal of Aircraft"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "AERO",
+     "url": "https://mosheidan.technion.ac.il/",
+     "sha256": "96a53c2ca68753059cab1441aec0726d4ea09934602a5454e0ccc7778d4815c6",
+     "observed": "2026-12-03T16:18:28",
+     "quote": "n Search Menu Main menu Home Research Publications Teaching Professor Department of Aerospace Engineering Technion – Israel Institute of Technology Haifa, Israel 32000 Office: 306 Asher Space Research Center Tel: (972)-4-8293489 Fax: (972)-4-8292030 (Att. Moshe Idan) E-mail: moshe.idan@technion.ac.il Office Hours: by appointment Education 1990 PhD in Aeronautics and Astron",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "DDS",
+    "MATH",
+    "MED"
+   ],
+   "source_id": "source-record:f90810b3ee30c502c2b53042f706311aba61e1c6d2cde5a6d9e17065eaf86785",
+   "source_record": {
+    "name": "Moshe Idan",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "AERO",
+    "source_url": "https://mosheidan.technion.ac.il/",
+    "source_sha256": "96a53c2ca68753059cab1441aec0726d4ea09934602a5454e0ccc7778d4815c6"
+   }
+  },
+  {
+   "name": "Moti Freiman",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (BME listing, professor rank); computing-share test passes: 32 of 61 school works DBLP-indexed (share 0.53; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5089641146"
+     ],
+     "school_works": 61,
+     "dblp_indexed": 32,
+     "share": 0.525,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5089641146",
+       "basis": "full name: Moti Freiman",
+       "works": 61,
+       "dblp_indexed": 32,
+       "years": [
+        2020,
+        2026
+       ],
+       "names": [
+        "Moti Freiman",
+        "Freiman, Moti",
+        "M Freiman"
+       ],
+       "orcids": [
+        "0000-0003-1083-1548"
+       ],
+       "venues": [
+        "Lecture notes in computer science",
+        "IEEE International Symposium on Biomedical Imaging (ISBI)",
+        "Computerized Medical Imaging and Graphics"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4224990564",
+         "year": 2022,
+         "title": "Gadolinium-Free Crohn’s Disease Assessment from Magnetic Resonance Enterography Data",
+         "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)"
+        },
+        {
+         "oa": "https://openalex.org/W4281869507",
+         "year": 2022,
+         "title": "NPBDREG: Uncertainty assessment in diffeomorphic brain MRI registration using a non-parametric Bayesian deep-learning based approach",
+         "venue": "Computerized Medical Imaging and Graphics"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W3048238399",
+         "year": 2020,
+         "title": "Unsupervised Deep-Learning Based Deformable Image Registration: A Bayesian Framework",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W3201006013",
+         "year": 2021,
+         "title": "Deep-Learning based Motion Correction for Myocardial T1 Mapping",
+         "venue": "IEEE International Conference on Microwaves, Antennas, Communications and Electronic Systems (COMCAS)"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "BME",
+     "url": "https://bme.technion.ac.il/en/team/dr-freiman-moti/",
+     "sha256": "239ffd0f4cdc52ec517a49570b296c98cfc0bc08cef0a2de9f4cebbac01e4798",
+     "observed": "2026-12-03T16:18:37",
+     "quote": "cience, Bar-Ilan University, Israel Academic Appointments▼ 2025 Associate Professor, Faculty of Biomedical Engineering, Technion, Israel 2019 Assistant Professor, Faculty of Biomedical Engineering, Technion, Israel 2013-2019 Staff Research Scientist, Philips Healthcare, Haifa, Israel 2012-2019 Instructor of Radiology, Harvard Medical School, Boston, M",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "DDS",
+    "MATH",
+    "MED"
+   ],
+   "source_id": "source-record:880082a506fef8a9b3c3bae38fde5df80a01c6606b1b21038e267c04cb71b100",
+   "source_record": {
+    "name": "Moti Freiman",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "BME",
+    "source_url": "https://bme.technion.ac.il/en/team/dr-freiman-moti/",
+    "source_sha256": "239ffd0f4cdc52ec517a49570b296c98cfc0bc08cef0a2de9f4cebbac01e4798"
+   }
+  },
+  {
+   "name": "Orit Hazzan",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (EDU listing, professor rank); computing-share test passes: 38 of 158 school works DBLP-indexed (share 0.24; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5086061408"
+     ],
+     "school_works": 158,
+     "dblp_indexed": 38,
+     "share": 0.241,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5086061408",
+       "basis": "full name: Orit Hazzan",
+       "works": 158,
+       "dblp_indexed": 38,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Orit Hazzan",
+        "Orit, Hazzan",
+        "ORIT HAZZAN"
+       ],
+       "orcids": [
+        "0000-0002-8627-0997"
+       ],
+       "venues": [
+        "Springer eBooks",
+        "SpringerBriefs in business",
+        "Springer briefs in education"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2559055266",
+         "year": 2016,
+         "title": "Assessing abstraction skills",
+         "venue": "Communications of the ACM"
+        },
+        {
+         "oa": "https://openalex.org/W2789805966",
+         "year": 2018,
+         "title": "The Dual Ladder -- Academic vs. Industrial Experience",
+         "venue": "ACM Technical Symposium on Computer Science Education (SIGCSE)"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2442603588",
+         "year": 2016,
+         "title": "Implications of the MERge Model for Academic and Beyond–Academic Education",
+         "venue": "SpringerBriefs in business"
+        },
+        {
+         "oa": "https://openalex.org/W2463098836",
+         "year": 2016,
+         "title": "Academia: Faculty Members–Management",
+         "venue": "SpringerBriefs in business"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "EDU",
+     "url": "https://edu.technion.ac.il/en/member/orit-hazzan/",
+     "sha256": "b677a1888eed94a2e53b42551657d0e2439f139c9e19aaa026f8f75aeb1020f2",
+     "observed": "2026-12-03T16:13:30",
+     "quote": "ion.ac.il Office: 245 About CV Publications Research Topics Professor Orit Hazzan is a faculty member at the Technion’s Department of Education in Science and Technology since October 2000. Her research focuses on computer science, software engineering and data science education. Within this framework she researches cognitive and social processes on the individual, the",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "DDS",
+    "MATH",
+    "MED"
+   ],
+   "source_id": "source-record:6a6835d8c6b6226c80c284b370345219ad4ef91095fc89bb9e2346deeccb45e6",
+   "source_record": {
+    "name": "Orit Hazzan",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "EDU",
+    "source_url": "https://edu.technion.ac.il/en/member/orit-hazzan/",
+    "source_sha256": "b677a1888eed94a2e53b42551657d0e2439f139c9e19aaa026f8f75aeb1020f2"
+   }
+  },
+  {
+   "name": "Sagi Dalyot",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (CEE listing, professor rank); computing-share test passes: 20 of 53 school works DBLP-indexed (share 0.38; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5079092416"
+     ],
+     "school_works": 53,
+     "dblp_indexed": 20,
+     "share": 0.377,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5079092416",
+       "basis": "full name: Sagi Dalyot",
+       "works": 53,
+       "dblp_indexed": 20,
+       "years": [
+        2016,
+        2025
+       ],
+       "names": [
+        "Sagi Dalyot",
+        "S. Dalyot",
+        "Dalyot, Sagi"
+       ],
+       "orcids": [
+        "0000-0002-5639-8009"
+       ],
+       "venues": [
+        "ISPRS International Journal of Geo-Information",
+        "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+        "ISPRS annals of the photogrammetry, remote sensing and spatial information sciences"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2590552949",
+         "year": 2017,
+         "title": "Crowdsourcing User-Generated Mobile Sensor Weather Data for Densifying Static Geosensor Networks",
+         "venue": "ISPRS International Journal of Geo-Information"
+        },
+        {
+         "oa": "https://openalex.org/W2624059517",
+         "year": 2017,
+         "title": "Extracting spatial patterns in bicycle routes from crowdsourced data",
+         "venue": "Transactions in GIS"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2469333040",
+         "year": 2016,
+         "title": "WIKIPEDIA ENTRIES AS A SOURCE OF CAR NAVIGATION LANDMARKS",
+         "venue": "ISPRS annals of the photogrammetry, remote sensing and spatial information sciences"
+        },
+        {
+         "oa": "https://openalex.org/W2587355040",
+         "year": 2017,
+         "title": "Adoption of volunteered geographic information into the formal land administration system in Kenya",
+         "venue": "Land Use Policy"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "CEE",
+     "url": "https://ecsl.net.technion.ac.il/members/asst-prof-sagi-dalyot/",
+     "sha256": "af3db1192799ac3e777409bb279c6162f093e93564e072c805449a824e52dc8e",
+     "observed": "2026-12-03T16:18:50",
+     "quote": "tunities Homepage Sagi Dalyot Sagi Dalyot Sagi_member_photo I am an Assistant Professor at the Mapping and Geoinformation Engineering Department, Faculty of Civil and Environmental Engineering, Technion – Israel Institute of Technology. I hold a B.Sc., M.Sc. and Ph.D. degrees in Mapping and Geoinformation Engineering from the Technion. I served for 2.5 ye",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "DDS",
+    "MATH",
+    "MED"
+   ],
+   "source_id": "source-record:5e9cf9db2c4915a9a092028fc2e75f5d0f37680a260679cf6829a877d982aa56",
+   "source_record": {
+    "name": "Sagi Dalyot",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "CEE",
+    "source_url": "https://ecsl.net.technion.ac.il/members/asst-prof-sagi-dalyot/",
+    "source_sha256": "af3db1192799ac3e777409bb279c6162f093e93564e072c805449a824e52dc8e"
+   }
+  },
+  {
+   "name": "Uri Shalit",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (DDS listing, professor rank); computing-share test passes: 19 of 41 school works DBLP-indexed (share 0.46; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5039663119"
+     ],
+     "school_works": 41,
+     "dblp_indexed": 19,
+     "share": 0.463,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5039663119",
+       "basis": "full name: Uri Shalit",
+       "works": 41,
+       "dblp_indexed": 19,
+       "years": [
+        2018,
+        2025
+       ],
+       "names": [
+        "Uri Shalit",
+        "Shalit, Uri",
+        "U Shalit"
+       ],
+       "orcids": [
+        "0000-0002-4026-2692"
+       ],
+       "venues": [
+        "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "Statistical Science",
+        "Nature Communications"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2891210672",
+         "year": 2018,
+         "title": "Removing Hidden Confounding by Experimental Grounding",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W2904220453",
+         "year": 2019,
+         "title": "Building Causal Graphs from Medical Literature and Electronic Medical Records",
+         "venue": "Proceedings of the AAAI Conference on Artificial Intelligence"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W3024223079",
+         "year": 2018,
+         "title": "Automated versus Do-It-Yourself Methods for Causal Inference: Lessons Learned from a Data Analysis Competition.",
+         "venue": "Grantee Submission"
+        },
+        {
+         "oa": "https://openalex.org/W2937342833",
+         "year": 2019,
+         "title": "Rejoinder: Response to Discussions and a Look Ahead",
+         "venue": "Statistical Science"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "DDS",
+     "url": "https://lokeycenter.net.technion.ac.il/members/uri-shalit-assistant-professor/",
+     "sha256": "9b82905a41e2f02dd082db2083256a53c1a17dcc5efbd5bdd7ddbbf8c2f02353",
+     "observed": "2026-12-03T16:13:34",
+     "quote": "ctoral Scholarship Homepage Uri Shalit, Assistant Professor I am a senior lecturer (assistant professor) at the Technion – Israel Institute of Technology. My research has two themes: The first is applying machine learning to the field of healthcare, especially in terms of providing physicians with decision support tools based on big health data. The second is the intersec",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "DDS",
+    "MATH",
+    "MED"
+   ],
+   "source_id": "source-record:d4eb727a1fb8035851f1de585b5754b2e396cf3ed1f7594bfc3d5614c0c4a264",
+   "source_record": {
+    "name": "Uri Shalit",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "DDS",
+    "source_url": "https://lokeycenter.net.technion.ac.il/members/uri-shalit-assistant-professor/",
+    "source_sha256": "9b82905a41e2f02dd082db2083256a53c1a17dcc5efbd5bdd7ddbbf8c2f02353"
+   }
+  },
+  {
+   "name": "Yoav Sterman",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (ARCH listing, professor rank); computing-share test passes: 13 of 22 school works DBLP-indexed (share 0.59; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5037273479"
+     ],
+     "school_works": 22,
+     "dblp_indexed": 13,
+     "share": 0.591,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5037273479",
+       "basis": "full name: Yoav Sterman",
+       "works": 22,
+       "dblp_indexed": 13,
+       "years": [
+        2021,
+        2026
+       ],
+       "names": [
+        "Yoav Sterman"
+       ],
+       "orcids": [
+        "0000-0003-3072-8337"
+       ],
+       "venues": [
+        "ACM Symposium on Computational Fabrication (SCF)",
+        "Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)",
+        "CHI Conference on Human Factors in Computing Systems"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4210517773",
+         "year": 2022,
+         "title": "A Computational Design Tool for Gradual Transition of Knit Structures in Seamless Circular Knitting",
+         "venue": "Computer-Aided Design"
+        },
+        {
+         "oa": "https://openalex.org/W4287509596",
+         "year": 2022,
+         "title": "Programmable Eclairs",
+         "venue": "ACM SIGGRAPH Posters"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W3120630398",
+         "year": 2021,
+         "title": "Safety on demand: A case study for the design and manufacturing-on-demand of personal protective equipment for healthcare workers during the COVID-19 ",
+         "venue": "Safety Science"
+        },
+        {
+         "oa": "https://openalex.org/W4319601743",
+         "year": 2023,
+         "title": "3D Printed Spacer Fabrics",
+         "venue": "Additive manufacturing"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "ARCH",
+     "url": "https://t3.technion.ac.il/researcher/yoav-sterman/",
+     "sha256": "cba8a2b29f38ffcc8a0755369526e3f207fb98787fd41df729140cd40eb9bf5d",
+     "observed": "2026-12-03T16:18:55",
+     "quote": "ass customization. Digital Craft. Smart textiles. Short Bio Yoav Sterman is an assistant professor at the Faculty of Architecture and Town Planning at the Technion. Yoav is an expert in Additive Manufacturing and Computational Design. He graduated from the Department of Industrial Design at Bezalel Academy of Art and Design in Jerusalem. He obtained his master’s deg",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "DDS",
+    "MATH",
+    "MED"
+   ],
+   "source_id": "source-record:d18cb30daed73dc5425fd5638526ecc7b726c8bc1bda05ecef84f5dfaab77f1f",
+   "source_record": {
+    "name": "Yoav Sterman",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "ARCH",
+    "source_url": "https://t3.technion.ac.il/researcher/yoav-sterman/",
+    "source_sha256": "cba8a2b29f38ffcc8a0755369526e3f207fb98787fd41df729140cd40eb9bf5d"
+   }
+  },
+  {
+   "name": "Joseph Keshet",
+   "aliases": [
+    "Yossi (Joseph) Keshet",
+    "Keshet Yossi (Joseph)",
+    "Yossi Keshet"
+   ],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (ECE listing, professor rank); computing-share test passes: 13 of 34 school works DBLP-indexed (share 0.38; 2 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5008847407",
+      "https://openalex.org/A5043768519"
+     ],
+     "school_works": 34,
+     "dblp_indexed": 13,
+     "share": 0.382,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5008847407",
+       "basis": "full name: Joseph Keshet",
+       "works": 31,
+       "dblp_indexed": 12,
+       "years": [
+        2021,
+        2026
+       ],
+       "names": [
+        "Joseph Keshet",
+        "Keshet, Joseph"
+       ],
+       "orcids": [
+        "0000-0003-2332-5783"
+       ],
+       "venues": [
+        "The Journal of the Acoustical Society of America",
+        "Interspeech (USB)",
+        "IEEE Transactions on Audio Speech and Language Processing"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4225524773",
+         "year": 2022,
+         "title": "DeepFry: Identifying Vocal Fry Using Deep Neural Networks",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W4283775130",
+         "year": 2022,
+         "title": "Correcting Mispronunciations in Speech using Spectrogram Inpainting",
+         "venue": null
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W3136095779",
+         "year": 2021,
+         "title": "Constant Random Perturbations Provide Adversarial Robustness with Minimal Effect on Accuracy",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W4367145597",
+         "year": 2023,
+         "title": "Using automatic acoustic analysis to reveal disruptions to speech articulation in individuals at risk for psychosis",
+         "venue": "The Journal of the Acoustical Society of America"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5043768519",
+       "basis": "full name: Keshet, Joseph",
+       "works": 3,
+       "dblp_indexed": 1,
+       "years": [
+        2025,
+        2026
+       ],
+       "names": [
+        "Keshet, Joseph",
+        "Joseph Keshet"
+       ],
+       "orcids": [],
+       "venues": [
+        "neural information processing systems"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W7197047558",
+         "year": 2025,
+         "title": "Spectral Analysis of Diffusion Models with Application to Schedule Design",
+         "venue": "neural information processing systems"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7160245013",
+         "year": 2026,
+         "title": "Mitigating Multimodal LLMs Hallucinations via Relevance Propagation at Inference Time",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W7167246099",
+         "year": 2026,
+         "title": "Self-Supervised Test-Time Tuning for Packet Loss Concealment",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "ECE",
+     "url": "https://ece.technion.ac.il/people/faculty-members/",
+     "sha256": "d1504fb7a3151b0b1040c6ebd713f575a957b7c111216f91ac510013a78824de",
+     "observed": "2026-12-02T23:45:31",
+     "quote": "Keshet Yossi (Joseph) +972-77-887-4758 Zisapel, 720 Associate Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "ECE",
+     "url": "https://keshet.technion.ac.il/",
+     "sha256": "d89a616dd25cc7b4055c4e6fef60de22d037793cac31e2ab2a48b3a8f5135cd0",
+     "observed": "2026-12-03T22:25:38",
+     "quote": "Joseph ‘Yossi’ Keshet Speech, Language, and Artificial Intelligence. I am an Associate Professor in the Viterbi Faculty of Electrical and Computer Engineering at the Technion – Israel Institute of Technology, where I direct the Speech, Language, and AI Lab, which is affiliated with the Signal and Image Processing Lab (SIPL).",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "DDS",
+    "MATH",
+    "MED"
+   ],
+   "source_id": "source-record:5f5efa6d77b551b3640becccbfc83b85dbd5e34985842351a8af91138dcf112f",
+   "source_record": {
+    "name": "Joseph Keshet",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "ECE",
+    "source_url": "https://keshet.technion.ac.il/",
+    "source_sha256": "d89a616dd25cc7b4055c4e6fef60de22d037793cac31e2ab2a48b3a8f5135cd0"
+   }
   }
  ]
 }

@@ -1,0 +1,61 @@
+{
+ "school": "ucr",
+ "rows": [],
+ "native_pi_merges": [
+  {
+   "canonical": "Michail Faloutsos",
+   "aliases": [
+    "Michalis Faloutsos"
+   ],
+   "person_ids": [
+    "ucr_fac_michail-faloutsos",
+    "ucr_fac_michalis-faloutsos"
+   ],
+   "reviewed_by": "codex-stage2-role-repairs-1204",
+   "why": "The exact original institutional Michail card profilePicture2203 and own email resolve through its actual ViewProfile target to this exact institutional profile JSON. One actor object explicitly names Michail Faloutsos, gives biography Michalis Faloutsos, both exact emails and owns http://www.cs.ucr.edu/~michalis/, which is the retained actual Michalis DBLP person URL. Merge only these two physical census rows; preserve both existing collection IDs and actual already-owned DBLP, with no new OA or ORCID.",
+   "evidence": [
+    {
+     "url": "https://profiles.ucr.edu/api/profile/michalisf",
+     "sha256": "dd61d80dcd9dfc61c77768c50c555c9d6dc93be120fe5a4208905f5349837a59",
+     "quote": "Michail Faloutsos Professor"
+    },
+    {
+     "url": "http://www.cs.ucr.edu/~michalis/",
+     "sha256": "e85e176709ff13e38e9b23573d2c7c41ce7589a59f1d10d0578ae8f29c9bbd31",
+     "quote": "The Homepage of Michalis Faloutsos"
+    }
+   ],
+   "source_person_field_review": {
+    "url": "https://profiles.ucr.edu/api/profile/michalisf",
+    "sha256": "dd61d80dcd9dfc61c77768c50c555c9d6dc93be120fe5a4208905f5349837a59",
+    "original_json_fields": {
+     "netId": "michalisf",
+     "name": "Michail Faloutsos",
+     "profilePicture": "/api/profilePicture/2203",
+     "title": "Professor",
+     "department": "Computer Science & Engineering Dept",
+     "email": "michalis.faloutsos@ucr.edu",
+     "otherEmail": "michalis@cs.ucr.edu",
+     "biography": "<p>Michalis Faloutsos&#39;s research interests include internet protocols and measurements, peer-to-peer networks, social networks, network security, and ad-hoc networks.</p>\n",
+     "website": "http://www.cs.ucr.edu/~michalis/"
+    },
+    "institutional_profile_url": "https://profiles.ucr.edu/app/home/profile/michalisf",
+    "institutional_profile_dom_sha256": "e6675b67b9c5e8213c88539f960189b9e3691d5df8535de8e7d2eb77c55d1b91",
+    "institutional_profile_http_sha256": "8caf9d36316af771775e851c17239c357fc800cd8bce35c25ca5c7f66ca6c600",
+    "original_source_card_dom_sha256": "93341f27c6d9386b2df5da5f39f9452afd6d2f43e50326ec83c30951c8fb84c1",
+    "actual_dblp_person": {
+     "pid": "https://dblp.org/pid/f/MichalisFaloutsos",
+     "names": [
+      "Michalis Faloutsos"
+     ],
+     "urls": [
+      "http://www.cs.ucr.edu/~michalis/",
+      "https://orcid.org/0000-0002-3882-9987",
+      "https://www.wikidata.org/entity/Q130845375"
+     ]
+    },
+    "typed_source_scope": "JSON fields are source original literal values, not invented flattened-text quotes. Rendered DOM supplements the same actual HTTP source; no source-only field is an external identifier."
+   }
+  }
+ ]
+}
