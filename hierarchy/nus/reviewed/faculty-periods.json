@@ -85,5 +85,51 @@
   ],
   "qualification": "Literal own faculty employment range, with month precision preserved. No day-level start/end or lab founding date inferred. Assistant and associate professor intervals remain distinct.",
   "addedBy": "codex-stage5-20261203"
+ },
+ {
+  "id": "nus_stage5_tan_author_asserted_faculty_20160107",
+  "personId": "nus_fac_chuan-hoo-tan",
+  "name": "Chuan-Hoo Tan",
+  "school": "nus",
+  "unitIds": [],
+  "facultyStart": "2016-01-07",
+  "facultyEnd": null,
+  "facultyLastConfirmed": "2023-07-31",
+  "ongoingAsOf": "2023-07-31",
+  "datePrecision": "day",
+  "facultyPeriodStatus": "source_stated_professor_employment_range",
+  "labStart": null,
+  "labEnd": null,
+  "labPeriodStatus": "unresolved",
+  "evidence": [
+   {
+    "url": "https://orcid.org/0000-0003-4031-6010/affiliationGroups.json",
+    "sha256": "d3ef80a6cc3e11872b690bf3e97ef8e446c8edd28722b4a7640698386a5849c6",
+    "quote": "Associate Professor",
+    "json_pointer": "/affiliationGroups/EMPLOYMENT/0/affiliations/0/roleTitle/value",
+    "raw_path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/chronology-review/nus/tan-candidate-employment-d3ef80a6cc3e11872b690bf3e97ef8e446c8edd28722b4a7640698386a5849c6.json",
+    "sourceName": "Chuan Hoo Tan",
+    "source_fields": {
+     "affiliationName": "National University of Singapore",
+     "departmentName": "Information Systems and Analytics",
+     "profile_url": "https://www.comp.nus.edu.sg/disa/bio/tancho/",
+     "startDate": {
+      "year": "2016",
+      "month": "01",
+      "day": "07"
+     },
+     "endDate": null,
+     "lastModified": {
+      "year": "2023",
+      "month": "7",
+      "day": "31"
+     }
+    },
+    "observedAt": "2026-12-04T01:39:18.976345+00:00",
+    "kind": "self_authored_ORCID_explicit_faculty_employment"
+   }
+  ],
+  "qualification": "The self-authored record names Chuan Hoo Tan, the exact NUS department, faculty role and the own tancho profile. Preserve its explicit stored2016-01-07 start date without swapping day/month. Conservatively confirm the open role only through the row last-modified date2023-07-31; no faculty end, later promotion date or lab founding date inferred. This appointment evidence does not add an ORCID bibliography binding.",
+  "addedBy": "codex-stage5-20261203"
  }
 ]
