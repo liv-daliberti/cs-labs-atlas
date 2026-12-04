@@ -256,7 +256,7 @@ def gate_findings(school):
         bad.append('paper-code: empty inventory; no paper search denominator')
     if summary['open']:
         bad.append(f"paper-code: {summary['open']:,}/{summary['papers']:,} papers still pending, candidate or blocked")
-    return bad, dict(paper_code={k: v for k, v in result.items() if k != 'papers'})
+    return bad, dict(paper_code={k: v for k, v in result.items() if k not in ('papers', 'labs')})
 
 
 def atomic_json(path, value):
