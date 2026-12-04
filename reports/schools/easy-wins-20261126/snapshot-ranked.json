@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-12-03T16:53:41.871159+00:00",
-  "generated_at_eastern": "2026-12-04T11:35:06.130672-05:00",
+  "generated_at_eastern": "2026-12-04T13:01:03.228420-05:00",
   "main_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
   "release": "2026-11-07",
   "definition_students": "PIs with at least one student-role row under R-STU-34, independently recounted from students.json. Postdocs, staff and untyped non-student members excluded.",
@@ -9216,15 +9216,15 @@
       "school": "gatech",
       "label": "Georgia Tech",
       "pis": 456,
-      "pis_with_students": 405,
+      "pis_with_students": 411,
       "pis_with_papers": 443,
-      "student_percent": 88.8157894736842,
+      "student_percent": 90.13157894736842,
       "paper_percent": 97.14912280701755,
-      "student_rows": 2132,
+      "student_rows": 2143,
       "pis_student_count_agrees": true,
-      "stored_pis_with_students": 405,
-      "report_pis_with_members": 406,
-      "built_at": "2026-11-30T20:43:08.123652Z",
+      "stored_pis_with_students": 411,
+      "report_pis_with_members": 412,
+      "built_at": "2026-12-04T17:38:38.906965Z",
       "stage3_done": 456,
       "stage3_total": 456,
       "stage3_open_pi_names": [],
@@ -9238,7 +9238,7 @@
         "identity_unconfirmed": 97,
         "copy_quality_unconfirmed": 6,
         "local_share": 0.53,
-        "counted_at": "2026-12-03T16:57:30Z"
+        "counted_at": "2026-12-04T17:59:53Z"
       },
       "published": true,
       "unique_papers": 22288,
@@ -9330,7 +9330,9 @@
           },
           "audit_sample": 50,
           "audit_failed": 2,
-          "audit_seed": "fb35d916c3f5"
+          "audit_seed": "fb35d916c3f5",
+          "unresolved_roster_source_groups": 0,
+          "unresolved_roster_source_observations": 0
         },
         "3": {
           "stage": 3,
@@ -9371,37 +9373,39 @@
           "reviewed_no_identity": 4,
           "anchors_yield_checked": true,
           "pi_cov_lab_papers_gap": 32,
-          "pi_cov_students_gap": 165,
-          "pi_cov_links_gap": 120
+          "pi_cov_students_gap": 161,
+          "pi_cov_links_gap": 118
         },
         "6": {
           "stage": 6,
           "gate": "fail",
-          "open": 4,
+          "open": 5,
           "items": [
-            "students: 25 unexplained of 456",
-            "recall Z: 50 of 456 PIs (11.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "students: 22 unexplained of 456",
+            "one_person: 1 unexplained of 1",
+            "recall Z: 44 of 456 PIs (9.6%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw gatech; read 30 sampled member-list pages; student_recall.py check gatech)",
             "reasons: 188 of 456 PIs rest on the tool-written boilerplate `sources_exhausted` reason (> 25%); do the researched few-students pass (CVs, group pages, rosters) or have the owner waive stage 6 in gate-exceptions.json"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
-            "students: 25 unexplained of 456",
-            "recall Z: 50 of 456 PIs (11.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "students: 22 unexplained of 456",
+            "one_person: 1 unexplained of 1",
+            "recall Z: 44 of 456 PIs (9.6%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw gatech; read 30 sampled member-list pages; student_recall.py check gatech)",
             "reasons: 188 of 456 PIs rest on the tool-written boilerplate `sources_exhausted` reason (> 25%); do the researched few-students pass (CVs, group pages, rosters) or have the owner waive stage 6 in gate-exceptions.json"
           ],
-          "students": 406,
-          "one_person": 2201,
+          "students": 412,
+          "one_person": 0,
           "recall_pis_with_current_phd": 215,
-          "recall_zero_recorded_unreasoned": 50,
+          "recall_zero_recorded_unreasoned": 44,
           "recall_r1": null,
           "recall_u": null,
           "recall_r2": null,
           "pi_cov_lab_papers_gap": 32,
-          "pi_cov_students_gap": 165,
-          "pi_cov_links_gap": 120
+          "pi_cov_students_gap": 161,
+          "pi_cov_links_gap": 118
         },
         "7": {
           "stage": 7,
@@ -9409,16 +9413,16 @@
           "open": 2,
           "items": [
             "papers: 5 unexplained of 456",
-            "links: 302 unexplained of 2201"
+            "links: 306 unexplained of 2212"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
             "papers: 5 unexplained of 456",
-            "links: 302 unexplained of 2201"
+            "links: 306 unexplained of 2212"
           ],
           "papers": 443,
-          "links": 1471
+          "links": 1474
         },
         "8": {
           "stage": 8,
@@ -9469,22 +9473,22 @@
         "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/lab_papers.jsonl.gz",
         "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/gatech/derived/census-faculty.json",
         "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/gatech/reviewed/gap-year-evidence.json",
-        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
+        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/worktrees/gatech-purdue-students-1204/hierarchy/reviewed/census-overrides.json",
         "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/gatech/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/integrate-claude-1203/shards/gatech/copy-counts/gatech/copies.json"
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-purdue-students-1204/progress-measure/copy-counts/gatech/copies.json"
       },
       "source_signatures": {
         "pis.json": [
-          1796071385093881000,
-          2123754
+          1796405915844610000,
+          2134973
         ],
         "students.json": [
-          1796071385211310000,
-          1989072
+          1796405915963781000,
+          2001313
         ],
         "report.json": [
-          1796071401544798000,
-          217153
+          1796405921352434000,
+          235967
         ],
         "home-departments-school.json": [
           1796067702070676000,
@@ -9507,7 +9511,7 @@
           56637
         ],
         "shared_census_overrides": [
-          1796229885832167000,
+          1796401154893084000,
           1514140
         ],
         "school_census_overrides": [
@@ -9515,14 +9519,14 @@
           260332
         ],
         "copies.json": [
-          1796317051071010000,
+          1796407194193070000,
           4306852
         ]
       },
       "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-03T16:57:53.684863+00:00",
-      "seconds": 251.72,
-      "measurement_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
+      "measured_at_utc": "2026-12-04T18:00:18.172286+00:00",
+      "seconds": 92.27,
+      "measurement_code_commit": "c550be1f2c9fc448731bb7c0747210b28006f60f",
       "gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
       "gates_measured_at_utc": "2026-12-03T16:57:53.684863+00:00",
       "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
@@ -9897,31 +9901,31 @@
         "captured_readonly_databases": {}
       },
       "score_components": {
-        "students": 0.888157894736842,
+        "students": 0.9013157894736843,
         "papers": 0.9714912280701755,
         "homes_websites": 1.0,
         "gates": 0.7,
         "copies": 0.5297020818377602
       },
-      "completion_score": 85.37158222188637,
+      "completion_score": 85.76631906399165,
       "unmeasured_components": [],
       "score_provisional": false,
-      "completion_score_max": 85.37158222188637,
+      "completion_score_max": 85.76631906399165,
       "rank": 15
     },
     {
       "school": "purdue",
       "label": "Purdue",
       "pis": 358,
-      "pis_with_students": 320,
+      "pis_with_students": 322,
       "pis_with_papers": 352,
-      "student_percent": 89.3854748603352,
+      "student_percent": 89.94413407821229,
       "paper_percent": 98.32402234636872,
-      "student_rows": 3203,
+      "student_rows": 3208,
       "pis_student_count_agrees": true,
-      "stored_pis_with_students": 320,
-      "report_pis_with_members": 320,
-      "built_at": "2026-11-29T19:17:18.062351Z",
+      "stored_pis_with_students": 322,
+      "report_pis_with_members": 322,
+      "built_at": "2026-12-04T17:55:24.466226Z",
       "stage3_done": 358,
       "stage3_total": 358,
       "stage3_open_pi_names": [],
@@ -9953,7 +9957,7 @@
         "access_cause:tls_error": 4,
         "access_cause:no_attempts": 1,
         "local_share": 0.472,
-        "counted_at": "2026-12-03T16:59:32Z"
+        "counted_at": "2026-12-04T18:00:55Z"
       },
       "published": true,
       "unique_papers": 14482,
@@ -10009,7 +10013,9 @@
           },
           "audit_sample": 50,
           "audit_failed": 1,
-          "audit_seed": "r2-20261117"
+          "audit_seed": "r2-20261117",
+          "unresolved_roster_source_groups": 0,
+          "unresolved_roster_source_observations": 0
         },
         "3": {
           "stage": 3,
@@ -10058,8 +10064,8 @@
           "dblp+orcid+openalex": 32,
           "anchors_yield_checked": true,
           "pi_cov_lab_papers_gap": 28,
-          "pi_cov_students_gap": 166,
-          "pi_cov_links_gap": 237,
+          "pi_cov_students_gap": 165,
+          "pi_cov_links_gap": 236,
           "audit_identity_rows": 7,
           "audit_identity_sample": 8,
           "audit_identity_failed": 1,
@@ -10071,33 +10077,33 @@
           "open": 6,
           "items": [
             "lab-page students acceptance: not accepted (No student additions proposed in this task.)",
-            "students: 24 unexplained of 358",
+            "students: 22 unexplained of 358",
             "one_person: 1 unexplained of 1",
-            "recall Z: 38 of 358 PIs (10.6%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall Z: 36 of 358 PIs (10.1%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw purdue; read 30 sampled member-list pages; student_recall.py check purdue)",
-            "students audit stale: 0 rows added/changed and 1 removed since the draw (Yaobin Chen | Juntong Peng...); redraw and re-review"
+            "students audit stale: 5 rows added/changed and 1 removed since the draw (Jie Shan | Yujia Zhu...); redraw and re-review"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
             "lab-page students acceptance: not accepted (No student additions proposed in this task.)",
-            "students: 24 unexplained of 358",
+            "students: 22 unexplained of 358",
             "one_person: 1 unexplained of 1",
-            "recall Z: 38 of 358 PIs (10.6%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall Z: 36 of 358 PIs (10.1%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw purdue; read 30 sampled member-list pages; student_recall.py check purdue)",
-            "students audit stale: 0 rows added/changed and 1 removed since the draw (Yaobin Chen | Juntong Peng...); redraw and re-review"
+            "students audit stale: 5 rows added/changed and 1 removed since the draw (Jie Shan | Yujia Zhu...); redraw and re-review"
           ],
-          "students": 320,
+          "students": 322,
           "one_person": 0,
           "recall_pis_with_current_phd": 147,
-          "recall_zero_recorded_unreasoned": 38,
+          "recall_zero_recorded_unreasoned": 36,
           "recall_r1": null,
           "recall_u": null,
           "recall_r2": null,
           "pi_cov_lab_papers_gap": 28,
-          "pi_cov_students_gap": 166,
-          "pi_cov_links_gap": 237,
-          "audit_students_rows": 3210,
+          "pi_cov_students_gap": 165,
+          "pi_cov_links_gap": 236,
+          "audit_students_rows": 3215,
           "audit_students_sample": 50,
           "audit_students_failed": 0,
           "audit_students_seed": "purdue-students-all-k-20261127-final-r1"
@@ -10108,16 +10114,16 @@
           "open": 2,
           "items": [
             "papers: 4 unexplained of 358",
-            "links: 899 unexplained of 3210"
+            "links: 900 unexplained of 3215"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
             "papers: 4 unexplained of 358",
-            "links: 899 unexplained of 3210"
+            "links: 900 unexplained of 3215"
           ],
           "papers": 352,
-          "links": 1168
+          "links": 1171
         },
         "8": {
           "stage": 8,
@@ -10156,22 +10162,22 @@
         "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/purdue/derived/lab_papers.jsonl.gz",
         "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/purdue/derived/census-faculty.json",
         "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/purdue/reviewed/gap-year-evidence.json",
-        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
+        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/worktrees/gatech-purdue-students-1204/hierarchy/reviewed/census-overrides.json",
         "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/purdue/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/integrate-claude-1203/shards/purdue/copy-counts/purdue/copies.json"
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/gatech-purdue-students-1204/progress-measure/copy-counts/purdue/copies.json"
       },
       "source_signatures": {
         "pis.json": [
-          1795983058858862000,
-          4688959
+          1796406922188681000,
+          4694455
         ],
         "students.json": [
-          1795983059056739000,
-          6310535
+          1796406922419837000,
+          6314722
         ],
         "report.json": [
-          1795983059801264000,
-          186518
+          1796406929752043000,
+          211446
         ],
         "home-departments-school.json": [
           1795983058643561000,
@@ -10191,7 +10197,7 @@
         ],
         "gap-year-evidence.json": null,
         "shared_census_overrides": [
-          1796229885832167000,
+          1796401154893084000,
           1514140
         ],
         "school_census_overrides": [
@@ -10199,14 +10205,14 @@
           434511
         ],
         "copies.json": [
-          1796317173049801000,
+          1796407255287545000,
           3004821
         ]
       },
       "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-03T16:59:42.982592+00:00",
-      "seconds": 178.2,
-      "measurement_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
+      "measured_at_utc": "2026-12-04T18:01:03.189863+00:00",
+      "seconds": 44.96,
+      "measurement_code_commit": "c550be1f2c9fc448731bb7c0747210b28006f60f",
       "gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
       "gates_measured_at_utc": "2026-12-03T16:59:42.982592+00:00",
       "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
@@ -10563,16 +10569,16 @@
         "captured_readonly_databases": {}
       },
       "score_components": {
-        "students": 0.8938547486033519,
+        "students": 0.8994413407821229,
         "papers": 0.9832402234636872,
         "homes_websites": 1.0,
         "gates": 0.7,
         "copies": 0.47224140312111584
       },
-      "completion_score": 85.20286095858546,
+      "completion_score": 85.37045872394859,
       "unmeasured_components": [],
       "score_provisional": false,
-      "completion_score_max": 85.20286095858546,
+      "completion_score_max": 85.37045872394859,
       "rank": 16
     },
     {
@@ -89583,6 +89589,14 @@
         "utaustin"
       ],
       "code_commit": "5fec6785341631d628c10edeeb1b7c5024f3f35d"
+    },
+    {
+      "generated_at_eastern": "2026-12-04T13:01:03.228420-05:00",
+      "schools": [
+        "gatech",
+        "purdue"
+      ],
+      "code_commit": "c550be1f2c9fc448731bb7c0747210b28006f60f"
     }
   ],
   "final_gates_code_commit": "e873518c3d3915567cc5fcca95e9cd6d75ce6874",
@@ -89642,11 +89656,11 @@
   },
   "refresh_scope": {
     "remeasured_schools": [
-      "Harvard",
-      "UT Austin"
+      "Georgia Tech",
+      "Purdue"
     ],
     "retained_other_school_measurements": true,
-    "code_commit": "5fec6785341631d628c10edeeb1b7c5024f3f35d"
+    "code_commit": "c550be1f2c9fc448731bb7c0747210b28006f60f"
   },
   "onboarding": {
     "generated_at_utc": "2026-12-04T15:30:23.422604+00:00",

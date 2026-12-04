@@ -4,6 +4,8 @@ Partial update 2026-12-04T01:01:30.795834-05:00. Newly measured: Virginia Tech, 
 
 Targeted student-recovery refresh 2026-12-04T11:35:06.130672-05:00: Harvard and UT Austin remeasured from their rebuilt native packages, including copies and gates 0–9. Other school measurements are retained. Ranks use the same published scoring formula.
 
+Targeted student-recovery refresh 2026-12-04T13:01:03.228420-05:00: Georgia Tech and Purdue remeasured from their rebuilt native packages, including copies and gates 0–9. Other school measurements are retained. Ranks use the same published scoring formula.
+
 | # | School | Score | PIs | PIs w/ students | PIs w/ papers | Lab homes & websites (PIs done) | Copies | Live | Gates passed | Gates failing (open items) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | EPFL | 91.4 | 174 | 100.0% | 98.9% | 100% (180/180) | 76% | ✅ | 0–5, 8 | 6 (1), 7 (1), 9 (5) |
@@ -20,8 +22,8 @@ Targeted student-recovery refresh 2026-12-04T11:35:06.130672-05:00: Harvard and 
 | 12 | UChicago | 87.3 | 139 | 88.5% | 96.4% | 100% (139/139) | 75% | ✅ | 0–5, 8 | 6 (1), 7 (1), 9 (8) |
 | 13 | Harvard | 86.8 | 244 | 88.5% | 98.0% | 100% (244/244) | 67% | ✅ | 0–5, 8 | 6 (4), 7 (2), 9 (8) |
 | 14 | Tsinghua | 85.8 | 371 | 93.0% | 97.6% | 100% (371/371) | 44% | ✅ | 0–5, 8 | 6 (5), 7 (2), 9 (5) |
-| 15 | Georgia Tech | 85.4 | 456 | 88.8% | 97.1% | 100% (456/456) | 53% | ✅ | 0–5, 8 | 6 (4), 7 (2), 9 (6) |
-| 16 | Purdue | 85.2 | 358 | 89.4% | 98.3% | 100% (358/358) | 47% | ✅ | 0–5, 8 | 6 (6), 7 (2), 9 (1) |
+| 15 | Georgia Tech | 85.8 | 456 | 90.1% | 97.1% | 100% (456/456) | 53% | ✅ | 0–5, 8 | 6 (5), 7 (2), 9 (6) |
+| 16 | Purdue | 85.4 | 358 | 89.9% | 98.3% | 100% (358/358) | 47% | ✅ | 0–5, 8 | 6 (6), 7 (2), 9 (1) |
 | 17 | UT Austin | 84.1 | 275 | 81.5% | 98.9% | 100% (275/275) | 59% | ✅ | 0–5, 8 | 6 (3), 7 (2), 9 (1) |
 | 18 | UIUC | 84.1 | 371 | 91.1% | 97.8% | 100% (371/371) | 32% | ✅ | 0–5, 8 | 6 (4), 7 (2), 9 (2) |
 | 19 | HKUST | 82.9 | 137 | 76.6% | 99.3% | 100% (137/137) | 60% | ✅ | 0–5, 8 | 6 (2), 7 (1), 9 (8) |
