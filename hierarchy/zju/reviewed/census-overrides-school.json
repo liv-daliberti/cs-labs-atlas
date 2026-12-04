@@ -7089,7 +7089,891 @@
     "kind": "rendered_unit_listing:CS_MAIN"
    }
   ],
-  "why_home_department": "The official College of Computer Science staff search lists 雷嘉晖 with the title 百人计划研究员: the college holds the listed appointment; the CAD&CG laboratory is a secondary affiliation (R-HOME-01)."
+  "why_home_department": "The official College of Computer Science staff search lists 雷嘉晖 with the title 百人计划研究员: the college holds the listed appointment; the CAD&CG laboratory is a secondary affiliation (R-HOME-01).",
+  "no_papers": true,
+  "why_no_papers": "Reviewed 2026-12-03: no lab-attributable paper is established in the inspected retained sources; this is not a claim of no publications or inactivity. The complete retained DBLP person 252/0106 contains 38 bibliography entries (34 dated 2019–2025 and 4 dated 2026); the complete freshly rechecked owned homepage additionally lists the 2026 World Motion Models and UniMate works. The actual official staff-search row and owned biography establish current ZJU faculty status in 2026 only; they do not supply an exact hire date or earlier qualifying faculty interval. A PhD in 2025, a BSc in 2020 and a previous Berkeley postdoc do not establish such an interval. The sealed-source native review finds one identified own-ZJU work, Pix2Surf (W3048438705,2020-01-01), outside the established 2026 faculty calendar evidence. All six known 2026 exact works were checked against original primary versions/deposits: current T-Rex v2, Playful v1, Surflo v1, World Motion Models v 1 and UniMate v 1 explicitly assign Lei to UC Berkeley; the final 2026 VideoLifter IEEE deposit explicitly assigns him to UPenn. Thus no inspected 2026 source establishes his own ZJU affiliation. Retain his DBLP anchor, aliases and known papers; no author cluster is removed, no earlier hire or professor interval is inferred, and no uninspected future version or universal source exhaustion is claimed. Full bibliography, exact version/date/author-affiliation sources, raw SHA receipts and native work records: independent-audits/zju-zero-reviewer/lei-primary-version-and-bibliography-review.json and identified-own-school-native-works.json.",
+  "no_papers_reviewed_by": "codex-stage5-20261203",
+  "no_papers_reviewed_on": "2026-12-04",
+  "no_papers_source_review_by": "codex-zju-zero-review-1203",
+  "zero_attribution_review": {
+   "decision": "no_qualifying_lab_paper_identified_in_inspected_retained_sources",
+   "scope": "R-PAP-01/02 faculty-time and individual-school-affiliation checks, not a no-publications assertion",
+   "actual_source_established_calendar_years": [
+    2026
+   ],
+   "native_identified_own_school_work": {
+    "pi": "雷嘉晖",
+    "work": {
+     "id": "https://openalex.org/W3048438705",
+     "doi": "https://doi.org/10.1007/978-3-030-58523-5_8",
+     "title": "Pix2Surf: Learning Parametric 3D Surface Models of Objects from Images",
+     "display_name": "Pix2Surf: Learning Parametric 3D Surface Models of Objects from Images",
+     "ids": {
+      "openalex": "https://openalex.org/W3048438705",
+      "doi": "https://doi.org/10.1007/978-3-030-58523-5_8",
+      "mag": "3048438705"
+     },
+     "publication_year": 2020,
+     "publication_date": "2020-01-01",
+     "type": "conference-paper",
+     "language": "en",
+     "authorships": [
+      {
+       "author": {
+        "display_name": "Jiahui Lei",
+        "id": null,
+        "orcid": null,
+        "observed_orcids": []
+       },
+       "author_position": "first",
+       "institutions": [
+        {
+         "country_code": "CN",
+         "display_name": "Zhejiang University",
+         "id": "https://openalex.org/I76130692",
+         "lineage": [
+          "https://openalex.org/I76130692"
+         ],
+         "ror": "https://ror.org/00a2xv884",
+         "type": "education"
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Zhejiang University, Hangzhou, China"
+       ],
+       "raw_author_name": "Jiahui Lei",
+       "is_corresponding": true
+      },
+      {
+       "author": {
+        "display_name": "Srinath Sridhar",
+        "id": "https://openalex.org/A5014973945",
+        "orcid": "https://orcid.org/0000-0003-4663-3324",
+        "observed_orcids": [
+         "https://orcid.org/0000-0003-4663-3324"
+        ]
+       },
+       "author_position": "middle",
+       "institutions": [
+        {
+         "country_code": "US",
+         "display_name": "Stanford University",
+         "id": "https://openalex.org/I97018004",
+         "lineage": [
+          "https://openalex.org/I97018004"
+         ],
+         "ror": "https://ror.org/00f54p054",
+         "type": "education"
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Stanford University, Stanford, USA"
+       ],
+       "raw_author_name": "Srinath Sridhar",
+       "is_corresponding": false
+      },
+      {
+       "author": {
+        "display_name": "Paul Guerrero",
+        "id": "https://openalex.org/A5103070271",
+        "orcid": "https://orcid.org/0000-0002-7568-2849",
+        "observed_orcids": [
+         "https://orcid.org/0000-0002-7568-2849"
+        ]
+       },
+       "author_position": "middle",
+       "institutions": [],
+       "raw_affiliation_strings": [
+        "Adobe Research, London, UK"
+       ],
+       "raw_author_name": "Paul Guerrero",
+       "is_corresponding": false
+      },
+      {
+       "author": {
+        "display_name": "Minhyuk Sung",
+        "id": "https://openalex.org/A5004099860",
+        "orcid": "https://orcid.org/0000-0001-7428-9570",
+        "observed_orcids": [
+         "https://orcid.org/0000-0001-7428-9570"
+        ]
+       },
+       "author_position": "middle",
+       "institutions": [],
+       "raw_affiliation_strings": [
+        "Adobe Research, London, UK"
+       ],
+       "raw_author_name": "Minhyuk Sung",
+       "is_corresponding": false
+      },
+      {
+       "author": {
+        "display_name": "Niloy J. Mitra",
+        "id": "https://openalex.org/A5058170430",
+        "orcid": "https://orcid.org/0000-0002-2597-0914",
+        "observed_orcids": [
+         "https://orcid.org/0000-0002-2597-0914"
+        ]
+       },
+       "author_position": "middle",
+       "institutions": [
+        {
+         "country_code": "GB",
+         "display_name": "University College London",
+         "id": "https://openalex.org/I45129253",
+         "lineage": [
+          "https://openalex.org/I124357947",
+          "https://openalex.org/I45129253"
+         ],
+         "ror": "https://ror.org/02jx3x895",
+         "type": "education"
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Adobe Research, London, UK",
+        "University College London, London, UK"
+       ],
+       "raw_author_name": "Niloy Mitra",
+       "is_corresponding": false
+      },
+      {
+       "author": {
+        "display_name": "Leonidas J. Guibas",
+        "id": "https://openalex.org/A5111954013",
+        "orcid": null,
+        "observed_orcids": []
+       },
+       "author_position": "last",
+       "institutions": [
+        {
+         "country_code": "US",
+         "display_name": "Stanford University",
+         "id": "https://openalex.org/I97018004",
+         "lineage": [
+          "https://openalex.org/I97018004"
+         ],
+         "ror": "https://ror.org/00f54p054",
+         "type": "education"
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Stanford University, Stanford, USA"
+       ],
+       "raw_author_name": "Leonidas J. Guibas",
+       "is_corresponding": false
+      }
+     ],
+     "primary_location": {
+      "id": "10.1007/978-3-030-58523-5_8",
+      "doi": "https://doi.org/10.1007/978-3-030-58523-5_8",
+      "source": {
+       "id": "https://openalex.org/S106296714",
+       "display_name": "Lecture notes in computer science",
+       "issn_l": "0302-9743",
+       "issn": [
+        "0302-9743",
+        "1611-3349"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "listed_in": [
+        "cwts-core",
+        "jufo-1",
+        "ki-jl-1",
+        "norway-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310319900",
+       "host_organization_name": "Springer Science+Business Media",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319900",
+        "https://openalex.org/P4310319965"
+       ],
+       "host_organization_lineage_names": [
+        "Springer Science+Business Media",
+        "Springer Nature"
+       ],
+       "type": "book series"
+      },
+      "is_oa": false,
+      "is_published": true,
+      "landing_page_url": "https://doi.org/10.1007/978-3-030-58523-5_8",
+      "pdf_url": null,
+      "raw_source_name": "Lecture Notes in Computer Science",
+      "raw_type": "book-chapter",
+      "provenance": "crossref",
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true
+     },
+     "locations": [
+      {
+       "id": "10.1007/978-3-030-58523-5_8",
+       "doi": "https://doi.org/10.1007/978-3-030-58523-5_8",
+       "source": {
+        "id": "https://openalex.org/S106296714",
+        "display_name": "Lecture notes in computer science",
+        "issn_l": "0302-9743",
+        "issn": [
+         "0302-9743",
+         "1611-3349"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "listed_in": [
+         "cwts-core",
+         "jufo-1",
+         "ki-jl-1",
+         "norway-1",
+         "vabb-shw"
+        ],
+        "host_organization": "https://openalex.org/P4310319900",
+        "host_organization_name": "Springer Science+Business Media",
+        "host_organization_lineage": [
+         "https://openalex.org/P4310319900",
+         "https://openalex.org/P4310319965"
+        ],
+        "host_organization_lineage_names": [
+         "Springer Science+Business Media",
+         "Springer Nature"
+        ],
+        "type": "book series"
+       },
+       "is_oa": false,
+       "is_published": true,
+       "landing_page_url": "https://doi.org/10.1007/978-3-030-58523-5_8",
+       "pdf_url": null,
+       "raw_source_name": "Lecture Notes in Computer Science",
+       "raw_type": "book-chapter",
+       "provenance": "crossref",
+       "license": null,
+       "license_id": null,
+       "version": "publishedVersion",
+       "is_accepted": true
+      },
+      {
+       "id": "oai:arXiv.org:2008.07760",
+       "doi": null,
+       "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv (Cornell University)",
+        "issn_l": "2331-8422",
+        "issn": [
+         "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I205783295",
+        "host_organization_name": "Cornell University",
+        "host_organization_lineage": [
+         "https://openalex.org/I205783295"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+       },
+       "is_oa": true,
+       "is_published": false,
+       "landing_page_url": "http://arxiv.org/abs/2008.07760",
+       "pdf_url": "https://arxiv.org/pdf/2008.07760",
+       "raw_source_name": null,
+       "raw_type": "text",
+       "provenance": "repo",
+       "license": null,
+       "license_id": null,
+       "version": "submittedVersion",
+       "is_accepted": false
+      },
+      {
+       "id": "oai:eprints.ucl.ac.uk.OAI2:10122574",
+       "doi": null,
+       "source": {
+        "id": "https://openalex.org/S4306400024",
+        "display_name": "UCL Discovery (University College London)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I45129253",
+        "host_organization_name": "University College London",
+        "host_organization_lineage": [
+         "https://openalex.org/I45129253"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+       },
+       "is_oa": false,
+       "is_published": false,
+       "landing_page_url": "https://discovery.ucl.ac.uk/id/eprint/10122574/",
+       "pdf_url": null,
+       "raw_source_name": "In: Computer Vision – ECCV 2020. 16th European Conference on Computer Vision. (pp. pp. 121-138). Springer Nature: Cham, Switzerland. (2020)",
+       "raw_type": "Proceedings paper",
+       "provenance": "repo",
+       "license": null,
+       "license_id": null,
+       "version": "submittedVersion",
+       "is_accepted": false
+      },
+      {
+       "id": "10.48550/arxiv.2008.07760",
+       "doi": "https://doi.org/10.48550/arxiv.2008.07760",
+       "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv (Cornell University)",
+        "issn_l": "2331-8422",
+        "issn": [
+         "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I205783295",
+        "host_organization_name": "Cornell University",
+        "host_organization_lineage": [
+         "https://openalex.org/I205783295"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+       },
+       "is_oa": true,
+       "is_published": null,
+       "landing_page_url": "https://doi.org/10.48550/arxiv.2008.07760",
+       "pdf_url": null,
+       "raw_source_name": null,
+       "raw_type": "Preprint",
+       "provenance": "datacite",
+       "license": null,
+       "license_id": null,
+       "version": null,
+       "is_accepted": false
+      }
+     ],
+     "best_oa_location": {
+      "id": "oai:arXiv.org:2008.07760",
+      "doi": null,
+      "source": {
+       "id": "https://openalex.org/S4306400194",
+       "display_name": "arXiv (Cornell University)",
+       "issn_l": "2331-8422",
+       "issn": [
+        "2331-8422"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I205783295",
+       "host_organization_name": "Cornell University",
+       "host_organization_lineage": [
+        "https://openalex.org/I205783295"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "is_oa": true,
+      "is_published": false,
+      "landing_page_url": "http://arxiv.org/abs/2008.07760",
+      "pdf_url": "https://arxiv.org/pdf/2008.07760",
+      "raw_source_name": null,
+      "raw_type": "text",
+      "provenance": "repo",
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "green",
+      "any_repository_has_fulltext": true,
+      "oa_url": "https://arxiv.org/pdf/2008.07760"
+     },
+     "biblio": {
+      "volume": null,
+      "issue": null,
+      "first_page": "121",
+      "last_page": "138"
+     },
+     "cited_by_count": 27,
+     "is_retracted": false,
+     "is_paratext": false,
+     "created_date": "2025-10-10T00:00:00.000Z",
+     "updated_date": "2026-10-14T16:39:01.820Z",
+     "abstract_inverted_index": null,
+     "primary_topic": {
+      "id": "https://openalex.org/T10719",
+      "display_name": "3D Shape Modeling and Analysis",
+      "score": 0.9995,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2206",
+       "display_name": "Computational Mechanics"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     "topics": [
+      {
+       "id": "https://openalex.org/T10719",
+       "display_name": "3D Shape Modeling and Analysis",
+       "score": 0.9995,
+       "subfield": {
+        "id": "https://openalex.org/subfields/2206",
+        "display_name": "Computational Mechanics"
+       },
+       "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+       },
+       "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+       }
+      },
+      {
+       "id": "https://openalex.org/T10531",
+       "display_name": "Advanced Vision and Imaging",
+       "score": 0.0004,
+       "subfield": {
+        "id": "https://openalex.org/subfields/1707",
+        "display_name": "Computer Vision and Pattern Recognition"
+       },
+       "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+       },
+       "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+       }
+      },
+      {
+       "id": "https://openalex.org/T10481",
+       "display_name": "Computer Graphics and Visualization Techniques",
+       "score": 0.0,
+       "subfield": {
+        "id": "https://openalex.org/subfields/1704",
+        "display_name": "Computer Graphics and Computer-Aided Design"
+       },
+       "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+       },
+       "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+       }
+      }
+     ]
+    },
+    "pi_authorship": {
+     "author": {
+      "display_name": "Jiahui Lei",
+      "id": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "author_position": "first",
+     "institutions": [
+      {
+       "country_code": "CN",
+       "display_name": "Zhejiang University",
+       "id": "https://openalex.org/I76130692",
+       "lineage": [
+        "https://openalex.org/I76130692"
+       ],
+       "ror": "https://ror.org/00a2xv884",
+       "type": "education"
+      }
+     ],
+     "raw_affiliation_strings": [
+      "Zhejiang University, Hangzhou, China"
+     ],
+     "raw_author_name": "Jiahui Lei",
+     "is_corresponding": true
+    },
+    "identity": "dblp_person_page_doi",
+    "school_via": [
+     "Zhejiang University",
+     "text: Zhejiang University, Hangzhou, China"
+    ],
+    "collection_work": null,
+    "processed_work_sha256": "cd6fb59327f52beec072792d3effa1a5e9819fd25076860c7caca435cf83dfbd",
+    "provenance": "Retained indexed metadata consumed by native identity/school checks; not an original primary PDF hash."
+   },
+   "native_funnel": {
+    "name_hits": 14,
+    "school_affiliated": 14,
+    "identity": 1,
+    "outside_appointment_2020": 1
+   },
+   "native_overlay": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/replays/zju-32720499",
+   "native_code_commit": "04faecef18e677e569288a144a95ce7998c7fe3a",
+   "native_output_file": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/zju-zero-reviewer/native-funnel.json",
+   "retained_bibliography_entries": 38,
+   "retained_year_counts": {
+    "2019": 1,
+    "2020": 2,
+    "2022": 5,
+    "2023": 9,
+    "2024": 6,
+    "2025": 11,
+    "2026": 4
+   },
+   "primary_2026_cases": [
+    {
+     "title": "World Motion Models: Flexible Sequence Modeling of SE(3) Trajectories",
+     "source_kind": "original_arxiv_PDF",
+     "url": "https://arxiv.org/pdf/2610.01742",
+     "sha256": "b9c49936d9545f1f106c2b36b2d7e0190018a429fcf9e7c94d64a2a5de89e298",
+     "source_file": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/zju-zero-reviewer/b9c49936d9545f1f106c2b36b2d7e0190018a429fcf9e7c94d64a2a5de89e298",
+     "captured": "2026-11-23T13:29:25",
+     "actual_version_line": "arXiv:2610.01742v1 [cs.RO] 1 Oct 2026",
+     "author_credit_quote": "Jiahui Lei",
+     "own_affiliation": "UC Berkeley",
+     "mapping_review": "Aligned title-page first-author affiliation; UC Berkeley professional email. First page also identifies NeurIPS2026.",
+     "original_header_excerpt": "World Motion Models:\n                                                    Flexible Sequence Modeling of SE(3) Trajectories\n\n                                                    Jiahui Lei              Qianqian Wang                                   Trevor Darrell                      Angjoo Kanazawa\n                                            UC Berkeley      Harvard University     UC Berkeley         UC Berkeley\n                                               {leijh,trevordarrell,kanazawa}@berkeley.edu qwang@seas.harvard.edu",
+     "outcome": "This inspected version explicitly assigns Lei to a foreign university, not Zhejiang University. No same-name, coauthor, project, generic current role or year can substitute for his own school byline."
+    },
+    {
+     "title": "UniMate: One Unified Model to Animate Diverse Skeletons",
+     "source_kind": "original_arxiv_PDF",
+     "url": "https://arxiv.org/pdf/2609.05415",
+     "sha256": "9c5c256e7b520556fcd43435b162fd1e170299f90025f2a85c58a607d791b1a4",
+     "source_file": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/zju-zero-reviewer/9c5c256e7b520556fcd43435b162fd1e170299f90025f2a85c58a607d791b1a4",
+     "captured": "2026-11-23T13:29:55",
+     "actual_version_line": "arXiv:2609.05415v1 [cs.CV] 4 Sep 2026",
+     "author_credit_quote": "JIAHUI LEI, University of California, Berkeley, USA",
+     "own_affiliation": "University of California, Berkeley",
+     "mapping_review": "Explicit named individual author block, independently repeated in Authors Contact Information.",
+     "original_header_excerpt": "UniMate: One Unified Model to Animate Diverse Skeletons\n                                        LINZHAN MOU, Princeton University, USA\n                                        JIAHUI LEI, University of California, Berkeley, USA\n                                        ZHIYANG DOU, Massachusetts Institute of Technology, USA\n                                        CHENYUE CAI, Princeton University, USA\n                                        CHAOYUE SONG, Nanyang Technological University, Singapore\n                                        ADAM FINKELSTEIN, Princeton University, USA\n                                        SZYMON RUSINKIEWICZ, Princeton University, USA\narXiv:2609.05415v1 [cs.CV] 4 Sep 2026",
+     "outcome": "This inspected version explicitly assigns Lei to a foreign university, not Zhejiang University. No same-name, coauthor, project, generic current role or year can substitute for his own school byline."
+    },
+    {
+     "title": "T-Rex: Tactile-Reactive Dexterous Manipulation",
+     "source_kind": "original_arxiv_PDF",
+     "url": "https://arxiv.org/pdf/2606.17055",
+     "sha256": "c70ce403f94efa43404fac97e5d1148935408f1667cd46ed2ee61a794a0f3fa9",
+     "source_file": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/zju-zero-reviewer/c70ce403f94efa43404fac97e5d1148935408f1667cd46ed2ee61a794a0f3fa9",
+     "captured": "2026-12-03T23:13:36",
+     "actual_version_line": "arXiv:2606.17055v2 [cs.RO] 18 Jun 2026",
+     "author_credit_quote": "Jiahui Lei1",
+     "own_affiliation": "UC Berkeley",
+     "mapping_review": "Lei has superscript1; institutional legend maps1 to UC Berkeley.",
+     "original_header_excerpt": "T-Rex: Tactile-Reactive Dexterous Manipulation\n                                                             Dantong Niu1,2* , Zhuoyang Liu1* , Zekai Wang1* , Boning Shao1 ,\n                                                 Zhao-Heng Yin1 , Anirudh Pai1 , Yuvan Sharma1 , Stefano Saravalle5 , Ruijie Zheng2 ,\n                                                 Jing Wang2 , Ryan Punamiya2 , Mengda Xu2 , Yuqi Xie2 , Yunfan Jiang2,3 , Letian Fu1 ,\n                                                Konstantinos Kallidromitis4 , Matteo Gioia5,6 , Junyi Zhang1 , Jiaxin Ge1 , Haiwen Feng1 ,\n                                                Fabio Galasso5,6 , Wei Zhan1 , David M. Chan1 , Yutong Bai1 , Roei Herzig1 , Jiahui Lei1 ,\n                                                 Li Fei-Fei3 , Ken Goldberg1 , Jitendra Malik1 , Pieter Abbeel1 , Yuke Zhu2 , Danfei Xu2 ,\n                                                                            Jim(Linxi) Fan2 , Trevor Darrell1\n                                           1                             2                         3                          4                                  5                                                 6\n                                               UC Berkeley                   NVIDIA                    Stanford                   Panasonic                          La Sapienza University                            ItalAI\n                                                                                                               ∗\n                                                                                                                   Equal Contribution\n                                                                                                 https://tactile-rex.github.io/\narXiv:2606.17055v2 [cs.RO] 18 Jun 2026",
+     "outcome": "This inspected version explicitly assigns Lei to a foreign university, not Zhejiang University. No same-name, coauthor, project, generic current role or year can substitute for his own school byline."
+    },
+    {
+     "title": "Playful Agentic Robot Learning",
+     "source_kind": "original_arxiv_PDF",
+     "url": "https://arxiv.org/pdf/2606.19419",
+     "sha256": "e5f6133ca4fdbadb6714a8eb86dd6a3307850e8f18801dbfafeee4f0e1aa1ff9",
+     "source_file": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/zju-zero-reviewer/e5f6133ca4fdbadb6714a8eb86dd6a3307850e8f18801dbfafeee4f0e1aa1ff9",
+     "captured": "2026-12-03T23:13:51",
+     "actual_version_line": "arXiv:2606.19419v1 [cs.RO] 17 Jun 2026",
+     "author_credit_quote": "Jiahui Lei1,§",
+     "own_affiliation": "University of California, Berkeley",
+     "mapping_review": "Lei has superscript1; institutional legend maps1 to UC Berkeley; section symbol denotes contribution, not another institution.",
+     "original_header_excerpt": "Playful Agentic Robot Learning\n                                         Junyi Zhang1,∗,† , Jiaxin Ge1,∗,† , Hanjun Yoo1,† , Letian Fu1,‡ , Zihan Yang2,‡ , Yaowei Liu2,‡ , Raj Saravanan1,‡\n                                             Shaofeng Yin2 , Justin Yu1 , Dantong Niu1 , Zirui Wang1 , Roei Herzig1 , Ken Goldberg1 , Yutong Bai1\n                                              David M. Chan1 , Ion Stoica1 , Angjoo Kanazawa1 , Jiahui Lei1,§ , Haiwen Feng1,2,§ , Trevor Darrell1\n                                                                        1                                                  2\n                                                                            University of California, Berkeley                 Impossible Research\n                                                                                      https://Playful-RATs.github.io\narXiv:2606.19419v1 [cs.RO] 17 Jun 2026",
+     "outcome": "This inspected version explicitly assigns Lei to a foreign university, not Zhejiang University. No same-name, coauthor, project, generic current role or year can substitute for his own school byline."
+    },
+    {
+     "title": "Surflo: Consistent 3D Surface Flow Model with Global State",
+     "source_kind": "original_arxiv_PDF",
+     "url": "https://arxiv.org/pdf/2606.13644",
+     "sha256": "07efeddf8a8797833b06e646c0d2f81c8b2354b8c218a42a882fd5ae4fccc95d",
+     "source_file": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/zju-zero-reviewer/07efeddf8a8797833b06e646c0d2f81c8b2354b8c218a42a882fd5ae4fccc95d",
+     "captured": "2026-12-03T23:14:07",
+     "actual_version_line": "arXiv:2606.13644v1 [cs.CV] 11 Jun 2026",
+     "author_credit_quote": "Jiahui Lei4",
+     "own_affiliation": "UC Berkeley",
+     "mapping_review": "Lei has superscript4; institutional legend maps4 to UC Berkeley.",
+     "original_header_excerpt": "Surflo: Consistent 3D Surface Flow Model\n                                                                 with Global State\n\n\n                                                     Antoine Guédon1,∗        Shu Nakamura2,∗            Nicolas Dufour3,∗         Jiahui Lei4\n                                                                            Ko Nishino2         Angjoo Kanazawa4\n                                                                                      ∗\n                                                                                          Equal contribution.\narXiv:2606.13644v1 [cs.CV] 11 Jun 2026\n\n\n\n\n                                                      1                                2                        3            4\n                                                          LIX, École polytechnique         Kyoto University         Kyutai       UC Berkeley\n                                                                              antoine.guedon@enpc.fr\n                                                                          https://anttwo.github.io/surflo",
+     "outcome": "This inspected version explicitly assigns Lei to a foreign university, not Zhejiang University. No same-name, coauthor, project, generic current role or year can substitute for his own school byline."
+    },
+    {
+     "title": "VideoLifter: Lifting Videos to 3D with Fast and Efficient Hierarchical Stereo Alignment",
+     "doi": "10.1109/3dv69130.2026.00017",
+     "source_kind": "original_IEEE_deposited_Crossref_work_JSON",
+     "url": "https://api.crossref.org/works/10.1109%2F3dv69130.2026.00017",
+     "sha256": "db01b51e6ed2c0fc50faf58bbc74a707092fb21ad009ecc486b3efc368e3281f",
+     "source_file": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/independent-audits/zju-zero-reviewer/db01b51e6ed2c0fc50faf58bbc74a707092fb21ad009ecc486b3efc368e3281f",
+     "captured": "2026-12-03T23:08:06",
+     "source_pointer": "/message/author/3",
+     "original_author_object": {
+      "given": "Jiahui",
+      "family": "Lei",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "UPenn"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     "own_affiliation": "UPenn",
+     "publication_date": [
+      2026,
+      3,
+      20
+     ],
+     "deposited_complete_author_list": [
+      {
+       "given": "Wenyan",
+       "family": "Cong",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "UT Austin"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hanqing",
+       "family": "Zhu",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "UT Austin"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kevin",
+       "family": "Wang",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "UT Austin"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jiahui",
+       "family": "Lei",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "UPenn"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Colton",
+       "family": "Stearns",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Stanford"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuanhao",
+       "family": "Cai",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "JHU"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dilin",
+       "family": "Wang",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Meta"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rakesh",
+       "family": "Ranjan",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Meta"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Matt",
+       "family": "Feiszli",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Meta"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Leonidas",
+       "family": "Guibas",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Stanford"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhangyang",
+       "family": "Wang",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "UT Austin"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Weiyao",
+       "family": "Wang",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Meta"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhiwen",
+       "family": "Fan",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "UT Austin"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "outcome": "The final 2026 IEEE venue edition explicitly assigns Jiahui Lei to UPenn. This conclusion is independent of the earlier arXiv versions and their different author lists."
+    }
+   ],
+   "faculty_evidence": [
+    {
+     "url": "http://www.cs.zju.edu.cn/csen/qyjscx_95580/list.htm#page=9",
+     "sha256": "1983bd35c1986315dff646e4ab9bb840fe6bddf808bf61f8c53cc4fcc734738e",
+     "quote": "雷嘉晖 百人计划研究员 jiahuilei@zju.edu.cn",
+     "observed": "2026-11-10T10:54:41",
+     "calendar_year": 2026
+    },
+    {
+     "url": "https://jiahuilei.com/",
+     "sha256": "46b8c6fc88ded352fbb8e9672b1cc9a3ee2485dada40a2eb9d641a911265b137",
+     "quote": "Dr. Jiahui Lei is an assistant professor at Zhejiang University.",
+     "observed": "2026-11-23T13:23:10",
+     "calendar_year": 2026
+    }
+   ],
+   "fresh_owned_homepage_check": {
+    "url": "https://jiahuilei.com/",
+    "sha256": "46b8c6fc88ded352fbb8e9672b1cc9a3ee2485dada40a2eb9d641a911265b137",
+    "http_status": 200,
+    "captured": "2026-12-03T23:23:56",
+    "original_bytes_unchanged": true,
+    "why": "Single polite refreshed owned-homepage GET after inspecting the stored original. No added paper or changed faculty chronology in the exact current response."
+   },
+   "source_version_limits": "Current DOI/PDF requests were independently captured under robots policy. T-Rex current is v2; Playful and Surflo current are v1; current WMM and UniMate remain v1 and exactly match earlier saved SHA bytes. The final VideoLifter venue metadata was separately examined because its byline differs from the earlier arXiv author lists. No claim about uninspected future revisions or universal publication absence."
+  },
+  "source_proposal_sha256": "4dd646a6e1611767f621ae70a602d9fbc36f2687dcae89c4576138580713e7ba"
  },
  "倪王泽": {
   "no_identity": true,

@@ -2,9 +2,9 @@
  "school": "zju",
  "cls": "identity",
  "stage": "5",
- "drawn_at": "2026-12-04T02:58:10Z",
+ "drawn_at": "2026-12-04T04:40:16Z",
  "seed": "id-1125c",
- "n": 50,
+ "n": 100,
  "worker": "codex-stage5-20261203",
  "population": {
   "林海": "50269128af7d8853",
@@ -19,7 +19,6 @@
   "徐雯洁": "3184019693742276",
   "刘海风": "3184019693742276",
   "姚琤": "3184019693742276",
-  "Lei Wu": "7fc6739685780af3",
   "Feijin Liu": "062a440ce6b397f9",
   "Ruilong Deng": "062a440ce6b397f9",
   "陈越": "8f3e510d6e5a1645",
@@ -34,6 +33,7 @@
   "王强": "8f3e510d6e5a1645",
   "袁昕": "8f3e510d6e5a1645",
   "蒋家鑫": "6aeff109b51cddec",
+  "雷嘉晖": "1a041f13c854037c",
   "沈轩": "8f3e510d6e5a1645",
   "张聪": "8f3e510d6e5a1645",
   "诸祺": "8f3e510d6e5a1645",
@@ -65,7 +65,6 @@
   "程锦": "aa32152314627357",
   "谢磊 (控制科学与工程学院)": "eed5f1fa78e8a172",
   "赵均": "eed5f1fa78e8a172",
-  "周凡": "6c1f378ebb7d8186",
   "田翔": "eed5f1fa78e8a172",
   "陈杭": "eed5f1fa78e8a172",
   "罗浩": "eed5f1fa78e8a172",
@@ -77,17 +76,20 @@
  },
  "sample": [
   "Feijin Liu",
-  "Lei Wu",
   "Ruilong Deng",
   "Wenliang Du",
+  "丁勇",
   "于慧敏",
   "何乐年",
+  "侯启明",
   "刘海风",
   "刘英",
+  "厉向东",
   "古红英",
+  "史峥",
   "吕红兵",
+  "吴强",
   "吴浩",
-  "周凡",
   "姚琤",
   "张东亮",
   "张克俊",
@@ -99,487 +101,48 @@
   "徐杨",
   "徐雯洁",
   "李东晓",
+  "李峙",
+  "李际军",
+  "杜跃进",
   "杜阳",
   "杨子祺",
+  "林海",
   "林芃",
   "沈轩",
   "潘翔",
   "王匡",
+  "王宣银",
   "王强",
+  "王进",
   "田翔",
+  "程志渊",
   "程锦",
   "罗浩",
   "蒋家鑫",
   "蔡铭",
   "袁昕",
   "诸祺",
+  "谢磊 (控制科学与工程学院)",
   "谭年熊",
   "赵博",
+  "赵均",
   "赵永望",
   "邓焰",
   "郑乾",
   "郭庆",
   "金韬",
+  "陆系群",
   "陈国柱",
   "陈惠芳",
+  "陈杭",
+  "陈翔",
   "陈越",
   "雷勇",
+  "雷嘉晖",
   "项基",
   "马皓"
  ],
- "sample_hash": "e6570ca6bf525c26",
- "reviewer": "codex-zju-independent-review-1203",
- "verdicts": [
-  {
-   "name": "Feijin Liu",
-   "verdict": "pass",
-   "evidence": "Read original https://icsr.zju.edu.cn/icsren/Faculty/list.htm SHA2566ca76a4a78a297f4583a65976c1c3bacb58be9c85ed6de32b9ef8d02425fc715, including this literal person context: 'rity, Privacy, Intelligent Sensing Feijin Liu ZJU100 Young Professor, Doctoral supervisor Data Security and Privacy, Data Market Haitao Xu ZJU100 Young Professor, Doctoral supervisor Web Security, Network Security, Malware De'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications. Original roster spells FeijinLiu and links/en/0020162; I do not resolve the previously noted Jinfei/Feijin spelling conflict merely from transliteration.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "Lei Wu",
-   "verdict": "fail",
-   "evidence": "The original currentfaculty profile names Lei Wu and professional email lei_wu@zju.edu.cn; original primary2505.14437 byline explicitly assigns Lei Wu to ZhejiangUniversity. The canonical package merges this spelling under 吴磊, whose names include Lei Wu and labPapers=4. This sampled oldEnglish no_papers hold is stale; it is not a separate zero-paper person. Source https://arxiv.org/pdf/2505.14437 SHA25680bd92a42f58edc0d26558cf22bb8340691fa0125febcade8239e1f4c0e0f578. Independently verified correction: branch censusoverride removes activezero-paperhold and preserves originalreason in superseded_no_papers_reason. MergedCO.section has neitheractiveidentitynorzero-paperhold. Currentcanonical吴磊has4labpapers; originalprimarysourceSHA80bd92a42f58edc0d26558cf22bb8340691fa0125febcade8239e1f4c0e0f578rechecked. Originalfailedverdictanddrawretained.",
-   "fixed": true,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "Ruilong Deng",
-   "verdict": "pass",
-   "evidence": "Read original https://icsr.zju.edu.cn/icsren/Faculty/list.htm SHA2566ca76a4a78a297f4583a65976c1c3bacb58be9c85ed6de32b9ef8d02425fc715, including this literal person context: 'puting, Human-computer Interaction Ruilong Deng ZJU100 Young Professor, Doctoral supervisor Cyber Security Location: Zhejiang University Yuquan Campus, No. 38 Zheda Road, Hangzhou, Zhejiang Province Contact: 0571-87951559 | Zip'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications. Original roster links/en/drl; this source review admits no publicationcluster from that URL alone.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "Wenliang Du",
-   "verdict": "pass",
-   "evidence": "I read the complete ownedfaculty biography and recentbibliography. It explicitly states SyracuseUniversity2001–2024 and ZhejiangUniversity2025–present. Earlieridentifiedbibliography cannot establish a ZJUpaper in his appointment. The2026CCS citation is known, but this source does not provide a paper-specific ZJUaffiliation byline; canonical labPapers remains0. Pass of this limited recordedcoverage explanation; no assertion of no publications. Source https://seedsecuritylabs.org/wenliangdu/ SHA2566ee756bc1bf658ab595cf3d49eb89d40ac09d8d19f8bb15ff7fb07a8afc4fa21.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "于慧敏",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20200218032309id_/http://www.cad.zju.edu.cn:80/Agencyteam/Innovationteam/130.html SHA25649efadfb6eacd2315aebdcc547f64036112060648974578f838c9c81ed83fc0b, including this literal person context: 'e.zju.edu.cn/yul 邮箱：yul@zju.edu.cn 于慧敏\\u3000教授 信号与信息处理 博士生导师(2006年) 邮箱：yhm63519@mail.hz.zj.cn 刘振宇\\u3000教授 计算机辅助设计 博士生导师(2011年) 邮箱：liuzy@zju.edu.cn 吴\\u3000飞\\u3000教授 多媒体分析与检索 计算机动画 统计学习 博士生导师(2011年) 杰出青年基金获得者 邮箱：wufei@cs.zju.edu.cn 孙守迁\\u3000教授 先'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "何乐年",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20190904060833id_/http://www.isee.zju.edu.cn:80/21034/list3.htm SHA25625ab993913e00aca0ccbe2c3a32e6fd64a93bd2572486b924c37dc8b31b26ede, including this literal person context: '息与电子工程实验教学中心 邮箱：pumpkin@zju.edu.cn 何乐年 教授 微电子学院 1、电源管理系统单片集成电路设计 2、低功耗、高性能电源管理与LED驱动芯片设计 3、高精度数模转换/模数转换器（ADC/DAC）设计 <strong>电话:<br />                    </strong>87953130<br />                      <br /> 邮箱：helenian@v'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "刘海风",
-   "verdict": "pass",
-   "evidence": "Read original http://www.cs.zju.edu.cn/csen/qyjscx_95580/list.htm#page=7 SHA256a0f44c2c01392efdeb83b0ca79a2df2416d174171da9963fb83cd25f1a06b165, including this literal person context: '心 实验中心 当前查询到教职员工 177 人。 教职员工信息查询 : 刘海风 副教授 haifengliu@zju.edu.cn 机器学习、信息检索、数据挖掘 刘玉生 教授 ysliu@cad.zju.edu.cn 计算机辅助设计与制造、基于模型的系统工程、模型驱动的创新设计 刘金飞 百人计划研究员 jinfeiliu@zju.edu.cn 数据要素市场、数据安全与合规 卢丽强 百人计划研究员 liqianglu@zju.edu.c'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "刘英",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20190502120515id_/http://www.isee.zju.edu.cn:80/21034/list13.psp SHA256e38bdefa39706a6c40a33749012633b95a9fadf0f350db706968a28ddc5134dc, including this literal person context: '                  </strong>微电子楼304 刘英 副教授 电子工程系 分布式信息处理、统计信号处理 <strong>电话:<br />                    </strong><br />                      <br /> 邮箱：yingliu@zju.edu.cn<br />                      <br />                  '. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "古红英",
-   "verdict": "pass",
-   "evidence": "I read the original publisher2006article byline explicitly naming 古红英 at ZhejiangUniversity and originalfaculty listings. This known work is outside2016–2026. Canonical labPapers remains0. The recordedreason explicitly preserves knownidentity and futureevidence recovery; the readsource does not prove an admitted-windowlabpaper. Pass is of that recordedlimitation, not lack of publications. Source https://www.ecice06.com/EN/10.3969/j.issn.1000-3428.2006.04.063 SHA256e4ecd5fa9f2319998441f0636d3d741fb5829caa9c0c51fa7bb6eeb58eb29056.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "吕红兵",
-   "verdict": "pass",
-   "evidence": "I read originaldatedEnglish/Chinese facultylistings and currentfacultyrow吕红兵副教授lhb@zju.edu.cn. CurrentcanonicallabPapers remains0; retainedone2022identitymatch lies outside the individually listed2020/2021/2023calendar observations. The readrosters contain no paper-specific creditedcitation with appointment+affiliation proof. Pass of recordedcoverage limitation only; not a claim that no papers exist. Source http://www.cs.zju.edu.cn/csen/qyjscx_95580/list.htm#page=7 SHA256a0f44c2c01392efdeb83b0ca79a2df2416d174171da9963fb83cd25f1a06b165.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "吴浩",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20180913125408id_/http://ee.zju.edu.cn:80/index.php?s=/Index/teacher/catid/17.html SHA2565389c55097e4b94dfc06b3316b394c797c90c239595262f7df4e0a16596f9c8a, including this literal person context: '系 副教授 [查看详情] 王建全 电气工程学院 副教授 [查看详情] 吴浩 硕士生导师 副教授 [查看详情] 郭瑞鹏 电机工程学系 副研究员 [查看详情] 杨莉 电机工程学系 副教授 [查看详情] 王慧芳 电机工程学系 副教授 [查看详情] 林振智 电机工程学系 副教授 [查看详情] 董树锋 电机工程学系 副教授 [查看详情] 耿光超 电气工程学院 助理研究员 [查看详情] 蒋雪冬 电气工程学院 助理研究员 [查看详情] 王康元 '. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "周凡",
-   "verdict": "fail",
-   "evidence": "Original primary2407.16724 gives Fan Zhou¹ and ¹ZhejiangUniversity; original ownprofile identifies 周凡, professor, sameunit/personreview. Currentcanonical package labPapers=2. The sampled zero-yield hold is stale after accepted publication recovery. Source https://arxiv.org/pdf/2407.16724 SHA256a88b0edfbb0e40e5aa64176f511fff706ca9629fba88728857785da1eafdba1c. Independently verified correction: branch censusoverride removes activezero-paperhold and preserves originalreason in superseded_no_papers_reason. MergedCO.section has neitheractiveidentitynorzero-paperhold. Currentcanonical周凡has2labpapers; originalprimarysourceSHAa88b0edfbb0e40e5aa64176f511fff706ca9629fba88728857785da1eafdba1crechecked. Originalfailedverdictanddrawretained.",
-   "fixed": true,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "姚琤",
-   "verdict": "pass",
-   "evidence": "Read original https://ai.zju.edu.cn/90206/list.htm SHA25630aec81674d8ac81d8e6341cc22b239d9e7222b929c677a63c8811dbd78d0e3c, including this literal person context: ' 罗仕鉴 彭韧 孙凌云 孙守迁 宋宏伟 汤永川 王冠云 向为 徐雯洁 姚琤 尤伟涛 应放天 杨颖 张东亮 张克俊 张旭生 朱强 邹宁 浙江大学人工智能学院 秉承“求是创新”校训，致力于建设世界一流的人工智能研究与人才培养高地。 浙江省杭州市西湖区余杭塘路866号 0571-88206955 zjuai@zju.edu.cn 快速链接 浙江大学官网 相关资源 CCF官网 关注我们 微信公众号 © 2026 浙江大学人工智能学院 版权'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "张东亮",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20260315201406id_/http://www.cs.zju.edu.cn/csen/27003/list.htm SHA256a3608e0f838420f91abdb4c9902e4db2238de89ffc7821e924ced017b8a1a7fd, including this literal person context: '永川 王冠云 向\\u3000为 徐雯洁 姚\\u3000琤 尤伟涛 应放天 杨\\u3000颖 张三元 张东亮 张克俊 张旭生 邹\\u3000宁 计算机辅助设计与图形系统全国重点实验室 鲍虎军 崔兆鹏 蔡\\u3000登 陈\\u3000为 陈\\u3000昊 陈\\u3000翔 丁尧相 冯结青 高曙明 何晓飞 侯启明 霍宇驰 黄\\u3000劲 金小刚 刘新国 刘玉生 李\\u3000明 林\\u3000海 任\\u3000重 沈春华 邵天甲 陶煜波 吴鸿智 巫英才 王\\u3000锐 王章野 实验中心 陈\\u3000梅 洪奇军 施敏华 文\\u3000静 王\\u3000琦 王\\u3000青 王浩迅 郑林风 机关 曹文旭'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "张克俊",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20260315201406id_/http://www.cs.zju.edu.cn/csen/27003/list.htm SHA256a3608e0f838420f91abdb4c9902e4db2238de89ffc7821e924ced017b8a1a7fd, including this literal person context: '冠云 向\\u3000为 徐雯洁 姚\\u3000琤 尤伟涛 应放天 杨\\u3000颖 张三元 张东亮 张克俊 张旭生 邹\\u3000宁 计算机辅助设计与图形系统全国重点实验室 鲍虎军 崔兆鹏 蔡\\u3000登 陈\\u3000为 陈\\u3000昊 陈\\u3000翔 丁尧相 冯结青 高曙明 何晓飞 侯启明 霍宇驰 黄\\u3000劲 金小刚 刘新国 刘玉生 李\\u3000明 林\\u3000海 任\\u3000重 沈春华 邵天甲 陶煜波 吴鸿智 巫英才 王\\u3000锐 王章野 实验中心 陈\\u3000梅 洪奇军 施敏华 文\\u3000静 王\\u3000琦 王\\u3000青 王浩迅 郑林风 机关 曹文旭 蔡文玲'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "张培勇",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20190415063216id_/http://www.isee.zju.edu.cn:80/21034/list.htm SHA2562d40ec3a994ddfcb66fb5da045d59b62a487ed04c25789e4ca2b03bef95947b1, including this literal person context: 'D专用驱动芯片设计 邮箱：luoxh@vlsi.zju.edu.cn 张培勇 副教授 微电子学院 集成电路设计 87951679 邮箱：zhangpy@vlsi.zju.edu.cn 周绮敏 高工 信息与电子工程实验教学中心 邮箱：zhouym@zju.edu.cn 张昱 高工 信息与电子工程实验教学中心 邮箱：zangwill@zju.edu.cn 王子立 工程师 信息与电子工程实验教学中心 邮箱：wzl@zju.edu.cn 唐'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "张寅",
-   "verdict": "pass",
-   "evidence": "Read original https://ai.zju.edu.cn/90206/list.htm SHA25630aec81674d8ac81d8e6341cc22b239d9e7222b929c677a63c8811dbd78d0e3c, including this literal person context: '王则可 王文冠 翁彦琳 翁恺 魏颖 肖俊 许端清 杨易 杨洋 庄越挺 张寅 张引 朱霖潮 章敏 赵洲 郑小林 智能设计研究所 柴春雷 陈培 陈实 陈柳青 管曼好 黄琦 厉向东 罗仕鉴 彭韧 孙凌云 孙守迁 宋宏伟 汤永川 王冠云 向为 徐雯洁 姚琤 尤伟涛 应放天 杨颖 张东亮 张克俊 张旭生 朱强 邹宁 浙江大学人工智能学院 秉承“求是创新”校训，致力于建设世界一流的人工智能研究与人才培养高地。 浙江省杭州市西湖区余杭塘路866'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "张岭",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20250523023428id_/http://www.isee.zju.edu.cn/szjs2/list.htm SHA256126c68ea14b598c27b5e7cda110ef9bd489c60f48a4ee04ad46e9eda3f6c0f87, including this literal person context: '人计划研究员 高分子楼404 bo.xiong@zju.edu.cn 张岭 百人计划研究员 玉泉校区行政楼302 lingzhang_zju@zju.edu.cn 刘雷 百人计划研究员 玉泉校区信电楼206 lei_liu@zju.edu.cn 李立言 副研究员 liyan_li@zju.edu.cn 雷鸣 副研究员 玉泉校区教十一201&智泉大楼C412 lm1029@zju.edu.cn 钟杰 副研究员 玉泉校区教十一-211'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "张聪",
-   "verdict": "pass",
-   "evidence": "Read original http://www.cs.zju.edu.cn/csen/qyjscx_95580/list.htm#page=17 SHA256e34a6e03bf6319bf238983e7ace5f23fc3c9bfabff1b003d255a20a0af389d46, including this literal person context: 'cn 区块链、安全多方计算、数据安全、密码学、可验证计算/零知识证明 张聪 百人计划研究员 congresearch@zju.edu.cn 理论密码学、应用密码学 朱建科 教授 jkzhu@zju.edu.cn 计算机视觉、机器学习 章国锋 教授 zhangguofeng@cad.zju.edu.cn 计算机视觉、增强现实 诸祺 百人计划研究员 qizhu95@zju.edu.cn 多模态大模型与可信推理、科学信息检索与科研智能体'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "徐敬华",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20250419112340id_/http://me.zju.edu.cn/mecn/jswyjy/list.htm SHA256f5edf74cb3c8d32461fd95fe3f05663f7b26400b89cc5c253a2792d9a638165c, including this literal person context: '传感器制造及系统集成、激光微纳加工、人-机-环境感知交互、可穿戴设备 徐敬华 （副所长） 设计工程研究所 教授、博导 电 话：87951273 E-mail: xujh@zju.edu.cn 研究方向：图形图像三维流形重建、计算机辅助设计与分析、机电热流装备智能优化 唐任仲 （系主任） 工业工程研究所 教授、博导 电话：87952048 E-mail：tangrz@zju.edu.cn 研究方向：企业信息化及管理、精益生产和过程管理'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "徐杨",
-   "verdict": "pass",
-   "evidence": "Read original primary ownership/profile and complete credited-work list: https://ic.zju.edu.cn/2025/0507/c53675a3046437/page.htm SHA2562eee1eefaa2d502630b97345c66b4bab4a0b57f90be49f7010fb85d43ea597d5. Independently checked all1 work rows against originalsource bytes: exact normalizedtitle and literal citationquote present, with fullcredit Yang Xu in eachcitation. First citedwork: Graphene/Silicon Pixel Array with Integrated Imaging and Readout System. Complete per-work source/hash/title/credit checks in all-credited-work-checks.json. Identity is exact-work only, no authorcluster propagation. Source dates/editions vary; native appointment, affiliation, type and edition rules remain separate. Original ownschool article names 徐杨教授团队, then title and complete Englishauthorlist ending YangXu, providing the Chinese/English identity bridge.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "徐雯洁",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20260315201406id_/http://www.cs.zju.edu.cn/csen/27003/list.htm SHA256a3608e0f838420f91abdb4c9902e4db2238de89ffc7821e924ced017b8a1a7fd, including this literal person context: '向东 罗仕鉴 彭\\u3000韧 孙凌云 孙守迁 宋宏伟 汤永川 王冠云 向\\u3000为 徐雯洁 姚\\u3000琤 尤伟涛 应放天 杨\\u3000颖 张三元 张东亮 张克俊 张旭生 邹\\u3000宁 计算机辅助设计与图形系统全国重点实验室 鲍虎军 崔兆鹏 蔡\\u3000登 陈\\u3000为 陈\\u3000昊 陈\\u3000翔 丁尧相 冯结青 高曙明 何晓飞 侯启明 霍宇驰 黄\\u3000劲 金小刚 刘新国 刘玉生 李\\u3000明 林\\u3000海 任\\u3000重 沈春华 邵天甲 陶煜波 吴鸿智 巫英才 王\\u3000锐 王章野 实验中心 陈\\u3000梅 洪奇军 施敏华 文\\u3000'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "李东晓",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20190502120520id_/http://www.isee.zju.edu.cn:80/21034/list14.psp SHA2566141cf1636495c7a0cfbeda97b8575a21dd0cfb796ff2e209f0da6c99d554ca4, including this literal person context: '               </strong>玉泉校区行政楼201 李东晓 副教授 微电子学院 图像处理，计算机视觉，混合现实 <strong>电话:<br />                    </strong>87951878<br />                      <br /> 邮箱：lidx@zju.edu.cn<br />                      <br />            '. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "杜阳",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20190502120536id_/http://www.isee.zju.edu.cn:80/21034/list17.psp SHA256fc81693f9d412bac5c7ed7ad364a084ce6e00e63a1c0dca1b941f26d8fd00e0c, including this literal person context: '               </strong>玉泉校区行政楼226 杜阳 教授 电子工程系 微波遥感、无线通信 <strong>电话:<br />                    </strong>87952610<br />                      <br /> 邮箱：zjuydu03@zju.edu.cn<br />                      <br />               '. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "杨子祺",
-   "verdict": "pass",
-   "evidence": "Read original primary ownership/profile and complete credited-work list: https://yziqi.github.io/publications.html SHA25692d995b1daf47b68db2c4be1218e102a8f05f82f9923a0247102bb81e2cf8945. Independently checked all27 work rows against originalsource bytes: exact normalizedtitle and literal citationquote present, with fullcredit Ziqi Yang in eachcitation. First citedwork: From Homogeneous to Heterogeneous: Leveraging Deep Learning based Power Analysis across Devices.. Complete per-work source/hash/title/credit checks in all-credited-work-checks.json. Identity is exact-work only, no authorcluster propagation. Source dates/editions vary; native appointment, affiliation, type and edition rules remain separate.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "林芃",
-   "verdict": "pass",
-   "evidence": "Read original primary ownership/profile and complete credited-work list: https://china.ioppublishing.org/news/nce-bian-ji-you-xuan-tu-po-gong-yi-bo-dong-xian-zhi-cu-bian/ SHA256b5bad3db19e2d600acb7a250d29cd0e92594dade3004a322d7069db12876d28e. Independently checked all1 work rows against originalsource bytes: exact normalizedtitle and literal citationquote present, with fullcredit Peng Lin in eachcitation. First citedwork: Variation-resilient spike-timing-dependent plasticity in memristors using bursting neuron circuit. Complete per-work source/hash/title/credit checks in all-credited-work-checks.json. Identity is exact-work only, no authorcluster propagation. Source dates/editions vary; native appointment, affiliation, type and edition rules remain separate. Originalpublisherarticle explicitly pairs PengLin（林芃）and names himZJUcorrespondingauthor in this exact work.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "沈轩",
-   "verdict": "pass",
-   "evidence": "Read original http://www.cs.zju.edu.cn/csen/qyjscx_95580/list.htm#page=11 SHA256f5e0dbb62ca83c750246b575c1b7b60511a08465e74665d2f0afea1836dd7b1f, including this literal person context: '全、半导体工艺相关安全 沈睿 讲师 rshen@zju.edu.cn 沈轩 百人计划研究员 shenxuan@zju.edu.cn Efficient Deep Learning、Large Generative Models、Software-Hardware Co-Design 沈钦仙 讲师 shenqx@zju.edu.cn 区块链 申文博 长聘副教授 shenwenbo@zju.edu.cn 操作系统安全、云原生系统安全、'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "潘翔",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20190502120512id_/http://www.isee.zju.edu.cn:80/21034/list12.psp SHA2564dcc565dbc3e6e88c330bceda1a6ad1f9ad0bcfecff41a441c597ae9db072d73, including this literal person context: '                   </strong>老生仪楼6楼 潘翔 副教授 信息与通信工程系 信号处理、计算机视觉、模式识别和水声通信网络 <strong>电话:<br />                    </strong>87953252<br />                      <br /> 邮箱：panxiang@zju.edu.cn<br />                      <br '. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "王匡",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20190502120500id_/http://www.isee.zju.edu.cn:80/21034/list10.psp SHA256934d6187aaf8c9d07aba2ccca20867523283378d60282f039ed8c909c2ccc081, including this literal person context: '               </strong>玉泉校区信电楼431 王匡 教授 信息与通信工程系 数字通信，数字信号处理，芯片设计，数字电视 <strong>电话:<br />                    </strong>87952017<br />                      <br /> 邮箱：wangk@zju.edu.cn<br />                      <br />   '. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "王强",
-   "verdict": "pass",
-   "evidence": "Read original http://www.cs.zju.edu.cn/csen/qyjscx_95580/list.htm#page=13 SHA256776305f0c8a5d45e32fb1af4d3e12c57419a1f272a6c294241bc3c8315e463a3, including this literal person context: '心 实验中心 当前查询到教职员工 177 人。 教职员工信息查询 : 王强 副教授 wangqiang@zju.edu.cn 计算机图形学、医学影像处理、深度学习及其应用 王志波 教授 zhibowang@zju.edu.cn 智能物联网、人工智能安全、数据安全与隐私保护、边缘智能计算与安全 王总辉 高级工程师 zhwang@zju.edu.cn 具身智能、网信人工智能、人工智能及安全、内容安全、零知识证明等 王新宇 教授 wan'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "田翔",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20260811023635id_/https://person.zju.edu.cn/tianx SHA2564e99f4474c8f25de44ce099cf766048364f8f5d7c9444db0fb28fd66ebebc418, including this literal person context: '田翔-浙江大学个人主页 首页 学校概况 浙大服务 关于主页 搜基本信息 搜全文 搜全文 搜基本信息 中文 | English 欢迎您\\xa0! 管理主页 退出登录 登录 相关教师 换一批 更新时间 ：2024-10-31 总访问量 ：50443 田翔 博士 教授 | 博士生导师 单位 生物医学工程与仪器科学学院 电话 0571-87952120 邮箱 xiang.t@'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "程锦",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20250419112340id_/http://me.zju.edu.cn/mecn/jswyjy/list.htm SHA256f5edf74cb3c8d32461fd95fe3f05663f7b26400b89cc5c253a2792d9a638165c, including this literal person context: '：生物智能制造；医疗器械开发以及电液、电磁、压电、功能流体驱动器开发 程锦 设计工程研究所 教授、博导 电话：87951273 E-mail：jcheng@zju.edu.cn 研究方向：产品智能设计与不确定性优化、工业软件自动化智能化评测、新型复合材料结构 傅建中 （所长、工程训练中心主任） 制造技术及装备自动化研究所 教授、博导 电话：0571-87951907 E-mail：fjz@zju.edu.cn 人才称号：国家级高层'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "罗浩",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20260516230411id_/https://person.zju.edu.cn/luohao SHA25624cadb0dea99d05927da6ca2d047c69d52a82d3da3c13702e5fec4c04a1977de, including this literal person context: '师 换一批 更新时间 ：2018-08-24 总访问量 ：42878 罗浩 博士 副教授 | 硕士生导师 单位 航空航天学院 电话 0571-87952570 邮箱 luohao@zju.edu.cn 地址 杭州市浙大路38号浙大玉泉校区第五教学楼109室 研究方向 图像处理，人工智能，虚拟现实，信息安全 个人简介 教学与课程 研究与成果 出版著作 奖励荣誉 Copyright © 2007-2030浙江大学信息化建设领导小组办公'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "蒋家鑫",
-   "verdict": "pass",
-   "evidence": "I read completeownedJiaxinJiang biography,publicationlist andExperiences. It explicitly states2026.07–present ZhejiangUniversity ZJU100-talentProgramProfessor;2021.09–2026.06 NationalUniversityofSingaporeSeniorResearchFellow. The pastresearchfellow period is not ZJUprofessorship. The source lists2026publications but no per-paperZJUbyline; canonicallabPapers remains0. Pass of recordedsource-limitation, retainingallknownpapers/identity, not a claim of no publications. Source https://csjxjiang.github.io/ SHA256f3947cab8b3ba955a9d99bdea8b663d7208d30bdb7f9a208452add7e8a77ccd9.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "蔡铭",
-   "verdict": "pass",
-   "evidence": "Read original https://ai.zju.edu.cn/90206/list.htm SHA25630aec81674d8ac81d8e6341cc22b239d9e7222b929c677a63c8811dbd78d0e3c, including this literal person context: '能理论与系统研究所 智能设计研究所 人工智能理论与系统研究所 曹华姿 蔡铭 陈超超 董亚波 邓淑敏 范鹤鹤 耿卫东 黄正行 况琨 刘泽民 李玺 林兰芬 鲁东明 鲁伟明 全睿杰 钱徽 钱沄涛 邵健 唐敏 汤斯亮 童若锋 吴飞 王东辉 王则可 王文冠 翁彦琳 翁恺 魏颖 肖俊 许端清 杨易 杨洋 庄越挺 张寅 张引 朱霖潮 章敏 赵洲 郑小林 智能设计研究所 柴春雷 陈培 陈实 陈柳青 管曼好 黄琦 厉向东 罗仕鉴 彭韧 孙凌云 孙守'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "袁昕",
-   "verdict": "pass",
-   "evidence": "Read original http://www.cs.zju.edu.cn/csen/qyjscx_95580/list.htm#page=15 SHA25664ffd294fd9503c40cb4ade7f36232194d430939d8fa57b0c35006bcadb11545, including this literal person context: '感计算、音乐可视化计算 杨铭魁 讲师 ymk1966@163.com 袁昕 副教授 yxxinyuan@zju.edu.cn 计算机应用 、医学影像处理 每页 10 条记录 总共 177 条记录 首页 上一页 下一页 尾页 页码： 15 / 18 跳转 地址：浙江大学玉泉校区曹光彪大楼 电话：0571-87953025 传真：0571-87951250 学院微信 Copyright © 2025 浙江大学计算机学院 版权所有\\xa0\\xa0新'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "诸祺",
-   "verdict": "pass",
-   "evidence": "Read original http://www.cs.zju.edu.cn/csen/qyjscx_95580/list.htm#page=17 SHA256e34a6e03bf6319bf238983e7ace5f23fc3c9bfabff1b003d255a20a0af389d46, including this literal person context: 'gguofeng@cad.zju.edu.cn 计算机视觉、增强现实 诸祺 百人计划研究员 qizhu95@zju.edu.cn 多模态大模型与可信推理、科学信息检索与科研智能体、结构化知识与图机器学习 赵俊博 百人计划研究员 j.zhao@zju.edu.cn 扩散语言模型（dLLMs）、大模型的下半场数据游戏 赵彬彬 百人计划研究员 binbinz@zju.edu.cn 软件与系统安全、具身智能安全、人工智能安全 赵永望 教授'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "谭年熊",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20190502120505id_/http://www.isee.zju.edu.cn:80/21034/list11.psp SHA25607b6be84fe50735d9a02348171aadc4bffbbd20797a54075fc836f48573876f4, including this literal person context: '                  </strong>微电子楼307 谭年熊 教授 微电子学院 模拟/混合集成电路设计 <strong>电话:<br />                    </strong><br />                      <br /> 邮箱：ntan@vlsi.zju.edu.cn<br />                      <br />                    '. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "赵博",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20190904071102id_/http://www.isee.zju.edu.cn:80/21034/list17.psp SHA25613f4ce53c8730e9dc7fe923626e91d00078e7d6ba64667d9f07af10a8ab05ae0, including this literal person context: '                  </strong>老生仪楼502 赵博 研究员 微电子学院 微型化射频芯片及系统、无线供能、人工智能微型化系统、可穿戴式射频芯片及系统、植入式射频芯片及系统 <strong>电话:<br />                    </strong><br />                      <br /> 邮箱：zhaobo@zju.edu.cn<br />             '. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "赵永望",
-   "verdict": "pass",
-   "evidence": "Read original primary ownership/profile and complete credited-work list: https://lvpgroup.github.io/publication.html SHA2568bb67d2b9fa4a7b24d7fcd05cc218068448f0bcb54a93d2da827529a018d17f2. Independently checked all40 work rows against originalsource bytes: exact normalizedtitle and literal citationquote present, with fullcredit Yongwang Zhao in eachcitation. First citedwork: CSim2: Compositional Top-down Verification of Concurrent Systems using Rely-Guarantee.. Complete per-work source/hash/title/credit checks in all-credited-work-checks.json. Identity is exact-work only, no authorcluster propagation. Source dates/editions vary; native appointment, affiliation, type and edition rules remain separate.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "邓焰",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20180913125408id_/http://ee.zju.edu.cn:80/index.php?s=/Index/teacher/catid/17.html SHA2565389c55097e4b94dfc06b3316b394c797c90c239595262f7df4e0a16596f9c8a, including this literal person context: '子学系 教授 [查看详情] 吴新科 应用电子学系 教授 [查看详情] 邓焰 应用电子学系 副教授 [查看详情] 杨树 应用电子学系 百人计划研究员 [查看详情] 钟文兴 应用电子学系 研究员 [查看详情] 杜丽 应用电子学系 副教授 [查看详情] 胡长生 应用电子学系 副教授 [查看详情] 陈敏 应用电子学系 副教授 [查看详情] 王正仕 应用电子学系 副教授 [查看详情] 姚文熙 应用电子学系 副教授 [查看详情] 陈恒林 应用'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "郑乾",
-   "verdict": "pass",
-   "evidence": "Read original primary ownership/profile and complete credited-work list: https://q-zh.github.io/ SHA2562246a51952c83b4071027e18ef54d9cb16ef1148df4901afecac1b830bf4fe9a. Independently checked all12 work rows against originalsource bytes: exact normalizedtitle and literal citationquote present, with fullcredit Qian Zheng in eachcitation. First citedwork: Spiking NeRF: Representing the Real-World Geometry by a Discontinuous Representation.. Complete per-work source/hash/title/credit checks in all-credited-work-checks.json. Identity is exact-work only, no authorcluster propagation. Source dates/editions vary; native appointment, affiliation, type and edition rules remain separate.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "郭庆",
-   "verdict": "pass",
-   "evidence": "Read original http://www.cs.zju.edu.cn/csen/qyjscx_95580/list.htm#page=4 SHA2568c3a42b42b746b4a5dc80162812062c90d26911ffd132ab476a02a165d90d8d2, including this literal person context: ' Image Processing、Machine Learning 郭庆 副教授 13385718936@189.cn 顾实 长聘副教授 gus@zju.edu.cn 类脑智能、脉冲神经网络、脑模拟与神经编解码、神经网络可解释性 高云君 教授 gaoyj@zju.edu.cn 数据库、大数据管理与分析、DB与AI融合 高艺 教授 gaoyi@zju.edu.cn 物联网、网络测量、无线与移动计算、智能感知计算、边缘计算 何晓飞 '. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "金韬",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20250523023428id_/http://www.isee.zju.edu.cn/szjs2/list.htm SHA256126c68ea14b598c27b5e7cda110ef9bd489c60f48a4ee04ad46e9eda3f6c0f87, including this literal person context: '人计划研究员 高分子楼404 bo.xiong@zju.edu.cn 金韬 教授 玉泉校区行政楼323 jint@zju.edu.cn 多源感知与机器智能研究所 杜歆 副教授 玉泉校区行政楼418 duxin@zju.edu.cn 皇甫江涛 副教授 玉泉校区行政楼216 huangfujt@zju.edu.cn 李军伟 教授 玉泉校区行政楼602 lijunwei7788@zju.edu.cn 李凯 教授 玉泉校区行政楼201 k'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "陈国柱",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20180913125408id_/http://ee.zju.edu.cn:80/index.php?s=/Index/teacher/catid/17.html SHA2565389c55097e4b94dfc06b3316b394c797c90c239595262f7df4e0a16596f9c8a, including this literal person context: '子学系 教授 [查看详情] 陈辉明 应用电子学系 教授 [查看详情] 陈国柱 应用电子学系 教授 博士生导师 [查看详情] 盛况 应用电子学系 教授 [查看详情] 马皓 应用电子学系 教授 [查看详情] 张军明 应用电子学系 教授 [查看详情] 李武华 应用电子学系 教授 [查看详情] 石健将 应用电子学系 教授 [查看详情] 吴新科 应用电子学系 教授 [查看详情] 邓焰 应用电子学系 副教授 [查看详情] 杨树 应用电子学系 百'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "陈惠芳",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20190920144653id_/http://www.isee.zju.edu.cn:80/21034/list2.htm SHA256d698494dc2c61e99c221de6f32a13bf40b801a89ed29045001f2e738d34d63ae, including this literal person context: '                  </strong>微电子楼309 陈惠芳 教授 信息与通信工程系 无线网络，水声传感网络，网络安全，分布式信息处理 <strong>电话:<br />                    </strong>87951820-217<br />                      <br /> 邮箱：chenhf@zju.edu.cn<br />                      <'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "陈越",
-   "verdict": "pass",
-   "evidence": "Read original http://www.cs.zju.edu.cn/csen/qyjscx_95580/list.htm#page=3 SHA2564c23847494cb5a4e12958a5be810664f916e4ca5080a846ede0c8d0759f15e02, including this literal person context: ' xchencs@zju.edu.cn 计算机图形学、计算机辅助设计 陈越 教授 chenyue@zju.edu.cn 计算机软件与理论、智能导学 丁尧相 特聘研究员 yxding@zju.edu.cn 杜跃进 教授 du_yuejin@zju.edu.cn 网络安全、数据安全、人工智能安全、智慧应急和安全管理、智能汽车与装备安全 董玮 教授 dongw@zju.edu.cn 智能物联网、物联网数据安全、边缘计算与云边协同、算力网'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "雷勇",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20250419112340id_/http://me.zju.edu.cn/mecn/jswyjy/list.htm SHA256f5edf74cb3c8d32461fd95fe3f05663f7b26400b89cc5c253a2792d9a638165c, including this literal person context: 'ju.edu.cn 研究方向：产品数字化设计、智能制造、制造业信息化 雷勇 智能装备与机器人研究所 教授、博导 E-mail：ylei@zju.edu.cn 人才称号：浙江大学求是特聘教授 研究方向：网络化系统与智能控制、水下机器人、手术导航与手术机器人系统 黎鑫 （副所长） 流体动力与智能控制研究所 教授、博导 电话：0571-87951271-6403 E-mail：vortexdoctor@zju.edu.cn 研究方向：攀'. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "项基",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20180913125408id_/http://ee.zju.edu.cn:80/index.php?s=/Index/teacher/catid/17.html SHA2565389c55097e4b94dfc06b3316b394c797c90c239595262f7df4e0a16596f9c8a, including this literal person context: ' 教授 [查看详情] 齐冬莲 系统科学与工程学系 教授 [查看详情] 项基 系统科学与工程系 教授 [查看详情] 厉小润 系统科学与工程学系 研究员 [查看详情] 徐文渊 系统科学与工程学系 教授 [查看详情] 彭勇刚 系统科学与工程学系 教授 [查看详情] 李超勇 系统科学与工程学系 研究员 [查看详情] 孙志锋 系统科学与工程学系 副教授 [查看详情] 姚维 系统科学与工程学系 副教授 [查看详情] 孟濬 系统科学与工程学系 '. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  },
-  {
-   "name": "马皓",
-   "verdict": "pass",
-   "evidence": "Read original https://web.archive.org/web/20180913125408id_/http://ee.zju.edu.cn:80/index.php?s=/Index/teacher/catid/17.html SHA2565389c55097e4b94dfc06b3316b394c797c90c239595262f7df4e0a16596f9c8a, including this literal person context: '授 博士生导师 [查看详情] 盛况 应用电子学系 教授 [查看详情] 马皓 应用电子学系 教授 [查看详情] 张军明 应用电子学系 教授 [查看详情] 李武华 应用电子学系 教授 [查看详情] 石健将 应用电子学系 教授 [查看详情] 吴新科 应用电子学系 教授 [查看详情] 邓焰 应用电子学系 副教授 [查看详情] 杨树 应用电子学系 百人计划研究员 [查看详情] 钟文兴 应用电子学系 研究员 [查看详情] 杜丽 应用电子学系 '. This source confirms the named faculty/unit/role; it provides no personally owned publication citation or authoridentifier identifying the held bibliography. I found no source in this read evidence that disproves the scoped role-only hold. Pass of the recorded evidence limitation, not a claim the person has no identifiers or publications.",
-   "fixed": false,
-   "reviewed_by": "codex-zju-independent-review-1203",
-   "seed": "id-1125c",
-   "sample_hash": "e6570ca6bf525c26"
-  }
- ],
- "reviewed_at": "2026-12-04T03:12:39Z"
+ "sample_hash": "e7a4aa1ca133d629",
+ "reviewer": null,
+ "verdicts": []
 }
