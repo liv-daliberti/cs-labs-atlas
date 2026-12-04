@@ -529,8 +529,8 @@ def export(a):
                     model_metadata=metadata, run=str(run), csv_bytes=(out / 'papers.csv').stat().st_size,
                     validation='Every vector dimension, finite value and all float16 coordinates read back bit-for-bit. Text hashes checked. Gzip integrity checked.',
                     complete_for_available_text=not any('pending' in k for k in counts))
-    (out / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
-    (out / 'README.txt').write_text(
+    C.atomic_write(out / 'manifest.json', lambda path: path.write_text(json.dumps(manifest, indent=2) + '\n'))
+    readme = (
         'Lab-paper AI scores and SPECTER2 abstract / whole-paper embeddings\n\n'
         f"papers.csv and papers.csv.gz contain {counts['rows']:,} current native lab-linked papers from 2016-2025.\n"
         f"Abstract embeddings: {counts['abstract_embedded']:,}. Whole-paper embeddings: {counts['whole_paper_embedded']:,}.\n\n"
@@ -549,6 +549,7 @@ def export(a):
         'Previous completed CSV, gzip, manifest and README are preserved as *.before-wholepaper-20261204.\n'
         'The old location catalog describes the previous export; the current vector provenance is in the run SQLite stores and manifest.json.\n'
     )
+    C.atomic_write(out / 'README.txt', lambda path: path.write_text(readme))
     C.log(stage='export_complete', **counts, complete_for_available_text=manifest['complete_for_available_text'])
 
 

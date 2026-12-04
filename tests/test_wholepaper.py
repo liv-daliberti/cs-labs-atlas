@@ -114,7 +114,17 @@ def test_export_two_kinds_roundtrip_and_unavailable_rows(tmp_path):
     d.commit()
     d.close()
     args = type('Args', (), {'run': run, 'csv_dir': out, 'allow_pending': False})()
+    # advance() preserves prior files with hard links. Replacing metadata must
+    # leave those old inodes intact, just as replacing CSV/gzip does.
+    import os
+    out.mkdir()
+    for name in ('manifest.json', 'README.txt'):
+        (out / name).write_text('previous ' + name)
+        os.link(out / name, out / (name + '.backup'))
     W.export(args)
+    for name in ('manifest.json', 'README.txt'):
+        assert (out / (name + '.backup')).read_text() == 'previous ' + name
+        assert not os.path.samefile(out / name, out / (name + '.backup'))
     with (out / 'papers.csv').open() as f:
         rows = list(csv.DictReader(f))
     assert len(rows) == 2 and rows[0]['vector'] == rows[0]['abstract_vector']
