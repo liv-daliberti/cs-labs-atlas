@@ -321,3 +321,44 @@ def test_kaist_secondary_adjoint_rank_is_not_a_home_ladder_rank(monkeypatch):
     pages = [('MAS', 'u', 's', '20260101', 'Jong Chul Ye Adjoint Professor')]
     evidence = C.faculty_evidence(pages, ['Jong Chul Ye'], C.not_ladder_titles('kaist'))
     assert evidence and evidence[0]['ladder'] is False
+
+
+def test_unowned_homonyms_cannot_all_fold_into_a_same_named_census_person(tmp_path, monkeypatch):
+    rows = [dict(name='Avery Kim', aliases=[], source='dblp_affiliation', dblp='https://dblp.org/pid/1'),
+            dict(name='Avery Kim', aliases=[], source='dblp_affiliation', dblp='https://dblp.org/pid/2')]
+    stage2_scope_review(tmp_path, monkeypatch, candidates=rows,
+        census=[dict(name='Avery Kim', aliases=[], dblp=[], is_pi=True)])
+    decisions = json.loads((tmp_path / 'cs-related-review.json').read_text())['decisions']
+    assert [r['decision'] for r in decisions] == ['pending_identity_collision'] * 2
+    assert {r['source_id'] for r in decisions} == {'https://dblp.org/pid/1', 'https://dblp.org/pid/2'}
+
+
+def test_a_unique_record_keeps_the_default_charter_census_name_policy(tmp_path, monkeypatch):
+    decision, additions = stage2_scope_review(tmp_path, monkeypatch,
+        census=[dict(name='Avery Kim', aliases=[], dblp=[], is_pi=True)])
+    assert decision['decision'] == 'census_alias'
+    assert additions == []
+
+
+def test_literal_census_aliases_preserve_discovery_ids_until_source_specific_review(tmp_path, monkeypatch):
+    name = '김예시 [source-id]'
+    files = {
+        'census-faculty.json': {'faculty': [dict(name=name, aliases=[], dblp=[], is_pi=True, sources=[])]},
+        'census-overrides-school.json': {name: dict(aliases=['Avery Kim'])},
+        'dblp-affiliated.json': {'persons': [dict(pid='https://dblp.org/pid/' + pid, names=['Avery Kim'],
+            n_window=8, affiliations=[dict(text='Example University')], matched_by=['affiliation_note'])
+            for pid in ['1', '2']]},
+        'cs-related-candidates-openalex.json': [dict(author='https://openalex.org/A1', name='Avery Kim',
+            names=['Avery Kim'], works=10, dblp_works=8, cs_share=.8, years=[2026])],
+    }
+    for filename, value in files.items():
+        (tmp_path / filename).write_text(json.dumps(value))
+    monkeypatch.setattr(C.P, 'data', lambda filename, key=None, **kw: tmp_path / filename)
+    monkeypatch.setattr(C.P, 'data_w', lambda filename, key=None, **kw: tmp_path / filename)
+    monkeypatch.setattr(C.S, 'get', lambda key: {'departments': []})
+    C.candidates('example')
+    rows = json.loads((tmp_path / 'cs-related-candidates.json').read_text())
+    assert len(rows) == 3
+    assert {C.EA.source_selector(row) for row in rows} == {
+        'https://dblp.org/pid/1', 'https://dblp.org/pid/2', 'https://openalex.org/A1'}
+    assert json.loads((tmp_path / 'census-faculty.json').read_text()) == files['census-faculty.json']

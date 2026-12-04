@@ -280,6 +280,10 @@ def candidates(key):
     census_by_name = {x['name']: x for x in census}
     identity_cfg = S.get(key).get('identity') or {}
     reviewed_ids = CO.section(key)
+    # Literal source-name aliases are census facts, not provider ownership.
+    # Keep records matched only by those aliases for source-specific review.
+    reviewed_without_aliases = {name: {k: v for k, v in row.items() if k != 'aliases'}
+                                for name, row in reviewed_ids.items()}
     excluded_pids = source_exclusions(key)
     seen_exclusions = set()
     for p in read(P.data('dblp-affiliated.json', key), {}).get('persons', []):
@@ -289,8 +293,11 @@ def candidates(key):
         if p.get('n_window', 0) < MIN_DBLP or p.get('disambiguation'):
             continue
         nm = clean_dblp(p['names'][0])
-        if census_alias(census_by_name, candidate_names(dict(name=nm, aliases=p['names'][1:])),
-                        dblp=p['pid'], identity_cfg=identity_cfg, reviewed=reviewed_ids):
+        forms = candidate_names(dict(name=nm, aliases=p['names'][1:]))
+        known = census_alias(census_by_name, forms, dblp=p['pid'], identity_cfg=identity_cfg, reviewed=reviewed_ids)
+        literal_alias_only = known and not census_alias(census_by_name, forms, dblp=p['pid'],
+                                                        identity_cfg=identity_cfg, reviewed=reviewed_without_aliases)
+        if known and not literal_alias_only:
             continue
         out.append(dict(name=nm, aliases=[clean_dblp(n) for n in p['names'][1:]], source='dblp_affiliation', dblp=p['pid'], dblp_window=p['n_window'],
                         affiliations=[a['text'] for a in p['affiliations']], matched_by=p['matched_by']))
@@ -301,9 +308,13 @@ def candidates(key):
         if r['author'] in excluded_openalex:
             continue
         source_names = candidate_names(dict(name=r['name'], aliases=r['names']))
-        if census_alias(census_by_name, source_names, openalex=[r['author']], identity_cfg=identity_cfg, reviewed=reviewed_ids):
+        known = census_alias(census_by_name, source_names, openalex=[r['author']],
+                             identity_cfg=identity_cfg, reviewed=reviewed_ids)
+        literal_alias_only = known and not census_alias(census_by_name, source_names, openalex=[r['author']],
+                                                        identity_cfg=identity_cfg, reviewed=reviewed_without_aliases)
+        if known and not literal_alias_only:
             continue
-        if identity_cfg.get('name_only') != 'propose' and any(source_name_match(forms, n) for forms in have for n in source_names):
+        if not literal_alias_only and identity_cfg.get('name_only') != 'propose' and any(source_name_match(forms, n) for forms in have for n in source_names):
             continue
         nm = r['name'] if ',' not in r['name'] else ' '.join(reversed([x.strip() for x in r['name'].split(',', 1)]))
         out.append(dict(name=nm, aliases=[n for n in r['names'] if n != r['name']], source='openalex_rule', openalex=[r['author']], oa_works=r['works'],
@@ -1399,12 +1410,32 @@ def review(key):
                             years_listed=[], units_searched=searched))
             continue
         metadata = candidate_identity(c) is not None
+        possible_sources = {}
+        for form in names:
+            words = gwords(form)
+            possible_sources.update((id(other), other) for other in by_family_name[words[-1] if words else form])
+        compatible_sources = [other for other in possible_sources.values()
+                              if other is not c and any(source_name_match(names, form) for form in scope_forms[id(other)])]
         al = census_alias(census, names, c.get('dblp'), c.get('openalex'), OA_MAP,
                           identity_cfg=S.get(key).get('identity') or {}, reviewed=source_aliases) if metadata else None
         # a census row whose listing gave no rank ('other': UW's 2016-2024 Allen directory heads every card 'Faculty') and that is no PI does not
         # settle the person: the unit evidence decides, as for a person outside the census (UW 2026-11-22, Emanuel Todorov: AMATH archived listing)
         if al and not census[al].get('is_pi') and census[al].get('rank') == 'other':
             al = None
+        if al and metadata and any(candidate_identity(other) not in (None, candidate_identity(c))
+                                   for other in compatible_sources):
+            # Literal bilingual/roster aliases establish census name forms,
+            # not ownership of every same-name bibliographic record. Keep
+            # ambiguous provider identities unless this exact record is owned.
+            person = census[al]
+            owned = source_aliases.get(al) or {}
+            known_pids = set(person.get('dblp') or [])
+            if (owned.get('dblp_identity_review') or {}).get('decision') == 'owned_person_identifier':
+                known_pids.update(owned.get('dblp') or [])
+            exact_owned = bool(c.get('dblp') and c['dblp'] in known_pids) or any(
+                OA_MAP.get(author) == al for author in c.get('openalex') or [])
+            if not exact_owned:
+                al = None
         if al:
             n['census_alias'] += 1
             dec.append(dict(name=c['name'], aliases=names[1:], source=c['source'], decision='census_alias', census_name=al,
@@ -1427,12 +1458,6 @@ def review(key):
         core_matches = [x['name'] for x in census.values() if x.get('is_pi')
                         and not (roster_self and x['name'] == c['name'])
                         and any(source_name_match([x['name']] + list(x.get('aliases') or []), name) for name in names)]
-        possible_sources = {}
-        for form in names:
-            words = gwords(form)
-            possible_sources.update((id(other), other) for other in by_family_name[words[-1] if words else form])
-        compatible_sources = [other for other in possible_sources.values()
-                              if other is not c and any(source_name_match(names, form) for form in scope_forms[id(other)])]
         if (metadata and compatible_sources) or core_matches:
             n['pending_identity_collision'] += 1
             dec.append(dict(name=c['name'], aliases=names[1:], source=c['source'], decision='pending_identity_collision',
