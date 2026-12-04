@@ -125,6 +125,23 @@ def research_review(monkeypatch, tmp_path, *, own=True, appointment=True, source
             json.loads((tmp_path / 'census-additions.json').read_text()))
 
 
+def test_literal_year_slash_month_keeps_exact_historical_appointment_bounds(monkeypatch, tmp_path):
+    bounds = dict(start='2012-07', end='2018-06', start_quote='2012/07', end_quote='2018/06')
+    decision, additions = research_review(monkeypatch, tmp_path, rank='adjunct', historical=bounds,
+        period_text='2012/07–2018/06: Adjunct Professor at University of Cambridge.')
+    assert decision['decision'] == 'accepted'
+    actual = additions[0]['pi_basis']['historical_appointment']
+    assert actual['start'] == '2012-07' and actual['end'] == '2018-06'
+    assert additions[0]['years_listed'] == decision['years_listed'] == []
+
+
+def test_year_slash_month_does_not_invent_unstated_month_precision(monkeypatch, tmp_path):
+    bounds = dict(start='2012-07', end='2018-06', start_quote='2012/7', end_quote='2018/06')
+    with pytest.raises(SystemExit, match='bounds are absent'):
+        research_review(monkeypatch, tmp_path, rank='adjunct', historical=bounds,
+            period_text='2012/7–2018/06: Adjunct Professor at University of Cambridge.')
+
+
 def test_research_pi_needs_both_appointment_and_source_checked_own_group(monkeypatch, tmp_path):
     decision, additions = research_review(monkeypatch, tmp_path)
     assert decision['decision'] == 'accepted'

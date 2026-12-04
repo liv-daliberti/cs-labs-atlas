@@ -851,6 +851,8 @@ def historical_appointment(key, entry):
         normalized = literal
         if isinstance(literal, str) and re.fullmatch(r'\d{2}/\d{4}', literal):
             normalized = literal[3:] + '-' + literal[:2]
+        if isinstance(literal, str) and re.fullmatch(r'\d{4}/\d{2}', literal):
+            normalized = literal.replace('/', '-')
         named_month = re.fullmatch(r'([A-Za-z]+)\.?\s+(\d{4})', literal) if isinstance(literal, str) else None
         if named_month and named_month[1].lower() in ENGLISH_MONTHS:
             normalized = f'{named_month[2]}-{ENGLISH_MONTHS[named_month[1].lower()]:02d}'
