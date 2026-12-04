@@ -25,13 +25,16 @@ from pathlib import Path
 import numpy as np
 
 import ecommon as C
-from embed import Embedder, shard_of
 
 P = C.P
 MODEL = 'specter2_proximity'
 RECIPE = 'all-pages-all-sections-510-tokens-cls-mean-v1'
 BASE = ['paper_id', 'title', 'amount_ai', 'year', 'lab', 'department', 'university', 'PI']
 FIELDS = BASE + ['vector', 'abstract_vector', 'whole_paper_vector', 'abstract_status', 'whole_paper_status', 'whole_paper_chunks', 'whole_paper_tokens']
+
+
+def shard_of(pid, n):
+    return int(hashlib.sha1(pid.encode()).hexdigest()[:8], 16) % n
 
 
 def ro(path):
@@ -305,6 +308,7 @@ def gpu(a):
         (a.run / 'vectors' / f'complete-{a.shard:03d}.json').write_text(dump(dict(at=C.now(), todo=0)))
         C.log(stage='gpu_complete', shard=a.shard, todo=0)
         return
+    from embed import Embedder
     emb = Embedder(MODEL)
     meta = dict(model=MODEL, hf=emb.cfg['hf'], adapter=emb.cfg['adapter'], revision=emb.revision, recipe=RECIPE, dim=768,
                 dtype='float16', pooling='CLS per window; unweighted float32 mean of all windows; float16 storage',
@@ -326,25 +330,33 @@ def gpu(a):
         C.log(stage='abstract_progress', shard=a.shard, done=min(offset + 512, len(abstracts)), total=len(abstracts))
     t0, n = time.time(), 0
     for source, rows in text_sources:
-        for pid, h in rows:
+        for offset in range(0, len(rows), 16):
             if time.time() - started > a.budget:
                 db.commit()
                 raise SystemExit(75)
-            body = source.execute('select body from texts where paper_id=?', (pid,)).fetchone()[0]
-            text = zlib.decompress(body).decode()
-            seqs, tokens = all_windows(emb.tok, text)
-            if not seqs:
-                raise RuntimeError(f'empty ready text: {pid}')
+            batch = rows[offset:offset + 16]
+            seqs, sizes, token_counts = [], [], []
+            for pid, h in batch:
+                body = source.execute('select body from texts where paper_id=?', (pid,)).fetchone()[0]
+                text = zlib.decompress(body).decode()
+                windows, tokens = all_windows(emb.tok, text)
+                if not windows:
+                    raise RuntimeError(f'empty ready text: {pid}')
+                seqs.extend(windows)
+                sizes.append(len(windows))
+                token_counts.append(tokens)
             vectors, _ = emb.embed(seqs)
-            value = vectors.mean(0, dtype=np.float32).astype(np.float16)
-            if not np.isfinite(value).all():
-                raise RuntimeError(f'non-finite whole-paper mean: {pid}')
-            db.execute('insert or replace into vectors values(?,?,?,?,?,?)', (pid, 'whole_paper', h, value.tobytes(), len(seqs), tokens))
-            n += 1
-            if n % 20 == 0:
-                db.commit()
-            if n % 200 == 0:
-                C.log(stage='whole_paper_progress', shard=a.shard, done=n, seconds=round(time.time() - t0), last_chunks=len(seqs))
+            at = 0
+            for (pid, h), size, tokens in zip(batch, sizes, token_counts):
+                value = vectors[at:at + size].mean(0, dtype=np.float32).astype(np.float16)
+                at += size
+                if not np.isfinite(value).all():
+                    raise RuntimeError(f'non-finite whole-paper mean: {pid}')
+                db.execute('insert or replace into vectors values(?,?,?,?,?,?)', (pid, 'whole_paper', h, value.tobytes(), size, tokens))
+            db.commit()
+            n += len(batch)
+            if n % 400 < 16:
+                C.log(stage='whole_paper_progress', shard=a.shard, done=n, seconds=round(time.time() - t0), batch_windows=len(seqs))
         source.close()
     db.commit()
     C.log(stage='gpu_complete', shard=a.shard, counts=dict(db.execute('select kind,count(*) from vectors group by kind')))
@@ -406,6 +418,9 @@ def export(a):
             counts['abstract_' + r['abstract_status']] += 1
             counts['whole_paper_' + r['whole_paper_status']] += 1
     db.close()
+    if any('pending' in k for k in counts) and not a.allow_pending:
+        tmp.unlink()
+        raise RuntimeError(f'Embedding work remains; completed CSV preserved: {dict(counts)}')
     csv.field_size_limit(sys.maxsize)
     with tmp.open(newline='') as f:
         for row in csv.DictReader(f):
@@ -442,6 +457,7 @@ def main():
     ap.add_argument('--csv-dir', type=Path, required=True)
     ap.add_argument('--shard', type=int, default=0)
     ap.add_argument('--of', type=int, default=1)
+    ap.add_argument('--allow-pending', action='store_true', help='export a clearly marked partial checkpoint')
     ap.add_argument('--budget', type=int, default=2900)
     ap.add_argument('-j', '--workers', type=int, default=4)
     a = ap.parse_args()
