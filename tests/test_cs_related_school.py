@@ -32,7 +32,8 @@ def test_qualified_role_is_not_mistaken_for_a_next_person_prefix():
 def research_review(monkeypatch, tmp_path, *, own=True, appointment=True, source='dblp_affiliation',
                     bad_quote=False, legacy=False, share_result=None, rank='research', kind='own_group', unit='CS',
                     historical=None, period_review='matching', period_text='2010-2021: Professor at University of Cambridge.',
-                    candidate_review=None, scope_evidence='valid', extra_candidate=False, research_students=None):
+                    candidate_review=None, scope_evidence='valid', extra_candidate=False, research_students=None,
+                    project_basis=None):
     import hashlib
     import json
     import sqlite3
@@ -44,7 +45,8 @@ def research_review(monkeypatch, tmp_path, *, own=True, appointment=True, source
              'lecturer': 'Lecturer', 'adjunct': 'Adjunct Professor', 'visiting': 'Visiting Professor',
              'courtesy': 'Courtesy Professor', 'emeritus': 'Professor Emeritus', 'other': 'Research Assistant'}[rank]
     html = (f'<h1>Avery Scientist</h1><p>{title}</p><p>{period_text}</p><p>I lead the Example Research Group.</p>'
-            '<p>I study information policy and digital society.</p><p>First identity publication.</p><p>Second identity publication.</p>').encode()
+            '<p>I study information policy and digital society.</p><p>First identity publication.</p><p>Second identity publication.</p>'
+            + (f'<p>{project_basis["quote"]}</p>' if project_basis else '')).encode()
     sha = hashlib.sha256(html).hexdigest()
     db = sqlite3.connect(':memory:')
     db.execute('create table captures (sha256 text, text text, capture_url text, http_status integer, raw_zlib blob)')
@@ -57,6 +59,8 @@ def research_review(monkeypatch, tmp_path, *, own=True, appointment=True, source
     basis = dict(pi=name, kind=kind, stage2_review=True, unit=unit, url=url, sha256=sha,
                  quote='I lead the Example Research Group.', role=title,
                  observed='20261115', appointment_rank=rank)
+    if project_basis:
+        basis.update(project_basis)
     if research_students is not None:
         basis['research_student_supervision'] = [dict(url=url, sha256=sha, observed='20261115', **student)
                                                 for student in research_students]
@@ -140,6 +144,41 @@ def test_year_slash_month_does_not_invent_unstated_month_precision(monkeypatch, 
     with pytest.raises(SystemExit, match='bounds are absent'):
         research_review(monkeypatch, tmp_path, rank='adjunct', historical=bounds,
             period_text='2012/7–2018/06: Adjunct Professor at University of Cambridge.')
+
+
+@pytest.mark.parametrize('invalid', [None, 'participant', 'grant_month', 'overlap_year', 'no_faculty_overlap'])
+def test_independent_research_project_keeps_grant_and_faculty_periods_separate(monkeypatch, tmp_path, invalid):
+    project = dict(project_identifier='R123',
+        quote='I was the principal investigator of project R123 funded by a research foundation, from Jan 2017 to Dec 2019.',
+        source_asserted_grant_period=dict(start='2017-01', end='2019-12', datePrecision='month',
+                                          start_quote='Jan 2017', end_quote='Dec 2019'),
+        appointment_overlap_supported_years=[2017])
+    faculty_end = '2017'
+    if invalid == 'participant':
+        project['quote'] = project['quote'].replace('the principal investigator', 'a participant')
+    elif invalid == 'grant_month':
+        project['source_asserted_grant_period']['start'] = '2017-02'
+    elif invalid == 'overlap_year':
+        project['appointment_overlap_supported_years'] = [2018]
+    elif invalid == 'no_faculty_overlap':
+        faculty_end = '2016'
+    def run():
+        return research_review(monkeypatch, tmp_path, kind='independent_project_pi',
+            historical=dict(start='2015', end=faculty_end),
+            period_text=f'2015–{faculty_end}: Research Professor at University of Cambridge.',
+            project_basis=project)
+    if invalid:
+        with pytest.raises(SystemExit, match='independent_project_pi'):
+            run()
+        return
+    decision, additions = run()
+    assert decision['decision'] == 'accepted'
+    assert decision['faculty_evidence'][0]['historical_appointment'] == dict(start='2015', end='2017')
+    basis = additions[0]['pi_basis']
+    assert basis['kind'] == 'independent_project_pi'
+    assert basis['source_asserted_grant_period']['end'] == '2019-12'
+    assert basis['appointment_overlap_supported_years'] == [2017]
+    assert 'historical_appointment' not in basis
 
 
 def test_research_pi_needs_both_appointment_and_source_checked_own_group(monkeypatch, tmp_path):
@@ -703,18 +742,19 @@ def test_official_ladder_profile_uses_evidenced_owned_dblp_person(monkeypatch, t
     assert additions[0]['dblp'] == [pid]
 
 
-@pytest.mark.parametrize('reviewed_owned', [True, False])
+@pytest.mark.parametrize('reviewed_owned', [True, False, None])
 def test_official_profile_uses_only_explicitly_source_owned_record_counts(monkeypatch, tmp_path, reviewed_owned):
     pid = 'https://dblp.org/pid/owned'
     owned = {'Avery Scientist': dict(dblp=[pid], dblp_identity_review=dict(
-        decision='owned_person_identifier' if reviewed_owned else 'unresolved', reviewed_by='independent reviewer',
+        decision='owned_person_identifier' if reviewed_owned is not False else 'unresolved', reviewed_by='independent reviewer',
+        official_profile_scope=reviewed_owned is not None,
         primary_evidence=[dict(url='https://school.example/avery', sha256='a' * 64, quote='Owned person homepage')]))}
     decision, additions = official_profile_review(monkeypatch, tmp_path, {}, reviewed=owned,
         owned_records=[dict(pid=pid, n_window=17, affiliations=[{'text': 'University of Cambridge'}])])
     assert decision['decision'] == ('accepted' if reviewed_owned else 'faculty_not_computing')
     assert decision['cs_basis']['dblp'] == ([pid] if reviewed_owned else [])
     assert decision['cs_basis']['dblp_window'] == (17 if reviewed_owned else 0)
-    assert bool(additions) is reviewed_owned
+    assert bool(additions) is bool(reviewed_owned)
 
 
 def test_official_profile_does_not_borrow_undecided_namesake_count(monkeypatch, tmp_path):

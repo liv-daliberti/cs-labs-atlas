@@ -1207,14 +1207,68 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
     return out
 
 
+def independent_project_basis(key, entry):
+    """A person's explicit research-PI evidence, never a project-as-lab or faculty period."""
+    project = entry.get('project_identifier')
+    period = entry.get('source_asserted_grant_period') or {}
+    if (not isinstance(project, str) or not project.strip() or project not in entry.get('quote', '')
+            or not re.search(r'\bI\s+(?:am|was|have been|served as)\s+(?:the\s+)?principal investigator\b', entry.get('quote', ''), re.I)
+            or re.search(r'\bco[- ]principal investigator\b', entry.get('quote', ''), re.I)):
+        raise SystemExit('independent_project_pi needs an explicit principal-investigator statement and named project identifier')
+    if entry.get('historical_appointment'):
+        raise SystemExit('independent_project_pi grant dates must remain separate from faculty appointment dates')
+    start, end = period.get('start'), period.get('end')
+    if (period.get('datePrecision') != 'month' or not all(isinstance(v, str) and re.fullmatch(r'\d{4}-\d{2}', v)
+                                                       for v in (start, end)) or start > end):
+        raise SystemExit('independent_project_pi needs its source-stated closed grant months')
+    for label, value in [('start', start), ('end', end)]:
+        literal = period.get(label + '_quote')
+        match = re.fullmatch(r'([A-Za-z]+)\.?\s+(\d{4})', literal or '')
+        normalized = (f'{match[2]}-{ENGLISH_MONTHS.get(match[1].lower(), 0):02d}' if match else literal)
+        try:
+            datetime.date.fromisoformat(value + '-01')
+        except ValueError as exc:
+            raise SystemExit('independent_project_pi has an invalid grant month') from exc
+        if normalized != value or not isinstance(literal, str) or literal not in entry['quote']:
+            raise SystemExit('independent_project_pi grant bounds must occur literally in the source quote')
+    observed = re.sub(r'\D', '', entry['observed'])
+    if len(observed) < 6 or end > observed[:4] + '-' + observed[4:6]:
+        raise SystemExit('independent_project_pi historical grant cannot end after its source observation')
+    years, role_proofs = set(), []
+    for faculty in (CO.section(key).get(entry['pi']) or {}).get('periods') or []:
+        first, last = faculty.get('start'), faculty.get('end')
+        if not all(isinstance(v, str) and re.fullmatch(r'\d{4}(?:-\d{2})?', v) for v in (first, last)):
+            continue
+        low, high = max(start, first if len(first) == 7 else first + '-01'), min(end, last if len(last) == 7 else last + '-12')
+        if low > high:
+            continue
+        evidence = [ev for ev in faculty.get('evidence') or [] if re.search(
+            r'professor(?:ship)?|research(?:er| fellow| scientist)|faculty|研究员|教授', ev.get('quote', ''), re.I)]
+        if not evidence:
+            continue
+        for ev in evidence:
+            role_proofs.append(dict(ev, name=entry['pi'], unit=entry['unit'], observed=entry['observed'],
+                                    ladder=False, appointment_rank=entry['appointment_rank'],
+                                    historical_appointment=dict(start=first, end=last)))
+        years.update(range(max(2016, int(low[:4])), min(2026, int(high[:4])) + 1))
+    supplied = entry.get('appointment_overlap_supported_years')
+    if (not years or not isinstance(supplied, list) or any(type(y) is not int for y in supplied)
+            or sorted(set(supplied)) != sorted(years)):
+        raise SystemExit('independent_project_pi needs explicit source-backed faculty/grant overlap years')
+    hand_evidence(key, entries=role_proofs, label='independent project faculty-period evidence')
+    return {k: entry[k] for k in ('project_identifier', 'source_asserted_grant_period', 'appointment_overlap_supported_years')}
+
+
 def reviewed_pi_basis(key):
     """Source-checked own-group/advising reviews; preserve the original appointment rank."""
     entries = [e for e in read(P.data('pi-basis-evidence.json', key), [])
-               if e.get('kind') in ('own_group', 'advises_phd', 'advises_students') and e.get('stage2_review') is True]
+               if e.get('kind') in ('own_group', 'advises_phd', 'advises_students', 'independent_project_pi') and e.get('stage2_review') is True]
     student_proofs = []
     for e in entries:
         if not e.get('pi') or not e.get('unit') or not e.get('role') or not e.get('observed') or e.get('appointment_rank') not in NONLADDER_PI_RANKS:
             raise SystemExit('pi-basis-evidence.json: a stage-2 own-group/advising review needs pi, unit, role, observed and an original non-ladder appointment_rank')
+        if e['kind'] == 'independent_project_pi':
+            independent_project_basis(key, e)
         if e['kind'] == 'advises_students':
             supervisees = e.get('research_student_supervision')
             if not isinstance(supervisees, list) or not supervisees:
@@ -1524,6 +1578,7 @@ def review(key):
         owner_proof = owned_review.get('dblp_identity_review') or {}
         if (c['source'] == 'official_profile_ladder' and not (di or {}).get('pid')
                 and owner_proof.get('decision') == 'owned_person_identifier'
+                and owner_proof.get('official_profile_scope') is True
                 and owner_proof.get('reviewed_by')
                 and (owner_proof.get('primary_evidence') or owner_proof.get('evidence'))):
             owned_pids = set(owned_review.get('dblp') or [])
@@ -1572,6 +1627,8 @@ def review(key):
         basis_label = 'reviewed own-group/advising evidence' if using_group else 'professor rank'
         if using_group:
             comp['pi_basis_review'] = {k: group_basis[k] for k in ('kind', 'url', 'sha256', 'quote', 'unit', 'appointment_rank')}
+            if group_basis['kind'] == 'independent_project_pi':
+                comp['pi_basis_review'].update(independent_project_basis(key, group_basis))
         sh = None
         if SH and pi_fac:
             x = census.get(c['name']) or {}
@@ -1659,6 +1716,7 @@ def review(key):
                                                                           observed=faculty_observed(e), **dated_source_fields(e)) for e in sorted(pi_fac, key=faculty_observed)],
                              is_pi=True, pi_basis=dict(kind=group_basis['kind'] if using_group else 'ladder_faculty', url=basis['url'], sha256=basis['sha256'], quote=basis['quote'], observed=faculty_observed(basis),
                                                        role=basis_role,
+                                                       **(independent_project_basis(key, basis) if using_group and basis['kind'] == 'independent_project_pi' else {}),
                                                        **dated_source_fields(basis),
                                                        **({'historical_appointment': basis['historical_appointment']} if basis.get('historical_appointment') else {}),
                                                        cs_related=dict(dblp=comp['dblp'], dblp_window=win, openalex=(comp.get('openalex_share') or {}).get('ids'),

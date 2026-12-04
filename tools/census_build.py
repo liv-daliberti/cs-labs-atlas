@@ -19,7 +19,9 @@ PI        (protocol stage 3, owner rules 2026-10-21/22) in a department with cov
           hierarchy/<key>/cs-related-review.json (computing is the object or method of their work); until reviewed the
           person is not a PI (`not_pi_reason` says so)
           research / teaching / lecturer / adjunct ranks and emeritus-only people: only with reviewed basis evidence
-          (hierarchy/<key>/pi-basis-evidence.json: advises_phd | own_group with url + sha256 + quote)
+          (hierarchy/<key>/pi-basis-evidence.json: advises_phd | own_group or an explicit independent_project_pi
+          with a named source-stated grant and independently evidenced overlapping faculty period;
+          project dates never become faculty dates and the project itself is not a lab)
 listings  listings/<key>/listings.json: one row per (person, department, year): the year's first listing capture
           (rows the builder reads for R-PAP-01; rank_as_listed, emeritus, visiting flags)
 -> census/<key>-faculty.json, census/<key>-report.md, hierarchy/<key>/collection.json.gz, listings/<key>/listings.json
@@ -508,6 +510,11 @@ def main(key):
     review = {r['name']: r for r in read(P.data('cs-related-review.json', key), {}).get('decisions', [])} \
         if isinstance(read(P.data('cs-related-review.json', key), {}), dict) else {}
     basis_ev = {r['pi']: r for r in read(P.data('pi-basis-evidence.json', key), [])}
+    if any(e.get('kind') == 'independent_project_pi' for e in basis_ev.values()):
+        import cs_related_school
+        if any(e.get('stage2_review') is not True for e in basis_ev.values() if e.get('kind') == 'independent_project_pi'):
+            raise ValueError('independent_project_pi requires a source-checked stage-2 review')
+        cs_related_school.reviewed_pi_basis(key)
     not_pi = {x['name']: x['reason'] for x in S.field(cfg, 'census.not_pi', [])}  # owner decisions: never a PI, whatever the listing says
     dblp_ids = read(P.data('dblp-ids.json', key), {})  # stage 5 (tools/dblp_ids_school.py); folded in when present
     corrections = CO.section(key)
@@ -596,6 +603,8 @@ def main(key):
             why_not = 'pending CS-related review (department coverage affiliated)' if not dec else f"CS-related review: {dec.get('decision')}"
         if basis is None and name in basis_ev:
             e = basis_ev[name]; basis = {k: e[k] for k in ('kind', 'url', 'sha256', 'quote', 'observed', 'role', 'home_unit') if k in e}
+            if e.get('kind') == 'independent_project_pi':
+                basis.update({k: e[k] for k in ('project_identifier', 'source_asserted_grant_period', 'appointment_overlap_supported_years')})
         if basis is None and why_not is None:
             why_not = f"rank {best[max(best)]} without reviewed advising or own-group evidence"
         if name in not_pi or any(a_ in not_pi for a_ in g['names']):
