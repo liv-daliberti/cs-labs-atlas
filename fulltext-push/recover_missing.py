@@ -27,6 +27,8 @@ import collector_quality as Q
 
 SCHOOLS = "epfl mit cmu jhu princeton stanford berkeley oxford uwashington toronto cambridge uchicago harvard tsinghua gatech purdue utaustin uiuc hkust vt michigan ethz cornell umd washu sjtu nus nyu cuhk zju ntu northeastern ustc ucsd pku whu uestc seu kaist hit".split()
 LOCAL = ("downloaded", "fulltext_xml")
+# Owner decision D-0110: this recovery campaign may use primary storage down to 100 GiB free.
+MIN_FREE_GIB = 100
 
 
 def log(**kw):
@@ -46,7 +48,7 @@ def ro(path):
     return db
 
 
-def guard(root, limit=250):
+def guard(root, limit=MIN_FREE_GIB):
     free = shutil.disk_usage(root).free / (1 << 30)
     if free < limit:
         raise RuntimeError(f"download storage has {free:.1f} GiB free, below {limit} GiB floor")
@@ -586,7 +588,7 @@ def dispatch(a):
             dict(
                 status="waiting_for_primary_storage_headroom",
                 free_GiB=free,
-                required_GiB=250,
+                required_GiB=MIN_FREE_GIB,
                 storage="original_school_stores",
             ),
         )
@@ -610,7 +612,7 @@ def dispatch(a):
         return
     atomic(
         a.report / "STORAGE_STATUS.json",
-        dict(status="ready", free_GiB=free, required_GiB=250, storage="original_school_stores"),
+        dict(status="ready", free_GiB=free, required_GiB=MIN_FREE_GIB, storage="original_school_stores"),
     )
     path = a.run / "DISPATCH.json"
     state = json.loads(path.read_text()) if path.exists() else {}

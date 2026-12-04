@@ -56,9 +56,13 @@ def test_never_replace_an_existing_wrong_object_or_accept_changed_source(tmp_pat
 
 
 def test_storage_floor_is_measured_on_download_destination(monkeypatch, tmp_path):
-    monkeypatch.setattr(R.shutil, "disk_usage", lambda p: SimpleNamespace(free=249 * (1 << 30)))
-    with pytest.raises(RuntimeError, match="250"):
+    monkeypatch.setattr(R.shutil, "disk_usage", lambda p: SimpleNamespace(free=99 * (1 << 30)))
+    with pytest.raises(RuntimeError, match="100"):
         R.guard(tmp_path)
+    monkeypatch.setattr(R.shutil, "disk_usage", lambda p: SimpleNamespace(free=100 * (1 << 30)))
+    assert R.guard(tmp_path) == 100
+    monkeypatch.setattr(R.shutil, "disk_usage", lambda p: SimpleNamespace(free=212 * (1 << 30)))
+    assert R.guard(tmp_path) == 212
     monkeypatch.setattr(R.shutil, "disk_usage", lambda p: SimpleNamespace(free=3000 * (1 << 30)))
     assert R.guard(tmp_path) == 3000
 
@@ -215,16 +219,17 @@ def test_low_primary_disk_headroom_waits_without_starting_downloads(tmp_path, mo
     report.mkdir()
 
     def no_space(path):
-        raise RuntimeError("below 250 GiB")
+        raise RuntimeError("below 100 GiB")
 
     monkeypatch.setattr(R, "guard", no_space)
-    monkeypatch.setattr(R.shutil, "disk_usage", lambda p: SimpleNamespace(free=219 * (1 << 30)))
+    monkeypatch.setattr(R.shutil, "disk_usage", lambda p: SimpleNamespace(free=99 * (1 << 30)))
     monkeypatch.setattr(R, "export", lambda a: None)
     calls = []
     monkeypatch.setattr(R.subprocess, "run", lambda args, **kw: calls.append(args))
     monkeypatch.setattr(R.subprocess, "check_output", lambda args, **kw: calls.append(args) or "12345\n")
     R.dispatch(SimpleNamespace(run=run, report=report))
     assert json.loads((report / "STORAGE_STATUS.json").read_text())["status"] == "waiting_for_primary_storage_headroom"
+    assert json.loads((report / "STORAGE_STATUS.json").read_text())["required_GiB"] == 100
     assert calls and all(args[-1] == "dispatch" for args in calls)
     assert not (run / "DISPATCH.json").exists()
 
