@@ -21,9 +21,6 @@ import time
 from pathlib import Path
 from urllib.parse import urlsplit
 
-HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE))
-sys.path.insert(0, str(HERE.parent / "tools"))
 import atlas_paths as P
 import ftp_common as F
 import collector_quality as Q
