@@ -1,0 +1,358 @@
+{
+  "school": "rutgers",
+  "reviewer": "codex-review-remaining-final-1203",
+  "independent": true,
+  "status": "pass_independent_final_historical_Sontag_native_fixcheck",
+  "reviewed_at": "2026-12-04T14:45:37.156386+00:00",
+  "frame": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/final-root-frames/rutgers-r6-sontag/rutgers/FROZEN-FRAME.json",
+    "sha256": "ecccb09fa182763e81eaf9a20c9243429488024248baedd32884100081c465f5"
+  },
+  "native_pin": "1c0ead902023c7e765c041dce10c33019697e863",
+  "native_before": 125,
+  "native_after": 126,
+  "previous125_owned_ids_names_rank_title_and_literal_periods_conserved": true,
+  "period_asof_only_deltas": [],
+  "duplicate_person_ids": [],
+  "original_actual49pass1fail_audit": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/rutgers-r5/audit-review.json",
+    "sha256": "52339f343727343256c62b2e050c631e107b03eaaefe6ddcd0cdd4a2ef9821ac"
+  },
+  "real_EA_findings": [],
+  "audit_counts": {
+    "excluded_unresolved": 307,
+    "excluded_unresolved_by_reason": {
+      "no_source_covers_window": 297,
+      "identity_collision": 10
+    },
+    "audit_sample": 50,
+    "audit_failed": 1,
+    "audit_seed": "rutgers-source-only-scope-20261204-r5"
+  },
+  "only_actual_failed_source_removed": true,
+  "all307_other_excluded_fingerprints_identical": true,
+  "actual_Sontag_source_replays": [
+    {
+      "name": "Eduardo D. Sontag",
+      "unit": "Mathematics",
+      "url": "https://sontaglab.org/eduardo.html",
+      "sha256": "13fb8d549ca8b6872adde5f3bbdb67a386973a1f04fa71d531ede5b143632def",
+      "quote": "From 1977 to 2017 he was with the Department of Mathematics at Rutgers, where he was a Distinguished Professor of Mathematics as well as a member of the graduate faculties of Computer Science and of Electrical and Computer Engineering, and a member of the Rutgers Cancer Institute of NJ.",
+      "observed": "2026-12-04T01:23:30",
+      "ladder": true,
+      "role_only": true,
+      "historical_appointment": {
+        "start": "1977",
+        "end": "2017",
+        "start_quote": "1977",
+        "end_quote": "2017"
+      },
+      "original_appointment_rank": "Distinguished Professor of Mathematics",
+      "rank_chronology_note": "The source states1977–2017employment and distinguishes the attainedprofessorgrade, but doesnot statepromotiondates; never assert DistinguishedProfessorfrom1977.",
+      "source_store": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/rutgers-r5-extra2/primary-originals.sqlite",
+      "source_table": "live",
+      "reviewed_by": "codex-stage2-20261203",
+      "reviewed_on": "2026-12-04"
+    }
+  ],
+  "actual_historical_faculty_periods": [
+    {
+      "start": "1977",
+      "end": "2017",
+      "datePrecision": "year",
+      "evidence": [
+        {
+          "url": "https://sontaglab.org/eduardo.html",
+          "sha256": "13fb8d549ca8b6872adde5f3bbdb67a386973a1f04fa71d531ede5b143632def",
+          "quote": "From 1977 to 2017 he was with the Department of Mathematics at Rutgers, where he was a Distinguished Professor of Mathematics as well as a member of the graduate faculties of Computer Science and of Electrical and Computer Engineering, and a member of the Rutgers Cancer Institute of NJ."
+        }
+      ],
+      "source_rank_note": "Facultyemployment1977–2017; attainedDistinguishedProfessorgrade stated collectively, actualpromotiondateunknown.",
+      "id": "override_period_eduardo_d_sontag_1977_2017",
+      "asof": null
+    }
+  ],
+  "no_unowned_OA_ORCID_or_nested_AID": true,
+  "actual_final_Sontag_paper_records": [],
+  "no_final_Rutgers_papers_after2017": true,
+  "prior_root125_corrections_receipt": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/rutgers-r5/NATIVE-SOURCE-CORRECTION-FIXCHECK.json",
+    "sha256": "779440d87237ea13a61abe1d49fd4c1eae2f15d354e675ab575b884efde863e3"
+  },
+  "native_promotion_hold": false,
+  "scientific_files_modified": false,
+  "limits": [
+    "Checks actualfinalartifactpaperrecords; no claim about hypotheticalfuturebuilderroutes.",
+    "DistinguishedProfessorpromotiondate remainsunspecified;1977–2017is source-statedfacultyemployment, notdistinguishedgradefrom1977.",
+    "CurrentNortheastern2018+role/lab/currentRutgersaffiliate do notextendtheclosedRutgerswindow."
+  ],
+  "campus_scope_correction": {
+    "reviewer": "codex-review-remaining-final-1203",
+    "independent": true,
+    "recorded_at": "2026-12-04T05:12:42.289441+00:00",
+    "error_acknowledgement": "The reviewer incorrectly used Rutgers parent-university scope in the sealed positive assessments. The charter explicitly limits admissions to New Brunswick/Piscataway and excludes Camden/Newark; the source-specific eligibility assessments are corrected here.",
+    "charter": {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/cohort-stage2-1203/schools/rutgers.toml",
+      "sha256": "19081a198aaf07edbd7ce9a159a11bca9f16e7157d8eb3b6831ee7c8f3941ed4",
+      "name": "Rutgers University-New Brunswick",
+      "literal_scope": "OpenAlex primary pools Rutgers campuses; Newark and Camden are excluded by raw affiliation and all later faculty admissions require New Brunswick/Piscataway appointment evidence.",
+      "excluded_regex": "\\b(?:newark|camden|new\\s+jersey\\s+medical\\s+school|palmer\\s+long\\s+term|new\\s+jersey\\s+space\\s+grant)\\b"
+    },
+    "corrections": [
+      {
+        "name": "Guy Kortsarz",
+        "source_id": "https://openalex.org/A5056370891",
+        "old_verdict": "fail",
+        "corrected_verdict": "pass",
+        "reason": "Correction: the actual primary explicitly places Guy Kortsarz at Rutgers University Camden, NJ08102. Camden is outside this New Brunswick/Piscataway charter. Actual professor rank, computing methods and owned OA association remain true, but this is not an in-scope faculty omission. Retain the source-specific exclusion; no admission or provider binding into the New Brunswick census is justified.",
+        "primary_campus_evidence": {
+          "url": "https://sites.rutgers.edu/guy-kortsarz/people/guy-kortsarz-ph-d-professor/",
+          "sha256": "8cd8bb6fee4c428f49abb1ec92ad1d24145ee170d2e006a30cbae30497710284",
+          "quote": "Rutgers University Camden, NJ 08102",
+          "source_store": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/seven-source-role-repairs/frozen-267f982a9/rutgers/school-captures.sqlite",
+          "source_table": "live"
+        }
+      },
+      {
+        "name": "Tom Lidbetter",
+        "source_id": "https://dblp.org/pid/53/8816",
+        "old_verdict": "fail",
+        "corrected_verdict": "pass",
+        "reason": "Correction: the actual provider record says Rutgers University, Newark, NJ, USA. The owned LSE primary proves Associate Professor at Rutgers Business School/MSIS, but does not state New Brunswick or Piscataway. A dual-campus business school title alone is insufficient under this charter. Keep excluded_unresolved as a campus-appointment evidence hold for this exact provider; do not claim the person has no New Brunswick role or globally exclude the person without a source-specific campus proof.",
+        "actual_provider_affiliations": [
+          {
+            "text": "Rutgers University, Newark, NJ, USA",
+            "former": false
+          }
+        ],
+        "owned_role_evidence": [
+          {
+            "url": "https://personal.lse.ac.uk/lidbette/",
+            "sha256": "2aa965f67f491cfe7e246e1bf28e630c6a1271bbc53f04dfb25c214fa18de6b4",
+            "quote": "I am an associate professor in the Department of Management Science and Information Systems at Rutgers Business School.",
+            "observed": "2026-12-03T23:35:58",
+            "source_store": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/rutgers-r4-extra/primary-originals.sqlite",
+            "source_table": "live",
+            "independent_frozen_raw_capsule": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/rutgers-r4/positive-originals-frozen.sqlite"
+          },
+          {
+            "url": "https://personal.lse.ac.uk/lidbette/",
+            "sha256": "2aa965f67f491cfe7e246e1bf28e630c6a1271bbc53f04dfb25c214fa18de6b4",
+            "quote": "Search theory and algorithms, game theory, discrete optimisation, scheduling, mathematical biology.",
+            "observed": "2026-12-03T23:35:58",
+            "source_store": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/rutgers-r4-extra/primary-originals.sqlite",
+            "source_table": "live",
+            "independent_frozen_raw_capsule": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/rutgers-r4/positive-originals-frozen.sqlite"
+          }
+        ]
+      }
+    ],
+    "original_review": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/rutgers-r4/audit-review.json",
+      "sha256": "69a07e9536b1cf89e952a727f58cc822f14529465922560a78fc191a199cb67f",
+      "original_failed_count": 2
+    },
+    "original_verdicts": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/rutgers-r4/verdicts.json",
+      "sha256": "d61e3b8f0cb1f84a781cd8ae9f44c4479eba249a06f2e681feb772be0aacddf5"
+    },
+    "corrected_review": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/rutgers-r4/corrected-audit-review.json",
+      "sha256": "290cc53a5367f92934897907218ff80939845aa094ba924ddad9e83675a49837"
+    },
+    "corrected_verdicts": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/rutgers-r4/corrected-verdicts.json",
+      "sha256": "95b68c33565344163e990df338e56126b618ddb70129d841eac0fead134fef66"
+    },
+    "current_failed_count": 0,
+    "source_specific_sample_count": 50,
+    "native_science_repair_required": false,
+    "scientific_files_modified": false
+  },
+  "prior_source_correction_check": {
+    "school": "rutgers",
+    "reviewer": "codex-review-remaining-final-1203",
+    "independent": true,
+    "status": "pass_native_source_identity_scope_corrections_pending_fresh308_exact50",
+    "frame_sha256": "ebf0e389fae5d24c68e7aeb38f2057c4f6de9a779f29d0d3aa61c424507595d8",
+    "native_pin": "1c4e3bd1d01979b91bde6836813ee71c64535460",
+    "native_before": 126,
+    "native_after": 125,
+    "known_komlos_source_person_id_and_literal_faculty_record_preserved_in_CO": true,
+    "komlos_PI_eligibility_withheld_pending_computing_scope": true,
+    "source_only_weihong_existing_person_id_retained": true,
+    "weihong_unowned_DBLP_removed": true,
+    "weihong_literal2015_start_source2020_asof_not_extended": true,
+    "all_other125_names_person_ids_rank_title_owned_provider_fields_preserved": true,
+    "duplicate_person_ids": [],
+    "all8_original_role_sources_replayed": [
+      {
+        "name": "Casimir A. Kulikowski",
+        "url": "https://molbiosci.rutgers.edu/faculty-research/faculty/faculty-detail/331-kulikowski-casimir-a",
+        "sha256": "1644dc36113272cbcdef118f983ad1d9d46fa73bc832dfb1a051752b8ed1c2ea",
+        "literal_quote_replayed": true
+      },
+      {
+        "name": "János Komlós",
+        "url": "https://math.rutgers.edu/people/department-directory/detail/344-department-directory/1772-komlos-janos",
+        "sha256": "7cc55c3984c9028f503319d6407b742b9adb7fdf52a2067ecb4ac8d23728b81b",
+        "literal_quote_replayed": true
+      },
+      {
+        "name": "Andrzej Ruszczyński",
+        "url": "https://www.business.rutgers.edu/sites/default/files/documents/faculty/cv-andrzej-ruszczynski.pdf",
+        "sha256": "822496ce0415b9f863fe1afdca8f1cd32327806c9a95732d113bc42e91f5507f",
+        "literal_quote_replayed": true
+      },
+      {
+        "name": "Weihong Grace Guo",
+        "url": "https://ise.rutgers.edu/news/professor-weihong-grace-guo-seeks-improve-manufacturing-performance",
+        "sha256": "1c814021c9f93e991ceeaf7cbf36cebefe12a46821512f77409ec62b109d1b0d",
+        "literal_quote_replayed": true
+      },
+      {
+        "name": "Zijian Guo",
+        "url": "https://zijguo.github.io/CV/Zijian_Guo_CV.pdf",
+        "sha256": "8392578ecbc5a828ac5b8afbe4de3933f0b81f744ebb61d0011d44a56f3ec2e7",
+        "literal_quote_replayed": true
+      },
+      {
+        "name": "Zijian Guo",
+        "url": "https://zijguo.github.io/CV/Zijian_Guo_CV.pdf",
+        "sha256": "8392578ecbc5a828ac5b8afbe4de3933f0b81f744ebb61d0011d44a56f3ec2e7",
+        "literal_quote_replayed": true
+      },
+      {
+        "name": "Marco Gruteser",
+        "url": "https://winlab.rutgers.edu/~rostami/",
+        "sha256": "4cce7e350b87d98fe6c8ab3d56c2955b78250200f5db78c2d082b5375a45ea67",
+        "literal_quote_replayed": true
+      },
+      {
+        "name": "Saman Zonouz",
+        "url": "https://eclipsess.github.io/yangsui.github.io/",
+        "sha256": "4642d2cda5e6c932365391cfe983322f23a298d2646fb51d41beae403f30f41b",
+        "literal_quote_replayed": true
+      }
+    ],
+    "actual_two_provider_quarantine_decisions": [
+      {
+        "name": "János Komlós",
+        "aliases": [],
+        "source": "dblp_affiliation",
+        "decision": "excluded_unresolved",
+        "source_id": "https://dblp.org/pid/92/6955",
+        "reason": "Actual source-qualified professor retained separately. No saved exact provider-owned primary URL, paper or ORCID bridge proves this DBLP association; matching name/affiliation do not own the identifier.",
+        "cs_basis": {
+          "dblp": [
+            "https://dblp.org/pid/92/6955"
+          ],
+          "dblp_window": 5
+        },
+        "faculty_evidence": [
+          {
+            "unit": "MATH",
+            "ladder": true,
+            "url": "https://math.rutgers.edu/people/department-directory/detail/344-department-directory/1772-komlos-janos",
+            "sha256": "7cc55c3984c9028f503319d6407b742b9adb7fdf52a2067ecb4ac8d23728b81b",
+            "quote": "Janos Komlos Distinguished Professor of Mathematics TTF Faculty, Research Discrete Mathematics Specialty Area: discrete mathematics, probability Click for Website Email: Location: HLL-219 Office Hours Custom: If you can't come to my Canvas office hours, send me email to Campus: busch Office hours - 1: HLL on Canvas W 4:00pm 4:45pm Campus (2): busch Office hours - 2: HLL on Canvas Th 4:00pm 4:45pm Research Interests: discrete mathematics, probability Student Resources: There are two kinds of people. One can extrapolate from incomplete data. Submit Website Corrections SAS Events SAS News rutgers.edu SAS Search People Search Website Connect with",
+            "observed": "2026-12-03T19:41:50"
+          }
+        ],
+        "evidence": [
+          {
+            "url": "https://math.rutgers.edu/people/department-directory/detail/344-department-directory/1772-komlos-janos",
+            "sha256": "7cc55c3984c9028f503319d6407b742b9adb7fdf52a2067ecb4ac8d23728b81b",
+            "quote": "Janos Komlos Distinguished Professor of Mathematics TTF Faculty, Research Discrete Mathematics Specialty Area: discrete mathematics, probability Click for Website Email: Location: HLL-219 Office Hours Custom: If you can't come to my Canvas office hours, send me email to Campus: busch Office hours - 1: HLL on Canvas W 4:00pm 4:45pm Campus (2): busch Office hours - 2: HLL on Canvas Th 4:00pm 4:45pm Research Interests: discrete mathematics, probability Student Resources: There are two kinds of people. One can extrapolate from incomplete data. Submit Website Corrections SAS Events SAS News rutgers.edu SAS Search People Search Website Connect with",
+            "observed": "2026-12-03T19:41:50"
+          }
+        ],
+        "identity_note": "This exact provider record is undecided; source professor status is true and remains preserved. No absence or non-professor decision is asserted.",
+        "reviewed_by": "codex-stage2-20261203",
+        "reviewed_on": "2026-12-04",
+        "years_listed": [],
+        "units_searched": [
+          "BME",
+          "ISE",
+          "MATH",
+          "PSY"
+        ],
+        "converted_from": "pending_identity_collision",
+        "reason_code": "identity_collision",
+        "sources_tried": [
+          "BME",
+          "ISE",
+          "MATH",
+          "PSY"
+        ],
+        "converted_on": "2026-12-04"
+      },
+      {
+        "name": "Weihong Grace Guo",
+        "aliases": [
+          "Weihong Guo"
+        ],
+        "source": "dblp_affiliation",
+        "decision": "excluded_unresolved",
+        "source_id": "https://dblp.org/pid/282/7549",
+        "reason": "Actual source-qualified professor retained separately. No saved exact provider-owned primary URL, paper or ORCID bridge proves this DBLP association; matching name/affiliation do not own the identifier.",
+        "cs_basis": {
+          "dblp": [
+            "https://dblp.org/pid/282/7549"
+          ],
+          "dblp_window": 27
+        },
+        "faculty_evidence": [
+          {
+            "unit": "ISE",
+            "ladder": true,
+            "url": "https://ise.rutgers.edu/news/professor-weihong-grace-guo-seeks-improve-manufacturing-performance",
+            "sha256": "1c814021c9f93e991ceeaf7cbf36cebefe12a46821512f77409ec62b109d1b0d",
+            "quote": "Since joining the Rutgers University School of Engineering faculty in 2015, assistant professor of industrial and systems engineering Weihong “Grace” Guo has pursued research interests focusing on data fusion methods in the interface between applied statistics and system control and optimization. Much of her research is conducted in the ISE department’s Data Analytics and Process Insights Laboratory, which was launched in 2016 in order to explore and develop new ways to use big data to glean insights on various processes. As a dedicated teacher who enjoys helping students learn to do things they couldn’t do befor",
+            "observed": "20201112"
+          }
+        ],
+        "evidence": [
+          {
+            "url": "https://ise.rutgers.edu/news/professor-weihong-grace-guo-seeks-improve-manufacturing-performance",
+            "sha256": "1c814021c9f93e991ceeaf7cbf36cebefe12a46821512f77409ec62b109d1b0d",
+            "quote": "Since joining the Rutgers University School of Engineering faculty in 2015, assistant professor of industrial and systems engineering Weihong “Grace” Guo has pursued research interests focusing on data fusion methods in the interface between applied statistics and system control and optimization. Much of her research is conducted in the ISE department’s Data Analytics and Process Insights Laboratory, which was launched in 2016 in order to explore and develop new ways to use big data to glean insights on various processes. As a dedicated teacher who enjoys helping students learn to do things they couldn’t do befor",
+            "observed": "20201112"
+          }
+        ],
+        "identity_note": "This exact provider record is undecided; source professor status is true and remains preserved. No absence or non-professor decision is asserted.",
+        "reviewed_by": "codex-stage2-20261203",
+        "reviewed_on": "2026-12-04",
+        "years_listed": [],
+        "units_searched": [
+          "BME",
+          "ISE",
+          "MATH",
+          "PSY"
+        ],
+        "converted_from": "pending_identity_collision",
+        "reason_code": "identity_collision",
+        "sources_tried": [
+          "BME",
+          "ISE",
+          "MATH",
+          "PSY"
+        ],
+        "converted_on": "2026-12-04"
+      }
+    ],
+    "all_five_unowned_nested_OA_diagnostics_absent": true,
+    "prior_existing_zijian_marco_saman_owned_URL_proofs_reused": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/rutgers-r4/NATIVE-PRIOR-FIXCHECK-HOLD.json",
+      "sha256": "fb4260b95b44063b308981438948c656c09f615633946a692340b868a4c25f4e"
+    },
+    "native_promotion_hold": true,
+    "scientific_files_modified": false,
+    "limitations": [
+      "Fresh308population requires its actualnew50review separately.",
+      "Komlos actualfaculty/source record is retained as knownmetadata; he is not falsely marked absent/nonfaculty and no unownedPID or computing-body assertion is promoted.",
+      "Weihong actualsource-onlyPI rests on literaldatafusion/control/optimizationbody, not its quarantinedprovider count.",
+      "This validates root-authored corrective output; no scientific/native/gatewrites by independent reviewer."
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "school": "northwestern",
+  "reviewer": "codex-review-remaining-final-1203",
+  "independent": true,
+  "status": "pass_independent_owned_provider_native_fixcheck",
+  "reviewed_at": "2026-12-04T06:13:50.225592+00:00",
+  "frame_sha256": "31a709c2de455cb3025791f3269417774b3861dbdf7dcf7ea52c4a449cc9b2ae",
+  "native_pin": "d4681a2de14150c39b8abe8ba4d646dbb4a1b54c",
+  "native_before": 126,
+  "native_after": 127,
+  "all126_previous_identity_rank_title_and_literal_period_bounds_evidence_identical": true,
+  "declared_asof_only_delta": {
+    "name": "Ilya Morozov",
+    "before": "2026-12-03",
+    "after": "2026-12-04",
+    "literal_bounds_and_evidence_unchanged": true
+  },
+  "duplicate_person_ids": [],
+  "original_actual_independent_audit": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/northwestern-r4/audit-review.json",
+    "sha256": "2538ac29f8fd0d6611f08e08e8e382eb8572606fc447f8d0debe7b40bdcce3fa",
+    "passes": 49,
+    "failures": 1
+  },
+  "actual_EA_findings": [],
+  "audit_counts": {
+    "excluded_unresolved": 216,
+    "excluded_unresolved_by_reason": {
+      "no_source_covers_window": 210,
+      "identity_collision": 6
+    },
+    "audit_sample": 50,
+    "audit_failed": 1,
+    "audit_seed": "whole-source-role-20261204-r4"
+  },
+  "only_removed_actual_failed_exclusion": "David M. Liebovitz",
+  "all216_other_excluded_fingerprints_identical": true,
+  "original217_sample50_preserved": true,
+  "actual_primary_proofs": [
+    {
+      "url": "https://www.feinberg.northwestern.edu/faculty-profiles/az/profile.html?xid=12353",
+      "sha256": "23a009113d7697c092984dc1d9084a9b325d1597d0bb23c25c32ab88f797a331",
+      "quote": "David M Liebovitz",
+      "observed": "2026-12-03T23:38:13",
+      "source_store": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/northwestern-r4-extra/primary-originals.sqlite",
+      "source_table": "live",
+      "independent_frozen_raw_capsule": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/northwestern-r4/positive-originals-frozen.sqlite"
+    },
+    {
+      "url": "https://www.feinberg.northwestern.edu/faculty-profiles/az/profile.html?xid=12353",
+      "sha256": "23a009113d7697c092984dc1d9084a9b325d1597d0bb23c25c32ab88f797a331",
+      "quote": "Professor, Medicine (General Internal Medicine), Preventive Medicine (Biostatistics and Informatics)",
+      "observed": "2026-12-03T23:38:13",
+      "source_store": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/northwestern-r4-extra/primary-originals.sqlite",
+      "source_table": "live",
+      "independent_frozen_raw_capsule": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage2-1203/review-remaining-final/northwestern-r4/positive-originals-frozen.sqlite"
+    }
+  ],
+  "actual_owned_provider_record": {
+    "pid": "https://dblp.org/pid/31/10314",
+    "names": [
+      "David M. Liebovitz"
+    ],
+    "affiliations": [
+      {
+        "text": "Northwestern University, Illinois, USA",
+        "former": false
+      }
+    ],
+    "urls": [
+      "http://www.feinberg.northwestern.edu/faculty-profiles/az/profile.html?xid=12353",
+      "https://orcid.org/0000-0002-2518-5940",
+      "https://www.wikidata.org/entity/Q57025911"
+    ],
+    "orcid": [
+      "0000-0002-2518-5940"
+    ],
+    "matched_by": [
+      "affiliation_note",
+      "url_domain"
+    ],
+    "disambiguation": false,
+    "pubs_by_year": {
+      "2016": 4,
+      "2017": 1,
+      "2018": 2,
+      "2020": 2,
+      "2021": 1,
+      "2022": 4,
+      "2023": 2,
+      "2025": 2
+    },
+    "n_window": 18,
+    "n_all": 31
+  },
+  "actual_raw_owned_HTTP307_to_same_HTTPS": {
+    "url": "http://www.feinberg.northwestern.edu/faculty-profiles/az/profile.html?xid=12353",
+    "sha256": "f9e45ce73e874092929f15fba3d32c7b0a4071fc4ed04d783c7daad1409555b6",
+    "status": 307,
+    "location": "https://www.feinberg.northwestern.edu/faculty-profiles/az/profile.html?xid=12353"
+  },
+  "ordinary_professor_observed_point": "2026-12-03T23:38:13",
+  "no_invented_appointment_interval": true,
+  "no_owned_OA_or_ORCID_granted": true,
+  "unowned_nested_OA_associations_absent": true,
+  "native_promotion_hold": false,
+  "scientific_files_modified": false,
+  "limitations": [
+    "EarlieraffiliateAssociateProfessor source observation remains separate; no promotiondate or continuousinterval inferred.",
+    "This fixes the one actualsource-positivefailure and verifies original217draw preservation; it doesnot create or redraw a newaudit."
+  ]
+}
