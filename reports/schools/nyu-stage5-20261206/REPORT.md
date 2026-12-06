@@ -1,27 +1,23 @@
-**Result:** NYU private native gates 0–5 all pass; stage-5 findings reduced from 16 to 0.
-**Landed:** Not landed. Branch `agent/nyu-stage5-20261206`; validated source/audit commit `0e5a9cb8c`.
+**Result:** NYU canonical gates0–5 pass with zero findings; all admitted relationships preserved.
+
+**Landed:** Source integration d8d9956ba, branch agent/stage5-nyu-delivery-1206. Native producer0e5a9cb8c, job32755504; exact frozen package promoted after source integration.
+
 **Numbers:**
 
-| What | Before | After |
-|---|---:|---:|
-| Stage-5 findings | 16 | 0 |
-| PIs | 222 | 222 |
-| Students | 723 | 723 |
-| Exact lab/student membership rows | 724 | 724 |
-| Lab paper claims | 7,876 | 7,877 |
-| Student paper links | 1,762 | 1,762 |
-| Labs with papers | 211 | 212 |
-| Independent final audit | — | 10/10 pass |
+| Record | Before | After |
+| --- | ---: | ---: |
+| PIs |222|222|
+| Student memberships |724|724|
+| PI-paper claims |7876|7877|
+| Student-paper links |1762|1762|
+| Stage5 findings |16|0|
 
-**Owner decisions:** None; root coordinates integration and promotion.
+**Owner decisions:** None.
+
 **Caveats:**
 
-- Kok-Ming Leung’s known 2021 NYU initials-only candidate remains explicitly unresolved under one independently reviewed identity hold.
-- Aziza’s identity is source-owned per work; her final APS source and Shan’s Count-Min original remain unavailable, as retained in the bounded reviews.
-- Canonical inputs remained unchanged; exact prior PI identities, roles, labs, appointments, listings, memberships, paper claims and reviewed anchors were preserved.
+- Known Kok-Ming Leung2021 NYU candidate remains explicitly unresolved under an individually researched identity hold.
+- Bounded Aziza and Shan reviews retain their documented source-access limits.
+- Other schools remain unfinished; NYU table measurement is separate.
 
-**Files:**
-
-- `/n/fs/resemble/homogenizing-science/worktrees/nyu-stage5-20261206/reports/schools/nyu-stage5-20261206/final-frozen-promotion-plan.json`
-- `/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/native-final-0e5a9cb8c`
-- `/n/fs/resemble/homogenizing-science/worktrees/nyu-stage5-20261206/reports/schools/nyu-stage5-20261206/nyu-independent-final-ten-case-review.json`
+**Files:** Frozen promotion plan, canonical-delivery-applied.json and canonical-delivery-canonical-gates.json in this directory; native sources and all failed review history retained.
