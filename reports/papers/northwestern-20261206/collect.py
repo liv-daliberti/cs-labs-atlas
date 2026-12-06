@@ -64,6 +64,14 @@ def collect_dblp():
     sys.argv = ['dblp_dump_persons.py', SCHOOL]
     import dblp_dump_persons as D
     D.OUT = OUT / 'dblp-persons.json.gz'
+    exact_base = D.base
+    def first_family_base(name):
+        words = exact_base(name).split()
+        return ' '.join([words[0], words[-1]]) if len(words) >= 2 else ' '.join(words)
+    # Broaden discovery to middle-name variants. This only collects candidate
+    # profiles; attribution below still checks full name compatibility and
+    # retains identity-review labels.
+    D.base = first_family_base
     old_targets = D.source_targets
     def targets(school):
         pids, names = old_targets(school)
@@ -71,7 +79,7 @@ def collect_dblp():
         return pids, names
     D.source_targets = targets
     signature = OUT / 'dblp-targets.sha256'
-    wanted = jhash(ALIASES)
+    wanted = jhash(dict(aliases=ALIASES, target_rule='first_given_and_family_v2'))
     if not D.OUT.exists() or not signature.exists() or signature.read_text().strip() != wanted:
         D.main()
         signature.write_text(wanted + '\n')
