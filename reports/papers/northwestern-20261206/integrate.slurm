@@ -4,7 +4,7 @@
 #SBATCH --account=mltheory
 #SBATCH --exclude=node302,node014,node805,node808
 #SBATCH --cpus-per-task=2
-#SBATCH --mem=12G
+#SBATCH --mem=24G
 #SBATCH --time=00:45:00
 set -euo pipefail
 : "${NORTHWESTERN_PRIVATE_ROOT:?}"
