@@ -9,6 +9,7 @@ import json
 import os
 import subprocess
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import atlas_paths as P
 import stage_gate as G
@@ -118,6 +119,12 @@ def main():
     doc['latest_partial_refresh'] = dict(schools=[KEY], observed_at_utc=stamp, source=str(OUT/'integration-result.json'))
     assert others == {r['school']: json.dumps(r, sort_keys=True) for r in doc['rows'] if r['school'] != KEY}
     (RECIPE/'onboarding-snapshot.json').write_text(json.dumps(doc, indent=2, ensure_ascii=False)+'\n')
+    snapshot = load_json(RECIPE/'snapshot.json')
+    snapshot.update(generated_at_utc=stamp,
+                    generated_at_eastern=dt.datetime.fromisoformat(stamp).astimezone(ZoneInfo('America/New_York')).isoformat(),
+                    main_commit=os.environ.get('CS_ATLAS_SNAPSHOT_COMMIT'),
+                    refresh_scope=dict(remeasured_schools=[KEY], note='Other scientific observations retain their recorded measurement times and source snapshots.'))
+    (RECIPE/'snapshot.json').write_text(json.dumps(snapshot, indent=2, ensure_ascii=False)+'\n')
     env = dict(os.environ, ATLAS_PROGRESS_OUT_DIR=str(RECIPE))
     subprocess.run([str(P.PY), str(RECIPE/'render.py')], env=env, check=True)
     (OUT/'integration-table-row.md').write_text('\n'.join(line for line in (RECIPE/'table.md').read_text().splitlines() if '| Northwestern |' in line)+'\n')
