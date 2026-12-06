@@ -1,9 +1,10 @@
-"""Owner decision 2026-12-06 ("Don't worry about the robots.txt, go for it anyways"): an opt-in relaxation of robots.txt for paper downloads.
+"""Owner decisions 2026-12-06 ("Don't worry about the robots.txt, go for it anyways"; "Yes open the sites that name AI crawlers"):
+an opt-in relaxation of robots.txt for paper downloads.
 
 Switch: ATLAS_ROBOTS_PAPERS=1, read at every call. OFF when unset, so the school loops and every other tool stay strict.
 
-When ON, a generic robots.txt Disallow (or a robots.txt answering 401/403) no longer refuses a paper URL. Still refused:
-  - a path disallowed by a group naming an AI crawler (tools/robots_d0106.AI_NAMED)
+When ON, a robots.txt Disallow (generic or in a group naming AI crawlers), or a robots.txt answering 401/403, no longer refuses a paper URL.
+D-0106 for faculty/lab pages is separate and still refuses AI-named groups. Still refused here:
   - STRICT_HOSTS and subscription publishers: from the campus network they may serve licensed copies, and bulk requests risk the library's access
   - login and proxy hosts
 Not decided here and unchanged: Crawl-delay and host pacing, 429 cooldowns, 401/403 answers, bot challenges, the approved-redirect rule
@@ -12,8 +13,6 @@ and the identity check on every file.
 import os
 import re
 from urllib.parse import urlsplit
-
-import robots_d0106 as D
 
 ENV = 'ATLAS_ROBOTS_PAPERS'
 REFUSED = 'robots.txt disallows'
@@ -42,10 +41,10 @@ def install(wrapper):
 
     class Rules:
         def __init__(self, content):
-            self._content, self._rules = content, strict.parse(content)
+            self._rules = strict.parse(content)
 
         def can_fetch(self, url, user_agent):
-            return self._rules.can_fetch(url, user_agent) or (host_ok(url, wrapper) and not D.ai_named_disallows(self._content, url))
+            return self._rules.can_fetch(url, user_agent) or host_ok(url, wrapper)
 
         def __getattr__(self, name):
             return getattr(self._rules, name)

@@ -370,7 +370,7 @@ def test_relaxed_robots_reopens_only_strict_robots_refusals(tmp_path, monkeypatc
     assert R.previous_attempts(run, "s") == {("a", "denied"), ("a", "robots")}
 
 
-def test_relaxed_robots_keeps_ai_named_publisher_login_and_pacing_rules(monkeypatch):
+def test_relaxed_robots_keeps_publisher_login_and_pacing_rules(monkeypatch):
     monkeypatch.setenv(R.RP.ENV, "1")
     w = R.wrapper()
     generic = w.c.Protego.parse("User-agent: *\nCrawl-delay: 7\nDisallow: /\n")
@@ -382,4 +382,5 @@ def test_relaxed_robots_keeps_ai_named_publisher_login_and_pacing_rules(monkeypa
         assert not ok(generic, url), url
     for agent in ("ClaudeBot", "anthropic-ai", "GPTBot"):
         named = w.c.Protego.parse(f"User-agent: {agent}\nDisallow: /\n\nUser-agent: *\nDisallow: /files\n")
-        assert not ok(named, "https://repo.example.edu/files/a.pdf"), agent
+        assert ok(named, "https://repo.example.edu/files/a.pdf"), agent
+        assert not ok(named, "https://www.sciencedirect.com/files/a.pdf"), agent
