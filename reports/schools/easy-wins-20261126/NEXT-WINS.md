@@ -1,20 +1,22 @@
-# Next open school batches — December 3, 2026
+# Next open school batches — December 6, 2026
 
-The smallest remaining stage 3–5 batches in the freshly measured [all-school table](table.md) are below. Finding counts measure open workflow items; they do not estimate repair time or establish evidence quality.
+28/40 original schools pass every gate through stage 5. All 40 pass stages 0–4.
+
+The fresh [all-school table](table.md) reports canonical packages and current evidence. Finding counts can include multiple items per PI.
 
 | School | Stage | Open items |
 | --- | --- | --- |
-| KAIST | 3: Lab homes and websites | 1 |
-| ZJU | 5: Paper identity and coverage | 3 |
-| NUS | 5: Paper identity and coverage | 11 |
-| WashU | 5: Paper identity and coverage | 11 |
-| Harvard | 5: Paper identity and coverage | 12 |
-| Northeastern | 5: Paper identity and coverage | 16 |
-| NYU | 5: Paper identity and coverage | 22 |
-| CUHK | 4: Appointment evidence | 56 |
-| NTU | 5: Paper identity and coverage | 60 |
-| WHU | 5: Paper identity and coverage | 69 |
+| Northeastern | 5: Publication identities and zero yield | 4 |
+| NYU | 5: Publication identities and zero yield | 16 |
+| NTU | 5: Publication identities and zero yield | 39 |
+| UCSD | 5: Publication identities and zero yield | 53 |
+| WHU | 5: Publication identities and zero yield | 69 |
+| PKU | 5: Publication identities and zero yield | 82 |
+| UESTC | 5: Publication identities and zero yield | 85 |
+| SEU | 5: Publication identities and zero yield | 114 |
+| Michigan | 5: Publication identities and zero yield | 157 |
+| KAIST | 5: Publication identities and zero yield | 209 |
+| SJTU | 5: Publication identities and zero yield | 217 |
+| HIT | 5: Publication identities and zero yield | 1,076 |
 
-KAIST stage 3 remains open because its website audit failed. A resolved outcome for every PI does not close a school-wide audit finding. Preserve the failed round and complete the source-class correction and independent re-review before recording a pass.
-
-Use the exact findings and observation times in [snapshot-ranked.json](snapshot-ranked.json). Student coverage, availability, accuracy and final validation remain explicit in stages 6–9.
+Start with the exact named findings in [snapshot-ranked.json](snapshot-ranked.json). Passing private builds require input/code parity and guarded delivery before counting as canonical completion. Stages 6–9 remain separately open.
