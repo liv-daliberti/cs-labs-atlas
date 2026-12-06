@@ -1,0 +1,50 @@
+"""Replay stock identity inputs with exact restored admitted PKU evidence."""
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+
+import atlas_paths as P
+import overlay_root as O
+
+KEY = 'pku'
+ROOT = P.SCRATCH / 'stage5-pku-20261206'
+OVERLAY = ROOT / 'restored-admission-overlay'
+SOURCE = Path(os.environ['CS_ATLAS_TOOLS']).parent
+assert not OVERLAY.exists(), 'Fresh immutable rerun only'
+O.build(KEY, OVERLAY, worktree=Path(os.environ['SNAPSHOT_REPO']), private=True)
+for folder in {O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of()), P.data('census-overrides.json', root=OVERLAY).parent}:
+    frozen = folder.with_name(folder.name + '-frozen')
+    shutil.copytree(folder, frozen, symlinks=False)
+    shutil.rmtree(folder)
+    frozen.rename(folder)
+for source_dir, target_dir in [(SOURCE / 'hierarchy' / KEY / 'reviewed', O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of())),
+                               (SOURCE / 'hierarchy' / 'reviewed', P.data('census-overrides.json', root=OVERLAY).parent)]:
+    for source in source_dir.rglob('*'):
+        if source.is_file():
+            target = target_dir / source.relative_to(source_dir)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(source, target)
+base = ROOT / 'protocol-refresh' / 'overlay'
+for part, name in [('raw', 'dblp-dump-persons-school.json.gz'), ('derived', 'dblp-ids.json')]:
+    source = O.out_part(base, KEY, part, layout=O.layout_of()) / name
+    target = O.out_part(OVERLAY, KEY, part, layout=O.layout_of()) / name
+    assert not target.is_symlink()
+    shutil.copy2(source, target)
+for name in ('group-source-evidence.json', 'identity-bindings-school.json'):
+    source = P.data(name, KEY, root=SOURCE, layout='split')
+    target = O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of()) / name
+    assert source.read_bytes() == target.read_bytes(), name
+env = dict(os.environ, CS_ATLAS_CODE=str(OVERLAY), CS_ATLAS_WORK=str(OVERLAY),
+           CS_ATLAS_HIERARCHY=str(OVERLAY / 'hierarchy'), CS_ATLAS_SCHOOLS_TREE=str(OVERLAY / 'school-data'),
+           CS_ATLAS_CENSUS=str(OVERLAY / 'census'), CS_ATLAS_LISTINGS=str(OVERLAY / 'listings'),
+           CS_ATLAS_PERIODS=str(OVERLAY / 'periods'), CS_ATLAS_CAPTURES=str(OVERLAY / 'captures'))
+for name in ('census_build.py', 'home_departments_school.py'):
+    subprocess.run([sys.executable, '-u', str(Path(os.environ['CS_ATLAS_TOOLS']) / name), KEY], env=env, check=True)
+groups = json.loads((O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of()) / 'group-source-evidence.json').read_text())
+assert len(groups) == 100
+os.environ['ATLAS_PKU_OVERLAY'] = str(OVERLAY.relative_to(ROOT))
+os.environ['ATLAS_PKU_NATIVE_RUN'] = 'native-restored-admission'
+subprocess.run([sys.executable, '-u', str(SOURCE / 'reports' / 'schools' / 'pku-stage5-20261206' / 'native.py')], check=True)
