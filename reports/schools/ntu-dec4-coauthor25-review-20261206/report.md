@@ -12,3 +12,5 @@ Caveats:
 - No secondary IDs, per-paper/appointment admission, native/globalclass/fixed-audit or delivery approval.
 
 Files: casewise-verdicts.json; full candidate universe and guard summary; original integrity/context receipts; Peng/Yujie primary witnesses.
+
+Committed log copies omit trailing whitespace only; raw originals remain in the private scratch task directory.
