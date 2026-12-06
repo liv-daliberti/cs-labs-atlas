@@ -51,6 +51,8 @@ def main():
     with (OUT / 'papers.csv').open() as f:
         discoveries = list(csv.DictReader(f))
     # Include every native association, including initials that strict discovery missed.
+    source_inventory_count=len(discoveries)
+    native_digest=hashlib.sha256(P.data('lab_papers.jsonl.gz',KEY).read_bytes()).hexdigest()
     for n in native:
         if any(r['pi']==n['pi'] and ((r['openalex'] and r['openalex']==n.get('oa')) or
                (r['doi'] and n.get('doi') and ndoi(r['doi'])==ndoi(n['doi']))) for r in discoveries):
@@ -62,7 +64,7 @@ def main():
                  affiliation_status='tau_authorship',appointment_status='native_appointment_supported',native='True',
                  author_id=a.get('author_id') or '',raw_name=a.get('raw_name') or '',raw_affiliations=json.dumps(a.get('raw_affiliations') or []),
                  byline=json.dumps(n.get('byline') or []),source='Native rebuild from frozen source and reviewed evidence',
-                 source_sha256=hashlib.sha256(P.data('lab_papers.jsonl.gz',KEY).read_bytes()).hexdigest(),
+                 source_sha256=native_digest,
                  source_evidence=json.dumps([dict(identity=n.get('identity'),appointment=n.get('appointment'),native_work=n.get('oa') or n.get('work'))]))
         discoveries.append(r)
     discoveries.sort(key=lambda r:(r['pi'].lower(),-int(r['year']),r['title']))
@@ -72,6 +74,20 @@ def main():
     csv_write('papers.csv',discoveries)
     receipt=load_json(OUT/'receipt.json');receipt['pi_paper_records']=len(discoveries)
     receipt['inventory_includes_all_native_associations']=True
+    receipt['native_only_inventory_associations']=len(discoveries)-source_inventory_count
+    receipt['distinct_bibliographic_keys']=len({r['doi'] or r['openalex'] or r['dblp'] for r in discoveries})
+    receipt['records_with_tau_authorship']=sum(r['affiliation_status']=='tau_authorship' for r in discoveries)
+    receipt['records_with_pdf_links']=sum(bool(json.loads(r['pdf_urls'])) for r in discoveries)
+    receipt['identity_statuses']=dict(collections.Counter(r['identity_status'] for r in discoveries))
+    with (OUT/'lab-summary.csv').open() as f:lab_summary=list(csv.DictReader(f))
+    for lab in lab_summary:
+        rs=[r for r in discoveries if r['pi']==lab['pi']]
+        lab['recovered_records']=len(rs)
+        lab['tau_authorship_records']=sum(r['affiliation_status']=='tau_authorship' for r in rs)
+        lab['records_with_pdf_links']=sum(bool(json.loads(r['pdf_urls'])) for r in rs)
+        lab['identifier_supported_records']=sum(r['identity_status'] not in ['proposed_openalex_identity','name_match_needs_review','unique_dblp_name_needs_review'] for r in rs)
+        lab['proposed_identity_records']=len(rs)-lab['identifier_supported_records']
+    csv_write('lab-summary.csv',lab_summary)
     (OUT/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
     admitted=[dict(pi=n['pi'],year=n['year'],date=n.get('date'),title=n['title'],doi=n.get('doi'),openalex=n.get('oa'),
                    work=n.get('work'),type=n.get('type'),venue=n.get('venue'),landing=n.get('landing'),identity=n.get('identity'),
