@@ -1,10 +1,9 @@
 # Next open school batches — December 6, 2026
 
-29/40 original schools pass every gate through stage 5. All 40 pass stages 0–4.
+30/40 original schools pass every gate through stage 5. All 40 pass stages 0–4.
 
 | School | Stage | Open items |
 | --- | --- | --- |
-| NYU | 5: Publication identities and zero yield | 16 |
 | NTU | 5: Publication identities and zero yield | 39 |
 | UCSD | 5: Publication identities and zero yield | 53 |
 | WHU | 5: Publication identities and zero yield | 69 |
@@ -16,4 +15,4 @@
 | SJTU | 5: Publication identities and zero yield | 217 |
 | HIT | 5: Publication identities and zero yield | 1,076 |
 
-Findings can repeat a PI across missing-anchor and zero-yield checks. Exact source observations remain in [snapshot-ranked.json](snapshot-ranked.json). UCSD’s private 23-finding trial remains undelivered because student preservation failed; canonical UCSD stays at 53 findings until a corrected replay is verified.
+These counts retain each school’s recorded canonical observation time; only NYU was newly remeasured in this update. Findings can repeat a PI. Exact observations remain in [snapshot-ranked.json](snapshot-ranked.json). Private candidates receive no completion credit.

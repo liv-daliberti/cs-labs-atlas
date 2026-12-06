@@ -2,7 +2,7 @@
 
 All 40 schools have fresh measurements of their current canonical native packages, live gate findings and exact-inventory local-copy counts. Each row retains its actual observation time and pinned measurement-code revision. Scores use the existing formula and are reranked from these measured facts. The current receipt identifies working-tree evidence versions, including pending source edits, without treating the refresh as approval of those edits.
 
-**Stages 0–5: 29/40 original schools pass every gate.** All 40 pass gates 0–4. Northeastern is newly delivered; exact outstanding cases are in [NEXT-WINS.md](NEXT-WINS.md).
+**Stages 0–5: 30/40 original schools pass every gate.** All 40 pass gates 0–4. NYU is newly delivered; exact outstanding cases are in [NEXT-WINS.md](NEXT-WINS.md).
 
 [Full 40-school table](table.md) · [CSV](table.csv) · [Easiest next wins](NEXT-WINS.md) · [Machine-readable snapshot](snapshot-ranked.json) · [Yesterday's local acquisitions](YESTERDAY-LOCAL.md)
 
@@ -66,3 +66,5 @@ PYTHONPATH="$PWD/tools" CS_ATLAS_TOOLS="$PWD/tools" CS_ATLAS_SCHOOL_CONFIGS="$PW
 ```
 
 The default checks stages 0 and 1. Add `--stages 0 1 2 ...` as later stages are performed; the renderer retains the exact evaluated gates and lists the remaining stages as not run. This refresh writes report evidence only and does not build, collect, admit PIs or release a school.
+
+The NYU-only refresh is bound in `NYU-STAGE5-REFRESH-EVIDENCE-20261206.json`. Its December 6 measurement replaces only NYU; all other scientific and code-discovery observations and the 21-school onboarding source are preserved with their earlier times.

@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-06T17:57:42.575595+00:00",
+  "generated_at_utc": "2026-12-06T22:25:15.181710+00:00",
   "target": "All original 40 schools pass every gate 0 through 5, without waivers.",
   "schools": 40,
-  "through_stage_5": 29,
+  "through_stage_5": 30,
   "all_through_stage_4": true,
   "outstanding_schools": [
     "michigan",
@@ -11,22 +11,21 @@
     "pku",
     "whu",
     "hit",
-    "nyu",
     "seu",
     "kaist",
     "uestc",
     "ucsd"
   ],
   "finding_counts": {
-    "missing_anchor": 866,
-    "zero_yield": 1243,
+    "missing_anchor": 861,
+    "zero_yield": 1232,
     "identity_audit": 5,
     "other": 3
   },
   "openalex_candidates": 145,
   "caveat": "Identity proposals and refreshed bibliography artifacts do not count as completed gates.",
   "identity_proposals_source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203",
-  "source_directory": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/canonical-table-1206",
+  "source_directory": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/canonical-table-nyu-final-1206",
   "rows": [
     {
       "school": "epfl",
@@ -14121,10 +14120,7 @@
     },
     {
       "school": "nyu",
-      "code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "measured_at_utc": "2026-12-06T17:14:51.137376+00:00",
-      "stable_inputs": true,
-      "changed_inputs": [],
+      "measured_at_utc": "2026-12-06T21:47:49.444349+00:00",
       "gates": {
         "0": {
           "stage": 0,
@@ -14239,133 +14235,39 @@
         },
         "5": {
           "stage": 5,
-          "gate": "fail",
-          "open": 16,
-          "items": [
-            "Kok-Ming Leung: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Peter Voltz: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Michelle Lee: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Aziza Almanakly: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Evan Johnson: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Benjamin Goldberg: anchors yield 0 papers (DBLP)",
-            "Allan Gottlieb: anchors yield 0 papers (DBLP)",
-            "Alan Siegel: anchors yield 0 papers (DBLP)",
-            "Lloyd N. Trefethen: anchors yield 0 papers (DBLP)",
-            "Kok-Ming Leung: anchors yield 0 papers (no anchor)",
-            "Shan Muthukrishnan: anchors yield 0 papers (DBLP)",
-            "Peter Voltz: anchors yield 0 papers (no anchor)",
-            "Michelle Lee: anchors yield 0 papers (no anchor)",
-            "Aziza Almanakly: anchors yield 0 papers (no anchor)",
-            "Thibault Dardinier: anchors yield 0 papers (DBLP+ORCID)",
-            "Evan Johnson: anchors yield 0 papers (no anchor)"
-          ],
+          "gate": "pass",
+          "open": 0,
+          "items": [],
           "waiver": null,
           "waived_items": [],
-          "unwaived_items": [
-            "Kok-Ming Leung: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Peter Voltz: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Michelle Lee: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Aziza Almanakly: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Evan Johnson: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Benjamin Goldberg: anchors yield 0 papers (DBLP)",
-            "Allan Gottlieb: anchors yield 0 papers (DBLP)",
-            "Alan Siegel: anchors yield 0 papers (DBLP)",
-            "Lloyd N. Trefethen: anchors yield 0 papers (DBLP)",
-            "Kok-Ming Leung: anchors yield 0 papers (no anchor)",
-            "Shan Muthukrishnan: anchors yield 0 papers (DBLP)",
-            "Peter Voltz: anchors yield 0 papers (no anchor)",
-            "Michelle Lee: anchors yield 0 papers (no anchor)",
-            "Aziza Almanakly: anchors yield 0 papers (no anchor)",
-            "Thibault Dardinier: anchors yield 0 papers (DBLP+ORCID)",
-            "Evan Johnson: anchors yield 0 papers (no anchor)"
-          ],
-          "dblp+orcid": 76,
+          "unwaived_items": [],
+          "dblp+orcid": 77,
           "openalex": 51,
           "dblp+orcid+openalex": 5,
-          "dblp": 77,
+          "dblp": 79,
+          "reviewed_no_identity": 1,
           "dblp+openalex": 8,
+          "owned_per_work": 1,
           "anchors_yield_checked": true,
           "pi_cov_lab_papers_gap": 24,
           "pi_cov_students_gap": 160,
           "pi_cov_links_gap": 162,
-          "audit_identity_rows": 0
+          "audit_identity_rows": 10,
+          "audit_identity_sample": 10,
+          "audit_identity_failed": 0,
+          "audit_identity_seed": "e4f985a3db67"
         }
       },
-      "all_0_to_5_pass": false,
-      "source_measurement": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/nyu/snapshot.json",
-      "source_input_guard": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/nyu/input-guard.json",
-      "open_findings": [
-        {
-          "stage": 5,
-          "finding": "Kok-Ming Leung: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Peter Voltz: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Michelle Lee: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Aziza Almanakly: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Evan Johnson: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Benjamin Goldberg: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "Allan Gottlieb: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "Alan Siegel: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "Lloyd N. Trefethen: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "Kok-Ming Leung: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Shan Muthukrishnan: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "Peter Voltz: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Michelle Lee: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Aziza Almanakly: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Thibault Dardinier: anchors yield 0 papers (DBLP+ORCID)"
-        },
-        {
-          "stage": 5,
-          "finding": "Evan Johnson: anchors yield 0 papers (no anchor)"
-        }
-      ],
-      "finding_counts": {
-        "missing_anchor": 5,
-        "zero_yield": 11
-      },
+      "all_0_to_5_pass": true,
+      "canonical_inputs_stable": true,
+      "changed_inputs": [],
+      "all_delivered_hashes_match_frozen_candidate": true,
+      "canonical_promotion_receipt_sha256": "1dcb92f69944e97b6878c47dd4bbe3d7b0bbc735da823faa010656a5dc73c088",
+      "stable_inputs": true,
+      "open_findings": [],
+      "finding_counts": {},
       "openalex_candidates": 0,
-      "openalex_ambiguous": 2
+      "openalex_ambiguous": 0
     },
     {
       "school": "nus",
