@@ -22,6 +22,7 @@ from pihier.papers import not_a_paper
 
 SCHOOL = 'northwestern'
 OUT = Path(__file__).resolve().parent
+ALIASES = json.loads((OUT / 'name-aliases.json').read_text()) if (OUT / 'name-aliases.json').exists() else {}
 
 
 def digest(path):
@@ -52,6 +53,8 @@ def read_native():
     pis = json.loads(P.data('pis.json', SCHOOL).read_text())
     with gzip.open(P.data('lab_papers.jsonl.gz', SCHOOL), 'rt') as f:
         native = [json.loads(line) for line in f]
+    for pi in pis:
+        pi['names'] = list(dict.fromkeys(pi.get('names', []) + ALIASES.get(pi['pi'], {}).get('aliases', [])))
     return pis, native
 
 
@@ -61,8 +64,17 @@ def collect_dblp():
     sys.argv = ['dblp_dump_persons.py', SCHOOL]
     import dblp_dump_persons as D
     D.OUT = OUT / 'dblp-persons.json.gz'
-    if not D.OUT.exists():
+    old_targets = D.source_targets
+    def targets(school):
+        pids, names = old_targets(school)
+        names.update(D.base(n) for v in ALIASES.values() for n in v['aliases'])
+        return pids, names
+    D.source_targets = targets
+    signature = OUT / 'dblp-targets.sha256'
+    wanted = jhash(ALIASES)
+    if not D.OUT.exists() or not signature.exists() or signature.read_text().strip() != wanted:
         D.main()
+        signature.write_text(wanted + '\n')
 
 
 def main():
@@ -80,7 +92,7 @@ def main():
     dump_json('identity-proposals.json', dict(auto=auto, ambiguous=amb, unmatched=unmatched))
     fields = ['pi', 'year', 'title', 'doi', 'openalex', 'dblp', 'venue', 'type', 'landing', 'pdf_urls',
               'identity_status', 'affiliation_status', 'appointment_status', 'native', 'author_id', 'raw_name',
-              'raw_affiliations', 'byline', 'source', 'source_sha256']
+              'raw_affiliations', 'byline', 'source', 'source_sha256', 'source_evidence']
     rows = []
     excluded = collections.Counter()
     native_ids = {(r['pi'], r.get('oa')) for r in native}
@@ -107,6 +119,8 @@ def main():
             school_note = any(re.search(r'\bNorthwestern University\b', a, re.I) for a in per.get('affiliations', []))
             if known_pid or known_orcid or school_link or school_note:
                 selected.append((pid, 'existing_identifier' if known_pid or known_orcid else 'northwestern_linked_dblp_profile'))
+        if not selected and len(candidates) == 1:
+            selected = [(candidates[0], 'unique_dblp_name_needs_review')]
         selected_profiles[p['pi']] = dict(selected=selected, candidate_profiles=candidates)
         for pid, basis in selected:
             for pub in db['persons'][pid]['pubs']:
@@ -194,14 +208,15 @@ def main():
         if r['doi']:
             title_dois[(r['pi'], norm_title(r['title']), r['year'])].add(r['doi'])
     rank = {'native_package': 0, 'existing_identifier': 1, 'dblp_bibliography_match': 2,
-            'northwestern_linked_dblp_profile': 3, 'proposed_openalex_identity': 4, 'name_match_needs_review': 5}
+            'northwestern_linked_dblp_profile': 3, 'proposed_openalex_identity': 4, 'name_match_needs_review': 5, 'unique_dblp_name_needs_review': 6}
     for r in sorted(rows, key=lambda r: rank[r['identity_status']]):
         ds = title_dois[(r['pi'], norm_title(r['title']), r['year'])]
         key = (r['pi'], 'doi:' + r['doi'] if r['doi'] else 'doi:' + next(iter(ds)) if len(ds) == 1 else 'title:' + norm_title(r['title']) + ':' + str(r['year']))
         if key not in grouped:
-            grouped[key] = dict(r)
+            grouped[key] = dict(r, source_evidence=[{k: r[k] for k in ['source', 'source_sha256', 'openalex', 'dblp', 'identity_status']}])
             continue
         old = grouped[key]
+        old['source_evidence'].append({k: r[k] for k in ['source', 'source_sha256', 'openalex', 'dblp', 'identity_status']})
         for k in ['openalex', 'dblp', 'venue', 'doi']:
             old[k] = old[k] or r[k]
         old['pdf_urls'] = sorted(set(old['pdf_urls']) | set(r['pdf_urls']))
@@ -236,6 +251,7 @@ def main():
                    records_with_pdf_links=sum(bool(r['pdf_urls']) for r in inventory), sweep_works_scanned=scanned,
                    matched_openalex_works=matched, excluded=dict(excluded),
                    inputs={name: dict(path=str(P.data(name, SCHOOL)), sha256=digest(P.data(name, SCHOOL))) for name in ['pis.json', 'lab_papers.jsonl.gz', 'census-faculty.json', 'oa-author-stats.json.gz', 'openalex-sweep.sqlite']},
+                   name_aliases=ALIASES,
                    dblp_dump=dict(path=str(P.DBLP_DUMP_XML), sha256=digest(P.DBLP_DUMP_XML)))
     dump_json('receipt.json', receipt)
     assert len(summaries) == len(pis) == 127
