@@ -1,0 +1,242 @@
+{
+  "school": "nyu",
+  "status": "Fully verified private candidate ready for coordinator integration/promotion; no canonical promotion performed by worker",
+  "source_and_audit_commit": "0e5a9cb8cb97efe0152c18059d68d0f65f7dee36",
+  "ordered_source_and_report_commits_excluding_already_integrated_Carlos": [
+    "16a24bdfa",
+    "0cd2b616f",
+    "d34b2d2f2",
+    "352fe1e7b",
+    "dd0cb666f",
+    "23bb4b0a0",
+    "e1625c64a",
+    "cb851301e",
+    "148ac2f58",
+    "0e5a9cb8c"
+  ],
+  "historical_receipt_note": "0cd2b616f also retains actual Evan positive-ORCID review, corrected-three review, frozen four-case packet and failed review; retain unique receipts even if failed-four copy already exists. Do not cherry-pick Carlos4e0bd9d50, already integrated as799a11d90.",
+  "native_job": 32755504,
+  "native_bundle": "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/native-final-0e5a9cb8c",
+  "gate_items": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": []
+  },
+  "all_0_to_5_pass": true,
+  "admitted_fact_preservation": {
+    "school": "nyu",
+    "code_commit": "0e5a9cb8cb97efe0152c18059d68d0f65f7dee36",
+    "canonical_unchanged": true,
+    "changed_canonical_inputs": [],
+    "preservation": {
+      "pis": {
+        "before": 222,
+        "after": 222,
+        "missing": [],
+        "added": []
+      },
+      "student_rows": {
+        "before": 724,
+        "after": 724,
+        "missing": [],
+        "added": []
+      },
+      "lab_paper_claims": {
+        "before": 7876,
+        "after": 7877,
+        "missing": [],
+        "added": [
+          "{\"date\":\"2026-09-08\",\"doi\":\"10.1063/5.0345349\",\"oa\":\"https://openalex.org/W7211966476\",\"pi\":\"Evan Johnson\",\"title\":\"Structural vs dynamical estimators of the excess entropy of water across its phase diagram\",\"work\":null,\"year\":2026}"
+        ]
+      },
+      "student_paper_claims": {
+        "before": 1762,
+        "after": 1762,
+        "missing": [],
+        "added": []
+      }
+    },
+    "all_admitted_facts_preserved": true,
+    "finished_at_utc": "2026-12-06T21:22:47.965362+00:00"
+  },
+  "exact_pi_identity_preservation": {
+    "canonical_package_still_unpromoted": true,
+    "pi_count_before": 222,
+    "pi_count_after": 222,
+    "every_original_pi_identity_role_lab_appointment_and_listing_preserved": true,
+    "checked_equal_fields": [
+      "personIds",
+      "rank",
+      "title",
+      "departments",
+      "piBasis",
+      "lab",
+      "periods",
+      "listings",
+      "listingsAfterMove",
+      "mergedCensusRows"
+    ],
+    "all_prior_source_names_and_reviewed_global_anchors_preserved": true,
+    "new_source_supported_names_and_ids": {
+      "Peter Voltz": {
+        "dblp": [
+          "https://dblp.org/pid/67/6235"
+        ]
+      },
+      "Michelle Lee": {
+        "dblp": [
+          "https://dblp.org/pid/228/8148"
+        ]
+      },
+      "Evan Johnson": {
+        "dblp": [
+          "https://dblp.org/pid/246/5332-1"
+        ],
+        "orcid": [
+          "0000-0002-1784-4512"
+        ]
+      }
+    }
+  },
+  "independent_audit": {
+    "worker": "codex-nyu-stage5-20261206",
+    "actual_reviewer": "codex-stage5-20261206",
+    "rows": 10,
+    "failures": 0,
+    "seed": "e4f985a3db67",
+    "sample_hash": "21802c5056a7f4ef",
+    "receipt": "/n/fs/resemble/homogenizing-science/worktrees/nyu-stage5-20261206/reports/schools/nyu-stage5-20261206/nyu-independent-final-ten-case-review.json",
+    "receipt_sha256": "ec81b000931e1629cdb29f288c18e62a8bf99ec0ed1109125c522ea59fa4bde8"
+  },
+  "reviewed_sources_to_integrate_through_git": {
+    "identity-bindings-school.json": {
+      "source": "/n/fs/resemble/homogenizing-science/worktrees/nyu-stage5-20261206/hierarchy/nyu/reviewed/identity-bindings-school.json",
+      "source_commit": "0e5a9cb8cb97efe0152c18059d68d0f65f7dee36",
+      "canonical_target_after_git_integration": "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/identity-bindings-school.json",
+      "required_sha256": "271fe26322ff0dfc719396a017340f3bf6f684f9d92a27f798fdb7d26b6dc0dc"
+    },
+    "census-overrides-school.json": {
+      "source": "/n/fs/resemble/homogenizing-science/worktrees/nyu-stage5-20261206/hierarchy/nyu/reviewed/census-overrides-school.json",
+      "source_commit": "0e5a9cb8cb97efe0152c18059d68d0f65f7dee36",
+      "canonical_target_after_git_integration": "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/census-overrides-school.json",
+      "required_sha256": "d217ab3d29021ee0c091a9357962c06a77607aa902420a5f1cc182c624b327fb"
+    },
+    "pi-publication-lists.json": {
+      "source": "/n/fs/resemble/homogenizing-science/worktrees/nyu-stage5-20261206/hierarchy/nyu/reviewed/pi-publication-lists.json",
+      "source_commit": "0e5a9cb8cb97efe0152c18059d68d0f65f7dee36",
+      "canonical_target_after_git_integration": "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/pi-publication-lists.json",
+      "required_sha256": "073934231ff6c3d469a1673d7e3de04ae90a5eac95e38da3b364ca6f74150b55"
+    },
+    "audit-identity.json": {
+      "source": "/n/fs/resemble/homogenizing-science/worktrees/nyu-stage5-20261206/hierarchy/nyu/reviewed/audit-identity.json",
+      "source_commit": "0e5a9cb8cb97efe0152c18059d68d0f65f7dee36",
+      "canonical_target_after_git_integration": "/n/fs/resemble/homogenizing-science/schools/nyu/reviewed/audit-identity.json",
+      "required_sha256": "943f114d8f5d7fff6f410d363971da5087002e7095159685ea649bcb99d06153"
+    }
+  },
+  "runtime_equivalence_guard": {
+    "main_observed": "b1bf13808b5fe093b1e88dc06d90b8e5fca39220",
+    "tools_tree": "fbb21737aaf66f8ae5e0be8a29179ddc39893329",
+    "nyu_charter_blob": "52dace4e3b00858709fdb0a18abb615102c77304",
+    "all_tools_and_nyu_charter_identical_to_main_when_plan_written": true,
+    "before_promotion": "Recheck tools tree and NYU charter blob. If changed, replay with integrated code and repeat exact preservation/gate checks before promotion."
+  },
+  "raw_data_change": {
+    "name": "dblp-dump-persons-school.json.gz",
+    "source": "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/extended-dblp-persons-school.json.gz",
+    "canonical_target": "/n/fs/resemble/homogenizing-science/schools/nyu/raw/dblp-dump-persons-school.json.gz",
+    "canonical_persons": 555,
+    "prepared_persons": 557,
+    "canonical_name_keys": 233,
+    "prepared_name_keys": 235,
+    "all_original_person_fields_publication_rows_and_name_pid_mappings_preserved": true,
+    "pinned_dump_metadata_equal": true,
+    "before_sha256": "af24798d3df3855e4002b55ceb5aa1f31f1fdb733fb721015bc2d61dc8aa3d32",
+    "after_sha256": "6bdf3825f8db74d75616daab2215569cc5eaf6e0891a3798636399d26546e72b"
+  },
+  "five_native_package_outputs": [
+    {
+      "name": "pis.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/native-final-0e5a9cb8c/package/pis.json",
+      "canonical_target": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/pis.json",
+      "before_sha256": "5f3ea3c62b49e3141a0044818847c6107adddc50049d0039bbdc59ae55caafa7",
+      "required_after_sha256": "03c5d2245b0413c37a35664122cc18c8ac234f16a370bcc0c1dffdc2b42c7466",
+      "bytes": 1157368
+    },
+    {
+      "name": "students.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/native-final-0e5a9cb8c/package/students.json",
+      "canonical_target": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/students.json",
+      "before_sha256": "bff6383df67c306ef170c138afc3862ae5939f2c81381006630f9920bcd4c37c",
+      "required_after_sha256": "bff6383df67c306ef170c138afc3862ae5939f2c81381006630f9920bcd4c37c",
+      "bytes": 536218
+    },
+    {
+      "name": "lab_papers.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/native-final-0e5a9cb8c/package/lab_papers.jsonl.gz",
+      "canonical_target": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/lab_papers.jsonl.gz",
+      "before_sha256": "1225f58601464c37dd05a15f08e554c132ef97e06798748f4de673ff817e2fab",
+      "required_after_sha256": "578687b2f1135a21bb8c66180ae3bbf1b242851f6d928092d738d909e0bc0348",
+      "bytes": 2740752
+    },
+    {
+      "name": "student_papers.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/native-final-0e5a9cb8c/package/student_papers.jsonl.gz",
+      "canonical_target": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/student_papers.jsonl.gz",
+      "before_sha256": "2d5f2a41676abfb0662955c440eeecc1a9d0857be64972eabc36bfb7047dad7b",
+      "required_after_sha256": "2d5f2a41676abfb0662955c440eeecc1a9d0857be64972eabc36bfb7047dad7b",
+      "bytes": 99693
+    },
+    {
+      "name": "report.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/native-final-0e5a9cb8c/package/report.json",
+      "canonical_target": "/n/fs/resemble/homogenizing-science/schools/nyu/derived/report.json",
+      "before_sha256": "5b6be87181420baf37a2d78f8adf35be7d30eaa1714501f86f3cb80f5d275dc3",
+      "required_after_sha256": "6146eea79fc5922007e79074281b04dfc29528bd5a004645114954204d0585f1",
+      "bytes": 200211
+    }
+  ],
+  "immutable_receipts": {
+    "input-seal.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/native-final-0e5a9cb8c/input-seal.json",
+      "sha256": "172fa8d567f514be641bdecaca1a44796e106e94a3f0b69f6ebd7d04c36de55d"
+    },
+    "gates.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/native-final-0e5a9cb8c/gates.json",
+      "sha256": "00708b7fa6622ae22c3ac28d3ed8c8cb8df5f98ecc27edf1dd92389da2ea713a"
+    },
+    "preservation.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/native-final-0e5a9cb8c/preservation.json",
+      "sha256": "bb216c68717081004461be017fedc2f0bf8f87a1589305d615ce72ee476d9130"
+    },
+    "package-sha256.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/native-final-0e5a9cb8c/package-sha256.json",
+      "sha256": "4b701dc7e4a667b8d9fd571325b100e3e5aa776c47616e52d038419e57da4bfc"
+    },
+    "pi-identity-preservation.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/native-final-0e5a9cb8c/pi-identity-preservation.json",
+      "sha256": "3f76064f2c190e2d49e1d292a6122c9a40456c54ba8929652bb68554e24edca8"
+    },
+    "raw-bibliography-lossless-proof.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/native-final-0e5a9cb8c/raw-bibliography-lossless-proof.json",
+      "sha256": "9f7850c9c36b5324d64e51f8185d84736c5d43e4c5ed54a4c881d952d08d55cb"
+    }
+  },
+  "coordinator_steps": [
+    "Integrate ordered NYU commits with repository-required checks and landing; keep exact four reviewed-source hashes above. No scientific tool, gate, error bar or threshold was relaxed.",
+    "Before data replacement, confirm current canonical package still equals each before_sha256 above and all sealed canonical inputs have changed only through the approved four reviewed-source integrations and approved bibliography replacement. Stop and recompare/replay on any other NYU input or package change.",
+    "Retain previous canonical raw bibliography and all five package files with hashes in coordinator-owned delivery storage before any replacement.",
+    "Install only the lossless prepared bibliography and five verified native outputs using routed atlas_paths targets and the coordinator promotion workflow. No student/source corpus or unrelated raw database is replaced.",
+    "Preserve actual native code/input provenance; if coordinator needs canonical-path provenance adaptation, retain the frozen original report and record any derived report variant explicitly.",
+    "Run stock canonical gates0–5 after promotion, verify package hashes and exact admitted-fact preservation, and retain a promotion receipt. Canonical promotion remains the root coordinator action."
+  ],
+  "research_caveats": [
+    "Kok-Ming Leung has a single individually researched unresolved-identity hold. Known NYU2021W3134810432 remains explicitly unresolved, never named a namesake or declared absent; no global identifier or paper is invented.",
+    "Aziza uses primary-owned per-work identity, with no global identifier; the bounded2026 no-paper review retains the inaccessible final APS version limitation.",
+    "Shan bounded2019–2021 result explicitly retains unavailable Count-Min original and uses first-party metadata for that title; no exhaustive owned-list claim."
+  ],
+  "preserved_failed_evan_negative_audit": "/n/fs/resemble/homogenizing-science/worktrees/nyu-stage5-20261206/reports/schools/nyu-stage5-20261206/nyu-independent-four-case-review.json"
+}
