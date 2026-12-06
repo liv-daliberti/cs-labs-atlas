@@ -1,6 +1,7 @@
 """Merge the complete-window source inventory and review eligible late additions."""
 import collections
 import csv
+import gzip
 import json
 import os
 from pathlib import Path
@@ -14,7 +15,9 @@ from pihier.periods import contains
 OUT=Path(os.environ['TAU_REPORT'])
 
 
-def read(path):return json.loads(Path(path).read_text())
+def read(path):
+    path=Path(path)
+    return json.loads(gzip.decompress(path.read_bytes()) if path.suffix=='.gz' else path.read_text())
 
 
 def rows(name):
@@ -27,7 +30,7 @@ def write(name,data):
 
 
 def main():
-    doc=read(OUT/'all-years-api-proposals.json');inventory=rows('papers.csv');sources=rows('source-paper-records.csv');original_count=len(inventory)
+    doc=read(OUT/'all-years-api-proposals.json.gz');inventory=rows('papers.csv');sources=rows('source-paper-records.csv');original_count=len(inventory)
     ov=read(P.reviewed_path('census-overrides-school.json','tau',code=OUT.parents[2]));pis={p['pi']:p for p in read(P.data('pis.json','tau'))}
     postpath=P.reviewed_path('post-snapshot-works.json','tau',code=OUT.parents[2]);post=read(postpath)
     review=[]
