@@ -24,6 +24,7 @@ from urllib.parse import urlsplit
 import atlas_paths as P
 import ftp_common as F
 import collector_quality as Q
+import robots_papers as RP
 
 SCHOOLS = "epfl mit cmu jhu princeton stanford berkeley oxford uwashington toronto cambridge uchicago harvard tsinghua gatech purdue utaustin uiuc hkust vt michigan ethz cornell umd washu sjtu nus nyu cuhk zju ntu northeastern ustc ucsd pku whu uestc seu kaist hit".split()
 LOCAL = ("downloaded", "fulltext_xml")
@@ -70,6 +71,7 @@ def wrapper():
     import copy_quality
 
     Q.install(w, copy_quality)
+    RP.install(w)
     return w
 
 
@@ -87,14 +89,16 @@ def live_schools():
 
 
 def choose_pending(db, work_ids):
-    """Only never-attempted source candidates; existing denials and challenges remain respected."""
+    """Only never-attempted source candidates; existing denials and challenges remain respected.
+    With ATLAS_ROBOTS_PAPERS=1 a URL whose every attempt was a robots.txt refusal counts as never attempted."""
+    refusal = f" and coalesce(a.detail,'') not like '%{RP.REFUSED}%'" if RP.enabled() else ""
     out = collections.defaultdict(list)
     for offset in range(0, len(work_ids), 200):
         part = work_ids[offset : offset + 200]
         sql = (
             "select c.* from candidates c where c.work_id in ("
             + ",".join("?" * len(part))
-            + ") and not exists (select 1 from attempts a where a.work_id=c.work_id and a.url=c.url)"
+            + ") and not exists (select 1 from attempts a where a.work_id=c.work_id and a.url=c.url" + refusal + ")"
         )
         for r in db.execute(sql, part):
             u = r["url"] or ""
@@ -104,14 +108,17 @@ def choose_pending(db, work_ids):
 
 
 def previous_attempts(run, school):
-    """Carry URL outcomes across batches, including refusals that were never published."""
+    """Carry URL outcomes across batches, including refusals that were never published. A robots.txt refusal from a run
+    that applied the strict rule is open again once ATLAS_ROBOTS_PAPERS=1; one from a relaxed run is final."""
     manifest = run / "PRIOR-RUNS.json"
     attempted = set()
     for previous in json.loads(manifest.read_text()) if manifest.exists() else []:
         path = recovery_store(Path(previous), school) / "catalog.sqlite"
         if path.exists():
             with contextlib.closing(ro(path)) as db:
-                attempted.update(tuple(r) for r in db.execute("select work_id,url from attempts"))
+                reopen = RP.enabled() and not (Path(previous) / "ROBOTS-RELAXED.json").exists()
+                where = f" where coalesce(detail,'') not like '%{RP.REFUSED}%'" if reopen else ""
+                attempted.update(tuple(r) for r in db.execute("select work_id,url from attempts" + where))
     return attempted
 
 
@@ -204,6 +211,8 @@ def prepare(a):
     scope = a.run / "REGISTRATION-SCOPE.json"
     owned = set(json.loads(scope.read_text())["schools"]) if scope.exists() else set(SCHOOLS)
     a.report.mkdir(parents=True, exist_ok=True)
+    if RP.enabled():
+        atomic(a.run / "ROBOTS-RELAXED.json", dict(rule=RP.ENV, decision="owner 2026-12-06"))
     for s in preparation_order(a.run):
         marker = a.run / f"PREPARED-{s}.json"
         if marker.exists():

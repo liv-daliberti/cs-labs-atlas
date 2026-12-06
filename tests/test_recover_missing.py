@@ -339,3 +339,47 @@ def test_dispatch_keeps_four_worker_limit_and_correct_shards_when_prioritizing(t
     assert [next(a for a in args if a.startswith("--export=")) for args in submissions[:4]] == [
         "--export=ALL,RECOVERY_SHARD=3", "--export=ALL,RECOVERY_SHARD=1",
         "--export=ALL,RECOVERY_SHARD=4", "--export=ALL,RECOVERY_SHARD=2"]
+
+
+def test_relaxed_robots_reopens_only_strict_robots_refusals(tmp_path, monkeypatch):
+    import json
+
+    db = sqlite3.connect(":memory:")
+    db.row_factory = sqlite3.Row
+    db.execute("create table candidates(work_id text,url text)")
+    db.execute("create table attempts(work_id text,url text,status text,detail text)")
+    urls = {"robots": "robots.txt disallows URL", "denied": "403 Client Error: Forbidden"}
+    for k, d in urls.items():
+        db.execute("insert into candidates values('a',?)", (f"https://repo.example.edu/{k}",))
+        db.execute("insert into attempts values('a',?,'unavailable',?)", (f"https://repo.example.edu/{k}", d))
+    monkeypatch.delenv(R.RP.ENV, raising=False)
+    assert not R.choose_pending(db, ["a"])
+    monkeypatch.setenv(R.RP.ENV, "1")
+    assert [r["url"] for r in R.choose_pending(db, ["a"])["a"]] == ["https://repo.example.edu/robots"]
+
+    monkeypatch.setattr(R, "recovery_store", lambda run, school: run / school)
+    previous, run = tmp_path / "previous", tmp_path / "run"
+    (previous / "s").mkdir(parents=True)
+    run.mkdir()
+    with sqlite3.connect(previous / "s/catalog.sqlite") as old:
+        old.execute("create table attempts(work_id text,url text,status text,detail text)")
+        old.executemany("insert into attempts values('a',?,'unavailable',?)", urls.items())
+    (run / "PRIOR-RUNS.json").write_text(json.dumps([str(previous)]))
+    assert R.previous_attempts(run, "s") == {("a", "denied")}
+    (previous / "ROBOTS-RELAXED.json").write_text("{}")
+    assert R.previous_attempts(run, "s") == {("a", "denied"), ("a", "robots")}
+
+
+def test_relaxed_robots_keeps_ai_named_publisher_login_and_pacing_rules(monkeypatch):
+    monkeypatch.setenv(R.RP.ENV, "1")
+    w = R.wrapper()
+    generic = w.c.Protego.parse("User-agent: *\nCrawl-delay: 7\nDisallow: /\n")
+    ok = lambda rules, url: rules.can_fetch(url, w.c.base.UA)
+    assert ok(generic, "https://repository.hkust.edu.hk/ir/a.pdf")
+    assert generic.crawl_delay(w.c.base.UA) == 7
+    for url in ("https://www.sciencedirect.com/a.pdf", "https://ieeexplore.ieee.org/a.pdf", "https://doi.org/10.1/x",
+                "https://ezproxy.uws.edu.au/a.pdf", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1", "https://dr.ntu.edu.sg/a.pdf"):
+        assert not ok(generic, url), url
+    for agent in ("ClaudeBot", "anthropic-ai", "GPTBot"):
+        named = w.c.Protego.parse(f"User-agent: {agent}\nDisallow: /\n\nUser-agent: *\nDisallow: /files\n")
+        assert not ok(named, "https://repo.example.edu/files/a.pdf"), agent
