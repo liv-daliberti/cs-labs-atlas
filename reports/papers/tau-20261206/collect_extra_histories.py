@@ -9,6 +9,10 @@ from bs4 import BeautifulSoup
 from staged_fetch import Fetcher
 OUT=Path(os.environ['TAU_REPORT'])
 SOURCES=[
+(['Oded Maimon'],'https://en-cyber.tau.ac.il/icrc/story/Oded_Maimon'),
+(['Ofer Amrani'],'https://personal.utdallas.edu/~joseph.friedman/Papers/PeledMSETTED2019.pdf'),
+(['Eran Tromer'],'https://www.cs.tau.ac.il/~tromer/'),
+(['Eran Tromer'],'https://cs-people.bu.edu/tromer/'),
 (['Raja Giryes'],'https://postdocisrael.com/wp-content/uploads/listing-uploads/cv/2023/01/Raja-Giryes-Brief.pdf'),
 (['Hayit Greenspan'],'https://int2025.eng.uci.edu/greenspan'),
 (['Michael Margaliot','Tamir Tuller'],'https://sontaglab.org/FTPDIR/margaliot_sontag_tuller_automatica2016.pdf'),
