@@ -26,5 +26,15 @@ for name in ['pis.json','report.json','dblp-dump-persons-school.json.gz','dblp-d
     assert path.is_relative_to(private),(name,path)
     print('PRIVATE PATH VERIFIED',name,path,flush=True)
 CHECK
+"$CS_ATLAS_PY" - <<'COPY'
+import os,shutil
+from pathlib import Path
+import atlas_paths as P
+src=P.reviewed_path('post-snapshot-works.json','tau',code=Path(os.environ['TAU_REPORT']).parents[2])
+if src.exists():
+    dst=P.data_w('post-snapshot-works.json','tau')
+    if dst.is_symlink():dst.unlink()
+    shutil.copy2(src,dst)
+COPY
 "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/tau-20261206/integrate.py"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/pi_hierarchy.py" tau --force

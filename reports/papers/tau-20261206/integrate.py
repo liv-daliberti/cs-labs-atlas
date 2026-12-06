@@ -179,7 +179,8 @@ def prepare():
                                   proposals['auto'].get(name, {}).get('why', 'Manually resolved candidate; previous publication year is not an appointment inference.'))
         if name in mixed_names:
             b['mixed_openalex'] = list(dict.fromkeys(list(old.get('mixed_openalex') or []) + decisions['mixed'][name]))
-            b['why_mixed_openalex'] = 'Retained cluster contains incompatible byline names or fields; no new global binding. Per-work evidence is still required.'
+            b['why_mixed_openalex'] = 'Conflicting provider and raw-source ORCIDs; hold global cluster anchoring. Per-work evidence is required.'
+            b['mixed_openalex_review'] = decisions.get('mixed_review_evidence', {}).get(name, {})
         if name in decisions.get('rejected', {}):
             b['not_openalex'] = list(dict.fromkeys(list(old.get('not_openalex') or []) + decisions['rejected'][name]))
             b['why_not_openalex'] = 'Reviewed full byline or source-owned identifier contradicts this candidate.'
