@@ -1,5 +1,15 @@
 # Northwestern listed-lab paper recovery — December 6, 2026
 
+## Native integration
+
+The rebuilt Northwestern native package contains **1,529 PI–paper links across 109 of 127 labs**, up from 27 links across 6 labs. It contains 1,419 distinct native works. All 27 original links, all faculty and all student records were preserved. Publication identities were reviewed against the retained school, name, ORCID and official DBLP XML evidence; conflated author clusters remain explicitly marked.
+
+[Updated progress table](../../schools/easy-wins-20261126/table.md) · [Every discovery record and its current flags](papers-flagged.csv) · [Native counts by lab](integration-lab-summary.csv) · [Labs still without admitted papers](labs-without-admitted-papers.csv) · [Integration receipt](integration-result.json)
+
+Every one of the 10,224 discovery associations has an integration status. 1,412 match admitted native records; 8,812 remain flagged. The native rebuild can also recover initial-only bylines that the original strict-name discovery did not list. Flagged rows retain their original discovery evidence and identify namesake/mixed clusters, unbound identities, affiliation questions, appointment-year proof, possible alternate versions, or other builder filters. These are review leads, not waived attribution rules.
+
+The original discovery snapshot below is retained with its original counts and source hashes.
+
 Searched all **127 listed PI labs**, recovering **10,224 PI–bibliographic-record associations** across **127 labs**, representing 9,165 distinct DOI/OpenAlex/DBLP keys. The starting native package contains 27 PI–paper links (26 unique works) across 6 labs.
 
 [Read papers by lab](papers-by-lab.md) · [All paper metadata and links](papers.csv) · [All 127 lab counts](lab-summary.csv) · [Primary-page citations](primary-publication-citations-deduplicated.csv) · [Source pages](primary-source-pages.csv)
@@ -14,7 +24,7 @@ The collection window is 2016–2026, matching the charter. The main sources are
 
 A row with `northwestern_authorship` has a matching PI name on a school-affiliated OpenAlex authorship. A DBLP-only row has `not_asserted_by_bibliography`: it may precede the Northwestern appointment or belong to a different institution. Proposed or unique-name identities still require review. Shared papers appear once for each associated PI; preprint/published versions with different DOIs may remain separate. Counts describe bibliographic records, not deduplicated research projects.
 
-Most PIs currently have sparse appointment evidence centered on the 2026 roster. Four PIs already have reviewed periods, and a small set have historical listing years; many historical faculty windows remain unresolved. `needs_period_review` records cannot be admitted as historical Northwestern lab papers until their identity, affiliation and faculty dates satisfy the existing builder rules. The recovery preserves every original native link and leaves canonical reviewed evidence, built packages, catalogs, progress scores and gates unchanged.
+Most PIs currently have sparse appointment evidence centered on the 2026 roster. Four PIs already have reviewed periods, and a small set have historical listing years; many historical faculty windows remain unresolved. `needs_period_review` records cannot be admitted as historical Northwestern lab papers until their identity, affiliation and faculty dates satisfy the existing builder rules. The initial discovery pass preserved every original native link and left canonical reviewed evidence, built packages, catalogs, progress scores and gates unchanged. The native integration documented above subsequently applied reviewed identities and the regular builder.
 
 ## Remaining gaps
 
