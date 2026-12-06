@@ -6,6 +6,8 @@ Northeastern was delivered from current-code native replay `32753890`, followed 
 
 UCSD’s first private replay reduces stage-five findings from 53 to 23, but exposes a source-version regression: the tracked group evidence covers 25 labs while its admitted native package covers 100 labs and 2,228 memberships. That private candidate was not delivered. The exact 100-group source is restored from the current native package’s recorded SHA-256; every original 25-group record remains byte-equivalent. A new preservation-checked replay is required before any UCSD delivery. No new student relationship was inferred.
 
+The corrected private UCSD replay `32754264` preserves all 100 student labs and all 2,228 exact existing membership rows, while increasing paper-bearing labs from 213 to 243. Its 23 findings precede the ten new source-supported DBLP person bindings and the passing independent review of the unchanged Glenn Tesler per-work case. The new person bindings use the existing protocol rules and inherit no secondary ORCID or OpenAlex identifiers. A combined replay will verify all source repairs together; no UCSD delivery is counted yet.
+
 ## Remaining eleven schools
 
 Counts are findings, potentially multiple per PI. Prepared identities and private builds receive no canonical completion credit. Exact named cases and evidence times are in `status.json` and `open-cases-20261206.csv`.
