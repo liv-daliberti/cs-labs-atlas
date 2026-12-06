@@ -679,7 +679,16 @@ def page1_pi_credited_elsewhere(text, names, aff):
     laid_out = '\n'.join(' '.join(line.split()) for line in unicodedata.normalize('NFKC', text or '').splitlines())
     ab = re.search(r'\babstract\b', laid_out[:6000], re.I)
     head = laid_out[:ab.start()] if ab else laid_out[:2500]
+    forms = list(names or [])
     for n in names or []:
+        # The native census may store family name first while the paper's
+        # byline uses given name first. Reorder only the same complete tokens;
+        # nickname expansions and other aliases cannot establish this credit.
+        for first, last in sorted(Name([n]).forms):
+            form = first + ' ' + last
+            if sorted(name_toks(form)) == sorted(name_toks(n)) and form not in forms:
+                forms.append(form)
+    for n in forms:
         t = name_toks(n)
         if len(t) < 2:
             continue
