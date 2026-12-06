@@ -12,6 +12,6 @@ set -euo pipefail
 export PYTHONPATH="$CS_ATLAS_TOOLS"
 : "${NORTHWESTERN_REPORT:?}"
 mkdir -p "$NORTHWESTERN_REPORT"
-cp "$CS_ATLAS_SNAPSHOT/reports/papers/northwestern-20261206/collect.py" "$NORTHWESTERN_REPORT/collect.py"
+cp "$CS_ATLAS_SNAPSHOT/reports/papers/northwestern-20261206/collect.py" "$NORTHWESTERN_REPORT/collect.py" ${NORTHWESTERN_REUSE_DBLP:+--reuse-dblp}
 cp "$CS_ATLAS_SNAPSHOT/reports/papers/northwestern-20261206/name-aliases.json" "$NORTHWESTERN_REPORT/name-aliases.json"
-"$CS_ATLAS_PY" -u "$NORTHWESTERN_REPORT/collect.py"
+"$CS_ATLAS_PY" -u "$NORTHWESTERN_REPORT/collect.py" ${NORTHWESTERN_REUSE_DBLP:+--reuse-dblp}

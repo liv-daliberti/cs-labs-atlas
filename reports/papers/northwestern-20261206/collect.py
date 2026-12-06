@@ -78,7 +78,8 @@ def collect_dblp():
 
 
 def main():
-    collect_dblp()
+    if '--reuse-dblp' not in sys.argv or not (OUT / 'dblp-persons.json.gz').exists():
+        collect_dblp()
     pis, native = read_native()
     baseline = {p['pi']: p for p in pis}
     census = {p['name']: p for p in json.loads(P.data('census-faculty.json', SCHOOL).read_text())['faculty']}
@@ -199,6 +200,23 @@ def main():
             if found:
                 evidence.write(json.dumps(w, ensure_ascii=False) + '\n')
                 matched += 1
+    # The existing builder admits some initial-only or reordered bylines using
+    # identifiers. Preserve those reviewed native rows even when the discovery
+    # pass's strict spelled-out-name search intentionally does not rediscover them.
+    found_native = {(r['pi'], r['openalex']) for r in rows if r['native']}
+    with gzip.open(OUT / 'native-baseline.jsonl.gz', 'wt') as baseline_file:
+        for r in native:
+            baseline_file.write(json.dumps(r, ensure_ascii=False) + '\n')
+            if (r['pi'], r.get('oa')) in found_native:
+                continue
+            a = r.get('authorship') or {}
+            rows.append(dict(pi=r['pi'], year=r['year'], title=r['title'], doi=ndoi(r.get('doi')),
+                             openalex=r.get('oa') or '', dblp='', venue=r.get('venue') or '', type=r.get('type') or '',
+                             landing=r.get('landing') or r.get('oa') or '', pdf_urls=[], identity_status='native_package',
+                             affiliation_status='northwestern_authorship', appointment_status='native_admitted', native=True,
+                             author_id=a.get('author_id') or '', raw_name=a.get('raw_name') or '',
+                             raw_affiliations=a.get('raw_affiliations') or [], byline=r.get('byline') or [],
+                             source='existing native package; retained assignment', source_sha256=jhash(r)))
     # Keep original source rows and merge exact DOIs, or an unambiguous normalized
     # title in the same calendar year, into one PI/bibliographic-record row.
     write_csv('source-paper-records.csv', rows, fields)
