@@ -44,7 +44,10 @@ def rows(name):
 
 
 def prepare():
-    pis = read_json(P.data('pis.json', KEY))
+    baseline = read_json(OUT / 'receipt.json')['inputs']['pis.json']
+    original = Path(baseline['path'])
+    assert hashlib.sha256(original.read_bytes()).hexdigest() == baseline['sha256'], 'Original canonical PI package changed during identity review'
+    pis = read_json(original)
     aliases = read_json(OUT / 'name-aliases.json')
     archive = json.load(gzip.open(OUT / 'dblp-persons.json.gz', 'rt'))
     proposals = read_json(OUT / 'identity-proposals.json')
