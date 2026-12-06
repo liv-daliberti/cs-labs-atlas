@@ -42,7 +42,10 @@ def facts(folder):
     papers = read(folder / 'lab_papers.jsonl.gz')
     return {
         'pis': {r['pi'] for r in pis},
-        'pi_role_window_facts': {encoded({k: r.get(k) for k in ('pi', 'personIds', 'rank', 'title', 'departments', 'piBasis', 'lab', 'periods', 'listings', 'listingsAfterMove')}) for r in pis},
+        'pi_role_facts': {encoded({k: r.get(k) for k in ('pi', 'personIds', 'rank', 'title', 'departments', 'piBasis', 'lab')}) for r in pis},
+        'pi_period_facts': {encoded(dict(pi=r['pi'], period=p)) for r in pis for p in r.get('periods') or []},
+        'pi_listing_facts': {encoded(dict(pi=r['pi'], listing=s)) for r in pis for s in r.get('listings') or []},
+        'pi_after_move_listing_facts': {encoded(dict(pi=r['pi'], listing=s)) for r in pis for s in r.get('listingsAfterMove') or []},
         'pi_names': {encoded(dict(pi=r['pi'], name=n)) for r in pis for n in r.get('names') or []},
         'pi_anchors': {encoded(dict(pi=r['pi'], kind=k, identifier=v)) for r in pis for k in ('dblp', 'orcid', 'reviewedOpenAlex') for v in r.get(k) or []},
         'student_rows': {encoded(dict(pi=pi, **s)) for pi, members in students.items() for s in members},
@@ -68,10 +71,31 @@ check = """import json,sys;from pathlib import Path;import stage_gate as G;g={st
 subprocess.run([sys.executable, '-c', check, str(OUT)], env=private_env, check=True)
 candidate = facts(O.out_part(OVERLAY, KEY, 'derived', layout=O.layout_of()))
 comparison = {k: dict(before=len(admitted[k]), after=len(candidate[k]), missing=sorted(admitted[k] - candidate[k]), added=sorted(candidate[k] - admitted[k])) for k in admitted}
+# An empty old observation list is no assertion of absence. Preserve every old
+# atomic calendar fact exactly, and allow only the independently reviewed
+# additions to that list. Keep full before/after records for transparent review.
+calendar_receipt = Path(os.environ['CS_ATLAS_TOOLS']).parent / 'reports' / 'schools' / 'pku-stage5-20261206' / 'eighteen-calendar-independent-source-review.json'
+approved = {c['person']: c for c in json.loads(calendar_receipt.read_text())['cases']} if calendar_receipt.exists() else {}
+calendar_updates = []
+old_pis = {r['pi']: r for r in read(ROOT / 'admitted' / 'pis.json')}
+new_pis = {r['pi']: r for r in read(O.out_part(OVERLAY, KEY, 'derived', layout=O.layout_of()) / 'pis.json')}
+for name, old in old_pis.items():
+    new = new_pis[name]
+    if old.get('listings') == new.get('listings') and old.get('periods') == new.get('periods') and old.get('listingsAfterMove') == new.get('listingsAfterMove'):
+        continue
+    assert name in approved and not old.get('listings') and not old.get('periods'), ('Unapproved calendar metadata change', name)
+    assert not new.get('periods') and old.get('listingsAfterMove') == new.get('listingsAfterMove'), name
+    assert all(s['year'] == 2026 and s['sha256'] == approved[name]['original']['sha256']
+               and s['quote'] == approved[name]['literal_named_rank_and_unit_quote'] for s in new['listings']), name
+    calendar_updates.append(dict(person=name, before_listings=old.get('listings'), after_listings=new.get('listings'),
+                                 before_periods=old.get('periods'), after_periods=new.get('periods'),
+                                 independent_review=str(calendar_receipt)))
+assert not comparison['pi_period_facts']['added'], 'No period extension was authorized'
 after = state()
 changed = [p for p in before if before[p] != after[p]]
 receipt = dict(school=KEY, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], canonical_unchanged=not changed,
                changed_canonical_inputs=changed, preservation=comparison,
+               approved_calendar_metadata_updates=calendar_updates,
                all_admitted_facts_preserved=not any(v['missing'] for v in comparison.values()),
                finished_at_utc=dt.datetime.now(dt.timezone.utc).isoformat())
 (OUT / 'preservation.json').write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + '\n')
