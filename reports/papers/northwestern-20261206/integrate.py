@@ -177,7 +177,7 @@ def prepare():
         ids = [a for a in accepted.get(name, []) if a in evidence]
         if ids:
             b['openalex'] = list(dict.fromkeys(as_list(old.get('openalex')) + p['reviewedOpenAlex'] + ids))
-            b['openalex_evidence'] = list(old.get('openalex_evidence') or []) + [evidence[a] for a in ids]
+            b['openalex_evidence'] = list({(e['url'], e['sha256']): e for e in list(old.get('openalex_evidence') or []) + [evidence[a] for a in ids]}.values())
             b['why_openalex'] = ('Reviewed PI field, full byline names, school authorship and ORCID/bibliographic context. ' +
                                   proposals['auto'].get(name, {}).get('why', 'Manually resolved candidate; previous publication year is not an appointment inference.'))
         if name in mixed_names:
