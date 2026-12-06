@@ -13,6 +13,7 @@ import fcntl
 import hashlib
 import json
 import os
+import re
 import shutil
 import sqlite3
 import subprocess
@@ -88,6 +89,18 @@ def live_schools():
     return live
 
 
+# Recorded without the URL being asked (2026-12-06): a shared cooldown, a robots.txt that could not be read, or the Handle resolver paused by other
+# repositories' broken handles. Open again once; a run that carries the marker below applied this rule, so its rows are final. Hosts that refused us
+# ('Repeated access or network failures' anywhere else, 403, bot challenges) are not reopened.
+NEVER_ASKED = (
+    "(coalesce(detail,'') like 'source_paused:%cooling down%' or coalesce(detail,'') like 'source_paused: HTTP 429; retry later%' "
+    "or coalesce(detail,'') like 'source_paused: robots policy unavailable%' "
+    "or (coalesce(detail,'') like 'source_paused: Repeated access%' and url like '%://hdl.handle.net/%'))"
+)
+NEVER_ASKED_MARKER = "NEVER-ASKED-REOPENED.json"
+RESTRICTED_SITE = re.compile(r"research-collection\.ethz\.ch/|hdl\.handle\.net/20\.500\.11850/|doi\.org/10\.3929/ethz", re.I)  # collector_wrapper.RESTRICTED
+
+
 def choose_pending(db, work_ids):
     """Only never-attempted source candidates; existing denials and challenges remain respected.
     With ATLAS_ROBOTS_PAPERS=1 a URL whose every attempt was a robots.txt refusal counts as never attempted."""
@@ -98,11 +111,11 @@ def choose_pending(db, work_ids):
         sql = (
             "select c.* from candidates c where c.work_id in ("
             + ",".join("?" * len(part))
-            + ") and not exists (select 1 from attempts a where a.work_id=c.work_id and a.url=c.url" + refusal + ")"
+            + ") and not exists (select 1 from attempts a where a.work_id=c.work_id and a.url=c.url" + refusal + " and not " + NEVER_ASKED.replace("detail", "a.detail").replace(" url ", " a.url ") + ")"
         )
         for r in db.execute(sql, part):
             u = r["url"] or ""
-            if urlsplit(u).scheme in ("https", "http") and urlsplit(u).hostname:
+            if urlsplit(u).scheme in ("https", "http") and urlsplit(u).hostname and not RESTRICTED_SITE.search(u):
                 out[r["work_id"]].append(dict(r))
     return out
 
@@ -117,7 +130,9 @@ def previous_attempts(run, school):
         if path.exists():
             with contextlib.closing(ro(path)) as db:
                 reopen = RP.enabled() and not (Path(previous) / "ROBOTS-RELAXED.json").exists()
-                where = f" where coalesce(detail,'') not like '%{RP.REFUSED}%'" if reopen else ""
+                where = f" where coalesce(detail,'') not like '%{RP.REFUSED}%'" if reopen else " where 1"
+                if not (Path(previous) / NEVER_ASKED_MARKER).exists():
+                    where += " and not " + NEVER_ASKED
                 attempted.update(tuple(r) for r in db.execute("select work_id,url from attempts" + where))
     return attempted
 
@@ -211,6 +226,7 @@ def prepare(a):
     scope = a.run / "REGISTRATION-SCOPE.json"
     owned = set(json.loads(scope.read_text())["schools"]) if scope.exists() else set(SCHOOLS)
     a.report.mkdir(parents=True, exist_ok=True)
+    atomic(a.run / NEVER_ASKED_MARKER, dict(rule="NEVER_ASKED", since="2026-12-06"))
     if RP.enabled():
         atomic(a.run / "ROBOTS-RELAXED.json", dict(rule=RP.ENV, decision="owner 2026-12-06"))
     for s in preparation_order(a.run):

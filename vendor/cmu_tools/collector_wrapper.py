@@ -63,6 +63,11 @@ MAX_WAIT = 300.0
 # (ledger reason open_copy_bot_challenge). Wiley: HTTP 403 on every request in the logs of all six stores, burning three attempts
 # a pass before the host paused.
 BLOCKED_HOSTS = {'onlinelibrary.wiley.com': 'answers HTTP 403 (a bot challenge) to every automated request; not asked (recorded 2026-11-02)'}
+# ETH Research Collection, 2026-12-06: its page says access is 'temporarily restricted from your location / your provider' for automated traffic.
+# Not asked by any route: not directly, not through its handles, not as a redirect target (__init__ puts these hosts in self.blocked).
+RESTRICTED = 'restricts access from our network because of automated traffic; not asked (recorded 2026-12-06)'
+BLOCKED_HOSTS.update({h: RESTRICTED for h in ('www.research-collection.ethz.ch', 'research-collection.ethz.ch')})
+BLOCKED_HANDLES = re.compile(r'^https?://hdl\.handle\.net/20\.500\.11850/')
 IS_BITSTREAM = re.compile(r'^https?://infoscience\.epfl\.ch/bitstreams/([0-9a-f-]{36})/download')
 IS_PAGE = re.compile(r'^https?://infoscience\.epfl\.ch/(?:handle|record|items|entities)/')
 CHALLENGE = 'HTTP 202 with an empty body (the site\'s bot challenge); retry in a later pass'
@@ -124,6 +129,9 @@ class _Blocked(dict):
 def __init__(self, out, allowed):
     _init(self, out, allowed)
     self.blocked = _Blocked()
+    for host, why in BLOCKED_HOSTS.items():
+        if why == RESTRICTED:
+            self.blocked[host] = why
     for host, prefix in DELIVERY.items():
         self.rules[host] = Protego.parse(f'User-agent: *\nAllow: {prefix}\nDisallow: /\n')
 
@@ -155,6 +163,8 @@ def get(self, url, limit=500 * 1024 * 1024):
     blocked = BLOCKED_HOSTS.get((urlsplit(url).hostname or '').lower())
     if blocked:
         raise ValueError(f'host_blocked: {urlsplit(url).hostname} {blocked}')
+    if BLOCKED_HANDLES.match(url):
+        raise ValueError(f'host_blocked: www.research-collection.ethz.ch {RESTRICTED}')
     m = IS_BITSTREAM.match(url)
     if m:
         url = f'https://infoscience.epfl.ch/server/api/core/bitstreams/{m.group(1)}/content'
@@ -172,6 +182,13 @@ def get(self, url, limit=500 * 1024 * 1024):
                 if self.blocked.get(store) == 'Repeated access or network failures' and self.failures[store] < 3:
                     del self.blocked[store]
             raise ValueError('Signed file store refused this file (HTTP 403): restricted or embargoed') from None
+        if store == HANDLE and e.response.status_code >= 500:
+            # One handle whose own prefix service is down (hdl.handle.net/10371/...), not the resolver: it must not pause the links to every
+            # other repository (2026-12-06: 403 of one round's links were never asked).
+            with self.guard:
+                self.failures[store] = max(0, self.failures[store] - 1)
+                if self.blocked.get(store) == 'Repeated access or network failures' and self.failures[store] < 3:
+                    del self.blocked[store]
         if urlsplit(url).hostname == 'arxiv.org' and e.response is not None and e.response.status_code == 403:
             self.blocked['arxiv.org'] = 'HTTP 403 from arxiv.org: stopped for this pass (owner rule)'
         raise

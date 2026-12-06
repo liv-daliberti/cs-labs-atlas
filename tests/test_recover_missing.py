@@ -19,13 +19,13 @@ def test_only_never_attempted_valid_urls_are_selected():
     db = sqlite3.connect(":memory:")
     db.row_factory = sqlite3.Row
     db.executescript(
-        "create table candidates(work_id text,url text);create table attempts(work_id text,url text,status text);"
+        "create table candidates(work_id text,url text);create table attempts(work_id text,url text,status text,detail text);"
     )
     db.executemany(
         "insert into candidates values(?,?)",
         [("a", "https://example.org/new.pdf"), ("a", "https://example.org/blocked.pdf"), ("b", "http:///invalid.pdf")],
     )
-    db.execute("insert into attempts values(?,?,?)", ("a", "https://example.org/blocked.pdf", "robots_disallow"))
+    db.execute("insert into attempts values(?,?,?,null)", ("a", "https://example.org/blocked.pdf", "robots_disallow"))
     assert [r["url"] for r in R.choose_pending(db, ["a", "b"])["a"]] == ["https://example.org/new.pdf"]
     assert "b" not in R.choose_pending(db, ["a", "b"])
 
@@ -252,8 +252,8 @@ def test_new_batches_preserve_refusals_from_previous_batches(tmp_path, monkeypat
     staged = R.recovery_store(previous, "s")
     staged.mkdir(parents=True)
     with sqlite3.connect(staged / "catalog.sqlite") as db:
-        db.execute("create table attempts(work_id text,url text,status text)")
-        db.executemany("insert into attempts values(?,?,?)", [("w", "https://a/blocked", "robots_disallow"),
+        db.execute("create table attempts(work_id text,url text,status text,detail text)")
+        db.executemany("insert into attempts values(?,?,?,null)", [("w", "https://a/blocked", "robots_disallow"),
                                                             ("w", "https://a/good", "downloaded")])
     (run / "PRIOR-RUNS.json").write_text(json.dumps([str(previous)]))
     assert R.previous_attempts(run, "s") == {("w", "https://a/blocked"), ("w", "https://a/good")}
@@ -372,6 +372,9 @@ def test_relaxed_robots_reopens_only_strict_robots_refusals(tmp_path, monkeypatc
 
 def test_relaxed_robots_keeps_publisher_login_and_pacing_rules(monkeypatch):
     monkeypatch.setenv(R.RP.ENV, "1")
+    import collector_wrapper as shared
+
+    monkeypatch.setattr(shared.c, "Protego", shared.c.Protego)  # restore the strict rules for the other tests
     w = R.wrapper()
     generic = w.c.Protego.parse("User-agent: *\nCrawl-delay: 7\nDisallow: /\n")
     ok = lambda rules, url: rules.can_fetch(url, w.c.base.UA)
@@ -384,3 +387,35 @@ def test_relaxed_robots_keeps_publisher_login_and_pacing_rules(monkeypatch):
         named = w.c.Protego.parse(f"User-agent: {agent}\nDisallow: /\n\nUser-agent: *\nDisallow: /files\n")
         assert ok(named, "https://repo.example.edu/files/a.pdf"), agent
         assert not ok(named, "https://www.sciencedirect.com/files/a.pdf"), agent
+
+
+def test_never_asked_urls_reopen_once_and_refusals_stay_closed(tmp_path, monkeypatch):
+    import json
+
+    monkeypatch.delenv(R.RP.ENV, raising=False)
+    rows = {
+        "https://hdl.handle.net/2117/1": "source_paused: Repeated access or network failures",
+        "https://a.example.edu/cool.pdf": "source_paused: a.example.edu cooling down for 90s; deferred to a later pass",
+        "https://www.biorxiv.org/1.pdf": "source_paused: Repeated access or network failures",
+        "https://b.example.edu/403.pdf": "403 Client Error: Forbidden",
+        "https://hdl.handle.net/20.500.11850/7": "source_paused: Repeated access or network failures",
+    }
+    db = sqlite3.connect(":memory:")
+    db.row_factory = sqlite3.Row
+    db.execute("create table candidates(work_id text,url text)")
+    db.execute("create table attempts(work_id text,url text,status text,detail text)")
+    db.executemany("insert into candidates values('a',?)", [(u,) for u in rows])
+    db.executemany("insert into attempts values('a',?,'unavailable',?)", rows.items())
+    assert {r["url"] for r in R.choose_pending(db, ["a"])["a"]} == set(list(rows)[:2])
+
+    monkeypatch.setattr(R, "recovery_store", lambda run, school: run / school)
+    previous, run = tmp_path / "previous", tmp_path / "run"
+    (previous / "s").mkdir(parents=True)
+    run.mkdir()
+    with sqlite3.connect(previous / "s/catalog.sqlite") as old:
+        old.execute("create table attempts(work_id text,url text,status text,detail text)")
+        old.executemany("insert into attempts values('a',?,'unavailable',?)", rows.items())
+    (run / "PRIOR-RUNS.json").write_text(json.dumps([str(previous)]))
+    assert {u for _, u in R.previous_attempts(run, "s")} == set(list(rows)[2:4])
+    (previous / R.NEVER_ASKED_MARKER).write_text("{}")
+    assert {u for _, u in R.previous_attempts(run, "s")} == set(rows)
