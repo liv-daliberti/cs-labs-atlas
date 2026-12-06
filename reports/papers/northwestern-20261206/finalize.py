@@ -62,7 +62,7 @@ def main():
         for (pi, url), (text, sha) in page_text.items():
             if pi == p['pi'] and title in text:
                 primary_matches.append(dict(pi=pi, title=p['title'], year=p['year'], doi=p['doi'], openalex=p['openalex'],
-                                            source_url=url, source_sha256=sha, basis='Exact normalized title appears on the official profile or its linked own page; association is not a manual authorship review.'))
+                                            source_url=url, source_sha256=sha, basis='Exact normalized title appears on the official profile, retained faculty-basis page or a linked own page; association is not a manual authorship review.'))
     with (OUT / 'primary-title-matches.csv').open('w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=['pi', 'title', 'year', 'doi', 'openalex', 'source_url', 'source_sha256', 'basis'])
         w.writeheader()
@@ -84,7 +84,7 @@ def main():
              'Records can include preprints and publication versions of the same research. DOI and unambiguous same-year title matches are merged; different DOI versions remain visible.', '']
     for lab in labs:
         pi = lab['pi']
-        lines.extend([f'## {pi}', '', f"{lab['recovered_records']} bibliographic records; {lab['northwestern_authorship_records']} with Northwestern authorship in OpenAlex; {lab['native_papers']} currently admitted native PI–paper links.", '',
+        lines.extend([f'<a id="{slug(pi)}"></a>', '', f'## {pi}', '', f"{lab['recovered_records']} bibliographic records; {lab['northwestern_authorship_records']} with Northwestern authorship in OpenAlex; {lab['native_papers']} currently admitted native PI–paper links.", '',
                       f"[Official profile]({lab['profile']})", '', '| Year | Paper | Identity status | Affiliation |', '| --- | --- | --- | --- |'])
         for p in by_lab[pi]:
             url = p['landing'] or p['openalex'] or p['dblp']
@@ -100,7 +100,7 @@ def main():
     (OUT / 'papers-by-lab.md').write_text('\n'.join(lines))
     zero = [r for r in labs if not int(r['recovered_records'])]
     summary = dict(baseline_preserved=True, all_127_labs_searched=True, source_page_statuses=dict(collections.Counter(r['status'] for r in pages)),
-                   primary_pages=len(pages), primary_pages_ok=sum(r['status'] == '200' for r in pages),
+                   primary_pages=sum(r['status'] != 'no_usable_live_profile' for r in pages), primary_pages_ok=sum(r['status'] == '200' for r in pages),
                    primary_citations=len(unique_citations), primary_exact_title_mentions=len(primary_matches),
                    labs_with_primary_citations=len({r['pi'] for r in unique_citations.values()}),
                    labs_without_bibliographic_records=[r['pi'] for r in zero])
@@ -112,7 +112,7 @@ def main():
               f"Searched all **127 listed PI labs**, recovering **{n:,} PI–bibliographic-record associations** across **{receipt['labs_with_records']} labs**, representing {receipt['distinct_bibliographic_keys']:,} distinct DOI/OpenAlex/DBLP keys. The starting native package contains {receipt['baseline_pi_paper_links']} PI–paper links ({receipt['baseline_unique_works']} unique works) across {receipt['baseline_labs_with_papers']} labs.", '',
               '[Read papers by lab](papers-by-lab.md) · [All paper metadata and links](papers.csv) · [All 127 lab counts](lab-summary.csv) · [Primary-page citations](primary-publication-citations-deduplicated.csv) · [Source pages](primary-source-pages.csv)', '',
               f"The normalized inventory includes **{receipt['records_with_northwestern_authorship']:,} associations with Northwestern authorship evidence** and **{receipt['records_with_pdf_links']:,} associations with recorded direct PDF URLs**. PDF URLs are discovery metadata; this pass did not download or verify those PDFs. {supported:,} associations have an existing identifier, a selected Northwestern-linked DBLP author profile, a matching selected DBLP bibliography, or an existing native assignment. The remaining {n-supported:,} retain proposed or unresolved identity labels.", '',
-              f"The primary-page pass examined {len(pages)} pages for all 127 labs; {summary['primary_pages_ok']} returned HTTP 200. It retained {len(unique_citations):,} distinct PI/citation-text pairs across {summary['labs_with_primary_citations']} labs and {len(primary_matches):,} exact normalized title mentions on official or linked own pages. These citations overlap the normalized inventory and are not added to its count. A title mention is supplementary evidence, not a hand-certified authorship decision.", '',
+              f"The primary-page pass recorded source outcomes for all 127 labs and examined {summary['primary_pages']} pages; {summary['primary_pages_ok']} returned HTTP 200. It retained {len(unique_citations):,} distinct PI/citation-text pairs across {summary['labs_with_primary_citations']} labs and {len(primary_matches):,} exact normalized title mentions on official profiles, faculty-basis pages or linked own pages. These citations overlap the normalized inventory and are not added to its count. A title mention is supplementary evidence, not a hand-certified authorship decision.", '',
               '## Scope and attribution', '',
               'The collection window is 2016–2026, matching the charter. The main sources are the retained Northwestern OpenAlex sweep, the September 1, 2026 official DBLP dump, and current official faculty profiles and their linked homepages/publication pages. The sweep is a snapshot, not a complete live bibliography through December 6. Recent primary-page citations are retained separately; not every citation could be normalized into a paper record.', '',
               'A row with `northwestern_authorship` has a matching PI name on a school-affiliated OpenAlex authorship. A DBLP-only row has `not_asserted_by_bibliography`: it may precede the Northwestern appointment or belong to a different institution. Proposed or unique-name identities still require review. Shared papers appear once for each associated PI; preprint/published versions with different DOIs may remain separate. Counts describe bibliographic records, not deduplicated research projects.', '',
@@ -138,7 +138,7 @@ def main():
     (OUT / 'README.md').write_text('\n'.join(readme) + '\n')
     files = ['papers.csv', 'source-paper-records.csv', 'lab-summary.csv', 'receipt.json', 'validation.json', 'primary-title-matches.csv',
              'primary-source-pages.csv', 'primary-publication-citations-deduplicated.csv', 'publication-source-links.csv',
-             'dblp-persons.json.gz', 'openalex-source-works.jsonl.gz', 'primary-captures.sqlite']
+             'dblp-persons.json.gz', 'openalex-source-works.jsonl.gz', 'native-baseline.jsonl.gz', 'primary-captures.sqlite']
     (OUT / 'artifact-manifest.json').write_text(json.dumps({f: dict(bytes=(OUT/f).stat().st_size, sha256=digest(OUT/f)) for f in files}, indent=2) + '\n')
     print(json.dumps(summary, indent=2))
 

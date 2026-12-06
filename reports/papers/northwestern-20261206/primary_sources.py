@@ -35,11 +35,23 @@ def main():
     c = W.con('northwestern')
     pis = json.loads(P.data('pis.json', 'northwestern').read_text())
     cen = {p['name']: p for p in json.loads(P.data('census-faculty.json', 'northwestern').read_text())['faculty']}
-    receipts, citations, links = [], [], []
+    def previous(name):
+        path = OUT / name
+        return list(csv.DictReader(path.open())) if path.exists() else []
+    receipts = previous('primary-source-pages.csv')
+    citations = previous('primary-publication-citations.csv')
+    links = previous('publication-source-links.csv')
+    completed = {r['pi'] for r in receipts}
     for i, pi in enumerate(pis):
         name = pi['pi']
+        if name in completed:
+            continue
         official = (cen.get(name) or {}).get('profile_url') or (pi.get('lab') or {}).get('url')
-        queue = [(official, 'official_profile', '')] if official else []
+        kind = 'official_profile'
+        if not official:
+            official = (pi.get('piBasis') or {}).get('url')
+            kind = 'faculty_basis_page'
+        queue = [(official, kind, '')] if official else []
         seen = set()
         for url, kind, parent in queue:
             url = url.split('#', 1)[0]
@@ -82,6 +94,8 @@ def main():
             except Exception as exc:
                 receipts.append(dict(pi=name, url=url, kind=kind, parent_url=parent, status='error:' + type(exc).__name__, sha256=''))
                 print(name, url, type(exc).__name__, str(exc)[:200], flush=True)
+        if not seen:
+            receipts.append(dict(pi=name, url=official or '', kind=kind, parent_url='', status='no_usable_live_profile', sha256=''))
         print(json.dumps(dict(done=i + 1, pi=name, pages=len(seen), total_citations=len(citations))), flush=True)
         for filename, rows, fields in [('primary-source-pages.csv', receipts, ['pi', 'url', 'kind', 'parent_url', 'status', 'sha256']),
                                       ('primary-publication-citations.csv', citations, ['pi', 'years', 'citation_text', 'paper_links', 'source_url', 'source_sha256']),
