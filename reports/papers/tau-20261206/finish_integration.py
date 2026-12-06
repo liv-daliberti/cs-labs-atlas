@@ -113,7 +113,7 @@ def main():
     row['native'] = module.measure_native(KEY, gates, RECIPE)
     row.setdefault('source_sha256', {}).update({label: hashlib.sha256(Path(path).read_bytes()).hexdigest()
                             for label, path in row['native']['sources'].items() if Path(path).is_file()})
-    for name in ['identity-bindings-school.json','dblp-dump-persons-school.json.gz','dblp-dump-pages-school.json.gz']:
+    for name in ['identity-bindings-school.json','census-overrides-school.json','dblp-dump-persons-school.json.gz','dblp-dump-pages-school.json.gz']:
         path = P.data(name, KEY)
         row['source_sha256'][P.rel_label(path)] = hashlib.sha256(path.read_bytes()).hexdigest()
     doc['latest_partial_refresh'] = dict(schools=[KEY], observed_at_utc=stamp, source=str(OUT/'integration-result.json'))

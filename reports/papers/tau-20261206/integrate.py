@@ -94,7 +94,7 @@ def prepare():
     aff = S.aff_rx(KEY)
     def school_profile(person):
         return any(aff.search(note) for note in person['affiliations']) or any(
-            re.match(r'^https?://(?:[^/]+\.)?tau\.ac\.il(?:/|$)', url, re.I) and 'qatar.' not in url for url in person['urls'])
+            re.match(r'^https?://(?:[^/]+\.)?tau\.ac\.il(?:/|$)', url, re.I) for url in person['urls'])
     for p in pis:
         cs = [(pid, person) for pid, person in archive['persons'].items() if not person.get('disambiguation') and any(
             name_match(n, re.sub(r'\s+\d{4}$', '', s), strict=True) for n in p['names'] for s in person['names'])]
@@ -166,7 +166,9 @@ def prepare():
             quote = '<url>'+url_match+'</url>' if basis == 'homepage_url' and url_match else note or person['names'][0]
             ev = dict(url=pid, dump=P.DBLP_DUMP_XML.name, sha256=x['sha256'], quote=quote, basis=basis)
             b['dblp'] = list(dict.fromkeys(as_list(old.get('dblp')) + p['dblp'] + [pid]))
-            b['orcid'] = list(dict.fromkeys(as_list(old.get('orcid')) + p['orcid'] + person.get('orcid', [])))
+            policy = old.get('dblp_orcid_review')
+            inherited = [o for o in person.get('orcid', []) if policy is None or o in policy.get('allowed', [])]
+            b['orcid'] = list(dict.fromkeys(as_list(old.get('orcid')) + p['orcid'] + inherited))
             b['dblp_evidence'] = ev
             b['why_dblp'] = f'Reviewed original official DBLP XML: {basis}; exact source profile and coauthor rules retained.'
         ids = [a for a in accepted.get(name, []) if a in evidence]

@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=nw-paper-integration
+#SBATCH --job-name=tau-paper-integration
 #SBATCH --partition=all
 #SBATCH --account=mltheory
 #SBATCH --exclude=node302,node014,node805,node808
