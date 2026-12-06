@@ -102,6 +102,20 @@ def main():
         pis=read(P.data('pis.json','tau'))
         page=next(s for r in proposals['results'] if r['pi']=='Sivan Toledo' for s in r['captures'] if s['status']==200)
         block=page['text'].split('Faculty Members School of Chemistry School of Computer Science ',1)[1].split('School of Mathematical Sciences',1)[0]
+        # These six Dr.-titled people are explicitly inside the Faculty Members
+        # list, not a general directory. They are already accepted native PIs.
+        prefix='Faculty Members School of Chemistry School of Computer Science '+block.split('Prof.',1)[0].strip()
+        for literal in re.findall(r'Dr\. (.*?)(?= Dr\.|$)',block.split('Prof.',1)[0].strip()):
+            targets=[p for p in pis if any(name_match(n,literal,strict=True) for n in p['names']+[p['pi']])]
+            if len(targets)!=1:continue
+            assert prefix in page['text']
+            proof=dict(url=page['url'],sha256=page['sha256'],quote=prefix,observed=str(page['year']),rank='Dr. (explicit faculty membership)',
+                       kind='archived_official_named_faculty_navigation',reviewed_by='codex-tau-papers-20261206',reviewed_on='2026-12-06')
+            original=archives.execute('select raw_zlib from captures where capture_url=?',(page['url'],)).fetchone()
+            assert hashlib.sha256(zlib.decompress(original[0])).hexdigest()==proof['sha256']
+            existing=overrides.setdefault(targets[0]['pi'],{}).setdefault('year_proofs',[])
+            if not any(p.get('sha256')==proof['sha256'] and p.get('quote')==proof['quote'] for p in existing):existing.append(proof)
+            person_review.append(dict(pi=targets[0]['pi'],year=page['year'],source=proof))
         for literal in re.findall(r'Prof\. (.*?)(?= Prof\.|$)',block):
             targets=[p for p in pis if any(name_match(n,literal,strict=True) for n in p['names']+[p['pi']])]
             if len(targets)!=1:continue
