@@ -80,9 +80,50 @@ def main():
                 existing=overrides.setdefault(m['pi'],{}).setdefault('year_proofs',[])
                 if not any(p.get('sha256')==proof['sha256'] and p.get('quote')==proof['quote'] for p in existing):existing.append(proof)
                 roster_review.append(dict(pi=m['pi'],year=s['year'],source=proof))
+    person_review=[]
+    if (OUT/'person-history-decisions.json').exists():
+        decisions=read(OUT/'person-history-decisions.json')
+        proposals=read(OUT/'person-history-proposals.json')
+        for result in proposals['results']:
+            for source in result['captures']:
+                if result['pi'] not in decisions:continue
+                match=re.search(decisions[result['pi']],source.get('text',''),re.I)
+                assert match,('Reviewed named faculty quote missing',result['pi'])
+                proof=dict(url=source['url'],sha256=source['sha256'],quote=match.group(),observed=str(source['year']),
+                           kind='archived_named_faculty_homepage',reviewed_by='codex-tau-papers-20261206',reviewed_on='2026-12-06')
+                original=archives.execute('select raw_zlib from captures where capture_url=?',(source['url'],)).fetchone()
+                assert original and hashlib.sha256(zlib.decompress(original[0])).hexdigest()==proof['sha256']
+                existing=overrides.setdefault(result['pi'],{}).setdefault('year_proofs',[])
+                if not any(p.get('sha256')==proof['sha256'] and p.get('quote')==proof['quote'] for p in existing):existing.append(proof)
+                person_review.append(dict(pi=result['pi'],year=source['year'],source=proof))
+        # The archived 2019 Sivan Toledo profile also retains a literal, named
+        # Faculty Members > School of Computer Science navigation list.
+        from oa_identity_candidates import name_match
+        pis=read(P.data('pis.json','tau'))
+        page=next(s for r in proposals['results'] if r['pi']=='Sivan Toledo' for s in r['captures'] if s['status']==200)
+        block=page['text'].split('Faculty Members School of Chemistry School of Computer Science ',1)[1].split('School of Mathematical Sciences',1)[0]
+        for literal in re.findall(r'Prof\. (.*?)(?= Prof\.|$)',block):
+            targets=[p for p in pis if any(name_match(n,literal,strict=True) for n in p['names']+[p['pi']])]
+            if len(targets)!=1:continue
+            proof=dict(url=page['url'],sha256=page['sha256'],quote='Prof. '+literal,observed=str(page['year']),rank='Prof.',
+                       kind='archived_official_named_faculty_navigation',reviewed_by='codex-tau-papers-20261206',reviewed_on='2026-12-06')
+            original=archives.execute('select raw_zlib from captures where capture_url=?',(page['url'],)).fetchone()
+            assert hashlib.sha256(zlib.decompress(original[0])).hexdigest()==proof['sha256']
+            existing=overrides.setdefault(targets[0]['pi'],{}).setdefault('year_proofs',[])
+            if not any(p.get('sha256')==proof['sha256'] and p.get('quote')==proof['quote'] for p in existing):existing.append(proof)
+            person_review.append(dict(pi=targets[0]['pi'],year=page['year'],source=proof))
+    bio=next(p for p in pages if p['pi']=='Michael Margaliot' and p['url']=='https://sontaglab.org/FTPDIR/margaliot_sontag_tuller_automatica2016.pdf')
+    match=re.search(r'Michael Margaliot received his Ph.D..{0,400}He is currently a Professor and Chair of this department\.',bio['text'])
+    assert match and 'Automatica 67 (2016)' in bio['text'][:3000]
+    body(bio['sha256'])
+    proof=dict(url=bio['url'],sha256=bio['sha256'],quote='Automatica 67 (2016) 178–184; '+match.group(),observed='2016',rank='Professor',
+               kind='dated_primary_author_biography',reviewed_by='codex-tau-papers-20261206',reviewed_on='2026-12-06')
+    existing=overrides.setdefault('Michael Margaliot',{}).setdefault('year_proofs',[])
+    if not any(p.get('sha256')==proof['sha256'] and p.get('quote')==proof['quote'] for p in existing):existing.append(proof)
+    person_review.append(dict(pi='Michael Margaliot',year=2016,source=proof))
     path.write_text(json.dumps(overrides,indent=1,ensure_ascii=False)+'\n')
-    (OUT/'faculty-history-review.json').write_text(json.dumps(dict(periods=checked,dated_roster_proofs=roster_review),indent=2,ensure_ascii=False)+'\n')
-    print('Source-verified periods',len(checked),'dated roster proofs',len(roster_review))
+    (OUT/'faculty-history-review.json').write_text(json.dumps(dict(periods=checked,dated_roster_proofs=roster_review,dated_person_proofs=person_review),indent=2,ensure_ascii=False)+'\n')
+    print('Source-verified periods',len(checked),'dated roster proofs',len(roster_review),'dated person proofs',len(person_review))
 
 
 if __name__=='__main__':main()

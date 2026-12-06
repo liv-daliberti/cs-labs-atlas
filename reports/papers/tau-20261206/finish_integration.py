@@ -14,6 +14,7 @@ from zoneinfo import ZoneInfo
 import atlas_paths as P
 import stage_gate as G
 from pihier.common import norm_title, ndoi
+from pihier.periods import contains
 
 OUT = Path(os.environ['TAU_REPORT'])
 RECIPE = Path(os.environ['TAU_TABLE_DIR'])
@@ -49,6 +50,47 @@ def main():
         by_title[(r['pi'], norm_title(r['title']), r['year'])].append(r)
     with (OUT / 'papers.csv').open() as f:
         discoveries = list(csv.DictReader(f))
+    # Include every native association, including initials that strict discovery missed.
+    for n in native:
+        if any(r['pi']==n['pi'] and ((r['openalex'] and r['openalex']==n.get('oa')) or
+               (r['doi'] and n.get('doi') and ndoi(r['doi'])==ndoi(n['doi']))) for r in discoveries):
+            continue
+        a=n.get('authorship') or {};r={k:'' for k in discoveries[0]}
+        r.update(pi=n['pi'],year=str(n['year']),title=n['title'],doi=ndoi(n.get('doi')),
+                 openalex=n.get('oa') or '',dblp=n.get('work') or '',venue=n.get('venue') or '',type=n.get('type') or '',
+                 landing=n.get('landing') or '',pdf_urls='[]',identity_status=n.get('identity') or 'native_identity',
+                 affiliation_status='tau_authorship',appointment_status='native_appointment_supported',native='True',
+                 author_id=a.get('author_id') or '',raw_name=a.get('raw_name') or '',raw_affiliations=json.dumps(a.get('raw_affiliations') or []),
+                 byline=json.dumps(n.get('byline') or []),source='Native rebuild from frozen source and reviewed evidence',
+                 source_sha256=hashlib.sha256(P.data('lab_papers.jsonl.gz',KEY).read_bytes()).hexdigest(),
+                 source_evidence=json.dumps([dict(identity=n.get('identity'),appointment=n.get('appointment'),native_work=n.get('oa') or n.get('work'))]))
+        discoveries.append(r)
+    discoveries.sort(key=lambda r:(r['pi'].lower(),-int(r['year']),r['title']))
+    def csv_write(name, rows, fields=None):
+        with (OUT/name).open('w',newline='') as f:
+            w=csv.DictWriter(f,fieldnames=fields or list(rows[0]));w.writeheader();w.writerows(rows)
+    csv_write('papers.csv',discoveries)
+    receipt=load_json(OUT/'receipt.json');receipt['pi_paper_records']=len(discoveries)
+    receipt['inventory_includes_all_native_associations']=True
+    (OUT/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+    admitted=[dict(pi=n['pi'],year=n['year'],date=n.get('date'),title=n['title'],doi=n.get('doi'),openalex=n.get('oa'),
+                   work=n.get('work'),type=n.get('type'),venue=n.get('venue'),landing=n.get('landing'),identity=n.get('identity'),
+                   appointment=json.dumps(n.get('appointment')),authorship=json.dumps(n.get('authorship'))) for n in native]
+    admitted.sort(key=lambda r:(r['year'],r['pi'].lower(),r['title']))
+    csv_write('papers-admitted.csv',admitted)
+    distinct={}
+    for n in admitted:
+        k=n.get('doi') or n.get('openalex') or n.get('work') or (n['title'],n['year'])
+        if k not in distinct:distinct[k]={k:v for k,v in n.items() if k not in ['pi','identity','appointment','authorship']};distinct[k]['pis']=[]
+        distinct[k]['pis'].append(n['pi'])
+    for row in distinct.values():row['pis']='; '.join(sorted(set(row['pis'])))
+    csv_write('papers-distinct.csv',list(distinct.values()))
+    yearly=[dict(year=y,source_associations=sum(int(r['year'])==y for r in discoveries),
+                 native_pi_paper_links=sum(n['year']==y for n in native),
+                 distinct_native_works=len({n.get('oa') or n.get('work') for n in native if n['year']==y}),
+                 labs_with_papers=len({n['pi'] for n in native if n['year']==y})) for y in range(2016,2027)]
+    csv_write('papers-by-year.csv',yearly)
+    reviewed={(r['pi'],r['work']):r for r in csv.DictReader((OUT/'all-years-api-review.csv').open())}
     states = collections.Counter()
     for r in discoveries:
         match = by_oa.get((r['pi'], r['openalex']))
@@ -67,10 +109,12 @@ def main():
                 flags.append('identity_not_bound_for_this_source_record')
             if r['affiliation_status'] != 'tau_authorship':
                 flags.append('tau_affiliation_not_established_by_bibliography')
-            if int(r['year']) not in {x['year'] for x in p.get('listings', [])}:
+            if int(r['year']) not in {x['year'] for x in p.get('listings', [])} and not any(contains(q.get('start') or q.get('facultyStart'),q.get('end') or q.get('facultyEnd'),str(r['year']),asof='2026-12-06')=='supported' for q in p.get('periods', [])):
                 flags.append('appointment_year_requires_existing_period_or_listing_proof')
             if len(norm_title(r['title'])) >= 30 and any(by_title.get((r['pi'], norm_title(r['title']), int(r['year']) + offset)) for offset in [-1, 0, 1]):
                 flags.append('possible_other_version_of_admitted_paper')
+            review=reviewed.get((r['pi'],r['openalex']))
+            if review and review.get('reason'):flags.append(review['reason'])
             if not flags:
                 flags.append('not_admitted_by_existing_type_identity_affiliation_or_date_guards')
         r['integration_status'] = status
@@ -88,7 +132,7 @@ def main():
                    labs_with_papers_before=sum(bool(p['counts']['labPapers']) for p in old_pis),
                    labs_with_papers_after=sum(bool(p['counts']['labPapers']) for p in pis),
                    unique_native_works=len({r.get('oa') or r.get('work') for r in native}),
-                   discovery_flags=dict(states), all_students_and_links_preserved=True,
+                   discovery_flags=dict(states),native_links_by_year={r['year']:r['native_pi_paper_links'] for r in yearly}, all_students_and_links_preserved=True,
                    code_commit=os.environ.get('CS_ATLAS_SNAPSHOT_COMMIT'),
                    completed_at_utc=dt.datetime.now(dt.timezone.utc).isoformat())
     (OUT / 'integration-result.json').write_text(json.dumps(summary, indent=2)+'\n')

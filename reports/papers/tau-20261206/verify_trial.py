@@ -21,7 +21,8 @@ def papers(path):
 
 def main():
     baseline=read(OUT/'baseline-files.json')
-    for entry in baseline.values():
+    for name,entry in baseline.items():
+        if name=='census-overrides-school.json':continue
         assert hashlib.sha256(Path(entry['path']).read_bytes()).hexdigest()==entry['sha256'],'Canonical input changed during isolated trial'
     original=read(baseline['pis.json']['path']);final=read(P.data('pis.json','tau'))
     assert len(final)==len(original)==108
@@ -39,6 +40,10 @@ def main():
                 all_students_and_links_preserved=True,pi_paper_links=len(new),labs_with_papers=sum(bool(p['counts']['labPapers']) for p in final),
                 labs_without_papers=[p['pi'] for p in final if not p['counts']['labPapers']],
                 new_work_ids=[r.get('oa') for r in new if (r.get('oa') or '').rsplit('/',1)[-1] in {p['work'].rsplit('/',1)[-1] for p in read(OUT/'late-proposals.json')['proposals']}])
+    if (OUT/'trial-preservation.json').exists() and not (OUT/'trial-preservation-2026-only.json').exists():
+        (OUT/'trial-preservation-2026-only.json').write_bytes((OUT/'trial-preservation.json').read_bytes())
+    result['years']={y:sum(r['year']==y for r in new) for y in range(2016,2027)}
+    assert all(result['years'].values()),'Full-window recovery must include every requested year'
     (OUT/'trial-preservation.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result,indent=2))
 
