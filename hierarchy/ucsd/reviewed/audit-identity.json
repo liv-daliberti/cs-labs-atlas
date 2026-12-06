@@ -2,31 +2,59 @@
  "school": "ucsd",
  "cls": "identity",
  "stage": "5",
- "drawn_at": "2026-12-06T18:34:09Z",
+ "drawn_at": "2026-12-06T19:46:23Z",
  "seed": "d7dd82897721",
  "n": 50,
- "worker": "codex-ucsd-papers60-20261127",
+ "worker": "codex-stage5-20261206",
  "population": {
+  "Ingolf Krueger": "f280e9b7b5399d6f",
+  "Pradeep K. Khosla": "df7a5cc58a150fa1",
   "Glenn Tesler": "13b38aa6180c42f9"
  },
  "sample": [
-  "Glenn Tesler"
+  "Glenn Tesler",
+  "Ingolf Krueger",
+  "Pradeep K. Khosla"
  ],
- "sample_hash": "335fd5100f64d051",
- "reviewer": "codex-stage5-20261206",
+ "sample_hash": "ac832090614eba65",
+ "reviewer": "codex-ucsd-review-20261206",
  "verdicts": [
   {
    "name": "Glenn Tesler",
    "verdict": "pass",
    "fixed": false,
-   "evidence": "Read and rehashed the original official UCSD Mathematics publication page https://mathweb.ucsd.edu/~gptesler/pubs.html SHA2569057530eeedc5cdf1d22d132074d1564ecf191827128a66730a7e4f7955b53a9: page title names Glenn Tesler and UCSD; exact citation credits Glenn Tesler, Multi de Bruijn sequences,2017. Independently read primary PDF SHA2562f5fe353c43a2966d3754d00f9035b882886dfe0712a50bf9ca274e6e8491629: title page names GLENN TESLER, arXiv1708.03654v1 dated11Aug2017; final affiliation says Department of Mathematics, University of California, San Diego. This supports only the already recorded exact owned work, not a global author ID or bibliography.",
-   "reviewed_by": "codex-stage5-20261206",
+   "evidence": "Freshly rehashed and read original official UCSD Mathematics publication HTML https://mathweb.ucsd.edu/~gptesler/pubs.html SHA2569057530eeedc5cdf1d22d132074d1564ecf191827128a66730a7e4f7955b53a9. The actual citation says Glenn Tesler, Multi de Bruijn sequences, Journal of Combinatorics8(3),2017,439–474. Independently re-read original primary PDF SHA2562f5fe353c43a2966d3754d00f9035b882886dfe0712a50bf9ca274e6e8491629: full GLENN TESLER byline, arXiv1708.03654v1 dated11Aug2017 and Department of Mathematics, University of California, San Diego final affiliation. This passes only the exact owned2017work; no global provider ID is admitted.",
+   "reviewed_by": "codex-ucsd-review-20261206",
    "seed": "d7dd82897721",
-   "sample_hash": "335fd5100f64d051"
+   "sample_hash": "ac832090614eba65"
+  },
+  {
+   "name": "Pradeep K. Khosla",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": "Rehashed/read original full primary preprint PDF SHA2560abcb968e78c7d2e50d72b59a01c588006f617b8e02f2ff9876ea52ad7d5c09d: April4,2022 version of Wastewater sequencing uncovers early, cryptic SARS-CoV-2 variant transmission; byline explicitly names Pradeep K. Khosla6 and affiliation6 is Department of Computer Science and Engineering, University of California San Diego. Rehashed/read own official CV SHA2566803b81c242df9c119792afae673e5bf6be4f98fa28f7a47942324aa0fbf0e76: Positions2012(August)–present includes Distinguished Professor in ECE and CSE, as of this2022CV. Original publisher-deposited Crossref JSON SHA25685eec9d476c2b0daae7f7cadb295e92a5d66cd0e195aedf8f69545dbfc8378f7 separately credits given Pradeep K./family Khosla on exact Nature title Wastewater sequencing reveals early cryptic SARS-CoV-2 variant transmission, DOI10.1038/s41586-022-05049-6, online2022-07-07/print2022-09-01. Institutional profile SHA2565eab07cd3385d64b7898d6494508c4db8ca2f5091ab637cd57d4f86500bc78ba corroborates but explicitly warns of auto-derived citation errors, so it is not the sole ownership proof. Preprint/journal title and version distinction retained; the2020policy letter is not admitted as research. Pass exact credited work only, without global DBLP/ORCID/OpenAlex cluster assignment.",
+   "reviewed_by": "codex-ucsd-review-20261206",
+   "seed": "d7dd82897721",
+   "sample_hash": "ac832090614eba65"
+  },
+  {
+   "name": "Ingolf Krueger",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": "Pass of the recorded bounded researched reason, not proof of universal absence. Verified actual private census years_listed2016–2022. Rehashed full official DBLP source gzip SHA2561954fdcf4dfcc03762aa56bcb111b1ceff14701583ef488e37b2e6b7eb6abef5: correct k/IngolfKruger person names Ingolf Krüger, Ingolf Krueger and Ingolf H. Krüger; all84 complete bibliography records span1997–2014, with0 since2016. Independently reproduced complete read-only UCSD school sweep over214395 unique works and4646602 authorships: NFKD/Krueger-Krüger-Kruger family fold plus full Ingolf or I/IH token in both raw/display names yields0; source size318455808 and mtime1795550962526612000 unchanged. Read actual original Jacobs profile SHA25605b563484d12dfb19e576921100e62c23b4cdd449e09ed215405b0fd897f9800: named CSE systems researcher, ikrueger@ucsd.edu, historical2002patent/biography, no later publication citation. Unavailable homepage/CV pages supply no negative evidence. Correct PI and DBLP person remain; an actual supported in-window paper requires reconsidering this finite-source reason.",
+   "reviewed_by": "codex-ucsd-review-20261206",
+   "seed": "d7dd82897721",
+   "sample_hash": "ac832090614eba65"
   }
  ],
- "reviewed_at": "2026-12-06T18:34:09Z",
- "draw_facilitated_by": "codex-stage5-20261206",
- "row_preparer": "codex-ucsd-papers60-20261127",
- "independence_scope": "Existing unchanged Glenn Tesler per-work row authored by the original20261127 worker; reviewer did not author that case. Other new automatic protocol PID bindings are outside this single-row audit population."
+ "reviewed_at": "2026-12-06T19:52:16Z",
+ "draw_facilitated_by": "codex-ucsd-review-20261206",
+ "row_preparers": {
+  "Glenn Tesler": "codex-ucsd-papers60-20261127",
+  "Ingolf Krueger": "codex-stage5-20261206",
+  "Pradeep K. Khosla": "codex-stage5-20261206"
+ },
+ "source_commit": "e1b35cabd855c7fd131acceab3d97d426efb10dc",
+ "source_packet_sha256": "15bc1b53b22a726ac9284c54af3f1aa2f79037dad5485b6f888e5cf144aae64f",
+ "independence_scope": "Reviewer authored no scientific repair rows; mechanically facilitated the private stock draw and freshly reviewed the entire actual3-row population. Glenn source row retains original20261127worker provenance. No canonical audit or source file was written."
 }
