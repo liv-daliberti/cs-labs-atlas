@@ -1,0 +1,72 @@
+{
+  "reviewer": "codex-stage5-20261206",
+  "worker": "codex-nyu-stage5-20261206",
+  "reviewed_at_utc": "2026-12-06T19:11:33.979557+00:00",
+  "independent": true,
+  "draw": {
+    "school": "nyu",
+    "cls": "identity",
+    "stage": "5",
+    "drawn_at": "2026-12-06T19:07:52Z",
+    "seed": "e4f985a3db67",
+    "n": 50,
+    "worker": "codex-nyu-stage5-20261206",
+    "population": {
+      "Benjamin Goldberg": "9b375b978e5998fa",
+      "Allan Gottlieb": "65824fee7456ded0",
+      "Alan Siegel": "98dd77e745167402",
+      "Evan Johnson": "59c3eba67e3eeb65"
+    },
+    "sample": [
+      "Alan Siegel",
+      "Allan Gottlieb",
+      "Benjamin Goldberg",
+      "Evan Johnson"
+    ],
+    "sample_hash": "614296ff1181f3ee",
+    "reviewer": null,
+    "verdicts": []
+  },
+  "bound_files": {
+    "/n/fs/resemble/homogenizing-science/worktrees/nyu-stage5-20261206/reports/schools/nyu-stage5-20261206/review-candidates.json": "8052a4589af01edb5f7978c30013b65f7b5d962d5882e06a1135868c5fd893f6",
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/overlay/hierarchy/nyu/reviewed/audit-identity.json": "a7d2c9609677b7893a7b66bd52cd56689f0334bae3365a7d3b15489fb90be688",
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/source-inventory.json": "aa5b5e69a47f9746f4551a303be2a8fb2d6246f44564d68df8b29289d71b3748",
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/fetched-owned-sources.json": "3e1c0813604249ad45a17354e299b5190bdb2c2498c123b7520064dca7eba4fc",
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/followup-sources.json": "7ff7ccbcfdf0c366dba7ef628e8a30454e69b99ec8d394e3673f85308132e1c1",
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-nyu-20261206/sweep-gap-candidates.json": "b96567988c1743b2fa052ccd122d6375e8ab04d7c25d5c224c98a12ff925bb4e"
+  },
+  "verdicts": [
+    {
+      "pi": "Alan Siegel",
+      "verdict": "pass",
+      "why": "Original NYU selected-work bytes and full29-record official bibliography match the intended algorithms researcher, latest DBLP2010. All7 sweep hits inspected;5 medical namesakes,2 exact computing-education works independently verified with original ASEE pages as2010/2011 (DOIs16325,18563), before2016. Bounded no-paper finding supported."
+    },
+    {
+      "pi": "Allan Gottlieb",
+      "verdict": "pass",
+      "why": "Original owned homepage, linked biography,1994 book and Puzzle Corner sources rehashed/read. Full28-record correct DBLP bibliography ends2011; sweep exactname0. Current material is explicitly two-page puzzle column; no in-window research attribution established. Bounded reason supported."
+    },
+    {
+      "pi": "Benjamin Goldberg",
+      "verdict": "pass",
+      "why": "Original owned publication-list bytes rehashed/read; matches compiler scholar and full38-record bibliography ending2010. Three sweep hits inspected:2 Simon Benjamin namesakes; VOC exact DOI10.3217/jucs-009-03-0223 independently verified on original J.UCS publisher as volume9(2003), also dated2003 by own list. No in-window supported work."
+    },
+    {
+      "pi": "Evan Johnson",
+      "verdict": "fail",
+      "why": "Frozen reason incorrectly excludes all18 sweep hits as namesakes. The2026 work Structural vs dynamical estimators of the excess entropy of water across its phase diagram (DOI10.1063/5.0345349,PMID42708661) has exact NYU CSE affiliation and PubMed author ORCID0000-0002-1784-4512 matching intended DBLP person. Primary byline/identity investigation required; source-owned list ending2025 is not sufficient negative evidence. No global ORCID admission inferred."
+    }
+  ],
+  "failed_rows": 1,
+  "failed_fixed": false,
+  "gate_result": "incomplete: preserve failed audit; do not admit Evan negative reason; repair and recompute current identity population",
+  "source_checks": {
+    "original_source_bodies": "Reviewer personally rehashed and read raw current/followup faculty sources; no search snippet treated as raw capture. Bibliography artifact SHA7007142ee5b7c5935208cc5ff0796cf5cc8d85d8c59cf369a753813689440d6b reproduced.",
+    "primary_web_reads": [
+      "https://www.jucs.org/jucs_9_3/voc_a_methodology_for.html",
+      "https://peer.asee.org/a-computational-introduction-to-stem-studies",
+      "https://peer.asee.org/planting-the-seeds-of-computational-thinking-an-introduction-to-programming-suitable-for-inclusion-in-stem-curricula",
+      "https://pubmed.ncbi.nlm.nih.gov/42708661/"
+    ]
+  }
+}
