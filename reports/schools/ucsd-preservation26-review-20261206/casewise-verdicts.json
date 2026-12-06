@@ -1,0 +1,1180 @@
+{
+  "reviewer": "codex-ucsd-review-20261206",
+  "reviewed_at_utc": "2026-12-06T21:41:08.348634+00:00",
+  "worker": "codex-stage5-20261206",
+  "source_commit": "c89449609090eb37c1e43b2dd84b80e8dddd172b",
+  "scope": "Independent original-source classification of26 missing PI-paper relationships across25 DOIs and4 associated student-paper links. No scientific/canonical/audit-source edits or delivery approval.",
+  "preservation_packet_sha256": "4c176e0625bcfd4fa4f5d896ecdb793ee63b66cb0387cfc4ff618d9a95b8d8c6",
+  "input_seal_sha256": "449b1d5f52cae8078e83b8f683c7089dfa118e7c58f8a06211e41c1ebdc23f32",
+  "counts": {
+    "PASS_EXCLUSION": 19,
+    "HOLD_PRESERVE": 7
+  },
+  "student_counts": {
+    "PASS_EXCLUSION": 2,
+    "HOLD_PRESERVE": 2
+  },
+  "decision": "HOLD_CANDIDATE; all seven unresolved PI relationships and two PIM-DL student links must remain preserved pending individual proof. Supported exclusions do not waive any other native/preservation gate. Shared-home guard failed on this private candidate; no canonical delivery.",
+  "limitations": [
+    "Nineteen DOIs have actual native per-work sample evidence; remaining six DOIs (seven relationships) use deterministic exact-filter reconstruction from sealed inputs and byte-identical code, not an instrumented native per-work trace. See each reason provenance.",
+    "HTTP200 shells,404/410/999, robots or host-policy blocks are not genre evidence. All failed attempts preserved; no access-policy bypass.",
+    "2018 BNN full research and2021 full DAC Classifying research were read as separate editions; title equality alone does not establish an approved edition edge. ERSP actual2023 event conflicts with prior2022 year; genre judgment only."
+  ],
+  "cases": [
+    {
+      "case": 1,
+      "relationship": {
+        "pi": "Leo Porter",
+        "oa": "https://openalex.org/W2333470305",
+        "work": null,
+        "doi": "10.1145/2839509.2844690",
+        "title": "Peer Instruction in Computing",
+        "year": 2016
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Workshop 11 identifies the full matching seven-author Peer Instruction in Computing session as participant training.",
+      "original_evidence": [
+        {
+          "label": "official-sigcse2016-workshops",
+          "url": "https://sigcse2016.sigcse.hosting.acm.org/docs/SIGCSE2016-K12-Highlights.pdf",
+          "status": 200,
+          "sha256": "688ff166d37e44d0a20aed6aaa2fa3866cfab52f2959503df0cb8232b309a130",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/688ff166d37e44d0a20aed6aaa2fa3866cfab52f2959503df0cb8232b309a130",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/688ff166d37e44d0a20aed6aaa2fa3866cfab52f2959503df0cb8232b309a130.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "conference_abstract",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "conference-abstract",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/60/5029",
+        "key": "conf/sigcse/ZingaroPCGHLS16",
+        "title": "Peer Instruction in Computing: A Focus on Student Learning (Abstract Only).",
+        "dois": [
+          "10.1145/2839509.2844690"
+        ],
+        "pages_literal": "714",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 2,
+      "relationship": {
+        "pi": "Leo Porter",
+        "oa": "https://openalex.org/W2605045457",
+        "work": null,
+        "doi": "10.1145/3017680.3022372",
+        "title": "Forming Strong and Effective Student Teams (Abstract Only)",
+        "year": 2017
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Original program printed37/PDF38 identifies the exact five-author session as Birds of a Feather.",
+      "original_evidence": [
+        {
+          "label": "sigcse2017-original-program",
+          "url": "https://sigcse2017.sigcse.org/docs/sigcse2017-program.pdf",
+          "status": 200,
+          "sha256": "45fc97ad15a55e9f61580721ccba1183bfe35d38ba27f4b1fcb448744d8554de",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/45fc97ad15a55e9f61580721ccba1183bfe35d38ba27f4b1fcb448744d8554de",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/45fc97ad15a55e9f61580721ccba1183bfe35d38ba27f4b1fcb448744d8554de.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "conference_abstract",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "conference-abstract",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/60/5029",
+        "key": "conf/sigcse/TafliovichCZEP17",
+        "title": "Forming Strong and Effective Student Teams (Abstract Only).",
+        "dois": [
+          "10.1145/3017680.3022372"
+        ],
+        "pages_literal": "731",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 3,
+      "relationship": {
+        "pi": "Philip J. Guo",
+        "oa": "https://openalex.org/W2738124060",
+        "work": null,
+        "doi": "10.1145/3105421",
+        "title": "How adults ages 60+ are learning to code",
+        "year": 2017
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Publisher-deposited original abstract expressly describes BLOG@CACM selected posts or excerpts and Philip Guo discussing his project; this is a blog column.",
+      "original_evidence": [
+        {
+          "label": "crossref:10.1145/3105421",
+          "url": "https://api.crossref.org/works/10.1145%2F3105421",
+          "status": 200,
+          "sha256": "d3ba1347facf9d260ccae025a2affead36389ead2fa816a76aadc5aeda1eecee",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/d3ba1347facf9d260ccae025a2affead36389ead2fa816a76aadc5aeda1eecee",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/d3ba1347facf9d260ccae025a2affead36389ead2fa816a76aadc5aeda1eecee.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "column",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "article",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/32/193",
+        "key": "journals/cacm/Guo17a",
+        "title": "How adults ages 60+ are learning to code.",
+        "dois": [
+          "10.1145/3105421"
+        ],
+        "pages_literal": "10-11",
+        "count": 2,
+        "bare": false
+      }
+    },
+    {
+      "case": 4,
+      "relationship": {
+        "pi": "Ryan Kastner",
+        "oa": "https://openalex.org/W2740319035",
+        "work": null,
+        "doi": "10.1109/asap.2017.7995245",
+        "title": "A message from the general chair and program chair",
+        "year": 2017
+      },
+      "verdict": "HOLD_PRESERVE",
+      "why": "Chair-message metadata and title alone do not replace the unavailable original body/program. Normal primary retrieval did not establish genre.",
+      "original_evidence": [
+        {
+          "label": "crossref:10.1109/asap.2017.7995245",
+          "url": "https://api.crossref.org/works/10.1109%2Fasap.2017.7995245",
+          "status": 200,
+          "sha256": "850cf51205cc9071e79c4114f6b066f63ba926a588c5863d8a93e530b51e8e60",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/850cf51205cc9071e79c4114f6b066f63ba926a588c5863d8a93e530b51e8e60",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/850cf51205cc9071e79c4114f6b066f63ba926a588c5863d8a93e530b51e8e60.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "conference_abstract",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "conference-abstract",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/15/3231",
+        "key": "conf/asap/EguroK17",
+        "title": "A message from the general chair and program chair.",
+        "dois": [
+          "10.1109/asap.2017.7995245"
+        ],
+        "pages_literal": "1",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 5,
+      "relationship": {
+        "pi": "Philip J. Guo",
+        "oa": "https://openalex.org/W2770253517",
+        "work": null,
+        "doi": "10.1145/3148245",
+        "title": "Building tools to help students learn to program",
+        "year": 2017
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Publisher-deposited original abstract expressly describes BLOG@CACM selected posts or excerpts and Philip Guo summarizing his research; this is a blog column.",
+      "original_evidence": [
+        {
+          "label": "crossref:10.1145/3148245",
+          "url": "https://api.crossref.org/works/10.1145%2F3148245",
+          "status": 200,
+          "sha256": "1418b39a41bd008c1661192aef753a1a15d8d646d4b1dcccc9bdda11710cc03c",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/1418b39a41bd008c1661192aef753a1a15d8d646d4b1dcccc9bdda11710cc03c",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/1418b39a41bd008c1661192aef753a1a15d8d646d4b1dcccc9bdda11710cc03c.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "column",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "article",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/32/193",
+        "key": "journals/cacm/Guo17b",
+        "title": "Building tools to help students learn to program.",
+        "dois": [
+          "10.1145/3148245"
+        ],
+        "pages_literal": "8-9",
+        "count": 2,
+        "bare": false
+      }
+    },
+    {
+      "case": 6,
+      "relationship": {
+        "pi": "Christine Alvarado",
+        "oa": "https://openalex.org/W2788585837",
+        "work": null,
+        "doi": "10.1145/3159450.3162365",
+        "title": "Successfully Engaging Early Undergraduates in CS Research",
+        "year": 2018
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Exact two-author session is Workshop104, February21 7–10pm Room314. Body describes training participants to engage early undergraduates in research.",
+      "original_evidence": [
+        {
+          "label": "sigcse2018-workshop-original",
+          "url": "https://sigcse2018.sigcse.org/attendees/workshops.html",
+          "status": 200,
+          "sha256": "8e9b5fcf0d21a496dee9b27a17513c20ad1e79099475a39d6ef2b70a34af69bc",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/8e9b5fcf0d21a496dee9b27a17513c20ad1e79099475a39d6ef2b70a34af69bc",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/8e9b5fcf0d21a496dee9b27a17513c20ad1e79099475a39d6ef2b70a34af69bc.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "conference_abstract",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "conference-abstract",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/63/627",
+        "key": "conf/sigcse/AlvaradoS17",
+        "title": "Successfully Engaging Early Undergraduates in CS Research: (Abstract Only).",
+        "dois": [
+          "10.1145/3159450.3162365"
+        ],
+        "pages_literal": "1050",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 7,
+      "relationship": {
+        "pi": "Christine Alvarado",
+        "oa": "https://openalex.org/W2789016725",
+        "work": null,
+        "doi": "10.1145/3159450.3162169",
+        "title": "Challenges and Approaches for Data Collection to Understand Student Retention",
+        "year": 2018
+      },
+      "verdict": "HOLD_PRESERVE",
+      "why": "Original agenda is an embed shell; literal public iframe policy/host blocked. No actual exact-session genre source located. Single-page metadata is insufficient.",
+      "original_evidence": [
+        {
+          "label": "crossref:10.1145/3159450.3162169",
+          "url": "https://api.crossref.org/works/10.1145%2F3159450.3162169",
+          "status": 200,
+          "sha256": "b63f99c99ed84c28b4d40b783cc887a21fc42ce365a14c69322282820dd59b0e",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/b63f99c99ed84c28b4d40b783cc887a21fc42ce365a14c69322282820dd59b0e",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/b63f99c99ed84c28b4d40b783cc887a21fc42ce365a14c69322282820dd59b0e.txt",
+          "rehash_verified": true
+        },
+        {
+          "label": "sigcse2018-original-full-agenda",
+          "url": "https://sigcse2018.sigcse.org/agenda.html",
+          "status": 200,
+          "sha256": "16ca223fbc0fbfa8d818a03ec89e2dc22f94cb2cf15094083aebfe73c8564887",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/16ca223fbc0fbfa8d818a03ec89e2dc22f94cb2cf15094083aebfe73c8564887",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/16ca223fbc0fbfa8d818a03ec89e2dc22f94cb2cf15094083aebfe73c8564887.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "conference_abstract",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "conference-abstract",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/63/627",
+        "key": "conf/sigcse/WalkerSA17",
+        "title": "Challenges and Approaches for Data Collection to Understand Student Retention: (Abstract Only).",
+        "dois": [
+          "10.1145/3159450.3162169"
+        ],
+        "pages_literal": "1062",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 8,
+      "relationship": {
+        "pi": "Leo Porter",
+        "oa": "https://openalex.org/W2789745897",
+        "work": null,
+        "doi": "10.1145/3159450.3162319",
+        "title": "A Multi-Institution Exploration of Peer Instruction in Practice",
+        "year": 2018
+      },
+      "verdict": "HOLD_PRESERVE",
+      "why": "Original agenda is an embed shell; public iframe blocked. Same-title full ITiCSE work retained, but that does not prove this edition is a poster/abstract or establish an edition edge.",
+      "original_evidence": [
+        {
+          "label": "crossref:10.1145/3159450.3162319",
+          "url": "https://api.crossref.org/works/10.1145%2F3159450.3162319",
+          "status": 200,
+          "sha256": "93d39c8b4f31a280305866b949225cd0c54b5a4ecdcfdade30ac01dd5d5f6a62",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/93d39c8b4f31a280305866b949225cd0c54b5a4ecdcfdade30ac01dd5d5f6a62",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/93d39c8b4f31a280305866b949225cd0c54b5a4ecdcfdade30ac01dd5d5f6a62.txt",
+          "rehash_verified": true
+        },
+        {
+          "label": "sigcse2018-original-full-agenda",
+          "url": "https://sigcse2018.sigcse.org/agenda.html",
+          "status": 200,
+          "sha256": "16ca223fbc0fbfa8d818a03ec89e2dc22f94cb2cf15094083aebfe73c8564887",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/16ca223fbc0fbfa8d818a03ec89e2dc22f94cb2cf15094083aebfe73c8564887",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/16ca223fbc0fbfa8d818a03ec89e2dc22f94cb2cf15094083aebfe73c8564887.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "conference_abstract",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "conference-abstract",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/60/5029",
+        "key": "conf/sigcse/BundeTSPLP17",
+        "title": "A Multi-Institution Exploration of Peer Instruction in Practice: (Abstract Only).",
+        "dois": [
+          "10.1145/3159450.3162319"
+        ],
+        "pages_literal": "1079",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 9,
+      "relationship": {
+        "pi": "Young-Han Kim",
+        "oa": "https://openalex.org/W2790399295",
+        "work": null,
+        "doi": "10.1109/mcom.2018.8316580",
+        "title": "Key Technology for 5G New Radio",
+        "year": 2018
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Actual two-page owned PDF is headed Guest Editorial and Key Technology for 5G New Radio, with matching seven authors including Young-Han Kim; it introduces the feature-topic articles.",
+      "original_evidence": [
+        {
+          "label": "younghan-owned-editorial",
+          "url": "https://web.eng.ucsd.edu/~yhk/pdfs/mcom2018mar.pdf",
+          "status": 200,
+          "sha256": "d5d58c629ac7d5f56a172d7e5197813add66e1559f9154ad90e48f7dc9cd1864",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/d5d58c629ac7d5f56a172d7e5197813add66e1559f9154ad90e48f7dc9cd1864",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/d5d58c629ac7d5f56a172d7e5197813add66e1559f9154ad90e48f7dc9cd1864.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "column",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "article",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/93/524-1",
+        "key": "journals/cm/ZhangMLKPLK18",
+        "title": "Key Technology for 5G New Radio.",
+        "dois": [
+          "10.1109/mcom.2018.8316580"
+        ],
+        "pages_literal": "10-11",
+        "count": 2,
+        "bare": false
+      }
+    },
+    {
+      "case": 10,
+      "relationship": {
+        "pi": "Jishen Zhao",
+        "oa": "https://openalex.org/W2895064258",
+        "work": null,
+        "doi": "10.1145/3289602.3293990",
+        "title": "Towards Fast and Energy-Efficient Binarized Neural Network Inference on FPGA",
+        "year": 2019
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Original FPGA2019 poster schedule gives the exact title and all five authors with UCSD/Iluvatar affiliations. The eleven-page arXiv1810.02068v1 source is explicitly dated4October2018 and is a separate full-research edition, not the2019 poster full text.",
+      "original_evidence": [
+        {
+          "label": "fpga2019-original-poster-schedule",
+          "url": "https://isfpga.org/past/fpga2019/FPGA2019-poster-schedule.pdf",
+          "status": 200,
+          "sha256": "09e22763b7b115ca765df8d3fd3d47dd8a248cf383cab496c05f077b4b0cc3c3",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/09e22763b7b115ca765df8d3fd3d47dd8a248cf383cab496c05f077b4b0cc3c3",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/09e22763b7b115ca765df8d3fd3d47dd8a248cf383cab496c05f077b4b0cc3c3.txt",
+          "rehash_verified": true
+        },
+        {
+          "label": "bnn-original-preprint",
+          "url": "https://arxiv.org/pdf/1810.02068",
+          "status": 200,
+          "sha256": "8f63551df1902e84258676d5ae4495d907bf36ea79bc2cc8700abc42d2d01f1e",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/8f63551df1902e84258676d5ae4495d907bf36ea79bc2cc8700abc42d2d01f1e",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/8f63551df1902e84258676d5ae4495d907bf36ea79bc2cc8700abc42d2d01f1e.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "conference_abstract",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "conference-abstract",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/66/8314",
+        "key": "conf/fpga/FuZSLZ19",
+        "title": "Towards Fast and Energy-Efficient Binarized Neural Network Inference on FPGA.",
+        "dois": [
+          "10.1145/3289602.3293990"
+        ],
+        "pages_literal": "306",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 11,
+      "relationship": {
+        "pi": "Jishen Zhao",
+        "oa": "https://openalex.org/W2491821266",
+        "work": null,
+        "doi": "10.1109/mm.2019.2892165",
+        "title": "Emerging Memory Technologies",
+        "year": 2019
+      },
+      "verdict": "HOLD_PRESERVE",
+      "why": "Exact publisher issue body is only an Angular shell; publisher CFP identifies Zhao as guest editor but does not establish the actual article body. Two pages/editor context alone insufficient.",
+      "original_evidence": [
+        {
+          "label": "crossref:10.1109/mm.2019.2892165",
+          "url": "https://api.crossref.org/works/10.1109%2Fmm.2019.2892165",
+          "status": 200,
+          "sha256": "74ee4423641299fb5840a06f4cca6e1a4344cddaf1db67c94c6e82ae0afa7586",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/74ee4423641299fb5840a06f4cca6e1a4344cddaf1db67c94c6e82ae0afa7586",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/74ee4423641299fb5840a06f4cca6e1a4344cddaf1db67c94c6e82ae0afa7586.txt",
+          "rehash_verified": true
+        },
+        {
+          "label": "micro2019-original-publisher-issue",
+          "url": "https://www.computer.org/csdl/magazine/mi/2019/01",
+          "status": 200,
+          "sha256": "e31230169c5e93c905d81ec33e177f470503edcbddb48424d21488779d490f91",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/e31230169c5e93c905d81ec33e177f470503edcbddb48424d21488779d490f91",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/e31230169c5e93c905d81ec33e177f470503edcbddb48424d21488779d490f91.txt",
+          "rehash_verified": true
+        },
+        {
+          "label": "micro2019-original-guest-editor-context",
+          "url": "https://publications.computer.org/micro/2018/04/17/emerging-memory-technologies-call-papers/",
+          "status": 200,
+          "sha256": "b1c93a52c960ec63b9ce5990fa828dc71012d40bc26924144eef3418f5bb08ab",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/b1c93a52c960ec63b9ce5990fa828dc71012d40bc26924144eef3418f5bb08ab",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/b1c93a52c960ec63b9ce5990fa828dc71012d40bc26924144eef3418f5bb08ab.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "column",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "article",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/66/8314",
+        "key": "journals/micro/XieZ19",
+        "title": "Emerging Memory Technologies.",
+        "dois": [
+          "10.1109/mm.2019.2892165"
+        ],
+        "pages_literal": "6-7",
+        "count": 2,
+        "bare": false
+      }
+    },
+    {
+      "case": 12,
+      "relationship": {
+        "pi": "Steven Swanson",
+        "oa": "https://openalex.org/W2917910015",
+        "work": null,
+        "doi": "10.1109/mm.2018.2886443",
+        "title": "Redesigning File Systems for Nonvolatile Main Memory",
+        "year": 2019
+      },
+      "verdict": "HOLD_PRESERVE",
+      "why": "Actual three-page article body unavailable. Publisher issue shell and short page range do not establish column versus original research.",
+      "original_evidence": [
+        {
+          "label": "crossref:10.1109/mm.2018.2886443",
+          "url": "https://api.crossref.org/works/10.1109%2Fmm.2018.2886443",
+          "status": 200,
+          "sha256": "c3929e3cf295a030cdb12175dd211a25a38ba2456a712f6f05583b7d7004f583",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/c3929e3cf295a030cdb12175dd211a25a38ba2456a712f6f05583b7d7004f583",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/c3929e3cf295a030cdb12175dd211a25a38ba2456a712f6f05583b7d7004f583.txt",
+          "rehash_verified": true
+        },
+        {
+          "label": "micro2019-original-publisher-issue",
+          "url": "https://www.computer.org/csdl/magazine/mi/2019/01",
+          "status": 200,
+          "sha256": "e31230169c5e93c905d81ec33e177f470503edcbddb48424d21488779d490f91",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/e31230169c5e93c905d81ec33e177f470503edcbddb48424d21488779d490f91",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/e31230169c5e93c905d81ec33e177f470503edcbddb48424d21488779d490f91.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "column",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "article",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/97/3886",
+        "key": "journals/micro/Swanson19",
+        "title": "Redesigning File Systems for Nonvolatile Main Memory.",
+        "dois": [
+          "10.1109/mm.2018.2886443"
+        ],
+        "pages_literal": "62-64",
+        "count": 3,
+        "bare": false
+      }
+    },
+    {
+      "case": 13,
+      "relationship": {
+        "pi": "Dinesh Bharadia",
+        "oa": "https://openalex.org/W2979801066",
+        "work": null,
+        "doi": "10.1145/3349621.3355735",
+        "title": "Sensing the Physical World with RF",
+        "year": 2019
+      },
+      "verdict": "HOLD_PRESERVE",
+      "why": "Original official workshops page points to S3 workshop site, now HTTP410. No actual exact-title talk/program/body obtained; invited-abstract filter is not original genre proof.",
+      "original_evidence": [
+        {
+          "label": "crossref:10.1145/3349621.3355735",
+          "url": "https://api.crossref.org/works/10.1145%2F3349621.3355735",
+          "status": 200,
+          "sha256": "bcf63a3b40c8758bd609e524542e37e0a8f1f0ffbb2b67e421fcbad91370bd41",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/bcf63a3b40c8758bd609e524542e37e0a8f1f0ffbb2b67e421fcbad91370bd41",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/bcf63a3b40c8758bd609e524542e37e0a8f1f0ffbb2b67e421fcbad91370bd41.txt",
+          "rehash_verified": true
+        },
+        {
+          "label": "mobicom2019-original-workshops",
+          "url": "https://www.sigmobile.org/mobicom/2019/workshops.php",
+          "status": 200,
+          "sha256": "f3843c6c26b1e29866859ade491f505aa598b2589f6c737b096a35a16cbe7828",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/f3843c6c26b1e29866859ade491f505aa598b2589f6c737b096a35a16cbe7828",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/f3843c6c26b1e29866859ade491f505aa598b2589f6c737b096a35a16cbe7828.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "invited_abstract",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "conference-paper",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/52/10159",
+        "key": "conf/mobicom/Bharadia19",
+        "title": "Sensing the Physical World with RF: Self-Interferometry & Passive-Interferometry.",
+        "dois": [
+          "10.1145/3349621.3355735"
+        ],
+        "pages_literal": "1-2",
+        "count": 2,
+        "bare": false
+      }
+    },
+    {
+      "case": 14,
+      "relationship": {
+        "pi": "Pavel A. Pevzner",
+        "oa": "https://openalex.org/W3005480321",
+        "work": null,
+        "doi": "10.1109/bibm47256.2019.8983148",
+        "title": "Bioinformatics: a Servant or the Queen of Molecular Biology?",
+        "year": 2019
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Original BIBM2019 KeynoteSpeech page credits Pavel Pevzner UCSD, exact title, KeynotePPT and talk abstract.",
+      "original_evidence": [
+        {
+          "label": "pevzner-bibm2019-keynote",
+          "url": "https://ieeebibm.org/BIBM2019/KeynoteSpeech.html",
+          "status": 200,
+          "sha256": "cb077fb2d02b2d8b46cfd27d7cbedca157e8a79b4a585e37fa1e9a143063851f",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/cb077fb2d02b2d8b46cfd27d7cbedca157e8a79b4a585e37fa1e9a143063851f",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/cb077fb2d02b2d8b46cfd27d7cbedca157e8a79b4a585e37fa1e9a143063851f.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "invited_abstract",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "conference-paper",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/p/PAPevzner",
+        "key": "conf/bibm/Pevzner19",
+        "title": "Bioinformatics: a Servant or the Queen of Molecular Biology?",
+        "dois": [
+          "10.1109/bibm47256.2019.8983148"
+        ],
+        "pages_literal": "3-4",
+        "count": 2,
+        "bare": false
+      }
+    },
+    {
+      "case": 15,
+      "relationship": {
+        "pi": "R Stuart Geiger",
+        "oa": "https://openalex.org/W2981867322",
+        "work": null,
+        "doi": "10.1145/3408047",
+        "title": "Thorny problems in data (-intensive) science",
+        "year": 2020
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Actual CACM August2020 issue contents explicitly classify the exact nine-author article, pages30–32, COLUMN:VIEWPOINT.",
+      "original_evidence": [
+        {
+          "label": "geiger-original-publisher-issue-toc",
+          "url": "https://www.lib.nkust.edu.tw/portal/nkust_admin/journal_index/pdf/109/0001-0782/v.63_n.8.pdf",
+          "status": 200,
+          "sha256": "7b9ebaa39b6ad948b1e018fdb9ce40b0c8fbf2c163b01fb445a4211025f0ff84",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/7b9ebaa39b6ad948b1e018fdb9ce40b0c8fbf2c163b01fb445a4211025f0ff84",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/7b9ebaa39b6ad948b1e018fdb9ce40b0c8fbf2c163b01fb445a4211025f0ff84.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "column",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "article",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/98/7848",
+        "key": "journals/cacm/ScrogginsPGBDCT20",
+        "title": "Thorny problems in data (-intensive) science.",
+        "dois": [
+          "10.1145/3408047"
+        ],
+        "pages_literal": "30-32",
+        "count": 3,
+        "bare": false
+      }
+    },
+    {
+      "case": 16,
+      "relationship": {
+        "pi": "Leo Porter",
+        "oa": "https://openalex.org/W4233799314",
+        "work": null,
+        "doi": "10.1145/3408877.3439506",
+        "title": "Using Validated Assessments to Learn About Your Students",
+        "year": 2021
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Original2021 program lists the exact six-author session under Birds of a Feather Flock3B, March17 5:30–6:45pm; no reliance on the different2020 edition.",
+      "original_evidence": [
+        {
+          "label": "sigcse2021-bof-original",
+          "url": "https://sigcse2021.sigcse.org/schedule/bofs/",
+          "status": 200,
+          "sha256": "2dbfc03abf2caa42d0c9778392b18cbb9d62b9f3e9e1bab96d59f42b6a26f9a8",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/2dbfc03abf2caa42d0c9778392b18cbb9d62b9f3e9e1bab96d59f42b6a26f9a8",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/2dbfc03abf2caa42d0c9778392b18cbb9d62b9f3e9e1bab96d59f42b6a26f9a8.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "conference_abstract",
+      "native_reason_provenance": "Deterministic filter reproduction on exact prior row and sealed candidate page inputs; not an instrumented per-row native replay.",
+      "prior_type": "conference-abstract",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/60/5029",
+        "key": "conf/sigcse/ClancyLLPTW21",
+        "title": "Using Validated Assessments to Learn About Your Students.",
+        "dois": [
+          "10.1145/3408877.3439506"
+        ],
+        "pages_literal": "1366",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 17,
+      "relationship": {
+        "pi": "Andrew B. Kahng",
+        "oa": "https://openalex.org/W3109469336",
+        "work": null,
+        "doi": "10.1145/3380446.3430685",
+        "title": "MLCAD Today and Tomorrow: Learning, Optimization and Scaling",
+        "year": 2020
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Original IEEE-authorized Curran proceedings contents put exact title/Andrew B.Kahng/page1 under KeynoteTalkI; online ISBN matches publisher metadata.",
+      "original_evidence": [
+        {
+          "label": "mlcad2020-publisher-original-toc",
+          "url": "https://www.proceedings.com/content/058/058470webtoc.pdf",
+          "status": 200,
+          "sha256": "1b59c22ee46862cc3275dd5064469d01252a667d29cf980fdeff212548e41626",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/1b59c22ee46862cc3275dd5064469d01252a667d29cf980fdeff212548e41626",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/1b59c22ee46862cc3275dd5064469d01252a667d29cf980fdeff212548e41626.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "invited_abstract",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "conference-paper",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/k/AndrewBKahng",
+        "key": "conf/mlcad/Kahng20",
+        "title": "MLCAD Today and Tomorrow: Learning, Optimization and Scaling.",
+        "dois": [
+          "10.1145/3380446.3430685"
+        ],
+        "pages_literal": "1",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 18,
+      "relationship": {
+        "pi": "Ryan Kastner",
+        "oa": "https://openalex.org/W3132464834",
+        "work": null,
+        "doi": "10.1145/3431920.3439475",
+        "title": "Classifying Computations on Multi-Tenant FPGAs",
+        "year": 2021
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Original SIGDA FPGA2021 contents put the exact title, DOI and five authors in PosterSession2. The retained6-page DAC2021 research PDF has overlapping methods/results, but no new automatic edition edge is approved.",
+      "original_evidence": [
+        {
+          "label": "fpga2021-official-toc",
+          "url": "https://www.sigda.org/publications/fpga-2021-toc/",
+          "status": 200,
+          "sha256": "a31883b6e15a547ad48223438638d2fe7760bb2b108ddb4ae9f8ce4cff2384f4",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/a31883b6e15a547ad48223438638d2fe7760bb2b108ddb4ae9f8ce4cff2384f4",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/a31883b6e15a547ad48223438638d2fe7760bb2b108ddb4ae9f8ce4cff2384f4.txt",
+          "rehash_verified": true
+        },
+        {
+          "label": "classifying-owned-dac",
+          "url": "https://kastner.ucsd.edu/wp-content/uploads/2021/05/admin/dac21-classifying.pdf",
+          "status": 200,
+          "sha256": "c70c833528664cb1227e784fda329c3943355f530550c62e98d087856e0a62d2",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/c70c833528664cb1227e784fda329c3943355f530550c62e98d087856e0a62d2",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/c70c833528664cb1227e784fda329c3943355f530550c62e98d087856e0a62d2.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "conference_abstract",
+      "native_reason_provenance": "Deterministic filter reproduction on exact prior row and sealed candidate page inputs; not an instrumented per-row native replay.",
+      "prior_type": "conference-abstract",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/15/3231",
+        "key": "conf/fpga/GobulukogluDHRK21",
+        "title": "Classifying Computations on Multi-Tenant FPGAs.",
+        "dois": [
+          "10.1145/3431920.3439475"
+        ],
+        "pages_literal": "227",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 19,
+      "relationship": {
+        "pi": "Ryan Kastner",
+        "oa": "https://openalex.org/W3170197288",
+        "work": null,
+        "doi": "10.1109/fccm51124.2021.00040",
+        "title": "A Tunable Dual-Edge Time-to-Digital Converter",
+        "year": 2021
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Named coauthor Olivia Weng original CV places the exact FCCM2021 title, DOI and authors under Juried Extended Abstracts.",
+      "original_evidence": [
+        {
+          "label": "weng-owned-cv",
+          "url": "https://www.oliviaweng.com/weng_cv.pdf",
+          "status": 200,
+          "sha256": "e4ef58fdc112acfaf22a949759d10f00b502e2a26d7515ff3c4c649cac6e9dd7",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/e4ef58fdc112acfaf22a949759d10f00b502e2a26d7515ff3c4c649cac6e9dd7",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/e4ef58fdc112acfaf22a949759d10f00b502e2a26d7515ff3c4c649cac6e9dd7.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "conference_abstract",
+      "native_reason_provenance": "Deterministic filter reproduction on exact prior row and sealed candidate page inputs; not an instrumented per-row native replay.",
+      "prior_type": "conference-abstract",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/15/3231",
+        "key": "conf/fccm/DrewesHWAWKHMR21",
+        "title": "A Tunable Dual-Edge Time-to-Digital Converter.",
+        "dois": [
+          "10.1109/fccm51124.2021.00040"
+        ],
+        "pages_literal": "253",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 20,
+      "relationship": {
+        "pi": "Tajana Šimunić Rosing",
+        "oa": "https://openalex.org/W3205088407",
+        "work": null,
+        "doi": "10.1109/pact52795.2021.00021",
+        "title": "PIM-DL: Boosting DNN Inference on Digital Processing In-Memory Architectures via Data Layout Optimizations",
+        "year": 2021
+      },
+      "verdict": "HOLD_PRESERVE",
+      "why": "HOLD_PAGE_COUNT_CONTRADICTION: exact6-author original IEEE-authorized proceedings contents start this paper at186; next article starts199. Crossref page1 is contradicted. Do not infer exactend198/13pages without full article or explicit primary range. Author-owned page confirms exact work and peerreview but no full PDF. Do not classify as abstract or fabricate Crossref correction; retain PI and both associated student links pending proof.",
+      "original_evidence": [
+        {
+          "label": "crossref:10.1109/pact52795.2021.00021",
+          "url": "https://api.crossref.org/works/10.1109%2Fpact52795.2021.00021",
+          "status": 200,
+          "sha256": "fa97ed448094c2df671726150d480f127bffb6114d70f9c082c82e775aa1e9c0",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/fa97ed448094c2df671726150d480f127bffb6114d70f9c082c82e775aa1e9c0",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/fa97ed448094c2df671726150d480f127bffb6114d70f9c082c82e775aa1e9c0.txt",
+          "rehash_verified": true
+        },
+        {
+          "label": "pact2021-publisher-original-toc",
+          "url": "https://www.proceedings.com/content/060/060697webtoc.pdf",
+          "status": 200,
+          "sha256": "d075fe2b1b47a597e403907fd8fb3f28298a21b9d6e1ff85782f3a3de93f98d6",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/d075fe2b1b47a597e403907fd8fb3f28298a21b9d6e1ff85782f3a3de93f98d6",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/d075fe2b1b47a597e403907fd8fb3f28298a21b9d6e1ff85782f3a3de93f98d6.txt",
+          "rehash_verified": true
+        },
+        {
+          "label": "pimdl-owned-publications",
+          "url": "https://zhouminxuan.github.io/publications/",
+          "status": 200,
+          "sha256": "99ba083de440490502a8aa649d5a3638c70a698870f6be591e4e290e4b8e10ba",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/99ba083de440490502a8aa649d5a3638c70a698870f6be591e4e290e4b8e10ba",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/99ba083de440490502a8aa649d5a3638c70a698870f6be591e4e290e4b8e10ba.txt",
+          "rehash_verified": true
+        },
+        {
+          "label": "pimdl-owned-detail",
+          "url": "https://zhouminxuan.github.io/publication/2021-10-10-pimdl",
+          "status": 200,
+          "sha256": "9876fa0ef62bffe17e1c70c0f1789519ab06546ea0a56c7deaa51359e024e653",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/9876fa0ef62bffe17e1c70c0f1789519ab06546ea0a56c7deaa51359e024e653",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/9876fa0ef62bffe17e1c70c0f1789519ab06546ea0a56c7deaa51359e024e653.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "conference_abstract",
+      "native_reason_provenance": "Deterministic filter reproduction on exact prior row and sealed candidate page inputs; not an instrumented per-row native replay.",
+      "prior_type": "conference-abstract",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/s/TajanaSimunic",
+        "key": "conf/IEEEpact/ZhouCIGZR21",
+        "title": "PIM-DL: Boosting DNN Inference on Digital Processing In-Memory Architectures via Data Layout Optimizations.",
+        "dois": [
+          "10.1109/pact52795.2021.00021"
+        ],
+        "pages_literal": "1",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 21,
+      "relationship": {
+        "pi": "Andrew B. Kahng",
+        "oa": "https://openalex.org/W4281768477",
+        "work": null,
+        "doi": "10.1145/3526241.3530052",
+        "title": "AI/ML, Optimization and EDA in the TILOS AI Research Institute",
+        "year": 2022
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Original GLSVLSI2022 program identifies exact title and Andrew Kahng as Keynote1, June6 9–10am; body explicitly describes this talk.",
+      "original_evidence": [
+        {
+          "label": "glsvlsi2022-original-program",
+          "url": "https://www.glsvlsi.hosting.acm.org/archive/glsvlsi22/program.html",
+          "status": 200,
+          "sha256": "779a05c74b3998b405d4591ed1b6dbb4a597f50a2914509adcd1fd3145300d82",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/779a05c74b3998b405d4591ed1b6dbb4a597f50a2914509adcd1fd3145300d82",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/779a05c74b3998b405d4591ed1b6dbb4a597f50a2914509adcd1fd3145300d82.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "invited_abstract",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "conference-paper",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/k/AndrewBKahng",
+        "key": "conf/glvlsi/Kahng22",
+        "title": "AI/ML, Optimization and EDA in the TILOS AI Research Institute.",
+        "dois": [
+          "10.1145/3526241.3530052"
+        ],
+        "pages_literal": "1",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 22,
+      "relationship": {
+        "pi": "Farinaz Koushanfar",
+        "oa": "https://openalex.org/W4283383136",
+        "work": null,
+        "doi": "10.1145/3531536.3532957",
+        "title": "Intellectual Property (IP) Protection for Deep Learning and Federated Learning Models",
+        "year": 2022
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Actual one-page owned original PDF explicitly says KeynoteTalk, exact title/Farinaz Koushanfar UCSD, exact DOI and ACM1-page reference; body describes the talk.",
+      "original_evidence": [
+        {
+          "label": "farinaz-owned-keynote-pdf",
+          "url": "https://raw.githubusercontent.com/ACESLabUCSD/website-bib/refs/heads/main/Papers/2022/3531536.3532957.pdf",
+          "status": 200,
+          "sha256": "7c013699bb3c05a68ec71b12379fc953da682a83f2b3d2a812efe56f22bfe766",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/7c013699bb3c05a68ec71b12379fc953da682a83f2b3d2a812efe56f22bfe766",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/7c013699bb3c05a68ec71b12379fc953da682a83f2b3d2a812efe56f22bfe766.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "invited_abstract",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "conference-paper",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/k/FarinazKoushanfar",
+        "key": "conf/ih/Koushanfar22",
+        "title": "Intellectual Property (IP) Protection for Deep Learning and Federated Learning Models.",
+        "dois": [
+          "10.1145/3531536.3532957"
+        ],
+        "pages_literal": "5",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 23,
+      "relationship": {
+        "pi": "Christine Alvarado",
+        "oa": "https://openalex.org/W4323526392",
+        "work": null,
+        "doi": "10.1145/3545947.3569621",
+        "title": "Scaling and Diversifying Undergraduate Research with the Early Research Scholars Program",
+        "year": 2022
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Original conference session page explicitly links exact DOI/title/four authors to Workshop402, March18,2023, describing ERSP training. Prior/Crossref2022 year conflicts with actual2023 event; both are in window. Only genre exclusion is approved.",
+      "original_evidence": [
+        {
+          "label": "sigcse2023-workshop-ersp",
+          "url": "https://sigcse2023.sigcse.org/details/sigcse-ts-2023-workshops/11/Scaling-and-Diversifying-Undergraduate-Research-with-the-Early-Research-Scholars-Prog",
+          "status": 200,
+          "sha256": "14c2b425ab43439c6205903f51e098c9a8e8860eb9d3c1b319ffdf98232b2566",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/14c2b425ab43439c6205903f51e098c9a8e8860eb9d3c1b319ffdf98232b2566",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/14c2b425ab43439c6205903f51e098c9a8e8860eb9d3c1b319ffdf98232b2566.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "conference_abstract",
+      "native_reason_provenance": "Deterministic filter reproduction on exact prior row and sealed candidate page inputs; not an instrumented per-row native replay.",
+      "prior_type": "conference-abstract",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/63/627",
+        "key": "conf/sigcse/AlvaradoMRT23",
+        "title": "Scaling and Diversifying Undergraduate Research with the Early Research Scholars Program.",
+        "dois": [
+          "10.1145/3545947.3569621"
+        ],
+        "pages_literal": "1184",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 24,
+      "relationship": {
+        "pi": "Farinaz Koushanfar",
+        "oa": "https://openalex.org/W4319870561",
+        "work": null,
+        "doi": "10.1145/3543622.3573172",
+        "title": "Adapting Skip Connections for Resource-Efficient FPGA Inference",
+        "year": 2023
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Original SIGDA FPGA2023 contents classify exact DOI/title/nine authors under PosterSessionII, including Koushanfar/Kastner/Sheybani. Coauthor CV independently calls exact DOI a Juried Extended Abstract. No automatic equivalence to later TRETS Tailor paper.",
+      "original_evidence": [
+        {
+          "label": "fpga2023-original-toc",
+          "url": "https://www.sigda.org/publications/fpga23-toc/",
+          "status": 200,
+          "sha256": "9f39355b32037890b9ab4cdb9a558f5f0a3b2c783001a6757a714c63661ba604",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/9f39355b32037890b9ab4cdb9a558f5f0a3b2c783001a6757a714c63661ba604",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/9f39355b32037890b9ab4cdb9a558f5f0a3b2c783001a6757a714c63661ba604.txt",
+          "rehash_verified": true
+        },
+        {
+          "label": "weng-owned-cv",
+          "url": "https://www.oliviaweng.com/weng_cv.pdf",
+          "status": 200,
+          "sha256": "e4ef58fdc112acfaf22a949759d10f00b502e2a26d7515ff3c4c649cac6e9dd7",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/e4ef58fdc112acfaf22a949759d10f00b502e2a26d7515ff3c4c649cac6e9dd7",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/e4ef58fdc112acfaf22a949759d10f00b502e2a26d7515ff3c4c649cac6e9dd7.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "conference_abstract",
+      "native_reason_provenance": "Deterministic filter reproduction on exact prior row and sealed candidate page inputs; not an instrumented per-row native replay.",
+      "prior_type": "conference-abstract",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/k/FarinazKoushanfar",
+        "key": "conf/fpga/WengMLKSKDDK23",
+        "title": "Adapting Skip Connections for Resource-Efficient FPGA Inference.",
+        "dois": [
+          "10.1145/3543622.3573172"
+        ],
+        "pages_literal": "229",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 25,
+      "relationship": {
+        "pi": "Ryan Kastner",
+        "oa": "https://openalex.org/W4319870561",
+        "work": null,
+        "doi": "10.1145/3543622.3573172",
+        "title": "Adapting Skip Connections for Resource-Efficient FPGA Inference",
+        "year": 2023
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Original SIGDA FPGA2023 contents classify exact DOI/title/nine authors under PosterSessionII, including Koushanfar/Kastner/Sheybani. Coauthor CV independently calls exact DOI a Juried Extended Abstract. No automatic equivalence to later TRETS Tailor paper.",
+      "original_evidence": [
+        {
+          "label": "fpga2023-original-toc",
+          "url": "https://www.sigda.org/publications/fpga23-toc/",
+          "status": 200,
+          "sha256": "9f39355b32037890b9ab4cdb9a558f5f0a3b2c783001a6757a714c63661ba604",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/9f39355b32037890b9ab4cdb9a558f5f0a3b2c783001a6757a714c63661ba604",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/9f39355b32037890b9ab4cdb9a558f5f0a3b2c783001a6757a714c63661ba604.txt",
+          "rehash_verified": true
+        },
+        {
+          "label": "weng-owned-cv",
+          "url": "https://www.oliviaweng.com/weng_cv.pdf",
+          "status": 200,
+          "sha256": "e4ef58fdc112acfaf22a949759d10f00b502e2a26d7515ff3c4c649cac6e9dd7",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/e4ef58fdc112acfaf22a949759d10f00b502e2a26d7515ff3c4c649cac6e9dd7",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/e4ef58fdc112acfaf22a949759d10f00b502e2a26d7515ff3c4c649cac6e9dd7.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "conference_abstract",
+      "native_reason_provenance": "Deterministic filter reproduction on exact prior row and sealed candidate page inputs; not an instrumented per-row native replay.",
+      "prior_type": "conference-abstract",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/15/3231",
+        "key": "conf/fpga/WengMLKSKDDK23",
+        "title": "Adapting Skip Connections for Resource-Efficient FPGA Inference.",
+        "dois": [
+          "10.1145/3543622.3573172"
+        ],
+        "pages_literal": "229",
+        "count": 1,
+        "bare": true
+      }
+    },
+    {
+      "case": 26,
+      "relationship": {
+        "pi": "Andrew B. Kahng",
+        "oa": "https://openalex.org/W4392680669",
+        "work": null,
+        "doi": "10.1145/3626184.3639696",
+        "title": "Panel Statement: EDA Needs at Advanced Technology Nodes",
+        "year": 2024
+      },
+      "verdict": "PASS_EXCLUSION",
+      "why": "Original ISPD2024 contents put exact title/DOI/Andrew Kahng in Session4 Panel on EDA Challenges at Advanced Technology Nodes; body explicitly introduces panelists sharing views. This is a panel statement, not an original research article.",
+      "original_evidence": [
+        {
+          "label": "ispd2024-original-toc",
+          "url": "https://www.sigda.org/publications/ispd24-toc/",
+          "status": 200,
+          "sha256": "84de9cbf7fad38f08065cfdf3cb27c19b957743494de9cb07171e6bb090cc6be",
+          "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-bytes/84de9cbf7fad38f08065cfdf3cb27c19b957743494de9cb07171e6bb090cc6be",
+          "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-preservation26-independent-20261206/source-views/84de9cbf7fad38f08065cfdf3cb27c19b957743494de9cb07171e6bb090cc6be.txt",
+          "rehash_verified": true
+        }
+      ],
+      "native_filter_reason": "invited_abstract",
+      "native_reason_provenance": "Exact actual candidate report per-work sample",
+      "prior_type": "conference-paper",
+      "new_page_record": {
+        "pid": "https://dblp.org/pid/k/AndrewBKahng",
+        "key": "conf/ispd/Kahng24",
+        "title": "Panel Statement: EDA Needs at Advanced Technology Nodes.",
+        "dois": [
+          "10.1145/3626184.3639696"
+        ],
+        "pages_literal": "63",
+        "count": 1,
+        "bare": true
+      }
+    }
+  ],
+  "student_cases": [
+    {
+      "relationship": {
+        "pi": "Jishen Zhao",
+        "student": "ext:ucsd:cheng-fu-lab-b142c3460a00efa0c0c9",
+        "name": "Cheng Fu",
+        "oa": "https://openalex.org/W2895064258",
+        "work": null
+      },
+      "verdict": "PASS_EXCLUSION",
+      "underlying_doi": "10.1145/3289602.3293990",
+      "why": "Exact edition genre only; no new student identity or appointment judgment. Original FPGA2019 poster schedule gives the exact title and all five authors with UCSD/Iluvatar affiliations. The eleven-page arXiv1810.02068v1 source is explicitly dated4October2018 and is a separate full-research edition, not the2019 poster full text."
+    },
+    {
+      "relationship": {
+        "pi": "Tajana Šimunić Rosing",
+        "student": "ext:ucsd:minxuan-zhou-lab-215b006f2a6a491938b4",
+        "name": "Minxuan Zhou",
+        "oa": "https://openalex.org/W3205088407",
+        "work": null
+      },
+      "verdict": "HOLD_PRESERVE",
+      "underlying_doi": "10.1109/pact52795.2021.00021",
+      "why": "Exact edition genre only; no new student identity or appointment judgment. HOLD_PAGE_COUNT_CONTRADICTION: exact6-author original IEEE-authorized proceedings contents start this paper at186; next article starts199. Crossref page1 is contradicted. Do not infer exactend198/13pages without full article or explicit primary range. Author-owned page confirms exact work and peerreview but no full PDF. Do not classify as abstract or fabricate Crossref correction; retain PI and both associated student links pending proof."
+    },
+    {
+      "relationship": {
+        "pi": "Tajana Šimunić Rosing",
+        "student": "ext:ucsd:saransh-gupta-lab-195f9fddd1a5c0edf11f",
+        "name": "Saransh Gupta",
+        "oa": "https://openalex.org/W3205088407",
+        "work": null
+      },
+      "verdict": "HOLD_PRESERVE",
+      "underlying_doi": "10.1109/pact52795.2021.00021",
+      "why": "Exact edition genre only; no new student identity or appointment judgment. HOLD_PAGE_COUNT_CONTRADICTION: exact6-author original IEEE-authorized proceedings contents start this paper at186; next article starts199. Crossref page1 is contradicted. Do not infer exactend198/13pages without full article or explicit primary range. Author-owned page confirms exact work and peerreview but no full PDF. Do not classify as abstract or fabricate Crossref correction; retain PI and both associated student links pending proof."
+    },
+    {
+      "relationship": {
+        "pi": "Farinaz Koushanfar",
+        "student": "ext:ucsd:nojan-sheybani-lab-eab89c9c8fde7f271e6a",
+        "name": "Nojan Sheybani",
+        "oa": "https://openalex.org/W4319870561",
+        "work": null
+      },
+      "verdict": "PASS_EXCLUSION",
+      "underlying_doi": "10.1145/3543622.3573172",
+      "why": "Exact edition genre only; no new student identity or appointment judgment. Original SIGDA FPGA2023 contents classify exact DOI/title/nine authors under PosterSessionII, including Koushanfar/Kastner/Sheybani. Coauthor CV independently calls exact DOI a Juried Extended Abstract. No automatic equivalence to later TRETS Tailor paper."
+    }
+  ]
+}
