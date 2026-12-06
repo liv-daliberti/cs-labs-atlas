@@ -32,6 +32,7 @@ def main():
     receipt = json.loads((OUT / 'receipt.json').read_text())
     papers = read_csv('papers.csv')
     labs = read_csv('lab-summary.csv')
+    pis = {p['pi']: p for p in json.loads(P.data('pis.json', 'northwestern').read_text())}
     pages = read_csv('primary-source-pages.csv')
     citations = read_csv('primary-publication-citations.csv')
     assert len({r['pi'] for r in labs}) == 127
@@ -85,7 +86,7 @@ def main():
     for lab in labs:
         pi = lab['pi']
         lines.extend([f'<a id="{slug(pi)}"></a>', '', f'## {pi}', '', f"{lab['recovered_records']} bibliographic records; {lab['northwestern_authorship_records']} with Northwestern authorship in OpenAlex; {lab['native_papers']} currently admitted native PI–paper links.", '',
-                      f"[Official profile]({lab['profile']})", '', '| Year | Paper | Identity status | Affiliation |', '| --- | --- | --- | --- |'])
+                      f"[Faculty profile or retained evidence source]({lab['profile'] or (pis[pi].get('piBasis') or {}).get('url', '')})", '', '| Year | Paper | Identity status | Affiliation |', '| --- | --- | --- | --- |'])
         for p in by_lab[pi]:
             url = p['landing'] or p['openalex'] or p['dblp']
             lines.append(f"| {p['year']} | [{clean(p['title'])}]({url}) | {p['identity_status']} | {p['affiliation_status']} |")
@@ -114,9 +115,9 @@ def main():
               f"The normalized inventory includes **{receipt['records_with_northwestern_authorship']:,} associations with Northwestern authorship evidence** and **{receipt['records_with_pdf_links']:,} associations with recorded direct PDF URLs**. PDF URLs are discovery metadata; this pass did not download or verify those PDFs. {supported:,} associations have an existing identifier, a selected Northwestern-linked DBLP author profile, a matching selected DBLP bibliography, or an existing native assignment. The remaining {n-supported:,} retain proposed or unresolved identity labels.", '',
               f"The primary-page pass recorded source outcomes for all 127 labs and examined {summary['primary_pages']} pages; {summary['primary_pages_ok']} returned HTTP 200. It retained {len(unique_citations):,} distinct PI/citation-text pairs across {summary['labs_with_primary_citations']} labs and {len(primary_matches):,} exact normalized title mentions on official profiles, faculty-basis pages or linked own pages. These citations overlap the normalized inventory and are not added to its count. A title mention is supplementary evidence, not a hand-certified authorship decision.", '',
               '## Scope and attribution', '',
-              'The collection window is 2016–2026, matching the charter. The main sources are the retained Northwestern OpenAlex sweep, the September 1, 2026 official DBLP dump, and current official faculty profiles and their linked homepages/publication pages. The sweep is a snapshot, not a complete live bibliography through December 6. Recent primary-page citations are retained separately; not every citation could be normalized into a paper record.', '',
+              'The collection window is 2016–2026, matching the charter. The main sources are the retained October 14, 2026 Northwestern OpenAlex snapshot, the September 1, 2026 official DBLP dump, and current official faculty profiles and their linked homepages/publication pages. The sweep is a snapshot, not a complete live bibliography through December 6. Recent primary-page citations are retained separately; not every citation could be normalized into a paper record.', '',
               'A row with `northwestern_authorship` has a matching PI name on a school-affiliated OpenAlex authorship. A DBLP-only row has `not_asserted_by_bibliography`: it may precede the Northwestern appointment or belong to a different institution. Proposed or unique-name identities still require review. Shared papers appear once for each associated PI; preprint/published versions with different DOIs may remain separate. Counts describe bibliographic records, not deduplicated research projects.', '',
-              'The native package currently has only 2026 listing evidence and unresolved historical faculty windows. `needs_period_review` records cannot be admitted as historical Northwestern lab papers until their identity, affiliation and faculty dates satisfy the existing builder rules. The recovery preserves every original native link and leaves canonical reviewed evidence, built packages, catalogs, progress scores and gates unchanged.', '',
+              'Most PIs currently have sparse appointment evidence centered on the 2026 roster. Four PIs already have reviewed periods, and a small set have historical listing years; many historical faculty windows remain unresolved. `needs_period_review` records cannot be admitted as historical Northwestern lab papers until their identity, affiliation and faculty dates satisfy the existing builder rules. The recovery preserves every original native link and leaves canonical reviewed evidence, built packages, catalogs, progress scores and gates unchanged.', '',
               '## Remaining gaps', '']
     if zero:
         readme.extend(['No normalized record was recovered for these labs; primary-page citations may still be available in the lab report:', ''] + [f"- {r['pi']}" for r in zero] + [''])
