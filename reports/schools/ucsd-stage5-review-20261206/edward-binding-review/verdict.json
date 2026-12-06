@@ -1,0 +1,60 @@
+{
+  "reviewer": "codex-ucsd-review-20261206",
+  "task": "UCSD-EDWARD-REVIEW-1206",
+  "reviewed_at_utc": "2026-12-06T19:24:58.349872+00:00",
+  "worker": "codex-stage5-20261206",
+  "frozen_packet_sha256": "9b14db2e4991626b7504276d0c1add34a347000ef4f224c845eb9e9ef1853805",
+  "verdict": "pass",
+  "scientific_scope": "Positive DBLP person identity161/3213 for canonical Edward Wang, with source-supported aliases Edward Jay Wang and Edward J. Wang; no ORCID/OpenAlex admission and no blanket paper admission",
+  "checks": [
+    {
+      "check": "original source hash and literal visible quote",
+      "url": "https://jacobsschool.ucsd.edu/faculty/profile?id=489",
+      "sha256": "710b777389727d1a8f0b9a7f87b421bff02ee1f4d8ff52fea76ba3c9220be690",
+      "quote": "Edward Wang",
+      "result": "pass"
+    },
+    {
+      "check": "original source hash and literal visible quote",
+      "url": "https://digihealth.ucsd.edu/members",
+      "sha256": "250f8337de30cee7050ec50d3f3b16b7ba528906fe634aefbff866367a6cfd48",
+      "quote": "Edward Jay Wang (PI)",
+      "result": "pass"
+    },
+    {
+      "check": "original source hash and literal visible quote",
+      "url": "https://digihealth.ucsd.edu/publications",
+      "sha256": "713beb7894c2188cbec0e8f21541aa0763bc2c0553c683f5a6a5d966459a3e45",
+      "quote": "At-home Pupillometry using Smartphone Facial Identification Cameras",
+      "result": "pass"
+    },
+    {
+      "check": "Official faculty card links DigiHealth home; original members page explicitly says Edward Jay Wang (PI) and Edward Wang leads the DigiHealth Lab at UC San Diego since2019",
+      "result": "pass"
+    },
+    {
+      "check": "All16 original DBLP candidates inspected; only161/3213 contains each of the two exact source-owned distinct titles; selected XML and both publication XML bodies rehashed and read",
+      "result": "pass",
+      "person_sha256": "b14dc61213ac824977d86bea3bb722459f0df938073cbfcd0d8075ff654477c7",
+      "owned_title_keys": [
+        "conf/chi/BarrySXHGW22",
+        "conf/uist/WangGWGP17"
+      ]
+    },
+    {
+      "check": "Full selected37-record bibliography inspected for obvious mixed-person context;34 window records",
+      "result": "pass"
+    },
+    {
+      "check": "Secondary identifier withholding: empty allowed ORCID list, no top-level ORCID/OpenAlex assignment; publication XML ORCID treated as source data only",
+      "result": "pass"
+    }
+  ],
+  "issues": [],
+  "qualifications": [
+    "Carpacio2017 is pre-UCSD identity corroboration only. This verdict admits no UCSD paper and no appointment, affiliation or paper-type override.",
+    "PID382/9264 may be another fragmented profile of the same PI; this packet does not resolve it. No not-person, drop or blocked-cluster decision is made for that candidate. Generic58/4628 is not admitted.",
+    "Review precedes application and a new native build. Native containment and gate completion for this additional binding have not yet been tested.",
+    "Reviewer mechanically extracted original source candidates and bibliography; root authored the frozen admission packet. Reviewer did not author or apply a scientific repair."
+  ]
+}
