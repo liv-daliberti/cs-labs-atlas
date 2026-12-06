@@ -2,6 +2,7 @@
 import collections
 import csv
 import gzip
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -34,6 +35,7 @@ def main():
     ov=read(P.reviewed_path('census-overrides-school.json','tau',code=OUT.parents[2]));pis={p['pi']:p for p in read(P.data('pis.json','tau'))}
     postpath=P.reviewed_path('post-snapshot-works.json','tau',code=OUT.parents[2]);post=read(postpath)
     review=[]
+    native_pis_sha=hashlib.sha256(P.data('pis.json','tau').read_bytes()).hexdigest()
     for p in doc['proposals']:
         w=p['record'];assert work_sha(w)==p['sha256'];assert 2016<=w['publication_year']<=2026
         a=p['authorships'][0];locs=[w.get('primary_location') or {},w.get('best_oa_location') or {}]+(w.get('locations') or [])
@@ -45,7 +47,8 @@ def main():
         if not why and p['title']=='Findings from the Pilot Study and Policy Recommendations':why='policy_report_needs_scholarly_paper_review'
         person=pis[p['pi']];o=ov.get(p['pi'],{})
         years={l['year'] for l in person.get('listings',[])}|{int(str(e['observed'])[:4]) for e in o.get('year_proofs',[])}
-        dated=w['publication_year'] in years or any(contains(q['start'],q.get('end'),w['publication_date'],asof='2026-12-06')=='supported' for q in o.get('periods',[]))
+        supported_periods=[q for q in o.get('periods',[])+person.get('periods',[]) if q.get('start') and contains(q['start'],q.get('end'),w['publication_date'],asof='2026-12-06')=='supported']
+        dated=w['publication_year'] in years or bool(supported_periods)
         raws=[r for r in a.get('raw_affiliation_strings',[]) if S.aff_rx('tau').search(r or '')]
         status='held_non_paper_or_genre' if why else 'held_without_appointment_proof' if not dated else 'held_without_raw_school_string' if not raws else 'reviewed_post_snapshot_addition' if p['post_snapshot'] else 'inventory_lead_original_snapshot_must_admit'
         ev=dict(source='OpenAlex reviewed-author query, full 2016-2026 window',source_sha256=p['sha256'],openalex=p['work'],dblp='',identity_status='existing_identifier',review_status=status)
@@ -54,7 +57,9 @@ def main():
                  identity_status='existing_identifier',affiliation_status='tau_authorship',appointment_status='reviewed_period_or_year_proof' if dated else 'needs_period_review',native='False',
                  author_id=(a.get('author') or {}).get('id') or '',raw_name=a.get('raw_author_name') or '',raw_affiliations=json.dumps(a.get('raw_affiliation_strings',[])),byline=json.dumps(byline),
                  source=ev['source'],source_sha256=p['sha256'],source_evidence=json.dumps([ev]))
-        if not any(s['pi']==row['pi'] and s['openalex']==row['openalex'] and s['source']==row['source'] for s in sources):sources.append(row)
+        source_matches=[s for s in sources if s['pi']==row['pi'] and s['openalex']==row['openalex'] and s['source']==row['source']]
+        if source_matches:source_matches[0].update(row)
+        else:sources.append(row)
         matches=[r for r in inventory if r['pi']==row['pi'] and ((r['openalex'] and r['openalex']==row['openalex']) or (r['doi'] and row['doi'] and ndoi(r['doi'])==row['doi']))]
         if not matches:matches=[r for r in inventory if r['pi']==row['pi'] and r['year']==row['year'] and norm_title(r['title'])==norm_title(row['title'])]
         if len(matches)==1:
@@ -73,7 +78,7 @@ def main():
             post.setdefault('works',{})[p['work']+'|'+p['pi']]=dict(pi=p['pi'],work=p['work'],doi=p['doi'],title=p['title'],publication_date=p['publication_date'],created_date=p['created_date'],
                 url=p['url'],sha256=p['sha256'],authorships=[summary],record=w,reviewed_by='codex-tau-papers-20261206',reviewed_on='2026-12-06',
                 why='Full 2016-2026 author-window review: original response hash, reviewed author ID, compatible PI byline, raw named school affiliation and proved appointment date. Created after the frozen snapshot. Publication title and type reviewed; all regular native quality and edition guards still apply.')
-        review.append(dict(pi=p['pi'],work=p['work'],year=w['publication_year'],title=p['title'],type=w.get('type'),status=status,reason=why or ''))
+        review.append(dict(pi=p['pi'],work=p['work'],year=w['publication_year'],title=p['title'],type=w.get('type'),status=status,reason=why or '',appointment_evidence=json.dumps(dict(listed_year=w['publication_year'] if w['publication_year'] in years else None,periods=supported_periods,native_pis_sha256=native_pis_sha))))
     inventory.sort(key=lambda r:(r['pi'].lower(),-int(r['year']),r['title']))
     write('papers.csv',inventory);write('source-paper-records.csv',sources);write('all-years-api-review.csv',review)
     summary=rows('lab-summary.csv')
