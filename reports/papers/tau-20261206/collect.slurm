@@ -14,4 +14,4 @@ export PYTHONPATH="$CS_ATLAS_TOOLS"
 mkdir -p "$TAU_REPORT"
 cp "$CS_ATLAS_SNAPSHOT/reports/papers/tau-20261206/collect.py" "$TAU_REPORT/collect.py"
 cp "$CS_ATLAS_SNAPSHOT/reports/papers/tau-20261206/name-aliases.json" "$TAU_REPORT/name-aliases.json"
-"$CS_ATLAS_PY" -u "$TAU_REPORT/collect.py"
+"$CS_ATLAS_PY" -u "$TAU_REPORT/collect.py" ${TAU_REUSE_DBLP:+--reuse-dblp}

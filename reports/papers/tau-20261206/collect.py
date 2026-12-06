@@ -166,6 +166,9 @@ def main():
             if not yr or not 2016 <= yr <= 2026 or w.get('type') in NOT_PAPERS:
                 continue
             title = w.get('title') or w.get('display_name') or ''
+            if not title.strip():
+                excluded['openalex_missing_title'] += 1
+                continue
             doi = ndoi(w.get('doi'))
             venue = ((w.get('primary_location') or {}).get('source') or {}).get('display_name') or ''
             byline = [a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or '' for a in w.get('authorships', [])]
