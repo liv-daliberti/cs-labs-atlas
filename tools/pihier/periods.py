@@ -188,8 +188,13 @@ def pi_listings(x, yearly, n):
 
 
 def pi_mine(periods, ids, name):
-    """The collection faculty periods of the PI: by collection person id, or by name."""
-    return [p for p in periods if p.get('personId') in ids or Name([p.get('name') or '']).match(name)]
+    """Use explicit person IDs before falling back to a faculty period's name.
+
+    When both sides have IDs, a different ID identifies someone else even if
+    the names match. Unkeyed periods and PIs retain the legacy name lookup.
+    """
+    return [p for p in periods if (p['personId'] in ids if p.get('personId') and ids
+                                  else Name([p.get('name') or '']).match(name))]
 
 
 def drop_listings_outside_periods(listings, periods, review, name=''):
