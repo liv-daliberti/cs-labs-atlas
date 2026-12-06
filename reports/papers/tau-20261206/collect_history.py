@@ -7,6 +7,7 @@ import os
 import re
 import sqlite3
 import subprocess
+import sys
 import threading
 import time
 import urllib.parse as U
@@ -44,6 +45,12 @@ def main():
     FP.SCHOOL['tau']='(?i:'+S.aff('tau')+')'
     lock=threading.Lock()
     def get(url):
+        url=U.urldefrag(url)[0]
+        cached=kit.cached(url)
+        if cached and cached[2]==200:
+            return kit.get(url)
+        if url.startswith('http://www.cs.tau.ac.il/'):
+            url='https://'+url[len('http://'):]
         if url in stored and stored[url][1]==200:
             u,st,sha,ct,raw,at=stored[url];body=zlib.decompress(raw)
             assert hashlib.sha256(body).hexdigest()==sha
@@ -78,7 +85,7 @@ def main():
                 if depth<2:
                     links=[]
                     for a in soup.find_all('a',href=True):
-                        label=' '.join(a.get_text(' ').split());target=U.urljoin(r.get('final_url') or url,a['href'])
+                        label=' '.join(a.get_text(' ').split());target=U.urldefrag(U.urljoin(r.get('final_url') or url,a['href']))[0]
                         if not target.startswith('http') or SKIP.search(target):continue
                         if CV.search(label+' '+U.urlsplit(target).path) and not re.search(r'/news|/events|privacy|terms|admissions',target,re.I):links.append((target,depth+1,'linked_cv_or_biography'))
                         elif depth==0 and HOME.fullmatch(label):links.append((target,depth+1,'profile_linked_homepage'))
@@ -97,7 +104,14 @@ def main():
             with (OUT/'history-results.jsonl').open('a') as f:f.write(json.dumps(result,ensure_ascii=False)+'\n')
         return dict(pi=name,pages=len(pages),candidates=len(candidates),contexts=sum(len(p.get('history_contexts',[])) for p in pages))
     have=set()
-    if (OUT/'history-results.jsonl').exists():have={json.loads(l)['pi'] for l in (OUT/'history-results.jsonl').read_text().splitlines() if l.strip()}
+    if (OUT/'history-results.jsonl').exists():
+        previous=[]
+        for line in (OUT/'history-results.jsonl').read_text().splitlines():
+            try:previous.append(json.loads(line))
+            except json.JSONDecodeError:pass
+        have={r['pi'] for r in previous}
+        if '--retry-transport' in sys.argv:
+            have -= {r['pi'] for r in previous if any('robots.txt disallows (status -1)' in (p.get('note') or '') for p in r['pages'])}
     with cf.ThreadPoolExecutor(max_workers=6) as pool:
         for result in pool.map(work,[p for p in native if p['pi'] not in have]):print(json.dumps(result),flush=True)
     print('History search finished',flush=True)
