@@ -1,0 +1,3557 @@
+{
+ "school": "northwestern",
+ "generated_at": "2026-12-04T17:41:56+00:00",
+ "tool": "tools/labpage_audit.py",
+ "standard": "docs/LAB-PAGES.md",
+ "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
+ "rules": {
+  "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
+  "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
+ },
+ "students": [
+  {
+   "name": "Govinda Kamath",
+   "role": null,
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://racz.statistics.northwestern.edu/students.html",
+   "sha256": "500c804e36e80cf5f21473e2b48d322acf4681821001253e0e3a07ea65d71502",
+   "quote": "Govinda Kamath , Stanford University, EE (PhD",
+   "note": "lab-page audit 2026-12-04; section: Advisees: > Mentees:",
+   "pi": "Miklos Racz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Benjamin Schiffer",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://racz.statistics.northwestern.edu/students.html",
+   "sha256": "500c804e36e80cf5f21473e2b48d322acf4681821001253e0e3a07ea65d71502",
+   "quote": "Benjamin Schiffer , Princeton ORFE, 2018 Jan. - 2019 May; now PhD student at Harvard University",
+   "note": "lab-page audit 2026-12-04; section: senior thesis > Undergraduate",
+   "pi": "Miklos Racz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chester Wonchoba",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://racz.statistics.northwestern.edu/students.html",
+   "sha256": "500c804e36e80cf5f21473e2b48d322acf4681821001253e0e3a07ea65d71502",
+   "quote": "Chester Wonchoba, Northwestern Computer Science, Mathematics, and Statistics, 2024 - 2025",
+   "note": "lab-page audit 2026-12-04; section: senior thesis > Undergraduate",
+   "pi": "Miklos Racz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sripad Ganti",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://racz.statistics.northwestern.edu/students.html",
+   "sha256": "500c804e36e80cf5f21473e2b48d322acf4681821001253e0e3a07ea65d71502",
+   "quote": "Sripad Ganti, Northwestern Mathematics, Statistics, and Economics, 2025 Winter/Spring",
+   "note": "lab-page audit 2026-12-04; section: senior thesis > Undergraduate",
+   "pi": "Miklos Racz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wei Sun",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2024
+   ],
+   "url": "https://racz.statistics.northwestern.edu/students.html",
+   "sha256": "500c804e36e80cf5f21473e2b48d322acf4681821001253e0e3a07ea65d71502",
+   "quote": "Wei Sun, Northwestern Computer Science & Psychology, 2023 - 2024",
+   "note": "lab-page audit 2026-12-04; section: senior thesis > Undergraduate",
+   "pi": "Miklos Racz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Seung Hee Daniel Lee",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://racz.statistics.northwestern.edu/students.html",
+   "sha256": "500c804e36e80cf5f21473e2b48d322acf4681821001253e0e3a07ea65d71502",
+   "quote": "Seung Hee Daniel Lee, Northwestern Computer Science, Fall 2023",
+   "note": "lab-page audit 2026-12-04; section: senior thesis > Undergraduate",
+   "pi": "Miklos Racz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lisa Saltzberg",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://racz.statistics.northwestern.edu/students.html",
+   "sha256": "500c804e36e80cf5f21473e2b48d322acf4681821001253e0e3a07ea65d71502",
+   "quote": "Lisa Saltzberg, Northwestern Computer Science, Fall 2023",
+   "note": "lab-page audit 2026-12-04; section: senior thesis > Undergraduate",
+   "pi": "Miklos Racz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ali Slayie",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://racz.statistics.northwestern.edu/students.html",
+   "sha256": "500c804e36e80cf5f21473e2b48d322acf4681821001253e0e3a07ea65d71502",
+   "quote": "Ali Slayie, Northwestern Data Science, Fall 2023",
+   "note": "lab-page audit 2026-12-04; section: senior thesis > Undergraduate",
+   "pi": "Miklos Racz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mayee F. Chen",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://racz.statistics.northwestern.edu/students.html",
+   "sha256": "500c804e36e80cf5f21473e2b48d322acf4681821001253e0e3a07ea65d71502",
+   "quote": "Mayee F. Chen , Princeton ORFE, 2018 Jan. - 2019 May; now PhD student at Stanford University",
+   "note": "lab-page audit 2026-12-04; section: senior thesis > Undergraduate",
+   "pi": "Miklos Racz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Walter Li",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://racz.statistics.northwestern.edu/students.html",
+   "sha256": "500c804e36e80cf5f21473e2b48d322acf4681821001253e0e3a07ea65d71502",
+   "quote": "Walter Li, Princeton ORFE, Spring 2018",
+   "note": "lab-page audit 2026-12-04; section: senior thesis > Undergraduate",
+   "pi": "Miklos Racz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Vasco Xu",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://spice-lab.org/team/",
+   "sha256": "88466741c2edf1184d4e4b963379d39f28d4448d4eda8b5944aa9479f6a14ff4",
+   "quote": "Vasco Xu Vasco is a PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Karan Ahuja",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Chenfeng Gao",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://spice-lab.org/team/",
+   "sha256": "88466741c2edf1184d4e4b963379d39f28d4448d4eda8b5944aa9479f6a14ff4",
+   "quote": "Chenfeng Gao Chenfeng (Jesse) is a PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Karan Ahuja",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Aidan Bradshaw",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://spice-lab.org/team/",
+   "sha256": "88466741c2edf1184d4e4b963379d39f28d4448d4eda8b5944aa9479f6a14ff4",
+   "quote": "Aidan Bradshaw Aidan is a PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Karan Ahuja",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Noah Tannas",
+   "role": null,
+   "years": [
+    2024,
+    2026
+   ],
+   "url": "https://embodiedsystem.com/team/",
+   "sha256": "da6cac636f9de9a95c34011cdbe6bc57ca90c10fa6e9a59189158e2b2f188f0a",
+   "quote": "Noah Tannas (2024-2026)",
+   "note": "lab-page audit 2026-12-04; section: ALUMNI > ALUMNI",
+   "pi": "Nivedita Arora",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Brandon Tendilla",
+   "role": null,
+   "years": [
+    2025,
+    2026
+   ],
+   "url": "https://embodiedsystem.com/team/",
+   "sha256": "da6cac636f9de9a95c34011cdbe6bc57ca90c10fa6e9a59189158e2b2f188f0a",
+   "quote": "Brandon Tendilla (2025-2026)",
+   "note": "lab-page audit 2026-12-04; section: ALUMNI > ALUMNI",
+   "pi": "Nivedita Arora",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Akash Deo",
+   "role": "other",
+   "years": [
+    2025,
+    2026
+   ],
+   "url": "https://embodiedsystem.com/team/",
+   "sha256": "da6cac636f9de9a95c34011cdbe6bc57ca90c10fa6e9a59189158e2b2f188f0a",
+   "quote": "Akash Deo (2025–2026) → Engineer at Apple",
+   "note": "lab-page audit 2026-12-04; section: ALUMNI",
+   "pi": "Nivedita Arora",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rama Janco",
+   "role": null,
+   "years": [
+    2025,
+    2026
+   ],
+   "url": "https://embodiedsystem.com/team/",
+   "sha256": "da6cac636f9de9a95c34011cdbe6bc57ca90c10fa6e9a59189158e2b2f188f0a",
+   "quote": "Rama Janco (2025–2026)",
+   "note": "lab-page audit 2026-12-04; section: ALUMNI > ALUMNI",
+   "pi": "Nivedita Arora",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Samuel Grayson",
+   "role": null,
+   "years": [
+    2025,
+    2026
+   ],
+   "url": "https://embodiedsystem.com/team/",
+   "sha256": "da6cac636f9de9a95c34011cdbe6bc57ca90c10fa6e9a59189158e2b2f188f0a",
+   "quote": "Samuel Grayson (2025–2026)",
+   "note": "lab-page audit 2026-12-04; section: ALUMNI > ALUMNI",
+   "pi": "Nivedita Arora",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nara Jung",
+   "role": null,
+   "years": [
+    2024,
+    2025
+   ],
+   "url": "https://embodiedsystem.com/team/",
+   "sha256": "da6cac636f9de9a95c34011cdbe6bc57ca90c10fa6e9a59189158e2b2f188f0a",
+   "quote": "Nara Jung (2024–2025)",
+   "note": "lab-page audit 2026-12-04; section: ALUMNI > ALUMNI",
+   "pi": "Nivedita Arora",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Michael Miller",
+   "role": null,
+   "years": [
+    2024,
+    2025
+   ],
+   "url": "https://embodiedsystem.com/team/",
+   "sha256": "da6cac636f9de9a95c34011cdbe6bc57ca90c10fa6e9a59189158e2b2f188f0a",
+   "quote": "Michael Miller (2024–2025)",
+   "note": "lab-page audit 2026-12-04; section: ALUMNI > ALUMNI",
+   "pi": "Nivedita Arora",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mark Li",
+   "role": null,
+   "years": [
+    2024,
+    2025
+   ],
+   "url": "https://embodiedsystem.com/team/",
+   "sha256": "da6cac636f9de9a95c34011cdbe6bc57ca90c10fa6e9a59189158e2b2f188f0a",
+   "quote": "Mark Li (2024–2025)",
+   "note": "lab-page audit 2026-12-04; section: ALUMNI > ALUMNI",
+   "pi": "Nivedita Arora",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tommy McMichen",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://users.cs.northwestern.edu/~simonec/Team.html",
+   "sha256": "8ff8a68ed5b575f0810e3c1f8a39b9f4ac4f4cc1a2f02453fb9e0f6e3aedbc46",
+   "quote": "Current Ph.D. student mentees Tommy McMichen",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. student mentees",
+   "pi": "Simone Campanoni",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Yian Su",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://users.cs.northwestern.edu/~simonec/Team.html",
+   "sha256": "8ff8a68ed5b575f0810e3c1f8a39b9f4ac4f4cc1a2f02453fb9e0f6e3aedbc46",
+   "quote": "Current Ph.D. student mentees Tommy McMichen Yian Su",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. student mentees",
+   "pi": "Simone Campanoni",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "David Dlott",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://users.cs.northwestern.edu/~simonec/Team.html",
+   "sha256": "8ff8a68ed5b575f0810e3c1f8a39b9f4ac4f4cc1a2f02453fb9e0f6e3aedbc46",
+   "quote": "Current Ph.D. student mentees Tommy McMichen Yian Su David Dlott",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. student mentees",
+   "pi": "Simone Campanoni",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Federico Sossai",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://users.cs.northwestern.edu/~simonec/Team.html",
+   "sha256": "8ff8a68ed5b575f0810e3c1f8a39b9f4ac4f4cc1a2f02453fb9e0f6e3aedbc46",
+   "quote": "Current Ph.D. student mentees Tommy McMichen Yian Su David Dlott Federico Sossai",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. student mentees",
+   "pi": "Simone Campanoni",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Haocheng Gao",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://users.cs.northwestern.edu/~simonec/Team.html",
+   "sha256": "8ff8a68ed5b575f0810e3c1f8a39b9f4ac4f4cc1a2f02453fb9e0f6e3aedbc46",
+   "quote": "Current Ph.D. student mentees Tommy McMichen Yian Su David Dlott Federico Sossai Haocheng Gao",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. student mentees",
+   "pi": "Simone Campanoni",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Ziyi Guo",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://users.cs.northwestern.edu/~ychen/#students",
+   "sha256": "b287cec675069d1f5139b11ea8ec49d30af09df0fefc7c8a94b9ccea8783bb84",
+   "quote": "Ziyi Guo (Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students and Research Staff",
+   "pi": "Yan Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Yuhao Jiang",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://users.cs.northwestern.edu/~ychen/#students",
+   "sha256": "b287cec675069d1f5139b11ea8ec49d30af09df0fefc7c8a94b9ccea8783bb84",
+   "quote": "Yuhao Jiang (Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students and Research Staff",
+   "pi": "Yan Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Robin Luo",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://users.cs.northwestern.edu/~ychen/#students",
+   "sha256": "b287cec675069d1f5139b11ea8ec49d30af09df0fefc7c8a94b9ccea8783bb84",
+   "quote": "Robin Luo (Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students and Research Staff",
+   "pi": "Yan Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Nan Yan",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://users.cs.northwestern.edu/~ychen/#students",
+   "sha256": "b287cec675069d1f5139b11ea8ec49d30af09df0fefc7c8a94b9ccea8783bb84",
+   "quote": "Nan Yan (Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students and Research Staff",
+   "pi": "Yan Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Nick Hagar",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://www.cj-lab.org/people",
+   "sha256": "32e5dce0f430e8352d50fb6819974f6b6d1d8a0b4aa1297be78ae2c92b7bc16d",
+   "quote": "Nick Hagar, MTS PhD, 2023",
+   "note": "lab-page audit 2026-12-04; section: People > Charlotte Li > Jessi Zier, MTS PhD Student, Northwestern",
+   "pi": "Nick Diakopoulos",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mowafak Allaham",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cj-lab.org/people",
+   "sha256": "32e5dce0f430e8352d50fb6819974f6b6d1d8a0b4aa1297be78ae2c92b7bc16d",
+   "quote": "Mowafak Allaham TSB PhD",
+   "note": "lab-page audit 2026-12-04; section: TSB PhD Candidate https://nishalsach.github.io/",
+   "pi": "Nick Diakopoulos",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Daniel Trielli",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://www.cj-lab.org/people",
+   "sha256": "32e5dce0f430e8352d50fb6819974f6b6d1d8a0b4aa1297be78ae2c92b7bc16d",
+   "quote": "Daniel Trielli, MTS PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduates",
+   "pi": "Nick Diakopoulos",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jack Bandy",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://www.cj-lab.org/people",
+   "sha256": "32e5dce0f430e8352d50fb6819974f6b6d1d8a0b4aa1297be78ae2c92b7bc16d",
+   "quote": "Jack Bandy, TSB PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduates",
+   "pi": "Nick Diakopoulos",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chris Coleman",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://users.cs.northwestern.edu/~ddowney/students.html",
+   "sha256": "b09ddeb34d9ed3d09963b74087c828ecdc05d2df9c1647d720615e042acd130c",
+   "quote": "Current PhD Students Chris Coleman",
+   "note": "lab-page audit 2026-12-04; section: Current PhD Students",
+   "pi": "Douglas Downey",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Mike D'Arcy",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://users.cs.northwestern.edu/~ddowney/students.html",
+   "sha256": "b09ddeb34d9ed3d09963b74087c828ecdc05d2df9c1647d720615e042acd130c",
+   "quote": "Current PhD Students Chris Coleman Mike D'Arcy",
+   "note": "lab-page audit 2026-12-04; section: Current PhD Students",
+   "pi": "Douglas Downey",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Daniel Rees Lewis",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://www.matteasterday.com/people",
+   "sha256": "6e67827bbd9c0b14b2981edea96b562737ec1d14434d56018da444f8dc251094",
+   "quote": "Daniel Rees Lewis Daniel is a 1st year Learning Sciences PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Matthew Easterday",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Natalia Smirnov",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://www.matteasterday.com/people",
+   "sha256": "6e67827bbd9c0b14b2981edea96b562737ec1d14434d56018da444f8dc251094",
+   "quote": "Natalia Smirnov Natalia is a doctoral",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Matthew Easterday",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Spencer Carlson",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://www.matteasterday.com/people",
+   "sha256": "6e67827bbd9c0b14b2981edea96b562737ec1d14434d56018da444f8dc251094",
+   "quote": "Spencer Carlson Spencer is a PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Matthew Easterday",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Spencer Carlson",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://egerber.mech.northwestern.edu/research/",
+   "sha256": "c0ea38f9008872f87aededbebf1404e76efff481340e1ca397c3d78b2c2d38e5",
+   "quote": "Spencer Carlson is a 4th year PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Elizabeth Gerber",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Kapil Garg",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://dgergle.soc.northwestern.edu/people.html",
+   "sha256": "ec61a11d701780b5935f4c742aef51f0c670a7912c99067514e8b1bbea5a6a66",
+   "quote": "Kapil Garg (PhD",
+   "note": "lab-page audit 2026-12-04; section: Current Student and Post-Doctoral Advisees",
+   "pi": "Darren Gergle",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Marko Sterbentz",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://c3lab.northwestern.edu/people/",
+   "sha256": "21aab8f670b19ee9dd9f26a82c77365bbc6a6f80b830e08d2b1b1c50e0fdb982",
+   "quote": "Marko Sterbentz PhD",
+   "note": "lab-page audit 2026-12-04; section: Faculty Page > Research Associate",
+   "pi": "Kristian Hammond",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Sergio Servantez",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://c3lab.northwestern.edu/people/",
+   "sha256": "21aab8f670b19ee9dd9f26a82c77365bbc6a6f80b830e08d2b1b1c50e0fdb982",
+   "quote": "Sergio Servantez (Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Kristian Hammond",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kevin Cushing",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://c3lab.northwestern.edu/people/",
+   "sha256": "21aab8f670b19ee9dd9f26a82c77365bbc6a6f80b830e08d2b1b1c50e0fdb982",
+   "quote": "Kevin Cushing (MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Kristian Hammond",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Vamsi Banda",
+   "role": null,
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://c3lab.northwestern.edu/people/",
+   "sha256": "21aab8f670b19ee9dd9f26a82c77365bbc6a6f80b830e08d2b1b1c50e0fdb982",
+   "quote": "Vamsi Banda (MSAI 2020)",
+   "note": "lab-page audit 2026-12-04; section: People > Alumni",
+   "pi": "Kristian Hammond",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Vijay Kandiah",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://paragon.cs.northwestern.edu/#People",
+   "sha256": "4ac4fcc5596b32963cf7e6ea84f2db47bfe07e528910321fc65efb3814b09c9d",
+   "quote": "Vijay Kandiah Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Alumni (Ph.D.)",
+   "pi": "Nikos Hardavellas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Haiyang (Drake) Han",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://paragon.cs.northwestern.edu/#People",
+   "sha256": "4ac4fcc5596b32963cf7e6ea84f2db47bfe07e528910321fc65efb3814b09c9d",
+   "quote": "Haiyang (Drake) Han Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Alumni (Ph.D.)",
+   "pi": "Nikos Hardavellas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ali Murat Gok",
+   "role": "phd",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://paragon.cs.northwestern.edu/#People",
+   "sha256": "4ac4fcc5596b32963cf7e6ea84f2db47bfe07e528910321fc65efb3814b09c9d",
+   "quote": "Ali Murat Gok Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Alumni (Ph.D.)",
+   "pi": "Nikos Hardavellas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "George Tziantzioulis",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://paragon.cs.northwestern.edu/#People",
+   "sha256": "4ac4fcc5596b32963cf7e6ea84f2db47bfe07e528910321fc65efb3814b09c9d",
+   "quote": "George Tziantzioulis Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Alumni (Ph.D.)",
+   "pi": "Nikos Hardavellas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nino Maruszewski",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://paragon.cs.northwestern.edu/#People",
+   "sha256": "4ac4fcc5596b32963cf7e6ea84f2db47bfe07e528910321fc65efb3814b09c9d",
+   "quote": "Nino Maruszewski M.S.",
+   "note": "lab-page audit 2026-12-04; section: Alumni (M.S.)",
+   "pi": "Nikos Hardavellas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yifu Luo",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Yifu Luo PhD",
+   "note": "lab-page audit 2026-12-04; section: Ph.D Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nadina Zweifel",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Nadina Zweifel PhD",
+   "note": "lab-page audit 2026-12-04; section: Ph.D Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hannah Emnett",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Hannah Emnett PhD",
+   "note": "lab-page audit 2026-12-04; section: Ph.D Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Admir Resulaj",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Admir Resulaj PhD",
+   "note": "lab-page audit 2026-12-04; section: Ph.D Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Schnaude Dorizan",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Schnaude Dorizan PhD",
+   "note": "lab-page audit 2026-12-04; section: Ph.D Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nicholas E. Bush",
+   "role": "phd",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Nicholas E. Bush PhD",
+   "note": "lab-page audit 2026-12-04; section: Ph.D Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chris Bresee",
+   "role": "phd",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Chris Bresee PhD",
+   "note": "lab-page audit 2026-12-04; section: Ph.D Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Anne En-Tzu Yang",
+   "role": "phd",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Anne En-Tzu Yang PhD",
+   "note": "lab-page audit 2026-12-04; section: Ph.D Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hayley Belli",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Hayley Belli PhD",
+   "note": "lab-page audit 2026-12-04; section: Ph.D Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yan Yu",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Yan Yu PhD",
+   "note": "lab-page audit 2026-12-04; section: Ph.D Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Matt Graff",
+   "role": "phd",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Matt Graff PhD",
+   "note": "lab-page audit 2026-12-04; section: Ph.D Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lucie Huet",
+   "role": "phd",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Lucie Huet PhD",
+   "note": "lab-page audit 2026-12-04; section: Ph.D Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jeannette Wu",
+   "role": "masters",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Jeannette Wu MS",
+   "note": "lab-page audit 2026-12-04; section: NU PREP and M.S. Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yihan Ping",
+   "role": "masters",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Yihan Ping MS",
+   "note": "lab-page audit 2026-12-04; section: NU PREP and M.S. Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mark Galperin",
+   "role": "masters",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Mark Galperin MS",
+   "note": "lab-page audit 2026-12-04; section: NU PREP and M.S. Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Trevor Alston",
+   "role": "masters",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Trevor Alston MS",
+   "note": "lab-page audit 2026-12-04; section: NU PREP and M.S. Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chase Gunderud",
+   "role": "masters",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://sense-lab.github.io/people.html",
+   "sha256": "a4b5f4ec355b7ea91a2a32b2f0780e270dfde946ff5bad420390cb723f55ebe3",
+   "quote": "Chase Gunderud MS",
+   "note": "lab-page audit 2026-12-04; section: NU PREP and M.S. Students",
+   "pi": "Mitra Hartmann",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Amit Adate",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://ivpl.northwestern.edu/people/current-members/",
+   "capture_url": "https://web.archive.org/web/20220628160621id_/https://ivpl.northwestern.edu/people/current-members/",
+   "sha256": "caac94ad4615f85c50a122d6f1d5c47aac38acd85e4c729cefaf304dcea44806",
+   "quote": "Amit Adate started his Ph.D. at the Image and Video Processing Lab (IVPL) in 2020 after completing an MS in",
+   "note": "lab-page audit 2026-12-04; section: Current Members > Doctoral Students > Amit Adate",
+   "pi": "Aggelos Katsaggelos",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Emanuel (Manny) Azcona",
+   "role": "phd",
+   "years": null,
+   "url": "https://ivpl.northwestern.edu/people/current-members/",
+   "capture_url": "https://web.archive.org/web/20220628160621id_/https://ivpl.northwestern.edu/people/current-members/",
+   "sha256": "caac94ad4615f85c50a122d6f1d5c47aac38acd85e4c729cefaf304dcea44806",
+   "quote": "Emanuel (Manny) Azcona Emanuel is a Ph.D. candidate in Electrical Engineering and a senior",
+   "note": "lab-page audit 2026-12-04; section: Doctoral Students",
+   "pi": "Aggelos Katsaggelos",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Manuel Ballester",
+   "role": "phd",
+   "years": null,
+   "url": "https://ivpl.northwestern.edu/people/current-members/",
+   "capture_url": "https://web.archive.org/web/20220628160621id_/https://ivpl.northwestern.edu/people/current-members/",
+   "sha256": "caac94ad4615f85c50a122d6f1d5c47aac38acd85e4c729cefaf304dcea44806",
+   "quote": "Manuel Ballester My name is Manuel Ballester, a PhD",
+   "note": "lab-page audit 2026-12-04; section: Doctoral Students",
+   "pi": "Aggelos Katsaggelos",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Srutarshi Banerjee",
+   "role": "phd",
+   "years": null,
+   "url": "https://ivpl.northwestern.edu/people/current-members/",
+   "capture_url": "https://web.archive.org/web/20220628160621id_/https://ivpl.northwestern.edu/people/current-members/",
+   "sha256": "caac94ad4615f85c50a122d6f1d5c47aac38acd85e4c729cefaf304dcea44806",
+   "quote": "Srutarshi Banerjee Srutarshi is a Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Doctoral Students",
+   "pi": "Aggelos Katsaggelos",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Henry Chopp",
+   "role": "phd",
+   "years": null,
+   "url": "https://ivpl.northwestern.edu/people/current-members/",
+   "capture_url": "https://web.archive.org/web/20220628160621id_/https://ivpl.northwestern.edu/people/current-members/",
+   "sha256": "caac94ad4615f85c50a122d6f1d5c47aac38acd85e4c729cefaf304dcea44806",
+   "quote": "Henry Chopp Henry Chopp is a Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Doctoral Students",
+   "pi": "Aggelos Katsaggelos",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Deanna Dimonte",
+   "role": null,
+   "years": null,
+   "url": "https://ivpl.northwestern.edu/people/current-members/",
+   "capture_url": "https://web.archive.org/web/20220628160621id_/https://ivpl.northwestern.edu/people/current-members/",
+   "sha256": "caac94ad4615f85c50a122d6f1d5c47aac38acd85e4c729cefaf304dcea44806",
+   "quote": "Deanna Dimonte Deanna received her B.S. in Electrical Engineer",
+   "note": "lab-page audit 2026-12-04; section: Doctoral Students",
+   "pi": "Aggelos Katsaggelos",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_bio_degree_sentence",
+   "years_basis": "none"
+  },
+  {
+   "name": "Shamal Lalvani",
+   "role": "phd",
+   "years": null,
+   "url": "https://ivpl.northwestern.edu/people/current-members/",
+   "capture_url": "https://web.archive.org/web/20220628160621id_/https://ivpl.northwestern.edu/people/current-members/",
+   "sha256": "caac94ad4615f85c50a122d6f1d5c47aac38acd85e4c729cefaf304dcea44806",
+   "quote": "Shamal Lalvani Shamal is a PhD",
+   "note": "lab-page audit 2026-12-04; section: Doctoral Students",
+   "pi": "Aggelos Katsaggelos",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Hui Lin",
+   "role": "phd",
+   "years": null,
+   "url": "https://ivpl.northwestern.edu/people/current-members/",
+   "capture_url": "https://web.archive.org/web/20220628160621id_/https://ivpl.northwestern.edu/people/current-members/",
+   "sha256": "caac94ad4615f85c50a122d6f1d5c47aac38acd85e4c729cefaf304dcea44806",
+   "quote": "Hui Lin Hui is currently working on image segmentation based on deep learning for myocardical scar qualific",
+   "note": "lab-page audit 2026-12-04; section: Doctoral Students",
+   "pi": "Aggelos Katsaggelos",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yunan Wu",
+   "role": "phd",
+   "years": null,
+   "url": "https://ivpl.northwestern.edu/people/current-members/",
+   "capture_url": "https://web.archive.org/web/20220628160621id_/https://ivpl.northwestern.edu/people/current-members/",
+   "sha256": "caac94ad4615f85c50a122d6f1d5c47aac38acd85e4c729cefaf304dcea44806",
+   "quote": "Yunan Wu Yunan Wu started her Ph.D. at the Image and Video Processing Lab (IVPL) in 2020 after completing he",
+   "note": "lab-page audit 2026-12-04; section: Doctoral Students",
+   "pi": "Aggelos Katsaggelos",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Renpin Luo",
+   "role": "masters",
+   "years": null,
+   "url": "https://ivpl.northwestern.edu/people/current-members/",
+   "capture_url": "https://web.archive.org/web/20220628160621id_/https://ivpl.northwestern.edu/people/current-members/",
+   "sha256": "caac94ad4615f85c50a122d6f1d5c47aac38acd85e4c729cefaf304dcea44806",
+   "quote": "Renpin Luo Renpin is a current Masters",
+   "note": "lab-page audit 2026-12-04; section: Master’s Students",
+   "pi": "Aggelos Katsaggelos",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Siyuan Chai",
+   "role": "undergraduate",
+   "years": null,
+   "url": "https://ivpl.northwestern.edu/people/current-members/",
+   "capture_url": "https://web.archive.org/web/20220628160621id_/https://ivpl.northwestern.edu/people/current-members/",
+   "sha256": "caac94ad4615f85c50a122d6f1d5c47aac38acd85e4c729cefaf304dcea44806",
+   "quote": "Siyuan Chai Siyuan (Sam) Chai is an undergrad",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate Students",
+   "pi": "Aggelos Katsaggelos",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Amil Dravid",
+   "role": "undergraduate",
+   "years": null,
+   "url": "https://ivpl.northwestern.edu/people/current-members/",
+   "capture_url": "https://web.archive.org/web/20220628160621id_/https://ivpl.northwestern.edu/people/current-members/",
+   "sha256": "caac94ad4615f85c50a122d6f1d5c47aac38acd85e4c729cefaf304dcea44806",
+   "quote": "Amil Dravid Amil Dravid is an undergrad",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate Students",
+   "pi": "Aggelos Katsaggelos",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Stephanie Rissmiller",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://www.eleanorourke.com/students.html",
+   "sha256": "9eafca93dc9d00ad347a09630f0383ba6c710eb9b3d24a690be50e4c56bd2e31",
+   "quote": "Stephanie Rissmiller - Research Advisor",
+   "note": "lab-page audit 2026-12-04; section: Current Undergraduate Students",
+   "pi": "Eleanor O'Rourke",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Bongjun Kim",
+   "role": "phd",
+   "years": null,
+   "url": "http://music.cs.northwestern.edu:80/people.php",
+   "capture_url": "https://web.archive.org/web/20170930005243id_/http://music.cs.northwestern.edu:80/people.php",
+   "sha256": "84ecd3578276a2af1a25910bbc003d1bcf1b2a4c09ff03842c90d73785c18a69",
+   "quote": "Bongjun Kim Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Associate Professor",
+   "pi": "Bryan Pardo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Prem Seetharaman",
+   "role": "phd",
+   "years": null,
+   "url": "http://music.cs.northwestern.edu:80/people.php",
+   "capture_url": "https://web.archive.org/web/20170930005243id_/http://music.cs.northwestern.edu:80/people.php",
+   "sha256": "84ecd3578276a2af1a25910bbc003d1bcf1b2a4c09ff03842c90d73785c18a69",
+   "quote": "Prem Seetharaman Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Associate Professor",
+   "pi": "Bryan Pardo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Fatemeh Pishdadian",
+   "role": "phd",
+   "years": null,
+   "url": "http://music.cs.northwestern.edu:80/people.php",
+   "capture_url": "https://web.archive.org/web/20170930005243id_/http://music.cs.northwestern.edu:80/people.php",
+   "sha256": "84ecd3578276a2af1a25910bbc003d1bcf1b2a4c09ff03842c90d73785c18a69",
+   "quote": "Fatemeh Pishdadian Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Associate Professor",
+   "pi": "Bryan Pardo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Ethan Manilow",
+   "role": "phd",
+   "years": null,
+   "url": "http://music.cs.northwestern.edu:80/people.php",
+   "capture_url": "https://web.archive.org/web/20170930005243id_/http://music.cs.northwestern.edu:80/people.php",
+   "sha256": "84ecd3578276a2af1a25910bbc003d1bcf1b2a4c09ff03842c90d73785c18a69",
+   "quote": "Ethan Manilow Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Associate Professor",
+   "pi": "Bryan Pardo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Julia Wilkins",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "http://music.cs.northwestern.edu:80/people.php",
+   "capture_url": "https://web.archive.org/web/20170930005243id_/http://music.cs.northwestern.edu:80/people.php",
+   "sha256": "84ecd3578276a2af1a25910bbc003d1bcf1b2a4c09ff03842c90d73785c18a69",
+   "quote": "Julia Wilkins Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Associate Professor",
+   "pi": "Bryan Pardo",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Di Wu",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://tiilt.northwestern.edu/people/",
+   "sha256": "6bebb4d481ec47f823cd8e6610e1969e2a7f530fe5a64706d11b568d523a189c",
+   "quote": "Di Wu Di (Dee) is a second-year PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Marcelo Worsley",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Maryam Azmandian",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://tiilt.northwestern.edu/people/",
+   "sha256": "6bebb4d481ec47f823cd8e6610e1969e2a7f530fe5a64706d11b568d523a189c",
+   "quote": "Maryam Azmandian Maryam is a doctoral",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Marcelo Worsley",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Jacob Puthipiroj",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://tiilt.northwestern.edu/people/",
+   "sha256": "6bebb4d481ec47f823cd8e6610e1969e2a7f530fe5a64706d11b568d523a189c",
+   "quote": "Jacob Puthipiroj Jacob is a PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Marcelo Worsley",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Khushbu Kshirsagar",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://tiilt.northwestern.edu/people/",
+   "sha256": "6bebb4d481ec47f823cd8e6610e1969e2a7f530fe5a64706d11b568d523a189c",
+   "quote": "Khushbu Kshirsagar Khushbu is a doctoral",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Marcelo Worsley",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Tochukwu Eze",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://tiilt.northwestern.edu/people/",
+   "sha256": "6bebb4d481ec47f823cd8e6610e1969e2a7f530fe5a64706d11b568d523a189c",
+   "quote": "Tochukwu Eze Tochukwu is a PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Marcelo Worsley",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Akul Bansal",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "http://users.iems.northwestern.edu/~simge/team.html",
+   "sha256": "bab6330466ef4943714384145e6ac02a7f103bbcec50d5b97fb907cdcd886376",
+   "quote": "Akul Bansal, PhD",
+   "note": "lab-page audit 2026-12-04; section: Students",
+   "pi": "Simge Küçükyavuz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Linchuan Wei",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "http://users.iems.northwestern.edu/~simge/team.html",
+   "sha256": "bab6330466ef4943714384145e6ac02a7f103bbcec50d5b97fb907cdcd886376",
+   "quote": "Linchuan Wei , PhD",
+   "note": "lab-page audit 2026-12-04; section: Students",
+   "pi": "Simge Küçükyavuz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Qimeng (Kim) Yu",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "http://users.iems.northwestern.edu/~simge/team.html",
+   "sha256": "bab6330466ef4943714384145e6ac02a7f103bbcec50d5b97fb907cdcd886376",
+   "quote": "Qimeng (Kim) Yu , PhD",
+   "note": "lab-page audit 2026-12-04; section: Students",
+   "pi": "Simge Küçükyavuz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hasan Manzour",
+   "role": "phd",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "http://users.iems.northwestern.edu/~simge/team.html",
+   "sha256": "bab6330466ef4943714384145e6ac02a7f103bbcec50d5b97fb907cdcd886376",
+   "quote": "Hasan Manzour , PhD",
+   "note": "lab-page audit 2026-12-04; section: Students",
+   "pi": "Simge Küçükyavuz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hao-Hsiang Wu",
+   "role": "phd",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "http://users.iems.northwestern.edu/~simge/team.html",
+   "sha256": "bab6330466ef4943714384145e6ac02a7f103bbcec50d5b97fb907cdcd886376",
+   "quote": "Hao-Hsiang Wu , PhD",
+   "note": "lab-page audit 2026-12-04; section: Students",
+   "pi": "Simge Küçükyavuz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiao Liu",
+   "role": "phd",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "http://users.iems.northwestern.edu/~simge/team.html",
+   "sha256": "bab6330466ef4943714384145e6ac02a7f103bbcec50d5b97fb907cdcd886376",
+   "quote": "Xiao Liu, PhD",
+   "note": "lab-page audit 2026-12-04; section: Students",
+   "pi": "Simge Küçükyavuz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Guyi Chen",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.northwestern.edu/dmorton/ph-d-students/",
+   "sha256": "039f6301da87f430c7a343f3c9e7b7bd53ae6a17b4aefc15b1f262de262c9647",
+   "quote": "Current Guyi Chen",
+   "note": "lab-page audit 2026-12-04; section: PhD Students > Current",
+   "pi": "David Morton",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Keyi Cheng",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.northwestern.edu/dmorton/ph-d-students/",
+   "sha256": "039f6301da87f430c7a343f3c9e7b7bd53ae6a17b4aefc15b1f262de262c9647",
+   "quote": "Current Guyi Chen Keyi Cheng",
+   "note": "lab-page audit 2026-12-04; section: PhD Students > Current",
+   "pi": "David Morton",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Chenqi (Dan) Jiang",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.northwestern.edu/dmorton/ph-d-students/",
+   "sha256": "039f6301da87f430c7a343f3c9e7b7bd53ae6a17b4aefc15b1f262de262c9647",
+   "quote": "Current Guyi Chen Keyi Cheng Chenqi (Dan) Jiang",
+   "note": "lab-page audit 2026-12-04; section: PhD Students > Current",
+   "pi": "David Morton",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Mark Noll",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.northwestern.edu/dmorton/ph-d-students/",
+   "sha256": "039f6301da87f430c7a343f3c9e7b7bd53ae6a17b4aefc15b1f262de262c9647",
+   "quote": "Current Guyi Chen Keyi Cheng Chenqi (Dan) Jiang Mark Noll",
+   "note": "lab-page audit 2026-12-04; section: PhD Students > Current",
+   "pi": "David Morton",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Nazlican Arslan",
+   "role": "phd",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://sites.northwestern.edu/dmorton/ph-d-students/",
+   "sha256": "039f6301da87f430c7a343f3c9e7b7bd53ae6a17b4aefc15b1f262de262c9647",
+   "quote": "2024 Nazlican Arslan",
+   "note": "lab-page audit 2026-12-04; section: PhD Students > 2024",
+   "pi": "David Morton",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Daniel Duque",
+   "role": "phd",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://sites.northwestern.edu/dmorton/ph-d-students/",
+   "sha256": "039f6301da87f430c7a343f3c9e7b7bd53ae6a17b4aefc15b1f262de262c9647",
+   "quote": "2020 Daniel Duque",
+   "note": "lab-page audit 2026-12-04; section: PhD Students > 2020",
+   "pi": "David Morton",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Jacob Mays",
+   "role": "phd",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://sites.northwestern.edu/dmorton/ph-d-students/",
+   "sha256": "039f6301da87f430c7a343f3c9e7b7bd53ae6a17b4aefc15b1f262de262c9647",
+   "quote": "2019 Jacob Mays",
+   "note": "lab-page audit 2026-12-04; section: PhD Students > 2019",
+   "pi": "David Morton",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Haoxiang Yang",
+   "role": "phd",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://sites.northwestern.edu/dmorton/ph-d-students/",
+   "sha256": "039f6301da87f430c7a343f3c9e7b7bd53ae6a17b4aefc15b1f262de262c9647",
+   "quote": "2019 Jacob Mays Haoxiang Yang",
+   "note": "lab-page audit 2026-12-04; section: PhD Students > 2019",
+   "pi": "David Morton",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Gokce Kahvecioglu",
+   "role": "phd",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://sites.northwestern.edu/dmorton/ph-d-students/",
+   "sha256": "039f6301da87f430c7a343f3c9e7b7bd53ae6a17b4aefc15b1f262de262c9647",
+   "quote": "2019 Jacob Mays Haoxiang Yang Gokce Kahvecioglu",
+   "note": "lab-page audit 2026-12-04; section: PhD Students > 2019",
+   "pi": "David Morton",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Alexander Zolan",
+   "role": "phd",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://sites.northwestern.edu/dmorton/ph-d-students/",
+   "sha256": "039f6301da87f430c7a343f3c9e7b7bd53ae6a17b4aefc15b1f262de262c9647",
+   "quote": "2018 Alexander Zolan",
+   "note": "lab-page audit 2026-12-04; section: PhD Students > 2018",
+   "pi": "David Morton",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Shigeng Sun Yuchen Lou",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://jnocedal.github.io",
+   "sha256": "a66599238fa0e6feb7e59a28e7bf06392adff67c1654bbf6499bb3c49fa7a72c",
+   "quote": "Shigeng Sun Yuchen Lou (co-advised)",
+   "note": "lab-page audit 2026-12-04; section: Current Students",
+   "pi": "Jorge Nocedal",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Alexander Jensen",
+   "role": "phd",
+   "years": [
+    null,
+    2028
+   ],
+   "url": "http://users.iems.northwestern.edu/~smilo/students.html",
+   "sha256": "5c0ba7c8e338981aff12beaac208bc478d83ed18f41c07276d91f97779ba119e",
+   "quote": "Alexander Jensen Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Karen Smilowitz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Partha Mishra",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "http://users.iems.northwestern.edu/~smilo/students.html",
+   "sha256": "5c0ba7c8e338981aff12beaac208bc478d83ed18f41c07276d91f97779ba119e",
+   "quote": "Partha Mishra Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Karen Smilowitz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Eugene Wickett",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "http://users.iems.northwestern.edu/~smilo/students.html",
+   "sha256": "5c0ba7c8e338981aff12beaac208bc478d83ed18f41c07276d91f97779ba119e",
+   "quote": "Eugene Wickett Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Karen Smilowitz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mariana Escallon Barrios",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "http://users.iems.northwestern.edu/~smilo/students.html",
+   "sha256": "5c0ba7c8e338981aff12beaac208bc478d83ed18f41c07276d91f97779ba119e",
+   "quote": "Mariana Escallon Barrios Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Karen Smilowitz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Pol Boada Collado",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "http://users.iems.northwestern.edu/~smilo/students.html",
+   "sha256": "5c0ba7c8e338981aff12beaac208bc478d83ed18f41c07276d91f97779ba119e",
+   "quote": "Pol Boada Collado Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Karen Smilowitz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Liwei Zeng",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "http://users.iems.northwestern.edu/~smilo/students.html",
+   "sha256": "5c0ba7c8e338981aff12beaac208bc478d83ed18f41c07276d91f97779ba119e",
+   "quote": "Liwei Zeng Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Karen Smilowitz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mehmet Basdere",
+   "role": "phd",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "http://users.iems.northwestern.edu/~smilo/students.html",
+   "sha256": "5c0ba7c8e338981aff12beaac208bc478d83ed18f41c07276d91f97779ba119e",
+   "quote": "Mehmet Basdere Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Karen Smilowitz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kezban Yagci Sokat",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "http://users.iems.northwestern.edu/~smilo/students.html",
+   "sha256": "5c0ba7c8e338981aff12beaac208bc478d83ed18f41c07276d91f97779ba119e",
+   "quote": "Kezban Yagci Sokat Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Karen Smilowitz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Joseph Warfel",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "http://users.iems.northwestern.edu/~smilo/students.html",
+   "sha256": "5c0ba7c8e338981aff12beaac208bc478d83ed18f41c07276d91f97779ba119e",
+   "quote": "Joseph Warfel Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students",
+   "pi": "Karen Smilowitz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Changwoo Park",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://nu-vlsi.eecs.northwestern.edu/people.html",
+   "sha256": "3f58c2f011a2dea60e8d6fcc05f06417bbef4f9f5149921c74d1b7c1ae917f7a",
+   "quote": "Changwoo Park Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Students",
+   "pi": "Jie Gu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Zhiwei Zhong",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://nu-vlsi.eecs.northwestern.edu/people.html",
+   "sha256": "3f58c2f011a2dea60e8d6fcc05f06417bbef4f9f5149921c74d1b7c1ae917f7a",
+   "quote": "Zhiwei Zhong Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Students",
+   "pi": "Jie Gu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Qiankai Cao",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://nu-vlsi.eecs.northwestern.edu/people.html",
+   "sha256": "3f58c2f011a2dea60e8d6fcc05f06417bbef4f9f5149921c74d1b7c1ae917f7a",
+   "quote": "Qiankai Cao Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Students",
+   "pi": "Jie Gu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "William McGarry",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://nu-vlsi.eecs.northwestern.edu/people.html",
+   "sha256": "3f58c2f011a2dea60e8d6fcc05f06417bbef4f9f5149921c74d1b7c1ae917f7a",
+   "quote": "Current Students Changwoo Park Ph.D. Student Zhiwei Zhong Ph.D. Student Qiankai Cao Ph.D. Student William McGarry",
+   "note": "lab-page audit 2026-12-04; section: Current Students",
+   "pi": "Jie Gu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Shiyu Guo",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://nu-vlsi.eecs.northwestern.edu/people.html",
+   "sha256": "3f58c2f011a2dea60e8d6fcc05f06417bbef4f9f5149921c74d1b7c1ae917f7a",
+   "quote": "Current Students Changwoo Park Ph.D. Student Zhiwei Zhong Ph.D. Student Qiankai Cao Ph.D. Student William McGarry Shiyu Guo",
+   "note": "lab-page audit 2026-12-04; section: Current Students",
+   "pi": "Jie Gu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Xi Chen",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://nu-vlsi.eecs.northwestern.edu/people.html",
+   "sha256": "3f58c2f011a2dea60e8d6fcc05f06417bbef4f9f5149921c74d1b7c1ae917f7a",
+   "quote": "Xi Chen Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Students",
+   "pi": "Jie Gu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "He Yu",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://nu-vlsi.eecs.northwestern.edu/people.html",
+   "sha256": "3f58c2f011a2dea60e8d6fcc05f06417bbef4f9f5149921c74d1b7c1ae917f7a",
+   "quote": "He Yu Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Students",
+   "pi": "Jie Gu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Yiqi Li",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://nu-vlsi.eecs.northwestern.edu/people.html",
+   "sha256": "3f58c2f011a2dea60e8d6fcc05f06417bbef4f9f5149921c74d1b7c1ae917f7a",
+   "quote": "Current Students Changwoo Park Ph.D. Student Zhiwei Zhong Ph.D. Student Qiankai Cao Ph.D. Student William McGarry Shiyu Guo Xi Chen Ph.D. Student He Yu Ph.D. Student Yiqi Li",
+   "note": "lab-page audit 2026-12-04; section: Current Students",
+   "pi": "Jie Gu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Fuchang Jiang",
+   "role": "masters",
+   "years": [
+    2019,
+    2021
+   ],
+   "url": "https://sites.northwestern.edu/lalehgradlab/people/",
+   "sha256": "da256469ac4870c05c4f4145f88d0d067db67a68141a89b67aea68836aaf9453",
+   "quote": "Fuchang Jiang , Master Student, 2019-2021",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laleh Rad",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Pia Sanpitak",
+   "role": "masters",
+   "years": [
+    2019,
+    2021
+   ],
+   "url": "https://sites.northwestern.edu/lalehgradlab/people/",
+   "sha256": "da256469ac4870c05c4f4145f88d0d067db67a68141a89b67aea68836aaf9453",
+   "quote": "Pia Sanpitak , Master Student, 2019-2021",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laleh Rad",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kaylee Henry",
+   "role": "phd",
+   "years": [
+    2020,
+    2026
+   ],
+   "url": "https://sites.northwestern.edu/lalehgradlab/people/",
+   "sha256": "da256469ac4870c05c4f4145f88d0d067db67a68141a89b67aea68836aaf9453",
+   "quote": "Kaylee Henry , PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laleh Rad",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jasmine Vu",
+   "role": "phd",
+   "years": [
+    2018,
+    2024
+   ],
+   "url": "https://sites.northwestern.edu/lalehgradlab/people/",
+   "sha256": "da256469ac4870c05c4f4145f88d0d067db67a68141a89b67aea68836aaf9453",
+   "quote": "Jasmine Vu , PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laleh Rad",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Milina Muilli",
+   "role": "undergraduate",
+   "years": [
+    2021,
+    2023
+   ],
+   "url": "https://sites.northwestern.edu/lalehgradlab/people/",
+   "sha256": "da256469ac4870c05c4f4145f88d0d067db67a68141a89b67aea68836aaf9453",
+   "quote": "Milina Muilli , Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laleh Rad",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Noa Nuzov",
+   "role": "masters",
+   "years": [
+    2020,
+    2022
+   ],
+   "url": "https://sites.northwestern.edu/lalehgradlab/people/",
+   "sha256": "da256469ac4870c05c4f4145f88d0d067db67a68141a89b67aea68836aaf9453",
+   "quote": "Noa Nuzov , Master Student, 2020-2022",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laleh Rad",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Can Zheng",
+   "role": "masters",
+   "years": [
+    2019,
+    2021
+   ],
+   "url": "https://sites.northwestern.edu/lalehgradlab/people/",
+   "sha256": "da256469ac4870c05c4f4145f88d0d067db67a68141a89b67aea68836aaf9453",
+   "quote": "Can Zheng , Master Student, 2019-2021",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laleh Rad",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xinlu Chen",
+   "role": "masters",
+   "years": [
+    2019,
+    2021
+   ],
+   "url": "https://sites.northwestern.edu/lalehgradlab/people/",
+   "sha256": "da256469ac4870c05c4f4145f88d0d067db67a68141a89b67aea68836aaf9453",
+   "quote": "Xinlu Chen , Master Student, 2019-2021",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laleh Rad",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Stella Lin",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2019
+   ],
+   "url": "https://sites.northwestern.edu/lalehgradlab/people/",
+   "sha256": "da256469ac4870c05c4f4145f88d0d067db67a68141a89b67aea68836aaf9453",
+   "quote": "Stella Lin , Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laleh Rad",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Noah Pasquinelli",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2020
+   ],
+   "url": "https://sites.northwestern.edu/lalehgradlab/people/",
+   "sha256": "da256469ac4870c05c4f4145f88d0d067db67a68141a89b67aea68836aaf9453",
+   "quote": "Noah Pasquinelli , Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laleh Rad",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rohan Kota",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Rohan Kota PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students > Email , Google Scholar , LinkedIn , Website",
+   "pi": "J. Edward Colgate",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Tianhao Zhang",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Tianhao Zhang PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students > Email , Google Scholar , LinkedIn , Website",
+   "pi": "J. Edward Colgate",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Oliver Elise Sterling-Angus",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Oliver Elise Sterling-Angus PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students > Email , LinkedIn , Google Scholar",
+   "pi": "J. Edward Colgate",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "David Burns",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "David Burns, PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "J. Edward Colgate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Roman V. Grigorii",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Roman V. Grigorii, PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "J. Edward Colgate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rebecca Friesen",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Rebecca Friesen, PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Heng Xu, PhD 2021",
+   "pi": "J. Edward Colgate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Craig Shultz",
+   "role": "phd",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Craig Shultz, PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Heng Xu, PhD 2021",
+   "pi": "J. Edward Colgate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Joe Mullenbach",
+   "role": "phd",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Joe Mullenbach, PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Heng Xu, PhD 2021",
+   "pi": "J. Edward Colgate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ben Forbes",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Ben Forbes, MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Heng Xu, PhD 2021",
+   "pi": "J. Edward Colgate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Alyssa Chen",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Alyssa Chen, MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Heng Xu, PhD 2021",
+   "pi": "J. Edward Colgate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kevin Nella",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Kevin Nella, MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Heng Xu, PhD 2021",
+   "pi": "J. Edward Colgate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhenyu Liu",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Zhenyu Liu, MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Heng Xu, PhD 2021",
+   "pi": "J. Edward Colgate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ray Chen",
+   "role": "masters",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Ray Chen, MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Heng Xu, PhD 2021",
+   "pi": "J. Edward Colgate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yi Zhen",
+   "role": "masters",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Yi Zhen, MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Heng Xu, PhD 2021",
+   "pi": "J. Edward Colgate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sophia Huang",
+   "role": "masters",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Sophia Huang, MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Heng Xu, PhD 2021",
+   "pi": "J. Edward Colgate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Evan Li",
+   "role": "masters",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Evan Li, MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Heng Xu, PhD 2021",
+   "pi": "J. Edward Colgate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Warren Taylor",
+   "role": "masters",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Warren Taylor, MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Heng Xu, PhD 2021",
+   "pi": "J. Edward Colgate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lisa Zhu",
+   "role": "visiting",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://sites.northwestern.edu/hapticsgroup/our-team/",
+   "sha256": "e6abf3cd52c77e14c67b6fc6894e8bcc1e7b7fc0203218f607e8c54f87dcda76",
+   "quote": "Lisa Zhu, Visit",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Heng Xu, PhD 2021",
+   "pi": "J. Edward Colgate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Michael Ann DeVito",
+   "role": null,
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://socialmedia.northwestern.edu/people/",
+   "sha256": "8e60a57e44ed1462c59b28c32047bbcecce8a67df5de5195307ffbb65ee93f1e",
+   "quote": "Michael Ann DeVito , Northwestern University, PhD",
+   "note": "lab-page audit 2026-12-04; section: People > LAB ALUMNI",
+   "pi": "Jeremy P. Birnholtz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Colin Fitzpatrick",
+   "role": null,
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://socialmedia.northwestern.edu/people/",
+   "sha256": "8e60a57e44ed1462c59b28c32047bbcecce8a67df5de5195307ffbb65ee93f1e",
+   "quote": "Colin Fitzpatrick , Northwestern University, PhD",
+   "note": "lab-page audit 2026-12-04; section: People > LAB ALUMNI",
+   "pi": "Jeremy P. Birnholtz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Matthew Heston",
+   "role": null,
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://socialmedia.northwestern.edu/people/",
+   "sha256": "8e60a57e44ed1462c59b28c32047bbcecce8a67df5de5195307ffbb65ee93f1e",
+   "quote": "Matthew Heston, Northwestern University, PhD",
+   "note": "lab-page audit 2026-12-04; section: People > LAB ALUMNI",
+   "pi": "Jeremy P. Birnholtz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Madeline Smith",
+   "role": null,
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://socialmedia.northwestern.edu/people/",
+   "sha256": "8e60a57e44ed1462c59b28c32047bbcecce8a67df5de5195307ffbb65ee93f1e",
+   "quote": "Madeline Smith, Northwestern University, PhD",
+   "note": "lab-page audit 2026-12-04; section: People > LAB ALUMNI",
+   "pi": "Jeremy P. Birnholtz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nia Mcclendon",
+   "role": null,
+   "years": null,
+   "url": "https://sites.northwestern.edu/markbeemanlab/team/",
+   "sha256": "da4dc84d81f4784b5359aaacb4ad94dcd5a9d656ef56df11f8584856225ef6d0",
+   "quote": "Nia Mcclendon (5th year); Alissa Gomez (4th year)",
+   "note": "lab-page audit 2026-12-04; section: Team",
+   "pi": "Mark Beeman",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Akash Pandey",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Akash Pandey (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Vispi Karkaria",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Vispi Karkaria (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hengrui Zhang",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Hengrui Zhang (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ryo Komiyama",
+   "role": "other",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Ryo Komiyama (Visit",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Vinamra Saxena",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Vinamra Saxena (MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Dong Hyun Ha",
+   "role": "other",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Dong Hyun Ha (Visit",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yaxin Cui",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Yaxin Cui (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Umar Farooq Ghumman",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Umar Farooq Ghumman (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yu-Chin Chan",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Yu-Chin Chan (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Akshay Iyer",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Akshay Iyer (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tianyu Huang",
+   "role": "masters",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Tianyu Huang (MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tingting Wei",
+   "role": "phd",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Tingting Wei (Visiting Predoctoral",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Siyu Tao",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Siyu Tao (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jian Xie",
+   "role": "phd",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Jian Xie (Visiting Predoctoral",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jun Lu",
+   "role": "phd",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Jun Lu (Visiting Predoctoral",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wenyu Han",
+   "role": "masters",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Wenyu Han (MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jun Hu",
+   "role": "phd",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Jun Hu (Visiting Predoctoral",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiaolin Li",
+   "role": "phd",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Xiaolin Li (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yichi Zhang",
+   "role": "phd",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Yichi Zhang (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yunjian Qiu",
+   "role": "masters",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Yunjian Qiu (MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mouad Fergoug",
+   "role": "phd",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Mouad Fergoug (Visiting Predoctoral",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tucker Kearney",
+   "role": "masters",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Tucker Kearney (MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shuangcheng Yu",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Shuangcheng Yu (PhD, 6/2017), Sun Metals Group, LLC. Yi Li (MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiadong Deng",
+   "role": "phd",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Jiadong Deng (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Adrien Spagnol",
+   "role": "phd",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Adrien Spagnol (Visiting Predoctoral",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Veronica Seager",
+   "role": "masters",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Veronica Seager (MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mingxian Wang",
+   "role": "phd",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://ideal.mech.northwestern.edu/people/alumni/",
+   "sha256": "1741d50e6082f60f43276a39344d1d95006746d0845b2f2cc7601220b429df1c",
+   "quote": "Mingxian Wang (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Tuba Dollar (PhD, 08/2025), GE Aerospace",
+   "pi": "Wei Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yikuan Li",
+   "role": "phd",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://labs.feinberg.northwestern.edu/luolab/people/index.html",
+   "capture_url": "https://web.archive.org/web/20250115093254id_/https://labs.feinberg.northwestern.edu/luolab/people/index.html",
+   "sha256": "518f26105c9558d2d3497c73ec00b26e09ff73f332d96a9f06012c0c627cce12",
+   "quote": "Yikuan Li PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Student (co-advised with Dr. Diego Klabjan)",
+   "pi": "Yuan Luo",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuanjing Ma",
+   "role": null,
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://labs.feinberg.northwestern.edu/luolab/people/index.html",
+   "capture_url": "https://web.archive.org/web/20250115093254id_/https://labs.feinberg.northwestern.edu/luolab/people/index.html",
+   "sha256": "518f26105c9558d2d3497c73ec00b26e09ff73f332d96a9f06012c0c627cce12",
+   "quote": "Yuanjing Ma yuanjingma2020( at )u.northwestern.edu PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Yuan Luo",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Emmy Markgraf",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.northwestern.edu/roboticmatterlab/the-team/",
+   "sha256": "4106ce48616d2defe5cf9dda178adc4b6b1e9b096cc659e79c103f53c19f0806",
+   "quote": "Emmy Markgraf Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. Candidate | Materials Science & Engineering > B.S.",
+   "pi": "Ryan L. Truby",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Alec Lucas",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.northwestern.edu/roboticmatterlab/the-team/",
+   "sha256": "4106ce48616d2defe5cf9dda178adc4b6b1e9b096cc659e79c103f53c19f0806",
+   "quote": "Alec Lucas Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. Candidate | Materials Science & Engineering > B.S.",
+   "pi": "Ryan L. Truby",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  }
+ ],
+ "papers": []
+}
