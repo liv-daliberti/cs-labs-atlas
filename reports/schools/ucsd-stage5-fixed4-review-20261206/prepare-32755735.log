@@ -1,0 +1,6 @@
+code snapshot: commit d8d9956ba45edf1da881f261a4542fec4a87e04b (job-start) at /tmp/atlas-code-od2961-32755735; data stays at /n/fs/resemble/homogenizing-science/code
+Traceback (most recent call last):
+  File "/n/fs/resemble/homogenizing-science/scratch/stage5-ucsd-fixed4-independent-20261206/prepare_scan.py", line 12, in <module>
+    else:assert sha(path)==h,(n,sha(path),h)
+                ^^^^^^^^^^^^
+AssertionError: ('audit-identity.json', 'd60fbf3f1151eb881c1bc81462bfdf543d7b429d8aa736961ef80decd4f6a292', 'f6a1a3ed70d4f6d4203e4f338c2293fb3673c6eda4cd789e1d8f8ddeab6d0209')
