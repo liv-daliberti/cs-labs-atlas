@@ -59,8 +59,8 @@ The original discovery snapshot below is retained with its original counts and s
                         'The initial discovery pass preserved every original native link and left canonical reviewed evidence, built packages, catalogs, progress scores and gates unchanged. The native integration documented above subsequently applied reviewed identities and the regular builder.')
     readme.write_text(text)
     paths = {n: P.data(n,'tau') for n in ['pis.json','students.json','report.json','lab_papers.jsonl.gz','student_papers.jsonl.gz',
-                                                'identity-bindings-school.json','dblp-dump-persons-school.json.gz','dblp-dump-pages-school.json.gz']}
-    paths.update({n: OUT/n for n in ['papers-flagged.csv','integration-result.json','integration-lab-summary.csv','labs-without-admitted-papers.csv','native-validation.json']})
+                                                'identity-bindings-school.json','census-overrides-school.json','post-snapshot-works.json','dblp-dump-persons-school.json.gz','dblp-dump-pages-school.json.gz']}
+    paths.update({n: OUT/n for n in ['papers-flagged.csv','integration-result.json','integration-lab-summary.csv','labs-without-admitted-papers.csv','native-validation.json','receipt.json','papers.csv','source-paper-records.csv','lab-summary.csv','dblp-persons.json.gz','openalex-source-works.jsonl.gz','identity-proposals.json','review-decisions.json','named-year-source-review.json','late-proposals.json','late-review.json','late-source-works.jsonl.gz','identity-integration-review.json','trial-preservation.json']})
     paths.update({'table/'+n: RECIPE/n for n in ['table.md','table.csv','table.txt','snapshot.json','snapshot-ranked.json','onboarding-snapshot.json']})
     manifest = {n: dict(path=str(path), sha256=digest(path), bytes=path.stat().st_size) for n,path in paths.items()}
     (OUT/'integration-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
