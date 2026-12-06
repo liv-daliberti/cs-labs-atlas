@@ -4,6 +4,7 @@ import gzip
 import hashlib
 import json
 import os
+import shutil
 from pathlib import Path
 import subprocess
 import sys
@@ -15,7 +16,7 @@ import school_closeout as C
 KEY = 'nyu'
 ROOT = P.SCRATCH / 'stage5-nyu-20261206'
 OVERLAY = ROOT / 'overlay'
-OUT = ROOT / 'native'
+OUT = ROOT / os.environ.get('ATLAS_NYU_NATIVE_RUN', 'native')
 OUT.mkdir(exist_ok=True)
 assert not (OUT / 'input-seal.json').exists(), 'Use a fresh output directory for a new run'
 SPECS = C.input_specs(KEY)
@@ -51,8 +52,10 @@ before = state()
 admitted = facts()
 source_root = Path(os.environ['CS_ATLAS_TOOLS']).parent
 patches = {}
-for name in ('identity-bindings-school.json', 'census-overrides-school.json'):
+for name in ('identity-bindings-school.json', 'census-overrides-school.json', 'audit-identity.json', 'pi-publication-lists.json'):
     source = P.data(name, KEY, root=source_root, layout='split')
+    if not source.exists():
+        continue
     target = O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of()) / name
     assert target.read_bytes() == source.read_bytes(), ('Private reviewed source differs from committed source', name)
     patches[name] = {'sha256': hashlib.sha256(source.read_bytes()).hexdigest(), 'source': str(source)}
@@ -82,3 +85,13 @@ receipt = {'school': KEY, 'code_commit': os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],
 assert not changed, ('Canonical inputs changed', changed)
 assert receipt['all_admitted_facts_preserved'], 'Review exact lost facts before considering this candidate'
 print('PRIVATE_NYU_NATIVE_FINISHED', {k: (v['before'], v['after']) for k, v in comparison.items()}, flush=True)
+
+package = OUT / 'package'
+package.mkdir()
+manifest = {}
+for name in ('pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz', 'report.json'):
+    source = O.out_part(OVERLAY, KEY, 'derived', layout=O.layout_of()) / name
+    target = package / name
+    shutil.copy2(source, target)
+    manifest[name] = {'sha256': hashlib.sha256(target.read_bytes()).hexdigest(), 'bytes': target.stat().st_size}
+(OUT / 'package-sha256.json').write_text(json.dumps(manifest, indent=2) + '\n')
