@@ -1,7 +1,6 @@
 """Collect narrowly owned PKU originals and complete research DBLP candidates."""
 import hashlib
 import json
-from pathlib import Path
 import sqlite3
 import subprocess
 import sys

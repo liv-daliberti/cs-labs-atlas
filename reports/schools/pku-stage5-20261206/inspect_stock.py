@@ -3,13 +3,11 @@ import collections
 import gzip
 import hashlib
 import json
-from pathlib import Path
 import re
 import sys
 
 import atlas_paths as P
 from pi_hierarchy import Name, norm_title, toks
-import school_config as S
 
 ROOT = P.SCRATCH / 'stage5-pku-20261206'
 RUN = ROOT / 'protocol-refresh'

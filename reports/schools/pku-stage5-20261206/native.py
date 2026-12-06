@@ -14,8 +14,8 @@ import school_closeout as C
 
 KEY = 'pku'
 ROOT = P.SCRATCH / 'stage5-pku-20261206'
-OVERLAY = ROOT / 'protocol-refresh' / 'overlay'
-OUT = ROOT / 'native-stock-diagnostic'
+OVERLAY = ROOT / os.environ.get('ATLAS_PKU_OVERLAY', 'protocol-refresh/overlay')
+OUT = ROOT / os.environ.get('ATLAS_PKU_NATIVE_RUN', 'native-stock-diagnostic')
 OUT.mkdir(exist_ok=True)
 assert not (OUT / 'input-seal.json').exists()
 SPECS = C.input_specs(KEY)
