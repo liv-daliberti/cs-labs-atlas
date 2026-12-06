@@ -1,4 +1,3 @@
-from pathlib import Path
 import sys,json,re,collections,hashlib,time
 sys.argv=['dblp_dump_persons.py']
 import atlas_paths as P

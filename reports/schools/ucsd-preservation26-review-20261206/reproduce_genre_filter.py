@@ -1,5 +1,5 @@
 from pathlib import Path
-import json,gzip,sys,re,hashlib
+import json,gzip,re
 import importlib.util, os, pathlib
 _tool_spec = importlib.util.spec_from_file_location('school_web', pathlib.Path(os.environ['CS_ATLAS_TOOLS']) / 'school_web.py')
 _tool_bootstrap = importlib.util.module_from_spec(_tool_spec)

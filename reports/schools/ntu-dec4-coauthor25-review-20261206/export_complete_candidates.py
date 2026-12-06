@@ -1,4 +1,4 @@
-import pathlib,sys,json,gzip,hashlib,collections,unicodedata,re,time
+import sys,json,gzip,hashlib,collections,unicodedata,re,time
 sys.argv=['dblp_dump_persons.py'];import atlas_paths as P,dblp_dump_persons as D
 from pi_hierarchy import norm_title,not_a_paper
 r=P.SCRATCH/'stage5-ntu-dec4-coauthor25-independent-20261206';packet=json.loads((r/'frozen-worker-packet.json').read_text());cases={c['name']:c for c in packet['cases']};excluded_names=set(cases);excluded_pids={pid for c in cases.values() for pid in c['original_binding']['dblp']};source_hashes={}

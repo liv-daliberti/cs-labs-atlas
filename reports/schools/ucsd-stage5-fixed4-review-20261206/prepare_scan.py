@@ -1,4 +1,4 @@
-import os,sys,json,pathlib,hashlib,shutil,subprocess,sqlite3,zlib,unicodedata,re,gzip,datetime
+import os,sys,json,pathlib,hashlib,shutil,subprocess,sqlite3,zlib,unicodedata,re,datetime
 import importlib.util
 _tool_spec = importlib.util.spec_from_file_location('school_web', pathlib.Path(os.environ['CS_ATLAS_TOOLS']) / 'school_web.py')
 _tool_bootstrap = importlib.util.module_from_spec(_tool_spec)
