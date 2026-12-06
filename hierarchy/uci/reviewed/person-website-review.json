@@ -1,0 +1,3472 @@
+{
+ "school": "uci",
+ "rows": [
+  {
+   "person": "Donald J. Patterson",
+   "url": "https://www.djp3.net/",
+   "decision": "website_found",
+   "reviewer": "claude-fixer-small6-1205",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-04T23:38:06+00:00",
+   "sha256": "a0d631a6a53ed2a892bc8e257843b1c550f87e79d5a88e48a708202e466719b5",
+   "name_quote": "Donald J. Patterson",
+   "tie_quote": "teach an online Master’s course in the UC Irvine MHCID program",
+   "reason": "Found by web search; the personal site names him and describes his UC Irvine teaching. No fetchable official UCI page links it (his ics.uci.edu profile hosts disallow ClaudeBot in robots.txt), so the official link is not independently shown."
+  },
+  {
+   "person": "A. Lee Swindlehurst",
+   "reviewer": "claude-uci-websites-part1",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:03:39Z",
+   "url": "https://github.com/ls-wireless",
+   "decision": "website_found",
+   "sha256": "9a2cb7a949340dea1b802f2b462940132d56094d371036b829fbaea3c6e8a607",
+   "name_quote": "Swindlehurst",
+   "tie_quote": "LS Wireless Lab is a research group at the University of California, Irvine",
+   "reason": "Official page https://engineering.uci.edu/directory/swindlehurst_lee.php (sha 7ef9b42a004c) links the lab as 'LS Wireless Lab' to github.com/ls-wireless; lab pages are on github.io/GitHub (ls-wireless.github.io, README names UC Irvine)."
+  },
+  {
+   "person": "Aleksandr Figotin",
+   "reviewer": "claude-uci-websites-part1",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:03:50Z",
+   "url": "https://webapps.math.uci.edu/~afigotin/",
+   "decision": "website_found",
+   "sha256": "3e0c7491a5a580abf355c5f5918539a32d322a9a04ad645b95299f0526691b32",
+   "name_quote": "Alexander Figotin Professor of Mathematics",
+   "tie_quote": "Department of Mathematics University of California, Irvine",
+   "reason": "Web search; personal homepage on UCI host webapps.math.uci.edu (www.math.uci.edu/~afigotin redirects there); the math.uci.edu profile page did not fetch (404)."
+  },
+  {
+   "person": "Alexander Veidenbaum",
+   "reviewer": "claude-uci-websites-part1",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:03:56Z",
+   "url": "https://ics.uci.edu/~alexv",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Web search found own site https://ics.uci.edu/~alexv; its host (www.ics.uci.edu/ics.uci.edu) robots.txt names ClaudeBot with Disallow: /, so the helper refuses it. Searched ICS profile (ics.uci.edu/?p=5649, same blocked host) and web.",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot\nDisallow: /"
+    }
+   ]
+  },
+  {
+   "person": "Aditi Majumder",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:02:24Z",
+   "decision": "website_found",
+   "url": "https://graphics.ics.uci.edu/",
+   "sha256": "38357be62d9fe8dd0b0d0d27c29fe8a2385bae03d11659ee66dd4c89397b7465",
+   "name_quote": "Aditi Majumder Professor",
+   "tie_quote": "University of California, Irvine",
+   "reason": "web search; lab site on UCI host graphics.ics.uci.edu (iGravi), its People page lists her as faculty; her ics.uci.edu profile is not fetchable"
+  },
+  {
+   "person": "Alexander Berg",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:02:24Z",
+   "decision": "website_found",
+   "url": "https://acberg.com/",
+   "sha256": "e9f404a711e24bc49fd30102da0e6c8f5460569e7b3857c67b6622c187c0ca62",
+   "name_quote": "Alexander C. Berg",
+   "tie_quote": "UC Irvine Computer Science",
+   "reason": "web search; personal homepage acberg.com, linked from his UCI ICS profile (ics.uci.edu not fetchable; seen in search snippet of archive-www.ics.uci.edu profile)"
+  },
+  {
+   "person": "Andrei M. Shkel",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:02:25Z",
+   "decision": "website_found",
+   "url": "https://mems.eng.uci.edu/",
+   "sha256": "1efa793bb94020c91a29276edf62108b933808a00a2b29db046d48b418df2965",
+   "name_quote": "Professor Andrei M. Shkel",
+   "tie_quote": "4200 Engineering Gateway",
+   "reason": "web search; MicroSystems Laboratory site on UCI host mems.eng.uci.edu, lists him as Lab Director"
+  },
+  {
+   "person": "Anna Ma",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:02:26Z",
+   "decision": "website_found",
+   "url": "https://anna-math.github.io/",
+   "sha256": "1a9d597acbc76bbf11d62dac2050d5241a79e4bd7136dcec9ef92bcbc6224f4b",
+   "name_quote": "Anna Ma Associate Professor",
+   "tie_quote": "University of California, Irvine",
+   "reason": "web search; personal homepage anna-math.github.io, the old sites.google.com/view/annama page redirects to it"
+  },
+  {
+   "person": "Aparna Chandramowlishwaran",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:05:04Z",
+   "decision": "website_found",
+   "url": "https://hpcforge.eng.uci.edu/",
+   "sha256": "b11505a691682440bd12931ace95e0deab68885f928942afe2117dfad036ea3c",
+   "name_quote": "Aparna Chandramowlishwaran",
+   "tie_quote": "HPC Forge · UC Irvine",
+   "reason": "web search; lab site on UCI host hpcforge.eng.uci.edu (HPC Forge) naming her as PI"
+  },
+  {
+   "person": "Arkajyoti Saha",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:05:05Z",
+   "decision": "website_found",
+   "url": "https://www.arkajyotisaha.com/",
+   "sha256": "18410a83d33143f131819fbf060a9821d97f7f60ec86e98235c680331532e311",
+   "name_quote": "Arkajyoti (Arka) Saha",
+   "tie_quote": "Donald Bren School of Information and Computer Sciences at UC Irvine",
+   "reason": "web search; personal homepage arkajyotisaha.com, found among results for his UCI Statistics profile"
+  },
+  {
+   "person": "Bonnie A. Nardi",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:05:05Z",
+   "decision": "website_found",
+   "url": "https://darrouzet-nardi.net/bonnie/",
+   "sha256": "de9fd91777d85224603640168551f232a4dabc8720a9770cbbaf081a7744464d",
+   "name_quote": "I am a faculty member in the Department of Informatics",
+   "tie_quote": "Donald Bren School of Information and Computer Sciences at the University of Califor",
+   "reason": "web search; personal homepage darrouzet-nardi.net/bonnie, linked from her Google Scholar profile"
+  },
+  {
+   "person": "Camilo Velez Cuervo",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:05:06Z",
+   "decision": "website_found",
+   "url": "https://camilovelez.site123.me/",
+   "sha256": "1523a47dae228b7d1f5492c7c1c00e5fcddd14eb6aacc18671ab014a344f4c90",
+   "name_quote": "I am an Assistant Professor at University of California, Irvine",
+   "tie_quote": "Mechanical and Aerospace Engineering Department",
+   "reason": "official page robotics.eng.uci.edu/magnetic-microsystems-and-microrobotics-lab/ (sha aa6c6d3bb1eb) links camilovelez.site123.me"
+  },
+  {
+   "person": "Charles S. Zender",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:05:07Z",
+   "decision": "website_found",
+   "url": "https://sites.ps.uci.edu/zender/people/",
+   "sha256": "0a82114d50d9a6ea23eaec7e0498035b70489c25106e9e45f9aa62b13bdfc3fd",
+   "name_quote": "Dr. Charles (Charlie) Zender",
+   "tie_quote": "Professor of Earth System Scie",
+   "reason": "official UCI faculty profile faculty.uci.edu/profile/?facultyId=4743 (sha 71c72205a444) links sites.ps.uci.edu/zender"
+  },
+  {
+   "person": "Craig E. L. Stark",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:05:08Z",
+   "decision": "website_found",
+   "url": "https://faculty.sites.uci.edu/starklab/craig-stark-phd/",
+   "sha256": "b11dba3876b7e69d8e2df91c2741614956d8626b485c4ea6d341d0b1db6506fe",
+   "name_quote": "Craig Stark, Ph.D.",
+   "tie_quote": "University of California, Irvine School of Biological Sciences",
+   "reason": "official UCI faculty profile faculty.uci.edu/profile/?facultyId=5504 links the Stark Lab website faculty.sites.uci.edu/starklab"
+  },
+  {
+   "person": "David J. Reinkensmeyer",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:05:09Z",
+   "decision": "website_found",
+   "url": "https://faculty.sites.uci.edu/bioroboticslab/lab-members/",
+   "sha256": "4004070c2cd9a35a011485074eac84a76afcf464869ce0eaf6b322a1372262ff",
+   "name_quote": "David Reinkensmeyer, Ph.D.",
+   "tie_quote": "University of California Irvine",
+   "reason": "official UCI faculty profile faculty.uci.edu/profile/?facultyId=4691 links Biorobotics lab site faculty.sites.uci.edu/bioroboticslab"
+  },
+  {
+   "person": "Elaheh Bozorgzadeh",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:06:08Z",
+   "decision": "website_found",
+   "url": "https://eli.ics.uci.edu/",
+   "sha256": "16fec4fbaf8bb68a444ece9aa8dce13dc67f4af48d6e501ec69021e25d0fe994",
+   "name_quote": "Elaheh (Eli) Bozorgzadeh",
+   "tie_quote": "Computer Science Department University of California, Irvin",
+   "reason": "web search; lab/personal site on UCI host eli.ics.uci.edu (her faculty.uci.edu profile facultyId=4976 links the older www.ics.uci.edu/~eli, which is not fetchable)"
+  },
+  {
+   "person": "Fadi J. Kurdahi",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:06:09Z",
+   "decision": "website_found",
+   "url": "https://fadikurdahi.com/",
+   "sha256": "17b42e8a131f8e3f3910e77389d3deeab803325081af6af183a6ea3fde3f51ca",
+   "name_quote": "Fadi Kurdahi",
+   "tie_quote": "Distinguished Professor EECS · UC Irvine",
+   "reason": "web search; personal homepage fadikurdahi.com listed among results for his UCI profiles"
+  },
+  {
+   "person": "Fei Xia",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:06:13Z",
+   "decision": "website_found",
+   "url": "https://www.xia-lab.com/team",
+   "sha256": "96daf12de2eb20fdb69804f94c9def18e62deb295d9e94ac347eb8a7bb6ef2e7",
+   "name_quote": "Fei Xia, Ph.D., Principle Investigator",
+   "tie_quote": "Fei is an Assistant Professor of Electrical Engineering and Computer Science",
+   "reason": "web search; lab site xia-lab.com (Fei Xia Research Lab @ UC Irvine); engineering.uci.edu/users/fei-xia profile exists"
+  },
+  {
+   "person": "Hengrui Cai",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:09:44Z",
+   "decision": "website_found",
+   "url": "https://hengruicai.github.io/",
+   "sha256": "1f1db36c1fc71466adb67abc2369c09bfd23df122caef2672c11741ba358c172",
+   "name_quote": "Hengrui Cai",
+   "tie_quote": "I am an Assistant Professor of Statistics in the Donald Bre",
+   "reason": "web search; personal homepage hengruicai.github.io, named in results for her UCI Statistics profile"
+  },
+  {
+   "person": "Jing Zhang",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:09:44Z",
+   "decision": "website_found",
+   "url": "https://jingzhanglab.org/",
+   "sha256": "fa89280bd68e15337d893fdc64b48e08674a577e3fab5338ac39345cd97bb0aa",
+   "name_quote": "Jing Zhang, Ph.D.",
+   "tie_quote": "Associate Professor of Computer Science University of California, Irvine",
+   "reason": "web search; Zhang Lab site jingzhanglab.org (also mirrored at sites.uci.edu/zhanglab)"
+  },
+  {
+   "person": "John L. Crawford",
+   "reviewer": "claude-uci-websites-part2",
+   "reviewed_on": "2026-12-05",
+   "at": "2026-12-05T00:09:45Z",
+   "decision": "website_found",
+   "url": "https://emrg.embodied.net/",
+   "sha256": "d334d6dde5af1739b1f98ddea61ec0e373e3d2ad9c0a5383febf2b52fd4db55a",
+   "name_quote": "Directed by Professor John Crawford",
+   "tie_quote": "is based at University of C",
+   "reason": "official UCI faculty profile faculty.uci.edu/profile/?facultyId=7231 (sha 2cedc209690d) links Embodied Media Research Group emrg.embodied.net and jc.embodied.net"
+  },
+  {
+   "person": "Alexandru Nicolau",
+   "url": "https://www.ics.uci.edu/~nicolau/",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~nicolau/; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=2080 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=2080",
+     "sha256": "a2f1c988546698082d11d662424ae1e1858ae3d84dac7f64c98ed8492048aa05",
+     "quote": "Nicolau"
+    }
+   ]
+  },
+  {
+   "person": "Alfred Kobsa",
+   "url": "https://www.ics.uci.edu/~kobsa/",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~kobsa/; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=4662 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=4662",
+     "sha256": "d71f61bb4b4f2d9bdb2fec8da4dee1241f56d059f61b1e970db996d14029ee8b",
+     "quote": "Kobsa"
+    }
+   ]
+  },
+  {
+   "person": "Dan S. Hirschberg",
+   "url": "https://www.ics.uci.edu/~dan/",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~dan/; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=2339 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=2339",
+     "sha256": "2d4d4e99afddb1926e5334b94ae3056912d28527db802ffc9d658b6d8baf2a65",
+     "quote": "Hirschberg"
+    }
+   ]
+  },
+  {
+   "person": "Daniel L. Gillen",
+   "url": "https://www.ics.uci.edu/~dgillen/",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~dgillen/; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=5480 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=5480",
+     "sha256": "e8311c652f50c4788b21483a2e999471c3827807f96fabc4b9a8d443c077eb05",
+     "quote": "Gillen"
+    }
+   ]
+  },
+  {
+   "person": "Debra J. Richardson",
+   "url": "https://www.ics.uci.edu/~djr/DebraJRichardson/Home.html",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~djr/DebraJRichardson/Home.html; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. A web search returned this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    }
+   ]
+  },
+  {
+   "person": "Erik B. Sudderth",
+   "url": "https://www.ics.uci.edu/~sudderth",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~sudderth; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. A web search returned this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    }
+   ]
+  },
+  {
+   "person": "Hal S. Stern",
+   "url": "https://www.ics.uci.edu/~sternh",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~sternh; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. A web search returned this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    }
+   ]
+  },
+  {
+   "person": "Isaac D. Scherson",
+   "url": "https://www.ics.uci.edu/~isaac/",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~isaac/; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=2318 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=2318",
+     "sha256": "0f4f0efcef2abf07ad793989b3c92589a86662b5b5d97df79aa20b6c3ee70208",
+     "quote": "Scherson"
+    }
+   ]
+  },
+  {
+   "person": "Jessica Utts",
+   "url": "https://www.ics.uci.edu/~jutts",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~jutts; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. A web search returned this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    }
+   ]
+  },
+  {
+   "person": "Lubomir Bic",
+   "url": "https://www.ics.uci.edu/~bic",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~bic; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://engineering.uci.edu/directory/bic_lubomir.php links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://engineering.uci.edu/directory/bic_lubomir.php",
+     "sha256": "bcdbd98fe61d4c364f9cfb60c6b4e5c35ed4a24abd191dc3490d2bce93822aee",
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "person": "Magda S. El Zarki",
+   "url": "https://www.ics.uci.edu/~magda/",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~magda/; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=4520 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=4520",
+     "sha256": "da0838fbde4d42c601429b2737596e645f3289df92b0e93eb68452842070b03a",
+     "quote": "Zarki"
+    }
+   ]
+  },
+  {
+   "person": "Marios Papaefthymiou",
+   "url": "https://www.ics.uci.edu/~marios",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~marios; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. A web search returned this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    }
+   ]
+  },
+  {
+   "person": "Michael B. Dillencourt",
+   "url": "https://www.ics.uci.edu/~dillenco/",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~dillenco/; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=2267 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=2267",
+     "sha256": "b7dccee7e5041ad99e10de3a96def1de90d65703f263b4018a1720ad76df7ae0",
+     "quote": "Dillencourt"
+    }
+   ]
+  },
+  {
+   "person": "Michael T. Goodrich",
+   "url": "https://www.ics.uci.edu/~goodrich/",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~goodrich/; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=4682 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=4682",
+     "sha256": "a28761c2f7fa80128410dac7e394649424137cd70edac71964259d39df0383ce",
+     "quote": "Goodrich"
+    }
+   ]
+  },
+  {
+   "person": "Nalini Venkatasubramanian",
+   "url": "https://www.ics.uci.edu/~nalini/",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~nalini/; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=4689 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=4689",
+     "sha256": "70ccb96f1f266b8e1c5cb4aa37d953446a140958b95b5da5beaa7077fcc5b261",
+     "quote": "Venkatasubramanian"
+    }
+   ]
+  },
+  {
+   "person": "Padhraic J. Smyth",
+   "url": "https://www.ics.uci.edu/~smyth/",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~smyth/; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=4518 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=4518",
+     "sha256": "fbeb9316d6dd4cd81de90d3e14c77fbdb4d88255ac4da2b3a2469a4345900f82",
+     "quote": "Smyth"
+    }
+   ]
+  },
+  {
+   "person": "Qi Alfred Chen",
+   "url": "https://ics.uci.edu/~alfchen/",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://ics.uci.edu/~alfchen/; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://engineering.uci.edu/directory/chen_alfred.php links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://engineering.uci.edu/directory/chen_alfred.php",
+     "sha256": "042bf9c07c03aa22a36e6fe6a2f6cffb5d16152e618676af9b49b83b72ac564b",
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "person": "Richard H. Lathrop",
+   "url": "https://www.ics.uci.edu/~rickl/",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~rickl/; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=4556 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=4556",
+     "sha256": "915b480c1b336893e8716ebd2cf304636e9a0c8d30b8ad4c768139982d64475d",
+     "quote": "Lathrop"
+    }
+   ]
+  },
+  {
+   "person": "Rina Dechter",
+   "url": "https://www.ics.uci.edu/~dechter/",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~dechter/; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=2398 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=2398",
+     "sha256": "bc2813d1931555ec587a8167dfd862addaf6d175445d149a0314d140d68cbf12",
+     "quote": "Dechter"
+    }
+   ]
+  },
+  {
+   "person": "Sandra S. Irani",
+   "url": "https://www.ics.uci.edu/~irani/",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~irani/; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=2338 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=2338",
+     "sha256": "8492a7316810105aa1b6ab5fa8cfb77996c14243ecd65e37a3567bbd686aa83e",
+     "quote": "Irani"
+    }
+   ]
+  },
+  {
+   "person": "Sang-Woo Jun",
+   "url": "https://www.ics.uci.edu/~swjun",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~swjun; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. A web search returned this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    }
+   ]
+  },
+  {
+   "person": "Sangeetha Abdu Jyothi",
+   "url": "https://www.ics.uci.edu/~sabdujyo",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~sabdujyo; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. A web search returned this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    }
+   ]
+  },
+  {
+   "person": "Scott Bartell",
+   "url": "https://www.ics.uci.edu/~sbartell/cv.html",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~sbartell/cv.html; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=5377 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=5377",
+     "sha256": "196abc5b5170456224ab3183668ea5c7f341d540331557c290629e0eff4d6547",
+     "quote": "Bartell"
+    }
+   ]
+  },
+  {
+   "person": "Stanislaw M. Jarecki",
+   "url": "https://www.ics.uci.edu/~stasio",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~stasio; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=5045 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=5045",
+     "sha256": "7d5a62c5143bacb968b013e7fd1b10c27b1933d699743b7e8cb77f8c2b939b1e",
+     "quote": "Jarecki"
+    }
+   ]
+  },
+  {
+   "person": "Sven Koenig",
+   "url": "https://ics.uci.edu/~svenk/",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://ics.uci.edu/~svenk/; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=7246 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=7246",
+     "sha256": "6e66b575d32cea5defe1d3f78684704115e6eb44c687a65d55246b301b44eb89",
+     "quote": "Koenig"
+    }
+   ]
+  },
+  {
+   "person": "Tony D. Givargis",
+   "url": "https://ics.uci.edu/~givargis/",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://ics.uci.edu/~givargis/; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. The official profile https://faculty.uci.edu/profile/?facultyId=4681 links this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=4681",
+     "sha256": "a71779e591217b243aba009b696b6bdd3d37aa8ca2475e9ebea06faf481b0ad9",
+     "quote": "Givargis"
+    }
+   ]
+  },
+  {
+   "person": "Vijay Vazirani",
+   "url": "https://www.ics.uci.edu/~vazirani",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~vazirani; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. A web search returned this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    }
+   ]
+  },
+  {
+   "person": "Wesley O. Johnson",
+   "url": "https://www.ics.uci.edu/~wjohnson",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~wjohnson; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. A web search returned this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    }
+   ]
+  },
+  {
+   "person": "William M. Tomlinson",
+   "url": "https://www.ics.uci.edu/~wmt",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~wmt; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. A web search returned this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    }
+   ]
+  },
+  {
+   "person": "Yaming Yu",
+   "url": "https://www.ics.uci.edu/~yamingy",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~yamingy; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. A web search returned this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    }
+   ]
+  },
+  {
+   "person": "Zhaoxia Yu",
+   "url": "https://www.ics.uci.edu/~zhaoxia",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The person's own page is https://www.ics.uci.edu/~zhaoxia; that host's robots.txt names ClaudeBot and disallows everything, so neither the page nor archived copies were read. A web search returned this address; no other own site of this person that we can read was found.",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:15:01+00:00",
+   "sources": [
+    {
+     "url": "https://www.ics.uci.edu/robots.txt",
+     "sha256": "ddb4abad55932bf9be99a36c4a8f01a0dd0a2d64926110b19d93dae3f5648144",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Barbara W. Sarnecka",
+   "decision": "website_found",
+   "url": "https://sarneckalab.blogspot.com/",
+   "sha256": "8d64adf185568e5f7d218b2dd1aacb1809de40c4f73840c0bf79ff13ab7eac46",
+   "name_quote": "Barbara W. Sarnecka",
+   "tie_quote": "I'm a professor of Cognitive Sciences at the University of California-Irvine",
+   "reason": "Public site of the lab, written by this person. The lab site the UCI profile links (sites.google.com/uci.edu/sarneckalab) asks for a Google sign-in, so it was not read."
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Stuart A. Kleinfelder",
+   "decision": "website_found",
+   "url": "https://newport.eecs.uci.edu/~stuartk/Welcome.html",
+   "sha256": "5f357eb6b306e8577ba1055d272e888340aa01d7f72e71f08dc21d3ca08b88bd",
+   "name_quote": "Dr. Stuart Kleinfelder",
+   "tie_quote": "Integrated Scientific Imaging Laboratory Dr. Stuart Kleinfelder, Ph.D.",
+   "reason": "Lab page on the UCI EECS host under the same user name (~stuartk) as the homepage address the official UCI profile links; the live address was refused, so it was read from the archived copy https://web.archive.org/web/20260613143654id_/https://newport.eecs.uci.edu/~stuartk/Welcome.html."
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "James Jones",
+   "decision": "website_found",
+   "url": "http://spideruci.org/about/",
+   "sha256": "a8d2195bcab6245a760613a2924c8b845a2ac78d0d3ad344263874fea64b2947",
+   "name_quote": "Jim Jones",
+   "tie_quote": "Email: jajones@uci.edu",
+   "reason": "Site of the Spider Lab this person directs; read from the archived copy https://web.archive.org/web/20190907044914id_/http://spideruci.org/about/."
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Daniel Epstein",
+   "decision": "website_found",
+   "url": "https://depstein.net/",
+   "sha256": "3da27e471983d7d4dd358c99485e912cf14747612d3babd6ab74ff815776f490",
+   "name_quote": "Daniel Epstein",
+   "tie_quote": "Department of Informatics, UC Irvine",
+   "reason": "Built by JavaScript, so it was read from a browser render of the live page. Personal homepage of this person."
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Asaf Ferber",
+   "decision": "website_found",
+   "url": "https://asafferber.com/",
+   "sha256": "da029778928995a4a54205e5ac8fa7cb133047bf73bc0ce701da466c88263d1d",
+   "name_quote": "Asaf Ferber · Associate Professor of Mathematics · UC Irvine",
+   "tie_quote": "Associate Professor of Mathematics · UC Irvine",
+   "reason": "Built by JavaScript, so it was read from a browser render of the live page. Personal homepage of this person."
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Ali Gholipour",
+   "decision": "website_found",
+   "url": "https://braindevelopment.org/",
+   "sha256": "2a4c658f2157f5bfe7ebad174867e1f21254560d7cffa6a84f0d6cc62cc69926",
+   "name_quote": "Ali Gholipour, PhD Principal Investigator",
+   "tie_quote": "Electrical Engineering and Computer Science, and Biomedical Engineering at UCI, Founder and Director of the Intelligent Medical Imaging Research Lab (IMAGINE)",
+   "reason": "Built by JavaScript, so it was read from a browser render of the live page. Site of the IMAGINE lab this person founded and directs."
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Mohsen Imani",
+   "decision": "website_found",
+   "url": "https://biaslab.ics.uci.edu/",
+   "sha256": "d3ca3aaee73642067097fa0ccb4c0dbfd754cac968ee15690083335ea2af2714",
+   "name_quote": "Professor Mohsen Imani",
+   "tie_quote": "University of California, Irvine Department of Computer Science",
+   "reason": "Built by JavaScript, so it was read from a browser render of the live page. Site of the BIASLab; its contact is this professor."
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Vijay Gurbaxani",
+   "decision": "website_found",
+   "url": "https://vijaygurbaxani.com/",
+   "sha256": "771e0f888b74c81912242a0d46ab45dbfd1268a4d9c7f3b564132fff74f99466",
+   "name_quote": "Vijay Gurbaxani",
+   "tie_quote": "The Paul Merage School of Business, UC Irvine",
+   "reason": "Built by JavaScript, so it was read from a browser render of the live page. Personal homepage of this person."
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Guoqing Harry Xu",
+   "decision": "absence",
+   "reason_code": "site_at_other_institution",
+   "reason": "Now a professor at UCLA; the own site is there. No readable site from the UCI years was found.",
+   "url": "http://web.cs.ucla.edu/~harryxu/",
+   "sources": [
+    {
+     "url": "http://web.cs.ucla.edu/~harryxu/",
+     "sha256": "c171dc771b39276985581a33eb88a17f07af10808e230a0f00d0c0da31fa6acf",
+     "quote": "Harry Xu Professor, Computer Science Department"
+    },
+    {
+     "url": "https://web.archive.org/web/20160331163937id_/http://catalogue.uci.edu:80/donaldbrenschoolofinformationandcomputersciences/",
+     "sha256": "805bcab728b834f9509c2a52c58f33d456cf9badf96136856950b691fd97bde9",
+     "quote": "Guoqing Xu , Ph.D. Ohio State University, Assistant Professor of Computer Science"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Deva Kannan Ramanan",
+   "decision": "absence",
+   "reason_code": "site_at_other_institution",
+   "reason": "Now a professor at Carnegie Mellon; the own site is there. No readable site from the UCI years was found.",
+   "url": "https://www.cs.cmu.edu/~deva/",
+   "sources": [
+    {
+     "url": "https://www.cs.cmu.edu/~deva/",
+     "sha256": "671a1674cd72aa7517b2dd402ecb17f29f463aa8b8d4cc662dbfdbeaa2c13ecf",
+     "quote": "Deva Ramanan Professor Robotics Institute Carnegie Mellon University"
+    },
+    {
+     "url": "https://web.archive.org/web/20160331163937id_/http://catalogue.uci.edu:80/donaldbrenschoolofinformationandcomputersciences/",
+     "sha256": "805bcab728b834f9509c2a52c58f33d456cf9badf96136856950b691fd97bde9",
+     "quote": "Deva Kannan Ramanan , Ph.D. University of California, Berkeley, Associate Professor of Computer Science"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Kavita S. Philip",
+   "decision": "absence",
+   "reason_code": "site_at_other_institution",
+   "reason": "Now a professor at the University of British Columbia; the only own page found is the course site there.",
+   "url": "https://blogs.ubc.ca/professorphilip/",
+   "sources": [
+    {
+     "url": "https://blogs.ubc.ca/professorphilip/",
+     "sha256": "893168280f95defa964459fd0be4f447cf337057c61d1aa0b387886ed8965fce",
+     "quote": "Courses offered at UBC with Professor Kavita Philip"
+    },
+    {
+     "url": "https://web.archive.org/web/20230519034701id_/https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/",
+     "sha256": "e53daa3ae3216fe1e0df120b2ec921ca8e087e8519c95f017ea53cdcdf48a7ab",
+     "quote": "Kavita S. Philip , Ph.D. Cornell University , Professor of History ; Informatics (history of modern South Asia, science and technology, political ecology, critical theoretical studies of race, gender, colonialism, new media, and globalization)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Hernando C. Ombao",
+   "decision": "absence",
+   "reason_code": "site_at_other_institution",
+   "reason": "Now leads the biostatistics group at KAUST; the group site is there. No readable site from the UCI years was found.",
+   "url": "https://biostats.kaust.edu.sa/",
+   "sources": [
+    {
+     "url": "https://biostats.kaust.edu.sa/",
+     "sha256": "96ca93b73a3f9c40150c1a237df993899e8a15eace106bd931ecfff36d896c61",
+     "quote": "Professor Hernando Ombao leads the so-called BIOSTATS research group"
+    },
+    {
+     "url": "https://web.archive.org/web/20170401211326id_/http://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences",
+     "sha256": "6589e31a42f62db76b9b5ff1644c22d5ce99829ba792b5d3824fac9035cc7b26",
+     "quote": "Hernando C. Ombao , Ph.D. University of Michigan , Professor of Statistics"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Scott Mahlke",
+   "decision": "absence",
+   "reason_code": "site_at_other_institution",
+   "reason": "The UCI catalogue lists this person; the own homepage found is the one at the University of Michigan. No UCI site was found.",
+   "url": "https://web.eecs.umich.edu/~mahlke/",
+   "sources": [
+    {
+     "url": "https://web.eecs.umich.edu/~mahlke/",
+     "sha256": "bd521c9802b36507bdacb537a105f4e2f0065e6b0874ff571f2e01d424672dde",
+     "quote": "Scott Mahlke is a Professor in the Electrical Engineer"
+    },
+    {
+     "url": "https://web.archive.org/web/20260416192036id_/https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/",
+     "sha256": "c67a673b67d6f3bac2c158306d022b004ce658410fe4b83fc960fba4fc134957",
+     "quote": "Scott Mahlke , Ph.D. University of Illinois at Urbana-Champaign , Professor of Computer Science (custom-fit architectures for energy efficiency and reliability, compilers and run-time systems)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Emre Neftci",
+   "decision": "absence",
+   "reason_code": "site_at_other_institution",
+   "reason": "Now directs the institute PGI-15 at Forschungszentrum Jülich. The former lab site nmi-lab.org bars ClaudeBot in robots.txt, so it was not read, live or archived.",
+   "url": "https://www.fz-juelich.de/en/pgi/pgi-15",
+   "sources": [
+    {
+     "url": "https://www.fz-juelich.de/en/pgi/pgi-15",
+     "sha256": "6ae7cbe4fbd71136dc27009765a5498635e7578dfb521f5897b3e15a8ff6dde4",
+     "quote": "Director: Prof. Emre Neftci"
+    },
+    {
+     "url": "https://nmi-lab.org/robots.txt",
+     "sha256": "fb615feee8a4bd2dbf0dc79c22cff0dc794e934e0b8078007506e8033f43d574",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://web.archive.org/web/20220416171246id_/https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/",
+     "sha256": "d51eb745e736b3a00306fc2bf6d16f30643774b65b8a282e4623662081a7ed24",
+     "quote": "Emre Neftci , Ph.D. University of Zurich , Assistant Professor of Cognitive Sciences ; Computer Science (computational neuroscience, neuromorphic engineering, machine learning)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Sean P. Walsh",
+   "decision": "absence",
+   "reason_code": "site_at_other_institution",
+   "reason": "Now a professor at UCLA; the own domain swalsh108.org redirects to the UCLA page.",
+   "url": "https://philosophy.ucla.edu/person/sean-walsh/",
+   "sources": [
+    {
+     "url": "https://philosophy.ucla.edu/person/sean-walsh/",
+     "sha256": "1d0739d76ed17c76ec60a3ad04c99df789f19324cfb119aa02782ce961368146",
+     "quote": "Sean Walsh Professor"
+    },
+    {
+     "url": "https://web.archive.org/web/20180423225313id_/http://catalogue.uci.edu:80/schoolofphysicalsciences/",
+     "sha256": "c3716462907c9b521ae2236dc62e360731432d2e96f98f4af5f13787f068643a",
+     "quote": "Sean P. Walsh , Ph.D. University of Notre Dame , Associate Professor of Logic and Philosophy of Science ; Linguistics; Mathematics (philosophy of mathematics, philosophy of logic and mathematical logic)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Max Welling",
+   "decision": "absence",
+   "reason_code": "site_at_other_institution",
+   "reason": "Now a professor at the University of Amsterdam; the own site is there. No readable site from the UCI years was found.",
+   "url": "https://staff.fnwi.uva.nl/m.welling/",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250327133152id_/https://staff.fnwi.uva.nl/m.welling/",
+     "sha256": "ac3f3093cfffc5f4fe70e35847a72a4684f2dba0af5b3e7f1a83e16cc3e3d6e1",
+     "quote": "Prof. Dr. Max Welling is a research chair in Machine Learning at the University of Amsterdam"
+    },
+    {
+     "url": "https://web.archive.org/web/20160331163937id_/http://catalogue.uci.edu:80/donaldbrenschoolofinformationandcomputersciences/",
+     "sha256": "805bcab728b834f9509c2a52c58f33d456cf9badf96136856950b691fd97bde9",
+     "quote": "Max Welling , Ph.D. Utrecht University, Professor of Computer Science ; Statistics"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Peter Chang",
+   "decision": "website_found",
+   "url": "https://airesearch.medschool.uci.edu/",
+   "sha256": "fd44daa6610faa703b6c4216322673263a5496e4a87ab7da85015981fbe242d6",
+   "name_quote": "Peter D. Chang",
+   "tie_quote": "Peter D. Chang, MD joined the University of California, Irvine in July 2018",
+   "reason": "Site of the Center for Applied Artificial Intelligence Research, which this person directs (official UCI profile facultyId=6569); the page of that site naming the person is https://airesearch.medschool.uci.edu/meet-the-directors/."
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Tingting Nian",
+   "decision": "absence",
+   "reason_code": "host_access_blocked",
+   "reason": "The official Merage School profile links the personal website https://sites.google.com/site/tingtingnian1016/resume, which now asks for a Google sign-in, so it was not read; no other own site was found.",
+   "url": "https://sites.google.com/site/tingtingnian1016/resume",
+   "sources": [
+    {
+     "url": "https://merage.uci.edu/research-faculty/faculty-directory/Tingting-Nian.html",
+     "sha256": "e9eafbc177bac194b2f23ca3da6f501ba59018467362b77c2247d894e8041a6f",
+     "quote": "Personal website"
+    },
+    {
+     "url": "https://web.archive.org/web/20260407175530id_/https://catalogue.uci.edu/faculty/",
+     "sha256": "34c64e779e21316f53b02e5cb6deb585ba7d578950b035179dd4f971b8a35c0c",
+     "quote": "Tingting Nian , Ph.D. New York University , Associate Professor of Paul Merage School of Business"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Elena Agapie",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "This person's own site is https://www.elenaagapie.com/; its robots.txt allows only named agents and disallows everything for all others, which includes ours, so neither the site nor archived copies were read.",
+   "url": "https://www.elenaagapie.com/",
+   "sources": [
+    {
+     "url": "https://www.elenaagapie.com/robots.txt",
+     "sha256": "7eac70c5fa62b6255f71f0d264eeac6397cc3cfcafc9d55967a6772be3992260",
+     "quote": "User-agent: * Disallow: /"
+    },
+    {
+     "url": "https://web.archive.org/web/20260416192036id_/https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/",
+     "sha256": "c67a673b67d6f3bac2c158306d022b004ce658410fe4b83fc960fba4fc134957",
+     "quote": "Elena Agapie , Ph.D. University of Washington , Assistant Professor of Informatics (human-computer interaction, human-centered design, social computing, computer supported cooperative work, health informatics)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Mizuko Ito",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The UCI profile links the own site https://www.itofisher.com/mito; its robots.txt disallows everything for all agents, so neither the site nor archived copies were read.",
+   "url": "https://www.itofisher.com/mito",
+   "sources": [
+    {
+     "url": "https://www.itofisher.com/robots.txt",
+     "sha256": "efdb5938a9736727f5cce2b60355588e4fa541d19d022d222d8a09b8efd5dcce",
+     "quote": "User-agent: * Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=6508",
+     "sha256": "10b22bb2902a15aa26e201e1fa9cd402446d002972278dc913db0334e303daea",
+     "quote": "Ito"
+    },
+    {
+     "url": "https://web.archive.org/web/20261006212402id_/https://catalogue.uci.edu/faculty/",
+     "sha256": "bdbe4981731790c9b8f71f91671e130446c7ad9f4523980cc9a2da20cfb77703",
+     "quote": "Mizuko Ito , Ph.D. Stanford University , Professor of Education ; Education; Informatics"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Di Xu",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "The site of the research group found by web search (https://www.olrc.us/) bars ClaudeBot in robots.txt, so neither the site nor archived copies were read; dixu.org is an empty blog page that does not name this person.",
+   "url": "https://www.olrc.us/",
+   "sources": [
+    {
+     "url": "https://www.olrc.us/robots.txt",
+     "sha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=6178",
+     "sha256": "946090198e4e92abd0fa65374daf83d6c6e1eff9c666f6bcfc891162f2e064db",
+     "quote": "Xu"
+    },
+    {
+     "url": "https://web.archive.org/web/20260407175530id_/https://catalogue.uci.edu/faculty/",
+     "sha256": "34c64e779e21316f53b02e5cb6deb585ba7d578950b035179dd4f971b8a35c0c",
+     "quote": "Di Xu , Ph.D. Columbia University , Professor of Education"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Rebecca W. Black",
+   "decision": "absence",
+   "reason_code": "site_dead_no_wayback",
+   "reason": "The UCI profile links the own site https://www.rebeccasresearch.com, which no longer answers and has no archived copy; no other own site was found.",
+   "url": "https://www.rebeccasresearch.com",
+   "sources": [
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=5336",
+     "sha256": "4bde40b147b19345fe419e7560d8a1d2afc52c95797cc7d6c738a4e9109c78b7",
+     "quote": "Black"
+    },
+    {
+     "url": "https://web.archive.org/web/20260416192036id_/https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/",
+     "sha256": "c67a673b67d6f3bac2c158306d022b004ce658410fe4b83fc960fba4fc134957",
+     "quote": "Rebecca W. Black , Ph.D. University of Wisconsin-Madison , Professor of Informatics ; Education (digital media and learning, fan studies)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Phillip C-Y Sheu",
+   "decision": "absence",
+   "reason_code": "site_dead_no_wayback",
+   "reason": "The engineering directory links the lab site http://www.phillipsheu.org, which no longer answers; the archived copies read hold no content (an empty page in 2017, a \"Coming soon\" page in 2025).",
+   "url": "http://www.phillipsheu.org",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20251213101659id_/http://www.phillipsheu.org",
+     "sha256": "62f92df9b8f04338641141f89f203026be7248aae921befb3becae5d413c43cb",
+     "quote": "Coming soon A new website is in the works!"
+    },
+    {
+     "url": "https://engineering.uci.edu/directory/sheu_chen_yu_phillip.php",
+     "sha256": "9e4db7b1a827497deaabe2052f66d3d6a66c57c8f155361922662e027fd01287",
+     "quote": "Sheu"
+    },
+    {
+     "url": "https://web.archive.org/web/20260407175530id_/https://catalogue.uci.edu/faculty/",
+     "sha256": "34c64e779e21316f53b02e5cb6deb585ba7d578950b035179dd4f971b8a35c0c",
+     "quote": "Phillip C-Y Sheu , Ph.D. University of California, Berkeley , Professor of Electrical Engineering and Computer Science ; Biomedical Engineering (semantic computing, robotic computing, artificial intelligence, biomedical computing, multimedia computing)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Milena Mihail",
+   "decision": "absence",
+   "reason_code": "emeritus_or_admin_no_lab",
+   "reason": "Professor Emerita in the UCI catalogue; no own site that we can read was found.",
+   "url": "",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250409022723id_/https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/",
+     "sha256": "c9a1637661bf8806dafd3a7ec4a38f3138fe8e7a9f60e9a805e8be4c251c6d12",
+     "quote": "Milena Mihail , Ph.D. Harvard University , Associate Professor of Computer Science (randomization, expander graphs, Markov chains, network design)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Alladi Venkatesh",
+   "decision": "absence",
+   "reason_code": "emeritus_or_admin_no_lab",
+   "reason": "Professor Emeritus; the Merage School profile links no own site and a web search found none.",
+   "url": "",
+   "sources": [
+    {
+     "url": "https://merage.uci.edu/research-faculty/faculty-directory/Alladi-Venkatesh.html",
+     "sha256": "e19078f7a4c59af0d4859cd6c674bf319a20c1d865484f4e0ea0f98b572b9918",
+     "quote": "Alladi Venkatesh Professor Emeritus Marketing"
+    },
+    {
+     "url": "https://web.archive.org/web/20190502052126id_/http://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/",
+     "sha256": "a3f53d8ec621a6ffcbfe8a909503429c02a4c38a365d947569b2f1d39d6b8e42",
+     "quote": "Alladi Venkatesh , Ph.D. Syracuse University , Professor of Paul Merage School of Business ; Informatics (social impacts of information technology, Internet and the New Economy, Smart Home technologies, children and multimedia)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Bin Nan",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The official ScholarConnect profile links no own site and a web search found only official profiles.",
+   "url": "https://scholarconnect.uci.edu/nanb",
+   "sources": [
+    {
+     "url": "https://scholarconnect.uci.edu/nanb",
+     "sha256": "f0461ad907c032986527d9dc24531f2cdb3a61af2d02f6d850b94388e59c54b1",
+     "quote": "Bin Nan"
+    },
+    {
+     "url": "https://web.archive.org/web/20260416192036id_/https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/",
+     "sha256": "c67a673b67d6f3bac2c158306d022b004ce658410fe4b83fc960fba4fc134957",
+     "quote": "Bin Nan , Ph.D. University of Washington , Chancellor's Professor of Statistics ; Epidemiology and Biostatistics"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Ana Kenney",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The catalogue lists this person; the department pages are on hosts that bar ClaudeBot and were not read. A web search found no own site that we can read.",
+   "url": "",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260416192036id_/https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/",
+     "sha256": "c67a673b67d6f3bac2c158306d022b004ce658410fe4b83fc960fba4fc134957",
+     "quote": "Ana Kenney , Ph.D. Pennsylvania State University , Assistant Professor of Statistics"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Veronica Berrocal",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The catalogue lists this person; the department pages are on hosts that bar ClaudeBot and were not read. A web search found no own site that we can read.",
+   "url": "",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260416192036id_/https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/",
+     "sha256": "c67a673b67d6f3bac2c158306d022b004ce658410fe4b83fc960fba4fc134957",
+     "quote": "Veronica Berrocal , Ph.D. University of Washington , Professor of Statistics"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Madhu Reddy",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The catalogue lists this person; the department pages are on hosts that bar ClaudeBot and were not read. A web search found no own site that we can read.",
+   "url": "",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20261006212402id_/https://catalogue.uci.edu/faculty/",
+     "sha256": "bdbe4981731790c9b8f71f91671e130446c7ad9f4523980cc9a2da20cfb77703",
+     "quote": "Madhu Reddy , Ph.D. University of California, Irvine , Professor of Informatics ; Psychology (computer-supported cooperative work, human-computer interaction, health informatics, digital mental health)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Kurt Squire",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The catalogue lists this person; the department pages are on hosts that bar ClaudeBot and were not read. A web search found no own site that we can read.",
+   "url": "",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260416192036id_/https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/",
+     "sha256": "c67a673b67d6f3bac2c158306d022b004ce658410fe4b83fc960fba4fc134957",
+     "quote": "Kurt Squire , Ph.D. Indiana University , Professor of Informatics ; Education (video game design, games for learning, mobile technologies, civic engagement, place-based learning)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Baruch D. Kuppermann",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The official UCI profile was read; it links no own homepage that still answers, and a web search found none.",
+   "url": "https://engineering.uci.edu/directory/kuppermann_baruch.php",
+   "sources": [
+    {
+     "url": "https://engineering.uci.edu/directory/kuppermann_baruch.php",
+     "sha256": "45a63618a89a478f7c749273925e97c144bc9142bfd5105a988691aed34d6ed4",
+     "quote": "Kuppermann"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=2230",
+     "sha256": "72543a0ef06d71b449532de50878df8b0c4c063b16d03267933f2135e3c4e8a4",
+     "quote": "Kuppermann"
+    },
+    {
+     "url": "https://web.archive.org/web/20160331164521id_/http://catalogue.uci.edu:80/thehenrysamuelischoolofengineering/departmentofelectricalengineeringandcomputerscience/",
+     "sha256": "d601e5a314701412d8e51176b382b16cb5ac812214824aec092c2c4cc40d3cb0",
+     "quote": "Baruch D. Kuppermann , M.D. University of Miami, Professor of Ophthalmology ; Biomedical Engineering; Electrical Engineering and Computer Science (ocular manifestations of AIDS, risk factors for the development of retinopathy of prematurity post partum, photodynamic therapy for the treatment of choroidal melanomas)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Frank G. Shi",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The official UCI profile was read; it links no own homepage that still answers, and a web search found none.",
+   "url": "https://engineering.uci.edu/directory/shi_frank.php",
+   "sources": [
+    {
+     "url": "https://engineering.uci.edu/directory/shi_frank.php",
+     "sha256": "a1ec8f6c187495168a0847b1fe8532eaf8c827177c684c9f944f335ccb968f6b",
+     "quote": "Shi"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=2066",
+     "sha256": "d877e3d6e422c925a6f1a2bee1c27b26d9804351ba38a00a6f4b68ec85f3bb84",
+     "quote": "Shi"
+    },
+    {
+     "url": "https://web.archive.org/web/20160331164521id_/http://catalogue.uci.edu:80/thehenrysamuelischoolofengineering/departmentofelectricalengineeringandcomputerscience/",
+     "sha256": "d601e5a314701412d8e51176b382b16cb5ac812214824aec092c2c4cc40d3cb0",
+     "quote": "Frank G. Shi , Ph.D. California Institute of Technology, Professor of Chemical Engineering and Materials Science ; Electrical Engineering and Computer Science (optoelectronic devices and materials, optoelectronic device packaging materials, optoelectronic medical devices and packaging, white LED technologies, high power LED packaging)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Lisa Grant Ludwig",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The official UCI profile was read; it links no own homepage that still answers, and a web search found none.",
+   "url": "https://faculty.uci.edu/profile/?facultyId=4545",
+   "sources": [
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=4545",
+     "sha256": "518fa38a25fff74c89f52dba719a0f7ccc20a6136bc10824e988c8261050b473",
+     "quote": "Ludwig"
+    },
+    {
+     "url": "https://services.research.uci.edu/fps/profile/?facultyId=4545",
+     "sha256": "518fa38a25fff74c89f52dba719a0f7ccc20a6136bc10824e988c8261050b473",
+     "quote": "Lisa Grant Ludwig Professor, Population Health and Disease Prevention"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Patricia Seed",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The official UCI profile was read; it links no own homepage that still answers, and a web search found none.",
+   "url": "https://faculty.uci.edu/profile/?facultyId=5308",
+   "sources": [
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=5308",
+     "sha256": "ba8a83e88d3e2dd33b30081db53a9bf94cf67739c41623e1fe31eed95a186e9e",
+     "quote": "Seed"
+    },
+    {
+     "url": "https://web.archive.org/web/20260416192036id_/https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/",
+     "sha256": "c67a673b67d6f3bac2c158306d022b004ce658410fe4b83fc960fba4fc134957",
+     "quote": "Patricia Seed , Ph.D. University of Wisconsin-Madison , Professor of History ; Informatics (mapping: history and design, game design, navigation)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Stephanie Reich",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The official UCI profile was read; it links no own homepage that still answers, and a web search found none.",
+   "url": "https://faculty.uci.edu/profile/?facultyId=5673",
+   "sources": [
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=5673",
+     "sha256": "11604abeec038423b6ce19afa5a340a1c2dde2b707ad47846c7b21745aa23794",
+     "quote": "Reich"
+    },
+    {
+     "url": "https://web.archive.org/web/20260416192036id_/https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/",
+     "sha256": "c67a673b67d6f3bac2c158306d022b004ce658410fe4b83fc960fba4fc134957",
+     "quote": "Stephanie Reich , Ph.D. Vanderbilt University , Professor of Education ; Informatics; Psychological Science"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Guann-Pyng Li",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The official UCI profile was read; it links no own homepage that still answers, and a web search found none.",
+   "url": "https://faculty.uci.edu/profile/?facultyId=2625",
+   "sources": [
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=2625",
+     "sha256": "ff8f69af3b90b7b1afbe80bc3e869da6e2f39c678d4454efc8790476eed0bfe9",
+     "quote": "Li"
+    },
+    {
+     "url": "https://web.archive.org/web/20260407175530id_/https://catalogue.uci.edu/faculty/",
+     "sha256": "34c64e779e21316f53b02e5cb6deb585ba7d578950b035179dd4f971b8a35c0c",
+     "quote": "Guann-Pyng Li , Ph.D. University of California, Los Angeles , Director of the UCI Division of the California Institute for Telecommunications and Information Technology (Calit2), Director of the Integrated Nanosystems Research Facility and Professor of Electrical Engineering and Computer Science ; Biomedical Engineering (micro/nano technology for sensors and actuators, internet of things (IoT), smart manufacturing, biomedical devices and millimeter wave wireless communication)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Glenn E. Healey",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The official UCI profile was read; it links no own homepage that still answers, and a web search found none.",
+   "url": "https://engineering.uci.edu/directory/healey_glenn.php",
+   "sources": [
+    {
+     "url": "https://engineering.uci.edu/directory/healey_glenn.php",
+     "sha256": "3f488a9e3019ba2ae66390199237c7a597216404d8b7bbd9770b937b240e1cd0",
+     "quote": "Healey"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=2343",
+     "sha256": "fb3f8823f5e9cd8d2b7fa1f9e01384316d12b55ad2826eaf045bf2707f14e396",
+     "quote": "Healey"
+    },
+    {
+     "url": "https://web.archive.org/web/20260407175530id_/https://catalogue.uci.edu/faculty/",
+     "sha256": "34c64e779e21316f53b02e5cb6deb585ba7d578950b035179dd4f971b8a35c0c",
+     "quote": "Glenn E. Healey , Ph.D. Stanford University , Professor of Electrical Engineering and Computer Science (machine learning, data science, sabermetrics, physical modeling, computer vision, image processing)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Franco De Flaviis",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The official UCI profile was read; it links no own homepage that still answers, and a web search found none.",
+   "url": "https://engineering.uci.edu/directory/de_flaviis_franco.php",
+   "sources": [
+    {
+     "url": "https://engineering.uci.edu/directory/de_flaviis_franco.php",
+     "sha256": "9de35d185e5df48e630535608db49c67cc16d30ed61eb402fe6d4ca64ab535f2",
+     "quote": "Flaviis"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=4673",
+     "sha256": "987e14cca3bde9fdeb4dfca83af892ec53a07b0f0b8867d3b7d5e0ed8a8da7c6",
+     "quote": "Flaviis"
+    },
+    {
+     "url": "https://web.archive.org/web/20260407175530id_/https://catalogue.uci.edu/faculty/",
+     "sha256": "34c64e779e21316f53b02e5cb6deb585ba7d578950b035179dd4f971b8a35c0c",
+     "quote": "Franco De Flaviis , Ph.D. University of California, Los Angeles , Professor of Electrical Engineering and Computer Science (microwave systems, wireless communications, electromagnetic circuit simulations)"
+    }
+   ]
+  },
+  {
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T22:45:45+00:00",
+   "person": "Henry P. Lee",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The official UCI profile was read; it links no own homepage that still answers, and a web search found none.",
+   "url": "https://engineering.uci.edu/directory/lee_henry.php",
+   "sources": [
+    {
+     "url": "https://engineering.uci.edu/directory/lee_henry.php",
+     "sha256": "652079676a2c01aeddbef85d2a4d48c57358ecde1dd5a20a33dbd405a2d5faf2",
+     "quote": "Lee"
+    },
+    {
+     "url": "https://faculty.uci.edu/profile/?facultyId=2347",
+     "sha256": "ab1c0f4a4b43619a29804177228cdbae3672ed2a134665464815558b2bceebd4",
+     "quote": "Lee"
+    },
+    {
+     "url": "https://web.archive.org/web/20230411081146id_/https://catalogue.uci.edu/faculty/",
+     "sha256": "904577e30ca7a6d53a27e837af09b88e63ffed9e779879d9c75f65d6c82d8544",
+     "quote": "Henry P. Lee , Ph.D. University of California, Berkeley , Professor of Electrical Engineering and Computer Science (photonics, fiber-optics and compound semiconductors)"
+    }
+   ]
+  },
+  {
+   "person": "Amir M. Rahmani",
+   "url": "https://healthscitech.nursing.uci.edu/contact/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:32:01+00:00",
+   "sha256": "8ca937865196097235820a29ca87b9767d8421ac695383a88db969f58122018d",
+   "name_quote": "Amir M. Rahmani",
+   "tie_quote": "School of Information and Computer Sciences at the University of California, Irvine. If you are interested in collaborating with",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=6581 (sha 9082c2586ace) links 'Health SciTech Group' next to this person to https://healthscitech.org; the page of that site naming the person is https://healthscitech.nursing.uci.edu/contact/."
+  },
+  {
+   "person": "Arash Kheradvar",
+   "url": "https://kheradvar.eng.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:32:03+00:00",
+   "sha256": "af858aa2766544c30ab3005f883adffe87fbff022ef32bd19140ef5b566008a7",
+   "name_quote": "Arash Kheradvar",
+   "tie_quote": "cardiovascular problems. The lab is currently a member of UC Irvine’s Department of Radiological Sciences and Department",
+   "reason": "The official page https://engineering.uci.edu/directory/kheradvar_arash.php (sha 5761609b33e6) links 'KLAB' next to this person to http://kheradvar.eng.uci.edu/; the page of that site naming the person is https://kheradvar.eng.uci.edu/."
+  },
+  {
+   "person": "Athina Markopoulou",
+   "url": "https://athinagroup.eng.uci.edu/athina/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:32:06+00:00",
+   "sha256": "249bf680c8907dbf592387cc13f0282c128107ab00876b7d3df84b02bfe5c5da",
+   "name_quote": "Athina Markopoulou",
+   "tie_quote": "Markopoulou Professor, EECS Dept Director, CalIT2@UCI Lead PI: ProperData, E+S Institute Samueli School",
+   "reason": "The official page https://engineering.uci.edu/directory/markopoulou_athina.php (sha e9e7ed7d4d83) links 'UCI Networking Group' next to this person to https://athinagroup.eng.uci.edu/athina/."
+  },
+  {
+   "person": "Boris Vaisband",
+   "url": "https://think-team.github.io/team/members/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:34:26+00:00",
+   "sha256": "54424ec47e2d72874280eceb70b5368ac3d0d6ebbb6c5f2508e129fea81ce4f4",
+   "name_quote": "Boris Vaisband",
+   "tie_quote": "2026 THInK Team Samueli School of Engineering University of California, Irvine Irvine, CA 92697 Follow us:",
+   "reason": "The official page https://engineering.uci.edu/directory/vaisband_boris.php (sha a66939f27a6b) links 'Research Website' next to this person to https://think-team.github.io/; the page of that site naming the person is https://think-team.github.io/team/members/."
+  },
+  {
+   "person": "Chen S. Tsai",
+   "url": "https://cstsai.eng.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:35:36+00:00",
+   "sha256": "3c49e63718404c965c2a89eff3f6b9b2860552fde073e07d3bc75972eae3d067",
+   "name_quote": "Chen S. Tsai",
+   "tie_quote": "Electrical Engineering and computer Science, University of California, Irvine Distinguished Professor, National Taiwan University",
+   "reason": "The official page https://engineering.uci.edu/directory/tsai_chen.php (sha 13e4d20d0004) links 'Integrated Optics Lab' next to this person to https://cstsai.eng.uci.edu/."
+  },
+  {
+   "person": "David A. Eppstein",
+   "url": "https://11011110.github.io/blog/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:35:44+00:00",
+   "sha256": "34173fec6802fc8f16b49c7e8f283d6e905722b5088127896d8b8977eedd4cd5",
+   "name_quote": "David Eppstein",
+   "tie_quote": "Alvin has been a student of Mike Goodrich at UC Irvine, is one of my coauthors, and is currently my",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=4679 (sha 104d6991af25) links 'Research blog' next to this person to https://11011110.github.io/blog/."
+  },
+  {
+   "person": "David P. Kirkby",
+   "url": "https://faculty.sites.uci.edu/dkirkby/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:35:48+00:00",
+   "sha256": "64ef02b1756c61dcb3a957ae7fc4a9bfce73945b288e082ba4352d8698f517f0",
+   "name_quote": "David Kirkby",
+   "tie_quote": "David Kirkby Professor of Physics and Astronomy, University of California, Irvine Menu Home Research Teaching OpenSource CV Scroll",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=4844 (sha 747d61cd32bc) links 'Home page' next to this person to https://faculty.sites.uci.edu/dkirkby/."
+  },
+  {
+   "person": "Dion Khodagholy",
+   "url": "https://dion.eng.uci.edu/about-us-2",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:35:56+00:00",
+   "sha256": "41a0257d09e3968758ebe6ac221a0515529627de2e3d3e1a015d64e1c77ddc58",
+   "name_quote": "Dion Khodagholy",
+   "tie_quote": "Professor the Department of Electrical Engineering at UCI. He received his Master’s degree from the University",
+   "reason": "The official page https://engineering.uci.edu/directory/khodagholy_dion.php (sha 43ad12700f1e) links 'Research Lab' next to this person to http://dion.eng.uci.edu/; the page of that site naming the person is https://dion.eng.uci.edu/about-us-2."
+  },
+  {
+   "person": "Eric Potma",
+   "url": "https://www.chem.uci.edu/~potma/people.htm",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:36:21+00:00",
+   "sha256": "54c98e582989650409de08473847bc94b3976a33a00d9a506ac0a4bbc99e227b",
+   "name_quote": "Eric Olaf Potma",
+   "tie_quote": "Dmitry Fishman, Laser Spectroscopy Laboratories, UCI, Irvine, CA Dr. Varun Raghunathan, Agilent, Santa",
+   "reason": "The official page https://engineering.uci.edu/directory/potma_eric.php (sha 1ab1786fcfcc) links 'Website' next to this person to http://www.chem.uci.edu/~potma/webpage_test.htm; the page of that site naming the person is https://www.chem.uci.edu/~potma/people.htm."
+  },
+  {
+   "person": "Filippo Capolino",
+   "url": "https://capolino.eng.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:37:32+00:00",
+   "sha256": "639a57a7c567537688ad86eed97c533fa91ed32e575c4a1431bed50a929a0fa9",
+   "name_quote": "Filippo Capolino",
+   "tie_quote": "Telecommunications and Information Technology (Calit2) University of California, Irvine 4422 Engineering Hall Irvine, CA 92697-2625 Email:",
+   "reason": "The official page https://engineering.uci.edu/directory/capolino_filippo.php (sha ea032e78c8cc) links 'Research Lab' next to this person to http://capolino.eng.uci.edu/; the page of that site naming the person is https://capolino.eng.uci.edu/."
+  },
+  {
+   "person": "H. Kumar Wickramasinghe",
+   "url": "https://nano.eng.uci.edu/lab-members/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:42:57+00:00",
+   "sha256": "835766f6fc399472b7cec40d3b4117723e72c1a435d5c6c1a7b622ac2617f839",
+   "name_quote": "Kumar Wickramasinghe",
+   "tie_quote": "respected pioneer in nanotechnology. Prior to joining UC Irvine, Wickramasinghe managed nanoscience and technology",
+   "reason": "The official page https://engineering.uci.edu/directory/wickramasinghe_kumar.php (sha 265575313152) links 'Nano-Bio Science and Technology' next to this person to http://nano.eng.uci.edu/; the page of that site naming the person is https://nano.eng.uci.edu/lab-members/."
+  },
+  {
+   "person": "Hamidreza Aghasi",
+   "url": "https://hie.eng.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:43:07+00:00",
+   "sha256": "5ddacfca6556f53e22e9d76916adef152c6d64b9e3dc4505479b7b850c64ceee",
+   "name_quote": "Hamidreza Aghasi",
+   "tie_quote": "UC Irvine Samueli School of Engineering Member login HomeResearchRF",
+   "reason": "The official page https://engineering.uci.edu/directory/aghasi_hamidreza.php (sha 2d3486e3c43b) links 'High-speed Integrated Electronics Lab' next to this person to https://hie.eng.uci.edu/."
+  },
+  {
+   "person": "Jean-Luc Gaudiot",
+   "url": "https://pascal.eng.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:44:43+00:00",
+   "sha256": "9be2a144c061346485083f4c30077ab4a3f7a8a6ab562fd78d0553d1b6368255",
+   "name_quote": "Jean-Luc Gaudiot",
+   "tie_quote": "Engineering & Computer Science Department of the University of California, Irvine, under the direction of Dr. Jean-Luc Gaudiot,",
+   "reason": "The official page https://engineering.uci.edu/directory/gaudiot_jean_luc.php (sha db1182a38e70) links 'PArallel Systems & Computer Architecture Lab (PASCAL)' next to this person to http://pascal.eng.uci.edu; the page of that site naming the person is https://pascal.eng.uci.edu/."
+  },
+  {
+   "person": "Jesse Colin Jackson",
+   "url": "https://jessecolinjackson.com/about",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:45:56+00:00",
+   "sha256": "2af6c6b96b472a06cdaeb9dc20dbeabc8d9ab16f5d52ad0a895ac1bf0e10aed1",
+   "name_quote": "Jesse Colin Jackson",
+   "tie_quote": "Innovation Institute, and Alianza MX. At the University of California, Irvine, I’m a Professor of Electronic Art and Design",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=6147 (sha 25400f169703) links 'www.jessecolinjackson.com' next to this person to https://www.jessecolinjackson.com; the page of that site naming the person is https://jessecolinjackson.com/about."
+  },
+  {
+   "person": "June Ahn",
+   "url": "https://ahnjune.com/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:48:12+00:00",
+   "sha256": "fd514f79cf3c7b0a6dd0e73cc676c1625489d6f81786de660f363caaa7a87230",
+   "name_quote": "June Ahn",
+   "tie_quote": "Subscribe Log in Dr. June Ahn I am a Professor at UC Irvine (UCI) where I also serve as Senior Associate",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=6455 (sha 50fe209df588) links 'ahnjune.com/' next to this person to https://ahnjune.com/."
+  },
+  {
+   "person": "Keyue M. Smedley",
+   "url": "https://pel.eng.uci.edu/members.html",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:48:18+00:00",
+   "sha256": "8626c7899a136226db64d35aeeb9b96e5728a233fe51fd17f92db1dc0e55ce19",
+   "name_quote": "Keyue M. Smedley",
+   "tie_quote": "Antonio Mormile, Visiting MS. Student from Italy UCI Power Electronics Ph. D. Zheren Lai, Ph. D. 1997",
+   "reason": "The official page https://engineering.uci.edu/directory/smedley_keyue.php (sha 041093115ec0) links 'Power Electronics Laboratory' next to this person to https://pel.eng.uci.edu; the page of that site naming the person is https://pel.eng.uci.edu/members.html."
+  },
+  {
+   "person": "Kwei-Jay Lin",
+   "url": "https://faculty.sites.uci.edu/klin/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:48:26+00:00",
+   "sha256": "657f3c4fa14ec488af18ef44816426074d8f1c98ff2edbfd3a19db1984e86932",
+   "name_quote": "Kwei-Jay Lin",
+   "tie_quote": "of Electrical Engineering and Computer Science University of California, Irvine Irvine, CA 92697-2625 klinuci AT gmail.com Current",
+   "reason": "The official page https://engineering.uci.edu/directory/lin_kwei_jay.php (sha 1b42d1da75fd) links 'Faculty Website' next to this person to http://faculty.sites.uci.edu/klin/; the page of that site naming the person is https://faculty.sites.uci.edu/klin/."
+  },
+  {
+   "person": "Kylie Peppler",
+   "url": "https://kyliepeppler.com/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:48:33+00:00",
+   "sha256": "9bcc89361f78e577f307f45b17a94a70438ca0ba0826e8403dc473488b51584f",
+   "name_quote": "Kylie Peppler",
+   "tie_quote": "Labs Co-Director of The Connected Learning Lab University of California, Irvine An artist by training, Dr. Peppler is a Professor",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=6459 (sha e478b709899d) links 'Latest news, projects and reports from Kylie Peppler' next to this person to https://kyliepeppler.com/."
+  },
+  {
+   "person": "Magnus Egerstedt",
+   "url": "https://faculty.sites.uci.edu/robotecology/lab-members/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:48:46+00:00",
+   "sha256": "b6bc396c3ab8abf8d2496ff85e38b448878ff9002b1259c40d335ee596e7f61b",
+   "name_quote": "Magnus Egerstedt",
+   "tie_quote": "Log In Search Skip to content UCI Samueli School of Engineering UCI Robot Ecology",
+   "reason": "The official page https://engineering.uci.edu/directory/egerstedt_magnus.php (sha 23a296bff9a2) links 'UCI Robot Ecology Lab' next to this person to https://faculty.sites.uci.edu/robotecology; the page of that site naming the person is https://faculty.sites.uci.edu/robotecology/lab-members/."
+  },
+  {
+   "person": "Mark J. Warschauer",
+   "url": "https://www.digitallearninglab.org/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:48:55+00:00",
+   "sha256": "e58c87fa3d6425df7f7394c098b8434ffc7480db1b911021dab3759a840b5ba7",
+   "name_quote": "Mark Warschauer",
+   "tie_quote": "Skip to main content Digital Learning Lab UC Irvine Home Projects Computing & AI for All Converse",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=4866 (sha a7e771ff58bf) links 'Digital Learning Lab' next to this person to http://digitallearninglab.org; the page of that site naming the person is https://www.digitallearninglab.org/."
+  },
+  {
+   "person": "Mark Steyvers",
+   "url": "https://steyvers.socsci.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:48:56+00:00",
+   "sha256": "10a61758c88c6ee520da5dbf132c153e1251e6d99d338ca21ce224e25ad3aeac",
+   "name_quote": "Mark Steyvers",
+   "tie_quote": "Mark Steyvers Department of Cognitive Sciences University of California, Irvine mark.steyvers@uci.edu Google Scholar Profile",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=5064 (sha 8649608264eb) links 'Website' next to this person to https://steyvers.socsci.uci.edu/."
+  },
+  {
+   "person": "Michael D. Lee",
+   "url": "https://faculty.sites.uci.edu/mdlee/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:49:05+00:00",
+   "sha256": "6278b200f8d43f3bf8ecf8f11ff503cab30122e9c7b8d876ef4bdb3011ec3c8b",
+   "name_quote": "Michael Lee",
+   "tie_quote": "in 2001 as a faculty member, before moving to UC Irvine in 2006. I think of California as home, and I",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=5326 (sha 94c546eab090) links 'My Home Page' next to this person to https://faculty.sites.uci.edu/mdlee/."
+  },
+  {
+   "person": "Michele Guindani",
+   "url": "https://www.micheleguindani.info",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:50:19+00:00",
+   "sha256": "e36ea161b90fb5ddd42cc27ede4c8accdfb8134c5f5112d5644b624f5357c6cf",
+   "name_quote": "Michele Guindani",
+   "tie_quote": "School of Information and Computer Sciences at the University of California, Irvine (UCI). I am a fellow of the American Statistical",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=6486 (sha 17335af692d3) links 'Personal Website' next to this person to https://www.micheleguindani.info."
+  },
+  {
+   "person": "Mohammad Al Faruque",
+   "url": "https://aicps.eng.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:51:55+00:00",
+   "sha256": "e0c5656b424aa2b8a0b404198d6aa00b5e38221a375737b204eedebee0db303d",
+   "name_quote": "Mohammad Al Faruque",
+   "tie_quote": "Aerospace Engineering (Courtesy Appointment) University of California, Irvine CA, USA 92697-2625 Contact Us Professor Mohammad",
+   "reason": "The official page https://engineering.uci.edu/directory/al_faruque_mohammad.php (sha d7b790f13e11) links 'Advanced Integrated Cyber-Physical Systems (AICPS) Lab' next to this person to http://aicps.eng.uci.edu/; the page of that site naming the person is https://aicps.eng.uci.edu/."
+  },
+  {
+   "person": "Nikil D. Dutt",
+   "url": "https://duttgroup.ics.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:52:10+00:00",
+   "sha256": "c49dc9fcdf03806b4d9fe5467493c65e1804ea9f26d442b640964d311072eee1",
+   "name_quote": "Nikil Dutt",
+   "tie_quote": "by Distinguished Professor Nikil Dutt at the University of California, Irvine, conducts research at the intersection of embedded",
+   "reason": "The official page https://engineering.uci.edu/directory/dutt_nikil.php (sha c078564b3dd4) links 'Dutt Research Group' next to this person to https://duttgroup.ics.uci.edu/doku.php; the page of that site naming the person is https://duttgroup.ics.uci.edu/."
+  },
+  {
+   "person": "Ozdal Boyraz",
+   "url": "https://apdsl.eng.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:52:16+00:00",
+   "sha256": "8c1e56ddbe4ba1ad6e57b7bb94425ee439e3543640e70c066b5d4a8b55b9e653",
+   "name_quote": "Ozdal Boyraz",
+   "tie_quote": "Plasmonic antennas Optical tweezing FUNDED BY University of California, Irvine Office of Naval Research - Science & Technology",
+   "reason": "The official page https://engineering.uci.edu/directory/boyraz_ozdal.php (sha 3ceae1862696) links 'Advanced Photonic Devices and Systems Laboratory (APDSL)' next to this person to http://apdsl.eng.uci.edu; the page of that site naming the person is https://apdsl.eng.uci.edu/."
+  },
+  {
+   "person": "Payam Heydari",
+   "url": "https://payamheydari.eng.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:57:54+00:00",
+   "sha256": "3f96dce26a4da48345b378694b69af6a83e53c62d14d5541e2a93124c32ec148",
+   "name_quote": "Payam Heydari",
+   "tie_quote": "Electrical Engineering and Computer Science at the University of California, Irvine. During the summer of 1997, he was with Nokia",
+   "reason": "The official page https://engineering.uci.edu/directory/heydari_payam.php (sha f2a690d45409) links 'Faculty Website' next to this person to http://payamheydari.eng.uci.edu; the page of that site naming the person is https://payamheydari.eng.uci.edu/."
+  },
+  {
+   "person": "Peter J. Burke",
+   "url": "https://www.burkelab.com/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:58:14+00:00",
+   "sha256": "e64d94b1d1f0205d08b8afb12d228e84941d85953658932319f128275dd50f17",
+   "name_quote": "Peter Burke",
+   "tie_quote": "↓ Skip to Main Content BurkeLab UCI Nanotechnology Group Home About Us Professor",
+   "reason": "The official page https://engineering.uci.edu/directory/burke_peter.php (sha dbb1282a9c1a) links 'BurkeLab' next to this person to http://www.burkelab.com/; the page of that site naming the person is https://www.burkelab.com/."
+  },
+  {
+   "person": "Pramod Khargonekar",
+   "url": "https://faculty.sites.uci.edu/khargonekar/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T17:59:44+00:00",
+   "sha256": "8044952590e84e1174051c061d2b9a40a29a236b94a5b5a4e31dfa868bf972ca",
+   "name_quote": "Pramod Khargonekar",
+   "tie_quote": "Khargonekar Henry Samueli School of Engineering University of California Irvine, CA 92697 pramod.khargonekar@uci.edu © 2026 UC",
+   "reason": "The official page https://engineering.uci.edu/directory/khargonekar_pramod.php (sha 612d947cce1c) links 'Faculty Website' next to this person to http://faculty.sites.uci.edu/khargonekar/; the page of that site naming the person is https://faculty.sites.uci.edu/khargonekar/."
+  },
+  {
+   "person": "Roy Fox",
+   "url": "https://royf.org",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:04:58+00:00",
+   "sha256": "5b6e563cadbee38c4ba69996eeae369ed828e15b70ab8bdaab91ebbeae40d2ca",
+   "name_quote": "Roy Fox",
+   "tie_quote": "School of Information & Computer Science at the University of California, Irvine. I’m affiliated with the Center for Machine Learning",
+   "reason": "The official page https://engineering.uci.edu/directory/fox_roy.php (sha 662580f2ce0b) links 'Intelligent Dynamics Lab' next to this person to https://royf.org."
+  },
+  {
+   "person": "Sabee Y. Molloi",
+   "url": "https://sites.uci.edu/molloilabimagingphysics/staff/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:05:13+00:00",
+   "sha256": "3f813742accf2f4db798fde1dffb98bb248c6a3e0765d09e081e83b111f1031b",
+   "name_quote": "Sabee Molloi",
+   "tie_quote": "SciencesCall Department of Radiological Sciences UCI Radiology UCI School of Medicine Contact the",
+   "reason": "The official page https://engineering.uci.edu/directory/molloi_sabee.php (sha 578e37305138) links 'Imaging Physics Laboratory' next to this person to https://sites.uci.edu/molloilabimagingphysics/; the page of that site naming the person is https://sites.uci.edu/molloilabimagingphysics/staff/."
+  },
+  {
+   "person": "Sameer Singh",
+   "url": "https://sameersingh.org",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:05:16+00:00",
+   "sha256": "bd59c63c7dc61e5e062ddb4d8340fab11de4eb32d1c8b709b21a4f612a41444b",
+   "name_quote": "Sameer Singh",
+   "tie_quote": "my group. Sameer Singh 4224 Donald Bren Hall University of California Irvine, CA 92697-3435 sameer@uci.edu Professor Dept",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=6271 (sha e1e38aede2f2) links 'sameersingh.org' next to this person to https://sameersingh.org."
+  },
+  {
+   "person": "Shayan Doroudi",
+   "url": "https://sites.google.com/uci.edu/shayan-doroudi",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:05:20+00:00",
+   "sha256": "9a2191d7984e943186888b31c811ab424274850144888477c55e67ee29266ace",
+   "name_quote": "Shayan Doroudi",
+   "tie_quote": "Doroudi Assistant Professor School of Education University of California, Irvine doroudis@uci.edu I am broadly interested in what",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=6587 (sha 537995e0a03b) links 'Website' next to this person to https://sites.google.com/uci.edu/shayan-doroudi."
+  },
+  {
+   "person": "Solmaz S. Kia",
+   "url": "https://solmaz.eng.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:05:29+00:00",
+   "sha256": "a3852f6c3ecb1f0c8fdb9d7253be07a738d344f83e7bd7a0472f8c472a2e6eb0",
+   "name_quote": "Solmaz S. Kia",
+   "tie_quote": "Science (CS) University of California at Irvine(UCI) Office: S4230 Engineering Gateway Phone: 949-824-8798",
+   "reason": "The official page https://engineering.uci.edu/directory/kia_solmaz.php (sha d82c54faffe4) links 'Research Website' next to this person to http://solmaz.eng.uci.edu; the page of that site naming the person is https://solmaz.eng.uci.edu/."
+  },
+  {
+   "person": "Tianchen Qian",
+   "url": "https://sites.google.com/view/tianchen-qian/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:05:34+00:00",
+   "sha256": "a677b949014b1fb9e4614cf48131f96cec91cb819326939ea47ed341ec212cc7",
+   "name_quote": "Tianchen Qian",
+   "tie_quote": "Professor in the Department of Statistics at University of California Irvine. I am also affiliated with UCI's Alzheimer's",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=6785 (sha 12cdc5c11e78) links 'personal website of Tianchen Qian' next to this person to https://sites.google.com/view/tianchen-qian/."
+  },
+  {
+   "person": "Trina M. Norden-Krichmar",
+   "url": "https://faculty.sites.uci.edu/tnordenk/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:05:37+00:00",
+   "sha256": "2208126636b0882efe6a73db97cdac086610e24b4142717d1abebc8c9960d938",
+   "name_quote": "Trina Norden-Krichmar",
+   "tie_quote": "navigation Skip to main content Norden-Krichmar Lab University of California, Irvine Search this website Welcome Lab Members Research",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=6142 (sha 4144e8a0248b) links 'Norden-Krichmar Lab Website' next to this person to https://faculty.sites.uci.edu/tnordenk/."
+  },
+  {
+   "person": "Tryphon T. Georgiou",
+   "url": "https://georgiou.eng.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:05:42+00:00",
+   "sha256": "881c3cb0c95cfcb00d5d777a8ab6b37200ca3339495b81a3385dd59933899a8c",
+   "name_quote": "Tryphon T. Georgiou",
+   "tie_quote": "Department of Mechanical and Aerospace Engineering University of California, Irvine (UCI) Samueli School of Engineering 4200 Engineering",
+   "reason": "The official page https://engineering.uci.edu/directory/georgiou_tryphon.php (sha 3617e64dd6e2) links 'https://georgiou.eng.uci.edu/' next to this person to http://georgiou.eng.uci.edu/; the page of that site naming the person is https://georgiou.eng.uci.edu/."
+  },
+  {
+   "person": "Volodymyr Minin",
+   "url": "https://vnminin.github.io/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:05:50+00:00",
+   "sha256": "45924fa9fde851e6353d453d0fcf3c94a32d91896371b4d9b14598fd71c690d6",
+   "name_quote": "Volodymyr M. Minin",
+   "tie_quote": "Mentoring Teaching Group Meetings Showing the UCI Anteater hand sign next to an anteater model",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=6403 (sha f571ae358733) links \"Volodymyr Minin's web page\" next to this person to https://vnminin.github.io/."
+  },
+  {
+   "person": "William C. Tang",
+   "url": "https://wctgroup.eng.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:05:55+00:00",
+   "sha256": "814d5a08bd41c9dba437e5eb2fcc6911e943b66b721944063ba954c0fb43513d",
+   "name_quote": "William C. Tang",
+   "tie_quote": "microbiomechanics Welcome to the Tang Lab at University of California, Irvine Our Research Toggle navigation Home Research",
+   "reason": "The official page https://engineering.uci.edu/directory/tang_william.php (sha 6b0660897516) links 'http://wctgroup.eng.uci.edu/' next to this person to http://wctgroup.eng.uci.edu/; the page of that site naming the person is https://wctgroup.eng.uci.edu/."
+  },
+  {
+   "person": "Yanning Shen",
+   "url": "https://sites.google.com/uci.edu/yanning-shen",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:06:18+00:00",
+   "sha256": "c30bf839e376821e88d48ff975f379d172bcd69a50f77298ca609e8092e26c9b",
+   "name_quote": "Yanning Shen",
+   "tie_quote": "EECS Department of CS (Joint appointment, WoS) University of California, Irvine Email: yannings@uci.edu Publications Group Members",
+   "reason": "The official page https://engineering.uci.edu/directory/shen_yanning.php (sha 1d7d1fc1f5dd) links 'Faculty Profile' next to this person to https://sites.google.com/uci.edu/yanning-shen."
+  },
+  {
+   "person": "Yasser Shoukry",
+   "url": "https://rcpsl.eng.uci.edu/yshoukry/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:06:21+00:00",
+   "sha256": "abdea290083bab93e4231dd45c0a068771323a5d6466a870e2c7adc7db89329f",
+   "name_quote": "Yasser Shoukry",
+   "tie_quote": "Electrical Engineering and Computer Science at the University of California, Irvine where I direct the Resilient Cyber-Physical Systems",
+   "reason": "The official page https://engineering.uci.edu/directory/shoukry_yasser.php (sha 7ac38ae96aaf) links 'Personal Page' next to this person to https://rcpsl.eng.uci.edu/yshoukry/."
+  },
+  {
+   "person": "Zhongping Chen",
+   "url": "https://octlab.eng.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:06:44+00:00",
+   "sha256": "472ba89d1f4a42314cbb7ddb5ce0b5a9d6f6bfde8c5e4017213010ac3a3c6699",
+   "name_quote": "Zhongping Chen",
+   "tie_quote": "Prof. Zhongping Chen on receiving the 2026–2027 UCI Academic Senate Distinguished Senior Faculty",
+   "reason": "The official page https://engineering.uci.edu/directory/chen_zhongping.php (sha 350df7f28060) links 'F-OCT Lab' next to this person to http://octlab.eng.uci.edu; the page of that site naming the person is https://octlab.eng.uci.edu/."
+  },
+  {
+   "person": "Zhou Li",
+   "url": "https://faculty.sites.uci.edu/zhouli/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:06:48+00:00",
+   "sha256": "dd2aabb339d0f788239dbb14a3578f4480241c381d6a881498f03064ba188ae7",
+   "name_quote": "Zhou Li",
+   "tie_quote": "Log In Search Skip to content Zhou Li – UCI EECS Menu Home Publications DSP Lab Classes Services",
+   "reason": "The official page https://engineering.uci.edu/directory/li_zhou.php (sha e88348e97c01) links 'Faculty Website' next to this person to http://faculty.sites.uci.edu/zhouli/; the page of that site naming the person is https://faculty.sites.uci.edu/zhouli/."
+  },
+  {
+   "person": "Animashree Anandkumar",
+   "url": "http://newport.eecs.uci.edu/anandkumar/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:21:31+00:00",
+   "sha256": "4af44d228435e8c5dd8abe653dfa9071f70237f32b377bca5203181d6ada3af0",
+   "name_quote": "Animashree Anandkumar",
+   "tie_quote": "Anandkumar Associate Professor (with tenure) University of California Irvine Home Bio News & Events Research Publications",
+   "reason": "Homepage listed for this name in DBLP's bulk release of 2026-09-01 (local copy, person 25/1529); the page itself names the person and the school. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20160920035253id_/http://newport.eecs.uci.edu/anandkumar/."
+  },
+  {
+   "person": "Brian Demsky",
+   "url": "https://plrg.ics.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:23:54+00:00",
+   "sha256": "db4d25064af5a2e46c15a6c0a360ad76314c9fe25d64bc18740ac2805f808b84",
+   "name_quote": "Brian Demsky",
+   "tie_quote": "Group Brian Demsky Professor Computer Science University of California, Irvine email: bdemsky@uci.edu office: DBH 3206 phone:",
+   "reason": "The official page https://engineering.uci.edu/directory/demsky_brian.php (sha 3e4d736c02c3) links 'Programming Languages Research Group' beside this person to https://plrg.ics.uci.edu/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260718204607id_/https://plrg.ics.uci.edu/."
+  },
+  {
+   "person": "Chen Li",
+   "url": "https://chenli.ics.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:26:14+00:00",
+   "sha256": "6eda5e9336a798cdb74f7eedb743954f65e77fad86f83a6e89914add97e5644d",
+   "name_quote": "Chen Li",
+   "tie_quote": "Department of Computer Science 2086 Donald Bren Hall, University of California, Irvine, CA 92697-3435 chenli AT ics DOT uci DOT edu,",
+   "reason": "Homepage listed for this name in DBLP's bulk release of 2026-09-01 (local copy, person l/ChenLi1); the page itself names the person and the school."
+  },
+  {
+   "person": "Gillian Hayes",
+   "url": "http://www.gillianhayes.com/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:30:31+00:00",
+   "sha256": "ca6319a76b0584223d617d2ca20a43eb5ac7b2648ddf17e959df4975656fc0a4",
+   "name_quote": "Gillian R. Hayes",
+   "tie_quote": "Gillian. I am Vice Provost for Academic Personnel at UC Irvine. In my professor life, I am a Chancellor’s Professor",
+   "reason": "Homepage listed for this name in DBLP's bulk release of 2026-09-01 (local copy, person h/GillianRHayes); the page itself names the person and the school. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20261118064832id_/http://www.gillianhayes.com/."
+  },
+  {
+   "person": "Ioannis Panageas",
+   "url": "https://panageas.github.io/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:31:56+00:00",
+   "sha256": "da659960b564dbc559c543bbe38c78491f78cd13360ec59f08b1eafea17f418e",
+   "name_quote": "Ioannis Panageas",
+   "tie_quote": "Bren School of Information & Computer Science at UC Irvine and the director of the GOALLab. I am affiliated",
+   "reason": "Personal or lab site found without an official link: the ICS faculty pages bar AI crawlers and no other UCI page we read links it. The page itself names the person and UCI."
+  },
+  {
+   "person": "Jeffrey L. Krichmar",
+   "url": "http://www.socsci.uci.edu/~jkrichma/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:32:49+00:00",
+   "sha256": "23691f025244dd29f7b76e6b7da1d6de8d760710799eec0f8eab9dc3f145b3fd",
+   "name_quote": "Jeffrey L. Krichmar",
+   "tie_quote": "and the Department of Computer Science at the University of California, Irvine. His research interests include neurorobotics,",
+   "reason": "Homepage listed for this name in DBLP's bulk release of 2026-09-01 (local copy, person 34/6029); the page itself names the person and the school. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20221204085947id_/http://www.socsci.uci.edu/~jkrichma/."
+  },
+  {
+   "person": "Judith Olson",
+   "url": "https://judithsolson.com/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:33:21+00:00",
+   "sha256": "8913d8ea85d0534fac8985f53fab0a690f76dac1468fbf8327bfef0ac8b0bc91",
+   "name_quote": "Judith Olson",
+   "tie_quote": "Sciences in the Informatics Department at the UC Irvine, with courtesy appointments in the School of",
+   "reason": "Homepage listed for this name in DBLP's bulk release of 2026-09-01 (local copy, person 04/1690); the page itself names the person and the school."
+  },
+  {
+   "person": "Long Chen",
+   "url": "https://www.math.uci.edu/~chenlong/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:33:48+00:00",
+   "sha256": "0cce9cbba8ca45b0b78f1312b386456c946b9311121fe29dd6d0e38924f57e3f",
+   "name_quote": "Long Chen",
+   "tie_quote": "Long Chen Professor, Department of Mathematics, UCI Curriculum Vitae Recent Work Google Scholar Profile",
+   "reason": "Homepage listed for this name in DBLP's bulk release of 2026-09-01 (local copy, person 64/5725-2); the page itself names the person and the school. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260209183731id_/https://www.math.uci.edu/~chenlong/."
+  },
+  {
+   "person": "Pai H. Chou",
+   "url": "http://www.ece.uci.edu/~chou/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:34:20+00:00",
+   "sha256": "73f9505c0a375d9d022e3a65a060fae3723180aa8af32f2ea1814eb1dd99a7a8",
+   "name_quote": "Pai H. Chou",
+   "tie_quote": "Irvine, CA 92697-2625 USA +1 (949) 824-3229 (UCI-EBAY), fax (949) 824-4152 phchou@uci.edu Driving",
+   "reason": "Homepage listed for this name in DBLP's bulk release of 2026-09-01 (local copy, person 17/1272); the page itself names the person and the school. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20210321042530id_/http://www.ece.uci.edu/~chou/."
+  },
+  {
+   "person": "Pierre F. Baldi",
+   "url": "http://www.igb.uci.edu/~pfbaldi/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:34:49+00:00",
+   "sha256": "ae51d18c27fb80c90e4612469ec3b250fbb4408ddce7e1fb63385099a92b1d45",
+   "name_quote": "Pierre Baldi",
+   "tie_quote": "Pierre Baldi University of California, Irvine (UCI) School of Information and Computer Sciences",
+   "reason": "Homepage listed for this name in DBLP's bulk release of 2026-09-01 (local copy, person 54/1564); the page itself names the person and the school. The live address no longer answers (status 404); read from the archived copy https://web.archive.org/web/20261020220909id_/http://www.igb.uci.edu/~pfbaldi/."
+  },
+  {
+   "person": "Ramesh Chandra Jain",
+   "url": "https://ngs.ics.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:34:55+00:00",
+   "sha256": "fe473fcfd6ac9fa94793afc3d97c0145bc025aad28887b6ea93f2aac58f0fcef",
+   "name_quote": "Ramesh Jain",
+   "tie_quote": "Jain is Donald Bren Professor Emeritus at the University of California, Irvine, and Co-Director of the UCI Institute for Future",
+   "reason": "Homepage listed for this name in DBLP's bulk release of 2026-09-01 (local copy, person j/RameshJain); the page itself names the person and the school."
+  },
+  {
+   "person": "Sam Malek",
+   "url": "https://malek.ics.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:34:58+00:00",
+   "sha256": "15c941bbce5edc3160d915b1ebff0e8847696aa781f604fe26bacd84ab8e59fe",
+   "name_quote": "Sam Malek",
+   "tie_quote": "Publications Research Lab Sam Malek Professor University of California, Irvine School of Information and Computer Sciences Department",
+   "reason": "Homepage listed for this name in DBLP's bulk release of 2026-09-01 (local copy, person 88/4685); the page itself names the person and the school."
+  },
+  {
+   "person": "Stephan Mandt",
+   "url": "https://www.stephanmandt.com/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:35:33+00:00",
+   "sha256": "785ef6fb23230878d97e4d25ddf8cd63a4b38c8570a3c824f8407754529de02b",
+   "name_quote": "Stephan Mandt",
+   "tie_quote": "Professor of Computer Science and Statistics at the University of California, Irvine, Director of the UCI Center for Machine Learning,",
+   "reason": "Homepage listed for this name in DBLP's bulk release of 2026-09-01 (local copy, person 147/5018); the page itself names the person and the school."
+  },
+  {
+   "person": "Syed A. Jafar",
+   "url": "http://newport.eecs.uci.edu/~syed/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:36:09+00:00",
+   "sha256": "9f61208a8d400b280f5b19d6188f59f05a522cbc9c0e2a8802014d174a1069b0",
+   "name_quote": "Syed Jafar",
+   "tie_quote": "Engineering Electrical Engineering and Computer Science University of California Irvine (UCI) 4223 Engineering Hall Irvine CA 92697-2625",
+   "reason": "The official page https://engineering.uci.edu/directory/jafar_syed.php (sha 6e0486b6eda1) links 'http://newport.eecs.uci.edu/~syed/' beside this person to http://newport.eecs.uci.edu/~syed/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260826153945id_/http://newport.eecs.uci.edu/~syed/."
+  },
+  {
+   "person": "Theresa Tanenbaum",
+   "url": "https://transformativeplay.ics.uci.edu/Tess-Tanenbaum/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:37:28+00:00",
+   "sha256": "6f969f87940dc6973c47e1bf3751590e94bef625add967ad7a39c09439d61b6f",
+   "name_quote": "Theresa Jean Tanenbaum",
+   "tie_quote": "The Transformative Play Lab at UC Irvine, Department of Informatics Toggle navigation",
+   "reason": "Homepage listed for this name in DBLP's bulk release of 2026-09-01 (local copy, person 44/5809); the page itself names the person and the school. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20250603153354id_/https://transformativeplay.ics.uci.edu/Tess-Tanenbaum/."
+  },
+  {
+   "person": "Thomas Yeh",
+   "url": "https://sites.google.com/uci.edu/tomyeh/bio",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:37:30+00:00",
+   "sha256": "8ad785fa84181437f549f68d5430275f591e128fc8ddca03ba65412d0d646c55",
+   "name_quote": "Thomas Yeh",
+   "tie_quote": "Assistant Professor of Teaching Computer Science Dept UC Irvine Thomas Yeh is an Assistant Professor of Teaching",
+   "reason": "Homepage listed for this name in DBLP's bulk release of 2026-09-01 (local copy, person 58/3980); the page itself names the person and the school."
+  },
+  {
+   "person": "Wayne B. Hayes",
+   "url": "https://www.cs.toronto.edu/~wayne/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:38:34+00:00",
+   "sha256": "07e8da2a918855c6da16d3f8aaea03a396937fd38784aca4609496cfeccb5e42",
+   "name_quote": "Wayne Hayes",
+   "tie_quote": "School of Information and Computer Science at the University of California, Irvine, My e-mail address at UCI is {my-first-name}",
+   "reason": "Homepage listed for this name in DBLP's bulk release of 2026-09-01 (local copy, person 51/232); the page itself names the person and the school."
+  },
+  {
+   "person": "Alice Silverberg",
+   "url": "https://math.uci.edu/~asilverb",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:39:12+00:00",
+   "sha256": "d98b760e581805b4da25a1c08cbc129da2eddbd748bd5f4c670ae2103baca422",
+   "name_quote": "Alice Silverberg",
+   "tie_quote": "Alice Silverberg Distinguished Professor Emerita University of California, Irvine Email is always the best way to reach me: asilverb",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=5325 (sha 8ab60891202c) links 'math.uci.edu/~asilverb' beside this person to https://math.uci.edu/~asilverb. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260717203025id_/https://math.uci.edu/~asilverb."
+  },
+  {
+   "person": "Bo Ruberg",
+   "url": "https://ourglasslake.com/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:40:37+00:00",
+   "sha256": "42b5415d711e81deef90a438f6e7b4e198660966607bb1aa90defae0973c9bd9",
+   "name_quote": "Bo Ruberg",
+   "tie_quote": "member in the Department of Informatics at the University of California, Irvine. For more information about Dr. Ruberg and their",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=6554 (sha ce49a49c61b3) links 'Personal website' beside this person to https://ourglasslake.com/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260316101722id_/https://ourglasslake.com/."
+  },
+  {
+   "person": "Daqing Wan",
+   "url": "https://www.math.uci.edu/~dwan/Overview.html",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:41:20+00:00",
+   "sha256": "dc09e30b857deb0be842a3948ebdc6a0412481ae1f39fbdb61bd942af482726d",
+   "name_quote": "Daqing Wan",
+   "tie_quote": "Daqing Wan Professor of Mathematics University of California Irvine, CA 92697-3875 Office: Rowland Hall 410C Tel:",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=4837 (sha bc190333ce09) links 'www.math.uci.edu/~dwan/Overview.html' beside this person to https://www.math.uci.edu/~dwan/Overview.html. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260210190226id_/https://www.math.uci.edu/~dwan/Overview.html."
+  },
+  {
+   "person": "Ender Ayanoglu",
+   "url": "http://newport.eecs.uci.edu/~ayanoglu",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:42:35+00:00",
+   "sha256": "451a76af47b623e9c13f8d6183ee1dc35b41690a8ecc68154d8d27f3613c5413",
+   "name_quote": "Ender Ayanoglu",
+   "tie_quote": "Director, Graduate Program in Networked Systems University of California, Irvine Irvine, CA 92697-2625 IEEE Communications Society",
+   "reason": "The official page https://engineering.uci.edu/directory/ayanoglu_ender.php (sha 720e515f9745) links 'Faculty Website' beside this person to http://newport.eecs.uci.edu/~ayanoglu. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260422204933id_/http://newport.eecs.uci.edu/~ayanoglu."
+  },
+  {
+   "person": "Fabio Pasqualetti",
+   "url": "https://www.fabiopas.it/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:43:11+00:00",
+   "sha256": "9d88bce6cc620e7f317206425cd92c308bf073676865be556492ee7005339fdc",
+   "name_quote": "Fabio Pasqualetti",
+   "tie_quote": "INFO: Electrical Engineering and Computer Science University of California, Irvine 2200 Engineering Hall Irvine, CA 92697 Email:",
+   "reason": "The official page https://engineering.uci.edu/directory/pasqualetti_fabio.php (sha 45b6c9072e37) links 'Research Lab' beside this person to https://www.fabiopas.it/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260711210245id_/https://www.fabiopas.it/."
+  },
+  {
+   "person": "Faryar Jabbari",
+   "url": "http://mae.eng.uci.edu/Faculty/FJ/FJ.htm",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:43:35+00:00",
+   "sha256": "26a51bafe43ab14e4b1388960af6958e62ceb8f98f4488dbab14b8c88eeb71a0",
+   "name_quote": "Faryar Jabbari",
+   "tie_quote": "Department of Mechanical and Aerospace Engineering University of California, Irvine 3221 Engineering Gateway Irvine, CA 92697 Phone:",
+   "reason": "The official page https://engineering.uci.edu/directory/jabbari_faryar.php (sha 8b5c8f6fd19b) links 'Faculty Website' beside this person to http://mae.eng.uci.edu/Faculty/FJ/FJ.htm. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20241104150354id_/http://mae.eng.uci.edu/Faculty/FJ/FJ.htm."
+  },
+  {
+   "person": "Hamid Jafarkhani",
+   "url": "http://newport.eecs.uci.edu/~hamidj/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:50:09+00:00",
+   "sha256": "9ef7255643a6a6a71f7cb4e9cc39cf426455b558bc07e5ff4b9a6c5f3fdbed03",
+   "name_quote": "Hamid Jafarkhani",
+   "tie_quote": "Engineering and Computer Science zotcode 2625 University of California, Irvine Irvine, CA 92697-2625 Office: 4217 Engineering",
+   "reason": "The official page https://engineering.uci.edu/directory/jafarkhani_hamid.php (sha 9b6acca2abe5) links 'Faculty Website' beside this person to http://newport.eecs.uci.edu/~hamidj/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260613144152id_/http://newport.eecs.uci.edu/~hamidj/."
+  },
+  {
+   "person": "Jack Xin",
+   "url": "https://math.uci.edu/~jxin/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:53:03+00:00",
+   "sha256": "d139ec35caaf203897d8930e9c0190cf61b33827bc026b5fbc3cfd09a1487531",
+   "name_quote": "Jack Xin",
+   "tie_quote": "Contact Info About Me: Distinguished Professor, UC Irvine. Department of Mathematics, School of Physical",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=5698 (sha 8ba06c6e8e5d) links 'math.uci.edu/~jxin/' beside this person to https://math.uci.edu/~jxin/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260614073805id_/https://math.uci.edu/~jxin/."
+  },
+  {
+   "person": "Knut Solna",
+   "url": "https://www.math.uci.edu/~ksolna",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T18:59:10+00:00",
+   "sha256": "0d4929684b7cd9c65a3f16ca3d88bd488b9565e8f989c08ff93dcc095d7b1cb6",
+   "name_quote": "Knut Solna",
+   "tie_quote": "Emerald Group Publishing Limited, 2008. Links: UCI : UCI. UCI Mathematics Department. Other: The",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=4954 (sha 905fc7a7bfb9) links 'Home page with link to papers.' beside this person to https://www.math.uci.edu/~ksolna. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20251012043219id_/https://www.math.uci.edu/~ksolna."
+  },
+  {
+   "person": "Nader Bagherzadeh",
+   "url": "https://faculty.sites.uci.edu/bagherzadehlab/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:03:13+00:00",
+   "sha256": "54d636147dba6cb3ff908f21735a2bfb189c5f708c861a693cafc8c92073a192",
+   "name_quote": "Nader Bagherzadeh",
+   "tie_quote": "Advanced Computer Architecture Group (ACAG). At UC Irvine, we have developed several processors over the",
+   "reason": "The official page https://engineering.uci.edu/directory/bagherzadeh_nader.php (sha 89d2cb179851) links 'Advanced Computer Architecture Group (ACAG)' beside this person to https://faculty.sites.uci.edu/bagherzadehlab/. The live address no longer answers (status 410); read from the archived copy https://web.archive.org/web/20220708085726id_/https://faculty.sites.uci.edu/bagherzadehlab/."
+  },
+  {
+   "person": "Scott A. Jordan",
+   "url": "http://newport.eecs.uci.edu/~sjordan/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:10:28+00:00",
+   "sha256": "72ba13baa081b025e83ff56fcee2c618cd2c685d510cefe60ed4c4d4674ed0ae",
+   "name_quote": "Scott Jordan",
+   "tie_quote": "about Networked Systems Education and Research at UCI Scott Jordan (1/4/07)",
+   "reason": "The official page https://engineering.uci.edu/directory/jordan_scott.php (sha 7d502ec7c192) links 'http://newport.eecs.uci.edu/~sjordan/' beside this person to http://newport.eecs.uci.edu/~sjordan/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20200201180245id_/http://newport.eecs.uci.edu/~sjordan/."
+  },
+  {
+   "person": "Sitao Huang",
+   "url": "https://corsa.eng.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:10:57+00:00",
+   "sha256": "c3cebeea6ab199c8a543add30b76e1040d78b1b2be55e5e4229892e3b168e08f",
+   "name_quote": "Sitao Huang",
+   "tie_quote": "passionate researchers at EECS, School of Engineering, UC Irvine, working on exciting research projects related",
+   "reason": "The official page https://engineering.uci.edu/directory/huang_sitao.php (sha 3d92f19faea5) links 'Research Lab' beside this person to https://corsa.eng.uci.edu/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20250322115726id_/https://corsa.eng.uci.edu/."
+  },
+  {
+   "person": "Hyoukjun Kwon",
+   "url": "https://hyoukjunkwon.com/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:11:24+00:00",
+   "sha256": "783ad386f1c039f6018ab8770a9d7072524ff48ce4f5a585a4c8397fb9ff962f",
+   "name_quote": "Hyoukjun Kwon",
+   "tie_quote": "Publications Professional Activities Teaching (UCI) Opensource Code and Tools Contact I am a Research",
+   "reason": "Personal or lab site found without an official link: the ICS faculty pages bar AI crawlers and no other UCI page we read links it. The page itself names the person and UCI."
+  },
+  {
+   "person": "Habiba Farrukh",
+   "url": "https://habiba-farrukh.github.io/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:11:27+00:00",
+   "sha256": "12f34a76d9e853c715be47ca787db3cd2824b27145bd7e2350cf7b8de6284382",
+   "name_quote": "Habiba Farrukh",
+   "tie_quote": "Publications Teaching Service Assistant Professor @ UC Irvine Dept. of Computer Science Office: ICS 430C CV",
+   "reason": "Personal or lab site found without an official link: the ICS faculty pages bar AI crawlers and no other UCI page we read links it. The page itself names the person and UCI."
+  },
+  {
+   "person": "Shuang Zhao",
+   "url": "https://shuangz.com/personal/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:11:33+00:00",
+   "sha256": "42f6e6e8d81be045867b21682b2b9ad0fc7a19cead178644bac40a7dc4bde56a",
+   "name_quote": "Shuang Zhao",
+   "tie_quote": "UIUC, I served as an Associate Professor at the University of California, Irvine (UCI). My work has been recognized with an NSF",
+   "reason": "Personal or lab site found without an official link: the ICS faculty pages bar AI crawlers and no other UCI page we read links it. The page itself names the person and UCI."
+  },
+  {
+   "person": "Marco Levorato",
+   "url": "https://iasl.ics.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:11:41+00:00",
+   "sha256": "5258d3c33c528076d2f8b0d56a4e6831e1a29ada31646e6d6791be8e61fc7d99",
+   "name_quote": "Marco Levorato",
+   "tie_quote": "Skip to content UCI IASL Intelligent and Autonomous Systems Lab Search",
+   "reason": "Personal or lab site found without an official link: the ICS faculty pages bar AI crawlers and no other UCI page we read links it. The page itself names the person and UCI."
+  },
+  {
+   "person": "Nathan Kaplan",
+   "url": "https://www.math.uci.edu/~nckaplan/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:12:08+00:00",
+   "sha256": "6b9159750d4a1c9f827d03619fa2baf6c41d863946079c8227e29d0fd90b937d",
+   "name_quote": "Nathan Kaplan",
+   "tie_quote": "Nathan Kaplan Professor University of California, Irvine Department of Mathematics Rowland Hall, 540c",
+   "reason": "Personal or lab site found without an official link: the ICS faculty pages bar AI crawlers and no other UCI page we read links it. The page itself names the person and UCI. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260415083110id_/https://www.math.uci.edu/~nckaplan/."
+  },
+  {
+   "person": "Richard Futrell",
+   "url": "https://sites.socsci.uci.edu/~rfutrell/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:12:38+00:00",
+   "sha256": "e01951b3ad15f3c4c6cbe5c7b303fb255568747f90bee1ee2dd10673735ec581",
+   "name_quote": "Richard Futrell",
+   "tie_quote": "Contact Hi. I am an Associate Professor in the UC Irvine Department of Language Science where I lead the",
+   "reason": "Personal or lab site found without an official link: the ICS faculty pages bar AI crawlers and no other UCI page we read links it. The page itself names the person and UCI. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20261120042713id_/https://sites.socsci.uci.edu/~rfutrell/."
+  },
+  {
+   "person": "Babak Shahbaba",
+   "url": "https://babaks.github.io/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:12:40+00:00",
+   "sha256": "a2c7e11b37bd6663b6a9bc8386342f4f90377b2312d5ea4b1ff518b4d70dbe89",
+   "name_quote": "Babak Shahbaba",
+   "tie_quote": "Statistics and Computer Science Director of The UCI Data Science Initiative University of California,",
+   "reason": "Personal or lab site found without an official link: the ICS faculty pages bar AI crawlers and no other UCI page we read links it. The page itself names the person and UCI."
+  },
+  {
+   "person": "Charless C. Fowlkes",
+   "url": "https://vision.ics.uci.edu/people/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:12:47+00:00",
+   "sha256": "1c493d0bf164840bfe43f1158366e4b18e7e1d244d0308c1f1f5eb5262775d91",
+   "name_quote": "Charless Fowlkes",
+   "tie_quote": "School of Information and Computer Sciences, UC Irvine Home People Publications News and events Contact",
+   "reason": "Personal or lab site found without an official link: the ICS faculty pages bar AI crawlers and no other UCI page we read links it. The page itself names the person and UCI."
+  },
+  {
+   "person": "Gloria J. Mark",
+   "url": "https://gloriamark.com/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:13:14+00:00",
+   "sha256": "af9f44a051fd19a18f3236dc487375c86048d3fc316bece9ab1c57d93a5a01e5",
+   "name_quote": "GLORIA MARK",
+   "tie_quote": "Chancellor’s Professor of Informatics at the University of California, Irvine. She received her PhD from Columbia University",
+   "reason": "Personal or lab site found without an official link: the ICS faculty pages bar AI crawlers and no other UCI page we read links it. The page itself names the person and UCI. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20261201221034id_/https://gloriamark.com/."
+  },
+  {
+   "person": "Candice Odgers",
+   "url": "https://candiceodgers.com/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:14:18+00:00",
+   "sha256": "769814ee12afd36e2152e24ed07da83912921544f8b7fc2ad9711264bc527891",
+   "name_quote": "Candice Odgers",
+   "tie_quote": "Chancellor’s Professor of Psychology and Informatics, University of California Irvine Candice Odgers Chancellor’s Professor of Psychology",
+   "reason": "Personal or lab site found without an official link: the ICS faculty pages bar AI crawlers and no other UCI page we read links it. The page itself names the person and UCI."
+  },
+  {
+   "person": "Annie Qu",
+   "url": "https://faculty.sites.uci.edu/qulab/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:14:19+00:00",
+   "sha256": "1106f3dfcc5f02ad6ca2305f91c35b1cc4f237b77180494c415d161cdc28f90a",
+   "name_quote": "Annie Qu",
+   "tie_quote": "and political sciences. Before she joins the UC Irvine, Dr. Qu is Data Science Founder Professor of",
+   "reason": "Personal or lab site found without an official link: the ICS faculty pages bar AI crawlers and no other UCI page we read links it. The page itself names the person and UCI."
+  },
+  {
+   "person": "Ray Luo",
+   "url": "https://rayluolab.org/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:14:22+00:00",
+   "sha256": "5e1b619d2ce3082446d424016669ab665fa781814ee38b9da25c448bf06cf936",
+   "name_quote": "Ray Luo",
+   "tie_quote": "DOI See all publications © 2026 Ray Luo Lab, UC Irvine. Cite × Copy Download",
+   "reason": "Personal or lab site found without an official link: the ICS faculty pages bar AI crawlers and no other UCI page we read links it. The page itself names the person and UCI."
+  },
+  {
+   "person": "Zak Kassas",
+   "url": "https://aspin.eng.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:14:51+00:00",
+   "sha256": "fb97570f3d9092d17abc99e60022b15ffa89b98023d4a20a937759f1b8a300fc",
+   "name_quote": "Zak (Zaher) M. Kassas",
+   "tie_quote": "Publications Videos Spotlight Contact Information UCI © 2016 Regents of the University of California",
+   "reason": "Personal or lab site found without an official link: the ICS faculty pages bar AI crawlers and no other UCI page we read links it. The page itself names the person and UCI. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20220511034735id_/https://aspin.eng.uci.edu/."
+  },
+  {
+   "person": "Maxim Shcherbakov",
+   "url": "https://shcherbakov.eng.uci.edu/lab-members/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T21:40:00+00:00",
+   "sha256": "5e19a6ff8252ed8017baf3dece0c088f69f20dc3676ec89f20913ade1c532fd8",
+   "name_quote": "Dr. Maxim R. Shcherbakov",
+   "tie_quote": "Beckman Laser Institute & Medical Clinic University of California, Irvine",
+   "reason": "Lab site linked from the official Engineering directory page; its members page names this person as the professor."
+  },
+  {
+   "person": "Amelia C. Regan",
+   "url": "https://faculty.sites.uci.edu/aregan/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:16:16+00:00",
+   "sha256": "0d9b435dc9404c3d1ab9d18c23eb98c0baef4602ab6577e8a69651b5d7b99371",
+   "name_quote": "Amelia Regan",
+   "tie_quote": "Upcoming and Recent Events Search Search Site University of California, Irvine News Upcoming and Recent Events Links Google",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine. The live address no longer answers (status 410); read from the archived copy https://web.archive.org/web/20240510201619id_/https://faculty.sites.uci.edu/aregan/."
+  },
+  {
+   "person": "Ardalan Amiri Sani",
+   "url": "https://trusslab.github.io/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:16:20+00:00",
+   "sha256": "031b8ba0122926fc063cb5e8899d96c584b39f8b034ceab44aabc1d55ccc7a39",
+   "name_quote": "Ardalan Amiri Sani",
+   "tie_quote": "TrussLab Trustworthy Systems Lab (TrussLab) at UC Irvine is directed by Prof. Ardalan Amiri Sani. The",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Melissa Mazmanian",
+   "url": "https://melissa-mazmanian-r76w.squarespace.com/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:21:25+00:00",
+   "sha256": "230a82bb422f40599e7d1959cd1514943f6eedca914d63d51da5b52cedb5464b",
+   "name_quote": "Melissa Mazmanian",
+   "tie_quote": "the Paul Merage School of Business (joint) at University of California, Irvine. AREAS OF FOCUS Trained as a sociologist of work,",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Roderic N. Crooks",
+   "url": "https://evoke.ics.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:21:28+00:00",
+   "sha256": "6721e93115f3107fef6954bbb8a7f059336606f85abaaf686f806d48b993c4d3",
+   "name_quote": "Roderic Crooks",
+   "tie_quote": "currently accepting applications exclusively via UC Irvine’s Graduate Division for students who have relevant",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Geoffrey C. Bowker",
+   "url": "https://evoke.ics.uci.edu/herstory/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:21:33+00:00",
+   "sha256": "a107b84e92f9a0fbd5a7929d540b8b74abb1005ab7d070c1c4a7602b6cbbea5c",
+   "name_quote": "Geoffrey C. Bowker",
+   "tie_quote": "Herstory Herstory The Evoke Lab and Studio, based in UC Irvine’s Department of Informatics, was founded by Professors",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Stacy Branham",
+   "url": "https://insite.ics.uci.edu/people",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:21:36+00:00",
+   "sha256": "db3a599703b3d9242b14d6e6b3d302a743e97be4662f186a336e9cb538915283",
+   "name_quote": "Stacy Branham",
+   "tie_quote": "Accessible Navigation Publications People Location UC Irvine Donald Bren Hall 5th Floor, Room 5231 Contact",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Anne Marie Piper",
+   "url": "https://accessibility.ics.uci.edu/contact.html",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:21:39+00:00",
+   "sha256": "33e7bee9d57b6f98a6454f259ff4e3e0d31c0b5fdf2b89cf511d60ae62bb7642",
+   "name_quote": "Anne Marie Piper",
+   "tie_quote": "Prospective PhD students should apply through UCI's Informatics PhD Program. © 2026 Department",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Wanrong Zhu",
+   "url": "https://zhuwr0423.github.io/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:21:42+00:00",
+   "sha256": "f99f59db1e567b2d275da4b8fc9c895604f94f16fd4f653f08cd1380c6c7e386",
+   "name_quote": "Wanrong Zhu",
+   "tie_quote": "professor in the Department of Statistics at UC Irvine . I obtained my Ph.D. in Statistics from the",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Wenzhuo Zhou",
+   "url": "https://sites.google.com/view/wenzhuozhou/home/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:21:44+00:00",
+   "sha256": "0a1ade13cc5f217b51cbfa03241528c35c019e06b40d7536df4cca0a352c9756",
+   "name_quote": "Wenzhuo Zhou",
+   "tie_quote": "School of Information & Computer Sciences at the University of California Irvine (UCI) since 2024. Prior to joining UCI, I worked",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Kai Zheng",
+   "url": "https://hai.ics.uci.edu/people.html",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:21:48+00:00",
+   "sha256": "4ffb9ccbc7db1560cbea99d08fda7e4e855f1940544cf01e5bbc77f2a99e345c",
+   "name_quote": "Kai Zheng",
+   "tie_quote": "content HAI Lab Health and Information Lab at UC Irvine Home People Projects Publications Contact Faculty",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Yunan Chen",
+   "url": "https://hai.ics.uci.edu/people.html",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:21:49+00:00",
+   "sha256": "4ffb9ccbc7db1560cbea99d08fda7e4e855f1940544cf01e5bbc77f2a99e345c",
+   "name_quote": "Yunan Chen",
+   "tie_quote": "content HAI Lab Health and Information Lab at UC Irvine Home People Projects Publications Contact Faculty",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "An H. Do",
+   "url": "https://faculty.sites.uci.edu/ucibci/lab-members/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:21:51+00:00",
+   "sha256": "8f18bae2fca980bec35866e695d162c8006feb240b2c6b2ca44f2e86921f7880",
+   "name_quote": "An H. Do",
+   "tie_quote": "Log In Search Skip to content UC Irvine Brain Computer Interface Lab Welcome News Research",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Terence Sanger",
+   "url": "http://sangerlab.weebly.com/people.html",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:22:14+00:00",
+   "sha256": "b31cd1d913289f963555b24072fbbafc6a3363cf9dfdca5e727cadfa35400eca",
+   "name_quote": "Terence Sanger",
+   "tie_quote": "Electrical Engineering and Computer Science at the UCI School of Engineering. His research focuses on",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Weining Shen",
+   "url": "https://faculty.sites.uci.edu/weinings/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:22:17+00:00",
+   "sha256": "9da2b16f42a68ec0f040b791f5a8da3e1ec27ede3e291fa0db9c5757a9747d0c",
+   "name_quote": "Weining Shen",
+   "tie_quote": "I am an associate professor of Statistics at UC Irvine. I received my PhD from North Carolina State",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Xin Xie",
+   "url": "https://sites.uci.edu/sclab/people/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:22:20+00:00",
+   "sha256": "870cb8d32981f1f4018e0dcdb6ca8b1abfa5a3f99661496d4734d44bcd850349",
+   "name_quote": "Xin Xie",
+   "tie_quote": "Assistant Professor, Department of Language Science, University of California, Irvine, Social Science Plaza B, Room 2223, xxie14@uci.edu",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Joshua Garcia",
+   "url": "https://jgarcia.ics.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:23:20+00:00",
+   "sha256": "c2afd2e7f89066e1e91c8369cdf2a8bbed2c38d29bbf659e11084152623edbf7",
+   "name_quote": "Joshua Garcia",
+   "tie_quote": "Skip to content Joshua Garcia @ UCI About CV Posts Project Software and Datasets",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260716101822id_/https://jgarcia.ics.uci.edu/."
+  },
+  {
+   "person": "Kojiro Umezaki",
+   "url": "https://www.kojiroumezaki.com/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:23:24+00:00",
+   "sha256": "2565971cba373d1bf3baceb8b0f3269147d15d54afa7d09653684f0c75af7b95",
+   "name_quote": "Kojiro Umezaki",
+   "tie_quote": "Angeles home and is Professor of Music at the University of California, Irvine. Close Upcoming Close",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Rahim Esfandyarpour",
+   "url": "https://faculty.sites.uci.edu/esfandyarpourlab/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:23:34+00:00",
+   "sha256": "3f4a89e752eb577ef83758d50694a46ad10a739e76a963e1a458b9076ef8fc5d",
+   "name_quote": "Rahim Esfandyarpour",
+   "tie_quote": "Esfandyar-Pour Lab Esfandyar-Pour Research Group · UC Irvine Menu Primary Menu Home Publications Lab News",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Eric D. Mjolsness",
+   "url": "https://emj.ics.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:23:38+00:00",
+   "sha256": "7d2500a3edf9e94ff54450f233a6e731da44375bfc371da5b9a9f4a8e6e8cf34",
+   "name_quote": "Eric Mjolsness",
+   "tie_quote": "Eric Mjolsness Department of Computer Science, University of California Irvine Skip to content Home About Papers Computational",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Ahmed Eltawil",
+   "url": "http://newport.eecs.uci.edu/~aeltawil/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:24:15+00:00",
+   "sha256": "71403acc116df41925c51ee22ea98a7b75097fbcaf925a4ca67be3ca82967dac",
+   "name_quote": "Ahmed Eltawil",
+   "tie_quote": "tested. Ahmed M. Eltawil is a Professor at the University of California, Irvine. He has been with the Department of Electrical",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20231201184048id_/http://newport.eecs.uci.edu/~aeltawil/."
+  },
+  {
+   "person": "Ian G. Harris",
+   "url": "https://testlab.ics.uci.edu/index.html",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:24:18+00:00",
+   "sha256": "867f719f4e89d6a585e6912cc9b6373f9757131c90226ea49da763000d47a09a",
+   "name_quote": "Ian G. Harris",
+   "tie_quote": "TOPMARGIN=0 LEFTMARGIN=0> xxxxxx UC Irvine xxxxxx System Test Laboratory Testing Home Projects",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Alexander T. Ihler",
+   "url": "http://sli.ics.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:27:46+00:00",
+   "sha256": "27aa2eb0368064797a8e6ff4ce5c7443dce26e8eca05bd558d93ab73e6abe844",
+   "name_quote": "Alexander Ihler",
+   "tie_quote": "Ihler's Statistical Learning and Inference group at UCI. We are interested in using probabilistic models",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20250513142108id_/http://sli.ics.uci.edu/."
+  },
+  {
+   "person": "Michael S. Franz",
+   "url": "https://www.michaelfranz.com/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:28:02+00:00",
+   "sha256": "2cef1324d9de02ac9b5d6f9622dfaa203b5b44498444ce27057e53128b87548a",
+   "name_quote": "Michael Franz",
+   "tie_quote": "School of Information and Computer Sciences at UC Irvine. I am also a Distinguished Professor in the Department",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Gene Y. Tsudik",
+   "url": "https://sprout.ics.uci.edu/people.html",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:28:09+00:00",
+   "sha256": "b49b5d3671d0aab1e1f31a07160206bdac575d1809c972589dd520f33c7cc796",
+   "name_quote": "Gene Tsudik",
+   "tie_quote": "People In The News Faculty Gene Tsudik Our Contact UCI ICS 1, suite 464. Sitemap XML Sitemap robots.txt",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "André W. Van der Hoek",
+   "url": "https://sdcl.ics.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:29:32+00:00",
+   "sha256": "ca611c99d9361029ed72acc2824c76c0a5f03bc14fee5e6adafc75e3676a52b9",
+   "name_quote": "André van der Hoek",
+   "tie_quote": "guests, platforms, Research, social, software, UCI, workshop Posted in News Workshop by David Kutas.",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20250804071725id_/https://sdcl.ics.uci.edu/."
+  },
+  {
+   "person": "Sharad Mehrotra",
+   "url": "https://isg.ics.uci.edu/people/faculty/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:34:10+00:00",
+   "sha256": "621c020318e3121d79a6a74c26cde10ba50e953e4cfc6b8c1c1c482238ecec23",
+   "name_quote": "Sharad Mehrotra",
+   "tie_quote": "Courses DB Qual Events Talks News ISG Reunion 2024 UCI ISG Reunion 2024 ISG Reunion Attendees About",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Michael Carey",
+   "url": "https://isg.ics.uci.edu/people/faculty/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:34:20+00:00",
+   "sha256": "621c020318e3121d79a6a74c26cde10ba50e953e4cfc6b8c1c1c482238ecec23",
+   "name_quote": "Michael Carey",
+   "tie_quote": "Courses DB Qual Events Talks News ISG Reunion 2024 UCI ISG Reunion 2024 ISG Reunion Attendees About",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Gopi Meenakshisundaram",
+   "url": "https://graphics.ics.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:34:20+00:00",
+   "sha256": "38357be62d9fe8dd0b0d0d27c29fe8a2385bae03d11659ee66dd4c89397b7465",
+   "name_quote": "Gopi Meenakshisundaram",
+   "tie_quote": "iGravi Interactive Graphics & Visualization Lab University of California, Irvine News People Publications Projects Gallery Calendar",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "David F. Redmiles",
+   "url": "http://cradl.ics.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:36:47+00:00",
+   "sha256": "c52a540d4c38993365c337b0832b2cecaa3488ef8822e766a86fb4522b32d350",
+   "name_quote": "David Redmiles",
+   "tie_quote": "School of Information & Computer Sciences at the University of California, Irvine! CRADL group in February 2017. Pictured from",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Matthew Harding",
+   "url": "https://www.harding.ai/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:46:22+00:00",
+   "sha256": "a37b779e46b8948157bf42163e8d41b2823f489f099c68b5b2955d33a6cb2b2a",
+   "name_quote": "Matthew C. Harding",
+   "tie_quote": "Professor of Economics and Statistics at the University of California, Irvine. Trained at MIT, Oxford, and UCL, his work spans",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Jonathan Alexander",
+   "url": "https://www.the-blank-page.com/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:53:02+00:00",
+   "sha256": "bb890f640a12d69facbf61af31005a6e9d75bc432c3a14531704ee7056369c86",
+   "name_quote": "Jonathan Alexander",
+   "tie_quote": "News & Events Contact Me Menu The Blank Page University of California Irvine, CA Phone Number The Blank Page Home About Me",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Carter Butts",
+   "url": "https://ncasd.org/~buttsc/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:54:47+00:00",
+   "sha256": "ae0d1ed53e69c17d2538812756fb170f020a4a3e2615bde4c9219363433e9dc1",
+   "name_quote": "Carter T. Butts",
+   "tie_quote": "Mathematical Behavioral Sciences and Calit2 at the University of California, Irvine. For those who are interested, an always mildly",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "John S. Lowengrub",
+   "url": "http://www.math.uci.edu/~lowengrb/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:54:53+00:00",
+   "sha256": "8e3fe64b3948a7b324b27bdb8062824b202f5853f557d25060fa0acdd7998ca1",
+   "name_quote": "John Lowengrub",
+   "tie_quote": "Professor John Lowengrub, PhD. Email: lowengrb@math.uci.edu.NOSPAM, Phone: (949) 751-9700",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260311045518id_/http://www.math.uci.edu/~lowengrb/."
+  },
+  {
+   "person": "Katie Salen Tekinbaş",
+   "url": "https://www.katiesalen.me/about",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:54:54+00:00",
+   "sha256": "b65ea0f3f40944c66c36aa0f3d3b8ec177a85fe666a059c2f325b2f41e9fe490",
+   "name_quote": "Katie Salen Tekinbaş",
+   "tie_quote": "Professor in the Department of Informatics at the University of California at Irvine, as well as Chief Designer and co-founder of",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Zhiying Wang",
+   "url": "https://faculty.sites.uci.edu/zhiying/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:54:56+00:00",
+   "sha256": "8af13aaad65f1cf79003ab7525c0ea5d004a4cf17705d017a728a01ff4999e59",
+   "name_quote": "Zhiying Wang",
+   "tie_quote": "Computer Science 4430 Engineering Hall zhiying AT uci DOT edu News Our group currently has openings for highly",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Elizabeth L. Read",
+   "url": "https://readlab.eng.uci.edu/contact",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T19:58:16+00:00",
+   "sha256": "5bbf3f7f4687ec15f585363f55ea914171dc42f14dcfcfc95088f869bcae60b2",
+   "name_quote": "Elizabeth Read",
+   "tie_quote": "Tower The Henry Samueli School of Engineering University of California, Irvine Irvine, CA 92697-2575 Student researchers with",
+   "reason": "The official page https://engineering.uci.edu/directory/read_elizabeth.php (sha 563a863744c0) links https://readlab.eng.uci.edu/ for this person; the page of that site read here is https://readlab.eng.uci.edu/contact. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20251118005920id_/https://readlab.eng.uci.edu/contact."
+  },
+  {
+   "person": "Hung Cao",
+   "url": "https://hero.eng.uci.edu/people/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:03:09+00:00",
+   "sha256": "7b8181864abfbabe07d79a7ffb11da62a2b3c1730f86ea479e7d9021fb8674a3",
+   "name_quote": "Hung Cao",
+   "tie_quote": "Computer Science Official Faculty Page Email: hungcao@uci.edu Graduate Students Name: Manoj Vishwanath Research",
+   "reason": "The official page https://engineering.uci.edu/directory/cao_hung.php (sha d4211e5baaac) links http://hero.eng.uci.edu for this person; the page of that site read here is https://hero.eng.uci.edu/people/."
+  },
+  {
+   "person": "Joachim S. Vandekerckhove",
+   "url": "https://www.cidlab.com/people",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:04:48+00:00",
+   "sha256": "1601fd33c3967fb23a4299b6563d788f0aa650e96734b07adf1a3ae8644e82ce",
+   "name_quote": "Joachim Vandekerckhove",
+   "tie_quote": "Investigator and Pursuer of Lofty Undertakings University of California, Irvine joachim at uci.edu Adriana Chávez De la Peña",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=6237 (sha ca9ba2beed78) links https://www.cidlab.com/ for this person; the page of that site read here is https://www.cidlab.com/people. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260420024141id_/https://www.cidlab.com/people."
+  },
+  {
+   "person": "John Christopher Dobrian",
+   "url": "https://music.arts.uci.edu/dobrian",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:05:52+00:00",
+   "sha256": "546bf5d695a18aa32d0193719e0ac9e7e88f1d2a2ecc21145b563bc030887617",
+   "name_quote": "Christopher Dobrian",
+   "tie_quote": "of the Claire Trevor School of the Arts at the University of California, Irvine. He is a composer of instrumental and electronic",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=6957 (sha fe0b1c40992e) links https://music.arts.uci.edu/dobrian for this person; the page of that site read here is https://music.arts.uci.edu/dobrian. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20261129005246id_/https://music.arts.uci.edu/dobrian."
+  },
+  {
+   "person": "Michael M. Green",
+   "url": "http://gram.eng.uci.edu/faculty/green/www/Main.html",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:07:19+00:00",
+   "sha256": "36b1f2d0f494c309d2d1bb66cf23e28cd21c804149d841070594d7106fbb3697",
+   "name_quote": "Michael Green",
+   "tie_quote": "Prof. Michael Green Dept. of EECS University of California, Irvine ‣ Background ‣ Research & Publications ‣ Teaching",
+   "reason": "The official page https://engineering.uci.edu/directory/green_michael.php (sha 39c3457040b0) links http://gram.eng.uci.edu/faculty/green for this person; the page of that site read here is http://gram.eng.uci.edu/faculty/green/www/Main.html. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20210105010416id_/http://gram.eng.uci.edu/faculty/green/www/Main.html."
+  },
+  {
+   "person": "Michelle Khine",
+   "url": "https://shrink.eng.uci.edu/research-leadership/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:07:22+00:00",
+   "sha256": "e736f203aa19abf2517fd208399b50c3fc3cc7b76c5e056fe12746c59370c595",
+   "name_quote": "Michelle Khine",
+   "tie_quote": "Ph.D. is a Professor of Biomedical Engineering at UC Irvine. She is the founding Director of Faculty Innovation",
+   "reason": "The official page https://engineering.uci.edu/directory/khine_michelle.php (sha 67bed921bcc4) links http://shrink.eng.uci.edu/ for this person; the page of that site read here is https://shrink.eng.uci.edu/research-leadership/."
+  },
+  {
+   "person": "Rainer B. Doemer",
+   "url": "https://www.cecs.uci.edu/~doemer/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:07:25+00:00",
+   "sha256": "d5003ef3f1652c5065ae595cb1e13bad81efa44eb8908c84cddd1ebacf69b86a",
+   "name_quote": "Rainer Dömer",
+   "tie_quote": "Personal Contact Address: Rainer Dömer Professor University of California, Irvine The Henry Samueli School of Engineering Electrical",
+   "reason": "The official page https://engineering.uci.edu/directory/doemer_rainer.php (sha ead41a710878) links http://www.cecs.uci.edu/~doemer for this person; the page of that site read here is http://www.cecs.uci.edu/~doemer/."
+  },
+  {
+   "person": "Simon G. Penny",
+   "url": "https://simonpenny.net/home.html",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:07:27+00:00",
+   "sha256": "e9d065474615e155e3aa09b7c14579f5d2e97f9decf06b99b952629d04cec28e",
+   "name_quote": "Simon Penny",
+   "tie_quote": "in process. Simon Penny © 2026 | contact: penny@uci.edu",
+   "reason": "The official page https://faculty.uci.edu/profile/?facultyId=4664 (sha 0c7f592f5e65) links https://simonpenny.net for this person; the page of that site read here is https://simonpenny.net/home.html."
+  },
+  {
+   "person": "Xiangmin Xu",
+   "url": "https://xulab.anat.uci.edu/principle-investigator/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:07:29+00:00",
+   "sha256": "f3af9f7989d8539a2dc5190debc30adbc250a835a55702f0578da0af6f9e115a",
+   "name_quote": "Xiangmin Xu",
+   "tie_quote": "Department of Anatomy and Neurobiology Director UCI Center for Neural Circuit Mapping Dr. Xiangmin",
+   "reason": "The official page https://engineering.uci.edu/directory/xu_xiangmin.php (sha 91ecc668f5bc) links http://xulab.anat.uci.edu/ for this person; the page of that site read here is https://xulab.anat.uci.edu/principle-investigator/."
+  },
+  {
+   "person": "Yoon Jin Won",
+   "url": "https://yoonjinwon.github.io/yoonjinwon-site/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:07:30+00:00",
+   "sha256": "850e2078c6b421495205c45d433a2ea21172f9e4fdca6eb9398a9f411033fc28",
+   "name_quote": "Yoonjin Won",
+   "tie_quote": "Won Professor, Samueli School of Engineering, University of California, Irvine Director of Multidisciplinary University Research",
+   "reason": "The official page https://engineering.uci.edu/directory/won_yoonjin.php (sha d47e1a32b6d8) links http://won.eng.uci.edu for this person; the page of that site read here is https://yoonjinwon.github.io/yoonjinwon-site/."
+  },
+  {
+   "person": "Faisal Nawab",
+   "url": "https://nawab.me/main/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:07:41+00:00",
+   "sha256": "861dcac3c2997a27444f48c1ec84d876b7ff6af60094bdb470d7418919af6e2d",
+   "name_quote": "Faisal Nawab",
+   "tie_quote": "Videos Faisal Nawab leads the EdgeLab at the University of California, Irvine (UCI). His work aims to build Edge-Cloud Data",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Jasper A. Vrugt",
+   "url": "https://faculty.sites.uci.edu/jasper/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:16:06+00:00",
+   "sha256": "73c0e50c284d14e5364a88828034f0788818bf030b9bfff7444d5bdb06ae83f0",
+   "name_quote": "Jasper Vrugt",
+   "tie_quote": "Professor, Civil and Environmental Engineering (CEE), University of California Irvine, USA 2015 – present: Associate Professor (Joint",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Ivan G. Jeliazkov",
+   "url": "https://faculty.sites.uci.edu/ivanjeliazkov/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:16:08+00:00",
+   "sha256": "fa2c9ea0f4da824c3b76db590a6784ec2437ea36e44173aaf6c4cf72a860008b",
+   "name_quote": "Ivan Jeliazkov",
+   "tie_quote": "Economics and Statistics, Department of Economics, University of California, Irvine ivan@uci.edu My research is in Bayesian econometrics",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Stephen Schueller",
+   "url": "https://faculty.sites.uci.edu/schueller/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:16:11+00:00",
+   "sha256": "41e43eda644cbcf72faa512eea09777f6d11304ee940b567b80780debd153391",
+   "name_quote": "Stephen Schueller",
+   "tie_quote": "Social and Behavioral Sciences Gateway s.schueller@uci.edu Bluesky: @stephen.schueller.bsky.social SchuellerCV",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Chin C. Lee",
+   "url": "https://ipep.eng.uci.edu/Chinframe.htm",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:16:15+00:00",
+   "sha256": "6cb0c30fb1c6f96714e63d2453b5f3fcf3c95a9019f711cd31d2887f2bbde844",
+   "name_quote": "Chin C. Lee",
+   "tie_quote": "Engineering and Computer Science zotcode 2625 University of California, Irvine Irvine, CA 92697-2625 Office: EG 2226 Fax: (949)",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Iftekhar Ahmed",
+   "url": "https://stairs.ics.uci.edu/people.html",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:16:20+00:00",
+   "sha256": "39fc92f4b2a02c9536e3214386f209d8df1cde2045143f3d52e5200a661bc470",
+   "name_quote": "Iftekhar Ahmed",
+   "tie_quote": "Qifan Yu Lawrence Lee Tongjie Wang Justin Chen University of California, Irvine STAIRS Lab, 2024",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Yuhai Xuan",
+   "url": "https://yuhai.merage.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:17:20+00:00",
+   "sha256": "aa45bd47b84aaa76c1c4301286c9623a759d467ba383423e24cd250f5a15c612",
+   "name_quote": "Yuhai Xuan",
+   "tie_quote": "Associate Dean Paul Merage School of Business University of California, Irvine 4291 Pereira Drive Irvine, CA 92697-3125 Phone:",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Frithjof Kruggel",
+   "url": "https://sip.eng.uci.edu/people",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:21:35+00:00",
+   "sha256": "9a5c69020f39c831c96bd23e670e05cc962936b0f7ae403f4036850dec83a735",
+   "name_quote": "Frithjof Kruggel",
+   "tie_quote": "Engineering Henry Samueli School of Engineering University of California, Irvine 202 Rockwell Engineering Center Irvine, CA 92697-2755",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20251220140810id_/https://sip.eng.uci.edu/people."
+  },
+  {
+   "person": "Gary Olson",
+   "url": "https://garymolson.com/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:21:38+00:00",
+   "sha256": "665fe57113c297d3df5470b7a903a58650b08a65029c85a62dc9997a429160bb",
+   "name_quote": "Gary M. Olson",
+   "tie_quote": "Professor of Information and Computer Sciences at the University of California, Irvine, and before that, the Paul M. Fitts Professor",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Constance Steinkuehler",
+   "url": "https://uciesportslab.org/people",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:28:17+00:00",
+   "sha256": "567d140d5b188ded6389afa6f60417a62c05cc7677d3ab4496760d3a08f64bfc",
+   "name_quote": "CONSTANCE STEINKUEHLER",
+   "tie_quote": "Projects Papers Esports Conference People of UCI Esports Research Lab CONSTANCE STEINKUEHLER LEAD",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20191020093312id_/https://uciesportslab.org/people."
+  },
+  {
+   "person": "Peter Tseng",
+   "url": "https://tseng.eng.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:28:18+00:00",
+   "sha256": "7393b2b2cec234289d401160604ccfb87d0667115443e13ed346514449612e4a",
+   "name_quote": "Professor Tseng",
+   "tie_quote": "connect to living bodies Professor Tseng tsengpc@uci.edu 4408 Engineering Hall Number Laboratory 3110",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Dale J. Poirier",
+   "url": "https://sites.socsci.uci.edu/~dpoirier/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:30:39+00:00",
+   "sha256": "2160dce1e61793718c1e3e591ba23b0981200263d251e42be62115eef1e9a34e",
+   "name_quote": "Dale J. Poirier",
+   "tie_quote": "Science Plaza University of California-Irvine Irvine, CA 92697-5100 USA Telephone. (949) 824-3186 Fax. (949)",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260617012155id_/https://sites.socsci.uci.edu/~dpoirier/."
+  },
+  {
+   "person": "Hong-Kai Zhao",
+   "url": "https://www.math.uci.edu/~zhao/homepage/home/home.html",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:31:22+00:00",
+   "sha256": "9fca9884be07332dca554507a2149dbe92bd03ed8f8d8eb37152755209788d60",
+   "name_quote": "Hongkai Zhao",
+   "tie_quote": "faculty member in the Mathematic Department at University of California, Irvine. My research interest is in computational and",
+   "reason": "The official profile https://faculty.uci.edu/profile/?facultyId=4839 links this person's site. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20251207074136id_/https://www.math.uci.edu/~zhao/homepage/home/home.html."
+  },
+  {
+   "person": "Zoran Nenadic",
+   "url": "https://cbmspc.eng.uci.edu/personnel.html",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:31:26+00:00",
+   "sha256": "20258427e8c8fb53f5f119ea9d94bdbda18afb6d61547701b99dc0fc563dc460",
+   "name_quote": "Zoran Nenadic",
+   "tie_quote": "Nenadic, DSc Postdoctoral Trainees Po T. Wang, (PhD, UC Irvine, 2014-present) Joshua Macopson-Jones, (PhD, Duke",
+   "reason": "The official profile https://engineering.uci.edu/directory/nenadic_zoran.php links this person's site."
+  },
+  {
+   "person": "Gultekin Gulsen",
+   "url": "http://cfoi.uci.edu/gpeople.php",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:32:47+00:00",
+   "sha256": "c9aef6e24044d6c56956304dc8a6f14788a70537ab51043a4d6f2f6dd729dbff",
+   "name_quote": "Gultekin Gulsen",
+   "tie_quote": "Gulsen, PhD Phone: (949) 824-6557 E-mail: ggulsen@uci.edu Project(s): Lead the Lab!! Assistant Project",
+   "reason": "The official profile https://engineering.uci.edu/directory/gulsen_gultekin.php links this person's site. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20171004150226id_/http://cfoi.uci.edu/gpeople.php."
+  },
+  {
+   "person": "Peter Krapp",
+   "url": "https://www.krapp.org",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:32:51+00:00",
+   "sha256": "b62058485a05b0ecb00b9c0682f3b4aa60b4b6f4fb3fca39f0bc049b1e509c92",
+   "name_quote": "Peter Krapp",
+   "tie_quote": "Peter Krapp Professor of Film & Media Studies - UC Irvine media history and cultural memory (history of",
+   "reason": "The official profile https://faculty.uci.edu/profile/?facultyId=5102 links this person's site."
+  },
+  {
+   "person": "Vidyanand Choudhary",
+   "url": "https://faculty.sites.uci.edu/veecee/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:32:54+00:00",
+   "sha256": "3a0c8fe159f4ae8796608a592a1da49d4ab7444bede89808e654e91f869baba9",
+   "name_quote": "Vidyanand (VC) Choudhary",
+   "tie_quote": "Toggle extended navigation Vidyanand Choudhary University of California, Irvine Paul Merage School of Business Irvine, CA 92697-3125",
+   "reason": "The official profile https://faculty.uci.edu/profile/?facultyId=4916 links this person's site."
+  },
+  {
+   "person": "Xiaohui Xie",
+   "url": "https://uci-xie-lab.github.io/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:35:33+00:00",
+   "sha256": "505c0196228b40894e491b734a1d36d8de7154e94e37e3648c6650d8cbaa860a",
+   "name_quote": "Xiaohui Xie",
+   "tie_quote": "(current) publications teaching people ctrl k UCI Xie Lab Welcome to Xie Lab | UC Irvine Computer",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Cristina V. Lopes",
+   "url": "https://mondego.ics.uci.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-06",
+   "at": "2026-12-06T20:35:37+00:00",
+   "sha256": "c73acd0c4757cd1368cd345fec70567a5cbf58be266251c60f05963d829ea56e",
+   "name_quote": "Crista Lopes",
+   "tie_quote": "Group Contact Mondego Research Group 2400 ISEB, UC Irvine (Maps) Website: mondego.ics.uci.edu Email: lopes@ics.uci.edu",
+   "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  }
+ ]
+}
