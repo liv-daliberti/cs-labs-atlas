@@ -41,7 +41,7 @@ def main():
     archive=json.load(gzip.open(OUT/'dblp-persons.json.gz','rt'))['persons']
     original=sqlite3.connect(P.data('school-captures.sqlite','edinburgh').as_uri()+'?mode=ro',uri=True)
     stored={r[0]:r for r in original.execute('select url,status,sha256,content_type,raw_zlib,fetched_at from live')}
-    archived={r[0]:r for r in original.execute('select capture_url,status,sha256,raw_zlib from captures')}
+    archived={r[0]:r for r in original.execute('select capture_url,http_status,sha256,raw_zlib from captures')}
     kit=Fetcher(OUT/'history-captures.sqlite',deadline=time.time()+1200)
     with kit.db_lock:
         for row in original.execute('select host,fetched_at,status,body from robots'):kit.con.execute('insert or ignore into robots values (?,?,?,?)',row)
@@ -134,7 +134,10 @@ def main():
     listed={p['pi']:{l['year'] for l in p['listings']} for p in native}
     for row in csv.DictReader((OUT/'papers.csv').open()):
         if int(row['year']) not in listed[row['pi']] and row['affiliation_status']=='edinburgh_authorship':missing[row['pi']]+=1
-    native.sort(key=lambda p:(-missing[p['pi']],p['pi']))
+    proposals=json.loads((OUT/'identity-proposals.json').read_text())
+    unmatched=set(proposals['unmatched'])
+    summary={r['pi']:r for r in csv.DictReader((OUT/'lab-summary.csv').open())}
+    native.sort(key=lambda p:(0 if int(summary[p['pi']]['recovered_records'])==0 else 1 if p['pi'] in unmatched else 2,-missing[p['pi']],p['pi']))
     with cf.ThreadPoolExecutor(max_workers=6) as pool:
         for result in pool.map(work,[p for p in native if p['pi'] not in have]):print(json.dumps(result),flush=True)
     print('History search finished',flush=True)
