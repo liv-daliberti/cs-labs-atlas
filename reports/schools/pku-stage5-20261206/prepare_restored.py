@@ -22,8 +22,8 @@ for folder in {O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of()), P.dat
     shutil.copytree(folder, frozen, symlinks=False)
     shutil.rmtree(folder)
     frozen.rename(folder)
-for source_dir, target_dir in [(SOURCE / 'hierarchy' / KEY / 'reviewed', O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of())),
-                               (SOURCE / 'hierarchy' / 'reviewed', P.data('census-overrides.json', root=OVERLAY).parent)]:
+for source_dir, target_dir in [(P.data('identity-bindings-school.json', KEY, root=SOURCE, layout='split').parent, O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of())),
+                               (P.data('census-overrides.json', root=SOURCE, layout='split').parent, P.data('census-overrides.json', root=OVERLAY).parent)]:
     for source in source_dir.rglob('*'):
         if source.is_file():
             target = target_dir / source.relative_to(source_dir)

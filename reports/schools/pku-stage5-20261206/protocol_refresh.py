@@ -40,8 +40,8 @@ for folder in {O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of()), P.dat
     frozen.rename(folder)
 # Overlay discovery requires a real git worktree. Replace every tracked
 # reviewed file with the exact bytes from this job's immutable archive.
-for part, target in [(SOURCE / 'hierarchy' / KEY / 'reviewed', O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of())),
-                     (SOURCE / 'hierarchy' / 'reviewed', P.data('census-overrides.json', root=OVERLAY).parent)]:
+for part, target in [(P.data('identity-bindings-school.json', KEY, root=SOURCE, layout='split').parent, O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of())),
+                     (P.data('census-overrides.json', root=SOURCE, layout='split').parent, P.data('census-overrides.json', root=OVERLAY).parent)]:
     for source in part.rglob('*'):
         if source.is_file():
             destination = target / source.relative_to(part)

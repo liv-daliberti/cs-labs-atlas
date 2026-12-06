@@ -83,13 +83,15 @@ I.main('pku')
 actual = json.loads((OUT / 'reproduced-stock-decisions.json').read_text())
 assert actual == expected, 'Stock replay differs: inspect exact inputs before judging candidates'
 colleagues = {n for v in expected.values() if v.get('basis') in ('homepage_url', 'school_affiliation') for n in v.get('names') or []}
+post_coauthor_colleagues = colleagues | {n for v in expected.values() if v.get('basis') == 'school_coauthors' for n in v.get('names') or []}
 findings = []
 for name, decision in queries.items():
     rows = []
+    round_colleagues = colleagues if decision['basis'] == 'school_coauthors' else post_coauthor_colleagues
     for pid in candidates[name]:
         p = persons[pid]
         window = [publications[k] for k in p['publication_keys'] if 2016 <= (publications[k]['year'] or 0) <= 2026]
-        shared = [r for r in window if {a[0] for a in r['authors']} & (colleagues - set(p['names']))]
+        shared = [r for r in window if {a[0] for a in r['authors']} & (round_colleagues - set(p['names']))]
         research = [r for r in shared if r['type'] in ('article', 'inproceedings', 'incollection', 'book', 'phdthesis', 'mastersthesis') and not r['key'].startswith('journals/corr/')]
         rows.append(dict(pid=pid, names=p['names'], window_records=len(window), window_keys=[r['key'] for r in window],
                          all_shared_original_keys=[r['key'] for r in shared], research_shared_original_keys=[r['key'] for r in research],
