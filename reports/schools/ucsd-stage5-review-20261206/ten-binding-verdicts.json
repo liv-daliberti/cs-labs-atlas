@@ -1,0 +1,365 @@
+{
+  "reviewer": "codex-ucsd-review-20261206",
+  "task": "UCSD-STAGE5-REVIEW-1206",
+  "reviewed_on": "2026-12-06T19:07:55.194729+00:00",
+  "proposal_commit": "d959bd536b13790d8eab43fd19ccc17abf5fd977",
+  "proposal_bindings_sha256": "4807edefdf37dba3b3384c16e4c3b106c8b9ec04e6cc510aaf4a6f5549434026",
+  "review_job": "32754477",
+  "review_code_snapshot": "9ac9fada17578aef717520b78e5d13001a1f6be3",
+  "original_dump_review_sha256": "0c2ed70e156f1a5ca35672e6ac2127aa2120198a91c1c8bf5b159a1e0f4babf5",
+  "distinct_count_method": "Each original 2016-2026 publication key counted once per candidate if it has at least one already decided direct school colleague. The baseline excludes school_coauthors and name-only decisions. All competing candidates are checked against the same direct baseline.",
+  "verdict": "pass",
+  "verdicts": [
+    {
+      "name": "Jeanne Ferrante",
+      "pid": "https://dblp.org/pid/f/JeanneFerrante",
+      "verdict": "pass",
+      "basis": "school_affiliation",
+      "source_sha256": "3a7004a6c1378758ed3b9cfd5dbbfb2b3fd7718c23e426492f4f6d789694d006",
+      "candidate_count": 1,
+      "window_records": 1,
+      "checks": {
+        "school_matching_candidates": [
+          "https://dblp.org/pid/f/JeanneFerrante"
+        ]
+      },
+      "issues": [],
+      "school_coauthored_records": []
+    },
+    {
+      "name": "Ingolf Krueger",
+      "pid": "https://dblp.org/pid/k/IngolfKruger",
+      "verdict": "pass",
+      "basis": "school_affiliation",
+      "source_sha256": "399debcd2fa933aee8e3bee3fb2b4a466ca557c0a0985e2c4bce4ba60a37f799",
+      "candidate_count": 1,
+      "window_records": 0,
+      "checks": {
+        "school_matching_candidates": [
+          "https://dblp.org/pid/k/IngolfKruger"
+        ]
+      },
+      "issues": [],
+      "school_coauthored_records": []
+    },
+    {
+      "name": "Falko Kuester",
+      "pid": "https://dblp.org/pid/69/1463",
+      "verdict": "pass",
+      "basis": "school_affiliation",
+      "source_sha256": "034b74c8a96ca357c374c006f877850195c25d28c4dd841cd32edd3d9ec988a0",
+      "candidate_count": 1,
+      "window_records": 17,
+      "checks": {
+        "school_matching_candidates": [
+          "https://dblp.org/pid/69/1463"
+        ]
+      },
+      "issues": [],
+      "school_coauthored_records": []
+    },
+    {
+      "name": "Mikhail Belkin",
+      "pid": "https://dblp.org/pid/41/2337",
+      "verdict": "pass",
+      "basis": "unique_exact_name",
+      "source_sha256": "8c729002a3d94471150ed1c04caaf91138fc80e6be0c45020f8d0347c4577f11",
+      "candidate_count": 3,
+      "window_records": 114,
+      "checks": {
+        "exact_name_candidates": [
+          "https://dblp.org/pid/41/2337"
+        ],
+        "distinct_direct_school_coauthored_records": 4
+      },
+      "issues": [],
+      "school_coauthored_records": [
+        {
+          "key": "conf/alt/EldridgeBW18",
+          "year": 2018,
+          "mates": [
+            "Yusu Wang 0001"
+          ],
+          "sha256": "bb061927d4453dcf63791157d814fe8f8ef22aee90f9e55f6c9956069c955c13"
+        },
+        {
+          "key": "conf/nips/EldridgeBW16",
+          "year": 2016,
+          "mates": [
+            "Yusu Wang 0001"
+          ],
+          "sha256": "cef1cde619b7ca30c7cdc45e06b4c413f59ab4f3534b7b424a5e3d2f243306aa"
+        },
+        {
+          "key": "journals/corr/EldridgeBW17",
+          "year": 2017,
+          "mates": [
+            "Yusu Wang 0001"
+          ],
+          "sha256": "356cb6c3c9c7a7ce96d8ed0fe300d45f62e3fcde51be466d226840dfa472aef9"
+        },
+        {
+          "key": "journals/corr/EldridgeBW16",
+          "year": 2016,
+          "mates": [
+            "Yusu Wang 0001"
+          ],
+          "sha256": "6e6ce39aba77d1ab2323e856010e6539d4a5c6256cdd15e214f8a0f176af8446"
+        }
+      ]
+    },
+    {
+      "name": "Virginia de Sa",
+      "pid": "https://dblp.org/pid/94/4658",
+      "verdict": "pass",
+      "basis": "school_affiliation",
+      "source_sha256": "344d9eeacf1e183404f05a5bfb380b4da63cec4c4d9bd53f1d955c7b46ecb93a",
+      "candidate_count": 2,
+      "window_records": 50,
+      "checks": {
+        "school_matching_candidates": [
+          "https://dblp.org/pid/94/4658"
+        ]
+      },
+      "issues": [],
+      "school_coauthored_records": []
+    },
+    {
+      "name": "Zhiting Hu",
+      "pid": "https://dblp.org/pid/134/4031",
+      "verdict": "pass",
+      "basis": "school_coauthors",
+      "source_sha256": "0a681ddfae3cdf490ffb673c8fb3a8cd8ccfe1932352d3055b396f7cb74eede2",
+      "candidate_count": 4,
+      "window_records": 172,
+      "checks": {
+        "distinct_direct_school_coauthored_records": 15,
+        "coauthor_incidences": 16,
+        "other_candidate_distinct_records": {
+          "https://dblp.org/pid/00/467": 0,
+          "https://dblp.org/pid/99/1421": 0,
+          "https://dblp.org/pid/421/4301": 0
+        }
+      },
+      "issues": [],
+      "school_coauthored_records": [
+        {
+          "key": "conf/icml/LiuWF0TG0CMYXH24",
+          "year": 2024,
+          "mates": [
+            "Julian J. McAuley"
+          ],
+          "sha256": "f74b61f5b5176aac00bd94ddd1a44bf295e4c1301b87a0301003103cf5e14070"
+        },
+        {
+          "key": "conf/acl/ZhangHDSYX16",
+          "year": 2016,
+          "mates": [
+            "Hao Zhang 0025"
+          ],
+          "sha256": "d86c3279c9484ee1de2c66eb725097a63d9ef1b3506ebf5543612bf4f03dcee9"
+        },
+        {
+          "key": "conf/acl/GaoPLCYHFSK0TLY25",
+          "year": 2025,
+          "mates": [
+            "Hao Su 0001"
+          ],
+          "sha256": "14847438ce5f1fb19130c7855f0781fc55dc9aa892a6586f84b99d9e972c963f"
+        },
+        {
+          "key": "conf/usenix/ZhangZXDHLHWXX17",
+          "year": 2017,
+          "mates": [
+            "Hao Zhang 0025"
+          ],
+          "sha256": "514af44b7a0c789b695688f9a0b0abd69449de70fd1495295fd4f1f73f1dce4a"
+        },
+        {
+          "key": "conf/nips/LiangHZLX18",
+          "year": 2018,
+          "mates": [
+            "Hao Zhang 0025"
+          ],
+          "sha256": "e5979a819b6314fb5c9a50a1c53a117a0d8a73a92638840bc2e2ce9be216409f"
+        },
+        {
+          "key": "conf/iclr/XuZHLSX19",
+          "year": 2019,
+          "mates": [
+            "Hao Zhang 0025"
+          ],
+          "sha256": "fe57054ec8c962c88dd5e1400a888b4c8fc02b05d328b4cb88db60455880586f"
+        },
+        {
+          "key": "conf/iccv/LiangHZGX17",
+          "year": 2017,
+          "mates": [
+            "Hao Zhang 0025"
+          ],
+          "sha256": "99260f93f86d75b550fdca3176e8fa3bdaf41ce18668a8450f9ecfe432cd0762"
+        },
+        {
+          "key": "journals/corr/abs-1810-02442",
+          "year": 2018,
+          "mates": [
+            "Hao Zhang 0025"
+          ],
+          "sha256": "f8653cf439e2553f09ec9405280760e1f0aca664d98ca56b35f81e47f0bdad91"
+        },
+        {
+          "key": "journals/corr/abs-2402-19009",
+          "year": 2024,
+          "mates": [
+            "Julian J. McAuley"
+          ],
+          "sha256": "b8f791d95d12725689dfde00a5155d53bf1d28969ccff60f788a3217236cd27f"
+        },
+        {
+          "key": "journals/corr/abs-2506-21876",
+          "year": 2025,
+          "mates": [
+            "Hao Su 0001"
+          ],
+          "sha256": "fa2a838e43102b6c13f79bda9373b2bf201076c542615ae0c211d999a5e0c8b1"
+        },
+        {
+          "key": "journals/corr/ZhangHDSYX16",
+          "year": 2016,
+          "mates": [
+            "Hao Zhang 0025"
+          ],
+          "sha256": "1d8895678bfe1bcf0e80a9a70ab3f5bfc65ee58aa5545fd8991006efd66ebb5e"
+        },
+        {
+          "key": "journals/corr/abs-2604-11201",
+          "year": 2026,
+          "mates": [
+            "Jingbo Shang",
+            "Julian J. McAuley"
+          ],
+          "sha256": "4eca414634f8534c0030419ba43c4c94edbedb73b27d98ffb505ac54f5e459e3"
+        },
+        {
+          "key": "journals/corr/LiangHZGX17",
+          "year": 2017,
+          "mates": [
+            "Hao Zhang 0025"
+          ],
+          "sha256": "9f3b2b9442d013b8674e18f19c2877d8e6277835baa24dfe119a82b33f275f0d"
+        },
+        {
+          "key": "journals/corr/abs-2603-03372",
+          "year": 2026,
+          "mates": [
+            "Yufei Ding 0001"
+          ],
+          "sha256": "5ff5127cb0b8c417d5cbf95405cda0fc20a942bb87bf4f8818944d7ce16ab88d"
+        },
+        {
+          "key": "journals/corr/ZhangZXDHLHWXX17",
+          "year": 2017,
+          "mates": [
+            "Hao Zhang 0025"
+          ],
+          "sha256": "35be6dc9fb7642b940d29fe8164fc148eb082cf0da470077c2393e77c99ad1d4"
+        }
+      ]
+    },
+    {
+      "name": "Babak Salimi",
+      "pid": "https://dblp.org/pid/11/6446",
+      "verdict": "pass",
+      "basis": "homepage_url",
+      "source_sha256": "6bed87f550ea623cc5d833c9dee98a740c96bcecbb4f8170aeb78174fe1b01a3",
+      "candidate_count": 1,
+      "window_records": 83,
+      "checks": {
+        "official_profile_sha256": "2b373d84fafc10842e1a0f1e8ac663ef04282f4279cc664d52b0103b9937715e",
+        "homepage": "https://bsalimi.github.io/",
+        "homepage_matching_candidates": [
+          "https://dblp.org/pid/11/6446"
+        ]
+      },
+      "issues": [],
+      "school_coauthored_records": []
+    },
+    {
+      "name": "Xiaolong Wang",
+      "pid": "https://dblp.org/pid/91/952-4",
+      "verdict": "pass",
+      "basis": "homepage_url",
+      "source_sha256": "662a3e1c527f7c907829c7fdab456458248ba71bf986c0787917eb0236c996c8",
+      "candidate_count": 53,
+      "window_records": 321,
+      "checks": {
+        "official_profile_sha256": "92eecc69e5ad8f8f2f455c5ad7611c881a32faf209878c6204569a3a322677f2",
+        "homepage": "https://xiaolonw.github.io/",
+        "homepage_matching_candidates": [
+          "https://dblp.org/pid/91/952-4"
+        ]
+      },
+      "issues": [],
+      "school_coauthored_records": []
+    },
+    {
+      "name": "Yang Zheng",
+      "pid": "https://dblp.org/pid/14/2190-1",
+      "verdict": "pass",
+      "basis": "homepage_url",
+      "source_sha256": "f279c9fd9c8a4ba9f43caacee8268fb13924bc97f4d2e2f11e430b167261af25",
+      "candidate_count": 66,
+      "window_records": 144,
+      "checks": {
+        "official_profile_sha256": "8478ab7e91dfb20fef2545d4e0be16e668ae2c4ddfabffa6920d5bea6f939dea",
+        "homepage": "https://zhengy09.github.io/",
+        "homepage_matching_candidates": [
+          "https://dblp.org/pid/14/2190-1"
+        ]
+      },
+      "issues": [],
+      "school_coauthored_records": []
+    },
+    {
+      "name": "Hao Zhang",
+      "pid": "https://dblp.org/pid/55/2270-25",
+      "verdict": "pass",
+      "basis": "school_affiliation",
+      "source_sha256": "0ce43572340ea58cd4d27a386ef43afc76ab3dd714a0773dbbc5111605460665",
+      "candidate_count": 291,
+      "window_records": 105,
+      "checks": {
+        "school_matching_candidates": [
+          "https://dblp.org/pid/55/2270-25"
+        ]
+      },
+      "issues": [],
+      "school_coauthored_records": []
+    }
+  ],
+  "limitations": [
+    "Identity source review only; no blanket admission of bibliography, affiliation, appointment, genre or student links.",
+    "Existing direct colleague identities are taken from the stock protocol baseline and were not all independently re-reviewed.",
+    "No canonical promotion verified; private native Stage5 still has7 open items."
+  ],
+  "source_files": {
+    "homepage-original-evidence.json": "f7cd77c2bae932e0b7cf3581fcb4ac57209c6e7173ca8073e91b86fec9a60328",
+    "native-secondary-containment-review.json": "1202872615d3d98978d60cae1106389186e8fa83c7d6e8ce87849a2c42424f1c",
+    "glenn-independent-source-review.json": "908364304f087b3cb1a79a989fbedf2d9228ad25835b1dec41e07241748421da",
+    "restoration-review.json": "793667f9cd88f15f062712602b4fb55d84841031dbc78fdb01394a8af2d89fa3",
+    "review_dump_v2.py": "255aa1bb9b85063ff86e08e3c66f4531897c6c2ded573b06c05963473077ac80"
+  },
+  "count_qualification": "Distinct DBLP record keys, not deduplicated research papers. Belkin conservative4 comprise conference/CoRR editions of2 titles; Hu15 include editions. This follows the documented record-count rule.",
+  "observations": [
+    {
+      "severity": "clarification",
+      "case": "Zhiting Hu",
+      "finding": "Stock coauthored_records=16 counts colleague incidences. Original source independently supports15 distinct DBLP keys, still above the5-record bar; no competing candidate has any."
+    },
+    {
+      "severity": "clarification",
+      "case": "Mikhail Belkin",
+      "finding": "The stricter direct-decision-only baseline independently gives4 DBLP keys; stock signal8 also uses later school_coauthors decisions. The conservative4 exceed the3-record bar."
+    }
+  ]
+}
