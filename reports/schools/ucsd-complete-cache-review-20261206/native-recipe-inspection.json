@@ -1,0 +1,17 @@
+{
+  "source_commit": "96877bc66e8e5e91917e4da3c6608c86602049b8",
+  "recipe_path": "reports/schools/first40-stage05-20261203/recipes/native-ucsd-complete-cache-1206.py",
+  "sha256": "889994b33950552f7e6038c57262f4ac79055e4e44d112d77555dd6590e54a0e",
+  "review": "READ_SOURCE_ONLY_NOT_EXECUTED_BY_REVIEWER",
+  "verified_implementation": [
+    "Exact proposed reviewed-file and cache SHA guards before private overlay build; resolved output paths asserted private.",
+    "Copies only the complete person cache; asserts both canonical and private school pagination files absent.",
+    "Canonical input fingerprint checked before freeze and after complete verification; admitted package fingerprints retained.",
+    "All existing PI names and exact student memberships must remain; protected role/person/listing/period fields must stay exact.",
+    "All missing PI relationships require one of the exact 19 per-PI/OA selectors; student losses require one of the exact 2 approved edges.",
+    "All 7 unresolved PI and 2 PIM student claims must remain, including an explicit edition/identifier route if used.",
+    "Old DBLP/ORCID/name anchors cannot be lost; any new unreviewed ORCID link fails the native assertion.",
+    "Stock stages 0\u20135 evaluated and result recorded; a recorded failing gate is not transformed into success."
+  ],
+  "not_certified": "No native replay result, stage5 pass or canonical delivery is approved by this source inspection."
+}
