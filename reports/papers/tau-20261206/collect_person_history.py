@@ -4,7 +4,6 @@ import csv
 import json
 import os
 import re
-import zlib
 from pathlib import Path
 
 import atlas_paths as P
