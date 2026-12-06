@@ -32,12 +32,21 @@ def state():
 
 
 before = state()
-O.build(KEY, OVERLAY, worktree=SOURCE, private=True)
+O.build(KEY, OVERLAY, worktree=Path(os.environ['SNAPSHOT_REPO']), private=True)
 for folder in {O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of()), P.data('census-overrides.json', root=OVERLAY).parent}:
     frozen = folder.with_name(folder.name + '-frozen')
     shutil.copytree(folder, frozen, symlinks=False)
     shutil.rmtree(folder)
     frozen.rename(folder)
+# Overlay discovery requires a real git worktree. Replace every tracked
+# reviewed file with the exact bytes from this job's immutable archive.
+for part, target in [(SOURCE / 'hierarchy' / KEY / 'reviewed', O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of())),
+                     (SOURCE / 'hierarchy' / 'reviewed', P.data('census-overrides.json', root=OVERLAY).parent)]:
+    for source in part.rglob('*'):
+        if source.is_file():
+            destination = target / source.relative_to(part)
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(source, destination)
 
 env = dict(os.environ, CS_ATLAS_CODE=str(OVERLAY), CS_ATLAS_WORK=str(OVERLAY),
            CS_ATLAS_HIERARCHY=str(OVERLAY / 'hierarchy'), CS_ATLAS_SCHOOLS_TREE=str(OVERLAY / 'school-data'),
