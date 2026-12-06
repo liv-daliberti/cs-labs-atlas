@@ -1,6 +1,7 @@
 """Diagnose refreshed PKU privately with exact admitted-fact preservation."""
 import datetime as dt
 import gzip
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -71,6 +72,19 @@ check = """import json,sys;from pathlib import Path;import stage_gate as G;g={st
 subprocess.run([sys.executable, '-c', check, str(OUT)], env=private_env, check=True)
 candidate = facts(O.out_part(OVERLAY, KEY, 'derived', layout=O.layout_of()))
 comparison = {k: dict(before=len(admitted[k]), after=len(candidate[k]), missing=sorted(admitted[k] - candidate[k]), added=sorted(candidate[k] - admitted[k])) for k in admitted}
+# New global PI anchors need an actual independent positive source receipt.
+# Old admitted anchors remain protected independently by the subset checks.
+bindings = read(O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of()) / 'identity-bindings-school.json')
+authorized_new_anchors = {}
+for name, binding in bindings.items():
+    review = binding.get('independent_identity_review') or {}
+    if review.get('verdict') != 'PASS' or not review.get('reviewer') or review.get('reviewer') == review.get('prepared_by'):
+        continue
+    receipt_path = Path(os.environ['CS_ATLAS_TOOLS']).parent / review['receipt']
+    assert hashlib.sha256(receipt_path.read_bytes()).hexdigest() == review['receipt_sha256'], name
+    for pid in binding.get('dblp') or []:
+        authorized_new_anchors[encoded(dict(pi=name, kind='dblp', identifier=pid))] = review
+unreviewed_new_anchors = [a for a in comparison['pi_anchors']['added'] if a not in authorized_new_anchors]
 # An empty old observation list is no assertion of absence. Preserve every old
 # atomic calendar fact exactly, and allow only the independently reviewed
 # additions to that list. Keep full before/after records for transparent review.
@@ -97,10 +111,13 @@ receipt = dict(school=KEY, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], c
                changed_canonical_inputs=changed, preservation=comparison,
                approved_calendar_metadata_updates=calendar_updates,
                all_admitted_facts_preserved=not any(v['missing'] for v in comparison.values()),
+               new_anchor_authorization=dict(unreviewed=unreviewed_new_anchors,
+                                             authorized={a: authorized_new_anchors[a] for a in comparison['pi_anchors']['added'] if a in authorized_new_anchors}),
                finished_at_utc=dt.datetime.now(dt.timezone.utc).isoformat())
 (OUT / 'preservation.json').write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + '\n')
 assert not changed, changed
 assert receipt['all_admitted_facts_preserved'], 'Inspect exact missing facts before considering candidate'
+assert not unreviewed_new_anchors, 'Inspect exact new PI anchors and obtain primary independent review before considering candidate'
 package = OUT / 'package'
 package.mkdir()
 for name in ('pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz', 'report.json'):
