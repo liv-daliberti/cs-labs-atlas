@@ -1,0 +1,31 @@
+{
+  "at_utc": "2026-12-06T22:09:14.984389+00:00",
+  "worker": "codex-stage5-20261206",
+  "existing_rule": "R-PAP-29 own-author first-page institution check",
+  "rows": [
+    {
+      "source_sha256": "c84758a92f368ad1441689d60b1aae8a3abedb433158847850a978193992d125",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/source-bytes/c84758a92f368ad1441689d60b1aae8a3abedb433158847850a978193992d125",
+      "page1_text_sha256": "9b10c7329c2d87e07a203db02eb6dfe9f6f26ee4da820fd2ecc47feb0d8f0eb9",
+      "name": "Shijian Lu",
+      "actual_result": "Shijian Lu Visual Attention Lab, Institute for Infocomm Research (I2 R), Singapore stuaa@i2r.a-star.edu.sg, slu@i2r.a-star.edu.sg Jianfei Cai arXiv:1706.03581v1 [cs.CV]"
+    },
+    {
+      "source_sha256": "0ba1485bbbdc0ec0861aedf0e16afee8d1360aac2f02376c42a5ca205d73dd42",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/source-bytes/0ba1485bbbdc0ec0861aedf0e16afee8d1360aac2f02376c42a5ca205d73dd42",
+      "page1_text_sha256": "16328e076f96b77bcaf0ba4a36809f2c24078ca5282b6ff42d123072cb31ea00",
+      "name": "Shijian Lu",
+      "actual_result": "Shijian Lu A*STAR Institute for Infocomm Research,"
+    },
+    {
+      "source_sha256": "0ba1485bbbdc0ec0861aedf0e16afee8d1360aac2f02376c42a5ca205d73dd42",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/source-bytes/0ba1485bbbdc0ec0861aedf0e16afee8d1360aac2f02376c42a5ca205d73dd42",
+      "page1_text_sha256": "16328e076f96b77bcaf0ba4a36809f2c24078ca5282b6ff42d123072cb31ea00",
+      "name": "Jianfei Cai",
+      "actual_result": null
+    }
+  ],
+  "regression_before": "Three of four focused tests failed before the parser repair; explicit dual-marker case returned None only because the old internal-star parsing failed.",
+  "verification": "Focused parser, existing missing-paper rules, primary affiliation integration and footnote suites pass. No canonical source or data changed by these probes.",
+  "scope": "Permit only institution-internal star between letters; preserve numbered author-line boundaries and check all explicit own affiliations before returning a foreign institution."
+}

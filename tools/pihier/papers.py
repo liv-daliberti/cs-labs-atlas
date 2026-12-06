@@ -674,9 +674,11 @@ def page1_pi_credited_elsewhere(text, names, aff):
     the quote when page 1 (the text before 'Abstract', or its first 2500 characters) puts the PI's own name at an institution or company that is not
     the school: the footnote line of the PI's marker, or the text within 160 characters after the name, names another institution and not the school.
     None when the PI's name is not in the author block, carries no affiliation, or is credited to the school (alone or beside another institution)."""
-    flat = re.sub(r'\s+', ' ', unicodedata.normalize('NFKC', text or ''))
-    ab = re.search(r'\babstract\b', flat[:6000], re.I)
-    head = flat[:ab.start()] if ab else flat[:2500]
+    # Keep line boundaries: a following numbered affiliation is not another
+    # marker attached to the final author on the preceding line.
+    laid_out = '\n'.join(' '.join(line.split()) for line in unicodedata.normalize('NFKC', text or '').splitlines())
+    ab = re.search(r'\babstract\b', laid_out[:6000], re.I)
+    head = laid_out[:ab.start()] if ab else laid_out[:2500]
     for n in names or []:
         t = name_toks(n)
         if len(t) < 2:
@@ -684,19 +686,20 @@ def page1_pi_credited_elsewhere(text, names, aff):
         rx = re.compile(r'(?<![A-Za-z])' + re.escape(t[0][0]) + (re.escape(t[0][1:]) if len(t[0]) > 1 else r'\.?') + r'[\w.\-]*(?:\s+[A-Z][\w.\-]*){0,2}\s+' + re.escape(t[-1]) + r'(?![a-z])', re.I)
         for m in rx.finditer(head):
             tail = head[m.end():]
-            mk = re.match(r'\s?([0-9,\s\u2217*\u2020\u2021\u00a7\u00b6]+)', tail[:14])
+            mk = re.match(r'[ \t]?([0-9, \t\u2217*\u2020\u2021\u00a7\u00b6]+)', tail[:14])
             lines = []
             if mk and mk.group(1).strip(' ,'):
-                for sym in [x for x in re.split(r'[,\s]+', mk.group(1)) if x]:
-                    lines += [ln.group(1) for ln in re.finditer(r'(?:^|\s)' + re.escape(sym) + r'\s?([^0-9\u2217*\u2020\u2021\u00a7\u00b6]{5,160})', tail[len(mk.group(0)):])]
+                for sym in re.findall(r'\d{1,2}|[\u2217*\u2020\u2021\u00a7\u00b6]', mk.group(1)):
+                    affiliation = r'(?:[^0-9\u2217*\u2020\u2021\u00a7\u00b6]|(?<=[A-Za-z])\*(?=[A-Za-z])){5,160}'
+                    lines += [ln.group(1) for ln in re.finditer(r'(?:^|\s)' + re.escape(sym) + r'\s?(' + affiliation + r')', tail[len(mk.group(0)):])]
             else:
                 lines = [re.split(r'[.;]\s', tail[:160])[0]]   # no marker: the affiliation follows the name directly, up to the end of the sentence
+            if any(aff.search(ln) for ln in lines):
+                return None   # all of this author's markers matter, including explicit dual affiliations
             for ln in lines:
-                if aff.search(ln):
-                    return None
                 first = re.split(r'(?<![A-Za-z])[A-Z][a-z]+\s+[A-Z][a-z]+\s*[0-9\u2217*\u2020\u2021]', ln)[0]
                 if AFFILIATION_MARK.search(first) and re.search(r'univ|institut|college|laborator|\blabs?\b|\binc\b|corp|\bltd\b|gmbh|\bllc\b|hospital|academy|google|microsoft|\bmeta\b|amazon|\bibm\b|nvidia|openai|deepmind|\bresearch\b', first, re.I):
-                    return (flat[m.start():m.end()] + ' ' + first).strip()
+                    return re.sub(r'\s+', ' ', head[m.start():m.end()] + ' ' + first).strip()
     return None
 
 
