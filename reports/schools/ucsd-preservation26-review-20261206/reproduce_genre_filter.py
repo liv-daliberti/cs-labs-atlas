@@ -1,6 +1,9 @@
 from pathlib import Path
 import json,gzip,sys,re,hashlib
-sys.path.insert(0,'/n/fs/resemble/homogenizing-science/code/tools')
+import importlib.util, os, pathlib
+_tool_spec = importlib.util.spec_from_file_location('school_web', pathlib.Path(os.environ['CS_ATLAS_TOOLS']) / 'school_web.py')
+_tool_bootstrap = importlib.util.module_from_spec(_tool_spec)
+_tool_spec.loader.exec_module(_tool_bootstrap)
 from pihier.papers import not_a_paper,doi_year_conflict
 from pi_hierarchy import norm_title
 from dblp_dump_pages import page_count

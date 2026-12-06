@@ -1,5 +1,9 @@
 import os,sys,json,pathlib,hashlib,shutil,subprocess,sqlite3,zlib,unicodedata,re,gzip,datetime
-sys.path.insert(0,os.environ['CS_ATLAS_TOOLS']);import atlas_paths as P
+import importlib.util
+_tool_spec = importlib.util.spec_from_file_location('school_web', pathlib.Path(os.environ['CS_ATLAS_TOOLS']) / 'school_web.py')
+_tool_bootstrap = importlib.util.module_from_spec(_tool_spec)
+_tool_spec.loader.exec_module(_tool_bootstrap)
+import atlas_paths as P
 s=P.SCRATCH/'stage5-ucsd-fixed4-independent-20261206';src=P.SCRATCH/'first40-stage05-20261203/reviewed-draws-1206/batch/ucsd';wt=P.ROOT/'worktrees/ucsd-stage5-review-20261206';commit='9bf62603eb7c8ce17cdb1dc0b94d1873d30131c9'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 guard={str(P.data(n,'ucsd')):sha(P.data(n,'ucsd')) for n in ['audit-identity.json','identity-bindings-school.json','pi-publication-lists.json','group-source-evidence.json']}

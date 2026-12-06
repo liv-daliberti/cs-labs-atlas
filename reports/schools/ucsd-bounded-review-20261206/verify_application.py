@@ -1,5 +1,9 @@
 import pathlib,json,gzip,hashlib,sys,subprocess,datetime,collections
-sys.path.insert(0,'/n/fs/resemble/homogenizing-science/worktrees/ucsd-stage5-review-20261206/tools');import atlas_paths as P,census_overrides as CO
+import importlib.util, os
+_tool_spec = importlib.util.spec_from_file_location('school_web', pathlib.Path(os.environ['CS_ATLAS_TOOLS']) / 'school_web.py')
+_tool_bootstrap = importlib.util.module_from_spec(_tool_spec)
+_tool_spec.loader.exec_module(_tool_bootstrap)
+import atlas_paths as P,census_overrides as CO
 from pihier.papers import reviewed_not_paper
 s=P.SCRATCH/'stage5-ucsd-bounded-independent-20261206';wt=P.ROOT/'worktrees/ucsd-stage5-review-20261206';rootwt=P.ROOT/'worktrees/first40-stage05-1203';packet=P.SCRATCH/'first40-stage05-20261203/ucsd-bounded-1206/bounded-source-application.json'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
