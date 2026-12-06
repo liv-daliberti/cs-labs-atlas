@@ -26,15 +26,22 @@ for name in ['pis.json','report.json','dblp-dump-persons-school.json.gz','dblp-d
     assert path.is_relative_to(private),(name,path)
     print('PRIVATE PATH VERIFIED',name,path,flush=True)
 CHECK
+"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/tau-20261206/merge_all_years.py"
 "$CS_ATLAS_PY" - <<'COPY'
 import os,shutil
 from pathlib import Path
 import atlas_paths as P
-src=P.reviewed_path('post-snapshot-works.json','tau',code=Path(os.environ['TAU_REPORT']).parents[2])
-if src.exists():
-    dst=P.data_w('post-snapshot-works.json','tau')
-    if dst.is_symlink():dst.unlink()
-    shutil.copy2(src,dst)
+for name in ['post-snapshot-works.json','census-overrides-school.json']:
+    src=P.reviewed_path(name,'tau',code=Path(os.environ['TAU_REPORT']).parents[2])
+    if src.exists():
+        private=Path(os.environ['TAU_PRIVATE_ROOT'])
+        dst=P.data(name,'tau')
+        assert dst.is_relative_to(private) and dst.parent.resolve().is_relative_to(private)
+        if dst.is_symlink():dst.unlink()
+        shutil.copy2(src,P.data_w(name,'tau'))
 COPY
 "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/tau-20261206/integrate.py"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/pi_hierarchy.py" tau --force
+
+"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/tau-20261206/verify_trial.py"
+"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/tau-20261206/archive_primary_sources.py"
