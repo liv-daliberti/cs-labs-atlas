@@ -1,7 +1,7 @@
 {
   "reviewer": "codex-ucsd-review-20261206",
   "worker": "codex-stage5-20261206",
-  "reviewed_at_utc": "2026-12-06T21:47:58.125736+00:00",
+  "reviewed_at_utc": "2026-12-06T21:59:50.628525+00:00",
   "scope": "Fresh actual11-case identity audit, carrying prior actual original-source judgments only after exact unchanged scientific facts/fingerprint and original rehash checks.",
   "source_commit": "ce41a9eed205fef78e2824c930a5926550146a8c",
   "source_binding_sha256": "1ef0bd54a430e0f9e4948116b107b0b898e3d0fe894a884200b906f249045cbd",
@@ -23,7 +23,7 @@
   "unavailable_redundant_originals_not_approved": 6,
   "fresh_unique_original_bodies_rehashed": 31,
   "private_audit_path": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-fixed11-independent-20261206/overlay/hierarchy/pku/reviewed/audit-identity.json",
-  "private_audit_sha256": "99d6763dda89b91c409e6a84b55b602a5b609bee9c84e3d586de9cf965d96703",
+  "private_audit_sha256": "aa65d1935da8d08c060317df534a6c62224093e6f7b37cb3ec7544fbbf1ee592",
   "stock_findings": {
     "items": [],
     "counts": {
@@ -258,5 +258,13 @@
         }
       ]
     }
-  ]
+  ],
+  "audit_artifact_correction": {
+    "supersedes_report_commit": "c0619250e",
+    "withdrawn_private_audit_sha256": "99d6763dda89b91c409e6a84b55b602a5b609bee9c84e3d586de9cf965d96703",
+    "error": "Copied school-data/pku/reviewed absolute symlink retained root private overlay target. First stock record wrote root private draw-overlay audit; initial reported copy had reviewer:null. Canonical and scientific files untouched.",
+    "correction": "Repointed only reviewer copied symlink to reviewer own reviewed directory. Reproduced all11facts/fingerprints again, reran stock record and findings on correct private path. Assert actual reviewer,11verdicts,seed/samplehash on signed output. Source judgments unchanged.",
+    "corrected_private_audit_sha256": "aa65d1935da8d08c060317df534a6c62224093e6f7b37cb3ec7544fbbf1ee592",
+    "stock_verified_private_path": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-fixed11-independent-20261206/overlay/hierarchy/pku/reviewed/audit-identity.json"
+  }
 }

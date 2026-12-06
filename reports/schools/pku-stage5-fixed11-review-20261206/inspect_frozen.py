@@ -2,6 +2,10 @@ import pathlib,json,sys,os,subprocess,hashlib,shutil
 root=pathlib.Path('/n/fs/resemble/homogenizing-science/scratch/stage5-pku-fixed11-independent-20261206');src=pathlib.Path('/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/reviewed-draws-1206/batch/pku');wt=pathlib.Path('/n/fs/resemble/homogenizing-science/worktrees/ucsd-stage5-review-20261206')
 for n in ['frozen-draw.json','frozen-cases.json','draw-receipt.json','review-page.md']:shutil.copy2(src/n,root/n)
 if not (root/'overlay').exists():shutil.copytree(src/'overlay',root/'overlay',symlinks=True)
+route=root/'overlay/school-data/pku/reviewed'
+if route.is_symlink() and route.resolve()!=root/'overlay/hierarchy/pku/reviewed':
+ route.unlink();route.symlink_to(root/'overlay/hierarchy/pku/reviewed',target_is_directory=True)
+assert route.resolve()==root/'overlay/hierarchy/pku/reviewed'
 # Make the reviewed audit parent demonstrably private, regardless of source overlay topology.
 audit=root/'overlay/hierarchy/pku/reviewed/audit-identity.json';assert not audit.is_symlink();assert not audit.parent.is_symlink()
 env=dict(os.environ,PYTHONPATH=str(wt/'tools'))
