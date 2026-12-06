@@ -556,7 +556,7 @@ def publish(a):
         backup_marker = staged / "canonical-backup.json"
         if backup_marker.exists():
             backup = Path(json.loads(backup_marker.read_text())["path"])
-        elif migrated_backup.exists():
+        elif "20261204" in a.run.name and migrated_backup.exists():  # a later campaign backs up the catalog it starts from
             backup = migrated_backup
             atomic(backup_marker, dict(path=str(backup)))
         else:

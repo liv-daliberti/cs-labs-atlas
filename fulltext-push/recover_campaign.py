@@ -310,14 +310,23 @@ def dispatch_round(round_, limit):
     )
 
 
+def prior_runs(a, rounds):
+    """Every run whose URL outcomes must not be repeated: earlier campaigns named by the inventory, then this campaign's rounds."""
+    return list(dict.fromkeys(read_json(a.initial_run / "PRIOR-RUNS.json", []) + [r["run"] for r in rounds]))
+
+
 def coordinate(complete=False):
+    """RECOVERY_CAMPAIGN_LEASE and RECOVERY_CAMPAIGN_TASKS (space-separated) name this campaign's lease and queue tasks;
+    both are required, so a later campaign never renews or completes another campaign's records."""
+    lease = os.environ["RECOVERY_CAMPAIGN_LEASE"]
+    tasks = os.environ["RECOVERY_CAMPAIGN_TASKS"].split()
     session = os.environ.get("ATLAS_SESSION")
     if not session:
         raise RuntimeError("Campaign monitoring needs its owning ATLAS_SESSION")
     commit = os.environ["CS_ATLAS_SNAPSHOT_COMMIT"]
-    subprocess.run([str(P.CODE / "bin/atlas"), "lease", "acquire", "fulltext-goal10k-1204",
+    subprocess.run([str(P.CODE / "bin/atlas"), "lease", "acquire", lease,
                     "--session", session], check=True)
-    for task in ("FULLTEXT-GOAL10K-COLLECT-1204", "FULLTEXT-GOAL10K-MONITOR-1204"):
+    for task in tasks:
         args = [
             str(P.CODE / "bin/atlas"),
             "task",
@@ -366,7 +375,7 @@ def tick(a):
         run.mkdir(parents=True, exist_ok=True)
         report.mkdir(parents=True, exist_ok=True)
         (run / "logs").mkdir(exist_ok=True)
-        R.atomic(run / "PRIOR-RUNS.json", [r["run"] for r in rounds])
+        R.atomic(run / "PRIOR-RUNS.json", prior_runs(a, rounds))
         R.atomic(
             run / "GOAL.json",
             dict(baseline=str(a.run / "baseline.sqlite"), recovered_components=progress["recovered_components"]),

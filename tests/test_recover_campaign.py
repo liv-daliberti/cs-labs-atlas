@@ -136,3 +136,24 @@ def test_baseline_excludes_any_school_with_prior_text_and_keeps_original_missing
     assert rows["doi:10.1/existing"] == 1
     assert rows["doi:10.1/new"] == 0
     assert json.loads((report / "BASELINE.json").read_text())["missing_school_paper_records"] == 2
+
+
+def test_later_campaign_carries_earlier_url_outcomes_without_duplicates(tmp_path):
+    (tmp_path / "PRIOR-RUNS.json").write_text(json.dumps(["old-1", "old-2"]))
+    a = SimpleNamespace(initial_run=tmp_path)
+    assert C.prior_runs(a, [dict(run="inventory"), dict(run="old-2")]) == ["old-1", "old-2", "inventory"]
+    assert C.prior_runs(SimpleNamespace(initial_run=tmp_path / "none"), [dict(run="r1")]) == ["r1"]
+
+
+def test_campaign_coordinates_only_its_own_named_lease_and_tasks(monkeypatch):
+    calls = []
+    monkeypatch.setattr(C.subprocess, "run", lambda args, check: calls.append(args[1:]))
+    for k, v in dict(ATLAS_SESSION="me", CS_ATLAS_SNAPSHOT_COMMIT="abc", SLURM_JOB_ID="7",
+                     RECOVERY_CAMPAIGN_LEASE="second", RECOVERY_CAMPAIGN_TASKS="T-COLLECT T-MONITOR").items():
+        monkeypatch.setenv(k, v)
+    C.coordinate()
+    assert calls[0][:3] == ["lease", "acquire", "second"]
+    assert [c[:3] for c in calls[1:]] == [["task", "heartbeat", "T-COLLECT"], ["task", "heartbeat", "T-MONITOR"]]
+    monkeypatch.delenv("RECOVERY_CAMPAIGN_TASKS")
+    with pytest.raises(KeyError):
+        C.coordinate()
