@@ -1,5 +1,35 @@
 # Original forty schools through stage five
 
+**December 6 canonical checkpoint: 29/40 pass every gate 0–5. All 40 pass gates 0–4.** No gate or threshold was waived. The [progress table](../easy-wins-20261126/table.md) retains individual observation times.
+
+Northeastern was delivered from current-code native replay `32753890`, followed by fresh canonical checks with stable inputs. All 255 PIs remain. PI–paper relationships increase from 4,778 to 5,897 and unique papers from 4,361 to 5,265. Eleven changed primary identifiers retain exact edition identities. Twelve older links are excluded by the existing abstract, invited-abstract or magazine-column rules; exact native reasons and original DBLP pagination are retained in `deliveries-20261206/`. The initial identifiers-only diagnostic remains preserved.
+
+UCSD’s first private replay reduces stage-five findings from 53 to 23, but exposes a source-version regression: the tracked group evidence covers 25 labs while its admitted native package covers 100 labs and 2,228 memberships. That private candidate was not delivered. The exact 100-group source is restored from the current native package’s recorded SHA-256; every original 25-group record remains byte-equivalent. A new preservation-checked replay is required before any UCSD delivery. No new student relationship was inferred.
+
+## Remaining eleven schools
+
+Counts are findings, potentially multiple per PI. Prepared identities and private builds receive no canonical completion credit. Exact named cases and evidence times are in `status.json` and `open-cases-20261206.csv`.
+
+| School | Stage-five findings |
+| --- | ---: |
+| NYU | 16 |
+| NTU | 39 |
+| UCSD | 53 |
+| WHU | 69 |
+| PKU | 82 |
+| UESTC | 85 |
+| SEU | 114 |
+| Michigan | 157 |
+| KAIST | 209 |
+| SJTU | 217 |
+| HIT | 1,076 |
+
+The retained original identity proposals include 145 suggestions for still-unanchored PIs. They require individual source review. Prepared source-owned publication leads for PKU, SEU and UESTC remain proposals, not accepted global identities.
+
+## Retained earlier checkpoints
+
+The following material preserves the earlier source-repair and verification history. Its counts, pending states and job numbers describe those historical checkpoints.
+
 The canonical audit `32724259`, after delivery commit `d94637edb`, confirms
 **27/40 pass every gate 0–5**, with all forty input guards stable. Harvard,
 WashU, NUS and UMD are the four new completions. All forty pass gates 0–4.
@@ -9,7 +39,7 @@ No gate or threshold was waived. The checkpoint passed 7,014 tests (23 skipped).
 the original identity audit are counted only for PIs still missing an anchor;
 they are not accepted identities or completed gates.
 
-## Remaining thirteen schools
+### Remaining thirteen schools
 
 These are stage-five **findings**, which can include multiple findings per PI.
 The right column describes private native packages and does not replace the
@@ -69,7 +99,7 @@ SJTU's first native attempt timed out at 55 minutes. Retry `32720868`, with
 48 GiB, completed in 54:10; a separate post-run receipt confirms unchanged
 canonical inputs. Its remaining findings include an independent identity audit.
 
-## Latest verified repairs
+### Latest verified repairs
 
 Native array `32721492`, pinned to `0072b5d1a`, completed both private builds
 with unchanged canonical inputs. HIT has 1,219 findings; NUS has two. These
@@ -126,7 +156,7 @@ The independent ZJU identity audit reviewed its fixed 50-row sample and all
 original reasons preserved. The same draw retains both failed verdicts as
 fixed, passing the existing two-failure limit; no redraw or waiver was used.
 
-## Scientific repairs and limits
+### Scientific repairs and limits
 
 - The official retained DBLP dump was re-extracted for the seventeen original
   failures. Missing local bibliography records caused many apparent empty labs.
@@ -154,7 +184,7 @@ Independent review remains required where the existing stage-five audit rules
 apply. New source matches and prospective repairs are preparation until reviewed;
 they do not count toward completed schools until verified and delivered.
 
-## Evidence and verification
+### Evidence and verification
 
 `promotion/` records exact delivered bytes, original producer provenance and
 backup paths for Harvard and WashU. `source-repair-replays/` preserves native
@@ -171,7 +201,7 @@ The first delivered branch passed the full Slurm test suite, repository lint,
 all 61 charter checks and the secret scan. Later source repairs require the same
 landing checks before integration. Nothing was pushed or released.
 
-## Current source verification
+### Current source verification
 
 Native array `32723728` tests the source-backed UMD faculty observations, Winter
 doctoral-research span and exact ZJU TC-YOLO date repair. The original publisher

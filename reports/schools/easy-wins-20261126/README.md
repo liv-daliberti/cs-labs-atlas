@@ -2,7 +2,7 @@
 
 All 40 schools have fresh measurements of their current canonical native packages, live gate findings and exact-inventory local-copy counts. Each row retains its actual observation time and pinned measurement-code revision. Scores use the existing formula and are reranked from these measured facts. The current receipt identifies working-tree evidence versions, including pending source edits, without treating the refresh as approval of those edits.
 
-**Stages 0–5: 28/40 original schools pass every gate.** All 40 pass gates 0–4. The outstanding identity and publication findings are listed in [NEXT-WINS.md](NEXT-WINS.md). Counts come from the current canonical packages; private candidates do not count as completion.
+**Stages 0–5: 29/40 original schools pass every gate.** All 40 pass gates 0–4. Northeastern is newly delivered; exact outstanding cases are in [NEXT-WINS.md](NEXT-WINS.md).
 
 [Full 40-school table](table.md) · [CSV](table.csv) · [Easiest next wins](NEXT-WINS.md) · [Machine-readable snapshot](snapshot-ranked.json) · [Yesterday's local acquisitions](YESTERDAY-LOCAL.md)
 

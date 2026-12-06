@@ -1,12 +1,9 @@
 # Next open school batches — December 6, 2026
 
-28/40 original schools pass every gate through stage 5. All 40 pass stages 0–4.
-
-The fresh [all-school table](table.md) reports canonical packages and current evidence. Finding counts can include multiple items per PI.
+29/40 original schools pass every gate through stage 5. All 40 pass stages 0–4.
 
 | School | Stage | Open items |
 | --- | --- | --- |
-| Northeastern | 5: Publication identities and zero yield | 4 |
 | NYU | 5: Publication identities and zero yield | 16 |
 | NTU | 5: Publication identities and zero yield | 39 |
 | UCSD | 5: Publication identities and zero yield | 53 |
@@ -19,4 +16,4 @@ The fresh [all-school table](table.md) reports canonical packages and current ev
 | SJTU | 5: Publication identities and zero yield | 217 |
 | HIT | 5: Publication identities and zero yield | 1,076 |
 
-Start with the exact named findings in [snapshot-ranked.json](snapshot-ranked.json). Passing private builds require input/code parity and guarded delivery before counting as canonical completion. Stages 6–9 remain separately open.
+Findings can repeat a PI across missing-anchor and zero-yield checks. Exact source observations remain in [snapshot-ranked.json](snapshot-ranked.json). UCSD’s private 23-finding trial remains undelivered because student preservation failed; canonical UCSD stays at 53 findings until a corrected replay is verified.

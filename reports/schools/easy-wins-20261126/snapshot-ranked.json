@@ -1,7 +1,7 @@
 {
   "started_at_utc": "2026-12-06T17:06:00.103496+00:00",
-  "generated_at_eastern": "2026-12-06T12:36:00.536204-05:00",
-  "main_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
+  "generated_at_eastern": "2026-12-06T12:58:44.198180-05:00",
+  "main_commit": "256c541d9bfb4acdcf012cda4e44359202d7cb73",
   "release": "2026-11-07",
   "definition_students": "PIs with at least one student-role row under R-STU-34, independently recounted from students.json. Postdocs, staff and untyped non-student members excluded.",
   "definition_completion": "Stage3 inventory resolved: unique per-PI unwaived findings attributed with pi_states.Names.of; excluded PIs resolved, school-wide findings remain in gates.",
@@ -23638,6 +23638,657 @@
       }
     },
     {
+      "school": "northeastern",
+      "label": "Northeastern",
+      "pis": 255,
+      "pis_with_students": 0,
+      "pis_with_papers": 250,
+      "student_percent": 0.0,
+      "paper_percent": 98.03921568627452,
+      "student_rows": 0,
+      "pis_student_count_agrees": true,
+      "stored_pis_with_students": 0,
+      "report_pis_with_members": 0,
+      "built_at": "2026-12-06T17:45:41.965278Z",
+      "stage3_done": 255,
+      "stage3_total": 255,
+      "stage3_open_pi_names": [],
+      "copies": {
+        "school": "northeastern",
+        "lab_papers": 5265,
+        "not_in_catalog": 1806,
+        "local": 2078,
+        "access_cause:None": 304,
+        "needs_access_review": 304,
+        "queued": 1062,
+        "identity_unconfirmed": 15,
+        "local_share": 0.395,
+        "counted_at": "2026-12-06T17:57:21Z"
+      },
+      "published": true,
+      "unique_papers": 5265,
+      "pi_paper_rows": 5897,
+      "formal_release_included": false,
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 14,
+          "snapshot_works": 105225
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 1,
+          "reviewed_gap_years": 0,
+          "roster_coverage": {
+            "KHOURY": {
+              "partial_or_uncovered": [
+                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2024: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                "2025: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 5
+        },
+        "2": {
+          "stage": 2,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "candidates": 661,
+          "too_few_school_works": 4,
+          "accepted": 99,
+          "faculty_not_computing": 6,
+          "excluded_unresolved": 552,
+          "excluded_unresolved_by_reason": {
+            "no_source_covers_window": 490,
+            "identity_collision": 62
+          },
+          "audit_sample": 50,
+          "audit_failed": 2,
+          "audit_seed": "8ea5521ab613",
+          "unresolved_roster_source_groups": 0,
+          "unresolved_roster_source_observations": 0
+        },
+        "3": {
+          "stage": 3,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "pis": 255,
+          "homes": 255,
+          "audit_homes_rows": 255,
+          "audit_homes_sample": 50,
+          "audit_homes_failed": 1,
+          "audit_homes_seed": "northeastern-homes-s3-20261201",
+          "audit_websites_rows": 255,
+          "audit_websites_sample": 50,
+          "audit_websites_failed": 2,
+          "audit_websites_seed": "northeastern-websites-s3-20261201"
+        },
+        "4": {
+          "stage": 4,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "period": 110,
+          "contiguous_listings": 144,
+          "gap_reviewed_unproven": 1
+        },
+        "5": {
+          "stage": 5,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "dblp+orcid": 69,
+          "openalex": 64,
+          "dblp": 82,
+          "owned_per_work": 15,
+          "dblp+openalex": 8,
+          "orcid": 11,
+          "dblp+orcid+openalex": 6,
+          "anchors_yield_checked": true,
+          "pi_cov_lab_papers_gap": 56,
+          "pi_cov_students_gap": 255,
+          "pi_cov_links_gap": 255,
+          "audit_identity_rows": 20,
+          "audit_identity_sample": 20,
+          "audit_identity_failed": 0,
+          "audit_identity_seed": "296e30b6f673"
+        },
+        "6": {
+          "stage": 6,
+          "gate": "fail",
+          "open": 7,
+          "items": [
+            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "students: 183 unexplained of 255",
+            "one_person: 1 unexplained of 1",
+            "recall Z: 255 of 255 PIs (100.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw northeastern; read 30 sampled member-list pages; student_recall.py check northeastern)",
+            "PI coverage students: 255 of 255 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 170, no_website 82, website_host_off_limits 3. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: northeastern: 255 PIs; gap lab_papers 56, students 255, links 255 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report northeastern",
+            "PI coverage links: 255 of 255 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 255. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: northeastern: 255 PIs; gap lab_papers 56, students 255, links 255 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report northeastern"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "students: 183 unexplained of 255",
+            "one_person: 1 unexplained of 1",
+            "recall Z: 255 of 255 PIs (100.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw northeastern; read 30 sampled member-list pages; student_recall.py check northeastern)",
+            "PI coverage students: 255 of 255 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 170, no_website 82, website_host_off_limits 3. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: northeastern: 255 PIs; gap lab_papers 56, students 255, links 255 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report northeastern",
+            "PI coverage links: 255 of 255 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 255. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: northeastern: 255 PIs; gap lab_papers 56, students 255, links 255 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report northeastern"
+          ],
+          "students": 0,
+          "one_person": 0,
+          "recall_pis_with_current_phd": 0,
+          "recall_zero_recorded_unreasoned": 255,
+          "recall_r1": null,
+          "recall_u": null,
+          "recall_r2": null,
+          "pi_cov_lab_papers_gap": 56,
+          "pi_cov_students_gap": 255,
+          "pi_cov_links_gap": 255,
+          "audit_students_rows": 0
+        },
+        "7": {
+          "stage": 7,
+          "gate": "fail",
+          "open": 2,
+          "items": [
+            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "papers: 5 unexplained of 255"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "papers: 5 unexplained of 255"
+          ],
+          "papers": 250,
+          "links": 0
+        },
+        "8": {
+          "stage": 8,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "lab_papers": 4360,
+          "local": 2025,
+          "local_share": 0.464,
+          "copy_target": 0.85,
+          "copy_target_met": false
+        },
+        "9": {
+          "stage": 9,
+          "gate": "fail",
+          "open": 4,
+          "items": [
+            "accuracy: accuracy/summary-northeastern.json missing (accuracy/sample.py --school northeastern, then the verdicts and summarize.py)",
+            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate northeastern 3 --record` re-evaluates and records it)",
+            "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate northeastern 4 --record` re-evaluates and records it)",
+            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate northeastern 5 --record` re-evaluates and records it)"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "accuracy: accuracy/summary-northeastern.json missing (accuracy/sample.py --school northeastern, then the verdicts and summarize.py)",
+            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate northeastern 3 --record` re-evaluates and records it)",
+            "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate northeastern 4 --record` re-evaluates and records it)",
+            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate northeastern 5 --record` re-evaluates and records it)"
+          ]
+        }
+      },
+      "sources": {
+        "pis.json": "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/pis.json",
+        "students.json": "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/students.json",
+        "report.json": "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/report.json",
+        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/home-departments.json",
+        "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/lab-websites.json",
+        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/lab_papers.jsonl.gz",
+        "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/census-faculty.json",
+        "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/gap-year-evidence.json",
+        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
+        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/census-overrides-school.json",
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/table-refresh-1206/shards/northeastern/copy-counts/northeastern/copies.json"
+      },
+      "source_signatures": {
+        "pis.json": [
+          1796579650047899000,
+          1138694
+        ],
+        "students.json": [
+          1796579650997443000,
+          5888
+        ],
+        "report.json": [
+          1796579652973663000,
+          692489
+        ],
+        "home-departments-school.json": [
+          1796197671738013000,
+          264404
+        ],
+        "lab-websites.json": [
+          1796203067868424000,
+          1172242
+        ],
+        "lab_papers.jsonl.gz": [
+          1796579651981894000,
+          1128503
+        ],
+        "census-faculty.json": [
+          1796183573984692000,
+          1611793
+        ],
+        "gap-year-evidence.json": [
+          1796276978315416000,
+          190135
+        ],
+        "shared_census_overrides": [
+          1796229885832167000,
+          1514140
+        ],
+        "school_census_overrides": [
+          1796360968355479000,
+          567854
+        ],
+        "copies.json": [
+          1796579841964555000,
+          996436
+        ]
+      },
+      "inputs_changed_during_read": [],
+      "measured_at_utc": "2026-12-06T17:57:26.339913+00:00",
+      "seconds": 23.46,
+      "measurement_code_commit": "256c541d9bfb4acdcf012cda4e44359202d7cb73",
+      "gates_code_commit": "256c541d9bfb4acdcf012cda4e44359202d7cb73",
+      "gates_measured_at_utc": "2026-12-06T17:57:26.339913+00:00",
+      "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
+      "live_evidence_guard": {
+        "before": {
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/census-faculty.json": {
+            "bytes": 1611793,
+            "sha256": "4cca82137b73a4305a632d61ebdcf583dc7e03eb1ece70e843ce1a693554bad7"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/census-faculty-hierarchy.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/collection.json.gz": {
+            "bytes": 14421,
+            "sha256": "d8bd265bd54a606bd079b9bfd63678406ccf99715f1f6c6cf0891acbcc4cd935"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/listings/derived/listings.json": {
+            "bytes": 707940,
+            "sha256": "f528ffb2a2d192a2d74ffbea3774a6ac3b9a826d2cd7eaa3fcc16486b3cf1f00"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/listings/derived/coverage.json": {
+            "bytes": 27109,
+            "sha256": "098991de3726ce1d8ce0263ee63a914f550e164c3a3cc63a9b20c3b7046e9836"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/work/dblp-recovered.jsonl.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/work/labpage-recovered.jsonl.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/work/labpage-pubs.jsonl.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/hosts.json": {
+            "bytes": 6117,
+            "sha256": "618b7c838e820bd141d3e70bc19528e5d4be7b0527feb8e841b5913881a7338f"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/openalex-sweep.sqlite": {
+            "bytes": 146972672,
+            "modified_ns": 1795559701749711000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/openalex-sweep.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/openalex-sweep.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/pi-works.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/pi-works.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/pi-works.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/dblp_pubs.json.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/relation-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/relation-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/relation-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/pubs-pages.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/pubs-pages.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/pubs-pages.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/gap-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/gap-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/gap-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/few-students-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/few-students-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/few-students-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/thesis-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/thesis-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/thesis-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/cs-related-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/cs-related-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/cs-related-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-audit-captures.sqlite": {
+            "bytes": 21372928,
+            "modified_ns": 1796185106505628000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-audit-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-audit-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/school-captures.sqlite": {
+            "bytes": 65347584,
+            "modified_ns": 1796424940360083000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/school-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/school-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/listings/raw/captures.sqlite": {
+            "bytes": 1814528,
+            "modified_ns": 1795558928060234000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/listings/raw/captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/listings/raw/captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/bulletin-listing-sources.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/live-listing-sources.json": {
+            "bytes": 69083,
+            "sha256": "00d57111a7ea241b52e07558af646a9b68f7870930aff74f89b14dab5486c55a"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/release-corrections.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/gap-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/few-students-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/undated-capture-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/surname-adviser-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/thesis-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/roster-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/group-source-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/defense-adviser-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/thesis-committee-chair-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/department-directory-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/thesis-held-years-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/labpage-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/extra-lab-pages.json": {
+            "bytes": 73631,
+            "sha256": "df0f2e922c21672ce84e7f088e2fdf8404686fdd0312cd90acb3593f27deb663"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/student-decisions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/cv-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/wikidata-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/lab-coverage-reasons.json": {
+            "bytes": 1764,
+            "sha256": "fe9cae71ef24617f63d76195872ee2700be9bb986b8fe321f8bfbd4fac1be940"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/publisher-publications.json": {
+            "bytes": 18539,
+            "sha256": "aab1ff3d3b2b7b3a3980ce1d388d5708ab90c7b9a9eb81ebd530539bb5959818"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/recovery-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/labpage-additions.json": {
+            "bytes": 140238,
+            "sha256": "92a4a6757d6c3dadfc3164ca64456b4fbb04c6136271482dbe3c74efa84aed34"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/labpage-acceptance.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/lab-websites.json": {
+            "bytes": 1172242,
+            "sha256": "264b455fcc239ffa57c61049edfb7eee3b8b440e388cdecd282f90fc3461af44"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/host-alias-rule.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/person-websites.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/profile-links.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/person-website-review.json": {
+            "bytes": 10566,
+            "sha256": "12c5e25077b9aacc509798c685587909a4225239995d8270b1fe412f1ac266e1"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/lab-websites-sweep.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/relation-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/pi-publication-lists.json": {
+            "bytes": 123400,
+            "sha256": "96b37d44a2d4d3a8293868ac95fee1e7b2bd856e9f85b8af0d69bd5df81a12e8"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/cs-related-review.json": {
+            "bytes": 1005264,
+            "sha256": "d2fa8738aebdbd9866a526bfe0fe2628817d0a97d730b7194bd81935596b7eac"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/excluded-unresolved-audit.json": {
+            "bytes": 133161,
+            "sha256": "5ec7821a37f19d5c785fa03532b73c0e5360d3e316d5df6785d487c4b9f5acfe"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/audit-homes.json": {
+            "bytes": 36481,
+            "sha256": "d4fc7429e3250d52d3cf67e5bd0a098d0ac649f4f34e341ba3546a1b8fef0b6f"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/audit-websites.json": {
+            "bytes": 30638,
+            "sha256": "330c4c69db4ceb3c88426247da7830ffe71c38b0404a6a18311ae426ff8e90f1"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/audit-identity.json": {
+            "bytes": 18590,
+            "sha256": "8bcad0338a62228814e27e135e7221b1a2602e666cfbcbb5e753e1da24c842ed"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/audit-students.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/missing-pi-review.json": {
+            "bytes": 5792,
+            "sha256": "ab6efa2b1f41e5fb42db87ccf38a1dfee0e0956d79c85916fec31552e654d33e"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/openalex-identity-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/census-overrides-school.json": {
+            "bytes": 567854,
+            "sha256": "1a047f2ab8c1325092d340c6e527fe30986a95bf50693e2dbf80a25d2cac5e68"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/identity-bindings-school.json": {
+            "bytes": 34888,
+            "sha256": "520abb7a5b4714a0a207670038dc97ea1f3a034217ed341bc0036a5290b7ff4d"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/post-snapshot-works.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/person-urls.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/census-additions.json": {
+            "bytes": 116323,
+            "sha256": "0749782bba300b6fec32dd437e85278e399ac3491ca0612d80d6547529d2f3fe"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/paper-claim-review.json": {
+            "bytes": 41419,
+            "sha256": "62ff485fc00f3e0b7cdd99b71f7653a16866160c30ac2698979a44cdab5e0004"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/publication-date-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/publication-page-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/student-link-exclusions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/paper-title-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/paper-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/member-paper-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/student-authorship-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/cs-related-hand.json": {
+            "bytes": 36034,
+            "sha256": "839539e00854cdc7084f39b6ff64f9f376f0a74d807bf996b51e79952c814591"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/cs-related-source-exclusions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/census-name-aliases.json": {
+            "bytes": 4184,
+            "sha256": "17e58a75906fa80484a7b25ca8eb2df5846a5c119cc75a3a855bc0b84575a1f6"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/profile-romanization.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/faculty-periods.json": {
+            "bytes": 97390,
+            "sha256": "e5abffed23dd4119f66a20c53ad2a18a8864596ad81fdc22e1dd3cfe90174793"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json": {
+            "bytes": 1514140,
+            "sha256": "4007be4d9d7ab624048b309e504a3b713e976f040f3e749b1cd6f9a24f0b7289"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json": {
+            "bytes": 229388,
+            "sha256": "e89337603303a16a40e466164b1c7876be72436505ce5c869bc4d21eb44aa5f2"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json": {
+            "bytes": 187283,
+            "sha256": "443355771b0d028fe6046f1b0e126ada1d8f9157afa69f668bc468a31887ed7c"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json": {
+            "bytes": 24827,
+            "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json": {
+            "bytes": 2764151,
+            "sha256": "2ce200ceeb12ad9e8de22282f5d48c701ab3e9d9c28e8528b3288d5407eb5d37"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json": {
+            "bytes": 59420,
+            "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json": {
+            "bytes": 39227,
+            "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json": {
+            "bytes": 84479,
+            "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames": {
+            "kind": "directory",
+            "modified_ns": 1794018234172490000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/dblp-dump-persons-school.json.gz": {
+            "bytes": 4087123,
+            "modified_ns": 1796579655522184000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/dblp-dump-pages-school.json.gz": {
+            "bytes": 447488,
+            "modified_ns": 1796579657968513000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/pi-basis-evidence.json": {
+            "bytes": 4356,
+            "sha256": "a617903ee94b7024d6bd7f7f7dc628010585edbb59174ba5d3312eab2d89810e"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/defense-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/directory-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/gap-year-evidence.json": {
+            "bytes": 190135,
+            "sha256": "709325809e17ae96bb515b5794b032df36a6b05ec86ecb177296b7b01b2225de"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/profile-year-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/home-department-decisions.json": {
+            "bytes": 140490,
+            "sha256": "75a683df8e5d71764d70efbf044ee2f40ef34e001afddaad4a91e3f8365c3bc2"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/labpage-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-audit-discovery.jsonl": {
+            "bytes": 791362,
+            "sha256": "e39bce0d9d18418d4e7b772f9e29545704c0906185ebb9c45cb19e54d5eb55ef"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-audit-discovery.done.json": {
+            "bytes": 172,
+            "sha256": "f22c42d503f7bf82d811bc3e27ea6385be14f8a6335ad878daf8877d4388be02"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-audit-history.jsonl": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/labpage-handcheck.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/gate-exceptions.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json": {
+            "bytes": 2883,
+            "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/tobagi-review.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json": {
+            "bytes": 10833,
+            "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/listings-input.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl": {
+            "bytes": 1139286,
+            "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/few-students-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/gap-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/cs-related-home-departments.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/departures-20261031.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/catalog-listing-sources.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/historical-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/faculty-directory-identity-matches.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/home-department-rules.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/missed-labs-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/listings/raw/catalog-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/listings/raw/catalog-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/listings/raw/catalog-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/home-departments.json": {
+            "bytes": 264404,
+            "sha256": "9082eabc4723b1e92e64cf3cd275f3032bd13a9d045caf743c01256348bed2f9"
+          },
+          "/dev/shm/atlas-code-od2961-32754029/schools/northeastern.toml": {
+            "bytes": 22328,
+            "sha256": "a22971e3616a11e7e8db38904008a3c65d779510b2a746bf2c1570ef5b0183bb"
+          },
+          "/n/fs/resemble/homogenizing-science/code/accuracy/summary-northeastern.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2b/summary-northeastern.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2c/summary-northeastern.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2d/summary-northeastern.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/pis.json": {
+            "bytes": 1138694,
+            "sha256": "2fb0df5987007307f927be2aad32cb7eefe484f03d265f1ca929334e7ce5fe0b"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/students.json": {
+            "bytes": 5888,
+            "sha256": "a17608469c7ecab6e05401ccddd13d5d04697a72f03ee6d93682383cdb205936"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/lab_papers.jsonl.gz": {
+            "bytes": 1128503,
+            "sha256": "1e04c34ee22af74c68096e1e9cdffdc903f11618e8cf9cdebfdabfe2a4d0c05d"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/student_papers.jsonl.gz": {
+            "bytes": 25,
+            "sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/report.json": {
+            "bytes": 692489,
+            "sha256": "f9f62a2d4deea8963d86c38d34b0e0ea997298b1b55f52012e4d4702df8e9a28"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/copies.json": {
+            "bytes": 1229674,
+            "sha256": "c65e1511cfb1c46f0b79990409419b092bc7fe9a5351444dc4b9c515c1add412"
+          }
+        },
+        "after_equal": true,
+        "changed": [],
+        "captured_readonly_databases": {}
+      },
+      "score_components": {
+        "students": 0.0,
+        "papers": 0.9803921568627452,
+        "homes_websites": 1.0,
+        "gates": 0.7,
+        "copies": 0.394681861348528
+      },
+      "completion_score": 57.55466175074018,
+      "unmeasured_components": [],
+      "score_provisional": false,
+      "completion_score_max": 57.55466175074018,
+      "rank": 34,
+      "paper_code": {
+        "gate": "stale",
+        "summary": null,
+        "measured_at": "2026-12-04T18:57:35+00:00"
+      }
+    },
+    {
       "school": "ustc",
       "label": "USTC",
       "pis": 198,
@@ -24274,691 +24925,11 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 57.09065288868013,
-      "rank": 34,
+      "rank": 35,
       "paper_code": {
         "gate": "stale",
         "summary": null,
         "measured_at": "2026-12-04T18:57:19+00:00"
-      }
-    },
-    {
-      "school": "northeastern",
-      "label": "Northeastern",
-      "pis": 255,
-      "pis_with_students": 0,
-      "pis_with_papers": 245,
-      "student_percent": 0.0,
-      "paper_percent": 96.07843137254902,
-      "student_rows": 0,
-      "pis_student_count_agrees": true,
-      "stored_pis_with_students": 0,
-      "report_pis_with_members": 0,
-      "built_at": "2026-12-02T04:12:52.288677Z",
-      "stage3_done": 255,
-      "stage3_total": 255,
-      "stage3_open_pi_names": [],
-      "copies": {
-        "school": "northeastern",
-        "lab_papers": 4361,
-        "not_in_catalog": 893,
-        "local": 2079,
-        "access_cause:None": 307,
-        "needs_access_review": 307,
-        "queued": 1067,
-        "identity_unconfirmed": 15,
-        "local_share": 0.477,
-        "counted_at": "2026-12-06T17:14:25Z"
-      },
-      "published": true,
-      "unique_papers": 4361,
-      "pi_paper_rows": 4778,
-      "formal_release_included": false,
-      "gates": {
-        "0": {
-          "stage": 0,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "hosts": 14,
-          "snapshot_works": 105225
-        },
-        "1": {
-          "stage": 1,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "departments": 1,
-          "reviewed_gap_years": 0,
-          "roster_coverage": {
-            "KHOURY": {
-              "partial_or_uncovered": [
-                "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
-                "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
-                "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
-                "2024: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
-                "2025: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
-              ],
-              "has_roster_source": true
-            }
-          },
-          "roster_years_open": 5
-        },
-        "2": {
-          "stage": 2,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "candidates": 661,
-          "too_few_school_works": 4,
-          "accepted": 99,
-          "faculty_not_computing": 6,
-          "excluded_unresolved": 552,
-          "excluded_unresolved_by_reason": {
-            "no_source_covers_window": 490,
-            "identity_collision": 62
-          },
-          "audit_sample": 50,
-          "audit_failed": 2,
-          "audit_seed": "8ea5521ab613",
-          "unresolved_roster_source_groups": 0,
-          "unresolved_roster_source_observations": 0
-        },
-        "3": {
-          "stage": 3,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "pis": 255,
-          "homes": 255,
-          "audit_homes_rows": 255,
-          "audit_homes_sample": 50,
-          "audit_homes_failed": 1,
-          "audit_homes_seed": "northeastern-homes-s3-20261201",
-          "audit_websites_rows": 255,
-          "audit_websites_sample": 50,
-          "audit_websites_failed": 2,
-          "audit_websites_seed": "northeastern-websites-s3-20261201"
-        },
-        "4": {
-          "stage": 4,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "period": 110,
-          "contiguous_listings": 144,
-          "gap_reviewed_unproven": 1
-        },
-        "5": {
-          "stage": 5,
-          "gate": "fail",
-          "open": 4,
-          "items": [
-            "István Z. Kiss: anchors yield 0 papers (no anchor)",
-            "Surendra M. Gupta: anchors yield 0 papers (no anchor)",
-            "Erica Kleinman: anchors yield 0 papers (no anchor)",
-            "Dana H. Brooks: anchors yield 0 papers (no anchor)"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "István Z. Kiss: anchors yield 0 papers (no anchor)",
-            "Surendra M. Gupta: anchors yield 0 papers (no anchor)",
-            "Erica Kleinman: anchors yield 0 papers (no anchor)",
-            "Dana H. Brooks: anchors yield 0 papers (no anchor)"
-          ],
-          "dblp+orcid": 69,
-          "openalex": 64,
-          "dblp": 82,
-          "owned_per_work": 15,
-          "dblp+openalex": 8,
-          "orcid": 11,
-          "dblp+orcid+openalex": 6,
-          "anchors_yield_checked": true,
-          "pi_cov_lab_papers_gap": 59,
-          "pi_cov_students_gap": 255,
-          "pi_cov_links_gap": 255,
-          "audit_identity_rows": 20,
-          "audit_identity_sample": 20,
-          "audit_identity_failed": 0,
-          "audit_identity_seed": "296e30b6f673"
-        },
-        "6": {
-          "stage": 6,
-          "gate": "fail",
-          "open": 7,
-          "items": [
-            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "students: 183 unexplained of 255",
-            "one_person: 1 unexplained of 1",
-            "recall Z: 255 of 255 PIs (100.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
-            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw northeastern; read 30 sampled member-list pages; student_recall.py check northeastern)",
-            "PI coverage students: 255 of 255 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 170, no_website 82, website_host_off_limits 3. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: northeastern: 255 PIs; gap lab_papers 59, students 255, links 255 (reason lab_papers 1, students 0, links 0). Ledger: pi_coverage.py report northeastern",
-            "PI coverage links: 255 of 255 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 255. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: northeastern: 255 PIs; gap lab_papers 59, students 255, links 255 (reason lab_papers 1, students 0, links 0). Ledger: pi_coverage.py report northeastern"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "students: 183 unexplained of 255",
-            "one_person: 1 unexplained of 1",
-            "recall Z: 255 of 255 PIs (100.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
-            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw northeastern; read 30 sampled member-list pages; student_recall.py check northeastern)",
-            "PI coverage students: 255 of 255 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 170, no_website 82, website_host_off_limits 3. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: northeastern: 255 PIs; gap lab_papers 59, students 255, links 255 (reason lab_papers 1, students 0, links 0). Ledger: pi_coverage.py report northeastern",
-            "PI coverage links: 255 of 255 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 255. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: northeastern: 255 PIs; gap lab_papers 59, students 255, links 255 (reason lab_papers 1, students 0, links 0). Ledger: pi_coverage.py report northeastern"
-          ],
-          "students": 0,
-          "one_person": 0,
-          "recall_pis_with_current_phd": 0,
-          "recall_zero_recorded_unreasoned": 255,
-          "recall_r1": null,
-          "recall_u": null,
-          "recall_r2": null,
-          "pi_cov_lab_papers_gap": 59,
-          "pi_cov_students_gap": 255,
-          "pi_cov_links_gap": 255,
-          "audit_students_rows": 0
-        },
-        "7": {
-          "stage": 7,
-          "gate": "fail",
-          "open": 2,
-          "items": [
-            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "papers: 9 unexplained of 255"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "papers: 9 unexplained of 255"
-          ],
-          "papers": 245,
-          "links": 0
-        },
-        "8": {
-          "stage": 8,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "lab_papers": 4360,
-          "local": 2025,
-          "local_share": 0.464,
-          "copy_target": 0.85,
-          "copy_target_met": false
-        },
-        "9": {
-          "stage": 9,
-          "gate": "fail",
-          "open": 4,
-          "items": [
-            "accuracy: accuracy/summary-northeastern.json missing (accuracy/sample.py --school northeastern, then the verdicts and summarize.py)",
-            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate northeastern 3 --record` re-evaluates and records it)",
-            "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate northeastern 4 --record` re-evaluates and records it)",
-            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate northeastern 5 --record` re-evaluates and records it)"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "accuracy: accuracy/summary-northeastern.json missing (accuracy/sample.py --school northeastern, then the verdicts and summarize.py)",
-            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate northeastern 3 --record` re-evaluates and records it)",
-            "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate northeastern 4 --record` re-evaluates and records it)",
-            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate northeastern 5 --record` re-evaluates and records it)"
-          ]
-        }
-      },
-      "sources": {
-        "pis.json": "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/pis.json",
-        "students.json": "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/students.json",
-        "report.json": "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/report.json",
-        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/home-departments.json",
-        "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/lab-websites.json",
-        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/lab_papers.jsonl.gz",
-        "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/census-faculty.json",
-        "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/gap-year-evidence.json",
-        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
-        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/northeastern/copy-counts/northeastern/copies.json"
-      },
-      "source_signatures": {
-        "pis.json": [
-          1796184771322748000,
-          905969
-        ],
-        "students.json": [
-          1796184771520615000,
-          5888
-        ],
-        "report.json": [
-          1796184774356632000,
-          202872
-        ],
-        "home-departments-school.json": [
-          1796197671738013000,
-          264404
-        ],
-        "lab-websites.json": [
-          1796203067868424000,
-          1172242
-        ],
-        "lab_papers.jsonl.gz": [
-          1796184772220948000,
-          913517
-        ],
-        "census-faculty.json": [
-          1796183573984692000,
-          1611793
-        ],
-        "gap-year-evidence.json": [
-          1796276978315416000,
-          190135
-        ],
-        "shared_census_overrides": [
-          1796229885832167000,
-          1514140
-        ],
-        "school_census_overrides": [
-          1796360968355479000,
-          567854
-        ],
-        "copies.json": [
-          1796577265645957000,
-          838707
-        ]
-      },
-      "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-06T17:14:32.944289+00:00",
-      "seconds": 91.55,
-      "measurement_code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "gates_code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "gates_measured_at_utc": "2026-12-06T17:14:32.944289+00:00",
-      "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
-      "live_evidence_guard": {
-        "before": {
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/census-faculty.json": {
-            "bytes": 1611793,
-            "sha256": "4cca82137b73a4305a632d61ebdcf583dc7e03eb1ece70e843ce1a693554bad7"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/census-faculty-hierarchy.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/collection.json.gz": {
-            "bytes": 14421,
-            "sha256": "d8bd265bd54a606bd079b9bfd63678406ccf99715f1f6c6cf0891acbcc4cd935"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/listings/derived/listings.json": {
-            "bytes": 707940,
-            "sha256": "f528ffb2a2d192a2d74ffbea3774a6ac3b9a826d2cd7eaa3fcc16486b3cf1f00"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/listings/derived/coverage.json": {
-            "bytes": 27109,
-            "sha256": "098991de3726ce1d8ce0263ee63a914f550e164c3a3cc63a9b20c3b7046e9836"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/work/dblp-recovered.jsonl.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/work/labpage-recovered.jsonl.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/work/labpage-pubs.jsonl.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/hosts.json": {
-            "bytes": 6117,
-            "sha256": "618b7c838e820bd141d3e70bc19528e5d4be7b0527feb8e841b5913881a7338f"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/openalex-sweep.sqlite": {
-            "bytes": 146972672,
-            "modified_ns": 1795559701749711000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/openalex-sweep.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/openalex-sweep.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/pi-works.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/pi-works.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/pi-works.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/dblp_pubs.json.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/relation-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/relation-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/relation-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/pubs-pages.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/pubs-pages.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/pubs-pages.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/gap-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/gap-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/gap-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/few-students-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/few-students-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/few-students-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/thesis-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/thesis-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/thesis-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/cs-related-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/cs-related-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/cs-related-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-audit-captures.sqlite": {
-            "bytes": 21372928,
-            "modified_ns": 1796185106505628000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-audit-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-audit-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/school-captures.sqlite": {
-            "bytes": 65347584,
-            "modified_ns": 1796424940360083000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/school-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/school-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/listings/raw/captures.sqlite": {
-            "bytes": 1814528,
-            "modified_ns": 1795558928060234000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/listings/raw/captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/listings/raw/captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/bulletin-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/live-listing-sources.json": {
-            "bytes": 69083,
-            "sha256": "00d57111a7ea241b52e07558af646a9b68f7870930aff74f89b14dab5486c55a"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/release-corrections.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/gap-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/few-students-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/undated-capture-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/surname-adviser-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/thesis-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/roster-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/group-source-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/defense-adviser-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/thesis-committee-chair-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/department-directory-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/thesis-held-years-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/labpage-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/extra-lab-pages.json": {
-            "bytes": 73631,
-            "sha256": "df0f2e922c21672ce84e7f088e2fdf8404686fdd0312cd90acb3593f27deb663"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/student-decisions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/cv-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/wikidata-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/lab-coverage-reasons.json": {
-            "bytes": 1764,
-            "sha256": "fe9cae71ef24617f63d76195872ee2700be9bb986b8fe321f8bfbd4fac1be940"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/publisher-publications.json": {
-            "bytes": 18539,
-            "sha256": "aab1ff3d3b2b7b3a3980ce1d388d5708ab90c7b9a9eb81ebd530539bb5959818"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/recovery-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/labpage-additions.json": {
-            "bytes": 140238,
-            "sha256": "92a4a6757d6c3dadfc3164ca64456b4fbb04c6136271482dbe3c74efa84aed34"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/labpage-acceptance.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/lab-websites.json": {
-            "bytes": 1172242,
-            "sha256": "264b455fcc239ffa57c61049edfb7eee3b8b440e388cdecd282f90fc3461af44"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/host-alias-rule.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/person-websites.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/profile-links.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/person-website-review.json": {
-            "bytes": 10566,
-            "sha256": "12c5e25077b9aacc509798c685587909a4225239995d8270b1fe412f1ac266e1"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/lab-websites-sweep.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/relation-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/pi-publication-lists.json": {
-            "bytes": 123400,
-            "sha256": "96b37d44a2d4d3a8293868ac95fee1e7b2bd856e9f85b8af0d69bd5df81a12e8"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/cs-related-review.json": {
-            "bytes": 1005264,
-            "sha256": "d2fa8738aebdbd9866a526bfe0fe2628817d0a97d730b7194bd81935596b7eac"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/excluded-unresolved-audit.json": {
-            "bytes": 133161,
-            "sha256": "5ec7821a37f19d5c785fa03532b73c0e5360d3e316d5df6785d487c4b9f5acfe"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/audit-homes.json": {
-            "bytes": 36481,
-            "sha256": "d4fc7429e3250d52d3cf67e5bd0a098d0ac649f4f34e341ba3546a1b8fef0b6f"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/audit-websites.json": {
-            "bytes": 30638,
-            "sha256": "330c4c69db4ceb3c88426247da7830ffe71c38b0404a6a18311ae426ff8e90f1"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/audit-identity.json": {
-            "bytes": 18590,
-            "sha256": "8bcad0338a62228814e27e135e7221b1a2602e666cfbcbb5e753e1da24c842ed"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/audit-students.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/missing-pi-review.json": {
-            "bytes": 5792,
-            "sha256": "ab6efa2b1f41e5fb42db87ccf38a1dfee0e0956d79c85916fec31552e654d33e"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/openalex-identity-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/census-overrides-school.json": {
-            "bytes": 567854,
-            "sha256": "1a047f2ab8c1325092d340c6e527fe30986a95bf50693e2dbf80a25d2cac5e68"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/identity-bindings-school.json": {
-            "bytes": 34888,
-            "sha256": "520abb7a5b4714a0a207670038dc97ea1f3a034217ed341bc0036a5290b7ff4d"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/post-snapshot-works.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/person-urls.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/census-additions.json": {
-            "bytes": 116323,
-            "sha256": "0749782bba300b6fec32dd437e85278e399ac3491ca0612d80d6547529d2f3fe"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/paper-claim-review.json": {
-            "bytes": 41419,
-            "sha256": "62ff485fc00f3e0b7cdd99b71f7653a16866160c30ac2698979a44cdab5e0004"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/publication-date-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/publication-page-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/student-link-exclusions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/paper-title-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/paper-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/member-paper-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/student-authorship-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/cs-related-hand.json": {
-            "bytes": 36034,
-            "sha256": "839539e00854cdc7084f39b6ff64f9f376f0a74d807bf996b51e79952c814591"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/cs-related-source-exclusions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/census-name-aliases.json": {
-            "bytes": 4184,
-            "sha256": "17e58a75906fa80484a7b25ca8eb2df5846a5c119cc75a3a855bc0b84575a1f6"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/profile-romanization.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/faculty-periods.json": {
-            "bytes": 97390,
-            "sha256": "e5abffed23dd4119f66a20c53ad2a18a8864596ad81fdc22e1dd3cfe90174793"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json": {
-            "bytes": 1514140,
-            "sha256": "4007be4d9d7ab624048b309e504a3b713e976f040f3e749b1cd6f9a24f0b7289"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json": {
-            "bytes": 229388,
-            "sha256": "e89337603303a16a40e466164b1c7876be72436505ce5c869bc4d21eb44aa5f2"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json": {
-            "bytes": 187283,
-            "sha256": "443355771b0d028fe6046f1b0e126ada1d8f9157afa69f668bc468a31887ed7c"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json": {
-            "bytes": 24827,
-            "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json": {
-            "bytes": 2764151,
-            "sha256": "2ce200ceeb12ad9e8de22282f5d48c701ab3e9d9c28e8528b3288d5407eb5d37"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json": {
-            "bytes": 59420,
-            "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json": {
-            "bytes": 39227,
-            "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json": {
-            "bytes": 84479,
-            "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames": {
-            "kind": "directory",
-            "modified_ns": 1794018234172490000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/dblp-dump-persons-school.json.gz": {
-            "bytes": 3144038,
-            "modified_ns": 1795763506259736000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/dblp-dump-pages-school.json.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/pi-basis-evidence.json": {
-            "bytes": 4356,
-            "sha256": "a617903ee94b7024d6bd7f7f7dc628010585edbb59174ba5d3312eab2d89810e"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/defense-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/directory-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/gap-year-evidence.json": {
-            "bytes": 190135,
-            "sha256": "709325809e17ae96bb515b5794b032df36a6b05ec86ecb177296b7b01b2225de"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/profile-year-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/home-department-decisions.json": {
-            "bytes": 140490,
-            "sha256": "75a683df8e5d71764d70efbf044ee2f40ef34e001afddaad4a91e3f8365c3bc2"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/labpage-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-audit-discovery.jsonl": {
-            "bytes": 791362,
-            "sha256": "e39bce0d9d18418d4e7b772f9e29545704c0906185ebb9c45cb19e54d5eb55ef"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-audit-discovery.done.json": {
-            "bytes": 172,
-            "sha256": "f22c42d503f7bf82d811bc3e27ea6385be14f8a6335ad878daf8877d4388be02"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/labpage-audit-history.jsonl": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/labpage-handcheck.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/gate-exceptions.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json": {
-            "bytes": 2883,
-            "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/tobagi-review.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json": {
-            "bytes": 10833,
-            "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/listings-input.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl": {
-            "bytes": 1139286,
-            "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/few-students-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/gap-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/cs-related-home-departments.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/departures-20261031.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/catalog-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/historical-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/faculty-directory-identity-matches.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/home-department-rules.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/missed-labs-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/listings/raw/catalog-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/listings/raw/catalog-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/listings/raw/catalog-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/home-departments.json": {
-            "bytes": 264404,
-            "sha256": "9082eabc4723b1e92e64cf3cd275f3032bd13a9d045caf743c01256348bed2f9"
-          },
-          "/dev/shm/atlas-code-od2961-32753711/schools/northeastern.toml": {
-            "bytes": 22328,
-            "sha256": "a22971e3616a11e7e8db38904008a3c65d779510b2a746bf2c1570ef5b0183bb"
-          },
-          "/n/fs/resemble/homogenizing-science/code/accuracy/summary-northeastern.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2b/summary-northeastern.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2c/summary-northeastern.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2d/summary-northeastern.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/pis.json": {
-            "bytes": 905969,
-            "sha256": "88999ee1bb0451371337604112ff9e08684bb7c09fe08db07ad7ee754100cfdd"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/students.json": {
-            "bytes": 5888,
-            "sha256": "a17608469c7ecab6e05401ccddd13d5d04697a72f03ee6d93682383cdb205936"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/lab_papers.jsonl.gz": {
-            "bytes": 913517,
-            "sha256": "c6324c58cc028b6d14d95519dee3200c59d7eae4d850682bd41a9b0f553a1f72"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/student_papers.jsonl.gz": {
-            "bytes": 25,
-            "sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/report.json": {
-            "bytes": 202872,
-            "sha256": "bfe8ff5797ca9f763145048b8d577a3da60c072b06c26af78a0c4981b0d9b293"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/copies.json": {
-            "bytes": 1229674,
-            "sha256": "c65e1511cfb1c46f0b79990409419b092bc7fe9a5351444dc4b9c515c1add412"
-          }
-        },
-        "after_equal": true,
-        "changed": [],
-        "captured_readonly_databases": {}
-      },
-      "score_components": {
-        "students": 0.0,
-        "papers": 0.9607843137254902,
-        "homes_websites": 1.0,
-        "gates": 0.6,
-        "copies": 0.4767255216693419
-      },
-      "completion_score": 55.98294149120322,
-      "unmeasured_components": [],
-      "score_provisional": false,
-      "completion_score_max": 55.98294149120322,
-      "rank": 35,
-      "paper_code": {
-        "school": "northeastern",
-        "stage": 11,
-        "measured_at": "2026-12-04T18:57:35+00:00",
-        "gate": "fail",
-        "source": {
-          "path": "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/lab_papers.jsonl.gz",
-          "available": true,
-          "mtime_ns": 1796184772220948000,
-          "bytes": 913517,
-          "inventory_sha256": "a94bfe9be7dab0742aaede49efbaa7a921e72489069487fbc99c36e7d8a73067"
-        },
-        "review_signature": null,
-        "summary": {
-          "papers": 4361,
-          "searched": 0,
-          "found": 0,
-          "not_found": 0,
-          "not_applicable": 0,
-          "blocked": 0,
-          "pending": 4361,
-          "candidates": 0,
-          "open": 4361,
-          "search_share": 0.0,
-          "code_share": 0.0
-        }
       }
     },
     {
@@ -95717,13 +95688,13 @@
     },
     {
       "school": "northeastern",
-      "source_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "started_at_utc": "2026-12-06T17:13:01.386130+00:00",
-      "measured_at_utc": "2026-12-06T17:14:32.944289+00:00",
-      "snapshot": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/northeastern/snapshot.json",
-      "snapshot_sha256": "ee9cc97d978169f1bcc4f25dbf528e756ec4736f6d951fe42011eb4e6eb16a5f",
-      "guard": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/northeastern/input-guard.json",
-      "guard_sha256": "0c05af3e00dad67972e4c4ceb0c7ba3bbad2b532028f3265453d13f5ffe4db40"
+      "source_commit": "256c541d9bfb4acdcf012cda4e44359202d7cb73",
+      "started_at_utc": "2026-12-06T17:57:02.868474+00:00",
+      "measured_at_utc": "2026-12-06T17:57:26.339913+00:00",
+      "snapshot": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/table-refresh-1206/shards/northeastern/snapshot.json",
+      "snapshot_sha256": "08ba6de72ee8076d2dac5f241a9f29667fffcd2134d95572c8e205fcce6bb994",
+      "guard": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/table-refresh-1206/shards/northeastern/input-guard.json",
+      "guard_sha256": "b6bfcfcac5c7944372ffeed9ea8d312862e5f96d1a8bf9af6168aad94d9866dd"
     }
   ],
   "final_gates_code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
@@ -95779,6 +95750,12 @@
     "asset_manifest_sha256": "67770eb2fbf9c3e54743cc83ad1f9d9ac85e25bc0497ce083c61eb358f2fb7e6",
     "site_version": 64,
     "verification": "Existing public Site identity and exact restored deployed asset manifest checked on December 1, 2026. This is the comparison baseline, not a claim that the new deployment has completed."
+  },
+  "refresh_scope": {
+    "remeasured_schools": [
+      "Northeastern"
+    ],
+    "reason": "Guarded canonical delivery of independently reviewed stage-five native package; all other row measurement times retained."
   },
   "onboarding": {
     "generated_at_utc": "2026-12-04T18:51:18.674671+00:00",

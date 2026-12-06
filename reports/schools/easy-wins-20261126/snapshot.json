@@ -1,7 +1,7 @@
 {
   "started_at_utc": "2026-12-06T17:06:00.103496+00:00",
-  "generated_at_eastern": "2026-12-06T12:36:00.536204-05:00",
-  "main_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
+  "generated_at_eastern": "2026-12-06T12:58:44.198180-05:00",
+  "main_commit": "256c541d9bfb4acdcf012cda4e44359202d7cb73",
   "release": "2026-11-07",
   "definition_students": "PIs with at least one student-role row under R-STU-34, independently recounted from students.json. Postdocs, staff and untyped non-student members excluded.",
   "definition_completion": "Stage3 inventory resolved: unique per-PI unwaived findings attributed with pi_states.Names.of; excluded PIs resolved, school-wide findings remain in gates.",
@@ -29326,32 +29326,32 @@
       "label": "Northeastern",
       "pis": 255,
       "pis_with_students": 0,
-      "pis_with_papers": 245,
+      "pis_with_papers": 250,
       "student_percent": 0.0,
-      "paper_percent": 96.07843137254902,
+      "paper_percent": 98.03921568627452,
       "student_rows": 0,
       "pis_student_count_agrees": true,
       "stored_pis_with_students": 0,
       "report_pis_with_members": 0,
-      "built_at": "2026-12-02T04:12:52.288677Z",
+      "built_at": "2026-12-06T17:45:41.965278Z",
       "stage3_done": 255,
       "stage3_total": 255,
       "stage3_open_pi_names": [],
       "copies": {
         "school": "northeastern",
-        "lab_papers": 4361,
-        "not_in_catalog": 893,
-        "local": 2079,
-        "access_cause:None": 307,
-        "needs_access_review": 307,
-        "queued": 1067,
+        "lab_papers": 5265,
+        "not_in_catalog": 1806,
+        "local": 2078,
+        "access_cause:None": 304,
+        "needs_access_review": 304,
+        "queued": 1062,
         "identity_unconfirmed": 15,
-        "local_share": 0.477,
-        "counted_at": "2026-12-06T17:14:25Z"
+        "local_share": 0.395,
+        "counted_at": "2026-12-06T17:57:21Z"
       },
       "published": true,
-      "unique_papers": 4361,
-      "pi_paper_rows": 4778,
+      "unique_papers": 5265,
+      "pi_paper_rows": 5897,
       "formal_release_included": false,
       "gates": {
         "0": {
@@ -29445,22 +29445,12 @@
         },
         "5": {
           "stage": 5,
-          "gate": "fail",
-          "open": 4,
-          "items": [
-            "István Z. Kiss: anchors yield 0 papers (no anchor)",
-            "Surendra M. Gupta: anchors yield 0 papers (no anchor)",
-            "Erica Kleinman: anchors yield 0 papers (no anchor)",
-            "Dana H. Brooks: anchors yield 0 papers (no anchor)"
-          ],
+          "gate": "pass",
+          "open": 0,
+          "items": [],
           "waiver": null,
           "waived_items": [],
-          "unwaived_items": [
-            "István Z. Kiss: anchors yield 0 papers (no anchor)",
-            "Surendra M. Gupta: anchors yield 0 papers (no anchor)",
-            "Erica Kleinman: anchors yield 0 papers (no anchor)",
-            "Dana H. Brooks: anchors yield 0 papers (no anchor)"
-          ],
+          "unwaived_items": [],
           "dblp+orcid": 69,
           "openalex": 64,
           "dblp": 82,
@@ -29469,7 +29459,7 @@
           "orcid": 11,
           "dblp+orcid+openalex": 6,
           "anchors_yield_checked": true,
-          "pi_cov_lab_papers_gap": 59,
+          "pi_cov_lab_papers_gap": 56,
           "pi_cov_students_gap": 255,
           "pi_cov_links_gap": 255,
           "audit_identity_rows": 20,
@@ -29487,8 +29477,8 @@
             "one_person: 1 unexplained of 1",
             "recall Z: 255 of 255 PIs (100.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw northeastern; read 30 sampled member-list pages; student_recall.py check northeastern)",
-            "PI coverage students: 255 of 255 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 170, no_website 82, website_host_off_limits 3. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: northeastern: 255 PIs; gap lab_papers 59, students 255, links 255 (reason lab_papers 1, students 0, links 0). Ledger: pi_coverage.py report northeastern",
-            "PI coverage links: 255 of 255 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 255. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: northeastern: 255 PIs; gap lab_papers 59, students 255, links 255 (reason lab_papers 1, students 0, links 0). Ledger: pi_coverage.py report northeastern"
+            "PI coverage students: 255 of 255 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 170, no_website 82, website_host_off_limits 3. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: northeastern: 255 PIs; gap lab_papers 56, students 255, links 255 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report northeastern",
+            "PI coverage links: 255 of 255 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 255. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: northeastern: 255 PIs; gap lab_papers 56, students 255, links 255 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report northeastern"
           ],
           "waiver": null,
           "waived_items": [],
@@ -29498,8 +29488,8 @@
             "one_person: 1 unexplained of 1",
             "recall Z: 255 of 255 PIs (100.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw northeastern; read 30 sampled member-list pages; student_recall.py check northeastern)",
-            "PI coverage students: 255 of 255 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 170, no_website 82, website_host_off_limits 3. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: northeastern: 255 PIs; gap lab_papers 59, students 255, links 255 (reason lab_papers 1, students 0, links 0). Ledger: pi_coverage.py report northeastern",
-            "PI coverage links: 255 of 255 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 255. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: northeastern: 255 PIs; gap lab_papers 59, students 255, links 255 (reason lab_papers 1, students 0, links 0). Ledger: pi_coverage.py report northeastern"
+            "PI coverage students: 255 of 255 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 170, no_website 82, website_host_off_limits 3. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: northeastern: 255 PIs; gap lab_papers 56, students 255, links 255 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report northeastern",
+            "PI coverage links: 255 of 255 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 255. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: northeastern: 255 PIs; gap lab_papers 56, students 255, links 255 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report northeastern"
           ],
           "students": 0,
           "one_person": 0,
@@ -29508,7 +29498,7 @@
           "recall_r1": null,
           "recall_u": null,
           "recall_r2": null,
-          "pi_cov_lab_papers_gap": 59,
+          "pi_cov_lab_papers_gap": 56,
           "pi_cov_students_gap": 255,
           "pi_cov_links_gap": 255,
           "audit_students_rows": 0
@@ -29519,15 +29509,15 @@
           "open": 2,
           "items": [
             "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "papers: 9 unexplained of 255"
+            "papers: 5 unexplained of 255"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
             "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "papers: 9 unexplained of 255"
+            "papers: 5 unexplained of 255"
           ],
-          "papers": 245,
+          "papers": 250,
           "links": 0
         },
         "8": {
@@ -29575,20 +29565,20 @@
         "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/gap-year-evidence.json",
         "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
         "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/northeastern/copy-counts/northeastern/copies.json"
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/table-refresh-1206/shards/northeastern/copy-counts/northeastern/copies.json"
       },
       "source_signatures": {
         "pis.json": [
-          1796184771322748000,
-          905969
+          1796579650047899000,
+          1138694
         ],
         "students.json": [
-          1796184771520615000,
+          1796579650997443000,
           5888
         ],
         "report.json": [
-          1796184774356632000,
-          202872
+          1796579652973663000,
+          692489
         ],
         "home-departments-school.json": [
           1796197671738013000,
@@ -29599,8 +29589,8 @@
           1172242
         ],
         "lab_papers.jsonl.gz": [
-          1796184772220948000,
-          913517
+          1796579651981894000,
+          1128503
         ],
         "census-faculty.json": [
           1796183573984692000,
@@ -29619,16 +29609,16 @@
           567854
         ],
         "copies.json": [
-          1796577265645957000,
-          838707
+          1796579841964555000,
+          996436
         ]
       },
       "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-06T17:14:32.944289+00:00",
-      "seconds": 91.55,
-      "measurement_code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "gates_code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "gates_measured_at_utc": "2026-12-06T17:14:32.944289+00:00",
+      "measured_at_utc": "2026-12-06T17:57:26.339913+00:00",
+      "seconds": 23.46,
+      "measurement_code_commit": "256c541d9bfb4acdcf012cda4e44359202d7cb73",
+      "gates_code_commit": "256c541d9bfb4acdcf012cda4e44359202d7cb73",
+      "gates_measured_at_utc": "2026-12-06T17:57:26.339913+00:00",
       "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
       "live_evidence_guard": {
         "before": {
@@ -29863,10 +29853,13 @@
             "modified_ns": 1794018234172490000
           },
           "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/dblp-dump-persons-school.json.gz": {
-            "bytes": 3144038,
-            "modified_ns": 1795763506259736000
+            "bytes": 4087123,
+            "modified_ns": 1796579655522184000
           },
-          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/dblp-dump-pages-school.json.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/northeastern/raw/dblp-dump-pages-school.json.gz": {
+            "bytes": 447488,
+            "modified_ns": 1796579657968513000
+          },
           "/n/fs/resemble/homogenizing-science/schools/northeastern/reviewed/pi-basis-evidence.json": {
             "bytes": 4356,
             "sha256": "a617903ee94b7024d6bd7f7f7dc628010585edbb59174ba5d3312eab2d89810e"
@@ -29924,7 +29917,7 @@
             "bytes": 264404,
             "sha256": "9082eabc4723b1e92e64cf3cd275f3032bd13a9d045caf743c01256348bed2f9"
           },
-          "/dev/shm/atlas-code-od2961-32753711/schools/northeastern.toml": {
+          "/dev/shm/atlas-code-od2961-32754029/schools/northeastern.toml": {
             "bytes": 22328,
             "sha256": "a22971e3616a11e7e8db38904008a3c65d779510b2a746bf2c1570ef5b0183bb"
           },
@@ -29933,24 +29926,24 @@
           "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2c/summary-northeastern.json": null,
           "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2d/summary-northeastern.json": null,
           "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/pis.json": {
-            "bytes": 905969,
-            "sha256": "88999ee1bb0451371337604112ff9e08684bb7c09fe08db07ad7ee754100cfdd"
+            "bytes": 1138694,
+            "sha256": "2fb0df5987007307f927be2aad32cb7eefe484f03d265f1ca929334e7ce5fe0b"
           },
           "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/students.json": {
             "bytes": 5888,
             "sha256": "a17608469c7ecab6e05401ccddd13d5d04697a72f03ee6d93682383cdb205936"
           },
           "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/lab_papers.jsonl.gz": {
-            "bytes": 913517,
-            "sha256": "c6324c58cc028b6d14d95519dee3200c59d7eae4d850682bd41a9b0f553a1f72"
+            "bytes": 1128503,
+            "sha256": "1e04c34ee22af74c68096e1e9cdffdc903f11618e8cf9cdebfdabfe2a4d0c05d"
           },
           "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/student_papers.jsonl.gz": {
             "bytes": 25,
             "sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
           },
           "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/report.json": {
-            "bytes": 202872,
-            "sha256": "bfe8ff5797ca9f763145048b8d577a3da60c072b06c26af78a0c4981b0d9b293"
+            "bytes": 692489,
+            "sha256": "f9f62a2d4deea8963d86c38d34b0e0ea997298b1b55f52012e4d4702df8e9a28"
           },
           "/n/fs/resemble/homogenizing-science/schools/northeastern/derived/copies.json": {
             "bytes": 1229674,
@@ -30356,13 +30349,13 @@
     },
     {
       "school": "northeastern",
-      "source_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "started_at_utc": "2026-12-06T17:13:01.386130+00:00",
-      "measured_at_utc": "2026-12-06T17:14:32.944289+00:00",
-      "snapshot": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/northeastern/snapshot.json",
-      "snapshot_sha256": "ee9cc97d978169f1bcc4f25dbf528e756ec4736f6d951fe42011eb4e6eb16a5f",
-      "guard": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/northeastern/input-guard.json",
-      "guard_sha256": "0c05af3e00dad67972e4c4ceb0c7ba3bbad2b532028f3265453d13f5ffe4db40"
+      "source_commit": "256c541d9bfb4acdcf012cda4e44359202d7cb73",
+      "started_at_utc": "2026-12-06T17:57:02.868474+00:00",
+      "measured_at_utc": "2026-12-06T17:57:26.339913+00:00",
+      "snapshot": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/table-refresh-1206/shards/northeastern/snapshot.json",
+      "snapshot_sha256": "08ba6de72ee8076d2dac5f241a9f29667fffcd2134d95572c8e205fcce6bb994",
+      "guard": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/table-refresh-1206/shards/northeastern/input-guard.json",
+      "guard_sha256": "b6bfcfcac5c7944372ffeed9ea8d312862e5f96d1a8bf9af6168aad94d9866dd"
     }
   ],
   "final_gates_code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
@@ -30418,5 +30411,11 @@
     "asset_manifest_sha256": "67770eb2fbf9c3e54743cc83ad1f9d9ac85e25bc0497ce083c61eb358f2fb7e6",
     "site_version": 64,
     "verification": "Existing public Site identity and exact restored deployed asset manifest checked on December 1, 2026. This is the comparison baseline, not a claim that the new deployment has completed."
+  },
+  "refresh_scope": {
+    "remeasured_schools": [
+      "Northeastern"
+    ],
+    "reason": "Guarded canonical delivery of independently reviewed stage-five native package; all other row measurement times retained."
   }
 }

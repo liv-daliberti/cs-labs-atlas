@@ -1,6 +1,6 @@
 # All-school progress refresh
 
-All 40 schools remeasured 2026-12-06T12:06:00-05:00 through 2026-12-06T12:36:00.536204-05:00. Final gate checks use `540d976d9b8367ca69cd02cd3cb893a7fbddb556`; individual measurement times and code pins are retained in snapshot-ranked.json. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-04T13:51:18.674671-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
+Partial update 2026-12-06T12:58:44.198180-05:00. Newly measured: Northeastern. Other rows retain their earlier individual measurement times and source snapshots. Updated-row code: `256c541d9bfb4acdcf012cda4e44359202d7cb73`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-04T13:51:18.674671-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
 
 Stage 11 tracks code discovery for every unique paper, with per-lab detail in each school’s `reports/STAGE-11.md`. Code searched counts evidenced found, not-found and not-applicable outcomes; blocked searches and unreviewed candidate links remain open. Code found counts papers with a confirmed repository or code archive on GitHub or another host. These columns have their own measurement times in snapshot-ranked.json and do not change the stages 0–9 score. Unmeasured/stale means refresh with `atlas paper-code status SCHOOL --write`. See [the collection process](../../../docs/PAPER-CODE.md).
 
@@ -39,8 +39,8 @@ Stage 11 tracks code discovery for every unique paper, with per-lab detail in ea
 | 31 | SJTU | 61.0 | 461 | 50.5% | 45.6% | 100% (461/461) | 48% | ✅ | 0–4, 8 | 5 (217), 6 (4), 7 (2), 9 (9) | 0/10,588 | 0/10,588 |
 | 32 | CUHK | 59.5 | 127 | 0.0% | 100.0% | 100% (127/127) | 55% | ✅ | 0–5, 8 | 6 (7), 7 (1), 9 (1) | stale | stale |
 | 33 | ZJU | 58.8 | 359 | 15.0% | 84.4% | 100% (359/359) | 34% | ✅ | 0–5, 8 | 6 (6), 7 (3), 9 (8) | stale | stale |
-| 34 | USTC | 57.1 | 198 | 1.0% | 98.5% | 100% (198/198) | 31% | ✅ | 0–5, 8 | 6 (7), 7 (3), 9 (2) | stale | stale |
-| 35 | Northeastern | 56.0 | 255 | 0.0% | 96.1% | 100% (255/255) | 48% | ✅ | 0–4, 8 | 5 (4), 6 (7), 7 (2), 9 (4) | 0/4,361 | 0/4,361 |
+| 34 | Northeastern | 57.6 | 255 | 0.0% | 98.0% | 100% (255/255) | 40% | ✅ | 0–5, 8 | 6 (7), 7 (2), 9 (4) | stale | stale |
+| 35 | USTC | 57.1 | 198 | 1.0% | 98.5% | 100% (198/198) | 31% | ✅ | 0–5, 8 | 6 (7), 7 (3), 9 (2) | stale | stale |
 | 36 | WHU | 53.1 | 233 | 3.0% | 86.7% | 100% (233/233) | 28% | ✅ | 0–4, 8 | 5 (69), 6 (8), 7 (3), 9 (3) | 0/4,979 | 0/4,979 |
 | 37 | UESTC | 52.8 | 266 | 8.6% | 81.6% | 100% (266/266) | 19% | ✅ | 0–4, 8 | 5 (85), 6 (8), 7 (3), 9 (1) | 0/12,400 | 0/12,400 |
 | 38 | SEU | 47.9 | 202 | 0.0% | 66.3% | 100% (202/202) | 26% | ✅ | 0–4, 8 | 5 (114), 6 (7), 7 (2), 9 (3) | 0/4,962 | 0/4,962 |
@@ -72,7 +72,7 @@ Score = 30 × student share + 20 × paper share + 20 × resolved home/website sh
 
 Student coverage counts explicit student-role memberships under R-STU-34. Lab homes and websites use the stage-3 process inventory, which can differ from the native PI census; resolved outcomes do not necessarily mean a working lab website. Open school-wide audit findings remain in the gates column.
 
-Copy counts use the native quality and identity checks for each current unique-paper inventory and retain their actual measurement times. Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.
+Copy counts retain their individual measurement times; newly measured rows use a fresh native recount of the current unique-paper inventory. Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.
 
 An asterisk marks a provisional score because a measurement or census denominator is unresolved. Missing measurements receive no completion credit.
 
