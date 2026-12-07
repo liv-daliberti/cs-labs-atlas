@@ -48,6 +48,8 @@ def main():
         f.write((OUT / 'papers.csv').read_bytes())
     names = ['identity-bindings-school.json', 'census-overrides-school.json', 'post-snapshot-works.json', 'paper-claim-review.json']
     paths = {name: P.reviewed_path(name, 'stonybrook', code=OUT.parents[2]) for name in names}
+    for name in ['peng-owned-publications.json.gz','peng-work-scope-review.json']:
+        if (OUT/name).exists():paths['report/'+name]=OUT/name
     for name in ['dblp-persons.json.gz', 'integration-dblp-xml.json.gz', 'openalex-source-works.jsonl.gz', 'all-years-api-proposals.json.gz', 'all-years-api-source-works.jsonl.gz', 'review-decisions.json', 'history-decisions.json', 'frozen-source-papers.csv.gz', 'identity-primary-originals.json.gz', 'owned-doi-identity-records.json.gz', 'yi-owned-publications.json.gz']:
         paths['report/' + name] = OUT / name
     manifest = {name: dict(path=str(path), sha256=hashlib.sha256(path.read_bytes()).hexdigest(), bytes=path.stat().st_size) for name, path in paths.items()}

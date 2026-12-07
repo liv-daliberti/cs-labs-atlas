@@ -82,7 +82,7 @@ def main():
                 if name in decisions.get('scoped_authors',{}):
                     scope={aid:sorted({w['id'] for w,a in by_aid[aid] if matcher.match(a.get('raw_author_name') or '') and ndoi(w.get('doi')) in {ndoi(d) for pub in person['pubs'] for d in pub.get('dois',[])}}) for aid in ids}
                     assert all(scope.values()),('Empty work scope',name)
-                    b['openalex_work_scope']=scope
+                    b['openalex_work_scope']={**b.get('openalex_work_scope',{}),**{aid:sorted(set(ws)|set(b.get('openalex_work_scope',{}).get(aid,[]))) for aid,ws in scope.items()}}
                     b['openalex_scope_reason']=decisions['scoped_authors'][name]
                     b['orcid']=[]
                 new_names=[re.sub(r'\s+\d{4}$','',n) for n in person['names'] if re.sub(r'\s+\d{4}$','',n) not in p['names']]
