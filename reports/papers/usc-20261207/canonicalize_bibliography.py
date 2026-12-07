@@ -11,7 +11,7 @@ def main():
     if 'source_entries'not in next(csv.reader(path.open())):original.write_bytes(path.read_bytes())
     mapping=json.loads((OUT/'faculty-entry-map.json').read_text())['canonical_for'];merged={};rows=list(csv.DictReader(original.open()))
     for r in rows:
-        source=r['pi'];r['pi']=mapping[source];key=(r['pi'],'doi:'+ndoi(r['doi'])if r['doi']else'oa:'+r['openalex']if r['openalex']else'dblp:'+r['dblp'])
+        source=r['pi'];r['pi']=mapping[source];key=(r['pi'],'doi:'+ndoi(r['doi'])if r['doi']else'oa:'+r['openalex']if r['openalex']else'dblp:'+r['dblp']if r['dblp']else'url:'+r['paper_url'])
         if key not in merged:
             r.update(source_entries=[],source_openalex_ids=[],source_record_sha256s=[]);merged[key]=r
         m=merged[key];m['source_entries'].append(source)
