@@ -21,7 +21,7 @@ def main():
     u=s['url'];wanted=(n=='Joon-Ho Choi'and '/uschbilab'in u)or(n=='Angela Zhou'and 'angelamzhou.github.io'in u)or(n=='Neil Siegel'and '/contributions-to-the-literature/'in u)or(n=='Lan Luo'and 'lan_luo.cv_'in u)
     if wanted and s.get('status')==200 and s.get('sha256')and not any(z['sha256']==s['sha256']for z in rows):rows.append(s)
   assert rows,('Owned source missing',n)
-  a=json.load(gzip.open(p/'takeover-author-responses'/(hashlib.sha256(n.encode()).hexdigest()[:20]+'.json.gz'),'rt'));pubs=[pub for pid in x['dblp']for pub in people[pid]['pubs']];candidates=[dict(title=w['title'],year=w['publication_year'],dois=[ndoi(w['doi'])]if w.get('doi')else[],key='',type='article',authors=[])for w in a['records'].values()]+pubs;owned_titles=set();owned_dois=set();extras=[]
+  a=json.load(gzip.open(p/'takeover-author-responses'/(hashlib.sha256(n.encode()).hexdigest()[:20]+'.json.gz'),'rt'));pubs=[pub for pid in x['dblp']for pub in people[pid]['pubs']]+x.get('supplemental_owned_publications',[]);candidates=[dict(title=w['title'],year=w['publication_year'],dois=[ndoi(w['doi'])]if w.get('doi')else[],key='',type='article',authors=[])for w in a['records'].values()]+pubs;owned_titles=set();owned_dois=set();extras=[]
   for s in rows:
    txt=norm_title(s.get('text',''));hits=[v for v in candidates if norm_title(v['title'])in txt and norm_title(v['title'])]
    for v in hits:
