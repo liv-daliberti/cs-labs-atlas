@@ -124,6 +124,14 @@ def main():
                 generic=any(re.search(r'/people/(?:index\.html)?$|/faculty/(?:index\.html)?$|faculty-directory\.html|/people/academic|/academic\.html|/staff_faculty|/our-team|/people/professors/?$|full_time_faculty|/people-pages/faculty/?$|/staff-directory(?:[/?]|$)|tenured-and-tenure-track-faculty|/about/leadership|/about-rbs/|/gradfaculty(?:[/?]|$)',target,re.I) for target in [url,r.get('final_url') or url])
                 if depth<3:
                     links=[]
+                    if generic:
+                        for card in soup.select('div.c--person-card'):
+                            heading=card.find(['h2','h3','h4'])
+                            if heading and any(name_match(n,heading.get_text(' ',strip=True),strict=True) for n in p['names']):
+                                for anchor in card.find_all('a',href=True):
+                                    target=U.urldefrag(U.urljoin(r.get('final_url') or url,anchor['href']))[0]
+                                    if target.startswith('http') and not SKIP.search(target):
+                                        links.append((target,depth+1,'official_exact_named_faculty_card_link'))
                     for a in soup.find_all('a',href=True):
                         label=' '.join(a.get_text(' ').split());target=U.urldefrag(U.urljoin(r.get('final_url') or url,a['href']))[0]
                         if not target.startswith('http') or SKIP.search(target):continue
