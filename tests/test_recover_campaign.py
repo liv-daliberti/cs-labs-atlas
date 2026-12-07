@@ -189,3 +189,19 @@ def test_counter_excludes_files_an_earlier_campaign_counted():
     assert len(C.distinct_new(rows, aliases, {}, set())[0]) == 2
     unique, components = C.distinct_new(rows, aliases, {}, set(), {"same file"})
     assert [r["id"] for r in unique] == ["fresh"] and components == ["b"]
+
+
+def test_round_tries_a_later_paper_only_at_an_added_school(tmp_path):
+    with sqlite3.connect(tmp_path / "baseline.sqlite") as db:
+        db.executescript(
+            "create table aliases(token text,component text); create table components(id text,baseline_available int);"
+            "create table missing(school text,paper_key text,work_id text,component text);"
+            "insert into components values('old',0),('held',1),('done',0);"
+            "insert into aliases values('doi:10.1/old','old'),('doi:10.1/held','held'),('doi:10.1/done','done');"
+            "insert into missing values('s','old','w','old'),('s','done','x','done');"
+        )
+    (tmp_path / "GOAL.json").write_text(json.dumps(dict(baseline=str(tmp_path / "baseline.sqlite"), recovered_components=["done", "doi:10.1/got"])))
+    papers = {k: dict(doi="10.1/" + k) for k in ("old", "held", "done", "later", "got")}
+    assert set(C.R.goal_papers(tmp_path, "s", papers)) == {"old"}
+    (tmp_path / "ADDED-SCHOOLS.json").write_text('["s"]')
+    assert set(C.R.goal_papers(tmp_path, "s", papers)) == {"old", "later"}

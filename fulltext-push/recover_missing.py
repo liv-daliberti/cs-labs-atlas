@@ -153,6 +153,17 @@ def goal_papers(run, school, papers):
             )
             if r["component"] not in recovered
         }
+        # 2026-12-07: a school in ADDED-SCHOOLS.json also has its later papers tried (a list rebuilt after the freeze), unless any school had the text.
+        added = Path(goal["baseline"]).with_name("ADDED-SCHOOLS.json")
+        if added.exists() and school in json.loads(added.read_text()):
+            import recover_campaign as C  # it imports this module
+
+            aliases = dict(db.execute("select token,component from aliases"))
+            closed = recovered | {r["id"] for r in db.execute("select id from components where baseline_available=1")}
+            for key, r in papers.items():
+                components = {aliases.get(t, t) for t in C.tokens(r, school)}
+                if components and not components & closed:
+                    eligible.add(key)
     return {key: r for key, r in papers.items() if key in eligible}
 
 
