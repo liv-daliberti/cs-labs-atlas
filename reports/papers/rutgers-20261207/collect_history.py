@@ -32,6 +32,10 @@ HOME=re.compile(r'^(?:personal\s+)?(?:web\s*site|home\s*page|web\s*page|homepage
 
 def main():
     native=json.loads(P.data('pis.json','rutgers').read_text())
+    target=os.environ.get('RUTGERS_HISTORY_TARGET_FILE')
+    if target:
+        selected=set(json.loads(Path(target).read_text()))
+        native=[p for p in native if p['pi'] in selected]
     names={p['pi'] for p in native}
     faculty={x['name']:x for x in json.loads(P.data('census-faculty.json','rutgers').read_text())['faculty']}
     additions=P.data('census-additions.json','rutgers')
