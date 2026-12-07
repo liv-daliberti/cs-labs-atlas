@@ -1,7 +1,7 @@
 TUM paper recovery, 7 December 2026
 ==================================
 
-The native dataset now contains papers for 164 of 168 faculty labs (97.6%), compared with 3 of 168 (1.8%) in the selected progress-table row. All 168 original PI names remain. There are 11,491 PI–paper entries representing 10,948 distinct native work identifiers, compared with 380 entries before recovery. These are paper coverage counts, not a claim of complete bibliographies or member/student coverage.
+The native dataset now contains papers for 164 of 168 faculty labs (97.6%), compared with 3 of 168 (1.8%) in the selected progress-table row. All 168 original PI names and all 380 original paper source identifiers remain. There are 11,491 PI–paper entries representing 10,948 distinct native work identifiers, compared with 380 entries before recovery. These are paper coverage counts, not a claim of complete bibliographies or member/student coverage.
 
 The missing DBLP person extraction was restored, existing accepted OpenAlex identities were wired into native attribution, and source-backed faculty name variants, identifiers and appointment periods were added. Exact owned citations supply per-work identity for six PIs; every one of the 321 retained citations passed SHA-256 and literal source-quote replay. Normal identity, TUM affiliation, appointment-window and publication-type checks remain in force.
 
@@ -14,7 +14,7 @@ Four labs remain unresolved: August-Wilhelm Scheer, Lawrence C. Paulson, Markus 
 Validation and integration
 --------------------------
 
-Slurm job 32771620 rebuilt the complete native package from pinned commit 8be614b5e48b8b764229d05e7c926b88840e97d0 in an explicitly routed private overlay. Native schema validation checked 16 files with 0 violations; 16 optional files were absent. Independent recount confirmed the exact 168-name census, 164 labs with papers, 11,491 entries and the four expected gaps. The five native package files were promoted byte-for-byte after validation, with the prior canonical package backed up. The measurement JSON records all five SHA-256 hashes and the original build provenance is retained unchanged.
+Slurm job 32771620 rebuilt the complete native package from pinned commit 8be614b5e48b8b764229d05e7c926b88840e97d0 in an explicitly routed private overlay. Native schema validation checked 16 files with 0 violations; 16 optional files were absent. Independent recount confirmed the exact 168-name census, 164 labs with papers, 11,491 entries and the four expected gaps. The five native package files were promoted byte-for-byte after validation, with the prior canonical package backed up. The measurement JSON records SHA-256 hashes for all tracked TUM reviewed inputs and all five package outputs and the original build provenance is retained unchanged.
 
 Durable raw evidence: `/n/fs/resemble/homogenizing-science/schools/tum/raw/paper-recovery-20261207/`.
 Build logs, validation, baseline and pre-promotion backups: `/n/fs/resemble/homogenizing-science/scratch/tum-papers-20261207/`.
