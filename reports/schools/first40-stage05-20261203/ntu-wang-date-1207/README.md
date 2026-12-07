@@ -1,0 +1,1 @@
+Finite primary chronology research, pinned capture32759385 COMPLETED0:0. All three originals read. Owned teaching ends2013/2014; the home Professor header is undated and footer2026 does not date a2025appointment. The actual2025program names an NTU presenter without faculty rank. No2025faculty point or continuous period is proposed. Denied2014CV was not retried.

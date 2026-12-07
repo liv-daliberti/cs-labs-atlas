@@ -1,0 +1,1 @@
+Independent exact current-work review for Bazhenov, with actual original PDF pages1/12 visually inspected, separate DOI/version/date provenance, and no raw/recovery approval or running-input mutation.
