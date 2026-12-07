@@ -166,7 +166,7 @@ def pi_listings(x, yearly, n):
     # its surname or initials, before that quote proves its own calendar year.
     aliases = [nosuffix(toks(a)) for a in x.get('aliases') or []]
     aliases = [a for a in aliases if len(a) >= 2 and all(len(t) > 1 for t in a)]
-    literal_aliases = [literal_cjk_name(a) for a in x.get('aliases') or []]
+    literal_aliases = [literal_cjk_name(a) for a in [x['name']] + list(x.get('aliases') or [])]
     literal_aliases = [a for a in literal_aliases if a and len(a) >= 2]
     for s in x.get('sources') or []:
         y = source_year(s); sur = nosuffix(toks(x['name']))[-1] if toks(x['name']) else ''  # R-PAP-08: 'Lionel P. Robert Jr.' is listed as 'Lionel Robert'
