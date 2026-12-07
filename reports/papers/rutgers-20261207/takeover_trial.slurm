@@ -8,7 +8,9 @@
 #SBATCH --time=00:59:00
 set -euo pipefail
 . "${CS_ATLAS_CODE:?}/paths.sh"
+export SNAPSHOT_DIR="$CS_ATLAS_SCRATCH/rutgers-takeover-snapshots/${SLURM_JOB_ID:?}"
 . "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
+trap snapshot_remove EXIT
 export PYTHONPATH="$CS_ATLAS_TOOLS"
 recipe="$CS_ATLAS_SNAPSHOT/reports/papers/rutgers-20261207"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/overlay_root.py" rutgers --out "${RUTGERS_PRIVATE_ROOT:?}" --worktree "${RUTGERS_WORKTREE:?}" --private
