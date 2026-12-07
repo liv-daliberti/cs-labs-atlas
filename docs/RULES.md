@@ -594,6 +594,19 @@ a researched-evidence file). Not kept: a member under an alumni / past / former 
 words), a PI with a one-letter family name (placeholder row), a page that does not name the PI in its first 400 characters (a centre page listing
 the PI among several leads). Tests: `tests/test_students_capture_surname.py`.
 
+### R-STU-14a (2026-12-07, owner D-0116) — Toronto's reviewed students without dates
+The builder holds a researched advisee row with no year in the window (`researched()`), which would have dropped 351 live Toronto lab students. Owner:
+"use the years of the papers they wrote with that professor", and those without such papers come out. Each held row is dated in this order
+(`years_basis`; the evidence and the earlier basis are in the row's `years_dated_2026_12_07`):
+1. `stated`: the year or span the source gives for that student ('completed August 2023', '(2019-2020)', '2023-present' runs to the capture year; '2027 (expected)'
+   gives the capture year). A stated end before 2016 leaves the student out, whatever was co-written later (Evangelos Kalogerakis, PhD 2010).
+2. `capture_date`: the capture year, plus the years of shared lab papers, when the row is on a current list that is fresh and the professor is still listed or
+   appointed at Toronto. A list whose members' last shared papers are years old (Ba, Urtasun, Pitassi, Munteanu), a news item or an undated CV is not fresh, and neither
+   is a row whose last shared paper is more than two years before the capture.
+3. `coauthored_lab_papers`: the years of the lab papers of 2016-2026 written with that professor, as in R-STU-22 step 4.
+4. Otherwise the row stays undated and out of the build. David Fleet's Brubaker, Norouzi and Sigal also stay out: their shared papers are later collaborations.
+Result: 248 rows dated (45 stated, 117 current, 86 by papers), 104 out. This decision is for Toronto; other schools keep their rules.
+
 ### R-STU-15 (2026-11-03, owner) — surname-only advisers
 A student list that names the adviser by surname only ('PhD Research Advisor: Brei, Luntz', ME graduate list) resolves each surname against the
 school's dated faculty listing for that department and the capture's year (`unit_listing:<dept>` in `pis.json`): exactly one faculty member with
