@@ -117,7 +117,7 @@ def main():
                 soup=BeautifulSoup(body,'html.parser')
                 for tag in soup(['script','style','noscript']):tag.decompose()
                 text=soup.get_text(' ',strip=True)
-                generic=bool(re.search(r'/people/(?:index\.html)?$|/faculty/(?:index\.html)?$|faculty-directory\.html|/people/academic|/academic\.html|/staff_faculty|/our-team|/people/professors/?$|full_time_faculty|/people-pages/faculty/?$|/staff-directory(?:[/?]|$)|tenured-and-tenure-track-faculty|/about/leadership|/about-rbs/|/gradfaculty(?:[/?]|$)',url,re.I))
+                generic=any(re.search(r'/people/(?:index\.html)?$|/faculty/(?:index\.html)?$|faculty-directory\.html|/people/academic|/academic\.html|/staff_faculty|/our-team|/people/professors/?$|full_time_faculty|/people-pages/faculty/?$|/staff-directory(?:[/?]|$)|tenured-and-tenure-track-faculty|/about/leadership|/about-rbs/|/gradfaculty(?:[/?]|$)',target,re.I) for target in [url,r.get('final_url') or url])
                 if depth<3:
                     links=[]
                     for a in soup.find_all('a',href=True):
