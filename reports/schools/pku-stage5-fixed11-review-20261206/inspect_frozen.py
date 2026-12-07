@@ -1,4 +1,4 @@
-import pathlib,json,sys,os,subprocess,hashlib,shutil
+import pathlib,json,sys,os,subprocess,shutil
 root=pathlib.Path('/n/fs/resemble/homogenizing-science/scratch/stage5-pku-fixed11-independent-20261206');src=pathlib.Path('/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/reviewed-draws-1206/batch/pku');wt=pathlib.Path('/n/fs/resemble/homogenizing-science/worktrees/ucsd-stage5-review-20261206')
 for n in ['frozen-draw.json','frozen-cases.json','draw-receipt.json','review-page.md']:shutil.copy2(src/n,root/n)
 if not (root/'overlay').exists():shutil.copytree(src/'overlay',root/'overlay',symlinks=True)

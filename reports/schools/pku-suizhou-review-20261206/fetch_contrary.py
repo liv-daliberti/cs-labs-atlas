@@ -1,4 +1,4 @@
-import datetime as dt,hashlib,importlib.util,json,os,sqlite3,subprocess,urllib.parse,zlib
+import hashlib,importlib.util,json,os,sqlite3,subprocess,urllib.parse,zlib
 from pathlib import Path
 from bs4 import BeautifulSoup
 spec=importlib.util.spec_from_file_location('school_web',Path(os.environ['CS_ATLAS_TOOLS'])/'school_web.py');W=importlib.util.module_from_spec(spec);spec.loader.exec_module(W)

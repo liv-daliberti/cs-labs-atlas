@@ -1,5 +1,4 @@
 """Read original primary bytes and frozen complete DBLP records; do not bind IDs."""
-import collections
 import gzip
 import hashlib
 import importlib.util
