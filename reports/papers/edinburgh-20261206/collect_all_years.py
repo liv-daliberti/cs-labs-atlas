@@ -1,0 +1,57 @@
+"""Query reviewed PI identities across the full requested 2016-2026 window."""
+import csv
+import gzip
+import json
+import os
+from pathlib import Path
+
+import atlas_paths as P
+import oa_api
+from cs_related_candidates import school_test
+from pihier.common import NOT_PAPERS, TODAY, work_sha
+from pihier.names import Name
+
+OUT=Path(os.environ['EDINBURGH_REPORT'])
+
+
+def main():
+    bindings=json.loads(P.reviewed_path('identity-bindings-school.json','edinburgh',code=OUT.parents[2]).read_text())
+    pis=json.loads(P.data('pis.json','edinburgh').read_text())
+    known={(r['pi'],r['openalex']) for r in csv.DictReader((OUT/'papers.csv').open()) if r['openalex']}
+    cl=oa_api.Client(cap=650,kind='edinburgh-full-2016-2026-inventory',floor=3000)
+    at_school=school_test('edinburgh');receipts=[];proposals=[]
+    with gzip.open(OUT/'all-years-api-source-works.jsonl.gz','wt') as retained:
+        for p in pis:
+            ids=sorted(set(bindings.get(p['pi'],{}).get('openalex',[])+p.get('reviewedOpenAlex',[])))
+            names=list(dict.fromkeys(p['names']+bindings.get(p['pi'],{}).get('aliases',[])))
+            if not ids:
+                receipts.append(dict(pi=p['pi'],status='no_reviewed_openalex_target'));continue
+            matcher=Name(names);count=matches=new=0;cursor='*';error=None
+            try:
+                for _ in range(30):
+                    filt='author.id:'+'|'.join(a.rsplit('/',1)[-1] for a in ids)+',from_publication_date:2016-01-01,to_publication_date:2026-12-31'
+                    doc,_headers=cl.get('works',dict(filter=filt,per_page=200,cursor=cursor),kind='owned-author-window')
+                    works=(doc or {}).get('results') or []
+                    for w in works:
+                        count+=1
+                        if w.get('type') in NOT_PAPERS or str(w.get('publication_date') or '')>TODAY:continue
+                        authors=[a for a in w.get('authorships',[]) if (a.get('author') or {}).get('id') in ids and at_school(a) and matcher.match(a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or '')]
+                        if not authors:continue
+                        matches+=1;retained.write(json.dumps(dict(pi=p['pi'],record=w),ensure_ascii=False)+'\n')
+                        if (p['pi'],w['id']) in known:continue
+                        proposals.append(dict(pi=p['pi'],work=w['id'],title=w.get('title'),doi=w.get('doi'),publication_date=w.get('publication_date'),created_date=w.get('created_date'),
+                                              sha256=work_sha(w),url=w['id'].replace('https://openalex.org/','https://api.openalex.org/works/'),
+                                              authorships=authors,record=w,post_snapshot=str(w.get('created_date') or '')[:10]>'2026-10-14'))
+                        new+=1
+                    cursor=((doc or {}).get('meta') or {}).get('next_cursor')
+                    if not works or not cursor:break
+            except oa_api.OAError as exc:error=oa_api.redact(str(exc))
+            receipts.append(dict(pi=p['pi'],status='checked' if error is None else 'api_partial',fetched=count,school_authorships=matches,novel_associations=new,error=error))
+            (OUT/'all-years-api-proposals.json').write_text(json.dumps(dict(calls=cl.requests,credits=cl.used,remaining=cl.remaining,receipts=receipts,proposals=proposals),indent=1,ensure_ascii=False)+'\n')
+            print(json.dumps(receipts[-1]),flush=True)
+            if error:break
+    with gzip.open(OUT/'all-years-api-proposals.json.gz','wt') as f:f.write((OUT/'all-years-api-proposals.json').read_text())
+    print('Full-window novel associations',len(proposals),'API calls',cl.requests,flush=True)
+
+
+if __name__=='__main__':main()

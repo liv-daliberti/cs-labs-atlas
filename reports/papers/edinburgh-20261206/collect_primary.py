@@ -1,5 +1,5 @@
 """Retain public institutional profiles and their explicitly linked biographies/CVs."""
-import csv, gzip, hashlib, json, os, re, sqlite3, subprocess, time, urllib.parse as U
+import csv, hashlib, json, os, re, sqlite3, subprocess, time, urllib.parse as U
 from pathlib import Path
 from bs4 import BeautifulSoup
 import atlas_paths as P
@@ -21,7 +21,11 @@ def main():
     for p in sorted(ps,key=lambda p:p['pi']):
         if p['pi'] not in targets:continue
         slug=p['pi'].lower().replace('.','').replace(' ','-').replace('’','').replace("'",'')
-        queue=[('https://www.research.ed.ac.uk/en/persons/'+slug+'/',0,'official_profile')]
+        seeds=json.loads((OUT/'primary-seeds.json').read_text())
+        if '--owned-homepages' in __import__('sys').argv:
+            queue=[(u,0,'official_linked_homepage') for u in seeds.get(p['pi'],[])]
+        else:
+            queue=[('https://www.research.ed.ac.uk/en/persons/'+slug+'/',0,'official_profile')]
         seen=set();found=[]
         for url,depth,kind in queue:
             url=U.urldefrag(url)[0]
