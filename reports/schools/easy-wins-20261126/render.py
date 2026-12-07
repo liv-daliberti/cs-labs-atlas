@@ -17,16 +17,21 @@ if website_path.exists():
 onboarding_path=D/'onboarding-snapshot.json'
 onboarding=json.loads(onboarding_path.read_text()) if onboarding_path.exists() else None
 original_schools={r['school'] for r in rows}
+refreshed_schools=set((x.get('refresh_scope') or {}).get('remeasured_schools',[]))
 if onboarding:
  cohort=[r['school'] for r in onboarding['rows']]
  assert len(cohort)==len(set(cohort)) and not original_schools.intersection(cohort)
+ assert refreshed_schools.issubset(original_schools | set(cohort)), 'Unknown partial refresh school'
  for r in onboarding['rows']:
   native=r.get('native') or {}
   if native.get('status')=='measured':
-   for name, signature in native['source_signatures'].items():
-    path=Path(native['sources'][name])
-    now=[path.stat().st_mtime_ns,path.stat().st_size] if path.is_file() else None
-    assert now==signature,(r['school'],'stale native measurement',name)
+   # Historical rows retain their recorded observation and source hashes.
+   # A full refresh validates all sources; a partial refresh validates its named schools.
+   if not refreshed_schools or r['school'] in refreshed_schools:
+    for name, signature in native['source_signatures'].items():
+     path=Path(native['sources'][name])
+     now=[path.stat().st_mtime_ns,path.stat().st_size] if path.is_file() else None
+     assert now==signature,(r['school'],'stale native measurement',name)
    rows.append(dict(native,school=r['school'],label=r['label'],gates=r['gates'],published=False,formal_release_included=False,
                     source_co_reference_unresolved=bool(r.get('scientific_denominator_note'))))
 weights={'students':30,'papers':20,'homes_websites':20,'gates':20,'copies':10}
@@ -127,7 +132,7 @@ if onboarding:
 (D/'table.md').write_text('\n'.join(intro+lines+notes)+'\n')
 validation=dict(rows=len(rows),ranked_by_current_score=True,prior_scores_and_ranks_unused=True,all_pis_counted=True,all_student_percentages_recounted=True,all_rows_stable_during_read=not any(r['inputs_changed_during_read'] for r in rows),package_student_count_disagreements=[r['school'] for r in rows if not r['pis_student_count_agrees']],provisional_scores={r['school']:{'score':r['completion_score'],'maximum':r['completion_score_max'],'unknown':r['unmeasured_components']} for r in rows if r['score_provisional']},gate_errors={r['school']:{s:g['error'] for s,g in r['gates'].items() if g['gate']=='error'} for r in rows if any(g['gate']=='error' for g in r['gates'].values())})
 if scope.get('remeasured_schools'):
- validation.update(all_student_percentages_recounted=False,newly_measured_schools=scope['remeasured_schools'],other_school_measurements_retained=True,measurement_note='Stable-read flags refer to each row\'s own recorded measurement. Only the named schools were recounted in this partial update.')
+ validation.update(all_student_percentages_recounted=False,live_native_freshness_scope=sorted(refreshed_schools),newly_measured_schools=scope['remeasured_schools'],other_school_measurements_retained=True,measurement_note='Stable-read flags refer to each row\'s own recorded measurement. Only the named schools were recounted in this partial update.')
 if onboarding:
  validation.update(tracked_rows=len(table),measured_rows=len(rows),onboarding_rows=len(onboarding['rows']),onboarding_measured_rows=len(rows)-len(original_schools),onboarding_unknown_denominators=[r['school'] for r in onboarding['rows'] if (r.get('native') or {}).get('status')!='measured'],all_tracked_schools_have_native_packages=len(rows)==len(table))
 assert validation['all_rows_stable_during_read']
