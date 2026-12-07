@@ -20,6 +20,8 @@ OUT = ROOT / os.environ.get('ATLAS_PKU_NATIVE_RUN', 'native-stock-diagnostic')
 OUT.mkdir(exist_ok=True)
 assert not (OUT / 'input-seal.json').exists()
 SPECS = C.input_specs(KEY)
+for name in ('pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz', 'report.json'):
+    SPECS[str(P.data(name, KEY))] = dict(content=True)
 
 
 def state():
@@ -61,11 +63,21 @@ admitted = facts(ROOT / 'admitted')
 private_env = dict(os.environ, CS_ATLAS_CODE=str(OVERLAY), CS_ATLAS_WORK=str(OVERLAY),
                    CS_ATLAS_HIERARCHY=str(OVERLAY / 'hierarchy'), CS_ATLAS_SCHOOLS_TREE=str(OVERLAY / 'school-data'),
                    CS_ATLAS_CENSUS=str(OVERLAY / 'census'), CS_ATLAS_LISTINGS=str(OVERLAY / 'listings'),
-                   CS_ATLAS_PERIODS=str(OVERLAY / 'periods'), CS_ATLAS_CAPTURES=str(OVERLAY / 'captures'))
+                   CS_ATLAS_PERIODS=str(OVERLAY / 'periods'), CS_ATLAS_CAPTURES=str(OVERLAY / 'captures'),
+                   CS_ATLAS_SCHOOL_CONFIGS=str(Path(os.environ['CS_ATLAS_TOOLS']).parent / 'schools'),
+                   PYTHONPATH=os.environ['CS_ATLAS_TOOLS'])
+private_specs = json.loads(subprocess.check_output(
+    [sys.executable, '-c', "import json,school_closeout as C;print(json.dumps(C.input_specs('pku')))"],
+    env=private_env, text=True))
+private_before = {p: dict(s, fingerprint=C.fingerprint(p, s['content'])) for p, s in private_specs.items()}
+if os.environ.get('ATLAS_PKU_FINAL_AUDIT_SHA256'):
+    audit = O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of()) / 'audit-identity.json'
+    assert hashlib.sha256(audit.read_bytes()).hexdigest() == os.environ['ATLAS_PKU_FINAL_AUDIT_SHA256']
 seal = dict(school=KEY, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], canonical_inputs=before,
             overlay=str(OVERLAY), started_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),
             admitted_fact_counts={k: len(v) for k, v in admitted.items()},
-            status='Private diagnostic only: weak stock proposals and final independent audit remain pending')
+            status='Private candidate; source decisions and current independent owned-class audit are separate evidence')
+seal['all_private_native_inputs'] = private_before
 private_inputs = list(O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of()).rglob('*'))
 private_inputs += [O.out_part(OVERLAY, KEY, part, layout=O.layout_of()) / name for part, name in
                   [('raw', 'dblp-dump-persons-school.json.gz'), ('derived', 'dblp-ids.json'),
@@ -113,8 +125,10 @@ for name, old in old_pis.items():
 assert not comparison['pi_period_facts']['added'], 'No period extension was authorized'
 after = state()
 changed = [p for p in before if before[p] != after[p]]
+private_changed = [p for p, s in private_before.items() if C.fingerprint(p, s['content']) != s['fingerprint']]
 receipt = dict(school=KEY, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], canonical_unchanged=not changed,
                changed_canonical_inputs=changed, preservation=comparison,
+               all_private_native_inputs_unchanged=not private_changed, changed_private_native_inputs=private_changed,
                approved_calendar_metadata_updates=calendar_updates,
                all_admitted_facts_preserved=not any(v['missing'] for v in comparison.values()),
                new_anchor_authorization=dict(unreviewed=unreviewed_new_anchors,
@@ -122,6 +136,7 @@ receipt = dict(school=KEY, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], c
                finished_at_utc=dt.datetime.now(dt.timezone.utc).isoformat())
 (OUT / 'preservation.json').write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + '\n')
 assert not changed, changed
+assert not private_changed, private_changed
 assert receipt['all_admitted_facts_preserved'], 'Inspect exact missing facts before considering candidate'
 assert not unreviewed_new_anchors, 'Inspect exact new PI anchors and obtain primary independent review before considering candidate'
 package = OUT / 'package'
