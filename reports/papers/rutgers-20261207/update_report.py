@@ -35,6 +35,8 @@ Identity proposals are reviewed against retained full school bylines, official b
 
 The normal native identity, institutional authorship, appointment-date, paper-type and edition guards remain in force. Appointment evidence comes from existing dated university rosters and individually reviewed explicit faculty or independent PI appointment histories. Unproved appointment gaps are not bridged by publication dates. Current staff cards do not establish earlier faculty start dates. The frozen institution sweep is preserved; reviewed responses created after its cutoff are handled separately under D-0073.
 
+The [archived catalogue review](catalogue-roster-review.json) maps 255 faculty entries in 109 retained catalogue pages. Those multi-year editions remain unaccepted date leads: their edition starts are not treated as observed faculty years. Individually dated primary biographies are reviewed separately.
+
 Source-access refusals and failed transports are retained and respected. Unresolved records and inaccessible evidence remain visible for follow-up. Other schools' recorded scientific table observations are preserved.
 
 `receipt.json` pins source inputs and counts. `identity-integration-review.json` and `review-decisions.json` document accepted identities and unresolved holds; `identity-primary-originals.json.gz` retains owned primary evidence. `faculty-history-review.json` and the retained original bytes document date evidence. `all-years-api-review.csv` records late-work decisions. `trial-preservation.json` and `native-validation.json` verify the rebuilt package. `integration-manifest.json` pins all published artifacts by SHA-256. Scripts alongside this report use routed data paths, isolated trial roots and commit-pinned Slurm jobs.
@@ -44,7 +46,7 @@ Source-access refusals and failed transports are retained and respected. Unresol
     paths={n:P.data(n,'rutgers') for n in names if P.data(n,'rutgers').exists()}
     for name in ['papers-flagged.csv','papers-admitted.csv','papers-distinct.csv','papers-by-year.csv','integration-result.json','integration-lab-summary.csv','labs-without-admitted-papers.csv','native-validation.json','receipt.json','papers.csv','source-paper-records.csv','lab-summary.csv','dblp-persons.json.gz','openalex-source-works.jsonl.gz','identity-proposals.json','review-decisions.json','identity-integration-review.json','trial-preservation.json','faculty-history-review.json','all-years-api-proposals.json.gz','all-years-api-review.csv','all-years-api-source-works.jsonl.gz','historical-primary-sources.jsonl.gz','name-aliases.json','identity-primary-originals.json.gz','low-volume-author-decisions.json','new-orcid-targets.json','history-decisions.json','roster-history-review.json','unlisted-history-review.json','render-regression.json','baseline-files.json','native-baseline.jsonl.gz','integration-dblp-xml.json.gz']:
         if (OUT/name).exists():paths[name]=OUT/name
-    for name in ['campus-review.json','owned-doi-identity-records.json.gz','source-freeze.json']:
+    for name in ['campus-review.json','owned-doi-identity-records.json.gz','source-freeze.json','catalogue-source-pages.json','catalogue-observation-proposals.json','catalogue-roster-review.json']:
         if (OUT/name).exists():paths[name]=OUT/name
     paths.update({'table/'+n:RECIPE/n for n in ['table.md','table.csv','table.txt','snapshot.json','snapshot-ranked.json','onboarding-snapshot.json']})
     proof=RECIPE/'onboarding-copy-counts'/'rutgers'/'copies.json'
