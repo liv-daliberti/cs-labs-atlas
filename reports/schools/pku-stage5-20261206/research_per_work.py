@@ -15,6 +15,9 @@ for name, url, basis in [
     ('马宇飞', 'http://scholar.pku.edu.cn/yufei.ma/biography', 'Literal Biography navigation in the same original'),
     ('孙仲', 'https://arxiv.org/abs/2606.15322', 'Exact arXiv identifier in original official DBLP record and original indexed paper; publication-date source only'),
     ('陈立军', 'https://cs.pku.edu.cn/info/1062/1611.htm', 'Literal individually named professor profile href retained in current census source; no inferred homepage'),
+    ('陈立军', 'https://api.crossref.org/works/10.4304/jcp.6.7.1307-1318', 'Exact DOI in full held eight-record authority; seek actual primary article contact/biography, no binding'),
+    ('马宇飞', 'https://api.crossref.org/works/10.1007/978-981-92-4805-6_42', 'Exact indexed2026 chapter DOI; seek actual primary original without inheriting held global PID'),
+    ('马宇飞', 'https://api.crossref.org/works/10.1109/isscc49663.2026.11409100', 'Exact indexed2026 conference DOI; publisher-deposited original resource lookup only'),
 ]:
     result = W.live(c, url, same_origin=True, min_delay=2)
     row = c.execute('select status,sha256,raw_zlib,content_type from live where url=?', (url,)).fetchone()
