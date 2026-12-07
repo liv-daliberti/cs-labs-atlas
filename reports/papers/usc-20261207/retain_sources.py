@@ -18,12 +18,16 @@ OUT=Path(os.environ['USC_REPORT'])
 
 
 def main():
-    latest={r['pi']:r for r in map(json.loads,(OUT/'history-results.jsonl').open())}
+    records=list(map(json.loads,(OUT/'history-results.jsonl').open()));latest={r['pi']:r for r in records};seen_instances=set()
     local=sqlite3.connect((OUT/'history-captures.sqlite').as_uri()+'?mode=ro',uri=True)
     school=sqlite3.connect(P.data('school-captures.sqlite','usc').as_uri()+'?mode=ro',uri=True)
     archive=OUT/'primary-originals';archive.mkdir(exist_ok=True);index=[];saved=set();missing=[]
-    for pi,record in latest.items():
+    for record in records:
+        pi=record['pi']
         for page in record['pages']:
+            key=(pi,page['url'],page.get('sha256'))
+            if key in seen_instances:continue
+            seen_instances.add(key)
             url=page['url']
             if page.get('status')!=200 or not page.get('sha256')or'truncated'in(page.get('note')or''):continue
             if re.search(r'/about/|/academic-programs/|/student-resources/|/admission/|/research/centers',url,re.I):continue

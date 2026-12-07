@@ -45,6 +45,9 @@ def main():
         if x['name'] in names and x['name'] not in faculty:faculty[x['name']]=x
     binding_path=P.reviewed_path('identity-bindings-school.json','usc',code=OUT.parents[2])
     bindings=json.loads(binding_path.read_text()) if binding_path.exists() else {}
+    research=json.loads((OUT/'review-decisions.json').read_text())
+    for name,decision in research.items():
+        bindings.setdefault(name,{}).setdefault('dblp',decision.get('dblp',[]))
     archive_path=OUT/'dblp-persons.json.gz' if (OUT/'dblp-targets.sha256').exists() else P.data('dblp-dump-persons-school.json.gz','usc')
     archive=json.load(gzip.open(archive_path,'rt'))['persons'] if archive_path.exists() else {}
     original=sqlite3.connect(P.data('school-captures.sqlite','usc').as_uri()+'?mode=ro',uri=True)
@@ -102,7 +105,9 @@ def main():
         if linkfile.exists():
             owned=[r['target_url'] for r in csv.DictReader(linkfile.open()) if r['pi']==name and re.search(r'homepage|home page|personal|website|curriculum vitae|\bcv\b',r['anchor'],re.I) and r['source_url'].rstrip('/') == str(x.get('profile_url') or '').rstrip('/')]
             roots=roots[:1]+owned+roots[1:]
-        roots=list(dict.fromkeys(u for u in roots if u and u.startswith('http') and not SKIP.search(u)))[:5]
+        roots=list(dict.fromkeys(u for u in roots if u and u.startswith('http') and not SKIP.search(u)))
+        roots=sorted(enumerate(roots),key=lambda pair:(bool(re.search(r'/directory/faculty/?$|/people/?$',pair[1])),pair[0]))
+        roots=[u for _,u in roots][:8]
         queue=[(u,0,'owned_profile_or_bibliography_homepage') for u in roots]
         seen=set();pages=[];candidates=[]
         for url,depth,kind in queue:
