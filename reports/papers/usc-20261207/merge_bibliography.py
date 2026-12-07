@@ -30,8 +30,8 @@ def main():
     added = 0
     linked = 0
     for p in pis:
-        for pid in p.get('dblp', []):
-            for pub in people.get(pid, {}).get('pubs', []):
+        for pid in p.get('dblp', [])+(['primary-owned-selected-publications']if p.get('supplemental_owned_publications')else[]):
+            for pub in (p['supplemental_owned_publications']if pid=='primary-owned-selected-publications'else people.get(pid, {}).get('pubs', [])):
                 y = pub.get('year')
                 if not y or not 2016 <= y <= 2026:
                     continue

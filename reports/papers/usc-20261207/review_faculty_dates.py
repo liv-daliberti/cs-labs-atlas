@@ -47,6 +47,13 @@ SELECTIONS=[
 def main():
     index=json.loads((OUT/'primary-source-index.json').read_text())['sources']
     path=P.reviewed_path('census-overrides-school.json','usc',code=OUT.parents[2]);ov=json.loads(path.read_text());review=[];missing=[]
+    SELECTIONS.extend([
+('Joon-Ho Choi','https://joonhoc2.wixsite.com/personal','2012',None,r'2012-PRESENT Associate Professor Assistant Professor \(2012-2019\).{0,100}UNIVERSITY OF SOUTHERN CALIFORNIA'),
+('Angela Zhou','https://angelamzhou.github.io/assets/pdf/cv.pdf','2022-06',None,r'POSITIONS Assistant Professor, USC Marshall Data Science & Operations 2022-'),
+('Greys Sošić','greys_soi.cv_25_04','2002',None,r'ACADEMIC EXPERIENCE.{0,900}Assistant Professor, USC Marshall School of Business 2002.{0,10}2009'),
+('Laurent Itti','profile/?lname=Itti','2000',None,r'his Ph\.D\..{0,140}in 2000\. He has since then been an Assistant, Associate, and now Full Professor.{0,150}University of Southern California'),
+('Shahram Ghandeharizadeh','profile/?lname=Ghandeharizadeh','1990',None,r'Shahram Ghandeharizadeh received.{0,230}in 1990\. Since then, he has been on the faculty at the University of Southern California'),
+('Keith M. Chugg','http://csi.usc.edu/chugg/','1996','2025-12',r'I retired from USC in December, 2025.{0,650}USC since 1996')])
     for pi,url,start,end,rx in SELECTIONS:
         sources=[x for x in index if x['pi']==pi and url in x['url']]
         found=[]
@@ -56,9 +63,17 @@ def main():
         if not found:missing.append(dict(pi=pi,url=url,pattern=rx));continue
         s,doc,quote=found[0]
         date=(s['pdf_metadata'].get('ModDate')or s['pdf_metadata'].get('CreationDate')or doc.get('observed')or'')[:10]
-        if not re.fullmatch(r'\d{4}-\d\d-\d\d',date):missing.append(dict(pi=pi,reason='No original document/observation date'));continue
-        evidence=dict(url=s['url'],sha256=s['sha256'],quote=quote,kind='end_moved'if end else'faculty_start',reviewed_by='codex-usc-papers-20261207',reviewed_on='2026-12-07',original_file=s['source_file'])
+        if pi=='Greys Sošić':date='2025-04'  # Explicit April2025 CV header predates the later PDF modification.
+        if not re.fullmatch(r'\d{4}-\d\d(?:-\d\d)?',date):missing.append(dict(pi=pi,reason='No original document/observation date'));continue
+        evidence=dict(url=s['url'],sha256=s['sha256'],quote=quote,kind='end_retired'if pi=='Keith M. Chugg'else'end_moved'if end else'faculty_start',reviewed_by='codex-usc-papers-20261207',reviewed_on='2026-12-07',original_file=s['source_file'])
         period=dict(start=start,end=end,asof=date,evidence=[evidence],reviewed='codex-usc-papers-20261207 individually read primary faculty chronology',why='Explicit USC faculty appointment or successive rank chronology in the retained primary source. Original start/end precision and PDF document date preserved; an old document is not projected to the retrieval year. Independent research-PI grant eligibility remains binding.')
+        if pi in ['Angela Zhou','Joon-Ho Choi']:
+            other=next(x for x in index if x['pi']==pi and ('2024.1.9'in x['url']if pi=='Angela Zhou'else '/profile/'in x['url']))
+            body=' '.join(json.load(gzip.open(OUT/other['source_file'],'rt'))['layout_text'].split())
+            pattern=r'Assistant Professor, USC Marshall Data Science & Operations June 2022-'if pi=='Angela Zhou'else r'Joon-Ho Choi is a tenured Professor of Architecture at the University of Southern California \(USC\)'
+            match=re.search(pattern,body);assert match,('Additional exact role chronology proof missing',pi)
+            period['evidence'].append(dict(url=other['url'],sha256=other['sha256'],quote=match.group(),kind='faculty_start'if pi=='Angela Zhou'else'current_faculty_role',reviewed_by='codex-usc-papers-20261207',reviewed_on='2026-12-07',original_file=other['source_file']))
+            period['why']+=' The older source supplies the explicit start/month; the separate current source independently supplies the continuing faculty role. The document dates are retained individually.'
         target=ov.setdefault(pi,{}).setdefault('periods',[])
         if not any(x.get('start')==start and x.get('end')==end and x.get('asof')==date for x in target):target.append(period)
         review.append(dict(pi=pi,**period))

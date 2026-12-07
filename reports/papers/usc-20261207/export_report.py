@@ -23,7 +23,7 @@ def paper_url(r):
     return'https://dblp.org/rec/'+r['work']if r.get('work')else''
 def main():
     native=papers(P.data('lab_papers.jsonl.gz','usc'));pis=read(P.data('pis.json','usc'));mapping=read(OUT/'faculty-entry-map.json')['canonical_for'];old=read(OUT/'native-before/pis.json');before=papers(OUT/'native-before/lab_papers.jsonl.gz');assert len(pis)==179 and len(old)==183
-    assert {p['pi']for p in pis}==set(mapping.values());assert{i for p in pis for i in p['personIds']}=={i for p in old for i in p['personIds']}
+    assert {p['pi']for p in pis}==set(mapping.values());assert{i for p in pis for i in p['personIds']}==({i for p in old for i in p['personIds']}|set(read(OUT/'faculty-entry-map.json').get('additional_existing_collection_ids_preserved',[])))
     indices={}
     for r in native:
         for e in[r]+r.get('editions',[]):

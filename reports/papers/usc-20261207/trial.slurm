@@ -23,5 +23,6 @@ export CS_ATLAS_LISTINGS="$USC_PRIVATE_ROOT/listings"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/pi_hierarchy.py" usc --force
 "$CS_ATLAS_PY" -u "$recipe/verify_trial.py"
 
+"$CS_ATLAS_PY" -u "$recipe/merge_bibliography.py"
 "$CS_ATLAS_PY" -u "$recipe/canonicalize_bibliography.py"
 "$CS_ATLAS_PY" -u "$recipe/export_report.py"

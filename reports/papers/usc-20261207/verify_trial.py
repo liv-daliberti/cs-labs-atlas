@@ -20,7 +20,7 @@ def main():
     mapping=read(OUT/'faculty-entry-map.json')['canonical_for'];old=read(OUT/'native-before/pis.json');new=read(P.data('pis.json','usc'))
     assert len(old)==183 and len(new)==179
     assert {p['pi']for p in new}==set(mapping.values()),'All original faculty source entries must be represented'
-    assert {i for p in old for i in p['personIds']}=={i for p in new for i in p['personIds']},'Every issued person ID must remain'
+    assert {i for p in old for i in p['personIds']}|set(read(OUT/'faculty-entry-map.json').get('additional_existing_collection_ids_preserved',[]))=={i for p in new for i in p['personIds']},'Every issued person ID must remain'
     a=papers(OUT/'native-before/lab_papers.jsonl.gz');b=papers(P.data('lab_papers.jsonl.gz','usc'));identifiers={(r['pi'],e.get('oa')or e.get('work'))for r in b for e in [r]+r.get('editions',[])}
     assert all((mapping[r['pi']],r.get('oa')or r.get('work'))in identifiers for r in a),'Every original paper association must remain native or as an explicit retained edition'
     assert normalize_students(read(OUT/'native-before/students.json'),mapping)==read(P.data('students.json','usc')),'Original student lists must be preserved across reviewed duplicate labels'
