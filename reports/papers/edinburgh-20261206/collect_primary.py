@@ -12,6 +12,7 @@ def main():
     ps=json.loads(P.data('pis.json','edinburgh').read_text())
     proposals=json.loads((OUT/'identity-proposals.json').read_text())
     targets=set(proposals['ambiguous'])|set(proposals['unmatched'])|{'Iain Murray','Bjoern Franke','Alexandra Birch-Mayne','Andrea Weisse','Ram Ramamoorthy','Don Sannella'}
+    targets.update(json.loads((OUT/'primary-seeds.json').read_text()))
     kit=Fetcher(OUT/'history-captures.sqlite',deadline=time.time()+1500)
     original=sqlite3.connect(P.data('school-captures.sqlite','edinburgh').as_uri()+'?mode=ro',uri=True)
     for row in original.execute('select host,fetched_at,status,body from robots'):kit.con.execute('insert or ignore into robots values (?,?,?,?)',row)

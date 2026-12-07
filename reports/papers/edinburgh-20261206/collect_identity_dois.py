@@ -4,7 +4,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 import oa_api
 from cs_related_candidates import school_test
-from pihier.common import ndoi,work_sha
+from pihier.common import ndoi,work_sha,norm_title
 from pihier.names import Name
 OUT=Path(os.environ['EDINBURGH_REPORT'])
 def main():
@@ -21,7 +21,7 @@ def main():
     with gzip.open(OUT/'identity-doi-originals.json.gz','wt') as f:json.dump(doc,f,ensure_ascii=False)
     with gzip.open(OUT/'openalex-source-works.jsonl.gz','at') as f:
         for w in (doc or {}).get('results',[]):
-            assert ndoi(w.get('doi')) in dois
+            if ndoi(w.get('doi')) not in dois and not (len(norm_title(w.get('title')))>=30 and norm_title(w.get('title')) in norm_title(soup.get_text(' ',strip=True))):continue
             authors=[a for a in w.get('authorships',[]) if school(a) and matcher.match(a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or '')]
             if not authors:continue
             f.write(json.dumps(w,ensure_ascii=False)+'\n')
