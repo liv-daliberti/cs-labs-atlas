@@ -45,6 +45,8 @@ Source-access refusals and failed transports are retained and respected. Unresol
     for name in ['papers-flagged.csv','papers-admitted.csv','papers-distinct.csv','papers-by-year.csv','integration-result.json','integration-lab-summary.csv','labs-without-admitted-papers.csv','native-validation.json','receipt.json','papers.csv','source-paper-records.csv','lab-summary.csv','dblp-persons.json.gz','openalex-source-works.jsonl.gz','identity-proposals.json','review-decisions.json','identity-integration-review.json','trial-preservation.json','faculty-history-review.json','all-years-api-proposals.json.gz','all-years-api-review.csv','all-years-api-source-works.jsonl.gz','historical-primary-sources.jsonl.gz','name-aliases.json','identity-extension-review.json','identity-extension-originals.json.gz','history-decisions.json','roster-history-review.json','unlisted-history-review.json','baseline-files.json','native-baseline.jsonl.gz','integration-dblp-xml.json.gz']:
         if (OUT/name).exists():paths[name]=OUT/name
     paths.update({'table/'+n:RECIPE/n for n in ['table.md','table.csv','table.txt','snapshot.json','snapshot-ranked.json','onboarding-snapshot.json']})
+    proof=RECIPE/'onboarding-copy-counts'/'northwestern'/'copies.json'
+    if proof.exists():paths['table/copy-counts/northwestern']=proof
     manifest={n:dict(path=str(p),sha256=hashlib.sha256(p.read_bytes()).hexdigest(),bytes=p.stat().st_size) for n,p in paths.items()}
     (OUT/'integration-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n');print(json.dumps(result,indent=2))
 if __name__=='__main__':main()
