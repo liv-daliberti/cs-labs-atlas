@@ -19,6 +19,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 import atlas_paths as P
 import faculty_periods as FP
+import school_web as W
 import school_config as S
 from periods_school import DBLP_URL_SKIP
 from staged_fetch import Fetcher
@@ -42,6 +43,8 @@ def main():
     original=sqlite3.connect(P.data('school-captures.sqlite','edinburgh').as_uri()+'?mode=ro',uri=True)
     stored={r[0]:r for r in original.execute('select url,status,sha256,content_type,raw_zlib,fetched_at from live')}
     archived={r[0]:r for r in original.execute('select capture_url,http_status,sha256,raw_zlib from captures')}
+    listings=sqlite3.connect(P.data('listings-captures.sqlite','edinburgh').as_uri()+'?mode=ro',uri=True)
+    archived.update({r[0]:r for r in listings.execute('select capture_url,http_status,sha256,raw_zlib from captures')})
     kit=Fetcher(OUT/'history-captures.sqlite',deadline=time.time()+1200)
     with kit.db_lock:
         for row in original.execute('select host,fetched_at,status,body from robots'):kit.con.execute('insert or ignore into robots values (?,?,?,?)',row)
@@ -64,7 +67,7 @@ def main():
             if row and row[1]==200:
                 u,st,sha,raw=row;body=zlib.decompress(raw)
                 assert hashlib.sha256(body).hexdigest()==sha
-                return dict(url=u,final_url=u,status=st,sha256=sha,content_type='text/html',body=body,at=None,note='retained original dated school capture')
+                return dict(url=u,final_url=u,status=st,sha256=sha,content_type='text/html',body=body,decoded_body=W.body(raw),at=None,note='retained original dated school capture')
             return dict(url=url,status=None,note='New archive requests require the dedicated shared-clock collector',body=b'')
         if SKIP.search(url) or S.host_use('edinburgh',host)!='live':return dict(url=url,status=None,note='source host policy',body=b'')
         return kit.get(url)
@@ -90,6 +93,7 @@ def main():
             if r.get('status')!=200:
                 pages.append(item);continue
             body=r['body'];assert hashlib.sha256(body).hexdigest()==r['sha256']
+            body=r.get('decoded_body',body)
             if 'truncated' in (r.get('note') or ''):
                 pages.append(dict(item,note='truncated body not used as appointment evidence'));continue
             if 'pdf' in (r.get('content_type') or '') or body.startswith(b'%PDF'):
@@ -128,6 +132,8 @@ def main():
             try:previous.append(json.loads(line))
             except json.JSONDecodeError:pass
         have={r['pi'] for r in previous}
+        if '--retry-retained-archives' in sys.argv:
+            have-={r['pi'] for r in previous if any((p.get('url') or '').startswith('https://web.archive.org/') and p.get('status')!=200 for p in r['pages'])}
         if '--retry-transport' in sys.argv:
             have -= {r['pi'] for r in previous if any('robots.txt disallows (status -1)' in (p.get('note') or '') for p in r['pages'])}
     missing=collections.Counter()
