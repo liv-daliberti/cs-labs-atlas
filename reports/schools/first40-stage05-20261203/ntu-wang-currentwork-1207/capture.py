@@ -1,4 +1,4 @@
-"""Collect two exact primary Wang current-work originals without changing frozen NTU inputs."""
+"""Collect finite declared primary sources without changing frozen NTU scientific inputs."""
 import hashlib
 import importlib.util
 import json
@@ -11,9 +11,11 @@ import zlib
 spec = importlib.util.spec_from_file_location('school_web', Path(os.environ['CS_ATLAS_TOOLS']) / 'school_web.py')
 W = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(W)
-podno = sys.argv[1:] == ['--podno']
-assert not sys.argv[1:] or podno
-case = 'ntu-wang-podno-1207' if podno else 'ntu-wang-currentwork-1207'
+option = sys.argv[1:]
+assert option in ([], ['--podno'], ['--wei-cheng'])
+podno = option == ['--podno']
+wei_cheng = option == ['--wei-cheng']
+case = 'ntu-wei-cheng-1207' if wei_cheng else ('ntu-wang-podno-1207' if podno else 'ntu-wang-currentwork-1207')
 out = W.P.SCRATCH / 'first40-stage05-20261203' / case
 out.mkdir(exist_ok=True)
 target = out / 'captures.sqlite'
@@ -35,7 +37,12 @@ with sqlite3.connect(canonical.as_uri() + '?mode=ro', uri=True) as source:
             con.execute('insert or ignore into live values (' + ','.join('?' for _ in row) + ')', row)
 con.commit()
 paper = '2504.18513' if podno else '2603.14798'
-urls = [f'https://arxiv.org/abs/{paper}', f'https://arxiv.org/pdf/{paper}']
+urls = ([
+    'https://arxiv.org/abs/2602.20102',
+    'https://arxiv.org/pdf/2602.20102',
+    'https://arxiv.org/pdf/2512.11999',
+    'https://dr.ntu.edu.sg/entities/person/Yanyan-Cheng',
+] if wei_cheng else [f'https://arxiv.org/abs/{paper}', f'https://arxiv.org/pdf/{paper}'])
 rows = []
 for url in urls:
     result = W.live(con, url)
@@ -54,5 +61,5 @@ for url in urls:
     print(json.dumps(receipt, ensure_ascii=False), flush=True)
 (out / 'capture-receipt.json').write_text(json.dumps({'source_commit': os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],
     'private_seed': str(seed), 'canonical_refusal_seed': str(canonical), 'requests': rows,
-    'scope': 'Two exact arXiv primary abs/PDF leads (source version/year remains literal), normal robots/refusal/redirect policy only. No proxy, alternate-host retry, whole-person ID, identity/date/period approval, or frozen candidate change.',
+    'scope': 'Finite declared primary sources (actual source version/year remains literal), normal robots/refusal/redirect policy only. No proxy, alternate-host retry, whole-person ID, identity/date/period approval, or frozen candidate change.',
     'scientific_and_canonical_writes': []}, ensure_ascii=False, indent=2) + '\n')
