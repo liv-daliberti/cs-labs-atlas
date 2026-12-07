@@ -1,7 +1,6 @@
 """Prepare original byline and bibliography correlation evidence for human/model review."""
 import collections
 import gzip
-import hashlib
 import json
 import os
 import re
@@ -23,12 +22,9 @@ def main():
     props = json.loads((OUT / 'identity-proposals.json').read_text())
     stats = json.load(gzip.open(P.data('oa-author-stats.json.gz', 'ucr'), 'rt'))['authors']
     by_id = collections.defaultdict(list)
-    by_pi = collections.defaultdict(set)
-    source = []
     at_school = school_test('ucr')
     for line in gzip.open(OUT / 'openalex-source-works.jsonl.gz', 'rt'):
         w = json.loads(line)
-        source.append(w)
         for a in w.get('authorships', []):
             aid = (a.get('author') or {}).get('id')
             if aid and at_school(a):

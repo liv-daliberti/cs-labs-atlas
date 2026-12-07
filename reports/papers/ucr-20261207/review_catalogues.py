@@ -43,7 +43,7 @@ def main():
                 if not line or len(line) > 170:
                     continue
                 direct = re.match(r'^(.+?)\s*\((?:19|20)\d\d\)\s*$', line)
-                faculty = re.match(r'^(.+?),\s*(?:Ph\.D\.|M\.D\.|D\.O\.|D\.Sc\.)', line)
+                faculty = re.match(r'^(.+?)(?:,\s*|\s+)(?:Ph\.D\.?|M\.D\.?|D\.O\.?|D\.Sc\.?)', line)
                 raw_name = direct[1] if direct else faculty[1] if faculty else ''
                 if not raw_name:
                     continue
