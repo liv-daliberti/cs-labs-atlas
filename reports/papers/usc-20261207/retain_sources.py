@@ -1,0 +1,60 @@
+"""Retain exact cached faculty-source bytes and PDF metadata for individual review."""
+import base64
+import gzip
+import hashlib
+import json
+import os
+import re
+import sqlite3
+import subprocess
+import zlib
+from pathlib import Path
+
+from bs4 import BeautifulSoup
+import atlas_paths as P
+import school_web as W
+
+OUT=Path(os.environ['USC_REPORT'])
+
+
+def main():
+    latest={r['pi']:r for r in map(json.loads,(OUT/'history-results.jsonl').open())}
+    local=sqlite3.connect((OUT/'history-captures.sqlite').as_uri()+'?mode=ro',uri=True)
+    school=sqlite3.connect(P.data('school-captures.sqlite','usc').as_uri()+'?mode=ro',uri=True)
+    archive=OUT/'primary-originals';archive.mkdir(exist_ok=True);index=[];saved=set();missing=[]
+    for pi,record in latest.items():
+        for page in record['pages']:
+            url=page['url']
+            if page.get('status')!=200 or not page.get('sha256')or'truncated'in(page.get('note')or''):continue
+            if re.search(r'/about/|/academic-programs/|/student-resources/|/admission/|/research/centers',url,re.I):continue
+            row=local.execute('select body,sha256 from pages where url=? and status=200',(url,)).fetchone()
+            if not row:row=school.execute('select raw_zlib,sha256 from live where url=? and status=200',(url,)).fetchone()
+            if not row:row=school.execute('select raw_zlib,sha256 from captures where capture_url=? and http_status=200',(url,)).fetchone()
+            if not row:missing.append(dict(pi=pi,url=url,sha256=page['sha256']));continue
+            raw=zlib.decompress(row[0]);sha=hashlib.sha256(raw).hexdigest();assert sha==row[1]==page['sha256'],url
+            body=W.body(raw);metadata={};text=page.get('text')or'';layout=text
+            if body.startswith(b'%PDF')or'pdf'in(page.get('content_type')or''):
+                info=subprocess.run(['pdfinfo','-isodates','-'],input=body,capture_output=True,timeout=90)
+                metadata=dict(line.split(':',1)for line in info.stdout.decode('utf8','replace').splitlines()if':'in line)
+                metadata={k.strip():v.strip()for k,v in metadata.items()}
+                run=subprocess.run(['pdftotext','-layout','-enc','UTF-8','-','-'],input=body,capture_output=True,timeout=90)
+                if run.returncode==0:layout=run.stdout.decode('utf8','replace')
+            else:
+                soup=BeautifulSoup(body,'html.parser')
+                for tag in soup(['script','style','noscript']):tag.decompose()
+                layout=soup.get_text('\n',strip=True)
+            target=archive/(sha+'.json.gz')
+            if sha not in saved:
+                with gzip.open(target,'wt')as f:json.dump(dict(url=url,sha256=sha,observed=page.get('at'),content_type=page.get('content_type'),raw_base64=base64.b64encode(raw).decode(),text=text,layout_text=layout,pdf_metadata=metadata),f,ensure_ascii=False)
+                saved.add(sha)
+            snippets=[]
+            flat=' '.join(layout.split())
+            for m in re.finditer(r'(?i)academic appointments|professional experience|employment|joined|since|(?:19|20)\d\d.{0,100}(?:professor|lecturer)|professor.{0,100}(?:19|20)\d\d',flat):
+                s=flat[max(0,m.start()-100):m.end()+240]
+                if re.search(r'(?i)professor|faculty|lecturer|university of southern california|\busc\b',s):snippets.append(s)
+            index.append(dict(pi=pi,url=url,sha256=sha,source_file=str(target.relative_to(OUT)),pdf_metadata=metadata,role_date_contexts=snippets[:25],text_chars=len(flat)))
+    result=dict(faculty=len(latest),source_instances=len(index),unique_originals=len(saved),missing_originals=missing)
+    (OUT/'primary-source-index.json').write_text(json.dumps(dict(summary=result,sources=index),indent=2,ensure_ascii=False)+'\n');print(json.dumps(result,indent=2),flush=True)
+
+
+if __name__=='__main__':main()
