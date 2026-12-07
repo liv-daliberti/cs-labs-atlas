@@ -35,7 +35,7 @@ legacy_sweep = ""
 computing_departments = ["CS"]
 center_units = []
 profile_id_pattern = ''
-home_units = {}
+home_units = { "Electrical and Computer Engineering" = '^(?:charles l\. brown )?(?:department of )?electrical (?:and|&) computer engineering', "Computer Science" = '^computer science$', "Systems and Information Engineering" = '^systems (?:and|&) information engineering', "School of Data Science" = '^(?:school of )?data science$', "Biocomplexity Institute" = 'biocomplexity', "Statistics" = '^statistics$', "Darden School of Business" = '\bdarden\b', "Economics" = '^economics$', "Chemical Engineering" = '^chemical engineering$', "Medicine" = '^medicine\b', "Biomedical Engineering" = '^biomedical engineering', "Music" = '\bmusic$', "Engineering Systems and Environment" = 'engineering systems (?:and|&) environment', "Mechanical and Aerospace Engineering" = 'mechanical (?:and|&) aerospace engineering' }
 rank_words = { teaching = '\bteaching\s+track\b', research = '\bresearch\s+track\b' }
 [site]
 depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", SYS = "Systems and Information Engineering", DS = "School of Data Science" }
