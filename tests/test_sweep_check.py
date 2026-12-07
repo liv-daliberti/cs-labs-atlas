@@ -85,3 +85,17 @@ def test_partial_current_year_is_not_low_outlier():
 def test_not_papers_matches_builder():
     import pi_hierarchy
     assert SC.NOT_PAPERS == pi_hierarchy.NOT_PAPERS
+
+
+def test_emitted_institution_trip_conforms_to_strict_receipt_schema(tmp_path):
+    from pathlib import Path
+    import schema_check
+    schema = json.loads((Path(__file__).resolve().parents[1] / 'schemas' / 'sweep-check.schema.json').read_text())['$defs']['trip']
+    path = tmp_path / 'institution-schema.sqlite'
+    sweep(path, 10)
+    report = SC.check_openalex(path, {INST}, [INST, 'I2'], 2026)
+    trip = next(t for t in report['trips'] if t.get('institution_id') == 'I2')
+    assert schema_check.validate(trip, schema) == []
+    assert schema_check.validate(dict(trip, institution_id='not-an-institution'), schema)
+    assert schema_check.validate(dict(trip, institution_id=2), schema)
+    assert schema_check.validate(dict(trip, unreviewed_override=True), schema)

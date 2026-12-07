@@ -318,6 +318,11 @@
     "exception": {
      "description": "The charter exception's reason (excused trips).",
      "type": "string"
+    },
+    "institution_id": {
+     "description": "Exact charter OpenAlex institution concerned by an institution-specific trip or reviewed exception.",
+     "type": "string",
+     "pattern": "^I\\d+$"
     }
    },
    "required": [

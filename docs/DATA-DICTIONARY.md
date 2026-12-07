@@ -1237,6 +1237,7 @@ A test that tripped.
 | `why` | string | yes | Measured value. |  |  |
 | `papers_outlier` | boolean | no | The paper-only count of that year is an outlier too. |  |  |
 | `exception` | string | no | The charter exception's reason (excused trips). |  |  |
+| `institution_id` | string | no | Exact charter OpenAlex institution concerned by an institution-specific trip or reviewed exception. | pattern `^I\d+$` |  |
 
 ## `hierarchy/<school>/unavailable-summary.json`
 
