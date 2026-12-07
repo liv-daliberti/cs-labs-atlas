@@ -8,11 +8,18 @@ import os
 from pathlib import Path
 
 import oa_api
-from pihier.common import TODAY, ndoi, work_sha
+from pihier.common import NOT_PAPERS, TODAY, ndoi, work_sha
 from pihier.names import Name
 from pihier.papers import not_a_paper
 
 OUT = Path(os.environ['RUTGERS_REPORT'])
+
+
+def save_checkpoint(path, doc):
+    temporary = path.with_suffix('.tmp')
+    with gzip.open(temporary, 'wt') as f:
+        json.dump(doc, f, ensure_ascii=False)
+    temporary.replace(path)
 
 
 def main():
@@ -46,22 +53,24 @@ def main():
                             doc['records'][record['id']] = record
                         doc['cursor'] = ((response or {}).get('meta') or {}).get('next_cursor')
                         doc['status'] = 'complete' if not records or not doc['cursor'] else 'pending'
-                        with gzip.open(path, 'wt') as f:
-                            json.dump(doc, f, ensure_ascii=False)
+                        save_checkpoint(path, doc)
                         if doc['status'] == 'complete':
                             break
                     else:
                         doc['status'] = 'pagination_cap_requires_resume'
                 except oa_api.OAError as exc:
                     doc.update(status='api_partial_requires_resume', error=oa_api.redact(str(exc)))
-        with gzip.open(path, 'wt') as f:
-            json.dump(doc, f, ensure_ascii=False)
+        if not path.exists() or doc['status'] != 'complete':
+            save_checkpoint(path, doc)
         matcher = Name(p['names'])
         dropped = collections.Counter()
         rows = []
         for w in doc['records'].values():
             if not 2016 <= int(w.get('publication_year') or 0) <= 2026 or str(w.get('publication_date') or '') > TODAY:
                 dropped['outside_window_or_future'] += 1
+                continue
+            if w.get('type') in NOT_PAPERS | {'editorial', 'conference-abstract', 'study-registration'}:
+                dropped['non_paper_type:' + str(w.get('type'))] += 1
                 continue
             authors = [a for a in w.get('authorships', []) if
                        (((a.get('author') or {}).get('id') in doc['ids']) if doc['ids'] else
@@ -71,6 +80,9 @@ def main():
                 dropped['reviewed_id_but_incompatible_byline'] += 1
                 continue
             venue = ((w.get('primary_location') or {}).get('source') or {}).get('display_name') or ''
+            if venue.strip().lower() == 'the conversation':
+                dropped['journalistic_commentary'] += 1
+                continue
             why = not_a_paper(dict(title=w.get('title') or '', type=w.get('type'), doi=ndoi(w.get('doi')), venue=venue,
                                    byline=[a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or '' for a in w.get('authorships', [])]))
             if why:

@@ -5,8 +5,10 @@ import gzip
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 
+from dblp_dump_pages import page_count
 from pihier.common import ndoi, norm_title
 from pihier.papers import not_a_paper
 
@@ -16,6 +18,7 @@ OUT = Path(os.environ['RUTGERS_REPORT'])
 def main():
     pis = json.loads((OUT / 'takeover-before' / 'pis.json').read_text())
     people = json.load(gzip.open(OUT / 'dblp-persons.json.gz', 'rt'))['persons']
+    pages = json.load(gzip.open(OUT / 'integration-dblp-xml.json.gz', 'rt'))['pages']
     rows = list(csv.DictReader((OUT / 'faculty-bibliography-2016-2026.csv').open()))
     by_doi = collections.defaultdict(list)
     by_title = collections.defaultdict(list)
@@ -44,7 +47,9 @@ def main():
                            scope='Faculty bibliography across all affiliations; Rutgers lab admission is separately evidenced',
                            dblp='https://dblp.org/rec/' + pub['key'], source_kind='official DBLP dump; existing native PI bibliography identity',
                            dblp_source_sha256=hashlib.sha256(json.dumps(pub, sort_keys=True, ensure_ascii=False).encode()).hexdigest())
-                if not_a_paper(dict(row, byline=[a[0] for a in pub['authors']])):
+                page_range = str(pages.get(pub['key']) or '')
+                if not_a_paper(dict(row, byline=[a[0] for a in pub['authors']]), pages=page_count(page_range),
+                               bare=bool(re.fullmatch(r'\d+', page_range))):
                     continue
                 matches = by_doi.get((p['pi'], row['doi']), []) if row['doi'] else []
                 if not matches:
@@ -54,6 +59,9 @@ def main():
                         ids = set(filter(None, match['dblp'].split('; ')))
                         ids.add(row['dblp'])
                         match['dblp'] = '; '.join(sorted(ids))
+                        hashes = set(filter(None, match['dblp_source_sha256'].split('; ')))
+                        hashes.add(row['dblp_source_sha256'])
+                        match['dblp_source_sha256'] = '; '.join(sorted(hashes))
                         match['source_kind'] = 'reviewed-author OpenAlex API + official DBLP bibliography'
                     linked += 1
                 else:

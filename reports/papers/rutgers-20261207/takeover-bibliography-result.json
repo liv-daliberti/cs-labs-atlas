@@ -2,11 +2,11 @@
   "faculty_targeted": 126,
   "faculty_receipts": 126,
   "author_queries_exhausted": 126,
-  "faculty_paper_links": 9197,
-  "distinct_openalex_works": 8717,
-  "calls_this_run": 132,
-  "credits_this_run": 132,
-  "remaining_credits": 8516,
+  "faculty_paper_links": 8969,
+  "distinct_openalex_works": 8495,
+  "calls_this_run": 0,
+  "credits_this_run": 0,
+  "remaining_credits": null,
   "receipts": [
     {
       "pi": "Mridul Aanjaneya",
@@ -23,28 +23,31 @@
       "pi": "Kostas Bekris",
       "status": "complete",
       "fetched_records": 145,
-      "retained_papers": 139,
+      "retained_papers": 136,
       "query_author_ids": [
         "https://openalex.org/A5010667333"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:erratum": 1,
-        "non_paper:editorial": 3,
-        "non_paper:meeting_abstract:venue": 1,
-        "non_paper:dataset_record": 1
+        "non_paper_type:reference-entry": 1,
+        "non_paper_type:erratum": 1,
+        "non_paper_type:editorial": 3,
+        "non_paper_type:conference-abstract": 1,
+        "non_paper_type:other": 2,
+        "non_paper_type:dataset": 1
       }
     },
     {
       "pi": "Arpita Biswas",
       "status": "complete",
       "fetched_records": 39,
-      "retained_papers": 37,
+      "retained_papers": 34,
       "query_author_ids": [
         "https://openalex.org/A5083581537"
       ],
       "query_orcids": [],
       "dropped": {
+        "non_paper_type:dataset": 3,
         "non_paper:dissertation": 1,
         "non_paper:software_record": 1
       }
@@ -59,47 +62,52 @@
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:dataset_record": 1
+        "non_paper_type:dataset": 1
       }
     },
     {
       "pi": "Ahmed Elgammal",
       "status": "complete",
       "fetched_records": 81,
-      "retained_papers": 81,
+      "retained_papers": 70,
       "query_author_ids": [
         "https://openalex.org/A5039640321"
       ],
       "query_orcids": [],
-      "dropped": {}
+      "dropped": {
+        "non_paper_type:other": 10,
+        "non_paper_type:conference-abstract": 1
+      }
     },
     {
       "pi": "Emily First",
       "status": "complete",
       "fetched_records": 16,
-      "retained_papers": 15,
+      "retained_papers": 14,
       "query_author_ids": [
         "https://openalex.org/A5102852428"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:software_record": 1
+        "non_paper:software_record": 1,
+        "non_paper_type:dataset": 1
       }
     },
     {
       "pi": "Jie Gao",
       "status": "complete",
       "fetched_records": 100,
-      "retained_papers": 96,
+      "retained_papers": 94,
       "query_author_ids": [
         "https://openalex.org/A5037226596"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:erratum": 1,
+        "non_paper_type:erratum": 1,
+        "non_paper_type:reference-entry": 2,
         "non_paper:dagstuhl_report": 1,
         "non_paper:proceedings_volume": 1,
-        "non_paper:meeting_abstract:journal": 1
+        "non_paper_type:conference-abstract": 1
       }
     },
     {
@@ -128,14 +136,15 @@
       "pi": "Yipeng Huang",
       "status": "complete",
       "fetched_records": 49,
-      "retained_papers": 46,
+      "retained_papers": 45,
       "query_author_ids": [
         "https://openalex.org/A5060545672"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:erratum": 1,
+        "non_paper_type:erratum": 1,
         "non_paper:dissertation": 1,
+        "non_paper_type:conference-abstract": 1,
         "non_paper:software_record": 1
       }
     },
@@ -154,7 +163,7 @@
       "pi": "Xiaowei Jia",
       "status": "complete",
       "fetched_records": 225,
-      "retained_papers": 222,
+      "retained_papers": 216,
       "query_author_ids": [
         "https://openalex.org/A5001445783",
         "https://openalex.org/A5123622898",
@@ -164,9 +173,11 @@
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:meeting_abstract:venue": 1,
+        "non_paper_type:conference-abstract": 5,
         "non_paper:dissertation": 1,
-        "non_paper:repository_supplement": 1
+        "non_paper_type:supplementary-materials": 1,
+        "non_paper_type:peer-review": 1,
+        "non_paper_type:dataset": 1
       }
     },
     {
@@ -186,12 +197,13 @@
       "pi": "Mubbasir Kapadia",
       "status": "complete",
       "fetched_records": 198,
-      "retained_papers": 196,
+      "retained_papers": 190,
       "query_author_ids": [
         "https://openalex.org/A5069589954"
       ],
       "query_orcids": [],
       "dropped": {
+        "non_paper_type:dataset": 6,
         "non_paper:front_matter": 2
       }
     },
@@ -232,13 +244,15 @@
       "pi": "Sharon Levy",
       "status": "complete",
       "fetched_records": 32,
-      "retained_papers": 32,
+      "retained_papers": 30,
       "query_author_ids": [
         "https://openalex.org/A5103182262",
         "https://openalex.org/A5140974949"
       ],
       "query_orcids": [],
-      "dropped": {}
+      "dropped": {
+        "non_paper_type:other": 2
+      }
     },
     {
       "pi": "Chengzhi Mao",
@@ -255,13 +269,14 @@
       "pi": "Amelie Marian",
       "status": "complete",
       "fetched_records": 24,
-      "retained_papers": 23,
+      "retained_papers": 20,
       "query_author_ids": [
         "https://openalex.org/A5033884176"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:proceedings_volume": 1
+        "non_paper_type:paratext": 1,
+        "non_paper_type:reference-entry": 3
       }
     },
     {
@@ -279,7 +294,7 @@
       "pi": "Dimitris Metaxas",
       "status": "complete",
       "fetched_records": 382,
-      "retained_papers": 376,
+      "retained_papers": 370,
       "query_author_ids": [
         "https://openalex.org/A5064437234",
         "https://openalex.org/A5109600054",
@@ -288,10 +303,13 @@
       ],
       "query_orcids": [],
       "dropped": {
+        "non_paper_type:editorial": 4,
         "reviewed_id_but_incompatible_byline": 1,
-        "non_paper:editorial": 3,
-        "non_paper:erratum": 1,
-        "non_paper:highlights_column": 1
+        "non_paper_type:erratum": 1,
+        "non_paper:highlights_column": 1,
+        "non_paper_type:dataset": 2,
+        "non_paper_type:paratext": 1,
+        "non_paper_type:other": 2
       }
     },
     {
@@ -304,21 +322,22 @@
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:editorial": 1,
-        "non_paper:meeting_abstract:journal": 1
+        "non_paper_type:editorial": 1,
+        "non_paper_type:conference-abstract": 1
       }
     },
     {
       "pi": "Santosh Nagarakatte",
       "status": "complete",
       "fetched_records": 50,
-      "retained_papers": 47,
+      "retained_papers": 45,
       "query_author_ids": [
         "https://openalex.org/A5011881274"
       ],
       "query_orcids": [],
       "dropped": {
         "non_paper:highlights_column": 1,
+        "non_paper_type:dataset": 2,
         "non_paper:commentary": 1,
         "non_paper:software_record": 1
       }
@@ -327,12 +346,14 @@
       "pi": "Srinivas Narayana",
       "status": "complete",
       "fetched_records": 38,
-      "retained_papers": 38,
+      "retained_papers": 36,
       "query_author_ids": [
         "https://openalex.org/A5035861133"
       ],
       "query_orcids": [],
-      "dropped": {}
+      "dropped": {
+        "non_paper_type:conference-abstract": 2
+      }
     },
     {
       "pi": "Badri Nath",
@@ -349,12 +370,14 @@
       "pi": "Thu Nguyen",
       "status": "complete",
       "fetched_records": 30,
-      "retained_papers": 29,
+      "retained_papers": 25,
       "query_author_ids": [
         "https://openalex.org/A5101643264"
       ],
       "query_orcids": [],
       "dropped": {
+        "non_paper_type:conference-abstract": 1,
+        "non_paper_type:paratext": 3,
         "non_paper:dissertation": 1
       }
     },
@@ -375,13 +398,15 @@
       "pi": "Vladimir Pavlovic",
       "status": "complete",
       "fetched_records": 103,
-      "retained_papers": 101,
+      "retained_papers": 99,
       "query_author_ids": [
         "https://openalex.org/A5020368096"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:editorial": 2
+        "non_paper_type:editorial": 2,
+        "non_paper_type:conference-abstract": 1,
+        "non_paper_type:other": 1
       }
     },
     {
@@ -394,7 +419,7 @@
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:meeting_abstract:single_author": 1
+        "non_paper_type:conference-abstract": 1
       }
     },
     {
@@ -412,12 +437,14 @@
       "pi": "Lesia Semenova",
       "status": "complete",
       "fetched_records": 28,
-      "retained_papers": 27,
+      "retained_papers": 24,
       "query_author_ids": [
         "https://openalex.org/A5064735102"
       ],
       "query_orcids": [],
       "dropped": {
+        "non_paper_type:conference-abstract": 1,
+        "non_paper_type:peer-review": 2,
         "reviewed_id_but_incompatible_byline": 1
       }
     },
@@ -447,33 +474,36 @@
       "pi": "Matthew Stone",
       "status": "complete",
       "fetched_records": 41,
-      "retained_papers": 40,
+      "retained_papers": 38,
       "query_author_ids": [
         "https://openalex.org/A5086088412"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:meeting_abstract:genre": 1
+        "non_paper:meeting_abstract:genre": 1,
+        "non_paper_type:dataset": 1,
+        "non_paper_type:conference-abstract": 1
       }
     },
     {
       "pi": "Mario Szegedy",
       "status": "complete",
       "fetched_records": 34,
-      "retained_papers": 33,
+      "retained_papers": 32,
       "query_author_ids": [
         "https://openalex.org/A5113860564"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:meeting_abstract:venue": 1
+        "non_paper_type:reference-entry": 1,
+        "non_paper_type:conference-abstract": 1
       }
     },
     {
       "pi": "Ruixiang Tang",
       "status": "complete",
       "fetched_records": 116,
-      "retained_papers": 112,
+      "retained_papers": 107,
       "query_author_ids": [
         "https://openalex.org/A5101660251",
         "https://openalex.org/A5101660252",
@@ -482,7 +512,8 @@
       "query_orcids": [],
       "dropped": {
         "reviewed_id_but_incompatible_byline": 2,
-        "non_paper:erratum": 1,
+        "non_paper_type:erratum": 1,
+        "non_paper_type:other": 5,
         "non_paper:dissertation": 1
       }
     },
@@ -490,7 +521,7 @@
       "pi": "Hongyi Wang",
       "status": "complete",
       "fetched_records": 149,
-      "retained_papers": 128,
+      "retained_papers": 121,
       "query_author_ids": [
         "https://openalex.org/A5100701031",
         "https://openalex.org/A5100701032",
@@ -499,9 +530,9 @@
       "query_orcids": [],
       "dropped": {
         "reviewed_id_but_incompatible_byline": 17,
-        "non_paper:erratum": 1,
-        "non_paper:meeting_abstract:doi": 1,
-        "non_paper:meeting_abstract:congress": 2
+        "non_paper_type:conference-abstract": 8,
+        "non_paper_type:erratum": 1,
+        "non_paper_type:study-registration": 2
       }
     },
     {
@@ -521,7 +552,7 @@
       "pi": "Lirong Xia",
       "status": "complete",
       "fetched_records": 138,
-      "retained_papers": 136,
+      "retained_papers": 135,
       "query_author_ids": [
         "https://openalex.org/A5088251574",
         "https://openalex.org/A5089639500",
@@ -529,7 +560,8 @@
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:meeting_abstract:single_author": 1,
+        "non_paper_type:conference-abstract": 1,
+        "non_paper_type:other": 1,
         "non_paper:edited_volume": 1
       }
     },
@@ -537,26 +569,29 @@
       "pi": "Jingjin Yu",
       "status": "complete",
       "fetched_records": 103,
-      "retained_papers": 101,
+      "retained_papers": 98,
       "query_author_ids": [
         "https://openalex.org/A5076210154"
       ],
       "query_orcids": [],
       "dropped": {
         "reviewed_id_but_incompatible_byline": 1,
-        "non_paper:editorial": 1
+        "non_paper_type:editorial": 2,
+        "non_paper_type:other": 2
       }
     },
     {
       "pi": "Desheng Zhang",
       "status": "complete",
       "fetched_records": 235,
-      "retained_papers": 235,
+      "retained_papers": 234,
       "query_author_ids": [
         "https://openalex.org/A5100603762"
       ],
       "query_orcids": [],
-      "dropped": {}
+      "dropped": {
+        "non_paper_type:conference-abstract": 1
+      }
     },
     {
       "pi": "Peng Zhang",
@@ -573,28 +608,31 @@
       "pi": "Qiong Zhang",
       "status": "complete",
       "fetched_records": 76,
-      "retained_papers": 74,
+      "retained_papers": 73,
       "query_author_ids": [
         "https://openalex.org/A5100407284"
       ],
       "query_orcids": [],
       "dropped": {
+        "non_paper_type:conference-abstract": 1,
         "non_paper:meeting_abstract:venue": 1,
-        "non_paper:repository_supplement": 1
+        "non_paper_type:supplementary-materials": 1
       }
     },
     {
       "pi": "Yongfeng Zhang",
       "status": "complete",
       "fetched_records": 184,
-      "retained_papers": 167,
+      "retained_papers": 159,
       "query_author_ids": [
         "https://openalex.org/A5100329828"
       ],
       "query_orcids": [],
       "dropped": {
         "non_paper:workshop_proposal": 12,
-        "non_paper:editorial": 4,
+        "non_paper_type:editorial": 3,
+        "non_paper:editorial": 1,
+        "non_paper_type:dataset": 8,
         "non_paper:edited_volume": 1
       }
     },
@@ -613,41 +651,47 @@
       "pi": "He Zhu",
       "status": "complete",
       "fetched_records": 67,
-      "retained_papers": 67,
+      "retained_papers": 66,
       "query_author_ids": [
         "https://openalex.org/A5004145814",
         "https://openalex.org/A5123008094"
       ],
       "query_orcids": [],
-      "dropped": {}
+      "dropped": {
+        "non_paper_type:conference-abstract": 1
+      }
     },
     {
       "pi": "Tirthankar DasGupta",
       "status": "complete",
       "fetched_records": 122,
-      "retained_papers": 119,
+      "retained_papers": 114,
       "query_author_ids": [
         "https://openalex.org/A5029852186"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:erratum": 1,
+        "non_paper_type:erratum": 1,
         "non_paper:editorial": 1,
-        "non_paper:meeting_abstract:venue": 1
+        "non_paper_type:conference-abstract": 1,
+        "non_paper_type:dataset": 2,
+        "non_paper_type:other": 3
       }
     },
     {
       "pi": "Ruobin Gong",
       "status": "complete",
       "fetched_records": 44,
-      "retained_papers": 41,
+      "retained_papers": 39,
       "query_author_ids": [
         "https://openalex.org/A5008062098"
       ],
       "query_orcids": [],
       "dropped": {
         "non_paper:dissertation": 1,
+        "non_paper_type:editorial": 1,
         "non_paper:commentary": 1,
+        "non_paper_type:dataset": 1,
         "non_paper:editorial": 1
       }
     },
@@ -655,45 +699,49 @@
       "pi": "Ying Hung",
       "status": "complete",
       "fetched_records": 37,
-      "retained_papers": 34,
+      "retained_papers": 28,
       "query_author_ids": [
         "https://openalex.org/A5101790813"
       ],
       "query_orcids": [],
       "dropped": {
         "non_paper:commentary": 1,
-        "non_paper:meeting_abstract:venue": 1,
-        "non_paper:erratum": 1
+        "non_paper_type:dataset": 5,
+        "non_paper_type:conference-abstract": 2,
+        "non_paper_type:erratum": 1
       }
     },
     {
       "pi": "Michael L. Stein",
       "status": "complete",
       "fetched_records": 56,
-      "retained_papers": 49,
+      "retained_papers": 44,
       "query_author_ids": [
         "https://openalex.org/A5048936466"
       ],
       "query_orcids": [],
       "dropped": {
         "non_paper:commentary": 2,
-        "non_paper:editorial": 1,
-        "non_paper:meeting_abstract:venue": 4
+        "non_paper_type:editorial": 1,
+        "non_paper_type:dataset": 4,
+        "non_paper_type:conference-abstract": 4,
+        "non_paper:meeting_abstract:venue": 1
       }
     },
     {
       "pi": "Zhiqiang Tan",
       "status": "complete",
       "fetched_records": 89,
-      "retained_papers": 85,
+      "retained_papers": 84,
       "query_author_ids": [
         "https://openalex.org/A5081020863"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:repository_supplement": 1,
+        "non_paper_type:supplementary-materials": 1,
         "non_paper:commentary": 1,
-        "non_paper:erratum": 1,
+        "non_paper_type:dataset": 1,
+        "non_paper_type:erratum": 1,
         "reviewed_id_but_incompatible_byline": 1
       }
     },
@@ -707,14 +755,14 @@
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:commentary": 2
+        "non_paper_type:editorial": 2
       }
     },
     {
       "pi": "Linjun Zhang",
       "status": "complete",
       "fetched_records": 138,
-      "retained_papers": 129,
+      "retained_papers": 128,
       "query_author_ids": [
         "https://openalex.org/A5077000621",
         "https://openalex.org/A5101925773",
@@ -723,32 +771,37 @@
       "query_orcids": [],
       "dropped": {
         "reviewed_id_but_incompatible_byline": 6,
-        "non_paper:commentary": 1,
+        "non_paper_type:editorial": 1,
         "non_paper:dissertation": 1,
-        "non_paper:editorial": 1
+        "non_paper:editorial": 1,
+        "non_paper_type:dataset": 1
       }
     },
     {
       "pi": "Waheed U. Bajwa",
       "status": "complete",
       "fetched_records": 95,
-      "retained_papers": 95,
+      "retained_papers": 94,
       "query_author_ids": [
         "https://openalex.org/A5028718006"
       ],
       "query_orcids": [],
-      "dropped": {}
+      "dropped": {
+        "non_paper_type:conference-abstract": 1
+      }
     },
     {
       "pi": "Aggelos Bletsas",
       "status": "complete",
       "fetched_records": 74,
-      "retained_papers": 74,
+      "retained_papers": 73,
       "query_author_ids": [
         "https://openalex.org/A5091712734"
       ],
       "query_orcids": [],
-      "dropped": {}
+      "dropped": {
+        "non_paper_type:other": 1
+      }
     },
     {
       "pi": "Daniel Burbano Lombana",
@@ -760,36 +813,40 @@
       ],
       "query_orcids": [],
       "dropped": {
-        "reviewed_id_but_incompatible_byline": 28
+        "reviewed_id_but_incompatible_byline": 25,
+        "non_paper_type:erratum": 1,
+        "non_paper_type:peer-review": 2
       }
     },
     {
       "pi": "Yingying Chen",
       "status": "complete",
       "fetched_records": 278,
-      "retained_papers": 275,
+      "retained_papers": 271,
       "query_author_ids": [
         "https://openalex.org/A5100394750"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:editorial": 2,
-        "non_paper:dataset_record": 1
+        "non_paper_type:editorial": 2,
+        "non_paper_type:paratext": 1,
+        "non_paper_type:dataset": 4
       }
     },
     {
       "pi": "Kristin Dana",
       "status": "complete",
       "fetched_records": 73,
-      "retained_papers": 70,
+      "retained_papers": 69,
       "query_author_ids": [
         "https://openalex.org/A5015554622"
       ],
       "query_orcids": [],
       "dropped": {
         "non_paper:edited_volume": 1,
-        "non_paper:meeting_abstract:venue": 1,
-        "non_paper:editorial": 1
+        "non_paper_type:other": 1,
+        "non_paper_type:conference-abstract": 1,
+        "non_paper_type:editorial": 1
       }
     },
     {
@@ -807,12 +864,13 @@
       "pi": "Zoran Gajic",
       "status": "complete",
       "fetched_records": 32,
-      "retained_papers": 31,
+      "retained_papers": 30,
       "query_author_ids": [
         "https://openalex.org/A5031375377"
       ],
       "query_orcids": [],
       "dropped": {
+        "non_paper_type:reference-entry": 1,
         "non_paper:machine_translation": 1
       }
     },
@@ -820,40 +878,45 @@
       "pi": "Shirin Jalali",
       "status": "complete",
       "fetched_records": 58,
-      "retained_papers": 56,
+      "retained_papers": 55,
       "query_author_ids": [
         "https://openalex.org/A5036465084"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:erratum": 1,
-        "non_paper:machine_translation": 1
+        "non_paper_type:erratum": 1,
+        "non_paper:machine_translation": 1,
+        "non_paper_type:dataset": 1
       }
     },
     {
       "pi": "Shantenu Jha",
       "status": "complete",
       "fetched_records": 176,
-      "retained_papers": 172,
+      "retained_papers": 166,
       "query_author_ids": [
         "https://openalex.org/A5038763846"
       ],
       "query_orcids": [],
       "dropped": {
         "non_paper:repository_deliverable": 3,
-        "non_paper:meeting_abstract:venue": 1
+        "non_paper_type:editorial": 1,
+        "non_paper_type:conference-abstract": 4,
+        "non_paper_type:dataset": 2
       }
     },
     {
       "pi": "Hang Liu",
       "status": "complete",
       "fetched_records": 32,
-      "retained_papers": 32,
+      "retained_papers": 30,
       "query_author_ids": [
         "https://openalex.org/A5100623301"
       ],
       "query_orcids": [],
-      "dropped": {}
+      "dropped": {
+        "non_paper_type:peer-review": 2
+      }
     },
     {
       "pi": "Narayan B. Mandayam",
@@ -872,12 +935,14 @@
       "pi": "Ivan Marsic",
       "status": "complete",
       "fetched_records": 97,
-      "retained_papers": 97,
+      "retained_papers": 96,
       "query_author_ids": [
         "https://openalex.org/A5068126329"
       ],
       "query_orcids": [],
-      "dropped": {}
+      "dropped": {
+        "non_paper_type:conference-abstract": 1
+      }
     },
     {
       "pi": "Laleh Najafizadeh",
@@ -890,7 +955,7 @@
       "query_orcids": [],
       "dropped": {
         "non_paper:demo_abstract": 1,
-        "non_paper:editorial": 1,
+        "non_paper_type:editorial": 1,
         "non_paper:machine_translation": 3
       }
     },
@@ -911,13 +976,14 @@
       "pi": "Athina Petropulu",
       "status": "complete",
       "fetched_records": 183,
-      "retained_papers": 178,
+      "retained_papers": 175,
       "query_author_ids": [
         "https://openalex.org/A5004201783"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:editorial": 4,
+        "non_paper_type:editorial": 6,
+        "non_paper_type:other": 1,
         "non_paper:presentation_only": 1
       }
     },
@@ -925,25 +991,26 @@
       "pi": "Dario Pompili",
       "status": "complete",
       "fetched_records": 165,
-      "retained_papers": 164,
+      "retained_papers": 163,
       "query_author_ids": [
         "https://openalex.org/A5007041249"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:editorial": 1
+        "non_paper_type:editorial": 2
       }
     },
     {
       "pi": "Dipankar Raychaudhuri",
       "status": "complete",
       "fetched_records": 73,
-      "retained_papers": 69,
+      "retained_papers": 68,
       "query_author_ids": [
         "https://openalex.org/A5029779582"
       ],
       "query_orcids": [],
       "dropped": {
+        "non_paper_type:conference-abstract": 1,
         "non_paper:machine_translation": 4
       }
     },
@@ -982,7 +1049,7 @@
       "query_orcids": [],
       "dropped": {
         "non_paper:dagstuhl_report": 1,
-        "non_paper:editorial": 1,
+        "non_paper_type:editorial": 1,
         "non_paper:commentary": 1
       }
     },
@@ -990,23 +1057,27 @@
       "pi": "Predrag Spasojevic",
       "status": "complete",
       "fetched_records": 63,
-      "retained_papers": 63,
+      "retained_papers": 60,
       "query_author_ids": [
         "https://openalex.org/A5090245711"
       ],
       "query_orcids": [],
-      "dropped": {}
+      "dropped": {
+        "non_paper_type:conference-abstract": 3
+      }
     },
     {
       "pi": "Wade Trappe",
       "status": "complete",
       "fetched_records": 103,
-      "retained_papers": 103,
+      "retained_papers": 102,
       "query_author_ids": [
         "https://openalex.org/A5078633885"
       ],
       "query_orcids": [],
-      "dropped": {}
+      "dropped": {
+        "non_paper_type:editorial": 1
+      }
     },
     {
       "pi": "Sheng Wei",
@@ -1035,38 +1106,44 @@
       "pi": "Bo Yuan",
       "status": "complete",
       "fetched_records": 112,
-      "retained_papers": 111,
+      "retained_papers": 110,
       "query_author_ids": [
         "https://openalex.org/A5100770278"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:machine_translation": 1
+        "non_paper:machine_translation": 1,
+        "non_paper_type:reference-entry": 1
       }
     },
     {
       "pi": "Zhao Zhang",
       "status": "complete",
       "fetched_records": 31,
-      "retained_papers": 31,
+      "retained_papers": 29,
       "query_author_ids": [
         "https://openalex.org/A5100422982"
       ],
       "query_orcids": [],
-      "dropped": {}
+      "dropped": {
+        "non_paper_type:dataset": 1,
+        "non_paper_type:other": 1
+      }
     },
     {
       "pi": "Tawfiq Ammari",
       "status": "complete",
       "fetched_records": 54,
-      "retained_papers": 50,
+      "retained_papers": 47,
       "query_author_ids": [
         "https://openalex.org/A5064547400"
       ],
       "query_orcids": [],
       "dropped": {
+        "non_paper_type:other": 2,
         "non_paper:dissertation": 1,
-        "non_paper:erratum": 3
+        "non_paper_type:conference-abstract": 1,
+        "non_paper_type:erratum": 3
       }
     },
     {
@@ -1084,7 +1161,7 @@
       "pi": "Kiran Garimella",
       "status": "complete",
       "fetched_records": 130,
-      "retained_papers": 126,
+      "retained_papers": 121,
       "query_author_ids": [
         "https://openalex.org/A5003937791",
         "https://openalex.org/A5063557800",
@@ -1093,21 +1170,23 @@
       "query_orcids": [],
       "dropped": {
         "non_paper:dissertation": 1,
-        "non_paper:erratum": 1,
-        "non_paper:editorial": 1,
-        "non_paper:repository_supplement": 1
+        "non_paper_type:erratum": 1,
+        "non_paper_type:dataset": 6,
+        "non_paper:editorial": 1
       }
     },
     {
       "pi": "Shagun Jhaver",
       "status": "complete",
       "fetched_records": 43,
-      "retained_papers": 42,
+      "retained_papers": 40,
       "query_author_ids": [
         "https://openalex.org/A5030047353"
       ],
       "query_orcids": [],
       "dropped": {
+        "non_paper_type:dataset": 1,
+        "non_paper_type:study-registration": 1,
         "non_paper:workshop_proposal": 1
       }
     },
@@ -1126,46 +1205,54 @@
       "pi": "Rebecca Reynolds",
       "status": "complete",
       "fetched_records": 36,
-      "retained_papers": 34,
+      "retained_papers": 32,
       "query_author_ids": [
         "https://openalex.org/A5087107757"
       ],
       "query_orcids": [],
       "dropped": {
         "non_paper:book_review": 1,
-        "non_paper:editorial": 1
+        "non_paper_type:editorial": 1,
+        "non_paper_type:reference-entry": 2
       }
     },
     {
       "pi": "Vivek K. Singh",
       "status": "complete",
       "fetched_records": 121,
-      "retained_papers": 118,
+      "retained_papers": 113,
       "query_author_ids": [
         "https://openalex.org/A5011229206"
       ],
       "query_orcids": [],
       "dropped": {
         "non_paper:workshop_proposal": 1,
-        "non_paper:editorial": 1,
-        "reviewed_id_but_incompatible_byline": 1
+        "non_paper_type:editorial": 1,
+        "reviewed_id_but_incompatible_byline": 1,
+        "non_paper_type:reference-entry": 2,
+        "non_paper_type:peer-review": 1,
+        "non_paper_type:dataset": 1,
+        "non_paper_type:conference-abstract": 1
       }
     },
     {
       "pi": "Matthew Weber",
       "status": "complete",
       "fetched_records": 81,
-      "retained_papers": 70,
+      "retained_papers": 60,
       "query_author_ids": [
         "https://openalex.org/A5071600308"
       ],
       "query_orcids": [],
       "dropped": {
         "reviewed_id_but_incompatible_byline": 1,
+        "non_paper_type:reference-entry": 2,
         "non_paper:session_introduction": 3,
-        "non_paper:meeting_abstract:journal": 3,
+        "non_paper_type:conference-abstract": 4,
+        "non_paper_type:dataset": 6,
         "non_paper:book_review": 2,
-        "non_paper:repository_supplement": 2
+        "non_paper:repository_supplement": 2,
+        "non_paper_type:paratext": 1
       }
     },
     {
@@ -1187,24 +1274,29 @@
       "pi": "Aaron Bernstein",
       "status": "complete",
       "fetched_records": 59,
-      "retained_papers": 59,
+      "retained_papers": 57,
       "query_author_ids": [
         "https://openalex.org/A5033889707"
       ],
       "query_orcids": [],
-      "dropped": {}
+      "dropped": {
+        "non_paper_type:reference-entry": 2
+      }
     },
     {
       "pi": "Alexander Schliep",
       "status": "complete",
       "fetched_records": 51,
-      "retained_papers": 43,
+      "retained_papers": 38,
       "query_author_ids": [
         "https://openalex.org/A5057266594"
       ],
       "query_orcids": [],
       "dropped": {
-        "missing_title": 8
+        "non_paper_type:supplementary-materials": 1,
+        "non_paper_type:other": 1,
+        "non_paper_type:dataset": 10,
+        "non_paper_type:peer-review": 1
       }
     },
     {
@@ -1217,68 +1309,74 @@
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:erratum": 1
+        "non_paper_type:erratum": 1
       }
     },
     {
       "pi": "David W. Coit",
       "status": "complete",
       "fetched_records": 95,
-      "retained_papers": 93,
+      "retained_papers": 92,
       "query_author_ids": [
         "https://openalex.org/A5013847446"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:editorial": 2
+        "non_paper_type:editorial": 3
       }
     },
     {
       "pi": "Doron Zeilberger",
       "status": "complete",
       "fetched_records": 125,
-      "retained_papers": 125,
+      "retained_papers": 123,
       "query_author_ids": [
         "https://openalex.org/A5058881306"
       ],
       "query_orcids": [],
-      "dropped": {}
+      "dropped": {
+        "non_paper_type:peer-review": 1,
+        "non_paper_type:other": 1
+      }
     },
     {
       "pi": "Eduardo D. Sontag",
       "status": "complete",
       "fetched_records": 159,
-      "retained_papers": 146,
+      "retained_papers": 140,
       "query_author_ids": [
         "https://openalex.org/A5068753451"
       ],
       "query_orcids": [],
       "dropped": {
         "non_paper:workshop_proposal": 1,
-        "non_paper:tribute": 2,
+        "non_paper_type:editorial": 3,
+        "non_paper_type:other": 2,
         "non_paper:commentary": 1,
-        "non_paper:erratum": 5,
-        "non_paper:meeting_abstract:venue": 2,
-        "non_paper:meeting_abstract:single_author": 1,
-        "non_paper:meeting_abstract:title": 1
+        "non_paper_type:erratum": 5,
+        "non_paper:tribute": 1,
+        "non_paper_type:conference-abstract": 4,
+        "non_paper_type:reference-entry": 2
       }
     },
     {
       "pi": "Feng Luo",
       "status": "complete",
       "fetched_records": 19,
-      "retained_papers": 19,
+      "retained_papers": 14,
       "query_author_ids": [
         "https://openalex.org/A5100683461"
       ],
       "query_orcids": [],
-      "dropped": {}
+      "dropped": {
+        "non_paper_type:other": 5
+      }
     },
     {
       "pi": "Gerard de Melo",
       "status": "complete",
       "fetched_records": 252,
-      "retained_papers": 249,
+      "retained_papers": 245,
       "query_author_ids": [
         "https://openalex.org/A5085818578"
       ],
@@ -1286,7 +1384,9 @@
       "dropped": {
         "reviewed_id_but_incompatible_byline": 1,
         "non_paper:repository_deliverable": 1,
-        "non_paper:editorial": 1
+        "non_paper_type:editorial": 1,
+        "non_paper_type:dataset": 3,
+        "non_paper_type:paratext": 1
       }
     },
     {
@@ -1307,20 +1407,21 @@
       "pi": "Konstantin Mischaikow",
       "status": "complete",
       "fetched_records": 62,
-      "retained_papers": 57,
+      "retained_papers": 56,
       "query_author_ids": [
         "https://openalex.org/A5049298090"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:meeting_abstract:venue": 5
+        "non_paper_type:conference-abstract": 5,
+        "non_paper_type:other": 1
       }
     },
     {
       "pi": "Manish Parashar",
       "status": "complete",
       "fetched_records": 214,
-      "retained_papers": 197,
+      "retained_papers": 193,
       "query_author_ids": [
         "https://openalex.org/A5060153432"
       ],
@@ -1328,66 +1429,74 @@
       "dropped": {
         "non_paper:highlights_column": 1,
         "non_paper:repository_deliverable": 1,
-        "non_paper:editorial": 10,
+        "non_paper_type:dataset": 2,
+        "non_paper_type:editorial": 7,
+        "non_paper:editorial": 4,
         "non_paper:software_record": 2,
-        "non_paper:meeting_abstract:single_author": 2,
-        "non_paper:erratum": 1
+        "non_paper_type:conference-abstract": 3,
+        "non_paper_type:erratum": 1
       }
     },
     {
       "pi": "Marco Gruteser",
       "status": "complete",
       "fetched_records": 89,
-      "retained_papers": 84,
+      "retained_papers": 75,
       "query_author_ids": [
         "https://openalex.org/A5078160983"
       ],
       "query_orcids": [],
       "dropped": {
+        "non_paper_type:reference-entry": 5,
         "non_paper:machine_translation": 1,
-        "non_paper:meeting_abstract:single_author": 1,
+        "non_paper_type:conference-abstract": 1,
         "non_paper:commentary": 1,
-        "non_paper:editor_message": 1,
-        "non_paper:erratum": 1
+        "non_paper_type:editorial": 1,
+        "non_paper_type:paratext": 4,
+        "non_paper_type:erratum": 1
       }
     },
     {
       "pi": "Michael E. Saks",
       "status": "complete",
       "fetched_records": 34,
-      "retained_papers": 32,
+      "retained_papers": 30,
       "query_author_ids": [
         "https://openalex.org/A5030610930"
       ],
       "query_orcids": [],
       "dropped": {
-        "missing_title": 2
+        "missing_title": 2,
+        "non_paper_type:other": 1,
+        "non_paper_type:reference-entry": 1
       }
     },
     {
       "pi": "Michelle A. Hurst",
       "status": "complete",
       "fetched_records": 58,
-      "retained_papers": 56,
+      "retained_papers": 53,
       "query_author_ids": [
         "https://openalex.org/A5021120599"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:repository_supplement": 2
+        "non_paper_type:supplementary-materials": 2,
+        "non_paper_type:study-registration": 2,
+        "non_paper_type:other": 1
       }
     },
     {
       "pi": "Myong Kee Jeong",
       "status": "complete",
       "fetched_records": 64,
-      "retained_papers": 63,
+      "retained_papers": 62,
       "query_author_ids": [
         "https://openalex.org/A5033748503"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:editorial": 1
+        "non_paper_type:editorial": 2
       }
     },
     {
@@ -1401,7 +1510,7 @@
       "query_orcids": [],
       "dropped": {
         "non_paper:software_record": 1,
-        "non_paper:editorial": 1,
+        "non_paper_type:editorial": 1,
         "non_paper:edited_volume": 1
       }
     },
@@ -1420,14 +1529,16 @@
       "pi": "Shubhangi Saraf",
       "status": "complete",
       "fetched_records": 49,
-      "retained_papers": 46,
+      "retained_papers": 45,
       "query_author_ids": [
         "https://openalex.org/A5020540233"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:proceedings_volume": 2,
-        "missing_title": 1
+        "non_paper:proceedings_volume": 1,
+        "missing_title": 1,
+        "non_paper_type:other": 1,
+        "non_paper_type:reference-entry": 1
       }
     },
     {
@@ -1455,8 +1566,11 @@
       ],
       "query_orcids": [],
       "dropped": {
-        "reviewed_id_but_incompatible_byline": 13,
+        "reviewed_id_but_incompatible_byline": 5,
         "non_paper:edited_volume": 1,
+        "non_paper_type:reference-entry": 4,
+        "non_paper_type:erratum": 1,
+        "non_paper_type:conference-abstract": 3,
         "non_paper:workshop_proposal": 1
       }
     },
@@ -1464,13 +1578,14 @@
       "pi": "Zijian Guo",
       "status": "complete",
       "fetched_records": 74,
-      "retained_papers": 71,
+      "retained_papers": 67,
       "query_author_ids": [
         "https://openalex.org/A5044611660"
       ],
       "query_orcids": [],
       "dropped": {
         "reviewed_id_but_incompatible_byline": 2,
+        "non_paper_type:dataset": 4,
         "non_paper:dissertation": 1
       }
     },
@@ -1478,68 +1593,70 @@
       "pi": "Jingang Yi",
       "status": "complete",
       "fetched_records": 186,
-      "retained_papers": 179,
+      "retained_papers": 178,
       "query_author_ids": [
         "https://openalex.org/A5090869394"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:editorial": 6,
-        "non_paper:meeting_abstract:journal": 1
+        "non_paper_type:editorial": 7,
+        "non_paper_type:conference-abstract": 1
       }
     },
     {
       "pi": "Hoang Pham",
       "status": "complete",
       "fetched_records": 125,
-      "retained_papers": 120,
+      "retained_papers": 117,
       "query_author_ids": [
         "https://openalex.org/A5067875509"
       ],
       "query_orcids": [],
       "dropped": {
         "reviewed_id_but_incompatible_byline": 1,
-        "non_paper:editorial": 4
+        "non_paper_type:editorial": 7
       }
     },
     {
       "pi": "Elsayed A. Elsayed",
       "status": "complete",
       "fetched_records": 71,
-      "retained_papers": 67,
+      "retained_papers": 66,
       "query_author_ids": [
         "https://openalex.org/A5012021754"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:book_review": 4
+        "non_paper:book_review": 4,
+        "non_paper_type:reference-entry": 1
       }
     },
     {
       "pi": "David J. Foran",
       "status": "complete",
       "fetched_records": 47,
-      "retained_papers": 44,
+      "retained_papers": 43,
       "query_author_ids": [
         "https://openalex.org/A5089373018"
       ],
       "query_orcids": [],
       "dropped": {
         "reviewed_id_but_incompatible_byline": 1,
-        "non_paper:meeting_abstract:doi": 2
+        "non_paper_type:conference-abstract": 3
       }
     },
     {
       "pi": "Andrzej Ruszczyński",
       "status": "complete",
       "fetched_records": 46,
-      "retained_papers": 45,
+      "retained_papers": 44,
       "query_author_ids": [
         "https://openalex.org/A5014600365"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:erratum": 1
+        "non_paper_type:erratum": 1,
+        "non_paper_type:editorial": 1
       }
     },
     {
@@ -1552,7 +1669,7 @@
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:editorial": 1
+        "non_paper_type:editorial": 1
       }
     },
     {
@@ -1565,7 +1682,7 @@
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:erratum": 1
+        "non_paper_type:erratum": 1
       }
     },
     {
@@ -1583,14 +1700,15 @@
       "pi": "Fioralba Cakoni",
       "status": "complete",
       "fetched_records": 68,
-      "retained_papers": 65,
+      "retained_papers": 63,
       "query_author_ids": [
         "https://openalex.org/A5016533774"
       ],
       "query_orcids": [],
       "dropped": {
+        "non_paper_type:other": 2,
         "non_paper:oberwolfach_report": 1,
-        "non_paper:proceedings_volume": 1,
+        "non_paper_type:editorial": 1,
         "non_paper:editorial": 1
       }
     },
@@ -1598,24 +1716,27 @@
       "pi": "Mohsen A. Jafari",
       "status": "complete",
       "fetched_records": 73,
-      "retained_papers": 73,
+      "retained_papers": 72,
       "query_author_ids": [
         "https://openalex.org/A5061500182"
       ],
       "query_orcids": [],
-      "dropped": {}
+      "dropped": {
+        "non_paper_type:dataset": 1
+      }
     },
     {
       "pi": "Casimir A. Kulikowski",
       "status": "complete",
       "fetched_records": 27,
-      "retained_papers": 22,
+      "retained_papers": 21,
       "query_author_ids": [
         "https://openalex.org/A5007025173"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:commentary": 1,
+        "non_paper_type:editorial": 1,
+        "non_paper_type:reference-entry": 1,
         "reviewed_id_but_incompatible_byline": 4
       }
     },
@@ -1647,7 +1768,7 @@
       "pi": "John K-J. Li",
       "status": "complete",
       "fetched_records": 57,
-      "retained_papers": 50,
+      "retained_papers": 49,
       "query_author_ids": [
         "https://openalex.org/A5047241034",
         "https://openalex.org/A5073931682",
@@ -1656,35 +1777,36 @@
       "query_orcids": [],
       "dropped": {
         "reviewed_id_but_incompatible_byline": 4,
-        "non_paper:meeting_abstract:genre": 1,
-        "non_paper:meeting_abstract:journal": 1,
-        "non_paper:editorial": 1
+        "non_paper_type:conference-abstract": 3,
+        "non_paper_type:editorial": 1
       }
     },
     {
       "pi": "Fred Roberts",
       "status": "complete",
       "fetched_records": 45,
-      "retained_papers": 40,
+      "retained_papers": 39,
       "query_author_ids": [
         "https://openalex.org/A5077527733"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:tribute": 5
+        "non_paper_type:editorial": 2,
+        "non_paper_type:other": 2,
+        "non_paper:tribute": 2
       }
     },
     {
       "pi": "Weihong Grace Guo",
       "status": "complete",
       "fetched_records": 123,
-      "retained_papers": 122,
+      "retained_papers": 121,
       "query_author_ids": [
         "https://openalex.org/A5054810335"
       ],
       "query_orcids": [],
       "dropped": {
-        "non_paper:editorial": 1
+        "non_paper_type:editorial": 2
       }
     }
   ],
