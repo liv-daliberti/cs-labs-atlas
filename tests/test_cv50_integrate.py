@@ -7,6 +7,12 @@ import pytest
 import cv50_integrate as I
 
 
+def test_package_validation_loads_the_actual_snapshot_schema(tmp_path):
+    (tmp_path / 'pis.json').write_text('[{}]')
+    with pytest.raises(ValueError, match='pis.json'):
+        I.validate_package('mit', tmp_path)
+
+
 def test_merge_preserves_existing_evidence_and_is_idempotent():
     old = dict(pi='PI', dblp_key='conf/example/Old', evidence={'original': True})
     changed = dict(old, evidence={'replacement': True})

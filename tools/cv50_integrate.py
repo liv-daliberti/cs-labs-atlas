@@ -119,8 +119,18 @@ def fingerprint(school):
     return result
 
 
-def apply(school):
+def validate_package(school, built):
     import schema_check
+    schemas = Path(__file__).resolve().parents[1] / 'schemas'
+    for name in PACKAGE:
+        schema = schemas / (name.split('.')[0] + '.schema.json')
+        if schema.exists():
+            errors = schema_check.validate_file(built / name, json.loads(schema.read_text()))
+            if errors:
+                raise ValueError((school, name, errors[:3]))
+
+
+def apply(school):
     directory = DEST / school
     directory.mkdir(parents=True, exist_ok=True)
     receipt = directory / 'result.json'
@@ -146,12 +156,7 @@ def apply(school):
         if before != fingerprint(school):
             raise RuntimeError(school + ': canonical scientific inputs changed during rebuild')
         built = target / school
-        for name in PACKAGE:
-            schema = P.SCHEMAS / (name.split('.')[0] + '.schema.json')
-            if schema.exists():
-                errors = schema_check.validate_file(built / name, json.loads(schema.read_text()))
-                if errors:
-                    raise ValueError((school, name, errors[:3]))
+        validate_package(school, built)
         old = collections.defaultdict(list); new = collections.defaultdict(list)
         for file, groups in ((baseline / 'lab_papers.jsonl.gz', old), (built / 'lab_papers.jsonl.gz', new)):
             for row in rows(file):
