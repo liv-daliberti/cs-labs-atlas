@@ -57,17 +57,21 @@ def main():
         import subprocess
         old_path=Path(subprocess.check_output([str(P.PY),'-c',"import atlas_paths as P;print(P.data('lab_papers.jsonl.gz','usc'))"],env=env,text=True).strip());assert papers(old_path)==native;assert digest(old_path)==result['native_sha256'];result['canonical_matches_trial']=True
     (OUT/'result.json').write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n')
-    (OUT/'README.md').write_text(f'''# USC faculty papers,2016–2026
+    (OUT/'README.md').write_text(f'''# USC faculty papers, 2016–2026
 
-- **{len(native):,} native USC faculty-paper links** across {result['labs_with_native_USC_papers']}/179 faculty, from71 links across6 before this pass.
-- **{len(bib):,} linked career bibliography entries** across {len(bc)}/179 faculty; all183 original source-label author queries exhausted.
-- Four source-proven duplicate label pairs are consolidated. All183 source entries and original person IDs remain accounted for in `faculty-entry-map.json`.
+- **{len(native):,} native USC faculty-paper links** across {result['labs_with_native_USC_papers']}/179 faculty, from 71 links across 6 before this pass.
+- **{len(bib):,} linked career bibliography entries** across {len(bc)}/179 faculty; all 183 original source-label author queries exhausted.
+- Four source-proven duplicate label pairs are consolidated. All 183 source entries and original person IDs remain accounted for in `faculty-entry-map.json`.
 
 `papers-admitted.csv` contains the native USC paper links. `papers-distinct.csv` groups their native work identifiers. `faculty-bibliography-combined-2016-2026.csv` includes papers from every affiliation. `faculty-bibliography-status.csv` identifies which entries have native admission or retained editions; absence from the native package does not reject career authorship. `faculty-summary.csv` lists each faculty member and annual native counts.
 
-Mixed author/profile records were restricted using proper disambiguated bibliographies and independently owned publication lists. Shri Narayanan’s electrochemistry namesake and Lan Luo’s mixed unassigned DBLP profile are excluded as identity anchors. Source responses and review decisions remain available for audit.
+Mixed author/profile records were restricted using proper disambiguated bibliographies and independently owned publication lists. Shri Narayanan’s electrochemistry namesake and Lan Luo’s mixed unassigned DBLP profile are excluded as identity anchors. Source responses and review decisions remain available for audit. Stephen Lu’s proper API cluster is restricted to individually inspected originals; five older ASEE entries with uncertain or contradicted provider dates remain held. Appointment observations from older CVs are bounded by their document dates unless separate current faculty evidence corroborates continuing service.
 
-Remaining native zeros: {', '.join(result['remaining_empty_native_labs'])or'none'}. Mark William Redekopp’s two apparent recent provider entries are publisher-dated2009 and2013; they are excluded from this2016–2026 bibliography. Query exhaustion does not guarantee that the indexes contain every real-world publication. Independent accuracy gates are not self-certified by this collection.
+`manifest.json` records output and input hashes and verifies the raw bytes of retained primary originals. `primary-record-source-holds.json` records sources that could not be fetched under their robots policies. The three missing superseded generic navigation captures in `primary-source-index.json` supply no admitted faculty or paper evidence.
+
+`papers.csv` and `source-paper-records.csv` are initial candidate inventories. Use `papers-admitted.csv` for verified native admissions and the combined bibliography for reviewed authorship across all affiliations. Paper URLs are populated, but individual link availability has not been exhaustively tested. Full-text and code collection were outside this pass.
+
+Remaining native zeros: {', '.join(result['remaining_empty_native_labs'])or'none'}. Mark William Redekopp’s two apparent recent provider entries are publisher-dated 2009 and 2013; they are excluded from this 2016–2026 bibliography. Query exhaustion does not guarantee that the indexes contain every real-world publication. Independent accuracy gates are not self-certified by this collection.
 ''')
     print(json.dumps(result,indent=2),flush=True)
 if __name__=='__main__':main()
