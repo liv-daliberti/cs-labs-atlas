@@ -43,6 +43,7 @@ for name in ['identity-bindings-school.json','census-overrides-school.json','pos
     if src.exists():shutil.copy2(src,P.data_w(name,'edinburgh'))
 COPY
 "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/edinburgh-20261206/integrate.py"
+if [ "${EDINBURGH_PREPARE_ONLY:-0}" = 1 ]; then exit 0; fi
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/pi_hierarchy.py" edinburgh --force
 
 "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/edinburgh-20261206/verify_trial.py"

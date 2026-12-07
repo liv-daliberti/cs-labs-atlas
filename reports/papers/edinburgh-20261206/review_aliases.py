@@ -25,7 +25,7 @@ def main():
         r=json.loads(l)
         pages.extend(dict(pi=r['pi'],**p) for p in r['pages'] if p.get('status')==200 and p.get('text'))
     cache=sqlite3.connect((OUT/'history-captures.sqlite').as_uri()+'?mode=ro',uri=True)
-    evidence={n:[] for n in aliases}
+    evidence={n:list(v.get('evidence',[])) for n,v in aliases.items()}
     for n,url in page_urls.items():
         matches=[p for p in pages if p['pi']==n and p['url']==url]
         assert matches,('Owned source unavailable',n,url)

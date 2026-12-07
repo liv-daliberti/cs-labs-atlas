@@ -195,7 +195,11 @@ def prepare():
         if name in decisions.get('rejected', {}):
             b['not_openalex'] = list(dict.fromkeys(list(old.get('not_openalex') or []) + decisions['rejected'][name]))
             b['why_not_openalex'] = 'Reviewed full byline or source-owned identifier contradicts this candidate.'
-        if not ids and name not in chosen and not p['reviewedOpenAlex'] and not p['dblp'] and not p['orcid'] and not b.get('not_openalex') and not b.get('mixed_openalex'):
+        if name in decisions.get('orcid_accepted',{}):
+            assert decisions.get('orcid_review_evidence',{}).get(name),name
+            b['orcid']=list(dict.fromkeys(as_list(b.get('orcid'))+decisions['orcid_accepted'][name]))
+            b['orcid_primary_evidence']=decisions['orcid_review_evidence'][name]
+        if not ids and name not in chosen and not p['reviewedOpenAlex'] and not p['dblp'] and not b.get('orcid') and not b.get('not_openalex') and not b.get('mixed_openalex'):
             bindings.pop(name, None)
         review.append(dict(pi=name, dblp=chosen.get(name), openalex_added=ids,
                            status='source_supported_identity' if ids or name in chosen else 'identity_unresolved',
