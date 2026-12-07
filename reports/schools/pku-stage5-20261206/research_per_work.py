@@ -20,6 +20,8 @@ for name, url, basis in [
     ('马宇飞', 'https://api.crossref.org/works/10.1109/isscc49663.2026.11409100', 'Exact indexed2026 conference DOI; publisher-deposited original resource lookup only'),
     ('陈立军', 'http://ojs.academypublisher.com/index.php/jcp/article/view/3659', 'Literal primary resource URL deposited for exact DOI10.4304/jcp.6.7.1307-1318; public page only, stop on challenge'),
     ('马宇飞', 'https://link.springer.com/chapter/10.1007/978-981-92-4805-6_42', 'Literal primary chapter resource URL in publisher deposit; public author metadata only, no paywall bypass'),
+    ('王润声', 'https://arxiv.org/pdf/2605.20287', 'Exact indexed FusionCell original; inspect actual author contact for narrow positive work ownership'),
+    ('王润声', 'https://arxiv.org/pdf/2601.22090', 'Exact indexed ReactEMG Stroke original; inspect unresolved whole-PID scope, no subject-based namesake inference'),
 ]:
     result = W.live(c, url, same_origin=True, min_delay=2)
     row = c.execute('select status,sha256,raw_zlib,content_type from live where url=?', (url,)).fetchone()
@@ -28,7 +30,7 @@ for name, url, basis in [
         status, sha, raw, content_type = row
         body = zlib.decompress(raw)
         assert hashlib.sha256(body).hexdigest() == sha
-        path = ROOT / 'original-sources' / (sha + '.raw')
+        path = ROOT / 'original-sources' / (sha + ('.pdf' if body.startswith(b'%PDF') else '.raw'))
         path.write_bytes(body)
         item.update(status=status, sha256=sha, path=str(path), content_type=content_type)
     receipts.append(item)
