@@ -23,3 +23,4 @@ export USC_CANONICAL=1
 "$CS_ATLAS_SNAPSHOT/bin/atlas" paper-code status usc --write
 "$CS_ATLAS_PY" -u "$recipe/export_report.py"
 "$CS_ATLAS_PY" -u "$recipe/refresh_table.py"
+"$CS_ATLAS_PY" -u "$recipe/make_manifest.py"
