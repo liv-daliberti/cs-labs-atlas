@@ -60,6 +60,16 @@ for name in ('group-source-evidence.json', 'identity-bindings-school.json'):
     source = P.data(name, KEY, root=SOURCE, layout='split')
     target = O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of()) / name
     assert source.read_bytes() == target.read_bytes(), name
+recovery_review = P.school_part(KEY, 'reviewed', root=SOURCE, layout='split') / 'paper-recovery-review.json'
+if recovery_review.exists():
+    import paper_recoveries
+    target = O.out_part(OVERLAY, KEY, 'work', layout=O.layout_of()) / 'dblp-recovered.jsonl.gz'
+    assert target.parent.resolve().is_relative_to(OVERLAY.resolve())
+    old_recoveries = [json.loads(line) for line in gzip.open(target, 'rt')] if target.exists() else []
+    result = paper_recoveries.materialize(recovery_review, SOURCE, target)
+    new_recoveries = {(row['pi'], row['dblp_key']): row for row in map(json.loads, gzip.open(target, 'rt'))}
+    assert all(new_recoveries[(row['pi'], row['dblp_key'])] == row for row in old_recoveries), 'Existing recovery source changed'
+    print('EXACT_SOURCE_RECOVERY_MATERIALIZED_LOSSLESS', result, flush=True)
 env = dict(os.environ, CS_ATLAS_CODE=str(OVERLAY), CS_ATLAS_WORK=str(OVERLAY),
            CS_ATLAS_HIERARCHY=str(OVERLAY / 'hierarchy'), CS_ATLAS_SCHOOLS_TREE=str(OVERLAY / 'school-data'),
            CS_ATLAS_CENSUS=str(OVERLAY / 'census'), CS_ATLAS_LISTINGS=str(OVERLAY / 'listings'),

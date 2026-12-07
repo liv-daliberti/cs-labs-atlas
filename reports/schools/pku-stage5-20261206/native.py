@@ -66,6 +66,12 @@ seal = dict(school=KEY, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], cano
             overlay=str(OVERLAY), started_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),
             admitted_fact_counts={k: len(v) for k, v in admitted.items()},
             status='Private diagnostic only: weak stock proposals and final independent audit remain pending')
+private_inputs = list(O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of()).rglob('*'))
+private_inputs += [O.out_part(OVERLAY, KEY, part, layout=O.layout_of()) / name for part, name in
+                  [('raw', 'dblp-dump-persons-school.json.gz'), ('derived', 'dblp-ids.json'),
+                   ('derived', 'census-faculty.json'), ('work', 'dblp-recovered.jsonl.gz')]]
+seal['private_scientific_inputs'] = {str(p.relative_to(OVERLAY)): dict(sha256=hashlib.sha256(p.read_bytes()).hexdigest(), bytes=p.stat().st_size)
+                                    for p in private_inputs if p.is_file()}
 (OUT / 'input-seal.json').write_text(json.dumps(seal, indent=2) + '\n')
 subprocess.run([sys.executable, '-u', str(Path(os.environ['CS_ATLAS_TOOLS']) / 'pi_hierarchy.py'), KEY], env=private_env, check=True)
 check = """import json,sys;from pathlib import Path;import stage_gate as G;g={str(i):G.evaluate('pku',str(i)) for i in range(6)};(Path(sys.argv[1])/'gates.json').write_text(json.dumps(g,ensure_ascii=False,indent=2)+'\\n');print('PRIVATE_PKU_GATES',{k:len(v['items']) for k,v in g.items()},flush=True)"""
