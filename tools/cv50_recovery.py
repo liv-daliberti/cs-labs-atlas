@@ -361,6 +361,22 @@ def emit(c):
             output[school, 'dblp'].append(row)
         item = next(r for r in receipt if r['rank'] == rank)
         item['counts']['primary_pdf_recovery'] = 1
+    for file in sorted((OUT / 'pdfs').glob('[0-9][0-9].json')):
+        batch = json.loads(file.read_text())
+        p = next(p for p in packets() if p['rank'] == batch['rank'])
+        for recovery in batch.get('recoveries') or []:
+            kind, row = recovery['kind'], recovery['row']
+            if kind not in {'dblp', 'labpage'} or row['pi'] != p['pi']:
+                raise ValueError('PDF recovery case binding changed')
+            evidence = row['evidence']; source = Path(evidence['source_file'])
+            if hashlib.sha256(source.read_bytes()).hexdigest() != evidence['pdf_sha256']:
+                raise ValueError('Original PDF recovery bytes changed')
+            keyfield = 'dblp_key' if kind == 'dblp' else 'key'
+            target = output[p['school'], kind]
+            if not any((r['pi'], r[keyfield]) == (row['pi'], row[keyfield]) for r in target):
+                target.append(row)
+                item = next(r for r in receipt if r['rank'] == p['rank'])
+                item['counts']['batch_pdf_recovery'] = item['counts'].get('batch_pdf_recovery', 0) + 1
     for school, kind in ((s, k) for s in sorted({p['school'] for p in packets()}) for k in ('dblp', 'labpage')):
         rows = output[school, kind]
         dest = P.data(f'{kind}-recovered.jsonl.gz', school, root=OUT / 'inputs', layout='flat')
