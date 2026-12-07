@@ -62,6 +62,25 @@ env = dict(os.environ, CS_ATLAS_CODE=str(OVERLAY), CS_ATLAS_WORK=str(OVERLAY),
            CS_ATLAS_SCHOOL_CONFIGS=str(SOURCE / 'schools'), PYTHONPATH=os.environ['CS_ATLAS_TOOLS'])
 for tool in ('census_build.py', 'home_departments_school.py'):
     subprocess.run([sys.executable, '-u', str(Path(os.environ['CS_ATLAS_TOOLS']) / tool), KEY], env=env, check=True)
+names_code = """import hashlib,json,sys;from pathlib import Path
+from pihier.common import Ctx
+from pihier import census,students,identity
+root=Path(sys.argv[1]);out=Path(sys.argv[2]);ctx=Ctx('pku')
+census.load(ctx);census.reviewed_inputs(ctx);census.pi_records(ctx);census.index_pis(ctx)
+students.gather(ctx);identity.anchors(ctx)
+current={(p['pi'],n) for p in ctx.pis for n in p.get('names') or []}
+paths=[root/'admitted/pis.json',root/'final-bounded-owned-audit-successor/overlay/school-data/pku/derived/pis.json']
+checks=[]
+for path in paths:
+    previous=json.loads(path.read_text());old={(p['pi'],n) for p in previous for n in p.get('names') or []}
+    missing=sorted(old-current)
+    checks.append(dict(previous=str(path),previous_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),previous_names=len(old),current_names=len(current),missing=missing,added=sorted(current-old),all_previous_forms_preserved=not missing))
+receipt=dict(scope='Read-only stock census.load/reviewed_inputs/pi_records/index_pis, students.gather and identity.anchors; no sweep/paper stage or package writes. Complete exact name-pair comparisons against every original admitted and previous failed-native name form.',checks=checks,current_names=sorted(current),Fuqing_names=sorted(n for pi,n in current if pi=='杨芙清'))
+(out/'pre-native-name-preservation.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\\n')
+assert all(c['all_previous_forms_preserved'] for c in checks), checks
+print('ALL_PRIOR_NAME_FORMS_PRESERVED',[(c['previous_names'],c['current_names']) for c in checks],flush=True)
+"""
+subprocess.run([sys.executable, '-u', '-c', names_code, str(ROOT), str(OUT)], env=env, check=True)
 code = """import hashlib,json,sys;from pathlib import Path
 import stage_audit as A,stage_gate as G,census_overrides as CO,atlas_paths as P
 out=Path(sys.argv[1]);pop=A.population('pku','identity')
