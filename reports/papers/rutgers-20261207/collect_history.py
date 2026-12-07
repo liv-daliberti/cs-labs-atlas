@@ -166,7 +166,7 @@ def main():
     missing=collections.Counter()
     listed={p['pi']:{l['year'] for l in p['listings']} for p in native}
     for row in csv.DictReader((OUT/'papers.csv').open()) if (OUT/'receipt.json').exists() else []:
-        if int(row['year']) not in listed[row['pi']] and row['affiliation_status']=='rutgers_authorship':missing[row['pi']]+=1
+        if row['pi'] in listed and int(row['year']) not in listed[row['pi']] and row['affiliation_status']=='rutgers_authorship':missing[row['pi']]+=1
     proposals=json.loads((OUT/'identity-proposals.json').read_text()) if (OUT/'receipt.json').exists() else dict(unmatched=list(names))
     unmatched=set(proposals['unmatched'])
     
