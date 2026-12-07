@@ -49,7 +49,7 @@ def main():
                 target=urljoin(r.get('final_url') or url,a['href'])
                 if target.removesuffix('.html').rstrip('/')==pid:
                     direct=True
-                if re.search('publications|papers',a.get_text(' ',strip=True),re.I) and target.startswith('http') and target not in queue:
+                if re.search('publications|papers|Fluidic City Lab',a.get_text(' ',strip=True),re.I) and target.startswith('http') and target not in queue:
                     queue.append(target)
         combined=norm_title(' '.join(texts))
         matches=[pub for pub in person['pubs'] if norm_title(pub['title']) and norm_title(pub['title']) in combined]
@@ -59,10 +59,11 @@ def main():
         matcher=Name(names);hits=collections.defaultdict(set)
         pubs=sorted([p for p in person['pubs'] if 2016<=int(p.get('year') or 0)<=2026],key=lambda p:-p['year'])
         dois=list(dict.fromkeys(ndoi(d)for p in pubs for d in p.get('dois',[])))[:10]
-        for doi in dois:
-            response,_=client.get('works',dict(filter='doi:https://doi.org/'+doi,per_page=10),kind='exact-owned-bibliography-doi')
+        for doi_batch in [dois]:
+            response,_=client.get('works',dict(filter='doi:'+'|'.join('https://doi.org/'+d for d in doi_batch),per_page=200),kind='exact-owned-bibliography-doi-batch')
             for w in (response or {}).get('results',[]):
-                if ndoi(w.get('doi'))!=doi or str(w.get('publication_date')or'')>TODAY:continue
+                doi=ndoi(w.get('doi'))
+                if doi not in doi_batch or str(w.get('publication_date')or'')>TODAY:continue
                 authors=[a for a in w.get('authorships',[])if matcher.match(a.get('raw_author_name')or(a.get('author')or{}).get('display_name')or'')]
                 if not authors:continue
                 records.append(dict(pi=name,record=w,doi=doi,compatible_authorships=authors))
@@ -70,9 +71,10 @@ def main():
                     if (a.get('author')or{}).get('id'):hits[a['author']['id']].add(doi)
         leads[name]={aid:sorted(ds)for aid,ds in hits.items()}
         print(name,'owned title matches',len(matches),'direct link',direct,'author leads',leads[name],flush=True)
-    with gzip.open(OUT/'owned-primary-originals.json.gz','wt')as f:json.dump(originals,f,ensure_ascii=False)
-    with gzip.open(OUT/'owned-doi-identity-records.json.gz','wt')as f:json.dump(dict(calls=client.requests,remaining=client.remaining,records=records,leads=leads,owned_bibliographies=proofs),f,ensure_ascii=False)
-    (OUT/'owned-bibliography-review.json').write_text(json.dumps(proofs,indent=2,ensure_ascii=False)+'\n')
+        with gzip.open(OUT/'owned-primary-originals.json.gz','wt')as f:json.dump(originals,f,ensure_ascii=False)
+        with gzip.open(OUT/'owned-doi-identity-records.json.gz','wt')as f:json.dump(dict(calls=client.requests,remaining=client.remaining,records=records,leads=leads,owned_bibliographies=proofs),f,ensure_ascii=False)
+        (OUT/'owned-bibliography-review.json').write_text(json.dumps(proofs,indent=2,ensure_ascii=False)+'\n')
+
 
 
 if __name__=='__main__':main()
