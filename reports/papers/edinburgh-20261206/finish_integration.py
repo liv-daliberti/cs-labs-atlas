@@ -38,13 +38,16 @@ def main():
     assert {p['pi'] for p in pis} == {p['pi'] for p in old_pis} and len(pis) == 190
     old_keys = {(r['pi'], r.get('oa'), r.get('work')) for r in old_rows}
     new_keys = {(r['pi'], r.get('oa'), r.get('work')) for r in native}
-    assert old_keys <= new_keys, ('Original paper links removed', old_keys - new_keys)
+    ids={(r['pi'],r.get('oa')) for r in native if r.get('oa')}|{(r['pi'],e.get('oa')) for r in native for e in r.get('editions',[]) if e.get('oa')}
+    assert all((r['pi'],r['oa']) in ids if r.get('oa') else (r['pi'],r.get('oa'),r.get('work')) in new_keys for r in old_rows), 'Original association missing from native records and editions'
     assert load_json(before / 'students.json') == load_json(P.data('students.json', KEY))
     assert papers(before / 'student_papers.jsonl.gz') == papers(P.data('student_papers.jsonl.gz', KEY))
     by_oa, by_doi, by_title = {}, collections.defaultdict(list), collections.defaultdict(list)
     by_pi = {p['pi']: p for p in pis}
     for r in native:
         by_oa[(r['pi'], r.get('oa'))] = r
+        for e in r.get('editions',[]):
+            if e.get('oa'):by_oa[(r['pi'],e['oa'])]=r
         if r.get('doi'):
             by_doi[(r['pi'], ndoi(r['doi']))].append(r)
         by_title[(r['pi'], norm_title(r['title']), r['year'])].append(r)
@@ -143,7 +146,7 @@ def main():
     assert len(discoveries) == sum(states.values()) == load_json(OUT/'receipt.json')['pi_paper_records']
     summary = dict(school=KEY, pi_count_before=len(old_pis), pi_count_after=len(pis),
                    pi_paper_links_before=len(old_rows), pi_paper_links_after=len(native),
-                   new_pi_paper_links=len(new_keys-old_keys), original_links_preserved=len(old_keys),
+                   new_pi_paper_links=len(native)-len(old_rows), original_links_preserved=len(old_keys),
                    labs_with_papers_before=sum(bool(p['counts']['labPapers']) for p in old_pis),
                    labs_with_papers_after=sum(bool(p['counts']['labPapers']) for p in pis),
                    unique_native_works=len({r.get('oa') or r.get('work') for r in native}),

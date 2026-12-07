@@ -202,7 +202,7 @@ def prepare():
         if not ids and name not in chosen and not p['reviewedOpenAlex'] and not p['dblp'] and not b.get('orcid') and not b.get('not_openalex') and not b.get('mixed_openalex'):
             bindings.pop(name, None)
         review.append(dict(pi=name, dblp=chosen.get(name), openalex_added=ids,
-                           status='source_supported_identity' if ids or name in chosen else 'identity_unresolved',
+                           status='source_supported_identity' if ids or name in chosen or b.get('orcid') else 'identity_unresolved',
                            mixed_cluster=bool(b.get('mixed_openalex')), appointment='unchanged; builder must check each paper'))
     dst=P.data('identity-bindings-school.json', KEY)
     private=Path(os.environ['EDINBURGH_PRIVATE_ROOT'])

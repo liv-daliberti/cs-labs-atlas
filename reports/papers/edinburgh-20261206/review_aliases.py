@@ -51,6 +51,7 @@ def main():
     for n,v in aliases.items():
         assert evidence[n],('No retained publication identity source',n)
         if n in ['Bjoern Franke','Bea Alex','Kia Nazarpour']:assert any(e['source']=='retained institutional raw authorship' for e in evidence[n]),n
+        evidence[n]=list({(e.get('url'),e.get('sha256'),e.get('quote')):e for e in evidence[n]}.values())
         v.update(review_status='reviewed_publication_name',evidence=evidence[n],reviewed_by='codex-edinburgh-papers-20261206',
             why='Individually reviewed professional publication-name form, source-owned homepage/bibliography or original named institutional authorship, full byline and subject context. No appointment dates or personal attributes inferred.')
     (OUT/'name-aliases.json').write_text(json.dumps(aliases,indent=2,ensure_ascii=False)+'\n')
