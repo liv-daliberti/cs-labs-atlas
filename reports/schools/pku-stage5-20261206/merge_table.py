@@ -77,10 +77,14 @@ assert all(r['paper_code'] == prior_code[r['school']] for r in new_ranked['rows'
 source = q / 'canonical-table-pku-final-1207'
 source.mkdir(exist_ok=True)
 baseline = json.loads((table / 'baseline.json').read_text())
+prior_status = json.loads((status_dir / 'status.json').read_text())
+prior_gate_source = Path(prior_status['source_directory'])
 for school in baseline['school_order']:
     target = source / school
     target.mkdir(exist_ok=True)
-    shutil.copy2(q / 'canonical-table-ucsd-final-1207' / school / 'gates.json', target / 'gates.json')
+    previous_gate = prior_gate_source / school / 'gates.json'
+    if previous_gate.resolve() != (target / 'gates.json').resolve():
+        shutil.copy2(previous_gate, target / 'gates.json')
 canonical_path = q / os.environ.get('ATLAS_PKU_CANONICAL_RUN', 'promotion-pku-final-1207') / 'canonical-gates.json'
 canonical = json.loads(canonical_path.read_text())
 assert canonical['canonical_inputs_stable'] and canonical['all_0_to_5_pass']
