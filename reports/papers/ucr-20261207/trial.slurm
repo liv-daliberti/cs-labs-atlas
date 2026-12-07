@@ -19,5 +19,6 @@ export CS_ATLAS_HIERARCHY="$UCR_PRIVATE_ROOT/hierarchy"
 export CS_ATLAS_SCHOOLS_TREE="$UCR_PRIVATE_ROOT/school-data"
 export CS_ATLAS_LISTINGS="$UCR_PRIVATE_ROOT/listings"
 "$CS_ATLAS_PY" -u "$recipe/prepare_private.py"
+"$CS_ATLAS_PY" -u "$recipe/seed_pi_works.py"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/pi_hierarchy.py" ucr --force
 "$CS_ATLAS_PY" -u "$recipe/verify_trial.py"

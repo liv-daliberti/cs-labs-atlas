@@ -39,6 +39,9 @@ def main():
             ids = sorted(set(p.get('reviewedOpenAlex', [])) - rejected)
             orcids = sorted({x.rsplit('/', 1)[-1] for x in p.get('orcid', [])})
             doc = dict(pi=p['pi'], ids=ids, orcids=orcids, cursor='*', records={}, status='pending')
+        wanted=sorted(set(p.get('reviewedOpenAlex',[]))-set(p.get('notOpenAlex',[])+p.get('mixedOpenAlex',[])))
+        if sorted(doc['ids'])!=wanted:
+            doc.update(ids=wanted,cursor='*',status='pending')
         if doc['status'] not in ['complete', 'no_reviewed_query_identity']:
             if not doc['ids'] and not doc['orcids']:
                 doc['status'] = 'no_reviewed_query_identity'
