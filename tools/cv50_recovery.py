@@ -19,7 +19,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 import atlas_paths as P
-from pihier.common import AFF, INST, NOT_PAPERS, norm_title, ndoi, school_scope_work
+from pihier.common import AFF, INST, NOT_PAPERS, norm_title, ndoi, read, school_scope_work
 from pihier.names import Name
 from pihier.papers import _authorship_school_via
 from pihier.periods import contains
@@ -266,16 +266,27 @@ def emit(c):
     from pihier.papers import not_a_paper
     from pihier.names import name_toks
     reviews = {r['rank']: r for r in json.loads((BASE / 'first50/reviews.json').read_text())}
-    people = {}; output = collections.defaultdict(list); receipt = []
-    for p in packets():
+    cases = packets()
+    wanted = {pid for p in cases for pid in p['pi_record'].get('dblp') or []}
+    global_people_file = P.data('dblp-dump-persons.json.gz')
+    global_people = ({pid: rec for pid, rec in read(global_people_file).get('persons', {}).items() if pid in wanted}
+                     if global_people_file.exists() else {})
+    people = {}; natives = {}; output = collections.defaultdict(list); receipt = []
+    for p in cases:
         rank, school, pi = p['rank'], p['school'], p['pi']
         if school not in people:
-            people[school] = {}
-            for filename, s in [('dblp-dump-persons.json.gz', None), ('dblp-dump-persons-school.json.gz', school)]:
-                file = P.data(filename, s)
-                if file.exists():
-                    people[school].update(json.load(gzip.open(file, 'rt')).get('persons') or {})
-        native = [r for line in gzip.open(P.data('lab_papers.jsonl.gz', school), 'rt') if (r := json.loads(line))['pi'] == pi]
+            ids = {pid for q in cases if q['school'] == school for pid in q['pi_record'].get('dblp') or []}
+            people[school] = {pid: rec for pid, rec in global_people.items() if pid in ids}
+            file = P.data('dblp-dump-persons-school.json.gz', school)
+            if file.exists():
+                people[school].update({pid: rec for pid, rec in read(file).get('persons', {}).items() if pid in ids})
+            targets = {q['pi'] for q in cases if q['school'] == school}
+            natives[school] = collections.defaultdict(list)
+            for line in gzip.open(P.data('lab_papers.jsonl.gz', school), 'rt'):
+                row = json.loads(line)
+                if row['pi'] in targets:
+                    natives[school][row['pi']].append(row)
+        native = natives[school][pi]
         held = PaperIndex(native); counts = collections.Counter(); seen = set()
         nm = Name(p['pi_record']['names'])
         for key, body in c.execute('select key,body from references_ where rank=? order by key', (rank,)).fetchall():
