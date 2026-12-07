@@ -69,7 +69,8 @@ changed = [p for p in before if before[p] != after[p]]
 result = dict(school='pku', measured_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),
               gates=gates, all_0_to_5_pass=all(g['gate'] == 'pass' and not g['items'] for g in gates.values()),
               canonical_inputs_stable=not changed, stable_inputs=not changed, changed_inputs=changed,
-              code_commit=subprocess.check_output(['git', '-C', str(P.CODE), 'rev-parse', 'HEAD'], text=True).strip(),
+              code_commit=os.environ.get('CS_ATLAS_SNAPSHOT_COMMIT') or subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip(),
+              live_main_commit=subprocess.check_output(['git', '-C', str(P.CODE), 'rev-parse', 'HEAD'], text=True).strip(),
               native_producer=plan['native_code_commit'], native_job='32759697',
               delivery_sha256=sha(applied_folder / 'applied.json'), preservation=comparisons, canonical_inputs=before)
 destination = out / 'canonical-gates.json'
