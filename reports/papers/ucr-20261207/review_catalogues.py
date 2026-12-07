@@ -34,12 +34,12 @@ def main():
             pages = text.split('\f')
             with gzip.open(cp, 'wt') as f:
                 json.dump(pages, f, ensure_ascii=False)
+        role, role_at, line_offset = '', -1000, 0
         for index, page in enumerate(pages):
             lines = [' '.join(line.split()) for line in page.splitlines()]
-            role, role_at = '', -1000
             for i, line in enumerate(lines):
                 if ROLE.fullmatch(line):
-                    role, role_at = line, i
+                    role, role_at = line, line_offset+i
                 if not line or len(line) > 170:
                     continue
                 direct = re.match(r'^(.+?)\s*\((?:19|20)\d\d\)\s*$', line)
@@ -47,7 +47,7 @@ def main():
                 raw_name = direct[1] if direct else faculty[1] if faculty else ''
                 if not raw_name:
                     continue
-                rank = ' '.join(lines[i+1:i+3]) if direct else role if i-role_at <= 75 else ''
+                rank = ' '.join(lines[i+1:i+3]) if direct else role if line_offset+i-role_at <= 75 else ''
                 if not re.search(r'professor|lecturer|faculty', rank, re.I):
                     continue
                 matching = [p for p in pis if any(name_match(n, raw_name, strict=True) for n in p['names'] + aliases.get(p['pi'], {}).get('aliases', []))]
@@ -59,6 +59,7 @@ def main():
                     context='\n'.join(lines[max(0,i-3):i+5]),
                     category='direct_faculty_entry' if direct else 'faculty_list_role_heading',
                     held=bool(re.search(r'cooperating|affiliated|emerit|adjunct|visiting', rank, re.I))))
+            line_offset += len(lines)
         print(doc['year'], 'faculty-role candidates', sum(r['year']==doc['year'] for r in candidates), flush=True)
     (OUT / 'catalogue-faculty-candidates.json').write_text(json.dumps(candidates, indent=2, ensure_ascii=False) + '\n')
     for p in pis:
