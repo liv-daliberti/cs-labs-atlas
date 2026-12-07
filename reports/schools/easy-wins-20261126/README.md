@@ -72,3 +72,5 @@ The NYU-only refresh is bound in `NYU-STAGE5-REFRESH-EVIDENCE-20261206.json`. It
 The UCSD-only refresh is bound in `UCSD-STAGE5-REFRESH-EVIDENCE-20261207.json`. Its December 6 measurement replaces only UCSD; all other scientific and code-discovery observations and the 21-school onboarding source are preserved with their earlier times.
 
 The PKU-only refresh is bound in `PKU-STAGE5-REFRESH-EVIDENCE-20261207.json`; other scientific and code observations retain their prior times.
+
+To remeasure only some onboarding schools, run `PYTHONPATH="$PWD/tools" "$CS_ATLAS_PY" reports/schools/easy-wins-20261126/refresh_partial.py tau tum`. Every other row keeps its own measurement. The December 7 run remeasured Tel Aviv, TUM, UC Irvine and UVA, whose stage 3 had landed after their previous rows.
