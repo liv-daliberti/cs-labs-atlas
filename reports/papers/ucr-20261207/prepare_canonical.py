@@ -1,0 +1,18 @@
+"""Replay retained official DBLP metadata without changing reviewed decisions."""
+import gzip
+import json
+import os
+import shutil
+from pathlib import Path
+
+import atlas_paths as P
+
+OUT=Path(os.environ['UCR_REPORT'])
+
+def main():
+    meta=json.load(gzip.open(OUT/'integration-dblp-xml.json.gz','rt'))
+    shutil.copy2(OUT/'dblp-persons.json.gz',P.data_w('dblp-dump-persons-school.json.gz','ucr'))
+    with gzip.open(P.data_w('dblp-dump-pages-school.json.gz','ucr'),'wt')as f:json.dump(dict(dump=P.DBLP_DUMP_XML.name,pages=meta['pages']),f)
+    print('Retained official DBLP profiles and page metadata replayed',flush=True)
+
+if __name__=='__main__':main()

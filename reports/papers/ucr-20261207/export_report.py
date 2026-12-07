@@ -52,6 +52,15 @@ def main():
     admitted=[dict(pi=r['pi'],year=r['year'],publication_date=r.get('date'),title=r['title'],doi=r.get('doi')or'',openalex=r.get('oa')or'',work=r.get('work')or'',paper_url=url(r),identity=r.get('identity')or'',appointment=json.dumps(r.get('appointment'),ensure_ascii=False))for r in sorted(native,key=lambda r:(r['pi'],-r['year'],r['title']))]
     assert admitted and all(r['paper_url'].startswith(('http://','https://'))for r in admitted)
     write('papers-admitted.csv',admitted)
+    distinct={}
+    for row in admitted:
+        key=row['doi']or row['openalex']or row['work']
+        if key not in distinct:distinct[key]={k:v for k,v in row.items()if k not in ['pi','identity','appointment']};distinct[key]['faculty']=[]
+        distinct[key]['faculty'].append(row['pi'])
+    for row in distinct.values():row['faculty']='; '.join(sorted(set(row['faculty'])))
+    write('papers-distinct.csv',list(distinct.values()))
+    write('papers-by-year.csv',[dict(year=y,faculty_paper_links=sum(r['year']==y for r in native),distinct_native_works=len({r.get('oa')or r.get('work')for r in native if r['year']==y}),faculty_with_papers=len({r['pi']for r in native if r['year']==y}))for y in range(2016,2027)])
+    write('primary-publication-leads.csv',[dict(pi='Sonali Chaturvedi',year=2026,title='A Streamlined Protocol for Modeling Human Cytomegalovirus Latency in Kasumi-3 Cells',source_url='https://www.chaturvedilab.org/publications',source_asset='https://www.chaturvedilab.org/static/js/main.bc7c9cee.js',status='Faculty-owned publication list; independent paper URL and index record not located; excluded from verified native and indexed bibliography counts')])
     bibliography=list(csv.DictReader((OUT/'faculty-bibliography-combined-2016-2026.csv').open()))
     assert {r['pi']for r in bibliography}=={p['pi']for p in pis}
     assert all(2016<=int(r['year'])<=2026 and r['paper_url'].startswith(('http://','https://'))for r in bibliography)
@@ -91,16 +100,17 @@ def main():
 The existing90listedfaculty were preserved. The full reviewed-author search exhausted90/90queries and inspected their bound official DBLP bibliographies.
 
 - **{len(bibliography):,} faculty bibliography entries**, across all affiliations, cover every faculty member and every requested year. Every entry has a paper URL: `faculty-bibliography-combined-2016-2026.csv`.
-- **{len(native):,} verified UCR PI-paper links**, across {result['labs_with_native_UCR_papers']}/90faculty: `papers-admitted.csv`. These satisfy the existing identity, school, faculty-date, research-genre and edition guards.
-- `faculty-summary.csv` contains all90faculty and annual native counts; `faculty-bibliography-status.csv` distinguishes admitted editions from entries outside or without verified UCR lab scope.
+- **{len(native):,} verified UCR PI-paper links**, across {result['labs_with_native_UCR_papers']}/90 faculty: `papers-admitted.csv`. These satisfy the existing identity, school, faculty-date, research-genre and edition guards.
+- `faculty-summary.csv` contains all90 faculty and annual native counts; `faculty-bibliography-status.csv` distinguishes admitted editions from entries outside or without verified UCR lab scope.
 - Zero-admission faculty: {', '.join(result['remaining_empty_native_labs'])or'none'}. Their bibliographies remain available; zero native admission is not a claim of zero publications.
 
-Sources include the49,128-work frozen institutional sweep, the official monthly DBLP bulk dump, complete2016–2026reviewed-author queries, all11registrar-linked annual catalogues, retained owned faculty biographies/CVs, and literal dated faculty-role evidence. Existing snapshot and scientific admission guards were preserved. The original90faculty and all original student rows and links were preserved.
+Sources include the49,128-work frozen institutional sweep, the official monthly DBLP bulk dump, complete2016–2026reviewed-author queries, all11registrar-linked annual catalogues, retained owned faculty biographies/CVs, and literal dated faculty-role evidence. Existing snapshot and scientific admission guards were preserved. The original90 faculty and all original student rows and links were preserved.
 
 The broader bibliography includes papers from before joining or after leaving UCR. Editions may remain separate. Exhausting these sources is not a guarantee that every publication exists in the indexes. The school’s independent accuracy gates are not self-certified by this collection.
 '''
-    (OUT/'README.md').write_text(text.replace('existing90','existing 90').replace('exhausted90/90queries','exhausted 90/90 queries').replace('all90faculty','all 90 faculty').replace('the49,128-work','the 49,128-work').replace('complete2016–2026reviewed-author','complete 2016–2026 reviewed-author').replace('all11registrar-linked','all 11 registrar-linked').replace('original90faculty','original 90 faculty'))
-    files=['papers-admitted.csv','faculty-bibliography-combined-2016-2026.csv','faculty-bibliography-status.csv','faculty-summary.csv','result.json','README.md','api-reconciliation.json','identity-integration-review.json','faculty-date-review.json']
+    (OUT/'README.md').write_text(text.replace('existing90','existing 90').replace('exhausted90/90queries','exhausted 90/90 queries').replace('all90 faculty','all 90 faculty').replace('the49,128-work','the 49,128-work').replace('complete2016–2026reviewed-author','complete 2016–2026 reviewed-author').replace('all11registrar-linked','all 11 registrar-linked').replace('original90 faculty','original 90 faculty'))
+    files=['papers-distinct.csv','papers-by-year.csv','primary-publication-leads.csv','trial-preservation.json','trial-validation.json','trial-pi-works-replay.json','canonical-pi-works-replay.json','papers-admitted.csv','faculty-bibliography-combined-2016-2026.csv','faculty-bibliography-status.csv','faculty-summary.csv','result.json','README.md','api-reconciliation.json','identity-integration-review.json','faculty-date-review.json']
+    files+=['author-query-records.jsonl.gz','pi-work-originals.jsonl.gz','takeover-bibliography-result.json','takeover-combined-bibliography-result.json','api-collection-receipt.json','final-date-review.json','final-date-originals.json.gz','reviewed-primary-originals.json.gz','owned-primary-originals.json.gz','owned-doi-identity-records.json.gz','supplement-owned-records.json.gz','sonali-primary-asset.json.gz','sonali-owned-publications.json','dblp-persons.json.gz','integration-dblp-xml.json.gz','openalex-source-works.jsonl.gz','catalogue-targets.json','query-targets.json','review-decisions.json']+[f'catalogue-{y}.json.gz'for y in range(2016,2027)]
     manifest={n:dict(sha256=digest(OUT/n),bytes=(OUT/n).stat().st_size)for n in files if (OUT/n).exists()}
     (OUT/'export-manifest.json').write_text(json.dumps(dict(files=manifest,api_summary=combined),indent=2)+'\n')
     print(json.dumps(result,indent=2,ensure_ascii=False),flush=True)
