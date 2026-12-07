@@ -37,6 +37,10 @@ def test_original_marker_binding_is_retained():
 
 def test_primary_contradiction_overrides_structured_metadata():
     value = row(); value['evidence']['basis'] = 'openalex_authorship'
+    value['evidence']['openalex_work'] = dict(id='https://openalex.org/W1', authorships=[dict(
+        raw_author_name='Bo Li', raw_affiliation_strings=['University of Illinois Urbana-Champaign'],
+        institutions=[dict(id='https://openalex.org/' + A.INST['uiuc'], display_name='University of Illinois Urbana-Champaign')])])
+    assert A.qualify(value, case(), [])[0] is not None
     text = 'Testing private language models\nBo Li2\n1 University of Illinois Urbana-Champaign\n2 University of Chicago\n'
     assert A.qualify(value, case(), [{'text': text}])[0] is None
 

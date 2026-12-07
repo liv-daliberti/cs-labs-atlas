@@ -21,7 +21,7 @@ from pihier.common import AFF, INST, norm_title
 from pihier.names import Name
 
 DEST = R.OUT / 'qualified-inputs'
-MANUAL = {2, 12, 30, 33, 50}
+MANUAL = {2, 12, 19, 21, 30, 33, 42, 44, 50}
 
 
 def qualify(row, case, documents):

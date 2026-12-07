@@ -1,8 +1,8 @@
-"""Persist native-admitted CV50 recoveries and rebuild current canonical packages.
+"""Persist source-qualified CV50 observations and rebuild canonical packages.
 
-Source observations that failed native admission stay in the batch evidence.
-Existing recovery inputs and database observations are preserved. Package writes
-follow a successful isolated build against current canonical reviewed inputs.
+Normal native admission decides retention. Existing recovery inputs and database
+observations are preserved. Package writes follow a successful isolated build
+against current canonical reviewed inputs and package schema validation.
 """
 import argparse
 import collections
@@ -201,6 +201,7 @@ def apply(school):
             subprocess.run([str(P.PY), str(P.TOOLS / 'lab_paper_copies.py'), school],
                            env=dict(os.environ, CS_ATLAS_CODE=str(P.CODE)), stdout=log, stderr=subprocess.STDOUT, check=True)
         result = dict(school=school, status='integrated', inserted=inserted, labs=labs, recovered=len(added),
+                      admission_mode='canonical_normal_build',
                       scientific_inputs=before, package_hashes={name: hashlib.sha256(P.data(name, school).read_bytes()).hexdigest() for name in PACKAGE})
     receipt.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps(result, ensure_ascii=False), flush=True)
