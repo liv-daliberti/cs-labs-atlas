@@ -76,6 +76,8 @@ def main():
     def work(p):
         name=p['pi'];x=faculty.get(name,{})
         roots=[x.get('profile_url'),(p.get('lab') or {}).get('url'),(p.get('piBasis') or {}).get('url')]
+        extra=OUT/'identity-primary-targets.json'
+        if extra.exists():roots=roots[:1]+[r['url'] for r in json.loads(extra.read_text()) if r['pi']==name]+roots[1:]
         for pid in bindings.get(name,{}).get('dblp',[])+p.get('dblp',[]):
             roots += [u for u in archive.get(pid,{}).get('urls',[]) if not DBLP_URL_SKIP.search(u)]
         # Unbound candidates are discovery leads only. School-owned homepages
@@ -116,7 +118,8 @@ def main():
                         label=' '.join(a.get_text(' ').split());target=U.urldefrag(U.urljoin(r.get('final_url') or url,a['href']))[0]
                         if not target.startswith('http') or SKIP.search(target):continue
                         if CV.search(label+' '+U.urlsplit(target).path) and not re.search(r'/news|/events|privacy|terms|admissions|/academics/|/undergraduate/|/graduate/|/courses/',target,re.I):links.append((target,depth+1,'linked_cv_or_biography'))
-                        elif depth==0 and HOME.fullmatch(label):links.append((target,depth+1,'profile_linked_homepage'))
+                        elif depth==0 and (HOME.fullmatch(label) or re.search(r'Web\s*:',a.parent.get_text(' ',strip=True)[:60],re.I) or re.fullmatch(r'external\s+page',label,re.I)):
+                            links.append((target,depth+1,'profile_linked_homepage'))
                     queue.extend(list(dict.fromkeys(links))[:3])
             text=' '.join(text.split());item['text']=text
             # Both exact machine proposals and wider context are leads only.
