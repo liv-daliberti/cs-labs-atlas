@@ -37,6 +37,13 @@ def main():
             if not row:row=school.execute('select raw_zlib,sha256 from live where url=? and status=200',(url,)).fetchone()
             if not row:row=school.execute('select raw_zlib,sha256 from captures where capture_url=? and http_status=200',(url,)).fetchone()
             if not row:missing.append(dict(pi=pi,url=url,sha256=page['sha256']));continue
+            if row and row[1]!=page['sha256']:
+                row=local.execute('select body,sha256 from pages where sha256=? and status=200',(page['sha256'],)).fetchone()
+            if not row:
+                preserved=archive/(page['sha256']+'.json.gz')
+                if preserved.exists():
+                    previous=json.load(gzip.open(preserved,'rt'));raw=base64.b64decode(previous['raw_base64']);assert hashlib.sha256(raw).hexdigest()==page['sha256'];row=(zlib.compress(raw),page['sha256'])
+            if not row:missing.append(dict(pi=pi,url=url,sha256=page['sha256'],reason='Earlier capture version superseded in operational cache; no preserved original located'));continue
             raw=zlib.decompress(row[0]);sha=hashlib.sha256(raw).hexdigest();assert sha==row[1]==page['sha256'],url
             body=W.body(row[0]);metadata={};text=page.get('text')or'';layout=text
             if body.startswith(b'%PDF')or'pdf'in(page.get('content_type')or''):
