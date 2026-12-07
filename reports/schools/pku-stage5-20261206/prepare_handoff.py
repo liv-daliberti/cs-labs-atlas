@@ -77,7 +77,7 @@ manifest['handoff_commit']=subprocess.check_output(['git','-C',str(repo),'rev-pa
 manifest['merge_base_with_main']=subprocess.check_output(['git','-C',str(repo),'merge-base','HEAD','main'],text=True).strip()
 manifest['integration_commits_in_order']=subprocess.check_output(['git','-C',str(repo),'log','--reverse','--format=%H','main..HEAD'],text=True).splitlines()
 manifest['changed_paths']=subprocess.check_output(['git','-C',str(repo),'diff','--name-only','main...HEAD'],text=True).splitlines()
-assert all(p.startswith(('hierarchy/pku/','reports/schools/pku-')) for p in manifest['changed_paths']), 'Non-PKU integration path'
+assert all(p.startswith(('hierarchy/pku/','reports/schools/pku-')) for p in manifest['changed_paths']), 'Non-PKU integration path'  # route-ok: tracked Git scope check, not per-school data access
 manifest['scientific_source_paths']=[p for p in manifest['changed_paths'] if p.startswith('hierarchy/')]
 manifest['immutable_review_history']=['reports/schools/pku-actual12-review-20261206','reports/schools/pku-actual13-review-20261206','reports/schools/pku-owned18-final-review-20261206','reports/schools/pku-combined-successor-owned-review-20261207','reports/schools/pku-corrected19-frame-review-20261207']
 args.out.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
