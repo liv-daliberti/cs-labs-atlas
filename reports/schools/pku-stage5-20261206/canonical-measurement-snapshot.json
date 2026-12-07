@@ -1,7 +1,7 @@
 {
-  "started_at_utc": "2026-12-07T05:45:11.028645+00:00",
-  "generated_at_eastern": "2026-12-07T00:45:39.799332-05:00",
-  "main_commit": "f48bdc5adab9813142b3d3c7a36df0df23a3f663",
+  "started_at_utc": "2026-12-07T06:06:31.145035+00:00",
+  "generated_at_eastern": "2026-12-07T01:07:12.172235-05:00",
+  "main_commit": "58d7cbb383a7646daedd662c1963783741c60556",
   "release": "2026-11-07",
   "definition_students": "PIs with at least one student-role row under R-STU-34, independently recounted from students.json. Postdocs, staff and untyped non-student members excluded.",
   "definition_completion": "Stage3 inventory resolved: unique per-PI unwaived findings attributed with pi_states.Names.of; excluded PIs resolved, school-wide findings remain in gates.",
@@ -32,7 +32,7 @@
         "identity_unconfirmed": 20,
         "not_in_catalog": 196,
         "local_share": 0.545,
-        "counted_at": "2026-12-07T05:45:35Z"
+        "counted_at": "2026-12-07T06:07:07Z"
       },
       "published": false,
       "unique_papers": 5237,
@@ -182,14 +182,57 @@
           "audit_identity_seed": "a21d7bb30e75"
         },
         "6": {
-          "gate": "error",
-          "error": "KeyError('code')",
-          "open": null
+          "stage": 6,
+          "gate": "fail",
+          "open": 7,
+          "items": [
+            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "students: 53 unexplained of 179",
+            "one_person: 1 unexplained of 1",
+            "recall Z: 79 of 179 PIs (44.1%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw pku; read 30 sampled member-list pages; student_recall.py check pku)",
+            "PI coverage students: 109 of 179 PIs (61%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 72, website_without_members 20, thin_students 16. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: pku: 179 PIs; gap lab_papers 23, students 109, links 122 (reason lab_papers 3, students 0, links 0). Ledger: pi_coverage.py report pku",
+            "students audit missing: 1103 rows (stage_audit.py draw pku students, review the page with a fresh independent reviewer, record)"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "students: 53 unexplained of 179",
+            "one_person: 1 unexplained of 1",
+            "recall Z: 79 of 179 PIs (44.1%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw pku; read 30 sampled member-list pages; student_recall.py check pku)",
+            "PI coverage students: 109 of 179 PIs (61%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 72, website_without_members 20, thin_students 16. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: pku: 179 PIs; gap lab_papers 23, students 109, links 122 (reason lab_papers 3, students 0, links 0). Ledger: pi_coverage.py report pku",
+            "students audit missing: 1103 rows (stage_audit.py draw pku students, review the page with a fresh independent reviewer, record)"
+          ],
+          "students": 100,
+          "one_person": 0,
+          "recall_pis_with_current_phd": 61,
+          "recall_zero_recorded_unreasoned": 79,
+          "recall_r1": null,
+          "recall_u": null,
+          "recall_r2": null,
+          "pi_cov_lab_papers_gap": 23,
+          "pi_cov_students_gap": 109,
+          "pi_cov_links_gap": 122,
+          "audit_students_rows": 1103
         },
         "7": {
-          "gate": "error",
-          "error": "KeyError('code')",
-          "open": null
+          "stage": 7,
+          "gate": "fail",
+          "open": 2,
+          "items": [
+            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "links: 204 unexplained of 1103"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "links: 204 unexplained of 1103"
+          ],
+          "papers": 176,
+          "links": 478
         },
         "8": {
           "stage": 8,
@@ -230,7 +273,7 @@
         "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/pku/reviewed/gap-year-evidence.json",
         "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
         "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/pku/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/table-pku-final-1207/shards/pku/copy-counts/pku/copies.json"
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/table-pku-report-fixed-1207/shards/pku/copy-counts/pku/copies.json"
       },
       "source_signatures": {
         "pis.json": [
@@ -271,16 +314,16 @@
           832212
         ],
         "copies.json": [
-          1796622335355260000,
+          1796623627148053000,
           979742
         ]
       },
       "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-07T05:45:39.778806+00:00",
-      "seconds": 28.69,
-      "measurement_code_commit": "f48bdc5adab9813142b3d3c7a36df0df23a3f663",
-      "gates_code_commit": "f48bdc5adab9813142b3d3c7a36df0df23a3f663",
-      "gates_measured_at_utc": "2026-12-07T05:45:39.778806+00:00",
+      "measured_at_utc": "2026-12-07T06:07:12.152934+00:00",
+      "seconds": 40.97,
+      "measurement_code_commit": "58d7cbb383a7646daedd662c1963783741c60556",
+      "gates_code_commit": "58d7cbb383a7646daedd662c1963783741c60556",
+      "gates_measured_at_utc": "2026-12-07T06:07:12.152934+00:00",
       "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy"
     }
   ],

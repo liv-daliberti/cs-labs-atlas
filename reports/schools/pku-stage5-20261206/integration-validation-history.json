@@ -32,5 +32,33 @@
   "helper_implementation_review": {
     "reviewer": "codex-pku-stage5-20261206",
     "result": "No required fixes found; all other39 cached gate receipts match current status base fields; no new scientific signoff."
-  }
+  },
+  "reporting_fix": {
+    "problem": "lab_coverage expected an optional category code and raisedKeyError in later-stage reports for source-backed prose reasons.",
+    "scope": "Reporting only: generic reviewed label preserves exact explanation and source list; no reviewed source, ownership, faculty period or native package mutation.",
+    "focused_tests_passed": 5,
+    "independent_helper_reviewer": "codex-pku-stage5-20261206",
+    "canonical_job": "32760556",
+    "terminal": "COMPLETED0:0",
+    "elapsed": "00:01:24",
+    "actual_gates6_and7": {
+      "6": {
+        "gate": "fail",
+        "open": 7
+      },
+      "7": {
+        "gate": "fail",
+        "open": 2
+      }
+    },
+    "no_gate_errors": true
+  },
+  "final_canonical_verification": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/promotion-pku-delivery-1207/canonical-gates.json",
+    "code_commit": "f058f74e616e9720759eb038c0ecaf58f00a3783",
+    "execution": "Short read-only verification from exact committed worktree tools; snapshot-commit environment explicitly set to that HEAD.",
+    "all0_to5_pass": true,
+    "original_and_latest_positive_facts_preserved": true
+  },
+  "provenance_note": "Earlier canonical receipt code_commit recorded then-live main; originals retained as-produced. Final canonical receipt distinguishes actual verification code from live_main_commit. Fresh measurement pins its own58d7cbb38 snapshot correctly."
 }

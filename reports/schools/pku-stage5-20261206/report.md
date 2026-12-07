@@ -1,5 +1,5 @@
 **Result:** PKU passes every canonical gate0–5 after deliberate delivery and fresh stable canonical measurement. No gate or threshold was waived.
-**Landed:** Source and review history landed in `f48bdc5ad`; final canonical receipts and progress-table refresh follow on the root branch.
+**Landed:** Source and review history landed in `f48bdc5ad`; canonical delivery and table-refresh receipts are tracked beside this report.
 **Numbers:**
 
 | What | Before | Canonical after |
@@ -11,7 +11,7 @@
 | Faculty periods / student-paper relationships | 13 / 1,918 | 14 / 2,076 |
 | Missing original or latest positive facts | — | 0 |
 
-Current inventory: 5,237 unique papers; 2,853 local copies. All 100 student-bearing labs remain. Canonical job32760412 completed0:0, with unchanged inputs during both gate checks and the recount. The final native producer is32759697 at exact snapshot2c4251bfe. Ten delivered artifacts match pinned producer hashes; every original preimage is backed up.
+Current inventory: 5,237 unique papers; 2,853 local copies. All 100 student-bearing labs remain. Canonical recheck/recount job32760556 completed0:0, with unchanged inputs during both gate checks and the recount. The final native producer is32759697 at exact snapshot2c4251bfe. Ten delivered artifacts match pinned producer hashes; every original preimage is backed up. The optional-code reporting fix preserves all scientific evidence; later gates now report their normal7 and2 open findings rather than errors.
 
 **Owner decisions:** None.
 **Caveats:**
