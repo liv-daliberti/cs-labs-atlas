@@ -18,4 +18,5 @@ export CS_ATLAS_CENSUS="$CS_ATLAS_CODE/census"
 export CS_ATLAS_LISTINGS="$CS_ATLAS_CODE/listings"
 export CS_ATLAS_PERIODS="$CS_ATLAS_CODE/periods"
 export CS_ATLAS_CAPTURES="$CS_ATLAS_CODE/captures"
+sha256sum --check "$PKU_REVIEW_SCRATCH/reproduce-script.sha256"
 "$CS_ATLAS_PY" -I "$PKU_REVIEW_SCRATCH/reproduce_private.py" --record

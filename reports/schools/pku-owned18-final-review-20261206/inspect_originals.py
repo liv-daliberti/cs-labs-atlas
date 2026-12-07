@@ -7,13 +7,19 @@ import os
 from pathlib import Path
 import shutil
 import subprocess
+import sys
 from bs4 import BeautifulSoup
 spec=importlib.util.spec_from_file_location('school_web',Path(os.environ['CS_ATLAS_TOOLS'])/'school_web.py')
 web=importlib.util.module_from_spec(spec);spec.loader.exec_module(web)
 q=web.P.SCRATCH/'stage5-pku-20261206/final-bounded-owned-audit'
 r=web.P.SCRATCH/'stage5-pku-owned18-independent-20261206'
+successor='--successor' in sys.argv
+if successor:
+ q=web.P.SCRATCH/'stage5-pku-20261206/final-bounded-owned-audit-successor'
+ r=r/'successor'
 r.mkdir(exist_ok=True);sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 expected={'frozen-draw.json':'fa8e0fbf1d840989e7851b3158ffbe27f869dc90d1fd7c52751737e540d5b783','frozen-cases.json':'72b99393b22acb621ba0bb9afcf1cd0ec3b523c437b5a89bb24f0cdbaf838d19','draw-receipt.json':'d0a471bd0c4119a8745da131df3add177dc9d20e11d158f9be245cace51ab802'}
+if successor:expected={'frozen-draw.json':'d969185d67642599c23cd0ca82c804e815a73ebe1eafbfe4516468e0bbe5dfd3','frozen-cases.json':'1255f9e4d162788fdd1a4a7b2bd2c98799f6e085c92c374d3e6b63030bbf16bc','draw-receipt.json':'976ee4c34306e569690c68c62d6261a2d744f63610164fa10c2ae0d2169708f2'}
 for n,h in expected.items():assert sha(q/n)==h;shutil.copy2(q/n,r/n)
 cases=json.loads((r/'frozen-cases.json').read_text());draw=json.loads((r/'frozen-draw.json').read_text());assert len(cases)==18 and {c['person']:c['fingerprint'] for c in cases}==draw['population']
 locations={}

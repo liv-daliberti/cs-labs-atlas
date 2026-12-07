@@ -1,9 +1,9 @@
-**Result:** Initial frozen18 frame preserved unsigned after two literal-quote formatting findings; successor review pending.
+**Result:** Fresh corrected successor actual18 PKU source-owned identity audit PASS:18/18;0failed/unjudged.
 **Landed:** Not landed; reviewer-only branch agent/ucsd-stage5-review-20261206.
-**Numbers:** Actual18 cases;101 full credited entries including74 ChenXiang;56 unique frame primary bodies freshly rehashed;99 complete normalized quotes match and two require source-format qualification.
-**Owner decisions:** None; root directed one source-format correction batch and one fresh successor draw before native work.
+**Numbers:**101fullcredited entries including74ChenXiang;56unique primary frame originals freshly rehashed;101source-title/quote contexts matched; stock job32758795 COMPLETED0:0, exact18population/seed/sample reproduced and findings empty.
+**Owner decisions:** None.
 **Caveats:**
-- LiuYang bilingual ownership is source-supported, but the English quote appends reviewer pagination prose. SunBin concatenates two real noncontiguous spans without marking omission. Neither whole quoted string is certified literal.
-- Exact initial18 inputs/history remain immutable and unsigned; no prior13 signature or unjudged verdict is carried forward.
-- Native, global identifiers, appointment/calendar, exact editions and student-role approvals remain outside this review.
-**Files:** history-initial18/qualified-finding.json and exact frozen frame; inspect_originals.py; reproduce_private.py and bounded stock-review Slurm recipe.
+- Initial18 is preserved unsigned with actual LiuYang/SunBin quote-format findings. Current literal repairs independently match originals; no prior13 signature carryforward.
+- Stock fingerprints stayed unchanged because their projection omits repaired quote fields. Signed current audit additionally binds exact fullcases1255f9e4, drawd969185d, receipt976ee4c3 and all current source-file hashes.
+- Fuqing2008 remains historical only; LiuYu/Runsheng links remain explicit qualified one-work inferences. No globalID/period/date/edition/student/native/fullschool approval. Extra read-only canonical-after scan pending; no reviewer canonical writes.
+**Files:** successor/signed-audit-identity.json; successor/independent-review-receipt.json; successor/casewise-verdicts.json; exact frozen inputs/original checks/stock reproduction; history-initial18 preserved.
