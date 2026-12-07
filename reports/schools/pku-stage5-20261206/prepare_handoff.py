@@ -1,0 +1,49 @@
+"""Prepare a read-only exact PKU promotion plan after clean native verification."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import atlas_paths as P
+import school_closeout as C
+
+a=argparse.ArgumentParser(description=__doc__)
+a.add_argument('--native-dir',type=Path,required=True)
+a.add_argument('--out',type=Path,required=True)
+args=a.parse_args()
+assert not args.out.exists(), 'Handoff history is immutable'
+def read(p): return json.loads(p.read_text())
+def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else None
+run=args.native_dir
+seal=read(run/'input-seal.json');pres=read(run/'preservation.json');gates=read(run/'gates.json')
+assert seal['code_commit']==pres['code_commit']
+assert set(gates)=={str(i) for i in range(6)} and all(not g['items'] for g in gates.values()), 'All actual0–5 gates must be clean'
+for flag in ['canonical_unchanged','all_private_native_inputs_unchanged','all_admitted_facts_preserved','all_previous_private_positive_facts_preserved']:
+    assert pres[flag], flag
+assert not pres['new_anchor_authorization']['unreviewed']
+assert len(pres['approved_faculty_period_updates'])==1
+assert pres['approved_faculty_period_updates'][0]['person']=='马宇飞'
+assert pres['approved_faculty_period_updates'][0]['receipt_sha256']=='036369c381ff07d38fd2b13f74ff7d1a8a9df609fa223347d39e1fd30ba38ffb'
+changed=[p for p,old in seal['canonical_inputs'].items() if C.fingerprint(p,'sha256' in (old or {}))!=old]
+# A removed producer snapshot charter is verified against the same pinned charter,
+# rather than misreported as changed actual school input.
+snapshot_charters=[p for p in changed if '/tmp/atlas-code-' in p and p.endswith('/schools/pku.toml')]
+for p in snapshot_charters:
+    assert seal['canonical_inputs'][p]['sha256']==sha(P.SCHOOL_CONFIGS/'pku.toml')
+changed=[p for p in changed if p not in snapshot_charters]
+assert not changed, ('Canonical state changed before deliberate root promotion',changed)
+overlay=Path(seal['overlay'])
+package_names=['pis.json','students.json','lab_papers.jsonl.gz','student_papers.jsonl.gz','report.json']
+input_names=['census-faculty.json','home-departments-school.json','dblp-ids.json','dblp-dump-persons-school.json.gz','dblp-recovered.jsonl.gz']
+plan=[]
+for name in package_names+input_names:
+    src=run/'package'/name if name in package_names else Path(P.data(name,'pku',root=overlay))
+    target=Path(P.data(name,'pku'))
+    assert src.is_file() and src.resolve()!=target.resolve()
+    if name in package_names: assert sha(src)==sha(Path(P.data(name,'pku',root=overlay)))
+    plan.append(dict(name=name,source=str(src),sha256=sha(src),bytes=src.stat().st_size,target=str(target),target_preimage_sha256=sha(target),target_preimage_fingerprint=C.fingerprint(target,True)))
+reviewed=P.school_part('pku','reviewed',root=overlay)
+source_files={str(p.relative_to(overlay)):sha(p) for p in reviewed.rglob('*') if p.is_file()}
+audit=reviewed/'audit-identity.json'
+manifest=dict(school='pku',native_code_commit=seal['code_commit'],source_branch='agent/pku-stage5-20261206',native_directory=str(run),overlay=str(overlay),verification_files={str(run/n):sha(run/n) for n in ['input-seal.json','gates.json','preservation.json']},current_identity_audit_sha256=sha(audit),all_actual_gates0_through5_clean=True,canonical_inputs_still_unchanged=True,canonical_inputs=seal['canonical_inputs'],frozen_reviewed_file_hashes=source_files,planned_copies=plan,canonical_writes=[],promotion_owner='root only, after coordinating source integration and landing lock',required_order=['Integrate all PKU scientific source changes and immutable review/audit history from the branch; retain the exact current19 audit bytes.','Compare every canonical reviewed source file with frozen_reviewed_file_hashes; compare each planned target to its preimage and each source to its pinned SHA; abort on any unaccounted difference.','With root owning the landing/promotion window, copy only these10 planned artifacts via same-directory temporary files and atomic replacement; preserve prior canonical files/receipts. Do not copy raw stores or refresh snapshots.','Run actual canonical stage_gate.evaluate(pku,0..5); require every items list empty, validate all original and previous-private positive fact subsets and exact approved Yufei-only period addition, then record deliberate before/after canonical hashes.','Update the root-owned results/table with these actual canonical findings and package counts; commit the complete PKU source/result/report handoff.'])
+args.out.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
+print('READ_ONLY_ROOT_HANDOFF_READY',str(args.out),sha(args.out),len(plan),flush=True)
