@@ -12,10 +12,11 @@ spec = importlib.util.spec_from_file_location('school_web', Path(os.environ['CS_
 W = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(W)
 option = sys.argv[1:]
-assert option in ([], ['--podno'], ['--wei-cheng'])
+assert option in ([], ['--podno'], ['--wei-cheng'], ['--cheng'])
 podno = option == ['--podno']
 wei_cheng = option == ['--wei-cheng']
-case = 'ntu-wei-cheng-1207' if wei_cheng else ('ntu-wang-podno-1207' if podno else 'ntu-wang-currentwork-1207')
+cheng = option == ['--cheng']
+case = ('ntu-cheng-primary-1207' if cheng else 'ntu-wei-cheng-1207') if (cheng or wei_cheng) else ('ntu-wang-podno-1207' if podno else 'ntu-wang-currentwork-1207')
 out = W.P.SCRATCH / 'first40-stage05-20261203' / case
 out.mkdir(exist_ok=True)
 target = out / 'captures.sqlite'
@@ -43,6 +44,12 @@ urls = ([
     'https://arxiv.org/pdf/2512.11999',
     'https://dr.ntu.edu.sg/entities/person/Yanyan-Cheng',
 ] if wei_cheng else [f'https://arxiv.org/abs/{paper}', f'https://arxiv.org/pdf/{paper}'])
+if cheng:
+    urls = [
+        'https://www.dess.tsinghua.edu.cn/__local/6/30/0D/066073D2A860D3F2B1B7A9E2640_4B104D42_AFEA7B.pdf',
+        'https://data.pnnl.gov/group/nodes/person/13290',
+        'https://www.asiaoceania.org/aogs2025/public.asp?page=key_lectures-CHENG.asp',
+    ]
 rows = []
 for url in urls:
     result = W.live(con, url)
