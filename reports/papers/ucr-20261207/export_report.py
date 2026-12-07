@@ -9,7 +9,7 @@ from pathlib import Path
 
 import atlas_paths as P
 import school_config as S
-from pihier.common import ndoi
+from pihier.common import ndoi, norm_title
 from pihier.periods import contains
 
 OUT=Path(os.environ['UCR_REPORT'])
@@ -62,6 +62,25 @@ def main():
     write('papers-by-year.csv',[dict(year=y,faculty_paper_links=sum(r['year']==y for r in native),distinct_native_works=len({r.get('oa')or r.get('work')for r in native if r['year']==y}),faculty_with_papers=len({r['pi']for r in native if r['year']==y}))for y in range(2016,2027)])
     write('primary-publication-leads.csv',[dict(pi='Sonali Chaturvedi',year=2026,title='A Streamlined Protocol for Modeling Human Cytomegalovirus Latency in Kasumi-3 Cells',source_url='https://www.chaturvedilab.org/pi',source_asset='https://www.chaturvedilab.org/static/js/main.bc7c9cee.js',status='Faculty-owned publication list; independent paper URL and index record not located; excluded from verified native and indexed bibliography counts')])
     bibliography=list(csv.DictReader((OUT/'faculty-bibliography-combined-2016-2026.csv').open()))
+    # Include admitted frozen-source works that have disappeared or merged in the live author index.
+    bibids=set();bibtitles=set()
+    for r in bibliography:
+        for k in ['openalex','doi','dblp']:
+            if r.get(k):bibids.add((r['pi'],ndoi(r[k])if k=='doi'else r[k]))
+        bibtitles.add((r['pi'],norm_title(r['title']),int(r['year'])))
+    native_added=0
+    for r in native:
+        keys=[(r['pi'],ndoi(r[k])if k=='doi'else r[k])for k in ['oa','doi','work']if r.get(k)]
+        titlekey=(r['pi'],norm_title(r['title']),r['year'])
+        if any(k in bibids for k in keys)or titlekey in bibtitles:continue
+        row={k:''for k in bibliography[0]}
+        row.update(pi=r['pi'],year=str(r['year']),publication_date=r.get('date')or'',title=r['title'],doi=ndoi(r.get('doi')),openalex=r.get('oa')or'',paper_url=url(r),pdf_urls='[]',venue=r.get('venue')or'',type=r.get('type')or'',author_ids=json.dumps([(r.get('authorship')or{}).get('author_id')]),raw_affiliations=json.dumps((r.get('authorship')or{}).get('raw_affiliations')or[]),source_sha256=digest(P.data('lab_papers.jsonl.gz','ucr')),scope='Faculty bibliography across all affiliations; verified native UCR source recovered separately',dblp='https://dblp.org/rec/'+r['work']if r.get('work')and not r['work'].startswith('http')else r.get('work')or'',source_kind='Verified native UCR package from frozen and reviewed source inputs; live author index absent or merged')
+        bibliography.append(row);bibids.update(keys);bibtitles.add(titlekey);native_added+=1
+    bibliography.sort(key=lambda r:(r['pi'],-int(r['year']),r['title']))
+    write('faculty-bibliography-combined-2016-2026.csv',bibliography)
+    combined=read(OUT/'takeover-combined-bibliography-result.json')
+    combined.update(combined_faculty_bibliography_records=len(bibliography),native_package_additions=combined.get('native_package_additions',0)+native_added,distinct_bibliographic_identifiers=len({r['doi']or r['openalex']or r['dblp']for r in bibliography}),records_by_year={str(y):sum(int(r['year'])==y for r in bibliography)for y in range(2016,2027)},records_by_faculty=dict(sorted(collections.Counter(r['pi']for r in bibliography).items())))
+    (OUT/'takeover-combined-bibliography-result.json').write_text(json.dumps(combined,indent=2,ensure_ascii=False)+'\n')
     assert {r['pi']for r in bibliography}=={p['pi']for p in pis}
     assert all(2016<=int(r['year'])<=2026 and r['paper_url'].startswith(('http://','https://'))for r in bibliography)
     counts=collections.Counter(r['pi']for r in native);bibcounts=collections.Counter(r['pi']for r in bibliography)

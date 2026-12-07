@@ -43,6 +43,8 @@ def main():
             add_year('Neftali Watkinson',year,dict(url=ref['url'].split('#')[0]+'#page='+str(page),sha256=ref['sha256'],quote='Assistant Professors [...] Neftali W. Medina, Ph.D.',source_name_as_listed='Neftali W. Medina'),
                      'The selected official bibliography names both Neftali Watkinson and Neftali Watkinson Medina; the dated UCR faculty announcement confirms the full name. Catalogue abbreviation is individually reviewed, without widening publication-name matching.')
             break
+    neftali=ov['Neftali Watkinson']
+    neftali['periods']=[dict(start='2021',end='2026',evidence=[{k:r[k]for k in ['url','sha256','quote']}for r in neftali['year_proofs']],reviewed=SESSION,why='Individually source-resolved bounded appointment: full named2021start announcement, the same person in each2022–2026annual faculty catalogue under Neftali W. Medina, and the2024interview independently confirming joining2021. Year-precision boundary guards remain unchanged.')]
     # Hyphenated literal catalogue surname must be recognized by the normal full-alias proof check.
     bindings['Mohsen ElHafsi']['aliases']=list(dict.fromkeys(bindings['Mohsen ElHafsi']['aliases']+['Mohsen El-Hafsi']))
     ref=next(r for r in annual if r['pi']=='Mohsen ElHafsi'and r['observed']=='2026')
