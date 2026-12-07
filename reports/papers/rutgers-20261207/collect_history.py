@@ -117,7 +117,7 @@ def main():
                 soup=BeautifulSoup(body,'html.parser')
                 for tag in soup(['script','style','noscript']):tag.decompose()
                 text=soup.get_text(' ',strip=True)
-                generic=bool(re.search(r'/people/(?:index\.html)?$|/faculty/(?:index\.html)?$|faculty-directory\.html|/people/academic|/academic\.html|/staff_faculty|/our-team|/people/professors/?$|full_time_faculty|/people-pages/faculty/?$|/staff-directory/?$|tenured-and-tenure-track-faculty',url,re.I))
+                generic=bool(re.search(r'/people/(?:index\.html)?$|/faculty/(?:index\.html)?$|faculty-directory\.html|/people/academic|/academic\.html|/staff_faculty|/our-team|/people/professors/?$|full_time_faculty|/people-pages/faculty/?$|/staff-directory(?:[/?]|$)|tenured-and-tenure-track-faculty|/about/leadership|/about-rbs/|/gradfaculty(?:[/?]|$)',url,re.I))
                 if depth<3:
                     links=[]
                     for a in soup.find_all('a',href=True):
@@ -130,7 +130,8 @@ def main():
                         if (CV.search(label+' '+U.urlsplit(target).path) or pdf_version) and not re.search(r'/news|/events|privacy|terms|admissions|/academics/|/undergraduate/|/graduate/|/courses/',target,re.I):links.append((target,depth+1,'linked_cv_or_biography'))
                         elif depth<=1 and (HOME.fullmatch(label) or re.search(r'(?:Web(?:site)?|Homepage)\s*:',a.parent.get_text(' ',strip=True)[:60],re.I) or re.fullmatch(r'external\s+page',label,re.I)):
                             links.append((target,depth+1,'profile_linked_homepage'))
-                    queue.extend(list(dict.fromkeys(links))[:3])
+                    links=sorted(dict.fromkeys(links),key=lambda link:(0 if U.urlsplit(link[0]).path.lower().endswith('.pdf') else 1 if re.search(r'(?:^|[/_.-])cv(?:[/_.-]|$)',U.urlsplit(link[0]).path,re.I) else 2))
+                    queue.extend(links[:3])
             text=' '.join(text.split());item['text']=text
             if generic:
                 item['history_contexts']=[];pages.append(item);continue
