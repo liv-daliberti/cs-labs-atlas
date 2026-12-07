@@ -1,0 +1,3 @@
+Unapplied next-batch research: exact two owned title identities were independently reviewed in reports/schools/pku-nextbatch-longyufei-review-20261207. Both original owned citations literally say2025; the selected bibliography indexes2026 and the actual sweep records are2025. No year or DOI override is proposed.
+
+The separate faculty-start proposal remains pending independent judgment. It distinguishes explicit2020AssistantProfessorjoining from the currentTenuredAssociateProfessorheader and proposes faculty service only, without a promotion date or continuous AssistantProfessor-rank assertion. All canonical inputs and the frozen18audit remain unchanged.
