@@ -47,7 +47,8 @@ def main():
                 works=[(w,a) for w,a in all_by_aid[aid] if ndoi(w.get('doi')) in owned_dois and matcher.match(a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or '')]
             assert works,('No compatible original in-scope byline',name,aid)
             w,a=max(works,key=lambda pair:len(pair[1].get('raw_author_name') or ''))
-            proofs.append(dict(url=w['id'].replace('https://openalex.org/','https://api.openalex.org/works/'),sha256=jhash(w),quote=(a.get('raw_author_name') or '')+' | '+'; '.join(a.get('raw_affiliation_strings') or []),basis='Reviewed full byline, school ownership, field and bibliographic context; chartered Stony Brook scope only'))
+            basis='Reviewed full byline, school ownership, field and bibliographic context; chartered Stony Brook scope only' if at_school(a) else 'Owned named primary bibliography correlated by exact DOI with this compatible original author byline. Identity evidence only; this foreign affiliation does not prove a domestic appointment or paper affiliation.'
+            proofs.append(dict(url=w['id'].replace('https://openalex.org/','https://api.openalex.org/works/'),sha256=jhash(w),quote=(a.get('raw_author_name') or '')+' | '+'; '.join(a.get('raw_affiliation_strings') or []),basis=basis))
             for w,a in works:
                 if w.get('doi'):dois.add(ndoi(w['doi']))
                 o=(a.get('author') or {}).get('orcid')

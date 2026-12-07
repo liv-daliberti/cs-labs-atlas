@@ -9,7 +9,7 @@ import atlas_paths as P
 OUT=Path(os.environ['STONYBROOK_REPORT'])
 def main():
     private=Path(os.environ['STONYBROOK_PRIVATE_ROOT']);code=OUT.parents[2]
-    for name in ['identity-bindings-school.json','census-overrides-school.json','post-snapshot-works.json']:
+    for name in ['identity-bindings-school.json','census-overrides-school.json','post-snapshot-works.json','paper-claim-review.json']:
         src=P.reviewed_path(name,'stonybrook',code=code);dst=P.data(name,'stonybrook')
         assert dst.is_relative_to(private) and dst.parent.resolve().is_relative_to(private)
         if dst.is_symlink():dst.unlink()
