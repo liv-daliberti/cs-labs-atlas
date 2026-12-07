@@ -448,11 +448,13 @@ def anchors(ctx):
     n['pis_with_dblp_list'] = sum(bool(dblp_title[p['pi']]) for p in pis)
     own_list = collections.defaultdict(dict)  # the PI's own institutional publication list (hierarchy/<school>/pi-publication-lists.json)
     pl_f = P.data('pi-publication-lists.json', school, root=HERE)
-    for pi_, rows_ in (read(pl_f) if pl_f.exists() else {}).items():
+    publication_lists = read(pl_f) if pl_f.exists() else {}
+    for pi_, rows_ in publication_lists.items():
         for r_ in rows_:
             if title_key := norm_title(r_.get('title')):
                 own_list[pi_][title_key] = r_.get('year')
     n['pis_with_own_publication_list'] = sum(bool(own_list[p['pi']]) for p in pis)
+    ctx.owned_work_credits = owned_work_credit_index(ctx, publication_lists)
     lab_page = collections.defaultdict(list)  # the lab's own publications page (labpage-pubs.jsonl.gz): citation strings, title inside
     lp_f = P.data('labpage-pubs.jsonl.gz', school, root=HERE)
     for line in (gzip.open(lp_f, 'rt') if lp_f.exists() else []):
@@ -668,6 +670,80 @@ def compact_initials_compatible(pi_names, raw):
     return words[0][0].lower() in firsts
 
 
+def owned_work_credit_index(ctx, publication_lists):
+    """Literal credited names of reviewed citations, scoped to their exact work.
+
+    A Chinese-only faculty name need not be a global alias of its Latin paper
+    byline. Reuse the existing source-owned review contract; a title alone never
+    chooses which coauthor is the PI.
+    """
+    from stage_gate import per_work_evidence
+
+    index = collections.defaultdict(list)
+    for pi, rows in publication_lists.items():
+        review = getattr(ctx, 'ov', {}).get(pi) or {}
+        for row in rows:
+            if not per_work_evidence(review, [row]):
+                continue
+            credits = []
+            for field in ('credited_name', 'credited_name_as_listed'):
+                name = row.get(field)
+                if not isinstance(name, str):
+                    continue
+                tokens = toks(name)
+                # Two bare initials do not identify an author. The credited
+                # token sequence must actually occur in this citation's quote.
+                if len(tokens) < 2 or all(len(token) == 1 for token in tokens):
+                    continue
+                if ' ' + ' '.join(tokens) + ' ' not in ' ' + ' '.join(toks(row['quote'])) + ' ':
+                    continue
+                if name not in credits:
+                    credits.append(name)
+            if credits:
+                index[norm_title(row['title'])].append(dict(pi=pi, names=credits, year=row.get('year'), doi=row.get('doi')))
+    return dict(index)
+
+
+def owned_work_byline_candidates(ctx, work):
+    """Only one compatible credited authorship can receive a work-scoped PI."""
+    matches = collections.defaultdict(set)
+    byline = work.get('authorships') or []
+    for credit in getattr(ctx, 'owned_work_credits', {}).get(norm_title(work.get('title')), []):
+        pi = credit['pi']
+        if pi not in ctx.pid0 or ctx.pid0[pi].get('identityHold'):
+            continue
+        try:
+            if credit['year'] and work.get('publication_year') and abs(int(credit['year']) - int(work['publication_year'])) > 1:
+                continue
+        except (TypeError, ValueError):
+            continue
+        if credit['doi'] and (not isinstance(credit['doi'], str) or ndoi(credit['doi']) != ndoi(work.get('doi'))):
+            continue
+        names = Name(credit['names'])
+        matches[pi].update(i for i, author in enumerate(byline)
+                           if names.match(author.get('raw_author_name') or (author.get('author') or {}).get('display_name') or ''))
+    candidates = collections.defaultdict(set)
+    for pi, positions in matches.items():
+        # A provider can repeat one authorship with conflicting position and
+        # corresponding-author annotations. Collapse only equivalent identity
+        # and affiliation facts with
+        # the same nonempty provider ID. Different full names, IDs or affiliation
+        # evidence still make the credited byline ambiguous.
+        groups = set()
+        for position in positions:
+            author = byline[position]
+            aid = (author.get('author') or {}).get('id')
+            groups.add(('provider', aid, json.dumps({k: v for k, v in author.items()
+                                                     if k not in {'author_position', 'is_corresponding'}}, sort_keys=True))
+                       if aid else ('position', position))
+        if len(groups) == 1:
+            candidates[min(positions)].add(pi)
+            ctx.n['owned_work_duplicate_authorship_rows'] += len(positions) - 1
+        elif positions:
+            ctx.n['owned_work_ambiguous_credited_byline'] += 1
+    return candidates
+
+
 def hits(ctx):
     """The authorships matched to PIs: sweep works with an authorship matching the PI's name (with its identity), surname
     hits under an anchored or reviewed id, and the PI's own works outside the sweep (pi-works.sqlite) under an anchored or
@@ -690,20 +766,24 @@ def hits(ctx):
         if w.get('type') in NOT_PAPERS:  # datasets, peer reviews, errata, supplements: not papers
             continue
         cw = None; done = set()
-        for a in w.get('authorships') or []:
+        owned_candidates = owned_work_byline_candidates(ctx, w)
+        for author_position, a in enumerate(w.get('authorships') or []):
             raw = a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or ''
-            for pi in candidate_pis(ctx, raw):  # sorted: stable hit order; opaque CJK names stay exact
+            scoped = owned_candidates.get(author_position, set())
+            for pi in sorted(set(candidate_pis(ctx, raw)) | scoped):  # opaque CJK names remain exact globally
                 if pi in done:
                     continue
                 if reviewed_claims.excluded(ctx, pi, w):
                     done.add(pi); continue
-                if not nm[pi].match(raw):
+                if not nm[pi].match(raw) and pi not in scoped:
                     if (a.get('author') or {}).get('id'):  # "Zhiwei Steven Wu" for Steven Wu: decided once the PI's ids are anchored
                         surname_only.append((pi, w, a))
                     continue
                 if cw is None:
                     cw = cwork(w) or ''
                 ident = identity_of(pi, w, a, cw)
+                if pi in scoped and not nm[pi].match(raw) and ident:
+                    n['owned_work_credited_byline_hits'] += 1
                 if ident in (None, 'reviewed_openalex_author_id', 'advisee_coauthor') and author_id_name_conflict(pis_by_name[pi], raw):
                     n['author_id_full_given_name_conflicts'] += 1
                     continue

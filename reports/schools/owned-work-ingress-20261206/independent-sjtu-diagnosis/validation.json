@@ -1,0 +1,19 @@
+{
+  "isolated_minimal_reproduction": "PASS",
+  "staged_whitespace": "PASS",
+  "staged_secret_scan": {
+    "files": 16,
+    "findings": 0
+  },
+  "repository_import_guard": {
+    "status": "FAIL_EXISTING_PRIOR_HELPERS",
+    "failing_paths": [
+      "reports/schools/ucsd-bounded-review-20261206/verify_application.py",
+      "reports/schools/ucsd-preservation26-review-20261206/reproduce_genre_filter.py",
+      "reports/schools/ucsd-stage5-fixed4-review-20261206/prepare_scan.py"
+    ],
+    "new_sjtu_executable_helpers_have_path_edits": false,
+    "parent_already_owns_correction": true
+  },
+  "scope": "Read-only diagnosis and report artifacts only; no core/scientific/canonical changes."
+}

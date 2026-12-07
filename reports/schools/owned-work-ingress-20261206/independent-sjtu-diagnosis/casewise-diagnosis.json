@@ -1,0 +1,845 @@
+{
+  "reviewer": "codex-ucsd-review-20261206",
+  "diagnosed_at_utc": "2026-12-06T23:17:35.968517+00:00",
+  "task": "SJTU-OWNED3-INGRESS-DIAGNOSIS-1206",
+  "verdict": "CONFIRMED_INGRESS_GAP_AND_SEPARATE_REN_DATE_LIMIT_NO_ADMISSIONS",
+  "scope": "Read-only/code diagnosis of retained actual native zero yields for李柠/任明俊/郭为忠. Original source profiles and all4reviewed owned citations inspected. No Latin global alias, citation, period, author ID, source admission or core edit.",
+  "retained_native_job": "32725402",
+  "retained_native_code_commit": "41cc38a5085b9e74ce5673269ad5220ffdf1d95a",
+  "reproduction_job": "32756308",
+  "reproduction_code_commit": "01a6a3515f6d4502bf4186a8989788d2a50057be",
+  "relevant_four_modules_byte_identical": {
+    "tools/pihier/identity.py": {
+      "retained_sha256": "dddc299b6ebd234b041e9b7def04d5e9b110d6f36fa0c5d52f903d334e9fcc15",
+      "current_sha256": "dddc299b6ebd234b041e9b7def04d5e9b110d6f36fa0c5d52f903d334e9fcc15",
+      "byte_equal": true
+    },
+    "tools/pihier/names.py": {
+      "retained_sha256": "9d9ec132344baad7cfffb6820659102e1bf31bf0c0c0b9a7ef01baba15d6fef3",
+      "current_sha256": "9d9ec132344baad7cfffb6820659102e1bf31bf0c0c0b9a7ef01baba15d6fef3",
+      "byte_equal": true
+    },
+    "tools/pihier/common.py": {
+      "retained_sha256": "0da2359fe42b4eedcacba6633bcf912cea24faeb3c85c49f8e4c8d963d299003",
+      "current_sha256": "0da2359fe42b4eedcacba6633bcf912cea24faeb3c85c49f8e4c8d963d299003",
+      "byte_equal": true
+    },
+    "tools/pihier/census.py": {
+      "retained_sha256": "9b254113a1f60a9c6a18bb4909cd5bb63abc38b49686af9190c46ad7e6508157",
+      "current_sha256": "9b254113a1f60a9c6a18bb4909cd5bb63abc38b49686af9190c46ad7e6508157",
+      "byte_equal": true
+    }
+  },
+  "complete_source_scan_counts": {
+    "openalex-sweep.sqlite": {
+      "records": 303965,
+      "unique_ids": 303964
+    },
+    "pi-works.sqlite": {
+      "records": 17717,
+      "unique_ids": 17717
+    }
+  },
+  "exact_raw_owned_matches": 4,
+  "matches_in_pi_works": 0,
+  "matches_in_dblp_recovery": 0,
+  "original_raw_fingerprints_match_retained_seal": true,
+  "source_fingerprints": {
+    "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/openalex-sweep.sqlite": {
+      "bytes": 812593152,
+      "modified_ns": 1795131363976282000
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/repair-replays/sjtu-32725402/school-data/sjtu/raw/pi-works.sqlite": {
+      "bytes": 34521088,
+      "modified_ns": 1795131082894190000
+    }
+  },
+  "all3_original_profiles_freshly_rehashed": true,
+  "minimal_standalone_reproduction_pass": true,
+  "first_blocked_native_path": [
+    {
+      "file": "tools/pihier/census.py",
+      "function": "index_pis",
+      "line": 413,
+      "finding": "Indexes only admitted name forms; actual3PIs have opaque Chinese name only."
+    },
+    {
+      "file": "tools/pihier/identity.py",
+      "function": "candidate_pis",
+      "line": 626,
+      "finding": "Real Latin raw surnames/givens cannot retrieve those opaque Chinese target names."
+    },
+    {
+      "file": "tools/pihier/identity.py",
+      "function": "hits",
+      "line": 695,
+      "finding": "Candidate and Name.match checks precede authorship_identity; actual owned work record cannot reach title proof."
+    },
+    {
+      "file": "tools/pihier/identity.py",
+      "function": "_authorship_identity",
+      "line": 585,
+      "finding": "Direct diagnostic call recognizes exact reviewed owned title/year only after the caller name gate; it does not independently choose the correct coauthor."
+    }
+  ],
+  "cases": [
+    {
+      "pi": "李柠",
+      "retained_native_names": [
+        "李柠"
+      ],
+      "retained_native_yield": 0,
+      "source_owned_decision": "owned_per_work_only",
+      "owned_credit_count": 1,
+      "diagnosis": "EXACT_RAW_PRESENT_NAME_INGRESS_BLOCKED",
+      "why": "All exact owned raw records present and ordinary article type survives the pre-name exclusion. The target PI is absent from candidate_pis and Name.match is false on every actual Latin authorship, so owned-title identity is never reached. Approved native period separately supports the matched work date.",
+      "primary_profile": {
+        "pi": "李柠",
+        "url": "https://sais.sjtu.edu.cn/faculty/lining.html",
+        "sha256": "e6f679d7224f5ea209042ac70ee9d22b945e3cd52adf49a37d4424489c6c1e7c",
+        "artifact": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage9-1124/all-pi-profile-source-bodies/e6f679d7224f5ea209042ac70ee9d22b945e3cd52adf49a37d4424489c6c1e7c.html",
+        "fresh_rehash": true
+      },
+      "retained_periods": [
+        {
+          "start": "2005-12",
+          "end": null,
+          "asof": "2026-11-21"
+        }
+      ],
+      "actual_raw_works": [
+        {
+          "id": "https://openalex.org/W4407110932",
+          "doi": "https://doi.org/10.1016/j.knosys.2025.113086",
+          "title": "TML-DA: Transfer metric learning based distribution alignment framework for domain class imbalanced classification",
+          "year": 2025,
+          "date": "2025-02-01",
+          "type": "article",
+          "exact_owned_title_match": true,
+          "raw_type_excluded_before_names": false,
+          "actual_ingress_checks": [
+            {
+              "raw_name": "Mi Yan",
+              "author": {
+                "display_name": "Mi Yan",
+                "id": "https://openalex.org/A5010182425",
+                "orcid": "https://orcid.org/0000-0002-3625-3363",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0002-3625-3363"
+                ]
+              },
+              "raw_affiliation_strings": [
+                "Department of Automation, Shanghai Jiao Tong University, Shanghai 200240, China",
+                "Shanghai Baosight Software Co., Ltd., Shanghai 201203, China"
+              ],
+              "institutions": [
+                {
+                  "country_code": "CN",
+                  "display_name": "Shanghai Jiao Tong University",
+                  "id": "https://openalex.org/I183067930",
+                  "lineage": [
+                    "https://openalex.org/I183067930"
+                  ],
+                  "ror": "https://ror.org/0220qvk04",
+                  "type": "education"
+                }
+              ],
+              "target_in_candidate_pis": false,
+              "candidate_pis": [
+                "严骏驰",
+                "刘彦",
+                "孟岩",
+                "晏轶超",
+                "糜泽羽",
+                "闫浩"
+              ],
+              "target_name_match": false,
+              "conditional_identity_if_called_after_name_gate": "pi_institutional_publication_list"
+            },
+            {
+              "raw_name": "Na Jiang",
+              "author": {
+                "display_name": "Na Jiang",
+                "id": null,
+                "orcid": null,
+                "observed_orcids": []
+              },
+              "raw_affiliation_strings": [
+                "Department of Automation, Shanghai Jiao Tong University, Shanghai 200240, China",
+                "Mininglamp Technology, Shanghai 200232, China"
+              ],
+              "institutions": [
+                {
+                  "country_code": "CN",
+                  "display_name": "Shanghai Jiao Tong University",
+                  "id": "https://openalex.org/I183067930",
+                  "lineage": [
+                    "https://openalex.org/I183067930"
+                  ],
+                  "ror": "https://ror.org/0220qvk04",
+                  "type": "education"
+                },
+                {
+                  "country_code": "CN",
+                  "display_name": "Mininglamp (China)",
+                  "id": "https://openalex.org/I4401726980",
+                  "lineage": [
+                    "https://openalex.org/I4401726980"
+                  ],
+                  "ror": "https://ror.org/04tb90x61",
+                  "type": "company"
+                }
+              ],
+              "target_in_candidate_pis": false,
+              "candidate_pis": [
+                "姜丽红",
+                "姜雪",
+                "江 波",
+                "蒋兴浩",
+                "蒋剑飞",
+                "蒋力",
+                "阮娜"
+              ],
+              "target_name_match": false,
+              "conditional_identity_if_called_after_name_gate": "pi_institutional_publication_list"
+            },
+            {
+              "raw_name": "Ning Li",
+              "author": {
+                "display_name": "Ning Li",
+                "id": "https://openalex.org/A5100691181",
+                "orcid": "https://orcid.org/0000-0003-1025-9641",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0003-1025-9641",
+                  "https://orcid.org/0000-0002-0061-5094"
+                ]
+              },
+              "raw_affiliation_strings": [
+                "Department of Automation, Shanghai Jiao Tong University, Shanghai 200240, China"
+              ],
+              "institutions": [
+                {
+                  "country_code": "CN",
+                  "display_name": "Shanghai Jiao Tong University",
+                  "id": "https://openalex.org/I183067930",
+                  "lineage": [
+                    "https://openalex.org/I183067930"
+                  ],
+                  "ror": "https://ror.org/0220qvk04",
+                  "type": "education"
+                }
+              ],
+              "target_in_candidate_pis": false,
+              "candidate_pis": [
+                "丁 宁",
+                "宁超",
+                "宋利",
+                "李 伟",
+                "李 超",
+                "李 阳",
+                "李 颉",
+                "李冕",
+                "李国强",
+                "李宋宋",
+                "李小勇",
+                "李少远",
+                "李希君",
+                "李建华",
+                "李彦玮",
+                "李德伟",
+                "李成林",
+                "李承璋",
+                "李林森",
+                "李永露",
+                "李沁雅",
+                "李生红",
+                "李贤伟",
+                "李钟毓",
+                "李高磊",
+                "潘 理",
+                "牛 力",
+                "蒋力"
+              ],
+              "target_name_match": false,
+              "conditional_identity_if_called_after_name_gate": "pi_institutional_publication_list"
+            }
+          ],
+          "actual_period_tests": [
+            {
+              "start": "2005-12",
+              "end": null,
+              "asof": "2026-11-21",
+              "actual_contains_result": "supported"
+            }
+          ]
+        }
+      ],
+      "full_native_admissibility_or_fix_success_certified": false
+    },
+    {
+      "pi": "任明俊",
+      "retained_native_names": [
+        "任明俊"
+      ],
+      "retained_native_yield": 0,
+      "source_owned_decision": "owned_per_work_only",
+      "owned_credit_count": 2,
+      "diagnosis": "NAME_INGRESS_BLOCKED_AND_CURRENT_APPROVED_PERIOD_EXCLUDES_CITATIONS",
+      "why": "Both exact owned raw records are present, but target PI is absent from candidate_pis/Name.match. Independently,2017/2018paper dates are outside the currently approved2019-start professor period. The original profile also lists2015–2018lecturer work, but that interval is not currently an approved native period and no extension/admission is authorized here.",
+      "primary_profile": {
+        "pi": "任明俊",
+        "url": "https://me.sjtu.edu.cn/teacher_directory1/renmingjun.html",
+        "sha256": "ba2f9ddd861db7b644f7788c7b5bd97d2ed7e8b90ac04859c908f2e9fba2aada",
+        "artifact": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage9-1124/all-pi-profile-source-bodies/ba2f9ddd861db7b644f7788c7b5bd97d2ed7e8b90ac04859c908f2e9fba2aada.html",
+        "fresh_rehash": true
+      },
+      "retained_periods": [
+        {
+          "start": "2019",
+          "end": null,
+          "asof": "2026-11-21"
+        }
+      ],
+      "actual_raw_works": [
+        {
+          "id": "https://openalex.org/W2613006666",
+          "doi": "https://doi.org/10.3390/s17051110",
+          "title": "Development of Data Registration and Fusion Methods for Measurement of Ultra-Precision Freeform Surfaces",
+          "year": 2017,
+          "date": "2017-05-12",
+          "type": "article",
+          "exact_owned_title_match": true,
+          "raw_type_excluded_before_names": false,
+          "actual_ingress_checks": [
+            {
+              "raw_name": "Ling Kong",
+              "author": {
+                "display_name": "Ling Bao Kong",
+                "id": "https://openalex.org/A5109930021",
+                "orcid": null,
+                "observed_orcids": []
+              },
+              "raw_affiliation_strings": [
+                "Shanghai Engineering Research Center of Ultra-Precision Optical Manufacturing, Fudan University, Shanghai 200433, China"
+              ],
+              "institutions": [
+                {
+                  "country_code": "CN",
+                  "display_name": "Fudan University",
+                  "id": "https://openalex.org/I24943067",
+                  "lineage": [
+                    "https://openalex.org/I24943067"
+                  ],
+                  "ror": "https://ror.org/013q1eq08",
+                  "type": "education"
+                }
+              ],
+              "target_in_candidate_pis": false,
+              "candidate_pis": [
+                "孔令和",
+                "裴凌"
+              ],
+              "target_name_match": false,
+              "conditional_identity_if_called_after_name_gate": "pi_institutional_publication_list"
+            },
+            {
+              "raw_name": "Ming Ren",
+              "author": {
+                "display_name": "Mingjun Ren",
+                "id": "https://openalex.org/A5073798631",
+                "orcid": "https://orcid.org/0000-0001-8796-5355",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0001-8796-5355"
+                ]
+              },
+              "raw_affiliation_strings": [
+                "Institute of Robotics, School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai 200240, China"
+              ],
+              "institutions": [
+                {
+                  "country_code": "CN",
+                  "display_name": "Shanghai Jiao Tong University",
+                  "id": "https://openalex.org/I183067930",
+                  "lineage": [
+                    "https://openalex.org/I183067930"
+                  ],
+                  "ror": "https://ror.org/0220qvk04",
+                  "type": "education"
+                }
+              ],
+              "target_in_candidate_pis": false,
+              "candidate_pis": [
+                "任麒冰",
+                "明新国"
+              ],
+              "target_name_match": false,
+              "conditional_identity_if_called_after_name_gate": "pi_institutional_publication_list"
+            },
+            {
+              "raw_name": "Min Xu",
+              "author": {
+                "display_name": "Min Xu",
+                "id": "https://openalex.org/A5101891282",
+                "orcid": "https://orcid.org/0000-0002-5952-0794",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0002-5952-0794"
+                ]
+              },
+              "raw_affiliation_strings": [
+                "Shanghai Engineering Research Center of Ultra-Precision Optical Manufacturing, Fudan University, Shanghai 200433, China"
+              ],
+              "institutions": [
+                {
+                  "country_code": "CN",
+                  "display_name": "Fudan University",
+                  "id": "https://openalex.org/I24943067",
+                  "lineage": [
+                    "https://openalex.org/I24943067"
+                  ],
+                  "ror": "https://ror.org/013q1eq08",
+                  "type": "education"
+                }
+              ],
+              "target_in_candidate_pis": false,
+              "candidate_pis": [
+                "徐宁仪",
+                "徐尔茨",
+                "徐胤",
+                "许 强",
+                "许可",
+                "许岩岩",
+                "赵旭",
+                "闵雄阔"
+              ],
+              "target_name_match": false,
+              "conditional_identity_if_called_after_name_gate": "pi_institutional_publication_list"
+            }
+          ],
+          "actual_period_tests": [
+            {
+              "start": "2019",
+              "end": null,
+              "asof": "2026-11-21",
+              "actual_contains_result": "outside"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/W2901623158",
+          "doi": "https://doi.org/10.3390/s18114069",
+          "title": "Gaussian Process Based Bayesian Inference System for Intelligent Surface Measurement",
+          "year": 2018,
+          "date": "2018-11-21",
+          "type": "article",
+          "exact_owned_title_match": true,
+          "raw_type_excluded_before_names": false,
+          "actual_ingress_checks": [
+            {
+              "raw_name": "Ming Jun Ren",
+              "author": {
+                "display_name": "Mingjun Ren",
+                "id": "https://openalex.org/A5073798631",
+                "orcid": "https://orcid.org/0000-0001-8796-5355",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0001-8796-5355"
+                ]
+              },
+              "raw_affiliation_strings": [
+                "State Key Laboratory of Mechanical System and Vibration, School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai 200245, China"
+              ],
+              "institutions": [
+                {
+                  "country_code": "CN",
+                  "display_name": "Shanghai Jiao Tong University",
+                  "id": "https://openalex.org/I183067930",
+                  "lineage": [
+                    "https://openalex.org/I183067930"
+                  ],
+                  "ror": "https://ror.org/0220qvk04",
+                  "type": "education"
+                },
+                {
+                  "country_code": null,
+                  "display_name": "State Key Laboratory of Mechanical System and Vibration",
+                  "id": "https://openalex.org/I4391768146",
+                  "lineage": [
+                    "https://openalex.org/I183067930",
+                    "https://openalex.org/I4391768146"
+                  ],
+                  "ror": "https://ror.org/02hphne60",
+                  "type": "facility"
+                }
+              ],
+              "target_in_candidate_pis": false,
+              "candidate_pis": [
+                "任麒冰",
+                "明新国"
+              ],
+              "target_name_match": false,
+              "conditional_identity_if_called_after_name_gate": "pi_institutional_publication_list"
+            },
+            {
+              "raw_name": "Chi Fai Cheung",
+              "author": {
+                "display_name": "Chi Fai Cheung",
+                "id": "https://openalex.org/A5080086653",
+                "orcid": "https://orcid.org/0000-0002-6066-7419",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0002-6066-7419"
+                ]
+              },
+              "raw_affiliation_strings": [
+                "State Key Laboratory of Ultra-Precision Machining Technology, The Hong Kong Polytechnic University, Hong Kong, China"
+              ],
+              "institutions": [
+                {
+                  "country_code": "HK",
+                  "display_name": "Hong Kong Polytechnic University",
+                  "id": "https://openalex.org/I14243506",
+                  "lineage": [
+                    "https://openalex.org/I14243506"
+                  ],
+                  "ror": "https://ror.org/0030zas98",
+                  "type": "education"
+                }
+              ],
+              "target_in_candidate_pis": false,
+              "candidate_pis": [
+                "张驰"
+              ],
+              "target_name_match": false,
+              "conditional_identity_if_called_after_name_gate": "pi_institutional_publication_list"
+            },
+            {
+              "raw_name": "Gao Bo Xiao",
+              "author": {
+                "display_name": "Gaobo Xiao",
+                "id": "https://openalex.org/A5045181518",
+                "orcid": "https://orcid.org/0000-0002-5494-722X",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0002-5494-722X"
+                ]
+              },
+              "raw_affiliation_strings": [
+                "State Key Laboratory of Mechanical System and Vibration, School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai 200245, China"
+              ],
+              "institutions": [
+                {
+                  "country_code": "CN",
+                  "display_name": "Shanghai Jiao Tong University",
+                  "id": "https://openalex.org/I183067930",
+                  "lineage": [
+                    "https://openalex.org/I183067930"
+                  ],
+                  "ror": "https://ror.org/0220qvk04",
+                  "type": "education"
+                },
+                {
+                  "country_code": null,
+                  "display_name": "State Key Laboratory of Mechanical System and Vibration",
+                  "id": "https://openalex.org/I4391768146",
+                  "lineage": [
+                    "https://openalex.org/I183067930",
+                    "https://openalex.org/I4391768146"
+                  ],
+                  "ror": "https://ror.org/02hphne60",
+                  "type": "facility"
+                }
+              ],
+              "target_in_candidate_pis": false,
+              "candidate_pis": [
+                "周晓",
+                "肖双九",
+                "肖帅",
+                "高 岳",
+                "高安柱",
+                "高峰",
+                "高晓沨"
+              ],
+              "target_name_match": false,
+              "conditional_identity_if_called_after_name_gate": "pi_institutional_publication_list"
+            }
+          ],
+          "actual_period_tests": [
+            {
+              "start": "2019",
+              "end": null,
+              "asof": "2026-11-21",
+              "actual_contains_result": "outside"
+            }
+          ]
+        }
+      ],
+      "full_native_admissibility_or_fix_success_certified": false
+    },
+    {
+      "pi": "郭为忠",
+      "retained_native_names": [
+        "郭为忠"
+      ],
+      "retained_native_yield": 0,
+      "source_owned_decision": "owned_per_work_only",
+      "owned_credit_count": 1,
+      "diagnosis": "EXACT_RAW_PRESENT_NAME_INGRESS_BLOCKED",
+      "why": "All exact owned raw records present and ordinary article type survives the pre-name exclusion. The target PI is absent from candidate_pis and Name.match is false on every actual Latin authorship, so owned-title identity is never reached. Approved native period separately supports the matched work date.",
+      "primary_profile": {
+        "pi": "郭为忠",
+        "url": "https://me.sjtu.edu.cn/teacher_directory1/guoweizhong.html",
+        "sha256": "ba4bc6d10983507a6084da8654ca72ca4cf76983f0585a4cbbf1c62ff1a5a21b",
+        "artifact": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage9-1124/all-pi-profile-source-bodies/ba4bc6d10983507a6084da8654ca72ca4cf76983f0585a4cbbf1c62ff1a5a21b.html",
+        "fresh_rehash": true
+      },
+      "retained_periods": [
+        {
+          "start": "2009",
+          "end": "2016",
+          "asof": "2016"
+        },
+        {
+          "start": "2016-08",
+          "end": null,
+          "asof": "2026-11-21"
+        }
+      ],
+      "actual_raw_works": [
+        {
+          "id": "https://openalex.org/W2605790874",
+          "doi": "https://doi.org/10.1007/s11370-017-0229-6",
+          "title": "Structural design of a novel family of 2-DOF translational parallel robots to enhance the normal-direction stiffness using passive limbs",
+          "year": 2017,
+          "date": "2017-04-11",
+          "type": "article",
+          "exact_owned_title_match": true,
+          "raw_type_excluded_before_names": false,
+          "actual_ingress_checks": [
+            {
+              "raw_name": "Wentao Guo",
+              "author": {
+                "display_name": "Wentao Guo",
+                "id": "https://openalex.org/A5101735522",
+                "orcid": "https://orcid.org/0000-0002-5860-1234",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0002-5860-1234"
+                ]
+              },
+              "raw_affiliation_strings": [
+                "State Key Laboratory of Mechanical Systems and Vibration, School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, China"
+              ],
+              "institutions": [
+                {
+                  "country_code": "CN",
+                  "display_name": "Shanghai Jiao Tong University",
+                  "id": "https://openalex.org/I183067930",
+                  "lineage": [
+                    "https://openalex.org/I183067930"
+                  ],
+                  "ror": "https://ror.org/0220qvk04",
+                  "type": "education"
+                },
+                {
+                  "country_code": null,
+                  "display_name": "State Key Laboratory of Mechanical System and Vibration",
+                  "id": "https://openalex.org/I4391768146",
+                  "lineage": [
+                    "https://openalex.org/I183067930",
+                    "https://openalex.org/I4391768146"
+                  ],
+                  "ror": "https://ror.org/02hphne60",
+                  "type": "facility"
+                }
+              ],
+              "target_in_candidate_pis": false,
+              "candidate_pis": [
+                "谷国迎",
+                "过敏意",
+                "郭遥",
+                "郭鑫斐"
+              ],
+              "target_name_match": false,
+              "conditional_identity_if_called_after_name_gate": "pi_institutional_publication_list"
+            },
+            {
+              "raw_name": "Wentao Guo",
+              "author": {
+                "display_name": "Weizhong Guo",
+                "id": "https://openalex.org/A5081091343",
+                "orcid": "https://orcid.org/0000-0002-8982-7105",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0002-8982-7105"
+                ]
+              },
+              "raw_affiliation_strings": [
+                "State Key Laboratory of Mechanical Systems and Vibration, School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, China"
+              ],
+              "institutions": [
+                {
+                  "country_code": "CN",
+                  "display_name": "Shanghai Jiao Tong University",
+                  "id": "https://openalex.org/I183067930",
+                  "lineage": [
+                    "https://openalex.org/I183067930"
+                  ],
+                  "ror": "https://ror.org/0220qvk04",
+                  "type": "education"
+                },
+                {
+                  "country_code": null,
+                  "display_name": "State Key Laboratory of Mechanical System and Vibration",
+                  "id": "https://openalex.org/I4391768146",
+                  "lineage": [
+                    "https://openalex.org/I183067930",
+                    "https://openalex.org/I4391768146"
+                  ],
+                  "ror": "https://ror.org/02hphne60",
+                  "type": "facility"
+                }
+              ],
+              "target_in_candidate_pis": false,
+              "candidate_pis": [
+                "谷国迎",
+                "过敏意",
+                "郭遥",
+                "郭鑫斐"
+              ],
+              "target_name_match": false,
+              "conditional_identity_if_called_after_name_gate": "pi_institutional_publication_list"
+            },
+            {
+              "raw_name": "Weizhong Guo",
+              "author": {
+                "display_name": "Weizhong Guo",
+                "id": "https://openalex.org/A5081091343",
+                "orcid": "https://orcid.org/0000-0002-8982-7105",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0002-8982-7105"
+                ]
+              },
+              "raw_affiliation_strings": [
+                "State Key Laboratory of Mechanical Systems and Vibration, School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, China"
+              ],
+              "institutions": [
+                {
+                  "country_code": "CN",
+                  "display_name": "Shanghai Jiao Tong University",
+                  "id": "https://openalex.org/I183067930",
+                  "lineage": [
+                    "https://openalex.org/I183067930"
+                  ],
+                  "ror": "https://ror.org/0220qvk04",
+                  "type": "education"
+                },
+                {
+                  "country_code": null,
+                  "display_name": "State Key Laboratory of Mechanical System and Vibration",
+                  "id": "https://openalex.org/I4391768146",
+                  "lineage": [
+                    "https://openalex.org/I183067930",
+                    "https://openalex.org/I4391768146"
+                  ],
+                  "ror": "https://ror.org/02hphne60",
+                  "type": "facility"
+                }
+              ],
+              "target_in_candidate_pis": false,
+              "candidate_pis": [
+                "谷国迎",
+                "过敏意",
+                "郭遥",
+                "郭鑫斐"
+              ],
+              "target_name_match": false,
+              "conditional_identity_if_called_after_name_gate": "pi_institutional_publication_list"
+            },
+            {
+              "raw_name": "Weizhong Guo",
+              "author": {
+                "display_name": "Weizhong Guo",
+                "id": "https://openalex.org/A5081091343",
+                "orcid": "https://orcid.org/0000-0002-8982-7105",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0002-8982-7105"
+                ]
+              },
+              "raw_affiliation_strings": [
+                "State Key Laboratory of Mechanical Systems and Vibration, School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, China"
+              ],
+              "institutions": [
+                {
+                  "country_code": "CN",
+                  "display_name": "Shanghai Jiao Tong University",
+                  "id": "https://openalex.org/I183067930",
+                  "lineage": [
+                    "https://openalex.org/I183067930"
+                  ],
+                  "ror": "https://ror.org/0220qvk04",
+                  "type": "education"
+                },
+                {
+                  "country_code": null,
+                  "display_name": "State Key Laboratory of Mechanical System and Vibration",
+                  "id": "https://openalex.org/I4391768146",
+                  "lineage": [
+                    "https://openalex.org/I183067930",
+                    "https://openalex.org/I4391768146"
+                  ],
+                  "ror": "https://ror.org/02hphne60",
+                  "type": "facility"
+                }
+              ],
+              "target_in_candidate_pis": false,
+              "candidate_pis": [
+                "谷国迎",
+                "过敏意",
+                "郭遥",
+                "郭鑫斐"
+              ],
+              "target_name_match": false,
+              "conditional_identity_if_called_after_name_gate": "pi_institutional_publication_list"
+            }
+          ],
+          "actual_period_tests": [
+            {
+              "start": "2009",
+              "end": "2016",
+              "asof": "2016",
+              "actual_contains_result": "outside"
+            },
+            {
+              "start": "2016-08",
+              "end": null,
+              "asof": "2026-11-21",
+              "actual_contains_result": "supported"
+            }
+          ]
+        }
+      ],
+      "full_native_admissibility_or_fix_success_certified": false
+    }
+  ],
+  "safe_fix_constraints_only_not_an_implementation": [
+    "Preserve opaque-name exactness and avoid automatic pinyin/global Latin aliases. Existing per_work_only global-anchor prohibition remains correct.",
+    "Any ingress solution must be limited to a reviewed exact work and source-supported credited author, with ordinary school, date, genre, name-conflict and identity-block rules still enforced. Own title alone is insufficient to select an authorship.",
+    "Actual Guo work has Wentao Guo before Weizhong Guo (duplicated source authorships). Direct owned-title identity labels both; blindly offering the PI on every byline would choose an unproved coauthor.",
+    "Ren citations remain outside current approved period; no code-path change by itself establishes their eligibility. No new period/citation/alias/admission was written."
+  ],
+  "limits": [
+    "First ingress failure and separate native-period constraints reproduced; full post-fix native paper admission/gates were not run or certified.",
+    "Current publisher/API raw article metadata are used only as actual native inputs. No scholarly PDF genre/publication-date or primary-person attribution beyond existing reviewed citations is newly approved.",
+    "Private raw scan artifact retains full evidence locally; committed minimal fixture trims actual facts needed to reproduce and does not publish an API cache."
+  ],
+  "private_full_reproduction_artifact": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-sjtu-owned3-ingress-independent-20261206/actual-raw-and-ingress-reproduction.json",
+    "sha256": "4d23c9da41f74f9f6c9efec07053d0a00e490b12adc02a677f7e744bcf179272"
+  },
+  "core_files_changed": [],
+  "scientific_or_canonical_inputs_changed": [],
+  "isolated_bootstrap_validation": {
+    "direct_path_edits": false,
+    "trusted_bootstrap": "Existing school_web.py via importlib, CS_ATLAS_TOOLS",
+    "python_isolated_mode": true,
+    "minimal_actual_data_result_byte_exact_after_bootstrap": true,
+    "result_sha256": "ac5460922e4abde52bf61cb068257ae8228626dea3a1791dc2cdea87400bb887",
+    "executed_originals_preserved_in": "executed-original-helper-provenance.json",
+    "full_scan_not_repeated_after_import_only_hardening": true
+  }
+}
