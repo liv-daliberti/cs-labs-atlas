@@ -32,7 +32,7 @@ def main():
             if not row:row=school.execute('select raw_zlib,sha256 from captures where capture_url=? and http_status=200',(url,)).fetchone()
             if not row:missing.append(dict(pi=pi,url=url,sha256=page['sha256']));continue
             raw=zlib.decompress(row[0]);sha=hashlib.sha256(raw).hexdigest();assert sha==row[1]==page['sha256'],url
-            body=W.body(raw);metadata={};text=page.get('text')or'';layout=text
+            body=W.body(row[0]);metadata={};text=page.get('text')or'';layout=text
             if body.startswith(b'%PDF')or'pdf'in(page.get('content_type')or''):
                 info=subprocess.run(['pdfinfo','-isodates','-'],input=body,capture_output=True,timeout=90)
                 metadata=dict(line.split(':',1)for line in info.stdout.decode('utf8','replace').splitlines()if':'in line)
