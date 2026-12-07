@@ -6,7 +6,7 @@ The plan (<plan>/plan.json, written by the read-only find.py beside it) lists ev
   paper's by_lab links are removed. <store>/quarantine/publisher-not-open/manifest.jsonl records each step, and restore reverses it.
 A row that changed since the plan, or whose file another local paper uses, is left as it is and reported.
 
-usage: set_aside_publisher.py apply|check|restore <plan directory> [<school> ...]"""
+usage (PYTHONPATH=tools:fulltext-push): set_aside_publisher.py apply|check|restore <plan directory> [<school> ...]"""
 import hashlib
 import json
 import os
@@ -15,8 +15,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-import ftp_common as F  # noqa: E402
+import ftp_common as F
 
 STATUS, DIR = 'quarantined_publisher', Path('quarantine') / 'publisher-not-open'
 
