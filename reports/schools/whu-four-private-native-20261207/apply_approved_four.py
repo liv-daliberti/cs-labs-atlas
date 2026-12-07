@@ -45,7 +45,7 @@ for layer, file in layers.items():
     for name in set(old) - set(approved):
         assert old[name] == new[name]
     before_hash = sha(branch)
-    branch.write_text(json.dumps(new, ensure_ascii=False, indent=2) + '\n')
+    branch.write_text(json.dumps(new, ensure_ascii=False, indent=1) + '\n')
     patches[file] = dict(branch_path=str(branch), canonical_path=str(canonical), before_sha256=before_hash,
                          after_sha256=sha(branch), changed_people=changed, all_other_people_exact=True)
 guards = json.loads((q / 'canonical-input-guards-before.json').read_text())
