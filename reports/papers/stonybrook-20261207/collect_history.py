@@ -39,7 +39,8 @@ def main():
         if x['name'] in names and x['name'] not in faculty:faculty[x['name']]=x
     binding_path=P.reviewed_path('identity-bindings-school.json','stonybrook',code=OUT.parents[2])
     bindings=json.loads(binding_path.read_text()) if binding_path.exists() else {}
-    archive=json.load(gzip.open(OUT/'dblp-persons.json.gz','rt'))['persons']
+    archive_path=OUT/'dblp-persons.json.gz' if (OUT/'dblp-targets.sha256').exists() else P.data('dblp-dump-persons-school.json.gz','stonybrook')
+    archive=json.load(gzip.open(archive_path,'rt'))['persons'] if archive_path.exists() else {}
     original=sqlite3.connect(P.data('school-captures.sqlite','stonybrook').as_uri()+'?mode=ro',uri=True)
     stored={r[0]:r for r in original.execute('select url,status,sha256,content_type,raw_zlib,fetched_at from live')}
     archived={r[0]:r for r in original.execute('select capture_url,http_status,sha256,raw_zlib from captures')}
@@ -62,7 +63,7 @@ def main():
         if url in stored and stored[url][1]==200:
             u,st,sha,ct,raw,at=stored[url];body=zlib.decompress(raw)
             assert hashlib.sha256(body).hexdigest()==sha
-            return dict(url=u,final_url=u,status=st,sha256=sha,content_type=ct,body=body,at=at,note='retained original school capture')
+            return dict(url=u,final_url=u,status=st,sha256=sha,content_type=ct,body=body,decoded_body=W.body(raw),at=at,note='retained original school capture')
         host=U.urlsplit(url).hostname or ''
         if host=='web.archive.org':
             row=archived.get(url)
@@ -71,6 +72,7 @@ def main():
                 assert hashlib.sha256(body).hexdigest()==sha
                 return dict(url=u,final_url=u,status=st,sha256=sha,content_type='text/html',body=body,decoded_body=W.body(raw),at=None,note='retained original dated school capture')
             return dict(url=url,status=None,note='New archive requests require the dedicated shared-clock collector',body=b'')
+        if host=='math.stonybrook.edu' or host.endswith('.math.stonybrook.edu'):return dict(url=url,status=None,note='Math host source-access hold includes hostname variants',body=b'')
         if SKIP.search(url) or S.host_use('stonybrook',host)!='live':return dict(url=url,status=None,note='source host policy',body=b'')
         return kit.get(url)
     def work(p):
@@ -148,11 +150,11 @@ def main():
     if '--retry-improved-navigation' in sys.argv:have=set()
     missing=collections.Counter()
     listed={p['pi']:{l['year'] for l in p['listings']} for p in native}
-    for row in csv.DictReader((OUT/'papers.csv').open()):
+    for row in csv.DictReader((OUT/'papers.csv').open()) if (OUT/'receipt.json').exists() else []:
         if int(row['year']) not in listed[row['pi']] and row['affiliation_status']=='stonybrook_authorship':missing[row['pi']]+=1
-    proposals=json.loads((OUT/'identity-proposals.json').read_text())
+    proposals=json.loads((OUT/'identity-proposals.json').read_text()) if (OUT/'receipt.json').exists() else dict(unmatched=list(names))
     unmatched=set(proposals['unmatched'])
-    summary={r['pi']:r for r in csv.DictReader((OUT/'lab-summary.csv').open())}
+    
     native.sort(key=lambda p:(0 if not p['counts']['labPapers'] else 1 if p['pi'] in unmatched else 2,-missing[p['pi']],p['pi']))
     with cf.ThreadPoolExecutor(max_workers=6) as pool:
         for result in pool.map(work,[p for p in native if p['pi'] not in have]):print(json.dumps(result),flush=True)
