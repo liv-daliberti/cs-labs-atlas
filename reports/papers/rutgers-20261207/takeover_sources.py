@@ -13,12 +13,16 @@ from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
 
 import school_config as S
+import staged_fetch
 from staged_fetch import Fetcher
 
 OUT = Path(os.environ['RUTGERS_REPORT'])
 
 
 def main():
+    # The official department history PDF is larger than the crawler's usual
+    # 2 MB page bound. Retain its complete bytes, with a finite 50 MB ceiling.
+    staged_fetch.MAX_BYTES = 50_000_000
     targets = json.loads((OUT / 'takeover-source-targets.json').read_text())
     kit = Fetcher(OUT / 'takeover-captures.sqlite', deadline=time.time() + 1200)
     for host in ['cs.rutgers.edu', 'www.cs.rutgers.edu', 'comminfo.rutgers.edu', 'www.comminfo.rutgers.edu']:
@@ -30,8 +34,12 @@ def main():
 
     def fetch(target):
         url = target['url']
-        if url in previous:
+        if url in previous and 'truncated' not in (previous[url].get('note') or ''):
             return previous[url]
+        if url in previous:
+            with kit.db_lock:
+                kit.con.execute('delete from pages where url=?', (url,))
+                kit.con.commit()
         if S.host_use('rutgers', urlsplit(url).hostname) != 'live':
             return dict(target, status=None, note='Charter host access hold')
         r = kit.get(url)
