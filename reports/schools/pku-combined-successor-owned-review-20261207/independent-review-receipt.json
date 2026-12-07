@@ -1,0 +1,137 @@
+{
+  "task": "T905",
+  "reviewer": "codex-ucsd-review-20261206",
+  "source_commit": "201b036b74164b7b1340bbe80a0ae7ba541c765d",
+  "actual_class_cases": 19,
+  "all_credited_entries": 104,
+  "actual_original_bodies_rehashed": 60,
+  "all104title_quote_contexts_match_actual_originals": true,
+  "signed_audit_sha256": "d86c35d6ef1c18455c865858408310b21a45202e6efbcd2864346ccf6d75958a",
+  "casewise_sha256": "1bf4c61ad80e0956fd7d6f053ab7c41a6a857c218b504bab33957be45f1c7f3c",
+  "current104quote_index_sha256": "8923368ea233676c8e703534a50c13c4895b3412acb07ebf7e4cf2df27cdc097",
+  "frozen_frame": {
+    "frozen-draw.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/frozen-draw.json",
+      "sha256": "5a30122f85c42bd8dc05487e79e451437f65cd538c58908d76416c99f58b1efb"
+    },
+    "frozen-cases.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/frozen-cases.json",
+      "sha256": "3a886795116fbaf83c57a7e608cd6617a9f0d81ec688632f4e2ecc01ed970954"
+    },
+    "draw-receipt.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/draw-receipt.json",
+      "sha256": "84b826dab6c206d8e1e0b7fefbbe861d556da04e1d08ab00db95e95d4facdcda"
+    }
+  },
+  "independent_overlay": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/overlay",
+  "private_route_repair": {
+    "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/reviewer-overlay-route-repair.json",
+    "sha256": "6338bdfe9057e98aa93e4191c18d3c527bbef8140725d5b1b8fc8285b63aa7de",
+    "failed_job": 32759376,
+    "failed_before_any_record": true,
+    "source_bytes_unchanged": true
+  },
+  "stock_clean_job": {
+    "job": 32759388,
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "pinned_code": "201b036b74164b7b1340bbe80a0ae7ba541c765d",
+    "script_sha256": "b49b0df3c8165537fbe78b7c21740ebf6756d9fa57a5a56ae87c682050c37a22",
+    "test_only_passed": true,
+    "cpus": 2,
+    "mem": "8G",
+    "time": "20min",
+    "population": 19,
+    "seed": "a21d7bb30e75",
+    "sample_hash": "2ea2b8e24ee4f8e9",
+    "failed_cases": 0,
+    "findings": []
+  },
+  "canonical_guard": {
+    "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/canonical-after-independent-stock.json",
+    "sha256": "d980162885184b0ec30c42166d6a97b7736f9a69a60a635ad8662b2ed6556883",
+    "guard_count": 146,
+    "all_unchanged": true,
+    "semantics": "Original hash+size / stat-only large files / directory kind+mtime, with removed producer snapshot charter checked against exact pinned git blob."
+  },
+  "previous18_history": {
+    "artifact": "/n/fs/resemble/homogenizing-science/worktrees/ucsd-stage5-review-20261206/reports/schools/pku-owned18-final-review-20261206/successor/signed-audit-identity.json",
+    "sha256": "ce4eb9805051d1c7aa87ad49a7ad0526e2526647a19935696f36f479ce626aee",
+    "archived_comparison_only": true,
+    "signature_or_verdict_carried_forward": false
+  },
+  "artifacts": {
+    "frozen-draw.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/frozen-draw.json",
+      "sha256": "5a30122f85c42bd8dc05487e79e451437f65cd538c58908d76416c99f58b1efb"
+    },
+    "frozen-cases.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/frozen-cases.json",
+      "sha256": "3a886795116fbaf83c57a7e608cd6617a9f0d81ec688632f4e2ecc01ed970954"
+    },
+    "draw-receipt.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/draw-receipt.json",
+      "sha256": "84b826dab6c206d8e1e0b7fefbbe861d556da04e1d08ab00db95e95d4facdcda"
+    },
+    "casewise-verdicts.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/casewise-verdicts.json",
+      "sha256": "1bf4c61ad80e0956fd7d6f053ab7c41a6a857c218b504bab33957be45f1c7f3c"
+    },
+    "manual-verdicts.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/manual-verdicts.json",
+      "sha256": "3880681fd272c630b0da3f7afae324a200c77d4e2b698750bbb08470b2b1733e"
+    },
+    "signed-audit-identity.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/signed-audit-identity.json",
+      "sha256": "d86c35d6ef1c18455c865858408310b21a45202e6efbcd2864346ccf6d75958a"
+    },
+    "current104-quote-read-index.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/current104-quote-read-index.json",
+      "sha256": "8923368ea233676c8e703534a50c13c4895b3412acb07ebf7e4cf2df27cdc097"
+    },
+    "fresh-original-rehash.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/fresh-original-rehash.json",
+      "sha256": "e42b57143bb15a066c568494501d1486a7446936736c05c725788e3c5fe1c4b9"
+    },
+    "fresh-case-source-exhibits.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/fresh-case-source-exhibits.json",
+      "sha256": "5d30e7cb044dee601e721b617f170f67b8b4eccc1bb447a01ecbb8ef30a8497f"
+    },
+    "reproduced-actual-population.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/reproduced-actual-population.json",
+      "sha256": "67cb1547246462af9ed1d8ec0760e16cbb51212a87820e4585643c5fc8d1fe0f"
+    },
+    "stock-findings-after-record.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/stock-findings-after-record.json",
+      "sha256": "709542318db3f344fa65b211bd3118a6994535eacd5e8302744be531faddd109"
+    },
+    "canonical-after-independent-stock.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/canonical-after-independent-stock.json",
+      "sha256": "d980162885184b0ec30c42166d6a97b7736f9a69a60a635ad8662b2ed6556883"
+    },
+    "exact-current-source-delta.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/exact-current-source-delta.json",
+      "sha256": "b50cf5ece2ba6d0bb406be59a44c45ecf558ff37161f3433845c47f0ad1df28b"
+    },
+    "reviewer-overlay-route-repair.json": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/reviewer-overlay-route-repair.json",
+      "sha256": "6338bdfe9057e98aa93e4191c18d3c527bbef8140725d5b1b8fc8285b63aa7de"
+    },
+    "reproduce-script.sha256": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/reproduce-script.sha256",
+      "sha256": "c69811c901cb69b6b7d4331ef171612358759efedc740b255e58a7d6e23af902"
+    },
+    "stock-review-32759376.log": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/stock-review-32759376.log",
+      "sha256": "88425e97b08732067766f6be3464cf3ed2b5fe239a84c69245b5284496f3fe31"
+    },
+    "stock-review-32759388.log": {
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-pku-combined-successor-independent-20261207/stock-review-32759388.log",
+      "sha256": "9320708cd075c1408835dde63242881447712a5df75ec88234053ba7944a07af"
+    }
+  },
+  "scope": "Current owned per-work identity class only, with exact current source frame. Ordinary byline/year/affiliation/genre/edition checks retained; no global identifiers, periods, literal target DOI approval, student relationships, native or finalschool grant.",
+  "canonical_writes": [],
+  "worker_input_writes": [],
+  "native_submitted_by_reviewer": false
+}
