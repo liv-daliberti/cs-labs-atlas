@@ -1,0 +1,11 @@
+{
+  "issue": "Earlier finite capture called school_web.live directly and omitted the higher-level R-HOST-01 never-contact check. One ORCID profile request was made, despite school_hosts.NEVER_CONTACT. No public API request was made.",
+  "earlier_job": 32759599,
+  "earlier_snapshot": "aade500081421df01f9ee67c06f403ab34f92d0c",
+  "earlier_profile_url": "https://orcid.org/0000-0002-2065-6512",
+  "earlier_profile_response_sha256": "629d5a2e8e0a441ff573f23c8014c8f35f569f8e0f0feddfc064e4f11c3d90c5",
+  "disposition": "Generic JavaScript shell supplies no usable identity evidence. Response retained solely as error/access history and excluded from scientific proposals. No further ORCID-host requests or endpoint/host retries.",
+  "correction": "Helper now imports unchanged school_hosts.NEVER_CONTACT and refuses exact/subdomain targets before any live request.",
+  "followup_scope": "Two distinct publisher-deposited DOI metadata records via normal Crossref API only; no blocked article text/PDF or ORCID profile/API request. Metadata may provide an individual-author ORCID bridge only if actual deposit does; independent review still required.",
+  "scientific_and_canonical_writes": []
+}

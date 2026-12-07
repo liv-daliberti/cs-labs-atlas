@@ -7,12 +7,14 @@ from pathlib import Path
 import sqlite3
 import sys
 import zlib
+from urllib.parse import urlsplit
 
 spec = importlib.util.spec_from_file_location('school_web', Path(os.environ['CS_ATLAS_TOOLS']) / 'school_web.py')
 W = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(W)
+from school_hosts import NEVER_CONTACT
 option = sys.argv[1:]
-assert option in ([], ['--podno'], ['--wei-cheng'], ['--cheng'], ['--bridges'])
+assert option in ([], ['--podno'], ['--wei-cheng'], ['--cheng'], ['--bridges'], ['--cheng-deposits'])
 podno = option == ['--podno']
 wei_cheng = option == ['--wei-cheng']
 cheng = option == ['--cheng']
@@ -20,6 +22,9 @@ case = ('ntu-cheng-primary-1207' if cheng else 'ntu-wei-cheng-1207') if (cheng o
 bridges = option == ['--bridges']
 if bridges:
     case = 'ntu-wei-cheng-bridges-1207'
+deposits = option == ['--cheng-deposits']
+if deposits:
+    case = 'ntu-cheng-publisher-deposits-1207'
 out = W.P.SCRATCH / 'first40-stage05-20261203' / case
 out.mkdir(exist_ok=True)
 target = out / 'captures.sqlite'
@@ -60,8 +65,19 @@ if bridges:
         'https://orcid.org/0000-0002-2065-6512',
         'https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2021MS002603',
     ]
+if deposits:
+    urls = [
+        'https://api.crossref.org/works/10.1029/2021MS002603',
+        'https://api.crossref.org/works/10.1029/2017WR021875',
+    ]
 rows = []
 for url in urls:
+    host = (urlsplit(url).hostname or '').lower()
+    if any(host == blocked or host.endswith('.' + blocked) for blocked in NEVER_CONTACT):
+        receipt = {'url': url, 'normal_client_returned': False, 'withheld': 'R-HOST-01 school_hosts.NEVER_CONTACT: no request'}
+        rows.append(receipt)
+        print(json.dumps(receipt), flush=True)
+        continue
     result = W.live(con, url)
     row = con.execute('select status,sha256,raw_zlib,content_type,fetched_at from live where url=?', (url,)).fetchone()
     receipt = {'url': url, 'normal_client_returned': result is not None}
