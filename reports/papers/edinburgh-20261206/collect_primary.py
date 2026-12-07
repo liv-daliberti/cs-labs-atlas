@@ -41,6 +41,7 @@ def main():
                     soup=BeautifulSoup(b,'html.parser')
                     for tag in soup(['script','style','noscript']):tag.decompose()
                     t=soup.get_text(' ',strip=True)
+                    item['bibliographic_links']=[a['href'] for a in soup.select('a[href]') if re.search(r'dblp[^/]*\.[^/]+/pid/',a['href'])]
                     item['owned_orcid_links']=list(dict.fromkeys(a['href'] for a in soup.select('a[href]') if 'orcid.org/' in a['href']))
                     if depth<2:
                         for meta in soup.select('meta[http-equiv]'):
@@ -51,6 +52,7 @@ def main():
                             label=' '.join(a.get_text(' ').split());u=U.urljoin(r.get('final_url') or url,a['href'])
                             if u.startswith('http://'):u='https://'+u[7:]
                             if not u.startswith('https://') or SKIP.search(u):continue
+                            if depth==0 and re.search(r'publications|research papers',label,re.I):queue.append((u,depth+1,'linked_publication_list'))
                             if re.search(r'\bcv\b|curriculum|vitae|biography|about me',label+' '+U.urlsplit(u).path,re.I):queue.append((u,depth+1,'linked_cv_or_biography'))
                             elif depth==0 and (re.fullmatch(r'(?:personal )?(?:web ?site|home ?page)',label,re.I) or ('research.ed.ac.uk' in url and 'homepages.inf.ed.ac.uk' in u)):queue.append((u,depth+1,'official_linked_homepage'))
                 item['text']=' '.join(t.split());pages.append(dict(pi=p['pi'],kind=kind,url=url,sha256=r['sha256']))

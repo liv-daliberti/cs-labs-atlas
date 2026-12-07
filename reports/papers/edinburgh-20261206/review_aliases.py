@@ -1,7 +1,6 @@
 """Record reviewed public publication-name variants with retained source evidence."""
 import gzip,hashlib,json,os,sqlite3,zlib
 from pathlib import Path
-import atlas_paths as P
 from cs_related_candidates import school_test
 OUT=Path(os.environ['EDINBURGH_REPORT'])
 def main():
@@ -32,7 +31,9 @@ def main():
         assert matches,('Owned source unavailable',n,url)
         p=matches[-1];raw=cache.execute('select body from pages where sha256=? and status=200',(p['sha256'],)).fetchone()
         assert raw and hashlib.sha256(zlib.decompress(raw[0])).hexdigest()==p['sha256']
-        evidence[n].append(dict(url=url,sha256=p['sha256'],quote=p['text'][:550],source='retained owned homepage / bibliography',observed=p['at']))
+        positions=[p['text'].find(a) for a in [n]+aliases[n]['aliases'] if a in p['text']]
+        start=max(0,min(positions)-50) if positions else 0
+        evidence[n].append(dict(url=url,sha256=p['sha256'],quote=p['text'][start:start+550],source='retained owned homepage / bibliography',observed=p['at']))
     # Bjoern/Björn is an orthographic variant; Bea/Beatrice and Kia/Kianoush
     # were individually reviewed against their native discipline and full raw
     # institutional bylines. This is publication identity, never a date proof.
