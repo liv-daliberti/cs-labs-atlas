@@ -28,7 +28,8 @@ from pihier.papers import not_a_paper
 DEST = R.OUT / 'pdfs'
 SHORT_SCHOOL = {'mit': r'\bMIT\b', 'berkeley': r'\bUC Berkeley\b', 'ethz': r'\bETH Z(?:u|ü)rich\b'}
 LABEL = re.compile(r'(?<![\w])([1-9]\d?)(?!\d)[ \t\n]+(?=[A-Z])')
-SECTION = re.compile(r'^(?:Abstract|Introduction|Related|Background|Conclusion|Experiment|Method|Problem|We |Our |The |This |In )', re.I)
+SECTION = re.compile(r'^(?:Abstract|Introduction|Related|Background|Conclusion|Experiment|Method|Problem|Results?|Discussion|Preliminar|Implementation|Notation|Research |We |Our |This |In )', re.I)
+ARTIFACT = re.compile(r'(?:^|[/_.?=&-])(?:posters?|slides?|presentation|supp(?:lement(?:ary)?)?|cv|resume)(?:[/_.?=&-]|$)', re.I)
 
 
 def marker_tie(text, names, school):
@@ -94,7 +95,7 @@ def legacy_urls(school):
 
 def pdf_locations(url):
     """Existing publisher URL patterns, with the correct PMLR volume layout first."""
-    if not isinstance(url, str) or not url.startswith(('https://', 'http://')):
+    if not isinstance(url, str) or not url.startswith(('https://', 'http://')) or ARTIFACT.search(url):
         return []
     url = url.replace('http://', 'https://')
     if 'arxiv.org/abs/' in url:
@@ -225,7 +226,8 @@ def run(rank, limit):
             if not file.exists():
                 file.write_bytes(content)
             text = page1_text(content)
-            if norm_title(ref['title']) not in norm_title(text[:2200]):
+            title, head = norm_title(ref['title']), norm_title(text[:1400])
+            if title not in head or head.index(title) > 400:
                 item['reason'] = 'title_not_on_original_first_page'; attempts.append(item); continue
             byline_names = [n for n in byline if nm.match(n)]
             how, quotes, explicit_markers = marker_tie(text, [*names, *byline_names], school)

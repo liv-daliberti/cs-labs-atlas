@@ -24,6 +24,11 @@ def test_pi_may_have_a_genuine_joint_affiliation():
     assert B.marker_tie(text, ['Jun Zhu'], 'tsinghua')[0] == 'marker'
 
 
+def test_institution_starting_with_the_is_an_affiliation():
+    text = 'Title\nBei Yu1\n1 The Chinese University of Hong Kong\n'
+    assert B.marker_tie(text, ['Bei Yu'], 'cuhk')[0] == 'marker'
+
+
 def test_bare_university_name_does_not_override_different_marker():
     text = 'Title\nSergey Levine 2 Other Person 1\n1 UC Berkeley 2 MIT.\n'
     assert B.marker_tie(text, ['Sergey Levine'], 'berkeley') == (None, [], True)
@@ -37,3 +42,5 @@ def test_full_multicomponent_given_name_and_reversed_catalogue_form():
 def test_pdf_url_patterns_use_existing_publisher_layouts():
     assert B.pdf_locations('https://proceedings.mlr.press/v235/luo24h.html')[0] == 'https://raw.githubusercontent.com/mlresearch/v235/main/assets/luo24h/luo24h.pdf'
     assert B.pdf_locations('https://proceedings.mlr.press/v48/balkanski16.html')[0] == 'https://proceedings.mlr.press/v48/balkanski16.pdf'
+    assert B.pdf_locations('https://example.edu/poster/paper.pdf') == []
+    assert B.pdf_locations('https://example.edu/cv.pdf') == []
