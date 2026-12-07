@@ -48,7 +48,7 @@ def main():
                 if e.get(k):indices[(r['pi'],ndoi(e[k])if k=='doi'else e[k])]=r
     assert all(k in indices for k in old_keys)
     def url(r):
-        return 'https://doi.org/'+ndoi(r['doi']) if r.get('doi') else next((r[k]for k in ['landing','oa','work','openalex','dblp']if isinstance(r.get(k),str)and r[k].startswith(('https://','http://'))),'')
+        return 'https://doi.org/'+ndoi(r['doi']) if r.get('doi') else next((r[k]for k in ['landing','oa','work','openalex','dblp']if isinstance(r.get(k),str)and r[k].startswith(('https://','http://'))),('https://dblp.org/rec/'+r['work'])if r.get('work')else'')
     admitted=[dict(pi=r['pi'],year=r['year'],publication_date=r.get('date'),title=r['title'],doi=r.get('doi')or'',openalex=r.get('oa')or'',work=r.get('work')or'',paper_url=url(r),identity=r.get('identity')or'',appointment=json.dumps(r.get('appointment'),ensure_ascii=False))for r in sorted(native,key=lambda r:(r['pi'],-r['year'],r['title']))]
     assert admitted and all(r['paper_url'].startswith(('http://','https://'))for r in admitted)
     write('papers-admitted.csv',admitted)
@@ -60,7 +60,7 @@ def main():
     for row in distinct.values():row['faculty']='; '.join(sorted(set(row['faculty'])))
     write('papers-distinct.csv',list(distinct.values()))
     write('papers-by-year.csv',[dict(year=y,faculty_paper_links=sum(r['year']==y for r in native),distinct_native_works=len({r.get('oa')or r.get('work')for r in native if r['year']==y}),faculty_with_papers=len({r['pi']for r in native if r['year']==y}))for y in range(2016,2027)])
-    write('primary-publication-leads.csv',[dict(pi='Sonali Chaturvedi',year=2026,title='A Streamlined Protocol for Modeling Human Cytomegalovirus Latency in Kasumi-3 Cells',source_url='https://www.chaturvedilab.org/publications',source_asset='https://www.chaturvedilab.org/static/js/main.bc7c9cee.js',status='Faculty-owned publication list; independent paper URL and index record not located; excluded from verified native and indexed bibliography counts')])
+    write('primary-publication-leads.csv',[dict(pi='Sonali Chaturvedi',year=2026,title='A Streamlined Protocol for Modeling Human Cytomegalovirus Latency in Kasumi-3 Cells',source_url='https://www.chaturvedilab.org/pi',source_asset='https://www.chaturvedilab.org/static/js/main.bc7c9cee.js',status='Faculty-owned publication list; independent paper URL and index record not located; excluded from verified native and indexed bibliography counts')])
     bibliography=list(csv.DictReader((OUT/'faculty-bibliography-combined-2016-2026.csv').open()))
     assert {r['pi']for r in bibliography}=={p['pi']for p in pis}
     assert all(2016<=int(r['year'])<=2026 and r['paper_url'].startswith(('http://','https://'))for r in bibliography)
@@ -102,7 +102,7 @@ The existing90listedfaculty were preserved. The full reviewed-author search exha
 - **{len(bibliography):,} faculty bibliography entries**, across all affiliations, cover every faculty member and every requested year. Every entry has a paper URL: `faculty-bibliography-combined-2016-2026.csv`.
 - **{len(native):,} verified UCR PI-paper links**, across {result['labs_with_native_UCR_papers']}/90 faculty: `papers-admitted.csv`. These satisfy the existing identity, school, faculty-date, research-genre and edition guards.
 - `faculty-summary.csv` contains all90 faculty and annual native counts; `faculty-bibliography-status.csv` distinguishes admitted editions from entries outside or without verified UCR lab scope.
-- Zero-admission faculty: {', '.join(result['remaining_empty_native_labs'])or'none'}. Their bibliographies remain available; zero native admission is not a claim of zero publications.
+- Zero-admission faculty: {', '.join(result['remaining_empty_native_labs'])or'none'}. Their bibliographies remain available; zero native admission is not a claim of zero publications. `primary-publication-leads.csv` retains the faculty-owned 2026 virology protocol whose independent paper URL and index record were not located.
 
 Sources include the49,128-work frozen institutional sweep, the official monthly DBLP bulk dump, complete2016–2026reviewed-author queries, all11registrar-linked annual catalogues, retained owned faculty biographies/CVs, and literal dated faculty-role evidence. Existing snapshot and scientific admission guards were preserved. The original90 faculty and all original student rows and links were preserved.
 
