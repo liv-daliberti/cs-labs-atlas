@@ -47,7 +47,6 @@ def main():
     if listing_path.exists():
         listings=sqlite3.connect(listing_path.as_uri()+'?mode=ro',uri=True)
         archived.update({r[0]:r for r in listings.execute('select capture_url,http_status,sha256,raw_zlib from captures')})
-    prior=None
     kit=Fetcher(OUT/'history-captures.sqlite',deadline=time.time()+1200)
     with kit.db_lock:
         for row in original.execute('select host,fetched_at,status,body from robots'):kit.con.execute('insert or ignore into robots values (?,?,?,?)',row)
