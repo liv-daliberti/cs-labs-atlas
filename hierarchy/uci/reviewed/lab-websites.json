@@ -20845,8 +20845,8 @@
   {
    "pi": "Tingting Nian",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-06): The official Merage School profile links the personal website https://sites.google.com/site/tingtingnian1016/resume, which now asks for a Google sign-in, so it was not read; no other own site was found.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T17:40:26+00:00",
    "checks": [
     {
@@ -20875,20 +20875,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://merage.uci.edu/research-faculty/faculty-directory/Tingting-Nian.html",
-     "at": "2026-12-06T22:45:45+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "e9eafbc177bac194b2f23ca3da6f501ba59018467362b77c2247d894e8041a6f",
-     "quote": "Personal website"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260407175530id_/https://catalogue.uci.edu/faculty/",
-     "at": "2026-12-06T22:45:45+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "34c64e779e21316f53b02e5cb6deb585ba7d578950b035179dd4f971b8a35c0c",
-     "quote": "Tingting Nian , Ph.D. New York University , Associate Professor of Paul Merage School of Business"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/tingtingnian1016/home",
+     "at": "2026-12-07T03:05:51+00:00",
+     "sha256": "8e1569b2f7182a013e6232a3acbeb5e3c490c358d8b683362eb80d29c1de5081",
+     "name_quote": "Tingting Nian",
+     "tie_quote": "Currently an associate professor of Information Systems in the Paul Merage School of Business at the University of California at Irvine",
+     "reviewer": "claude-cohort-stage3-1204",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-06",
+     "note": "The person's own site, which the official Merage School profile links; the live page now asks for a Google sign-in, so the public archived copy https://web.archive.org/web/20250714141252id_/https://sites.google.com/site/tingtingnian1016/home was read."
     }
    ],
    "places_checked": [
@@ -20897,23 +20893,37 @@
    "checked_at": "2026-12-04T17:40:24+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The official Merage School profile links the personal website https://sites.google.com/site/tingtingnian1016/resume, which now asks for a Google sign-in, so it was not read; no other own site was found.",
-   "review_sources": [
+   "url": "https://sites.google.com/site/tingtingnian1016/home",
+   "kind": "pi_homepage",
+   "sha256": "8e1569b2f7182a013e6232a3acbeb5e3c490c358d8b683362eb80d29c1de5081",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://merage.uci.edu/research-faculty/faculty-directory/Tingting-Nian.html",
-     "sha256": "e9eafbc177bac194b2f23ca3da6f501ba59018467362b77c2247d894e8041a6f",
-     "quote": "Personal website"
-    },
-    {
-     "url": "https://web.archive.org/web/20260407175530id_/https://catalogue.uci.edu/faculty/",
-     "sha256": "34c64e779e21316f53b02e5cb6deb585ba7d578950b035179dd4f971b8a35c0c",
-     "quote": "Tingting Nian , Ph.D. New York University , Associate Professor of Paul Merage School of Business"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/tingtingnian1016/home",
+     "at": "2026-12-07T03:05:51+00:00",
+     "sha256": "8e1569b2f7182a013e6232a3acbeb5e3c490c358d8b683362eb80d29c1de5081",
+     "name_quote": "Tingting Nian",
+     "tie_quote": "Currently an associate professor of Information Systems in the Paul Merage School of Business at the University of California at Irvine",
+     "reviewer": "claude-cohort-stage3-1204",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-06",
+     "note": "The person's own site, which the official Merage School profile links; the live page now asks for a Google sign-in, so the public archived copy https://web.archive.org/web/20250714141252id_/https://sites.google.com/site/tingtingnian1016/home was read."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The person's own site, which the official Merage School profile links; the live page now asks for a Google sign-in, so the public archived copy https://web.archive.org/web/20250714141252id_/https://sites.google.com/site/tingtingnian1016/home was read.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Elizabeth L. Read",
