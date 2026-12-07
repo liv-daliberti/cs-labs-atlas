@@ -1,0 +1,27 @@
+"""Validate isolated additions and preserve the complete original native package."""
+import gzip, hashlib, json, os, subprocess
+from pathlib import Path
+import atlas_paths as P
+OUT=Path(os.environ['EDINBURGH_REPORT'])
+def read(p):return json.loads(Path(p).read_text())
+def papers(p):return [json.loads(l) for l in gzip.open(p,'rt') if l.strip()]
+def main():
+    baseline=read(OUT/'baseline-files.json')
+    for name,e in baseline.items():
+        assert hashlib.sha256(Path(e['path']).read_bytes()).hexdigest()==e['sha256'],('Canonical baseline changed',name)
+    old=read(baseline['pis.json']['path']);new=read(P.data('pis.json','edinburgh'))
+    assert len(new)==len(old)==190 and {p['pi'] for p in old}=={p['pi'] for p in new}
+    a=papers(baseline['lab_papers.jsonl.gz']['path']);b=papers(P.data('lab_papers.jsonl.gz','edinburgh'))
+    key=lambda r:(r['pi'],r.get('oa'),r.get('work'))
+    assert {key(r) for r in a}<={key(r) for r in b}
+    assert read(baseline['students.json']['path'])==read(P.data('students.json','edinburgh'))
+    assert papers(baseline['student_papers.jsonl.gz']['path'])==papers(P.data('student_papers.jsonl.gz','edinburgh'))
+    subprocess.run([str(P.PY),str(P.TOOLS/'validate.py'),'edinburgh','--json',str(OUT/'trial-validation.json')],check=True)
+    bindings=read(P.data('identity-bindings-school.json','edinburgh'))
+    P.reviewed_path('identity-bindings-school.json','edinburgh',code=OUT.parents[2]).write_text(json.dumps(bindings,indent=1,ensure_ascii=False)+'\n')
+    result=dict(school='edinburgh',faculty_preserved=len(new),original_paper_links_preserved=len(a),all_students_and_links_preserved=True,
+        canonical_inputs_unchanged=True,pi_paper_links=len(b),labs_with_papers=sum(bool(p['counts']['labPapers']) for p in new),
+        labs_without_papers=[p['pi'] for p in new if not p['counts']['labPapers']],years={y:sum(r['year']==y for r in b) for y in range(2016,2027)})
+    assert all(result['years'].values()),'Every requested year must be represented'
+    (OUT/'trial-preservation.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result,indent=2))
+if __name__=='__main__':main()

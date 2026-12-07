@@ -1,0 +1,50 @@
+"""Export complete inspected Edinburgh results and reproducible final hashes."""
+import collections,csv,hashlib,json,os
+from pathlib import Path
+import atlas_paths as P
+OUT=Path(os.environ['EDINBURGH_REPORT']);RECIPE=Path(os.environ['EDINBURGH_TABLE_DIR'])
+def rows(name):return list(csv.DictReader((OUT/name).open()))
+def main():
+    result=json.loads((OUT/'integration-result.json').read_text());receipt=json.loads((OUT/'receipt.json').read_text())
+    old={p['pi']:p for p in json.loads((OUT/'native-before-integration'/'pis.json').read_text())};ps=json.loads(P.data('pis.json','edinburgh').read_text())
+    by_pi=collections.defaultdict(collections.Counter)
+    for r in rows('papers-flagged.csv'):by_pi[r['pi']][r['integration_status']]+=1
+    labs=[dict(pi=p['pi'],native_before=old[p['pi']]['counts']['labPapers'],native_after=p['counts']['labPapers'],
+        admitted_discovery_records=by_pi[p['pi']]['admitted_native'],flagged_discovery_records=by_pi[p['pi']]['flagged_not_admitted']) for p in sorted(ps,key=lambda p:p['pi'])]
+    for name,data in [('integration-lab-summary.csv',labs),('labs-without-admitted-papers.csv',[r for r in labs if not r['native_after']])]:
+        with (OUT/name).open('w',newline='') as f:
+            w=csv.DictWriter(f,fieldnames=list(labs[0]));w.writeheader();w.writerows(data)
+    years='\n'.join(f"| {r['year']} | {int(r['source_associations']):,} | {int(r['native_pi_paper_links']):,} | {int(r['distinct_native_works']):,} | {r['labs_with_papers']} |" for r in rows('papers-by-year.csv'))
+    distinct=len(rows('papers-distinct.csv'));total=sum(result['discovery_flags'].values());held=result['discovery_flags'].get('flagged_not_admitted',0)
+    api=receipt.get('full_window_api',{})
+    text=f'''# Edinburgh publication recovery — 2016–2026
+
+The rebuilt package contains **{result['pi_paper_links_after']:,} PI–paper links across {result['labs_with_papers_after']} of 190 labs**, up from 33 links across eight labs. The distinct-paper export groups {distinct:,} DOI/native bibliographic records ({result['unique_native_works']:,} native work IDs). All 190 accepted PIs, all 33 original paper links and all student records were preserved.
+
+[Updated table](../../schools/easy-wins-20261126/table.md) · [Every admitted PI–paper link](papers-admitted.csv) · [Distinct admitted papers and their PIs](papers-distinct.csv) · [Complete inspected inventory and flags](papers-flagged.csv) · [Counts by lab](integration-lab-summary.csv) · [Remaining empty labs](labs-without-admitted-papers.csv)
+
+| Year | Source associations | Admitted PI–paper links | Native work IDs | Labs with papers |
+| --- | ---: | ---: | ---: | ---: |
+{years}
+
+The search covers every existing PI and all years 2016–2026 inclusive using the retained institutional OpenAlex snapshot, original author profiles and complete publication lists in the official DBLP bulk dump, public owned homepages and full-window OpenAlex author queries. The latter made {api.get('calls',0)} calls and found {api.get('novel_source_associations',0):,} novel source associations; original responses are retained. This is the complete inspected set from the recorded sources, not a claim that every paper ever produced by these labs has been found.
+
+Every one of the {total:,} inventory associations has a final status: {total-held:,} match native records and {held:,} remain flagged. Source versions and duplicate bibliographies can outnumber native links. The exact native set is in `papers-admitted.csv`; `papers-distinct.csv` groups DOI/native identifiers and lists each associated PI. Flags identify unbound or incompatible identities, absent institutional authorship, unproved appointment years, possible other versions, and remaining native filters. They are review leads, not exact transcripts of all builder rejection reasons.
+
+All automatic and ambiguous author proposals were reviewed against full original bylines, subject venues, ORCIDs and primary bibliographic context. Medical and particle-physics namesakes remain excluded. The Engineering Istvan Gyongy uses only the previously verified owned ORCID; the Mathematics author is distinct. Conflicting or weak extra author clusters stay held. Publication aliases require original owned-page or official bibliography evidence.
+
+The normal native identity, institutional authorship, appointment-date, paper-type and edition guards remain in force. Appointment evidence comes from existing dated faculty rosters and individually reviewed explicit faculty chronologies. Edinburgh's existing listing-continuity setting remains false; the missing 2018 roster and other unproved gaps are not bridged by publication dates. Current staff cards do not establish earlier faculty start dates. The frozen institution sweep is preserved; reviewed responses created after its cutoff are handled separately under D-0073.
+
+Source-access refusals are retained and respected. The Research Explorer host refusal prevents further direct requests there; independently permitted owned homepages and retained sources supply additional evidence. Unresolved records and inaccessible evidence remain visible for follow-up. Other schools' recorded scientific table observations are preserved.
+
+`receipt.json` pins source inputs and counts. `review-decisions.json` and `identity-integration-review.json` record identity review. `faculty-history-review.json` and the retained original bytes document date evidence. `all-years-api-review.csv` records late-work decisions. `trial-preservation.json` and `native-validation.json` verify the rebuilt package. `integration-manifest.json` pins all published artifacts by SHA-256. Scripts alongside this report use routed data paths, isolated trial roots and commit-pinned Slurm jobs.
+'''
+    (OUT/'README.md').write_text(text)
+    names=['pis.json','students.json','report.json','lab_papers.jsonl.gz','student_papers.jsonl.gz','identity-bindings-school.json','census-overrides-school.json','post-snapshot-works.json','dblp-dump-persons-school.json.gz','dblp-dump-pages-school.json.gz']
+    paths={n:P.data(n,'edinburgh') for n in names if P.data(n,'edinburgh').exists()}
+    for name in ['papers-flagged.csv','papers-admitted.csv','papers-distinct.csv','papers-by-year.csv','integration-result.json','integration-lab-summary.csv','labs-without-admitted-papers.csv','native-validation.json','receipt.json','papers.csv','source-paper-records.csv','lab-summary.csv','dblp-persons.json.gz','openalex-source-works.jsonl.gz','identity-proposals.json','review-decisions.json','identity-integration-review.json','trial-preservation.json','faculty-history-review.json','all-years-api-proposals.json.gz','all-years-api-review.csv','all-years-api-source-works.jsonl.gz','historical-primary-sources.jsonl.gz','name-aliases.json']:
+        if (OUT/name).exists():paths[name]=OUT/name
+    paths.update({'table/'+n:RECIPE/n for n in ['table.md','table.csv','table.txt','snapshot.json','snapshot-ranked.json','onboarding-snapshot.json']})
+    manifest={n:dict(path=str(p),sha256=hashlib.sha256(p.read_bytes()).hexdigest(),bytes=p.stat().st_size) for n,p in paths.items()}
+    (OUT/'integration-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n');print(json.dumps(result,indent=2))
+if __name__=='__main__':main()
