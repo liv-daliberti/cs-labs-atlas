@@ -1,0 +1,1363 @@
+{
+ "school": "rutgers",
+ "generated_at": "2026-12-04T18:45:38+00:00",
+ "tool": "tools/labpage_audit.py",
+ "standard": "docs/LAB-PAGES.md",
+ "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
+ "rules": {
+  "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
+  "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
+ },
+ "students": [
+  {
+   "name": "Anqi Zhao",
+   "role": null,
+   "years": [
+    2016,
+    null
+   ],
+   "url": "https://dumptydg.wixsite.com/mysite/students",
+   "sha256": "f1ae82ae23bcc514c751fd1fd8a6ad5910dcd02f0ba1dc31981773ff3c8253f7",
+   "quote": "Anqi Zhao (2016) Co-advisor: Joseph Blitzstein. Dissertation title : Time for a new angle! Unravel the",
+   "note": "lab-page audit 2026-12-04; section: Current position",
+   "pi": "Tirthankar DasGupta",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zach Branson",
+   "role": null,
+   "years": [
+    2019,
+    null
+   ],
+   "url": "https://dumptydg.wixsite.com/mysite/students",
+   "sha256": "f1ae82ae23bcc514c751fd1fd8a6ad5910dcd02f0ba1dc31981773ff3c8253f7",
+   "quote": "Zach Branson (2019) Co-advisors: Luke Miratrix and Jose Zubizarreta. Dissertation title : Innovations in",
+   "note": "lab-page audit 2026-12-04; section: Current position",
+   "pi": "Tirthankar DasGupta",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiaokang Luo",
+   "role": null,
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://dumptydg.wixsite.com/mysite/students",
+   "sha256": "f1ae82ae23bcc514c751fd1fd8a6ad5910dcd02f0ba1dc31981773ff3c8253f7",
+   "quote": "Xiaokang Luo (2023) (Co-advisors: Nicole Pashley and Minge Xie) Dissertation title: Interval estimation for the",
+   "note": "lab-page audit 2026-12-04; section: Current position",
+   "pi": "Tirthankar DasGupta",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Arun Ravichandran",
+   "role": null,
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://dumptydg.wixsite.com/mysite/students",
+   "sha256": "f1ae82ae23bcc514c751fd1fd8a6ad5910dcd02f0ba1dc31981773ff3c8253f7",
+   "quote": "Arun Ravichandran (2024) (Co-advisors: Nicole Pashley and Michael Stein) Dissertation title: Searching for optimal",
+   "note": "lab-page audit 2026-12-04; section: Current position",
+   "pi": "Tirthankar DasGupta",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Suvrojit Ghosh",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://dumptydg.wixsite.com/mysite/students",
+   "sha256": "f1ae82ae23bcc514c751fd1fd8a6ad5910dcd02f0ba1dc31981773ff3c8253f7",
+   "quote": "Suvrojit Ghosh (expected to Graduate in 2026) (Co-advisor: Koulik Khamaru)",
+   "note": "lab-page audit 2026-12-04; section: Current position",
+   "pi": "Tirthankar DasGupta",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Deze Liu",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.rutgers.edu/swarm-intelligence-lab/group/",
+   "sha256": "619cdeba54659acda2ea40ba2d024f56aeb21d06467033e2feb7e51ec141d691",
+   "quote": "Deze Liu (PhD Candidate) Bio: Deze Liu received his B.S.",
+   "note": "lab-page audit 2026-12-04; section: Current Swarm Members",
+   "pi": "Daniel Burbano Lombana",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Mohammad Tuqan",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.rutgers.edu/swarm-intelligence-lab/group/",
+   "sha256": "619cdeba54659acda2ea40ba2d024f56aeb21d06467033e2feb7e51ec141d691",
+   "quote": "Mohammad Tuqan (PhD Candidate) Bio: Mohammad received his Bachelor",
+   "note": "lab-page audit 2026-12-04; section: Current Swarm Members",
+   "pi": "Daniel Burbano Lombana",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Julia Alvarado",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.rutgers.edu/swarm-intelligence-lab/group/",
+   "sha256": "619cdeba54659acda2ea40ba2d024f56aeb21d06467033e2feb7e51ec141d691",
+   "quote": "Julia Alvarado (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Current Swarm Members",
+   "pi": "Daniel Burbano Lombana",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Christopher Minervini",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.rutgers.edu/swarm-intelligence-lab/group/",
+   "sha256": "619cdeba54659acda2ea40ba2d024f56aeb21d06467033e2feb7e51ec141d691",
+   "quote": "Christopher Minervini (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Current Swarm Members",
+   "pi": "Daniel Burbano Lombana",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Cy Westbrook",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.rutgers.edu/swarm-intelligence-lab/group/",
+   "sha256": "619cdeba54659acda2ea40ba2d024f56aeb21d06467033e2feb7e51ec141d691",
+   "quote": "Cy Westbrook (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Current Swarm Members",
+   "pi": "Daniel Burbano Lombana",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Angelina Wang",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.rutgers.edu/swarm-intelligence-lab/group/",
+   "sha256": "619cdeba54659acda2ea40ba2d024f56aeb21d06467033e2feb7e51ec141d691",
+   "quote": "Angelina Wang (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Current Swarm Members",
+   "pi": "Daniel Burbano Lombana",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Jenna Sciacchitano",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.rutgers.edu/swarm-intelligence-lab/group/",
+   "sha256": "619cdeba54659acda2ea40ba2d024f56aeb21d06467033e2feb7e51ec141d691",
+   "quote": "Jenna Sciacchitano (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Current Swarm Members",
+   "pi": "Daniel Burbano Lombana",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Blen Daniel",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.rutgers.edu/swarm-intelligence-lab/group/",
+   "sha256": "619cdeba54659acda2ea40ba2d024f56aeb21d06467033e2feb7e51ec141d691",
+   "quote": "Blen Daniel (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Current Swarm Members",
+   "pi": "Daniel Burbano Lombana",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Sylvester Omungu",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://sites.rutgers.edu/swarm-intelligence-lab/group/",
+   "sha256": "619cdeba54659acda2ea40ba2d024f56aeb21d06467033e2feb7e51ec141d691",
+   "quote": "Sylvester Omungu (MS",
+   "note": "lab-page audit 2026-12-04; section: Past Swarm Members",
+   "pi": "Daniel Burbano Lombana",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Akhil Sankar",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://sites.rutgers.edu/swarm-intelligence-lab/group/",
+   "sha256": "619cdeba54659acda2ea40ba2d024f56aeb21d06467033e2feb7e51ec141d691",
+   "quote": "Akhil Sankar (MS",
+   "note": "lab-page audit 2026-12-04; section: Past Swarm Members",
+   "pi": "Daniel Burbano Lombana",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ali Khan",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://sites.rutgers.edu/swarm-intelligence-lab/group/",
+   "sha256": "619cdeba54659acda2ea40ba2d024f56aeb21d06467033e2feb7e51ec141d691",
+   "quote": "Ali Khan (Aresty Summer Science Program, UG",
+   "note": "lab-page audit 2026-12-04; section: Past Swarm Members",
+   "pi": "Daniel Burbano Lombana",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wei Bao",
+   "role": "masters",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://sites.rutgers.edu/swarm-intelligence-lab/group/",
+   "sha256": "619cdeba54659acda2ea40ba2d024f56aeb21d06467033e2feb7e51ec141d691",
+   "quote": "Wei Bao (MS",
+   "note": "lab-page audit 2026-12-04; section: Past Swarm Members",
+   "pi": "Daniel Burbano Lombana",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jingyi Wang",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://sites.google.com/site/shirinjalali/group",
+   "sha256": "4b6e4742d1d92c242c338aa9ec8ae138ac3abdbc67ea9badfb4fd2dcf237fd5e",
+   "quote": "Jingyi Wang (Spring 2024)",
+   "note": "lab-page audit 2026-12-04; section: Research group > Undergraduate students",
+   "pi": "Shirin Jalali",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ava Leung",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://sites.google.com/site/shirinjalali/group",
+   "sha256": "4b6e4742d1d92c242c338aa9ec8ae138ac3abdbc67ea9badfb4fd2dcf237fd5e",
+   "quote": "Ava Leung (Spring 2026)",
+   "note": "lab-page audit 2026-12-04; section: Research group > Undergraduate students",
+   "pi": "Shirin Jalali",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jasleen Chhatwal",
+   "role": "undergraduate",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://sites.google.com/site/shirinjalali/group",
+   "sha256": "4b6e4742d1d92c242c338aa9ec8ae138ac3abdbc67ea9badfb4fd2dcf237fd5e",
+   "quote": "Jasleen Chhatwal (Spring 202 5 )",
+   "note": "lab-page audit 2026-12-04; section: Research group > Undergraduate students",
+   "pi": "Shirin Jalali",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Bhanavi Senthil",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://sites.google.com/site/shirinjalali/group",
+   "sha256": "4b6e4742d1d92c242c338aa9ec8ae138ac3abdbc67ea9badfb4fd2dcf237fd5e",
+   "quote": "Bhanavi Senthil (Summer 2024)",
+   "note": "lab-page audit 2026-12-04; section: Research group > Undergraduate students",
+   "pi": "Shirin Jalali",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shreya Pandey",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://sites.google.com/site/shirinjalali/group",
+   "sha256": "4b6e4742d1d92c242c338aa9ec8ae138ac3abdbc67ea9badfb4fd2dcf237fd5e",
+   "quote": "Shreya Pandey (Summer 2023)",
+   "note": "lab-page audit 2026-12-04; section: Research group > Undergraduate students",
+   "pi": "Shirin Jalali",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Humyra Haque",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://sites.google.com/site/shirinjalali/group",
+   "sha256": "4b6e4742d1d92c242c338aa9ec8ae138ac3abdbc67ea9badfb4fd2dcf237fd5e",
+   "quote": "Humyra Haque (Spring 2023)",
+   "note": "lab-page audit 2026-12-04; section: Research group > Undergraduate students",
+   "pi": "Shirin Jalali",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiang Xiao",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://sites.google.com/site/shirinjalali/group",
+   "sha256": "4b6e4742d1d92c242c338aa9ec8ae138ac3abdbc67ea9badfb4fd2dcf237fd5e",
+   "quote": "Xiang Xiao (Summer 2022)",
+   "note": "lab-page audit 2026-12-04; section: Research group > Undergraduate students",
+   "pi": "Shirin Jalali",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Haolin Jiang",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://asherliu.github.io",
+   "sha256": "fd1049729a024262031d826f919dc80f64e08a05537b497c9e284d0c532ff26f",
+   "quote": "Haolin Jiang (Since Fall 2024; BS: University of Electronic Science and Technology of China; SIGMOD '26)",
+   "note": "lab-page audit 2026-12-04; section: PhD students",
+   "pi": "Hang Liu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Abhishek Saini",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://asherliu.github.io",
+   "sha256": "fd1049729a024262031d826f919dc80f64e08a05537b497c9e284d0c532ff26f",
+   "quote": "Abhishek Saini (Since Fall 2024; BS: Indian Institute of Technology, Madras; MS: U of Washington, Seattle)",
+   "note": "lab-page audit 2026-12-04; section: PhD students",
+   "pi": "Hang Liu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sirjana Bhatta",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://asherliu.github.io",
+   "sha256": "fd1049729a024262031d826f919dc80f64e08a05537b497c9e284d0c532ff26f",
+   "quote": "Sirjana Bhatta (Since Fall 2025; BS: Thapathali Campus, Tribhuvan University)",
+   "note": "lab-page audit 2026-12-04; section: PhD students",
+   "pi": "Hang Liu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Weihang Li",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://asherliu.github.io",
+   "sha256": "fd1049729a024262031d826f919dc80f64e08a05537b497c9e284d0c532ff26f",
+   "quote": "Weihang Li (Since Fall 2025; BS: University of Electronic Science and Technology of China; MS: Duke U)",
+   "note": "lab-page audit 2026-12-04; section: PhD students",
+   "pi": "Hang Liu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Santosh Pandey",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://asherliu.github.io",
+   "sha256": "fd1049729a024262031d826f919dc80f64e08a05537b497c9e284d0c532ff26f",
+   "quote": "Santosh Pandey (Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Hang Liu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shiyang Chen",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://asherliu.github.io",
+   "sha256": "fd1049729a024262031d826f919dc80f64e08a05537b497c9e284d0c532ff26f",
+   "quote": "Shiyang Chen (Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Hang Liu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Anil Gaihre",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://asherliu.github.io",
+   "sha256": "fd1049729a024262031d826f919dc80f64e08a05537b497c9e284d0c532ff26f",
+   "quote": "Anil Gaihre (Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Hang Liu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mohsen Rajabpour",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://adsarwate.github.io/group/",
+   "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+   "quote": "Mohsen Rajabpour (PhD",
+   "note": "lab-page audit 2026-12-04; section: Principal Engineer, Huawei > PhD student, University of Michigan",
+   "pi": "Anand D. Sarwate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Haider Abdelrahman",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://adsarwate.github.io/group/",
+   "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+   "quote": "Haider Abdelrahman (Rutgers), Summer 2023 WINLAB Summer Internship",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Past Students and Visitors > Past Undergraduate Students",
+   "pi": "Anand D. Sarwate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nicholas DiGirolamo",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://adsarwate.github.io/group/",
+   "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+   "quote": "Nicholas DiGirolamo (Rutgers), Summer 2023 Aresty Program",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Past Students and Visitors > Past Undergraduate Students",
+   "pi": "Anand D. Sarwate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lakshya Gour",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://adsarwate.github.io/group/",
+   "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+   "quote": "Lakshya Gour (Rutgers), Summer 2023 WINLAB Summer Internship",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Past Students and Visitors > Past Undergraduate Students",
+   "pi": "Anand D. Sarwate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tanushree Mehta",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://adsarwate.github.io/group/",
+   "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+   "quote": "Tanushree Mehta (Rutgers), Summer 2023 WINLAB Summer Internship",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Past Students and Visitors > Past Undergraduate Students",
+   "pi": "Anand D. Sarwate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ava Ostrom",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://adsarwate.github.io/group/",
+   "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+   "quote": "Ava Ostrom (Rutgers), Summer 2023 SUPER REU",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Past Students and Visitors > Past Undergraduate Students",
+   "pi": "Anand D. Sarwate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Victoria Parizot",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://adsarwate.github.io/group/",
+   "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+   "quote": "Victoria Parizot (Harvey Mudd), Summer 2023 DIMACS REU",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Past Students and Visitors > Past Undergraduate Students",
+   "pi": "Anand D. Sarwate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shreya Venugopal",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://adsarwate.github.io/group/",
+   "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+   "quote": "Shreya Venugopal, Summer 2023 WINLAB Summer Internship",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Past Students and Visitors > Past Undergraduate Students",
+   "pi": "Anand D. Sarwate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhenyuan (Desmond) Liu",
+   "role": "undergraduate",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://adsarwate.github.io/group/",
+   "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+   "quote": "Zhenyuan (Desmond) Liu (CUHK), Summer 2020",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Past Students and Visitors > Past Undergraduate Students",
+   "pi": "Anand D. Sarwate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuxiao Qu",
+   "role": "undergraduate",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://adsarwate.github.io/group/",
+   "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+   "quote": "Yuxiao Qu (CUHK), Summer 2020",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Past Students and Visitors > Past Undergraduate Students",
+   "pi": "Anand D. Sarwate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jordan Troutman",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://adsarwate.github.io/group/",
+   "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+   "quote": "Jordan Troutman (UMBC), Summer 2018 RiSE REU",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Past Students and Visitors > Past Undergraduate Students",
+   "pi": "Anand D. Sarwate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Michael Yang",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://adsarwate.github.io/group/",
+   "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+   "quote": "Michael Yang (Minerva KGI), Summer 2018 DIMACS REU",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Past Students and Visitors > Past Undergraduate Students",
+   "pi": "Anand D. Sarwate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Priyanka Mohandas",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://adsarwate.github.io/group/",
+   "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+   "quote": "Priyanka Mohandas (Rutgers), Summer 2018 SUPER REU",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Past Students and Visitors > Past Undergraduate Students",
+   "pi": "Anand D. Sarwate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Harshat Kumar",
+   "role": "undergraduate",
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://adsarwate.github.io/group/",
+   "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+   "quote": "Harshat Kumar (Rutgers), Fall 2017",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Past Students and Visitors > Past Undergraduate Students",
+   "pi": "Anand D. Sarwate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Dean Coco",
+   "role": "undergraduate",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://adsarwate.github.io/group/",
+   "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+   "quote": "Dean Coco (Cal Poly Pomona), Summer 2016 RiSE REU",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Past Students and Visitors > Past Undergraduate Students",
+   "pi": "Anand D. Sarwate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Gautam Ramasubramanian",
+   "role": "undergraduate",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://adsarwate.github.io/group/",
+   "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+   "quote": "Gautam Ramasubramanian (CCNY), Summer 2016 DIMACS REU",
+   "note": "lab-page audit 2026-12-04; section: Lab Members > Past Students and Visitors > Past Undergraduate Students",
+   "pi": "Anand D. Sarwate",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Weiping Hua",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "http://vizlab.rutgers.edu/personnel.html",
+   "sha256": "823563388724b1140c618d2e103182df2ec2a3e682e7456d631c4ca60bba0e1c",
+   "quote": "Weiping Hua (Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students:",
+   "pi": "Deborah Silver",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Li Liu",
+   "role": "phd",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "http://vizlab.rutgers.edu/personnel.html",
+   "sha256": "823563388724b1140c618d2e103182df2ec2a3e682e7456d631c4ca60bba0e1c",
+   "quote": "Li Liu (Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Graduate Students:",
+   "pi": "Deborah Silver",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ly Minh Hoang",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://emina.flywheelsites.com/current-members/",
+   "sha256": "ae75332fa7d30f0e3d229d450fa76308a70ba58ba2361c5a9f7544f6d5419777",
+   "quote": "Ly Minh Hoang PhD",
+   "note": "lab-page audit 2026-12-04; section: LAB MEMBERS ARRIVING IN FALL 2022",
+   "pi": "Emina Soljanin",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xianglong Feng",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "http://eceweb1.rutgers.edu/~sw891/students.html",
+   "sha256": "2a58a871a5b3f889a45d78ba54108c417f603f8b687c6ae4b4edc8079ff5967b",
+   "quote": "Xianglong Feng (Rutgers ECE PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Sheng Wei",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mehrdad Zaker Shahrak",
+   "role": "masters",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "http://eceweb1.rutgers.edu/~sw891/students.html",
+   "sha256": "2a58a871a5b3f889a45d78ba54108c417f603f8b687c6ae4b4edc8079ff5967b",
+   "quote": "Mehrdad Zaker Shahrak (UNL CSE MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Sheng Wei",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yiming Liao",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.google.com/site/boyuaneecs/students",
+   "sha256": "ba9aef9ed5ea608919037f4642338aad77dc1a958d6de9a481cc9a26b96f02d4",
+   "quote": "Current M.S. Students Yiming Liao",
+   "note": "lab-page audit 2026-12-04; section: Current M.S. Students",
+   "pi": "Bo Yuan",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Aoxu Zhang",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://sites.google.com/site/boyuaneecs/students",
+   "sha256": "ba9aef9ed5ea608919037f4642338aad77dc1a958d6de9a481cc9a26b96f02d4",
+   "quote": "Aoxu Zhang (graduated in 202 6 ) Next Move: PhD student in Rutgers University",
+   "note": "lab-page audit 2026-12-04; section: People > M.S. Alumni",
+   "pi": "Bo Yuan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zixuan Wang",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://sites.google.com/site/boyuaneecs/students",
+   "sha256": "ba9aef9ed5ea608919037f4642338aad77dc1a958d6de9a481cc9a26b96f02d4",
+   "quote": "Zixuan Wang (graduated in 2024) Next Move: PhD student in University of Delaware",
+   "note": "lab-page audit 2026-12-04; section: People > ) Next Move: PhD student in Rutgers University",
+   "pi": "Bo Yuan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Weitian Li",
+   "role": "phd",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://sites.google.com/site/boyuaneecs/students",
+   "sha256": "ba9aef9ed5ea608919037f4642338aad77dc1a958d6de9a481cc9a26b96f02d4",
+   "quote": "Weitian Li (graduated in 2019) Next Move: PhD student in Rutgers University",
+   "note": "lab-page audit 2026-12-04; section: People > ) Next Move: PhD student in Rutgers University",
+   "pi": "Bo Yuan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Y. Yu",
+   "role": "phd",
+   "years": [
+    2017,
+    null
+   ],
+   "url": "https://sites.google.com/view/mkjeong-rutgers",
+   "sha256": "b9d4511add1a4d164303e07d3bab0f0f42ec5423f77cb86ba2ac61cb66719564",
+   "quote": "Yi Yu, Graph Mining for Transactions Network. o Started in Fall 2017 o Expected completion date: August",
+   "note": "lab-page audit 2026-12-04; section: Currently Supervised Ph.D. Students",
+   "pi": "Myong Kee Jeong",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Taha Alhindi",
+   "role": "phd",
+   "years": [
+    2018,
+    null
+   ],
+   "url": "https://sites.google.com/view/mkjeong-rutgers",
+   "sha256": "b9d4511add1a4d164303e07d3bab0f0f42ec5423f77cb86ba2ac61cb66719564",
+   "quote": "Taha Alhindi, Machine Learning Algorithms for Disaster Monitoring. o Started in Fall 2018 o Expected",
+   "note": "lab-page audit 2026-12-04; section: Currently Supervised Ph.D. Students",
+   "pi": "Myong Kee Jeong",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Omar Alturkistani",
+   "role": "phd",
+   "years": [
+    2020,
+    null
+   ],
+   "url": "https://sites.google.com/view/mkjeong-rutgers",
+   "sha256": "b9d4511add1a4d164303e07d3bab0f0f42ec5423f77cb86ba2ac61cb66719564",
+   "quote": "Omar Alturkistani, Machine Learning Algorithms for Process Monitoring. o Started in Spring 2020 o Expected",
+   "note": "lab-page audit 2026-12-04; section: Currently Supervised Ph.D. Students",
+   "pi": "Myong Kee Jeong",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ali Tosyali",
+   "role": "phd",
+   "years": [
+    2019,
+    null
+   ],
+   "url": "https://sites.google.com/view/mkjeong-rutgers",
+   "sha256": "b9d4511add1a4d164303e07d3bab0f0f42ec5423f77cb86ba2ac61cb66719564",
+   "quote": "Ali Tosyali, New Nonnegative Matrix Factorization Techniques for Graph Mining, Spring 2019 ( Assistant",
+   "note": "lab-page audit 2026-12-04; section: Supervised Ph.D. Students Completed",
+   "pi": "Myong Kee Jeong",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nazia Badar",
+   "role": "phd",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://sites.rutgers.edu/vijay-atluri/stuents/",
+   "sha256": "af583e545055ac5b08cd38e349612c42d3025284072acbcab114ec2ce5c6268c",
+   "quote": "Nazia Badar, 2016, Information Decision Sciences department, California State University Sacramento",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Vijayalakshmi Atluri",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sadhana Jha",
+   "role": "phd",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://sites.rutgers.edu/vijay-atluri/stuents/",
+   "sha256": "af583e545055ac5b08cd38e349612c42d3025284072acbcab114ec2ce5c6268c",
+   "quote": "Sadhana Jha , 2018, University Lecturer, University of Wales Trinity Saint David, Birmingham, United Kingdom",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Vijayalakshmi Atluri",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ussama Yaqub",
+   "role": "phd",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://sites.rutgers.edu/vijay-atluri/stuents/",
+   "sha256": "af583e545055ac5b08cd38e349612c42d3025284072acbcab114ec2ce5c6268c",
+   "quote": "Ussama Yaqub , 2018, Assistant Professor, Suleman Dawood School of Business, Lahore University of Management Sci",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Vijayalakshmi Atluri",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Gunjan Batra",
+   "role": "phd",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://sites.rutgers.edu/vijay-atluri/stuents/",
+   "sha256": "af583e545055ac5b08cd38e349612c42d3025284072acbcab114ec2ce5c6268c",
+   "quote": "Gunjan Batra , 2021, Assistant Professor, Department of Information Systems and Security, Kennesaw State Univers",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Vijayalakshmi Atluri",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ayça Altay Türkoglu",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "http://gursoy.rutgers.edu/formerStudents.html",
+   "sha256": "18d8326c626ef994dc4453ad2991af1f0c7b09ba4c3db30da9b34155621c0044",
+   "quote": "Ayça Altay Türkoglu, Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Former Students",
+   "pi": "Melike Baykal-Gürsoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Andrew Benton",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "http://gursoy.rutgers.edu/formerStudents.html",
+   "sha256": "18d8326c626ef994dc4453ad2991af1f0c7b09ba4c3db30da9b34155621c0044",
+   "quote": "Andrew Benton, Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Former Students",
+   "pi": "Melike Baykal-Gürsoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Abdolmajid Yolmeh",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "http://gursoy.rutgers.edu/formerStudents.html",
+   "sha256": "18d8326c626ef994dc4453ad2991af1f0c7b09ba4c3db30da9b34155621c0044",
+   "quote": "Abdolmajid Yolmeh, Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Former Students",
+   "pi": "Melike Baykal-Gürsoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nathaniel Hobbs",
+   "role": "phd",
+   "years": [
+    2017,
+    null
+   ],
+   "url": "http://papakonstantinou.org/",
+   "sha256": "a3fae5955d4bd27800f6307b1289913b759f847f73692a798243187358bef815",
+   "quote": "Nathaniel Hobbs (9/2017 - 8/2024) co-supervised with Jaideep Vaidya assistant professor of professional practice",
+   "note": "lab-page audit 2026-12-04; section: completed PhDs (reverse chronological order):",
+   "pi": "Periklis A. Papakonstantinou",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Justin Kim",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "http://papakonstantinou.org/",
+   "sha256": "a3fae5955d4bd27800f6307b1289913b759f847f73692a798243187358bef815",
+   "quote": "Justin Kim (5/2024 - now): intern from Rutgers University, through REU DIMACS program",
+   "note": "lab-page audit 2026-12-04; section: » undergraduate student mentorship and supervision",
+   "pi": "Periklis A. Papakonstantinou",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuping Luo",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "http://papakonstantinou.org/",
+   "sha256": "a3fae5955d4bd27800f6307b1289913b759f847f73692a798243187358bef815",
+   "quote": "Yuping Luo (undergrad",
+   "note": "lab-page audit 2026-12-04; section: » completed MSc and Undergraduate Thesis supervision",
+   "pi": "Periklis A. Papakonstantinou",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lei Zhixian",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "http://papakonstantinou.org/",
+   "sha256": "a3fae5955d4bd27800f6307b1289913b759f847f73692a798243187358bef815",
+   "quote": "Lei Zhixian (undergrad",
+   "note": "lab-page audit 2026-12-04; section: » completed MSc and Undergraduate Thesis supervision",
+   "pi": "Periklis A. Papakonstantinou",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  }
+ ],
+ "papers": []
+}

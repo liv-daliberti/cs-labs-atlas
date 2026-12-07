@@ -83,6 +83,8 @@ class P(html.parser.HTMLParser):
 
 
 def decode(raw, content_type=None):
+    if raw[:2] in (b"\xff\xfe", b"\xfe\xff"):  # a UTF-16 byte-order mark settles the encoding (pages saved from Word declare charset=unicode)
+        return raw.decode("utf-16", "replace")
     cs = None
     if content_type:
         m = re.search(r"charset=([\w-]+)", content_type, re.I)

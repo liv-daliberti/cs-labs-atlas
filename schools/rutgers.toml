@@ -35,7 +35,7 @@ legacy_sweep = ""
 computing_departments = ["CS"]
 center_units = []
 profile_id_pattern = ''
-home_units = {}
+home_units = { "Computer Science" = 'computer science', "Electrical and Computer Engineering" = 'electrical (?:and|&) computer engineering', "Statistics" = 'statistics', "Mathematics" = 'mathematics', "Industrial and Systems Engineering" = 'industrial (?:and|&) systems engineering', "Psychology" = 'psychology', "Biomedical Engineering" = 'biomedical engineering', "Library and Information Science" = 'library (?:and|&) information science', "Communication" = '^(?:department of )?communication$', "Management Science and Information Systems" = 'management science (?:and|&) information systems', "Supply Chain Management" = 'supply chain management', "Mechanical and Aerospace Engineering" = 'mechanical (?:and|&) aerospace engineering', "Pathology and Laboratory Medicine" = 'pathology (?:and|&) laboratory medicine', "Radiology" = 'radiology' }
 rank_words = { teaching = '\bprofessor\s+of\s+(?:professional\s+)?practice\b' }
 
 [site]
@@ -159,8 +159,9 @@ hints = []
 path = ""
 
 [[hosts]]
+# owner 2026-12-06: may be read; its robots.txt bars only Amazonbot and Bytespider and allows /people/ for all others
 host = "www.cs.rutgers.edu"
-use = "none"
+use = "live"
 purpose = "Faculty roster and computing-unit discovery"
 probe = "https://www.cs.rutgers.edu/people/professors"
 
