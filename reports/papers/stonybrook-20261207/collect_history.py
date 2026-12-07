@@ -26,7 +26,7 @@ from staged_fetch import Fetcher
 
 OUT=Path(os.environ['STONYBROOK_REPORT'])
 SKIP=re.compile(r'dblp\.|orcid\.|scholar\.|linkedin\.|facebook\.|twitter\.|researchgate\.|scopus\.|youtube\.|wikidata\.|doi\.org|mailto:',re.I)
-CV=re.compile(r'\bcv\b|curriculum\s+vitae|\bvitae\b|resum[eé]|academic.{0,10}(?:history|appointments)|biography|about me',re.I)
+CV=re.compile(r'(?:\bcv\b|(?:^|[/_.-])cv(?:[/_.-]|$))|\bvita\b|curriculum\s+vitae|\bvitae\b|resum[eé]|academic.{0,10}(?:history|appointments)|biography|about me',re.I)
 HOME=re.compile(r'^(?:personal\s+)?(?:web\s*site|home\s*page|web\s*page|homepage|personal\s+page|website|site)$',re.I)
 
 
@@ -87,8 +87,9 @@ def main():
         # neither an identifier nor an appointment is accepted by this crawl.
         from oa_identity_candidates import name_match
         matches=[per for per in archive.values() if not per.get('disambiguation') and any(name_match(n,m,strict=True) for n in p['names'] for m in per['names'])]
-        if len(matches)==1:
-            roots += [u for u in matches[0].get('urls',[]) if (U.urlsplit(u).hostname or '').endswith(('stonybrook.edu','sunysb.edu'))]
+        school_matches=[per for per in matches if any((U.urlsplit(u).hostname or '').endswith(('stonybrook.edu','sunysb.edu')) for u in per.get('urls',[]))]
+        if len(school_matches)==1:
+            roots += [u for u in school_matches[0].get('urls',[]) if (U.urlsplit(u).hostname or '').endswith(('stonybrook.edu','sunysb.edu'))]
         linkfile=OUT/'publication-source-links.csv'
         if linkfile.exists():
             owned=[r['target_url'] for r in csv.DictReader(linkfile.open()) if r['pi']==name and re.search(r'homepage|home page|personal|website|curriculum vitae|\bcv\b',r['anchor'],re.I) and r['source_url'].rstrip('/') == str(x.get('profile_url') or '').rstrip('/')]
@@ -106,6 +107,7 @@ def main():
             body=r.get('decoded_body',body)
             if 'truncated' in (r.get('note') or ''):
                 pages.append(dict(item,note='truncated body not used as appointment evidence'));continue
+            generic=False
             if 'pdf' in (r.get('content_type') or '') or body.startswith(b'%PDF'):
                 run=subprocess.run(['pdftotext','-q','-enc','UTF-8','-','-'],input=body,capture_output=True,timeout=90)
                 text=run.stdout.decode('utf8','replace') if run.returncode==0 else ''
@@ -113,17 +115,23 @@ def main():
                 soup=BeautifulSoup(body,'html.parser')
                 for tag in soup(['script','style','noscript']):tag.decompose()
                 text=soup.get_text(' ',strip=True)
-                generic=bool(re.search(r'/people/academic|/academic\.html|/staff_faculty|/our-team',url,re.I))
-                if depth<2 and not generic:
+                generic=bool(re.search(r'/people/(?:index\.html)?$|/faculty/(?:index\.html)?$|faculty-directory\.html|/people/academic|/academic\.html|/staff_faculty|/our-team',url,re.I))
+                if depth<3:
                     links=[]
                     for a in soup.find_all('a',href=True):
                         label=' '.join(a.get_text(' ').split());target=U.urldefrag(U.urljoin(r.get('final_url') or url,a['href']))[0]
                         if not target.startswith('http') or SKIP.search(target):continue
-                        if CV.search(label+' '+U.urlsplit(target).path) and not re.search(r'/news|/events|privacy|terms|admissions|/academics/|/undergraduate/|/graduate/|/courses/',target,re.I):links.append((target,depth+1,'linked_cv_or_biography'))
-                        elif depth==0 and (HOME.fullmatch(label) or re.search(r'Web\s*:',a.parent.get_text(' ',strip=True)[:60],re.I) or re.fullmatch(r'external\s+page',label,re.I)):
+                        if generic:
+                            if any(name_match(n,label,strict=True) for n in p['names']):links.append((target,depth+1,'official_named_faculty_link'))
+                            continue
+                        pdf_version=U.urlsplit(target).path.lower().endswith('.pdf') and bool(re.search(r'PDF version',a.parent.get_text(' ',strip=True),re.I))
+                        if (CV.search(label+' '+U.urlsplit(target).path) or pdf_version) and not re.search(r'/news|/events|privacy|terms|admissions|/academics/|/undergraduate/|/graduate/|/courses/',target,re.I):links.append((target,depth+1,'linked_cv_or_biography'))
+                        elif depth<=1 and (HOME.fullmatch(label) or re.search(r'(?:Web(?:site)?|Homepage)\s*:',a.parent.get_text(' ',strip=True)[:60],re.I) or re.fullmatch(r'external\s+page',label,re.I)):
                             links.append((target,depth+1,'profile_linked_homepage'))
                     queue.extend(list(dict.fromkeys(links))[:3])
             text=' '.join(text.split());item['text']=text
+            if generic:
+                item['history_contexts']=[];pages.append(item);continue
             # Both exact machine proposals and wider context are leads only.
             for start,end,quote,pattern in FP.candidates(text,'stonybrook'):
                 candidates.append(dict(start=start,end=end,quote=quote,pattern=pattern,url=url,sha256=r['sha256'],observedAt=r.get('at')))
