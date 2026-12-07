@@ -27,7 +27,7 @@ import ftp_common as F
 import collector_quality as Q
 import robots_papers as RP
 
-SCHOOLS = "epfl mit cmu jhu princeton stanford berkeley oxford uwashington toronto cambridge uchicago harvard tsinghua gatech purdue utaustin uiuc hkust vt michigan ethz cornell umd washu sjtu nus nyu cuhk zju ntu northeastern ustc ucsd pku whu uestc seu kaist hit".split()
+SCHOOLS = "epfl mit cmu jhu princeton stanford berkeley oxford uwashington toronto cambridge uchicago harvard tsinghua gatech purdue utaustin uiuc hkust vt michigan ethz cornell umd washu sjtu nus nyu cuhk zju ntu northeastern ustc ucsd pku whu uestc seu kaist hit northwestern tau edinburgh mpg".split()
 LOCAL = ("downloaded", "fulltext_xml")
 # Owner decision D-0110: this recovery campaign may use primary storage down to 100 GiB free.
 MIN_FREE_GIB = 100
