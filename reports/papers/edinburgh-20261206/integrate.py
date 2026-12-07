@@ -133,6 +133,10 @@ def prepare():
     # Reviewed against each PI's department, source profile and publication field.
     # Older last-publication years do not prove a namesake or a faculty period.
     decisions = read_json(OUT / 'review-decisions.json')
+    for name, pid in decisions.get('dblp_accepted', {}).items():
+        assert any(q==pid for q,_ in candidate_profiles[name]), (name,pid)
+        assert decisions.get('dblp_review_evidence',{}).get(name), name
+        chosen[name]=(pid,'owned_publication_list_review')
     manual = decisions.get('accepted', {})
     mixed_names = set(decisions.get('mixed', {}))
     held_names = set(decisions.get('held', []))
@@ -175,6 +179,8 @@ def prepare():
             inherited = [o for o in person.get('orcid', []) if policy is None or o in policy.get('allowed', [])]
             b['orcid'] = list(dict.fromkeys(as_list(old.get('orcid')) + p['orcid'] + inherited))
             b['dblp_evidence'] = ev
+            if name in decisions.get('dblp_review_evidence',{}):
+                b['dblp_primary_evidence']=decisions['dblp_review_evidence'][name]
             b['why_dblp'] = f'Reviewed original official DBLP XML: {basis}; exact source profile and coauthor rules retained.'
         ids = [a for a in accepted.get(name, []) if a in evidence]
         if ids:
