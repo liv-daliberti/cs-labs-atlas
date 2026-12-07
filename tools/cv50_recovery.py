@@ -189,9 +189,13 @@ def appointment(p, year):
 
 def match_works(c, school, r):
     doi, title = ndoi(r.get('doi')), norm_title(r.get('title'))
-    rows = c.execute('select body from works where school=? and ((doi<>? and doi=?) or title=?)',
-                     (school, '', doi, title)).fetchall()
-    return [json.loads(zlib.decompress(row[0])) for row in rows]
+    # Separate equalities use both composite indexes. The equivalent OR query
+    # chooses school-only scans and rereads enormous metadata blobs on NFS.
+    rows = c.execute('select body from works where school=? and doi=?', (school, doi)).fetchall() if doi else []
+    if title:
+        rows += c.execute('select body from works where school=? and title=?', (school, title)).fetchall()
+    found = [json.loads(zlib.decompress(row[0])) for row in rows]
+    return list({w['id']: w for w in found}.values())
 
 
 def resolve(c):
