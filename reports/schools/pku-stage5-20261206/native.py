@@ -90,6 +90,15 @@ check = """import json,sys;from pathlib import Path;import stage_gate as G;g={st
 subprocess.run([sys.executable, '-c', check, str(OUT)], env=private_env, check=True)
 candidate = facts(O.out_part(OVERLAY, KEY, 'derived', layout=O.layout_of()))
 comparison = {k: dict(before=len(admitted[k]), after=len(candidate[k]), missing=sorted(admitted[k] - candidate[k]), added=sorted(candidate[k] - admitted[k])) for k in admitted}
+# The previous private native failed solely on the missing admitted comma-name.
+# Preserve its other measured positive facts too, while restoring that old form.
+previous_private_folder = O.out_part(ROOT / 'final-bounded-owned-audit-successor' / 'overlay', KEY, 'derived', layout=O.layout_of())
+previous_private = facts(previous_private_folder)
+previous_private_comparison = {k: dict(before=len(previous_private[k]), after=len(candidate[k]),
+    missing=sorted(previous_private[k] - candidate[k]), added=sorted(candidate[k] - previous_private[k])) for k in previous_private}
+name_preflight = OVERLAY.parent / 'pre-native-name-preservation.json'
+assert hashlib.sha256(name_preflight.read_bytes()).hexdigest() == 'a64ee195e655d4e998306564ccaed268e2098e534e18a6bc560ca701044be4f0'
+assert all(c['all_previous_forms_preserved'] and not c['missing'] for c in read(name_preflight)['checks'])
 # New global PI anchors need an actual independent positive source receipt.
 # Old admitted anchors remain protected independently by the subset checks.
 bindings = read(O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of()) / 'identity-bindings-school.json')
@@ -161,6 +170,9 @@ changed = [p for p in before if before[p] != after[p]]
 private_changed = [p for p, s in private_before.items() if C.fingerprint(p, s['content']) != s['fingerprint']]
 receipt = dict(school=KEY, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], canonical_unchanged=not changed,
                changed_canonical_inputs=changed, preservation=comparison,
+               previous_private_positive_fact_preservation=previous_private_comparison,
+               all_previous_private_positive_facts_preserved=not any(v['missing'] for v in previous_private_comparison.values()),
+               full_prior_name_preflight_sha256=hashlib.sha256(name_preflight.read_bytes()).hexdigest(),
                all_private_native_inputs_unchanged=not private_changed, changed_private_native_inputs=private_changed,
                approved_calendar_metadata_updates=calendar_updates,
                approved_faculty_period_updates=period_updates,
@@ -172,6 +184,7 @@ receipt = dict(school=KEY, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], c
 assert not changed, changed
 assert not private_changed, private_changed
 assert receipt['all_admitted_facts_preserved'], 'Inspect exact missing facts before considering candidate'
+assert receipt['all_previous_private_positive_facts_preserved'], 'Inspect exact missing prior private positive facts before considering candidate'
 assert not unreviewed_new_anchors, 'Inspect exact new PI anchors and obtain primary independent review before considering candidate'
 package = OUT / 'package'
 package.mkdir()
