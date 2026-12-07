@@ -18,6 +18,8 @@ for name, url, basis in [
     ('陈立军', 'https://api.crossref.org/works/10.4304/jcp.6.7.1307-1318', 'Exact DOI in full held eight-record authority; seek actual primary article contact/biography, no binding'),
     ('马宇飞', 'https://api.crossref.org/works/10.1007/978-981-92-4805-6_42', 'Exact indexed2026 chapter DOI; seek actual primary original without inheriting held global PID'),
     ('马宇飞', 'https://api.crossref.org/works/10.1109/isscc49663.2026.11409100', 'Exact indexed2026 conference DOI; publisher-deposited original resource lookup only'),
+    ('陈立军', 'http://ojs.academypublisher.com/index.php/jcp/article/view/3659', 'Literal primary resource URL deposited for exact DOI10.4304/jcp.6.7.1307-1318; public page only, stop on challenge'),
+    ('马宇飞', 'https://link.springer.com/chapter/10.1007/978-981-92-4805-6_42', 'Literal primary chapter resource URL in publisher deposit; public author metadata only, no paywall bypass'),
 ]:
     result = W.live(c, url, same_origin=True, min_delay=2)
     row = c.execute('select status,sha256,raw_zlib,content_type from live where url=?', (url,)).fetchone()
