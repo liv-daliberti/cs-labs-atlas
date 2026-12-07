@@ -91,7 +91,7 @@ def main():
             from pihier.common import norm_title
             assert norm_title(card['quote'])in norm_title(current_doc['layout_text']),('Current faculty card passage missing',pi)
             assert current_date.startswith('2026-')and len(current_date)==10,('Current role source date missing',pi)
-            period['asof']=max(date,current_date)
+            period['asof']=current_date if '.pdf'in s['url'].lower()and not period['source_document_asof']else max(date,current_date)
             period['evidence'].append(dict(url=card['url'],sha256=card['sha256'],quote=card['quote'],observed=current_date,kind='current_faculty_listing',reviewed_by='codex-usc-papers-20261207',reviewed_on='2026-12-07',original_file=original['source_file']))
             period['why']+=' A separately retained2026named ladder-faculty listing independently corroborates continuing USC faculty service. This current role proof supplies the newer endpoint; it does not redocument the older CV.'
         target=ov.setdefault(pi,{}).setdefault('periods',[])
