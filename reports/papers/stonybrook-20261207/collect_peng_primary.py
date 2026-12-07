@@ -19,10 +19,13 @@ OUT = Path(os.environ['STONYBROOK_REPORT'])
 def main():
     url = 'https://www.ece.stonybrook.edu/~pzhang/paper.html'
     fetcher = Fetcher(OUT / 'history-captures.sqlite')
-    queue = [url]
+    queue = [url,
+             'https://researchconnect.stonybrook.edu/en/publications/reachable-optimal-power-flow/',
+             'https://researchconnect.stonybrook.edu/en/publications/hamiltonian-grid-forming-methodology-and-applications-for-ibr-ric/',
+             'https://researchconnect.stonybrook.edu/en/persons/p-zhang/']
     pages = []
     for target in queue:
-        if len(pages) >= 3:
+        if len(pages) >= 5:
             break
         page = fetcher.get(target)
         meta = {k: page.get(k) for k in ['url', 'status', 'sha256', 'at', 'note']}
