@@ -1,5 +1,9 @@
 """A PI must never inherit an unmarked coauthor's university from page one."""
+import json
+from pathlib import Path
+
 import cv50_affiliation_audit as A
+import schema_check
 
 
 def case():
@@ -50,3 +54,21 @@ def test_old_arxiv_first_version_cannot_prove_later_affiliation():
     text = 'Testing private language models\nBo Li1\n1 University of Illinois Urbana-Champaign\n'
     document = dict(text=text, url='https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1701/1701.12345v1.pdf')
     assert A.qualify(value, case(), [document])[0] is None
+
+
+def test_labpage_fallback_identifier_satisfies_native_schema():
+    value = row(); value['key'] = 'owned:' + 'a' * 40
+    result = A.canonical_source_identifier(value, 'labpage')
+    schema = json.loads((Path(A.__file__).resolve().parents[1] / 'schemas/lab_papers.schema.json').read_text())
+    assert schema_check.validate(result['key'], schema['properties']['oa']) == []
+    assert result['evidence']['cv50_reference'] == 'owned:' + 'a' * 40
+
+
+def test_reviewed_author_blocks_use_the_native_evidence_method():
+    text = 'Testing private language models\nBo Li\nUniversity of Illinois Urbana-Champaign\n'
+    document = dict(text=text, manual=True, evidence=dict(how='reviewed_original_author_affiliation',
+                    quotes=['Bo Li', 'University of Illinois Urbana-Champaign'], reviewed_by='source-reader'),
+                    url='https://example.edu/paper.pdf', sha256='a'*64, source_file='/original.pdf')
+    result, _ = A.qualify(row(), case(), [document])
+    assert result['evidence']['how'] == 'reviewed_publisher_marker'
+    assert result['evidence']['cv50_binding_review']['how'] == 'reviewed_original_author_affiliation'

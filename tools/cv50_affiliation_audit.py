@@ -42,7 +42,9 @@ def qualify(row, case, documents):
             header = re.split(r'(?im)^[ \t]*abstract\b', text, maxsplit=1)[0]
             how, quotes, _ = marker_tie(header, names, case['school'])
             if not how and doc.get('manual'):
-                how, quotes = doc['evidence']['how'], doc['evidence']['quotes']
+                how, quotes = 'reviewed_publisher_marker', doc['evidence']['quotes']
+                result['evidence']['cv50_binding_review'] = {key: doc['evidence'].get(key)
+                                                             for key in ('reviewed_by', 'reviewed_on', 'why', 'how')}
             if how:
                 result['evidence'].update(how=how, quotes=quotes, url=doc['url'], pdf_sha256=doc['sha256'],
                                           source_file=doc['source_file'], cv50_affiliation_audit='explicit_original_binding')
@@ -68,6 +70,17 @@ def qualify(row, case, documents):
             result['evidence']['cv50_affiliation_audit'] = 'structured_pi_authorship'
             return result, 'structured_pi_authorship'
     return None, 'structured_pi_school_binding_unconfirmed'
+
+
+def canonical_source_identifier(row, kind):
+    """A lab-page fallback ID uses the native labpage namespace."""
+    if kind == 'labpage' and not row['evidence'].get('oa') and row['key'].startswith('owned:'):
+        original = row['key']
+        if not re.fullmatch(r'owned:[0-9a-f]{40}', original):
+            raise ValueError('Invalid original CV50 source key')
+        row['key'] = 'labpage:' + original.split(':', 1)[1]
+        row['evidence'].setdefault('cv50_reference', original)
+    return row
 
 
 def main():
@@ -121,7 +134,7 @@ def main():
                                       qualified=result is not None, reason=reason,
                                       original_row_sha256=hashlib.sha256(line.encode()).hexdigest()))
                 if result:
-                    kept.append(result)
+                    kept.append(canonical_source_identifier(result, kind))
             target = P.data(kind + '-recovered.jsonl.gz', school, root=DEST, layout='flat')
             target.parent.mkdir(parents=True, exist_ok=True)
             with P.gzip_text(target) as f:
