@@ -158,9 +158,10 @@ def freeze(a):
 FIELDS = ["school", "id", "title", "doi", "year", "status", "sha256", "byte_count", "download_url", "identity_check", "path", "verified"]
 
 
-def distinct_new(rows, aliases, missing, available):
-    """Rows have already passed canonical storage and quality checks."""
-    graph, keyed, baseline = Identities(), [], set()
+def distinct_new(rows, aliases, missing, available, held=frozenset()):
+    """Rows have already passed canonical storage and quality checks. held: file hashes an earlier campaign counted (2026-12-07: 60 papers of the
+    second campaign were second records, mostly arXiv versions, of papers the first one had counted)."""
+    graph, keyed, baseline = Identities(), [], {"sha256:" + h for h in held}
     for row in rows:
         prefix = row["school"] + "_oa_"
         oa = row["id"].removeprefix(prefix)
@@ -176,7 +177,7 @@ def distinct_new(rows, aliases, missing, available):
         representative = graph.join(keys)
         baseline.update("component:" + c for c in components if c in available)
         keyed.append((representative, components, row))
-    excluded = {graph.root(k) for k in baseline}
+    excluded = {graph.root(k) for k in baseline if k in graph.parent}
     groups = {}
     recovered = set()
     for representative, components, row in keyed:
@@ -287,7 +288,8 @@ def audit(a, rounds):
     finally:
         for db in connections.values():
             db.close()
-    unique, components = distinct_new(rows, aliases, missing, available)
+    held = {r["sha256"] for path in read_json(a.run / "PRIOR-PAPERS.json", []) for r in csv_snapshot(Path(path))}
+    unique, components = distinct_new(rows, aliases, missing, available, held)
     output = a.report / "new-papers.tmp.csv"
     with output.open("w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=list(unique[0]) if unique else ["school", "id", "path", "sha256"])

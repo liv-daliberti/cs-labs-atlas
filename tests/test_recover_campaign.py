@@ -180,3 +180,11 @@ def test_added_school_counts_only_papers_new_to_every_school(tmp_path, monkeypat
     rows.append(dict(school="s", id="w", doi="10.1/twice", sha256="another file"))
     unique, _ = C.distinct_new(rows, aliases, known, {"held-elsewhere"})
     assert len(unique) == 2 and {r["id"] for r in unique if r["school"] == "n"} >= {"n_oa_W1"}
+
+
+def test_counter_excludes_files_an_earlier_campaign_counted():
+    rows = [row(wid="published", doi="10.1/a", digest="same file"), row(wid="fresh", doi="10.1/b", digest="new file")]
+    aliases = {"doi:10.1/a": "a", "doi:10.1/b": "b"}
+    assert len(C.distinct_new(rows, aliases, {}, set())[0]) == 2
+    unique, components = C.distinct_new(rows, aliases, {}, set(), {"same file"})
+    assert [r["id"] for r in unique] == ["fresh"] and components == ["b"]
