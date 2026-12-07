@@ -1,0 +1,7 @@
+Recovered all144 SJTU labs that moved from zero to qualifying papers in the completed native trial:5,380 paper links and354 paper links for existing members. SJTU now has73 empty labs, down from217; all461 PI labs remain.
+
+The143 DBLP recoveries restore missing original records for identities already approved in committed decisions; the independent review replayed171 original person records and20,065 distinct publication records. The remaining lab, 王涛, uses an existing exact owned-work approval. The normal author, school, appointment, paper-type and edition gates were retained.22 PI records materialize already-approved DBLP bindings, and 王钰 retains existing explicitly sourced faculty periods. No new global identity, ORCID, alias or faculty-date decisions were introduced.
+
+All prior paper rows, PI labs, student memberships, student-paper links and copy decisions are preserved. All six output schemas and exact per-lab counts passed. The data and restored school-local DBLP caches are applied to the canonical school package; raw source originals and canonical backups are retained under the paths recorded in the receipts. Full bibliography completeness and whole-school closeout remain open.
+
+The CSV lists every recovered lab and paper link. papers-added.jsonl.gz retains the complete native rows, including exact authorship, affiliation, appointment, identity and edition fields. Promotion and source-review receipts bind the retained originals by SHA-256.

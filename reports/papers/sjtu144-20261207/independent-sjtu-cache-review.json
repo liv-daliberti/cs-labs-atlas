@@ -1,0 +1,3163 @@
+{
+  "reviewer": "codex-independent-source-review-resume",
+  "status": "complete",
+  "scope": "Replay preexisting SJTU DBLP bindings and exact original XML; no new identity decisions",
+  "issues": [],
+  "checks": {
+    "all_frozen_and_canonical_preimage_hashes_valid": true,
+    "prior_bindings_exactly_committed_not_new_decisions": true,
+    "baseline_preservation": {
+      "person_objects": 4381,
+      "all_person_objects_exactly_preserved": true,
+      "all_old_by_name_memberships_preserved": true,
+      "by_name_old_order_or_duplicate_representation_changed_keys": [],
+      "all_old_pages_preserved": 396,
+      "no_existing_metadata_fields_changed": true
+    },
+    "all171_person_xml_hashes_keys_names_metadata_and_prior_policies_replayed": true,
+    "all_publication_originals": {
+      "distinct_records": 20065,
+      "all_original_xml_hashes_and_bytes_match_prior_retained_store": true,
+      "all_titles_years_types_dois_ordered_author_names_and_author_orcids_match_independent_xml_parse": true,
+      "all_pid_associations_equal_exact_source_author_names": true,
+      "all_person_publication_sets_complete": true,
+      "association_count": 24494,
+      "page_strings_replayed": 14832,
+      "type_counts": {
+        "incollection": 13,
+        "book": 9,
+        "inproceedings": 7871,
+        "proceedings": 35,
+        "article": 12126,
+        "phdthesis": 11
+      },
+      "semantic_mismatches": [],
+      "no_relevant_source_records_omitted": true
+    },
+    "orcid_policy": {
+      "all171_existing_explicit_policies_present_and_unchanged": true,
+      "allowed_orcid_total": 3,
+      "native_enforcement": "pihier/identity.py filters candidate DBLP ORCIDs through p.dblpOrcidReview.allowed and records withheld values; raw metadata restoration does not positively inherit them.",
+      "no_new_orcid_grant": true
+    },
+    "all_new_by_name_keys_equal_native_normalization_of_original_person_names": true,
+    "local_read_only_copies": {
+      "source_sqlite_sha256": "839b48f27e54aae9c012b69efff483f701ae8e347b7d5857bf3cf0054faff85e",
+      "private_sqlite_sha256": "4d7f72cbfdc1288a5c8f89965cf661c2c4ed07884b2de548860b5400ce8c2e8d",
+      "reason": "Byte-identical temporary local copies avoided random NFS stalls; originals remained unchanged."
+    }
+  },
+  "persons": [
+    {
+      "pi": "金晶",
+      "pid": "https://dblp.org/pid/00/34-5",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "8834f7e15a0c7436c92cc6dceea1d44d0a627dc645083d8707d4717f72be2d38",
+      "names": [
+        "Jing Jin 0005"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-3584-5559"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 87
+    },
+    {
+      "pi": "王钰",
+      "pid": "https://dblp.org/pid/02/5889-27",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "69c7373a0a9112be03e75ff97274c3847eb416d97876b1d88c13e9e79c3d286a",
+      "names": [
+        "Yu Wang 0027"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-9500-081X"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 152
+    },
+    {
+      "pi": "赵涵",
+      "pid": "https://dblp.org/pid/03/3520-5",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "180a41d5a9e0c903231f9898a6f4a2a0be0351b14b12fa8043ae51e231526d2d",
+      "names": [
+        "Han Zhao 0005"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-1561-5329"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 42
+    },
+    {
+      "pi": "于文彬",
+      "pid": "https://dblp.org/pid/03/6166-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "166fb293c2abf0f3aa7c9f4346bc35ac020f0a71b14afda201aae90368904c58",
+      "names": [
+        "Wenbin Yu 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-6914-2136"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 37
+    },
+    {
+      "pi": "张谦",
+      "pid": "https://dblp.org/pid/04/2024-12",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "bf9138b581244bfa3aa0417792e978a98d575ab33486fe23d0de2f38075052a4",
+      "names": [
+        "Qian Zhang 0012"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-7708-8694"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 43
+    },
+    {
+      "pi": "钟浩",
+      "pid": "https://dblp.org/pid/06/5514-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "09a0b2672bca8bc8132efbe66798c3dcc7c51b73d26fb2ed72a6cc280c589cd9",
+      "names": [
+        "Hao Zhong 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-4302-9183"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 94
+    },
+    {
+      "pi": "郭遥",
+      "pid": "https://dblp.org/pid/07/6300-2",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "045ca4fb06cfc43d9a8a27d014835261d0a1bb7f7574d1a34909c45d00a231d9",
+      "names": [
+        "Yao Guo 0002"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-8041-1245"
+      ],
+      "existing_allowed_orcids": [
+        "0000-0001-8041-1245"
+      ],
+      "pub_count": 73
+    },
+    {
+      "pi": "李成林",
+      "pid": "https://dblp.org/pid/07/7910",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "2731149336fc10251e182e71bd66a2fb48f24f58a8fa9dd276ba2ed946036f8e",
+      "names": [
+        "Chenglin Li"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 273
+    },
+    {
+      "pi": "王贺升",
+      "pid": "https://dblp.org/pid/08/2190-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "e602b80becbef9fcfa5d62cba9efdf02ec9df2f2d19d119376c49974761df11a",
+      "names": [
+        "Hesheng Wang 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-9959-1634"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 459
+    },
+    {
+      "pi": "陈卫东",
+      "pid": "https://dblp.org/pid/10/1448-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "1965cdd4ca972778ffce97d207ff865a5c50c4408341d5e35e71b01e8b6ba1ce",
+      "names": [
+        "Weidong Chen 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-8757-0679"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 202
+    },
+    {
+      "pi": "董明凯",
+      "pid": "https://dblp.org/pid/10/1570-2",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "76f8966517a16296a3f7a2dc2476a483f0959a8a48556e18720ab05a8c50671f",
+      "names": [
+        "Mingkai Dong 0002"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-4839-055X"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 27
+    },
+    {
+      "pi": "高峰",
+      "pid": "https://dblp.org/pid/10/2674-11",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "dbb7d8afd094a15cd14d4b3d913e60cf5409150adc436f343f07a637192e0ccb",
+      "names": [
+        "Feng Gao 0011"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-5358-719X",
+        "0000-0002-8366-3605"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 105
+    },
+    {
+      "pi": "杨华",
+      "pid": "https://dblp.org/pid/11/4973-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "50b53e693fe4754411554038f1735a371516571ba0aaa4acb3f919dd1174fc2b",
+      "names": [
+        "Hua Yang 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-0417-234X"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 130
+    },
+    {
+      "pi": "钱诗友",
+      "pid": "https://dblp.org/pid/115/6477",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "8026c6b3611e8175f06b8435a602c85fabbf5f45aa7734ff54792684d79e8c80",
+      "names": [
+        "Shiyou Qian"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-7775-1740"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 135
+    },
+    {
+      "pi": "杨杰",
+      "pid": "https://dblp.org/pid/12/1198-2",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "c762eb64e3abd438e8e4630f0daa2c18bb51e6ddee42a706d9d1624f7be37013",
+      "names": [
+        "Jie Yang 0002"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-4801-7162"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 792
+    },
+    {
+      "pi": "程远",
+      "pid": "https://dblp.org/pid/12/1986-2",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "157614e87abcf0e0afec39c4adf25d14dca00f760222a98b7dc6cdd557a49ab3",
+      "names": [
+        "Cheng Yuan 0002"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-8083-3026"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 9
+    },
+    {
+      "pi": "肖帅",
+      "pid": "https://dblp.org/pid/120/4356-2",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "0b5204314bf672cec60f4dd61e6920c002a862dc7528d5072579c7edca923ee3",
+      "names": [
+        "Shuai Xiao 0002"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-8550-5064"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 39
+    },
+    {
+      "pi": "林洲汉",
+      "pid": "https://dblp.org/pid/121/7919",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "e0090483cc0436ca523df822610b02516888d921ba4183bd6f0a8a61fd22fabb",
+      "names": [
+        "Zhouhan Lin"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 143
+    },
+    {
+      "pi": "杨学",
+      "pid": "https://dblp.org/pid/13/1779-5",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "73145a807b5133bdfe30e2b989284db826600675af2d588eff35579e9290fdfd",
+      "names": [
+        "Xue Yang 0005"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-6287-3590",
+        "0000-0002-7084-9101"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 169
+    },
+    {
+      "pi": "甘小莺",
+      "pid": "https://dblp.org/pid/13/29",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "dcea81f438a4a762afa7f5f1ca21132f447c4be73c1cebae62a10683fb6cdd35",
+      "names": [
+        "Xiaoying Gan"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-5200-1409"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 182
+    },
+    {
+      "pi": "魏红江",
+      "pid": "https://dblp.org/pid/135/5842",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "3fe06e0f61b17569f91820584342a3094a3bd3db75982a7add39092a8443d84c",
+      "names": [
+        "Hongjiang Wei"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-9060-4152"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 103
+    },
+    {
+      "pi": "闵雄阔",
+      "pid": "https://dblp.org/pid/139/6983",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "17b9199c423920da7836a35fdc9d79c973b555a5682a0e0ef5768ddbfc22192d",
+      "names": [
+        "Xiongkuo Min"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-5693-0416"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 541
+    },
+    {
+      "pi": "连文昭",
+      "pid": "https://dblp.org/pid/139/8999",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "fe4f28d5384a413e527aa61d60407c514641b4980d89889c9b488ae37ca17c24",
+      "names": [
+        "Wenzhao Lian"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 47
+    },
+    {
+      "pi": "贺光辉",
+      "pid": "https://dblp.org/pid/14/495-2",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "f55220f272dbf608b09bfa2bc20df15514a1e904e84936245ec7e506ef77f9b5",
+      "names": [
+        "Guanghui He 0002"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-0486-6421"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 118
+    },
+    {
+      "pi": "白婷",
+      "pid": "https://dblp.org/pid/140/4333-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "9104320a0d90105d45d55d51453b981000c3fdf6c58f61cf0dd1c2d98e54a7f2",
+      "names": [
+        "Ting Bai 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-9488-9143"
+      ],
+      "existing_allowed_orcids": [
+        "0000-0001-9488-9143"
+      ],
+      "pub_count": 43
+    },
+    {
+      "pi": "郭鑫斐",
+      "pid": "https://dblp.org/pid/145/9137",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "4883b845bb39736a39eb5ede796cb6da625e0f79930eff9ce4d576837ffbf897",
+      "names": [
+        "Xinfei Guo"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-2374-3953"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 62
+    },
+    {
+      "pi": "戴国浩",
+      "pid": "https://dblp.org/pid/147/1470",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "fd119046f1ad80cdeb4af32c1b18370386931e1213973992c1f63963a3a4a15b",
+      "names": [
+        "Guohao Dai 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-8464-0130",
+        "0000-0003-0849-3252"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 197
+    },
+    {
+      "pi": "孙卫强",
+      "pid": "https://dblp.org/pid/15/2772",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "1971e05149b38789cf73758c646a665b4874a9fd0ade47c0e80412ce582707a2",
+      "names": [
+        "Weiqiang Sun"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 120
+    },
+    {
+      "pi": "张涛",
+      "pid": "https://dblp.org/pid/15/4777-27",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "522e1bbd71b965dbb9b88dc58e31a1c999b09a56f7d0da2e9e257528165ab893",
+      "names": [
+        "Tao Zhang 0027"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-7192-5153"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 102
+    },
+    {
+      "pi": "王军锋",
+      "pid": "https://dblp.org/pid/15/885-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "0ff6a4cad640efdf59561fbbe62927ad11ee8f246b23a64451a68f20b66726aa",
+      "names": [
+        "Junfeng Wang 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-7197-7404"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 46
+    },
+    {
+      "pi": "武庆庆",
+      "pid": "https://dblp.org/pid/150/9712",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "f0f381727fe923af4a42b110b985bdb23322d464a41ce3a30585257b01fde295",
+      "names": [
+        "Qingqing Wu 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-0043-3266"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 754
+    },
+    {
+      "pi": "张小嫚",
+      "pid": "https://dblp.org/pid/155/6481",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "96a9055b3112c3e0bb138c4649d007f1c4b0d9afe41197d8a9a1a5b16c644741",
+      "names": [
+        "Xiaoman Zhang"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 71
+    },
+    {
+      "pi": "谷朝臣",
+      "pid": "https://dblp.org/pid/156/8442",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "dfcf7ad60e2e242c9b3f689cf6d597eb208786e2271fbb4518459b5e961b605c",
+      "names": [
+        "Chaochen Gu"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 61
+    },
+    {
+      "pi": "阮娜",
+      "pid": "https://dblp.org/pid/157/4391",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "e4ea0497b34625031aa225eb6e3d87ac1d19acded8f6fa34464961a3f85b3a63",
+      "names": [
+        "Na Ruan",
+        "Ruan Na"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 78
+    },
+    {
+      "pi": "邵海滨",
+      "pid": "https://dblp.org/pid/158/5538",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "ce5fe9ddcfa07ba702a4c8737015fc5474b1f0926bc37574c46eb5e9799be9a6",
+      "names": [
+        "Haibin Shao"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-3343-625X"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 58
+    },
+    {
+      "pi": "戴文睿",
+      "pid": "https://dblp.org/pid/16/5135",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "05861fd4ee989895592b067389057e4a8eb3d75d95fa1320f5cedd1e32299548",
+      "names": [
+        "Wenrui Dai"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 236
+    },
+    {
+      "pi": "高安柱",
+      "pid": "https://dblp.org/pid/161/8215",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "63e943d35790baea9530b94fd5ac640b3868bb09dfe4301eb5ae92ad5e828f2d",
+      "names": [
+        "Anzhu Gao"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-8307-4416"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 37
+    },
+    {
+      "pi": "姚江超",
+      "pid": "https://dblp.org/pid/166/5900",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "8981d1acf794b5f9765e4535e82894de81ff269f1918242cb518ca5965b0a71c",
+      "names": [
+        "Jiangchao Yao"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-6115-5194"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 219
+    },
+    {
+      "pi": "吴超逸",
+      "pid": "https://dblp.org/pid/168/6353",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "d9c99d46a30b5adb621df59c2cb2e3d45af5a020c1b5bc5a5f5236aa57b9f4dc",
+      "names": [
+        "Chaoyi Wu"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 47
+    },
+    {
+      "pi": "丁烨",
+      "pid": "https://dblp.org/pid/17/4099-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "67a257cbc68fe1a0016e6807f0e00dc8b5fbbbaa00d944f59f701f81c160f662",
+      "names": [
+        "Ye Ding 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-1500-3584"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 33
+    },
+    {
+      "pi": "王琳",
+      "pid": "https://dblp.org/pid/17/6729-22",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "1f991a13fab4c648eda5debb76df3e6f8ae545c7005c922ffbd007944a1ab78b",
+      "names": [
+        "Lin Wang 0022"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-8374-8473"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 103
+    },
+    {
+      "pi": "朱怡飞",
+      "pid": "https://dblp.org/pid/174/2169-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "0ddfa476aba7850fd9436cd960fd597ad5bf6289ef051d4297fa9056b564edca",
+      "names": [
+        "Yifei Zhu 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-4352-6507"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 121
+    },
+    {
+      "pi": "洪佳楠",
+      "pid": "https://dblp.org/pid/178/4910",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "e050eed882bc7729b0a507f3ca031548ec71167c4222455a0f55575aa635a72b",
+      "names": [
+        "Jianan Hong"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0009-0000-1452-5252"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 44
+    },
+    {
+      "pi": "殷翔",
+      "pid": "https://dblp.org/pid/18/1022-3",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "9c2d7dd01593ae11de77babca1d803ad4eb75e398598a2aa3ce354752ddd02a8",
+      "names": [
+        "Xiang Yin 0003"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-1944-1570"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 217
+    },
+    {
+      "pi": "蔡云泽",
+      "pid": "https://dblp.org/pid/18/545",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "4bf2bc73d13fae33eefc55441d46cfb5992befa9e3b160e0fad5c65db876067d",
+      "names": [
+        "Yunze Cai"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 80
+    },
+    {
+      "pi": "钱晓华",
+      "pid": "https://dblp.org/pid/181/1109",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "2a215ec1364249e260ef4703f23f4699df919d41c980ebeafed114c2b4efa528",
+      "names": [
+        "Xiaohua Qian"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-6548-6801"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 48
+    },
+    {
+      "pi": "许可",
+      "pid": "https://dblp.org/pid/181/2626-3",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "37362726f7267a7d57bc7194821e23b3f225eef974a07fac970cfd978f64cf72",
+      "names": [
+        "Ke Xu 0003"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-8771-9402"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 56
+    },
+    {
+      "pi": "相里元博",
+      "pid": "https://dblp.org/pid/186/4450",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "3ae6c7e29ac26349dc7ee7308d15b68a04d40b6bf53a87578b073c80891be345",
+      "names": [
+        "Yuanbo Xiangli"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 35
+    },
+    {
+      "pi": "华志超",
+      "pid": "https://dblp.org/pid/190/4771-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "0eb9b3ec56486b68c6f1632d11b93f1eeee317c79200bb1a1ca8b8c77448905a",
+      "names": [
+        "Zhichao Hua 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-2211-9120"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 22
+    },
+    {
+      "pi": "柯晶",
+      "pid": "https://dblp.org/pid/192/3852",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "3fb5f9f1ceca83cafafedd7ee7e74719e8db386edfa113e373216ee57a76c8c4",
+      "names": [
+        "Jing Ke"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 68
+    },
+    {
+      "pi": "张维夏",
+      "pid": "https://dblp.org/pid/196/3124",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "6055f9e70adde2174f67be6e77f085d8d2e5b554d7390d0d483b4876780b892a",
+      "names": [
+        "Weixia Zhang"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-3634-2630"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 83
+    },
+    {
+      "pi": "古金宇",
+      "pid": "https://dblp.org/pid/197/6723-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "68f183bbe9a15eb20b303ded97d322d8a1d8ae7e7f12b8142530e6f1a92849ca",
+      "names": [
+        "Jinyu Gu 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-0074-9041",
+        "0000-0002-8112-8481"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 40
+    },
+    {
+      "pi": "李永露",
+      "pid": "https://dblp.org/pid/198/9345",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "61272df3a9037e6ae4359f011497f4f4f5e7a8624f6ec951b7ddb3a5049b8704",
+      "names": [
+        "Yong-Lu Li 0001",
+        "Yonglu Li 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-0478-0692"
+      ],
+      "existing_allowed_orcids": [
+        "0000-0003-0478-0692"
+      ],
+      "pub_count": 121
+    },
+    {
+      "pi": "陈晓军",
+      "pid": "https://dblp.org/pid/20/3215-3",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "bd5944366deaf29fa19e7961814faf7c8856067610010e1017a05ac8713c49a8",
+      "names": [
+        "Xiaojun Chen 0003"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-0298-4491"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 103
+    },
+    {
+      "pi": "宋利",
+      "pid": "https://dblp.org/pid/20/872-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "d7889c2e57f762f9ad3c44c5c3f085250f1d7a8c37dc4f3f48b02016b7fba04c",
+      "names": [
+        "Li Song 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-7124-5182"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 388
+    },
+    {
+      "pi": "刘若楠",
+      "pid": "https://dblp.org/pid/200/9352",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "0866c55c295e961db4e02b4a7cc423ba7d42a5e035a09f6d3e5a7f2ee4138fcf",
+      "names": [
+        "Ruonan Liu"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 72
+    },
+    {
+      "pi": "钱烨强",
+      "pid": "https://dblp.org/pid/203/9959",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "e6c04eb286a6c07cf8b54569809fed224c068f9cc96f6f38bb57f7f9bf2b4f1f",
+      "names": [
+        "Yeqiang Qian"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-0831-8702"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 55
+    },
+    {
+      "pi": "熊红凯",
+      "pid": "https://dblp.org/pid/21/3569",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "047ab161929ec83faf1dc0d44347396271d4f10626bd591eb8db15dde37f60ba",
+      "names": [
+        "Hongkai Xiong"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-4552-0029"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 487
+    },
+    {
+      "pi": "文飞",
+      "pid": "https://dblp.org/pid/21/8350-5",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "b68cb774839127a50cddd3ae52851f72b2517925776973e9c8408d07ee53c6be",
+      "names": [
+        "Fei Wen 0005"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-3083-9611"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 113
+    },
+    {
+      "pi": "宫辰",
+      "pid": "https://dblp.org/pid/21/8587-2",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "a86d0ed8ace1dc1159ef8d5c38ad3930313f7fcc7e4fe0500bffaab05586fe37",
+      "names": [
+        "Chen Gong 0002"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-1154-6194",
+        "0000-0002-4092-9856"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 297
+    },
+    {
+      "pi": "蔡盼盼",
+      "pid": "https://dblp.org/pid/215/4265",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "39f09906ed72653d331b6cdef5bea07fabc81986955e6d67b9aab2496b1544cb",
+      "names": [
+        "Panpan Cai"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 46
+    },
+    {
+      "pi": "黄林庆",
+      "pid": "https://dblp.org/pid/218/7401",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "a9dbbf74eec6cf3a29b645228ba74352bccf51c9e4b2e20cc13cb44f178990cf",
+      "names": [
+        "Linqing Huang"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 45
+    },
+    {
+      "pi": "糜泽羽",
+      "pid": "https://dblp.org/pid/219/5889",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "5b2b29bde1cece231895d29590fd2dff4a6e4ccfd240052243cc9b8f51ad44ae",
+      "names": [
+        "Zeyu Mi"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 39
+    },
+    {
+      "pi": "符芳诚",
+      "pid": "https://dblp.org/pid/219/9677",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "8b87c5bc3499761561512a6d9d12d57fbfd84885d60bedb6b8f96ed8801fce3c",
+      "names": [
+        "Fangcheng Fu"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-1658-0380"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 96
+    },
+    {
+      "pi": "杨峰",
+      "pid": "https://dblp.org/pid/22/4613-6",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "ad427e00af431d7a1c2c9cc5a7d38f034ecf43bbe34f7f2ef77b48d48ef36e7c",
+      "names": [
+        "Feng Yang 0006"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-6350-5765"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 135
+    },
+    {
+      "pi": "陈明达",
+      "pid": "https://dblp.org/pid/220/2003",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "14ec81c8ebf677fef0dc5b35e332ceebd9998ed447ec712ca7cf312e2ccd4976",
+      "names": [
+        "Mingda Chen"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-1824-5263"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 56
+    },
+    {
+      "pi": "陈铭易",
+      "pid": "https://dblp.org/pid/222/3652",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "94df7dceca4b431d9bd03f89dfcb9bb3817b96f237879d2ed24cb584704198d6",
+      "names": [
+        "Mingyi Chen"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 75
+    },
+    {
+      "pi": "娄炯",
+      "pid": "https://dblp.org/pid/223/2646",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "9b011eacd86d664ec1b93ea6ab36aa8674590e3b9b4054751f7eeb085689d4f5",
+      "names": [
+        "Jiong Lou"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-9245-2626"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 67
+    },
+    {
+      "pi": "邹应天",
+      "pid": "https://dblp.org/pid/223/4047",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "54b1787d10caa6d89d0c056ef8e43c303dbb927f9bc12871aa058a6a36801a37",
+      "names": [
+        "Yingtian Zou"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 25
+    },
+    {
+      "pi": "李沁雅",
+      "pid": "https://dblp.org/pid/234/3770",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "fe26ebe472db1837dc97bfcfa4a88b3f02de213e3d6ad7042168b624f58ccfe8",
+      "names": [
+        "Qinya Li"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 27
+    },
+    {
+      "pi": "郑紫阳",
+      "pid": "https://dblp.org/pid/239/7343",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "7d7ba7b1064b7c913dc951bb4694ab39382c103420c1587683fa6b7d76108b0a",
+      "names": [
+        "Ziyang Zheng"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 94
+    },
+    {
+      "pi": "汶川",
+      "pid": "https://dblp.org/pid/239/8286",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "8715b1e0491eb0943e2d54a51ee664770c340f768e57a842b6ecbd19ced626e3",
+      "names": [
+        "Chuan Wen"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 59
+    },
+    {
+      "pi": "陈新",
+      "pid": "https://dblp.org/pid/24/1518-17",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "95619c57a28cc90fcdc29ef64a661c070d3671878816da586ffefa4ea37f1fb4",
+      "names": [
+        "Xin Chen 0017"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-3459-8912"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 26
+    },
+    {
+      "pi": "张卫东",
+      "pid": "https://dblp.org/pid/24/3562-4",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "588d45e4a9707c5d25d4b567147670a1cbf3d1ccb8884a3d673f3d25cdef70c7",
+      "names": [
+        "Weidong Zhang 0004",
+        "Wei-Dong Zhang 0004"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-4700-1276"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 348
+    },
+    {
+      "pi": "张王优",
+      "pid": "https://dblp.org/pid/248/9113",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "8ac05e97dc0b97daf607df849a363864bded056c82c3bb166dca335729282ad3",
+      "names": [
+        "Wangyou Zhang"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 98
+    },
+    {
+      "pi": "关新平",
+      "pid": "https://dblp.org/pid/25/3029",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "9647d14535ecba10c277cf36fe374caea11ebcf28743080dc8d3d98dd6d574cf",
+      "names": [
+        "Xin-Ping Guan",
+        "Xinping Guan"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-1858-8538",
+        "0000-0003-4975-6223"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 926
+    },
+    {
+      "pi": "钟志航",
+      "pid": "https://dblp.org/pid/259/7061",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "4b788ea97158039aefc71d537bb1994537ec6c47fccb7d83acf7585dbaf3bd32",
+      "names": [
+        "Zhihang Zhong"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 77
+    },
+    {
+      "pi": "钱炜慷",
+      "pid": "https://dblp.org/pid/26/1188",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "8a1f58b8b361fca4d54aaaf27264618de6764380db531a02d5d0b92861d9cfe2",
+      "names": [
+        "Weikang Qian"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 139
+    },
+    {
+      "pi": "丁良辉",
+      "pid": "https://dblp.org/pid/26/1839",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "3698d43318f7ced4a51fe4c38ffe82fb1fc4a21a1d34b7ba1e67edd1af6fb9f5",
+      "names": [
+        "Lianghui Ding"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-3231-3613"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 125
+    },
+    {
+      "pi": "管云峰",
+      "pid": "https://dblp.org/pid/26/7596-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "1a77e9579f14967ec0cc8a437e3038544400e736ee97824a56ae47c1ef0ba8c7",
+      "names": [
+        "Yunfeng Guan 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-1993-7560"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 95
+    },
+    {
+      "pi": "周晓",
+      "pid": "https://dblp.org/pid/267/2864-7",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "6ca1e7cd3721969e4fae945b7c72b68bdfa65e0d000beb34a7433122c867d406",
+      "names": [
+        "Xiao Zhou 0007"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-5121-5640"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 4
+    },
+    {
+      "pi": "邹媛媛",
+      "pid": "https://dblp.org/pid/27/7420-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "df937417ed896721434cedbba2023f4f96a7c9ba9ded082955057b8c9054d530",
+      "names": [
+        "Yuanyuan Zou 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-8995-020X"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 77
+    },
+    {
+      "pi": "杨一博",
+      "pid": "https://dblp.org/pid/28/7717",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "6bcf4e83fb65406bafc1249cc38cdd7831914663937754b92e150690e9ac31da",
+      "names": [
+        "Yibo Yang"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 183
+    },
+    {
+      "pi": "贡亮",
+      "pid": "https://dblp.org/pid/28/7849",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "aee9e6770d0f6562fbd7b60764a1fbf4e451d65bfc211e17657bd6e72c1b7085",
+      "names": [
+        "Liang Gong"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 106
+    },
+    {
+      "pi": "黄鹏",
+      "pid": "https://dblp.org/pid/29/1726-7",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "95c9e2a62a3cb50ffaf30720ae744e640e675150a37867fe7e671a1a68274e3d",
+      "names": [
+        "Peng Huang 0007"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-1449-1499"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 17
+    },
+    {
+      "pi": "李彦玮",
+      "pid": "https://dblp.org/pid/30/10798",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "5fe5f4b499e1b766494f2db1c7097f876f0873fd8bc24a88490ca0631c75c348",
+      "names": [
+        "Yanwei Li"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 111
+    },
+    {
+      "pi": "李冕",
+      "pid": "https://dblp.org/pid/30/3672-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "1c4f0669499c38bccdf231ede586c1b8e71b41fbe7b0f68ed6c106825514d94b",
+      "names": [
+        "Mian Li 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-5184-5861"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 33
+    },
+    {
+      "pi": "刘成良",
+      "pid": "https://dblp.org/pid/30/5444-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "043fc71fdea89e00b39fcb08771e762a19dfbb3a3c8c8cc0e4dcded8aa63b6d5",
+      "names": [
+        "Chengliang Liu 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-6092-3005",
+        "0000-0002-6754-258X"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 143
+    },
+    {
+      "pi": "明新国",
+      "pid": "https://dblp.org/pid/30/7396",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "1db6d0897bae17ffd364a278c6f16436422f0f3acf89f0f65e07a8dcae6aa8f4",
+      "names": [
+        "Xin Guo Ming",
+        "Xinguo Ming",
+        "Henry X. G. Ming"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-1750-4478"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 129
+    },
+    {
+      "pi": "宋涛",
+      "pid": "https://dblp.org/pid/30/982-3",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "baba745dea7c0c9da8f34db903b7ae409ec7e3674ead6b9dac63d08ea03e9e6c",
+      "names": [
+        "Tao Song 0003"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-5965-3140"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 70
+    },
+    {
+      "pi": "杨根科",
+      "pid": "https://dblp.org/pid/31/2963",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "7b316452d9cd47fe2c2933abcc17d1a21b7dee38622cf53fad7ba74d0198d3b2",
+      "names": [
+        "Genke Yang",
+        "GenKe Yang"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 100
+    },
+    {
+      "pi": "任麒冰",
+      "pid": "https://dblp.org/pid/310/1676",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "f27481c6504b85d9dd73b7b4f0c39cd9a3de8459fb624e6e3fcff244c9b9be51",
+      "names": [
+        "Qibing Ren"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 21
+    },
+    {
+      "pi": "夏纫秋",
+      "pid": "https://dblp.org/pid/314/5598",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "1a49b35ce4fc709182ee0086c3343693535b8b27065db3344bfc2bd5318db759",
+      "names": [
+        "Renqiu Xia"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 34
+    },
+    {
+      "pi": "沈红斌",
+      "pid": "https://dblp.org/pid/34/4415",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "6991e163429aa9f42d7b8ec79922047bbc6b96191b7af7589be0b98d365047ff",
+      "names": [
+        "Hong-Bin Shen",
+        "Hongbin Shen"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 142
+    },
+    {
+      "pi": "归琳",
+      "pid": "https://dblp.org/pid/34/8605-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "d3c9aeb9c6f9e473a578c3ab110d5222af24c3ee33c4f4be61cb4cbe59cb693e",
+      "names": [
+        "Lin Gui 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-3452-3347"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 160
+    },
+    {
+      "pi": "王琴",
+      "pid": "https://dblp.org/pid/35/1647-9",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "846b97c71e6d4fbfcd68b24f8741a4b22ab4abb77736ede0ee284526fe6dace0",
+      "names": [
+        "Qin Wang 0009"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-6559-5207"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 85
+    },
+    {
+      "pi": "陈彩莲",
+      "pid": "https://dblp.org/pid/35/6761",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "8bbc097803d10d5bb52b11924ba71a9727559c46acc1e7fc59e39b0feae2ddb7",
+      "names": [
+        "Cailian Chen"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-6533-8713"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 452
+    },
+    {
+      "pi": "孙健华",
+      "pid": "https://dblp.org/pid/36/1447-3",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "cd880ac81bdac8c9c0592d8cdab4eee75927a3bb5d53d2f1b772b4d7ffef8fc6",
+      "names": [
+        "Jianhua Sun 0003"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-1030-5575"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 26
+    },
+    {
+      "pi": "陈文",
+      "pid": "https://dblp.org/pid/36/6699-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "0fa338b5dd93b1b8386fd2ed7820a19f46bf11ac9eb9fc27604821bdaddd33d6",
+      "names": [
+        "Wen Chen 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-2133-8679"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 681
+    },
+    {
+      "pi": "崔少波",
+      "pid": "https://dblp.org/pid/366/4721",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "697fd0a1b28d0ae41c50ae03e6d56bacd55098303a71bf29ca9cccca287c310d",
+      "names": [
+        "Shaobo Cui 0006"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 18
+    },
+    {
+      "pi": "朱善迎",
+      "pid": "https://dblp.org/pid/37/10038",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "995d28d2fdd24e0fb4b290ccc1564658770c43386a89a933fe0af0cdce35e2e6",
+      "names": [
+        "Shanying Zhu",
+        "Shan Ying Zhu"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-4860-4519"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 155
+    },
+    {
+      "pi": "赵旭",
+      "pid": "https://dblp.org/pid/37/3580-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "47fec98b5b9aa939ee01ae45a4d19a5410bf91fd157a5e1bcfba157d3e8ea2fd",
+      "names": [
+        "Xu Zhao 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-8176-623X"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 125
+    },
+    {
+      "pi": "裴凌",
+      "pid": "https://dblp.org/pid/39/10180",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "55005016c67cc2fbf274f7391d9fba8359c93d17eed40b4f7b5067ea746417b1",
+      "names": [
+        "Ling Pei"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-1025-1260"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 156
+    },
+    {
+      "pi": "谷国迎",
+      "pid": "https://dblp.org/pid/39/10554",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "64a34172d4ad3fb52aa8cb70ecd3f107d2c3493c02ca71d2b252893c49339c23",
+      "names": [
+        "Guo-Ying Gu",
+        "Guoying Gu"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-7778-4523"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 95
+    },
+    {
+      "pi": "王辉",
+      "pid": "https://dblp.org/pid/39/721-23",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "e78ee5c0099ae44902cde938368164531c2df708cfa618e4b49059a2124d9ee6",
+      "names": [
+        "Hui Wang 0023"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-4688-1451"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 40
+    },
+    {
+      "pi": "张小云",
+      "pid": "https://dblp.org/pid/40/1945-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "ebdff8165c503b43891a230bf491b5a7ac93301645e62b6b67661277ced285ce",
+      "names": [
+        "Xiaoyun Zhang 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-7680-4062"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 145
+    },
+    {
+      "pi": "吴越",
+      "pid": "https://dblp.org/pid/41/5979-10",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "b4d043b1bfdf52c4fe57da12fc1b51607ac9bfa05cf9fe41054486f34628f01a",
+      "names": [
+        "Yue Wu 0010"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-6107-7859"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 65
+    },
+    {
+      "pi": "叶通",
+      "pid": "https://dblp.org/pid/42/5886-2",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "4a060382ef6806fe72641067e3653915f5f0ee42109fb92495cd73762650eed8",
+      "names": [
+        "Tong Ye 0002"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-4854-3544"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 50
+    },
+    {
+      "pi": "林巍峣",
+      "pid": "https://dblp.org/pid/42/6095",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "d434e2b40a4d3b002db12a0498054d92bc85af1db68dc3a8a4e9c87df8aa5604",
+      "names": [
+        "Weiyao Lin"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-8307-7107"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 328
+    },
+    {
+      "pi": "李德伟",
+      "pid": "https://dblp.org/pid/42/8133-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "09092ca911bf3d96593aeabe9b2ee373d25a008d44fc8f27f7ff8b625c061d75",
+      "names": [
+        "Dewei Li 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-0604-7518"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 153
+    },
+    {
+      "pi": "刘松桦",
+      "pid": "https://dblp.org/pid/42/8978",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "e614d1a7ac4319c990a3eb607656ba39e2f84a253b16747d884e0ba31659bd7c",
+      "names": [
+        "Songhua Liu"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 104
+    },
+    {
+      "pi": "孟岩",
+      "pid": "https://dblp.org/pid/43/1032-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "45b6870bd214bdaecf9da119c2a1a7d14abd354040a65321ea4b39391fb89c02",
+      "names": [
+        "Yan Meng 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-5445-0347"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 65
+    },
+    {
+      "pi": "潘鹿鹿",
+      "pid": "https://dblp.org/pid/43/7794",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "344901d5180f2aa0eb922c458f26131f6f663060d0fc05407bf9eecc1ac08664",
+      "names": [
+        "Lulu Pan"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 60
+    },
+    {
+      "pi": "孙亚男",
+      "pid": "https://dblp.org/pid/44/8711-3",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "340095a41adfebfb5ccb9cf626e79bf337e00b74008586e58a6b373b75dd4c92",
+      "names": [
+        "Yanan Sun 0003"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-8281-9121"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 69
+    },
+    {
+      "pi": "舒汀",
+      "pid": "https://dblp.org/pid/44/9175-3",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "a3cf9455ab6bb9148c08ce2573658f55c30725ca3bd18d3566f47a3023376839",
+      "names": [
+        "Ting Shu 0003"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-0566-2890"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 38
+    },
+    {
+      "pi": "蒋力",
+      "pid": "https://dblp.org/pid/45/4954-2",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "93e07453e1ff931f5507f0facc4e6e327b41fd88f814747e2dcb794d2a739b9c",
+      "names": [
+        "Li Jiang 0002"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-7353-8798"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 193
+    },
+    {
+      "pi": "何清波",
+      "pid": "https://dblp.org/pid/46/8430",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "bcf8f477713505232ee65d58051d3a582f8df000c4a8e6c58cb37083aed9910c",
+      "names": [
+        "Qingbo He"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 77
+    },
+    {
+      "pi": "赵俊",
+      "pid": "https://dblp.org/pid/47/2026-10",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "79201ba83ec37e490c31961eae565a674d0543fe106c3f3217e5a5185d37d31a",
+      "names": [
+        "Jun Zhao 0010"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-3539-2249"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 60
+    },
+    {
+      "pi": "何建平",
+      "pid": "https://dblp.org/pid/47/3877",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "227bf1e7c683f4d9dc945a46e689e4e95a2a7d3e0826e12311efb0d304d027e6",
+      "names": [
+        "Jianping He 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-6253-7802"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 238
+    },
+    {
+      "pi": "杜冬冬",
+      "pid": "https://dblp.org/pid/48/331-3",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "9778b6ae92eb06fa2e88a87fcb04b4c720092a7e8d8ac1af10cc71c314a9ca38",
+      "names": [
+        "Dong Du 0003"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-7945-8430"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 44
+    },
+    {
+      "pi": "苏翼凯",
+      "pid": "https://dblp.org/pid/48/6916",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "ac3ab57d4435f3b2ffadcd7a3f6b631576f3df8faeec0ba274bdd68536ee20f0",
+      "names": [
+        "Yikai Su"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 55
+    },
+    {
+      "pi": "熊箭",
+      "pid": "https://dblp.org/pid/48/8081-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "a3f9055add5dadbb14784008f3be1970d1c866ea0a8bbe26c11ff3ff4293a0a8",
+      "names": [
+        "Jian Xiong 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-0869-680X"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 80
+    },
+    {
+      "pi": "张志鹏",
+      "pid": "https://dblp.org/pid/49/4941",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "d375a45f91a30848fa966ab65393eaac0bf6312de821d36ba4cc1e13615257db",
+      "names": [
+        "Zhipeng Zhang",
+        "Zhi-Peng Zhang",
+        "Zhi-peng Zhang"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 350
+    },
+    {
+      "pi": "孙舒",
+      "pid": "https://dblp.org/pid/53/5282-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "e03deead0e3e1a377282f548cc721e11f9d5be5f2e4fe337fc01680546ce6fad",
+      "names": [
+        "Shu Sun 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-8655-3746"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 147
+    },
+    {
+      "pi": "顾运",
+      "pid": "https://dblp.org/pid/54/10782",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "3bc76fffad472ccc230fa38fc154c0ae0bbeb60ed7e02d2c75a8b7c3042035fc",
+      "names": [
+        "Yun Gu"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 171
+    },
+    {
+      "pi": "王延峰",
+      "pid": "https://dblp.org/pid/55/5407-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "1c6a70c9080c0fa9a38ccdad8204676890fdd0e966a3d1a9f4eb6d8e30d2e3a7",
+      "names": [
+        "Yanfeng Wang 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-3196-2347"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 485
+    },
+    {
+      "pi": "付庄",
+      "pid": "https://dblp.org/pid/55/5977",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "d4ef94c2a9402629c89793285f2333c2b073237a1b3a40fd88ea25f5dadefbf1",
+      "names": [
+        "Zhuang Fu"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 59
+    },
+    {
+      "pi": "叶瑶瑶",
+      "pid": "https://dblp.org/pid/55/7960",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "11baa79bf1d0c52d1b2771a055c9f8880bb5fbdcf2835a1e281f15425e29ccee",
+      "names": [
+        "Yaoyao Ye"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 58
+    },
+    {
+      "pi": "吴泳澎",
+      "pid": "https://dblp.org/pid/55/8793-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "4b2c0e43bd3c101db87d42593eec02ec5af66dc058367bf99f3cb5bdb4afb3e5",
+      "names": [
+        "Yongpeng Wu 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-8210-5057",
+        "0000-0002-0049-8414",
+        "0000-0003-1716-1882"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 360
+    },
+    {
+      "pi": "陈智勇",
+      "pid": "https://dblp.org/pid/56/2971-2",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "c8027127b90c782db3d74e87561b20b7e41fb2c955662bfebb9f8910ee9f78ba",
+      "names": [
+        "Zhiyong Chen 0002"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-3540-389X"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 234
+    },
+    {
+      "pi": "宁超",
+      "pid": "https://dblp.org/pid/56/8815-2",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "48ae8e840f31f3ce8a7baeb8d68b8465c16ec8e9423d12046bb68600e3aff4df",
+      "names": [
+        "Chao Ning 0002"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-3064-9551"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 39
+    },
+    {
+      "pi": "王嘉",
+      "pid": "https://dblp.org/pid/58/6299-4",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "1e32a156f3651de2e511460addcc058b6d666c37d77333e8aa56d13612a13ffe",
+      "names": [
+        "Jia Wang 0004"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-1714-3206"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 143
+    },
+    {
+      "pi": "杨理欣",
+      "pid": "https://dblp.org/pid/59/4517-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "ba4fe0d7515d180c1f7cd698056580c71edcea7fc731825a7c4ec3de2000dc03",
+      "names": [
+        "Lixin Yang 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-6366-3192"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 50
+    },
+    {
+      "pi": "黄晓霖",
+      "pid": "https://dblp.org/pid/61/2227",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "44dc6618cbf7e686c715627f561219967b6e09b1e54e0eedeba7614338541d05",
+      "names": [
+        "Xiaolin Huang"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 323
+    },
+    {
+      "pi": "蒋剑飞",
+      "pid": "https://dblp.org/pid/63/10512",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "0b332189bafddb684c69e6b8c73a10625b94465115c2a3fa3a72137593847484",
+      "names": [
+        "Jianfei Jiang 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-5521-6197"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 89
+    },
+    {
+      "pi": "徐胤",
+      "pid": "https://dblp.org/pid/63/3463-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "d67939b9bcbbb0e4812f03b313d51519eb80843cbe14603a97331e3e6e69dccf",
+      "names": [
+        "Yin Xu 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-4429-5982"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 209
+    },
+    {
+      "pi": "倪冰冰",
+      "pid": "https://dblp.org/pid/64/831",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "3453469a51d0ecc56e80cd976ae9fda999737c285439aade22442ccd8f80306b",
+      "names": [
+        "Bingbing Ni"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-5582-577X",
+        "0000-0001-7339-028X"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 352
+    },
+    {
+      "pi": "刘冉",
+      "pid": "https://dblp.org/pid/65/2726-5",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "5be9b4b6acb266ea8a0e90157586b6f20e8016f2770ff09419af6eca59d60160",
+      "names": [
+        "Ran Liu 0005"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-7922-8969"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 37
+    },
+    {
+      "pi": "熊振华",
+      "pid": "https://dblp.org/pid/66/771-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "413a2a512bd55d9742676598de9f6cddfe5bba9f42ca8ff41d9e8c540d4e1540",
+      "names": [
+        "Zhenhua Xiong 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-6046-3101"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 139
+    },
+    {
+      "pi": "陈露",
+      "pid": "https://dblp.org/pid/69/157-2",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "5f35ac1ad03cfdddd48362fc319d2fdb3770cc9f74520b03a63fc13cb542b0e4",
+      "names": [
+        "Lu Chen 0002"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-8687-4806"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 147
+    },
+    {
+      "pi": "刘哲",
+      "pid": "https://dblp.org/pid/70/1220-22",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "c617608eca6062791f86210b0ce9a15271469962688045000baabdadc6b9007f",
+      "names": [
+        "Zhe Liu 0022"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-6753-0303"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 166
+    },
+    {
+      "pi": "赵健",
+      "pid": "https://dblp.org/pid/70/2932-4",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "a046d0ee7bf0123b259bbf48b37f4d32144eb61f89e800925b5ecc8a1d0114ac",
+      "names": [
+        "Jian Zhao 0004"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-2140-1236"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 84
+    },
+    {
+      "pi": "姜雪",
+      "pid": "https://dblp.org/pid/70/8056-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "7d1de3cd7ebddf07a84b27d36086449da41369997d0d6ea9d70ac9f176ed4caa",
+      "names": [
+        "Xue Jiang 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-7099-6817"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 96
+    },
+    {
+      "pi": "吴开杰",
+      "pid": "https://dblp.org/pid/72/6531-2",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "11db5650fe5f475a1c617afda097758838c269596df15ac21f02b2799f131463",
+      "names": [
+        "Kaijie Wu 0002"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-4350-8878"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 43
+    },
+    {
+      "pi": "李少远",
+      "pid": "https://dblp.org/pid/73/4676",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "cc9f219f58d140d3657bdc021efb3c14b4ecbd2c0c04fa8907b338b0cc60e6ec",
+      "names": [
+        "Shaoyuan Li"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-3427-2912"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 324
+    },
+    {
+      "pi": "何迪",
+      "pid": "https://dblp.org/pid/74/184-2",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "65672e02dfca1dea70b32d1443ef6f59cbf8596eb862d23f661abaa70dde0d44",
+      "names": [
+        "Di He 0002"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-0719-8289"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 98
+    },
+    {
+      "pi": "邹丹平",
+      "pid": "https://dblp.org/pid/74/3124",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "0b4328569ff00a29a309db52e61bed2d3a326e6216e990aea35d39bfbe0dd091",
+      "names": [
+        "Danping Zou"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 109
+    },
+    {
+      "pi": "闫浩",
+      "pid": "https://dblp.org/pid/77/6310-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "eb24b6df9553197246ce2f6c253cbf2f4155524f5ad2c3d0ee63c57f92a8a773",
+      "names": [
+        "Hao Yan 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-5441-9737"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 29
+    },
+    {
+      "pi": "李宋宋",
+      "pid": "https://dblp.org/pid/81/3200",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "ffe84a0532c1fe399c13be52f23f047bcf59ca25bfeadd6158852e7ab92b4bc3",
+      "names": [
+        "Songsong Li"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 45
+    },
+    {
+      "pi": "吴梦玥",
+      "pid": "https://dblp.org/pid/82/2416",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "79371db6d0673fb20210d97ff64962a19c24e2dfeab728c1dfb071c9861bf337",
+      "names": [
+        "Mengyue Wu"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 143
+    },
+    {
+      "pi": "赵沛霖",
+      "pid": "https://dblp.org/pid/84/8411",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "b31834f28e286c8de358dca2eaaac229574d03db6748e4647f1e06a71fb052f1",
+      "names": [
+        "Peilin Zhao"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-8543-3953"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 370
+    },
+    {
+      "pi": "张娅",
+      "pid": "https://dblp.org/pid/85/3714-2",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "81ea3ff5d0d0207288f6cf2026f4ec0d2019a1f13d151ac651989d13e5808070",
+      "names": [
+        "Ya Zhang 0002"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-5390-9053"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 531
+    },
+    {
+      "pi": "陶梅霞",
+      "pid": "https://dblp.org/pid/85/4712",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "ca0b64576bbc7c3db87dbdf1e1b96a8e203cbfc0451d9b64b8490b951c35d814",
+      "names": [
+        "Meixia Tao"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-0799-0954"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 539
+    },
+    {
+      "pi": "邬晶",
+      "pid": "https://dblp.org/pid/88/3604-6",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "fb291e3ada3f12aa4d0f24f17c7dca7962631ed8901c74c389040f0af8ac0e8e",
+      "names": [
+        "Jing Wu 0006"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-2359-7084"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 90
+    },
+    {
+      "pi": "王易因",
+      "pid": "https://dblp.org/pid/88/4866",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "fa7f05baa1cea6fc45d6d00e5158c6cdbb71b8ef829f8aa58ac159d757ff7fc1",
+      "names": [
+        "Yiyin Wang"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-4464-6589"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 62
+    },
+    {
+      "pi": "田晓华",
+      "pid": "https://dblp.org/pid/89/1428",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "9b80b57f19a9cd86fa2d32f1202621d1eaebb957e7cf085a163c4323a7072116",
+      "names": [
+        "Xiaohua Tian"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-0716-3323"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 247
+    },
+    {
+      "pi": "胡洁",
+      "pid": "https://dblp.org/pid/90/5064-2",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "46486a368e046971e29459855ee54cf55a672d3e11321eaa45f6dab872e888e2",
+      "names": [
+        "Jie Hu 0002"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-2194-3086"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 91
+    },
+    {
+      "pi": "何卫锋",
+      "pid": "https://dblp.org/pid/90/8030",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "78387fb823d434329fd732f6249a900a0af82b93f4ee8da6df09b7b58cfdfbdd",
+      "names": [
+        "Weifeng He",
+        "Wei-Feng He"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 119
+    },
+    {
+      "pi": "李贤伟",
+      "pid": "https://dblp.org/pid/90/9837-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "d69af6811b9705fd253294cb703ec7835fb754a1bf9e6e9fff2fd46b25b725b1",
+      "names": [
+        "Xianwei Li 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-6734-0785"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 58
+    },
+    {
+      "pi": "张驰",
+      "pid": "https://dblp.org/pid/91/195-61",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "304487635d8398b51d99b406572494204cbdbbb57c23402228869ada5b286b67",
+      "names": [
+        "Chi Zhang 0061"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0003-3887-2878"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 29
+    },
+    {
+      "pi": "邹君妮",
+      "pid": "https://dblp.org/pid/91/4613",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "f346531828df43afce3932a28b28ca5731ac1c9d313cb72081119f9307a11849",
+      "names": [
+        "Junni Zou"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 225
+    },
+    {
+      "pi": "吴明瑜",
+      "pid": "https://dblp.org/pid/91/7977-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "70c60c2d3fd460e52561c0c707422d8e559a1c1c5739e9e5c85a55f9966d28aa",
+      "names": [
+        "Mingyu Wu 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-4270-4124"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 23
+    },
+    {
+      "pi": "张林峰",
+      "pid": "https://dblp.org/pid/93/488-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "9005af3ec090852b69e03ec04723aad6343d8e48f7de3a9af49a32069dfc3abd",
+      "names": [
+        "Linfeng Zhang 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-3341-183X"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 188
+    },
+    {
+      "pi": "金荣洪",
+      "pid": "https://dblp.org/pid/93/6852",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "95e28643731edb0f95073598d5a2592732220cc2b967a9377208eef03f9c0bf6",
+      "names": [
+        "Ronghong Jin",
+        "Rong-hong Jin"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-4762-0800"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 33
+    },
+    {
+      "pi": "钱大宏",
+      "pid": "https://dblp.org/pid/94/1638",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "9ed49cbf131623aeb203b90d1509a9c858949d11a46c21a14422c0031186a1f6",
+      "names": [
+        "Dahong Qian"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 97
+    },
+    {
+      "pi": "赵波",
+      "pid": "https://dblp.org/pid/94/4810-38",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "2f8c420c07b7536c2bba2da93a3229854fcc4489daa809d5f5b6004ba90e2edd",
+      "names": [
+        "Bo Zhao 0038"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 29
+    },
+    {
+      "pi": "王景川",
+      "pid": "https://dblp.org/pid/95/8494",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "8ca411b5e32be9e7af8da99bcea70461a4c2301fc96063ea282b6fa84d799b45",
+      "names": [
+        "Jingchuan Wang"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 119
+    },
+    {
+      "pi": "刘佩林",
+      "pid": "https://dblp.org/pid/96/2301",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "9d9ef0d8865b4d4efc3efb9f46366b891acce53a2918c4a96e73c1644cc39768",
+      "names": [
+        "Peilin Liu"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [],
+      "existing_allowed_orcids": [],
+      "pub_count": 223
+    },
+    {
+      "pi": "熊刚",
+      "pid": "https://dblp.org/pid/96/372-1",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "2d43270557fc7385578ce3e918c91e1a9d1dbd280bf5037941501ca6f75887d4",
+      "names": [
+        "Gang Xiong 0001"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-3190-6521",
+        "0000-0002-4303-5559"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 448
+    },
+    {
+      "pi": "吴建华",
+      "pid": "https://dblp.org/pid/99/3589-5",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "b0560a06e1bba35d3f25d6b46eaf6812523802aa213b9a297c47054e8f00bc1a",
+      "names": [
+        "Jianhua Wu 0005"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0002-2410-5013"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 61
+    },
+    {
+      "pi": "刘彦",
+      "pid": "https://dblp.org/pid/l/YanLiu16",
+      "decision": "approved_preexisting_bound_person_cache_restore",
+      "person_record_xml_sha256": "81207d0b21079f8bd1d993122cb9fd747125159223782266f73c5717b7a8c7a3",
+      "names": [
+        "Yan Liu 0016"
+      ],
+      "prior_binding_hash_exact_match": true,
+      "original_source_bytes_exact_match": true,
+      "orcid_metadata": [
+        "0000-0001-5616-9428"
+      ],
+      "existing_allowed_orcids": [],
+      "pub_count": 79
+    }
+  ],
+  "manual_source_samples": [
+    {
+      "key": "books/crc/p/HuFLS15",
+      "type": "incollection",
+      "pids": [
+        "https://dblp.org/pid/20/872-1"
+      ],
+      "xml_sha256": "8c35b6faf8407b3e279948938759060530f4cc9708a2f0b717642e56ba8616e4",
+      "title": "Topic Modeling for Large-Scale Multimedia Analysis and Retrieval.",
+      "year": 2015,
+      "authors": [
+        [
+          "Juan Hu",
+          null
+        ],
+        [
+          "Yi Fang 0009",
+          null
+        ],
+        [
+          "Nam Ling",
+          null
+        ],
+        [
+          "Li Song 0001",
+          null
+        ]
+      ],
+      "dois": [
+        "10.1201/b18050-24"
+      ],
+      "pages": "375-392",
+      "literal_xml": "<incollection mdate=\"2026-08-13\" key=\"books/crc/p/HuFLS15\">\n<author>Juan Hu</author>\n<author>Yi Fang 0009</author>\n<author>Nam Ling</author>\n<author>Li Song 0001</author>\n<title>Topic Modeling for Large-Scale Multimedia Analysis and Retrieval.</title>\n<pages>375-392</pages>\n<year>2015</year>\n<booktitle>Big Data - Algorithms, Analytics, and Applications</booktitle>\n<ee>https://doi.org/10.1201/b18050-24</ee>\n<crossref>books/crc/bigdata2015</crossref>\n<url>db/books/collections/bigdata2015.html#HuFLS15</url>\n</incollection>"
+    },
+    {
+      "key": "books/sp/14/LongW14",
+      "type": "incollection",
+      "pids": [
+        "https://dblp.org/pid/88/3604-6"
+      ],
+      "xml_sha256": "705341d79df6b53f055a8c2551537b208c1de0cf1f79210cf71ff96d7c85528f",
+      "title": "Visual Sensor Networks - Adaptive Online Configuration of Surveillance Networks with Distributed Smart Cameras.",
+      "year": 2014,
+      "authors": [
+        [
+          "Chengnian Long",
+          null
+        ],
+        [
+          "Jing Wu 0006",
+          null
+        ]
+      ],
+      "dois": [
+        "10.1007/978-3-319-10807-0_7"
+      ],
+      "pages": "155-170",
+      "literal_xml": "<incollection mdate=\"2018-01-08\" key=\"books/sp/14/LongW14\">\n<author>Chengnian Long</author>\n<author>Jing Wu 0006</author>\n<title>Visual Sensor Networks - Adaptive Online Configuration of Surveillance Networks with Distributed Smart Cameras.</title>\n<pages>155-170</pages>\n<year>2014</year>\n<booktitle>Human Behavior Understanding in Networked Sensing</booktitle>\n<ee>https://doi.org/10.1007/978-3-319-10807-0_7</ee>\n<crossref>books/sp/SMD2014</crossref>\n<url>db/books/collections/SMD2014.html#LongW14</url>\n</incollection>"
+    },
+    {
+      "key": "books/sp/18/PengQ18",
+      "type": "incollection",
+      "pids": [
+        "https://dblp.org/pid/26/1188"
+      ],
+      "xml_sha256": "8bfa6d5a14bc78b3f110a80b0f1d3165f20f74c6d924c81d4f2e15da16b42bde",
+      "title": "A Branch-and-Bound-Based Minterm Assignment Algorithm for Synthesizing Stochastic Circuit.",
+      "year": 2018,
+      "authors": [
+        [
+          "Xuesong Peng",
+          "0000-0001-8584-9772"
+        ],
+        [
+          "Weikang Qian",
+          null
+        ]
+      ],
+      "dois": [
+        "10.1007/978-3-319-67295-3_9"
+      ],
+      "pages": "189-207",
+      "literal_xml": "<incollection mdate=\"2019-09-25\" key=\"books/sp/18/PengQ18\">\n<author orcid=\"0000-0001-8584-9772\">Xuesong Peng</author>\n<author>Weikang Qian</author>\n<title>A Branch-and-Bound-Based Minterm Assignment Algorithm for Synthesizing Stochastic Circuit.</title>\n<pages>189-207</pages>\n<year>2018</year>\n<booktitle>Advanced Logic Synthesis</booktitle>\n<ee>https://doi.org/10.1007/978-3-319-67295-3_9</ee>\n<crossref>books/sp/18/RD2018</crossref>\n<url>db/books/collections/RD2018.html#PengQ18</url>\n</incollection>"
+    },
+    {
+      "key": "books/sp/WenLSCX24",
+      "type": "book",
+      "pids": [
+        "https://dblp.org/pid/20/872-1"
+      ],
+      "xml_sha256": "8d3ece11683ce0026b7ca0fc273c115d05f757aa537f30daafb1d742e72b52fc",
+      "title": "Face De-identification: Safeguarding Identities in the Digital Era",
+      "year": 2024,
+      "authors": [
+        [
+          "Yunqian Wen",
+          null
+        ],
+        [
+          "Bo Liu 0001",
+          "0000-0002-3603-6617"
+        ],
+        [
+          "Li Song 0001",
+          null
+        ],
+        [
+          "Jingyi Cao",
+          null
+        ],
+        [
+          "Rong Xie 0004",
+          null
+        ]
+      ],
+      "dois": [
+        "10.1007/978-3-031-58222-6"
+      ],
+      "pages": null,
+      "literal_xml": "<book mdate=\"2025-11-09\" key=\"books/sp/WenLSCX24\">\n<author>Yunqian Wen</author>\n<author orcid=\"0000-0002-3603-6617\">Bo Liu 0001</author>\n<author>Li Song 0001</author>\n<author>Jingyi Cao</author>\n<author>Rong Xie 0004</author>\n<title>Face De-identification: Safeguarding Identities in the Digital Era</title>\n<publisher>Springer</publisher>\n<year>2024</year>\n<pages>1-188</pages>\n<isbn>978-3-031-58221-9</isbn>\n<ee>https://doi.org/10.1007/978-3-031-58222-6</ee>\n</book>"
+    },
+    {
+      "key": "conf/3dic/YeDXOHX09",
+      "type": "inproceedings",
+      "pids": [
+        "https://dblp.org/pid/55/7960"
+      ],
+      "xml_sha256": "6f92a710925e81ba3cfc0c99549a51abf6cade637cc6d52ae518524179aca238",
+      "title": "3D optical networks-on-chip (NoC) for multiprocessor systems-on-chip (MPSoC).",
+      "year": 2009,
+      "authors": [
+        [
+          "Yaoyao Ye",
+          null
+        ],
+        [
+          "Lian Duan",
+          null
+        ],
+        [
+          "Jiang Xu 0001",
+          "0000-0001-9089-7752"
+        ],
+        [
+          "Jin Ouyang",
+          null
+        ],
+        [
+          "Mo Kwai Hung",
+          null
+        ],
+        [
+          "Yuan Xie 0001",
+          null
+        ]
+      ],
+      "dois": [
+        "10.1109/3dic.2009.5306588"
+      ],
+      "pages": "1-6",
+      "literal_xml": "<inproceedings mdate=\"2018-03-08\" key=\"conf/3dic/YeDXOHX09\">\n<author>Yaoyao Ye</author>\n<author>Lian Duan</author>\n<author orcid=\"0000-0001-9089-7752\">Jiang Xu 0001</author>\n<author>Jin Ouyang</author>\n<author>Mo Kwai Hung</author>\n<author>Yuan Xie 0001</author>\n<title>3D optical networks-on-chip (NoC) for multiprocessor systems-on-chip (MPSoC).</title>\n<pages>1-6</pages>\n<year>2009</year>\n<booktitle>3DIC</booktitle>\n<ee>https://doi.org/10.1109/3DIC.2009.5306588</ee>\n<crossref>conf/3dic/2009</crossref>\n<url>db/conf/3dic/3dic2009.html#YeDXOHX09</url>\n</inproceedings>"
+    },
+    {
+      "key": "conf/aaai/LiSD0WSGLZX23",
+      "type": "inproceedings",
+      "pids": [
+        "https://dblp.org/pid/07/7910",
+        "https://dblp.org/pid/16/5135",
+        "https://dblp.org/pid/21/3569",
+        "https://dblp.org/pid/91/4613"
+      ],
+      "xml_sha256": "3ab88841597f7abf24eb968387839955ce25e34bc5e5ab0b946f732eaa22f3e4",
+      "title": "Pose-Oriented Transformer with Uncertainty-Guided Refinement for 2D-to-3D Human Pose Estimation.",
+      "year": 2023,
+      "authors": [
+        [
+          "Han Li",
+          null
+        ],
+        [
+          "Bowen Shi 0003",
+          null
+        ],
+        [
+          "Wenrui Dai",
+          null
+        ],
+        [
+          "Hongwei Zheng 0006",
+          null
+        ],
+        [
+          "Botao Wang",
+          null
+        ],
+        [
+          "Yu Sun",
+          null
+        ],
+        [
+          "Min Guo",
+          null
+        ],
+        [
+          "Chenglin Li",
+          null
+        ],
+        [
+          "Junni Zou",
+          null
+        ],
+        [
+          "Hongkai Xiong",
+          null
+        ]
+      ],
+      "dois": [
+        "10.1609/aaai.v37i1.25213"
+      ],
+      "pages": "1296-1304",
+      "literal_xml": "<inproceedings mdate=\"2025-10-10\" key=\"conf/aaai/LiSD0WSGLZX23\">\n<author>Han Li</author>\n<author>Bowen Shi 0003</author>\n<author>Wenrui Dai</author>\n<author>Hongwei Zheng 0006</author>\n<author>Botao Wang</author>\n<author>Yu Sun</author>\n<author>Min Guo</author>\n<author>Chenglin Li</author>\n<author>Junni Zou</author>\n<author>Hongkai Xiong</author>\n<title>Pose-Oriented Transformer with Uncertainty-Guided Refinement for 2D-to-3D Human Pose Estimation.</title>\n<pages>1296-1304</pages>\n<year>2023</year>\n<booktitle>AAAI</booktitle>\n<ee type=\"oa\">https://doi.org/10.1609/aaai.v37i1.25213</ee>\n<crossref>conf/aaai/2023</crossref>\n<url>db/conf/aaai/aaai2023.html#LiSD0WSGLZX23</url>\n</inproceedings>"
+    },
+    {
+      "key": "conf/amcc/WangHZCG19",
+      "type": "inproceedings",
+      "pids": [
+        "https://dblp.org/pid/25/3029",
+        "https://dblp.org/pid/35/6761",
+        "https://dblp.org/pid/37/10038",
+        "https://dblp.org/pid/47/3877"
+      ],
+      "xml_sha256": "4822d6445c75a4e07c3b60b870b3aa3ca03996e239325fccbd350921b8463785",
+      "title": "Learning-based Attack Schedule against Remote State Estimation in Cyber-Physical Systems.",
+      "year": 2019,
+      "authors": [
+        [
+          "Xiaolin Wang",
+          null
+        ],
+        [
+          "Jianping He 0001",
+          null
+        ],
+        [
+          "Shanying Zhu",
+          "0000-0003-4860-4519"
+        ],
+        [
+          "Cailian Chen",
+          null
+        ],
+        [
+          "Xinping Guan",
+          null
+        ]
+      ],
+      "dois": [
+        "10.23919/acc.2019.8814961"
+      ],
+      "pages": "4503-4508",
+      "literal_xml": "<inproceedings mdate=\"2024-08-04\" key=\"conf/amcc/WangHZCG19\">\n<author>Xiaolin Wang</author>\n<author>Jianping He 0001</author>\n<author orcid=\"0000-0003-4860-4519\">Shanying Zhu</author>\n<author>Cailian Chen</author>\n<author>Xinping Guan</author>\n<title>Learning-based Attack Schedule against Remote State Estimation in Cyber-Physical Systems.</title>\n<pages>4503-4508</pages>\n<year>2019</year>\n<booktitle>ACC</booktitle>\n<ee>https://doi.org/10.23919/ACC.2019.8814961</ee>\n<crossref>conf/amcc/2019</crossref>\n<url>db/conf/amcc/acc2019.html#WangHZCG19</url>\n</inproceedings>"
+    },
+    {
+      "key": "conf/bmvc/LiSDCWSGLZX21",
+      "type": "inproceedings",
+      "pids": [
+        "https://dblp.org/pid/07/7910",
+        "https://dblp.org/pid/16/5135",
+        "https://dblp.org/pid/21/3569",
+        "https://dblp.org/pid/91/4613"
+      ],
+      "xml_sha256": "f83ac69f9df0e444f082ee8833e7281bea62795bf65f753d17e1d619e1acc0b0",
+      "title": "Hierarchical Graph Networks for 3D Human Pose Estimation.",
+      "year": 2021,
+      "authors": [
+        [
+          "Han Li",
+          null
+        ],
+        [
+          "Bowen Shi 0003",
+          null
+        ],
+        [
+          "Wenrui Dai",
+          null
+        ],
+        [
+          "Yabo Chen",
+          null
+        ],
+        [
+          "Botao Wang",
+          null
+        ],
+        [
+          "Yu Sun",
+          null
+        ],
+        [
+          "Min Guo",
+          null
+        ],
+        [
+          "Chenglin Li",
+          null
+        ],
+        [
+          "Junni Zou",
+          null
+        ],
+        [
+          "Hongkai Xiong",
+          null
+        ]
+      ],
+      "dois": [],
+      "pages": null,
+      "literal_xml": "<inproceedings mdate=\"2026-03-24\" key=\"conf/bmvc/LiSDCWSGLZX21\">\n<author>Han Li</author>\n<author>Bowen Shi 0003</author>\n<author>Wenrui Dai</author>\n<author>Yabo Chen</author>\n<author>Botao Wang</author>\n<author>Yu Sun</author>\n<author>Min Guo</author>\n<author>Chenglin Li</author>\n<author>Junni Zou</author>\n<author>Hongkai Xiong</author>\n<title>Hierarchical Graph Networks for 3D Human Pose Estimation.</title>\n<publnr>387</publnr>\n<year>2021</year>\n<booktitle>BMVC</booktitle>\n<ee type=\"archive\">https://www.bmvc2021-virtualconference.com/assets/papers/0812.pdf</ee>\n<crossref>conf/bmvc/2021</crossref>\n<url>db/conf/bmvc/bmvc2021.html#LiSDCWSGLZX21</url>\n</inproceedings>"
+    },
+    {
+      "key": "conf/ias/2016",
+      "type": "proceedings",
+      "pids": [
+        "https://dblp.org/pid/08/2190-1",
+        "https://dblp.org/pid/10/1448-1"
+      ],
+      "xml_sha256": "b980fcdad5e419efc7db1df4474169732b837e6c4acfeca9acab569d6524ce05",
+      "title": "Intelligent Autonomous Systems 14 - Proceedings of the 14th International Conference IAS-14, Shanghai Jiao Tong University, Shanghai, China, July 3-7, 2016",
+      "year": 2017,
+      "authors": [
+        [
+          "Weidong Chen 0001",
+          null
+        ],
+        [
+          "Koh Hosoda",
+          null
+        ],
+        [
+          "Emanuele Menegatti",
+          null
+        ],
+        [
+          "Masahiro Shimizu",
+          null
+        ],
+        [
+          "Hesheng Wang 0001",
+          null
+        ]
+      ],
+      "dois": [
+        "10.1007/978-3-319-48036-7"
+      ],
+      "pages": null,
+      "literal_xml": "<proceedings mdate=\"2022-10-06\" key=\"conf/ias/2016\">\n<editor>Weidong Chen 0001</editor>\n<editor>Koh Hosoda</editor>\n<editor>Emanuele Menegatti</editor>\n<editor>Masahiro Shimizu</editor>\n<editor>Hesheng Wang 0001</editor>\n<title>Intelligent Autonomous Systems 14 - Proceedings of the 14th International Conference IAS-14, Shanghai Jiao Tong University, Shanghai, China, July 3-7, 2016</title>\n<booktitle>IAS</booktitle>\n<year>2017</year>\n<series href=\"db/series/asc/index.html\">Advances in Intelligent Systems and Computing</series>\n<volume>531</volume>\n<isbn>978-3-319-48035-0</isbn>\n<ee>https://doi.org/10.1007/978-3-319-48036-7</ee>\n<url>db/conf/ias/ias2016.html</url>\n</proceedings>"
+    },
+    {
+      "key": "journals/aai/Yang90",
+      "type": "article",
+      "pids": [
+        "https://dblp.org/pid/12/1198-2"
+      ],
+      "xml_sha256": "54f3e34746d4949374588ab8c20bc8b7150fbc344940c12896b5d6d022a2f070",
+      "title": "A domain-independent Tool for the selection problem.",
+      "year": 1990,
+      "authors": [
+        [
+          "Jie Yang 0002",
+          null
+        ]
+      ],
+      "dois": [
+        "10.1080/08839519008927950"
+      ],
+      "pages": "239-262",
+      "literal_xml": "<article mdate=\"2020-08-25\" key=\"journals/aai/Yang90\">\n<author>Jie Yang 0002</author>\n<title>A domain-independent Tool for the selection problem.</title>\n<pages>239-262</pages>\n<year>1990</year>\n<volume>4</volume>\n<journal>Appl. Artif. Intell.</journal>\n<number>3</number>\n<url>db/journals/aai/aai4.html#Yang90</url>\n<ee>https://doi.org/10.1080/08839519008927950</ee>\n<ee>https://www.wikidata.org/entity/Q58154402</ee>\n</article>"
+    },
+    {
+      "key": "phd/au/Gong16",
+      "type": "phdthesis",
+      "pids": [
+        "https://dblp.org/pid/21/8587-2"
+      ],
+      "xml_sha256": "442a3a2e88f1abc1bde46f5937f0833e5b11db7ef324f4c8186b91b84837d346",
+      "title": "Robust graph transduction",
+      "year": 2016,
+      "authors": [
+        [
+          "Chen Gong 0002",
+          null
+        ]
+      ],
+      "dois": [],
+      "pages": null,
+      "literal_xml": "<phdthesis mdate=\"2023-04-01\" key=\"phd/au/Gong16\">\n<author>Chen Gong 0002</author>\n<title>Robust graph transduction</title>\n<school>University of Technology Sydney, Australia</school>\n<year>2016</year>\n<ee>https://hdl.handle.net/10453/102708</ee>\n</phdthesis>"
+    }
+  ],
+  "artifact_sha256": {
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-dblp-private/missing-approved-persons.json.gz": "bca33c8991e20d89fc67b49b3eae2d377c61ebcd8bba1bb66a581825267dfdcf",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-dblp-private/missing-approved-pages.json.gz": "8d94c67ca470a8f8a8ed16880b3065654451041b25df9ef476dfd48d30915e20",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-dblp-private/dblp-dump-persons-school.json.gz": "2b07d3a89fe20dfe7d8143c13acb740cf5ad27707118c9e271f5855ef1b60f6d",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-dblp-private/dblp-dump-pages-school.json.gz": "e13b426bea254782b295f6dff8a32851a80ef63c2be804a8630f2f58127dbce6",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-dblp-private/publication-original-hashes.json.gz": "c3046aae5db464f50e947b04fb265a16352a1ae8a3fa101d58506be214f318ed",
+    "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/identity-bindings-school.json": "6d434ce04dce7ec05be1f60b96128ad5b995ed24f246ed05cad9ee22de07bad8",
+    "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/dblp-dump-persons-school.json.gz": "c99d198104ee757700ec3c3204a1287df0f2333f1ab921a05d99acbdfc77a705",
+    "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/dblp-dump-pages-school.json.gz": "26dc33f33380588cf7b5ece3214b1c8911e8ec7dd614ae8eaef5af4ca06712c0",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-dblp-private/original-xml.sqlite": "4d7f72cbfdc1288a5c8f89965cf661c2c4ed07884b2de548860b5400ce8c2e8d",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage9-1124/identity-dblp-discovery.sqlite": "839b48f27e54aae9c012b69efff483f701ae8e347b7d5857bf3cf0054faff85e"
+  },
+  "decision": "approved_additive_existing_binding_cache_restore",
+  "summary": {
+    "restored_existing_approved_persons": 171,
+    "preserved_old_persons": 4381,
+    "merged_persons": 4552,
+    "distinct_original_publications": 20065,
+    "preserved_old_pages": 396,
+    "new_page_records": 14832,
+    "merged_pages": 15218,
+    "affected_current_zero_people": 148
+  },
+  "limitations": [
+    "This approves a source-cache restoration of exact preexisting PID decisions, not new person bindings, ORCID grants or paper admissions.",
+    "Normal native source-conflict/blocked-ID, appointment, affiliation, genre and edition controls must remain active.",
+    "No global dump reread or network collection was needed; every restored original was compared to the prior retained pinned-dump source store."
+  ],
+  "manual_source_boundary_read": {
+    "decision": "pass",
+    "person_examples": [
+      "Na Ruan / Ruan Na remain one exact PID157/4391; their strings are literal original aliases.",
+      "Xin Guo Ming / Xinguo Ming / Henry X.G.Ming share exactly original PID30/7396; no fuzzy author association was used.",
+      "Jia Wang0004 keeps the disambiguation suffix in actual publication ownership; person note PhD2002 is identity context, not employment proof.",
+      "Feng Gao0011 original source lists2ORCIDs; existing policy controls positive inheritance."
+    ],
+    "publication_examples": [
+      "AAAI2023 LiSD0WSGLZX23 explicitly credits all4 associated PIDs by their source author strings.",
+      "ACC2019 WangHZCG19 explicitly credits Jianping He0001,Shanying Zhu,Cailian Chen,Xinping Guan; no initials or surname-only association.",
+      "IAS proceedings original editors remain type proceedings, not an inferred research paper.",
+      "Original PhD thesis remains type phdthesis; cache restoration supplies no appointment or genre approval.",
+      "Book pages1–188 remain source metadata while the pages sidecar preserves native article/inproceedings/incollection-only extraction."
+    ],
+    "non_substantive_format_differences": "5original person-metadata ORCID lists retain source ordering rather than sort order; DOI source case is normalized to lowercase in the native publication cache. All identifier sets and original source bodies match."
+  }
+}
