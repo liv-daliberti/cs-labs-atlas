@@ -1,0 +1,94 @@
+{
+  "proposal_sha256": "18daa62723f4bbf971d4f3c50c7efbead63826d8a55267b20e16750e700d1fa4",
+  "originals": [
+    {
+      "role": "actual_primary_abs",
+      "url": "https://arxiv.org/abs/2504.18513",
+      "sha256": "e272fa01e6a3ff925f997262f8b188b368b28c817683f0aedd70ed53196510e4",
+      "original": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-wang-podno-1207/e272fa01e6a3ff925f997262f8b188b368b28c817683f0aedd70ed53196510e4.raw",
+      "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-wang-currentwork-independent-20261207/e272fa01e6a3ff925f997262f8b188b368b28c817683f0aedd70ed53196510e4.txt",
+      "view_sha256": "8d2a37ec4489938f28a68950a8ac8666931fc602f5312db7374561d996223257"
+    },
+    {
+      "role": "actual_primary_pdf",
+      "url": "https://arxiv.org/pdf/2504.18513",
+      "sha256": "438d1eceefc66158a399fe1c3e17d5cb17a13d4bd08f9cbcd0039dd891a96565",
+      "original": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-wang-podno-1207/438d1eceefc66158a399fe1c3e17d5cb17a13d4bd08f9cbcd0039dd891a96565.raw",
+      "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-wang-currentwork-independent-20261207/438d1eceefc66158a399fe1c3e17d5cb17a13d4bd08f9cbcd0039dd891a96565.txt",
+      "view_sha256": "1b1b71fec27407c8408770bc056e81894e6d4d972153cf0cb0f064c7de407ade"
+    },
+    {
+      "role": "official_owner_source",
+      "url": "https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty",
+      "sha256": "ffa438a195b845295e5410da9883a66fcb15da0ee73d6495d33ff85059b34f65",
+      "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/remaining-primary-originals/ffa438a195b845295e5410da9883a66fcb15da0ee73d6495d33ff85059b34f65.raw",
+      "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-wang-currentwork-independent-20261207/ffa438a195b845295e5410da9883a66fcb15da0ee73d6495d33ff85059b34f65.txt",
+      "view_sha256": "b5a2352c1a10481b013dafbb861f94a308ff92f71c14447d8b8beb6f8a6c76b0"
+    },
+    {
+      "role": "owned_owner_source",
+      "url": "https://personal.ntu.edu.sg/lilian/",
+      "sha256": "b8df1a2f0d03068661f53b74c4f9fa0a06222ffe6ee7ea3160f3d39b7760212d",
+      "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/remaining-ownpage-originals/b8df1a2f0d03068661f53b74c4f9fa0a06222ffe6ee7ea3160f3d39b7760212d",
+      "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-wang-currentwork-independent-20261207/b8df1a2f0d03068661f53b74c4f9fa0a06222ffe6ee7ea3160f3d39b7760212d.txt",
+      "view_sha256": "469419245369b2f10350ec7d36af297e0dcfceff2176a35dc533a9a2fb21323f"
+    }
+  ],
+  "captures": [
+    {
+      "url": "https://arxiv.org/abs/2504.18513",
+      "status": 200,
+      "sha256": "e272fa01e6a3ff925f997262f8b188b368b28c817683f0aedd70ed53196510e4",
+      "fetched_at": "2026-12-06T23:09:27",
+      "original_byte_equal": true
+    },
+    {
+      "url": "https://arxiv.org/pdf/2504.18513",
+      "status": 200,
+      "sha256": "438d1eceefc66158a399fe1c3e17d5cb17a13d4bd08f9cbcd0039dd891a96565",
+      "fetched_at": "2026-12-06T23:09:42",
+      "original_byte_equal": true
+    }
+  ],
+  "pdf_pages": 33,
+  "exact_page1": "PODNO: PROPER ORTHOGONAL DECOMPOSITION NEURAL OPERATORS ZILAN CHENG∗, ZHONGJIAN WANG†, LI-LIAN WANG‡, AND MEJDI AZAIEZ§ Abstract. In this paper, we introduce Proper Orthogonal Decomposition Neural Opera- tors (PODNO) for solving partial differential equations (PDEs) dominated by high-frequency components. Building on the structure of Fourier Neural Operators (FNO), PODNO replaces the Fourier transform with (inverse) orthonormal transforms derived from the Proper Orthog- onal Decomposition (POD) method to construct the integral kernel. Due to the optimality of POD basis, the PODNO has potential to outperform FNO in both accuracy and compu- tational efficiency for high-frequency problems. From analysis point of view, we established the universality of a generalization of PODNO, termed as Generalized Spectral Operator (GSO). In addition, we evaluate PODNO’s performance numerically on dispersive equations such as the Nonlinear Schr¨odinger (NLS) equation and the Kadomtsev–Petviashvili (KP) equation. Keywords. Neural operators, POD, dispersive PDEs, oscillatory solutions, universal ap- proximation theory 1. Introduction Conventional methods, such as the popular Finite Difference [41], Finite Element [3], Fi- nite Volume [30], Spectral [15, 44] and Particle methods [7] are widely used to solve partial differential equations (PDEs) and provide high accuracy, particularly with refined meshes for well-defined problems. To deal with the high-dimensional and mesh-free problems, machine learning methods are designed for solving PDEs. By embedding physics into the loss function, PINNs [42] can effectively learn even with limited data. The DeepRitz method [50] reformulates PDEs as variational problems by minimizing an energy functional derived from the weak form. Leveraging a neural network as the trial function, DeepRitz is particularly effective for solving elliptic PDEs and problems with variational structures. Inspired by the DeepRitz method, the works [49, 9] explore the expressive power of deep neural networks in representing solu- tions to interface problems and problems with complex geometry, where efficient and accurate conventional solvers are not available. However, the above mechanism-driven methods typically focus on a single instance with the explicit form of the problem, which motivates the exploration of data-driven approaches. Neural operators have been proposed to solve a family of partial differential equations (PDEs) without requiring the explicit form of the problem, making them mesh-invariant and significantly faster during evaluation, though training may take more time. The Fourier Neural Operators (FNO) [33] is one such approach, designed to extend neural networks by learning mappings between infinite-dimensional spaces. FNO operates in the frequency domain using Fourier transforms, capturing global interactions efficiently. Variations of FNO, such as Graph Neural Operator [31] and Multipole Graph Neural Operator(MGNO) [32], extend FNO for complex geometry by incorporating graph networks and multipole expansions to capture long-range dependencies. ∗Division of Mathematical Sciences, School of Physical and Mathematical Sciences, Nanyang Technological University, Singapore. zilan001@e.ntu.edu.sg. †Corresponding author. Division of Mathematical Sciences, School of Physical and Mathematical Sciences, Nanyang Technological University, Singapore. zhongjian.wang@ntu.edu.sg. ‡Division of Mathematical Sciences, School of Physical and Mathematical Sciences, Nanyang Technological University, Singapore. lilian@ntu.edu.sg. §Bordeaux University, Bordeaux INP and I2M (UMR CNRS 5295), 33400 Talence, France. azaiez@u-bordeaux.fr. 1 arXiv:2504.18513v1 [math.NA] 25 Apr 2025",
+  "actual_header": "PODNO: PROPER ORTHOGONAL DECOMPOSITION NEURAL OPERATORS ZILAN CHENG∗, ZHONGJIAN WANG†, LI-LIAN WANG‡, AND MEJDI AZAIEZ§",
+  "proposed_quote_literal_match": true,
+  "superseded_v1_quote_discrepancy": "V1 had three pre-comma spaces absent in PyMuPDF normalized original. V2 exact header verified; v1 retained as history.",
+  "complete_raw_semantic_sha256": "76797f3f530664ce835bb28fcbe37f66bbc11ce0e76accca551c9875d1b29ec6",
+  "raw_page_compressed_sha256": "e4695b12bdee592f4f24946ac68427a88139728bbd5352b936e9ead882d5e428",
+  "raw_target_authorship": {
+    "author": {
+      "display_name": "Li-Lian Wang",
+      "id": "https://openalex.org/A5112395743",
+      "orcid": "https://orcid.org/0000-0002-2735-9019",
+      "observed_orcids": [
+        "https://orcid.org/0000-0002-2735-9019"
+      ]
+    },
+    "author_position": "middle",
+    "institutions": [
+      {
+        "country_code": "SG",
+        "display_name": "Nanyang Technological University",
+        "id": "https://openalex.org/I172675005",
+        "lineage": [
+          "https://openalex.org/I172675005"
+        ],
+        "ror": "https://ror.org/02e7b5302",
+        "type": "education"
+      }
+    ],
+    "raw_affiliation_strings": [
+      "Division of Mathematical Sciences, School of Physical and Mathematical Sciences, Nanyang Technological University, 637371 Singapore"
+    ],
+    "raw_author_name": "Li-Lian Wang",
+    "is_corresponding": false
+  },
+  "source_year": 2025,
+  "raw_year": 2026,
+  "raw_date": "2026-05-11",
+  "stock_rule": "tools/pihier/identity.py:_authorship_identity exact owned-title source/raw year difference <=1",
+  "scientific_and_canonical_writes": [],
+  "scope": "Integrity and literal source checks; finite ownership verdict separate."
+}
