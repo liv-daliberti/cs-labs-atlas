@@ -46,6 +46,17 @@ def main():
                     evidence=dict(url=source['url'], sha256=source['sha256'], quote=w['title']))
     expected = {'https://openalex.org/W7167472163', 'https://openalex.org/W7171559736'}
     assert expected <= {wid for aid, wid in matched}, 'Both original power-engineering papers must have exact primary corroboration'
+    # Preserve the original frozen author/work pairs even where the live
+    # provider now returns a different author fragment for the same DOI.
+    for r in map(json.loads,gzip.open(OUT/'native-baseline.jsonl.gz','rt')):
+        if r['pi']!='Peng Zhang' or r.get('oa') not in expected:continue
+        aid=r['authorship']['author_id'];doi=ndoi(r.get('doi'))
+        source=next(p for p,normalized,lower in primary if doi and doi in lower)
+        scopes.setdefault(aid,set()).add(r['oa'])
+        matched.setdefault((aid,r['oa']),dict(work=r['oa'],author_id=aid,title=r['title'],
+            baseline_native_row_sha256=hashlib.sha256(json.dumps(r,sort_keys=True,ensure_ascii=False).encode()).hexdigest(),
+            evidence=dict(url=source['url'],sha256=source['sha256'],quote=r['title']),
+            basis='Exact DOI on official Electrical Engineering publication record corroborates this original frozen byline and work pair; provider fragment changes do not erase the original identity proof. Publication dates and all other guards remain unchanged.'))
     b['openalex_work_scope'] = {aid: sorted(ws) for aid, ws in sorted(scopes.items())}
     b['openalex'] = sorted(set(b['openalex']) | set(scopes))
     b['openalex_scope_primary_evidence'] = list(matched.values())
