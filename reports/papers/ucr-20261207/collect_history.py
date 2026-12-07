@@ -36,6 +36,8 @@ def main():
     if target:
         selected=set(json.loads(Path(target).read_text()))
         native=[p for p in native if p['pi'] in selected]
+    aliases=json.loads((OUT/'name-aliases.json').read_text())
+    for p in native:p['names']=list(dict.fromkeys(p['names']+aliases.get(p['pi'],{}).get('aliases',[])))
     names={p['pi'] for p in native}
     faculty={x['name']:x for x in json.loads(P.data('census-faculty.json','ucr').read_text())['faculty']}
     additions=P.data('census-additions.json','ucr')

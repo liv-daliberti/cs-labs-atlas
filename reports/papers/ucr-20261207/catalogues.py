@@ -14,12 +14,13 @@ from pathlib import Path
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
+import atlas_paths as P
 import staged_fetch
 from staged_fetch import Fetcher
 
 OUT = Path(os.environ['UCR_REPORT'])
 ARCHIVE = 'https://registrar.ucr.edu/resources/archives'
-RETAINED = Path('/n/fs/resemble/homogenizing-science/scratch/cohort-stage3-1204/home-prep-ucr/FROZEN-school-captures.sqlite')
+RETAINED = P.SCRATCH / 'cohort-stage3-1204/home-prep-ucr/FROZEN-school-captures.sqlite'
 
 
 def main():
