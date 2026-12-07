@@ -17,6 +17,11 @@ SESSION = 'codex-rutgers-takeover-1207'
 
 def main():
     sources = {(r['pi'], r['url']): r for r in json.loads((OUT / 'takeover-sources.json').read_text())}
+    retained = OUT / 'takeover-retained-website-sources.json.gz'
+    if retained.exists():
+        with gzip.open(retained, 'rt') as f:
+            for r in json.load(f):
+                sources.setdefault((r['pi'], r['url']), r)
     for line in (OUT / 'history-results.jsonl').read_text().splitlines():
         r = json.loads(line)
         for p in r['pages']:
@@ -52,7 +57,7 @@ def main():
                         observed=r.get('at'), kind='faculty_start', reviewed_by=SESSION, reviewed_on='2026-12-07')
         target = overrides.setdefault(d['pi'], {})
         if d.get('kind') == 'year_proof':
-            proof = dict(evidence, observed=d['observed'], kind='dept_listing:CS', rank=d['rank'])
+            proof = dict(evidence, observed=d['observed'], kind='dept_listing:' + d.get('department', 'CS'), rank=d['rank'])
             proofs = target.setdefault('year_proofs', [])
             if not any(p.get('url') == proof['url'] and p.get('observed') == proof['observed'] for p in proofs):
                 proofs.append(proof)
