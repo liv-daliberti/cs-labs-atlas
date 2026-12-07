@@ -177,6 +177,7 @@ def test_added_school_counts_only_papers_new_to_every_school(tmp_path, monkeypat
     aliases = {"doi:10.1/held": "held-elsewhere", "doi:10.1/twice": "missing-elsewhere"}
     rows, known = C.added_school("n", aliases)
     assert {r["id"] for r in rows} == {"n_oa_W1", "n_oa_W2", "n_oa_W3"}
+    assert {r["id"] for r in C.added_school("n", aliases, {"held-elsewhere"})[0]} == {"n_oa_W1", "n_oa_W3"}
     rows.append(dict(school="s", id="w", doi="10.1/twice", sha256="another file"))
     unique, _ = C.distinct_new(rows, aliases, known, {"held-elsewhere"})
     assert len(unique) == 2 and {r["id"] for r in unique if r["school"] == "n"} >= {"n_oa_W1"}

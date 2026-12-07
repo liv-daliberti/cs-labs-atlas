@@ -235,10 +235,11 @@ def canonical_row(row, connections, cache):
     return None
 
 
-def added_school(school, aliases):
+def added_school(school, aliases, available=frozenset()):
     """A school counted besides the frozen baseline's (owner 2026-12-06: Northwestern), listed in the run's ADDED-SCHOOLS.json. Its own loop fills
     its store, which was empty when the campaign began. -> (its catalog's copies, {(school, work): components}); a paper the baseline knows keeps
-    that component, so a copy any baseline school already had stays excluded and a paper recovered twice counts once."""
+    that component, so a copy any baseline school already had stays excluded and a paper recovered twice counts once. Papers the baseline already
+    had are left out here, so a school with a large store (UIUC, Harvard) does not have every old file hashed again."""
     known = {}
     for paper in R.F.lab_papers(school).values():
         wid = paper.get("work") or R.F.oa_work_id(school, paper)
@@ -250,7 +251,7 @@ def added_school(school, aliases):
                 "select w.id,w.title,w.doi,w.year,w.status,a.sha256,a.bytes as byte_count,a.url as download_url,a.identity_check "
                 "from works w join assets a on a.work_id=w.id where a.kind in ('pdf','xml')"
             )
-            if (school, r["id"]) in known
+            if (school, r["id"]) in known and not known[(school, r["id"])] & available
         ]
     return rows, known
 
@@ -278,7 +279,7 @@ def audit(a, rounds):
                         if source_count % 50 == 0:
                             cache.commit()
             for school in read_json(a.run / "ADDED-SCHOOLS.json", []):
-                copies, known = added_school(school, aliases)
+                copies, known = added_school(school, aliases, available)
                 missing.update(known)
                 for row in copies:
                     source_count += 1
