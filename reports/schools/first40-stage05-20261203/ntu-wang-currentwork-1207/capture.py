@@ -12,11 +12,14 @@ spec = importlib.util.spec_from_file_location('school_web', Path(os.environ['CS_
 W = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(W)
 option = sys.argv[1:]
-assert option in ([], ['--podno'], ['--wei-cheng'], ['--cheng'])
+assert option in ([], ['--podno'], ['--wei-cheng'], ['--cheng'], ['--bridges'])
 podno = option == ['--podno']
 wei_cheng = option == ['--wei-cheng']
 cheng = option == ['--cheng']
 case = ('ntu-cheng-primary-1207' if cheng else 'ntu-wei-cheng-1207') if (cheng or wei_cheng) else ('ntu-wang-podno-1207' if podno else 'ntu-wang-currentwork-1207')
+bridges = option == ['--bridges']
+if bridges:
+    case = 'ntu-wei-cheng-bridges-1207'
 out = W.P.SCRATCH / 'first40-stage05-20261203' / case
 out.mkdir(exist_ok=True)
 target = out / 'captures.sqlite'
@@ -49,6 +52,13 @@ if cheng:
         'https://www.dess.tsinghua.edu.cn/__local/6/30/0D/066073D2A860D3F2B1B7A9E2640_4B104D42_AFEA7B.pdf',
         'https://data.pnnl.gov/group/nodes/person/13290',
         'https://www.asiaoceania.org/aogs2025/public.asp?page=key_lectures-CHENG.asp',
+    ]
+if bridges:
+    urls = [
+        'https://www.bu.edu/codes/people/',
+        'https://repository.library.noaa.gov/view/noaa/52828/noaa_52828_DS1.pdf',
+        'https://orcid.org/0000-0002-2065-6512',
+        'https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2021MS002603',
     ]
 rows = []
 for url in urls:
