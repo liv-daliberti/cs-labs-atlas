@@ -1,0 +1,60 @@
+{
+  "proposal_sha256": "0b6fe700a57be9402f3a897994f468c4ddb93f183f9264723de66713960e4d19",
+  "capture_receipt_sha256": "bdbf776a2f921f227a29f491febc5723652e2406ab9f7e1038adf8d98d6aae35",
+  "originals": [
+    {
+      "role": "actual_primary_abs",
+      "url": "https://arxiv.org/abs/2603.14798",
+      "sha256": "04d9c7ecc28ad16c5a4cb887e4a1ae3e919ac6c316a1293f323c62f9a652ac03",
+      "original": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-wang-currentwork-1207/04d9c7ecc28ad16c5a4cb887e4a1ae3e919ac6c316a1293f323c62f9a652ac03.raw",
+      "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-wang-currentwork-independent-20261207/04d9c7ecc28ad16c5a4cb887e4a1ae3e919ac6c316a1293f323c62f9a652ac03.txt",
+      "view_sha256": "962ec78b9c0d1a71c4d287546e56f90751d5aa379e59134b2607af7bbc0c17b9"
+    },
+    {
+      "role": "actual_primary_pdf",
+      "url": "https://arxiv.org/pdf/2603.14798",
+      "sha256": "ed39c1af26a1cfd400902f10b1db7ca72316e47c0ebc3b2272479e3388c374c9",
+      "original": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-wang-currentwork-1207/ed39c1af26a1cfd400902f10b1db7ca72316e47c0ebc3b2272479e3388c374c9.raw",
+      "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-wang-currentwork-independent-20261207/ed39c1af26a1cfd400902f10b1db7ca72316e47c0ebc3b2272479e3388c374c9.txt",
+      "view_sha256": "d809a7b1ea053467e112592971ea82b8122a2780ea7e718b71ad3e3976102e5f"
+    },
+    {
+      "role": "official_owner_source",
+      "url": "https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty",
+      "sha256": "ffa438a195b845295e5410da9883a66fcb15da0ee73d6495d33ff85059b34f65",
+      "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/remaining-primary-originals/ffa438a195b845295e5410da9883a66fcb15da0ee73d6495d33ff85059b34f65.raw",
+      "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-wang-currentwork-independent-20261207/ffa438a195b845295e5410da9883a66fcb15da0ee73d6495d33ff85059b34f65.txt",
+      "view_sha256": "b5a2352c1a10481b013dafbb861f94a308ff92f71c14447d8b8beb6f8a6c76b0"
+    },
+    {
+      "role": "owned_owner_source",
+      "url": "https://personal.ntu.edu.sg/lilian/",
+      "sha256": "b8df1a2f0d03068661f53b74c4f9fa0a06222ffe6ee7ea3160f3d39b7760212d",
+      "original": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/remaining-ownpage-originals/b8df1a2f0d03068661f53b74c4f9fa0a06222ffe6ee7ea3160f3d39b7760212d",
+      "view": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-wang-currentwork-independent-20261207/b8df1a2f0d03068661f53b74c4f9fa0a06222ffe6ee7ea3160f3d39b7760212d.txt",
+      "view_sha256": "469419245369b2f10350ec7d36af297e0dcfceff2176a35dc533a9a2fb21323f"
+    }
+  ],
+  "pdf_pages": 27,
+  "exact_original_page1": "Preconditioned One-Step Generative Modeling for Bayesian Inverse Problems in Function Spaces Zilan Cheng∗ Li-Lian Wang† Zhongjian Wang‡ June 2, 2026 Abstract We propose a machine-learning algorithm for Bayesian inverse problems in the function- space regime. Based on one-step generative transport, the method learns an amortized neural operator whose pushforward of a Gaussian source approximates the posterior dis- tribution conditioned on each new observation. We show that white-noise sources are in- compatible with the function-space limit, and therefore adopt a prior-aligned GRF as the source. We justify this choice through the Lipschitz regularity of the resulting one-step conditional posterior transport and numerical experiments on linear inverse and PDE-based inverse problems. The method is not distilled from MCMC: it is trained only with prior samples and simulated partial noisy observations. Once trained, it generates a 64 × 64 posterior sample in ∼10−3s, avoiding repeated forward-model evaluations in MCMC and repeated network evaluations in multistep generative samplers while matching key posterior summaries. 1 Introduction Bayesian inference provides a principled framework for uncertainty quantification in scientific computing [34, 7], characterizing uncertainty induced by noisy, incomplete, or indirect observa- tions. This paradigm underpins uncertainty-aware prediction and decision-making in applica- tions such as porous media [16], imaging [38], geophysics [27], structural model updating [2], and model calibration [17]. This perspective is particularly important for PDE inverse problems, where the unknowns are functions such as coefficients, source terms, or initial conditions; and observational and modeling bias are unavoidable. In such settings, posterior distributions are typically high- or infinite-dimensional, and efficient sampling is central to practical Bayesian inversion. Classical sampling methods for Bayesian inverse problems, most notably Markov Chain Monte Carlo (MCMC), are theoretically well understood and asymptotically exact. Function- space theory shows that their efficiency depends crucially on the geometry of the prior and posterior measures [34, 6]. In particular, preconditioned samplers—such as the preconditioned Crank–Nicolson (pCN) algorithm [6]—replace white-noise random-walk proposals by Gaussian perturbations aligned with the prior covariance, yielding dimension-robust behavior and making them a cornerstone of modern Bayesian inversion. Nevertheless, MCMC methods rely on long correlated chains and repeated forward solves, and can be prohibitively expensive in practice for large-scale PDE inverse problems (see Table 2 for runtime comparisons). ∗Division of Mathematical Sciences, School of Physical and Mathematical Sciences, Nanyang Technological University, 637371, Singapore. Email: zilan001@e.ntu.edu.sg. †Division of Mathematical Sciences, School of Physical and Mathematical Sciences, Nanyang Technological University, 637371, Singapore. Email: lilian@ntu.edu.sg. ‡Corresponding author. Division of Mathematical Sciences, School of Physical and Mathematical Sciences, Nanyang Technological University, 637371, Singapore. Email: zhongjian.wang@ntu.edu.sg. 1 arXiv:2603.14798v2 [stat.ML] 30 May 2026",
+  "actual_official_person_block": "WANG Li-Lian Professor PhD (Shanghai University) Profile | Website Email: lilian@ntu.edu.sg Office: SPMS-MAS-05-28 Research Interests: Spectral methods; Algorithms; Analysis and applications; Triangular spectral-element methods for PDEs in complex geometries; Computational fluid dynamics; Computational electromagnetics WANG Zhongjian Assistant Professor PhD (The University of Hong Kong) Website Email: zhongjian.wang@ntu.edu.sg Office: SPMS-MAS-05",
+  "official_owner_link": "https://personal.ntu.edu.sg/lilian",
+  "captures": [
+    {
+      "url": "https://arxiv.org/abs/2603.14798",
+      "status": 200,
+      "sha256": "04d9c7ecc28ad16c5a4cb887e4a1ae3e919ac6c316a1293f323c62f9a652ac03",
+      "fetched_at": "2026-12-06T23:05:15",
+      "decompressed_original_byte_equal": true
+    },
+    {
+      "url": "https://arxiv.org/pdf/2603.14798",
+      "status": 200,
+      "sha256": "ed39c1af26a1cfd400902f10b1db7ca72316e47c0ebc3b2272479e3388c374c9",
+      "fetched_at": "2026-12-06T23:05:30",
+      "decompressed_original_byte_equal": true
+    }
+  ],
+  "all4originals_unchanged": true,
+  "scope": "Mechanical original integrity, literal target/account/unit/byline and distinct sourceversion/date checks. Scientific verdict separate; no raw recovery or faculty-period approval."
+}
