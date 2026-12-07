@@ -51,7 +51,6 @@ def main():
     with (OUT / 'papers.csv').open() as f:
         discoveries = list(csv.DictReader(f))
     # Include every native association, including initials that strict discovery missed.
-    source_inventory_count=len(discoveries)
     native_digest=hashlib.sha256(P.data('lab_papers.jsonl.gz',KEY).read_bytes()).hexdigest()
     for n in native:
         if any(r['pi']==n['pi'] and ((r['openalex'] and r['openalex']==n.get('oa')) or
@@ -74,7 +73,7 @@ def main():
     csv_write('papers.csv',discoveries)
     receipt=load_json(OUT/'receipt.json');receipt['pi_paper_records']=len(discoveries)
     receipt['inventory_includes_all_native_associations']=True
-    receipt['native_only_inventory_associations']=len(discoveries)-source_inventory_count
+    receipt['native_only_inventory_associations']=sum(r['source']=='Native rebuild from frozen source and reviewed evidence' for r in discoveries)
     receipt['distinct_bibliographic_keys']=len({r['doi'] or r['openalex'] or r['dblp'] for r in discoveries})
     receipt['records_with_tau_authorship']=sum(r['affiliation_status']=='tau_authorship' for r in discoveries)
     receipt['records_with_pdf_links']=sum(bool(json.loads(r['pdf_urls'])) for r in discoveries)

@@ -35,17 +35,20 @@ def main():
         with (OUT/name).open('w',newline='') as f:
             w=csv.DictWriter(f,fieldnames=list(summaries[0]));w.writeheader();w.writerows(data)
     yearly=list(csv.DictReader((OUT/'papers-by-year.csv').open()))
+    distinct=list(csv.DictReader((OUT/'papers-distinct.csv').open()))
+    receipt['native_only_inventory_associations']=sum(r['source']=='Native rebuild from frozen source and reviewed evidence' for r in flags)
+    (OUT/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
     years='\n'.join(f"| {r['year']} | {int(r['source_associations']):,} | {int(r['native_pi_paper_links']):,} | {int(r['distinct_native_works']):,} | {r['labs_with_papers']} |" for r in yearly)
     total=sum(result['discovery_flags'].values());held=result['discovery_flags'].get('flagged_not_admitted',0)
     text=f'''# Tel Aviv publication recovery — 2016–2026
 
-The rebuilt native package contains **{result['pi_paper_links_after']:,} PI–paper links across {result['labs_with_papers_after']} of 108 labs**, up from {result['pi_paper_links_before']} links across {result['labs_with_papers_before']} labs. It contains {result['unique_native_works']:,} distinct native works. All {result['original_links_preserved']} original links, all faculty and all student records were preserved. Every requested year, 2016 through 2026 inclusive, is represented.
+The rebuilt native package contains **{result['pi_paper_links_after']:,} PI–paper links across {result['labs_with_papers_after']} of 108 labs**, up from {result['pi_paper_links_before']} links across {result['labs_with_papers_before']} labs. The distinct-paper export contains {len(distinct):,} bibliographic records after grouping DOI or native identifiers ({result['unique_native_works']:,} distinct native work IDs before DOI grouping). All {result['original_links_preserved']} original links, all faculty and all student records were preserved. Every requested year, 2016 through 2026 inclusive, is represented.
 
 [Updated table](../../schools/easy-wins-20261126/table.md) · [Every admitted PI–paper link](papers-admitted.csv) · [Distinct admitted papers and their PIs](papers-distinct.csv) · [Complete inspected inventory and flags](papers-flagged.csv) · [Counts by lab](integration-lab-summary.csv) · [Remaining empty labs](labs-without-admitted-papers.csv)
 
 ## Coverage by year
 
-| Year | Source associations | Admitted PI–paper links | Distinct admitted works | Labs with admitted papers |
+| Year | Source associations | Admitted PI–paper links | Native work IDs | Labs with admitted papers |
 | --- | ---: | ---: | ---: | ---: |
 {years}
 
