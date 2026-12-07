@@ -95,9 +95,9 @@ def main():
         # neither an identifier nor an appointment is accepted by this crawl.
         from oa_identity_candidates import name_match
         matches=[per for per in archive.values() if not per.get('disambiguation') and any(name_match(n,m,strict=True) for n in p['names'] for m in per['names'])]
-        school_matches=[per for per in matches if any((U.urlsplit(u).hostname or '').endswith(('usc.edu',)) for u in per.get('urls',[]))]
+        school_matches=[per for per in matches if any((U.urlsplit(u).hostname or '').endswith(('.usc.edu','.isi.edu')) for u in per.get('urls',[]))]
         if len(school_matches)==1:
-            roots += [u for u in school_matches[0].get('urls',[]) if (U.urlsplit(u).hostname or '').endswith(('usc.edu',))]
+            roots += [u for u in school_matches[0].get('urls',[]) if (U.urlsplit(u).hostname or '').endswith(('.usc.edu','.isi.edu'))]
         linkfile=OUT/'publication-source-links.csv'
         if linkfile.exists():
             owned=[r['target_url'] for r in csv.DictReader(linkfile.open()) if r['pi']==name and re.search(r'homepage|home page|personal|website|curriculum vitae|\bcv\b',r['anchor'],re.I) and r['source_url'].rstrip('/') == str(x.get('profile_url') or '').rstrip('/')]
@@ -106,7 +106,7 @@ def main():
         queue=[(u,0,'owned_profile_or_bibliography_homepage') for u in roots]
         seen=set();pages=[];candidates=[]
         for url,depth,kind in queue:
-            if url in seen or len(seen)>=9:continue
+            if url in seen or len(seen)>=int(os.environ.get('USC_HISTORY_MAX_PAGES','18')):continue
             seen.add(url)
             r=get(url);item={k:r.get(k) for k in ['url','final_url','status','sha256','at','content_type','note']};item['kind']=kind
             if r.get('status')!=200:
@@ -123,7 +123,7 @@ def main():
                 soup=BeautifulSoup(body,'html.parser')
                 for tag in soup(['script','style','noscript']):tag.decompose()
                 text=soup.get_text(' ',strip=True)
-                generic=any(re.search(r'/people/(?:index\.html)?$|/faculty/(?:index\.html)?$|faculty-directory\.html|/people/academic|/academic\.html|/staff_faculty|/our-team|/people/professors/?$|full_time_faculty|/people-pages/faculty/?$|/staff-directory(?:[/?]|$)|tenured-and-tenure-track-faculty|/about/leadership|/about-rbs/|/gradfaculty(?:[/?]|$)',target,re.I) for target in [url,r.get('final_url') or url])
+                generic=any(re.search(r'/directory/faculty/?$|/people/(?:index\.html)?$|/faculty/(?:index\.html)?$|faculty-directory\.html|/people/academic|/academic\.html|/staff_faculty|/our-team|/people/professors/?$|full_time_faculty|/people-pages/faculty/?$|/staff-directory(?:[/?]|$)|tenured-and-tenure-track-faculty|/about/leadership|/about-rbs/|/gradfaculty(?:[/?]|$)',target,re.I) for target in [url,r.get('final_url') or url])
                 if depth<3:
                     links=[]
                     if generic:
@@ -136,12 +136,14 @@ def main():
                                         links.append((target,depth+1,'official_exact_named_faculty_card_link'))
                     for a in soup.find_all('a',href=True):
                         label=' '.join(a.get_text(' ').split());target=U.urldefrag(U.urljoin(r.get('final_url') or url,a['href']))[0]
-                        if not target.startswith('http') or SKIP.search(target):continue
+                        if not target.startswith('http') or SKIP.search(target) or re.search(r'/about/|/academic-programs/|/student-resources/|/admission/|/research/centers',target,re.I):continue
                         if generic:
                             if any(name_match(n,label,strict=True) for n in p['names']):links.append((target,depth+1,'official_named_faculty_link'))
                             continue
+                        parent_text=a.parent.get_text(' ',strip=True)
+                        owned_cv_context=len(parent_text)<350 and bool(CV.search(parent_text)) and U.urlsplit(target).path.lower().endswith('.pdf')
                         pdf_version=U.urlsplit(target).path.lower().endswith('.pdf') and bool(re.search(r'PDF version',a.parent.get_text(' ',strip=True),re.I))
-                        if (CV.search(label+' '+U.urlsplit(target).path) or pdf_version) and not re.search(r'/news|/events|privacy|terms|admissions|/academics/|/undergraduate/|/graduate/|/courses/',target,re.I):links.append((target,depth+1,'linked_cv_or_biography'))
+                        if (CV.search(label+' '+U.urlsplit(target).path) or pdf_version or owned_cv_context) and not re.search(r'/news|/events|privacy|terms|admissions|/academics/|/undergraduate/|/graduate/|/courses/',target,re.I):links.append((target,depth+1,'linked_cv_or_biography'))
                         elif depth<=1 and (HOME.fullmatch(label) or re.search(r'(?:Web(?:site)?|Homepage)\s*:',a.parent.get_text(' ',strip=True)[:60],re.I) or re.fullmatch(r'external\s+page',label,re.I)):
                             links.append((target,depth+1,'profile_linked_homepage'))
                     links=sorted(dict.fromkeys(links),key=lambda link:(0 if U.urlsplit(link[0]).path.lower().endswith('.pdf') else 1 if re.search(r'(?:^|[/_.-])cv(?:[/_.-]|$)',U.urlsplit(link[0]).path,re.I) else 2))
@@ -153,7 +155,7 @@ def main():
             for start,end,quote,pattern in FP.candidates(text,'usc'):
                 candidates.append(dict(start=start,end=end,quote=quote,pattern=pattern,url=url,sha256=r['sha256'],observedAt=r.get('at')))
             contexts=[]
-            for m in re.finditer(r'(?i)academic appointments|academic positions|employment|professional experience|joined.{0,80}(?:USC)|(?:USC).{0,100}(?:since|director|leader|professor)|(?:director|group leader|professor).{0,120}(?:USC)',text):
+            for m in re.finditer(r'(?i)academic appointments|academic positions|employment|professional experience|joined.{0,80}(?:USC|University of Southern California)|(?:USC|University of Southern California).{0,100}(?:since|director|leader|professor)|(?:director|group leader|professor).{0,120}(?:USC|University of Southern California)',text):
                 fragment=text[max(0,m.start()-100):m.end()+450]
                 if re.search(r'\b(?:19|20)\d\d\b',fragment):contexts.append(fragment)
             item['history_contexts']=contexts[:15];pages.append(item)

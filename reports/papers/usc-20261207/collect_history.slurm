@@ -12,4 +12,4 @@ export SNAPSHOT_DIR="$CS_ATLAS_SCRATCH/usc-paper-snapshots/${SLURM_JOB_ID:?}"
 . "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
 trap snapshot_remove EXIT
 export PYTHONPATH="$CS_ATLAS_TOOLS"
-"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/usc-20261207/collect_history.py"
+"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/usc-20261207/collect_history.py" "$@"
