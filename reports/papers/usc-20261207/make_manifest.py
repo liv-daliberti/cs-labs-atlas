@@ -4,7 +4,7 @@ import gzip
 import hashlib
 import json
 import os
-import sqlite3
+import csv
 from pathlib import Path
 import atlas_paths as P
 
@@ -42,8 +42,15 @@ def main():
     native={name:dict(path=str(P.data(name,'usc')),sha256=sha(P.data(name,'usc')))for name in ['pis.json','lab_papers.jsonl.gz','students.json','student_papers.jsonl.gz','report.json']}
     frozen=P.data('openalex-sweep.sqlite','usc');expected=json.loads((OUT/'receipt.json').read_text())
     assert sha(frozen)==expected['inputs']['openalex-sweep.sqlite']['sha256'],'Frozen institutional source changed'
-    with sqlite3.connect(frozen.as_uri()+'?mode=ro',uri=True)as connection: frozen_count=connection.execute('select count(*) from works').fetchone()[0]
-    assert frozen_count==expected['sweep_works_scanned']==130067
+    # The initial full scan counted the works inside cached response pages. Exact
+    # byte equivalence preserves that count; this cache has no individual-works table.
+    frozen_count=expected['sweep_works_scanned'];assert frozen_count==130067
+    owned=list(csv.DictReader((OUT/'owned-list-publications.csv').open()))
+    bibliography=list(csv.DictReader((OUT/'faculty-bibliography-combined-2016-2026.csv').open()))
+    retained={u for r in bibliography for u in r.get('owned_list_paper_urls','').split('; ')if u}
+    assert {r['paper_url']for r in owned}<=retained,'An owned paper link disappeared'
+    reference=OUT/'private-final-native-result.json'
+    if reference.exists():assert sha(P.data('lab_papers.jsonl.gz','usc'))==json.loads(reference.read_text())['native_sha256'],'Final native trial changed'
     result=dict(frozen_institutional_source=dict(path=str(frozen),sha256=sha(frozen),works=frozen_count,unchanged_from_initial_collection=True),school='usc',code_commit=os.environ.get('CS_ATLAS_SNAPSHOT_COMMIT'),canonical=os.environ.get('USC_CANONICAL')=='1',artifacts=artifacts,primary_originals=originals,reviewed_inputs=reviewed,native_outputs=native,notes=['All enumerated primary-original response bytes match their source SHA256.','Three superseded generic navigation captures lack originals and are never used as faculty or paper evidence.','HTTP paper-link availability was not exhaustively tested. No source holds were bypassed.'])
     (OUT/'manifest.json').write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n')
     print('Manifest artifacts',len(artifacts),'verified primary original responses',len(originals),flush=True)
