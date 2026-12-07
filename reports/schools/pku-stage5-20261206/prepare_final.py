@@ -14,7 +14,7 @@ import school_closeout as C
 
 KEY = 'pku'
 ROOT = P.SCRATCH / 'stage5-pku-20261206'
-OUT = ROOT / 'final-bounded-owned-audit'
+OUT = ROOT / os.environ.get('ATLAS_PKU_FINAL_DRAW_DIR', 'final-bounded-owned-audit')
 OVERLAY = OUT / 'overlay'
 SOURCE = Path(os.environ['CS_ATLAS_TOOLS']).parent
 assert not OUT.exists(), 'One immutable source batch and fresh actual draw only'
@@ -90,6 +90,10 @@ receipt = dict(source_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], private_ove
                code_review_versions={name: hashlib.sha256((SOURCE / name).read_bytes()).hexdigest() for name in ['tools/stage_audit.py', 'tools/stage_gate.py', 'tools/census_overrides.py', 'tools/pihier/names.py']},
                canonical_inputs=before, canonical_unchanged=not changed, changed_canonical_inputs=changed,
                bibliography_union=manifest, reviewer=None, verdicts=[], status='Fresh actual draw; genuine independent review pending')
+if os.environ.get('ATLAS_PKU_PRIOR_FROZEN_DRAW'):
+    prior = ROOT / os.environ['ATLAS_PKU_PRIOR_FROZEN_DRAW']
+    receipt['superseded_frozen_draw'] = dict(path=str(prior), sha256=hashlib.sha256(prior.read_bytes()).hexdigest(),
+                                            preserved_unchanged=True, verdicts_carried_forward=False)
 (OUT / 'draw-receipt.json').write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + '\n')
 assert not changed, changed
 print('FINAL_BOUNDED_CLASS_PACKET_READY', str(OUT), flush=True)
