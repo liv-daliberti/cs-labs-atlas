@@ -9,4 +9,5 @@ set -euo pipefail
 . "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
 export PYTHONPATH="$CS_ATLAS_TOOLS"
 cd "$CS_ATLAS_CODE"
+"$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/cv50_recovery.py" emit
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/cv50_recovery.py" native-all

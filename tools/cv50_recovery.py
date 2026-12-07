@@ -317,6 +317,28 @@ def emit(c):
                 seen.add(ident); output[school, kind].append(row); counts['recovery_input'] += 1
         receipt.append(dict(rank=rank, school=school, pi=pi, before=len(native), counts=dict(counts)))
         print(json.dumps(receipt[-1], ensure_ascii=False), flush=True)
+    for file in sorted((OUT / 'primary').glob('[0-9][0-9].json')):
+        proof = json.loads(file.read_text())
+        if not proof.get('evidence'):
+            continue
+        rank = proof['rank']; p = next(p for p in packets() if p['rank'] == rank)
+        ref = next(r for r in p['shortlist']['candidates'] if norm_title(r['title']) == norm_title(proof['title']))
+        key = ref['key']; school = p['school']
+        rec = next((r for pid in p['pi_record'].get('dblp') or []
+                    for r in (people[school].get(pid) or {}).get('pubs') or [] if r['key'] == key), None)
+        if not rec or not appointment(p['pi_record'], int(ref['year'])):
+            continue
+        byline = [re.sub(r'\s+\d{4}$', '', a[0]) for a in rec['authors']]
+        row = dict(pi=p['pi'], dblp_key=key, title=ref['title'], year=int(ref['year']), doi=ref.get('doi'),
+                   venue=ref.get('venue'), byline=byline, arxiv=None,
+                   type='proceedings-article' if rec['type'] == 'inproceedings' else 'article', evidence=proof['evidence'])
+        previous = [i for i, r in enumerate(output[school, 'dblp']) if (r['pi'], r['dblp_key']) == (p['pi'], key)]
+        if previous:
+            output[school, 'dblp'][previous[0]] = row
+        else:
+            output[school, 'dblp'].append(row)
+        item = next(r for r in receipt if r['rank'] == rank)
+        item['counts']['primary_pdf_recovery'] = 1
     for (school, kind), rows in output.items():
         dest = P.data(f'{kind}-recovered.jsonl.gz', school, root=OUT / 'inputs', layout='flat')
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -519,12 +541,83 @@ def owned(c, rank):
         print(json.dumps(dict(rank=rank, school=school, url=url, status=status, **detail)), flush=True)
 
 
+def primary(rank):
+    """Recover original proceedings PDFs for previously verified missing-paper leads."""
+    import labpage_audit as la
+    from dblp_recover import page1_name_forms, page1_text, pdf_url, pdf_alternates
+    from labpage_recover import page1_tie
+    examples = json.loads((BASE / 'first50/recovery-candidates.json').read_text())
+    example = next((r for r in examples if r['rank'] == rank), None)
+    if example is None:
+        return
+    p = next(p for p in packets() if p['rank'] == rank)
+    school = p['school']; original = P.data
+
+    def route(name, school=None, root=None, layout=None):
+        if name == 'labpage-audit-captures.sqlite':
+            target = original(name, school, root=OUT / 'primary-capture-root', layout='flat')
+            target.parent.mkdir(parents=True, exist_ok=True)
+            return target
+        return original(name, school, root=root, layout=layout)
+
+    P.data = route
+    os.environ['CS_ATLAS_LABPAGE_LIVE_ONLY'] = '1'
+    kit = la.Kit(school)
+    urls = []
+    for source in example['sources']:
+        if '/poster/' in source:
+            continue
+        pdf = pdf_url(source)
+        if pdf:
+            urls.append(pdf)
+        urls.extend(pdf_alternates(source))
+        if 'library.imaging.org/admin/apis/' in source:
+            urls.append(source)
+    # Original publisher URL for the 2023 datasets track, not the conference track.
+    if rank == 44:
+        urls.append('https://proceedings.neurips.cc/paper_files/paper/2023/file/604b9fa9e1c16284e6517d923cf9ff20-Paper-Datasets_and_Benchmarks.pdf')
+    dest = OUT / 'primary'
+    dest.mkdir(exist_ok=True)
+    result_file = dest / f'{rank:02}.json'
+    if result_file.exists():
+        return
+    attempts = []; accepted = None
+    for url in dict.fromkeys(urls):
+        cached, _ = kit.stored(kit.src_of(url))
+        r = cached or kit.get(url, wb=False)
+        body = r.get('content') or b''
+        status = r.get('status') or r.get('error') or 'unavailable'
+        observation = dict(url=url, status=status, error=r.get('error'))
+        if status == 200 and not r.get('error') and body.startswith(b'%PDF'):
+            sha = hashlib.sha256(body).hexdigest()
+            filename = dest / (sha + '.pdf')
+            if not filename.exists():
+                filename.write_bytes(body)
+            txt = page1_text(body)
+            how, quotes, variant = page1_tie(txt, page1_name_forms(p['pi_record']['names']), re.compile(AFF[school], re.I), [norm_title(example['title'])])
+            observation.update(sha256=sha, how=how, quotes=quotes, variant=variant)
+            if how and how != 'title_not_on_page1':
+                accepted = dict(url=url, pdf_sha256=sha, how=how, quotes=quotes, basis='page1_open',
+                                dblp_key=next(r['key'] for r in p['shortlist']['candidates'] if norm_title(r['title']) == norm_title(example['title'])),
+                                fetched_at=__import__('datetime').datetime.now(__import__('datetime').timezone.utc).isoformat(),
+                                source_file=str(filename))
+        attempts.append(observation)
+        if accepted:
+            break
+    value = dict(rank=rank, school=school, pi=p['pi'], title=example['title'], evidence=accepted, attempts=attempts)
+    result_file.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
+    print(json.dumps(value, ensure_ascii=False), flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('command', choices=['index', 'analyze', 'dump', 'owned', 'resolve', 'expand', 'emit', 'native', 'native-all'])
+    ap.add_argument('command', choices=['index', 'analyze', 'dump', 'owned', 'resolve', 'expand', 'emit', 'native', 'native-all', 'primary'])
     ap.add_argument('--rank', type=int)
     ap.add_argument('--school')
     args = ap.parse_args()
+    if args.command == 'primary':
+        primary(args.rank)
+        return
     if args.command in {'native', 'native-all'}:
         native_school(args.school) if args.command == 'native' else native_all()
         return
