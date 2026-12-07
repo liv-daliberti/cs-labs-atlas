@@ -1,0 +1,1012 @@
+[
+  {
+    "person": "代亚非",
+    "index": 0,
+    "title": "WavingSketch: An Unbiased and Generic Sketch for Finding Top-k Items in Data Streams.",
+    "sha256": "53c6725f9435b5010529b1d6d0cf44e69576ef267943f3230f5d779efecba231",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "Research Track Paper KDD '20, August 23–27, 2020, Virtual Event, USA WavingSketch: An Unbiased and Generic Sketch for Finding Top-k Items in Data Streams Jizhou Li∗ Zikun Li† Yifei Xu† Peking University Peking University Peking University Shiqi Jiang‡ Tong Yang† § Bin Cui†\u0003 Peking University Peking University Peking University Yafei Dai† Gong Zhang∥ Peking University Theory Research Lab, Huawei, China ABSTRACT KEYWORDS 1 Finding top-k items in data streams is a fundamental problem in data stream mining, top-k item, unbiased estimation, waving data mining. Existing algorithms that can achieve unbiased esti- counter mation suffer from poor accuracy. In this paper, we propose a new ACM Reference Format: sketch, WavingSketch, which is much more accurate than exist- Jizhou Li, Zikun Li, Yifei Xu, Shiqi Jiang, Tong Yang, Bin Cui, Yafei Dai, ing unbiased algorithms. WavingSketch is generic, and we show and Gong Zhang. 2020. WavingSketch: An Unbiased and Generic Sketch how it can be applied to four applications: finding top-k frequent for Finding Top-k Items in Data Streams. In Proceedings of the 26th ACM items, finding top-k heavy changes, finding top-k persistent items, SIGKDD Conference on Knowledge Discovery and Data Mining (KDD ’20), and finding top-k Super-Spreaders. We theoretically prove that August 23–27, 2020, Virtual Event, CA, USA. ACM, New York, NY, USA, WavingSketch can provide unbiased estimation, and then give an 11 pages. https://doi.org/10.1145/3394486.3403208 error bound of our algorithm. Our experimental results show that, 1 INTRODUCTION compared with the state-of-the-art, WavingSketch has 4.50 times 1.1 Background and Motivation higher insertion speed and up to 9 × 106 times (2 × 104 times in One of the most fundamental problems in approximate data stream average) lower error rate in finding frequent items when memory mining is finding top-k items. Top-k is defined in terms of various size is tight. For other applications, WavingSketch can also achieve metrics. Four kinds of top-k items under different metrics have at- up to 286 times lower error rate. All related codes are open-sourced tracted wide attention by researchers: 1) top-k frequent items [1–5], and available at Github anonymously. 2) top-k heavy changes [6–8], 3) top-k persistent items [5, 9], and 4) top-k Super-Spreaders [10]. Frequent items refer to items whose num- CCS CONCEPTS bers of appearances exceed a predefined threshold. Heavy changes • Information systems → Data stream mining; Data structures. refer to items whose frequencies change drastically over two ad- jacent time "
+  },
+  {
+    "person": "侯艳",
+    "index": 0,
+    "title": "Variational biomarker pooling with calibration for time-to-event outcomes across multiple clinical studies",
+    "sha256": "56ec99b63670b60238d09b0393f46345a6800aa6ede6bbd4a0f30f153d2afb59",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "2. Song J, Rong Z*, Hou Y *. Variational biomarker pooling with calibration for time-to-event outcomes across multiple clinical studies. BMC Medical Research Methodology. 2026; 26(1): 97."
+  },
+  {
+    "person": "刘志红",
+    "index": 0,
+    "title": "一种高精度图像套准系统的设计与实现",
+    "sha256": "ad5a7e2fc9a4052798833568a034af7f9cf505e000009688beca744bf04037eb",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "一种高精度图像套准系统的设计与实现 武博文 刘志红 樊浩力 1.北京大学王选计算机研究所 基金项目(Foundation): 邮箱(Email): DOI: 10.19370/j.cnki.cn10-1886/ts.2024.02.016 发布时间： 2024-04-10 出版时间： 2024-04-10 移动端阅读 105 0 114 下载次数 被引频次 阅读次数 引用本文 下载本文 PDF 引用导出 GB/T 7714-2015 MLA APA Refworks EndNote NoteExpress NoteFirst 分享 "
+  },
+  {
+    "person": "刘扬",
+    "index": 0,
+    "title": "《同义词词林》的嵌入表示与应用评估",
+    "sha256": "5781acac64c08d3c258f047a55418b62086d9514d36b32d4736b8b620bdc3352",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": " 第 57 卷 第6期 厦门大学学报(自然科学版) Vo l.57 No .6 2018 年 11 月 J ourna lofXi amenUn ive rsi ty( Nat ura lSc i e) enc Nov.2018 i: do 6043/ 10. j.i ssn. 0438 -0479. 201805013 《同义词词林 》的嵌入表示与应用评估 段宇光1,2,刘 扬1,3� ,俞士汶1,3 ( 1.北京大学计算语言学教育部重点实验室, 3.北京大学计算语言学研究所,北京 100871) 2.北京大学元培学院, 摘要:在自然语言处理中,嵌入表示是表达语言知识的重要途径和手段,以《同义词词林》为例,提 出 基 于 知 识 库 训 练 嵌 入表示的伪句式构造方法,并在多项任务上测试新方法的有效性 .根据 《同 义 词 词 林》词 义 编 码 反 映 的 层 级 结 构,将 这 些 编码扩展为多种伪句式,并据此生成 不 同 的 伪 语 料 库,采 用 wo rd2ve c 模 型 在 伪 语 料 库 上 训 练 义 素 向 量 及 词 向 量,得 到 C iLi n2Ve c资源,并应用于词义合成、类比 推 理 和 词 义 相 似 度 计 算 等 任 务 .在 词 义 合 成、类 比 推 理 任 务 上 的 准 确 率 达 到 90% 以上,超过了以往在语料库上训得的结果 .证明该方法可以有效地将知识库中的理性知识注入嵌 入 表 示 中,也 显 示 了C iLi n2Ve c嵌入表示资源在应用上的巨大潜力 . 关键词:《同义词词林》;嵌入表示;词义合成;类比推理;相似度 TP391 中图分类号: A 文献标志码: 0438 文章编号: -0479( 2018) 06- 0867 -09 在机器智能时 代,自 然 语 言 的 理 解 和 分 析 具 有 重 入表示的潜在需求,挖掘 Wo rdNet图结构中简化的邻 要价 值 .在 实 现 途 径 上,大 体 分 为 基 于 知 识 库 的 理 性 [ ] 接 关 系 信 息 15 或 者 参 照 多 部 词 典 的 释 义 条 目 信 方法和基于语料库 的 经 验 方 法 .在 理 性 方 法 方 面,《同 息 [16],以此作为训 练 内 容 来 获 得 词 嵌 入 表 示;也 有 人 义词词林》(以下 简 称《词 林》)作 为 汉 语 知 识 库 的 一 个 关注如何由 已 有 的 词 嵌 入 表 示 获 得 义 素 嵌 入 表 示 和 典范代表,由语言学 家 对 汉 语 中 的 词 进 行 划 分、归 类, 同义词集嵌入表示 [17],以及通过建立词嵌入表示到同 形成语义上的层 级 结 构,在 词 义 相 似 度 计 算 [1-3]、实 体 义词集的映射来提高词向量的解释性 [18];另有一些工 关系抽取 [4-5]、语义 角 色 标 注 [6]、文 本 分 类 [7]等 多 种 任 作希望在语料库训 练 中 加 入 词 义、句 法 知 识 以 获 得 更 务或 应 用 中 有 广 泛 影 响;在 经 验 方 法 方 面,建 立 在 语 有效的 词 嵌 入 表 示 [19];或 者 采 用 随 机 游 走 ( random 料统计分析上的分 布 式 表 示 也 在 不 断 发 展,早 期 基 于 wa lk)方法利 用 知 识 库 构 建 伪 语 料,再 通 过 神 经 网 络 词共 现 矩 阵 获 得 词 嵌 入 表 示 [ 8- ,后 来 通 过 前 馈 神 经 10] 训练获得词嵌入表示 [20].这些方法大多是在基于真语 网络学习词嵌入的方法成为主流 [11],并广泛应用于自 料库训练词向量,部 分 地 加 入 或 联 结 了 知 识 库 中 的 词 . 义、句 法 知 识 .之 后 邻 接 关 系 信 息 及 随 机 游 走 方 法 对 [ 1214] - 然语言处理的多种任务或应用 基于知识库 的 理 性 方 法,解 释 性 强,但 一 般 情 况 此有 所 改 进,不 再 依 赖 于 真 语 料 库 的 预 训 练,但 在 利 下需要针对不同任 务 设 计 不 同 算 法,在 不 同 领 域 间 的 用知识库知 识 构 建 嵌 入 表 示 或 构 建 伪 语 料 时 采 用 了 适用 性 较 差 .而 基 于 语 料 库 的 经 验 方 法,往 往 采 用 无 相对间接、繁琐的手 段,其 生 成 过 程 较 为 复 杂 .除 此 之 监督 训 练,自 动 化 程 度 高,获 得 的 词 向 量 可 以 适 用 于 外,针 对 一 般 的 知 识 库 资 源,目 前 也 没 有 相 对 直 接 的 多种任务 .因此,如何 将 两 者 的 优 势 结 合 起 来,采 用 经 应对策略和解决方法 . 验方法在知识库中 自 动 地 提 取 词 义 信 息,最 大 程 度 地 本研究使 用 哈 尔 滨 工 业 大 学 研 发 的 《词 林》扩 展 重复使用已有的人 类 专 家 知 识,获 得 适 用 于 多 种 任 务 版(h ttp:∥www. lt- pcl oud. com/down load)为 知 识 本 的嵌入表示,是一个较新的研究课题 . 体,提出并展示基于 知 识 库 训 练 嵌 入 表 示 的 伪 句 式 构 此前,有研究者注意 到 将 理 性 知 识 注 入 以 改 善 嵌 造方法 .根据 《词 林》词 义 编 码 的 层 级 结 构,将 其 扩 展 收稿日期: 2018-05- 10 录用日期: 2018-08 -06 基金项目:国家重点基础研究发展计划( 973 计划)(2014CB340504);国家社会科学基金重大项目( 12&ZD119);国家社会科 学 基 金( 16BYY137) * 通信作者: l iuyang@pku. edu.cn 引文格式:段宇光,刘扬,俞士汶 .《同义词词林》的嵌入表示与应用评估[ J].厦门大学学报(自然科学版), 2018, 57(6):867 -875. Cit aton: i DUAN Y G, LIU Y, YUSW. Anembeddedr epr esen tat ionfo r\"Tongy iciC ili n\"andi tseval uat ionontsks[ a J].JXiamen Un ivNa tSci,2018,57(6): 867-875.(i nChinese) h ttp:∥j xmu. xmu. edu. cn "
+  },
+  {
+    "person": "刘扬",
+    "index": 1,
+    "title": "An Embedded Representation for \"Tongyici Cilin\" and Its Evaluation on Tasks",
+    "sha256": "5781acac64c08d3c258f047a55418b62086d9514d36b32d4736b8b620bdc3352",
+    "quote_space_exact": false,
+    "quote_normalized": false,
+    "title_normalized": true,
+    "quote": "An Embedded Representation for \"Tongyici Cilin\" and Its Evaluation on Tasks. DUAN Yuguang, LIU Yang, YU Shiwen. Key Laboratory of Computational Linguistics (Ministry of Education), Peking University; Yuanpei College, Peking University; Institute of Computational Linguistics, Peking University. Journal page875, same article beginning867, November2018."
+  },
+  {
+    "person": "刘瑜",
+    "index": 0,
+    "title": "Mapping three decades of urban growth in China: a 30 m annual building height dataset (1990–2019)",
+    "sha256": "7ac0ab860422f14098aed9e874931ccdeff20684e7be8a2d5e98719d6393b0bc",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "Mapping three decades of urban growth in China:  a 30 m annual building height dataset (1990–2019)"
+  },
+  {
+    "person": "刘锋",
+    "index": 0,
+    "title": "High-Speed and Energy-Efficient Single-Port Content Addressable Memory to Achieve Dual-Port Operation",
+    "sha256": "f9113df2979f9e8339b3e10d131c987692f6ed1a5d6b722227d194eac1c42e05",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "2023 Design, Automation & Test in Europe Conference (DATE 2023) High-Speed and Energy-Efficient Single-Port Content Addressable Memory to Achieve Dual-Port Operation Honglan Zhan, Chenxi Wang, Hongwei Cui, Xianhua Liu, Feng Liu and Xu Cheng School of Computer Science, Peking University, Beijing, China {laan.z@stu.pku.edu.cn, lxh@mprc.pku.edu.cn, chengxu@mprc.pku.edu.cn} Abstract—High-speed and energy-efficient multi-port content addressable memory (CAM) is very important to modern superscalar processors. In order to overcome the disadvantages of multi-port CAM and improve the performance of searching stage, a high-speed and energy-efficient s"
+  },
+  {
+    "person": "孙仲",
+    "index": 0,
+    "title": "SimAMC: A Fast and Accurate Simulator for Resistive Memory-Based Analog Matrix Computing with Non-Idealities",
+    "sha256": "ba6a95c9e44bd0b1b884020476053b222c71aa8c1cee8960f0be6dc2a9ca8ef2",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "SimAMC: A Fast and Accurate Simulator for Resistive Memory-Based Analog Matrix Computing with Non-Idealities Junbin Long Institute for Artificial Intelligence, and School of Integrated Circuits, Peking University, Beijing, China Mu Zhou Institute for Artificial Intelligence, and School of Integrated Circuits, Peking University, Beijing, China Saitao Zhang Institute for Artificial Intelligence, and School of Integrated Circuits, Peking University, Beijing, China Yongxiang Li Institute for Artificial Intelligence, and School of Integrated Circuits, Peking University, Beijing, China Zhong Sun Institute for Artificial Intelligence, and School of Integrated Circuits, Peking University, Beijing, China "
+  },
+  {
+    "person": "孙斌",
+    "index": 0,
+    "title": "Stateful CGNAT Was a Symptom, Not a Necessity",
+    "sha256": "08293fbc40a5cdac5e25d72312fb13b92d8d9411e24385d7d80ddc60de4b2a13",
+    "quote_space_exact": false,
+    "quote_normalized": false,
+    "title_normalized": true,
+    "quote": "Stateful CGNAT Was a Symptom, Not a Necessity\nRethinking the Carrier-Grade Address Translation Chokepoint through a Stateless IPswen NAT Architecture\n\nBing Swen Sun <bswen@pku.edu.cn>\nSchool of Computer Science, Peking University\nAbstract\nFor decades, the field has treated the pe ACM Reference format:\nBing Swen Sun. 2026. Stateful CGNAT Was a Symptom, Not a\nNecessity: Rethinking the Carrier-Grade Address Translation\nChokepoint through a Stateless IPswen NAT Architecture. In\nProceedings of HotNets '26, November 16-17, 2026, Salt Lake City,\nUtah, USA. 9 pages. https://doi.org/10.1145/3847290.3859942\n\n"
+  },
+  {
+    "person": "孙斌",
+    "index": 1,
+    "title": "IPswen: A long term evolution approach for the IPv4 Internet architecture",
+    "sha256": "08293fbc40a5cdac5e25d72312fb13b92d8d9411e24385d7d80ddc60de4b2a13",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[18]Bing Swen Sun, 2022. IPswen: A long term evolution\napproach for the IPv4 Internet architecture. In Proceeds of\nIFIP Networking Conference 2022. Catania, Italy, 13-16 June\n022. https://ieeexplore.ieee.org/document/9829762\n\nBing Swen Sun\n"
+  },
+  {
+    "person": "孙斌",
+    "index": 2,
+    "title": "Internet evolution with IPswen: Towards the next generation TCP/IPv4 Internet architecture",
+    "sha256": "08293fbc40a5cdac5e25d72312fb13b92d8d9411e24385d7d80ddc60de4b2a13",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[19]Bing Swen Sun, 2023. Internet evolution with IPswen:\nTowards the next generation TCP/IPv4 Internet architecture.\nIn Proceeds of 2023 International Symposium on Networks,\nComputers and Communications (ISNCC '23). Doha, Qatar, 2326 Oct.2023. https://ieeexplore.ieee.org/document/10323919\n"
+  },
+  {
+    "person": "孙斌",
+    "index": 3,
+    "title": "Towards a Viable Design of a Global IPswen Testbed",
+    "sha256": "08293fbc40a5cdac5e25d72312fb13b92d8d9411e24385d7d80ddc60de4b2a13",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[20]Bing Swen Sun, Yu Huang, and Yi Li, 2025. Towards a Viable\nDesign of a Global IPswen Testbed. In Proceedings of the 9th\nAsia-Pacific Workshop on Networking (APNet 2025). Shanghai,\nChina, 7-8 August 2025.\nhttps://doi.org/10.1145/3735358.3737758\n"
+  },
+  {
+    "person": "孙斌",
+    "index": 4,
+    "title": "Exploring the Potential of Unknown IPv4 Options",
+    "sha256": "08293fbc40a5cdac5e25d72312fb13b92d8d9411e24385d7d80ddc60de4b2a13",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[21]Yu Huang, Yi Li, Run Dong Liu, and Bing Swen Sun, 2025.\nExploring the Potential of Unknown IPv4 Options. In\nProceedings of the 9th Asia-Pacific Workshop on Networking\n(APNet 2025). Shanghai, China, 7-8 August 2025.\nhttps://doi.org/10.1145/3735358.3737766\n"
+  },
+  {
+    "person": "孙斌",
+    "index": 5,
+    "title": "Is Reverse Traceroute Reliable?",
+    "sha256": "08293fbc40a5cdac5e25d72312fb13b92d8d9411e24385d7d80ddc60de4b2a13",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[22]Yi Li, Yu Huang, Run Dong Liu, and Bing Swen Sun, 2025. Is\nReverse Traceroute Reliable?. In Proceedings of the 9th AsiaPacific Workshop on Networking (APNet 2025). Shanghai,\nChina, 7-8 August 2025.\nhttps://doi.org/10.1145/3735358.3737765\n"
+  },
+  {
+    "person": "杨芙清",
+    "index": 0,
+    "title": "A Survey on Operating System Power Management",
+    "sha256": "e02fd56cb9afb0df88907f8fa24f439c19f178a9b51152b00169902661de336c",
+    "quote_space_exact": false,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "A Survey on Operating System Power Management"
+  },
+  {
+    "person": "王润声",
+    "index": 0,
+    "title": "FusionCell: Cross-Attentive Fusion of Layout Geometry and Netlist Topology for Standard-Cell Performance Prediction",
+    "sha256": "9cf0754374045a0770d01c9750af3ff5582467604c525a3328f5e46b2ccb1df2",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "FusionCell: Cross-Attentive Fusion of Layout Geometry and Netlist Topology for Standard-Cell Performance Prediction"
+  },
+  {
+    "person": "王龙",
+    "index": 0,
+    "title": "Evolutionary hypergame dynamics: Introspection reasoning and social learning",
+    "sha256": "ef67f681a74613fadfcdf459409fad5fe41604a9097b0f3a12e3aeaae28f4042",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "Evolutionary hypergame dynamics: Introspection reasoning and social learning"
+  },
+  {
+    "person": "胡俊峰",
+    "index": 0,
+    "title": "KSOD: Knowledge Supplement for LLMs On Demand.",
+    "sha256": "bc147172d8c822062fb4bc58cafb2ce7f6a3357a2ee4a7c56959d289ef29447c",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": " KSOD: Knowledge Supplement for LLMs On Demand Haoran Li, Junfeng Hu, National Key Laboratory for Multimedia Information Processing, School of Computer Science, Peking University haoranli@stu.pku.edu.cn hujf@pku.edu.cn Abstract Task 1 Prompt Combine sentences into a coherent text. Task 2 Prompt Split complex sentence into simple sentences. Large Language Models (LLMs) have demon- : { Task Prompt1 } Sentences: No entry visa into the country is required to stay. : { Task Prompt1 } Sentences: Ultraa in strated remarkable capabilities in various tasks, Some countries require a transit visa. Text: turn starts beating up Captain Atom . arXiv:2503.07550v1 [cs.CL] 10 Mar 2025 Maxima intervenes and tells him to leave . yet still produce errors in domain-specific : No entry visa into the country is Text: required to stay. Some countries require tasks. To further improve their performance, a transit visa . : Ultraa in turn starts beating up Captain Atom . Maxima intervenes and tells him we propose KSOD (Knowledge Supplement Ref: No entry visa into the country is to leave . required to stay, although some countries : Ultraa in turn starts beating up Captain for LLMs On Demand), a novel framework require a transit visa. Atom, but Maxima intervenes and tells that empowers LLMs to improve their capa- : { Task Prompt1 } Sentences: The boys him to leave. go to Santa Claus for help. He turns out : { Task Prompt2 } Complex: Sairecabur bilities with knowledge-based supervised fine- merely to be Frosty in disguise. Text: proper is accompanied by a wide caldera, tuning (SFT). KSOD analyzes the causes of : The boys go to Santa Claus for help. He turns out merely to be Frosty in disguise. before the formation of this caldera the volcano may have been high and thus one errors from the perspective of knowledge defi- Ref: The boys go to Santa Claus for help, of the highest volcanoes on Earth. Simple: but he turns out merely to be Frosty in : Sairecabur proper is … have been ciency by identifying potential missing knowl- disguise. high. This may have been the highest edge in LLM that may lead to the errors. Sub- volcano on Earth. : Sairecabur proper is […] a wide caldera. sequently, KSOD tunes a knowledge module Verified Before the formation […] volcanoes on Discourse Relation on knowledge dataset and verifies whether the Earth. LLM lacks the identified knowledge based on it. If the knowledge is verified, KSOD supple- Figure 1: On the left side of the figure, samples from ments the LLM with the identified knowledge Task 1 is presented in the form of (input, output with er- using th"
+  },
+  {
+    "person": "胡建斌",
+    "index": 0,
+    "title": "OMNIINTENT: A Trusted Intent-Centric Framework for User-Friendly Web3.",
+    "sha256": "dc96902963306ce7ab3057d89aa6af5da8fbbbb5786e92626b37f086bf3c5f84",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": " OmniIntent: A Trusted Intent-Centric Framework for User-Friendly Web3 Zhuoran Pan Yue Li Zhi Guan Peking University Taiyuan University of Technology Peking University Beijing, China Taiyuan, Shanxi, China Beijing, China vanthon256@gmail.com liyue@tyut.edu.cn guan@pku.edu.cn Jianbin Hu Zhong Chen Peking University Peking University Beijing, China Beijing, China arXiv:2603.04168v1 [cs.CR] 4 Mar 2026 hujianbin@pku.edu.cn zhongchen@pku.edu.cn Abstract ACM Reference Format: The increasingly complex Web3 ecosystem and decentralized fi- Zhuoran Pan, Yue Li, Zhi Guan, Jianbin Hu, and Zhong Chen. 2026. Omni- Intent: A Trusted Intent-Centric Framework for User-Friendly Web3. In nance (DeFi) landscape demand ever higher levels of technical ex- Proceedings of The Web Conference 2026 (WWW ’26). ACM, New York, NY, pertise and financial literacy from participants. The Intent-Centric USA, 11 pages. https://doi.org/XXXXXXX.XXXXXXX paradigm in DeFi has thus emerged in response, which allows users to focus on their trading intents rather than the underlying execu- 1 Introduction tion details. However, existing approaches, including Typed-intent Despite rapid technological advancements in Web3 [33], end-user design and LLM-driven solver, trade off expressiveness, trust, pri- interaction remains largely transaction-centric, i.e., users specify vacy, and composability. low-level contract calls, parameters, and fees [18]. This forces them We present OmniIntent, a language–runtime co-design that rec- to learn protocol-specific interfaces across these DeFi (e.g., wallets, onciles these requirements. OmniIntent introduces ICL, a domain- DEXs, lending markets, bridges), posing a significant barrier to specific Intent-Centric Language for precise yet flexible specifica- apply traditional financial strategies in DeFi and confining Web3’s tion of triggers, actions, and runtime constraints; a Trusted Exe- revolutionary potential to a niche audience [1]. Recently, an intent- cution Environment (TEE)-based compiler that compiles intents centric paradigm has been proposed to revolutionize Web3 inter- into signed, state-bound transactions inside an enclave; and an action: instead of specifying multiple low-level calls, users only need execution optimizer that constructs transaction dependency graphs express what they want to achieve [5]. For example, a user can sub- for safe parallel batch submission and a mempool-aware feasibility mit a single intent “stake 10 ETH, borrow USDC at rate ≤ 𝑟 , purchase checker that predicts execution outcomes. Our full-stack prototype asset 𝑋 , and bridge "
+  },
+  {
+    "person": "陈一峯",
+    "index": 0,
+    "title": "Matrix Is All You Need: Rearchitecting Quantum Chemistry to Scale on AI Accelerators.",
+    "sha256": "05545f7bd0033dd9109e1e576271e981b725f8ccccd5e44f37757e6d8fa38d62",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": " Matrix Is All You Need: Rearchitecting Quantum Chemistry to Scale on AI Accelerators Haozhi Han∗ Kun Li† Fusong Ju School of Computer Science Microsoft Research Microsoft Research Peking University Beijing, China Beijing, China Beijing, China kunli@microsoft.com fusongju@microsoft.com haozhi.han@stu.pku.edu.cn Qi Li∗ Hong An Yifeng Chen University of Science and Technology University of Science and Technology School of Computer Science of China of China Peking University Hefei, China Hefei, China Beijing, China liqi123@mail.ustc.edu.cn han@ustc.edu.cn cyf@pku.edu.cn Yunquan Zhang Ting Cao Mao Yang Chinese Academy of Sciences Tsinghua University Microsoft Research Beijing, China Beijing, China Beijing, China zyq@ict.ac.cn tingcao@mail.tsinghua.edu.cn maoyang@microsoft.com Abstract workloads can inherit deep learning–style scalability—scaling be- Scientific computing remains fundamentally misaligned with the yond the long-standing limits of irregularity, fragmentation, and execution paradigm of modern AI accelerators, which rely on struc- complexity. tured, low-precision matrix operations for performance and scal- ability. Quantum chemistry exemplifies this gap through three CCS Concepts core scalability limits: irregular computational patterns, fragmented • Computing methodologies → Parallel computing method- hardware utilization, and limited scientific reach. ologies; • Applied computing → Chemistry; • Computer sys- In this work, we present Mako, a quantum chemistry system tems organization → Parallel architectures. that rearchitects first-principles electronic structure computations as high-performance matrix-aligned kernels to scale on modern Keywords AI accelerators. Mako integrates three co-designed components: AI Accelerators, Quantum Chemistry, Matrix Multiplication, Den- KernelMako reformulates ERI evaluation into structured matrix sity Functional Theory, CUTLASS operations and leverages CUTLASS to enable transparent, compos- able MatMul pipelines; QuantMako introduces physics-informed, ACM Reference Format: stage-aware quantization to exploit low-precision compute poten- Haozhi Han, Kun Li, Fusong Ju, Qi Li, Hong An, Yifeng Chen, Yunquan tial while preserving scientific fidelity; CompilerMako captures Zhang, Ting Cao, and Mao Yang. 2025. Matrix Is All You Need: Rearchitect- static execution patterns across angular momentum classes and au- ing Quantum Chemistry to Scale on AI Accelerators. In The International tomates kernel fusion and architecture-tuned specialization. Mako Conference for High Performance Computing, Networking, Storage and Anal- achieves up to 20× end-to-end speedup on high-angular-momentum ysis (SC ’25), November 16–21, 2025, St Louis, MO, USA. ACM, New York, NY, basis sets. It sustains over 90% parallel efficiency on a single node USA, 17 pages. https://doi.org/10.1145/3712285.3759829 and 70% across 64 GPUs, completing the accurate energy calcu- lation of ubiquitin (1,231 atoms, def2-TZVP) from days to just 58 minutes. By restructuring quantum chemistry to align with the 1 Introduction AI software-hardware stack, Mako demonstrates how scientific Scaling scientific computing remains a persistent and fundamental challenge in high-performance computing (HPC) [38, 48, 60, 127]. Despite decades of domain-specific optimizations [52, 85, 96, 130], ∗ Work done during an internship at Microsoft Research. † Corresponding many critical applications—such as weather forecasting [101, 138], author (likungw@gmail.com). computational fluid dynamics [16, 157], and cosmological simula- tions [18, 163]—still struggle to scale efficiently on modern architec- tures. As hardware evolves toward increasingly dense and regular execution paradigms [87, 122, 162], the inherent irregularity of sci- This work is licensed under a Creative Commons Attribution 4.0 International License. entific workloads remains poorly aligned with accelerator-driven SC ’25, St Louis, MO, USA platforms [28, 56, 123, 159]. This widening gap between theoretical © 2025 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-1466-5/25/11 peak performance and practical scalability is becoming a systemic https://doi.org/10.1145/3712285.3759829 barrier to sustained performance gains [33, 128, 131, 139]. SC ’25, November 16–21, 2025, St Louis, MO, USA Haozhi Han, Kun Li, Fusong Ju, Qi Li, Hong An, Yifeng Chen, Yunquan Zhang, Ting Cao, and Mao Yang Quantum chemistry serves as a microcosm of the broader scal- With domain-aware abstraction, many irregular computa- ability challenges in scientific computing [9, 47, 74]. As a corner- tions—such as those in DFT—can be reformulated into structured stone of materials science [54, 134], drug discovery [17, 80], and matrix multiplications (MatMul), unifying diverse operations catalysis [45, 66], it relies on solving the Schrödinger equation to under a scalable execution model [89, 107, 109, 140]. This enables calculate first-principles electronic structure [77, 84]. Among its scientific computing to leverage the deeply optimized matrix stack various methods [50, 67, 77, 143], Density Functional Theory (DFT) developed for deep learning—without relying on architecture- has emerged as the workhorse, balancing accuracy with compu- specific tuning [22, 82, 115, 144, 148, 149]. tational feasibility [83, 94, 142]. However, despite its widespread Precision Sensitivity Is More Selective Than It Seems. While adoption, DFT computations remain prohibitively expensive at scientific computing demands accuracy, extensive studies and scale [94, 105, 134], exposing three core limits to scientific comput- commercial adoption [29, 73, 152] have shown that many stages ing scalability: of quantum chemistry are tolerant to reduced precision—much Irregular Computational Patterns. Scientific workloads, such like quantization [44, 137] in deep learning [34, 73]. By coupling as DFT, often involve irregular computation and memory access domain-validated numerical strategies [73, 90, 136] with low- patterns, making them inherently resistant to unified optimiza- precision TCUs, we unlock the high throughput of AI accelerators tion. [15, 19, 57, 58, 118]. Consequently, they scale suboptimally on once thought incompatible with first-principles methods. modern architectures that favor regular and highly parallel opera- Structure-to-Compiler Shift Powers Scalable Discovery. Many tions to achieve peak performance [27, 30, 41, 180]. scientific kernels—especially electron repulsion integrals—exhibi"
+  },
+  {
+    "person": "陈斌",
+    "index": 0,
+    "title": "基于改进GAN的手绘特征草图虚拟地形生成方法",
+    "sha256": "eee64e736337d9d69c183b99ecc4ac678bd58ad840538a49d4e47734c3322249",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "张晓媛，陈斌. 基于改进GAN的手绘特征草图虚拟地形生成方法[J]. 遥感学报，2024, 28（5）: 1232-1241."
+  },
+  {
+    "person": "陈斌",
+    "index": 1,
+    "title": "基于全景图像的虚拟野外场景构建方法",
+    "sha256": "eee64e736337d9d69c183b99ecc4ac678bd58ad840538a49d4e47734c3322249",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "张赖和, 陈斌. 基于全景图像的虚拟野外场景构建方法[J]. 北京大学学报自然科学版, 2023, 59(2): 211-220."
+  },
+  {
+    "person": "陈斌",
+    "index": 2,
+    "title": "一种基于全景视频的6自由度野外虚拟环境快速构建方法",
+    "sha256": "eee64e736337d9d69c183b99ecc4ac678bd58ad840538a49d4e47734c3322249",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "陈天翔, 陈斌. 一种基于全景视频的 6 自由度野外虚拟环境快速构建方法[J]. 图学学报, 2022, 43(5): 901-908."
+  },
+  {
+    "person": "陈斌",
+    "index": 3,
+    "title": "基于INLA-SPDE方法的区域污染物模拟与预测",
+    "sha256": "eee64e736337d9d69c183b99ecc4ac678bd58ad840538a49d4e47734c3322249",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "袁泽, 陈斌. 基于 INLA-SPDE 方法的区域污染物模拟与预测[J]. 图学学报, 2022, 43(1): 125-132. 地址：北京市海淀区颐和园路5号 | 邮编：100871 版权所有 北京大学计算机学院"
+  },
+  {
+    "person": "陈斌",
+    "index": 4,
+    "title": "Virtual Field Scene Construction Method Based on Panoramic Photo Inpainting",
+    "sha256": "771c419df8435130f8d3be86916bbf83dd616e5114bc3910bdca2d6268e9aa38",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "基于全景图像的虚拟野外场景构建方法 Toggle navigation 首页 期刊介绍 投稿指南 下载中心 过刊浏览 编委会 联系我们 编辑部公告 English 北京大学学报自然科学版 ›› 2023 , Vol. 59 ›› Issue (2) : 211-220. DOI: 10.13209/j.0479-8023.2022.109 上一篇 下一篇 基于全景图像的虚拟野外场景构建方法 张赖和, 陈斌 † 北京大学地球与空间科学学院, 北京 100871 收稿日期: 2022-04-05 修回日期: 2022-04-26 出版日期: 2023-03-20 发布日期: 2023-03-20 通讯作者: 陈斌, E-mail: gischen(at)pku.edu.cn 基金资助: 国家重点研发计划(2021YFF0500900)资助 Virtual Field Scene Construction Method Based on Panoramic Photo Inpainting CHANG Lai-Ho, CHEN Bin † School of Earth and Space Sciences, Peking University, Beijing 100871 Received: 2022-04-05 Revised: 2022-04-26 Online: 2023-03-20 Published: 2023-03-20 Contact: CHEN Bin, E-mail: gischen(at)pku.edu.cn PDF 可视化 0 摘要/Abstract 摘要： 提出一种基于全景影像的野外虚拟环境快速构建方法, 通过对全景影像进行轮廓识别、深度估计和图像修复等处理, 得到基于图像的场景信息, 根据用户的位置渲染对应的全景图像, 获得支持有限范围内6自由度沉浸式漫游的虚拟野外环境, 并从图像质量的用户主观感受及客观指标两个方面对该方法的实用性进行验证, 证明该方法使用较方便, 具有较好的应用效果, 可用于虚拟化野外地质教学。 关键词: 野外环境, 虚拟地理环境, 全景影像, 6自由度漫游, 图像修复 Abstract: A fast construction method of field virtual environment based on panoramic image is proposed. Through the processing of panoramic image, such as contour recognition, d"
+  },
+  {
+    "person": "陈泓婕",
+    "index": 0,
+    "title": "A Modeling Tool for Sensor-based Mobile Applications",
+    "sha256": "2dc7b32921eba3fbf051e1feaf37e79a3bf8499e2edcf4137a41c10d8adae0f5",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "62. Zhiyi Ma, Hongjie Chen, Xiaoxi Wang,Ye Qiu . A Modeling Tool for Sensor-based Mobile Applications. Proceedings of the 3rd International Conference on Computer Science and Application Engineering, Sanya, China - October 22 - 24, 2019.accepted"
+  },
+  {
+    "person": "陈翔",
+    "index": 0,
+    "title": "Helios: Heterogeneity-Aware Federated Learning with Dynamically Balanced Collaboration.",
+    "sha256": "624ee94f339a0bb646d32d01d2bb2ce9c29f97cf2f6ee198832a6150665f1234",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[DAC21] Z. Xu, F. Yu, J. Xiong, and X. Chen. “Helios: Heterogeneity-Aware Federated Learning with Dynamically Balanced Collaboration,” in Proceedings of the Design Automation Conference, pp. 997∼1022, 2021."
+  },
+  {
+    "person": "陈翔",
+    "index": 1,
+    "title": "MoDNN: Local distributed mobile computing system for Deep Neural Network.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[DATE ‘17] * J. Mao, X. Chen, K. Nixon, C. Krieger, and Y. Chen . “MoDNN: Local Distributed Mobile Computing System for Deep Neural Network,” in Proceedings of the Design Automation and Test in Europe Conference , pp. 1396~1401, 2017."
+  },
+  {
+    "person": "陈翔",
+    "index": 2,
+    "title": "AntiDote: Attention-based Dynamic Optimization for Neural Network Runtime Efficiency.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[DATE ‘20] † F. Yu, C. Liu, D. Wang, Y. Wang, and X. Chen . “AntiDOte: Attention-based Dynamic Optimization for Neural Network Runtime Efficiency,” in Proceedings of the Design Automation and Test in Europe Conference , pp. 951~956, 2020."
+  },
+  {
+    "person": "陈翔",
+    "index": 3,
+    "title": "Fed2: Feature-Aligned Federated Learning.",
+    "sha256": "624ee94f339a0bb646d32d01d2bb2ce9c29f97cf2f6ee198832a6150665f1234",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[KDD21] F. Yu, W. Zhang, Z. Qin, Z. Xu, D. Wang, C. Liu, Z. Tian, and X. Chen. “Fed2: Feature-Aligned Federated Learning,” in Proceedings of the ACM SigKDD Conference on Knowledge Discovery and Data Mining, pp. 2066∼2074, 2021."
+  },
+  {
+    "person": "陈翔",
+    "index": 4,
+    "title": "DynaMo: Runtime Switchable Quantization for MoE with Cross-Dataset Adaptation.",
+    "sha256": "96d3aaf4973ffefc9e0ebdc75ce80568d1f6d4fd006ae4f135dd9da8fb938833",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[DATE ‘26] † Z. Zheng, X. Cui, S. Zheng, M. Li, J. Chen, Y. Liang, and X. Chen . “DynaMo: Runtime Switchable Quantization for MoE with Cross-Dataset Adaptation,” in Proceedings of the Design Automation and Test in Europe Conference , to appear, 2026."
+  },
+  {
+    "person": "陈翔",
+    "index": 5,
+    "title": "Dolphium: Co-Optimizing Quantization Dataflow and Paradigms on Poly-Hierarchical NPUs.",
+    "sha256": "96d3aaf4973ffefc9e0ebdc75ce80568d1f6d4fd006ae4f135dd9da8fb938833",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[DATE ‘26] † X. Cui, C. Zhang, X. Chen, and Y. Liang . “Dolphium: Co-Optimizing Quantization Dataflowand Paradigms on Poly-Hierarchical NPUs,” in Proceedings of the Design Automation and Test in Europe Conference , to appear, 2026."
+  },
+  {
+    "person": "陈翔",
+    "index": 6,
+    "title": "LATIAS: A General Architecture-Operator Model for Spatial Accelerators with Complex Topology and Memory Hierarchy.",
+    "sha256": "96d3aaf4973ffefc9e0ebdc75ce80568d1f6d4fd006ae4f135dd9da8fb938833",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[DATE ‘26] † C. Zhang, L. Jia, C. Wang, T. Li, R. Chen, X. Cui, S. Zheng, S. Yan, X. Li, Y. Wang, X. Chen, and Y. Liang . “LATIAS: A General Architecture-Operator Model for Spatial Accelerators with Complex Topology and Memory Hierarchy,” in Proceedings of the Design Automation and Test in Europe Conference , to appear, 2026."
+  },
+  {
+    "person": "陈翔",
+    "index": 7,
+    "title": "RoboECC: Multi-Factor-Aware Edge-Cloud Collaborative Deployment for VLA Models.",
+    "sha256": "96d3aaf4973ffefc9e0ebdc75ce80568d1f6d4fd006ae4f135dd9da8fb938833",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[IJCNN ‘26] † Z. Zheng, H. Cao, J. Chen, S. Tian, C. Li, M. Li, X. Sun, G. Luo, and X. Chen . “RoboECC: Multi-Factor-Aware Edge-Cloud Collaborative Deployment for VLA Models” in Proceedings of International Joint Conference on Neural Networks , to appear, 2026."
+  },
+  {
+    "person": "陈翔",
+    "index": 8,
+    "title": "HeRo: Adaptive Orchestration of Agentic RAG on Heterogeneous Mobile SoC.",
+    "sha256": "96d3aaf4973ffefc9e0ebdc75ce80568d1f6d4fd006ae4f135dd9da8fb938833",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[DAC ‘26] † M. Li, J. Chen, Z. Zheng, Z. Li, X. Sun, G. Luo, C. Liu, X. Chen . “HeRo: Adaptive Orchestration of Agentic RAG on Heterogeneous Mobile SoC” in Proceedings of the Design Automation Conference , to appear, 2026."
+  },
+  {
+    "person": "陈翔",
+    "index": 9,
+    "title": "ToProVAR: Efficient Visual Autoregressive Modeling via Tri-Dimensional Entropy-Aware Semantic Analysis and Sparsity Optimization.",
+    "sha256": "96d3aaf4973ffefc9e0ebdc75ce80568d1f6d4fd006ae4f135dd9da8fb938833",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ICLR ‘26] † J. Chen, R. Lin, Z. Zheng, J. Li, M. Li, G. Luo, and X. Chen . “ToProVAR: Efficient Visual Autoregressive Modeling via Tri-Dimensional Entropy-Aware Semantic Analysis and Sparsity Optimization” in Proceedings of International Conference on Learning Representations , to appear, 2026."
+  },
+  {
+    "person": "陈翔",
+    "index": 10,
+    "title": "KERV: Kinematic-Rectified Speculative Decoding for Embodied VLA Models.",
+    "sha256": "96d3aaf4973ffefc9e0ebdc75ce80568d1f6d4fd006ae4f135dd9da8fb938833",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[DAC ‘26] † Z. Zheng, Z. Mao, M. Li, J. Chen, X. Sun, Z. Zhang, D. Cao, H. Mei and X. Chen . “KERV: Kinematic-Rectified Speculative Decoding for Embodied VLA Models” in Proceedings of the Design Automation Conference , to appear, 2026."
+  },
+  {
+    "person": "陈翔",
+    "index": 11,
+    "title": "RAPID: Redundancy-Aware and Compatibility-Optimal Edge-Cloud Partitioned Inference for Diverse VLA Models.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[arxiv ‘26] † Z. Zheng, S. Tian, H. Cao, C. Li, J. Chen, M. Li, X. Sun, H. Zou, G. Luo, X. Chen . “RAPID: Redundancy-Aware and Compatibility-Optimal Edge-Cloud Partitioned Inference for Diverse VLA models” arXiv:2603.07949 , March 2026."
+  },
+  {
+    "person": "陈翔",
+    "index": 12,
+    "title": "HeiSD: Hybrid Speculative Decoding for Embodied Vision-Language-Action Models with Kinematic Awareness.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[arxiv ‘26] † Z. Zheng, Z. Mao, S. Tian, M. Li, J. Chen, X. Sun, Z. Zhang, X. Liu, D. Cao, H. Mei, X. Chen . “HeiSD: Hybrid Speculative Decoding for Embodied Vision-Language-Action Models with Kinematic Awareness” arXiv:2603.17573 , March 2026."
+  },
+  {
+    "person": "陈翔",
+    "index": 13,
+    "title": "VLN-Cache: Enabling Token Caching for VLN Models with Visual/Semantic Dynamics Awareness.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[arxiv ‘26] † Z. Zheng, Z. Mao, X. Zhou, J. Chen, M. Li, X. Sun, H. Zou, Z. Zhang, X. Liu, D. Cao, H. Mei, X. Chen . “VLN-Cache: Enabling Token Caching for VLN Models with Visual/Semantic Dynamics Awareness” arXiv:2603.07080 , March 2026."
+  },
+  {
+    "person": "陈翔",
+    "index": 14,
+    "title": "FedHQ: Hybrid Runtime Quantization for Federated Learning.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[arxiv ‘25] † Z. Zheng, Z. Wang, X. Cui, M. Li, J. Chen, A. Li, X. Chen . “FedHQ: Hybrid Runtime Quantization for Federated Learning” arXiv:2505.11982 , May 2025."
+  },
+  {
+    "person": "陈翔",
+    "index": 15,
+    "title": "Threshold Neuron: A Brain-inspired Artificial Neuron for Efficient On-device Inference.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[arxiv ‘24] † Z. Zheng, Y. Li, J. Chen, P. Zhou, X. Chen, Y. Liu . “Threshold Neuron: A Brain-inspired Artificial Neuron for Efficient On-device Inference” arXiv:2412.13902 , December 2024."
+  },
+  {
+    "person": "陈翔",
+    "index": 16,
+    "title": "DyQ-VLA: Temporal-Dynamic-Aware Quantization for Embodied Vision-Language-Action Models.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[arxiv ‘26] † Z. Zheng, H. Cao, S. Tian, J. Chen, M. Li, X. Sun, H. Zou, Z. Zhang, X. Liu, D. Cao, H. Mei, X. Chen . “DyQ-VLA: Temporal-Dynamic-Aware Quantization for Embodied Vision-Language-Action Models” arXiv:2603.07904 , March 2026."
+  },
+  {
+    "person": "陈翔",
+    "index": 17,
+    "title": "MASKER: Adaptive Mobile Security Enhancement against Automatic Speech Recognition in Eavesdropping.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[DAC ‘19] † Z. Xu, F. Yu, C. Liu, and X. Chen . “MASKER: Adaptive Mobile Security Enhancement against Automatic Speech Recognition in Eavesdropping,” in Proceedings of the Design Automation Conference , pp. 163:1~163:6, 2019."
+  },
+  {
+    "person": "陈翔",
+    "index": 18,
+    "title": "EagleRec: Edge-Scale Recommendation System Acceleration with Inter-Stage Parallelism Optimization on GPUs.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[DAC ‘23] † Y. Yu, F. Yu, C. Liu, X. Sheng, and X. Chen . “EagleRec: Edge-Scale Recommendation System Acceleration with Inter-Stage Parallelism Optimization on GPUs,” in Proceedings of the Design Automation Conference , pp. 1~6, 2023."
+  },
+  {
+    "person": "陈翔",
+    "index": 19,
+    "title": "ReForm: Static and Dynamic Resource-Aware DNN Reconfiguration Framework for Mobile Device.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[DAC ‘19] † Z. Xu, F. Yu, C. Liu, and X. Chen . “ReForm: Static and Dynamic Resource-Aware DNN Reconfiguration Framework for Mobile Devices,” in Proceedings of the Design Automation Conference , pp. 183:1~183:6, 2019."
+  },
+  {
+    "person": "陈翔",
+    "index": 20,
+    "title": "MORPh: mobile OLED-friendly recording and playback system for low power video streaming.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[DAC ‘16] ◦ X. Chen, J. Mao, J. Gao, K. Nixon, and Y. Chen . “MORPh: Mobile OLED-friendly Recording and Playback System for Low Power Video Streaming,” in Proceedings of the Design Automation Conference , pp. 1~6, 2016."
+  },
+  {
+    "person": "陈翔",
+    "index": 21,
+    "title": "FalCon: Fine-grained Feature Map Sparsity Computing with Decomposed Convolutions for Inference Optimization.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[WACV ‘22] † Z. Xu, F. Yu, C. Liu, H. Wang, and X. Chen . “FalCon: Fine-grained Feature Map Sparsity Computing with Decomposed Convolutions for Inference Optimization,” in Proceedings of the Winter Conference on Applications of Computer Vision , pp. 3634~3644, 2022."
+  },
+  {
+    "person": "陈翔",
+    "index": 22,
+    "title": "ReRise: An Adversarial Example Restoration System for Neuromorphic Computing Security.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ISVLSI ‘18] C. Liu, Q. Dong, F. Liu, F. Yu, and X. Chen . “ReRise: An Adversarial Example Restoration System for Neuromorphic Computing Security,” in Proceedings of the IEEE Computer Society Annual Symposium on VLSI , pp. 470~475, 2018."
+  },
+  {
+    "person": "陈翔",
+    "index": 23,
+    "title": "Practical power consumption analysis with current smartphones.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[SoCC ‘16] ◦ X. Chen, K. Nixon, and Y. Chen . “Practical Power Consumption Analysis with Current Smartphones,” in Proceedings of the IEEE International System-on-Chip Conference , pp. 333~337, 2016."
+  },
+  {
+    "person": "陈翔",
+    "index": 24,
+    "title": "MobiCore: An adaptive hybrid approach for power-efficient CPU management on Android devices.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[SoCC ‘17] L. Broyde, K. Nixon, X. Chen, and H. Li . “MobiCore: An Adaptive Hybrid Approach for Power-Efficient CPU Management on Android Devices,” in Proceedings of the IEEE International System-on-Chip Conference , pp. 221~226, 2017."
+  },
+  {
+    "person": "陈翔",
+    "index": 25,
+    "title": "Fed-CBS: A Heterogeneity-Aware Client Sampling Mechanism for Federated Learning via Class-Imbalance Reduction.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ICML ‘23] J. Zhang, A. Li, M. Tang, J. Sun, X. Chen, F. Zhang, C. Chen, Y. Chen, and H. Li . “Fed-CBS: A Heterogeneity-Aware Client Sampling Mechanism for Federated Learning via Class-Imbalance Reduction,” in Proceedings of the International Conference on Machine Learning , pp. 41354~41381, 2023."
+  },
+  {
+    "person": "陈翔",
+    "index": 26,
+    "title": "Out-of-Distribution Detection via Deep Multi-Comprehension Ensemble.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ICML ‘24] † C. Xu, F. Yu, Z. Xu, N. Inkawhich, and X. Chen . “Out-of-Distribution Detection via Deep Multi-Comprehension Ensemble,” in Proceedings of the International Conference on Machine Learning , 2024."
+  },
+  {
+    "person": "陈翔",
+    "index": 27,
+    "title": "An Image Enhancing Pattern-based Sparsity for Real-time Inference on Mobile Devices.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ECCV ‘20] X. Ma, W. Niu, T. Zhang, S. Liu, S. Lin, H. Li, X. Chen, J. Tang, K. Ma, B. Ren, and Y. Wang . “An Image Enhancing Pattern-based Sparsity for Real-time Inference on Mobile Devices,” in Proceedings of the European Conference on Computer Vision , pp. 629~645, 2020."
+  },
+  {
+    "person": "陈翔",
+    "index": 28,
+    "title": "SlowMo - enhancing mobile gesture-based authentication schemes via sampling rate optimization.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ASP-DAC ‘16] K. Nixon, X. Chen, and Y. Chen . “SlowMo: Enhancing Mobile Gesture-based Authentication Schemes via Sampling Rate Optimization,” in Proceedings of the Asia and South Pacific Design Automation Conference , pp. 462~467, 2016."
+  },
+  {
+    "person": "陈翔",
+    "index": 29,
+    "title": "CAPTOR: a class adaptive filter pruning framework for convolutional neural networks in mobile applications.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ASP-DAC ‘19] † Z. Qin, F. Yu, C. Liu, and X. Chen . “CAPTOR: A Class Adaptive Filter Pruning Framework for Convolutional Neural Networks in Mobile Applications,” in Proceedings of the Asia and South Pacific Design Automation Conf. , pp. 444~449, 2019."
+  },
+  {
+    "person": "陈翔",
+    "index": 30,
+    "title": "LanCe: A Comprehensive and Lightweight CNN Defense Methodology against Physical Adversarial Attacks on Embedded Multimedia Applications.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ASP-DAC ‘20] † Z. Xu, F. Yu, C. Liu, and X. Chen . “LanCe: A Comprehensive and Lightweight CNN Defense Methodology against Physical Adversarial Attacks on Embedded Multimedia Applications,” in Proceedings of the Asia and South Pacific Design Automation Conference , pp. 470~475, 2020."
+  },
+  {
+    "person": "陈翔",
+    "index": 31,
+    "title": "REIN: a robust training method for enhancing generalization ability of neural networks in autonomous driving systems.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ASP-DAC ‘19] † F. Yu, C. Liu, and X. Chen . “REIN: A Robust Training Method for Enhancing Generalization Ability of Neural Networks in Autonomous Driving Systems,” in Proceedings of the Asia and South Pacific Design Automation Conf. , pp. 456~461, 2019."
+  },
+  {
+    "person": "陈翔",
+    "index": 32,
+    "title": "Tiny but Accurate: A Pruned, Quantized and Optimized Memristor Crossbar Framework for Ultra Efficient DNN Implementation.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ASP-DAC ‘20] X. Ma, G. Yuan, S. Lin, C. Ding, F. Yu, T. Liu, W. Wen, X. Chen, and Y. Wang . “Tiny but Accurate: A Pruned, Quantized and Optimized Memristor Crossbar Framework for Ultra Efficient DNN Implementation,” in Proceedings of the Asia and South Pacific Design Automation Conference , pp. 301~306, 2020."
+  },
+  {
+    "person": "陈翔",
+    "index": 33,
+    "title": "Footfall - GPS polling scheduler for power saving on wearable devices.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ASP-DAC ‘16] K. Nixon, X. Chen, and Y. Chen . “Footfall: GPS Polling Scheduler for Power Saving on Wearable Devices,” in Proceedings of the Asia and South Pacific Design Automation Conference , pp. 563~568, 2016."
+  },
+  {
+    "person": "陈翔",
+    "index": 34,
+    "title": "HAMPER: high-performance adaptive mobile security enhancement against malicious speech and image recognition.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ASP-DAC ‘19] † Z. Xu, F. Yu, C. Liu, and X. Chen . “HAMPER: High-Performance Adaptive Mobile Security Enhancement against Malicious Speech and Image Recognition,” in Proceedings of the Asia and South Pacific Design Automation Conf. , pp. 512~517, 2019."
+  },
+  {
+    "person": "陈翔",
+    "index": 35,
+    "title": "Communication-Efficient Decentralized Dynamic Kernel Learning.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ICASSP ‘24] * P. Xu, Y. Wang, X. Chen, and Z. Tian . “Communication-Efficient Decentralized Dynamic Kernel Learning,” in Proceedings of the International Conference on Acoustics, Speech, and Signal Processing , pp. 7135~7139, 2024."
+  },
+  {
+    "person": "陈翔",
+    "index": 36,
+    "title": "A Hybrid Neural Network Framework and Application to Radar Automatic Target Recognition.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[GlobalSIP ‘18] * Z. Zhang, X. Chen, and Z. Tian . “A Hybrid Neural Network Framework and Application to Radar Automatic Target Recognition,” in Proceedings of the IEEE Global Conference on Signal and Information Processing , pp. 246~250, 2018."
+  },
+  {
+    "person": "陈翔",
+    "index": 37,
+    "title": "Wideband Spectrum Sensing based on Collaborative Multi-Task Learning.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ICC ‘22] * W. Zhang, Y. Wang, F. Yu, Z. Qin, X. Chen, and Z. Tian . “Wideband Spectrum Sensing based on Collaborative Multi-Task Learning,” in Proceedings of the International Conference on Communication , pp. 1~6, 2022."
+  },
+  {
+    "person": "陈翔",
+    "index": 38,
+    "title": "Multi-stage Deep Classifier Cascades for Open World Recognition.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[CIKM ‘19] X. Guo, A. Alipour-Fanid, L. Wu, H. Purohit, X. Chen, K. Zeng, and Liang Zhao . “Multi-stage Deep Classifier Cascades for Open World Recognition,” in Proceedings of the ACM International Conference on Information and Knowledge Management , pp. 179~188, 2019."
+  },
+  {
+    "person": "陈翔",
+    "index": 39,
+    "title": "Interpreting and Evaluating Neural Network Robustness.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[IJCAI ‘19] † F. Yu, Z. Qin, C. Liu, L. Zhao, Y. Wang, and X. Chen . “Interpreting and Evaluating Neural Network Robustness,” in Proceedings of the International Joint Conference on Artificial Intelligence , pp. 4199~4205, 2019."
+  },
+  {
+    "person": "陈翔",
+    "index": 40,
+    "title": "MORPh: mobile OLED power friendly camera system.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[RSP ‘16] ◦ X. Chen, J. Mao, K. Nixon, and Y. Chen . “MORPh: Mobile OLED Power Friendly Camera System,” in Proceedings of the International Symposium on Rapid System Prototyping , pp. 7~11, 2016."
+  },
+  {
+    "person": "陈翔",
+    "index": 41,
+    "title": "Task-Adaptive Incremental Learning for Intelligent Edge Devices.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[SEC ‘19] † Z. Qin, F. Yu, and X. Chen . “Task-Adaptive Incremental Learning for Intelligent Edge Devices,” in Proceedings of the ACM/IEEE Symposium on Edge Computing , pp. 340~341, Nov. 2019."
+  },
+  {
+    "person": "陈翔",
+    "index": 42,
+    "title": "MeDNN: A distributed mobile system with enhanced partition and deployment for large-scale DNNs.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ICCAD ‘17] * J. Mao, Z. Yang, W. Wen, C. Wu, L. Song, K. Nixon, X. Chen, H. Li, and Y. Chen . “MeDNN: A Distributed Mobile System with Enhanced Partition and Deployment for Large-Scale DNNs,” in Proceedings of the International Conference on Computer-Aided Design , pp. 751~756, 2017."
+  },
+  {
+    "person": "陈翔",
+    "index": 43,
+    "title": "Automated Runtime-Aware Scheduling for Multi-Tenant DNN Inference on GPU.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ICCAD ‘21] † F. Yu, S. Bray, D. Wang, L. Shangguan, X. Tang, C. Liu, and X. Chen . “Automated Runtime-Aware Scheduling for Multi-Tenant DNN Inference on GPU,” in Proceedings of the International Conference on Computer-Aided Design , pp. 1~9, 2021."
+  },
+  {
+    "person": "陈翔",
+    "index": 44,
+    "title": "AdaLearner: An adaptive distributed mobile learning system for neural networks.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ICCAD ‘17] * J. Mao, Z. Qin, Z. Xu, K. Nixon, X. Chen, H. Li, and Y. Chen . “AdaLearner: An Adaptive Distributed Mobile Learning System for Neural Networks,” in Proceedings of the International Conf.\\ on Computer-Aided Design , pp. 291~296, 2017."
+  },
+  {
+    "person": "陈翔",
+    "index": 45,
+    "title": "Scope - quality retaining display rendering workload scaling based on user-smartphone distance.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ICCAD ‘16] K. Nixon, X. Chen, and Y. Chen . “Scope: Quality Retaining Display Rendering Workload Scaling based on User-Smartphone Distance,” in Proceedings of the International Conference on Computer-Aided Design , pp. 1~6, 2016."
+  },
+  {
+    "person": "陈翔",
+    "index": 46,
+    "title": "Enabling efficient ReRAM-based neural network computing via crossbar structure adaptive optimization.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ISLPED ‘20] C. Liu, F. Yu, Z. Qin, and X. Chen . “Enabling Efficient ReRAM-based Neural Network Computing via Crossbar Structure Adaptive Optimization,” in Proceedings of the ACM/IEEE International Symposium on Low Power Electronics and Design , pp. 133~138, 2020."
+  },
+  {
+    "person": "陈翔",
+    "index": 47,
+    "title": "DiReCt: Resource-Aware Dynamic Model Reconfiguration for Convolutional Neural Network in Mobile Systems.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[ISLPED ‘18] † Z. Xu, Z. Qin, F. Yu, C. Liu, and X. Chen . “DiReCt: Resource-Aware Dynamic Model Reconfiguration for Convolutional Neural Network in Mobile Systems,” in Proceedings of the ACM/IEEE International Symposium on Low Power Electronics and Design , pp. 37:1~37:6, 2018."
+  },
+  {
+    "person": "陈翔",
+    "index": 48,
+    "title": "ADMM for Efficient Deep Learning with Global Convergence.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[KDD ‘19] J. Wang, F. Yu, X. Chen, and L. Zhao . “ADMM for Efficient Deep Learning with Global Convergence,” in Proceedings of the ACM SigKDD Conference on Knowledge Discovery and Data Mining , pp. 111~119, 2019."
+  },
+  {
+    "person": "陈翔",
+    "index": 49,
+    "title": "Powering Multi-Task Federated Learning with Competitive GPU Resource Sharing.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[MLSys-CrossFL ‘22] † Y. Yu, F. Yu, Z. Xu, D. Wang, M. Zhang, A. Li, S. Bray, C. Liu, and X. Chen . “Powering Multi-Task Federated Learning with Competitive GPU Resource Sharing,” the Conference on Machine Learning and Systems, Workshop on Cross-Community Federated Learning: Algorithms, Systems and Co-designs , Poster, Sep. 2022."
+  },
+  {
+    "person": "陈翔",
+    "index": 50,
+    "title": "Exploring Decentralized Collaboration in Heterogeneous Edge Training.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[SEC ‘20] ◦ X. Chen and Z. Qin . “Exploring Decentralized Collaboration in Heterogeneous Edge Training,” in Proceedings of the ACM/IEEE Symposium on Edge Computing , pp. 450~453, 2020."
+  },
+  {
+    "person": "陈翔",
+    "index": 51,
+    "title": "Exploring the Design Space of Efficient Deep Neural Networks.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[SEC ‘20] † F. Yu, D. Stamoulis, D. Wang, D. Lymberopoulos, and X. Chen . “Exploring the Design Space of Efficient Deep Neural Networks,” in Proceedings of the ACM/IEEE Symposium on Edge Computing , pp. 317~318, 2020."
+  },
+  {
+    "person": "陈翔",
+    "index": 52,
+    "title": "QuadraLib: A Performant Quadratic Neural Network Library for Architecture Optimization and Design Exploration.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[MLSys ‘22] † Z. Xu, F. Yu, J. Xiong, and X. Chen . “QuadraLib: A Performant Quadratic Neural Network Library for Architecture Optimization and Design Exploration,” in Proceedings of the Conference on Machine Learning and Systems , pp. 503~514, 2022."
+  },
+  {
+    "person": "陈翔",
+    "index": 53,
+    "title": "Functionality-Oriented Convolutional Filter Pruning.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[BMVC ‘19] † Z. Qin, F. Yu, C. Liu, and X. Chen . “Functionality-Oriented Convolutional Filter Pruning,” in Proceedings of the British Machine Vision Conf. , No. 229, 2019."
+  },
+  {
+    "person": "陈翔",
+    "index": 54,
+    "title": "Collaborative Learning-Based Spectrum Sensing Under Partial Observations.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[IEEE-TCCN ‘24] * W. Zhang, Y. Wang, X. Chen, L. Liu, and Z. Tian . “Collaborative Learning based Spectrum Sensing under Partial Observations,” IEEE Transactions on Cognitive Communications and Networking , Apr. 2024."
+  },
+  {
+    "person": "陈翔",
+    "index": 55,
+    "title": "How convolutional neural networks see the world - A survey of convolutional neural network visualization methods.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[AMC-MFC ‘18] † Z. Qin, F. Yu, C. Liu, and X. Chen . “How Convolutional Neural Networks See the World — A Survey of Convolutional Neural Network Visualization Methods,” Advances in Mathematics of Communications Journal on Mathematical Foundations of Computing , Vol. 1, Iss. 2, No. 149, pp. 149~180, May 2018."
+  },
+  {
+    "person": "陈翔",
+    "index": 56,
+    "title": "COKE: Communication-Censored Decentralized Kernel Learning.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[JMLR ‘21] * P. Xu, Y. Wang, X. Chen, and Z. Tian . “COKE: Communication-Censored Decentralized Kernel Learning,” Journal of Machine Learning Research , Vol. 22 No. 196, pp. 1~35, Oct. 2021."
+  },
+  {
+    "person": "陈翔",
+    "index": 57,
+    "title": "Privacy-preserving federated learning for transportation mode prediction based on personal mobility data.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[HPC ‘22] † F. Yu, Z. Xu, Z. Qin, and X. Chen . “Privacy-Preserving Federated Learning for Transportation Mode Prediction based on Personal Mobility Data,” High-Confidence Computing , Dec. 2022."
+  },
+  {
+    "person": "陈翔",
+    "index": 58,
+    "title": "HASP: A High-Performance Adaptive Mobile Security Enhancement Against Malicious Speech Recognition.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[arXiv ‘18] † Z. Xu, F. Yu, C. Liu, and X. Chen . “HASP: A High-Performance Adaptive Mobile Security Enhancement Against Malicious Speech Recognition,” arXiv:1809.01697 , Sep. 2018."
+  },
+  {
+    "person": "陈翔",
+    "index": 59,
+    "title": "A Survey of Large-Scale Deep Learning Serving System Optimization: Challenges and Opportunities.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[arXiv ‘21] † F. Yu, D. Wang, L. Shangguan, M. Zhang, X. Tang, C. Liu, and X. Chen . “A Survey of Large-Scale Deep Learning Serving System Optimization: Challenges and Opportunities,” arXiv:2111.14247 , Nov. 2021."
+  },
+  {
+    "person": "陈翔",
+    "index": 60,
+    "title": "Towards Latency-aware DNN Optimization with GPU Runtime Analysis and Tail Effect Elimination.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[arXiv ‘20] † F. Yu, Z. Xu, T. Shen, D. Stamoulis, L. Shangguan, D. Wang, R. Madhok, C. Zhao, X. Li, N. Karianakis, D. Lymberopoulos, A. Li, C. Liu, Y. Chen, and X. Chen . “Towards Latency-aware DNN Optimization with GPU Runtime Analysis and Tail Effect Elimination,” arXiv:2011.03897 , Nov. 2020."
+  },
+  {
+    "person": "陈翔",
+    "index": 61,
+    "title": "Progressive Weight Pruning of Deep Neural Networks using ADMM.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[arXiv ‘18] S. Ye, T. Zhang, K. Zhang, J. Li, K. Xu, Y. Yang, F. Yu, J. Tang, M. Fardad, S. Liu, X. Chen, X. Lin, and Y. Wang . “Progressive Weight Pruning of Deep Neural Networks using ADMM,” arXiv:1810.07378 , Oct. 2018."
+  },
+  {
+    "person": "陈翔",
+    "index": 62,
+    "title": "Efficient Neural Network Implementation with Quadratic Neuron.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[IBM-AICS ‘20] † Z. Xu, J. Xiong, F. Yu, and X. Chen . “Efficient Neural Network Implementation with Quadratic Neuron,” the IBM IEEE CAS/EDS AI Compute Symposium , Poster, Nov. 2020."
+  },
+  {
+    "person": "陈翔",
+    "index": 63,
+    "title": "ASP: A Fast Adversarial Attack Example Generation Framework based on Adversarial Saliency Prediction.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[DAC-WIP ‘18] † F. Yu, Q. Dong, and X. Chen . “ASP: A Fast Adversarial Attack Example Generation Framework based on Adversarial Saliency Prediction,” the Design Automation Conference, Work-in-Progress Workshop , Jun. 2018."
+  },
+  {
+    "person": "陈翔",
+    "index": 64,
+    "title": "A Survey of Multi-Tenant Deep Learning Inference on GPU.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[MLSys-CI ‘22] † F. Yu, D. Wang, L. Shangguan, M. Zhang, C. Liu, T. Soyata, and X. Chen . “A Survey of Multi-Tenant Deep Learning Inference on GPU,” in Proceedings of the Conference on Machine Learning and Systems, Workshop on Cloud Intelligence / AIOps , Aug. 2022."
+  },
+  {
+    "person": "陈翔",
+    "index": 65,
+    "title": "DoPa: A Fast and Comprehensive CNN Defense Methodology against Physical Adversarial Attacks.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[KDD-AIoT ‘19] † Z. Xu, F. Yu, and X. Chen . “DoPa: A Fast and Comprehensive CNN Defense Methodology against Physical Adversarial Attacks,” in Proceedings of the ACM SigKDD Conference on Knowledge Discovery and Data Mining, Workshop on Artificial Intelligence of Things , No. 3, Aug. 2019."
+  },
+  {
+    "person": "陈翔",
+    "index": 66,
+    "title": "GACER: Granularity-Aware ConcurrEncy Regulation for Multi-Tenant Deep Learning.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[arXiv ‘23] † Y. Yu, F. Yu, M. Zhang, D. Wang, T. Soyata, C. Liu, and X. Chen . “GACER: Granularity-Aware ConcurrEncy Regulation for Multi-Tenant Deep Learning,” arXiv:2304.11745 , Apr. 2023."
+  },
+  {
+    "person": "陈翔",
+    "index": 67,
+    "title": "Interpreting Adversarial Robustness: A View from Decision Surface in Input Space.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[arXiv ‘18] † F. Yu, C. Liu, Y. Wang, L. Zhao, and X. Chen . “Interpreting Adversarial Robustness: A View from Decision Surface in Input Space,” arXiv:1810.00144 , Oct. 2018."
+  },
+  {
+    "person": "陈翔",
+    "index": 68,
+    "title": "QuadraNet: Improving High-Order Neural Interaction Efficiency with Hardware-Aware Quadratic Neural Networks.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[DAC-WIP ‘23] † C. Xu, F. Yu, Z. Xu, C. Liu, J. Xiong, and X. Chen . “QuadraNet: Improving High-Order Neural Interaction Efficiency with Hardware-Aware Quadratic Neural Networks,” the Design Automation Conference, Work-in-Progress Workshop , Jul. 2023."
+  },
+  {
+    "person": "陈翔",
+    "index": 69,
+    "title": "FedHC: A Scalable Federated Learning Framework for Heterogeneous and Resource-Constrained Clients.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[arXiv ‘23] † M. Zhang, F. Yu, Y. Yu, M. Zhang, A. Li, and X. Chen . “FedHC: A Scalable Federated Learning Framework for Heterogeneous and Resource-Constrained Clients,” arXiv:2305.15668 , May 2023."
+  },
+  {
+    "person": "陈翔",
+    "index": 70,
+    "title": "Heterogeneous Federated Learning.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[arXiv ‘20] † F. Yu, W. Zhang, Z. Qin, Z. Xu, D. Wang, C. Liu, Z. Tian, and X. Chen . “Heterogeneous Federated Learning,” arXiv:2008.06767 , Aug. 2020."
+  },
+  {
+    "person": "陈翔",
+    "index": 71,
+    "title": "Distilling Critical Paths in Convolutional Neural Networks.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[NIPS-CDNNIA ‘18] † F. Yu, Z. Qin, and X. Chen . “Distilling Critical Paths in Convolutional Neural Networks,” in Proceedings of the Conference on Neural Information Processing Systems, Workshop on Compact Deep Neural Networks with Industrial Applications , No. 34, Dec. 2018."
+  },
+  {
+    "person": "陈翔",
+    "index": 72,
+    "title": "Towards Robust Training of Neural Networks by Regularizing Adversarial Gradients.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[arXiv ‘18] † F. Yu, Z. Xu, Y. Wang, C. Liu, and X. Chen . “Towards Robust Training of Neural Networks by Regularizing Adversarial Gradients,” arXiv:1805.09370 , May 2018."
+  },
+  {
+    "person": "陈翔",
+    "index": 73,
+    "title": "Demystifying Neural Network Filter Pruning.",
+    "sha256": "f0bd483113b06aa01a8246be9000357dc622c56372a72c339f95358b1a2e2222",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "[NIPS-CDNNIA ‘18] † Z. Qin, F. Yu, C. Liu, and X. Chen . “Demystifying Neural Network Filter Pruning,” in Proceedings of the Conference on Neural Information Processing Systems, Workshop on Compact Deep Neural Networks with Industrial Applications , No.24, Dec. 2018."
+  },
+  {
+    "person": "马雷",
+    "index": 0,
+    "title": "Can Protective Watermarking Safeguard the Copyright of 3D Gaussian Splatting?",
+    "sha256": "22ee7af2c206add898812ed45b563d309762a9053ce0a982a2a8705c1261e41d",
+    "quote_space_exact": true,
+    "quote_normalized": true,
+    "title_normalized": true,
+    "quote": "Can Protective Watermarking Safeguard the Copyright of 3D Gaussian Splatting?"
+  }
+]
