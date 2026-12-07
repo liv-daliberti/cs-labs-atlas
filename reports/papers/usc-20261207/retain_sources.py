@@ -31,7 +31,8 @@ def main():
             url=page['url']
             if page.get('status')!=200 or not page.get('sha256')or'truncated'in(page.get('note')or''):continue
             if re.search(r'/about/|/academic-programs/|/student-resources/|/admission/|/research/centers',url,re.I):continue
-            row=local.execute('select body,sha256 from pages where (url=? or sha256=?) and status=200',(url,page['sha256'])).fetchone()
+            row=local.execute('select body,sha256 from pages where url=? and status=200',(url,)).fetchone()
+            if not row:row=local.execute('select body,sha256 from pages where sha256=? and status=200',(page['sha256'],)).fetchone()
             if not row:row=school.execute('select raw_zlib,sha256 from live where url=? and status=200',(url,)).fetchone()
             if not row:row=school.execute('select raw_zlib,sha256 from captures where capture_url=? and http_status=200',(url,)).fetchone()
             if not row:missing.append(dict(pi=pi,url=url,sha256=page['sha256']));continue
