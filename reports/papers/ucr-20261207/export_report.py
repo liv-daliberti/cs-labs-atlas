@@ -118,7 +118,7 @@ def main():
     (OUT/'result.json').write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n')
     text=f'''# UC Riverside faculty papers, 2016–2026
 
-The existing90listedfaculty were preserved. The full reviewed-author search exhausted90/90queries and inspected their bound official DBLP bibliographies.
+The existing90 listed faculty were preserved. The full reviewed-author search exhausted90/90queries and inspected their bound official DBLP bibliographies.
 
 - **{len(bibliography):,} faculty bibliography entries**, across all affiliations, cover every faculty member and every requested year. Every entry has a paper URL: `faculty-bibliography-combined-2016-2026.csv`.
 - **{len(native):,} verified UCR PI-paper links**, across {result['labs_with_native_UCR_papers']}/90 faculty: `papers-admitted.csv`. These satisfy the existing identity, school, faculty-date, research-genre and edition guards.
@@ -130,10 +130,10 @@ Sources include the49,128-work frozen institutional sweep, the official monthly 
 The broader bibliography includes papers from before joining or after leaving UCR. Editions may remain separate. Exhausting these sources is not a guarantee that every publication exists in the indexes. The school’s independent accuracy gates are not self-certified by this collection.
 '''
     (OUT/'README.md').write_text(text.replace('existing90','existing 90').replace('exhausted90/90queries','exhausted 90/90 queries').replace('all90 faculty','all 90 faculty').replace('the49,128-work','the 49,128-work').replace('complete2016–2026reviewed-author','complete 2016–2026 reviewed-author').replace('all11registrar-linked','all 11 registrar-linked').replace('original90 faculty','original 90 faculty'))
-    files=['native-papers-originals.jsonl.gz','canonical-validation.json','papers-distinct.csv','papers-by-year.csv','primary-publication-leads.csv','trial-preservation.json','trial-validation.json','trial-pi-works-replay.json','canonical-pi-works-replay.json','papers-admitted.csv','faculty-bibliography-combined-2016-2026.csv','faculty-bibliography-status.csv','faculty-summary.csv','result.json','README.md','api-reconciliation.json','identity-integration-review.json','faculty-date-review.json']
+    files=['trial-reviewed-inputs.json','native-papers-originals.jsonl.gz','canonical-validation.json','papers-distinct.csv','papers-by-year.csv','primary-publication-leads.csv','trial-preservation.json','trial-validation.json','trial-pi-works-replay.json','canonical-pi-works-replay.json','papers-admitted.csv','faculty-bibliography-combined-2016-2026.csv','faculty-bibliography-status.csv','faculty-summary.csv','result.json','README.md','api-reconciliation.json','identity-integration-review.json','faculty-date-review.json']
     files+=['author-query-records.jsonl.gz','pi-work-originals.jsonl.gz','takeover-bibliography-result.json','takeover-combined-bibliography-result.json','api-collection-receipt.json','final-date-review.json','final-date-originals.json.gz','reviewed-primary-originals.json.gz','owned-primary-originals.json.gz','owned-doi-identity-records.json.gz','supplement-owned-records.json.gz','sonali-primary-asset.json.gz','sonali-owned-publications.json','dblp-persons.json.gz','integration-dblp-xml.json.gz','openalex-source-works.jsonl.gz','catalogue-targets.json','query-targets.json','review-decisions.json']+[f'catalogue-{y}.json.gz'for y in range(2016,2027)]
     manifest={n:dict(sha256=digest(OUT/n),bytes=(OUT/n).stat().st_size)for n in files if (OUT/n).exists()}
-    (OUT/'export-manifest.json').write_text(json.dumps(dict(files=manifest,api_summary=combined),indent=2)+'\n')
+    (OUT/'export-manifest.json').write_text(json.dumps(dict(files=manifest,as_of='2026-12-07',reviewed_inputs={name:dict(sha256=digest(P.data(name,'ucr')),bytes=P.data(name,'ucr').stat().st_size)for name in ['identity-bindings-school.json','census-overrides-school.json','post-snapshot-works.json']},api_summary=combined),indent=2)+'\n')
     print(json.dumps(result,indent=2,ensure_ascii=False),flush=True)
 
 
