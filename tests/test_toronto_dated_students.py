@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 
-REVIEWED = Path(__file__).resolve().parents[1] / 'hierarchy' / 'toronto' / 'reviewed'
+REVIEWED = Path(__file__).resolve().parents[1] / 'hierarchy' / 'toronto' / 'reviewed'   # route-ok: tracked reviewed files of the checkout under test
 WINDOW = range(2016, 2027)
 CAPTURED = 2026
 
