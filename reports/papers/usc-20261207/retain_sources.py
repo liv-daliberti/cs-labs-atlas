@@ -18,7 +18,8 @@ OUT=Path(os.environ['USC_REPORT'])
 
 
 def main():
-    records=list(map(json.loads,(OUT/'history-results.jsonl').open()));latest={r['pi']:r for r in records};seen_instances=set()
+    raw_records=(OUT/'history-results.jsonl').read_bytes();raw_records=raw_records[:raw_records.rfind(b'\n')+1]
+    records=[json.loads(line)for line in raw_records.splitlines()if line];latest={r['pi']:r for r in records};seen_instances=set()
     local=sqlite3.connect((OUT/'history-captures.sqlite').as_uri()+'?mode=ro',uri=True)
     school=sqlite3.connect(P.data('school-captures.sqlite','usc').as_uri()+'?mode=ro',uri=True)
     archive=OUT/'primary-originals';archive.mkdir(exist_ok=True);index=[];saved=set();missing=[]
@@ -58,6 +59,7 @@ def main():
                 s=flat[max(0,m.start()-100):m.end()+240]
                 if re.search(r'(?i)professor|faculty|lecturer|university of southern california|\busc\b',s):snippets.append(s)
             index.append(dict(pi=pi,url=url,sha256=sha,source_file=str(target.relative_to(OUT)),pdf_metadata=metadata,role_date_contexts=snippets[:25],text_chars=len(flat)))
+    print('Retained original source instances',len(index),'unique bytes',len(saved),flush=True)
     result=dict(faculty=len(latest),source_instances=len(index),unique_originals=len(saved),missing_originals=missing)
     (OUT/'primary-source-index.json').write_text(json.dumps(dict(summary=result,sources=index),indent=2,ensure_ascii=False)+'\n');print(json.dumps(result,indent=2),flush=True)
 
