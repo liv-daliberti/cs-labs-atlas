@@ -15,13 +15,15 @@ def main():
     key=lambda r:(r['pi'],r.get('oa'),r.get('work'))
     identifiers={(r['pi'],r.get('oa')) for r in b if r.get('oa')}|{(r['pi'],e.get('oa')) for r in b for e in r.get('editions',[]) if e.get('oa')}
     assert all((r['pi'],r['oa']) in identifiers if r.get('oa') else key(r) in {key(n) for n in b} for r in a), 'Every original association must remain native or explicitly retained as its edition'
+    first=papers(OUT/'trial-before-api/lab_papers.jsonl.gz')
+    assert all((r['pi'],r['oa'])in identifiers for r in first), 'A first-trial association disappeared without a retained native edition'
     edition_preserved=[r['oa'] for r in a if r.get('oa') and key(r) not in {key(n) for n in b}]
     assert read(baseline['students.json']['path'])==read(P.data('students.json','ucr'))
     assert papers(baseline['student_papers.jsonl.gz']['path'])==papers(P.data('student_papers.jsonl.gz','ucr'))
     subprocess.run([str(P.PY),str(P.TOOLS/'validate.py'),'ucr','--json',str(OUT/'trial-validation.json')],check=True)
     bindings=read(P.data('identity-bindings-school.json','ucr'))
     P.reviewed_path('identity-bindings-school.json','ucr',code=OUT.parents[2]).write_text(json.dumps(bindings,indent=1,ensure_ascii=False)+'\n')
-    result=dict(school='ucr',faculty_preserved=len(new),original_paper_links_preserved=len(a),all_students_and_links_preserved=True,
+    result=dict(school='ucr',faculty_preserved=len(new),original_paper_links_preserved=len(a),first_trial_links_preserved=len(first),all_students_and_links_preserved=True,
         canonical_inputs_unchanged=True,original_ids_retained_as_editions=edition_preserved,pi_paper_links=len(b),labs_with_papers=sum(bool(p['counts']['labPapers']) for p in new),
         labs_without_papers=[p['pi'] for p in new if not p['counts']['labPapers']],years={y:sum(r['year']==y for r in b) for y in range(2016,2027)})
     assert all(result['years'].values()),'Every requested year must be represented'
