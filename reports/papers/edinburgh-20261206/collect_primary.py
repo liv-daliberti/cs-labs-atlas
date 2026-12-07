@@ -43,12 +43,16 @@ def main():
                     t=soup.get_text(' ',strip=True)
                     item['owned_orcid_links']=list(dict.fromkeys(a['href'] for a in soup.select('a[href]') if 'orcid.org/' in a['href']))
                     if depth<2:
+                        for meta in soup.select('meta[http-equiv]'):
+                            if meta.get('http-equiv','').lower()=='refresh':
+                                match=re.search(r'url\s*=\s*[\x27\x22]?([^\x27\x22]+)',meta.get('content',''),re.I)
+                                if match:queue.append((U.urljoin(url,match.group(1).strip()),depth+1,'official_linked_homepage'))
                         for a in soup.select('a[href]'):
                             label=' '.join(a.get_text(' ').split());u=U.urljoin(r.get('final_url') or url,a['href'])
                             if u.startswith('http://'):u='https://'+u[7:]
                             if not u.startswith('https://') or SKIP.search(u):continue
                             if re.search(r'\bcv\b|curriculum|vitae|biography|about me',label+' '+U.urlsplit(u).path,re.I):queue.append((u,depth+1,'linked_cv_or_biography'))
-                            elif depth==0 and (re.fullmatch(r'(?:personal )?(?:web ?site|home ?page)',label,re.I) or 'homepages.inf.ed.ac.uk' in u):queue.append((u,depth+1,'official_linked_homepage'))
+                            elif depth==0 and (re.fullmatch(r'(?:personal )?(?:web ?site|home ?page)',label,re.I) or ('research.ed.ac.uk' in url and 'homepages.inf.ed.ac.uk' in u)):queue.append((u,depth+1,'official_linked_homepage'))
                 item['text']=' '.join(t.split());pages.append(dict(pi=p['pi'],kind=kind,url=url,sha256=r['sha256']))
             found.append(item)
         with (OUT/'history-extra-results.jsonl').open('a') as f:f.write(json.dumps(dict(pi=p['pi'],pages=found),ensure_ascii=False)+'\n')

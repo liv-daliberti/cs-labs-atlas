@@ -81,7 +81,47 @@ def collect_dblp():
     signature = OUT / 'dblp-targets.sha256'
     wanted = jhash(dict(aliases=ALIASES, target_rule='first_given_and_family_v2'))
     if not D.OUT.exists() or not signature.exists() or signature.read_text().strip() != wanted:
-        D.main()
+        # Retain the exact profile XML and publication page metadata during the
+        # same two official-dump passes, avoiding another full-dump replay.
+        import html
+        from dblp_dump_pages import PAGES
+        pids, names = D.source_targets(SCHOOL)
+        want = {'homepages/' + pid.split('/pid/', 1)[1] for pid in pids}
+        persons, by_name, xml, page_ranges = {}, {}, {}, {}
+        for typ, key, body in D.records():
+            if typ != 'www' or not key.startswith('homepages/'):
+                continue
+            ns = [D.text(a) for _, a in D.AUTH.findall(body)]
+            hit = [n for n in ns if D.base(n) in names]
+            if key not in want and not hit:
+                continue
+            pid = 'https://dblp.org/pid/' + key.split('/', 1)[1]
+            notes = D.NOTE.findall(body); urls = [D.text(u) for u in D.URL.findall(body)]
+            persons[pid] = dict(names=ns, urls=urls,
+                orcid=sorted({m.group(1) for u in urls for m in [re.search(r'orcid\.org/([0-9X-]{19})', u)] if m}),
+                affiliations=[D.text(v) for t, v in notes if t == 'affiliation'],
+                disambiguation=any(t == 'disambiguation' for t, _ in notes), pubs=[])
+            xml[pid] = dict(sha256=hashlib.sha256(body.encode()).hexdigest(), body=body)
+            for n in hit: by_name.setdefault(D.base(n), []).append(pid)
+        owner = collections.defaultdict(set)
+        for pid, per in persons.items():
+            for n in per['names']: owner[n].add(pid)
+        print('Official-dump selected profiles', len(persons), flush=True)
+        for typ, key, body in D.records():
+            if typ in ('www', 'data'): continue
+            auths = [(D.text(a), (D.ORC.search(attr) or [None, None])[1]) for attr, a in D.AUTH.findall(body)]
+            hit = {pid for a, _ in auths for pid in owner.get(a, ())}
+            if not hit: continue
+            title = D.TITLE.search(body); year = D.YEAR.search(body); pages = PAGES.search(body)
+            rec = dict(key=key, type=typ, title=D.text(title.group(1)) if title else '',
+                year=int(year.group(1)) if year else None,
+                dois=sorted({html.unescape(d).strip().lower() for d in D.DOI.findall(body)}), authors=[list(a) for a in auths])
+            for pid in hit: persons[pid]['pubs'].append(rec)
+            if pages: page_ranges[key] = html.unescape(pages.group(1)).strip()
+        with gzip.open(D.OUT, 'wt') as f:
+            json.dump(dict(dump=D.DUMP.name, persons=persons, by_name=by_name), f, ensure_ascii=False)
+        with gzip.open(OUT / 'integration-dblp-xml.json.gz', 'wt') as f:
+            json.dump(dict(profiles=xml, pages=page_ranges), f)
         signature.write_text(wanted + '\n')
 
 
