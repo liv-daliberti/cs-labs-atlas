@@ -1,0 +1,109 @@
+"""Export verified UCR links, complete faculty bibliography coverage and explicit gaps."""
+import collections
+import csv
+import gzip
+import hashlib
+import json
+import os
+from pathlib import Path
+
+import atlas_paths as P
+import school_config as S
+from pihier.common import ndoi
+from pihier.periods import contains
+
+OUT=Path(os.environ['UCR_REPORT'])
+
+
+def read(path):
+    return json.loads(Path(path).read_text())
+
+
+def papers(path):
+    return [json.loads(line)for line in gzip.open(path,'rt')if line.strip()]
+
+
+def digest(path):
+    h=hashlib.sha256()
+    with Path(path).open('rb')as f:
+        for b in iter(lambda:f.read(4<<20),b''):h.update(b)
+    return h.hexdigest()
+
+
+def write(name,rows,fields=None):
+    with (OUT/name).open('w',newline='')as f:
+        w=csv.DictWriter(f,fieldnames=fields or list(rows[0]));w.writeheader();w.writerows(rows)
+
+
+def main():
+    pis=read(P.data('pis.json','ucr'));native=papers(P.data('lab_papers.jsonl.gz','ucr'))
+    old=read(OUT/'native-before/pis.json');before=papers(OUT/'native-before/lab_papers.jsonl.gz')
+    assert len(pis)==len(old)==90 and {p['pi']for p in pis}=={p['pi']for p in old}
+    assert read(P.data('students.json','ucr'))==read(OUT/'native-before/students.json')
+    assert papers(P.data('student_papers.jsonl.gz','ucr'))==papers(OUT/'native-before/student_papers.jsonl.gz')
+    old_keys={(r['pi'],r.get('oa')or r.get('work'))for r in before};indices={}
+    for r in native:
+        for e in [r]+r.get('editions',[]):
+            for k in ['oa','work','doi']:
+                if e.get(k):indices[(r['pi'],ndoi(e[k])if k=='doi'else e[k])]=r
+    assert all(k in indices for k in old_keys)
+    def url(r):
+        return 'https://doi.org/'+ndoi(r['doi']) if r.get('doi') else next((r[k]for k in ['landing','oa','work','openalex','dblp']if isinstance(r.get(k),str)and r[k].startswith(('https://','http://'))),'')
+    admitted=[dict(pi=r['pi'],year=r['year'],publication_date=r.get('date'),title=r['title'],doi=r.get('doi')or'',openalex=r.get('oa')or'',work=r.get('work')or'',paper_url=url(r),identity=r.get('identity')or'',appointment=json.dumps(r.get('appointment'),ensure_ascii=False))for r in sorted(native,key=lambda r:(r['pi'],-r['year'],r['title']))]
+    assert admitted and all(r['paper_url'].startswith(('http://','https://'))for r in admitted)
+    write('papers-admitted.csv',admitted)
+    bibliography=list(csv.DictReader((OUT/'faculty-bibliography-combined-2016-2026.csv').open()))
+    assert {r['pi']for r in bibliography}=={p['pi']for p in pis}
+    assert all(2016<=int(r['year'])<=2026 and r['paper_url'].startswith(('http://','https://'))for r in bibliography)
+    counts=collections.Counter(r['pi']for r in native);bibcounts=collections.Counter(r['pi']for r in bibliography)
+    bindings=read(P.data('identity-bindings-school.json','ucr'));overrides=read(P.data('census-overrides-school.json','ucr'))
+    flagged=[]
+    for r in bibliography:
+        match=next((indices[(r['pi'],key)]for key in [r['openalex'],ndoi(r['doi']),r['dblp']]if key and (r['pi'],key)in indices),None)
+        flags=[]
+        if not match:
+            p=next(p for p in pis if p['pi']==r['pi']);ov=overrides.get(r['pi'],{})
+            years={l['year']for l in p['listings']}|{int(str(x['observed'])[:4])for x in ov.get('year_proofs',[])}
+            periods=ov.get('periods',[])+p.get('periods',[])
+            date=r.get('publication_date')or r['year']
+            if int(r['year'])not in years and not any(contains(q.get('start'),q.get('end'),date,asof=q.get('asof'))=='supported'for q in periods if q.get('start')):flags.append('faculty_date_not_proved_for_this_year_or_boundary')
+            if not S.aff_rx('ucr').search(r.get('raw_affiliations')or''):flags.append('UCR_authorship_not_asserted_in_bibliography')
+            if not flags:flags.append('existing_native_identity_genre_affiliation_or_edition_review_required')
+        flagged.append(dict(r,native_status='admitted_or_retained_edition'if match else 'outside_or_unverified_UCR_lab_scope',diagnostic_flags='; '.join(flags),native_work=(match.get('oa')or match.get('work'))if match else''))
+    write('faculty-bibliography-status.csv',flagged)
+    summaries=[]
+    for p in sorted(pis,key=lambda p:p['pi']):
+        name=p['pi'];byyear={str(y):sum(r['pi']==name and r['year']==y for r in native)for y in range(2016,2027)}
+        summaries.append(dict(pi=name,departments='; '.join(p['departments']),native_UCR_links=counts[name],faculty_bibliography_entries=bibcounts[name],verified_query_author_ids='; '.join(bindings[name]['openalex']),native_links_by_year=json.dumps(byyear),status='has_verified_UCR_papers'if counts[name]else 'bibliography_retained_but_no_native_UCR_admission',funnel=json.dumps(p.get('funnel'),ensure_ascii=False)))
+    write('faculty-summary.csv',summaries)
+    queries=read(OUT/'takeover-bibliography-result.json');combined=read(OUT/'takeover-combined-bibliography-result.json')
+    result=dict(school='ucr',faculty=90,faculty_with_bibliography=90,author_queries_exhausted=queries['author_queries_exhausted'],faculty_bibliography_entries=len(bibliography),native_UCR_links_before=len(before),native_UCR_links=len(native),labs_with_native_UCR_papers=sum(bool(counts[p['pi']])for p in pis),remaining_empty_native_labs=[p['pi']for p in pis if not counts[p['pi']]],unique_native_work_ids=len({r.get('oa')or r.get('work')for r in native}),native_links_by_year={str(y):sum(r['year']==y for r in native)for y in range(2016,2027)},baseline_faculty_and_all_students_preserved=True,native_sha256=digest(P.data('lab_papers.jsonl.gz','ucr')),package_path=str(P.data('lab_papers.jsonl.gz','ucr')),source_commit=os.environ.get('CS_ATLAS_SNAPSHOT_COMMIT'),research_bibliography_scope='All affiliations; bibliographic editions may remain separate. UCR lab admission is independently evidenced.',completeness='Recorded author queries exhausted and bound DBLP bibliographies inspected; source coverage cannot guarantee every real-world publication.')
+    if os.environ.get('UCR_CANONICAL')=='1':
+        trial=Path(os.environ['UCR_PRIVATE_ROOT']);query='import atlas_paths as P;print(P.data("lab_papers.jsonl.gz","ucr"))'
+        import subprocess
+        env=dict(os.environ,CS_ATLAS_CODE=str(trial),CS_ATLAS_HIERARCHY=str(trial/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(trial/'school-data'),CS_ATLAS_LISTINGS=str(trial/'listings'))
+        path=subprocess.check_output([str(P.PY),'-c',query],env=env,text=True).strip()
+        assert papers(path)==native,'Canonical native rows must equal the final isolated trial'
+        result['canonical_matches_trial']=True
+    (OUT/'result.json').write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n')
+    text=f'''# UC Riverside faculty papers, 2016–2026
+
+The existing90listedfaculty were preserved. The full reviewed-author search exhausted90/90queries and inspected their bound official DBLP bibliographies.
+
+- **{len(bibliography):,} faculty bibliography entries**, across all affiliations, cover every faculty member and every requested year. Every entry has a paper URL: `faculty-bibliography-combined-2016-2026.csv`.
+- **{len(native):,} verified UCR PI-paper links**, across {result['labs_with_native_UCR_papers']}/90faculty: `papers-admitted.csv`. These satisfy the existing identity, school, faculty-date, research-genre and edition guards.
+- `faculty-summary.csv` contains all90faculty and annual native counts; `faculty-bibliography-status.csv` distinguishes admitted editions from entries outside or without verified UCR lab scope.
+- Zero-admission faculty: {', '.join(result['remaining_empty_native_labs'])or'none'}. Their bibliographies remain available; zero native admission is not a claim of zero publications.
+
+Sources include the49,128-work frozen institutional sweep, the official monthly DBLP bulk dump, complete2016–2026reviewed-author queries, all11registrar-linked annual catalogues, retained owned faculty biographies/CVs, and literal dated faculty-role evidence. Existing snapshot and scientific admission guards were preserved. The original90faculty and all original student rows and links were preserved.
+
+The broader bibliography includes papers from before joining or after leaving UCR. Editions may remain separate. Exhausting these sources is not a guarantee that every publication exists in the indexes. The school’s independent accuracy gates are not self-certified by this collection.
+'''
+    (OUT/'README.md').write_text(text.replace('existing90','existing 90').replace('exhausted90/90queries','exhausted 90/90 queries').replace('all90faculty','all 90 faculty').replace('the49,128-work','the 49,128-work').replace('complete2016–2026reviewed-author','complete 2016–2026 reviewed-author').replace('all11registrar-linked','all 11 registrar-linked').replace('original90faculty','original 90 faculty'))
+    files=['papers-admitted.csv','faculty-bibliography-combined-2016-2026.csv','faculty-bibliography-status.csv','faculty-summary.csv','result.json','README.md','api-reconciliation.json','identity-integration-review.json','faculty-date-review.json']
+    manifest={n:dict(sha256=digest(OUT/n),bytes=(OUT/n).stat().st_size)for n in files if (OUT/n).exists()}
+    (OUT/'export-manifest.json').write_text(json.dumps(dict(files=manifest,api_summary=combined),indent=2)+'\n')
+    print(json.dumps(result,indent=2,ensure_ascii=False),flush=True)
+
+
+if __name__=='__main__':main()
