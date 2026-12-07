@@ -118,9 +118,25 @@ def load_refs(c):
 
 def cached_works(path, kind):
     with sqlite3.connect(path.resolve().as_uri() + '?mode=ro', uri=True) as src:
-        for (body,) in src.execute('select body from ' + ('pages' if kind == 'sweep' else 'works')):
+        # Static metadata caches are large SQLite blobs on NFS. Read their
+        # bytes sequentially once rather than performing thousands of remote
+        # SQLite page reads. Mutable/WAL stores retain the ordinary reader.
+        memory = None
+        if not Path(str(path) + '-wal').exists() and not Path(str(path) + '-journal').exists():
+            before = path.stat()
+            raw = path.read_bytes()
+            after = path.stat()
+            if (before.st_size, before.st_mtime_ns) != (after.st_size, after.st_mtime_ns):
+                raise RuntimeError('Metadata cache changed during read: ' + str(path))
+            memory = sqlite3.connect(':memory:')
+            memory.deserialize(raw)
+            del raw
+        cursor = (memory or src).execute('select body from ' + ('pages' if kind == 'sweep' else 'works'))
+        for (body,) in cursor:
             value = json.loads(zlib.decompress(body))
             yield from value if isinstance(value, list) else [value]
+        if memory is not None:
+            memory.close()
 
 
 def index(c):
