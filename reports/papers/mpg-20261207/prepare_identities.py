@@ -23,6 +23,8 @@ def main():
     assert P.data('pis.json','mpg').is_relative_to(private)
     baseline=read(OUT/'receipt.json')['inputs']['pis.json'];assert hashlib.sha256(Path(baseline['path']).read_bytes()).hexdigest()==baseline['sha256']
     pis=read(baseline['path']);assert len(pis)==154
+    aliases=read(OUT/'name-aliases.json')
+    for p in pis:p['names']=list(dict.fromkeys(p['names']+aliases.get(p['pi'],{}).get('aliases',[])))
     proposals=read(OUT/'identity-proposals.json');decisions=read(OUT/'review-decisions.json');assert decisions['automatic_proposals_reviewed']
     accepted={n:v['openalex'] for n,v in proposals['auto'].items() if n not in decisions.get('held',[])};accepted.update(decisions['accepted'])
     source=list(map(json.loads,gzip.open(OUT/'openalex-source-works.jsonl.gz','rt')))
@@ -47,7 +49,12 @@ def main():
                 if o:orcids.add(o.rsplit('/',1)[-1])
         b=bindings.setdefault(name,{}) if ids or name in bindings else None;chosen=[]
         if ids:
-            b['openalex']=list(dict.fromkeys(b.get('openalex',[])+ids));b['openalex_evidence']=list({(e['url'],e['sha256']):e for e in b.get('openalex_evidence',[])+proofs}.values())
+            b['openalex']=list(dict.fromkeys(b.get('openalex',[])+p.get('reviewedOpenAlex',[])+ids));b['openalex_evidence']=list({(e['url'],e['sha256']):e for e in b.get('openalex_evidence',[])+proofs}.values())
+            if name in aliases:
+                b['aliases']=list(dict.fromkeys(b.get('aliases',[])+aliases[name]['aliases']));b['publication_name_alias_source']=aliases[name]
+            if name in decisions.get('primary_identity_review',{}):
+                primary=decisions['primary_identity_review'][name];b['openalex_primary_evidence']=primary
+                if primary.get('orcid'):b['orcid']=list(dict.fromkeys(b.get('orcid',[])+[primary['orcid']]))
             b.update(reviewed_by=REVIEWER,reviewed_on='2026-12-06',why='Source-reviewed author identity only; MPI institutional authorship, leadership dates, publication type and edition checks remain mandatory. No faculty date inferred from publication dates.')
             candidates=[]
             for pid,person in persons.items():
@@ -60,10 +67,14 @@ def main():
                 b['dblp']=list(dict.fromkeys(b.get('dblp',[])+p.get('dblp',[])+[pid]));owners[pid]=name;chosen=[pid]
                 b['dblp_evidence']=dict(url=pid,dump=P.DBLP_DUMP_XML.name,sha256=x['sha256'],quote=re.search(r'<author[^>]*>.*?</author>',x['body'],re.S).group(),basis='Reviewed in-scope authorship correlated by exact DOI or matching independent bibliography ORCID',exact_dois=overlap,matching_orcids=common)
                 # Only independently matching ORCIDs become trusted query targets.
-                b['orcid']=list(dict.fromkeys(b.get('orcid',[])+p.get('orcid',[])+common))
+                trusted=common or (person.get('orcid',[]) if not orcids and len(person.get('orcid',[]))==1 and overlap else [])
+                b['orcid']=list(dict.fromkeys(b.get('orcid',[])+p.get('orcid',[])+trusted))
                 if set(person.get('orcid',[]))-set(common) and common:b['dblp_orcid_review']=dict(allowed=common,why='Only original bibliography ORCIDs also observed on the reviewed in-scope author are admitted; other profile identifiers stay held.',reviewed_by=REVIEWER,reviewed_on='2026-12-06')
                 new_names=[re.sub(r'\s+\d{4}$','',n) for n in person['names'] if re.sub(r'\s+\d{4}$','',n) not in p['names']]
                 if new_names:alias_leads.append(dict(pi=name,dblp=pid,aliases=new_names,source=b['dblp_evidence']))
+        if name=='Philipp Müller':
+            b=bindings.setdefault(name,{})
+            b['dblp_orcid_review']=dict(allowed=[],why='Legacy bibliography retained; ownership of its two ORCID identifiers remains unresolved. Neither becomes a trusted query identifier in this batch.',reviewed_by=REVIEWER,reviewed_on='2026-12-06')
         if b is not None and not b:bindings.pop(name,None)
         review.append(dict(pi=name,openalex=ids,dblp_added=chosen,status='reviewed_identity' if ids else 'held_source_identity',held_reason=decisions.get('hold_reasons',{}).get(name)))
     path.write_text(json.dumps(bindings,indent=1,ensure_ascii=False)+'\n')
