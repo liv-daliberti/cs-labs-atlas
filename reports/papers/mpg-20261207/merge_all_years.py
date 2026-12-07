@@ -47,7 +47,7 @@ def main():
         if not why and p['title']=='Findings from the Pilot Study and Policy Recommendations':why='policy_report_needs_scholarly_paper_review'
         person=pis[p['pi']];o=ov.get(p['pi'],{})
         years={l['year'] for l in person.get('listings',[])}|{int(str(e['observed'])[:4]) for e in o.get('year_proofs',[])}
-        supported_periods=[q for q in o.get('periods',[])+person.get('periods',[]) if q.get('start') and contains(q['start'],q.get('end'),w['publication_date'],asof='2026-12-06')=='supported']
+        supported_periods=[q for q in o.get('periods',[])+person.get('periods',[]) if q.get('start') and contains(q['start'],q.get('end'),w['publication_date'],asof=q.get('asof') or '2026-12-06')=='supported']
         dated=w['publication_year'] in years or bool(supported_periods)
         raws=[r for r in a.get('raw_affiliation_strings',[]) if S.aff_rx('mpg').search(r or '')]
         status='held_non_paper_or_genre' if why else 'held_without_appointment_proof' if not dated else 'held_without_raw_school_string' if not raws else 'reviewed_post_snapshot_addition' if p['post_snapshot'] else 'inventory_lead_original_snapshot_must_admit'

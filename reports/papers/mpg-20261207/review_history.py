@@ -24,12 +24,12 @@ def main():
         found=[(p,m.group()) for p in pages if p['pi']==name and p['url']==d['url'] and (m:=re.search(d['quote_rx'],p['text'],re.I))]
         assert found,('Exact selected appointment passage missing',name)
         p,quote=found[-1];raws[p['sha256']]=body(p['sha256'])
-        checked.append(dict(pi=name,start=d['start'],end=d.get('end'),evidence=dict(url=p['url'],sha256=p['sha256'],quote=quote,observed=p['at'],
+        checked.append(dict(pi=name,start=d['start'],end=d.get('end'),asof=d.get('asof') or p['at'][:10],evidence=dict(url=p['url'],sha256=p['sha256'],quote=quote,observed=p['at'],
             kind='faculty_start',reviewed_by='codex-mpg-papers-20261207',reviewed_on='2026-12-06')))
     path=P.reviewed_path('census-overrides-school.json','mpg',code=OUT.parents[2]);overrides=json.loads(path.read_text())
     for c in checked:
         target=overrides.setdefault(c['pi'],{});periods=target.setdefault('periods',[])
-        q=dict(start=c['start'],end=c['end'],evidence=[c['evidence']],reviewed='codex-mpg-papers-20261207 explicit primary faculty chronology',
+        q=dict(start=c['start'],end=c['end'],asof=c['asof'],evidence=[c['evidence']],reviewed='codex-mpg-papers-20261207 explicit primary faculty chronology',
             why='Exact named faculty appointment chronology in owned biography/CV; current faculty corroboration retained separately. No dates inferred from publications, degrees, grants or awards. Source precision preserved.')
         if not any(p.get('start')==q['start'] and p.get('end')==q['end'] for p in periods):periods.append(q)
     path.write_text(json.dumps(overrides,indent=1,ensure_ascii=False)+'\n')
