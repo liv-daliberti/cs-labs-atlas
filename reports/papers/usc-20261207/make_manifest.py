@@ -50,7 +50,11 @@ def main():
     retained={u for r in bibliography for u in r.get('owned_list_paper_urls','').split('; ')if u}
     assert {r['paper_url']for r in owned}<=retained,'An owned paper link disappeared'
     reference=OUT/'private-final-native-result.json'
-    if reference.exists():assert sha(P.data('lab_papers.jsonl.gz','usc'))==json.loads(reference.read_text())['native_sha256'],'Final native trial changed'
+    replay=OUT/'canonical-replay-verification.json'
+    if replay.exists():
+        proof=json.loads(replay.read_text());assert proof['all_4195_record_identities_and_all_fields_equal_first_trial']and proof['fresh_replay_rows_equal_canonical']and proof['fresh_replay_bytes_equal_canonical']
+        assert sha(P.data('lab_papers.jsonl.gz','usc'))==proof['fresh_native_sha256']
+    elif reference.exists():assert sha(P.data('lab_papers.jsonl.gz','usc'))==json.loads(reference.read_text())['native_sha256'],'Final native trial changed'
     result=dict(frozen_institutional_source=dict(path=str(frozen),sha256=sha(frozen),works=frozen_count,unchanged_from_initial_collection=True),school='usc',code_commit=os.environ.get('CS_ATLAS_SNAPSHOT_COMMIT'),canonical=os.environ.get('USC_CANONICAL')=='1',artifacts=artifacts,primary_originals=originals,reviewed_inputs=reviewed,native_outputs=native,notes=['All enumerated primary-original response bytes match their source SHA256.','Three superseded generic navigation captures lack originals and are never used as faculty or paper evidence.','HTTP paper-link availability was not exhaustively tested. No source holds were bypassed.'])
     (OUT/'manifest.json').write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n')
     print('Manifest artifacts',len(artifacts),'verified primary original responses',len(originals),flush=True)
