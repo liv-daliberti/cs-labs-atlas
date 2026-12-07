@@ -1,6 +1,6 @@
 # All-school progress refresh
 
-Partial update 2026-12-06T16:52:01.450453-05:00. Newly measured: nyu. Other rows retain their earlier individual measurement times and source snapshots. Updated-row code: `d8d9956ba45edf1da881f261a4542fec4a87e04b`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-04T13:51:18.674671-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
+Partial update 2026-12-06T19:13:39.464305-05:00. Newly measured: tau. Other rows retain their earlier individual measurement times and source snapshots. Updated-row code: `fd069c891e3d13849f3c7864be2e7aa89722a79d`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-04T13:51:18.674671-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
 
 Stage 11 tracks code discovery for every unique paper, with per-lab detail in each school’s `reports/STAGE-11.md`. Code searched counts evidenced found, not-found and not-applicable outcomes; blocked searches and unreviewed candidate links remain open. Code found counts papers with a confirmed repository or code archive on GitHub or another host. These columns have their own measurement times in snapshot-ranked.json and do not change the stages 0–9 score. Unmeasured/stale means refresh with `atlas paper-code status SCHOOL --write`. See [the collection process](../../../docs/PAPER-CODE.md).
 
@@ -46,8 +46,8 @@ Stage 11 tracks code discovery for every unique paper, with per-lab detail in ea
 | 38 | SEU | 47.9 | 202 | 0.0% | 66.3% | 100% (202/202) | 26% | ✅ | 0–4, 8 | 5 (114), 6 (7), 7 (2), 9 (3) | 0/4,962 | 0/4,962 |
 | 39 | KAIST | 45.5 | 190 | 0.0% | 45.3% | 100% (190/190) | 44% | ✅ | 0–4, 8 | 5 (209), 6 (7), 7 (2), 9 (2) | stale | stale |
 | 40 | HIT | 40.4 | 881 | 0.0% | 31.0% | 100% (881/881) | 22% | ✅ | 0–4, 8 | 5 (1,076), 6 (7), 7 (2), 9 (8) | stale | stale |
-| 41 | Northwestern | 25.2 | 127 | 0.0% | 85.8% | 0% (0/127) | 0% | — | 0–2, 4 | 3 (135), 5 (20), 6 (7), 7 (2), 8 (2), 9 (1) | 0/1,419 | 0/1,419 |
-| 42 | Tel Aviv | 8.9 | 108 | 0.0% | 4.6% | 0% (0/108) | 0% | — | 0–2, 4 | 3 (145), 5 (196), 6 (7), 7 (2), 8 (2), 9 (1) | 0/27 | 0/27 |
+| 41 | Tel Aviv | 30.0 | 108 | 0.0% | 100.0% | 0% (0/108) | 0% | — | 0–2, 4–5 | 3 (145), 6 (7), 7 (1), 8 (2), 9 (1) | 0/3,063 | 0/3,063 |
+| 42 | Northwestern | 25.2 | 127 | 0.0% | 85.8% | 0% (0/127) | 0% | — | 0–2, 4 | 3 (135), 5 (20), 6 (7), 7 (2), 8 (2), 9 (1) | 0/1,419 | 0/1,419 |
 | 43 | Edinburgh | 8.8 | 190 | 0.0% | 4.2% | 0% (0/190) | 0% | — | 0–2, 4 | 3 (193), 5 (345), 6 (7), 7 (2), 8 (2), 9 (1) | 0/33 | 0/33 |
 | 44 | MPG | 8.5 | 154 | 0.0% | 2.6% | 0% (0/154) | 0% | — | 0–2, 4 | 3 (252), 5 (293), 6 (7), 7 (2), 8 (2), 9 (1) | 0/93 | 0/93 |
 | 45 | Rutgers | 8.2 | 126 | 0.0% | 0.8% | 0% (0/126) | 0% | — | 0–2, 4 | 3 (136), 5 (228), 6 (7), 7 (2), 8 (2), 9 (1) | 0/2 | 0/2 |
