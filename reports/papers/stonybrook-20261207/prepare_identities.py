@@ -1,4 +1,4 @@
-"""Verify reviewed MPI author anchors and correlate official bibliographies by exact DOI/ORCID."""
+"""Verify reviewed Stony Brook author anchors and correlate official bibliographies by exact DOI/ORCID."""
 import collections
 import gzip
 import hashlib
@@ -56,7 +56,7 @@ def main():
             if name in decisions.get('primary_identity_review',{}):
                 primary=decisions['primary_identity_review'][name];b['openalex_primary_evidence']=primary
                 if primary.get('orcid'):b['orcid']=list(dict.fromkeys(b.get('orcid',[])+[primary['orcid']]))
-            b.update(reviewed_by=REVIEWER,reviewed_on='2026-12-06',why='Source-reviewed author identity only; Stony Brook institutional authorship, leadership dates, publication type and edition checks remain mandatory. No faculty date inferred from publication dates.')
+            b.update(reviewed_by=REVIEWER,reviewed_on='2026-12-07',why='Source-reviewed author identity only; Stony Brook institutional authorship, leadership dates, publication type and edition checks remain mandatory. No faculty date inferred from publication dates.')
             candidates=[]
             for pid,person in persons.items():
                 if person.get('disambiguation') or not any(name_match(n,re.sub(r'\s+\d{4}$','',m),strict=True) for n in p['names'] for m in person['names']):continue

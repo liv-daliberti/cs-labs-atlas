@@ -132,7 +132,7 @@ def main():
                 flags.append('identity_not_bound_for_this_source_record')
             if r['affiliation_status'] != 'stonybrook_authorship':
                 flags.append('stonybrook_affiliation_not_established_by_bibliography')
-            if int(r['year']) not in {x['year'] for x in p.get('listings', [])} and not any(contains(q.get('start') or q.get('facultyStart'),q.get('end') or q.get('facultyEnd'),str(r['year']),asof=q.get('asof') or '2026-12-06')=='supported' for q in p.get('periods', [])):
+            if int(r['year']) not in {x['year'] for x in p.get('listings', [])} and not any(contains(q.get('start') or q.get('facultyStart'),q.get('end') or q.get('facultyEnd'),str(r['year']),asof=q.get('asof') or '2026-12-07')=='supported' for q in p.get('periods', [])):
                 flags.append('appointment_year_requires_existing_period_or_listing_proof')
             if len(norm_title(r['title'])) >= 30 and any(by_title.get((r['pi'], norm_title(r['title']), int(r['year']) + offset)) for offset in [-1, 0, 1]):
                 flags.append('possible_other_version_of_admitted_paper')

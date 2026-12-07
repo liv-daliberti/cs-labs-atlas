@@ -33,7 +33,7 @@ Every one of the {total:,} inventory associations has a final status: {total-hel
 
 Identity proposals are reviewed against retained full school bylines, official bulk-bibliography records and owned pages. Original responses and source evidence are retained. Unresolved identities remain flagged. Institutional attribution follows the charter's identifiers and byline rules; the accepted PI set is preserved.
 
-The normal native identity, institutional authorship, appointment-date, paper-type and edition guards remain in force. Appointment evidence comes from existing dated institute rosters and individually reviewed explicit group-leadership or director appointment histories. Unproved appointment gaps are not bridged by publication dates. Current staff cards do not establish earlier faculty start dates. The frozen institution sweep is preserved; reviewed responses created after its cutoff are handled separately under D-0073.
+The normal native identity, institutional authorship, appointment-date, paper-type and edition guards remain in force. Appointment evidence comes from existing dated university rosters and individually reviewed explicit faculty or independent PI appointment histories. Unproved appointment gaps are not bridged by publication dates. Current staff cards do not establish earlier faculty start dates. The frozen institution sweep is preserved; reviewed responses created after its cutoff are handled separately under D-0073.
 
 Source-access refusals and failed transports are retained and respected. Unresolved records and inaccessible evidence remain visible for follow-up. Other schools' recorded scientific table observations are preserved.
 

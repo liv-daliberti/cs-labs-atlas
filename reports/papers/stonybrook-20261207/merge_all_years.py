@@ -47,7 +47,7 @@ def main():
         if not why and p['title']=='Findings from the Pilot Study and Policy Recommendations':why='policy_report_needs_scholarly_paper_review'
         person=pis[p['pi']];o=ov.get(p['pi'],{})
         years={l['year'] for l in person.get('listings',[])}|{int(str(e['observed'])[:4]) for e in o.get('year_proofs',[])}
-        supported_periods=[q for q in o.get('periods',[])+person.get('periods',[]) if q.get('start') and contains(q['start'],q.get('end'),w['publication_date'],asof=q.get('asof') or '2026-12-06')=='supported']
+        supported_periods=[q for q in o.get('periods',[])+person.get('periods',[]) if q.get('start') and contains(q['start'],q.get('end'),w['publication_date'],asof=q.get('asof') or '2026-12-07')=='supported']
         dated=w['publication_year'] in years or bool(supported_periods)
         raws=[r for r in a.get('raw_affiliation_strings',[]) if S.aff_rx('stonybrook').search(r or '')]
         status='held_non_paper_or_genre' if why else 'held_without_appointment_proof' if not dated else 'held_without_raw_school_string' if not raws else 'reviewed_post_snapshot_addition' if p['post_snapshot'] else 'inventory_lead_original_snapshot_must_admit'
@@ -76,7 +76,7 @@ def main():
         if status=='reviewed_post_snapshot_addition':
             summary=dict(author_id=row['author_id'],orcid=(a.get('author') or {}).get('orcid'),raw_author_name=row['raw_name'],position=a.get('author_position'),raw_affiliation=raws[0],institutions=[x.get('display_name') for x in a.get('institutions',[])])
             post.setdefault('works',{})[p['work']+'|'+p['pi']]=dict(pi=p['pi'],work=p['work'],doi=p['doi'],title=p['title'],publication_date=p['publication_date'],created_date=p['created_date'],
-                url=p['url'],sha256=p['sha256'],authorships=[summary],record=w,reviewed_by='codex-stonybrook-papers-20261206',reviewed_on='2026-12-06',
+                url=p['url'],sha256=p['sha256'],authorships=[summary],record=w,reviewed_by='codex-stonybrook-papers-20261207',reviewed_on='2026-12-07',
                 why='Full 2016-2026 author-window review: original response hash, reviewed author ID, compatible PI byline, raw named school affiliation and proved appointment date. Created after the frozen snapshot. Publication title and type reviewed; all regular native quality and edition guards still apply.')
         review.append(dict(pi=p['pi'],work=p['work'],year=w['publication_year'],title=p['title'],type=w.get('type'),status=status,reason=why or '',appointment_evidence=json.dumps(dict(listed_year=w['publication_year'] if w['publication_year'] in years else None,periods=supported_periods,native_pis_sha256=native_pis_sha))))
     inventory.sort(key=lambda r:(r['pi'].lower(),-int(r['year']),r['title']))

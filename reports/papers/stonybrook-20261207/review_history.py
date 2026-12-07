@@ -25,7 +25,7 @@ def main():
         assert found,('Exact selected appointment passage missing',name)
         p,quote=found[-1];raws[p['sha256']]=body(p['sha256'])
         checked.append(dict(pi=name,start=d['start'],end=d.get('end'),asof=d.get('asof') or p['at'][:10],evidence=dict(url=p['url'],sha256=p['sha256'],quote=quote,observed=p['at'],
-            kind='faculty_start',reviewed_by='codex-stonybrook-papers-20261207',reviewed_on='2026-12-06')))
+            kind='faculty_start',reviewed_by='codex-stonybrook-papers-20261207',reviewed_on='2026-12-07')))
     path=P.reviewed_path('census-overrides-school.json','stonybrook',code=OUT.parents[2]);overrides=json.loads(path.read_text())
     for c in checked:
         target=overrides.setdefault(c['pi'],{});periods=target.setdefault('periods',[])
