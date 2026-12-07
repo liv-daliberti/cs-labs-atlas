@@ -89,10 +89,10 @@ def main():
         from oa_identity_candidates import name_match
         matches=[per for per in archive.values() if not per.get('disambiguation') and any(name_match(n,m,strict=True) for n in p['names'] for m in per['names'])]
         if len(matches)==1:
-            roots += [u for u in matches[0].get('urls',[]) if (U.urlsplit(u).hostname or '').endswith('.ed.ac.uk')]
+            roots += [u for u in matches[0].get('urls',[]) if (U.urlsplit(u).hostname or '').endswith('.northwestern.edu')]
         linkfile=OUT.parent/'northwestern-20261206'/'publication-source-links.csv'
         if linkfile.exists():
-            owned=[r['target_url'] for r in csv.DictReader(linkfile.open()) if r['pi']==name and re.search(r'homepage|home page|personal|website|curriculum vitae|\bcv\b',r['anchor'],re.I) and not re.search(r'/people/faculty/?$|/faculty-profiles/?$',r['source_url'])]
+            owned=[r['target_url'] for r in csv.DictReader(linkfile.open()) if r['pi']==name and re.search(r'homepage|home page|personal|website|curriculum vitae|\bcv\b',r['anchor'],re.I) and r['source_url'].rstrip('/') == str(x.get('profile_url') or '').rstrip('/')]
             roots=roots[:1]+owned+roots[1:]
         roots=list(dict.fromkeys(u for u in roots if u and u.startswith('http') and not SKIP.search(u)))[:5]
         queue=[(u,0,'owned_profile_or_bibliography_homepage') for u in roots]
