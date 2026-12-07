@@ -1,0 +1,2809 @@
+{
+ "school": "tau",
+ "generated_at": "2026-12-04T22:40:16+00:00",
+ "tool": "tools/labpage_audit.py",
+ "standard": "docs/LAB-PAGES.md",
+ "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
+ "rules": {
+  "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
+  "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
+ },
+ "students": [
+  {
+   "name": "Yuval Reshef",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.tau.ac.il/~amberman/#team",
+   "sha256": "0d63af6a2091a1e6fe1827fcf511b69979d85362e6ffa3997d4f71dbb3a1d538",
+   "quote": "Yuval Reshef - M.Sc. student (with Or Litany )",
+   "note": "lab-page audit 2026-12-04; section: Current",
+   "pi": "Amit Bermano",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Shahar Sarfaty",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.tau.ac.il/~amberman/#team",
+   "sha256": "0d63af6a2091a1e6fe1827fcf511b69979d85362e6ffa3997d4f71dbb3a1d538",
+   "quote": "Shahar Sarfaty - M.Sc. student (with Roi Livni )",
+   "note": "lab-page audit 2026-12-04; section: Current",
+   "pi": "Amit Bermano",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Yaron Aloni",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.tau.ac.il/~amberman/#team",
+   "sha256": "0d63af6a2091a1e6fe1827fcf511b69979d85362e6ffa3997d4f71dbb3a1d538",
+   "quote": "Yaron Aloni - M.Sc. student",
+   "note": "lab-page audit 2026-12-04; section: Current",
+   "pi": "Amit Bermano",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Sean Zaretzky",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.tau.ac.il/~amberman/#team",
+   "sha256": "0d63af6a2091a1e6fe1827fcf511b69979d85362e6ffa3997d4f71dbb3a1d538",
+   "quote": "Sean Zaretzky - M.Sc. student (with Dafna Ben-bashat )",
+   "note": "lab-page audit 2026-12-04; section: Current",
+   "pi": "Amit Bermano",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Jonathan Yaffe",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.tau.ac.il/~amberman/#team",
+   "sha256": "0d63af6a2091a1e6fe1827fcf511b69979d85362e6ffa3997d4f71dbb3a1d538",
+   "quote": "Jonathan Yaffe - M.Sc. student",
+   "note": "lab-page audit 2026-12-04; section: Current",
+   "pi": "Amit Bermano",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Karina Buchmann",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.tau.ac.il/~amberman/#team",
+   "sha256": "0d63af6a2091a1e6fe1827fcf511b69979d85362e6ffa3997d4f71dbb3a1d538",
+   "quote": "Karina Buchmann - M.Sc. student (with Inbal Yahav-Shenberger )",
+   "note": "lab-page audit 2026-12-04; section: Current",
+   "pi": "Amit Bermano",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Daniel Nischizov",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.tau.ac.il/~amberman/#team",
+   "sha256": "0d63af6a2091a1e6fe1827fcf511b69979d85362e6ffa3997d4f71dbb3a1d538",
+   "quote": "Daniel Nischizov - M.Sc. student",
+   "note": "lab-page audit 2026-12-04; section: Current",
+   "pi": "Amit Bermano",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Roey Ron",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.tau.ac.il/~amberman/#team",
+   "sha256": "0d63af6a2091a1e6fe1827fcf511b69979d85362e6ffa3997d4f71dbb3a1d538",
+   "quote": "Roey Ron - M.Sc. student",
+   "note": "lab-page audit 2026-12-04; section: Current",
+   "pi": "Amit Bermano",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Amir Barda",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.tau.ac.il/~amberman/#team",
+   "sha256": "0d63af6a2091a1e6fe1827fcf511b69979d85362e6ffa3997d4f71dbb3a1d538",
+   "quote": "Amir Barda - Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current",
+   "pi": "Amit Bermano",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Brian Gordon",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.tau.ac.il/~amberman/#team",
+   "sha256": "0d63af6a2091a1e6fe1827fcf511b69979d85362e6ffa3997d4f71dbb3a1d538",
+   "quote": "Brian Gordon - Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current",
+   "pi": "Amit Bermano",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Yotam Eral",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.tau.ac.il/~amberman/#team",
+   "sha256": "0d63af6a2091a1e6fe1827fcf511b69979d85362e6ffa3997d4f71dbb3a1d538",
+   "quote": "Yotam Eral - Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current",
+   "pi": "Amit Bermano",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Rotem Shalev-Arkushin",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.tau.ac.il/~amberman/#team",
+   "sha256": "0d63af6a2091a1e6fe1827fcf511b69979d85362e6ffa3997d4f71dbb3a1d538",
+   "quote": "Rotem Shalev-Arkushin - Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current",
+   "pi": "Amit Bermano",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Adi Haviv",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.tau.ac.il/~amberman/#team",
+   "sha256": "0d63af6a2091a1e6fe1827fcf511b69979d85362e6ffa3997d4f71dbb3a1d538",
+   "quote": "Adi Haviv - Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current",
+   "pi": "Amit Bermano",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Sapir Freizeit",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://sites.google.com/site/nirbitansky",
+   "sha256": "eef2cd3005c4eca44fced584b420f590587e1bef230ed310fe6c06865272d332",
+   "quote": "Sapir Freizeit (graduated 2022)",
+   "note": "lab-page audit 2026-12-04; section: Students and Postdocs > Ph.D.",
+   "pi": "Nir Bitansky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nathan Geier",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://sites.google.com/site/nirbitansky",
+   "sha256": "eef2cd3005c4eca44fced584b420f590587e1bef230ed310fe6c06865272d332",
+   "quote": "Nathan Geier (graduated 2021)",
+   "note": "lab-page audit 2026-12-04; section: Students and Postdocs > Ph.D.",
+   "pi": "Nir Bitansky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Omri Shmueli",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://sites.google.com/site/nirbitansky",
+   "sha256": "eef2cd3005c4eca44fced584b420f590587e1bef230ed310fe6c06865272d332",
+   "quote": "Omri Shmueli (graduated 2020)",
+   "note": "lab-page audit 2026-12-04; section: Students and Postdocs > Ph.D.",
+   "pi": "Nir Bitansky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tomer Solomon",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://sites.google.com/site/nirbitansky",
+   "sha256": "eef2cd3005c4eca44fced584b420f590587e1bef230ed310fe6c06865272d332",
+   "quote": "Tomer Solomon (graduated 2023)",
+   "note": "lab-page audit 2026-12-04; section: Students and Postdocs > Ph.D.",
+   "pi": "Nir Bitansky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Noa Eizenstadt",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://sites.google.com/site/nirbitansky",
+   "sha256": "eef2cd3005c4eca44fced584b420f590587e1bef230ed310fe6c06865272d332",
+   "quote": "Noa Eizenstadt (graduated 2020)",
+   "note": "lab-page audit 2026-12-04; section: Students and Postdocs > Ph.D.",
+   "pi": "Nir Bitansky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Michael Kelner",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://sites.google.com/site/nirbitansky",
+   "sha256": "eef2cd3005c4eca44fced584b420f590587e1bef230ed310fe6c06865272d332",
+   "quote": "Michael Kelner (graduated 2021)",
+   "note": "lab-page audit 2026-12-04; section: Students and Postdocs > Ph.D.",
+   "pi": "Nir Bitansky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Idan Gerichter",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://sites.google.com/site/nirbitansky",
+   "sha256": "eef2cd3005c4eca44fced584b420f590587e1bef230ed310fe6c06865272d332",
+   "quote": "Idan Gerichter (graduated 2022)",
+   "note": "lab-page audit 2026-12-04; section: Students and Postdocs > Ph.D.",
+   "pi": "Nir Bitansky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yotam Alexander",
+   "role": "phd",
+   "years": [
+    2021,
+    null
+   ],
+   "url": "http://www.cohennadav.com/group.html",
+   "sha256": "6ab9cc492d6f194f74dc4b87bac72ef7653e4595bfacb2762a386874870f6192",
+   "quote": "Yotam Alexander , 2021 to present",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Nadav Cohen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yonatan Slutzky",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "http://www.cohennadav.com/group.html",
+   "sha256": "6ab9cc492d6f194f74dc4b87bac72ef7653e4595bfacb2762a386874870f6192",
+   "quote": "Yonatan Slutzky , 2023 to present (direct PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Nadav Cohen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuval Ran-Milo",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "http://www.cohennadav.com/group.html",
+   "sha256": "6ab9cc492d6f194f74dc4b87bac72ef7653e4595bfacb2762a386874870f6192",
+   "quote": "Yuval Ran-Milo , 2024 to present",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Nadav Cohen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tomer Slor",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "http://www.cohennadav.com/group.html",
+   "sha256": "6ab9cc492d6f194f74dc4b87bac72ef7653e4595bfacb2762a386874870f6192",
+   "quote": "Tomer Slor, 2024 to present (direct PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Nadav Cohen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nadav Levy",
+   "role": "masters",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "http://www.cohennadav.com/group.html",
+   "sha256": "6ab9cc492d6f194f74dc4b87bac72ef7653e4595bfacb2762a386874870f6192",
+   "quote": "Nadav Levy, 2026 to present",
+   "note": "lab-page audit 2026-12-04; section: MSc Students",
+   "pi": "Nadav Cohen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yotam Maoz",
+   "role": "masters",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "http://www.cohennadav.com/group.html",
+   "sha256": "6ab9cc492d6f194f74dc4b87bac72ef7653e4595bfacb2762a386874870f6192",
+   "quote": "Yotam Maoz, 2026 to present",
+   "note": "lab-page audit 2026-12-04; section: MSc Students",
+   "pi": "Nadav Cohen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Noam Razin",
+   "role": "phd",
+   "years": [
+    2019,
+    2024
+   ],
+   "url": "http://www.cohennadav.com/group.html",
+   "sha256": "6ab9cc492d6f194f74dc4b87bac72ef7653e4595bfacb2762a386874870f6192",
+   "quote": "Noam Razin , 2019 to 2024 (direct PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Alumni",
+   "pi": "Nadav Cohen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Noa Caspi",
+   "role": null,
+   "years": [
+    2025,
+    2026
+   ],
+   "url": "http://www.cohennadav.com/group.html",
+   "sha256": "6ab9cc492d6f194f74dc4b87bac72ef7653e4595bfacb2762a386874870f6192",
+   "quote": "Noa Caspi, 2025 to 2026",
+   "note": "lab-page audit 2026-12-04; section: MSc Alumni",
+   "pi": "Nadav Cohen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shahar Mendel",
+   "role": null,
+   "years": [
+    2025,
+    2026
+   ],
+   "url": "http://www.cohennadav.com/group.html",
+   "sha256": "6ab9cc492d6f194f74dc4b87bac72ef7653e4595bfacb2762a386874870f6192",
+   "quote": "Shahar Mendel, 2025 to 2026",
+   "note": "lab-page audit 2026-12-04; section: MSc Alumni",
+   "pi": "Nadav Cohen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yoav Nagel",
+   "role": null,
+   "years": [
+    2024,
+    2026
+   ],
+   "url": "http://www.cohennadav.com/group.html",
+   "sha256": "6ab9cc492d6f194f74dc4b87bac72ef7653e4595bfacb2762a386874870f6192",
+   "quote": "Yoav Nagel, 2024 to 2026",
+   "note": "lab-page audit 2026-12-04; section: MSc Alumni",
+   "pi": "Nadav Cohen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Dean Oren",
+   "role": null,
+   "years": [
+    2024,
+    2025
+   ],
+   "url": "http://www.cohennadav.com/group.html",
+   "sha256": "6ab9cc492d6f194f74dc4b87bac72ef7653e4595bfacb2762a386874870f6192",
+   "quote": "Dean Oren, 2024 to 2025",
+   "note": "lab-page audit 2026-12-04; section: MSc Alumni",
+   "pi": "Nadav Cohen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Eden Lumbroso",
+   "role": null,
+   "years": [
+    2024,
+    2025
+   ],
+   "url": "http://www.cohennadav.com/group.html",
+   "sha256": "6ab9cc492d6f194f74dc4b87bac72ef7653e4595bfacb2762a386874870f6192",
+   "quote": "Eden Lumbroso, 2024 to 2025",
+   "note": "lab-page audit 2026-12-04; section: MSc Alumni",
+   "pi": "Nadav Cohen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tom Verbin",
+   "role": null,
+   "years": [
+    2022,
+    2023
+   ],
+   "url": "http://www.cohennadav.com/group.html",
+   "sha256": "6ab9cc492d6f194f74dc4b87bac72ef7653e4595bfacb2762a386874870f6192",
+   "quote": "Tom Verbin, 2022 to 2023",
+   "note": "lab-page audit 2026-12-04; section: MSc Alumni",
+   "pi": "Nadav Cohen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Itamar Menuchin",
+   "role": null,
+   "years": [
+    2021,
+    2022
+   ],
+   "url": "http://www.cohennadav.com/group.html",
+   "sha256": "6ab9cc492d6f194f74dc4b87bac72ef7653e4595bfacb2762a386874870f6192",
+   "quote": "Itamar Menuchin, 2021 to 2022",
+   "note": "lab-page audit 2026-12-04; section: MSc Alumni",
+   "pi": "Nadav Cohen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Omer Elkabetz",
+   "role": null,
+   "years": [
+    2020,
+    2022
+   ],
+   "url": "http://www.cohennadav.com/group.html",
+   "sha256": "6ab9cc492d6f194f74dc4b87bac72ef7653e4595bfacb2762a386874870f6192",
+   "quote": "Omer Elkabetz, 2020 to 2022",
+   "note": "lab-page audit 2026-12-04; section: MSc Alumni",
+   "pi": "Nadav Cohen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Asaf Maman",
+   "role": null,
+   "years": [
+    2020,
+    2022
+   ],
+   "url": "http://www.cohennadav.com/group.html",
+   "sha256": "6ab9cc492d6f194f74dc4b87bac72ef7653e4595bfacb2762a386874870f6192",
+   "quote": "Asaf Maman, 2020 to 2022 Page generated 2026-10-20 13:48:13 Jerusalem Daylight Time, by jemdoc . ( source )",
+   "note": "lab-page audit 2026-12-04; section: MSc Alumni",
+   "pi": "Nadav Cohen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tal Yankovitz",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://www.gilcohen.org/group",
+   "sha256": "d781d8fc4cd5a8f8793fc3825c3eaaba57b377c1217af6c5e4d93d82085c6738",
+   "quote": "Tal Yankovitz PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD student, graduated 2026. > and",
+   "pi": "Gil Cohen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuval Khaskelberg",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.gilcohen.org/group",
+   "sha256": "d781d8fc4cd5a8f8793fc3825c3eaaba57b377c1217af6c5e4d93d82085c6738",
+   "quote": "Yuval Khaskelberg MSC",
+   "note": "lab-page audit 2026-12-04; section: PhD student, graduated 2026. > and",
+   "pi": "Gil Cohen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ori Sberlo",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://www.gilcohen.org/group",
+   "sha256": "d781d8fc4cd5a8f8793fc3825c3eaaba57b377c1217af6c5e4d93d82085c6738",
+   "quote": "Ori Sberlo PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD student, graduated 2026. > and",
+   "pi": "Gil Cohen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ohad Greenshpan",
+   "role": null,
+   "years": null,
+   "url": "https://www.cs.tau.ac.il/~milo/group/",
+   "capture_url": "https://web.archive.org/web/20250918000926id_/https://www.cs.tau.ac.il/~milo/group/",
+   "sha256": "006070172cb7ecf399db21b0367f83492ce41e738ee77c3be125fa3eebe4a689",
+   "quote": "Ohad Greenshpan Project: Mashups , MoDaS Target degree:",
+   "note": "lab-page audit 2026-12-04; section: Current Members",
+   "pi": "Tova Milo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Naomi Ephraim",
+   "role": "phd",
+   "years": null,
+   "url": "https://sites.google.com/view/rafaelpass",
+   "sha256": "05c3a192511c499bc49b20770c125f6b646b9d7f920c8a14617ec142ff0e9e81",
+   "quote": "Current Ph.D. Students Naomi Ephraim",
+   "note": "lab-page audit 2026-12-04; section: Rafael Pass > Current Ph.D. Students",
+   "pi": "Rafael Nat Josef Pass",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Cody Freitag",
+   "role": "phd",
+   "years": null,
+   "url": "https://sites.google.com/view/rafaelpass",
+   "sha256": "05c3a192511c499bc49b20770c125f6b646b9d7f920c8a14617ec142ff0e9e81",
+   "quote": "Current Ph.D. Students Naomi Ephraim Cody Freitag",
+   "note": "lab-page audit 2026-12-04; section: Rafael Pass > Current Ph.D. Students",
+   "pi": "Rafael Nat Josef Pass",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yanyi Liu",
+   "role": "phd",
+   "years": null,
+   "url": "https://sites.google.com/view/rafaelpass",
+   "sha256": "05c3a192511c499bc49b20770c125f6b646b9d7f920c8a14617ec142ff0e9e81",
+   "quote": "Current Ph.D. Students Naomi Ephraim Cody Freitag Yanyi Liu",
+   "note": "lab-page audit 2026-12-04; section: Rafael Pass > Current Ph.D. Students",
+   "pi": "Rafael Nat Josef Pass",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Benjamin Chan",
+   "role": "phd",
+   "years": null,
+   "url": "https://sites.google.com/view/rafaelpass",
+   "sha256": "05c3a192511c499bc49b20770c125f6b646b9d7f920c8a14617ec142ff0e9e81",
+   "quote": "Current Ph.D. Students Naomi Ephraim Cody Freitag Yanyi Liu Benjamin Chan",
+   "note": "lab-page audit 2026-12-04; section: Rafael Pass > Current Ph.D. Students",
+   "pi": "Rafael Nat Josef Pass",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Oren Ish Shalom",
+   "role": "phd",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://www.cs.tau.ac.il/~maon/students.html",
+   "sha256": "40fd98cc3203d9a1ed8b25889c755b9928693970ecd6f7ef5a9b24eb632e3a5d",
+   "quote": "Oren Ish Shalom Size Reduction for Program Analysis 2024",
+   "note": "lab-page audit 2026-12-04; section: Graduated PhD Students",
+   "pi": "Noam Rinetzky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "David Tarbish",
+   "role": null,
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://www.cs.tau.ac.il/~maon/students.html",
+   "sha256": "40fd98cc3203d9a1ed8b25889c755b9928693970ecd6f7ef5a9b24eb632e3a5d",
+   "quote": "David Tarbish Chopped Symbolic Execution 2017",
+   "note": "lab-page audit 2026-12-04; section: Graduated MSc Students",
+   "pi": "Noam Rinetzky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nir Hemed",
+   "role": null,
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://www.cs.tau.ac.il/~maon/students.html",
+   "sha256": "40fd98cc3203d9a1ed8b25889c755b9928693970ecd6f7ef5a9b24eb632e3a5d",
+   "quote": "Nir Hemed Modular Verification of Concurrency-Aware Linearizability 2016",
+   "note": "lab-page audit 2026-12-04; section: Graduated MSc Students",
+   "pi": "Noam Rinetzky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Itay Polak",
+   "role": null,
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://www.cs.tau.ac.il/~maon/students.html",
+   "sha256": "40fd98cc3203d9a1ed8b25889c755b9928693970ecd6f7ef5a9b24eb632e3a5d",
+   "quote": "Itay Polak Hypothetical Reasoning using Provenance for Apache Spark 2017",
+   "note": "lab-page audit 2026-12-04; section: Graduated MSc Students",
+   "pi": "Noam Rinetzky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Elazar Gershuni",
+   "role": null,
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://www.cs.tau.ac.il/~maon/students.html",
+   "sha256": "40fd98cc3203d9a1ed8b25889c755b9928693970ecd6f7ef5a9b24eb632e3a5d",
+   "quote": "Elazar Gershuni Verifying Safety of EBPF Programs using Abstract Interpretation 2020 Maxim Finkel Invariant",
+   "note": "lab-page audit 2026-12-04; section: Graduated MSc Students",
+   "pi": "Noam Rinetzky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Eran Hermosh",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Eran Hermosh (MSc",
+   "note": "lab-page audit 2026-12-04; section: Past Group Members :",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lorenzo Signorini",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Lorenzo Signorini (PhD",
+   "note": "lab-page audit 2026-12-04; section: Past Group Members :",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yair Pickholz",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Yair Pickholz (MSc",
+   "note": "lab-page audit 2026-12-04; section: Past Group Members :",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yonatan Lourie",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Yonatan Lourie (MSc",
+   "note": "lab-page audit 2026-12-04; section: Past Group Members :",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Itay Kahane",
+   "role": "masters",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Itay Kahane (MSc",
+   "note": "lab-page audit 2026-12-04; section: Past Group Members :",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Barel Mashiach",
+   "role": "masters",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Barel Mashiach (MSc",
+   "note": "lab-page audit 2026-12-04; section: Past Group Members :",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shani Jacobson",
+   "role": "masters",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Shani Jacobson (MSc",
+   "note": "lab-page audit 2026-12-04; section: Past Group Members :",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Neta Zadok",
+   "role": "masters",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Neta Zadok (MSc",
+   "note": "lab-page audit 2026-12-04; section: Past Group Members :",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Daniel Pirak",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Daniel Pirak (MSc",
+   "note": "lab-page audit 2026-12-04; section: Past Group Members :",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Reut Danino",
+   "role": "masters",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Reut Danino (MSc",
+   "note": "lab-page audit 2026-12-04; section: Past Group Members :",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Itay Sason",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Itay Sason (PhD",
+   "note": "lab-page audit 2026-12-04; section: Past Group Members :",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Asia Gervitz",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Asia Gervitz (MSc",
+   "note": "lab-page audit 2026-12-04; section: Past Group Members :",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Barak Gross",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Barak Gross (MSc",
+   "note": "lab-page audit 2026-12-04; section: Past Group Members :",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nitay Izhacky",
+   "role": "masters",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Nitay Izhacky (MSc",
+   "note": "lab-page audit 2026-12-04; section: Past Group Members :",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hadas Biran",
+   "role": "masters",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Hadas Biran (MSc",
+   "note": "lab-page audit 2026-12-04; section: Past Group Members :",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ariel Bruner",
+   "role": "masters",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Ariel Bruner (MSc",
+   "note": "lab-page audit 2026-12-04; section: Past Group Members :",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Barak Sternberg",
+   "role": "masters",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Barak Sternberg (MSc",
+   "note": "lab-page audit 2026-12-04; section: Dana Silverbush (PhD, 2018): Network annotation",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nir Atias",
+   "role": "phd",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Nir Atias (PhD",
+   "note": "lab-page audit 2026-12-04; section: Dana Silverbush (PhD, 2018): Network annotation",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yael Silberberg",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Yael Silberberg (PhD",
+   "note": "lab-page audit 2026-12-04; section: Dana Silverbush (PhD, 2018): Network annotation",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Dalya Gartzman",
+   "role": "masters",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Dalya Gartzman (MSc",
+   "note": "lab-page audit 2026-12-04; section: Dana Silverbush (PhD, 2018): Network annotation",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Arnon Mazza",
+   "role": "phd",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Arnon Mazza (PhD",
+   "note": "lab-page audit 2026-12-04; section: Dana Silverbush (PhD, 2018): Network annotation",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jan Rudolph",
+   "role": "masters",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://www.cs.tau.ac.il/~roded/group.html",
+   "sha256": "e0d10faa54ca19c32924531a4e69894d1985ee77bc68e77306bda7f94cc92697",
+   "quote": "Jan Rudolph (MSc",
+   "note": "lab-page audit 2026-12-04; section: Dana Silverbush (PhD, 2018): Network annotation",
+   "pi": "Roded Sharan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shlomi Vaknin",
+   "role": "masters",
+   "years": null,
+   "url": "https://www.tau.ac.il/~stoledo/students.html",
+   "capture_url": "https://web.archive.org/web/20220124001404id_/https://www.tau.ac.il/~stoledo/students.html",
+   "sha256": "b8f679fc17d322279ebc50b39ae1cf7286188405bb64fcfd4ad15db8ddd77b14",
+   "quote": "Current MSc Students: Shlomi Vaknin",
+   "note": "lab-page audit 2026-12-04; section: Current MSc Students:",
+   "pi": "Sivan Toledo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Ofir Cohen",
+   "role": "masters",
+   "years": null,
+   "url": "https://www.tau.ac.il/~stoledo/students.html",
+   "capture_url": "https://web.archive.org/web/20220124001404id_/https://www.tau.ac.il/~stoledo/students.html",
+   "sha256": "b8f679fc17d322279ebc50b39ae1cf7286188405bb64fcfd4ad15db8ddd77b14",
+   "quote": "Current MSc Students: Shlomi Vaknin Ofir Cohen",
+   "note": "lab-page audit 2026-12-04; section: Current MSc Students:",
+   "pi": "Sivan Toledo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Eyal Waserman",
+   "role": "masters",
+   "years": null,
+   "url": "https://www.tau.ac.il/~stoledo/students.html",
+   "capture_url": "https://web.archive.org/web/20220124001404id_/https://www.tau.ac.il/~stoledo/students.html",
+   "sha256": "b8f679fc17d322279ebc50b39ae1cf7286188405bb64fcfd4ad15db8ddd77b14",
+   "quote": "Current MSc Students: Shlomi Vaknin Ofir Cohen Eyal Waserman",
+   "note": "lab-page audit 2026-12-04; section: Current MSc Students:",
+   "pi": "Sivan Toledo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Danny Rubin",
+   "role": "masters",
+   "years": null,
+   "url": "https://www.tau.ac.il/~stoledo/students.html",
+   "capture_url": "https://web.archive.org/web/20220124001404id_/https://www.tau.ac.il/~stoledo/students.html",
+   "sha256": "b8f679fc17d322279ebc50b39ae1cf7286188405bb64fcfd4ad15db8ddd77b14",
+   "quote": "Current MSc Students: Shlomi Vaknin Ofir Cohen Eyal Waserman Danny Rubin",
+   "note": "lab-page audit 2026-12-04; section: Current MSc Students:",
+   "pi": "Sivan Toledo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Amit Waisel",
+   "role": "phd",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://www.tau.ac.il/~stoledo/students.html",
+   "capture_url": "https://web.archive.org/web/20220124001404id_/https://www.tau.ac.il/~stoledo/students.html",
+   "sha256": "b8f679fc17d322279ebc50b39ae1cf7286188405bb64fcfd4ad15db8ddd77b14",
+   "quote": "Amit Waisel Parallel Algorithms for Evaluating Matrix Polynomials , 2019",
+   "note": "lab-page audit 2026-12-04; section: Graduated PhD Students:",
+   "pi": "Sivan Toledo",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tal Halpern",
+   "role": "phd",
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://www.tau.ac.il/~stoledo/students.html",
+   "capture_url": "https://web.archive.org/web/20220124001404id_/https://www.tau.ac.il/~stoledo/students.html",
+   "sha256": "b8f679fc17d322279ebc50b39ae1cf7286188405bb64fcfd4ad15db8ddd77b14",
+   "quote": "Tal Halpern Fast and Robust Algorithms for Large Scale Streaming PCA , 2017",
+   "note": "lab-page audit 2026-12-04; section: Graduated PhD Students:",
+   "pi": "Sivan Toledo",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Inon Peled",
+   "role": "phd",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://www.tau.ac.il/~stoledo/students.html",
+   "capture_url": "https://web.archive.org/web/20220124001404id_/https://www.tau.ac.il/~stoledo/students.html",
+   "sha256": "b8f679fc17d322279ebc50b39ae1cf7286188405bb64fcfd4ad15db8ddd77b14",
+   "quote": "Inon Peled Communication-Avoiding Symmetric-Indenite Matrix Factorization, 2016",
+   "note": "lab-page audit 2026-12-04; section: Graduated PhD Students:",
+   "pi": "Sivan Toledo",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rajesh Karmakar",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://www.math.tau.ac.il/~saharon",
+   "sha256": "5886f70bd56b75271dd321dbd4029c3f2222f53bab142f504ef8295463fe37de",
+   "quote": "Rajesh Karmakar (PhD",
+   "note": "lab-page audit 2026-12-04; section: Current PhD+ students:",
+   "pi": "Saharon Rosset",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Or Zilberman",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://www.math.tau.ac.il/~saharon",
+   "sha256": "5886f70bd56b75271dd321dbd4029c3f2222f53bab142f504ef8295463fe37de",
+   "quote": "Or Zilberman (PhD",
+   "note": "lab-page audit 2026-12-04; section: Current PhD+ students:",
+   "pi": "Saharon Rosset",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Oded Nir",
+   "role": "phd",
+   "years": [
+    2020,
+    null
+   ],
+   "url": "https://bennyapplebaum.sites.tau.ac.il/team",
+   "sha256": "f7b8a3f8ba148a4c716bebbd96891fb81e6a1ae04dfa023f2ccdd9723c74b8f6",
+   "quote": "Oded Nir, PhD",
+   "note": "lab-page audit 2026-12-04; section: Current",
+   "pi": "Binyamin Applebaum",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Eliran Kachlon",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://bennyapplebaum.sites.tau.ac.il/team",
+   "sha256": "f7b8a3f8ba148a4c716bebbd96891fb81e6a1ae04dfa023f2ccdd9723c74b8f6",
+   "quote": "Eliran Kachlon, PhD",
+   "note": "lab-page audit 2026-12-04; section: Current",
+   "pi": "Binyamin Applebaum",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Niv Konstantini",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://bennyapplebaum.sites.tau.ac.il/team",
+   "sha256": "f7b8a3f8ba148a4c716bebbd96891fb81e6a1ae04dfa023f2ccdd9723c74b8f6",
+   "quote": "Niv Konstantini (MSc",
+   "note": "lab-page audit 2026-12-04; section: Current",
+   "pi": "Binyamin Applebaum",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Ido Hadi",
+   "role": "masters",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Ido Hadi (M.Sc., 2021, Applied math) Title: Compactification of the rigid motions group in image processing",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shay Kreymer",
+   "role": "masters",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Shay Kreymer (M.Sc., 2021, EE) Title: Two-dimensional multi-target detection",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Vladimir Serov",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Vladimir Serov (M.Sc, 2026, ECE) Title: The interplay of signal-to-noise ratio and variance misspecification in",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Dvir Jerbi",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Dvir Jerbi (M.Sc, 2026, ECE) Title: Inhomogeneous submatrix detection",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Noya Horesh",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Noya Horesh (M.Sc, 2026, ECE) Title: Deep Neural Networks for Non-Destructive Testing Inverse Problems in THz",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Keren Cohen",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Keren Cohen (M.Sc, 2025, ECE) Title: Deep bispectrum inversion",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Gil Drozatz",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Gil Drozatz (M.Sc, 2025, ECE) Title: Provable algorithms for multi-reference alignment over SO(2)",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yoav Harlap",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Yoav Harlap (M.Sc, 2025, EE) Title: Phase retrieval through projection-based algorithms",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Alon Zabatani",
+   "role": "masters",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Alon Zabatani (M.Sc, 2024, EE) Title: Data-driven priors for multi-target detection",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Saimon Anuk",
+   "role": "masters",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Saimon Anuk (M.Sc, 2024, EE) Title: Optimal detection of non-overlapping images via combinatorial auction",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tamir Shasha",
+   "role": "masters",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Tamir Shasha (M.Sc, 2024, Applied math) Title: Particle size estimation for cryo-EM",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "David Dobkin",
+   "role": "masters",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "David Dobkin (M.Sc, 2023, EE) Title: Heterogeneity analysis of cryo-EM images",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Marom Dadon",
+   "role": "masters",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Marom Dadon (M.Sc, 2023, EE) Title: The computational hardness of detecting hidden submatrices",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Guy Sharon",
+   "role": "masters",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Guy Sharon (M.Sc, 2023, EE) Title: 2-D classification for cryo-EM",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Uriel Shiterburd",
+   "role": "masters",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Uriel Shiterburd (M.Sc, 2023, EE) Title: K-sample multiple hypothesis testing for signal detection",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Gili Weiss-Dicker",
+   "role": "masters",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Gili Weiss-Dicker (M.Sc, 2023, EE) Title: Unsupervised particle sorting for single-particle cryo-EM",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mordechai Roth",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Mordechai Roth (M.Sc, 2022, EE) Title: Signal detection with dynamic programming",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jonathan Shani",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Jonathan Shani (M.Sc, 2022, EE) Title: Denoiser-based projections for 2-D super-resolution multi-reference",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Noam Janco",
+   "role": "masters",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Noam Janco (M.Sc, 2021, EE) Title: Accelerated EM for multi-reference alignment",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Asaf Abas",
+   "role": "masters",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://www.tau.ac.il/~bendory/students.html",
+   "sha256": "540bf4779eefe9824f92c2dce52288a57398e45973f748a14fb7cef77e981d7d",
+   "quote": "Asaf Abas (M.Sc., 2021, applied math) Title: The generalized method of moments for signal recovery over group",
+   "note": "lab-page audit 2026-12-04; section: Former students",
+   "pi": "Tamir Bendory",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yehonathan Refael",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.wasimh.sites.tau.ac.il/lab",
+   "sha256": "ff1a06b3d439977edd13d7714165fd0125e7606ef78388e23c75b027fb460327",
+   "quote": "Yehonathan Refael, 2026.​",
+   "note": "lab-page audit 2026-12-04; section: Postdocs: > PhD Students:​​​​​",
+   "pi": "Wasim Huleihel",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mor Oren Loberman",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.wasimh.sites.tau.ac.il/lab",
+   "sha256": "ff1a06b3d439977edd13d7714165fd0125e7606ef78388e23c75b027fb460327",
+   "quote": "Mor Oren Loberman, 2026. ​",
+   "note": "lab-page audit 2026-12-04; section: Postdocs: > PhD Students:​​​​​",
+   "pi": "Wasim Huleihel",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Asaf Rotenberg",
+   "role": null,
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://www.wasimh.sites.tau.ac.il/lab",
+   "sha256": "ff1a06b3d439977edd13d7714165fd0125e7606ef78388e23c75b027fb460327",
+   "quote": "Asaf Rotenberg, 2023.",
+   "note": "lab-page audit 2026-12-04; section: M.Sc Students:​​​​​",
+   "pi": "Wasim Huleihel",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Marom Dadon",
+   "role": null,
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://www.wasimh.sites.tau.ac.il/lab",
+   "sha256": "ff1a06b3d439977edd13d7714165fd0125e7606ef78388e23c75b027fb460327",
+   "quote": "Marom Dadon, 2023.",
+   "note": "lab-page audit 2026-12-04; section: M.Sc Students:​​​​​",
+   "pi": "Wasim Huleihel",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Gregory Kovelman",
+   "role": null,
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://www.wasimh.sites.tau.ac.il/lab",
+   "sha256": "ff1a06b3d439977edd13d7714165fd0125e7606ef78388e23c75b027fb460327",
+   "quote": "Gregory Kovelman, 2023.",
+   "note": "lab-page audit 2026-12-04; section: M.Sc Students:​​​​​",
+   "pi": "Wasim Huleihel",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Vered Azar",
+   "role": null,
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://www.wasimh.sites.tau.ac.il/lab",
+   "sha256": "ff1a06b3d439977edd13d7714165fd0125e7606ef78388e23c75b027fb460327",
+   "quote": "Vered Azar, 2024.",
+   "note": "lab-page audit 2026-12-04; section: M.Sc Students:​​​​​",
+   "pi": "Wasim Huleihel",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Vered Paslev",
+   "role": null,
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://www.wasimh.sites.tau.ac.il/lab",
+   "sha256": "ff1a06b3d439977edd13d7714165fd0125e7606ef78388e23c75b027fb460327",
+   "quote": "Vered Paslev, 2024.",
+   "note": "lab-page audit 2026-12-04; section: M.Sc Students:​​​​​",
+   "pi": "Wasim Huleihel",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yoav Amiel",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://www.wasimh.sites.tau.ac.il/lab",
+   "sha256": "ff1a06b3d439977edd13d7714165fd0125e7606ef78388e23c75b027fb460327",
+   "quote": "Yoav Amiel, 2025.",
+   "note": "lab-page audit 2026-12-04; section: M.Sc Students:​​​​​",
+   "pi": "Wasim Huleihel",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mia Solodky",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://www.wasimh.sites.tau.ac.il/lab",
+   "sha256": "ff1a06b3d439977edd13d7714165fd0125e7606ef78388e23c75b027fb460327",
+   "quote": "Mia Solodky, 2025.",
+   "note": "lab-page audit 2026-12-04; section: M.Sc Students:​​​​​",
+   "pi": "Wasim Huleihel",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Daniel Toma",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://www.wasimh.sites.tau.ac.il/lab",
+   "sha256": "ff1a06b3d439977edd13d7714165fd0125e7606ef78388e23c75b027fb460327",
+   "quote": "Daniel Toma, 2025.",
+   "note": "lab-page audit 2026-12-04; section: M.Sc Students:​​​​​",
+   "pi": "Wasim Huleihel",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tal Kravarusic",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://www.wasimh.sites.tau.ac.il/lab",
+   "sha256": "ff1a06b3d439977edd13d7714165fd0125e7606ef78388e23c75b027fb460327",
+   "quote": "Tal Kravarusic, 2025.",
+   "note": "lab-page audit 2026-12-04; section: M.Sc Students:​​​​​",
+   "pi": "Wasim Huleihel",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Dvir Jerbi",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.wasimh.sites.tau.ac.il/lab",
+   "sha256": "ff1a06b3d439977edd13d7714165fd0125e7606ef78388e23c75b027fb460327",
+   "quote": "Dvir Jerbi, 2026.",
+   "note": "lab-page audit 2026-12-04; section: M.Sc Students:​​​​​",
+   "pi": "Wasim Huleihel",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Amir Weiss",
+   "role": null,
+   "years": [
+    null,
+    2020
+   ],
+   "url": "http://www.eng.tau.ac.il/~arie/Students.html",
+   "capture_url": "https://web.archive.org/web/20211029083847id_/http://www.eng.tau.ac.il/~arie/Students.html",
+   "sha256": "f8035d1fd6e5a93ce952492e7402899f4c4df25406ee23d687406c006fcd85a6",
+   "quote": "Amir Weiss (2020): The Gaussian Maximum Likelihood Approach forIndependent Component and Vector Analysis (PhD)",
+   "note": "lab-page audit 2026-12-04; section: Former Graduate Students :",
+   "pi": "Arie Yeredor",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ofir Lindenbaum",
+   "role": null,
+   "years": [
+    null,
+    2018
+   ],
+   "url": "http://www.eng.tau.ac.il/~arie/Students.html",
+   "capture_url": "https://web.archive.org/web/20211029083847id_/http://www.eng.tau.ac.il/~arie/Students.html",
+   "sha256": "f8035d1fd6e5a93ce952492e7402899f4c4df25406ee23d687406c006fcd85a6",
+   "quote": "Ofir Lindenbaum (2018): Learning from Multiple Views using Diffusion Maps (Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Former Graduate Students :",
+   "pi": "Arie Yeredor",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Eugene Kagan",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://lambda.sites.tau.ac.il/team",
+   "sha256": "7f8dfc223d22fc2b4b3f5799e93f9c620588ee8818e5d519ef17568cfb4be962",
+   "quote": "Eugene Kagan https://www.linkedin.com/in/eugene-kagan-9132821/ Eugene Kagan earned his MSc in Computer",
+   "note": "lab-page audit 2026-12-04; section: AFFILIATED RESEARCH MEMBERS > Dr. Hila Chalutz - Ben Gal",
+   "pi": "Irad Ben-Gal",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_bio_degree_sentence",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Inbar Meir",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Inbar Meir, November 2022. Our Lab Engineer",
+   "note": "lab-page audit 2026-12-04; section: Master students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nadav Kahanowich",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Nadav Kahanowich, May 2022. Currently at AstroScale.",
+   "note": "lab-page audit 2026-12-04; section: Master students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Itamar Mishani",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Itamar Mishani, June 2022. Currently a PhD candidate at Carnegie Mellon University",
+   "note": "lab-page audit 2026-12-04; section: Master students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Noam Nahum",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Noam Nahum, November 2022. Currently at Unlimited Robotics.",
+   "note": "lab-page audit 2026-12-04; section: Master students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Max Monastirsky",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Max Monastirsky, November 2022.",
+   "note": "lab-page audit 2026-12-04; section: Master students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Adi Cohen",
+   "role": "masters",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Adi Cohen, February 2023. Currently at Mantis Robotics.",
+   "note": "lab-page audit 2026-12-04; section: Master students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Matan Levy",
+   "role": "masters",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Matan Levy, June 2023. Currently at MobileEye.",
+   "note": "lab-page audit 2026-12-04; section: Master students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yasmin Mazor",
+   "role": "masters",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Yasmin Mazor, November 2023. Currently at Elta.",
+   "note": "lab-page audit 2026-12-04; section: Master students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Alon Mizrahi",
+   "role": "masters",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Alon Mizrahi, December 2023. Currently at Carteav.",
+   "note": "lab-page audit 2026-12-04; section: Master students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Alon Laron",
+   "role": "masters",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Alon Laron, May 2024.",
+   "note": "lab-page audit 2026-12-04; section: Master students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rotem Atari",
+   "role": "masters",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Rotem Atari, November 2024.",
+   "note": "lab-page audit 2026-12-04; section: Master students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Oron Binyamin",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Oron Binyamin, January 2025",
+   "note": "lab-page audit 2026-12-04; section: Master students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nimrod Curtis",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Nimrod Curtis, January 2025",
+   "note": "lab-page audit 2026-12-04; section: Master students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Avihai Guili",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Avihai Guili, May 2025",
+   "note": "lab-page audit 2026-12-04; section: Master students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zohar Danielpur",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Zohar Danielpur – 2021",
+   "note": "lab-page audit 2026-12-04; section: B.Sc. students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Daniel Slomovic",
+   "role": null,
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Daniel Slomovic – 2022",
+   "note": "lab-page audit 2026-12-04; section: B.Sc. students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yoav Matalon",
+   "role": null,
+   "years": [
+    2022,
+    2023
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Yoav Matalon – 2022-2023",
+   "note": "lab-page audit 2026-12-04; section: B.Sc. students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shira Wisniak",
+   "role": null,
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Shira Wisniak - 2024",
+   "note": "lab-page audit 2026-12-04; section: B.Sc. students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Emmanuelle Szychter",
+   "role": null,
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://robotics.sites.tau.ac.il/team",
+   "sha256": "1505f3a4c380ce76e347a770f8883a923e0cb7e97f1583f71921033c5e8c075d",
+   "quote": "Emmanuelle Szychter - 2024",
+   "note": "lab-page audit 2026-12-04; section: B.Sc. students:",
+   "pi": "Avishai Sintov",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Itay Zaada",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.google.com/view/ilaibistritz/raccoon-lab",
+   "sha256": "035a2176d558ef38b21a3623056fe044b719ff5065a896a32a241f15842b1034",
+   "quote": "Current Graduate Students: Itay Zaada",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students",
+   "pi": "Ilai Bistritz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Yoav Pichoto",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.google.com/view/ilaibistritz/raccoon-lab",
+   "sha256": "035a2176d558ef38b21a3623056fe044b719ff5065a896a32a241f15842b1034",
+   "quote": "Current Graduate Students: Itay Zaada Yoav Pichoto",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students",
+   "pi": "Ilai Bistritz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Adi Shalit",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.google.com/view/ilaibistritz/raccoon-lab",
+   "sha256": "035a2176d558ef38b21a3623056fe044b719ff5065a896a32a241f15842b1034",
+   "quote": "Current Graduate Students: Itay Zaada Yoav Pichoto Avigail Kollmann Adi Shalit",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students",
+   "pi": "Ilai Bistritz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Mohsen Najjar",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.google.com/view/ilaibistritz/raccoon-lab",
+   "sha256": "035a2176d558ef38b21a3623056fe044b719ff5065a896a32a241f15842b1034",
+   "quote": "Current Graduate Students: Itay Zaada Yoav Pichoto Avigail Kollmann Adi Shalit Mohsen Najjar",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students",
+   "pi": "Ilai Bistritz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Daniel Gordon",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.google.com/view/ilaibistritz/raccoon-lab",
+   "sha256": "035a2176d558ef38b21a3623056fe044b719ff5065a896a32a241f15842b1034",
+   "quote": "Current Graduate Students: Itay Zaada Yoav Pichoto Avigail Kollmann Adi Shalit Mohsen Najjar Daniel Gordon",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students",
+   "pi": "Ilai Bistritz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Elad David",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.google.com/view/ilaibistritz/raccoon-lab",
+   "sha256": "035a2176d558ef38b21a3623056fe044b719ff5065a896a32a241f15842b1034",
+   "quote": "Current Graduate Students: Itay Zaada Yoav Pichoto Avigail Kollmann Adi Shalit Mohsen Najjar Daniel Gordon Elad David",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students",
+   "pi": "Ilai Bistritz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Tom Kaninin",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.google.com/view/ilaibistritz/raccoon-lab",
+   "sha256": "035a2176d558ef38b21a3623056fe044b719ff5065a896a32a241f15842b1034",
+   "quote": "Current Graduate Students: Itay Zaada Yoav Pichoto Avigail Kollmann Adi Shalit Mohsen Najjar Daniel Gordon Elad David Tom Kaninin",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students",
+   "pi": "Ilai Bistritz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Peleg Az-Ari",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.google.com/view/ilaibistritz/raccoon-lab",
+   "sha256": "035a2176d558ef38b21a3623056fe044b719ff5065a896a32a241f15842b1034",
+   "quote": "Peleg Az-Ari (Jointly advised with Prof. Irad Ben-Gal )",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students",
+   "pi": "Ilai Bistritz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Bar Zelig",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.google.com/view/ilaibistritz/raccoon-lab",
+   "sha256": "035a2176d558ef38b21a3623056fe044b719ff5065a896a32a241f15842b1034",
+   "quote": "Bar Zelig (Jointly advised with Prof. Dan Yamin )",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students",
+   "pi": "Ilai Bistritz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Bar Meyerovich",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.google.com/view/ilaibistritz/raccoon-lab",
+   "sha256": "035a2176d558ef38b21a3623056fe044b719ff5065a896a32a241f15842b1034",
+   "quote": "Current Graduate Students: Itay Zaada Yoav Pichoto Avigail Kollmann Adi Shalit Mohsen Najjar Daniel Gordon Elad David Tom Kaninin Oriel Singer (Jointly advised with Prof. Amir Leshem) Peleg Az-Ari (Jointly advised with Prof. Irad Ben-Gal ) Bar Zelig (Jointly advised with Prof. Dan Yamin ) Bar Meyerovich",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students",
+   "pi": "Ilai Bistritz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Oren Engelberg",
+   "role": "masters",
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://www.math.tau.ac.il/~samotij/",
+   "sha256": "4a8c11c7a21fffe700c76c047d1150cac2631b6b6daab865d7a09c6e295fc05e",
+   "quote": "Oren Engelberg (M.Sc. 2017) Ohad Zohar (M.Sc. 2019) Eden Kuperwasser (M.Sc. 2019, Ph.D. in progress) Tom Kalvari",
+   "note": "lab-page audit 2026-12-04; section: Graduate students",
+   "pi": "Wojciech Samotij",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  }
+ ],
+ "papers": []
+}
