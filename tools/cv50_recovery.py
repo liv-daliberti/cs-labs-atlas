@@ -44,7 +44,7 @@ OWN_URLS = {
     13: ['https://www.epfl.ch/labs/tom/publications/'],
     14: ['https://www.cs.tsinghua.edu.cn/info/1131/3603.htm'],
     15: ['https://www.cs.sjtu.edu.cn/jiaoshiml/huangzheng.html'],
-    16: ['https://faculty.uestc.edu.cn/guolei1/zh_CN/index.htm'],
+    16: ['https://faculty.uestc.edu.cn/guolei1/zh_CN/index.htm', 'https://faculty.uestc.edu.cn/guolei1/zh_CN/lwcg/264183/list/index.htm'],
     17: ['https://cs.seu.edu.cn/zqgao/main.htm'],
     18: ['https://cs.whu.edu.cn/info/1019/2479.htm'],
     19: ['https://bdda.cuhk.edu.hk/publications-hm'],
@@ -64,7 +64,7 @@ OWN_URLS = {
     33: ['https://ml.cs.tsinghua.edu.cn/~jun/index.shtml'],
     34: ['https://homepage.hit.edu.cn/SunXIn'],
     35: ['https://junwei-lu.github.io/'],
-    36: ['https://www.bme.jhu.edu/people/faculty/xiaoqin-wang/'],
+    36: ['https://www.bme.jhu.edu/people/faculty/xiaoqin-wang/', 'https://wanglab.johnshopkins.edu/publication.html'],
     37: ['https://www.au.tsinghua.edu.cn/info/1076/3185.htm'],
     38: ['https://users.ece.cmu.edu/~byronyu/pubs.shtml'],
     39: ['https://sigma.whu.edu.cn/'],
@@ -494,6 +494,12 @@ def owned(c, rank):
             target = original(name, school, root=OUT / 'capture-root', layout='flat')
             target.parent.mkdir(parents=True, exist_ok=True)
             return target
+        if name == 'labpage-captures.sqlite':
+            source = original(name, school, root=root, layout=layout)
+            if source.exists():
+                with sqlite3.connect(source.resolve().as_uri() + '?mode=ro', uri=True) as db:
+                    if not db.execute("select 1 from sqlite_master where type='table' and name='captures'").fetchone():
+                        return original(name, school, root=OUT / 'capture-root', layout='flat')
         return original(name, school, root=root, layout=layout)
 
     P.data = route
@@ -529,7 +535,7 @@ def owned(c, rank):
                     for a in soup.find_all('a', href=True):
                         label = a.get_text(' ', strip=True)
                         dest = urljoin(response.get('final_url') or url, a['href'])
-                        if (re.search(r'^(?:all |selected |recent |research )?(?:publications?|papers|research papers|论文|发表论文|科研成果)$', label, re.I)
+                        if (re.search(r'^(?:full |all |selected |recent |research )?(?:publications?(?: list)?|papers|research papers|论文|发表论文|科研成果|论文成果)$', label, re.I)
                                 and urlsplit(dest).hostname == urlsplit(url).hostname
                                 and dest not in seen and dest not in queue):
                             queue.append(dest)
@@ -609,12 +615,29 @@ def primary(rank):
     print(json.dumps(value, ensure_ascii=False), flush=True)
 
 
+def owned_all():
+    from concurrent.futures import ThreadPoolExecutor
+
+    def one(rank):
+        result = subprocess.run([str(P.PY), str(Path(__file__).resolve()), 'owned', '--rank', str(rank)], check=False)
+        return dict(rank=rank, exit_code=result.returncode)
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        results = list(pool.map(one, range(1, 51)))
+    (OUT / 'source-runs.json').write_text(json.dumps(results, indent=2) + '\n')
+    if any(r['exit_code'] for r in results):
+        raise RuntimeError('Some owned-CV collection cases failed; the remaining cases were still attempted')
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('command', choices=['index', 'analyze', 'dump', 'owned', 'resolve', 'expand', 'emit', 'native', 'native-all', 'primary'])
+    ap.add_argument('command', choices=['index', 'analyze', 'dump', 'owned', 'owned-all', 'resolve', 'expand', 'emit', 'native', 'native-all', 'primary'])
     ap.add_argument('--rank', type=int)
     ap.add_argument('--school')
     args = ap.parse_args()
+    if args.command == 'owned-all':
+        owned_all()
+        return
     if args.command == 'primary':
         primary(args.rank)
         return
