@@ -1,0 +1,12 @@
+{
+  "first_trial_native_sha256": "2e6cc856f412ae12221506e36eff7bdc834788ca5a7105e9c41f9c63d5515543",
+  "canonical_native_sha256": "ecf85e42b7493328a30a14643ce36704e7f7fc12cb01805c79f9e3f39a2a4b78",
+  "fresh_native_sha256": "ecf85e42b7493328a30a14643ce36704e7f7fc12cb01805c79f9e3f39a2a4b78",
+  "all_4195_record_identities_and_all_fields_equal_first_trial": true,
+  "fresh_replay_rows_equal_canonical": true,
+  "fresh_replay_bytes_equal_canonical": true,
+  "first_trial_row_order_differs": true,
+  "why": "The first private database received recovery records in three source-review batches; canonical replay loaded the same records in one batch. Every scientific field is identical. An independent fresh private database cloned from the canonical recovery input reproduces its row order and compressed native output exactly.",
+  "fresh_package_path": "/n/fs/resemble/homogenizing-science/scratch/usc-papers-1207/canonical-replay/school-data/usc/derived/lab_papers.jsonl.gz",
+  "first_package_path": "/n/fs/resemble/homogenizing-science/scratch/usc-papers-1207/private/school-data/usc/derived/lab_papers.jsonl.gz"
+}

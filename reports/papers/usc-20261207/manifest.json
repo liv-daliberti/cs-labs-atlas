@@ -1,13 +1,13 @@
 {
   "frozen_institutional_source": {
-    "path": "/n/fs/resemble/homogenizing-science/scratch/usc-papers-1207/private/school-data/usc/raw/openalex-sweep.sqlite",
+    "path": "/n/fs/resemble/homogenizing-science/schools/usc/raw/openalex-sweep.sqlite",
     "sha256": "ae5175bf96284c5668fc35826c7be2e92c367693e3dee03a70754cf13cdc3e5c",
     "works": 130067,
     "unchanged_from_initial_collection": true
   },
   "school": "usc",
-  "code_commit": "b937cd27a8f86fe51468a014332c400759463360",
-  "canonical": false,
+  "code_commit": "f9f73f132b84db7adecc6c8ae7c311f2d6b58399",
+  "canonical": true,
   "artifacts": {
     "README.md": {
       "bytes": 2839,
@@ -49,9 +49,25 @@
       "bytes": 637,
       "sha256": "0f894c7eea190861614e9661cc042f916f75cc9b3eac10790e1d38b59de60a85"
     },
+    "canonical-pi-works-replay.json": {
+      "bytes": 219,
+      "sha256": "331206e74b146f7763b90002d8ddeac492d2d11a522990838039c0078a5be776"
+    },
+    "canonical-replay-verification.json": {
+      "bytes": 1113,
+      "sha256": "d2db567dd42a71908d6a3bfbe2e5616c385119124d86a2cd03b6998ab58bba2b"
+    },
+    "canonical-validation.json": {
+      "bytes": 1794,
+      "sha256": "c8892a7b6e339f09b3d7bb44ca98f110544773dad4227b55e874fd5f68c851f3"
+    },
     "canonical.slurm": {
       "bytes": 1112,
       "sha256": "a1b77640cc5fc1d25d80d1da1403333902750cc3842e9deb30deddff3c48d0ff"
+    },
+    "canonical_replay.slurm": {
+      "bytes": 2301,
+      "sha256": "5c27d74f43bf29233b264930bfe7e734fe947fe8d35f630f387b24ea3d6ce6fb"
     },
     "canonicalize_bibliography.py": {
       "bytes": 2462,
@@ -221,13 +237,17 @@
       "bytes": 627555,
       "sha256": "65f4cba7287f6b021c7120c6aee3c0ca4a85ac88e17b425bac576cd9443b662b"
     },
+    "integration-table-row.md": {
+      "bytes": 147,
+      "sha256": "6a3219871b780b3651477c03646f55ca9878934bbe2ed404039feeb3896dbe0e"
+    },
     "lab-summary.csv": {
       "bytes": 20145,
       "sha256": "8fd95c11e3934cb28681b792324cbd73a0be563eb8723d13cc972b83b3b4ee22"
     },
     "make_manifest.py": {
-      "bytes": 4237,
-      "sha256": "a1ef42dad37d15c144f0a57b9f5f445f7cf5f644b442e08fd5c94587cf0c9ca5"
+      "bytes": 4615,
+      "sha256": "7601e980720ede0ceeaf78be84a1b69cedcbd9f7018e7a3e9cc3d4420e8face0"
     },
     "merge_bibliography.py": {
       "bytes": 7961,
@@ -262,8 +282,8 @@
       "sha256": "d361146702f940a566bf778d9e1ad81f0b1f07366f4832617000b613ead2c830"
     },
     "native-papers-originals.jsonl.gz": {
-      "bytes": 793178,
-      "sha256": "2e6cc856f412ae12221506e36eff7bdc834788ca5a7105e9c41f9c63d5515543"
+      "bytes": 793092,
+      "sha256": "ecf85e42b7493328a30a14643ce36704e7f7fc12cb01805c79f9e3f39a2a4b78"
     },
     "openalex-source-works.jsonl.gz": {
       "bytes": 7669320,
@@ -2006,8 +2026,8 @@
       "sha256": "9ac24eb7659b6809467d756bf81ad5d41c915aa49805e4cf076ee1f1a6604da3"
     },
     "result.json": {
-      "bytes": 1395,
-      "sha256": "db12b4f4eb7e2c14019f7f8dc6bc6e65daca61bce8a97c745c30b4b710e570a9"
+      "bytes": 1394,
+      "sha256": "88bad63a26fe6566f833915038b6e7cffc81733b78ca27fd613a0d7e97c52aa4"
     },
     "retain_sources.py": {
       "bytes": 5051,
@@ -2049,6 +2069,10 @@
       "bytes": 575,
       "sha256": "2a603f0c50f9c85d5290be58e31b774a92be0e39d331bbb3437177de5ff1d52e"
     },
+    "table-preservation.json": {
+      "bytes": 160,
+      "sha256": "84410da793d4f32185dbd1710ac2f061f516ec84d9e65195f529012cb59f313b"
+    },
     "takeover-bibliography-progress.json": {
       "bytes": 76113,
       "sha256": "6d370c2f52f8a0553f63e226442383b205942f183fc3ed818012476d2d15d67a"
@@ -2076,6 +2100,10 @@
     "trial.slurm": {
       "bytes": 1253,
       "sha256": "eb9774f23faf07782eea66cbb57e81d3bb641df11ea0249e5beca14902f33381"
+    },
+    "verify_canonical_replay.py": {
+      "bytes": 1904,
+      "sha256": "10e2deee6735f48e42cc7ea209c226f88753bebcd713b8aa50679f283bcb399c"
     },
     "verify_trial.py": {
       "bytes": 3163,
@@ -4540,42 +4568,42 @@
   },
   "reviewed_inputs": {
     "identity-bindings-school.json": {
-      "path": "/n/fs/resemble/homogenizing-science/scratch/usc-papers-1207/private/school-data/usc/reviewed/identity-bindings-school.json",
+      "path": "/n/fs/resemble/homogenizing-science/schools/usc/reviewed/identity-bindings-school.json",
       "sha256": "8c61859b669c702522ba307fc50b38efe764f5cd9ef796446f2d9cfd77b90542"
     },
     "census-overrides-school.json": {
-      "path": "/n/fs/resemble/homogenizing-science/scratch/usc-papers-1207/private/school-data/usc/reviewed/census-overrides-school.json",
+      "path": "/n/fs/resemble/homogenizing-science/schools/usc/reviewed/census-overrides-school.json",
       "sha256": "9f2bf5a2ed82dc26d3a6a2e728cb3c62e4d6d93fb4a26ccc285e68d111f8828e"
     },
     "post-snapshot-works.json": {
-      "path": "/n/fs/resemble/homogenizing-science/scratch/usc-papers-1207/private/school-data/usc/reviewed/post-snapshot-works.json",
+      "path": "/n/fs/resemble/homogenizing-science/schools/usc/reviewed/post-snapshot-works.json",
       "sha256": "28efc879d49d71e2d1373eb319ed5d6cff34127b0cf6a62f7ffaa0f24a50d7e4"
     },
     "census-name-aliases.json": {
-      "path": "/n/fs/resemble/homogenizing-science/scratch/usc-papers-1207/private/school-data/usc/reviewed/census-name-aliases.json",
+      "path": "/n/fs/resemble/homogenizing-science/schools/usc/reviewed/census-name-aliases.json",
       "sha256": "b26be8c82cfd4a0cb32d53990e0ee3c0c8c447087e7e0eaa14004bd36e5faa4b"
     }
   },
   "native_outputs": {
     "pis.json": {
-      "path": "/n/fs/resemble/homogenizing-science/scratch/usc-papers-1207/private/school-data/usc/derived/pis.json",
+      "path": "/n/fs/resemble/homogenizing-science/schools/usc/derived/pis.json",
       "sha256": "5a6312416c1aa932fb53da5c6665657757c6bb031bba50f39950a4b3f00bf051"
     },
     "lab_papers.jsonl.gz": {
-      "path": "/n/fs/resemble/homogenizing-science/scratch/usc-papers-1207/private/school-data/usc/derived/lab_papers.jsonl.gz",
-      "sha256": "2e6cc856f412ae12221506e36eff7bdc834788ca5a7105e9c41f9c63d5515543"
+      "path": "/n/fs/resemble/homogenizing-science/schools/usc/derived/lab_papers.jsonl.gz",
+      "sha256": "ecf85e42b7493328a30a14643ce36704e7f7fc12cb01805c79f9e3f39a2a4b78"
     },
     "students.json": {
-      "path": "/n/fs/resemble/homogenizing-science/scratch/usc-papers-1207/private/school-data/usc/derived/students.json",
+      "path": "/n/fs/resemble/homogenizing-science/schools/usc/derived/students.json",
       "sha256": "5a2849b2280375a2fcb5aaa5894e607d85f49a543a0e936711c394e6b022506e"
     },
     "student_papers.jsonl.gz": {
-      "path": "/n/fs/resemble/homogenizing-science/scratch/usc-papers-1207/private/school-data/usc/derived/student_papers.jsonl.gz",
+      "path": "/n/fs/resemble/homogenizing-science/schools/usc/derived/student_papers.jsonl.gz",
       "sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
     },
     "report.json": {
-      "path": "/n/fs/resemble/homogenizing-science/scratch/usc-papers-1207/private/school-data/usc/derived/report.json",
-      "sha256": "1d43571695cc5ca2f0800b2d7a90b8027544a0a1290e4a7300a8643baa391090"
+      "path": "/n/fs/resemble/homogenizing-science/schools/usc/derived/report.json",
+      "sha256": "c52e08ce9f142881ab27cad743065226d607bd892af1d990f41978921aa179a6"
     }
   },
   "notes": [
