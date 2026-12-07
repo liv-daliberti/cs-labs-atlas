@@ -1,0 +1,1600 @@
+{
+  "reviewer": "codex-ucsd-review-20261206",
+  "measured_at": "2026-12-07T03:10:28.037327+00:00",
+  "result": "NOT_A_NEAR_PASS_NO_PRESERVED_STAGE5_IMPROVEMENT",
+  "scope": "Read-only triage only; no science/source/negative or identity-class signoff, no native/canonical writes",
+  "pinned_current_code_commit": "1274294781ef47a0b7a3f07baab910f92d84139c",
+  "job": {
+    "id": "32758907",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "test_only_passed": true,
+    "cpus": 2,
+    "mem": "8G",
+    "time_limit": "00:15:00",
+    "native_build": false
+  },
+  "current_gate": {
+    "gate": "fail",
+    "open": 69,
+    "pis": 233,
+    "missing_anchor": 37,
+    "zero_yield": 31,
+    "overlap": 27,
+    "person_specific_distinct": 41,
+    "owned_identity_audit_missing": 1,
+    "audit_person": "田天"
+  },
+  "preserved_baseline_and_replay_items_exact": true,
+  "current_eight_input_guards_match_preserved_baseline": [
+    {
+      "name": "census-faculty.json",
+      "unchanged": true,
+      "current": {
+        "path": "/n/fs/resemble/homogenizing-science/schools/whu/derived/census-faculty.json",
+        "sha256": "cb0804c363f57a281cfe43ea3e9ebc7d07d63bb625f7882cf51cd3fafa995f5f",
+        "bytes": 1785740
+      }
+    },
+    {
+      "name": "pis.json",
+      "unchanged": true,
+      "current": {
+        "path": "/n/fs/resemble/homogenizing-science/schools/whu/derived/pis.json",
+        "sha256": "40064c016e12cdb1e567e8ed82f961fee1fbf9b1b06ff409ab57cae7d3cf63d3",
+        "bytes": 1528029
+      }
+    },
+    {
+      "name": "pi-publication-lists.json",
+      "unchanged": true,
+      "current": {
+        "path": "/n/fs/resemble/homogenizing-science/schools/whu/reviewed/pi-publication-lists.json",
+        "sha256": "6e5a91724593453fc0193541d5e80c9bd2d9009885d087ac5934489b947e4371",
+        "bytes": 284489
+      }
+    },
+    {
+      "name": "census-overrides-school.json",
+      "unchanged": true,
+      "current": {
+        "path": "/n/fs/resemble/homogenizing-science/schools/whu/reviewed/census-overrides-school.json",
+        "sha256": "ef17e988f394eb3fdbe174d1fac43c64a55e9dd8672f97ac0564ace9817d93f4",
+        "bytes": 559367
+      }
+    },
+    {
+      "name": "identity-bindings-school.json",
+      "unchanged": true,
+      "current": {
+        "path": "/n/fs/resemble/homogenizing-science/schools/whu/reviewed/identity-bindings-school.json",
+        "sha256": "bb290da58d711845703f396dfe76fb733f5914cc252d9bc0181324d9d52ac7c8",
+        "bytes": 3214228
+      }
+    },
+    {
+      "name": "dblp-ids.json",
+      "unchanged": true,
+      "current": {
+        "path": "/n/fs/resemble/homogenizing-science/schools/whu/derived/dblp-ids.json",
+        "sha256": "eb9cf4d3aefa69bf0d584efee4f685d5a8adfc03b9f94add11c001f89b4f8d1d",
+        "bytes": 83785
+      }
+    },
+    {
+      "name": "openalex-identity-review.json",
+      "unchanged": true,
+      "current": {
+        "path": "/n/fs/resemble/homogenizing-science/schools/whu/reviewed/openalex-identity-review.json",
+        "sha256": "6d0a6b1c876561166d893f7ee625474b6d6a077804bf93ccfb8577062456dcbd",
+        "bytes": 16997
+      }
+    },
+    {
+      "name": "audit-identity.json",
+      "unchanged": true,
+      "current": null
+    }
+  ],
+  "groups": {
+    "missing_anchor_only": [
+      "伍春香",
+      "刘峰",
+      "喻丹丹",
+      "安杨",
+      "应时",
+      "康卓",
+      "李春葆",
+      "贺莲",
+      "陈珉",
+      "高建华"
+    ],
+    "both_missing_anchor_and_zero_yield": [
+      "刘英",
+      "唐学兵",
+      "夏启明",
+      "姚爱国",
+      "宁闽南",
+      "尹为民",
+      "张晋东",
+      "怀念",
+      "曾平",
+      "曾慧",
+      "李宗福",
+      "李晓剑",
+      "李晖",
+      "李艳",
+      "杨运伟",
+      "杭小庆",
+      "殷朴",
+      "汪同庆",
+      "王汉飞",
+      "罗云芳",
+      "肖忠付",
+      "蒋晶珏",
+      "薛超英",
+      "郑鹏",
+      "高辉",
+      "麦永浩",
+      "黄文斌"
+    ],
+    "existing_anchor_zero_yield_only": [
+      "伍前红",
+      "徐佑军",
+      "李飞",
+      "黄竞伟"
+    ]
+  },
+  "remaining_cases": [
+    {
+      "name": "伍前红",
+      "missing_anchor": false,
+      "zero_yield": true,
+      "declared_basis": "dblp+orcid",
+      "native_summary": {
+        "pi": "伍前红",
+        "dblp": [
+          "https://dblp.org/pid/54/7015"
+        ],
+        "orcid": [
+          "0000-0002-6407-4194"
+        ],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "伍前红: anchors yield 0 papers (DBLP+ORCID)"
+      ]
+    },
+    {
+      "name": "伍春香",
+      "missing_anchor": true,
+      "zero_yield": false,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "伍春香",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 1,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "伍春香: no DBLP id, ORCID or reviewed OpenAlex id"
+      ]
+    },
+    {
+      "name": "刘峰",
+      "missing_anchor": true,
+      "zero_yield": false,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "刘峰",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 4,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "刘峰: no DBLP id, ORCID or reviewed OpenAlex id"
+      ]
+    },
+    {
+      "name": "刘英",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "刘英",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "刘英: no DBLP id, ORCID or reviewed OpenAlex id",
+        "刘英: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "唐学兵",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "唐学兵",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "唐学兵: no DBLP id, ORCID or reviewed OpenAlex id",
+        "唐学兵: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "喻丹丹",
+      "missing_anchor": true,
+      "zero_yield": false,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "喻丹丹",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 1,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "喻丹丹: no DBLP id, ORCID or reviewed OpenAlex id"
+      ]
+    },
+    {
+      "name": "夏启明",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "夏启明",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "夏启明: no DBLP id, ORCID or reviewed OpenAlex id",
+        "夏启明: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "姚爱国",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "姚爱国",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "姚爱国: no DBLP id, ORCID or reviewed OpenAlex id",
+        "姚爱国: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "宁闽南",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "宁闽南",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "宁闽南: no DBLP id, ORCID or reviewed OpenAlex id",
+        "宁闽南: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "安杨",
+      "missing_anchor": true,
+      "zero_yield": false,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "安杨",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 1,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "安杨: no DBLP id, ORCID or reviewed OpenAlex id"
+      ]
+    },
+    {
+      "name": "尹为民",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "尹为民",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "尹为民: no DBLP id, ORCID or reviewed OpenAlex id",
+        "尹为民: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "应时",
+      "missing_anchor": true,
+      "zero_yield": false,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "应时",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 9,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "应时: no DBLP id, ORCID or reviewed OpenAlex id"
+      ]
+    },
+    {
+      "name": "康卓",
+      "missing_anchor": true,
+      "zero_yield": false,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "康卓",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 1,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "康卓: no DBLP id, ORCID or reviewed OpenAlex id"
+      ]
+    },
+    {
+      "name": "张晋东",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "张晋东",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "张晋东: no DBLP id, ORCID or reviewed OpenAlex id",
+        "张晋东: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "徐佑军",
+      "missing_anchor": false,
+      "zero_yield": true,
+      "declared_basis": "dblp",
+      "native_summary": {
+        "pi": "徐佑军",
+        "dblp": [
+          "https://dblp.org/pid/84/8577"
+        ],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": [
+          {
+            "id": "whu25-explicit-employment-徐佑军",
+            "start": "1995-02-01",
+            "end": null,
+            "asof": "2026-11-23",
+            "evidence": [
+              {
+                "url": "https://jszy.whu.edu.cn/xuyoujun/zh_CN/index.htm",
+                "sha256": "acc6afa9aaf6192ff6a4cfe4947a527dd24f45ddea9ab0b4d94783cece66e2a0",
+                "source_file": "/n/fs/resemble/homogenizing-science/scratch/whu25-1123/source-bytes/acc6afa9aaf6192ff6a4cfe4947a527dd24f45ddea9ab0b4d94783cece66e2a0",
+                "quote": "武汉大学 徐佑军--中文主页--首页 English 新闻网 中文官网 手机版 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客 徐佑军 Personal profile 个人简介 暂无内容 Personal information 个人信息 教师拼音名称： Xu Youjun 出生日期： 1968-08-01 入职时间： 1995-02-01 所在单位： 计算机学院 学历： 研究生毕业 性别： 男 职称： 副教授 在职信息： 在职 所属院系： 计算机学院 访问量： 最后更新时间： - - Copyright武汉大学2017 地址：湖北省武汉市武昌区八一路299号 邮编：430072 鄂ICP备05003330鄂公网安备42010602000219",
+                "observedAt": "2026-11-23T18:00:37"
+              }
+            ]
+          }
+        ]
+      },
+      "findings": [
+        "徐佑军: anchors yield 0 papers (DBLP)"
+      ]
+    },
+    {
+      "name": "怀念",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "怀念",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "怀念: no DBLP id, ORCID or reviewed OpenAlex id",
+        "怀念: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "曾平",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "曾平",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "曾平: no DBLP id, ORCID or reviewed OpenAlex id",
+        "曾平: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "曾慧",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "曾慧",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "曾慧: no DBLP id, ORCID or reviewed OpenAlex id",
+        "曾慧: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "李宗福",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "李宗福",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "李宗福: no DBLP id, ORCID or reviewed OpenAlex id",
+        "李宗福: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "李春葆",
+      "missing_anchor": true,
+      "zero_yield": false,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "李春葆",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 1,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "李春葆: no DBLP id, ORCID or reviewed OpenAlex id"
+      ]
+    },
+    {
+      "name": "李晓剑",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "李晓剑",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "李晓剑: no DBLP id, ORCID or reviewed OpenAlex id",
+        "李晓剑: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "李晖",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "李晖",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "李晖: no DBLP id, ORCID or reviewed OpenAlex id",
+        "李晖: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "李艳",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "李艳",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "李艳: no DBLP id, ORCID or reviewed OpenAlex id",
+        "李艳: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "李飞",
+      "missing_anchor": false,
+      "zero_yield": true,
+      "declared_basis": "dblp",
+      "native_summary": {
+        "pi": "李飞",
+        "dblp": [
+          "https://dblp.org/pid/87/3534-7"
+        ],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "李飞: anchors yield 0 papers (DBLP)"
+      ]
+    },
+    {
+      "name": "杨运伟",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "杨运伟",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "杨运伟: no DBLP id, ORCID or reviewed OpenAlex id",
+        "杨运伟: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "杭小庆",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "杭小庆",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "杭小庆: no DBLP id, ORCID or reviewed OpenAlex id",
+        "杭小庆: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "殷朴",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "殷朴",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "殷朴: no DBLP id, ORCID or reviewed OpenAlex id",
+        "殷朴: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "汪同庆",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "汪同庆",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "汪同庆: no DBLP id, ORCID or reviewed OpenAlex id",
+        "汪同庆: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "王汉飞",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "王汉飞",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "王汉飞: no DBLP id, ORCID or reviewed OpenAlex id",
+        "王汉飞: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "罗云芳",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "罗云芳",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "罗云芳: no DBLP id, ORCID or reviewed OpenAlex id",
+        "罗云芳: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "肖忠付",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "肖忠付",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "肖忠付: no DBLP id, ORCID or reviewed OpenAlex id",
+        "肖忠付: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "蒋晶珏",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "蒋晶珏",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "蒋晶珏: no DBLP id, ORCID or reviewed OpenAlex id",
+        "蒋晶珏: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "薛超英",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "薛超英",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "薛超英: no DBLP id, ORCID or reviewed OpenAlex id",
+        "薛超英: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "贺莲",
+      "missing_anchor": true,
+      "zero_yield": false,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "贺莲",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 1,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "贺莲: no DBLP id, ORCID or reviewed OpenAlex id"
+      ]
+    },
+    {
+      "name": "郑鹏",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "郑鹏",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "郑鹏: no DBLP id, ORCID or reviewed OpenAlex id",
+        "郑鹏: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "陈珉",
+      "missing_anchor": true,
+      "zero_yield": false,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "陈珉",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 1,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "陈珉: no DBLP id, ORCID or reviewed OpenAlex id"
+      ]
+    },
+    {
+      "name": "高建华",
+      "missing_anchor": true,
+      "zero_yield": false,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "高建华",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 2,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": [
+          {
+            "id": "whu25-explicit-employment-高建华",
+            "start": "1996-07-01",
+            "end": null,
+            "asof": "2026-11-23",
+            "evidence": [
+              {
+                "url": "https://jszy.whu.edu.cn/gaojianhua/zh_CN/index.htm",
+                "sha256": "316cbf904a6e9e9d620c1e5c3a9010c071189b5e4729f3dfd6080eebd6010861",
+                "source_file": "/n/fs/resemble/homogenizing-science/scratch/whu25-1123/source-bytes/316cbf904a6e9e9d620c1e5c3a9010c071189b5e4729f3dfd6080eebd6010861",
+                "quote": "武汉大学 高建华--中文主页--首页 English 高建华 ( 副教授 ) 性别： 男 学历： 博士研究生毕业 所在单位： 计算机学院 出生日期： 1973-10-01 在职信息： 在职 入职时间： 1996-07-01 首页 科学研究 研究领域 论文成果 专利 著作成果 科研项目 科研团队 教学研究 教学资源 授课信息 教学成果 获奖信息 招生信息 学生信息 我的相册 教师博客 其他栏目 手机版 欢迎您访问我们的网站，您是第 位访客 Copyright武汉大学2017 地址：湖北省武汉市武昌区八一路299号 邮编：430072 鄂ICP备05003330鄂公网安备42010602000219 最后更新时间： . .",
+                "observedAt": "2026-11-23T17:56:49"
+              }
+            ]
+          },
+          {
+            "id": "worker:whu:faculty-observation:高建华:2016-04-01",
+            "start": "2016-04-01",
+            "end": null,
+            "asof": "2016-04-01",
+            "title": "Associate Professor",
+            "evidence": [
+              {
+                "url": "https://web.archive.org/web/20160401152829id_/http://cs.whu.edu.cn/plus/list.php?tid=36",
+                "sha256": "828f994a2df7296cf76573dbf046af1aa33a5a889d66056d05e1004ba187bc1f",
+                "quote": "高建华副教授",
+                "kind": "dept_listing:CS",
+                "observed": "20160401152829",
+                "rank_as_listed": "副教授",
+                "rank": "ladder",
+                "slot": "Legacy all-ranks faculty directory",
+                "raw_file": "/n/fs/resemble/homogenizing-science/scratch/pi-midpoint-batch7-1118/faculty-observation-originals/828f994a2df7296cf76573dbf046af1aa33a5a889d66056d05e1004ba187bc1f.html",
+                "observedAt": "2016-04-01"
+              }
+            ],
+            "note": "Actual faculty observation point only; no inferred hireday/career interval or R-PAP37 tail."
+          },
+          {
+            "id": "worker:whu:faculty-observation:高建华:2016-09-12",
+            "start": "2016-09-12",
+            "end": null,
+            "asof": "2016-09-12",
+            "title": "Associate Professor",
+            "evidence": [
+              {
+                "url": "https://web.archive.org/web/20160912072236id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36",
+                "sha256": "e379725c5a5156b6f50b0a30802289ee4c8510bdab81e88c4ffcc5954f55e68c",
+                "quote": "高建华副教授",
+                "kind": "dept_listing:CS",
+                "observed": "20160912072236",
+                "rank_as_listed": "副教授",
+                "rank": "ladder",
+                "slot": "Legacy all-ranks faculty directory",
+                "raw_file": "/n/fs/resemble/homogenizing-science/scratch/pi-midpoint-batch7-1118/faculty-observation-originals/e379725c5a5156b6f50b0a30802289ee4c8510bdab81e88c4ffcc5954f55e68c.html",
+                "observedAt": "2016-09-12"
+              }
+            ],
+            "note": "Actual faculty observation point only; no inferred hireday/career interval or R-PAP37 tail."
+          },
+          {
+            "id": "worker:whu:faculty-observation:高建华:2017-04-14",
+            "start": "2017-04-14",
+            "end": null,
+            "asof": "2017-04-14",
+            "title": "Associate Professor",
+            "evidence": [
+              {
+                "url": "https://web.archive.org/web/20170414114250id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36",
+                "sha256": "e2d1d74728162d9795236a1ac0ae45e26b61ab5877e17e9d831fc797e80eed09",
+                "quote": "高建华副教授",
+                "kind": "dept_listing:CS",
+                "observed": "20170414114250",
+                "rank_as_listed": "副教授",
+                "rank": "ladder",
+                "slot": "Legacy all-ranks faculty directory",
+                "raw_file": "/n/fs/resemble/homogenizing-science/scratch/pi-midpoint-batch7-1118/faculty-observation-originals/e2d1d74728162d9795236a1ac0ae45e26b61ab5877e17e9d831fc797e80eed09.html",
+                "observedAt": "2017-04-14"
+              }
+            ],
+            "note": "Actual faculty observation point only; no inferred hireday/career interval or R-PAP37 tail."
+          },
+          {
+            "id": "worker:whu:faculty-observation:高建华:2017-10-13",
+            "start": "2017-10-13",
+            "end": null,
+            "asof": "2017-10-13",
+            "title": "Associate Professor",
+            "evidence": [
+              {
+                "url": "https://web.archive.org/web/20171013074700id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36",
+                "sha256": "5611cd9408d7ef091cfe4fce0aceb7b6a4d94b29ac6bdf6142f6b14878461baf",
+                "quote": "高建华副教授",
+                "kind": "dept_listing:CS",
+                "observed": "20171013074700",
+                "rank_as_listed": "副教授",
+                "rank": "ladder",
+                "slot": "Legacy all-ranks faculty directory",
+                "raw_file": "/n/fs/resemble/homogenizing-science/scratch/pi-midpoint-batch7-1118/faculty-observation-originals/5611cd9408d7ef091cfe4fce0aceb7b6a4d94b29ac6bdf6142f6b14878461baf.html",
+                "observedAt": "2017-10-13"
+              }
+            ],
+            "note": "Actual faculty observation point only; no inferred hireday/career interval or R-PAP37 tail."
+          },
+          {
+            "id": "worker:whu:faculty-observation:高建华:2018-04-13",
+            "start": "2018-04-13",
+            "end": null,
+            "asof": "2018-04-13",
+            "title": "Associate Professor",
+            "evidence": [
+              {
+                "url": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36",
+                "sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+                "quote": "高建华副教授",
+                "kind": "dept_listing:CS",
+                "observed": "20180413145348",
+                "rank_as_listed": "副教授",
+                "rank": "ladder",
+                "slot": "Legacy all-ranks faculty directory",
+                "raw_file": "/n/fs/resemble/homogenizing-science/scratch/pi-midpoint-batch7-1118/faculty-observation-originals/72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7.html",
+                "observedAt": "2018-04-13"
+              }
+            ],
+            "note": "Actual faculty observation point only; no inferred hireday/career interval or R-PAP37 tail."
+          },
+          {
+            "id": "worker:whu:faculty-observation:高建华:2018-07-07",
+            "start": "2018-07-07",
+            "end": null,
+            "asof": "2018-07-07",
+            "title": "Associate Professor",
+            "evidence": [
+              {
+                "url": "https://web.archive.org/web/20180707041023id_/http://www.cs.whu.edu.cn:80/plus/list.php?tid=36",
+                "sha256": "f6ba96999fc9362ed33cc5e5434fd77e675001cd2090c7be6ae79748562af4ef",
+                "quote": "高建华副教授",
+                "kind": "dept_listing:CS",
+                "observed": "20180707041023",
+                "rank_as_listed": "副教授",
+                "rank": "ladder",
+                "slot": "Legacy all-ranks faculty directory",
+                "raw_file": "/n/fs/resemble/homogenizing-science/scratch/pi-midpoint-batch7-1118/faculty-observation-originals/f6ba96999fc9362ed33cc5e5434fd77e675001cd2090c7be6ae79748562af4ef.html",
+                "observedAt": "2018-07-07"
+              }
+            ],
+            "note": "Actual faculty observation point only; no inferred hireday/career interval or R-PAP37 tail."
+          },
+          {
+            "id": "worker:whu:faculty-observation:高建华:2020-06-09",
+            "start": "2020-06-09",
+            "end": null,
+            "asof": "2020-06-09",
+            "title": "Associate Professor",
+            "evidence": [
+              {
+                "url": "https://web.archive.org/web/20200609004848id_/http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88",
+                "sha256": "890063bffa1d7172c42d68e5b2a7baddf4b41aa982051db76f6175bb730caef5",
+                "quote": "高建华 男 副教授",
+                "kind": "dept_listing:CS",
+                "observed": "20200609004848",
+                "rank_as_listed": "副教授",
+                "rank": "ladder",
+                "slot": "ASP associate professors 2020",
+                "raw_file": "/n/fs/resemble/homogenizing-science/scratch/pi-midpoint-batch7-1118/faculty-observation-originals/890063bffa1d7172c42d68e5b2a7baddf4b41aa982051db76f6175bb730caef5.html",
+                "observedAt": "2020-06-09"
+              }
+            ],
+            "note": "Actual faculty observation point only; no inferred hireday/career interval or R-PAP37 tail."
+          },
+          {
+            "id": "worker:whu:faculty-observation:高建华:2022-11-03",
+            "start": "2022-11-03",
+            "end": null,
+            "asof": "2022-11-03",
+            "title": "Associate Professor",
+            "evidence": [
+              {
+                "url": "https://web.archive.org/web/20221103122653id_/http://cs.whu.edu.cn/szdw/zrjs.htm",
+                "sha256": "58ddf37b8676cb9e04f0756c51646c217dd462278f36f58efc8763e613dcf506",
+                "quote": "高建华 男 副教授 (硕导)",
+                "kind": "dept_listing:CS",
+                "observed": "20221103122653",
+                "rank_as_listed": "副教授 (硕导)",
+                "rank": "ladder",
+                "slot": "Full-time faculty",
+                "raw_file": "/n/fs/resemble/homogenizing-science/scratch/pi-midpoint-batch7-1118/faculty-observation-originals/58ddf37b8676cb9e04f0756c51646c217dd462278f36f58efc8763e613dcf506.html",
+                "observedAt": "2022-11-03"
+              }
+            ],
+            "note": "Actual faculty observation point only; no inferred hireday/career interval or R-PAP37 tail."
+          },
+          {
+            "id": "worker:whu:faculty-observation:高建华:2023-03-25",
+            "start": "2023-03-25",
+            "end": null,
+            "asof": "2023-03-25",
+            "title": "Associate Professor",
+            "evidence": [
+              {
+                "url": "https://web.archive.org/web/20230325120100id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+                "sha256": "efc59c5b94f97ac52d7f557c0fd04ce2eb0b09258b29c58ae28e28618706942b",
+                "quote": "高建华 男 副教授 (硕导)",
+                "kind": "dept_listing:CS",
+                "observed": "20230325120100",
+                "rank_as_listed": "副教授 (硕导)",
+                "rank": "ladder",
+                "slot": "Full-time faculty",
+                "raw_file": "/n/fs/resemble/homogenizing-science/scratch/pi-midpoint-batch7-1118/faculty-observation-originals/efc59c5b94f97ac52d7f557c0fd04ce2eb0b09258b29c58ae28e28618706942b.html.gz",
+                "observedAt": "2023-03-25"
+              }
+            ],
+            "note": "Actual faculty observation point only; no inferred hireday/career interval or R-PAP37 tail."
+          },
+          {
+            "id": "worker:whu:faculty-observation:高建华:2023-09-28",
+            "start": "2023-09-28",
+            "end": null,
+            "asof": "2023-09-28",
+            "title": "Associate Professor",
+            "evidence": [
+              {
+                "url": "https://web.archive.org/web/20230928201805id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+                "sha256": "5d79640a3625f02277ea2f630f7756ec43938745dd95693dd1397fe17fd5c0e8",
+                "quote": "高建华 男 副教授",
+                "kind": "dept_listing:CS",
+                "observed": "20230928201805",
+                "rank_as_listed": "副教授",
+                "rank": "ladder",
+                "slot": "Full-time faculty",
+                "raw_file": "/n/fs/resemble/homogenizing-science/scratch/pi-midpoint-batch7-1118/faculty-observation-originals/5d79640a3625f02277ea2f630f7756ec43938745dd95693dd1397fe17fd5c0e8.html",
+                "observedAt": "2023-09-28"
+              }
+            ],
+            "note": "Actual faculty observation point only; no inferred hireday/career interval or R-PAP37 tail."
+          },
+          {
+            "id": "worker:whu:faculty-observation:高建华:2024-02-25",
+            "start": "2024-02-25",
+            "end": null,
+            "asof": "2024-02-25",
+            "title": "Associate Professor",
+            "evidence": [
+              {
+                "url": "https://web.archive.org/web/20240225142303id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+                "sha256": "6d1832c1e09837520858d3d158ae042419086e193093013fb9c962c44271225a",
+                "quote": "高建华 男 副教授",
+                "kind": "dept_listing:CS",
+                "observed": "20240225142303",
+                "rank_as_listed": "副教授",
+                "rank": "ladder",
+                "slot": "Full-time faculty",
+                "raw_file": "/n/fs/resemble/homogenizing-science/scratch/pi-midpoint-batch7-1118/faculty-observation-originals/6d1832c1e09837520858d3d158ae042419086e193093013fb9c962c44271225a.html",
+                "observedAt": "2024-02-25"
+              }
+            ],
+            "note": "Actual faculty observation point only; no inferred hireday/career interval or R-PAP37 tail."
+          },
+          {
+            "id": "worker:whu:faculty-observation:高建华:2024-09-11",
+            "start": "2024-09-11",
+            "end": null,
+            "asof": "2024-09-11",
+            "title": "Associate Professor",
+            "evidence": [
+              {
+                "url": "https://web.archive.org/web/20240911023244id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+                "sha256": "e4d5dd78fda93603f22084135e7ee867c0f6e3e72c52bae88963d0d05d7bbbf4",
+                "quote": "高建华 男 副教授",
+                "kind": "dept_listing:CS",
+                "observed": "20240911023244",
+                "rank_as_listed": "副教授",
+                "rank": "ladder",
+                "slot": "Full-time faculty",
+                "raw_file": "/n/fs/resemble/homogenizing-science/scratch/pi-midpoint-batch7-1118/faculty-observation-originals/e4d5dd78fda93603f22084135e7ee867c0f6e3e72c52bae88963d0d05d7bbbf4.html",
+                "observedAt": "2024-09-11"
+              }
+            ],
+            "note": "Actual faculty observation point only; no inferred hireday/career interval or R-PAP37 tail."
+          },
+          {
+            "id": "worker:whu:faculty-observation:高建华:2025-04-17",
+            "start": "2025-04-17",
+            "end": null,
+            "asof": "2025-04-17",
+            "title": "Associate Professor",
+            "evidence": [
+              {
+                "url": "https://web.archive.org/web/20250417054049id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+                "sha256": "e55a170c2e8177d673e9611a08de4a10b07d1941b49aa4d7f3931e52f13a6c8b",
+                "quote": "高建华 男 副教授",
+                "kind": "dept_listing:CS",
+                "observed": "20250417054049",
+                "rank_as_listed": "副教授",
+                "rank": "ladder",
+                "slot": "Full-time faculty",
+                "raw_file": "/n/fs/resemble/homogenizing-science/scratch/pi-midpoint-batch7-1118/faculty-observation-originals/e55a170c2e8177d673e9611a08de4a10b07d1941b49aa4d7f3931e52f13a6c8b.html.gz",
+                "observedAt": "2025-04-17"
+              }
+            ],
+            "note": "Actual faculty observation point only; no inferred hireday/career interval or R-PAP37 tail."
+          },
+          {
+            "id": "worker:whu:faculty-observation:高建华:2025-09-16",
+            "start": "2025-09-16",
+            "end": null,
+            "asof": "2025-09-16",
+            "title": "Associate Professor",
+            "evidence": [
+              {
+                "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+                "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+                "quote": "高建华 男 副教授",
+                "kind": "dept_listing:CS",
+                "observed": "20250916095321",
+                "rank_as_listed": "副教授",
+                "rank": "ladder",
+                "slot": "Full-time faculty",
+                "raw_file": "/n/fs/resemble/homogenizing-science/scratch/pi-midpoint-batch7-1118/faculty-observation-originals/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba.html",
+                "observedAt": "2025-09-16"
+              }
+            ],
+            "note": "Actual faculty observation point only; no inferred hireday/career interval or R-PAP37 tail."
+          },
+          {
+            "id": "worker:whu:faculty-observation:高建华:2026-11-08",
+            "start": "2026-11-08",
+            "end": null,
+            "asof": "2026-11-08",
+            "title": "Associate Professor",
+            "evidence": [
+              {
+                "url": "https://jszy.whu.edu.cn/gaojianhua/zh_CN/article/180994/list/index.htm",
+                "sha256": "81817c119b154a4579f9608807cac723a883dbbe0e218d6dc7b8d4629618e04d",
+                "quote": "教师姓名：高建华 学历：博士研究生毕业 职称：副教授 所在单位：计算机学院",
+                "raw_file": "/n/fs/resemble/homogenizing-science/scratch/pi-midpoint-batch7-1118/retained-owned-sources/81817c119b154a4579f9608807cac723a883dbbe0e218d6dc7b8d4629618e04d.html",
+                "observedAt": "2026-11-08",
+                "kind": "actual_owned_profile_capture"
+              }
+            ],
+            "note": "Actual faculty observation point only; no inferred hireday/career interval or R-PAP37 tail."
+          }
+        ]
+      },
+      "findings": [
+        "高建华: no DBLP id, ORCID or reviewed OpenAlex id"
+      ]
+    },
+    {
+      "name": "高辉",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "高辉",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "高辉: no DBLP id, ORCID or reviewed OpenAlex id",
+        "高辉: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "麦永浩",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "麦永浩",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "麦永浩: no DBLP id, ORCID or reviewed OpenAlex id",
+        "麦永浩: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "黄文斌",
+      "missing_anchor": true,
+      "zero_yield": true,
+      "declared_basis": null,
+      "native_summary": {
+        "pi": "黄文斌",
+        "dblp": [],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "黄文斌: no DBLP id, ORCID or reviewed OpenAlex id",
+        "黄文斌: anchors yield 0 papers (no anchor)"
+      ]
+    },
+    {
+      "name": "黄竞伟",
+      "missing_anchor": false,
+      "zero_yield": true,
+      "declared_basis": "dblp",
+      "native_summary": {
+        "pi": "黄竞伟",
+        "dblp": [
+          "https://dblp.org/pid/86/2589"
+        ],
+        "orcid": [],
+        "reviewedOpenAlex": [],
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "periods": []
+      },
+      "findings": [
+        "黄竞伟: anchors yield 0 papers (DBLP)"
+      ]
+    }
+  ],
+  "identity_audit_population": {
+    "田天": [
+      "c8300ad9f67b6b15",
+      {
+        "owned_per_work_only": true,
+        "review": {
+          "reviewed_by": "codex-whu50-20261121",
+          "reviewed_on": "2026-11-21",
+          "why": "One exact credited work on the official named faculty bibliography; no mixed DBLP or OpenAlex person cluster ownership."
+        },
+        "source_items": [
+          {
+            "url": "https://jszy.whu.edu.cn/tiantian123/en/index.htm",
+            "sha256": "678fbb492d4b9c725d90e2be0080224443280cbb21a255ac91a46241fe53a047",
+            "quote": "Wuhan University Tian Tian--Home--Home (https://jszy.whu.edu.cn/tiantian123/en/index.htm) citeturn308view0 [wordlim: 200] Crawled: 3 days ago; Content type: text/html; Source: click({\"ref_id\":\"turn"
+          }
+        ],
+        "credited_works": [
+          {
+            "title": "Dependency-aware deep generative models for multitasking analysis of spatial omics data",
+            "year": 2024,
+            "url": "https://jszy.whu.edu.cn/tiantian123/en/index.htm",
+            "sha256": "678fbb492d4b9c725d90e2be0080224443280cbb21a255ac91a46241fe53a047"
+          }
+        ]
+      }
+    ]
+  },
+  "lead_readiness": {
+    "openalex_auto": 0,
+    "openalex_ambiguous": 0,
+    "homepage_gap_candidates": 0,
+    "official_identifier_profiles": 0,
+    "owned_v2_candidates": 0,
+    "v2_primary_body_count": 5,
+    "indexed_records_screened": 129497
+  },
+  "retained_primary_bodies_read": [
+    {
+      "person": "高建华",
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/other-owned-work-preparation/v2/whu/316cbf904a6e9e9d620c1e5c3a9010c071189b5e4729f3dfd6080eebd6010861.raw",
+      "sha256": "316cbf904a6e9e9d620c1e5c3a9010c071189b5e4729f3dfd6080eebd6010861",
+      "actual_context": "Individually named official faculty home with career/basic fields and paper-navigation headings; no credited work title in this saved body."
+    },
+    {
+      "person": "宁闽南",
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/other-owned-work-preparation/v2/whu/38c35e4a18fcd750225a9e09357e56558a51e1f9785079786c29f87747bf587c.raw",
+      "sha256": "38c35e4a18fcd750225a9e09357e56558a51e1f9785079786c29f87747bf587c",
+      "actual_context": "Named faculty block with personal account and career rows; publication heading but no authored-title citation in this saved body."
+    },
+    {
+      "person": "唐学兵",
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/other-owned-work-preparation/v2/whu/4873c30042507c6f8fbe7ea945de4b37fcc78de358f5825e1a95b42a7d130d77.raw",
+      "sha256": "4873c30042507c6f8fbe7ea945de4b37fcc78de358f5825e1a95b42a7d130d77",
+      "actual_context": "Named faculty CV/basic personal contact and role, but no authored-title citation in this saved body; enrollment counts are not paper evidence."
+    },
+    {
+      "person": "麦永浩",
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/other-owned-work-preparation/v2/whu/53b76456451750810584863ca69f32968a7bf81f31de7c34a836aedd6964b770.raw",
+      "sha256": "53b76456451750810584863ca69f32968a7bf81f31de7c34a836aedd6964b770",
+      "actual_context": "Actual individually credited computing/forensics citations exist, but shown works are2000-2010, with HubeiPolice college laboratory/professor context. Historical identity lead only; no current yield/WHU appointment or DOI approval."
+    },
+    {
+      "person": "张晋东",
+      "artifact": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/other-owned-work-preparation/v2/whu/bd264c2b01f9b3d3fa9710b96258015ee6b00bca928c3b344494e4dd39dd20c0.raw",
+      "sha256": "bd264c2b01f9b3d3fa9710b96258015ee6b00bca928c3b344494e4dd39dd20c0",
+      "actual_context": "Named faculty personal account block, but no authored-title citation in this saved body."
+    }
+  ],
+  "recommendation": [
+    "No preserved package should be promoted as Stage5 complete: replay still has exact69findings; its paper-gap counter improves77to76 but resolves no identity/yield/audit item.",
+    "A bounded positive-source batch is needed. Ten missing-anchor-only persons already have nonzero native works, which are discovery targets for actual byline/contact/owned-title evidence, not identity proof themselves.",
+    "Investigate four existing-anchor zero-yield cases separately:伍前红/徐佑军/李飞/黄竞伟 need actualwork ownership/appointment/date/build diagnosis, not extra identifiers or boilerplate negatives.",
+    "Audit田天 only after actual original ownership bytes are read. Its stock sourcequote visibly contains a web-tool citation/wrapper; this triage does not certify source provenance or declare it false.",
+    "Do not infer no_identity/no_papers from empty algorithmic candidate sets, blank retained profile sections, retired status, or historical-only citations. No new native replay until concrete source batch is reviewable."
+  ],
+  "inputs": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/whu/gates.json",
+      "sha256": "2988ed31c33855dcbdc287b8bae1dfd1775eb22503309f6045feea2e0ea31e42"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/whu/bibliography-replay-gates.json",
+      "sha256": "043b013c2eabd4843c8182259cc093682ac0f897dd069456b66ca1c4e01a5e63"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/whu/replay-canonical-parity.json",
+      "sha256": "73663c0880bbf616debbca0abc0a35ae308c7190c06eaf52b04dc08b1dc6ebfc"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/whu/identity-proposals.json",
+      "sha256": "8bc887016255ba461778ab21b5c20d6d08395dca0017c9da62d0dc4e8fb6bc33"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/whu/homepage-gap-candidates.json",
+      "sha256": "d0f65caa43525158090a8ca36a43eb57bd47bf45ce09cf9a0776992db8a7f989"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/other-owned-work-preparation/v2/whu/candidates.json",
+      "sha256": "5775a21c68b1cb7f841e5e5cc5983959b86bf4abec8fc2212a573ae2641bfd46"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/official-identity-links/whu/proposals.json",
+      "sha256": "b276ba0a3877b870ca4aeaf72de6f82440fbf1a471573e9687c1bf8af967f283"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/canonical-table-1206/whu/gates.json",
+      "sha256": "e73b934f1e0bd3c6b6b33aaa09161f86b3bfbc4290cdeab9caad135448a9e4a0"
+    }
+  ],
+  "current_gate_sha256": "847502380003b7b68c9d330b64cbc6af983c301c8a5f6510e43a1093429d55dd",
+  "limitations": "Five known saved primary pages are not an exhaustive source inventory for41people; candidate metadata and existing gate results supply no person or wholebibliography approvals."
+}
