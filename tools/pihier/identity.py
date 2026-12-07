@@ -683,6 +683,8 @@ def owned_work_credit_index(ctx, publication_lists):
     for pi, rows in publication_lists.items():
         review = getattr(ctx, 'ov', {}).get(pi) or {}
         for row in rows:
+            if not isinstance(row, dict) or not all(isinstance(row.get(field), str) for field in ('quote', 'title')):
+                continue
             if not per_work_evidence(review, [row]):
                 continue
             credits = []

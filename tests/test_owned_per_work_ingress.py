@@ -93,7 +93,7 @@ def test_duplicate_provider_rows_need_identical_name_identity_and_affiliation_fa
     assert not ctx.anchored[PI]
 
 
-@pytest.mark.parametrize('change', ['unreviewed', 'unquoted_credit', 'two_initials', 'doi', 'year', 'held'])
+@pytest.mark.parametrize('change', ['unreviewed', 'unquoted_credit', 'two_initials', 'doi', 'year', 'held', 'nontext_quote', 'nontext_title'])
 @pytest.mark.usefixtures('layout')
 def test_missing_or_conflicting_work_identity_cannot_make_a_candidate(tmp_path, monkeypatch, change):
     row = citation()
@@ -104,6 +104,10 @@ def test_missing_or_conflicting_work_identity_cannot_make_a_candidate(tmp_path, 
         row['credited_name_as_listed'] = 'Ning Li'
     elif change == 'two_initials':
         row.update(credited_name_as_listed='N L', quote=f'N L {TITLE}')
+    elif change == 'nontext_quote':
+        row['quote'] = ['Li N', TITLE]
+    elif change == 'nontext_title':
+        row['title'] = [TITLE]
     elif change == 'doi':
         row['doi'] = '10.1234/another-edition'
     elif change == 'year':
