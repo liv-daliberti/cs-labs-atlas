@@ -157,6 +157,19 @@ def prepare():
                                          sha256=jhash(work), quote=(a.get('raw_author_name') or '')+' | '+raw_aff,
                                          observed=work.get('publication_date'), source='retained Edinburgh OpenAlex snapshot record; identity and field reviewed')
     review = []
+    # Exact owned-bibliography DOI bylines establish publication identity even
+    # when the cited older paper was written before the Edinburgh appointment.
+    for name, proofs in decisions.get('openalex_primary_evidence',{}).items():
+        originals=json.load(gzip.open(OUT/'adriana-identity-doi-originals.json.gz','rt'))
+        original_by_id={w['id']:w for w in originals['results']}
+        for proof in proofs:
+            w=original_by_id[proof['work']]
+            from pihier.common import work_sha
+            assert work_sha(w)==proof['sha256']
+            assert any((a.get('author') or {}).get('id')==proof['author_id'] and a.get('raw_author_name')==proof['raw_name'] for a in w.get('authorships',[]))
+            evidence.setdefault(proof['author_id'],dict(url=proof['work'].replace('https://openalex.org/','https://api.openalex.org/works/'),
+                sha256=proof['sha256'],quote=proof['raw_name']+' | '+proof['doi'],primary_bibliography=proof['primary_bibliography'],
+                source='exact owned publication DOI and original author byline; identity only, no Edinburgh appointment inference'))
     for p in pis:
         name = p['pi']
         old = before.get(name, {})
@@ -188,6 +201,8 @@ def prepare():
             b['openalex_evidence'] = list({(e['url'], e['sha256']): e for e in list(old.get('openalex_evidence') or []) + [evidence[a] for a in ids]}.values())
             b['why_openalex'] = ('Reviewed PI field, full byline names, school authorship and ORCID/bibliographic context. ' +
                                   proposals['auto'].get(name, {}).get('why', 'Manually resolved candidate; previous publication year is not an appointment inference.'))
+            if name in decisions.get('openalex_primary_evidence',{}):
+                b['why_openalex']='Exact publication DOI links on the owned personal bibliography and original matching full bylines establish identity. Older outside-school papers establish no Edinburgh affiliation or faculty dates; each native paper still requires both.'
         if name in mixed_names:
             b['mixed_openalex'] = list(dict.fromkeys(list(old.get('mixed_openalex') or []) + decisions['mixed'][name]))
             b['why_mixed_openalex'] = 'Conflicting provider and raw-source ORCIDs; hold global cluster anchoring. Per-work evidence is required.'

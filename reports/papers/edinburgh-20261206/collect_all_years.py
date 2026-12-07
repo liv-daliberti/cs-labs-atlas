@@ -12,20 +12,25 @@ from pihier.common import NOT_PAPERS, TODAY, work_sha
 from pihier.names import Name
 
 ROOT=Path(os.environ['EDINBURGH_REPORT'])
-ORCID_ONLY=os.environ.get('EDINBURGH_QUERY_MODE')=='orcid'
-OUT=ROOT/'orcid-supplement' if ORCID_ONLY else ROOT
+MODE=os.environ.get('EDINBURGH_QUERY_MODE','')
+ORCID_ONLY=MODE=='orcid'
+OUT=ROOT/(MODE+'-supplement') if MODE else ROOT
 OUT.mkdir(exist_ok=True)
 
 
 def main():
     bindings=json.loads(P.data('identity-bindings-school.json','edinburgh').read_text())
     pis=json.loads(P.data('pis.json','edinburgh').read_text())
+    additional=json.loads((ROOT/'low-volume-author-decisions.json').read_text()) if MODE=='missing-ids' else {}
     known={(r['pi'],r['openalex']) for r in csv.DictReader((ROOT/'papers.csv').open()) if r['openalex']}
     cl=oa_api.Client(cap=650,kind='edinburgh-full-2016-2026-inventory',floor=3000)
     at_school=school_test('edinburgh');receipts=[];proposals=[]
     with gzip.open(OUT/'all-years-api-source-works.jsonl.gz','wt') as retained:
         for p in pis:
+            if MODE=='missing-ids' and p['pi'] not in additional:
+                receipts.append(dict(pi=p['pi'],status='not_targeted_in_low_volume_supplement'));continue
             ids=sorted(set(bindings.get(p['pi'],{}).get('openalex',[])+p.get('reviewedOpenAlex',[])))
+            if MODE=='missing-ids':ids=additional[p['pi']]
             if ORCID_ONLY:ids=[]
             names=list(dict.fromkeys(p['names']+bindings.get(p['pi'],{}).get('aliases',[])))
             orcids=sorted({o.rsplit('/',1)[-1] for o in bindings.get(p['pi'],{}).get('orcid',[])+p.get('orcid',[])})
