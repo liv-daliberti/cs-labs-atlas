@@ -58,8 +58,9 @@ def main():
                         new+=1
                     cursor=((doc or {}).get('meta') or {}).get('next_cursor')
                     if not works or not cursor:break
+                else:error='Pagination cap reached before exhaustion; retry required'
             except oa_api.OAError as exc:error=oa_api.redact(str(exc))
-            receipts.append(dict(pi=p['pi'],status='checked' if error is None else 'api_partial',fetched=count,school_authorships=matches,novel_associations=new,error=error))
+            receipts.append(dict(pi=p['pi'],status='checked' if error is None else 'api_partial',fetched=count,school_authorships=matches,novel_associations=new,error=error,query_author_ids=ids,query_orcids=orcids if not ids else [],query_window=['2016-01-01','2026-12-31']))
             (OUT/'all-years-api-proposals.json').write_text(json.dumps(dict(calls=cl.requests,credits=cl.used,remaining=cl.remaining,receipts=receipts,proposals=proposals),indent=1,ensure_ascii=False)+'\n')
             print(json.dumps(receipts[-1]),flush=True)
             if error:break
