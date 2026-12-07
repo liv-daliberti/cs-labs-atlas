@@ -16,7 +16,7 @@ OUT=Path(os.environ['NW_REPORT'])
 REVIEWER='codex-nw-second-20261207'
 PATTERNS={
  'Daniel Kim':r'Daniel Kim(?:, PhD)? (?:Knight Family Professor of Cardiac Imaging )?(?:Associate Professor of Radiology|Professor of Radiology(?: \(Basic and Translational Radiology Research\))?(?: and McCormick School of Engineering)?|Professor, Radiology \(Basic and Translational Radiology Research\)(?: Professor, McCormick School of Engineering)?)',
- 'David M. Liebovitz':r'David M\.? Liebovitz(?:, MD)?(?:(?!Edit My Profile|Education).){0,600}?(?:Associate Professor of Medicine|Professor of Medicine|Professor, Medicine \(General Internal Medicine\))',
+ 'David M. Liebovitz':r'David M\.? Liebovitz(?:, MD)?(?:(?!Edit My Profile).){0,600}?(?:Associate Professor of Medicine|Professor of Medicine|Professor, Medicine \(General Internal Medicine\))',
  'Lance J. Rips':r'Lance Rips Professor(?= |$)',
 }
 

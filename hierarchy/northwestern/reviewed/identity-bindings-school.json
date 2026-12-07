@@ -3639,5 +3639,31 @@
    }
   ],
   "why_openalex": "Reviewed PI field, full byline names, school authorship and ORCID/bibliographic context. unique name match under family name and first given name among the school's OpenAlex authors: 19 school works 2020-2026, raw names ['Erik C. Nisbet', 'Erik Nisbet', 'Erik C Nisbet'], ORCID ['0000-0001-7030-6361'], venues ['International Journal of Public Opinion Research', 'Social Media + Society', 'IEEE Transactions on Visualization and Computer Graphics', 'CHI Conference on Human Factors in Computing Systems']; 0 other name match(es) set aside (other ORCID, ended before the first listing, an initial-only name, or under a fifth of the works)"
+ },
+ "Sidhanth Mohanty": {
+  "reviewed_by": "codex-nw-second-20261207",
+  "reviewed_on": "2026-12-06",
+  "why": "Exact rare full name on a Northwestern authorship, matched by DOI and full theory bibliography in the official DBLP dump. Identity only; no appointment dates inferred.",
+  "openalex": [
+   "https://openalex.org/A5006210579"
+  ],
+  "dblp": [
+   "https://dblp.org/pid/222/2652"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7163988727",
+    "sha256": "67412b3607f4a6453b65af0901be3d48a75530daab51fce07fd35f55bbb44534",
+    "quote": "Sidhanth Mohanty | Northwestern University, Evanston, USA",
+    "source": "Original frozen institution snapshot, exact full byline and Northwestern raw affiliation; identical DOI, title and theory coauthors in the unique original DBLP bibliography"
+   }
+  ],
+  "dblp_evidence": {
+   "url": "https://dblp.org/pid/222/2652",
+   "dump": "dblp-2026-09-01.xml.gz",
+   "sha256": "a7c23a0ec33aea0912b2fdf869dddd42a4aec856cf8f8814586bde8c323af8f8",
+   "quote": "<author>Sidhanth Mohanty</author>",
+   "basis": "exact_at_school_publication_doi_and_unique_bibliography"
+  }
  }
 }
