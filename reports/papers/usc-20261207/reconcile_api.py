@@ -26,9 +26,16 @@ def main():
     overrides=json.loads(P.reviewed_path('census-overrides-school.json','usc',code=OUT.parents[2]).read_text())
     pp=P.reviewed_path('post-snapshot-works.json','usc',code=OUT.parents[2])
     post=json.loads(pp.read_text()) if pp.exists() else dict(works={})
-    mapping=json.loads((OUT/'faculty-entry-map.json').read_text())['canonical_for'];at_school=school_test('usc');rows=[];seen=set();added=0;expanded=0;qualified=[]
+    mapping=json.loads((OUT/'faculty-entry-map.json').read_text())['canonical_for']
+    canonical_targets={}
+    for name,p in targets.items():
+        canonical=mapping[name];merged=canonical_targets.setdefault(canonical,{k:[]for k in ['names','listings','periods','reviewedOpenAlex','scope_to_owned_bibliography','owned_dois','owned_titles']})
+        for k in merged:
+            for v in p.get(k,[]):
+                if v not in merged[k]:merged[k].append(v)
+    at_school=school_test('usc');rows=[];seen=set();added=0;expanded=0;qualified=[]
     for line in gzip.open(OUT/'author-query-records.jsonl.gz','rt'):
-        record=json.loads(line);source_pi=record['pi'];pi=mapping[source_pi];w=record['record'];p=targets[source_pi];b=bindings[pi]
+        record=json.loads(line);source_pi=record['pi'];pi=mapping[source_pi];w=record['record'];p=canonical_targets[pi];b=bindings[pi]
         if (pi,w['id'])in seen:continue
         seen.add((pi,w['id']))
         year=int(w.get('publication_year')or 0);date=str(w.get('publication_date')or'')
