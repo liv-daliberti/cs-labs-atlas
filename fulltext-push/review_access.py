@@ -74,6 +74,8 @@ def cause(a):
         return 'policy_skip', False
     if st == 'identity_mismatch' or re.search(r'title differs|DOI mismatch|arXiv identifier differs|identity unconfirmed', d):
         return 'identity_mismatch', False
+    if d.startswith('publisher_no_licence:'):  # publisher_licence.REFUSED: the publisher's copy has no recorded licence, so it was not asked
+        return 'paywall_or_forbidden', False
     if d.startswith('host_blocked:'):  # collector_wrapper.BLOCKED_HOSTS: a host that refuses every automated request
         return 'challenge', False
     if h == 'onlinelibrary.wiley.com' and re.search(r'\b403 Client Error', d):  # the same host's 403s recorded before it was blocked

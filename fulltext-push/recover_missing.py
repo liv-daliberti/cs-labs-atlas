@@ -26,6 +26,7 @@ import atlas_paths as P
 import ftp_common as F
 import collector_quality as Q
 import robots_papers as RP
+from publisher_licence import licensed_copy_risk
 
 SCHOOLS = "epfl mit cmu jhu princeton stanford berkeley oxford uwashington toronto cambridge uchicago harvard tsinghua gatech purdue utaustin uiuc hkust vt michigan ethz cornell umd washu sjtu nus nyu cuhk zju ntu northeastern ustc ucsd pku whu uestc seu kaist hit northwestern tau edinburgh mpg".split()
 LOCAL = ("downloaded", "fulltext_xml")
@@ -99,21 +100,6 @@ NEVER_ASKED = (
 )
 NEVER_ASKED_MARKER = "NEVER-ASKED-REOPENED.json"
 RESTRICTED_SITE = re.compile(r"research-collection\.ethz\.ch/|hdl\.handle\.net/20\.500\.11850/|doi\.org/10\.3929/ethz", re.I)  # collector_wrapper.RESTRICTED
-# 2026-12-07: from the campus network a journal publisher may serve its licensed copy. Of 117 publisher files campaign 3 took without a recorded
-# licence, OpenAlex listed 68 as not open at the publisher. A publisher's own link is asked only when the candidate carries a licence.
-SUBSCRIPTION_HOST = re.compile(
-    r"(?:^|\.)(?:acm\.org|ieee\.org|computer\.org|sciencedirect\.com|elsevier\.com|els-cdn\.com|cell\.com|thelancet\.com|springer\.com|nature\.com|wiley\.com|"
-    r"tandfonline\.com|sagepub\.com|cambridge\.org|oup\.com|silverchair\.com|silverchair-cdn\.com|jstor\.org|science\.org|annualreviews\.org|"
-    r"informs\.org|aps\.org|iop\.org|siam\.org|pnas\.org|degruyter\.com|emerald\.com|worldscientific\.com|direct\.mit\.edu|ams\.org|asme\.org|"
-    r"ascelibrary\.org|asce\.org|aip\.org|scitation\.org|acs\.org|rsc\.org|karger\.com|lww\.com|jamanetwork\.com|bmj\.com|optica\.org|osapublishing\.org|"
-    r"spiedigitallibrary\.org|igi-global\.com|inderscience\.com|inderscienceonline\.com|liebertpub\.com|royalsocietypublishing\.org|nejm\.org|aiaa\.org|"
-    r"iospress\.com|iospress\.nl)$", re.I)
-
-
-def licensed_copy_risk(candidate):
-    host = urlsplit(candidate["url"] or "").hostname or ""
-    return bool(SUBSCRIPTION_HOST.search(host)) and not (candidate["license"] or "").strip()
-
 
 
 def choose_pending(db, work_ids):

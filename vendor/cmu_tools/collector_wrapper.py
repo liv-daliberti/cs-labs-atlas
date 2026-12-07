@@ -393,6 +393,7 @@ if str(CODE_ROOT / 'tools') not in sys.path:
 import host_throttle as HT  # noqa: E402  (pacing and 429 cooldowns shared by the loops)
 import atlas_paths as P  # noqa: E402  (the data slots: FT_RAW is the main checkout's raw/ whatever checkout or snapshot this runs from)
 import identity_rule as IR  # noqa: E402
+import publisher_licence as PL  # noqa: E402  (a publisher is asked only for a copy with a recorded licence)
 REJECT_KEEP = 500
 _REJECT_LOCK = __import__('threading').Lock()
 
@@ -453,10 +454,36 @@ def check_identity(row, path):
     return identity
 
 
+def _locations(locations):
+    """The work's candidates, remembering the one being tried: get_lock below needs its licence at every hop."""
+    try:
+        for loc in locations:
+            _TIER.loc = loc
+            yield loc
+    finally:
+        _TIER.loc = None
+
+
 def process_work(work, client, out):
     _TIER.loose = False
     _TIER.final = None
-    return _process_work(work, client, out)
+    return _process_work(dict(work, locations=_locations(work['locations'])), client, out)
+
+
+# Publisher copies need a licence (local edit 2026-12-07, owner, D-0118; fulltext-push/publisher_licence.py). The collector takes the host's lock
+# before it reads robots.txt or asks for anything, for the candidate's own URL, every redirect and a landing page's PDF link, so a refusal here
+# stops a doi.org link that ends at a publisher too. The attempt is recorded as 'publisher_no_licence: <host> ...' and is not requeued.
+_get_lock = c.PublicClient.get_lock
+
+
+def get_lock(self, host):
+    loc = getattr(_TIER, 'loc', None)
+    if loc is not None and PL.unlicensed(host, loc['license']):
+        raise ValueError(f'{PL.REFUSED}{host} is asked only for a copy with a recorded licence')
+    return _get_lock(self, host)
+
+
+c.PublicClient.get_lock = get_lock
 
 
 c.base.Links = Links
