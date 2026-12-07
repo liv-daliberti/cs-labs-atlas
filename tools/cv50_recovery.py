@@ -10,9 +10,12 @@ import gzip
 import hashlib
 import html
 import json
+import os
 import re
 import sqlite3
+import subprocess
 import zlib
+from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 import atlas_paths as P
@@ -323,6 +326,83 @@ def emit(c):
     (OUT / 'materialized.json').write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + '\n')
 
 
+def native_school(school):
+    """Run unchanged native admission twice, differing only in recovery inputs."""
+    import overlay_root
+    from labpage_audit import PaperIndex
+    directory = OUT / 'native' / school
+    directory.mkdir(parents=True, exist_ok=True)
+    receipt = directory / 'result.json'
+    if receipt.exists():
+        print(receipt.read_text(), flush=True)
+        return
+    overlay = directory / 'overlay'
+    overlay_root.build(school, overlay, worktree=os.environ.get('SNAPSHOT_REPO') or Path(__file__).resolve().parents[1])
+    env = dict(os.environ, CS_ATLAS_CODE=str(overlay))
+
+    def build(label):
+        target = directory / label
+        build_env = dict(env, PI_HIERARCHY_OUT=str(target))
+        with (directory / (label + '.log')).open('w') as log:
+            subprocess.run([str(P.PY), '-c', 'from pihier.build import build; build(' + repr(school) + ')'],
+                           env=build_env, stdout=log, stderr=subprocess.STDOUT, check=True)
+        return target / school
+
+    before = build('before')
+    inserted = collections.Counter()
+    for kind in ('dblp', 'labpage'):
+        proposed = P.data(f'{kind}-recovered.jsonl.gz', school, root=OUT / 'inputs', layout='flat')
+        if not proposed.exists():
+            continue
+        target = P.data(f'{kind}-recovered.jsonl.gz', school, root=overlay)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        existing = [json.loads(line) for line in gzip.open(target, 'rt')] if target.exists() else []
+        idfield = 'dblp_key' if kind == 'dblp' else 'key'
+        bykey = {(r['pi'], r[idfield]): r for r in existing}
+        for line in gzip.open(proposed, 'rt'):
+            r = json.loads(line); key = (r['pi'], r[idfield])
+            if key not in bykey:
+                bykey[key] = r; inserted[r['pi']] += 1
+        with P.gzip_text(target) as f:
+            for r in bykey.values():
+                f.write(json.dumps(r, ensure_ascii=False) + '\n')
+    after = build('after') if inserted else before
+    old = collections.defaultdict(list); new = collections.defaultdict(list)
+    for output, container in ((before, old), (after, new)):
+        for line in gzip.open(output / 'lab_papers.jsonl.gz', 'rt'):
+            row = json.loads(line); container[row['pi']].append(row)
+    summaries = []; additions = []
+    for p in packets():
+        if p['school'] != school:
+            continue
+        pi = p['pi']; index_ = PaperIndex(old[pi])
+        got = [r for r in new[pi] if not index_.match(dict(r, links=[r.get('doi') or '', r['oa']]))[0]]
+        additions += [dict(r, cv50_rank=p['rank']) for r in got]
+        summaries.append(dict(rank=p['rank'], school=school, pi=pi, native_before=len(old[pi]), native_after=len(new[pi]),
+                              recovery_inputs=inserted[pi], new_distinct_papers=len(got)))
+    with P.gzip_text(directory / 'admitted-additions.jsonl.gz') as f:
+        for row in additions:
+            f.write(json.dumps(row, ensure_ascii=False) + '\n')
+    value = dict(school=school, labs=summaries, additions=len(additions), before=str(before), after=str(after))
+    receipt.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
+    print(json.dumps(value, ensure_ascii=False), flush=True)
+
+
+def native_all():
+    from concurrent.futures import ThreadPoolExecutor
+    schools = sorted({p['school'] for p in packets()})
+
+    def one(school):
+        result = subprocess.run([str(P.PY), str(Path(__file__).resolve()), 'native', '--school', school], check=False)
+        return dict(school=school, exit_code=result.returncode)
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        results = list(pool.map(one, schools))
+    (OUT / 'native-runs.json').write_text(json.dumps(results, indent=2) + '\n')
+    if any(r['exit_code'] for r in results):
+        raise RuntimeError('Some native builds failed; see per-school before.log/after.log')
+
+
 def analyze(c):
     reviews = {r['rank']: r for r in json.loads((BASE / 'first50/reviews.json').read_text())}
     report = []
@@ -441,9 +521,13 @@ def owned(c, rank):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('command', choices=['index', 'analyze', 'dump', 'owned', 'resolve', 'expand', 'emit'])
+    ap.add_argument('command', choices=['index', 'analyze', 'dump', 'owned', 'resolve', 'expand', 'emit', 'native', 'native-all'])
     ap.add_argument('--rank', type=int)
+    ap.add_argument('--school')
     args = ap.parse_args()
+    if args.command in {'native', 'native-all'}:
+        native_school(args.school) if args.command == 'native' else native_all()
+        return
     with database(source_worker=args.command == 'owned') as c:
         if args.command == 'owned':
             owned(c, args.rank)
