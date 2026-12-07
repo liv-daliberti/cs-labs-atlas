@@ -55,7 +55,7 @@ def case(tmp_path, monkeypatch):
         file = original('dblp-recovered.jsonl.gz', school, root=R.OUT / 'inputs', layout='flat')
         return [json.loads(line) for line in gzip.open(file, 'rt')] if file.exists() else []
 
-    return dict(run=run, work=work, packet=packet, native=native)
+    return dict(run=run, work=work, packet=packet, native=native, connection=connection)
 
 
 def test_materializes_a_source_bound_school_paper(case):
@@ -73,8 +73,11 @@ def test_does_not_borrow_coauthors_school(case):
     assert case['run']() == []
 
 
-def test_ambiguous_identity_stays_closed(case):
-    (R.BASE / 'first50/reviews.json').write_text(json.dumps([{'rank': 12, 'category': 'identity_review'}]))
+@pytest.mark.parametrize('rank', [12, 20, 41, 48])
+def test_ambiguous_identity_stays_closed(case, rank):
+    case['packet']['rank'] = rank
+    case['connection'].execute('update references_ set rank=?', (rank,))
+    (R.BASE / 'first50/reviews.json').write_text(json.dumps([{'rank': rank, 'category': 'identity_review'}]))
     assert case['run']() == []
 
 
@@ -97,3 +100,21 @@ def test_outside_appointment_stays_closed(case):
 def test_future_publication_is_not_recovered(case):
     case['work']['publication_date'] = '2026-12-20'
     assert case['run']() == []
+
+
+def test_changing_a_preferred_title_does_not_create_a_new_paper():
+    before = [dict(work='existing-work', oa='old-source', title='Early title', doi='10.1000/a',
+                   editions=[dict(oa='alternate-source', title='Alternate title', doi='10.1000/b')])]
+    after = [dict(work='existing-work', oa='publisher-source', title='Completely different final title'),
+             dict(oa='new-source', title='An actually different paper')]
+    assert R.new_paper_rows(before, after) == [after[1]]
+    assert R.new_paper_rows(before, [dict(oa='alternate-source', title='Another changed title')]) == []
+
+
+def test_provenance_can_change_only_the_recovery_inputs():
+    before = dict(openalex_sweep={'sha256': 'snapshot'}, inputs={'/school/dblp-recovered.jsonl.gz': {'sha256': 'old'}},
+                  reviewed_inputs={'hierarchy/mit/reviewed/census.json': 'faculty'})
+    after = dict(before, inputs={'/school/dblp-recovered.jsonl.gz': {'sha256': 'recovery'}})
+    assert R.scientific_provenance(before, 'mit') == R.scientific_provenance(after, 'mit')
+    after['openalex_sweep'] = {'sha256': 'unrelated-change'}
+    assert R.scientific_provenance(before, 'mit') != R.scientific_provenance(after, 'mit')

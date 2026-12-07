@@ -276,12 +276,14 @@ def emit(c):
         nm = Name(p['pi_record']['names'])
         for key, body in c.execute('select key,body from references_ where rank=? order by key', (rank,)).fetchall():
             ref = json.loads(body)
+            if re.sub(r'^https?://dblp[.]org/rec/', '', key).startswith('reference/'):
+                counts['nonpaper:reference_entry'] += 1; continue
             if held.match(dict(ref, links=[*(ref.get('links') or []), *(['https://doi.org/' + ref['doi']] if ref.get('doi') else [])]))[0]:
                 counts['already_held'] += 1; continue
             owned = any(s.get('source_kind') == 'owned_cv' for s in ref.get('sources') or [])
-            # These three person records were verified in the first50 review;
-            # individual namesake/other-campus publications still need proof.
-            if reviews[rank]['category'] == 'identity_review' and rank not in {20, 41, 48} and not owned:
+            # A generally correct person record cannot settle individual
+            # publications in a case already flagged for namesake review.
+            if reviews[rank]['category'] == 'identity_review' and not owned:
                 counts['identity_unresolved'] += 1; continue
             matches = []
             for w in match_works(c, school, ref):
@@ -355,7 +357,8 @@ def emit(c):
             output[school, 'dblp'].append(row)
         item = next(r for r in receipt if r['rank'] == rank)
         item['counts']['primary_pdf_recovery'] = 1
-    for (school, kind), rows in output.items():
+    for school, kind in ((s, k) for s in sorted({p['school'] for p in packets()}) for k in ('dblp', 'labpage')):
+        rows = output[school, kind]
         dest = P.data(f'{kind}-recovered.jsonl.gz', school, root=OUT / 'inputs', layout='flat')
         dest.parent.mkdir(parents=True, exist_ok=True)
         with P.gzip_text(dest) as f:
@@ -364,15 +367,52 @@ def emit(c):
     (OUT / 'materialized.json').write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + '\n')
 
 
+def edition_ids(row):
+    """Every retained edition participates in the already-held check."""
+    return {key for edition in [row, *(row.get('editions') or [])]
+            for key in [edition.get('work'), edition.get('oa'),
+                        'doi:' + ndoi(edition['doi']) if edition.get('doi') else None] if key}
+
+
+def new_paper_rows(before, after):
+    from labpage_audit import PaperIndex
+    held = PaperIndex(before)
+    identifiers = set().union(*(edition_ids(row) for row in before)) if before else set()
+    return [row for row in after if not edition_ids(row) & identifiers
+            and not held.match(dict(row, links=[*(['https://doi.org/' + ndoi(row['doi'])] if row.get('doi') else []), row['oa']]))[0]]
+
+
+def scientific_provenance(provenance, school):
+    """Only the two deliberate recovery inputs may differ between builds."""
+    return dict(
+        sources={k: (provenance.get(k) or {}).get('sha256') for k in ('openalex_sweep', 'dblp_persons', 'pi_works')},
+        inputs={key: value.get('sha256') for key, value in (provenance.get('inputs') or {}).items()
+                if Path(key).name not in {'dblp-recovered.jsonl.gz', 'labpage-recovered.jsonl.gz'}},
+        reviewed={key: value for key, value in (provenance.get('reviewed_inputs') or {}).items()
+                  if key.startswith(('hierarchy/' + school + '/', 'hierarchy/reviewed/'))})
+
+
 def native_school(school):
     """Run unchanged native admission twice, differing only in recovery inputs."""
     import overlay_root
-    from labpage_audit import PaperIndex
     directory = OUT / 'native' / school
     directory.mkdir(parents=True, exist_ok=True)
     receipt = directory / 'result.json'
     if receipt.exists():
         print(receipt.read_text(), flush=True)
+        return
+    proposed_rows = []
+    for kind in ('dblp', 'labpage'):
+        file = P.data(f'{kind}-recovered.jsonl.gz', school, root=OUT / 'inputs', layout='flat')
+        if file.exists():
+            proposed_rows.extend(json.loads(line) for line in gzip.open(file, 'rt'))
+    if not proposed_rows:
+        counts = collections.Counter(json.loads(line)['pi'] for line in gzip.open(P.data('lab_papers.jsonl.gz', school), 'rt'))
+        value = dict(school=school, additions=0, status='no_qualified_recovery_inputs', labs=[
+            dict(rank=p['rank'], school=school, pi=p['pi'], native_before=counts[p['pi']], native_after=counts[p['pi']],
+                 recovery_inputs=0, new_distinct_papers=0) for p in packets() if p['school'] == school])
+        receipt.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
+        print(json.dumps(value, ensure_ascii=False), flush=True)
         return
     overlay = directory / 'overlay'
     overlay_root.build(school, overlay, worktree=os.environ.get('SNAPSHOT_REPO') or Path(__file__).resolve().parents[1])
@@ -405,6 +445,10 @@ def native_school(school):
             for r in bykey.values():
                 f.write(json.dumps(r, ensure_ascii=False) + '\n')
     after = build('after') if inserted else before
+    before_prov = json.loads((before / 'report.json').read_text())['provenance']
+    after_prov = json.loads((after / 'report.json').read_text())['provenance']
+    if scientific_provenance(before_prov, school) != scientific_provenance(after_prov, school):
+        raise RuntimeError(school + ': native scientific inputs changed during comparison; do not publish this result')
     old = collections.defaultdict(list); new = collections.defaultdict(list)
     for output, container in ((before, old), (after, new)):
         for line in gzip.open(output / 'lab_papers.jsonl.gz', 'rt'):
@@ -413,8 +457,8 @@ def native_school(school):
     for p in packets():
         if p['school'] != school:
             continue
-        pi = p['pi']; index_ = PaperIndex(old[pi])
-        got = [r for r in new[pi] if not index_.match(dict(r, links=[r.get('doi') or '', r['oa']]))[0]]
+        pi = p['pi']
+        got = new_paper_rows(old[pi], new[pi])
         additions += [dict(r, cv50_rank=p['rank']) for r in got]
         summaries.append(dict(rank=p['rank'], school=school, pi=pi, native_before=len(old[pi]), native_after=len(new[pi]),
                               recovery_inputs=inserted[pi], new_distinct_papers=len(got)))
