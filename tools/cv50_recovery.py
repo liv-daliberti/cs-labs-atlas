@@ -427,6 +427,22 @@ def scientific_provenance(provenance, school):
                   if key.startswith(('hierarchy/' + school + '/', 'hierarchy/reviewed/'))})
 
 
+def isolated_env(overlay):
+    """An exported main path must not bypass an isolated overlay."""
+    env = dict(os.environ, CS_ATLAS_CODE=str(overlay))
+    for slot in ('HIERARCHY', 'CENSUS', 'PERIODS', 'LISTINGS', 'CAPTURES', 'SCHOOLS_TREE'):
+        env.pop('CS_ATLAS_' + slot, None)
+    return env
+
+
+def isolated_input(overlay, school, name):
+    """Match atlas_paths in the child, including overlay_root's school-data mapping."""
+    target = P.data(name, school, root=overlay)
+    if P.data_layout() == 'school':
+        target = overlay / 'school-data' / target.relative_to(overlay / 'schools')
+    return target
+
+
 def native_school(school):
     """Run unchanged native admission twice, differing only in recovery inputs."""
     import overlay_root
@@ -434,7 +450,10 @@ def native_school(school):
     directory.mkdir(parents=True, exist_ok=True)
     receipt = directory / 'result.json'
     if receipt.exists():
-        print(receipt.read_text(), flush=True)
+        value = json.loads(receipt.read_text())
+        if value.get('status') != 'no_qualified_recovery_inputs' and not value.get('routing_verified'):
+            raise ValueError('Obsolete unverified native routing receipt; archive it and rerun')
+        print(json.dumps(value, ensure_ascii=False), flush=True)
         return
     proposed_rows = []
     for kind in ('dblp', 'labpage'):
@@ -451,7 +470,7 @@ def native_school(school):
         return
     overlay = directory / 'overlay'
     overlay_root.build(school, overlay, worktree=os.environ.get('SNAPSHOT_REPO') or Path(__file__).resolve().parents[1])
-    env = dict(os.environ, CS_ATLAS_CODE=str(overlay))
+    env = isolated_env(overlay)
 
     def build(label):
         target = directory / label
@@ -467,7 +486,7 @@ def native_school(school):
         proposed = P.data(f'{kind}-recovered.jsonl.gz', school, root=OUT / 'inputs', layout='flat')
         if not proposed.exists():
             continue
-        target = P.data(f'{kind}-recovered.jsonl.gz', school, root=overlay)
+        target = isolated_input(overlay, school, f'{kind}-recovered.jsonl.gz')
         target.parent.mkdir(parents=True, exist_ok=True)
         existing = [json.loads(line) for line in gzip.open(target, 'rt')] if target.exists() else []
         idfield = 'dblp_key' if kind == 'dblp' else 'key'
@@ -482,6 +501,13 @@ def native_school(school):
     after = build('after') if inserted else before
     before_prov = json.loads((before / 'report.json').read_text())['provenance']
     after_prov = json.loads((after / 'report.json').read_text())['provenance']
+    if inserted:
+        for kind in ('dblp', 'labpage'):
+            target = isolated_input(overlay, school, f'{kind}-recovered.jsonl.gz')
+            if target.exists():
+                actual = (after_prov.get('inputs') or {}).get(str(target)) or {}
+                if actual.get('sha256') != hashlib.sha256(target.read_bytes()).hexdigest():
+                    raise RuntimeError(school + ': native build did not read its isolated recovery input')
     if scientific_provenance(before_prov, school) != scientific_provenance(after_prov, school):
         raise RuntimeError(school + ': native scientific inputs changed during comparison; do not publish this result')
     old = collections.defaultdict(list); new = collections.defaultdict(list)
@@ -500,7 +526,7 @@ def native_school(school):
     with P.gzip_text(directory / 'admitted-additions.jsonl.gz') as f:
         for row in additions:
             f.write(json.dumps(row, ensure_ascii=False) + '\n')
-    value = dict(school=school, labs=summaries, additions=len(additions), before=str(before), after=str(after))
+    value = dict(school=school, labs=summaries, additions=len(additions), before=str(before), after=str(after), routing_verified=True)
     receipt.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps(value, ensure_ascii=False), flush=True)
 

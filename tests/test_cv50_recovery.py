@@ -2,11 +2,33 @@
 import gzip
 import json
 import sqlite3
+import subprocess
+import sys
 import zlib
+from pathlib import Path
 
 import pytest
 
 import cv50_recovery as R
+
+
+@pytest.mark.parametrize('layout', ['school', 'split'])
+def test_isolated_inputs_match_child_routes_even_after_paths_sh(tmp_path, monkeypatch, layout):
+    overlay = tmp_path / 'overlay'
+    overlay.mkdir()
+    (overlay / '.overlay.json').write_text(json.dumps({'main': str(tmp_path / 'main')}))
+    monkeypatch.setenv('CS_ATLAS_DATA_LAYOUT', layout)
+    for slot in ('HIERARCHY', 'CENSUS', 'PERIODS', 'LISTINGS', 'CAPTURES', 'SCHOOLS_TREE'):
+        monkeypatch.setenv('CS_ATLAS_' + slot, str(tmp_path / 'main' / slot.lower()))
+    expected = R.isolated_input(overlay, 'mit', 'dblp-recovered.jsonl.gz')
+    env = R.isolated_env(overlay)
+    env['PYTHONPATH'] = str(Path(R.__file__).parent)
+    command = ('import atlas_paths as P; p=P.data("dblp-recovered.jsonl.gz", "mit"); '
+               'p.parent.mkdir(parents=True, exist_ok=True); p.write_text("isolated"); print(p)')
+    child = subprocess.run([sys.executable, '-c', command], env=env, capture_output=True, text=True, check=True)
+    assert Path(child.stdout.strip()) == expected
+    assert expected.read_text() == 'isolated'
+    assert not (tmp_path / 'main').exists()
 
 
 @pytest.fixture
