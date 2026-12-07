@@ -1,6 +1,6 @@
 # All-school progress refresh
 
-Partial update 2026-12-06T19:13:39.464305-05:00. Newly measured: tau. Other rows retain their earlier individual measurement times and source snapshots. Updated-row code: `fd069c891e3d13849f3c7864be2e7aa89722a79d`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-04T13:51:18.674671-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
+Partial update 2026-12-06T19:35:22.676770-05:00. Newly measured: ucsd. Other rows retain their earlier individual measurement times and source snapshots. Updated-row code: `4daf1641f5ed4491ddfa61bbe47915383bce6794`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-04T13:51:18.674671-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
 
 Stage 11 tracks code discovery for every unique paper, with per-lab detail in each school’s `reports/STAGE-11.md`. Code searched counts evidenced found, not-found and not-applicable outcomes; blocked searches and unreviewed candidate links remain open. Code found counts papers with a confirmed repository or code archive on GitHub or another host. These columns have their own measurement times in snapshot-ranked.json and do not change the stages 0–9 score. Unmeasured/stale means refresh with `atlas paper-code status SCHOOL --write`. See [the collection process](../../../docs/PAPER-CODE.md).
 
@@ -31,10 +31,10 @@ Stage 11 tracks code discovery for every unique paper, with per-lab detail in ea
 | 23 | ETH Zurich | 79.2 | 210 | 74.8% | 98.6% | 100% (210/210) | 31% | ✅ | 0–5, 8 | 6 (5), 7 (3), 9 (4) | 0/14,722 | 0/14,722 |
 | 24 | Cornell | 74.3 | 239 | 46.9% | 99.6% | 100% (239/239) | 63% | ✅ | 0–5, 8 | 6 (7), 7 (2), 9 (4) | stale | stale |
 | 25 | WashU | 72.7 | 74 | 45.9% | 95.9% | 100% (74/74) | 57% | ✅ | 0–5, 8 | 6 (4), 7 (3), 9 (7) | 0/2,754 | 0/2,754 |
-| 26 | PKU | 71.2 | 179 | 55.9% | 84.4% | 100% (179/179) | 56% | ✅ | 0–4, 8 | 5 (82), 6 (7), 7 (3), 9 (1) | 0/5,041 | 0/5,041 |
-| 27 | NYU | 70.4 | 222 | 37.4% | 95.5% | 100% (222/222) | 60% | ✅ | 0–5, 8 | 6 (6), 7 (3), 9 (7) | stale | stale |
-| 28 | NUS | 69.2 | 148 | 29.7% | 98.6% | 100% (148/148) | 66% | ✅ | 0–5, 8 | 6 (7), 7 (2), 9 (4) | 0/6,476 | 0/6,476 |
-| 29 | UCSD | 66.5 | 252 | 39.7% | 84.5% | 100% (252/252) | 57% | ✅ | 0–4, 8 | 5 (53), 6 (7), 7 (3), 9 (3) | 0/9,662 | 0/9,662 |
+| 26 | UCSD | 71.4 | 252 | 39.7% | 99.2% | 100% (252/252) | 56% | ✅ | 0–5, 8 | 6 (7), 7 (3), 9 (3) | stale | stale |
+| 27 | PKU | 71.2 | 179 | 55.9% | 84.4% | 100% (179/179) | 56% | ✅ | 0–4, 8 | 5 (82), 6 (7), 7 (3), 9 (1) | 0/5,041 | 0/5,041 |
+| 28 | NYU | 70.4 | 222 | 37.4% | 95.5% | 100% (222/222) | 60% | ✅ | 0–5, 8 | 6 (6), 7 (3), 9 (7) | stale | stale |
+| 29 | NUS | 69.2 | 148 | 29.7% | 98.6% | 100% (148/148) | 66% | ✅ | 0–5, 8 | 6 (7), 7 (2), 9 (4) | 0/6,476 | 0/6,476 |
 | 30 | NTU | 61.3 | 440 | 39.1% | 68.2% | 100% (440/440) | 39% | ✅ | 0–4, 8 | 5 (39), 6 (6), 7 (2), 9 (5) | stale | stale |
 | 31 | SJTU | 61.0 | 461 | 50.5% | 45.6% | 100% (461/461) | 48% | ✅ | 0–4, 8 | 5 (217), 6 (4), 7 (2), 9 (9) | 0/10,588 | 0/10,588 |
 | 32 | CUHK | 59.5 | 127 | 0.0% | 100.0% | 100% (127/127) | 55% | ✅ | 0–5, 8 | 6 (7), 7 (1), 9 (1) | stale | stale |

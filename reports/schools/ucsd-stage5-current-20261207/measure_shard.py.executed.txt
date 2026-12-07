@@ -1,0 +1,43 @@
+import os,json,runpy,hashlib,datetime,subprocess
+from pathlib import Path
+import atlas_paths as P
+import stage_gate as G
+from school_closeout import input_specs,fingerprint
+root=P.SCRATCH/'first40-stage05-20261203'/'table-ucsd-final-1207'
+index=int(os.environ['SLURM_ARRAY_TASK_ID'])
+recipe=Path(os.environ['CS_ATLAS_TOOLS']).parent/'reports/schools/easy-wins-20261126/refresh.py'
+key=json.loads((recipe.parent/'baseline.json').read_text())['school_order'][index]
+out=root/'shards'/key;out.mkdir(parents=True,exist_ok=True)
+os.environ.update(ATLAS_PROGRESS_OUT_DIR=str(out),ATLAS_PROGRESS_SHARD_COUNT='40',ATLAS_PROGRESS_SHARD_INDEX=str(index),ATLAS_PROGRESS_RESUME='1')
+# Accuracy summaries are live measured data, including locally retained rounds;
+# read their canonical data location while keeping gate code snapshot-pinned.
+G.ACCURACY_DIR=P.CODE/'accuracy'
+# Freeze an actively collected capture database through SQLite's read-only backup.
+# The gate reads this exact observed version; live collection can continue.
+import sqlite3,datetime
+snapshots={}
+if key in ('kaist','uiuc'):
+ original_data=P.data
+ source=original_data('school-captures.sqlite',key)
+ target=out/'evidence/school-captures.sqlite';target.parent.mkdir(parents=True,exist_ok=True)
+ if target.exists():target.unlink()
+ with sqlite3.connect(source.resolve().as_uri()+'?mode=ro',uri=True,timeout=120) as src, sqlite3.connect(target) as dst:
+  src.backup(dst)
+ snapshots[str(source)]={'snapshot':str(target),'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'observed_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat()}
+ def observed_data(name, school=None, *args, **kwargs):
+  return target if name=='school-captures.sqlite' and school==key else original_data(name,school,*args,**kwargs)
+ P.data=observed_data
+specs=input_specs(key)
+for folder in ['', 'round-pi2b','round-pi2c','round-pi2d']:
+ specs[str(G.ACCURACY_DIR/folder/f'summary-{key}.json')]=dict(content=True)
+for name in ['pis.json','students.json','lab_papers.jsonl.gz','student_papers.jsonl.gz','report.json','copies.json']:
+ specs[str(P.data(name,key))]=dict(content=True)
+def state():return {p:fingerprint(p,s['content'])for p,s in specs.items()}
+before=state()
+runpy.run_path(str(recipe),run_name='__main__')
+after=state();changed=[p for p in before if before[p]!=after[p]]
+d=json.loads((out/'snapshot.json').read_text());row=d['rows'][0];row['measurement_code_commit']=d['main_commit'];row['gates_code_commit']=d['main_commit'];row['gates_measured_at_utc']=row['measured_at_utc'];row['gate_accuracy_data_root']=str(G.ACCURACY_DIR);row['live_evidence_guard']=dict(before=before,after_equal=not changed,changed=changed,captured_readonly_databases=snapshots)
+(out/'snapshot.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+(out/'input-guard.json').write_text(json.dumps(dict(school=key,source_commit=d['main_commit'],changed=changed,result='pass'if not changed else'changed_retry_required',before=before),ensure_ascii=False,indent=2)+'\n')
+assert not changed,(key,changed)
+print('LATEST_STABLE_COMPLETE',key,row['pis'],flush=True)

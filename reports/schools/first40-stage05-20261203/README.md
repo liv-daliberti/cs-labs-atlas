@@ -1,10 +1,34 @@
 # Original forty schools through stage five
 
+**December 6 canonical checkpoint: 31/40 pass every gate 0–5. All 40 pass gates 0–4.** No gate or threshold was waived. Other schools retain their individual earlier observation times.
+
+UCSD is newly delivered from current-main native replay `32756840`, with independently reviewed source/cache evidence and fresh stable canonical checks. All 252 PIs, 100 student labs and 2,228 exact membership rows remain. PI–paper relationships increase from 10,606 to 12,756; student links increase from 5,051 to 5,441. The only removals are 19 individually reviewed exact PI/OpenAlex genre corrections and two poster student links; six other older claims remain through explicit editions. All previous identity anchors and seven plus two unresolved relationships remain; no unreviewed ORCID is added. The recount measures 11,557 unique papers and 6,498 local copies. [Current delivery evidence](../ucsd-stage5-current-20261207/README.md) preserves both native runs and the earlier unapplied plan.
+
+## Remaining nine schools
+
+Counts are recorded canonical findings, potentially multiple per PI. Private research and builds receive no completion credit. Exact cases and observation times are in `status.json` and `open-cases-20261206.csv`.
+
+| School | Stage-five findings |
+| --- | ---: |
+| NTU | 39 |
+| WHU | 69 |
+| PKU | 82 |
+| UESTC | 85 |
+| SEU | 114 |
+| Michigan | 157 |
+| KAIST | 209 |
+| SJTU | 217 |
+| HIT | 1,076 |
+
+## Retained earlier checkpoints
+
+The following material preserves earlier checkpoints and their then-current counts and private trials.
+
 **December 6 canonical checkpoint: 30/40 pass every gate 0–5. All 40 pass gates 0–4.** No gate or threshold was waived. Other schools retain their individual earlier observation times.
 
 NYU is newly delivered from native replay `32755504`, with a genuine independent ten-case identity review, lossless bibliography update and fresh stable canonical checks. All 222 PIs, 83 student labs, 724 exact membership rows and 1,762 student–paper links remain. PI–paper relationships increase from 7,876 to 7,877 through the source-verified Evan Johnson paper. The table recount measures 7,233 unique papers and 4,371 local copies. [Delivery and source evidence](../nyu-stage5-20261206/REPORT.md) retains the failed earlier reviews and bounded research limits.
 
-## Remaining ten schools
+### Remaining ten schools
 
 Counts are recorded canonical findings, potentially multiple per PI. Private research and builds receive no completion credit. Exact cases and observation times are in `status.json` and `open-cases-20261206.csv`.
 
@@ -21,7 +45,7 @@ Counts are recorded canonical findings, potentially multiple per PI. Private res
 | SJTU | 217 |
 | HIT | 1,076 |
 
-## Retained earlier checkpoints
+### Retained earlier checkpoints
 
 The following material preserves earlier checkpoints and their then-current counts and private trials.
 
@@ -33,7 +57,7 @@ UCSD’s first private replay reduces stage-five findings from 53 to 23, but exp
 
 The corrected private UCSD replay `32754264` preserves all 100 student labs and all 2,228 exact existing membership rows, while increasing paper-bearing labs from 213 to 243. Its 23 findings precede the ten new source-supported DBLP person bindings and the passing independent review of the unchanged Glenn Tesler per-work case. The new person bindings use the existing protocol rules and inherit no secondary ORCID or OpenAlex identifiers. Combined private replay `32754384_0` has completed with unchanged canonical inputs, all 252 PIs, all 100 student labs and all 2,228 exact membership rows retained. It reduces stage-five findings from 53 to 7. All ten person bindings now have a fresh independent original-dump review; Hu has 15 distinct DBLP keys (16 raw coauthor incidences), and Belkin has four conservative keys representing two titles and their editions. No UCSD delivery is counted yet.
 
-### Remaining eleven schools
+#### Remaining eleven schools
 
 Counts are findings, potentially multiple per PI. Prepared identities and private builds receive no canonical completion credit. Exact named cases and evidence times are in `status.json` and `open-cases-20261206.csv`.
 
@@ -53,7 +77,7 @@ Counts are findings, potentially multiple per PI. Prepared identities and privat
 
 The retained original identity proposals include 145 suggestions for still-unanchored PIs. They require individual source review. Prepared source-owned publication leads for PKU, SEU and UESTC remain proposals, not accepted global identities.
 
-### Retained earlier checkpoints
+#### Retained earlier checkpoints
 
 The following material preserves the earlier source-repair and verification history. Its counts, pending states and job numbers describe those historical checkpoints.
 
@@ -66,7 +90,7 @@ No gate or threshold was waived. The checkpoint passed 7,014 tests (23 skipped).
 the original identity audit are counted only for PIs still missing an anchor;
 they are not accepted identities or completed gates.
 
-#### Remaining thirteen schools
+##### Remaining thirteen schools
 
 These are stage-five **findings**, which can include multiple findings per PI.
 The right column describes private native packages and does not replace the
@@ -126,7 +150,7 @@ SJTU's first native attempt timed out at 55 minutes. Retry `32720868`, with
 48 GiB, completed in 54:10; a separate post-run receipt confirms unchanged
 canonical inputs. Its remaining findings include an independent identity audit.
 
-#### Latest verified repairs
+##### Latest verified repairs
 
 Native array `32721492`, pinned to `0072b5d1a`, completed both private builds
 with unchanged canonical inputs. HIT has 1,219 findings; NUS has two. These
@@ -183,7 +207,7 @@ The independent ZJU identity audit reviewed its fixed 50-row sample and all
 original reasons preserved. The same draw retains both failed verdicts as
 fixed, passing the existing two-failure limit; no redraw or waiver was used.
 
-#### Scientific repairs and limits
+##### Scientific repairs and limits
 
 - The official retained DBLP dump was re-extracted for the seventeen original
   failures. Missing local bibliography records caused many apparent empty labs.
@@ -211,7 +235,7 @@ Independent review remains required where the existing stage-five audit rules
 apply. New source matches and prospective repairs are preparation until reviewed;
 they do not count toward completed schools until verified and delivered.
 
-#### Evidence and verification
+##### Evidence and verification
 
 `promotion/` records exact delivered bytes, original producer provenance and
 backup paths for Harvard and WashU. `source-repair-replays/` preserves native
@@ -228,7 +252,7 @@ The first delivered branch passed the full Slurm test suite, repository lint,
 all 61 charter checks and the secret scan. Later source repairs require the same
 landing checks before integration. Nothing was pushed or released.
 
-#### Current source verification
+##### Current source verification
 
 Native array `32723728` tests the source-backed UMD faculty observations, Winter
 doctoral-research span and exact ZJU TC-YOLO date repair. The original publisher

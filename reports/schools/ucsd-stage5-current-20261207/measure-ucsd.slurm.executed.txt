@@ -1,0 +1,17 @@
+#!/bin/bash
+#SBATCH --job-name=stage5-table-delta
+#SBATCH --partition=all
+#SBATCH --exclude=node302,node014,node805,node808,node806
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=16G
+#SBATCH --time=00:30:00
+#SBATCH --array=38
+#SBATCH --output=/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/table-ucsd-final-1207/measure-%A-%a.log
+set -euo pipefail
+export TMPDIR=/dev/shm
+export CS_ATLAS_CODE=/n/fs/resemble/homogenizing-science/code
+. "$CS_ATLAS_CODE/paths.sh"
+. "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
+export PYTHONPATH="$CS_ATLAS_TOOLS"
+export LD_LIBRARY_PATH="$CS_ATLAS_ENV/atlas/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+"$CS_ATLAS_PY" -u /n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/table-ucsd-final-1207/measure-shard.py

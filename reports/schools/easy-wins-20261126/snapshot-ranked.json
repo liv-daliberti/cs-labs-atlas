@@ -1,7 +1,7 @@
 {
   "started_at_utc": "2026-12-06T17:06:00.103496+00:00",
-  "generated_at_eastern": "2026-12-06T19:13:39.464305-05:00",
-  "main_commit": "fd069c891e3d13849f3c7864be2e7aa89722a79d",
+  "generated_at_eastern": "2026-12-06T19:35:22.676770-05:00",
+  "main_commit": "4daf1641f5ed4491ddfa61bbe47915383bce6794",
   "release": "2026-11-07",
   "definition_students": "PIs with at least one student-role row under R-STU-34, independently recounted from students.json. Postdocs, staff and untyped non-student members excluded.",
   "definition_completion": "Stage3 inventory resolved: unique per-PI unwaived findings attributed with pi_states.Names.of; excluded PIs resolved, school-wide findings remain in gates.",
@@ -17430,6 +17430,643 @@
       }
     },
     {
+      "school": "ucsd",
+      "label": "UCSD",
+      "pis": 252,
+      "pis_with_students": 100,
+      "pis_with_papers": 250,
+      "student_percent": 39.682539682539684,
+      "paper_percent": 99.2063492063492,
+      "student_rows": 2228,
+      "pis_student_count_agrees": true,
+      "stored_pis_with_students": 100,
+      "report_pis_with_members": 100,
+      "built_at": "2026-12-07T00:25:30.211316Z",
+      "stage3_done": 252,
+      "stage3_total": 252,
+      "stage3_open_pi_names": [],
+      "copies": {
+        "school": "ucsd",
+        "lab_papers": 11557,
+        "local": 6498,
+        "access_cause:None": 1128,
+        "needs_access_review": 1128,
+        "not_in_catalog": 1075,
+        "identity_unconfirmed": 136,
+        "queued": 2720,
+        "local_share": 0.562,
+        "counted_at": "2026-12-07T00:35:14Z"
+      },
+      "published": true,
+      "unique_papers": 11557,
+      "pi_paper_rows": 12756,
+      "formal_release_included": false,
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 44,
+          "snapshot_works": 420614
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 1,
+          "reviewed_gap_years": 0,
+          "roster_coverage": {
+            "CSE": {
+              "partial_or_uncovered": [],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 0
+        },
+        "2": {
+          "stage": 2,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "candidates": 493,
+          "excluded_unresolved": 365,
+          "research_or_other_rank": 16,
+          "accepted": 107,
+          "faculty_not_computing": 5,
+          "excluded_unresolved_by_reason": {
+            "no_source_covers_window": 357,
+            "identity_collision": 8
+          },
+          "audit_sample": 50,
+          "audit_failed": 0,
+          "audit_seed": "bfb152171556",
+          "unresolved_roster_source_groups": 0,
+          "unresolved_roster_source_observations": 0
+        },
+        "3": {
+          "stage": 3,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "pis": 252,
+          "homes": 252,
+          "audit_homes_rows": 252,
+          "audit_homes_sample": 50,
+          "audit_homes_failed": 0,
+          "audit_homes_seed": "f29582208e7f",
+          "audit_websites_rows": 252,
+          "audit_websites_sample": 50,
+          "audit_websites_failed": 0,
+          "audit_websites_seed": "f7d45747f536"
+        },
+        "4": {
+          "stage": 4,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "contiguous_listings": 230,
+          "period": 21,
+          "gap_reviewed_unproven": 1
+        },
+        "5": {
+          "stage": 5,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "openalex": 182,
+          "dblp": 31,
+          "owned_per_work": 2,
+          "orcid": 1,
+          "dblp+openalex": 36,
+          "anchors_yield_checked": true,
+          "pi_cov_lab_papers_gap": 20,
+          "pi_cov_students_gap": 166,
+          "pi_cov_links_gap": 163,
+          "audit_identity_rows": 4,
+          "audit_identity_sample": 4,
+          "audit_identity_failed": 0,
+          "audit_identity_seed": "d7dd82897721"
+        },
+        "6": {
+          "stage": 6,
+          "gate": "fail",
+          "open": 7,
+          "items": [
+            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "students: 129 unexplained of 252",
+            "one_person: 1 unexplained of 1",
+            "recall Z: 152 of 252 PIs (60.3%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw ucsd; read 30 sampled member-list pages; student_recall.py check ucsd)",
+            "PI coverage students: 166 of 252 PIs (66%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 90, no_website 57, thin_students 14. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: ucsd: 252 PIs; gap lab_papers 20, students 166, links 163 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report ucsd",
+            "students audit missing: 2228 rows (stage_audit.py draw ucsd students, review the page with a fresh independent reviewer, record)"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "students: 129 unexplained of 252",
+            "one_person: 1 unexplained of 1",
+            "recall Z: 152 of 252 PIs (60.3%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw ucsd; read 30 sampled member-list pages; student_recall.py check ucsd)",
+            "PI coverage students: 166 of 252 PIs (66%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 90, no_website 57, thin_students 14. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: ucsd: 252 PIs; gap lab_papers 20, students 166, links 163 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report ucsd",
+            "students audit missing: 2228 rows (stage_audit.py draw ucsd students, review the page with a fresh independent reviewer, record)"
+          ],
+          "students": 100,
+          "one_person": 0,
+          "recall_pis_with_current_phd": 77,
+          "recall_zero_recorded_unreasoned": 152,
+          "recall_r1": null,
+          "recall_u": null,
+          "recall_r2": null,
+          "pi_cov_lab_papers_gap": 20,
+          "pi_cov_students_gap": 166,
+          "pi_cov_links_gap": 163,
+          "audit_students_rows": 2228
+        },
+        "7": {
+          "stage": 7,
+          "gate": "fail",
+          "open": 3,
+          "items": [
+            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "papers: 2 unexplained of 252",
+            "links: 348 unexplained of 2228"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "papers: 2 unexplained of 252",
+            "links: 348 unexplained of 2228"
+          ],
+          "papers": 250,
+          "links": 1099
+        },
+        "8": {
+          "stage": 8,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "lab_papers": 3822,
+          "local": 2242,
+          "local_share": 0.587,
+          "copy_target": 0.85,
+          "copy_target_met": false
+        },
+        "9": {
+          "stage": 9,
+          "gate": "fail",
+          "open": 3,
+          "items": [
+            "accuracy: accuracy/summary-ucsd.json missing (accuracy/sample.py --school ucsd, then the verdicts and summarize.py)",
+            "stale: stage-2-gate.json is older than cs-related-review.json; the recorded gate no longer describes the data (`atlas stage-gate ucsd 2 --record` re-evaluates and records it)",
+            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate ucsd 3 --record` re-evaluates and records it)"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "accuracy: accuracy/summary-ucsd.json missing (accuracy/sample.py --school ucsd, then the verdicts and summarize.py)",
+            "stale: stage-2-gate.json is older than cs-related-review.json; the recorded gate no longer describes the data (`atlas stage-gate ucsd 2 --record` re-evaluates and records it)",
+            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate ucsd 3 --record` re-evaluates and records it)"
+          ]
+        }
+      },
+      "sources": {
+        "pis.json": "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/pis.json",
+        "students.json": "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/students.json",
+        "report.json": "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/report.json",
+        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/home-departments.json",
+        "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/lab-websites.json",
+        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/lab_papers.jsonl.gz",
+        "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/census-faculty.json",
+        "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/gap-year-evidence.json",
+        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
+        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/census-overrides-school.json",
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/table-ucsd-final-1207/shards/ucsd/copy-counts/ucsd/copies.json"
+      },
+      "source_signatures": {
+        "pis.json": [
+          1796603590010533000,
+          1936465
+        ],
+        "students.json": [
+          1796603592164968000,
+          1802591
+        ],
+        "report.json": [
+          1796603605842659000,
+          656252
+        ],
+        "home-departments-school.json": [
+          1796058386179078000,
+          378394
+        ],
+        "lab-websites.json": [
+          1796056840735150000,
+          1007044
+        ],
+        "lab_papers.jsonl.gz": [
+          1796603594330905000,
+          15416389
+        ],
+        "census-faculty.json": [
+          1796058386003788000,
+          1514018
+        ],
+        "gap-year-evidence.json": [
+          1796056840720177000,
+          79031
+        ],
+        "shared_census_overrides": [
+          1796229885832167000,
+          1514140
+        ],
+        "school_census_overrides": [
+          1796056840565462000,
+          846304
+        ],
+        "copies.json": [
+          1796603714768252000,
+          2184341
+        ]
+      },
+      "inputs_changed_during_read": [],
+      "measured_at_utc": "2026-12-07T00:35:22.609917+00:00",
+      "seconds": 67.43,
+      "measurement_code_commit": "4daf1641f5ed4491ddfa61bbe47915383bce6794",
+      "gates_code_commit": "4daf1641f5ed4491ddfa61bbe47915383bce6794",
+      "gates_measured_at_utc": "2026-12-07T00:35:22.609917+00:00",
+      "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
+      "live_evidence_guard": {
+        "before": {
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/census-faculty.json": {
+            "bytes": 1514018,
+            "sha256": "f57770c054f2489fdd3c830a5cf1f70fee5832cbc4fe28204c1888ad2e9e2b3a"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/census-faculty-hierarchy.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/collection.json.gz": {
+            "bytes": 7604,
+            "sha256": "4b09f4846eb901a9cc15ccde5af86b792deabb88d63a113d629b729741473b4f"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/listings/derived/listings.json": {
+            "bytes": 780536,
+            "sha256": "80f10c6e22439c60c9ceddb1259c2d441053f0cd56f87492622fc5c00d4d9f68"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/listings/derived/coverage.json": {
+            "bytes": 7353,
+            "sha256": "57a0a244bb4aac14b3da7d3125e2059534dd082f89e4c34bb1c112c5b5cc8fed"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/work/dblp-recovered.jsonl.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/work/labpage-recovered.jsonl.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/work/labpage-pubs.jsonl.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/hosts.json": {
+            "bytes": 18518,
+            "sha256": "3f8d43c26c77e83dfe8ebdb1e02708d495d188658419d88eaca13c12fa295285"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/openalex-sweep.sqlite": {
+            "bytes": 318455808,
+            "modified_ns": 1795550962526612000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/openalex-sweep.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/openalex-sweep.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/pi-works.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/pi-works.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/pi-works.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/dblp_pubs.json.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/relation-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/relation-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/relation-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/pubs-pages.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/pubs-pages.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/pubs-pages.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/gap-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/gap-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/gap-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/few-students-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/few-students-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/few-students-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/thesis-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/thesis-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/thesis-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/cs-related-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/cs-related-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/cs-related-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-audit-captures.sqlite": {
+            "bytes": 24801280,
+            "modified_ns": 1796058384693237000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-audit-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-audit-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/school-captures.sqlite": {
+            "bytes": 67518464,
+            "modified_ns": 1796422845854170000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/school-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/school-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/listings/raw/captures.sqlite": {
+            "bytes": 851968,
+            "modified_ns": 1795553420153389000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/listings/raw/captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/listings/raw/captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/bulletin-listing-sources.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/live-listing-sources.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/release-corrections.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/gap-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/few-students-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/undated-capture-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/surname-adviser-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/thesis-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/roster-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/group-source-evidence.json": {
+            "bytes": 2999271,
+            "sha256": "ca6babe72e189fe6c9cfb812b4fa15431b18f5469c6b0c9b30f3756c4bcc926b"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/defense-adviser-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/thesis-committee-chair-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/department-directory-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/thesis-held-years-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/labpage-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/extra-lab-pages.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/student-decisions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/cv-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/wikidata-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/lab-coverage-reasons.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/publisher-publications.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/recovery-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/labpage-additions.json": {
+            "bytes": 237256,
+            "sha256": "9c45f62db903367ac85bab0ebf32e93b4374498f81637a9aa41d282f12b6a7c1"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/labpage-acceptance.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/lab-websites.json": {
+            "bytes": 1007044,
+            "sha256": "59f2e3821b5d5b7a8eb2ffd2e6e48e39a53ee17cb9be4acddfc789af23ff4fc9"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/host-alias-rule.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/person-websites.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/profile-links.json": {
+            "bytes": 12331,
+            "sha256": "d7f3bf20eff456814982028b9abb99ae42e7b1fc9fdb2ef8b98ce6ec58d34845"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/person-website-review.json": {
+            "bytes": 47608,
+            "sha256": "e1690673973e7eedd5da0d8f82357981b30cf3778053e35c88a3078c9a42de1e"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/lab-websites-sweep.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/relation-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/pi-publication-lists.json": {
+            "bytes": 109901,
+            "sha256": "baa6c696a91588d2b052270eecd7f1af2f355ec7477ee68f41ac4a94c236e040"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/cs-related-review.json": {
+            "bytes": 1250257,
+            "sha256": "6e9d0809e832bf9011d1d1000dcc4ba2a233553fc40aa1122c224c3dba999017"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/excluded-unresolved-audit.json": {
+            "bytes": 39238,
+            "sha256": "4e9fbeb2cdffd26c56261e9da788f381c21051ccf55c2e91d159a9a89ddf1ba5"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/audit-homes.json": {
+            "bytes": 51301,
+            "sha256": "2e49796106bc93a047f195411b1141cfdeb98c53ff99ee50b9f1a8572210aac7"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/audit-websites.json": {
+            "bytes": 44261,
+            "sha256": "139bdafaf82653bc9e03a873cbf807a2faa25d2686982c97617af1ead402d6d3"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/audit-identity.json": {
+            "bytes": 8654,
+            "sha256": "137f0284de7448810323782ec2503288381c4cd3ba110aff5c8ae4f980d589ba"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/audit-students.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/missing-pi-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/openalex-identity-review.json": {
+            "bytes": 299363,
+            "sha256": "5aab9c67a012e674477163c278c03c09df2e36bdea4ca589a0431cf6e89129cc"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/census-overrides-school.json": {
+            "bytes": 846304,
+            "sha256": "c8c909f223c48edd3a958849ec3e12074be75ba785d49dd036d4f4e0b043ad66"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/identity-bindings-school.json": {
+            "bytes": 158178,
+            "sha256": "77ace2e5229ffd0def4433dffb2f2d210571ed0d684927a94a1c6cb880b36da3"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/post-snapshot-works.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/person-urls.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/census-additions.json": {
+            "bytes": 307435,
+            "sha256": "8d0e2a890022b09a4abcc95cb2db047720fb54d14ee7b1add9885d61b6272fe1"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/paper-claim-review.json": {
+            "bytes": 62485,
+            "sha256": "52e855e8bdcace6371ee21a8532758cb6a447fb2d25840cdb9e1d0c11a8c81fa"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/publication-date-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/publication-page-review.json": {
+            "bytes": 1215,
+            "sha256": "bcb5362abb70a64fe4e9529b34abd777c85240e0d285c5ab46ff6b535ece0577"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/student-link-exclusions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/paper-title-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/paper-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/member-paper-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/student-authorship-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/cs-related-hand.json": {
+            "bytes": 52515,
+            "sha256": "24862bf1eb4d675100c957b35bec8c0fe275ad928e7233f18d979f4d11ee0758"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/cs-related-source-exclusions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/census-name-aliases.json": {
+            "bytes": 826,
+            "sha256": "1401d5df63f26f7f8f365bb01009713c3100e810d9c728433ca3b28c1892a274"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/profile-romanization.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/faculty-periods.json": {
+            "bytes": 33250,
+            "sha256": "dbf406b0b8650eb2cbcd768edfa1d6addf3f717f2bf5da77868ab687dfb1223f"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json": {
+            "bytes": 1514140,
+            "sha256": "4007be4d9d7ab624048b309e504a3b713e976f040f3e749b1cd6f9a24f0b7289"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json": {
+            "bytes": 229388,
+            "sha256": "e89337603303a16a40e466164b1c7876be72436505ce5c869bc4d21eb44aa5f2"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json": {
+            "bytes": 187283,
+            "sha256": "443355771b0d028fe6046f1b0e126ada1d8f9157afa69f668bc468a31887ed7c"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json": {
+            "bytes": 24827,
+            "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json": {
+            "bytes": 1465564,
+            "sha256": "42d5c1e12d8bd3559b3425e3fa70e638a8c6e38f25e19c8b904f2ab9ec81f9c9"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json": {
+            "bytes": 59420,
+            "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json": {
+            "bytes": 39227,
+            "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json": {
+            "bytes": 84479,
+            "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
+          },
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames": {
+            "kind": "directory",
+            "modified_ns": 1794018234172490000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/dblp-dump-persons-school.json.gz": {
+            "bytes": 4239533,
+            "modified_ns": 1796603586000628000
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/dblp-dump-pages-school.json.gz": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/pi-basis-evidence.json": {
+            "bytes": 91353,
+            "sha256": "3304320a511ed018117afcddfc9e5a099686c060755a11824f7f78e1b5df3c6a"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/defense-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/directory-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/gap-year-evidence.json": {
+            "bytes": 79031,
+            "sha256": "f8ba04d363519c6239ed39805bdc3b1c331c331cac5db42a23172a05630cb0db"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/profile-year-evidence.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/home-department-decisions.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/labpage-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-audit-discovery.jsonl": {
+            "bytes": 638626,
+            "sha256": "e77230c5b504460c6bc03724140dc15513a153d42e0e4764f69c29655ea2f36d"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-audit-discovery.done.json": {
+            "bytes": 164,
+            "sha256": "2d47720be42258c6ead8dedebb5f674e8da02698e1bb2e3bb284c5959fbd4f7c"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-audit-history.jsonl": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/labpage-handcheck.json": {
+            "bytes": 1243,
+            "sha256": "f8f5b328217666d3f062be9c12616f2293cf84e0aaf30d29ed85a98a44f1cf24"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/gate-exceptions.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json": {
+            "bytes": 2883,
+            "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/tobagi-review.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json": {
+            "bytes": 10833,
+            "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/listings-input.json": null,
+          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl": {
+            "bytes": 1139286,
+            "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/few-students-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/gap-input.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/cs-related-home-departments.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/departures-20261031.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/catalog-listing-sources.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/historical-source-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/faculty-directory-identity-matches.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/home-department-rules.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/missed-labs-review.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/listings/raw/catalog-captures.sqlite": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/listings/raw/catalog-captures.sqlite-journal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/listings/raw/catalog-captures.sqlite-wal": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/home-departments.json": {
+            "bytes": 378394,
+            "sha256": "1a62f1a6f9bbfe945a9f1c1dcb991fa22f719dfaaebf833eba3300cbeef817b5"
+          },
+          "/dev/shm/atlas-code-od2961-32757163/schools/ucsd.toml": {
+            "bytes": 27705,
+            "sha256": "74a81dbc12a3cdd8c55ae0ea1dfe006fa73be48e5181f9bbeb16536d6d9b5497"
+          },
+          "/n/fs/resemble/homogenizing-science/code/accuracy/summary-ucsd.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2b/summary-ucsd.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2c/summary-ucsd.json": null,
+          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2d/summary-ucsd.json": null,
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/pis.json": {
+            "bytes": 1936465,
+            "sha256": "d5d1c76ab80c23119de828705a0592e6475ac6a4ce8438014e93276ca981dc48"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/students.json": {
+            "bytes": 1802591,
+            "sha256": "07c7b9bcfdf498f95bfa9dd3921514fb7be3479103008f3370580b937514bfc0"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/lab_papers.jsonl.gz": {
+            "bytes": 15416389,
+            "sha256": "8d594e0d067a5dbbb0c4b923a865b614a21fce4d665fc70e7e865be779ffa15c"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/student_papers.jsonl.gz": {
+            "bytes": 387900,
+            "sha256": "235cac9ad247c70eaf1874519323bfd5e36ca8cdfa18e062cbd040b554e2f253"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/report.json": {
+            "bytes": 656252,
+            "sha256": "2ebd59cce6a1d108b3865439e9e8d6b319e8c4376725286cb901c3d2a07a06a0"
+          },
+          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/copies.json": {
+            "bytes": 1573099,
+            "sha256": "2ad184f98d72fa960c50d3c9984b45507181a20c85ff599db3bb84db0373f4fb"
+          }
+        },
+        "after_equal": true,
+        "changed": [],
+        "captured_readonly_databases": {}
+      },
+      "score_components": {
+        "students": 0.39682539682539686,
+        "papers": 0.992063492063492,
+        "homes_websites": 1.0,
+        "gates": 0.7,
+        "copies": 0.5622566409967985
+      },
+      "completion_score": 71.36859815599973,
+      "unmeasured_components": [],
+      "score_provisional": false,
+      "completion_score_max": 71.36859815599973,
+      "rank": 26,
+      "paper_code": {
+        "gate": "stale",
+        "summary": null,
+        "measured_at": "2026-12-04T18:57:23+00:00"
+      }
+    },
+    {
       "school": "pku",
       "label": "PKU",
       "pis": 179,
@@ -18239,7 +18876,7 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 71.23533173230904,
-      "rank": 26,
+      "rank": 27,
       "paper_code": {
         "school": "pku",
         "stage": 11,
@@ -18971,7 +19608,7 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 70.35845094368528,
-      "rank": 27,
+      "rank": 28,
       "paper_code": {
         "gate": "stale",
         "summary": null,
@@ -19608,7 +20245,7 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 69.2437690933676,
-      "rank": 28,
+      "rank": 29,
       "paper_code": {
         "school": "nus",
         "stage": 11,
@@ -19632,767 +20269,6 @@
           "pending": 6476,
           "candidates": 0,
           "open": 6476,
-          "search_share": 0.0,
-          "code_share": 0.0
-        }
-      }
-    },
-    {
-      "school": "ucsd",
-      "label": "UCSD",
-      "pis": 252,
-      "pis_with_students": 100,
-      "pis_with_papers": 213,
-      "student_percent": 39.682539682539684,
-      "paper_percent": 84.52380952380952,
-      "student_rows": 2228,
-      "pis_student_count_agrees": true,
-      "stored_pis_with_students": 100,
-      "report_pis_with_members": 100,
-      "built_at": "2026-12-04T21:55:42.177591Z",
-      "stage3_done": 252,
-      "stage3_total": 252,
-      "stage3_open_pi_names": [],
-      "copies": {
-        "school": "ucsd",
-        "lab_papers": 9662,
-        "local": 5519,
-        "access_cause:None": 1060,
-        "needs_access_review": 1060,
-        "not_in_catalog": 368,
-        "identity_unconfirmed": 126,
-        "queued": 2589,
-        "local_share": 0.571,
-        "counted_at": "2026-12-06T17:15:00Z"
-      },
-      "published": true,
-      "unique_papers": 9662,
-      "pi_paper_rows": 10606,
-      "formal_release_included": false,
-      "gates": {
-        "0": {
-          "stage": 0,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "hosts": 44,
-          "snapshot_works": 420614
-        },
-        "1": {
-          "stage": 1,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "departments": 1,
-          "reviewed_gap_years": 0,
-          "roster_coverage": {
-            "CSE": {
-              "partial_or_uncovered": [],
-              "has_roster_source": true
-            }
-          },
-          "roster_years_open": 0
-        },
-        "2": {
-          "stage": 2,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "candidates": 493,
-          "excluded_unresolved": 365,
-          "research_or_other_rank": 16,
-          "accepted": 107,
-          "faculty_not_computing": 5,
-          "excluded_unresolved_by_reason": {
-            "no_source_covers_window": 357,
-            "identity_collision": 8
-          },
-          "audit_sample": 50,
-          "audit_failed": 0,
-          "audit_seed": "bfb152171556",
-          "unresolved_roster_source_groups": 0,
-          "unresolved_roster_source_observations": 0
-        },
-        "3": {
-          "stage": 3,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "pis": 252,
-          "homes": 252,
-          "audit_homes_rows": 252,
-          "audit_homes_sample": 50,
-          "audit_homes_failed": 0,
-          "audit_homes_seed": "f29582208e7f",
-          "audit_websites_rows": 252,
-          "audit_websites_sample": 50,
-          "audit_websites_failed": 0,
-          "audit_websites_seed": "f7d45747f536"
-        },
-        "4": {
-          "stage": 4,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "contiguous_listings": 230,
-          "period": 21,
-          "gap_reviewed_unproven": 1
-        },
-        "5": {
-          "stage": 5,
-          "gate": "fail",
-          "open": 53,
-          "items": [
-            "Jeanne Ferrante: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Pradeep K. Khosla: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Ingolf Krueger: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Falko Kuester: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Carlos Jensen: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Mikhail Belkin: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Virginia de Sa: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Zhiting Hu: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Babak Salimi: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Edward Wang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Xiaolong Wang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Yang Zheng: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Hao Zhang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Sadik C. Esener: anchors yield 0 papers (OpenAlex)",
-            "Pradeep K. Khosla: anchors yield 0 papers (no anchor)",
-            "Ingolf Krueger: anchors yield 0 papers (DBLP)",
-            "Carlos Jensen: anchors yield 0 papers (no anchor)",
-            "Marcelo Mattar: anchors yield 0 papers (OpenAlex)",
-            "Mikio Aoi: anchors yield 0 papers (OpenAlex)",
-            "Mikhail Belkin: anchors yield 0 papers (no anchor)",
-            "Virginia de Sa: anchors yield 0 papers (no anchor)",
-            "Sylvia Herbert: anchors yield 0 papers (OpenAlex)",
-            "Zhiting Hu: anchors yield 0 papers (no anchor)",
-            "Lilly Irani: anchors yield 0 papers (OpenAlex)",
-            "Yian Ma: anchors yield 0 papers (OpenAlex)",
-            "Arya Mazumdar: anchors yield 0 papers (OpenAlex)",
-            "Gal Mishne: anchors yield 0 papers (OpenAlex)",
-            "Babak Salimi: anchors yield 0 papers (no anchor)",
-            "Berk Ustun: anchors yield 0 papers (OpenAlex)",
-            "Edward Wang: anchors yield 0 papers (no anchor)",
-            "Xiaolong Wang: anchors yield 0 papers (no anchor)",
-            "Yusu Wang: anchors yield 0 papers (OpenAlex)",
-            "Haijun Xia: anchors yield 0 papers (OpenAlex)",
-            "Xinyu Zhang: anchors yield 0 papers (OpenAlex)",
-            "Yatish Turakhia: anchors yield 0 papers (OpenAlex)",
-            "Yang Zheng: anchors yield 0 papers (no anchor)",
-            "David Danks: anchors yield 0 papers (OpenAlex)",
-            "Haojian Jin: anchors yield 0 papers (OpenAlex)",
-            "Tauhidur Rahman: anchors yield 0 papers (OpenAlex)",
-            "Hao Zhang: anchors yield 0 papers (no anchor)",
-            "Leon Bergen: anchors yield 0 papers (OpenAlex)",
-            "Bhaskar D. Rao: anchors yield 0 papers (DBLP)",
-            "Frank Würthwein: anchors yield 0 papers (DBLP)",
-            "Jacques Verstraëte: anchors yield 0 papers (DBLP)",
-            "Javier M. Duarte: anchors yield 0 papers (DBLP)",
-            "Kenneth Kreutz-Delgado: anchors yield 0 papers (DBLP)",
-            "Laurence B. Milstein: anchors yield 0 papers (DBLP)",
-            "Ramesh R. Rao: anchors yield 0 papers (DBLP)",
-            "Tianhao Wang: anchors yield 0 papers (DBLP)",
-            "Wei Wang: anchors yield 0 papers (DBLP)",
-            "Yu-Hwa Lo: anchors yield 0 papers (DBLP)",
-            "Yu-Xiang Wang: anchors yield 0 papers (DBLP)",
-            "identity audit missing: 1 rows (stage_audit.py draw ucsd identity, review the page with a fresh independent reviewer, record)"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "Jeanne Ferrante: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Pradeep K. Khosla: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Ingolf Krueger: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Falko Kuester: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Carlos Jensen: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Mikhail Belkin: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Virginia de Sa: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Zhiting Hu: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Babak Salimi: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Edward Wang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Xiaolong Wang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Yang Zheng: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Hao Zhang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Sadik C. Esener: anchors yield 0 papers (OpenAlex)",
-            "Pradeep K. Khosla: anchors yield 0 papers (no anchor)",
-            "Ingolf Krueger: anchors yield 0 papers (DBLP)",
-            "Carlos Jensen: anchors yield 0 papers (no anchor)",
-            "Marcelo Mattar: anchors yield 0 papers (OpenAlex)",
-            "Mikio Aoi: anchors yield 0 papers (OpenAlex)",
-            "Mikhail Belkin: anchors yield 0 papers (no anchor)",
-            "Virginia de Sa: anchors yield 0 papers (no anchor)",
-            "Sylvia Herbert: anchors yield 0 papers (OpenAlex)",
-            "Zhiting Hu: anchors yield 0 papers (no anchor)",
-            "Lilly Irani: anchors yield 0 papers (OpenAlex)",
-            "Yian Ma: anchors yield 0 papers (OpenAlex)",
-            "Arya Mazumdar: anchors yield 0 papers (OpenAlex)",
-            "Gal Mishne: anchors yield 0 papers (OpenAlex)",
-            "Babak Salimi: anchors yield 0 papers (no anchor)",
-            "Berk Ustun: anchors yield 0 papers (OpenAlex)",
-            "Edward Wang: anchors yield 0 papers (no anchor)",
-            "Xiaolong Wang: anchors yield 0 papers (no anchor)",
-            "Yusu Wang: anchors yield 0 papers (OpenAlex)",
-            "Haijun Xia: anchors yield 0 papers (OpenAlex)",
-            "Xinyu Zhang: anchors yield 0 papers (OpenAlex)",
-            "Yatish Turakhia: anchors yield 0 papers (OpenAlex)",
-            "Yang Zheng: anchors yield 0 papers (no anchor)",
-            "David Danks: anchors yield 0 papers (OpenAlex)",
-            "Haojian Jin: anchors yield 0 papers (OpenAlex)",
-            "Tauhidur Rahman: anchors yield 0 papers (OpenAlex)",
-            "Hao Zhang: anchors yield 0 papers (no anchor)",
-            "Leon Bergen: anchors yield 0 papers (OpenAlex)",
-            "Bhaskar D. Rao: anchors yield 0 papers (DBLP)",
-            "Frank Würthwein: anchors yield 0 papers (DBLP)",
-            "Jacques Verstraëte: anchors yield 0 papers (DBLP)",
-            "Javier M. Duarte: anchors yield 0 papers (DBLP)",
-            "Kenneth Kreutz-Delgado: anchors yield 0 papers (DBLP)",
-            "Laurence B. Milstein: anchors yield 0 papers (DBLP)",
-            "Ramesh R. Rao: anchors yield 0 papers (DBLP)",
-            "Tianhao Wang: anchors yield 0 papers (DBLP)",
-            "Wei Wang: anchors yield 0 papers (DBLP)",
-            "Yu-Hwa Lo: anchors yield 0 papers (DBLP)",
-            "Yu-Xiang Wang: anchors yield 0 papers (DBLP)",
-            "identity audit missing: 1 rows (stage_audit.py draw ucsd identity, review the page with a fresh independent reviewer, record)"
-          ],
-          "openalex": 182,
-          "dblp": 19,
-          "orcid": 1,
-          "owned_per_work": 1,
-          "dblp+openalex": 36,
-          "anchors_yield_checked": true,
-          "pi_cov_lab_papers_gap": 56,
-          "pi_cov_students_gap": 166,
-          "pi_cov_links_gap": 177,
-          "audit_identity_rows": 1
-        },
-        "6": {
-          "stage": 6,
-          "gate": "fail",
-          "open": 7,
-          "items": [
-            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "students: 129 unexplained of 252",
-            "one_person: 1 unexplained of 1",
-            "recall Z: 152 of 252 PIs (60.3%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
-            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw ucsd; read 30 sampled member-list pages; student_recall.py check ucsd)",
-            "PI coverage students: 166 of 252 PIs (66%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 90, no_website 57, thin_students 14. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: ucsd: 252 PIs; gap lab_papers 56, students 166, links 177 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report ucsd",
-            "students audit missing: 2228 rows (stage_audit.py draw ucsd students, review the page with a fresh independent reviewer, record)"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "students: 129 unexplained of 252",
-            "one_person: 1 unexplained of 1",
-            "recall Z: 152 of 252 PIs (60.3%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
-            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw ucsd; read 30 sampled member-list pages; student_recall.py check ucsd)",
-            "PI coverage students: 166 of 252 PIs (66%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: website_without_members 90, no_website 57, thin_students 14. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: ucsd: 252 PIs; gap lab_papers 56, students 166, links 177 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report ucsd",
-            "students audit missing: 2228 rows (stage_audit.py draw ucsd students, review the page with a fresh independent reviewer, record)"
-          ],
-          "students": 100,
-          "one_person": 0,
-          "recall_pis_with_current_phd": 77,
-          "recall_zero_recorded_unreasoned": 152,
-          "recall_r1": null,
-          "recall_u": null,
-          "recall_r2": null,
-          "pi_cov_lab_papers_gap": 56,
-          "pi_cov_students_gap": 166,
-          "pi_cov_links_gap": 177,
-          "audit_students_rows": 2228
-        },
-        "7": {
-          "stage": 7,
-          "gate": "fail",
-          "open": 3,
-          "items": [
-            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "papers: 36 unexplained of 252",
-            "links: 324 unexplained of 2228"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "papers: 36 unexplained of 252",
-            "links: 324 unexplained of 2228"
-          ],
-          "papers": 213,
-          "links": 991
-        },
-        "8": {
-          "stage": 8,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "lab_papers": 3822,
-          "local": 2242,
-          "local_share": 0.587,
-          "copy_target": 0.85,
-          "copy_target_met": false
-        },
-        "9": {
-          "stage": 9,
-          "gate": "fail",
-          "open": 3,
-          "items": [
-            "accuracy: accuracy/summary-ucsd.json missing (accuracy/sample.py --school ucsd, then the verdicts and summarize.py)",
-            "stale: stage-2-gate.json is older than cs-related-review.json; the recorded gate no longer describes the data (`atlas stage-gate ucsd 2 --record` re-evaluates and records it)",
-            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate ucsd 3 --record` re-evaluates and records it)"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "accuracy: accuracy/summary-ucsd.json missing (accuracy/sample.py --school ucsd, then the verdicts and summarize.py)",
-            "stale: stage-2-gate.json is older than cs-related-review.json; the recorded gate no longer describes the data (`atlas stage-gate ucsd 2 --record` re-evaluates and records it)",
-            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate ucsd 3 --record` re-evaluates and records it)"
-          ]
-        }
-      },
-      "sources": {
-        "pis.json": "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/pis.json",
-        "students.json": "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/students.json",
-        "report.json": "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/report.json",
-        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/home-departments.json",
-        "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/lab-websites.json",
-        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/lab_papers.jsonl.gz",
-        "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/census-faculty.json",
-        "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/gap-year-evidence.json",
-        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
-        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/ucsd/copy-counts/ucsd/copies.json"
-      },
-      "source_signatures": {
-        "pis.json": [
-          1796421340287663000,
-          1845755
-        ],
-        "students.json": [
-          1796421340419058000,
-          1802591
-        ],
-        "report.json": [
-          1796421345776493000,
-          299166
-        ],
-        "home-departments-school.json": [
-          1796058386179078000,
-          378394
-        ],
-        "lab-websites.json": [
-          1796056840735150000,
-          1007044
-        ],
-        "lab_papers.jsonl.gz": [
-          1796058385733021000,
-          2544270
-        ],
-        "census-faculty.json": [
-          1796058386003788000,
-          1514018
-        ],
-        "gap-year-evidence.json": [
-          1796056840720177000,
-          79031
-        ],
-        "shared_census_overrides": [
-          1796229885832167000,
-          1514140
-        ],
-        "school_census_overrides": [
-          1796056840565462000,
-          846304
-        ],
-        "copies.json": [
-          1796577301032552000,
-          1834916
-        ]
-      },
-      "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-06T17:15:09.812436+00:00",
-      "seconds": 127.13,
-      "measurement_code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "gates_code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "gates_measured_at_utc": "2026-12-06T17:15:09.812436+00:00",
-      "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
-      "live_evidence_guard": {
-        "before": {
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/census-faculty.json": {
-            "bytes": 1514018,
-            "sha256": "f57770c054f2489fdd3c830a5cf1f70fee5832cbc4fe28204c1888ad2e9e2b3a"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/census-faculty-hierarchy.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/collection.json.gz": {
-            "bytes": 7604,
-            "sha256": "4b09f4846eb901a9cc15ccde5af86b792deabb88d63a113d629b729741473b4f"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/listings/derived/listings.json": {
-            "bytes": 780536,
-            "sha256": "80f10c6e22439c60c9ceddb1259c2d441053f0cd56f87492622fc5c00d4d9f68"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/listings/derived/coverage.json": {
-            "bytes": 7353,
-            "sha256": "57a0a244bb4aac14b3da7d3125e2059534dd082f89e4c34bb1c112c5b5cc8fed"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/work/dblp-recovered.jsonl.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/work/labpage-recovered.jsonl.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/work/labpage-pubs.jsonl.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/hosts.json": {
-            "bytes": 18518,
-            "sha256": "3f8d43c26c77e83dfe8ebdb1e02708d495d188658419d88eaca13c12fa295285"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/openalex-sweep.sqlite": {
-            "bytes": 318455808,
-            "modified_ns": 1795550962526612000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/openalex-sweep.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/openalex-sweep.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/pi-works.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/pi-works.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/pi-works.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/dblp_pubs.json.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/relation-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/relation-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/relation-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/pubs-pages.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/pubs-pages.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/pubs-pages.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/gap-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/gap-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/gap-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/few-students-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/few-students-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/few-students-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/thesis-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/thesis-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/thesis-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/cs-related-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/cs-related-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/cs-related-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-audit-captures.sqlite": {
-            "bytes": 24801280,
-            "modified_ns": 1796058384693237000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-audit-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-audit-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/school-captures.sqlite": {
-            "bytes": 67518464,
-            "modified_ns": 1796422845854170000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/school-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/school-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/listings/raw/captures.sqlite": {
-            "bytes": 851968,
-            "modified_ns": 1795553420153389000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/listings/raw/captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/listings/raw/captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/bulletin-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/live-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/release-corrections.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/gap-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/few-students-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/undated-capture-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/surname-adviser-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/thesis-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/roster-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/group-source-evidence.json": {
-            "bytes": 619833,
-            "sha256": "3c67dfe7cdbe79579eedec13d6e05b626bf0ce82f12a0e247712a2ffd4b617e3"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/defense-adviser-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/thesis-committee-chair-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/department-directory-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/thesis-held-years-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/labpage-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/extra-lab-pages.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/student-decisions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/cv-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/wikidata-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/lab-coverage-reasons.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/publisher-publications.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/recovery-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/labpage-additions.json": {
-            "bytes": 237256,
-            "sha256": "9c45f62db903367ac85bab0ebf32e93b4374498f81637a9aa41d282f12b6a7c1"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/labpage-acceptance.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/lab-websites.json": {
-            "bytes": 1007044,
-            "sha256": "59f2e3821b5d5b7a8eb2ffd2e6e48e39a53ee17cb9be4acddfc789af23ff4fc9"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/host-alias-rule.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/person-websites.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/profile-links.json": {
-            "bytes": 12331,
-            "sha256": "d7f3bf20eff456814982028b9abb99ae42e7b1fc9fdb2ef8b98ce6ec58d34845"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/person-website-review.json": {
-            "bytes": 47608,
-            "sha256": "e1690673973e7eedd5da0d8f82357981b30cf3778053e35c88a3078c9a42de1e"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/lab-websites-sweep.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/relation-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/pi-publication-lists.json": {
-            "bytes": 106792,
-            "sha256": "cce987a7e6ead7ff499c84a3d8dc77803ee1e2b56c09ce2424d8a9fe3f0855e5"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/cs-related-review.json": {
-            "bytes": 1250257,
-            "sha256": "6e9d0809e832bf9011d1d1000dcc4ba2a233553fc40aa1122c224c3dba999017"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/excluded-unresolved-audit.json": {
-            "bytes": 39238,
-            "sha256": "4e9fbeb2cdffd26c56261e9da788f381c21051ccf55c2e91d159a9a89ddf1ba5"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/audit-homes.json": {
-            "bytes": 51301,
-            "sha256": "2e49796106bc93a047f195411b1141cfdeb98c53ff99ee50b9f1a8572210aac7"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/audit-websites.json": {
-            "bytes": 44261,
-            "sha256": "139bdafaf82653bc9e03a873cbf807a2faa25d2686982c97617af1ead402d6d3"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/audit-identity.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/audit-students.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/missing-pi-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/openalex-identity-review.json": {
-            "bytes": 299363,
-            "sha256": "5aab9c67a012e674477163c278c03c09df2e36bdea4ca589a0431cf6e89129cc"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/census-overrides-school.json": {
-            "bytes": 846304,
-            "sha256": "c8c909f223c48edd3a958849ec3e12074be75ba785d49dd036d4f4e0b043ad66"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/identity-bindings-school.json": {
-            "bytes": 47894,
-            "sha256": "9ab3340bade4096a6a68b2a6f2c6cf029c5444a96cd337940f54aadcd88f32c1"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/post-snapshot-works.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/person-urls.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/census-additions.json": {
-            "bytes": 307435,
-            "sha256": "8d0e2a890022b09a4abcc95cb2db047720fb54d14ee7b1add9885d61b6272fe1"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/paper-claim-review.json": {
-            "bytes": 62485,
-            "sha256": "52e855e8bdcace6371ee21a8532758cb6a447fb2d25840cdb9e1d0c11a8c81fa"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/publication-date-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/publication-page-review.json": {
-            "bytes": 1215,
-            "sha256": "bcb5362abb70a64fe4e9529b34abd777c85240e0d285c5ab46ff6b535ece0577"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/student-link-exclusions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/paper-title-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/paper-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/member-paper-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/student-authorship-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/cs-related-hand.json": {
-            "bytes": 52515,
-            "sha256": "24862bf1eb4d675100c957b35bec8c0fe275ad928e7233f18d979f4d11ee0758"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/cs-related-source-exclusions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/census-name-aliases.json": {
-            "bytes": 826,
-            "sha256": "1401d5df63f26f7f8f365bb01009713c3100e810d9c728433ca3b28c1892a274"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/profile-romanization.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/faculty-periods.json": {
-            "bytes": 33250,
-            "sha256": "dbf406b0b8650eb2cbcd768edfa1d6addf3f717f2bf5da77868ab687dfb1223f"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json": {
-            "bytes": 1514140,
-            "sha256": "4007be4d9d7ab624048b309e504a3b713e976f040f3e749b1cd6f9a24f0b7289"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json": {
-            "bytes": 229388,
-            "sha256": "e89337603303a16a40e466164b1c7876be72436505ce5c869bc4d21eb44aa5f2"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json": {
-            "bytes": 187283,
-            "sha256": "443355771b0d028fe6046f1b0e126ada1d8f9157afa69f668bc468a31887ed7c"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json": {
-            "bytes": 24827,
-            "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json": {
-            "bytes": 2764151,
-            "sha256": "2ce200ceeb12ad9e8de22282f5d48c701ab3e9d9c28e8528b3288d5407eb5d37"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json": {
-            "bytes": 59420,
-            "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json": {
-            "bytes": 39227,
-            "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json": {
-            "bytes": 84479,
-            "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames": {
-            "kind": "directory",
-            "modified_ns": 1794018234172490000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/dblp-dump-persons-school.json.gz": {
-            "bytes": 1482812,
-            "modified_ns": 1795571672642877000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/dblp-dump-pages-school.json.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/pi-basis-evidence.json": {
-            "bytes": 91353,
-            "sha256": "3304320a511ed018117afcddfc9e5a099686c060755a11824f7f78e1b5df3c6a"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/defense-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/directory-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/gap-year-evidence.json": {
-            "bytes": 79031,
-            "sha256": "f8ba04d363519c6239ed39805bdc3b1c331c331cac5db42a23172a05630cb0db"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/profile-year-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/home-department-decisions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/labpage-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-audit-discovery.jsonl": {
-            "bytes": 638626,
-            "sha256": "e77230c5b504460c6bc03724140dc15513a153d42e0e4764f69c29655ea2f36d"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-audit-discovery.done.json": {
-            "bytes": 164,
-            "sha256": "2d47720be42258c6ead8dedebb5f674e8da02698e1bb2e3bb284c5959fbd4f7c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/raw/labpage-audit-history.jsonl": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/labpage-handcheck.json": {
-            "bytes": 1243,
-            "sha256": "f8f5b328217666d3f062be9c12616f2293cf84e0aaf30d29ed85a98a44f1cf24"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/gate-exceptions.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json": {
-            "bytes": 2883,
-            "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/tobagi-review.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json": {
-            "bytes": 10833,
-            "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/listings-input.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl": {
-            "bytes": 1139286,
-            "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/few-students-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/gap-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/cs-related-home-departments.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/departures-20261031.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/catalog-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/historical-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/faculty-directory-identity-matches.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/home-department-rules.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/reviewed/missed-labs-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/listings/raw/catalog-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/listings/raw/catalog-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/listings/raw/catalog-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/home-departments.json": {
-            "bytes": 378394,
-            "sha256": "1a62f1a6f9bbfe945a9f1c1dcb991fa22f719dfaaebf833eba3300cbeef817b5"
-          },
-          "/dev/shm/atlas-code-od2961-32753803/schools/ucsd.toml": {
-            "bytes": 27705,
-            "sha256": "74a81dbc12a3cdd8c55ae0ea1dfe006fa73be48e5181f9bbeb16536d6d9b5497"
-          },
-          "/n/fs/resemble/homogenizing-science/code/accuracy/summary-ucsd.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2b/summary-ucsd.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2c/summary-ucsd.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2d/summary-ucsd.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/pis.json": {
-            "bytes": 1845755,
-            "sha256": "4f555a018de02ddeb76c48c731c7abee38e234453de0dd468e55cb15db492716"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/students.json": {
-            "bytes": 1802591,
-            "sha256": "07c7b9bcfdf498f95bfa9dd3921514fb7be3479103008f3370580b937514bfc0"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/lab_papers.jsonl.gz": {
-            "bytes": 2544270,
-            "sha256": "738bed92745f3c9f78d44763f6f9adabe137e1ac51d3b8a618f484c930efd41b"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/student_papers.jsonl.gz": {
-            "bytes": 351229,
-            "sha256": "8787dff9689fd3faf6e7987fdde6b6fd57a705323cdad47938d18009f1db1425"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/report.json": {
-            "bytes": 299166,
-            "sha256": "1e9be467afde4e46cf595fe887f71a3e413b35cbab88bc3284aba903c56ba784"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/copies.json": {
-            "bytes": 1573099,
-            "sha256": "2ad184f98d72fa960c50d3c9984b45507181a20c85ff599db3bb84db0373f4fb"
-          }
-        },
-        "after_equal": true,
-        "changed": [],
-        "captured_readonly_databases": {}
-      },
-      "score_components": {
-        "students": 0.39682539682539686,
-        "papers": 0.8452380952380952,
-        "homes_websites": 1.0,
-        "gates": 0.6,
-        "copies": 0.5712067894845788
-      },
-      "completion_score": 66.5215917043696,
-      "unmeasured_components": [],
-      "score_provisional": false,
-      "completion_score_max": 66.5215917043696,
-      "rank": 29,
-      "paper_code": {
-        "school": "ucsd",
-        "stage": 11,
-        "measured_at": "2026-12-04T18:57:23+00:00",
-        "gate": "fail",
-        "source": {
-          "path": "/n/fs/resemble/homogenizing-science/schools/ucsd/derived/lab_papers.jsonl.gz",
-          "available": true,
-          "mtime_ns": 1796058385733021000,
-          "bytes": 2544270,
-          "inventory_sha256": "03e0ab89f5b909bb6151d4e0655bcad17d521a010de345455232929feefe2e00"
-        },
-        "review_signature": null,
-        "summary": {
-          "papers": 9662,
-          "searched": 0,
-          "found": 0,
-          "not_found": 0,
-          "not_applicable": 0,
-          "blocked": 0,
-          "pending": 9662,
-          "candidates": 0,
-          "open": 9662,
           "search_share": 0.0,
           "code_share": 0.0
         }
@@ -33494,9 +33370,9 @@
         "students.json": "/n/fs/resemble/homogenizing-science/schools/northwestern/derived/students.json",
         "report.json": "/n/fs/resemble/homogenizing-science/schools/northwestern/derived/report.json",
         "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/northwestern/derived/lab_papers.jsonl.gz",
-        "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/northwestern/derived/census-faculty.json",
-        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/northwestern/derived/home-departments.json",
-        "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/northwestern/reviewed/lab-websites.json"
+        "census-faculty.json": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/retained-northwestern-measurement-1207/census-faculty.json",
+        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/retained-northwestern-measurement-1207/home-departments.json",
+        "lab-websites.json": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/retained-northwestern-measurement-1207/lab-websites.json"
       },
       "source_signatures": {
         "pis.json": [
@@ -95027,13 +94903,13 @@
     },
     {
       "school": "ucsd",
-      "source_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "started_at_utc": "2026-12-06T17:13:02.683701+00:00",
-      "measured_at_utc": "2026-12-06T17:15:09.812436+00:00",
-      "snapshot": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/ucsd/snapshot.json",
-      "snapshot_sha256": "1f4480e72ff9641920eadde437093c93ba066449726c8ceae24100a996d6686c",
-      "guard": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/ucsd/input-guard.json",
-      "guard_sha256": "c1b547919560318e8a9e4000f7b9dec004a8d4a9362f84d830512806ae581b50"
+      "source_commit": "4daf1641f5ed4491ddfa61bbe47915383bce6794",
+      "started_at_utc": "2026-12-07T00:34:15.170363+00:00",
+      "measured_at_utc": "2026-12-07T00:35:22.609917+00:00",
+      "snapshot": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/table-ucsd-final-1207/shards/ucsd/snapshot.json",
+      "snapshot_sha256": "8f285f51bca5025fd5ed1b00bad4189b7830ee60806eb1532fb51d1a9fb99ac5",
+      "guard": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/table-ucsd-final-1207/shards/ucsd/input-guard.json",
+      "guard_sha256": "b0c629d9dc0aef94d3ef39b004cae208cfbe6fa5dbdc33d760d7eb6934c1eb29"
     },
     {
       "school": "northeastern",
@@ -95102,11 +94978,11 @@
   },
   "refresh_scope": {
     "remeasured_schools": [
-      "tau"
+      "ucsd"
     ],
-    "note": "Other scientific observations retain their recorded measurement times and source snapshots."
+    "note": "Other scientific and code-discovery observations retain their own recorded measurement times and source snapshots."
   },
-  "generated_at_utc": "2026-12-07T00:13:39.464305+00:00",
+  "generated_at_utc": "2026-12-07T00:42:32.211303+00:00",
   "onboarding": {
     "generated_at_utc": "2026-12-04T18:51:18.674671+00:00",
     "generated_at_eastern": "2026-12-04T13:51:18.674671-05:00",
@@ -149414,9 +149290,9 @@
             "students.json": "/n/fs/resemble/homogenizing-science/schools/northwestern/derived/students.json",
             "report.json": "/n/fs/resemble/homogenizing-science/schools/northwestern/derived/report.json",
             "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/northwestern/derived/lab_papers.jsonl.gz",
-            "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/northwestern/derived/census-faculty.json",
-            "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/northwestern/derived/home-departments.json",
-            "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/northwestern/reviewed/lab-websites.json"
+            "census-faculty.json": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/retained-northwestern-measurement-1207/census-faculty.json",
+            "home-departments-school.json": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/retained-northwestern-measurement-1207/home-departments.json",
+            "lab-websites.json": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/retained-northwestern-measurement-1207/lab-websites.json"
           },
           "source_signatures": {
             "pis.json": [
