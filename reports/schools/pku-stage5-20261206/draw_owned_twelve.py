@@ -58,7 +58,8 @@ print('ACTUAL_OWNED_TWELVE_DRAW',draw['seed'],draw['sample_hash'],draw['populati
 """
 subprocess.run([sys.executable, '-u', '-c', code, str(OUT)], env=env, check=True)
 draw = json.loads((OUT / 'frozen-draw.json').read_text())
-old_path = P.SCRATCH / 'stage5-pku-fixed11-independent-20261206' / 'overlay' / 'hierarchy' / 'pku' / 'reviewed' / 'audit-identity.json'
+old_overlay = P.SCRATCH / 'stage5-pku-fixed11-independent-20261206' / 'overlay'
+old_path = O.out_part(old_overlay, 'pku', 'reviewed', layout='split') / 'audit-identity.json'
 old = json.loads(old_path.read_text())
 comparison = {k: dict(before=fp, current=draw['population'].get(k), unchanged=draw['population'].get(k) == fp) for k, fp in old['population'].items()}
 receipt = dict(source_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], private_overlay=str(OVERLAY),
