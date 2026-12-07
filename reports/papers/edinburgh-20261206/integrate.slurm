@@ -27,6 +27,9 @@ for name in ['pis.json','report.json','dblp-dump-persons-school.json.gz','dblp-d
     assert path.is_relative_to(private),(name,path)
     print('PRIVATE PATH VERIFIED',name,path,flush=True)
 CHECK
+if [ -f "$EDINBURGH_REPORT/orcid-supplement/all-years-api-proposals.json.gz" ]; then
+  "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/edinburgh-20261206/merge_window_queries.py"
+fi
 if [ -f "$EDINBURGH_REPORT/all-years-api-proposals.json.gz" ]; then
   "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/edinburgh-20261206/merge_all_years.py"
 fi
