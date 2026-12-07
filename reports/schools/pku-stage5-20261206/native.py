@@ -58,6 +58,23 @@ def facts(folder):
     }
 
 
+# Every newly added bounded papers explanation must be recognized by the actual
+# stock coverage reader, rather than only the looser yield text check.
+from types import SimpleNamespace
+import pi_coverage as PC
+coverage_reasons = read(O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of()) / 'lab-coverage-reasons.json')
+coverage_checks = {name: PC.reason_ok(SimpleNamespace(reasons=coverage_reasons), name, ('papers',))
+                   for name, row in coverage_reasons.items() if row.get('papers')}
+assert coverage_checks and all(coverage_checks.values()), ('Malformed bounded papers evidence', coverage_checks)
+previous_private_overlay = ROOT / os.environ.get('ATLAS_PKU_PREVIOUS_POSITIVE_OVERLAY', 'final-bounded-owned-audit-successor/overlay')
+previous_private_folder = O.out_part(previous_private_overlay, KEY, 'derived', layout=O.layout_of())
+name_preflight = OVERLAY.parent / 'pre-native-name-preservation.json'
+assert hashlib.sha256(name_preflight.read_bytes()).hexdigest() == 'a64ee195e655d4e998306564ccaed268e2098e534e18a6bc560ca701044be4f0'
+preflight = read(name_preflight)
+assert all(c['all_previous_forms_preserved'] and not c['missing'] for c in preflight['checks'])
+current_name_pairs = {tuple(pair) for pair in preflight['current_names']}
+latest_previous_names = {(p['pi'], n) for p in read(previous_private_folder / 'pis.json') for n in p.get('names') or []}
+assert latest_previous_names <= current_name_pairs, ('Latest previous name forms missing before native', sorted(latest_previous_names-current_name_pairs))
 before = state()
 admitted = facts(ROOT / 'admitted')
 private_env = dict(os.environ, CS_ATLAS_CODE=str(OVERLAY), CS_ATLAS_WORK=str(OVERLAY),
@@ -92,7 +109,6 @@ candidate = facts(O.out_part(OVERLAY, KEY, 'derived', layout=O.layout_of()))
 comparison = {k: dict(before=len(admitted[k]), after=len(candidate[k]), missing=sorted(admitted[k] - candidate[k]), added=sorted(candidate[k] - admitted[k])) for k in admitted}
 # The previous private native failed solely on the missing admitted comma-name.
 # Preserve its other measured positive facts too, while restoring that old form.
-previous_private_folder = O.out_part(ROOT / 'final-bounded-owned-audit-successor' / 'overlay', KEY, 'derived', layout=O.layout_of())
 previous_private = facts(previous_private_folder)
 previous_private_comparison = {k: dict(before=len(previous_private[k]), after=len(candidate[k]),
     missing=sorted(previous_private[k] - candidate[k]), added=sorted(candidate[k] - previous_private[k])) for k in previous_private}
@@ -171,8 +187,11 @@ private_changed = [p for p, s in private_before.items() if C.fingerprint(p, s['c
 receipt = dict(school=KEY, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], canonical_unchanged=not changed,
                changed_canonical_inputs=changed, preservation=comparison,
                previous_private_positive_fact_preservation=previous_private_comparison,
+               previous_private_positive_overlay=str(previous_private_overlay),
+               stock_bounded_papers_reason_checks=coverage_checks,
                all_previous_private_positive_facts_preserved=not any(v['missing'] for v in previous_private_comparison.values()),
                full_prior_name_preflight_sha256=hashlib.sha256(name_preflight.read_bytes()).hexdigest(),
+               latest_previous_name_forms_preserved_before_native=len(latest_previous_names),
                all_private_native_inputs_unchanged=not private_changed, changed_private_native_inputs=private_changed,
                approved_calendar_metadata_updates=calendar_updates,
                approved_faculty_period_updates=period_updates,
