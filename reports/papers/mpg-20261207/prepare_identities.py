@@ -69,12 +69,12 @@ def main():
                 # Only independently matching ORCIDs become trusted query targets.
                 trusted=common or (person.get('orcid',[]) if not orcids and len(person.get('orcid',[]))==1 and overlap else [])
                 b['orcid']=list(dict.fromkeys(b.get('orcid',[])+p.get('orcid',[])+trusted))
-                if set(person.get('orcid',[]))-set(common) and common:b['dblp_orcid_review']=dict(allowed=common,why='Only original bibliography ORCIDs also observed on the reviewed in-scope author are admitted; other profile identifiers stay held.',reviewed_by=REVIEWER,reviewed_on='2026-12-06')
+                if set(person.get('orcid',[]))-set(common) and common:b['dblp_orcid_review']=dict(allowed=common,why='Only original bibliography ORCIDs also observed on the reviewed in-scope author are admitted; other profile identifiers stay held.',evidence=[dict(orcid=o,url=pid,sha256=x['sha256'],quote='https://orcid.org/'+o) for o in common])
                 new_names=[re.sub(r'\s+\d{4}$','',n) for n in person['names'] if re.sub(r'\s+\d{4}$','',n) not in p['names']]
                 if new_names:alias_leads.append(dict(pi=name,dblp=pid,aliases=new_names,source=b['dblp_evidence']))
         if name=='Philipp Müller':
             b=bindings.setdefault(name,{})
-            b['dblp_orcid_review']=dict(allowed=[],why='Legacy bibliography retained; ownership of its two ORCID identifiers remains unresolved. Neither becomes a trusted query identifier in this batch.',reviewed_by=REVIEWER,reviewed_on='2026-12-06')
+            b['dblp_orcid_review']=dict(allowed=[],why='Legacy bibliography retained; ownership of its two ORCID identifiers remains unresolved. Neither becomes a trusted query identifier in this batch.',evidence=[])
         if b is not None and not b:bindings.pop(name,None)
         review.append(dict(pi=name,openalex=ids,dblp_added=chosen,status='reviewed_identity' if ids else 'held_source_identity',held_reason=decisions.get('hold_reasons',{}).get(name)))
     path.write_text(json.dumps(bindings,indent=1,ensure_ascii=False)+'\n')

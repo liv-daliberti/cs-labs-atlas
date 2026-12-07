@@ -15,8 +15,6 @@ export CS_ATLAS_LISTINGS="$MPG_PRIVATE_ROOT/listings"
 . "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
 export PYTHONPATH="$CS_ATLAS_TOOLS"
 recipe="$CS_ATLAS_SNAPSHOT/reports/papers/mpg-20261207"
-"$CS_ATLAS_PY" -u "$recipe/merge_window_queries.py"
-"$CS_ATLAS_PY" -u "$recipe/merge_all_years.py"
 "$CS_ATLAS_PY" -u "$recipe/prepare_private.py"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/pi_hierarchy.py" mpg --force
 "$CS_ATLAS_PY" -u "$recipe/verify_trial.py"
