@@ -28,6 +28,9 @@ def main():
     proposals=read(OUT/'identity-proposals.json');decisions=read(OUT/'review-decisions.json');assert decisions['automatic_proposals_reviewed']
     accepted={n:v['openalex'] for n,v in proposals['auto'].items() if n not in decisions.get('held',[])};accepted.update(decisions['accepted'])
     source=list(map(json.loads,gzip.open(OUT/'openalex-source-works.jsonl.gz','rt')))
+    owned_records=OUT/'owned-doi-identity-records.json.gz'
+    if owned_records.exists():
+        source += [r['record'] for r in json.load(gzip.open(owned_records,'rt'))['records']]
     at_school=school_test('rutgers');by_aid=collections.defaultdict(list);all_by_aid=collections.defaultdict(list)
     for w in source:
         for a in w.get('authorships',[]):

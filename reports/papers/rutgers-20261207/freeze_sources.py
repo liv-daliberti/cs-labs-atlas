@@ -22,10 +22,16 @@ def main():
     wanted += [e for ps in decisions['owned_bibliographies'].values() for e in ps.values()]
     cache = sqlite3.connect((OUT / 'history-captures.sqlite').as_uri() + '?mode=ro', uri=True)
     original = sqlite3.connect(P.data('school-captures.sqlite', 'rutgers').as_uri() + '?mode=ro', uri=True)
+    profiles=json.load(gzip.open(OUT/'integration-dblp-xml.json.gz','rt'))['profiles']
     retained = {}
     for proof in wanted:
         sha = proof['sha256']
         if sha in retained:
+            continue
+        if proof.get('source_type')=='official_bulk_profile':
+            raw=profiles[proof['url']]['body'].encode()
+            assert hashlib.sha256(raw).hexdigest()==sha
+            retained[sha]=dict(url=proof['url'],sha256=sha,raw_base64=base64.b64encode(raw).decode(),source_type='official_bulk_profile')
             continue
         row = cache.execute('select body from pages where sha256=? and status=200', (sha,)).fetchone()
         if not row:

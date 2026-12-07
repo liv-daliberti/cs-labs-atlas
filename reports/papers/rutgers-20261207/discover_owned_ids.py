@@ -21,7 +21,10 @@ def main():
     pis = {p['pi']: p for p in json.loads(P.data('pis.json', 'rutgers').read_text())}
     client = oa_api.Client(cap=100, kind='rutgers-owned-doi-identities', floor=3000)
     records, leads = [], {}
+    only=json.loads(Path(os.environ['RUTGERS_TARGET_FILE']).read_text()) if os.environ.get('RUTGERS_TARGET_FILE') else None
     for name, profiles in decisions['owned_bibliographies'].items():
+        if only is not None and name not in only:
+            continue
         pubs = [pub for pid,proof in profiles.items() for pub in people[pid]['pubs'] if (not proof.get('publication_keys') or pub['key'] in proof['publication_keys']) and 2016 <= (pub.get('year') or 0) <= 2026]
         pubs.sort(key=lambda p: p.get('year', 0), reverse=True)
         dois = list(dict.fromkeys(ndoi(d) for p in pubs for d in p.get('dois', [])))[:8]
@@ -44,7 +47,7 @@ def main():
                         hits[aid].add(doi)
         leads[name] = {aid: sorted(ds) for aid, ds in hits.items()}
         print(name, leads[name], flush=True)
-    with gzip.open(OUT / 'owned-doi-identity-records.json.gz', 'wt') as f:
+    with gzip.open(OUT / os.environ.get('RUTGERS_IDENTITY_RECORDS','owned-doi-identity-records.json.gz'), 'wt') as f:
         json.dump(dict(calls=client.requests, records=records, leads=leads), f, ensure_ascii=False)
 
 
