@@ -4,6 +4,7 @@ import gzip
 import hashlib
 import json
 import os
+import sqlite3
 from pathlib import Path
 import atlas_paths as P
 
@@ -39,7 +40,11 @@ def main():
     artifacts={str(f.relative_to(OUT)):dict(bytes=f.stat().st_size,sha256=sha(f))for f in sorted(set(files))}
     assert all(v['bytes']<100*1024*1024 for v in artifacts.values()),'Artifact exceeds public repository single-file limit'
     native={name:dict(path=str(P.data(name,'usc')),sha256=sha(P.data(name,'usc')))for name in ['pis.json','lab_papers.jsonl.gz','students.json','student_papers.jsonl.gz','report.json']}
-    result=dict(school='usc',code_commit=os.environ.get('CS_ATLAS_SNAPSHOT_COMMIT'),canonical=os.environ.get('USC_CANONICAL')=='1',artifacts=artifacts,primary_originals=originals,reviewed_inputs=reviewed,native_outputs=native,notes=['All enumerated primary-original response bytes match their source SHA256.','Three superseded generic navigation captures lack originals and are never used as faculty or paper evidence.','HTTP paper-link availability was not exhaustively tested. No source holds were bypassed.'])
+    frozen=P.data('openalex-sweep.sqlite','usc');expected=json.loads((OUT/'receipt.json').read_text())
+    assert sha(frozen)==expected['inputs']['openalex-sweep.sqlite']['sha256'],'Frozen institutional source changed'
+    with sqlite3.connect(frozen.as_uri()+'?mode=ro',uri=True)as connection: frozen_count=connection.execute('select count(*) from works').fetchone()[0]
+    assert frozen_count==expected['sweep_works_scanned']==130067
+    result=dict(frozen_institutional_source=dict(path=str(frozen),sha256=sha(frozen),works=frozen_count,unchanged_from_initial_collection=True),school='usc',code_commit=os.environ.get('CS_ATLAS_SNAPSHOT_COMMIT'),canonical=os.environ.get('USC_CANONICAL')=='1',artifacts=artifacts,primary_originals=originals,reviewed_inputs=reviewed,native_outputs=native,notes=['All enumerated primary-original response bytes match their source SHA256.','Three superseded generic navigation captures lack originals and are never used as faculty or paper evidence.','HTTP paper-link availability was not exhaustively tested. No source holds were bypassed.'])
     (OUT/'manifest.json').write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n')
     print('Manifest artifacts',len(artifacts),'verified primary original responses',len(originals),flush=True)
 
