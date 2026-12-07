@@ -49,6 +49,7 @@ def prepare():
     assert hashlib.sha256(original.read_bytes()).hexdigest() == baseline['sha256'], 'Original canonical PI package changed during identity review'
     pis = read_json(original)
     aliases = read_json(OUT / 'name-aliases.json')
+    assert all(v.get('review_status')=='reviewed_publication_name' for v in aliases.values()), 'Discovery aliases require explicit source review'
     archive = json.load(gzip.open(OUT / 'dblp-persons.json.gz', 'rt'))
     proposals = read_json(OUT / 'identity-proposals.json')
     bindings = read_json(P.data('identity-bindings-school.json', KEY)) if P.data('identity-bindings-school.json', KEY).exists() else {}

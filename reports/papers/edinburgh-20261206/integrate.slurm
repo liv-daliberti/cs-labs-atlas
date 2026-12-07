@@ -15,6 +15,7 @@ export CS_ATLAS_LISTINGS="$EDINBURGH_PRIVATE_ROOT/listings"
 . "${CS_ATLAS_CODE:?}/paths.sh"
 . "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
 export PYTHONPATH="$CS_ATLAS_TOOLS"
+"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/edinburgh-20261206/review_aliases.py"
 "$CS_ATLAS_PY" - <<'CHECK'
 import os
 from pathlib import Path

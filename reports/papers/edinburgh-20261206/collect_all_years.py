@@ -15,7 +15,7 @@ OUT=Path(os.environ['EDINBURGH_REPORT'])
 
 
 def main():
-    bindings=json.loads(P.reviewed_path('identity-bindings-school.json','edinburgh',code=OUT.parents[2]).read_text())
+    bindings=json.loads(P.data('identity-bindings-school.json','edinburgh').read_text())
     pis=json.loads(P.data('pis.json','edinburgh').read_text())
     known={(r['pi'],r['openalex']) for r in csv.DictReader((OUT/'papers.csv').open()) if r['openalex']}
     cl=oa_api.Client(cap=650,kind='edinburgh-full-2016-2026-inventory',floor=3000)
@@ -24,18 +24,19 @@ def main():
         for p in pis:
             ids=sorted(set(bindings.get(p['pi'],{}).get('openalex',[])+p.get('reviewedOpenAlex',[])))
             names=list(dict.fromkeys(p['names']+bindings.get(p['pi'],{}).get('aliases',[])))
-            if not ids:
-                receipts.append(dict(pi=p['pi'],status='no_reviewed_openalex_target'));continue
+            orcids=sorted({o.rsplit('/',1)[-1] for o in bindings.get(p['pi'],{}).get('orcid',[])+p.get('orcid',[])})
+            if not ids and not orcids:
+                receipts.append(dict(pi=p['pi'],status='no_reviewed_author_or_orcid_target'));continue
             matcher=Name(names);count=matches=new=0;cursor='*';error=None
             try:
                 for _ in range(30):
-                    filt='author.id:'+'|'.join(a.rsplit('/',1)[-1] for a in ids)+',from_publication_date:2016-01-01,to_publication_date:2026-12-31'
+                    filt=('author.id:'+'|'.join(a.rsplit('/',1)[-1] for a in ids) if ids else 'author.orcid:'+'|'.join(orcids))+',from_publication_date:2016-01-01,to_publication_date:2026-12-31'
                     doc,_headers=cl.get('works',dict(filter=filt,per_page=200,cursor=cursor),kind='owned-author-window')
                     works=(doc or {}).get('results') or []
                     for w in works:
                         count+=1
                         if w.get('type') in NOT_PAPERS or str(w.get('publication_date') or '')>TODAY:continue
-                        authors=[a for a in w.get('authorships',[]) if (a.get('author') or {}).get('id') in ids and at_school(a) and matcher.match(a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or '')]
+                        authors=[a for a in w.get('authorships',[]) if ((a.get('author') or {}).get('id') in ids or (not ids and str((a.get('author') or {}).get('orcid') or '').rsplit('/',1)[-1] in orcids)) and at_school(a) and matcher.match(a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or '')]
                         if not authors:continue
                         matches+=1;retained.write(json.dumps(dict(pi=p['pi'],record=w),ensure_ascii=False)+'\n')
                         if (p['pi'],w['id']) in known:continue
