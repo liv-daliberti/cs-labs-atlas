@@ -1,10 +1,27 @@
 """Only admitted PI/source links may reach canonical recovery inputs."""
 import gzip
+import hashlib
 import json
 
 import pytest
 
 import cv50_integrate as I
+
+
+def test_qualified_inputs_are_bound_to_the_audited_bytes(tmp_path, monkeypatch):
+    monkeypatch.setattr(I.R, 'OUT', tmp_path)
+    root = tmp_path / 'qualified-inputs'
+    files = {}
+    for kind in ('dblp', 'labpage'):
+        file = I.P.data(kind + '-recovered.jsonl.gz', 'mit', root=root, layout='flat')
+        file.parent.mkdir(parents=True, exist_ok=True)
+        file.write_bytes(gzip.compress(b''))
+        files['mit/' + kind] = dict(sha256=hashlib.sha256(file.read_bytes()).hexdigest(), rows=0)
+    (root / 'qualification.json').write_text(json.dumps({'files': files}))
+    assert I.qualified_inputs('mit') == {'dblp': [], 'labpage': []}
+    file.write_bytes(gzip.compress(b'{"pi":"Other PI"}\n'))
+    with pytest.raises(ValueError, match='Qualified recovery input changed'):
+        I.qualified_inputs('mit')
 
 
 def test_package_validation_loads_the_actual_snapshot_schema(tmp_path):

@@ -54,6 +54,22 @@ def admitted_inputs(school):
     return selected
 
 
+def qualified_inputs(school):
+    """Source-qualified observations; the ensuing normal build decides admission."""
+    root = R.OUT / 'qualified-inputs'
+    manifest = json.loads((root / 'qualification.json').read_text())
+    selected = {}
+    for kind in ('dblp', 'labpage'):
+        file = P.data(kind + '-recovered.jsonl.gz', school, root=root, layout='flat')
+        expected = manifest['files'][school + '/' + kind]
+        if hashlib.sha256(file.read_bytes()).hexdigest() != expected['sha256']:
+            raise ValueError('Qualified recovery input changed: ' + school + '/' + kind)
+        selected[kind] = rows(file)
+        if len(selected[kind]) != expected['rows']:
+            raise ValueError('Qualified recovery count changed')
+    return selected
+
+
 def merge(existing, proposed, keyfield):
     """Preserve existing rows verbatim; insert each new PI/source pair once."""
     result = list(existing)
@@ -136,7 +152,7 @@ def apply(school):
     receipt = directory / 'result.json'
     if receipt.exists():
         return json.loads(receipt.read_text())
-    selected = admitted_inputs(school)
+    selected = qualified_inputs(school) if os.environ.get('CV50_QUALIFIED_INPUTS') == '1' else admitted_inputs(school)
     if not any(selected.values()):
         result = dict(school=school, status='no_new_native_admissions', labs=[])
     else:
