@@ -1,0 +1,3 @@
+# Northwestern second publication recovery — 2016–2026
+
+Baseline: 127 accepted PIs, 1,529 admitted PI–paper links, 1,419 distinct native work IDs and 109 labs with papers. The first inventory contains 10,224 candidate associations, including 8,812 unadmitted rows. Most faculty currently have only a 2026 role proof; only four have explicit faculty periods. This second pass searches full-window author identities and primary faculty histories, prioritizing the 18 labs without admitted papers and unproved historical years. The existing listing-continuity policy remains false. Native additions require the existing identity, institutional authorship, appointment, type and edition checks.
