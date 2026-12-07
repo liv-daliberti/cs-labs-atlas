@@ -1,6 +1,6 @@
 # All-school progress refresh
 
-Partial update 2026-12-07T01:07:12.172235-05:00. Newly measured: pku. Other rows retain their earlier individual measurement times and source snapshots. Updated-row code: `58d7cbb383a7646daedd662c1963783741c60556`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-04T13:51:18.674671-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
+Partial update 2026-12-07T03:49:37.120970-05:00. Newly measured: stonybrook. Other rows retain their earlier individual measurement times and source snapshots. Updated-row code: `d272dd0442d0ec2db09f8233fc9717039c7fba7d`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-04T13:51:18.674671-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
 
 Stage 11 tracks code discovery for every unique paper, with per-lab detail in each school’s `reports/STAGE-11.md`. Code searched counts evidenced found, not-found and not-applicable outcomes; blocked searches and unreviewed candidate links remain open. Code found counts papers with a confirmed repository or code archive on GitHub or another host. These columns have their own measurement times in snapshot-ranked.json and do not change the stages 0–9 score. Unmeasured/stale means refresh with `atlas paper-code status SCHOOL --write`. See [the collection process](../../../docs/PAPER-CODE.md).
 
@@ -36,7 +36,7 @@ Stage 11 tracks code discovery for every unique paper, with per-lab detail in ea
 | 28 | NYU | 70.4 | 222 | 37.4% | 95.5% | 100% (222/222) | 60% | ✅ | 0–5, 8 | 6 (6), 7 (3), 9 (7) | stale | stale |
 | 29 | NUS | 69.2 | 148 | 29.7% | 98.6% | 100% (148/148) | 66% | ✅ | 0–5, 8 | 6 (7), 7 (2), 9 (4) | 0/6,476 | 0/6,476 |
 | 30 | NTU | 61.3 | 440 | 39.1% | 68.2% | 100% (440/440) | 39% | ✅ | 0–4, 8 | 5 (39), 6 (6), 7 (2), 9 (5) | stale | stale |
-| 31 | SJTU | 61.0 | 461 | 50.5% | 45.6% | 100% (461/461) | 48% | ✅ | 0–4, 8 | 5 (217), 6 (4), 7 (2), 9 (9) | 0/10,588 | 0/10,588 |
+| 31 | SJTU | 61.0 | 461 | 50.5% | 45.6% | 100% (461/461) | 48% | ✅ | 0–4, 8 | 5 (217), 6 (4), 7 (2), 9 (9) | stale | stale |
 | 32 | CUHK | 59.5 | 127 | 0.0% | 100.0% | 100% (127/127) | 55% | ✅ | 0–5, 8 | 6 (7), 7 (1), 9 (1) | stale | stale |
 | 33 | ZJU | 58.8 | 359 | 15.0% | 84.4% | 100% (359/359) | 34% | ✅ | 0–5, 8 | 6 (6), 7 (3), 9 (8) | stale | stale |
 | 34 | Northeastern | 57.6 | 255 | 0.0% | 98.0% | 100% (255/255) | 40% | ✅ | 0–5, 8 | 6 (7), 7 (2), 9 (4) | stale | stale |
@@ -45,14 +45,14 @@ Stage 11 tracks code discovery for every unique paper, with per-lab detail in ea
 | 37 | UESTC | 52.8 | 266 | 8.6% | 81.6% | 100% (266/266) | 19% | ✅ | 0–4, 8 | 5 (85), 6 (8), 7 (3), 9 (1) | 0/12,400 | 0/12,400 |
 | 38 | Northwestern | 51.3 | 127 | 0.0% | 99.2% | 100% (127/127) | 14% | — | 0–4 | 5 (2), 6 (7), 7 (1), 8 (1), 9 (1) | 0/4,933 | 0/4,933 |
 | 39 | Edinburgh | 49.6 | 190 | 0.0% | 97.9% | 100% (190/190) | 0% | — | 0–4 | 5 (5), 6 (7), 7 (2), 8 (1), 9 (1) | 0/5,258 | 0/5,258 |
-| 40 | SEU | 47.9 | 202 | 0.0% | 66.3% | 100% (202/202) | 26% | ✅ | 0–4, 8 | 5 (114), 6 (7), 7 (2), 9 (3) | 0/4,962 | 0/4,962 |
+| 40 | SEU | 47.9 | 202 | 0.0% | 66.3% | 100% (202/202) | 26% | ✅ | 0–4, 8 | 5 (114), 6 (7), 7 (2), 9 (3) | stale | stale |
 | 41 | KAIST | 45.5 | 190 | 0.0% | 45.3% | 100% (190/190) | 44% | ✅ | 0–4, 8 | 5 (209), 6 (7), 7 (2), 9 (2) | stale | stale |
 | 42 | HIT | 40.4 | 881 | 0.0% | 31.0% | 100% (881/881) | 22% | ✅ | 0–4, 8 | 5 (1,076), 6 (7), 7 (2), 9 (8) | stale | stale |
 | 43 | Tel Aviv | 30.0 | 108 | 0.0% | 100.0% | 0% (0/108) | 0% | — | 0–2, 4–5 | 3 (145), 6 (7), 7 (1), 8 (2), 9 (1) | stale | stale |
 | 44 | MPG | 26.2 | 154 | 0.0% | 90.9% | 0% (0/154) | 0% | — | 0–2, 4 | 3 (252), 5 (27), 6 (7), 7 (2), 8 (2), 9 (1) | 0/4,328 | 0/4,328 |
-| 45 | Rutgers | 8.2 | 126 | 0.0% | 0.8% | 0% (0/126) | 0% | — | 0–2, 4 | 3 (136), 5 (228), 6 (7), 7 (2), 8 (2), 9 (1) | 0/2 | 0/2 |
-| 46 | UC Riverside | 8.0 | 90 | 0.0% | 0.0% | 0% (0/90) | 0% | — | 0–2, 4 | 3 (99), 5 (173), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 |
-| 47 | Stony Brook | 7.3 | 125 | 0.0% | 6.4% | 0% (0/125) | 0% | — | 0–2 | 3 (137), 4 (2), 5 (222), 6 (7), 7 (2), 8 (2), 9 (1) | 0/73 | 0/73 |
+| 45 | Stony Brook | 23.9 | 125 | 0.0% | 89.6% | 0% (0/125) | 0% | — | 0–2 | 3 (137), 4 (2), 5 (15), 6 (7), 7 (2), 8 (2), 9 (1) | 0/2,372 | 0/2,372 |
+| 46 | Rutgers | 8.2 | 126 | 0.0% | 0.8% | 0% (0/126) | 0% | — | 0–2, 4 | 3 (136), 5 (228), 6 (7), 7 (2), 8 (2), 9 (1) | 0/2 | 0/2 |
+| 47 | UC Riverside | 8.0 | 90 | 0.0% | 0.0% | 0% (0/90) | 0% | — | 0–2, 4 | 3 (99), 5 (173), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 |
 | 48 | USC | 7.2 | 183 | 0.0% | 3.3% | 3% (5/188) | 0% | — | 0–2 | 3 (224), 4 (47), 5 (313), 6 (7), 7 (2), 8 (2), 9 (1) | 0/71 | 0/71 |
 | 49 | UW-Madison | 7.0 | 348 | 0.0% | 5.2% | 0% (0/348) | 0% | — | 0–2 | 3 (388), 4 (37), 5 (645), 6 (7), 7 (2), 8 (2), 9 (1) | 0/649 | 0/649 |
 | 50 | Nanjing | 6.9* | 532 | 0.0% | 4.3% | 0% (0/532) | 0% | — | 0–2 | 3 (534), 4 (25), 5 (1,015), 6 (7), 7 (2), 8 (2), 9 (1) | 0/1,070 | 0/1,070 |
