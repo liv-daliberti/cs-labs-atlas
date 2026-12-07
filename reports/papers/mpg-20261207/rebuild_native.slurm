@@ -5,7 +5,7 @@
 #SBATCH --exclude=node302,node014,node805,node808
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=40G
-#SBATCH --time=01:00:00
+#SBATCH --time=00:59:00
 set -euo pipefail
 export CS_ATLAS_CODE="${MPG_CANONICAL_CODE:?}"
 unset CS_ATLAS_HIERARCHY CS_ATLAS_SCHOOLS_TREE CS_ATLAS_LISTINGS

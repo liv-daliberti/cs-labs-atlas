@@ -35,6 +35,11 @@ def main():
     pis = load_json(P.data('pis.json', KEY))
     old_rows = papers(before / 'lab_papers.jsonl.gz')
     native = papers(P.data('lab_papers.jsonl.gz', KEY))
+    trial_path = Path(load_json(OUT/'trial-validation.json')['files'][KEY+' lab_papers']['file'])
+    assert trial_path.resolve().is_relative_to(Path(os.environ['MPG_PRIVATE_ROOT']).resolve())
+    trial = papers(trial_path)
+    paper_key = lambda r: (r['pi'], r.get('oa'), r.get('work'), r['year'], ndoi(r.get('doi')))
+    assert {paper_key(r) for r in native} == {paper_key(r) for r in trial}, 'Canonical paper identities differ from the frozen passing trial'
     assert {p['pi'] for p in pis} == {p['pi'] for p in old_pis} and len(pis) == 154
     old_keys = {(r['pi'], r.get('oa'), r.get('work')) for r in old_rows}
     new_keys = {(r['pi'], r.get('oa'), r.get('work')) for r in native}
@@ -150,7 +155,7 @@ def main():
                    labs_with_papers_before=sum(bool(p['counts']['labPapers']) for p in old_pis),
                    labs_with_papers_after=sum(bool(p['counts']['labPapers']) for p in pis),
                    unique_native_works=len({r.get('oa') or r.get('work') for r in native}),
-                   discovery_flags=dict(states),native_links_by_year={r['year']:r['native_pi_paper_links'] for r in yearly}, all_students_and_links_preserved=True,
+                   matches_frozen_trial=True,discovery_flags=dict(states),native_links_by_year={r['year']:r['native_pi_paper_links'] for r in yearly}, all_students_and_links_preserved=True,
                    code_commit=os.environ.get('CS_ATLAS_SNAPSHOT_COMMIT'),
                    completed_at_utc=dt.datetime.now(dt.timezone.utc).isoformat())
     (OUT / 'integration-result.json').write_text(json.dumps(summary, indent=2)+'\n')
