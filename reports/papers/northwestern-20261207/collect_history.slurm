@@ -10,4 +10,4 @@ set -euo pipefail
 . "${CS_ATLAS_CODE:?}/paths.sh"
 . "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
 export PYTHONPATH="$CS_ATLAS_TOOLS"
-"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/northwestern-20261207/collect_history.py"
+"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/northwestern-20261207/collect_history.py" --retry-improved-navigation

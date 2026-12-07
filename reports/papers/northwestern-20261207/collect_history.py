@@ -26,7 +26,7 @@ from staged_fetch import Fetcher
 
 OUT=Path(os.environ['NW_REPORT'])
 SKIP=re.compile(r'dblp\.|orcid\.|scholar\.|linkedin\.|facebook\.|twitter\.|researchgate\.|scopus\.|youtube\.|wikidata\.|doi\.org|mailto:',re.I)
-CV=re.compile(r'\bcv\b|curriculum|vitae|resum[eé]|academic.{0,10}(?:history|appointments)|biography|about me',re.I)
+CV=re.compile(r'\bcv\b|curriculum\s+vitae|\bvitae\b|resum[eé]|academic.{0,10}(?:history|appointments)|biography|about me',re.I)
 HOME=re.compile(r'^(?:personal\s+)?(?:web\s*site|home\s*page|web\s*page|homepage|personal\s+page|website|site)$',re.I)
 
 
@@ -90,7 +90,11 @@ def main():
         matches=[per for per in archive.values() if not per.get('disambiguation') and any(name_match(n,m,strict=True) for n in p['names'] for m in per['names'])]
         if len(matches)==1:
             roots += [u for u in matches[0].get('urls',[]) if (U.urlsplit(u).hostname or '').endswith('.ed.ac.uk')]
-        roots=list(dict.fromkeys(u for u in roots if u and u.startswith('http') and not SKIP.search(u)))[:3]
+        linkfile=OUT.parent/'northwestern-20261206'/'publication-source-links.csv'
+        if linkfile.exists():
+            owned=[r['target_url'] for r in csv.DictReader(linkfile.open()) if r['pi']==name and re.search(r'homepage|home page|personal|website|curriculum vitae|\bcv\b',r['anchor'],re.I) and not re.search(r'/people/faculty/?$|/faculty-profiles/?$',r['source_url'])]
+            roots=roots[:1]+owned+roots[1:]
+        roots=list(dict.fromkeys(u for u in roots if u and u.startswith('http') and not SKIP.search(u)))[:5]
         queue=[(u,0,'owned_profile_or_bibliography_homepage') for u in roots]
         seen=set();pages=[];candidates=[]
         for url,depth,kind in queue:
@@ -116,7 +120,7 @@ def main():
                     for a in soup.find_all('a',href=True):
                         label=' '.join(a.get_text(' ').split());target=U.urldefrag(U.urljoin(r.get('final_url') or url,a['href']))[0]
                         if not target.startswith('http') or SKIP.search(target):continue
-                        if CV.search(label+' '+U.urlsplit(target).path) and not re.search(r'/news|/events|privacy|terms|admissions',target,re.I):links.append((target,depth+1,'linked_cv_or_biography'))
+                        if CV.search(label+' '+U.urlsplit(target).path) and not re.search(r'/news|/events|privacy|terms|admissions|/academics/|/undergraduate/|/graduate/|/courses/',target,re.I):links.append((target,depth+1,'linked_cv_or_biography'))
                         elif depth==0 and HOME.fullmatch(label):links.append((target,depth+1,'profile_linked_homepage'))
                     queue.extend(list(dict.fromkeys(links))[:3])
             text=' '.join(text.split());item['text']=text
@@ -143,6 +147,7 @@ def main():
             have-={r['pi'] for r in previous if any((p.get('url') or '').startswith('https://web.archive.org/') and p.get('status')!=200 for p in r['pages'])}
         if '--retry-transport' in sys.argv:
             have -= {r['pi'] for r in previous if any('robots.txt disallows (status -1)' in (p.get('note') or '') for p in r['pages'])}
+    if '--retry-improved-navigation' in sys.argv:have=set()
     missing=collections.Counter()
     listed={p['pi']:{l['year'] for l in p['listings']} for p in native}
     for row in csv.DictReader((OUT/'papers.csv').open()):
