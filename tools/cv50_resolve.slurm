@@ -11,3 +11,4 @@ export PYTHONPATH="$CS_ATLAS_TOOLS"
 cd "$CS_ATLAS_CODE"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/cv50_recovery.py" expand
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/cv50_recovery.py" resolve
+"$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/cv50_recovery.py" emit

@@ -237,6 +237,92 @@ def expand(c):
         print(json.dumps(dict(rank=rank, owned_cv_leads=count)), flush=True)
 
 
+def emit(c):
+    """Materialize real recovery inputs; native gates still decide retention."""
+    from labpage_audit import PaperIndex
+    from pihier.papers import not_a_paper
+    from pihier.names import name_toks
+    reviews = {r['rank']: r for r in json.loads((BASE / 'first50/reviews.json').read_text())}
+    people = {}; output = collections.defaultdict(list); receipt = []
+    for p in packets():
+        rank, school, pi = p['rank'], p['school'], p['pi']
+        if school not in people:
+            people[school] = {}
+            for filename, s in [('dblp-dump-persons.json.gz', None), ('dblp-dump-persons-school.json.gz', school)]:
+                file = P.data(filename, s)
+                if file.exists():
+                    people[school].update(json.load(gzip.open(file, 'rt')).get('persons') or {})
+        native = [r for line in gzip.open(P.data('lab_papers.jsonl.gz', school), 'rt') if (r := json.loads(line))['pi'] == pi]
+        held = PaperIndex(native); counts = collections.Counter(); seen = set()
+        nm = Name(p['pi_record']['names'])
+        for key, body in c.execute('select key,body from references_ where rank=? order by key', (rank,)).fetchall():
+            ref = json.loads(body)
+            if held.match(dict(ref, links=[*(ref.get('links') or []), *(['https://doi.org/' + ref['doi']] if ref.get('doi') else [])]))[0]:
+                counts['already_held'] += 1; continue
+            owned = any(s.get('source_kind') == 'owned_cv' for s in ref.get('sources') or [])
+            # These three person records were verified in the first50 review;
+            # individual namesake/other-campus publications still need proof.
+            if reviews[rank]['category'] == 'identity_review' and rank not in {20, 41, 48} and not owned:
+                counts['identity_unresolved'] += 1; continue
+            matches = []
+            for w in match_works(c, school, ref):
+                if w.get('type') in NOT_PAPERS or not 2016 <= int(w.get('publication_year') or 0) <= 2026:
+                    continue
+                if str(w.get('publication_date') or '0000') > '2026-12-07':
+                    continue
+                scoped = school_scope_work(w, school)
+                ties = []
+                for a in scoped.get('authorships') or []:
+                    raw = a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or ''
+                    tokens = name_toks(raw)
+                    if not nm.match(raw) or (len(tokens) > 1 and (len(tokens[0]) == 1 or len(tokens[-1]) == 1)):
+                        continue
+                    ties += _authorship_school_via(scoped, a, 'https://openalex.org/' + INST[school], re.compile(AFF[school], re.I), school=school)
+                if ties:
+                    matches.append((w, ties))
+            if not matches:
+                counts['school_or_metadata_unconfirmed'] += 1; continue
+            if not appointment(p['pi_record'], int(ref['year'])):
+                counts['outside_appointment'] += 1; continue
+            # One source edition at a time; actual edition selection is native.
+            for w, ties in matches:
+                if held.match(dict(title=w.get('title'), links=[w.get('doi') or '', w['id']]))[0]:
+                    counts['resolved_already_held'] += 1; continue
+                kind = 'labpage' if owned else 'dblp'
+                rec = next((r for pid in p['pi_record'].get('dblp') or []
+                            for r in (people[school].get(pid) or {}).get('pubs') or [] if r['key'] == key), None)
+                if kind == 'dblp' and rec is None:
+                    counts['owned_dblp_record_absent'] += 1; continue
+                byline = [re.sub(r'\s+\d{4}$', '', a[0]) for a in rec['authors']] if rec else [
+                    a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or '' for a in w.get('authorships') or []]
+                if not any(nm.match(n) for n in byline):
+                    counts['pi_not_on_source_byline'] += 1; continue
+                row = dict(pi=pi, title=ref['title'] if rec else w['title'], year=int(ref['year']),
+                           doi=ref.get('doi') if rec else ndoi(w.get('doi')) or None,
+                           venue=((w.get('primary_location') or {}).get('source') or {}).get('display_name') or ref.get('venue'),
+                           type=w.get('type'), byline=byline, arxiv=None,
+                           evidence=dict(basis='openalex_authorship', oa=w['id'], school_via=ties[:3], openalex_work=w,
+                                         url=ref.get('url'), cv50_rank=rank, cv50_reference=key,
+                                         **(dict(owned_listing=ref['sources']) if owned else {})))
+                row['dblp_key' if kind == 'dblp' else 'key'] = key
+                why = not_a_paper(row)
+                if why:
+                    counts['nonpaper:' + why] += 1; continue
+                ident = (kind, ndoi(row.get('doi')) or norm_title(row['title']))
+                if ident in seen:
+                    continue
+                seen.add(ident); output[school, kind].append(row); counts['recovery_input'] += 1
+        receipt.append(dict(rank=rank, school=school, pi=pi, before=len(native), counts=dict(counts)))
+        print(json.dumps(receipt[-1], ensure_ascii=False), flush=True)
+    for (school, kind), rows in output.items():
+        dest = P.data(f'{kind}-recovered.jsonl.gz', school, root=OUT / 'inputs', layout='flat')
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        with P.gzip_text(dest) as f:
+            for row in rows:
+                f.write(json.dumps(row, ensure_ascii=False) + '\n')
+    (OUT / 'materialized.json').write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + '\n')
+
+
 def analyze(c):
     reviews = {r['rank']: r for r in json.loads((BASE / 'first50/reviews.json').read_text())}
     report = []
@@ -355,14 +441,14 @@ def owned(c, rank):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('command', choices=['index', 'analyze', 'dump', 'owned', 'resolve', 'expand'])
+    ap.add_argument('command', choices=['index', 'analyze', 'dump', 'owned', 'resolve', 'expand', 'emit'])
     ap.add_argument('--rank', type=int)
     args = ap.parse_args()
     with database(source_worker=args.command == 'owned') as c:
         if args.command == 'owned':
             owned(c, args.rank)
         else:
-            {'index': index, 'analyze': analyze, 'dump': dump_records, 'resolve': resolve, 'expand': expand}[args.command](c)
+            {'index': index, 'analyze': analyze, 'dump': dump_records, 'resolve': resolve, 'expand': expand, 'emit': emit}[args.command](c)
 
 
 if __name__ == '__main__':
