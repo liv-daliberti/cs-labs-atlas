@@ -130,6 +130,9 @@ def index(c):
         dois = {ndoi(r.get('doi')) for p in labs for r in p['shortlist']['candidates']} - {''}
         titles = {norm_title(r['title']) for p in labs for r in p['shortlist']['candidates']}
         names = [Name(p['pi_record']['names']) for p in labs]
+        families = {part for p in labs for name in p['pi_record']['names']
+                    for words in [name.lower().replace(',', ' ').split()] if words
+                    for part in (words[0], words[-1])}
         for filename, kind in [('openalex-sweep.sqlite', 'sweep'), ('pi-works.sqlite', 'works')]:
             path = P.data(filename, school)
             if not path.exists():
@@ -145,8 +148,12 @@ def index(c):
                 doi, title = ndoi(w.get('doi')), norm_title(w.get('title'))
                 hit = doi in dois or title in titles
                 if not hit:
-                    hit = any(nm.match(a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or '')
-                              for a in w.get('authorships') or [] for nm in names)
+                    for a in w.get('authorships') or []:
+                        raw = a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or ''
+                        words = raw.lower().replace(',', ' ').split()
+                        if words and (words[0] in families or words[-1] in families) and any(nm.match(raw) for nm in names):
+                            hit = True
+                            break
                 if hit:
                     c.execute('insert or replace into works values(?,?,?,?,?)',
                               (school, w['id'], doi, title, zlib.compress(json.dumps(w).encode())))
