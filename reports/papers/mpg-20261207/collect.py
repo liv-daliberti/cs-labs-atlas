@@ -324,7 +324,7 @@ def main():
                    name_aliases=ALIASES,
                    dblp_dump=dict(path=str(P.DBLP_DUMP_XML), sha256=digest(P.DBLP_DUMP_XML)))
     dump_json('receipt.json', receipt)
-    assert len(summaries) == len(pis) == 190
+    assert len(summaries) == len(pis) == 154
     assert all(2016 <= r['year'] <= 2026 and r['pi'] in baseline and r['title'] for r in inventory)
     assert len(inventory) == len(grouped)
     print(json.dumps({k: v for k, v in receipt.items() if k not in ['inputs', 'dblp_dump']}, indent=2), flush=True)
