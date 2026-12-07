@@ -9,6 +9,8 @@ Four original full-text/publisher records were recovered separately: Johann Schl
 
 Claudia Plant's exact curated DBLP person was accepted with institutional corroboration; both inconsistent ORCIDs on that record were excluded. Paulson's own homepage verifies his identifiers, but the apparent 2018 Sledgehammer paper is explicitly rejected: the original publisher dates it May 15, 2012, outside the 2016–2026 window.
 
+The accompanying `lab-paper-coverage-20261207.csv` lists all 168 labs, before/after paper counts and a source identifier for one example paper per covered lab.
+
 Four labs remain unresolved: August-Wilhelm Scheer, Lawrence C. Paulson, Markus Götz and Sebastian Werner. The accompanying gap inventory records the sources and reasons. Recent original Götz and Werner bylines checked credit KIT or TU Berlin; coauthors' TUM affiliations and current TUM lab listings were not substituted for their own paper affiliations. These are unresolved searches, not no-paper exemptions or proof that qualifying papers cannot exist.
 
 Validation and integration
