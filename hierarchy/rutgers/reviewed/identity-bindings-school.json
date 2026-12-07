@@ -515,6 +515,12 @@
     "sha256": "41f8197fa34a43e79aee99662430f0af7077997f57d469ab235b3c9b5141f8a7",
     "quote": "Yipeng Huang | Rutgers University, USA",
     "basis": "Reviewed full byline, school ownership, field and bibliographic context; chartered Rutgers scope only"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7163165311",
+    "sha256": "ca2824043e5f8e00e0d40a7ff2051083b5a3fcb12f60d1fd0e3f613dc50b89f7",
+    "quote": "Huang, Yipeng | Rutgers University Piscataway , NJ , USA",
+    "basis": "Reviewed full byline, school ownership, field and bibliographic context; chartered Rutgers scope only"
    }
   ],
   "reviewed_by": "codex-rutgers-papers-20261207",
@@ -530,11 +536,14 @@
    "quote": "<author>Yipeng Huang 0001</author>",
    "basis": "Reviewed in-scope authorship correlated by exact DOI or matching independent bibliography ORCID",
    "exact_dois": [
+    "10.1007/s42484-026-00357-w",
     "10.1109/isca59077.2024.00029",
     "10.1109/lca.2023.3332318",
     "10.1145/3445814.3446750",
     "10.1145/3695053.3731065",
-    "10.1145/3696443.3708937"
+    "10.1145/3696443.3708937",
+    "10.48550/arxiv.2505.13683",
+    "10.48550/arxiv.2606.00982"
    ],
    "matching_orcids": [
     "0000-0003-3171-6901"
@@ -2496,7 +2505,11 @@
     "https://openalex.org/W4412097072"
    ]
   },
-  "openalex_scope_reason": "Provider cluster includes unrelated clinical sleepiness work and mismatching ORCID. Accept only exact-DOI works correlated with the theory bibliography."
+  "openalex_scope_reason": "Provider cluster includes unrelated clinical sleepiness work and mismatching ORCID. Accept only exact-DOI works correlated with the theory bibliography.",
+  "orcid_drop": [
+   "0009-0009-5812-1212",
+   "0000-0001-8979-6401"
+  ]
  },
  "Qiong Zhang": {
   "openalex": [
@@ -2804,7 +2817,10 @@
     "https://openalex.org/W4396895694"
    ]
   },
-  "openalex_scope_reason": "Provider cluster includes unrelated film criticism. Accept only exact-DOI works correlated with the independently indexed statistics bibliography."
+  "openalex_scope_reason": "Provider cluster includes unrelated film criticism. Accept only exact-DOI works correlated with the independently indexed statistics bibliography.",
+  "orcid_drop": [
+   "0000-0003-2965-9266"
+  ]
  },
  "Ying Hung": {
   "openalex": [
@@ -8404,6 +8420,550 @@
      "quote": "https://orcid.org/0000-0001-8433-6326"
     }
    ]
+  }
+ },
+ "Emily First": {
+  "openalex": [
+   "https://openalex.org/A5102852428"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4404313553",
+    "sha256": "6f82081a015a3b49aa0b293861a96e76e35198a49ac9e40d061e6bcf55203dab",
+    "quote": "Emily First | Rutgers University, New Brunswick, New Jersey, USA",
+    "basis": "Reviewed full byline, school ownership, field and bibliographic context; chartered Rutgers scope only"
+   }
+  ],
+  "reviewed_by": "codex-rutgers-papers-20261207",
+  "reviewed_on": "2026-12-07",
+  "why": "Owned named publication list correlated by multiple exact titles with the official bulk bibliography. Institutional affiliation and faculty dates remain independently required.",
+  "dblp": [
+   "https://dblp.org/pid/280/5467"
+  ],
+  "owned_bibliography_evidence": {
+   "https://dblp.org/pid/280/5467": {
+    "url": "https://efirst.github.io/publications/",
+    "sha256": "cd0e04e6d2eb123a15d9eec3f0e015c197ba81eff170e90d5e38fc5b4e90825f",
+    "quote": "Learn from Failure: Fine-tuning LLMs with Trial-and-Error Data for Intuitionistic Propositional Logic Proving. | CoqPyt: Proof Navigation in Python in the Era of LLMs. | Baldur: Whole-Proof Generation and Repair with Large Language Models. | Rango: Adaptive Retrieval-Augmented Proving for Automated Software Verification.",
+    "basis": "Named author-owned primary bibliography, independently matched by multiple exact titles to official bulk records. Prior employer proves identity only; school dates require separate review.",
+    "profile_sha256": "7d35470c5d11be28547b470775177fbab85a6648a5b3dcd3e2d549d5a8ad4597"
+   }
+  },
+  "orcid": []
+ },
+ "Aarushi Goel": {
+  "openalex": [
+   "https://openalex.org/A5023235206"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7166847003",
+    "sha256": "2dfa787f39ca0d57c7728558cb192c528fa9866f37658c8f737566250bd52855",
+    "quote": "Aarushi Goel | Rutgers University,New Jersey,USA",
+    "basis": "Reviewed full byline, school ownership, field and bibliographic context; chartered Rutgers scope only"
+   }
+  ],
+  "reviewed_by": "codex-rutgers-papers-20261207",
+  "reviewed_on": "2026-12-07",
+  "why": "Owned named publication list correlated by multiple exact titles with the official bulk bibliography. Institutional affiliation and faculty dates remain independently required.",
+  "dblp": [
+   "https://dblp.org/pid/172/0408"
+  ],
+  "dblp_evidence": {
+   "url": "https://dblp.org/pid/172/0408",
+   "dump": "dblp-2026-09-01.xml.gz",
+   "sha256": "533da2756d64f51da61dd70054d4fb4aed4ba410e9f21eacb7b625e610d04fd1",
+   "quote": "<author>Aarushi Goel</author>",
+   "basis": "Reviewed in-scope authorship correlated by exact DOI or matching independent bibliography ORCID",
+   "exact_dois": [
+    "10.1007/978-3-032-35374-0_7",
+    "10.1109/sp63933.2026.00109"
+   ],
+   "matching_orcids": []
+  },
+  "orcid": [],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "Identifier ownership is correlated through the exact named official bibliography and matching publications. Mixed provider clusters cannot use an unscoped ORCID shortcut.",
+   "evidence": []
+  },
+  "owned_bibliography_evidence": {
+   "https://dblp.org/pid/172/0408": {
+    "url": "https://aarushigoel.github.io/",
+    "sha256": "f2de434b3ecc05998212412e967df40b9054865586ed6061f75dc9d96297c733",
+    "quote": "Perfect MPC over Layered Graphs. | How to Prove Statements Obliviously? | Malicious Security in Collaborative zk-SNARKs: More than Meets the Eye. | Weighted Cryptography with Weight-Independent Complexity.",
+    "basis": "Named author-owned primary bibliography, independently matched by multiple exact titles to official bulk records. Prior employer proves identity only; school dates require separate review.",
+    "profile_sha256": "533da2756d64f51da61dd70054d4fb4aed4ba410e9f21eacb7b625e610d04fd1"
+   }
+  }
+ },
+ "Tomasz Imielinski": {
+  "dblp": [
+   "https://dblp.org/pid/i/TomaszImielinski"
+  ],
+  "owned_bibliography_evidence": {
+   "https://dblp.org/pid/i/TomaszImielinski": {
+    "url": "https://dblp.org/pid/i/TomaszImielinski",
+    "sha256": "6894ea0b8eb8f0125c06cfbf617a62af34a0ca89e760abd88b3bd18d92203aab",
+    "quote": "Tomasz Imielinski | Rutgers University, USA | http://www.cs.rutgers.edu/~imielins/index.html",
+    "source_type": "official_bulk_profile",
+    "basis": "Exact named curated bibliography explicitly identifies the Rutgers computer-science homepage; the listed campus/field and distinct author record resolve the namesake. This establishes author identity only, never faculty dates.",
+    "profile_sha256": "6894ea0b8eb8f0125c06cfbf617a62af34a0ca89e760abd88b3bd18d92203aab"
+   }
+  },
+  "orcid": [
+   "0000-0002-3252-2829"
+  ],
+  "reviewed_by": "codex-rutgers-papers-20261207",
+  "reviewed_on": "2026-12-07",
+  "why": "Owned named publication list correlated by multiple exact titles with the official bulk bibliography. Institutional affiliation and faculty dates remain independently required.",
+  "openalex": [
+   "https://openalex.org/A5033451922"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2623887653",
+    "sha256": "214ffbe001ffdcaabedcab4864e458f300e641f4837fc8239f7370b2fc1bf858",
+    "quote": "Tomasz Imielinski | School of Arts and Sciences, Computer Science",
+    "basis": "Owned named primary bibliography correlated by exact DOI with this compatible original author byline. Identity evidence only; this foreign affiliation does not prove a domestic appointment or paper affiliation."
+   }
+  ],
+  "dblp_evidence": {
+   "url": "https://dblp.org/pid/i/TomaszImielinski",
+   "dump": "dblp-2026-09-01.xml.gz",
+   "sha256": "6894ea0b8eb8f0125c06cfbf617a62af34a0ca89e760abd88b3bd18d92203aab",
+   "quote": "<author>Tomasz Imielinski</author>",
+   "basis": "Reviewed in-scope authorship correlated by exact DOI or matching independent bibliography ORCID",
+   "exact_dois": [
+    "10.1137/1.9781611974973.8"
+   ],
+   "matching_orcids": []
+  },
+  "dblp_orcid_review": {
+   "allowed": [
+    "0000-0002-3252-2829"
+   ],
+   "why": "Identifier ownership is correlated through the exact named official bibliography and matching publications. Mixed provider clusters cannot use an unscoped ORCID shortcut.",
+   "evidence": [
+    {
+     "orcid": "0000-0002-3252-2829",
+     "url": "https://dblp.org/pid/i/TomaszImielinski",
+     "sha256": "6894ea0b8eb8f0125c06cfbf617a62af34a0ca89e760abd88b3bd18d92203aab",
+     "quote": "https://orcid.org/0000-0002-3252-2829"
+    }
+   ]
+  }
+ },
+ "Xiaowei Jia": {
+  "openalex": [
+   "https://openalex.org/A5126652157",
+   "https://openalex.org/A5124962986",
+   "https://openalex.org/A5123622898",
+   "https://openalex.org/A5001445783",
+   "https://openalex.org/A5125591030"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7139044305",
+    "sha256": "d8aaf3f67862133d0e195713200b2e67537d917de9176a179fced672314ef3af",
+    "quote": "Xiaowei Jia | University of Pittsburgh",
+    "basis": "Owned named primary bibliography correlated by exact DOI with this compatible original author byline. Identity evidence only; this foreign affiliation does not prove a domestic appointment or paper affiliation."
+   },
+   {
+    "url": "https://api.openalex.org/works/W7139112443",
+    "sha256": "479de5da317a53444fe6dc21d62d57d17218600da66158404428128275eb5a4b",
+    "quote": "Xiaowei Jia | University of Pittsburgh",
+    "basis": "Owned named primary bibliography correlated by exact DOI with this compatible original author byline. Identity evidence only; this foreign affiliation does not prove a domestic appointment or paper affiliation."
+   },
+   {
+    "url": "https://api.openalex.org/works/W7138968797",
+    "sha256": "bfcbdbf6b85c8c686d857f8a25028ace4f031f5da323ffba9b16ddb338bb0370",
+    "quote": "Xiaowei Jia | University of Pittsburgh",
+    "basis": "Owned named primary bibliography correlated by exact DOI with this compatible original author byline. Identity evidence only; this foreign affiliation does not prove a domestic appointment or paper affiliation."
+   },
+   {
+    "url": "https://api.openalex.org/works/W7154039962",
+    "sha256": "30adeacf5a266292e2d1f874bd97a7044f16c69a0a9887afd46f8c0b1635d79f",
+    "quote": "Xiaowei Jia | Computer Science, University of Pittsburgh, Pittsburgh, Pennsylvania, USA",
+    "basis": "Owned named primary bibliography correlated by exact DOI with this compatible original author byline. Identity evidence only; this foreign affiliation does not prove a domestic appointment or paper affiliation."
+   },
+   {
+    "url": "https://api.openalex.org/works/W7134946873",
+    "sha256": "00644be2a542e002d9b1af997e793d163b006224de8bddc6a491fbd245b97c2f",
+    "quote": "Xiaowei Jia | Department of Computer Science, University of Pittsburgh, Pittsburgh, PA, USA",
+    "basis": "Owned named primary bibliography correlated by exact DOI with this compatible original author byline. Identity evidence only; this foreign affiliation does not prove a domestic appointment or paper affiliation."
+   }
+  ],
+  "reviewed_by": "codex-rutgers-papers-20261207",
+  "reviewed_on": "2026-12-07",
+  "why": "Owned named publication list correlated by multiple exact titles with the official bulk bibliography. Institutional affiliation and faculty dates remain independently required.",
+  "dblp": [
+   "https://dblp.org/pid/118/5304"
+  ],
+  "dblp_evidence": {
+   "url": "https://dblp.org/pid/118/5304",
+   "dump": "dblp-2026-09-01.xml.gz",
+   "sha256": "4a365a12296e6631cd6f1617676ec09687ddf4e28bad4dc372a75dbc3e28346a",
+   "quote": "<author>Xiaowei Jia</author>",
+   "basis": "Reviewed in-scope authorship correlated by exact DOI or matching independent bibliography ORCID",
+   "exact_dois": [
+    "10.1109/comst.2026.3672428",
+    "10.1145/3770854.3780216",
+    "10.1145/3770854.3785682",
+    "10.1145/3772318.3791778",
+    "10.1609/aaai.v40i45.41233",
+    "10.1609/aaai.v40i46.41246",
+    "10.1609/aaai.v40i46.41325"
+   ],
+   "matching_orcids": []
+  },
+  "orcid": [],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "Identifier ownership is correlated through the exact named official bibliography and matching publications. Mixed provider clusters cannot use an unscoped ORCID shortcut.",
+   "evidence": []
+  },
+  "owned_bibliography_evidence": {
+   "https://dblp.org/pid/118/5304": {
+    "url": "https://sites.pitt.edu/~xiaowei/CV_XiaoweiJia_2025.pdf",
+    "sha256": "7ae2c74974c2d5b4ffc188fd7ccf10444871f2bd4614373032f1d00cea95ce5b",
+    "quote": "Auto-CM: Unsupervised Deep Learning for Satellite Imagery Composition and Cloud Masking Using Spatio-Temporal Dynamics. | Spatial-Logic-Aware Weakly Supervised Learning for Flood Mapping on Earth Imagery. | Physics-Guided Fair Graph Sampling for Water Temperature Prediction in River Networks. | Point-to-Region Co-learning for Poverty Mapping at High Resolution Using Satellite Imagery.",
+    "basis": "Named author-owned primary bibliography, independently matched by multiple exact titles to official bulk records. Prior employer proves identity only; school dates require separate review.",
+    "profile_sha256": "4a365a12296e6631cd6f1617676ec09687ddf4e28bad4dc372a75dbc3e28346a"
+   }
+  }
+ },
+ "Sharon Levy": {
+  "openalex": [
+   "https://openalex.org/A5103182262",
+   "https://openalex.org/A5140974949"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4416157181",
+    "sha256": "0aadc4c7a5b9782059d5d098997dcc2ffbb2fd0fe2b25ca30b71c7b842860c11",
+    "quote": "Sharon Levy | Rutgers University",
+    "basis": "Reviewed full byline, school ownership, field and bibliographic context; chartered Rutgers scope only"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7124163338",
+    "sha256": "d161919e8881d08bc1e4067adc8979adf7c5337c9fbbcb729c79f49d57423cf8",
+    "quote": "Levy, Sharon | Rutgers University ",
+    "basis": "Reviewed full byline, school ownership, field and bibliographic context; chartered Rutgers scope only"
+   }
+  ],
+  "reviewed_by": "codex-rutgers-papers-20261207",
+  "reviewed_on": "2026-12-07",
+  "why": "Owned named publication list correlated by multiple exact titles with the official bulk bibliography. Institutional affiliation and faculty dates remain independently required.",
+  "owned_bibliography_evidence": {
+   "https://dblp.org/pid/92/7341": {
+    "url": "https://sharonlevy.github.io/publications/",
+    "sha256": "8a1b2f91c62342c9da0057c8c725189ff267a67662fbb6dc6ab6a49c3f5d9730",
+    "quote": "Evaluating Implicit Biases in LLM Reasoning through Logic Grid Puzzles. | Making FETCH! Happen: Finding Emergent Dog Whistles Through Common Habitats. | Characterizing Selective Refusal Bias in Large Language Models. | HybriDialogue: An Information-Seeking Dialogue Dataset Grounded on Tabular and Textual Data.",
+    "basis": "Named author-owned primary bibliography, independently matched by multiple exact titles to official bulk records. Prior employer proves identity only; school dates require separate review.",
+    "scope_only": true,
+    "publication_keys": [
+     "conf/acl/JaharaDL26",
+     "conf/acl/SasseACLD25",
+     "conf/acl/KhorramrouzL26",
+     "conf/acl/NakamuraLTCW22",
+     "conf/acl/LevySW21",
+     "conf/eacl/AlbalakLW23",
+     "conf/lrec/HonnavalliPOGLO22",
+     "conf/lrec/NakamuraLW20",
+     "conf/naacl/SaxonLLBYW24",
+     "conf/naacl/WeissburgALJ25",
+     "conf/www/LevyKYAW22",
+     "conf/iclr/HoSCSLLW23",
+     "conf/emnlp/LevyKAKD24",
+     "conf/emnlp/MeiLW23",
+     "conf/emnlp/LevyMXW21",
+     "conf/emnlp/MeiKLSAJPBMW22",
+     "conf/emnlp/GroenwoldOPHLMW20",
+     "conf/emnlp/SaxonLWAW21",
+     "conf/emnlp/LevyAKDK24",
+     "conf/emnlp/LevyJLVMFBCR23",
+     "conf/emnlp/LevyASCPMW22",
+     "journals/tist/LevyXBW20",
+     "journals/corr/abs-2010-02510",
+     "journals/corr/abs-2412-12072",
+     "journals/corr/abs-2201-11153",
+     "journals/corr/abs-2204-13243",
+     "journals/corr/abs-2210-10045",
+     "journals/corr/abs-2601-07972",
+     "journals/corr/abs-2210-09306",
+     "journals/corr/abs-2205-09830",
+     "journals/corr/abs-2410-11084",
+     "journals/corr/abs-1811-01147",
+     "journals/corr/abs-2305-11242",
+     "journals/corr/abs-2310-09624",
+     "journals/corr/abs-2006-03202",
+     "journals/corr/abs-2212-09667",
+     "journals/corr/abs-2410-14012",
+     "journals/corr/abs-2511-06160",
+     "journals/corr/abs-2110-06962",
+     "journals/corr/abs-2210-12152",
+     "journals/corr/abs-2403-11092",
+     "journals/corr/abs-2510-27087",
+     "journals/corr/abs-1911-03854"
+    ],
+    "why": "Official bibliography merges NLP and unrelated nursing authors. Only exact titles on the owned NLP list are discovery anchors; never bind the global profile or inherit its ORCID."
+   }
+  }
+ },
+ "Christopher Scarvelis": {
+  "openalex": [
+   "https://openalex.org/A5081390887"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7117150158",
+    "sha256": "5d6ac9217962060d0c14d2f7a3fa98f5bec6439e6ca9e5d370174b4b333ea85a",
+    "quote": "Scarvelis, Christopher | MIT Cambridge , MA 02139",
+    "basis": "Owned named primary bibliography correlated by exact DOI with this compatible original author byline. Identity evidence only; this foreign affiliation does not prove a domestic appointment or paper affiliation."
+   }
+  ],
+  "reviewed_by": "codex-rutgers-papers-20261207",
+  "reviewed_on": "2026-12-07",
+  "why": "Owned named publication list correlated by multiple exact titles with the official bulk bibliography. Institutional affiliation and faculty dates remain independently required.",
+  "dblp": [
+   "https://dblp.org/pid/259/2434"
+  ],
+  "dblp_evidence": {
+   "url": "https://dblp.org/pid/259/2434",
+   "dump": "dblp-2026-09-01.xml.gz",
+   "sha256": "f2bb77fb135039e8e96e4f8098e5210e30dbab9ae9534acb36e2e86f331b42e5",
+   "quote": "<author>Christopher Scarvelis</author>",
+   "basis": "Reviewed in-scope authorship correlated by exact DOI or matching independent bibliography ORCID",
+   "exact_dois": [
+    "10.1109/tpami.2019.2927311",
+    "10.48550/arxiv.2205.09244",
+    "10.48550/arxiv.2310.12395",
+    "10.48550/arxiv.2410.02101",
+    "10.48550/arxiv.2509.23092",
+    "10.48550/arxiv.2512.18736"
+   ],
+   "matching_orcids": []
+  },
+  "orcid": [],
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "Identifier ownership is correlated through the exact named official bibliography and matching publications. Mixed provider clusters cannot use an unscoped ORCID shortcut.",
+   "evidence": []
+  },
+  "owned_bibliography_evidence": {
+   "https://dblp.org/pid/259/2434": {
+    "url": "https://cscarv.github.io/publications/",
+    "sha256": "42d7f66fc100c94188f81a396f53fdf4badc8ac5fffcd9f9fcf71c54ea422f73",
+    "quote": "Symmetry-Robust 3D Orientation Estimation. | Is Your Diffusion Model Actually Denoising? | Nuclear Norm Regularization for Deep Learning. | Riemannian Metric Learning via Optimal Transport.",
+    "basis": "Named author-owned primary bibliography, independently matched by multiple exact titles to official bulk records. Prior employer proves identity only; school dates require separate review.",
+    "profile_sha256": "f2bb77fb135039e8e96e4f8098e5210e30dbab9ae9534acb36e2e86f331b42e5"
+   }
+  }
+ },
+ "Karthik Srikanta": {
+  "dblp": [
+   "https://dblp.org/pid/70/9222"
+  ],
+  "owned_bibliography_evidence": {
+   "https://dblp.org/pid/70/9222": {
+    "url": "https://insait.ai/prof-karthik-srikanta/",
+    "sha256": "a3e52fda75fc8b26ad486a22b05412db5c95312552d90627bade09f99099220d",
+    "quote": "Prof. Karthik Srikanta | Karthik C. S. is a visiting faculty at INSAIT and an Assistant Professor in the Department of Computer Science at Rutgers University",
+    "basis": "Primary faculty page explicitly maps the census name to the publication name. Official bulk author profile independently names Rutgers New Brunswick and the same professional homepage and former institutions.",
+    "profile_sha256": "0b7775225e2b059587a4f214a828ca04d072d7d4b030ee15cb6455ef52e9e833"
+   }
+  },
+  "orcid": [
+   "0000-0001-9105-364X"
+  ],
+  "aliases": [
+   "Karthik C. S."
+  ],
+  "publication_name_alias_source": {
+   "aliases": [
+    "Karthik C. S."
+   ],
+   "url": "https://insait.ai/prof-karthik-srikanta/",
+   "sha256": "a3e52fda75fc8b26ad486a22b05412db5c95312552d90627bade09f99099220d",
+   "quote": "Prof. Karthik Srikanta | Karthik C. S. is a visiting faculty at INSAIT and an Assistant Professor in the Department of Computer Science at Rutgers University",
+   "basis": "Explicit legal/publication-name correspondence on a named primary faculty page; original response hash retained."
+  },
+  "reviewed_by": "codex-rutgers-papers-20261207",
+  "reviewed_on": "2026-12-07",
+  "why": "Owned named publication list correlated by multiple exact titles with the official bulk bibliography. Institutional affiliation and faculty dates remain independently required.",
+  "openalex": [
+   "https://openalex.org/A5066903534"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7162523399",
+    "sha256": "a5014386e5ac5d34ff5aa1730e64fbdb8696116c5e16456dbafa4628f1412c80",
+    "quote": "C. S., Karthik | Rutgers University, Piscataway, NJ, USA",
+    "basis": "Reviewed full byline, school ownership, field and bibliographic context; chartered Rutgers scope only"
+   }
+  ],
+  "dblp_evidence": {
+   "url": "https://dblp.org/pid/70/9222",
+   "dump": "dblp-2026-09-01.xml.gz",
+   "sha256": "0b7775225e2b059587a4f214a828ca04d072d7d4b030ee15cb6455ef52e9e833",
+   "quote": "<author bibtex=\"{Karthik {C. S.}}\">Karthik C. S. 0001</author>",
+   "basis": "Reviewed in-scope authorship correlated by exact DOI or matching independent bibliography ORCID",
+   "exact_dois": [
+    "10.1007/978-3-031-20624-5_14",
+    "10.1007/s00453-025-01338-4",
+    "10.1007/s41060-023-00423-7",
+    "10.1016/j.ic.2023.105115",
+    "10.1016/j.ic.2026.105430",
+    "10.1109/focs52979.2021.00032",
+    "10.1109/isit57864.2024.10619215",
+    "10.1109/tit.2025.3566600",
+    "10.1137/1.9781611977936.35",
+    "10.1137/1.9781611978322.123",
+    "10.1145/3717823.3718257",
+    "10.1145/3798129.3800753",
+    "10.4230/lipics.approx/random.2023.1",
+    "10.4230/lipics.ccc.2022.6",
+    "10.4230/lipics.esa.2023.3",
+    "10.4230/lipics.esa.2025.111",
+    "10.4230/lipics.ipec.2024.6",
+    "10.4230/lipics.itcs.2026.87",
+    "10.4230/lipics.socg.2025.62",
+    "10.4230/lipics.socg.2026.33",
+    "10.4230/lipics.socg.2026.34",
+    "10.46298/theoretics.25.4"
+   ],
+   "matching_orcids": [
+    "0000-0001-9105-364X"
+   ]
+  },
+  "dblp_orcid_review": {
+   "allowed": [
+    "0000-0001-9105-364X"
+   ],
+   "why": "Identifier ownership is correlated through the exact named official bibliography and matching publications. Mixed provider clusters cannot use an unscoped ORCID shortcut.",
+   "evidence": [
+    {
+     "orcid": "0000-0001-9105-364X",
+     "url": "https://dblp.org/pid/70/9222",
+     "sha256": "0b7775225e2b059587a4f214a828ca04d072d7d4b030ee15cb6455ef52e9e833",
+     "quote": "https://orcid.org/0000-0001-9105-364X"
+    }
+   ]
+  }
+ },
+ "Hongyi Wang": {
+  "dblp": [
+   "https://dblp.org/pid/15/832-1"
+  ],
+  "owned_bibliography_evidence": {
+   "https://dblp.org/pid/15/832-1": {
+    "url": "https://hwang595.github.io/publications/",
+    "sha256": "e9056b04b86ea82fbea056aa7d7e393df09dee4da9e091940f5a0e377676c6e6",
+    "quote": "Maestro: Uncovering Low-Rank Structures via Trainable Decomposition. | Demonstration of Nimbus: Model-based Pricing for Machine Learning in a Data Marketplace. | RedCoast: A Lightweight Tool to Automate Distributed Training of LLMs on Any GPU/TPUs. | Cuttlefish: Low-Rank Model Training without All the Tuning.",
+    "basis": "Owned named current Rutgers faculty publication list correlated with 51 exact official bibliography titles.",
+    "profile_sha256": "1852b881da92f2d05be48a180027a1e5536e052ebe01cc2bd50a60cefd3e559f"
+   }
+  },
+  "orcid": [],
+  "reviewed_by": "codex-rutgers-papers-20261207",
+  "reviewed_on": "2026-12-07",
+  "why": "Owned named publication list correlated by multiple exact titles with the official bulk bibliography. Institutional affiliation and faculty dates remain independently required.",
+  "openalex": [
+   "https://openalex.org/A5100701032",
+   "https://openalex.org/A5165949013",
+   "https://openalex.org/A5100701031"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4407185357",
+    "sha256": "60d7ba6d4eb01fab5d4e020d3929f1fbe216b57a9f6d5a3be4e9aec7580a24c6",
+    "quote": "Wang, Hongyi | Rutgers University",
+    "basis": "Reviewed full byline, school ownership, field and bibliographic context; chartered Rutgers scope only"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4406505516",
+    "sha256": "8260491188de677db409556903212f9dff9d74fe14a7f525fefd45780f65e23a",
+    "quote": "Wang, Hongyi | Rutgers University",
+    "basis": "Reviewed full byline, school ownership, field and bibliographic context; chartered Rutgers scope only"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4400065236",
+    "sha256": "c577db5c655e5746752354a5fded9aa2ec93f7514dedf5992acb1e01215a73e2",
+    "quote": "Wang, Hongyi | Carnegie Mellon University",
+    "basis": "Owned named primary bibliography correlated by exact DOI with this compatible original author byline. Identity evidence only; this foreign affiliation does not prove a domestic appointment or paper affiliation."
+   }
+  ]
+ },
+ "Zheng Zhang": {
+  "dblp": [
+   "https://dblp.org/pid/93/1040"
+  ],
+  "owned_bibliography_evidence": {
+   "https://dblp.org/pid/93/1040": {
+    "url": "https://dblp.org/pid/93/1040",
+    "sha256": "f5ab1070e0b81894a92925f71e944703846962ceee52e7c542758f7e31f194f3",
+    "quote": "Eddy Z. Zhang | Eddy Zheng Zhang | Zheng Zhang 0012 | Rutgers University, Department of Computer Science, Piscataway, NJ, USA | College of William and Mary, Williamsburg, VA, USA | https://www.cs.rutgers.edu/~zz124/",
+    "source_type": "official_bulk_profile",
+    "basis": "Exact named curated bibliography explicitly identifies the Rutgers computer-science homepage; the listed campus/field and distinct author record resolve the namesake. This establishes author identity only, never faculty dates.",
+    "profile_sha256": "f5ab1070e0b81894a92925f71e944703846962ceee52e7c542758f7e31f194f3"
+   }
+  },
+  "orcid": [],
+  "reviewed_by": "codex-rutgers-papers-20261207",
+  "reviewed_on": "2026-12-07",
+  "why": "Owned named publication list correlated by multiple exact titles with the official bulk bibliography. Institutional affiliation and faculty dates remain independently required.",
+  "aliases": [
+   "Eddy Z. Zhang",
+   "Eddy Zheng Zhang"
+  ],
+  "publication_name_alias_source": {
+   "aliases": [
+    "Eddy Z. Zhang",
+    "Eddy Zheng Zhang"
+   ],
+   "url": "https://dblp.org/pid/93/1040",
+   "sha256": "f5ab1070e0b81894a92925f71e944703846962ceee52e7c542758f7e31f194f3",
+   "quote": "Eddy Z. Zhang | Eddy Zheng Zhang | Zheng Zhang 0012 | Rutgers University, Department of Computer Science, Piscataway, NJ, USA",
+   "source_type": "official_bulk_profile",
+   "basis": "Curated official author profile explicitly lists these author names and the exact Rutgers CS institutional ownership."
+  },
+  "openalex": [
+   "https://openalex.org/A5071204460"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7163165311",
+    "sha256": "ca2824043e5f8e00e0d40a7ff2051083b5a3fcb12f60d1fd0e3f613dc50b89f7",
+    "quote": "Zhang, Eddy Z. | Rutgers University Piscataway , NJ , USA",
+    "basis": "Reviewed full byline, school ownership, field and bibliographic context; chartered Rutgers scope only"
+   }
+  ],
+  "dblp_evidence": {
+   "url": "https://dblp.org/pid/93/1040",
+   "dump": "dblp-2026-09-01.xml.gz",
+   "sha256": "f5ab1070e0b81894a92925f71e944703846962ceee52e7c542758f7e31f194f3",
+   "quote": "<author>Eddy Z. Zhang</author>",
+   "basis": "Reviewed in-scope authorship correlated by exact DOI or matching independent bibliography ORCID",
+   "exact_dois": [
+    "10.1007/s42484-026-00357-w",
+    "10.1109/isca59077.2024.00029",
+    "10.1109/isca66397.2026.00150",
+    "10.1109/qce65121.2025.10484",
+    "10.1109/sc41406.2024.00074",
+    "10.1145/3078505.3078520",
+    "10.1145/3084451",
+    "10.1145/3143314.3078520",
+    "10.1145/3695053.3731065",
+    "10.48550/arxiv.2505.13683",
+    "10.48550/arxiv.2606.00982"
+   ],
+   "matching_orcids": []
+  },
+  "dblp_orcid_review": {
+   "allowed": [],
+   "why": "Identifier ownership is correlated through the exact named official bibliography and matching publications. Mixed provider clusters cannot use an unscoped ORCID shortcut.",
+   "evidence": []
   }
  }
 }

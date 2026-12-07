@@ -87,6 +87,7 @@ def main():
                     assert all(scope.values()),('Empty work scope',name)
                     b['openalex_work_scope']={**b.get('openalex_work_scope',{}),**{aid:sorted(set(ws)|set(b.get('openalex_work_scope',{}).get(aid,[]))) for aid,ws in scope.items()}}
                     b['openalex_scope_reason']=decisions['scoped_authors'][name]
+                    b['orcid_drop']=list(dict.fromkeys(b.get('orcid_drop',[])+p.get('orcid',[])+[o for _w,_a in all_by_aid[aid] for o in [str((_a.get('author') or {}).get('orcid') or '').rsplit('/',1)[-1]] if o]))
                     b['orcid']=[]
                 new_names=[re.sub(r'\s+\d{4}$','',n) for n in person['names'] if re.sub(r'\s+\d{4}$','',n) not in p['names']]
                 if new_names:alias_leads.append(dict(pi=name,dblp=pid,aliases=new_names,source=b['dblp_evidence']))
