@@ -14,6 +14,7 @@ for name, url, basis in [
     ('马宇飞', 'http://scholar.pku.edu.cn/yufei.ma/publication', 'Literal Publication navigation in individually named institutional homepage2cf45cfa3f036fd533ef18176dc9cf51d6e51bda6bb6b4af2e34691704e4bd96'),
     ('马宇飞', 'http://scholar.pku.edu.cn/yufei.ma/biography', 'Literal Biography navigation in the same original'),
     ('孙仲', 'https://arxiv.org/abs/2606.15322', 'Exact arXiv identifier in original official DBLP record and original indexed paper; publication-date source only'),
+    ('陈立军', 'https://cs.pku.edu.cn/info/1062/1611.htm', 'Literal individually named professor profile href retained in current census source; no inferred homepage'),
 ]:
     result = W.live(c, url, same_origin=True, min_delay=2)
     row = c.execute('select status,sha256,raw_zlib,content_type from live where url=?', (url,)).fetchone()
