@@ -114,7 +114,7 @@ def fingerprint(school):
     local_people = P.data('dblp-dump-persons-school.json.gz', school)
     result['local_dblp'] = provenance.sha256(local_people) if local_people.exists() else None
     result['all_reviewed'] = {str(file): provenance.sha256(file)
-                              for directory in (P.school_part(school, 'reviewed'), P.HIERARCHY / 'reviewed')
+                              for directory in (P.school_part(school, 'reviewed'), P.data('census-overrides.json').parent)
                               for file in sorted(directory.glob('*.json'))}
     return result
 
