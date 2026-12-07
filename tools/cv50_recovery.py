@@ -380,6 +380,10 @@ def emit(c):
             if kind not in {'dblp', 'labpage'} or row['pi'] != p['pi']:
                 raise ValueError('PDF recovery case binding changed')
             evidence = row['evidence']; source = Path(evidence['source_file'])
+            if re.search(r'(?:^|[/_.?=&-])(?:posters?|slides?|presentation|supp(?:lement(?:ary)?)?|cv|resume)(?:[/_.?=&-]|$)', evidence.get('url') or '', re.I):
+                item = next(r for r in receipt if r['rank'] == p['rank'])
+                item['counts']['nonpaper_source_artifact'] = item['counts'].get('nonpaper_source_artifact', 0) + 1
+                continue
             if hashlib.sha256(source.read_bytes()).hexdigest() != evidence['pdf_sha256']:
                 raise ValueError('Original PDF recovery bytes changed')
             keyfield = 'dblp_key' if kind == 'dblp' else 'key'
