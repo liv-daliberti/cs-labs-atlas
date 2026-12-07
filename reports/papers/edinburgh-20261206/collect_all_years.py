@@ -11,18 +11,22 @@ from cs_related_candidates import school_test
 from pihier.common import NOT_PAPERS, TODAY, work_sha
 from pihier.names import Name
 
-OUT=Path(os.environ['EDINBURGH_REPORT'])
+ROOT=Path(os.environ['EDINBURGH_REPORT'])
+ORCID_ONLY=os.environ.get('EDINBURGH_QUERY_MODE')=='orcid'
+OUT=ROOT/'orcid-supplement' if ORCID_ONLY else ROOT
+OUT.mkdir(exist_ok=True)
 
 
 def main():
     bindings=json.loads(P.data('identity-bindings-school.json','edinburgh').read_text())
     pis=json.loads(P.data('pis.json','edinburgh').read_text())
-    known={(r['pi'],r['openalex']) for r in csv.DictReader((OUT/'papers.csv').open()) if r['openalex']}
+    known={(r['pi'],r['openalex']) for r in csv.DictReader((ROOT/'papers.csv').open()) if r['openalex']}
     cl=oa_api.Client(cap=650,kind='edinburgh-full-2016-2026-inventory',floor=3000)
     at_school=school_test('edinburgh');receipts=[];proposals=[]
     with gzip.open(OUT/'all-years-api-source-works.jsonl.gz','wt') as retained:
         for p in pis:
             ids=sorted(set(bindings.get(p['pi'],{}).get('openalex',[])+p.get('reviewedOpenAlex',[])))
+            if ORCID_ONLY:ids=[]
             names=list(dict.fromkeys(p['names']+bindings.get(p['pi'],{}).get('aliases',[])))
             orcids=sorted({o.rsplit('/',1)[-1] for o in bindings.get(p['pi'],{}).get('orcid',[])+p.get('orcid',[])})
             if not ids and not orcids:
