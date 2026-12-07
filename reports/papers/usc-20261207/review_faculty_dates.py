@@ -54,6 +54,11 @@ def main():
 ('Laurent Itti','profile/?lname=Itti','2000',None,r'his Ph\.D\..{0,140}in 2000\. He has since then been an Assistant, Associate, and now Full Professor.{0,150}University of Southern California'),
 ('Shahram Ghandeharizadeh','profile/?lname=Ghandeharizadeh','1990',None,r'Shahram Ghandeharizadeh received.{0,230}in 1990\. Since then, he has been on the faculty at the University of Southern California'),
 ('Keith M. Chugg','http://csi.usc.edu/chugg/','1996','2025-12',r'I retired from USC in December, 2025.{0,650}USC since 1996')])
+    SELECTIONS.extend([
+('Evi Micha','https://evi-micha.github.io/Evi_CV.pdf','2024-08',None,r'Appointments Aug 2024 - Assistant Professor Department of Computer Science University of Southern California'),
+('Willie Neiswanger','https://willieneis.github.io/pdf/cv_neiswanger.pdf','2024-01',None,r'Current University of Southern California.{0,200}January 2024.{0,10}Present'),
+('Xiang Ren','https://shanzhenren.github.io/CV_XiangRen.pdf','2018-02',None,r'Employment History University of Southern California.{0,650}ASSISTANT PROFESSOR, COMPUTER SCIENCE DEPARTMENT 02/ 2018 - 03/2023')])
+    native={p['pi']:p for p in json.loads((OUT/'native-before/pis.json').read_text())}
     for pi,url,start,end,rx in SELECTIONS:
         sources=[x for x in index if x['pi']==pi and url in x['url']]
         found=[]
@@ -74,8 +79,24 @@ def main():
             match=re.search(pattern,body);assert match,('Additional exact role chronology proof missing',pi)
             period['evidence'].append(dict(url=other['url'],sha256=other['sha256'],quote=match.group(),kind='faculty_start'if pi=='Angela Zhou'else'current_faculty_role',reviewed_by='codex-usc-papers-20261207',reviewed_on='2026-12-07',original_file=other['source_file']))
             period['why']+=' The older source supplies the explicit start/month; the separate current source independently supplies the continuing faculty role. The document dates are retained individually.'
+        period['source_document_asof']=(s['pdf_metadata'].get('ModDate')or s['pdf_metadata'].get('CreationDate')or'')[:10]or None
+        if pi=='Greys Sošić':period['source_document_asof']='2025-04'
+        # A separately captured current named ladder-faculty card is new role evidence.
+        # It can corroborate an explicitly ongoing same-school appointment; no bounded
+        # departure is extended and the CV's own original date stays independently recorded.
+        current=[v for v in native[pi]['listings']if v.get('year')==2026 and v.get('rank')=='ladder']if not end else[]
+        if current:
+            card=current[0];original=next(x for x in index if x['url']==card['url']and x['sha256']==card['sha256'])
+            current_doc=json.load(gzip.open(OUT/original['source_file'],'rt'));current_date=(current_doc.get('observed')or'')[:10]
+            from pihier.common import norm_title
+            assert norm_title(card['quote'])in norm_title(current_doc['layout_text']),('Current faculty card passage missing',pi)
+            assert current_date.startswith('2026-')and len(current_date)==10,('Current role source date missing',pi)
+            period['asof']=max(date,current_date)
+            period['evidence'].append(dict(url=card['url'],sha256=card['sha256'],quote=card['quote'],observed=current_date,kind='current_faculty_listing',reviewed_by='codex-usc-papers-20261207',reviewed_on='2026-12-07',original_file=original['source_file']))
+            period['why']+=' A separately retained2026named ladder-faculty listing independently corroborates continuing USC faculty service. This current role proof supplies the newer endpoint; it does not redocument the older CV.'
         target=ov.setdefault(pi,{}).setdefault('periods',[])
-        if not any(x.get('start')==start and x.get('end')==end and x.get('asof')==date for x in target):target.append(period)
+        target[:]=[x for x in target if not(x.get('start')==start and x.get('end')==end and x.get('reviewed')==period['reviewed'])]
+        target.append(period)
         review.append(dict(pi=pi,**period))
     path.write_text(json.dumps(ov,indent=1,ensure_ascii=False)+'\n');(OUT/'faculty-history-review.json').write_text(json.dumps(dict(periods=review,unresolved_selectors=missing),indent=2,ensure_ascii=False)+'\n');print('Read primary faculty periods',len(review),'unresolved selectors',json.dumps(missing,ensure_ascii=False))
 if __name__=='__main__':main()

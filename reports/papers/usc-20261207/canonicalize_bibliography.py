@@ -8,7 +8,7 @@ from pihier.common import ndoi
 OUT=Path(os.environ['USC_REPORT'])
 def main():
     path=OUT/'faculty-bibliography-combined-2016-2026.csv';original=OUT/'faculty-bibliography-source-entries-2016-2026.csv'
-    if not original.exists():original.write_bytes(path.read_bytes())
+    if 'source_entries'not in next(csv.reader(path.open())):original.write_bytes(path.read_bytes())
     mapping=json.loads((OUT/'faculty-entry-map.json').read_text())['canonical_for'];merged={};rows=list(csv.DictReader(original.open()))
     for r in rows:
         source=r['pi'];r['pi']=mapping[source];key=(r['pi'],'doi:'+ndoi(r['doi'])if r['doi']else'oa:'+r['openalex']if r['openalex']else'dblp:'+r['dblp'])

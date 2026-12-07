@@ -43,11 +43,12 @@ def main():
                 doi = next(iter(pub.get('dois', [])), '')
                 row = dict(pi=p['pi'], year=str(y), publication_date='', title=pub['title'], doi=ndoi(doi), openalex='',
                            paper_url='https://doi.org/' + ndoi(doi) if doi else 'https://dblp.org/rec/' + pub['key'], pdf_urls='[]', venue='', type=typ,
-                           author_ids=json.dumps([pid]), raw_affiliations='[]', source_sha256='',
+                           author_ids=json.dumps([pid]if pid.startswith('https://')else[]), raw_affiliations='[]', source_sha256='',
                            scope='Faculty bibliography across all affiliations; USC lab admission is separately evidenced',
                            dblp='https://dblp.org/rec/' + pub['key'], source_kind='official DBLP dump; existing native PI bibliography identity',
                            dblp_source_sha256=hashlib.sha256(json.dumps(pub, sort_keys=True, ensure_ascii=False).encode()).hexdigest())
                 page_range = str(pages.get(pub['key']) or '')
+                if pid=='primary-owned-selected-publications':row['source_kind']='Primary CV title-verified individual publication; mixed source DBLP profile remains unbound'
                 if not_a_paper(dict(row, byline=[a[0] for a in pub['authors']]), pages=page_count(page_range),
                                bare=bool(re.fullmatch(r'\d+', page_range))):
                     continue
