@@ -1,6 +1,6 @@
 # All-school progress refresh
 
-Partial update 2026-12-07T18:13:18.439257-05:00. Newly measured: usc. Other rows retain their earlier individual measurement times and source snapshots. Updated-row code: `f9f73f132b84db7adecc6c8ae7c311f2d6b58399`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-04T13:51:18.674671-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
+Partial update 2026-12-07T18:31:59.673632-05:00. Newly measured: tum. Other rows retain their earlier individual measurement times and source snapshots. Updated-row code: `ef47f707f3868592159d15746b4f421c00a5808e`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-04T13:51:18.674671-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
 
 Stage 11 tracks code discovery for every unique paper, with per-lab detail in each school’s `reports/STAGE-11.md`. Code searched counts evidenced found, not-found and not-applicable outcomes; blocked searches and unreviewed candidate links remain open. Code found counts papers with a confirmed repository or code archive on GitHub or another host. These columns have their own measurement times in snapshot-ranked.json and do not change the stages 0–9 score. Unmeasured/stale means refresh with `atlas paper-code status SCHOOL --write`. See [the collection process](../../../docs/PAPER-CODE.md).
 
@@ -48,9 +48,9 @@ Stage 11 tracks code discovery for every unique paper, with per-lab detail in ea
 | 40 | Northwestern | 51.3 | 127 | 0.0% | 99.2% | 100% (127/127) | 14% | — | 0–4 | 5 (2), 6 (7), 7 (1), 8 (1), 9 (1) | 0/4,933 | 0/4,933 |
 | 41 | Edinburgh | 49.6 | 190 | 0.0% | 97.9% | 100% (190/190) | 0% | — | 0–4 | 5 (5), 6 (7), 7 (2), 8 (1), 9 (1) | 0/5,258 | 0/5,258 |
 | 42 | SEU | 47.9 | 202 | 0.0% | 66.3% | 100% (202/202) | 26% | ✅ | 0–4, 8 | 5 (114), 6 (7), 7 (2), 9 (3) | stale | stale |
-| 43 | KAIST | 45.5 | 190 | 0.0% | 45.3% | 100% (190/190) | 44% | ✅ | 0–4, 8 | 5 (209), 6 (7), 7 (2), 9 (2) | stale | stale |
-| 44 | HIT | 40.4 | 881 | 0.0% | 31.0% | 100% (881/881) | 22% | ✅ | 0–4, 8 | 5 (1,076), 6 (7), 7 (2), 9 (8) | stale | stale |
-| 45 | TUM | 28.4 | 168 | 0.0% | 1.8% | 100% (168/168) | 0% | — | 0–3 | 4 (4), 5 (327), 6 (7), 7 (2), 8 (1), 9 (1) | 0/380 | 0/380 |
+| 43 | TUM | 47.5 | 168 | 0.0% | 97.6% | 100% (168/168) | 0% | — | 0–3 | 4 (4), 5 (33), 6 (7), 7 (2), 8 (1), 9 (1) | 0/10,948 | 0/10,948 |
+| 44 | KAIST | 45.5 | 190 | 0.0% | 45.3% | 100% (190/190) | 44% | ✅ | 0–4, 8 | 5 (209), 6 (7), 7 (2), 9 (2) | stale | stale |
+| 45 | HIT | 40.4 | 881 | 0.0% | 31.0% | 100% (881/881) | 22% | ✅ | 0–4, 8 | 5 (1,076), 6 (7), 7 (2), 9 (8) | stale | stale |
 | 46 | UC Irvine | 28.0 | 241 | 0.0% | 0.0% | 100% (241/241) | 0% | — | 0–3 | 4 (4), 5 (472), 6 (7), 7 (2), 8 (1), 9 (1) | 0/0 | 0/0 |
 | 47 | UVA | 28.0 | 114 | 0.0% | 0.0% | 100% (114/114) | 0% | — | 0–3 | 4 (1), 5 (204), 6 (7), 7 (2), 8 (1), 9 (1) | 0/0 | 0/0 |
 | 48 | UC Riverside | 27.8 | 90 | 0.0% | 98.9% | 0% (0/90) | 0% | — | 0–2, 4 | 3 (99), 5 (1), 6 (7), 7 (2), 8 (2), 9 (1) | 0/3,782 | 0/3,782 |
