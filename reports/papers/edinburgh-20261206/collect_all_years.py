@@ -51,6 +51,8 @@ def main():
             (OUT/'all-years-api-proposals.json').write_text(json.dumps(dict(calls=cl.requests,credits=cl.used,remaining=cl.remaining,receipts=receipts,proposals=proposals),indent=1,ensure_ascii=False)+'\n')
             print(json.dumps(receipts[-1]),flush=True)
             if error:break
+    (OUT/'all-years-api-proposals.json').write_text(json.dumps(dict(calls=cl.requests,credits=cl.used,remaining=cl.remaining,receipts=receipts,proposals=proposals),indent=1,ensure_ascii=False)+'\n')
+    assert len(receipts)==len(pis) or any(r['status']=='api_partial' for r in receipts), 'Every PI must have a coverage receipt'
     with gzip.open(OUT/'all-years-api-proposals.json.gz','wt') as f:f.write((OUT/'all-years-api-proposals.json').read_text())
     print('Full-window novel associations',len(proposals),'API calls',cl.requests,flush=True)
 
