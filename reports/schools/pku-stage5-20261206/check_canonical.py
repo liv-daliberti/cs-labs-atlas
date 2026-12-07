@@ -3,6 +3,7 @@ import ast
 import datetime as dt
 import hashlib
 import json
+import os
 from pathlib import Path
 import subprocess
 
@@ -13,8 +14,10 @@ import stage_gate as G
 
 folder = Path(__file__).parent
 plan = json.loads((folder / 'root-final-corrected19-promotion-plan-v2.json').read_text())
-out = P.SCRATCH / 'first40-stage05-20261203/promotion-pku-final-1207'
-applied = json.loads((out / 'applied.json').read_text())
+applied_folder = P.SCRATCH / 'first40-stage05-20261203/promotion-pku-final-1207'
+out = P.SCRATCH / 'first40-stage05-20261203' / os.environ.get('ATLAS_PKU_CANONICAL_RUN', 'promotion-pku-final-1207')
+out.mkdir(exist_ok=True)
+applied = json.loads((applied_folder / 'applied.json').read_text())
 assert applied['applied'] and applied['rows'] == plan['planned_copies']
 
 
@@ -68,7 +71,7 @@ result = dict(school='pku', measured_at_utc=dt.datetime.now(dt.timezone.utc).iso
               canonical_inputs_stable=not changed, stable_inputs=not changed, changed_inputs=changed,
               code_commit=subprocess.check_output(['git', '-C', str(P.CODE), 'rev-parse', 'HEAD'], text=True).strip(),
               native_producer=plan['native_code_commit'], native_job='32759697',
-              delivery_sha256=sha(out / 'applied.json'), preservation=comparisons, canonical_inputs=before)
+              delivery_sha256=sha(applied_folder / 'applied.json'), preservation=comparisons, canonical_inputs=before)
 destination = out / 'canonical-gates.json'
 assert not destination.exists()
 destination.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')

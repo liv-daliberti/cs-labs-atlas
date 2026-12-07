@@ -8,7 +8,7 @@ import atlas_paths as P
 import school_closeout as C
 import stage_gate as G
 
-root = P.SCRATCH / 'first40-stage05-20261203/table-pku-final-1207'
+root = P.SCRATCH / 'first40-stage05-20261203' / os.environ.get('ATLAS_PKU_TABLE_RUN', 'table-pku-final-1207')
 recipe = Path(os.environ['CS_ATLAS_TOOLS']).parent / 'reports/schools/easy-wins-20261126/refresh.py'
 baseline = json.loads((recipe.parent / 'baseline.json').read_text())
 index = baseline['school_order'].index('pku')

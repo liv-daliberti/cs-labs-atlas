@@ -98,7 +98,9 @@ def lab_rows(key):
             m = (manual.get(nm) or {}).get(kind)
             d = derived_reason(kind, p, c, ov.get(nm) or {})
             if m:
-                row['reasons'][kind] = dict(code=m['code'], why=m['why'], sources_checked=m.get('sources_checked'), by='review')
+                # Reviewed evidence may provide prose and sources without a
+                # categorical code. Keep that evidence under a reporting label.
+                row['reasons'][kind] = dict(code=m.get('code') or 'reviewed', why=m['why'], sources_checked=m.get('sources_checked'), by='review')
             elif d:
                 row['reasons'][kind] = dict(code=d[0], why=d[1], quote=d[2], by='census')
             else:

@@ -18,7 +18,8 @@ repo = Path(__file__).resolve().parents[3]
 table = repo / 'reports/schools/easy-wins-20261126'
 status_dir = repo / 'reports/schools/first40-stage05-20261203'
 q = P.SCRATCH / 'first40-stage05-20261203'
-out = q / 'table-pku-final-1207/render-staging'
+table_run = q / os.environ.get('ATLAS_PKU_TABLE_RUN', 'table-pku-final-1207')
+out = table_run / 'render-staging'
 out.mkdir(parents=True, exist_ok=True)
 
 
@@ -36,7 +37,7 @@ old = json.loads((table / 'snapshot.json').read_text())
 ranked = json.loads((table / 'snapshot-ranked.json').read_text())
 original_rows = {r['school']: copy.deepcopy(r) for r in old['rows']}
 assert len(original_rows) == 40
-fresh_dir = q / 'table-pku-final-1207/shards/pku'
+fresh_dir = table_run / 'shards/pku'
 fresh = json.loads((fresh_dir / 'snapshot.json').read_text())
 guard = json.loads((fresh_dir / 'input-guard.json').read_text())
 assert guard['result'] == 'pass' and not guard['changed']
@@ -80,7 +81,7 @@ for school in baseline['school_order']:
     target = source / school
     target.mkdir(exist_ok=True)
     shutil.copy2(q / 'canonical-table-ucsd-final-1207' / school / 'gates.json', target / 'gates.json')
-canonical_path = q / 'promotion-pku-final-1207/canonical-gates.json'
+canonical_path = q / os.environ.get('ATLAS_PKU_CANONICAL_RUN', 'promotion-pku-final-1207') / 'canonical-gates.json'
 canonical = json.loads(canonical_path.read_text())
 assert canonical['canonical_inputs_stable'] and canonical['all_0_to_5_pass']
 dump(source / 'pku/gates.json', canonical)

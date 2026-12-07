@@ -57,3 +57,21 @@ def test_R_STU_34_build_counts_use_the_student_role_rule():
     assert ok({'name': 'P', 'roles': ['phd'], 'relations': [{'sources': src}]})
     body = (Path(__file__).resolve().parents[1] / 'tools' / 'pihier' / 'build.py').read_text()
     assert 'students=sum(1 for s in stu[p[\'pi\']].values() if links.student_role_ok(s)), members=len(stu[p[\'pi\']])' in body
+
+
+def test_reviewed_prose_reason_without_code_preserves_its_sources(monkeypatch):
+    """Source-backed bounded explanations need not invent a categorical code."""
+    L = tool()
+    evidence = [{'url': 'https://faculty.example/papers', 'sha256': 'a' * 64,
+                 'quote': 'The finite publication list inspected for this review.'}]
+    reason = {'why': 'The reviewed retained inventory has no attributable work in the supported years.',
+              'sources_checked': evidence}
+    files = {'pis.json': [{'pi': 'A', 'counts': {'labPapers': 0}}],
+             'students.json': {'A': [{'name': 'S', 'roles': ['phd']}]},
+             'lab-coverage-reasons.json': {'A': {'papers': reason}}}
+    monkeypatch.setattr(L, 'read', lambda p, default=None: files.get(Path(str(p)).name, default))
+    monkeypatch.setattr(L.CO, 'section', lambda key: {})
+    row, = L.lab_rows('x')
+    assert row['papers'] == 0 and row['students'] == 1
+    assert row['reasons']['papers'] == dict(code='reviewed', why=reason['why'],
+                                           sources_checked=evidence, by='review')
