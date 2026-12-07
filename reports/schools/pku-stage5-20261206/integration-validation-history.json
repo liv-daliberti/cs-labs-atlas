@@ -1,0 +1,36 @@
+{
+  "source_landing_commit": "f48bdc5adab9813142b3d3c7a36df0df23a3f663",
+  "tests": [
+    {
+      "job": "32760204",
+      "terminal": "FAILED1:0",
+      "passed": 7137,
+      "failed": 1,
+      "skipped": 25,
+      "reason": "Tracked Git scope prefix in prepare_handoff.py triggered the school-data path scanner; no scientific/runtime/native change. Fixed by documenting actual tracked-Git-only purpose with route-ok; focused3passed."
+    },
+    {
+      "job": "32760317",
+      "terminal": "COMPLETED0:0",
+      "passed": 7138,
+      "skipped": 25,
+      "seconds": 497.25
+    }
+  ],
+  "lint": "PASS",
+  "charters": 61,
+  "canonical_job": {
+    "job": "32760412",
+    "terminal": "COMPLETED0:0",
+    "elapsed": "00:00:53",
+    "all_actual_gates0_through5_pass": true
+  },
+  "scientific_native": {
+    "job": "32759697",
+    "terminal": "COMPLETED0:0"
+  },
+  "helper_implementation_review": {
+    "reviewer": "codex-pku-stage5-20261206",
+    "result": "No required fixes found; all other39 cached gate receipts match current status base fields; no new scientific signoff."
+  }
+}

@@ -1,22 +1,21 @@
-**Result:** Corrected PKU private native is clean at actual gates0–5; complete source/audit/artifact handoff is ready for root promotion.
-**Landed:** Not landed; `agent/pku-stage5-20261206`. Native snapshot `2c4251bfe`, job32759697 COMPLETED0:0.
+**Result:** PKU passes every canonical gate0–5 after deliberate delivery and fresh stable canonical measurement. No gate or threshold was waived.
+**Landed:** Source and review history landed in `f48bdc5ad`; final canonical receipts and progress-table refresh follow on the root branch.
 **Numbers:**
 
-| What | Admitted | Corrected native |
+| What | Before | Canonical after |
 | --- | ---: | ---: |
-| PIs / memberships | 179 / 1103 | 179 / 1103 |
-| Lab-paper claims | 5883 | 6111 |
+| PIs / memberships | 179 / 1,103 | 179 / 1,103 |
+| Lab-paper relationships | 5,883 | 6,111 |
+| PIs with papers | 151 | 176 |
 | Exact name facts / anchors | 340 / 252 | 364 / 272 |
-| Periods / student-paper claims | 13 / 1918 | 14 / 2076 |
+| Faculty periods / student-paper relationships | 13 / 1,918 | 14 / 2,076 |
 | Missing original or latest positive facts | — | 0 |
 
-**Owner decisions:** None. Root owns integration, deliberate10artifact promotion, canonical0–5 revalidation and final table/landing.
+Current inventory: 5,237 unique papers; 2,853 local copies. All 100 student-bearing labs remain. Canonical job32760412 completed0:0, with unchanged inputs during both gate checks and the recount. The final native producer is32759697 at exact snapshot2c4251bfe. Ten delivered artifacts match pinned producer hashes; every original preimage is backed up.
+
+**Owner decisions:** None.
 **Caveats:**
-- Three individual bounded paper-coverage reasons remain nonfiltering; no global absence/no_identity/no_papers grant. Unapproved whole provider scopes remain held.
-- The sole new faculty period is independently reviewed Yufei school service2020–open asof2026, year precision across ranks; no lab dates or continuous Assistant rank.
-- Failed/superseded native and audit history is immutable. The exact source-field correction has a new signature, stock reproduction and full corrected native; all151canonical/146private guards plus25 explicit scientific before-SHA checks pass.
-**Files:**
-- `/n/fs/resemble/homogenizing-science/worktrees/pku-stage5-20261206/reports/schools/pku-stage5-20261206/final-native-verification.json`
-- `/n/fs/resemble/homogenizing-science/worktrees/pku-stage5-20261206/reports/schools/pku-stage5-20261206/root-final-corrected19-promotion-plan-v2.json`
-- `/n/fs/resemble/homogenizing-science/worktrees/pku-stage5-20261206/reports/schools/pku-corrected19-frame-review-20261207/independent-review-receipt.json`
-- `/n/fs/resemble/homogenizing-science/scratch/stage5-pku-20261206/native-final-schema-corrected/package`
+- 陈立军, 迟惠生 and 杨芙清 have independently reviewed bounded paper-coverage explanations. These are nonfiltering finite retrieval findings, not worldwide absence claims; future attributable work remains admissible.
+- The sole new faculty period is independently reviewed Yufei school service2020–open asof2026 at year precision across ranks; no lab dates or continuous Assistant Professor rank is inferred.
+- The original private handoff and all failed/superseded native/audit histories remain preserved. All other school work is paused at the user’s request.
+**Files:** [canonical gates](canonical-gates.json), [exact promotion](canonical-promotion-applied.json), [recount](canonical-measurement-snapshot.json), [validation history](integration-validation-history.json), [original handoff](private-handoff-report.md).
