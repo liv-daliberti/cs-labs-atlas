@@ -27,6 +27,8 @@ def main():
     for name, profiles in decisions['owned_bibliographies'].items():
         for pid, evidence in profiles.items():
             for pub in people[pid]['pubs']:
+                if evidence.get('publication_keys') and pub['key'] not in evidence['publication_keys']:
+                    continue
                 year = pub.get('year')
                 typ = {'article': 'article', 'inproceedings': 'conference-paper', 'incollection': 'book-chapter', 'book': 'book'}.get(pub['type'])
                 if not year or not 2016 <= year <= 2026 or not typ:

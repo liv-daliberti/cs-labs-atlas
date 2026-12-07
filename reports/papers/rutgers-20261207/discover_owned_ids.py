@@ -22,7 +22,7 @@ def main():
     client = oa_api.Client(cap=100, kind='rutgers-owned-doi-identities', floor=3000)
     records, leads = [], {}
     for name, profiles in decisions['owned_bibliographies'].items():
-        pubs = [pub for pid in profiles for pub in people[pid]['pubs'] if 2016 <= (pub.get('year') or 0) <= 2026]
+        pubs = [pub for pid,proof in profiles.items() for pub in people[pid]['pubs'] if (not proof.get('publication_keys') or pub['key'] in proof['publication_keys']) and 2016 <= (pub.get('year') or 0) <= 2026]
         pubs.sort(key=lambda p: p.get('year', 0), reverse=True)
         dois = list(dict.fromkeys(ndoi(d) for p in pubs for d in p.get('dois', [])))[:8]
         names = pis[name]['names'] + aliases.get(name, {}).get('aliases', [])

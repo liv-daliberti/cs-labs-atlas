@@ -43,7 +43,7 @@ def main():
             assert aid not in p.get('notOpenAlex',[])+p.get('mixedOpenAlex',[]), ('Existing identity hold must remain effective',name,aid)
             works=[(w,a) for w,a in by_aid[aid] if matcher.match(a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or '')]
             if not works and name in decisions.get('owned_bibliographies',{}):
-                owned_dois={ndoi(d) for pid in decisions['owned_bibliographies'][name] for pub in persons[pid]['pubs'] for d in pub.get('dois',[])}
+                owned_dois={ndoi(d) for pid,proof in decisions['owned_bibliographies'][name].items() for pub in persons[pid]['pubs'] if not proof.get('publication_keys') or pub['key'] in proof['publication_keys'] for d in pub.get('dois',[])}
                 works=[(w,a) for w,a in all_by_aid[aid] if ndoi(w.get('doi')) in owned_dois and matcher.match(a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or '')]
             assert works,('No compatible original in-scope byline',name,aid)
             w,a=max(works,key=lambda pair:len(pair[1].get('raw_author_name') or ''))
@@ -92,6 +92,9 @@ def main():
             b=bindings.setdefault(name,{})
             for pid,proof in direct.items():
                 assert pid not in owners or owners[pid]==name,(name,pid,owners.get(pid))
+                if proof.get('scope_only'):
+                    b.setdefault('owned_bibliography_evidence',{})[pid]=proof
+                    continue
                 person=persons[pid];x=xml['profiles'][pid]
                 assert hashlib.sha256(x['body'].encode()).hexdigest()==x['sha256']
                 b['dblp']=list(dict.fromkeys(b.get('dblp',[])+[pid]));owners[pid]=name
