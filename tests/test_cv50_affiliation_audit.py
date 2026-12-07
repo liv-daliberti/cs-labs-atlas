@@ -39,3 +39,10 @@ def test_primary_contradiction_overrides_structured_metadata():
     value = row(); value['evidence']['basis'] = 'openalex_authorship'
     text = 'Testing private language models\nBo Li2\n1 University of Illinois Urbana-Champaign\n2 University of Chicago\n'
     assert A.qualify(value, case(), [{'text': text}])[0] is None
+
+
+def test_old_arxiv_first_version_cannot_prove_later_affiliation():
+    value = row(); value['year'] = 2024
+    text = 'Testing private language models\nBo Li1\n1 University of Illinois Urbana-Champaign\n'
+    document = dict(text=text, url='https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1701/1701.12345v1.pdf')
+    assert A.qualify(value, case(), [document])[0] is None

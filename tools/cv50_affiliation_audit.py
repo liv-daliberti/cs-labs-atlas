@@ -15,7 +15,7 @@ import subprocess
 
 import atlas_paths as P
 import cv50_recovery as R
-from cv50_pdf_batch import marker_tie
+from cv50_pdf_batch import ARTIFACT, marker_tie
 from dblp_recover import bare_key
 from pihier.common import AFF, INST, norm_title
 from pihier.names import Name
@@ -33,6 +33,9 @@ def qualify(row, case, documents):
     if documents:
         for doc in documents:
             text = doc['text']
+            arxiv = re.search(r'/(\d{4}[.]\d{4,5})(?:v1)?[.]pdf', doc.get('url') or '')
+            if arxiv and row.get('year') and row['year'] - (2000 + int(arxiv[1][:2])) >= 4:
+                continue
             title = norm_title(row['title'])
             if title not in norm_title(text[:1800]):
                 continue
@@ -43,6 +46,8 @@ def qualify(row, case, documents):
             if how:
                 result['evidence'].update(how=how, quotes=quotes, url=doc['url'], pdf_sha256=doc['sha256'],
                                           source_file=doc['source_file'], cv50_affiliation_audit='explicit_original_binding')
+                if arxiv:
+                    result['evidence']['arxiv'] = arxiv[1]
                 return result, 'explicit_original_binding'
         return None, 'original_pdf_pi_school_binding_unconfirmed'
     ev = row['evidence']
@@ -72,11 +77,14 @@ def main():
     texts = {}
 
     def document(rank, key, title, file, url, sha, evidence=None):
-        valid = file.exists() and hashlib.sha256(file.read_bytes()).hexdigest() == sha
+        valid = file.exists() and not ARTIFACT.search(url) and hashlib.sha256(file.read_bytes()).hexdigest() == sha
         if valid and sha not in texts:
             try:
-                texts[sha] = subprocess.run(['pdftotext', '-f', '1', '-l', '1', '-layout', str(file), '-'],
-                                            capture_output=True, text=True, timeout=10, check=True).stdout
+                info = subprocess.run(['pdfinfo', str(file)], capture_output=True, text=True, timeout=10, check=True).stdout
+                pages = re.search(r'^Pages:\s+(\d+)', info, re.M)
+                texts[sha] = (subprocess.run(['pdftotext', '-f', '1', '-l', '1', '-layout', str(file), '-'],
+                                             capture_output=True, text=True, timeout=10, check=True).stdout
+                              if pages and int(pages[1]) >= 2 else '')
             except (subprocess.SubprocessError, OSError):
                 texts[sha] = ''
         doc = dict(text=texts.get(sha, '') if valid else '', url=url, sha256=sha, source_file=str(file),
