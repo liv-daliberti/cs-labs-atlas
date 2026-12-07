@@ -80,7 +80,7 @@ def main():
                         str((a.get('author') or {}).get('orcid') or '').rsplit('/', 1)[-1] in doc['orcids'])
                        and matcher.match(a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or '')]
             restricted=set(p.get('scope_to_owned_bibliography',[]))
-            owned=ndoi(w.get('doi')) in set(p.get('owned_dois',[])) or norm_title(w.get('title') or '') in set(p.get('owned_titles',[]))
+            owned=w['id'] in set(p.get('reviewed_source_work_ids',[])) or ndoi(w.get('doi')) in set(p.get('owned_dois',[])) or norm_title(w.get('title') or '') in set(p.get('owned_titles',[]))
             authors=[a for a in authors if (a.get('author') or {}).get('id') not in restricted or owned]
             if not authors:
                 dropped['reviewed_id_but_incompatible_byline'] += 1

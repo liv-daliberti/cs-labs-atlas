@@ -29,7 +29,7 @@ def main():
     mapping=json.loads((OUT/'faculty-entry-map.json').read_text())['canonical_for']
     canonical_targets={}
     for name,p in targets.items():
-        canonical=mapping[name];merged=canonical_targets.setdefault(canonical,{k:[]for k in ['names','listings','periods','reviewedOpenAlex','scope_to_owned_bibliography','owned_dois','owned_titles']})
+        canonical=mapping[name];merged=canonical_targets.setdefault(canonical,{k:[]for k in ['names','listings','periods','reviewedOpenAlex','scope_to_owned_bibliography','owned_dois','owned_titles','reviewed_source_work_ids']})
         for k in merged:
             for v in p.get(k,[]):
                 if v not in merged[k]:merged[k].append(v)
@@ -41,7 +41,7 @@ def main():
         year=int(w.get('publication_year')or 0);date=str(w.get('publication_date')or'')
         if not 2016<=year<=2026 or date>TODAY:continue
         matcher=Name(p['names']);restricted=set(p['scope_to_owned_bibliography'])
-        owned=ndoi(w.get('doi'))in set(p['owned_dois']) or norm_title(w.get('title')or'')in set(p['owned_titles'])
+        owned=w['id']in set(p['reviewed_source_work_ids']) or ndoi(w.get('doi'))in set(p['owned_dois']) or norm_title(w.get('title')or'')in set(p['owned_titles'])
         authors=[a for a in w.get('authorships',[]) if (a.get('author')or{}).get('id')in p['reviewedOpenAlex'] and matcher.match(a.get('raw_author_name')or(a.get('author')or{}).get('display_name')or'') and at_school(a) and ((a.get('author')or{}).get('id')not in restricted or owned)]
         if not authors:continue
         venue=((w.get('primary_location')or{}).get('source')or{}).get('display_name')or''
