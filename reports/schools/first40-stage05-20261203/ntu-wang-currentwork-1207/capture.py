@@ -5,12 +5,16 @@ import json
 import os
 from pathlib import Path
 import sqlite3
+import sys
 import zlib
 
 spec = importlib.util.spec_from_file_location('school_web', Path(os.environ['CS_ATLAS_TOOLS']) / 'school_web.py')
 W = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(W)
-out = W.P.SCRATCH / 'first40-stage05-20261203/ntu-wang-currentwork-1207'
+podno = sys.argv[1:] == ['--podno']
+assert not sys.argv[1:] or podno
+case = 'ntu-wang-podno-1207' if podno else 'ntu-wang-currentwork-1207'
+out = W.P.SCRATCH / 'first40-stage05-20261203' / case
 out.mkdir(exist_ok=True)
 target = out / 'captures.sqlite'
 assert not target.exists()
@@ -30,8 +34,8 @@ with sqlite3.connect(canonical.as_uri() + '?mode=ro', uri=True) as source:
         for row in source.execute('select * from live where status in (401,403,429,999)'):
             con.execute('insert or ignore into live values (' + ','.join('?' for _ in row) + ')', row)
 con.commit()
-urls = ['https://arxiv.org/abs/2603.14798',
-        'https://arxiv.org/pdf/2603.14798']
+paper = '2504.18513' if podno else '2603.14798'
+urls = [f'https://arxiv.org/abs/{paper}', f'https://arxiv.org/pdf/{paper}']
 rows = []
 for url in urls:
     result = W.live(con, url)
@@ -50,5 +54,5 @@ for url in urls:
     print(json.dumps(receipt, ensure_ascii=False), flush=True)
 (out / 'capture-receipt.json').write_text(json.dumps({'source_commit': os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],
     'private_seed': str(seed), 'canonical_refusal_seed': str(canonical), 'requests': rows,
-    'scope': 'Two exact current2026 arXiv primary abs/PDF leads, normal robots/refusal/redirect policy only. No proxy, alternate-host retry, whole-person ID, identity/date/period approval, or frozen candidate change.',
+    'scope': 'Two exact arXiv primary abs/PDF leads (source version/year remains literal), normal robots/refusal/redirect policy only. No proxy, alternate-host retry, whole-person ID, identity/date/period approval, or frozen candidate change.',
     'scientific_and_canonical_writes': []}, ensure_ascii=False, indent=2) + '\n')
