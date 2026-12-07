@@ -14,9 +14,14 @@ db = out / 'primary-captures.sqlite'
 assert db.exists()
 W.db_path = lambda key: db
 con = W.con('pku')
+batch = os.environ.get('ATLAS_SOURCE_BATCH', 'initial')
+assert batch in ('initial', 'jcst')
 urls = ['https://www.sei.pku.edu.cn/Research/Recent_Publication.htm',
         'https://www.sciengine.com/doi/pdfView/8166a7be836c4616a58ba718726ab6db',
         'https://isr.uci.edu/icse-06/publicity/ICSE-2006-AP.pdf']
+if batch == 'jcst':
+    urls = ['https://jcst.ict.ac.cn/en/article/id/1285',
+            'https://pubs.acs.org/doi/10.1021/jacs.5c04884']
 rows = []
 for url in urls:
     result = W.live(con, url)
@@ -33,6 +38,8 @@ for url in urls:
         receipt.update(status=status, sha256=sha, content_type=kind, captured_at=captured)
     rows.append(receipt)
     print(json.dumps(receipt, ensure_ascii=False), flush=True)
-(out / 'publication-lead-capture-receipt.json').write_text(json.dumps({'code_commit': os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],
+receipt_name = 'publication-lead-capture-receipt.json' if batch == 'initial' else 'jcst-acs-capture-receipt.json'
+assert not (out / receipt_name).exists()
+(out / receipt_name).write_text(json.dumps({'code_commit': os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],
     'requests': rows, 'scope': 'Finite literal first-party/publisher/conference sources only. Normal robots, existing refusals, exact-target redirect policy retained. No proxy or blocked-host retry; no attribution or absence decision.',
     'canonical_writes': []}, ensure_ascii=False, indent=2) + '\n')
