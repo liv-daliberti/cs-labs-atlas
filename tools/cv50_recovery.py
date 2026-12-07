@@ -11,6 +11,7 @@ import json
 import re
 import sqlite3
 import zlib
+from urllib.parse import urljoin, urlsplit
 
 import atlas_paths as P
 from pihier.common import AFF, INST, NOT_PAPERS, norm_title, ndoi, school_scope_work
@@ -20,6 +21,60 @@ from pihier.periods import contains
 
 BASE = P.ROOT / 'reports/labs/cv-gaps-20261207'
 OUT = BASE / 'first50-recovery'
+
+# Owned/institutional sources identified during the first50 source review.
+OWN_URLS = {
+    1: ['https://www.cse.zju.edu.cn/2023/1026/c72511a2817867/page.htm'],
+    2: ['https://cfm.uestc.edu.cn/~shenht/'],
+    3: ['https://db.whu.edu.cn/e8_af_be_e7_a8_8b_e7_bb_84_e6_88_90_e5_91_98.html', 'https://cs.whu.edu.cn/info/1019/2850.htm'],
+    4: ['https://is.mpg.de/~bs/'],
+    5: ['https://www.cs.cit.tum.de/camp/members/cv-nassir-navab/'],
+    6: ['https://person.zju.edu.cn/yiyang/'],
+    7: ['https://faculty.washington.edu/yinhai/publications.html'],
+    8: ['https://pulp-platform.org/publications.html'],
+    9: ['https://person.zju.edu.cn/fanzhang'],
+    10: ['https://aisecure.github.io/'],
+    11: ['https://alregib.ece.gatech.edu/publication/'],
+    12: ['https://web.mit.edu/cocosci/josh.html'],
+    13: ['https://www.epfl.ch/labs/tom/publications/'],
+    14: ['https://www.cs.tsinghua.edu.cn/info/1131/3603.htm'],
+    15: ['https://www.cs.sjtu.edu.cn/jiaoshiml/huangzheng.html'],
+    16: ['https://faculty.uestc.edu.cn/guolei1/zh_CN/index.htm'],
+    17: ['https://cs.seu.edu.cn/zqgao/main.htm'],
+    18: ['https://cs.whu.edu.cn/info/1019/2479.htm'],
+    19: ['https://bdda.cuhk.edu.hk/publications-hm'],
+    20: ['https://cse.hkust.edu.hk/~leichen/'],
+    21: ['https://storage.cs.tsinghua.edu.cn/~jiwu-shu/'],
+    22: ['https://auto.ustc.edu.cn/2021/0510/c25977a484918/page.htm'],
+    23: ['https://vision.ee.ethz.ch/en/members/get_member.cgi?id=1'],
+    24: ['https://engineering.purdue.edu/SMART/Publications/Allebach'],
+    25: ['https://sites.google.com/view/xinranli/'],
+    26: ['https://zsubfuncz.github.io/zihanzhang.github.io/'],
+    27: ['https://www.cs.cityu.edu.hk/~jia/'],
+    28: ['https://yann.lecun.com/'],
+    29: ['https://www.cs.cmu.edu/~ahw/'],
+    30: ['https://blogs.ntu.edu.sg/multi-net-lab/chng-eng-siong/'],
+    31: ['https://www.ln.edu.hk/ds/staff/yaoxin'],
+    32: ['https://www.hfp.tum.de/css/team/prof-dr-juergen-pfeffer/'],
+    33: ['https://ml.cs.tsinghua.edu.cn/~jun/index.shtml'],
+    34: ['https://homepage.hit.edu.cn/SunXIn'],
+    35: ['https://junwei-lu.github.io/'],
+    36: ['https://www.bme.jhu.edu/people/faculty/xiaoqin-wang/'],
+    37: ['https://www.au.tsinghua.edu.cn/info/1076/3185.htm'],
+    38: ['https://users.ece.cmu.edu/~byronyu/pubs.shtml'],
+    39: ['https://sigma.whu.edu.cn/'],
+    40: ['https://www.ece.utoronto.ca/people/jacobsen-h-a/'],
+    41: ['https://nlp.csai.tsinghua.edu.cn/~lzy/'],
+    42: ['https://las.inf.ethz.ch/publications'],
+    43: ['https://cocosci.princeton.edu/publications.php'],
+    44: ['https://www.cse.cuhk.edu.hk/~byu/publications.html'],
+    45: ['https://people.eecs.berkeley.edu/~russell/publications.html'],
+    46: ['https://zhusongchun.net/'],
+    47: ['https://neuroeng.org/director'],
+    48: ['https://www.au.tsinghua.edu.cn/info/1078/3126.htm'],
+    49: ['https://chinmayhegde.github.io/pubs/'],
+    50: ['https://people.eecs.berkeley.edu/~svlevine/'],
+}
 
 
 def packets():
@@ -165,12 +220,77 @@ def dump_records(c):
     print(json.dumps(dict(dblp_originals=len(found), wanted=len(want))), flush=True)
 
 
+def owned(c, rank):
+    """Use the repository's robots/stop-aware fetcher and exact-quote extractor."""
+    import os
+    import labpage_audit as la
+    from bs4 import BeautifulSoup
+    p = next(p for p in packets() if p['rank'] == rank)
+    school = p['school']
+    original = P.data
+
+    def route(name, school=None, root=None, layout=None):
+        if name == 'labpage-audit-captures.sqlite':
+            target = original(name, school, root=OUT / 'capture-root', layout='flat')
+            target.parent.mkdir(parents=True, exist_ok=True)
+            return target
+        return original(name, school, root=root, layout=layout)
+
+    P.data = route
+    os.environ['CS_ATLAS_LABPAGE_LIVE_ONLY'] = '1'
+    kit = la.Kit(school)
+    extras = os.environ.get('LPCAP_EXTRA', '')
+    os.environ['LPCAP_EXTRA'] = ':'.join(filter(None, [extras, str(original('labpage-audit-captures.sqlite', school))]))
+    queue = list(OWN_URLS[rank]); seen = set()
+    while queue and len(seen) < 4:
+        url = queue.pop(0)
+        if url in seen:
+            continue
+        seen.add(url)
+        if c.execute('select status from source_reads where rank=? and url=?', (rank, url)).fetchone():
+            continue
+        try:
+            cached, _ = kit.stored(kit.src_of(url))
+            response = cached or kit.get(url, wb=False)
+            status = str(response.get('status') or response.get('error') or 'unavailable')
+            sha = response.get('sha256')
+            entries = []
+            if response.get('status') == 200 and response.get('content'):
+                source = response.get('capture_url') or response.get('url') or url
+                captured, entries = kit.pubx.extract(school, source, {})
+                sha = captured.get('sha256')
+                for entry in entries:
+                    if entry.get('year') and 2016 <= entry['year'] <= 2026:
+                        c.execute('insert or ignore into source_entries values(?,?,?,?)',
+                                  (rank, url, sha, json.dumps(entry, ensure_ascii=False)))
+                body = kit.lpcap.decode(response['content'])
+                if kit.lpcap.kind_of(response['content'], response.get('content_type')) == 'html':
+                    soup = BeautifulSoup(body, 'html.parser')
+                    for a in soup.find_all('a', href=True):
+                        label = a.get_text(' ', strip=True)
+                        dest = urljoin(response.get('final_url') or url, a['href'])
+                        if (re.search(r'^(?:all |selected |recent |research )?(?:publications?|papers|research papers|论文|发表论文|科研成果)$', label, re.I)
+                                and urlsplit(dest).hostname == urlsplit(url).hostname
+                                and dest not in seen and dest not in queue):
+                            queue.append(dest)
+            detail = dict(entries=len(entries), response_error=response.get('error'), navigation=queue[:4])
+        except Exception as exc:
+            status, sha, detail = 'extraction_error', None, dict(error=type(exc).__name__)
+        c.execute('insert or replace into source_reads values(?,?,?,?,?)', (rank, url, sha, status, json.dumps(detail)))
+        c.commit()
+        print(json.dumps(dict(rank=rank, school=school, url=url, status=status, **detail)), flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('command', choices=['index', 'analyze', 'dump'])
+    ap.add_argument('command', choices=['index', 'analyze', 'dump', 'owned'])
+    ap.add_argument('--rank', type=int)
     args = ap.parse_args()
     with database() as c:
-        {'index': index, 'analyze': analyze, 'dump': dump_records}[args.command](c)
+        if args.command == 'owned':
+            owned(c, args.rank)
+        else:
+            {'index': index, 'analyze': analyze, 'dump': dump_records}[args.command](c)
 
 
 if __name__ == '__main__':
