@@ -1,0 +1,134 @@
+{
+  "status": "USER_REQUESTED_PAUSE_NOT_SCHOOL_COMPLETE",
+  "recorded_at": "2026-12-07T05:31:13.555059+00:00",
+  "instruction": "Finish PKU only tonight; pause all WHU/Georgios/other non-PKU work. No further jobs, native builds, audit signing, or source applications.",
+  "worktree": "/n/fs/resemble/homogenizing-science/worktrees/whu-stage5-source-20261207",
+  "branch": "agent/whu-stage5-source-20261207",
+  "paused_scientific_HEAD": "33d784673220d810d2c865c526cec90e623e3fd2",
+  "tasks_to_release": [
+    "T913",
+    "T915"
+  ],
+  "session": "codex-whu-stage5-source-20261207",
+  "lease": "whu-stage5-source-20261207",
+  "approved_source_commits": [
+    "a291b49ab",
+    "b267cb49a"
+  ],
+  "independent_four_source_receipt_sha256": "60772d9197ab16a495a6c3b93b4f4017efa185cff7b4031c3af65861adeac222",
+  "fresh_unsigned_class": {
+    "producer_job": 32760227,
+    "terminal": "COMPLETED0:0",
+    "source_commit": "33d784673220d810d2c865c526cec90e623e3fd2",
+    "overlay": "/n/fs/resemble/homogenizing-science/scratch/stage5-whu-native-20261207/four-approved-current-class/overlay",
+    "actual_cases": 4,
+    "population": {
+      "应时": "a3ff2bb3e1fd15e8",
+      "刘峰": "70d0513aa99f34f8",
+      "陈珉": "62be6520156ae2b3",
+      "田天": "caa671f0d833d21f"
+    },
+    "seed": "80934b355262",
+    "sample_hash": "465e5c8ca59c5480",
+    "reviewer": null,
+    "verdicts": [],
+    "artifacts": {
+      "frozen-draw.json": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-whu-native-20261207/four-approved-current-class/frozen-draw.json",
+        "sha256": "762908d4b09277db2afc2d047f49a7d29d5a1a884c2cdd094a943a7ab902b0fc"
+      },
+      "frozen-cases.json": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-whu-native-20261207/four-approved-current-class/frozen-cases.json",
+        "sha256": "f143baa85dbd69defda08c2cc2525e172bc3693c38b01ad0915bc37d81c04a7d"
+      },
+      "draw-receipt.json": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-whu-native-20261207/four-approved-current-class/draw-receipt.json",
+        "sha256": "0b3ea6e6faa58b7da4e6911d8928c268fb1568af772160b5c40e9b94ab0ab298"
+      },
+      "pre-native-name-preservation.json": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-whu-native-20261207/four-approved-current-class/pre-native-name-preservation.json",
+        "sha256": "5a9c94180ef142a37232fde4664e9af91cf2bc7c0530e39d7e147d3ff261db3d"
+      },
+      "admitted-positive-facts.json": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-whu-native-20261207/four-approved-current-class/admitted-positive-facts.json",
+        "sha256": "e701d0db5556a38052d637d7423dde9519785dadfa0ed42562981b5a05f6b01e"
+      }
+    },
+    "canonical_guard_count": 151,
+    "canonical_unchanged": true,
+    "source_frame_files": 488,
+    "baseline_fact_counts": {
+      "pis": 233,
+      "pi_role_facts": 233,
+      "pi_period_facts": 245,
+      "pi_listing_facts": 1307,
+      "pi_after_move_listing_facts": 0,
+      "pi_names": 438,
+      "pi_anchors": 348,
+      "student_rows": 77,
+      "lab_paper_claims": 6425,
+      "lab_paper_edition_identifiers": 13094,
+      "student_paper_claims": 163
+    },
+    "baseline_files": {
+      "report.json": "4b0dc8e9f8619aafe763517c20a09e1ee11be9ec4429d84baa29c06ef8a18ac8",
+      "students.json": "0f3b4602643b69a378a43e0321cc42e98323e9c03f970d77ac914aabfd406b62",
+      "lab_papers.jsonl.gz": "79a44c110eaceadf57fa82c6ed240215aacea40ee2f10bcae6e6b106d6fd4e7a",
+      "student_papers.jsonl.gz": "ae9ee87733d18f037e5c8da3e10eca1fbbed3ff59c3c3da13972fd46abd95f80",
+      "pis.json": "40064c016e12cdb1e567e8ed82f961fee1fbf9b1b06ff409ab57cae7d3cf63d3"
+    }
+  },
+  "diagnostic": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-whu-source-20261207/eight-case-retained-raw-context-diagnostic.json",
+    "sha256": "b287882a69fb55ab1948e5cdae68a75360e56bba855c6e44cdd14c8431aec19b",
+    "producer_job": 32760130,
+    "terminal": "COMPLETED0:0",
+    "pages": 691,
+    "works": 136646,
+    "unresolved_existing_anchor_candidates": {
+      "伍前红": 4,
+      "徐佑军": 0,
+      "李飞": 379,
+      "黄竞伟": 12
+    },
+    "decision": "Inventory only; no absence, namesake, or identifier judgment."
+  },
+  "known_work_jobs": [
+    {
+      "job": 32759938,
+      "scope": "literal Tian original recovery",
+      "terminal": "COMPLETED0:0"
+    },
+    {
+      "job": 32760130,
+      "scope": "read-only retained diagnostic",
+      "terminal": "COMPLETED0:0"
+    },
+    {
+      "job": 32760227,
+      "scope": "fresh unsigned class preparation",
+      "terminal": "COMPLETED0:0"
+    }
+  ],
+  "known_running_work_jobs": [],
+  "native_submitted": false,
+  "canonical_source_application": false,
+  "georgios": {
+    "status": "NOT_STARTED",
+    "proposal": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-root10-primary-1207/georgios-single-person-primary-orcid-proposal.json",
+    "proposal_sha256": "4237163e5a41ddbc787e9c6604929f69242457233fb696c6a1cfad04780e72ce",
+    "actual_sources_read": 0,
+    "task_claimed": false,
+    "verdict": null,
+    "scope": "Only parent-supplied path/hash and scope description received; complete primary/PID/ORCID independent review still required."
+  },
+  "preserved_review_worktree": "/n/fs/resemble/homogenizing-science/worktrees/ucsd-stage5-review-20261206",
+  "preserved_review_HEAD": "9e3c91639",
+  "restart_requirements": [
+    "Reclaim T913/T915 and lease after explicit user resume.",
+    "Verify this exact frozen source/case/frame and admitted-fact hashes before any continuation.",
+    "Arrange a genuinely independent current four-case stock audit; source proposer cannot sign.",
+    "No native has run. Prepare/run one guarded private native only after actual current audit is independently recorded.",
+    "Diagnose retained zero cases and other WHU people individually; do not infer worldwide publication absence from cache counts."
+  ]
+}
