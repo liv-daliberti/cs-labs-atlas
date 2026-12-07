@@ -26,12 +26,12 @@ OUT = BASE / 'first50-recovery'
 
 # Owned/institutional sources identified during the first50 source review.
 OWN_URLS = {
-    1: ['https://www.cse.zju.edu.cn/2023/1026/c72511a2817867/page.htm'],
+    1: ['https://www.cse.zju.edu.cn/2023/1026/c72511a2817867/page.htm', 'https://person.zju.edu.cn/lix'],
     2: ['https://cfm.uestc.edu.cn/~shenht/'],
     3: ['https://db.whu.edu.cn/e8_af_be_e7_a8_8b_e7_bb_84_e6_88_90_e5_91_98.html', 'https://cs.whu.edu.cn/info/1019/2850.htm'],
     4: ['https://is.mpg.de/~bs/'],
     5: ['https://www.cs.cit.tum.de/camp/members/cv-nassir-navab/'],
-    6: ['https://person.zju.edu.cn/yiyang/'],
+    6: ['https://person.zju.edu.cn/yiyang/', 'https://reler.net/'],
     7: ['https://faculty.washington.edu/yinhai/publications.html'],
     8: ['https://pulp-platform.org/publications.html'],
     9: ['https://person.zju.edu.cn/fanzhang'],
@@ -86,6 +86,7 @@ def packets():
 def database(source_worker=False):
     OUT.mkdir(parents=True, exist_ok=True)
     c = sqlite3.connect(OUT / ('owned.sqlite' if source_worker else 'recovery.sqlite'), timeout=120)
+    c.execute('pragma cache_size=-262144')
     c.executescript('''
         create table if not exists works(school text, id text, doi text, title text, body blob,
           primary key(school,id));
