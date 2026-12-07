@@ -13,3 +13,5 @@ export SNAPSHOT_DIR="$CS_ATLAS_SCRATCH/usc-paper-snapshots/${SLURM_JOB_ID:?}"
 trap snapshot_remove EXIT
 export PYTHONPATH="$CS_ATLAS_TOOLS"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/usc-20261207/apply_identity_inputs.py"
+
+"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/usc-20261207/reconcile_api.py"
