@@ -157,3 +157,26 @@ def test_campaign_coordinates_only_its_own_named_lease_and_tasks(monkeypatch):
     monkeypatch.delenv("RECOVERY_CAMPAIGN_TASKS")
     with pytest.raises(KeyError):
         C.coordinate()
+
+
+def test_added_school_counts_only_papers_new_to_every_school(tmp_path, monkeypatch):
+    papers = {
+        "new": dict(oa="https://openalex.org/W1", doi="10.1/new", work=None),
+        "held": dict(oa="https://openalex.org/W2", doi="10.1/held", work=None),
+        "twice": dict(oa="https://openalex.org/W3", doi="10.1/twice", work=None),
+    }
+    monkeypatch.setattr(C.R.F, "lab_papers", lambda school: papers)
+    monkeypatch.setattr(C.R.F, "oa_work_id", lambda school, r: school + "_oa_" + r["oa"].rsplit("/", 1)[1])
+    monkeypatch.setattr(C.P, "store", lambda school: tmp_path)
+    with sqlite3.connect(tmp_path / "catalog.sqlite") as db:
+        db.execute("create table works(id text,title text,doi text,year int,status text)")
+        db.execute("create table assets(work_id text,kind text,url text,path text,sha256 text,bytes int,identity_check text)")
+        for i in ("W1", "W2", "W3", "W9"):  # W9 is not one of the school's listed papers
+            db.execute("insert into works values(?,?,?,?,?)", ("n_oa_" + i, i, None, 2020, "downloaded"))
+            db.execute("insert into assets values(?,'pdf','u','p',?,1,'title')", ("n_oa_" + i, "sha-" + i))
+    aliases = {"doi:10.1/held": "held-elsewhere", "doi:10.1/twice": "missing-elsewhere"}
+    rows, known = C.added_school("n", aliases)
+    assert {r["id"] for r in rows} == {"n_oa_W1", "n_oa_W2", "n_oa_W3"}
+    rows.append(dict(school="s", id="w", doi="10.1/twice", sha256="another file"))
+    unique, _ = C.distinct_new(rows, aliases, known, {"held-elsewhere"})
+    assert len(unique) == 2 and {r["id"] for r in unique if r["school"] == "n"} >= {"n_oa_W1"}

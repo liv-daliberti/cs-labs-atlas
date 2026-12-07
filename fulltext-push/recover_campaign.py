@@ -155,6 +155,9 @@ def freeze(a):
     )
 
 
+FIELDS = ["school", "id", "title", "doi", "year", "status", "sha256", "byte_count", "download_url", "identity_check", "path", "verified"]
+
+
 def distinct_new(rows, aliases, missing, available):
     """Rows have already passed canonical storage and quality checks."""
     graph, keyed, baseline = Identities(), [], set()
@@ -231,6 +234,26 @@ def canonical_row(row, connections, cache):
     return None
 
 
+def added_school(school, aliases):
+    """A school counted besides the frozen baseline's (owner 2026-12-06: Northwestern), listed in the run's ADDED-SCHOOLS.json. Its own loop fills
+    its store, which was empty when the campaign began. -> (its catalog's copies, {(school, work): components}); a paper the baseline knows keeps
+    that component, so a copy any baseline school already had stays excluded and a paper recovered twice counts once."""
+    known = {}
+    for paper in R.F.lab_papers(school).values():
+        wid = paper.get("work") or R.F.oa_work_id(school, paper)
+        known[(school, wid)] = {aliases.get(t, t) for t in tokens(paper, school)}
+    with contextlib.closing(R.ro(P.store(school) / "catalog.sqlite")) as db:
+        rows = [
+            dict(r, school=school, verified="1")
+            for r in db.execute(
+                "select w.id,w.title,w.doi,w.year,w.status,a.sha256,a.bytes as byte_count,a.url as download_url,a.identity_check "
+                "from works w join assets a on a.work_id=w.id where a.kind in ('pdf','xml')"
+            )
+            if (school, r["id"]) in known
+        ]
+    return rows, known
+
+
 def audit(a, rounds):
     with contextlib.closing(R.ro(a.run / "baseline.sqlite")) as db:
         aliases = dict(db.execute("select token,component from aliases"))
@@ -253,6 +276,14 @@ def audit(a, rounds):
                             rows.append(eligible)
                         if source_count % 50 == 0:
                             cache.commit()
+            for school in read_json(a.run / "ADDED-SCHOOLS.json", []):
+                copies, known = added_school(school, aliases)
+                missing.update(known)
+                for row in copies:
+                    source_count += 1
+                    if eligible := canonical_row(row, connections, cache):
+                        rows.append({k: eligible[k] for k in FIELDS})
+                cache.commit()
     finally:
         for db in connections.values():
             db.close()
