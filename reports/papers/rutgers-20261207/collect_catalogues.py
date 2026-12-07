@@ -14,7 +14,7 @@ from staged_fetch import Fetcher
 
 OUT=Path(os.environ['RUTGERS_REPORT'])
 INDEX='https://www.rutgers.edu/academics/catalogs-archive-rutgers-new-brunswick'
-ROUTE=re.compile(r'Programs of Study|Programs, Faculty|Computer Science 198|Mathematics 640|Statistics 960|Psychology 830|School of Engineering|School of Communication and Information|Electrical and Computer Engineering|Industrial.{0,15}(?:Systems )?Engineering|Biomedical Engineering|Academic Departments|Degree Programs|^Faculty$|^Faculty and',re.I)
+ROUTE=re.compile(r'Programs of Study|Programs, Faculty|Computer Science 198|Mathematics 640|Statistics 960|Psychology 830|School of Engineering|School of Communication and Information|Electrical and Computer Engineering|Industrial.{0,15}(?:Systems )?Engineering|Biomedical Engineering|Academic Departments|Degree Programs|Administration and Faculty|^Faculty$|^Faculty and',re.I)
 
 def main():
     kit=Fetcher(OUT/'history-captures.sqlite',deadline=time.time()+1200)
@@ -43,6 +43,7 @@ def main():
                 seen.add(url);p=get(url)
                 if p:
                     p['edition_link']=root
+                    prefix=re.search(r'https?://[^/]+/generated/nb-ug_\d+/',p.get('final_url') or url).group()
                     todo.extend(a['url'] for a in p['links'] if a['url'].startswith(prefix) and ROUTE.search(a['label']) and a['url'] not in seen)
             print(root['label'],len(seen),'pages',flush=True)
     (OUT/'catalogue-source-pages.json').write_text(json.dumps(pages,ensure_ascii=False,indent=1)+'\n')
