@@ -83,9 +83,9 @@ def packets():
     return json.loads((BASE / 'first50/packets-current.json').read_text())
 
 
-def database():
+def database(source_worker=False):
     OUT.mkdir(parents=True, exist_ok=True)
-    c = sqlite3.connect(OUT / 'recovery.sqlite', timeout=120)
+    c = sqlite3.connect(OUT / ('owned.sqlite' if source_worker else 'recovery.sqlite'), timeout=120)
     c.executescript('''
         create table if not exists works(school text, id text, doi text, title text, body blob,
           primary key(school,id));
@@ -205,13 +205,14 @@ def expand(c):
     """Add owned-CV leads that the original namesake bibliography never listed."""
     from labpage_audit import PaperIndex
     from labpage_recover import classify, pi_fams
+    source = sqlite3.connect(OUT / 'owned.sqlite')
     for p in packets():
         rank, school = p['rank'], p['school']
         with gzip.open(P.data('lab_papers.jsonl.gz', school), 'rt') as f:
             native = [r for line in f if (r := json.loads(line))['pi'] == p['pi']]
         held = PaperIndex(native)
         count = 0
-        for url, sha, raw in c.execute('select url,sha256,entry from source_entries where rank=?', (rank,)).fetchall():
+        for url, sha, raw in source.execute('select url,sha256,entry from source_entries where rank=?', (rank,)).fetchall():
             entry = json.loads(raw)
             reason, title, flags = classify(entry, pi_fams(p['pi_record']), ())
             if reason or not title or held.match(entry)[0]:
@@ -349,7 +350,7 @@ def main():
     ap.add_argument('command', choices=['index', 'analyze', 'dump', 'owned', 'resolve', 'expand'])
     ap.add_argument('--rank', type=int)
     args = ap.parse_args()
-    with database() as c:
+    with database(source_worker=args.command == 'owned') as c:
         if args.command == 'owned':
             owned(c, args.rank)
         else:
