@@ -114,6 +114,8 @@ def main():
                  labs_with_papers=len({n['pi'] for n in native if n['year']==y})) for y in range(2016,2027)]
     csv_write('papers-by-year.csv',yearly)
     reviewed={(r['pi'],r['work']):r for r in csv.DictReader((OUT/'all-years-api-review.csv').open())}
+    claim_file=P.data('paper-claim-review.json',KEY)
+    campus_holds={(d['pi'],d['match'].get('oa')):d['why'] for d in load_json(claim_file).get('decisions',[]) if d['decision']=='hold'} if claim_file.exists() else {}
     states = collections.Counter()
     for r in discoveries:
         match = by_oa.get((r['pi'], r['openalex']))
@@ -124,6 +126,8 @@ def main():
             status = 'admitted_native'
         else:
             status = 'flagged_not_admitted'
+            if (r['pi'],r['openalex']) in campus_holds:
+                flags.append('domestic_campus_scope_hold: '+campus_holds[(r['pi'],r['openalex'])])
             if r['author_id'] in p.get('notOpenAlex', []):
                 flags.append('rejected_namesake_author_cluster')
             elif r['author_id'] in p.get('mixedOpenAlex', []):
