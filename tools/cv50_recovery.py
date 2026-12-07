@@ -6,6 +6,8 @@ candidate disposition is retained, including namesakes and other-school works.
 """
 import argparse
 import collections
+import gzip
+import hashlib
 import html
 import json
 import re
@@ -165,6 +167,67 @@ def match_works(c, school, r):
     return [json.loads(zlib.decompress(row[0])) for row in rows]
 
 
+def resolve(c):
+    """Resolve all uncached candidate DOIs with small, budgeted list requests."""
+    from oa_api import Client, OAError
+    wanted = collections.defaultdict(set)
+    for p in packets():
+        for (body,) in c.execute('select body from references_ where rank=?', (p['rank'],)):
+            r = json.loads(body)
+            doi = ndoi(r.get('doi'))
+            if doi and not match_works(c, p['school'], r):
+                wanted[doi].add(p['school'])
+    client = Client(cap=250, floor=6000, kind='cv50-recovery-doi')
+    dois = sorted(wanted)
+    for start in range(0, len(dois), 50):
+        batch = dois[start:start + 50]
+        query = 'doi:' + '|'.join(batch)
+        cache_key = 'https://api.openalex.org/works?filter=' + query
+        if c.execute('select 1 from requests where url=?', (cache_key,)).fetchone():
+            continue
+        try:
+            value, _ = client.get('works', {'filter': query, 'per-page': 200})
+        except OAError as exc:
+            print(json.dumps(dict(resolution_stopped=str(exc))), flush=True)
+            break
+        c.execute('insert or replace into requests values(?,?,?,datetime(\'now\'))',
+                  (cache_key, 200, zlib.compress(json.dumps(value).encode())))
+        for w in (value or {}).get('results') or []:
+            for school in wanted.get(ndoi(w.get('doi')), []):
+                c.execute('insert or replace into works values(?,?,?,?,?)',
+                          (school, w['id'], ndoi(w.get('doi')), norm_title(w.get('title')), zlib.compress(json.dumps(w).encode())))
+        c.commit()
+        print(json.dumps(dict(doi_batch=start // 50 + 1, total_dois=len(dois), works=len((value or {}).get('results') or []), credits=client.used)), flush=True)
+    analyze(c)
+
+
+def expand(c):
+    """Add owned-CV leads that the original namesake bibliography never listed."""
+    from labpage_audit import PaperIndex
+    from labpage_recover import classify, pi_fams
+    for p in packets():
+        rank, school = p['rank'], p['school']
+        with gzip.open(P.data('lab_papers.jsonl.gz', school), 'rt') as f:
+            native = [r for line in f if (r := json.loads(line))['pi'] == p['pi']]
+        held = PaperIndex(native)
+        count = 0
+        for url, sha, raw in c.execute('select url,sha256,entry from source_entries where rank=?', (rank,)).fetchall():
+            entry = json.loads(raw)
+            reason, title, flags = classify(entry, pi_fams(p['pi_record']), ())
+            if reason or not title or held.match(entry)[0]:
+                continue
+            doi = next((m.group(0).rstrip(').,') for link in entry.get('links') or []
+                        if (m := re.search(r'10\.\d{4,9}/[^\s?#]+', link))), None)
+            key = 'owned:' + hashlib.sha1(norm_title(title).encode()).hexdigest()
+            ref = dict(title=title, year=entry['year'], doi=doi, venue=entry.get('venue'), url=url,
+                       quote=entry.get('quote'), links=entry.get('links'), key=key,
+                       sources=[dict(source_kind='owned_cv', url=url, sha256=sha, quote=entry.get('quote'))], flags=flags)
+            c.execute('insert or ignore into references_ values(?,?,?)', (rank, key, json.dumps(ref, ensure_ascii=False)))
+            count += 1
+        c.commit()
+        print(json.dumps(dict(rank=rank, owned_cv_leads=count)), flush=True)
+
+
 def analyze(c):
     reviews = {r['rank']: r for r in json.loads((BASE / 'first50/reviews.json').read_text())}
     report = []
@@ -283,14 +346,14 @@ def owned(c, rank):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('command', choices=['index', 'analyze', 'dump', 'owned'])
+    ap.add_argument('command', choices=['index', 'analyze', 'dump', 'owned', 'resolve', 'expand'])
     ap.add_argument('--rank', type=int)
     args = ap.parse_args()
     with database() as c:
         if args.command == 'owned':
             owned(c, args.rank)
         else:
-            {'index': index, 'analyze': analyze, 'dump': dump_records}[args.command](c)
+            {'index': index, 'analyze': analyze, 'dump': dump_records, 'resolve': resolve, 'expand': expand}[args.command](c)
 
 
 if __name__ == '__main__':
