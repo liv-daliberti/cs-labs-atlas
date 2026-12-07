@@ -208,7 +208,7 @@ def prepare():
             b['why_mixed_openalex'] = 'Conflicting provider and raw-source ORCIDs; hold global cluster anchoring. Per-work evidence is required.'
             b['mixed_openalex_review'] = decisions.get('mixed_review_evidence', {}).get(name, {})
         if name in decisions.get('rejected', {}):
-            b['not_openalex'] = list(dict.fromkeys(list(old.get('not_openalex') or []) + decisions['rejected'][name]))
+            b['not_openalex'] = list(dict.fromkeys(a if a.startswith('https://') else 'https://openalex.org/'+a for a in list(old.get('not_openalex') or []) + decisions['rejected'][name]))
             b['why_not_openalex'] = 'Reviewed full byline or source-owned identifier contradicts this candidate.'
         if name in decisions.get('orcid_accepted',{}):
             assert decisions.get('orcid_review_evidence',{}).get(name),name
