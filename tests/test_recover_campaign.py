@@ -205,3 +205,10 @@ def test_round_tries_a_later_paper_only_at_an_added_school(tmp_path):
     assert set(C.R.goal_papers(tmp_path, "s", papers)) == {"old"}
     (tmp_path / "ADDED-SCHOOLS.json").write_text('["s"]')
     assert set(C.R.goal_papers(tmp_path, "s", papers)) == {"old", "later"}
+
+
+def test_round_asks_a_publisher_only_for_a_licensed_open_copy():
+    risk = lambda url, licence=None: C.R.licensed_copy_risk(dict(url=url, license=licence))
+    assert risk("https://pubs.acs.org/doi/pdf/10.1021/x") and risk("https://academic.oup.com/a.pdf", " ")
+    assert not risk("https://pubs.acs.org/doi/pdf/10.1021/x", "cc-by")
+    assert not any(risk(u) for u in ("https://aclanthology.org/a.pdf", "https://www.mdpi.com/a/pdf", "https://pmc-oa-opendata.s3.amazonaws.com/a", "https://tik-db.ee.ethz.ch/a.pdf"))
