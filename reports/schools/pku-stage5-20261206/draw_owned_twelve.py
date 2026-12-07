@@ -11,7 +11,7 @@ import atlas_paths as P
 import overlay_root as O
 
 ROOT = P.SCRATCH / 'stage5-pku-20261206'
-OUT = ROOT / 'current-owned-twelve-audit'
+OUT = ROOT / os.environ.get('ATLAS_PKU_AUDIT_DIR', 'current-owned-twelve-audit')
 OVERLAY = OUT / 'overlay'
 SOURCE = Path(os.environ['CS_ATLAS_TOOLS']).parent
 assert not OUT.exists(), 'Fresh immutable draw only'
