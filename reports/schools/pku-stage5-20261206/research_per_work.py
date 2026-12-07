@@ -1,0 +1,31 @@
+"""Retain exact first-party publication/date sources for held global scopes."""
+import hashlib
+import json
+import zlib
+
+import atlas_paths as P
+import school_web as W
+
+ROOT = P.SCRATCH / 'stage5-pku-20261206'
+W.db_path = lambda key: ROOT / 'research-captures.sqlite'
+c = W.con('pku')
+receipts = []
+for name, url, basis in [
+    ('马宇飞', 'http://scholar.pku.edu.cn/yufei.ma/publication', 'Literal Publication navigation in individually named institutional homepage2cf45cfa3f036fd533ef18176dc9cf51d6e51bda6bb6b4af2e34691704e4bd96'),
+    ('马宇飞', 'http://scholar.pku.edu.cn/yufei.ma/biography', 'Literal Biography navigation in the same original'),
+    ('孙仲', 'https://arxiv.org/abs/2606.15322', 'Exact arXiv identifier in original official DBLP record and original indexed paper; publication-date source only'),
+]:
+    result = W.live(c, url, same_origin=True, min_delay=2)
+    row = c.execute('select status,sha256,raw_zlib,content_type from live where url=?', (url,)).fetchone()
+    item = dict(person=name, url=url, basis=basis, stock_result=result)
+    if row:
+        status, sha, raw, content_type = row
+        body = zlib.decompress(raw)
+        assert hashlib.sha256(body).hexdigest() == sha
+        path = ROOT / 'original-sources' / (sha + '.raw')
+        path.write_bytes(body)
+        item.update(status=status, sha256=sha, path=str(path), content_type=content_type)
+    receipts.append(item)
+    (ROOT / 'original-sources' / 'per-work-primary-fetch-receipts.json').write_text(json.dumps(receipts, ensure_ascii=False, indent=2) + '\n')
+    print('PER_WORK_PRIMARY', name, url, result[:2] if result else None, flush=True)
+c.close()
