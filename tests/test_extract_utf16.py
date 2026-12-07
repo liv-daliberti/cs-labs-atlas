@@ -1,13 +1,12 @@
 """A UTF-16 byte-order mark settles a page's encoding (Rutgers 2026-12-07: pages saved from Word declare charset=unicode and were read as NUL-laced text)."""
-import importlib.util
+import sys
 from pathlib import Path
 
 import pytest
 
-SRC = Path(__file__).resolve().parents[1] / 'listings' / 'scripts' / 'extract.py'
-spec = importlib.util.spec_from_file_location('listing_extract_utf16', SRC)
-X = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(X)
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
+from school_web import extract as X  # noqa: E402
+
 PAGE = '<html><head><meta charset=unicode></head><body>Shubhangi Saraf, Professor</body></html>'
 
 
